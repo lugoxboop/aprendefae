@@ -14,9 +14,10 @@ import { GP_C7_H11 } from "./textos-c7.js";
 
 export const ID = GP_C7_H11.id;
 
-// imagen-pendiente: montacargas · rampa-metalica · letrero-meta
+// imagen-pendiente: montacargas · letrero-meta (rampa-metalica ya existe)
 const MONTACARGAS = primero("montacargas", "carretilla");
 const META = primero("letrero-meta", "senal-vial");
+const RAMPA = primero("rampa-metalica");
 
 function Subida({ paso, encaja, etapa }) {
   const hechos = (etapa?.hechos ?? []).map((h) => h.paso);
@@ -27,6 +28,7 @@ function Subida({ paso, encaja, etapa }) {
     <div className="gp4-lamina" data-subida={ultimo ? (rapido ? "rapido" : "despacio") : "plana"}>
       <div className="gp2-fila" style={{ justifyContent: "space-between", flexWrap: "nowrap" }}>
         <span className="gp2-gira" style={{ display: "block", transform: ultimo ? `translateX(${rapido ? 18 : 6}px)` : "none" }}><Objeto id={MONTACARGAS} alto={44} /></span>
+        <Objeto id={RAMPA} alto={44} nombre="Rampa metálica ajustable" style={{ flex: "none" }} />
         <span className="gp2-pieza"><Objeto id={META} alto={40} /><small>Meta · 1.200</small></span>
       </div>
       <Rampa tcpi={tcpi} />

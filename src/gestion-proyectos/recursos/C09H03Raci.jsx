@@ -8,17 +8,26 @@
  * Etapa 2: las cuatro filas del practicante, cada una con su corrección.
  */
 import Partida from "../comun/Partida.jsx";
-import { primero } from "../comun/objetos.jsx";
+import { fuenteObjeto, primero } from "../comun/objetos.jsx";
 import { EstiloLote5, Lamina } from "../comun/lote5.jsx";
 import { GP_C9_H03, RACI_COLUMNAS } from "./textos-c9.js";
 
 export const ID = GP_C9_H03.id;
 
-// imagen-pendiente: tablero-magnetico · ficha-iman · nota-adhesiva
+// imagen-pendiente: tablero-magnetico · nota-adhesiva (ficha-iman ya existe)
 const TABLERO = primero("tablero-magnetico", "tablero-corcho");
 const NOTA = primero("nota-adhesiva", "ficha-fichero");
+const FICHA = fuenteObjeto(primero("ficha-iman"));
 const CORTO = { tu: "Tú", patrocinadora: "Patro.", gerente: "Gerente", logistica: "Logíst.", sonido: "Sonido" };
 const FILAS = GP_C9_H03.etapas[0].pasos;
+
+/* La ficha imantada ilustrada con su letra encima (la letra es texto, no imagen). */
+function Ficha({ letra }) {
+  if (!FICHA) return letra;
+  return (
+    <span data-ficha-iman={letra} style={{ display: "inline-grid", placeItems: "center", width: 26, height: 26, background: `url(${FICHA.src}) center / contain no-repeat`, color: "#fff", fontWeight: 800, textShadow: "0 1px 2px rgba(0,0,0,.6)" }}>{letra}</span>
+  );
+}
 
 function Tablero(estado) {
   if (estado.paso.tipo !== "casillas") return null;
@@ -35,7 +44,7 @@ function Tablero(estado) {
             return (
               <tr key={f.id} data-fila-raci={f.id} data-actual={actual ? "1" : undefined}>
                 <td>{f.actividad}</td>
-                {RACI_COLUMNAS.map((c) => <td key={c.id} className="gp5-mono" data-celda={`${f.id}-${c.id}`}>{lista ? (f.raci[c.id] ?? "·") : actual ? "?" : ""}</td>)}
+                {RACI_COLUMNAS.map((c) => <td key={c.id} className="gp5-mono" data-celda={`${f.id}-${c.id}`}>{lista && f.raci[c.id] ? <Ficha letra={f.raci[c.id]} /> : lista ? "·" : actual ? "?" : ""}</td>)}
               </tr>
             );
           })}

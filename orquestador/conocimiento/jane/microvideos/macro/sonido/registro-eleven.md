@@ -314,3 +314,10 @@
 - Narración gp66-controlar-adquisiciones: ya existe.
 - Narración gp67-monitorear-involucramiento: ya existe.
 - Narración gp68-cerrar-proyecto: ya existe.
+
+## 2026-11-28T15:25:56.788Z
+- Cupo: plan creator, 56741 de 122261 créditos usados.
+- Narración gp65-monitorear-riesgos: ya existe.
+- Narración gp66-controlar-adquisiciones: ya existe.
+- Narración gp67-monitorear-involucramiento: ya existe.
+- Narración gp68-cerrar-proyecto: ya existe.

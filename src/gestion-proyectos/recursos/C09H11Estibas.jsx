@@ -8,18 +8,20 @@
  * calcularlo. Etapa 3: la estiba vacía de la planta y los seis pasos.
  */
 import Partida from "../comun/Partida.jsx";
-import { primero } from "../comun/objetos.jsx";
+import { Objeto, primero } from "../comun/objetos.jsx";
 import { BarraH, EstiloLote5, Lamina, puntos, resuelto } from "../comun/lote5.jsx";
 import { FESTIVAL_C9, GP_C9_H11 } from "./textos-c9.js";
 
 export const ID = GP_C9_H11.id;
 
-// imagen-pendiente: estiba-vasos · estiba-sillas · estiba-hielo · factura · estiba-vacia
+// imagen-pendiente: estiba-vasos · estiba-sillas · estiba-hielo · estiba-vacia (factura ya existe)
 const VASOS = primero("estiba-vasos", "caja-paquete");
 const SILLAS = primero("estiba-sillas", "silla-oficina");
 const HIELO = primero("estiba-hielo", "nevera-barra");
 const BALANZA = primero("balanza-brazo");
 const VACIA = primero("estiba-vacia", "bandeja-madera");
+const FACTURA = primero("factura");
+const CON_FACTURA = { display: "grid", gridTemplateColumns: "auto minmax(0, 1fr)", gap: 8, alignItems: "center" };
 const F = FESTIVAL_C9;
 
 function Bodega(estado) {
@@ -55,8 +57,8 @@ function Platillos(estado) {
   return (
     <Lamina titulo="Dos salidas · costo frente a pérdida" data-platillos={`${Number(a)}${Number(b)}`}>
       <div className="gp5-barras">
-        <BarraH nombre="A · Pedido urgente" valor={a ? 1 : null} max={6} texto={a ? "$1.000.000" : "?"} color="#9be59b" />
-        <BarraH nombre="B · No pedir" valor={b ? 6 : null} max={6} texto={b ? "$6.000.000" : "?"} color="#ffc978" />
+        <div style={CON_FACTURA} data-factura="a"><Objeto id={FACTURA} alto={40} /><BarraH nombre="A · Pedido urgente" valor={a ? 1 : null} max={6} texto={a ? "$1.000.000" : "?"} color="#9be59b" /></div>
+        <div style={CON_FACTURA} data-factura="b"><Objeto id={FACTURA} alto={40} /><BarraH nombre="B · No pedir" valor={b ? 6 : null} max={6} texto={b ? "$6.000.000" : "?"} color="#ffc978" /></div>
       </div>
     </Lamina>
   );

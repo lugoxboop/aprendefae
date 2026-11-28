@@ -7,14 +7,17 @@
  * adelantan. Etapa 2: tres ramas pequeñas (A, B, C) a nombrar EDT, OBS o RBS.
  */
 import Partida from "../comun/Partida.jsx";
-import { primero } from "../comun/objetos.jsx";
+import { Objeto, primero } from "../comun/objetos.jsx";
 import { EstiloLote5, Lamina } from "../comun/lote5.jsx";
 import { GP_C9_H06, RAMAS_C9 } from "./textos-c9.js";
 
 export const ID = GP_C9_H06.id;
 
-// imagen-pendiente: rama-cafeto · cereza-roja · cereza-verde
+// imagen-pendiente: rama-cafeto (cereza-roja y cereza-verde ya existen)
 const RAMA = primero("rama-cafeto", "arbol-raices");
+const MADURA = primero("cereza-roja");
+const VERDE = primero("cereza-verde");
+const CEREZA = { display: "inline-block", verticalAlign: "-3px", marginRight: 4 };
 
 function Rama(estado) {
   if (estado.paso.tipo !== "casillas") return null;
@@ -27,7 +30,12 @@ function Rama(estado) {
             <b>{r.nombre}</b>
             {r.ramitas.map((m) => {
               const n = hechas.filter((p) => p.ramita === m.id).length;
-              return <small key={m.id} style={{ display: "block" }} data-ramita={m.id}>{n ? "● ✓ " : "○ "}{m.nombre}</small>;
+              const cereza = n ? MADURA : VERDE;
+              return (
+                <small key={m.id} style={{ display: "block" }} data-ramita={m.id} data-madura={n ? "1" : undefined}>
+                  {cereza ? <Objeto id={cereza} alto={16} style={CEREZA} /> : (n ? "● " : "○ ")}{n ? "✓ " : ""}{m.nombre}
+                </small>
+              );
             })}
           </div>
         ))}

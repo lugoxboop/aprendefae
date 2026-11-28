@@ -14,10 +14,11 @@ import { GP_C13_H01, ACTA_C13 } from "./textos-c13.js";
 
 export const ID = GP_C13_H01.id;
 
-// imagen-pendiente: vereda-aerea · casa-campesina · colegio · salon-comunal · lote-cerca · antena · pancarta · vaca · arbol (maleta y carpeta-documento ya existen)
+// imagen-pendiente: vereda-aerea · casa-campesina · colegio · lote-cerca · antena · pancarta · vaca · arbol (maleta, carpeta-documento y salon-comunal ya existen)
 const MAPA = primero("vereda-aerea", "mapa-plegable");
 const CARPETA = primero("carpeta-documento");
 const MALETA = primero("maletin", "maleta");
+const SALON = primero("salon-comunal");
 
 function Lista(estado) {
   const nuevos = colocados(estado).filter((x) => x.destino === "si").map((x) => x.paso.nombre);
@@ -41,7 +42,7 @@ export const ESCENA = {
   antes: () => <EstiloLote7 />,
   encima: (e) => <Lista {...e} />,
   destinos: { si: { objeto: CARPETA, alto: 36 } },
-  etapas: [{}, { encima: null, objeto: { id: CARPETA, alto: 56 }, destinos: { "*": { objeto: CARPETA, alto: 32 } } }],
+  etapas: [{}, { encima: null, objeto: { id: SALON ?? CARPETA, alto: 64 }, destinos: { "*": { objeto: CARPETA, alto: 32 } } }],
 };
 
 export default function C13H01Vereda({ onTerminar, rng = null }) {

@@ -7,22 +7,24 @@
  * partida); al acertar, la chinche entra y la situación se subraya.
  */
 import Partida from "../comun/Partida.jsx";
-import { primero } from "../comun/objetos.jsx";
+import { Objeto, primero } from "../comun/objetos.jsx";
 import { cuantos } from "../comun/lote2.jsx";
 import { EstiloLote6 } from "../comun/lote6.jsx";
 import { GP_C11_H04 } from "./textos-c11.js";
 
 export const ID = GP_C11_H04.id;
 
-// imagen-pendiente: papel-kraft · nota-adhesiva · cinta-adhesiva · marcador · chinche
+// imagen-pendiente: papel-kraft · nota-adhesiva · cinta-adhesiva · chinche (marcador ya existe)
 const MURO = primero("papel-kraft", "tablero-corcho");
 const NOTA = primero("nota-adhesiva", "ficha-fichero");
 const CHINCHE = primero("chinche", "pinza-ropa");
+const MARCADOR = primero("marcador");
 
 function Columnas(estado) {
   if (estado.paso.destinos?.length !== 3) return null;
   return (
-    <div className="gp5-chips" style={{ marginTop: 8 }} data-columnas={["amenaza", "oportunidad", "nova"].map((k) => cuantos(estado, k)).join("-")}>
+    <div className="gp5-chips" style={{ marginTop: 8, alignItems: "center" }} data-columnas={["amenaza", "oportunidad", "nova"].map((k) => cuantos(estado, k)).join("-")}>
+      <Objeto id={MARCADOR} alto={30} nombre="El marcador del zorro" style={{ flex: "none" }} />
       {estado.paso.destinos.map((d) => <span key={d.id} className="gp5-chip" data-on={cuantos(estado, d.id) ? "1" : undefined}>{d.nombre}: {cuantos(estado, d.id)} {cuantos(estado, d.id) === 1 ? "nota" : "notas"}</span>)}
     </div>
   );
