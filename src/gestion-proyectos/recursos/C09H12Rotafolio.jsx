@@ -12,12 +12,13 @@ import { GP_C9_H12 } from "./textos-c9.js";
 
 export const ID = GP_C9_H12.id;
 
-// imagen-pendiente: marcador (el rotafolio ya existe)
 const ROTAFOLIO = primero("rotafolio");
+const MARCADOR = primero("marcador");
 
 export const ESCENA = {
   nombre: "rotafolio", fondo: ["#2b2f36", "#0d0f12"], acento: "#a7bbff",
   portada: ROTAFOLIO,
+  enLaMano: MARCADOR,
 };
 
 export default function C09H12Rotafolio({ onTerminar, rng = null }) {

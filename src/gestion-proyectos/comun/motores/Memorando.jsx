@@ -10,11 +10,13 @@
  *
  * Lote 4 (c07 H12, el libro de costos): el paso puede traer su `membrete`, su
  * `papel` (un objeto ilustrado) y el texto del botón final (`entregar`).
+ * La escena puede traer `enLaMano`: el objeto que sostiene el practicante
+ * (c09 H12, el marcador frente al rotafolio).
  */
 import { useRef, useState } from "react";
 import { Boton, Retro } from "../../../macro2026/comun/ui.jsx";
 import { Personaje } from "../elenco.jsx";
-import { fuenteObjeto } from "../objetos.jsx";
+import { Objeto, fuenteObjeto } from "../objetos.jsx";
 
 const CSS = `
 .gp-memo { position: relative; margin: 0 auto; max-width: 460px; padding: 54px 22px 26px; border-radius: 14px; background-size: 100% 100%; background-repeat: no-repeat; color: #121418; cursor: zoom-in; }
@@ -85,7 +87,10 @@ export default function Memorando({ paso, escena = {}, alTerminar }) {
       <style>{CSS}</style>
       <div className="gp-visual" data-visual="memorando" style={{ "--gp-a": escena.fondo?.[0], "--gp-b": escena.fondo?.[1], "--gp-acento": escena.acento }}>
         <div className="gp-memo-pie">
-          <Personaje quien="practicante" alto={120} />
+          <span style={{ position: "relative", display: "block" }}>
+            <Personaje quien="practicante" alto={120} />
+            {escena.enLaMano && <Objeto id={escena.enLaMano} alto={44} data-en-la-mano style={{ position: "absolute", right: -6, bottom: 34, transform: "rotate(-24deg)" }} />}
+          </span>
           <span className="da26-rotulo da26-mono" data-corregidas>{corregidas} / {errores.length} errores corregidos</span>
           <Personaje quien="pmo" alto={120} animo={corregidas === errores.length ? "feliz" : "quieta"} />
         </div>
