@@ -10,18 +10,30 @@
  * A 320 px la hoja va en cuatro columnas cortas (diseño: una por candidato).
  */
 import Partida from "../comun/Partida.jsx";
-import { primero } from "../comun/objetos.jsx";
+import { Objeto, primero } from "../comun/objetos.jsx";
 import { BarraH, EstiloLote5, Lamina, resuelto } from "../comun/lote5.jsx";
 import { FESTIVAL_C9, GP_C9_H07 } from "./textos-c9.js";
 
 export const ID = GP_C9_H07.id;
 
-// imagen-pendiente: hoja-catacion · vaso-cata · apreton-manos · videollamada · casco-obra (sobre-carta y casco-electricista ya existen)
+// imagen-pendiente: hoja-catacion · apreton-manos · videollamada · casco-obra (sobre-carta, casco-electricista y vaso-cata ya existen)
 const HOJA = primero("hoja-catacion", "portapapeles");
 const SOBRE = primero("sobre-carta");
 const VIDEO = primero("videollamada", "celular");
 const CASCO = primero("casco-obra", "casco-electricista");
 const MANOS = primero("apreton-manos", "puerta-oficina");
+const VASO = primero("vaso-cata");
+
+/* El vaso de cata ilustrado, lleno (a mano) hasta la altura del puntaje sobre 5. */
+function VasoLleno({ valor }) {
+  if (!VASO) return null;
+  return (
+    <span aria-hidden="true" data-vaso-cata style={{ position: "relative", display: "block", flex: "none" }}>
+      <Objeto id={VASO} alto={40} />
+      <span style={{ position: "absolute", left: "24%", right: "24%", bottom: "12%", height: `${Math.round((valor / 5) * 74)}%`, borderRadius: "0 0 6px 6px", background: "rgba(150,92,48,.72)" }} />
+    </span>
+  );
+}
 const pct = (v) => `${Math.round(v * 100)} %`;
 const coma = (v) => v.toFixed(2).replace(".", ",");
 
@@ -52,7 +64,12 @@ function Hoja(estado) {
       </table>
       {vasos && (!nuevos || revelaNuevos) && (
         <div className="gp5-barras" style={{ marginTop: 8 }} data-vasos>
-          {["a", "b", "c"].map((k) => <BarraH key={k} nombre={`Vaso ${k.toUpperCase()}`} valor={T[k]} max={5} texto={coma(T[k])} color="#c08552" />)}
+          {["a", "b", "c"].map((k) => (
+            <div key={k} style={{ display: "grid", gridTemplateColumns: "auto minmax(0, 1fr)", gap: 8, alignItems: "center" }}>
+              <VasoLleno valor={T[k]} />
+              <BarraH nombre={`Vaso ${k.toUpperCase()}`} valor={T[k]} max={5} texto={coma(T[k])} color="#c08552" />
+            </div>
+          ))}
         </div>
       )}
     </Lamina>
