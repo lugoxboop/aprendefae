@@ -14,19 +14,23 @@ import { GP_C7_H10 } from "./textos-c7.js";
 
 export const ID = GP_C7_H10.id;
 
-// imagen-pendiente: telescopio · azotea-obra · placa-datos (cartel-obra ya existe)
+// imagen-pendiente: telescopio · azotea-obra (cartel-obra y placa-datos ya existen)
 const TELESCOPIO = primero("telescopio", "binoculares");
 const AZOTEA = primero("azotea-obra", "andamio");
 const LETRERO = primero("cartel-obra");
+const PLACA = primero("placa-datos");
 
 function Azotea({ paso, encaja, valores }) {
   const v = paso.tipo === "casillas" ? (encaja ? paso.casillas[0].clave : numeroDeTexto(valores?.[paso.casillas[0].id])) : null;
   const enfoca = paso.tipo === "casillas" && encaja;
   return (
     <>
-      <div className="gp2-caja da26-mono" style={{ marginTop: 10, fontSize: 13 }} data-placa>
-        <b>Placa de datos</b>
-        BAC 1.200 · PV 400 · EV 300 · AC 375 · CPI 0,80 · SPI 0,75
+      <div className="gp2-fila" style={{ marginTop: 10, flexWrap: "nowrap", alignItems: "center" }}>
+        <Objeto id={PLACA} alto={40} style={{ flex: "none" }} />
+        <div className="gp2-caja da26-mono" style={{ fontSize: 13, flex: 1 }} data-placa>
+          <b>Placa de datos</b>
+          BAC 1.200 · PV 400 · EV 300 · AC 375 · CPI 0,80 · SPI 0,75
+        </div>
       </div>
       <div className="gp-escenita" data-letrero={enfoca ? "enfocado" : "borroso"}>
         <span className="gp2-pieza"><Objeto id={AZOTEA} alto={40} /><small>Azotea</small></span>
