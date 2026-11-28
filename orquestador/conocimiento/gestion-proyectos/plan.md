@@ -131,3 +131,12 @@ Total de la materia: **141 Hacer** (18 de caps. 1–2 + 123 de caps. 3–13).
   `gp-c1-adaptacion`; documentos, éxito → `gp-c1-negocio`; ética → `gp-c1-proposito`; EEF →
   `gp-c2-factores`; OPA → `gp-c2-activos`; sistemas, gestión → `gp-c2-gobernanza`; estructuras,
   PMO → `gp-c2-estructuras`.
+
+### Publicación (Gen, 27 y 28-nov)
+- [x] Caps. 1–2: #788 (0276) · 3–4: #792 (0277) · 5–6: #793 (0278) · 7–8: #794 (0279) ·
+  9–10: #795 (0280) · 11–12: #796 (0281) · 13: #797 (0282). **141 Hacer publicadas.**
+- [x] Imágenes: lote 1 (33) y lote 2 (106) con las piezas; lote 3 (113, caps. 7–13) #800 y
+  10 ids cableados #802. Las piezas usan `primero(planeado, sustituto)`.
+- [ ] Faltan 77 objetos secundarios de caps. 9–13 (marcados «(pendiente)» en la línea «Ids de
+  imagen (lote de imágenes 3)» de cada diseño): Gemini en el Chrome de Mateo. Al existir, la
+  pieza los toma sola; quitar el id del comentario `imagen-pendiente`.
