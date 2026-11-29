@@ -29,7 +29,8 @@ import { BORDE, FONDO, INK, INK_2, SUPERFICIE, SUPERFICIE_2, TINTA_SOBRE_COLOR }
 import FondoGP from "./comun/FondoGP.jsx";
 import Microvideo from "./Microvideo.jsx";
 import { hacerVisibles } from "./Hacer.jsx";
-import { aprenderDeModulo, gruposDeHacer, moduloDe } from "./temas.js";
+import { aprenderDeModulo, capituloDeSubtema, gruposDeHacer, moduloDe, nombreCapitulo } from "./temas.js";
+import CarteleraAprender, { guardarVista, partirNombre } from "../macro2026/comun/CarteleraAprender.jsx";
 
 /* El acento de cada tema: el tono claro de su tarjeta en el índice (TarjetaTema.jsx). */
 const ACENTO = {
@@ -95,6 +96,11 @@ const CSS = `
 .gpt-puente-s { display: block; font-size: 13px; line-height: 18px; color: ${INK_2}; margin-top: 2px; }
 .gpt-flecha { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--gpt-acento); color: ${TINTA_SOBRE_COLOR}; }
 
+/* ── El siguiente episodio, bajo el video ── */
+.gpt .gpt-siguiente { display: grid; grid-template-columns: 54px minmax(0, 1fr) auto; align-items: center; gap: 12px; width: 100%; max-width: 360px; margin-top: 14px; padding: 8px 12px 8px 8px; border-radius: 14px; border: 1.5px solid var(--gpt-acento); background: ${SUPERFICIE_2}; }
+.gpt-siguiente img { width: 54px; height: 64px; border-radius: 10px; object-fit: cover; object-position: center 38%; display: block; }
+.gpt-siguiente[data-termino="1"] { box-shadow: 0 0 0 4px rgba(244, 245, 247, .12); }
+
 /* ── Los capítulos del camino ── */
 .gpt-caps { display: flex; gap: 8px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x proximity; padding: 2px 2px 8px; margin: 0 -2px; scrollbar-width: thin; }
 .gpt-caps > * { flex: none; scroll-snap-align: start; }
@@ -105,53 +111,22 @@ const CSS = `
 .gpt-camino-titulo { margin: 6px 2px 0; font: 700 18px/24px var(--planck-font-sans, system-ui, sans-serif); color: ${INK}; }
 `;
 
-const Triangulo = ({ t = 22, color = INK }) => (
-  <svg width={t} height={t} viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5Z" fill={color} /></svg>
-);
 const Chevron = () => (
   <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" /></svg>
 );
-const Candado = () => (
-  <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2" fill="none" stroke="currentColor" strokeWidth="2" /><path d="M8 11V8a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" strokeWidth="2" /></svg>
-);
 
 const dos = (n) => String(n).padStart(2, "0");
-const seg = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
 
-/* La pieza grande de arriba: un microvideo o el simulador. */
-function TarjetaPieza({ pieza, numero, primera, onAbrir }) {
-  const video = pieza.clase === "video" ? pieza.video : null;
-  return (
-    <button type="button" className="gpt-sigue" data-abrir={pieza.id} onClick={onAbrir}>
-      <span className="gpt-lienzo">
-        {video
-          ? <img className="gpt-poster" src={video.poster} alt="" width="720" height="1280" decoding="async" />
-          : <img className="gpt-pia" src="/gestion-proyectos/pia/feliz-cuerpo.webp" alt="" width="150" height="192" decoding="async" />}
-        <span className="gpt-velo" aria-hidden="true" />
-        <span className="gpt-sello">{primera ? "EMPIEZA AQUÍ" : "SIGUE AQUÍ"}</span>
-        {video && <span className="gpt-chip">▶ {seg(video.segundos)}</span>}
-        {video && <span className="gpt-play" aria-hidden="true"><Triangulo t={26} /></span>}
-      </span>
-      <span className="gpt-cuerpo">
-        <span className="gpt-num">{dos(numero)} · {video ? "MICROVIDEO" : "SIMULADOR CON IA"}</span>
-        <span className="gpt-nombre-grande">{pieza.nombre}</span>
-        {!video && (
-          <span className="gpt-texto-grande">
-            Pía te pregunta por tu idea y, con tus respuestas, se escribe el acta componente por componente.
-          </span>
-        )}
-        <span className="gpt-accion">{video ? <><Triangulo t={16} color={TINTA_SOBRE_COLOR} />Ver el video</> : <>Armar mi acta<Chevron /></>}</span>
-      </span>
-    </button>
-  );
-}
+/* «Visto», solo en este dispositivo (ver CarteleraAprender.jsx). */
+const CLAVE_VISTAS = "fae-gp-aprender-vistas";
+const PIA = "/gestion-proyectos/pia/";
 
 /* Cuando el tema aún no tiene ninguna lección: lo dice con Pía, sin dejar el hueco. */
 function TarjetaEnCamino({ titulo, retos, onRetos }) {
   return (
     <div className="gpt-sigue" data-aprender-en-camino style={{ cursor: "default" }}>
       <span className="gpt-lienzo">
-        <img className="gpt-pia" src="/gestion-proyectos/pia/piensa-cuerpo.webp" alt="" width="150" height="192" decoding="async" />
+        <img className="gpt-pia" src={`${PIA}piensa-cuerpo.webp`} alt="" width="150" height="192" decoding="async" />
         <span className="gpt-velo" aria-hidden="true" />
         <span className="gpt-sello">PRÓXIMAMENTE</span>
       </span>
@@ -169,81 +144,72 @@ function TarjetaEnCamino({ titulo, retos, onRetos }) {
   );
 }
 
-function FilaPieza({ pieza, numero, onAbrir }) {
-  const video = pieza.clase === "video" ? pieza.video : null;
+/* Las piezas del módulo, traducidas a la cartelera y agrupadas por capítulo de la guía. */
+function piezasCartelera(moduloId) {
+  const { listas, proximas } = aprenderDeModulo(moduloId);
+  const piezas = listas.map((p) => (p.clase === "video"
+    ? { id: p.id, nombre: p.nombre, tipo: "video", poster: p.video.poster, foco: 72, segundos: p.video.segundos, grupo: capituloDeSubtema(p.subtemas?.[0] ?? "") ?? 0 }
+    : {
+      id: p.id, nombre: p.nombre, tipo: "simulador", mascota: `${PIA}feliz-cuerpo.webp`, accion: "Armar mi acta",
+      texto: "Pía te pregunta por tu idea y, con tus respuestas, se escribe el acta componente por componente.",
+      grupo: capituloDeSubtema(p.subtemas?.[0] ?? "") ?? 0,
+    }));
+  /* El número de episodio sigue el orden en que se ven: por capítulo, y dentro, el de la guía. */
+  piezas.sort((x, y) => x.grupo - y.grupo);
+  const pronto = proximas.flatMap((g) => g.procesos.map((pr) => ({ id: pr.id, nombre: pr.nombre, seccion: pr.seccion, grupo: g.cap })));
+  const caps = [...new Set([...piezas.map((p) => p.grupo), ...pronto.map((p) => p.grupo)])].sort((x, y) => x - y);
+  const grupos = caps.map((cap) => ({ id: cap, ceja: cap ? `CAPÍTULO ${cap}` : null, titulo: nombreCapitulo(cap) }));
+  return { piezas, pronto, grupos };
+}
+
+function Aprender({ mod, retos, mitades, onAbrir, onSimulador, onRetos }) {
+  const { piezas, pronto, grupos } = useMemo(() => piezasCartelera(mod.id), [mod.id]);
+  const abrir = (p) => {
+    if (p.tipo === "simulador") { guardarVista(CLAVE_VISTAS, p.id); onSimulador(); } else onAbrir(p.id);
+  };
   return (
-    <li>
-      <button type="button" className="gpt-fila" data-abrir={pieza.id} onClick={onAbrir}>
-        <span className="gpt-mini" aria-hidden="true">
-          {video ? <img src={video.poster} alt="" loading="lazy" /> : <img src="/gestion-proyectos/pia/feliz-cara.webp" alt="" loading="lazy" />}
-        </span>
-        <span className="gpt-txt">
-          <span className="gpt-num">{dos(numero)}</span>
-          <span className="gpt-nombre">{pieza.nombre}</span>
-          <span className="gpt-meta">{video ? `Video · ${seg(video.segundos)}` : "Simulador con IA"}</span>
-        </span>
-        <span className="gpt-estado" aria-hidden="true"><Chevron /></span>
-      </button>
-    </li>
+    <CarteleraAprender
+      temaId={mod.id}
+      ceja="GESTIÓN DE PROYECTOS · APRENDER"
+      titulo={mod.titulo}
+      acento={ACENTO[mod.id] ?? "#86E0C3"}
+      piezas={piezas}
+      grupos={grupos}
+      proximas={pronto}
+      claveVistas={CLAVE_VISTAS}
+      mascotaFin={`${PIA}estrellas-cuerpo.webp`}
+      bajoCabeza={mitades}
+      arriba={<TarjetaEnCamino titulo={mod.titulo} retos={retos} onRetos={onRetos} />}
+      onAbrir={abrir}
+      datos={{ "data-proximas": pronto.length }}
+      puente={retos > 0 ? { sub: `${retos} ${retos === 1 ? "reto" : "retos"} de ${mod.titulo}`, onClick: onRetos } : null}
+    />
   );
 }
 
-function FilaProxima({ proceso }) {
+/* Un microvideo: al terminar queda «Visto», y abajo espera el siguiente episodio. */
+function PiezaVideo({ mod, id, onVolver, onAbrir }) {
+  const { listas } = aprenderDeModulo(mod.id);
+  const k = listas.findIndex((p) => p.id === id);
+  const j = listas.findIndex((p, i) => i > k && p.clase === "video");
+  const siguiente = j > -1 ? listas[j] : null;
+  const [termino, setTermino] = useState(false);
+  useEffect(() => { setTermino(false); }, [id]);
   return (
-    <li className="gpt-fila" data-proxima="1" data-subtema={proceso.id} aria-label={`${proceso.seccion} ${proceso.nombre}. Próximamente`}>
-      <span className="gpt-mini" aria-hidden="true">{proceso.seccion}</span>
-      <span className="gpt-txt">
-        <span className="gpt-nombre">{proceso.nombre}</span>
-        <span className="gpt-meta">Microlección · Próximamente</span>
-      </span>
-      <span className="gpt-estado" aria-hidden="true"><Candado /></span>
-    </li>
-  );
-}
-
-function Aprender({ mod, retos, onAbrir, onSimulador, onRetos }) {
-  const { listas, proximas, totalProximas } = aprenderDeModulo(mod.id);
-  const abrir = (p) => (p.clase === "simulador" ? onSimulador() : onAbrir(p.id));
-  const [primera, ...resto] = listas;
-  return (
-    <>
-      {primera ? <TarjetaPieza pieza={primera} numero={1} primera onAbrir={() => abrir(primera)} /> : <TarjetaEnCamino titulo={mod.titulo} retos={retos} onRetos={onRetos} />}
-      {resto.length > 0 && (
-        <>
-          <p className="gpt-seccion">TODAS LAS PIEZAS</p>
-          <ol className="gpt-lista">{resto.map((p, i) => <FilaPieza key={p.id} pieza={p} numero={i + 2} onAbrir={() => abrir(p)} />)}</ol>
-        </>
-      )}
-      {totalProximas > 0 && (
-        <>
-          <p className="gpt-seccion" data-proximas={totalProximas}>PRÓXIMAMENTE · {totalProximas} {totalProximas === 1 ? "LECCIÓN" : "LECCIONES"}</p>
-          {proximas.map((g) => (
-            <section key={g.cap} style={{ display: "grid", gap: 10 }}>
-              {proximas.length > 1 && <p className="gpt-cap">Cap. {g.cap} · {g.nombre}</p>}
-              <ul className="gpt-lista">{g.procesos.map((pr) => <FilaProxima key={pr.id} proceso={pr} />)}</ul>
-            </section>
-          ))}
-        </>
-      )}
-      {retos > 0 && (
-        <button type="button" className="gpt-puente" onClick={onRetos} data-ir-retos>
-          <span>
-            <span className="gpt-puente-t">Ahora, a practicar</span>
-            <span className="gpt-puente-s">{retos} {retos === 1 ? "reto" : "retos"} de {mod.titulo}</span>
+    <div className="da26-tarjeta" data-gp-aprender={id} style={{ display: "grid", justifyItems: "center" }}>
+      <Microvideo key={id} id={id} onTerminar={() => { guardarVista(CLAVE_VISTAS, id); setTermino(true); }} />
+      {siguiente && (
+        <button type="button" className="gpt-siguiente" data-siguiente={siguiente.id} data-termino={termino ? "1" : "0"} onClick={() => onAbrir(siguiente.id)}>
+          <img src={siguiente.video.poster} alt="" width="720" height="1280" loading="lazy" decoding="async" />
+          <span className="gpt-txt">
+            <span className="gpt-num">SIGUIENTE · {dos(j + 1)}</span>
+            <span className="gpt-nombre">{partirNombre(siguiente.nombre).titulo}</span>
           </span>
           <span className="gpt-flecha" aria-hidden="true"><Chevron /></span>
         </button>
       )}
-    </>
-  );
-}
-
-function PiezaVideo({ mod, id, onVolver }) {
-  return (
-    <div className="da26-tarjeta" data-gp-aprender={id} style={{ display: "grid", justifyItems: "center" }}>
-      <Microvideo id={id} />
       <div className="da26-nav" style={{ width: "100%" }}>
-        <Boton primario onClick={onVolver}>Volver a {mod.titulo}</Boton>
+        <Boton primario={!siguiente} onClick={onVolver}>Volver a {mod.titulo}</Boton>
       </div>
     </div>
   );
@@ -293,9 +259,17 @@ export default function TemaGP({ moduloId, modo = null, extra = null, onBack, on
   const capInicial = mitad === "hacer" && id && /^cap-\d+$/.test(id) ? Number(id.slice(4)) : null;
   if (!mod) return null;
   const nAprender = listas.length + totalProximas;
-  const resumen = mitad === "aprender"
-    ? [listas.length > 0 && `${listas.length} ${listas.length === 1 ? "pieza" : "piezas"}`, totalProximas > 0 && `${totalProximas} por llegar`].filter(Boolean).join(" · ")
-    : `${retos} ${retos === 1 ? "reto" : "retos"} · ${mod.resumen}`;
+  const resumen = `${retos} ${retos === 1 ? "reto" : "retos"} · ${mod.resumen}`;
+  const mitades = (
+    <div className="gpt-mitades" role="group" aria-label="Mitad del tema">
+      <button type="button" className="gpt-mitad" aria-pressed={mitad === "aprender" ? "true" : "false"} onClick={() => onIr(moduloId, "aprender")} data-mitad-btn="aprender">
+        Aprender<span>{nAprender}</span>
+      </button>
+      <button type="button" className="gpt-mitad" aria-pressed={mitad === "hacer" ? "true" : "false"} onClick={() => onIr(moduloId, "hacer")} data-mitad-btn="hacer">
+        Hacer<span>{retos}</span>
+      </button>
+    </div>
+  );
   return (
     <FondoGP style={{ color: INK }}>
       <Raiz data-gp-tema={moduloId} data-mitad={mitad}>
@@ -308,24 +282,19 @@ export default function TemaGP({ moduloId, modo = null, extra = null, onBack, on
           <div className="gpt" style={{ "--gpt-acento": ACENTO[moduloId] ?? "#86E0C3" }}>
             <style>{CSS}</style>
             {video ? (
-              <PiezaVideo mod={mod} id={video.id} onVolver={() => onIr(moduloId, "aprender")} />
+              <PiezaVideo mod={mod} id={video.id} onVolver={() => onIr(moduloId, "aprender")} onAbrir={(pid) => onIr(moduloId, "aprender", pid)} />
             ) : (
               <>
-                <header className="gpt-cabeza">
-                  <p className="gpt-ceja">GESTIÓN DE PROYECTOS · {mitad === "hacer" ? "HACER" : "APRENDER"}</p>
-                  <h1 className="gpt-titulo">{mod.titulo}</h1>
-                  <p className="gpt-resumen" data-resumen>{resumen}</p>
-                </header>
-                <div className="gpt-mitades" role="group" aria-label="Mitad del tema">
-                  <button type="button" className="gpt-mitad" aria-pressed={mitad === "aprender" ? "true" : "false"} onClick={() => onIr(moduloId, "aprender")} data-mitad-btn="aprender">
-                    Aprender<span>{nAprender}</span>
-                  </button>
-                  <button type="button" className="gpt-mitad" aria-pressed={mitad === "hacer" ? "true" : "false"} onClick={() => onIr(moduloId, "hacer")} data-mitad-btn="hacer">
-                    Hacer<span>{retos}</span>
-                  </button>
-                </div>
+                {mitad === "hacer" && (
+                  <header className="gpt-cabeza">
+                    <p className="gpt-ceja">GESTIÓN DE PROYECTOS · HACER</p>
+                    <h1 className="gpt-titulo">{mod.titulo}</h1>
+                    <p className="gpt-resumen" data-resumen>{resumen}</p>
+                  </header>
+                )}
+                {mitad === "hacer" && mitades}
                 {mitad === "aprender"
-                  ? <Aprender mod={mod} retos={retos} onAbrir={(pid) => onIr(moduloId, "aprender", pid)} onSimulador={onSimulador} onRetos={() => onIr(moduloId, "hacer")} />
+                  ? <Aprender mod={mod} retos={retos} mitades={mitades} onAbrir={(pid) => onIr(moduloId, "aprender", pid)} onSimulador={onSimulador} onRetos={() => onIr(moduloId, "hacer")} />
                   : <Hacer mod={mod} capInicial={capInicial} onAbrirReto={onAbrirReto} />}
               </>
             )}
