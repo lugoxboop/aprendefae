@@ -11,7 +11,8 @@
  * Lote 4 (c07 H12, el libro de costos): el paso puede traer su `membrete`, su
  * `papel` (un objeto ilustrado) y el texto del botón final (`entregar`).
  * La escena puede traer `enLaMano`: el objeto que sostiene el practicante
- * (c09 H12, el marcador frente al rotafolio).
+ * (c09 H12, el marcador frente al rotafolio), y `junto`: un objeto junto al
+ * contador, entre los dos personajes (c10 H11, el proyector encendido).
  */
 import { useRef, useState } from "react";
 import { Boton, Retro } from "../../../macro2026/comun/ui.jsx";
@@ -91,6 +92,7 @@ export default function Memorando({ paso, escena = {}, alTerminar }) {
             <Personaje quien="practicante" alto={120} />
             {escena.enLaMano && <Objeto id={escena.enLaMano} alto={44} data-en-la-mano style={{ position: "absolute", right: -6, bottom: 34, transform: "rotate(-24deg)" }} />}
           </span>
+          {escena.junto && <Objeto id={escena.junto} alto={56} data-junto style={{ flex: "none" }} />}
           <span className="da26-rotulo da26-mono" data-corregidas>{corregidas} / {errores.length} errores corregidos</span>
           <Personaje quien="pmo" alto={120} animo={corregidas === errores.length ? "feliz" : "quieta"} />
         </div>
