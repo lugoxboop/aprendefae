@@ -1,504 +1,509 @@
 {
- "audio": "voz/ford-david.mp3",
- "duracion": 35.77,
- "ensayo": true,
- "escenas": [
-  {
-   "ini": 0,
-   "fin": 4.795,
-   "texto": "¿Cómo empezó Ford, una de las marcas de carros más grandes del mundo?",
-   "palabras": [
+  "audio": "voz/ford-david.mp3",
+  "duracion": 35.425,
+  "hash": "c30a1ad8d4ac5df2",
+  "voz": "David - Deep, Attractive, Mysterious",
+  "voice_id": "K3TeN3ZVK8WnOeJ0NYqZ",
+  "genero": "male",
+  "modelo": "eleven_v4",
+  "caracteres": 485,
+  "escenas": [
     {
-     "w": "¿Cómo",
-     "ini": 0,
-     "fin": 0.335
+      "ini": 0,
+      "fin": 4.24,
+      "texto": "¿Cómo empezó Ford, una de las marcas de carros más grandes del mundo?",
+      "palabras": [
+        {
+          "w": "¿Cómo",
+          "ini": 0,
+          "fin": 0.24
+        },
+        {
+          "w": "empezó",
+          "ini": 0.32,
+          "fin": 0.64
+        },
+        {
+          "w": "Ford,",
+          "ini": 0.72,
+          "fin": 1.36
+        },
+        {
+          "w": "una",
+          "ini": 1.44,
+          "fin": 1.6
+        },
+        {
+          "w": "de",
+          "ini": 1.64,
+          "fin": 1.68
+        },
+        {
+          "w": "las",
+          "ini": 1.76,
+          "fin": 1.84
+        },
+        {
+          "w": "marcas",
+          "ini": 1.92,
+          "fin": 2.16
+        },
+        {
+          "w": "de",
+          "ini": 2.24,
+          "fin": 2.28
+        },
+        {
+          "w": "carros",
+          "ini": 2.32,
+          "fin": 2.72
+        },
+        {
+          "w": "más",
+          "ini": 2.88,
+          "fin": 3.12
+        },
+        {
+          "w": "grandes",
+          "ini": 3.2,
+          "fin": 3.6
+        },
+        {
+          "w": "del",
+          "ini": 3.68,
+          "fin": 3.76
+        },
+        {
+          "w": "mundo?",
+          "ini": 3.84,
+          "fin": 4.24
+        }
+      ]
     },
     {
-     "w": "empezó",
-     "ini": 0.395,
-     "fin": 0.765
+      "ini": 4.8,
+      "fin": 10.4,
+      "texto": "En 1903, Henry Ford fundó su empresa en Detroit, junto con once socios.",
+      "palabras": [
+        {
+          "w": "En",
+          "ini": 4.8,
+          "fin": 4.88
+        },
+        {
+          "w": "1903,",
+          "ini": 4.96,
+          "fin": 6.32
+        },
+        {
+          "w": "Henry",
+          "ini": 6.48,
+          "fin": 6.64
+        },
+        {
+          "w": "Ford",
+          "ini": 6.72,
+          "fin": 6.96
+        },
+        {
+          "w": "fundó",
+          "ini": 7.04,
+          "fin": 7.28
+        },
+        {
+          "w": "su",
+          "ini": 7.36,
+          "fin": 7.44
+        },
+        {
+          "w": "empresa",
+          "ini": 7.64,
+          "fin": 7.84
+        },
+        {
+          "w": "en",
+          "ini": 7.88,
+          "fin": 7.92
+        },
+        {
+          "w": "Detroit,",
+          "ini": 8.2,
+          "fin": 8.64
+        },
+        {
+          "w": "junto",
+          "ini": 8.68,
+          "fin": 8.88
+        },
+        {
+          "w": "con",
+          "ini": 8.96,
+          "fin": 9.12
+        },
+        {
+          "w": "once",
+          "ini": 9.28,
+          "fin": 9.52
+        },
+        {
+          "w": "socios.",
+          "ini": 9.6,
+          "fin": 10.4
+        }
+      ]
     },
     {
-     "w": "Ford,",
-     "ini": 0.825,
-     "fin": 1.16
+      "ini": 10.64,
+      "fin": 16.4,
+      "texto": "En 1908 lanzó el Modelo T: un carro sencillo que más gente podía pagar.",
+      "palabras": [
+        {
+          "w": "En",
+          "ini": 10.64,
+          "fin": 10.72
+        },
+        {
+          "w": "1908",
+          "ini": 10.8,
+          "fin": 11.44
+        },
+        {
+          "w": "lanzó",
+          "ini": 11.6,
+          "fin": 12.2
+        },
+        {
+          "w": "el",
+          "ini": 12.24,
+          "fin": 12.32
+        },
+        {
+          "w": "Modelo",
+          "ini": 12.4,
+          "fin": 12.72
+        },
+        {
+          "w": "T:",
+          "ini": 12.88,
+          "fin": 13.52
+        },
+        {
+          "w": "un",
+          "ini": 13.56,
+          "fin": 13.6
+        },
+        {
+          "w": "carro",
+          "ini": 13.68,
+          "fin": 13.92
+        },
+        {
+          "w": "sencillo",
+          "ini": 13.96,
+          "fin": 14.48
+        },
+        {
+          "w": "que",
+          "ini": 14.56,
+          "fin": 14.72
+        },
+        {
+          "w": "más",
+          "ini": 14.88,
+          "fin": 15.12
+        },
+        {
+          "w": "gente",
+          "ini": 15.16,
+          "fin": 15.44
+        },
+        {
+          "w": "podía",
+          "ini": 15.52,
+          "fin": 15.84
+        },
+        {
+          "w": "pagar.",
+          "ini": 15.92,
+          "fin": 16.4
+        }
+      ]
     },
     {
-     "w": "una",
-     "ini": 1.22,
-     "fin": 1.485
+      "ini": 16.8,
+      "fin": 24.72,
+      "texto": "Y en 1913 trajo la cadena de montaje móvil: armar un carro pasó de más de doce horas a cerca de hora y media.",
+      "palabras": [
+        {
+          "w": "Y",
+          "ini": 16.8,
+          "fin": 16.84
+        },
+        {
+          "w": "en",
+          "ini": 16.88,
+          "fin": 16.96
+        },
+        {
+          "w": "1913",
+          "ini": 17,
+          "fin": 18
+        },
+        {
+          "w": "trajo",
+          "ini": 18.24,
+          "fin": 18.48
+        },
+        {
+          "w": "la",
+          "ini": 18.52,
+          "fin": 18.56
+        },
+        {
+          "w": "cadena",
+          "ini": 18.64,
+          "fin": 18.96
+        },
+        {
+          "w": "de",
+          "ini": 19,
+          "fin": 19.04
+        },
+        {
+          "w": "montaje",
+          "ini": 19.12,
+          "fin": 19.6
+        },
+        {
+          "w": "móvil:",
+          "ini": 19.68,
+          "fin": 20.56
+        },
+        {
+          "w": "armar",
+          "ini": 20.64,
+          "fin": 20.88
+        },
+        {
+          "w": "un",
+          "ini": 20.92,
+          "fin": 20.96
+        },
+        {
+          "w": "carro",
+          "ini": 21.04,
+          "fin": 21.28
+        },
+        {
+          "w": "pasó",
+          "ini": 21.36,
+          "fin": 21.6
+        },
+        {
+          "w": "de",
+          "ini": 21.68,
+          "fin": 21.76
+        },
+        {
+          "w": "más",
+          "ini": 21.8,
+          "fin": 21.92
+        },
+        {
+          "w": "de",
+          "ini": 22,
+          "fin": 22.16
+        },
+        {
+          "w": "doce",
+          "ini": 22.24,
+          "fin": 22.56
+        },
+        {
+          "w": "horas",
+          "ini": 22.64,
+          "fin": 23.04
+        },
+        {
+          "w": "a",
+          "ini": 23.2,
+          "fin": 23.24
+        },
+        {
+          "w": "cerca",
+          "ini": 23.28,
+          "fin": 23.6
+        },
+        {
+          "w": "de",
+          "ini": 23.68,
+          "fin": 23.76
+        },
+        {
+          "w": "hora",
+          "ini": 23.92,
+          "fin": 24.08
+        },
+        {
+          "w": "y",
+          "ini": 24.16,
+          "fin": 24.2
+        },
+        {
+          "w": "media.",
+          "ini": 24.24,
+          "fin": 24.72
+        }
+      ]
     },
     {
-     "w": "de",
-     "ini": 1.545,
-     "fin": 1.775
+      "ini": 25.28,
+      "fin": 29.96,
+      "texto": "No inventó el carro: lo hizo más barato y más rápido de fabricar.",
+      "palabras": [
+        {
+          "w": "No",
+          "ini": 25.28,
+          "fin": 25.36
+        },
+        {
+          "w": "inventó",
+          "ini": 25.44,
+          "fin": 25.76
+        },
+        {
+          "w": "el",
+          "ini": 25.8,
+          "fin": 25.84
+        },
+        {
+          "w": "carro:",
+          "ini": 25.92,
+          "fin": 26.64
+        },
+        {
+          "w": "lo",
+          "ini": 26.72,
+          "fin": 26.8
+        },
+        {
+          "w": "hizo",
+          "ini": 26.84,
+          "fin": 27.12
+        },
+        {
+          "w": "más",
+          "ini": 27.2,
+          "fin": 27.36
+        },
+        {
+          "w": "barato",
+          "ini": 27.44,
+          "fin": 27.92
+        },
+        {
+          "w": "y",
+          "ini": 28,
+          "fin": 28.08
+        },
+        {
+          "w": "más",
+          "ini": 28.24,
+          "fin": 28.48
+        },
+        {
+          "w": "rápido",
+          "ini": 28.56,
+          "fin": 28.96
+        },
+        {
+          "w": "de",
+          "ini": 29.04,
+          "fin": 29.12
+        },
+        {
+          "w": "fabricar.",
+          "ini": 29.28,
+          "fin": 29.96
+        }
+      ]
     },
     {
-     "w": "las",
-     "ini": 1.835,
-     "fin": 2.1
-    },
-    {
-     "w": "marcas",
-     "ini": 2.16,
-     "fin": 2.53
-    },
-    {
-     "w": "de",
-     "ini": 2.59,
-     "fin": 2.82
-    },
-    {
-     "w": "carros",
-     "ini": 2.88,
-     "fin": 3.25
-    },
-    {
-     "w": "más",
-     "ini": 3.31,
-     "fin": 3.575
-    },
-    {
-     "w": "grandes",
-     "ini": 3.635,
-     "fin": 4.04
-    },
-    {
-     "w": "del",
-     "ini": 4.1,
-     "fin": 4.365
-    },
-    {
-     "w": "mundo?",
-     "ini": 4.425,
-     "fin": 4.795
+      "ini": 30.24,
+      "fin": 35.44,
+      "texto": "¿Qué empresa quieres que contemos? Coméntalo y síguenos para aprender algo nuevo cada día.",
+      "palabras": [
+        {
+          "w": "¿Qué",
+          "ini": 30.24,
+          "fin": 30.32
+        },
+        {
+          "w": "empresa",
+          "ini": 30.52,
+          "fin": 30.72
+        },
+        {
+          "w": "quieres",
+          "ini": 30.8,
+          "fin": 30.96
+        },
+        {
+          "w": "que",
+          "ini": 31.04,
+          "fin": 31.12
+        },
+        {
+          "w": "contemos?",
+          "ini": 31.24,
+          "fin": 32
+        },
+        {
+          "w": "Coméntalo",
+          "ini": 32.08,
+          "fin": 32.64
+        },
+        {
+          "w": "y",
+          "ini": 32.72,
+          "fin": 32.8
+        },
+        {
+          "w": "síguenos",
+          "ini": 32.88,
+          "fin": 33.28
+        },
+        {
+          "w": "para",
+          "ini": 33.36,
+          "fin": 33.44
+        },
+        {
+          "w": "aprender",
+          "ini": 33.52,
+          "fin": 33.84
+        },
+        {
+          "w": "algo",
+          "ini": 33.96,
+          "fin": 34.08
+        },
+        {
+          "w": "nuevo",
+          "ini": 34.16,
+          "fin": 34.48
+        },
+        {
+          "w": "cada",
+          "ini": 34.56,
+          "fin": 34.8
+        },
+        {
+          "w": "día.",
+          "ini": 34.88,
+          "fin": 35.44
+        }
+      ]
     }
-   ]
-  },
-  {
-   "ini": 5.205,
-   "fin": 10.07,
-   "texto": "En 1903, Henry Ford fundó su empresa en Detroit, junto con once socios.",
-   "palabras": [
-    {
-     "w": "En",
-     "ini": 5.205,
-     "fin": 5.435
-    },
-    {
-     "w": "1903,",
-     "ini": 5.495,
-     "fin": 5.83
-    },
-    {
-     "w": "Henry",
-     "ini": 5.89,
-     "fin": 6.225
-    },
-    {
-     "w": "Ford",
-     "ini": 6.285,
-     "fin": 6.585
-    },
-    {
-     "w": "fundó",
-     "ini": 6.645,
-     "fin": 6.98
-    },
-    {
-     "w": "su",
-     "ini": 7.04,
-     "fin": 7.27
-    },
-    {
-     "w": "empresa",
-     "ini": 7.33,
-     "fin": 7.735
-    },
-    {
-     "w": "en",
-     "ini": 7.795,
-     "fin": 8.025
-    },
-    {
-     "w": "Detroit,",
-     "ini": 8.085,
-     "fin": 8.525
-    },
-    {
-     "w": "junto",
-     "ini": 8.585,
-     "fin": 8.92
-    },
-    {
-     "w": "con",
-     "ini": 8.98,
-     "fin": 9.245
-    },
-    {
-     "w": "once",
-     "ini": 9.305,
-     "fin": 9.605
-    },
-    {
-     "w": "socios.",
-     "ini": 9.665,
-     "fin": 10.07
-    }
-   ]
-  },
-  {
-   "ini": 10.48,
-   "fin": 15.53,
-   "texto": "En 1908 lanzó el Modelo T: un carro sencillo que más gente podía pagar.",
-   "palabras": [
-    {
-     "w": "En",
-     "ini": 10.48,
-     "fin": 10.71
-    },
-    {
-     "w": "1908",
-     "ini": 10.77,
-     "fin": 11.07
-    },
-    {
-     "w": "lanzó",
-     "ini": 11.13,
-     "fin": 11.465
-    },
-    {
-     "w": "el",
-     "ini": 11.525,
-     "fin": 11.755
-    },
-    {
-     "w": "Modelo",
-     "ini": 11.815,
-     "fin": 12.185
-    },
-    {
-     "w": "T:",
-     "ini": 12.245,
-     "fin": 12.475
-    },
-    {
-     "w": "un",
-     "ini": 12.535,
-     "fin": 12.765
-    },
-    {
-     "w": "carro",
-     "ini": 12.825,
-     "fin": 13.16
-    },
-    {
-     "w": "sencillo",
-     "ini": 13.22,
-     "fin": 13.66
-    },
-    {
-     "w": "que",
-     "ini": 13.72,
-     "fin": 13.985
-    },
-    {
-     "w": "más",
-     "ini": 14.045,
-     "fin": 14.31
-    },
-    {
-     "w": "gente",
-     "ini": 14.37,
-     "fin": 14.705
-    },
-    {
-     "w": "podía",
-     "ini": 14.765,
-     "fin": 15.1
-    },
-    {
-     "w": "pagar.",
-     "ini": 15.16,
-     "fin": 15.53
-    }
-   ]
-  },
-  {
-   "ini": 15.94,
-   "fin": 24.17,
-   "texto": "Y en 1913 trajo la cadena de montaje móvil: armar un carro pasó de más de doce horas a cerca de hora y media.",
-   "palabras": [
-    {
-     "w": "Y",
-     "ini": 15.94,
-     "fin": 16.135
-    },
-    {
-     "w": "en",
-     "ini": 16.195,
-     "fin": 16.425
-    },
-    {
-     "w": "1913",
-     "ini": 16.485,
-     "fin": 16.785
-    },
-    {
-     "w": "trajo",
-     "ini": 16.845,
-     "fin": 17.18
-    },
-    {
-     "w": "la",
-     "ini": 17.24,
-     "fin": 17.47
-    },
-    {
-     "w": "cadena",
-     "ini": 17.53,
-     "fin": 17.9
-    },
-    {
-     "w": "de",
-     "ini": 17.96,
-     "fin": 18.19
-    },
-    {
-     "w": "montaje",
-     "ini": 18.25,
-     "fin": 18.655
-    },
-    {
-     "w": "móvil:",
-     "ini": 18.715,
-     "fin": 19.085
-    },
-    {
-     "w": "armar",
-     "ini": 19.145,
-     "fin": 19.48
-    },
-    {
-     "w": "un",
-     "ini": 19.54,
-     "fin": 19.77
-    },
-    {
-     "w": "carro",
-     "ini": 19.83,
-     "fin": 20.165
-    },
-    {
-     "w": "pasó",
-     "ini": 20.225,
-     "fin": 20.525
-    },
-    {
-     "w": "de",
-     "ini": 20.585,
-     "fin": 20.815
-    },
-    {
-     "w": "más",
-     "ini": 20.875,
-     "fin": 21.14
-    },
-    {
-     "w": "de",
-     "ini": 21.2,
-     "fin": 21.43
-    },
-    {
-     "w": "doce",
-     "ini": 21.49,
-     "fin": 21.79
-    },
-    {
-     "w": "horas",
-     "ini": 21.85,
-     "fin": 22.185
-    },
-    {
-     "w": "a",
-     "ini": 22.245,
-     "fin": 22.44
-    },
-    {
-     "w": "cerca",
-     "ini": 22.5,
-     "fin": 22.835
-    },
-    {
-     "w": "de",
-     "ini": 22.895,
-     "fin": 23.125
-    },
-    {
-     "w": "hora",
-     "ini": 23.185,
-     "fin": 23.485
-    },
-    {
-     "w": "y",
-     "ini": 23.545,
-     "fin": 23.74
-    },
-    {
-     "w": "media.",
-     "ini": 23.8,
-     "fin": 24.17
-    }
-   ]
-  },
-  {
-   "ini": 24.58,
-   "fin": 29.235,
-   "texto": "No inventó el carro: lo hizo más barato y más rápido de fabricar.",
-   "palabras": [
-    {
-     "w": "No",
-     "ini": 24.58,
-     "fin": 24.81
-    },
-    {
-     "w": "inventó",
-     "ini": 24.87,
-     "fin": 25.275
-    },
-    {
-     "w": "el",
-     "ini": 25.335,
-     "fin": 25.565
-    },
-    {
-     "w": "carro:",
-     "ini": 25.625,
-     "fin": 25.995
-    },
-    {
-     "w": "lo",
-     "ini": 26.055,
-     "fin": 26.285
-    },
-    {
-     "w": "hizo",
-     "ini": 26.345,
-     "fin": 26.645
-    },
-    {
-     "w": "más",
-     "ini": 26.705,
-     "fin": 26.97
-    },
-    {
-     "w": "barato",
-     "ini": 27.03,
-     "fin": 27.4
-    },
-    {
-     "w": "y",
-     "ini": 27.46,
-     "fin": 27.655
-    },
-    {
-     "w": "más",
-     "ini": 27.715,
-     "fin": 27.98
-    },
-    {
-     "w": "rápido",
-     "ini": 28.04,
-     "fin": 28.41
-    },
-    {
-     "w": "de",
-     "ini": 28.47,
-     "fin": 28.7
-    },
-    {
-     "w": "fabricar.",
-     "ini": 28.76,
-     "fin": 29.235
-    }
-   ]
-  },
-  {
-   "ini": 29.645,
-   "fin": 35.36,
-   "texto": "¿Qué empresa quieres que contemos? Coméntalo y síguenos para aprender algo nuevo cada día.",
-   "palabras": [
-    {
-     "w": "¿Qué",
-     "ini": 29.645,
-     "fin": 29.945
-    },
-    {
-     "w": "empresa",
-     "ini": 30.005,
-     "fin": 30.41
-    },
-    {
-     "w": "quieres",
-     "ini": 30.47,
-     "fin": 30.875
-    },
-    {
-     "w": "que",
-     "ini": 30.935,
-     "fin": 31.2
-    },
-    {
-     "w": "contemos?",
-     "ini": 31.26,
-     "fin": 31.735
-    },
-    {
-     "w": "Coméntalo",
-     "ini": 31.795,
-     "fin": 32.27
-    },
-    {
-     "w": "y",
-     "ini": 32.33,
-     "fin": 32.525
-    },
-    {
-     "w": "síguenos",
-     "ini": 32.585,
-     "fin": 33.025
-    },
-    {
-     "w": "para",
-     "ini": 33.085,
-     "fin": 33.385
-    },
-    {
-     "w": "aprender",
-     "ini": 33.445,
-     "fin": 33.885
-    },
-    {
-     "w": "algo",
-     "ini": 33.945,
-     "fin": 34.245
-    },
-    {
-     "w": "nuevo",
-     "ini": 34.305,
-     "fin": 34.64
-    },
-    {
-     "w": "cada",
-     "ini": 34.7,
-     "fin": 35
-    },
-    {
-     "w": "día.",
-     "ini": 35.06,
-     "fin": 35.36
-    }
-   ]
-  }
- ]
+  ]
 }

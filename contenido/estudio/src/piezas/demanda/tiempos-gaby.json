@@ -1,377 +1,382 @@
 {
- "audio": "voz/demanda-gaby.mp3",
- "duracion": 27.55,
- "ensayo": true,
- "escenas": [
-  {
-   "ini": 0,
-   "fin": 3.53,
-   "texto": "Si las empanadas suben de precio, ¿compras las mismas?",
-   "palabras": [
+  "audio": "voz/demanda-gaby.mp3",
+  "duracion": 23.513,
+  "hash": "f80b0a7b339b1ed7",
+  "voz": "Gaby - Natura & Casual",
+  "voice_id": "p5EUznrYaWnafKvUkNiR",
+  "genero": "female",
+  "modelo": "eleven_v4",
+  "caracteres": 386,
+  "escenas": [
     {
-     "w": "Si",
-     "ini": 0,
-     "fin": 0.23
+      "ini": 0,
+      "fin": 3.2,
+      "texto": "Si las empanadas suben de precio, ¿compras las mismas?",
+      "palabras": [
+        {
+          "w": "Si",
+          "ini": 0,
+          "fin": 0.16
+        },
+        {
+          "w": "las",
+          "ini": 0.24,
+          "fin": 0.32
+        },
+        {
+          "w": "empanadas",
+          "ini": 0.4,
+          "fin": 0.8
+        },
+        {
+          "w": "suben",
+          "ini": 0.88,
+          "fin": 1.12
+        },
+        {
+          "w": "de",
+          "ini": 1.16,
+          "fin": 1.2
+        },
+        {
+          "w": "precio,",
+          "ini": 1.28,
+          "fin": 2
+        },
+        {
+          "w": "¿compras",
+          "ini": 2.053,
+          "fin": 2.32
+        },
+        {
+          "w": "las",
+          "ini": 2.4,
+          "fin": 2.48
+        },
+        {
+          "w": "mismas?",
+          "ini": 2.56,
+          "fin": 3.2
+        }
+      ]
     },
     {
-     "w": "las",
-     "ini": 0.29,
-     "fin": 0.555
+      "ini": 3.44,
+      "fin": 6.96,
+      "texto": "Seguro compras menos. Eso es la ley de la demanda.",
+      "palabras": [
+        {
+          "w": "Seguro",
+          "ini": 3.44,
+          "fin": 3.76
+        },
+        {
+          "w": "compras",
+          "ini": 3.84,
+          "fin": 4.16
+        },
+        {
+          "w": "menos.",
+          "ini": 4.28,
+          "fin": 4.96
+        },
+        {
+          "w": "Eso",
+          "ini": 5,
+          "fin": 5.36
+        },
+        {
+          "w": "es",
+          "ini": 5.44,
+          "fin": 5.52
+        },
+        {
+          "w": "la",
+          "ini": 5.6,
+          "fin": 5.68
+        },
+        {
+          "w": "ley",
+          "ini": 5.76,
+          "fin": 5.92
+        },
+        {
+          "w": "de",
+          "ini": 6,
+          "fin": 6.04
+        },
+        {
+          "w": "la",
+          "ini": 6.08,
+          "fin": 6.16
+        },
+        {
+          "w": "demanda.",
+          "ini": 6.24,
+          "fin": 6.96
+        }
+      ]
     },
     {
-     "w": "empanadas",
-     "ini": 0.615,
-     "fin": 1.09
+      "ini": 7,
+      "fin": 12.72,
+      "texto": "Cuando el precio sube, la cantidad que la gente quiere comprar baja, si todo lo demás sigue igual.",
+      "palabras": [
+        {
+          "w": "Cuando",
+          "ini": 7,
+          "fin": 7.2
+        },
+        {
+          "w": "el",
+          "ini": 7.24,
+          "fin": 7.28
+        },
+        {
+          "w": "precio",
+          "ini": 7.44,
+          "fin": 7.6
+        },
+        {
+          "w": "sube,",
+          "ini": 7.68,
+          "fin": 8.16
+        },
+        {
+          "w": "la",
+          "ini": 8.2,
+          "fin": 8.24
+        },
+        {
+          "w": "cantidad",
+          "ini": 8.32,
+          "fin": 8.72
+        },
+        {
+          "w": "que",
+          "ini": 8.8,
+          "fin": 8.88
+        },
+        {
+          "w": "la",
+          "ini": 8.92,
+          "fin": 8.96
+        },
+        {
+          "w": "gente",
+          "ini": 9.04,
+          "fin": 9.28
+        },
+        {
+          "w": "quiere",
+          "ini": 9.36,
+          "fin": 9.6
+        },
+        {
+          "w": "comprar",
+          "ini": 9.68,
+          "fin": 10
+        },
+        {
+          "w": "baja,",
+          "ini": 10.24,
+          "fin": 10.8
+        },
+        {
+          "w": "si",
+          "ini": 10.88,
+          "fin": 11.04
+        },
+        {
+          "w": "todo",
+          "ini": 11.12,
+          "fin": 11.28
+        },
+        {
+          "w": "lo",
+          "ini": 11.36,
+          "fin": 11.44
+        },
+        {
+          "w": "demás",
+          "ini": 11.56,
+          "fin": 11.84
+        },
+        {
+          "w": "sigue",
+          "ini": 11.92,
+          "fin": 12.04
+        },
+        {
+          "w": "igual.",
+          "ini": 12.08,
+          "fin": 12.72
+        }
+      ]
     },
     {
-     "w": "suben",
-     "ini": 1.15,
-     "fin": 1.485
+      "ini": 12.76,
+      "fin": 18.4,
+      "texto": "Y al revés: cuando algo baja de precio, compramos más. Por eso existen las promociones.",
+      "palabras": [
+        {
+          "w": "Y",
+          "ini": 12.76,
+          "fin": 12.8
+        },
+        {
+          "w": "al",
+          "ini": 12.84,
+          "fin": 12.88
+        },
+        {
+          "w": "revés:",
+          "ini": 12.96,
+          "fin": 13.6
+        },
+        {
+          "w": "cuando",
+          "ini": 13.64,
+          "fin": 13.92
+        },
+        {
+          "w": "algo",
+          "ini": 14.04,
+          "fin": 14.16
+        },
+        {
+          "w": "baja",
+          "ini": 14.32,
+          "fin": 14.56
+        },
+        {
+          "w": "de",
+          "ini": 14.64,
+          "fin": 14.72
+        },
+        {
+          "w": "precio,",
+          "ini": 14.92,
+          "fin": 15.2
+        },
+        {
+          "w": "compramos",
+          "ini": 15.28,
+          "fin": 15.76
+        },
+        {
+          "w": "más.",
+          "ini": 15.84,
+          "fin": 16.4
+        },
+        {
+          "w": "Por",
+          "ini": 16.48,
+          "fin": 16.56
+        },
+        {
+          "w": "eso",
+          "ini": 16.68,
+          "fin": 16.8
+        },
+        {
+          "w": "existen",
+          "ini": 16.96,
+          "fin": 17.2
+        },
+        {
+          "w": "las",
+          "ini": 17.24,
+          "fin": 17.28
+        },
+        {
+          "w": "promociones.",
+          "ini": 17.36,
+          "fin": 18.4
+        }
+      ]
     },
     {
-     "w": "de",
-     "ini": 1.545,
-     "fin": 1.775
-    },
-    {
-     "w": "precio,",
-     "ini": 1.835,
-     "fin": 2.24
-    },
-    {
-     "w": "¿compras",
-     "ini": 2.3,
-     "fin": 2.74
-    },
-    {
-     "w": "las",
-     "ini": 2.8,
-     "fin": 3.065
-    },
-    {
-     "w": "mismas?",
-     "ini": 3.125,
-     "fin": 3.53
+      "ini": 18.427,
+      "fin": 23.52,
+      "texto": "¿Qué dejarías de comprar si sube? Coméntalo y síguenos para aprender algo nuevo cada día.",
+      "palabras": [
+        {
+          "w": "¿Qué",
+          "ini": 18.427,
+          "fin": 18.48
+        },
+        {
+          "w": "dejarías",
+          "ini": 18.56,
+          "fin": 18.96
+        },
+        {
+          "w": "de",
+          "ini": 19.04,
+          "fin": 19.12
+        },
+        {
+          "w": "comprar",
+          "ini": 19.2,
+          "fin": 19.44
+        },
+        {
+          "w": "si",
+          "ini": 19.52,
+          "fin": 19.6
+        },
+        {
+          "w": "sube?",
+          "ini": 19.68,
+          "fin": 20.32
+        },
+        {
+          "w": "Coméntalo",
+          "ini": 20.4,
+          "fin": 20.96
+        },
+        {
+          "w": "y",
+          "ini": 21.04,
+          "fin": 21.12
+        },
+        {
+          "w": "síguenos",
+          "ini": 21.147,
+          "fin": 21.52
+        },
+        {
+          "w": "para",
+          "ini": 21.6,
+          "fin": 21.68
+        },
+        {
+          "w": "aprender",
+          "ini": 21.76,
+          "fin": 22.08
+        },
+        {
+          "w": "algo",
+          "ini": 22.16,
+          "fin": 22.24
+        },
+        {
+          "w": "nuevo",
+          "ini": 22.32,
+          "fin": 22.72
+        },
+        {
+          "w": "cada",
+          "ini": 22.76,
+          "fin": 22.96
+        },
+        {
+          "w": "día.",
+          "ini": 23.04,
+          "fin": 23.52
+        }
+      ]
     }
-   ]
-  },
-  {
-   "ini": 3.94,
-   "fin": 7.515,
-   "texto": "Seguro compras menos. Eso es la ley de la demanda.",
-   "palabras": [
-    {
-     "w": "Seguro",
-     "ini": 3.94,
-     "fin": 4.31
-    },
-    {
-     "w": "compras",
-     "ini": 4.37,
-     "fin": 4.775
-    },
-    {
-     "w": "menos.",
-     "ini": 4.835,
-     "fin": 5.205
-    },
-    {
-     "w": "Eso",
-     "ini": 5.265,
-     "fin": 5.53
-    },
-    {
-     "w": "es",
-     "ini": 5.59,
-     "fin": 5.82
-    },
-    {
-     "w": "la",
-     "ini": 5.88,
-     "fin": 6.11
-    },
-    {
-     "w": "ley",
-     "ini": 6.17,
-     "fin": 6.435
-    },
-    {
-     "w": "de",
-     "ini": 6.495,
-     "fin": 6.725
-    },
-    {
-     "w": "la",
-     "ini": 6.785,
-     "fin": 7.015
-    },
-    {
-     "w": "demanda.",
-     "ini": 7.075,
-     "fin": 7.515
-    }
-   ]
-  },
-  {
-   "ini": 7.925,
-   "fin": 14.66,
-   "texto": "Cuando el precio sube, la cantidad que la gente quiere comprar baja, si todo lo demás sigue igual.",
-   "palabras": [
-    {
-     "w": "Cuando",
-     "ini": 7.925,
-     "fin": 8.295
-    },
-    {
-     "w": "el",
-     "ini": 8.355,
-     "fin": 8.585
-    },
-    {
-     "w": "precio",
-     "ini": 8.645,
-     "fin": 9.015
-    },
-    {
-     "w": "sube,",
-     "ini": 9.075,
-     "fin": 9.41
-    },
-    {
-     "w": "la",
-     "ini": 9.47,
-     "fin": 9.7
-    },
-    {
-     "w": "cantidad",
-     "ini": 9.76,
-     "fin": 10.2
-    },
-    {
-     "w": "que",
-     "ini": 10.26,
-     "fin": 10.525
-    },
-    {
-     "w": "la",
-     "ini": 10.585,
-     "fin": 10.815
-    },
-    {
-     "w": "gente",
-     "ini": 10.875,
-     "fin": 11.21
-    },
-    {
-     "w": "quiere",
-     "ini": 11.27,
-     "fin": 11.64
-    },
-    {
-     "w": "comprar",
-     "ini": 11.7,
-     "fin": 12.105
-    },
-    {
-     "w": "baja,",
-     "ini": 12.165,
-     "fin": 12.5
-    },
-    {
-     "w": "si",
-     "ini": 12.56,
-     "fin": 12.79
-    },
-    {
-     "w": "todo",
-     "ini": 12.85,
-     "fin": 13.15
-    },
-    {
-     "w": "lo",
-     "ini": 13.21,
-     "fin": 13.44
-    },
-    {
-     "w": "demás",
-     "ini": 13.5,
-     "fin": 13.835
-    },
-    {
-     "w": "sigue",
-     "ini": 13.895,
-     "fin": 14.23
-    },
-    {
-     "w": "igual.",
-     "ini": 14.29,
-     "fin": 14.66
-    }
-   ]
-  },
-  {
-   "ini": 15.07,
-   "fin": 20.865,
-   "texto": "Y al revés: cuando algo baja de precio, compramos más. Por eso existen las promociones.",
-   "palabras": [
-    {
-     "w": "Y",
-     "ini": 15.07,
-     "fin": 15.265
-    },
-    {
-     "w": "al",
-     "ini": 15.325,
-     "fin": 15.555
-    },
-    {
-     "w": "revés:",
-     "ini": 15.615,
-     "fin": 15.985
-    },
-    {
-     "w": "cuando",
-     "ini": 16.045,
-     "fin": 16.415
-    },
-    {
-     "w": "algo",
-     "ini": 16.475,
-     "fin": 16.775
-    },
-    {
-     "w": "baja",
-     "ini": 16.835,
-     "fin": 17.135
-    },
-    {
-     "w": "de",
-     "ini": 17.195,
-     "fin": 17.425
-    },
-    {
-     "w": "precio,",
-     "ini": 17.485,
-     "fin": 17.89
-    },
-    {
-     "w": "compramos",
-     "ini": 17.95,
-     "fin": 18.425
-    },
-    {
-     "w": "más.",
-     "ini": 18.485,
-     "fin": 18.785
-    },
-    {
-     "w": "Por",
-     "ini": 18.845,
-     "fin": 19.11
-    },
-    {
-     "w": "eso",
-     "ini": 19.17,
-     "fin": 19.435
-    },
-    {
-     "w": "existen",
-     "ini": 19.495,
-     "fin": 19.9
-    },
-    {
-     "w": "las",
-     "ini": 19.96,
-     "fin": 20.225
-    },
-    {
-     "w": "promociones.",
-     "ini": 20.285,
-     "fin": 20.865
-    }
-   ]
-  },
-  {
-   "ini": 21.275,
-   "fin": 27.14,
-   "texto": "¿Qué dejarías de comprar si sube? Coméntalo y síguenos para aprender algo nuevo cada día.",
-   "palabras": [
-    {
-     "w": "¿Qué",
-     "ini": 21.275,
-     "fin": 21.575
-    },
-    {
-     "w": "dejarías",
-     "ini": 21.635,
-     "fin": 22.075
-    },
-    {
-     "w": "de",
-     "ini": 22.135,
-     "fin": 22.365
-    },
-    {
-     "w": "comprar",
-     "ini": 22.425,
-     "fin": 22.83
-    },
-    {
-     "w": "si",
-     "ini": 22.89,
-     "fin": 23.12
-    },
-    {
-     "w": "sube?",
-     "ini": 23.18,
-     "fin": 23.515
-    },
-    {
-     "w": "Coméntalo",
-     "ini": 23.575,
-     "fin": 24.05
-    },
-    {
-     "w": "y",
-     "ini": 24.11,
-     "fin": 24.305
-    },
-    {
-     "w": "síguenos",
-     "ini": 24.365,
-     "fin": 24.805
-    },
-    {
-     "w": "para",
-     "ini": 24.865,
-     "fin": 25.165
-    },
-    {
-     "w": "aprender",
-     "ini": 25.225,
-     "fin": 25.665
-    },
-    {
-     "w": "algo",
-     "ini": 25.725,
-     "fin": 26.025
-    },
-    {
-     "w": "nuevo",
-     "ini": 26.085,
-     "fin": 26.42
-    },
-    {
-     "w": "cada",
-     "ini": 26.48,
-     "fin": 26.78
-    },
-    {
-     "w": "día.",
-     "ini": 26.84,
-     "fin": 27.14
-    }
-   ]
-  }
- ]
+  ]
 }
