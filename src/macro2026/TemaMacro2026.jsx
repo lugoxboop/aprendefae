@@ -36,6 +36,8 @@ import * as T3 from "./politica-fiscal/catalogo.js";
 import * as T4 from "./politica-monetaria/catalogo.js";
 import * as T5 from "./politica-cambiaria/catalogo.js";
 import { Raiz, Boton } from "./comun/ui.jsx";
+import { videoDeRepasoMacro } from "./comun/repasoVideo.js";
+import { ProveedorRepaso, ChipRepasar, TarjetaRepasar } from "../components/shared/repaso/Repaso.jsx";
 import CierreAprender from "./comun/CierreAprender.jsx";
 import IndiceAprender, { marcarVista } from "./comun/IndiceAprender.jsx";
 import { INK } from "./comun/colores-da.js";
@@ -167,7 +169,7 @@ const IrContexto = createContext(irPorHash);
 
 function FilaVolver({ children }) {
   return (
-    <div className="fae-cabecera-titulo" style={{ display: "flex", alignItems: "center", maxWidth: 640, margin: "0 auto 12px" }}>
+    <div className="fae-cabecera-titulo" style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 8, maxWidth: 640, margin: "0 auto 12px" }}>
       {children}
     </div>
   );
@@ -284,6 +286,7 @@ function RetoHacer({ temaId, id }) {
   const tema = TEMAS_2026[temaId];
   const pieza = tema.piezas.find((p) => p.id === id);
   const Componente = tema.componentes[id];
+  const video = useMemo(() => videoDeRepasoMacro(id), [id]);
   const { pedirCuenta } = useAuth();
   const [recompensa, celebrar, celebrando] = useRecompensa();
   const resumen = useResumenDePartida(MATERIA, celebrando);
@@ -321,6 +324,7 @@ function RetoHacer({ temaId, id }) {
           <Boton onClick={repetir}>Repetir</Boton>
           <Boton primario onClick={volver}>Volver a los retos</Boton>
         </div>
+        <TarjetaRepasar pct={cerrada.pct} />
       </div>
     );
   } else {
@@ -329,16 +333,17 @@ function RetoHacer({ temaId, id }) {
         <ContextoResumen.Provider value={ctx}>
           <PantallaResumen onRepetir={repetir} />
         </ContextoResumen.Provider>
+        <TarjetaRepasar pct={cerrada.pct} />
       </div>
     );
   }
 
   return (
-    <>
-      <FilaVolver><Boton onClick={volver} data-volver-camino>‹ Retos</Boton></FilaVolver>
+    <ProveedorRepaso video={video}>
+      <FilaVolver><Boton onClick={volver} data-volver-camino>‹ Retos</Boton><ChipRepasar /></FilaVolver>
       {recompensa}
       {cuerpo}
-    </>
+    </ProveedorRepaso>
   );
 }
 
