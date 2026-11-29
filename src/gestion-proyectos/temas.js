@@ -60,6 +60,45 @@ export function gruposDeHacer(visibles) {
 }
 
 /*
+ * EL CAMINO CONTINUO (Mateo, 29-nov): un solo camino de arriba abajo, como
+ * Duolingo, y cada capítulo de la guía es una unidad dentro de él —su cartel
+ * con el nombre, «Cap. N» y el anillo de cuántas lleva hechas—. Esto arma esos bloques para
+ * CaminoHacer (porBloques + bloques), con los nodos ya marcados como hechos.
+ *
+ * @param grupos  lo que devuelve gruposDeHacer, cada pieza con `nodo` ya hecho
+ *                por nodosDe (id, nombre, dificultad, completada)
+ */
+/* Los dos nombres que no caben en una línea del cartel a 320 px (medido: partían en dos y pisaban el rótulo de al lado). */
+const CARTEL_CORTO = { 2: "El entorno", 3: "El director" };
+
+export function bloquesDeCapitulos(grupos) {
+  let inicio = 0;
+  return grupos.filter((g) => g.nodos.length > 0).map((g) => {
+    const total = g.nodos.length;
+    const hechas = g.nodos.filter((n) => n.completada).length;
+    const bloque = {
+      id: `cap-${g.cap}`,
+      cap: g.cap,
+      /*
+       * El cartel cabe en UNA línea a 320 px (medido): «Cap. 5 · Alcance» como
+       * título partía en dos y la pastilla pisaba el rótulo del primer nodo.
+       * Así va el nombre como título, «Cap. 5» en la pastilla y el avance
+       * («4/10») en el anillo, que es como lo pinta CabezaBloque.
+       */
+      nombre: CARTEL_CORTO[g.cap] ?? g.nombre,
+      etiqueta: `Cap. ${g.cap}`,
+      nivel: 1,
+      nodos: g.nodos,
+      inicio,
+      total,
+      hechas,
+    };
+    inicio += total;
+    return bloque;
+  });
+}
+
+/*
  * El simulador «Arma tu acta» (#/gestion-proyectos/acta) es una pieza de
  * Aprender del proceso 4.1, así que vive en el tema Inicio.
  */

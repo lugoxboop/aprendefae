@@ -13,15 +13,16 @@
  * fila «Próximamente» por cada proceso que aún no tiene su lección. No se
  * inventa contenido: la fila solo nombra el proceso que va ahí.
  *
- * HACER: el camino compartido (CaminoHacer) partido por capítulo de la guía,
- * para que cada camino tenga el tamaño de uno de Macro. Cada reto se abre en
- * #/gestion-proyectos/hacer/<id> (Hacer.jsx), y al volver se cae en el mismo
- * capítulo.
+ * HACER: UN SOLO camino continuo (CaminoHacer porBloques), como Duolingo:
+ * cada capítulo de la guía es una unidad dentro del camino, con su cartel
+ * (nombre, «Cap. N» y anillo de avance); ya no hay barra de pestañas por
+ * capítulo (Mateo, 29-nov). Cada reto se abre en #/gestion-proyectos/hacer/<id>
+ * (Hacer.jsx), y al volver se baja al cartel de su capítulo.
  *
  * Sin animación propia: las entradas son las del sitio.
  * ═══════════════════════════════════════════════════════════════════════════
  */
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo } from "react";
 import { useCompletadas, nodosDe } from "../hacer/completadas.js";
 import CaminoHacer from "../components/shared/CaminoHacer.jsx";
 import { Raiz, Boton } from "../macro2026/comun/ui.jsx";
@@ -29,7 +30,7 @@ import { BORDE, FONDO, INK, INK_2, SUPERFICIE, SUPERFICIE_2, TINTA_SOBRE_COLOR }
 import FondoGP from "./comun/FondoGP.jsx";
 import Microvideo from "./Microvideo.jsx";
 import { hacerVisibles } from "./Hacer.jsx";
-import { aprenderDeModulo, gruposDeHacer, moduloDe } from "./temas.js";
+import { aprenderDeModulo, bloquesDeCapitulos, gruposDeHacer, moduloDe } from "./temas.js";
 
 /* El acento de cada tema: el tono claro de su tarjeta en el índice (TarjetaTema.jsx). */
 const ACENTO = {
@@ -95,14 +96,6 @@ const CSS = `
 .gpt-puente-s { display: block; font-size: 13px; line-height: 18px; color: ${INK_2}; margin-top: 2px; }
 .gpt-flecha { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--gpt-acento); color: ${TINTA_SOBRE_COLOR}; }
 
-/* ── Los capítulos del camino ── */
-.gpt-caps { display: flex; gap: 8px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x proximity; padding: 2px 2px 8px; margin: 0 -2px; scrollbar-width: thin; }
-.gpt-caps > * { flex: none; scroll-snap-align: start; }
-.gpt .gpt-capbtn { text-align: center; min-height: 44px; padding: 8px 14px; border-radius: 999px; border: 1px solid ${BORDE}; background: ${SUPERFICIE}; color: ${INK}; font: 600 14px/18px var(--planck-font-sans, system-ui, sans-serif); white-space: nowrap; }
-.gpt-capbtn[aria-pressed="true"] { background: var(--gpt-acento); border-color: var(--gpt-acento); color: ${TINTA_SOBRE_COLOR}; }
-.gpt-capbtn span { font: 600 12px/16px var(--planck-font-mono, ui-monospace, monospace); margin-left: 6px; opacity: .8; }
-.gpt-capbtn[data-completo="1"]::after { content: " ✓"; }
-.gpt-camino-titulo { margin: 6px 2px 0; font: 700 18px/24px var(--planck-font-sans, system-ui, sans-serif); color: ${INK}; }
 `;
 
 const Triangulo = ({ t = 22, color = INK }) => (
@@ -252,34 +245,17 @@ function PiezaVideo({ mod, id, onVolver }) {
 function Hacer({ mod, capInicial, onAbrirReto }) {
   const hechas = useCompletadas();
   const grupos = useMemo(() => gruposDeHacer(hacerVisibles(mod.id)), [mod.id]);
-  const conNodos = grupos.map((g) => ({ ...g, nodos: nodosDe(g.piezas.map(({ id, nombre, clasificacion }) => ({ id, nombre, clasificacion })), hechas) }));
-  const pendiente = conNodos.find((g) => g.nodos.some((n) => !n.completada)) ?? conNodos[0];
-  const [cap, setCap] = useState(capInicial ?? pendiente?.cap ?? null);
-  useEffect(() => { if (capInicial != null) setCap(capInicial); }, [capInicial]);
-  const actual = conNodos.find((g) => g.cap === cap) ?? pendiente;
+  const bloques = bloquesDeCapitulos(grupos.map((g) => ({ ...g, nodos: nodosDe(g.piezas.map(({ id, nombre, clasificacion }) => ({ id, nombre, clasificacion })), hechas) })));
+  const nodos = bloques.flatMap((b) => b.nodos);
+  /* Al volver de un reto (#/…/hacer/cap-N) se cae en el cartel de ese capítulo. */
   useEffect(() => {
-    const el = document.querySelector(`.gpt-caps [data-cap="${actual?.cap}"]`);
-    const fila = el?.parentElement;
-    if (el && fila) fila.scrollLeft = el.offsetLeft - fila.offsetLeft - 8;
-  }, [actual?.cap]);
-  if (!actual) return <CaminoHacer nodos={[]} vacio="Este tema todavía no tiene retos." />;
+    if (capInicial == null) return;
+    document.querySelector(`[data-camino-gp] [data-bloque="cap-${capInicial}"]`)?.scrollIntoView?.({ block: "start", behavior: "auto" });
+  }, [capInicial]);
   return (
-    <>
-      {conNodos.length > 1 && (
-        <div className="gpt-caps" role="group" aria-label="Capítulos de la guía">
-          {conNodos.map((g) => (
-            <button key={g.cap} type="button" className="gpt-capbtn" aria-pressed={g.cap === actual.cap ? "true" : "false"}
-              data-completo={g.nodos.every((n) => n.completada) ? "1" : "0"} data-cap={g.cap} onClick={() => setCap(g.cap)}>
-              Cap. {g.cap} · {g.nombre}<span>{g.nodos.length}</span>
-            </button>
-          ))}
-        </div>
-      )}
-      <h2 className="gpt-camino-titulo" data-camino-cap={actual.cap}>Cap. {actual.cap} · {actual.nombre}</h2>
-      <div data-camino-gp={mod.id}>
-        <CaminoHacer key={actual.cap} nodos={actual.nodos} onAbrir={onAbrirReto} vacio="Este capítulo todavía no tiene retos." />
-      </div>
-    </>
+    <div data-camino-gp={mod.id} data-camino-continuo={bloques.length}>
+      <CaminoHacer nodos={nodos} bloques={bloques} porBloques onAbrir={onAbrirReto} vacio="Este tema todavía no tiene retos." />
+    </div>
   );
 }
 

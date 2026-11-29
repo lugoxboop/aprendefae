@@ -44,7 +44,7 @@ import { CSS_RESUMEN } from "../shared/PantallaResumen.jsx";
  */
 
 /* Los nombres de las materias, para el «Volver a …» de la cabecera. */
-const NOMBRE_MATERIA = { macroeconomia: "Macroeconomía", contabilidad: "Contabilidad" };
+const NOMBRE_MATERIA = { macroeconomia: "Macroeconomía", contabilidad: "Contabilidad", "gestion-proyectos": "Gestión de Proyectos" };
 
 const MENSAJE_DE_ESTADO = {
   "pocas-actividades": MENSAJES.pocasActividades,

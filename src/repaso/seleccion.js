@@ -96,10 +96,10 @@ export function categoriaDe(entrada, ahora) {
  * En qué punto está el Repaso para este estudiante.
  *   "hecho-hoy" · "pocas-actividades" · "pool-corto" · "listo"
  */
-export function estadoRepaso({ hechas, hechoHoy }, repaso) {
+export function estadoRepaso({ hechas, hechoHoy, historial = null }, repaso) {
   if (hechoHoy) return "hecho-hoy";
   if (actividadesDelPool(hechas, repaso).length < MINIMO_ACTIVIDADES) return "pocas-actividades";
-  if (unidadesDe(poolDel(repaso, hechas)).length < MINIMO_POOL) return "pool-corto";
+  if (unidadesDe(poolDel(repaso, hechas, historial)).length < MINIMO_POOL) return "pool-corto";
   return "listo";
 }
 
@@ -203,7 +203,7 @@ export const semillaDelDia = (usuarioId, ahora, repaso) =>
  */
 export function vistaPreviaDelDia({ hechas, historial, ahora = new Date(), usuarioId = null, repaso }) {
   const mezclar = barajadorDe(semillaDelDia(usuarioId, ahora, repaso));
-  const sorteo = seleccionarRepaso({ pool: poolDel(repaso, hechas), historial, ahora, mezclar });
+  const sorteo = seleccionarRepaso({ pool: poolDel(repaso, hechas, historial), historial, ahora, mezclar });
   const { topeRelajado } = sorteo;
   /* El ajuste propio de un repaso (repasos.js), con el mismo barajado: sigue siendo la misma tirada. */
   const items = repaso.ajustar ? repaso.ajustar(sorteo.items, { historial, ahora, mezclar }) : sorteo.items;
