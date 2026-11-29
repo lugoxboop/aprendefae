@@ -53,7 +53,7 @@ const CSS = `
 .gpt .gpt-mitad[aria-pressed="true"] { background: ${INK}; color: ${TINTA_SOBRE_COLOR}; }
 .gpt-mitad span { font: 600 12px/16px var(--planck-font-mono, ui-monospace, monospace); opacity: .75; margin-left: 4px; }
 
-.gpt button { font: inherit; color: inherit; text-align: left; cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+.gpt button:not(.da26-boton) { font: inherit; color: inherit; text-align: left; cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
 .gpt button:focus-visible { outline: 2px solid ${INK}; outline-offset: 3px; }
 
 /* ── La tarjeta grande ── */
