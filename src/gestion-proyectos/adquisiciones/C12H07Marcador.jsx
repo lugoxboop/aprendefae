@@ -13,8 +13,10 @@ import { GP_C12_H07, TOSTADORA_C12 } from "./textos-c12.js";
 
 export const ID = GP_C12_H07.id;
 
-// imagen-pendiente: marcador-estadio · bombillo · campanilla
+// imagen-pendiente: marcador-estadio
 const MARCADOR = primero("marcador-estadio", "letrero-luminoso", "pantalla-salidas");
+const BOMBILLO = primero("bombillo");
+const CAMPANILLA = primero("campanilla");
 const T = TOSTADORA_C12;
 const total = (v) => miles(v, 2).replace(/0$/, "");
 
@@ -54,7 +56,12 @@ export const ESCENA = {
   disposicion: "fila3",
   antes: () => <EstiloLote6 />,
   encima: (e) => <Marcador {...e} />,
-  etapas: [{ objetos: [MARCADOR].filter(Boolean), encimaOrden: () => <Marcador paso={{ id: "c12h07-orden" }} etapa={{ hechos: ["a", "b", "c"].map((k) => ({ paso: { id: `c12h07-${k}` } })) }} /> }, { mesa: "patrocinadora" }],
+  etapas: [{ objetos: [MARCADOR].filter(Boolean), encimaOrden: () => <Marcador paso={{ id: "c12h07-orden" }} etapa={{ hechos: ["a", "b", "c"].map((k) => ({ paso: { id: `c12h07-${k}` } })) }} /> }, {
+    mesa: "patrocinadora",
+    /* La alarma: un bombillo sobre cada oferta y la campanilla del estadio. */
+    destinos: Object.fromEntries(["a", "b", "c"].map((k) => [k, { objeto: BOMBILLO, alto: 32 }])),
+    objetoDe: (p) => (p.id === "c12h07-alarma" && CAMPANILLA ? { id: CAMPANILLA, alto: 56 } : null),
+  }],
 };
 
 export default function C12H07Marcador({ onTerminar, rng = null }) {

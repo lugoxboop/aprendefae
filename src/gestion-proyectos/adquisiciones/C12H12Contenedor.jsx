@@ -8,14 +8,16 @@
  * barco zarpa y se ve en qué mes llega frente a la obra (mes 9).
  */
 import Partida from "../comun/Partida.jsx";
-import { primero } from "../comun/objetos.jsx";
+import { Objeto, primero } from "../comun/objetos.jsx";
 import { EstiloLote6, Lamina, Boyas, BarraH } from "../comun/lote6.jsx";
 import { GP_C12_H12, TOSTADORA_C12 } from "./textos-c12.js";
 
 export const ID = GP_C12_H12.id;
 
-// imagen-pendiente: portacontenedores · boya · grua-puerto · contenedor (grua de Macro ya existe)
+// imagen-pendiente: portacontenedores · contenedor (grua de Macro ya existe)
 const BARCO = primero("portacontenedores", "grua");
+const BOYA = primero("boya");
+const GRUA = primero("grua-puerto");
 const P = TOSTADORA_C12.plazo;
 
 function Linea(estado) {
@@ -41,7 +43,19 @@ export const ESCENA = {
   antes: () => <EstiloLote6 />,
   encima: (e) => <Linea {...e} />,
   etapas: [
-    { objetos: [BARCO].filter(Boolean), encimaOrden: ({ bien }) => <><EstiloLote6 /><Boyas n={10} encendidas={bien ? 10 : 0} /></> },
+    {
+      /* El barco y, al final de la línea de boyas, la grúa del puerto. */
+      objetos: [BARCO, GRUA].filter(Boolean),
+      encimaOrden: ({ bien }) => (
+        <>
+          <EstiloLote6 />
+          <div style={{ display: "flex", alignItems: "center", gap: 6 }}>
+            <Objeto id={BOYA} alto={40} data-boya style={{ flex: "none" }} />
+            <div style={{ flex: "1 1 0", minWidth: 0 }}><Boyas n={10} encendidas={bien ? 10 : 0} /></div>
+          </div>
+        </>
+      ),
+    },
     { mesa: "equipo" },
     { disposicion: "columna" },
   ],

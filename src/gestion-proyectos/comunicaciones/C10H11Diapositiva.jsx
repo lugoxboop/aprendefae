@@ -13,12 +13,16 @@ import { GP_C10_H11 } from "./textos-c10.js";
 
 export const ID = GP_C10_H11.id;
 
-// imagen-pendiente: pantalla-proyeccion · proyector · control-remoto
+// imagen-pendiente: pantalla-proyeccion
 const PANTALLA = primero("pantalla-proyeccion", "pantalla-llamado");
+const PROYECTOR = primero("proyector");
+const CONTROL = primero("control-remoto");
 
 export const ESCENA = {
   nombre: "diapositiva", fondo: ["#22252e", "#0a0b0e"], acento: "#a7bbff",
   portada: PANTALLA,
+  junto: PROYECTOR,
+  enLaMano: CONTROL,
 };
 
 export default function C10H11Diapositiva({ onTerminar, rng = null }) {

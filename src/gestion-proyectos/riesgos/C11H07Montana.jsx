@@ -15,10 +15,11 @@ import { GP_C11_H07, AMPLIACION_C11, cifra } from "./textos-c11.js";
 
 export const ID = GP_C11_H07.id;
 
-// imagen-pendiente: maqueta-montana · poste-senal · mirador (piedra ya existe)
+// imagen-pendiente: maqueta-montana · poste-senal (piedra ya existe)
 const MONTANA = primero("maqueta-montana", "montana");
 const POSTE = primero("poste-senal", "senal-vial");
 const PIEDRA = primero("piedra");
+const VISTA = primero("mirador");
 const AR = AMPLIACION_C11.arbol;
 
 const MIRADOR = { "c11h07-01": "nueva-fuerte", "c11h07-02": "nueva-debil", "c11h07-03": "repotenciar-fuerte", "c11h07-04": "repotenciar-debil" };
@@ -78,6 +79,8 @@ export const ESCENA = {
   portada: MONTANA,
   mesa: "tu",
   objeto: { id: POSTE, alto: 64 },
+  /* Cada valor neto se calcula en su mirador; la elección del camino, en el poste-señal. */
+  objetoDe: (p) => (MIRADOR[p.id] && VISTA ? { id: VISTA, alto: 72 } : p.id === "c11h07-07" ? { id: POSTE, alto: 64 } : null),
   anim: "abre",
   disposicion: "fila3",
   antes: () => <EstiloLote6 />,

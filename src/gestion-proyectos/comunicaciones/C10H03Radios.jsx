@@ -7,22 +7,26 @@
  * tienda).
  */
 import Partida from "../comun/Partida.jsx";
-import { primero } from "../comun/objetos.jsx";
+import { Objeto, primero } from "../comun/objetos.jsx";
 import { cuantos } from "../comun/lote2.jsx";
 import { EstiloLote5, Lamina } from "../comun/lote5.jsx";
 import { GP_C10_H03 } from "./textos-c10.js";
 
 export const ID = GP_C10_H03.id;
 
-// imagen-pendiente: radio-escritorio · radio-mostrador · mar-ondas · nube-estatica
+// imagen-pendiente: radio-escritorio · radio-mostrador · nube-estatica
 const RADIO_A = primero("radio-escritorio", "dial-radio");
 const RADIO_B = primero("radio-mostrador", "telefono-antiguo");
 const RUIDO = primero("nube-estatica", "nube-polvo");
+const MAR = primero("mar-ondas");
 
 function Onda({ puestas, bien }) {
   return (
     <Lamina titulo="Manizales ⇄ Cartagena" data-onda={bien ? "ida-y-vuelta" : puestas.length}>
-      <small>{bien ? "La onda viaja a Cartagena y vuelve con la respuesta." : `Tramos puestos en la cinta: ${puestas.length} de 5.`}</small>
+      <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
+        <Objeto id={MAR} alto={44} data-mar style={{ flex: "none", transform: bien ? "translateX(6px)" : "none", transition: "transform 600ms ease" }} />
+        <small>{bien ? "La onda viaja a Cartagena y vuelve con la respuesta." : `Tramos puestos en la cinta: ${puestas.length} de 5.`}</small>
+      </div>
     </Lamina>
   );
 }

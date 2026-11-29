@@ -14,17 +14,19 @@ import { GP_C11_H04 } from "./textos-c11.js";
 
 export const ID = GP_C11_H04.id;
 
-// imagen-pendiente: papel-kraft · nota-adhesiva · cinta-adhesiva · chinche (marcador ya existe)
+// imagen-pendiente: papel-kraft · nota-adhesiva · chinche (marcador ya existe)
 const MURO = primero("papel-kraft", "tablero-corcho");
 const NOTA = primero("nota-adhesiva", "ficha-fichero");
 const CHINCHE = primero("chinche", "pinza-ropa");
 const MARCADOR = primero("marcador");
+const CINTA = primero("cinta-adhesiva");
 
 function Columnas(estado) {
   if (estado.paso.destinos?.length !== 3) return null;
   return (
     <div className="gp5-chips" style={{ marginTop: 8, alignItems: "center" }} data-columnas={["amenaza", "oportunidad", "nova"].map((k) => cuantos(estado, k)).join("-")}>
       <Objeto id={MARCADOR} alto={30} nombre="El marcador del zorro" style={{ flex: "none" }} />
+      <Objeto id={CINTA} alto={26} data-cinta style={{ flex: "none" }} />
       {estado.paso.destinos.map((d) => <span key={d.id} className="gp5-chip" data-on={cuantos(estado, d.id) ? "1" : undefined}>{d.nombre}: {cuantos(estado, d.id)} {cuantos(estado, d.id) === 1 ? "nota" : "notas"}</span>)}
     </div>
   );

@@ -8,16 +8,17 @@
  * de la apuesta, junto a ella.
  */
 import Partida from "../comun/Partida.jsx";
-import { primero } from "../comun/objetos.jsx";
+import { Objeto, primero } from "../comun/objetos.jsx";
 import { BarraH, EstiloLote5, Lamina, destinoDe } from "../comun/lote5.jsx";
 import { GP_C10_H04, LANZAMIENTO_C10 } from "./textos-c10.js";
 
 export const ID = GP_C10_H04.id;
 
-// imagen-pendiente: playa-faro · quiosco-info · carpa-mesa · barco-pesca
+// imagen-pendiente: playa-faro · quiosco-info · carpa-mesa
 const FARO = primero("playa-faro", "linterna");
 const QUIOSCO = primero("quiosco-info", "expositor-postales");
 const CARPA = primero("carpa-mesa", "mesa-redonda");
+const BARCO = primero("barco-pesca");
 const C = LANZAMIENTO_C10.correo;
 
 function Revelado(estado) {
@@ -44,7 +45,15 @@ export const ESCENA = {
   disposicion: "fila3",
   antes: () => <EstiloLote5 />,
   encima: (e) => <Revelado {...e} />,
-  explorar: () => <><EstiloLote5 /><p className="gp2-pista" data-faro>El haz del faro sale hacia las {C.tiendas} tiendas.</p></>,
+  explorar: () => (
+    <>
+      <EstiloLote5 />
+      <div style={{ display: "flex", alignItems: "center", justifyContent: "flex-end", gap: 8 }}>
+        <Objeto id={BARCO} alto={40} data-barco style={{ flex: "none" }} />
+        <p className="gp2-pista" data-faro>El haz del faro sale hacia las {C.tiendas} tiendas.</p>
+      </div>
+    </>
+  ),
   destinos: { push: { objeto: FARO, alto: 40 }, pull: { objeto: QUIOSCO, alto: 40 }, interactiva: { objeto: CARPA, alto: 40 } },
   etapas: [{}, { mesa: "cliente", disposicion: "columna", destinos: {} }],
 };

@@ -7,15 +7,16 @@
  * encima y hace los tres microdesafíos de la etapa 2.
  */
 import Partida from "../comun/Partida.jsx";
-import { primero } from "../comun/objetos.jsx";
+import { Objeto, primero } from "../comun/objetos.jsx";
 import { EstiloLote7, Lamina, colocados } from "../comun/lote7.jsx";
 import { GP_C13_H03, SECCIONES_C13 } from "./textos-c13.js";
 
 export const ID = GP_C13_H03.id;
 
-// imagen-pendiente: carpeta-argollas · separador · hoja-perforada
+// imagen-pendiente: carpeta-argollas · separador
 const CARPETA = primero("carpeta-argollas", "carpeta-abierta");
 const SEPARADOR = primero("separador", "ficha-colgante");
+const HOJA = primero("hoja-perforada");
 
 function Separadores(estado) {
   const puestas = colocados(estado);
@@ -25,8 +26,9 @@ function Separadores(estado) {
         {SECCIONES_C13.map((s) => {
           const hojas = puestas.filter((x) => x.destino === s.id);
           return (
-            <small key={s.id} data-separador={s.id} style={{ display: "block" }}>
-              <b>{s.nombre}</b>{hojas.length ? ` · ${hojas.map((x) => x.texto.replace(/[«»]/g, "")).join(" · ")}` : " · sin hojas"}
+            <small key={s.id} data-separador={s.id} style={{ display: "flex", alignItems: "center", gap: 6 }}>
+              {hojas.length > 0 && <Objeto id={HOJA} alto={24} data-hoja style={{ flex: "none" }} />}
+              <span><b>{s.nombre}</b>{hojas.length ? ` · ${hojas.map((x) => x.texto.replace(/[«»]/g, "")).join(" · ")}` : " · sin hojas"}</span>
             </small>
           );
         })}

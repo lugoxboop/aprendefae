@@ -14,8 +14,9 @@ import { GP_C10_H02 } from "./textos-c10.js";
 
 export const ID = GP_C10_H02.id;
 
-// imagen-pendiente: maquina-escribir · tecla-redonda
+// imagen-pendiente: maquina-escribir
 const MAQUINA = primero("maquina-escribir", "monton-hojas");
+const TECLA = primero("tecla-redonda");
 const NOMBRES = Object.fromEntries(GP_C10_H02.etapas[0].destinos.map((d) => [d.id, d.nombre]));
 
 function Hoja(estado) {
@@ -37,6 +38,7 @@ export const ESCENA = {
   sello: true,
   antes: () => <EstiloLote5 />,
   encima: (e) => <Hoja {...e} />,
+  destinos: Object.fromEntries(Object.keys(NOMBRES).map((k) => [k, { objeto: TECLA, alto: 36 }])),
 };
 
 export default function C10H02Maquina({ onTerminar, rng = null }) {
