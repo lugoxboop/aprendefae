@@ -2,8 +2,11 @@
  * Tarjeta de un microvideo de Gestión de Proyectos: el video 9:16 con subtítulos
  * quemados y, debajo, la transcripción para quien no puede o no quiere oírlo.
  * Mismo formato que la TarjetaVideo de Macro 2026 (src/macro2026/comun/ConVideo.jsx).
+ * De último, la línea discreta de la fuente (págs. de la Guía del PMBOK, pedido de Mateo 29-nov).
  */
 import { MICROVIDEOS } from "./microvideos.js";
+import { FUENTES } from "./fuentes.js";
+import Fuente from "../fuentes/Fuente.jsx";
 
 export default function Microvideo({ id, preload = "metadata", ancho = 320 }) {
   const v = MICROVIDEOS[id];
@@ -30,6 +33,7 @@ export default function Microvideo({ id, preload = "metadata", ancho = 320 }) {
         <summary style={{ cursor: "pointer", minHeight: 24 }}>Leer lo que dice el video</summary>
         {v.transcripcion.map((t, k) => <p key={k} style={{ margin: "6px 0 0", lineHeight: 1.5 }}>{t}</p>)}
       </details>
+      <Fuente cita={FUENTES[id]} />
     </figure>
   );
 }

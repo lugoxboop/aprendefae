@@ -15,6 +15,8 @@ import { Sparkles, Play, BookOpen } from "lucide-react";
 import { Boton } from "./ui.jsx";
 import { INK, INK_2 } from "./colores-da.js";
 import { MICROVIDEOS } from "./microvideos.js";
+import { FUENTES } from "./fuentes.js";
+import Fuente from "../../fuentes/Fuente.jsx";
 import { simuladorDe, AVISO_IA } from "../simulador/escenas.js";
 
 /* El simulador con IA solo se descarga cuando alguien abre su pestaña o su columna. */
@@ -47,6 +49,8 @@ function TarjetaVideo({ id, onSeguir, onSimulador = null }) {
           {v.transcripcion.map((t, k) => <p key={k} style={{ margin: "0 0 6px" }}>{t}</p>)}
         </div>
       </details>
+      {/* De dónde sale (pedido de Mateo, 29-nov): línea discreta, nunca dentro del video. */}
+      <Fuente cita={FUENTES[id]} />
       {onSimulador && (
         <button type="button" className="sim-invita" onClick={onSimulador} data-ir-simulador>
           <Sparkles size={18} aria-hidden="true" />
