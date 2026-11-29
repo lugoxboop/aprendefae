@@ -47,3 +47,12 @@
 Cada diseño trae su tabla de Aprender propuestos en su **§6. Conexión con Jane**
 (`disenos/c03-hacer.md` … `disenos/c13-hacer.md`), con ids `gp-cNN-aMM`. Mismo mundo
 (Altamira), mismo elenco y misma regla de dos pasos.
+
+## Repasar con el video (29-nov-2026, pedido de Mateo)
+Cada Hacer tiene un botón **Repasar** que abre encima del reto el microvideo de Jane
+que explica su tema (arriba siempre, debajo de cada error y en el cierre). El cruce
+Hacer → video está en `src/gestion-proyectos/repaso.js` (regla: primer subtema;
+elecciones a mano en `POR_RETO`) y, para Macro, en `src/macro2026/comun/repasoVideo.js`.
+**Jane:** al publicar un video nuevo, si explica un tema que hoy está en `null`
+(GP: H14 ética, H16 gobernanza, C03-H06 estilos de liderazgo; Macro: ramas y
+ámbitos de T2, y T3 a T5 completos), anótalo ahí y el botón aparece solo.
