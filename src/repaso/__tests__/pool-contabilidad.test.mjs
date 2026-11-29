@@ -32,7 +32,7 @@ test("★ sin decir cuál, el motor no adivina: el de Macro viejo ya no existe",
    * estudiante el repaso equivocado: mejor que falle al desarrollar.
    */
   /* El Macro 2026 tiene id propio (25-nov-2026); el viejo sigue sin repaso. */
-  assert.deepEqual(Object.keys(REPASOS), [ID_REPASO_CONTABILIDAD, "repaso-diario-macro"]);
+  assert.deepEqual(Object.keys(REPASOS), [ID_REPASO_CONTABILIDAD, "repaso-diario-macro", "repaso-diario-gestion-proyectos"]);
   assert.equal(repasoDe(ID_REPASO_CONTABILIDAD), CONTA);
   assert.throws(() => repasoDe(), /Repaso desconocido/);
   assert.throws(() => repasoDe("repaso-diario"), /Repaso desconocido/);

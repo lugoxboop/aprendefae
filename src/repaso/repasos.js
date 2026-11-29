@@ -1,6 +1,7 @@
 import { ID_REPASO_CONTABILIDAD, TEMAS_DEL_POOL_CONTABILIDAD } from "./repaso.js";
 import { POOL_CONTABILIDAD } from "./contabilidad/index.js";
 import { ID_REPASO_MACRO, POOL_MACRO, TEMAS_DEL_POOL_MACRO, ajustarItems } from "../macro2026/repaso/pool.js";
+import { ID_REPASO_GP, TEMAS_DEL_POOL_GP } from "../gestion-proyectos/repaso/alta.js";
 
 /*
  * ═══════════════════════════════════════════════════════════════════════════
@@ -28,6 +29,14 @@ import { ID_REPASO_MACRO, POOL_MACRO, TEMAS_DEL_POOL_MACRO, ajustarItems } from 
  *                 dentro de vistaPreviaDelDia para que el banner y la partida
  *                 sigan saliendo de la misma tirada.
  *
+ * El 29-nov-2026 entró el de Gestión de Proyectos, con una tercera opción:
+ *
+ *   soloVistos    del pool entra un ítem solo si su actividad está hecha Y el
+ *                 estudiante ya respondió ESE ítem (su clave está en el
+ *                 historial). Orden de Mateo: el repaso solo pregunta lo que
+ *                 el estudiante ya hizo; las Hacer de GP sortean del banco,
+ *                 así que «hice la actividad» no basta.
+ *
  *   id         la actividad transversal (ACTIVIDADES_TRANSVERSALES)
  *   materiaId  la materia a la que vuelve y cuyo fondo pinta
  *   temas      los temas que alimentan el pool, en su orden
@@ -38,7 +47,20 @@ import { ID_REPASO_MACRO, POOL_MACRO, TEMAS_DEL_POOL_MACRO, ajustarItems } from 
 export const REPASOS = {
   [ID_REPASO_CONTABILIDAD]: { id: ID_REPASO_CONTABILIDAD, materiaId: "contabilidad", temas: TEMAS_DEL_POOL_CONTABILIDAD, pool: POOL_CONTABILIDAD },
   [ID_REPASO_MACRO]: { id: ID_REPASO_MACRO, materiaId: "macroeconomia", temas: TEMAS_DEL_POOL_MACRO, pool: POOL_MACRO, poolCompleto: true, ajustar: ajustarItems },
+  /* Su pool llega al importar src/gestion-proyectos/repaso/pool.js (registrarPool): ver alta.js. */
+  [ID_REPASO_GP]: { id: ID_REPASO_GP, materiaId: "gestion-proyectos", temas: TEMAS_DEL_POOL_GP, pool: [], soloVistos: true },
 };
+
+/**
+ * Un pool que llega aparte, para no cargarlo en los índices de otra materia
+ * (hoy, el de Gestión de Proyectos). Solo se puede llenar un repaso dado de
+ * alta y con el pool vacío: registrar dos veces es un error de cableado.
+ */
+export function registrarPool(id, pool) {
+  const r = repasoDe(id);
+  if (r.pool.length > 0 && r.pool !== pool) throw new Error(`El pool de ${id} ya estaba registrado`);
+  r.pool = pool;
+}
 
 /** El repaso de un id. Sin id, o con uno que no existe, revienta: no hay repaso por defecto. */
 export function repasoDe(id) {
@@ -47,8 +69,15 @@ export function repasoDe(id) {
   return r;
 }
 
-/** Los ítems de un repaso que salen de las actividades que el estudiante ya completó (o todos, con `poolCompleto`). */
-export function poolDel(repaso, hechas) {
+/**
+ * Los ítems de un repaso que salen de las actividades que el estudiante ya
+ * completó (o todos, con `poolCompleto`). Con `soloVistos`, además, solo los
+ * que ya respondió: su clave está en el historial. Sin historial no hay nada
+ * visto, y el pool queda vacío (nunca se pregunta lo que no se jugó).
+ */
+export function poolDel(repaso, hechas, historial = null) {
   if (repaso.poolCompleto) return repaso.pool;
-  return repaso.pool.filter((x) => hechas.has(x.actividad));
+  const deHechas = repaso.pool.filter((x) => hechas.has(x.actividad));
+  if (!repaso.soloVistos) return deHechas;
+  return deHechas.filter((x) => historial?.has(x.clave) === true);
 }

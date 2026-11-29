@@ -987,6 +987,22 @@ export const ACTIVIDADES_TRANSVERSALES = [
     indice: "macroeconomia",
     clasificacion: { tipo: HACER, modalidad: "evaluativa", dificultad: "medio", fpBase: 60, renovableDiario: true },
   },
+  /*
+   * El Repaso Diario de Gestión de Proyectos (orden de Mateo del 29-nov-2026).
+   * El motor de Contabilidad, con un pool que sale de los pasos «decidir» de
+   * las Hacer publicadas (src/gestion-proyectos/repaso/pool.js) y la regla de
+   * Mateo: SOLO pregunta ítems que el estudiante ya respondió en su Hacer
+   * (repasos.js · soloVistos). Misma clasificación que los otros dos. Su fila
+   * del servidor es la migración 0283.
+   */
+  {
+    id: "repaso-diario-gestion-proyectos",
+    nombre: "El Repaso Diario",
+    materiaId: "gestion-proyectos",
+    temaId: "repaso-diario-gestion-proyectos",
+    indice: "gestion-proyectos",
+    clasificacion: { tipo: HACER, modalidad: "evaluativa", dificultad: "medio", fpBase: 60, renovableDiario: true },
+  },
 ];
 
 for (const a of ACTIVIDADES_TRANSVERSALES) {
