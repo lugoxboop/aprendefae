@@ -52,9 +52,9 @@ export const HACER_T1 = PIEZAS_T1.filter((p) => p.tipo === H);
  * supabase/migrations sea exactamente lo anotado aquí, ni más ni menos.
  */
 export const PUBLICADAS_T1 = Object.freeze([
-  /* Lote 3 (25-nov-2026): el microvideo A0, aprobado por Mateo. Va primero
-     porque abre el camino (el orden de aquí es el del índice). */
-  "da26-a0-ley-demanda",
+  /* El microvideo A0 («El mango de Toby», lote 3, 25-nov) se retiró el 29-nov-2026:
+     Mateo dijo que era un video de prueba. La pieza y sus archivos se quedan
+     (solo se agrega, nunca se borra); sigue abriéndose en #/macro-2026/da26-a0-ley-demanda. */
   /* Lote 1 (22-nov-2026): las seis Aprender. */
   "da26-a1-carrito",
   "da26-a2-vaso-renta",
