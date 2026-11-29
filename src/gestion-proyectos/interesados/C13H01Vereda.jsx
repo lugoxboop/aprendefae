@@ -8,23 +8,30 @@
  * cinco carpetas finas sobre la mesa del salón; la ficha va a su documento.
  */
 import Partida from "../comun/Partida.jsx";
-import { primero } from "../comun/objetos.jsx";
+import { Objeto, primero } from "../comun/objetos.jsx";
 import { EstiloLote7, Lamina, colocados } from "../comun/lote7.jsx";
 import { GP_C13_H01, ACTA_C13 } from "./textos-c13.js";
 
 export const ID = GP_C13_H01.id;
 
-// imagen-pendiente: vereda-aerea · casa-campesina · colegio · lote-cerca · antena · pancarta · vaca · arbol (maleta, carpeta-documento y salon-comunal ya existen)
+// imagen-pendiente: vereda-aerea (maleta, carpeta-documento y salon-comunal ya existen)
 const MAPA = primero("vereda-aerea", "mapa-plegable");
 const CARPETA = primero("carpeta-documento");
 const MALETA = primero("maletin", "maleta");
 const SALON = primero("salon-comunal");
+const ARBOL = primero("arbol");
+/* Lo que se ve en la vereda desde el aire: cada zona trae su objeto (las demás, el mapa). */
+const ZONA = {
+  casas: primero("casa-campesina"), colegio: primero("colegio"), lote: primero("lote-cerca"), antena: primero("antena"),
+  pancarta: primero("pancarta"), vaca: primero("vaca"), maletin: MALETA,
+};
 
 function Lista(estado) {
   const nuevos = colocados(estado).filter((x) => x.destino === "si").map((x) => x.paso.nombre);
   return (
     <Lamina titulo="La lista del acta" data-lista-acta={ACTA_C13.length + nuevos.length}>
-      <div className="gp5-chips">
+      <div className="gp5-chips" style={{ alignItems: "center" }}>
+        <Objeto id={ARBOL} alto={40} data-arbol style={{ flex: "none" }} />
         {ACTA_C13.map((t) => <span key={t} className="gp5-chip">{t}</span>)}
         {nuevos.map((t) => <span key={t} className="gp5-chip" data-on="1" data-encontrado>+ {t}</span>)}
       </div>
@@ -37,6 +44,7 @@ export const ESCENA = {
   portada: MAPA,
   mesa: "tu",
   objeto: { id: MAPA, alto: 64 },
+  objetoDe: (p) => (ZONA[p.zona] ? { id: ZONA[p.zona], alto: 72 } : null),
   objetos: [MALETA],
   anim: "cae",
   antes: () => <EstiloLote7 />,
