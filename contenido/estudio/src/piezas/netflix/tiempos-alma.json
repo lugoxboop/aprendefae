@@ -1,0 +1,374 @@
+{
+ "audio": "voz/netflix-alma.mp3",
+ "duracion": 27.705,
+ "ensayo": true,
+ "escenas": [
+  {
+   "ini": 0,
+   "fin": 1.265,
+   "texto": "¿Cómo empezó Netflix?",
+   "palabras": [
+    {
+     "w": "¿Cómo",
+     "ini": 0,
+     "fin": 0.335
+    },
+    {
+     "w": "empezó",
+     "ini": 0.395,
+     "fin": 0.765
+    },
+    {
+     "w": "Netflix?",
+     "ini": 0.825,
+     "fin": 1.265
+    }
+   ]
+  },
+  {
+   "ini": 1.675,
+   "fin": 7.865,
+   "texto": "En 1997, Reed Hastings y Marc Randolph la fundaron para alquilar películas en DVD por correo.",
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 1.675,
+     "fin": 1.905
+    },
+    {
+     "w": "1997,",
+     "ini": 1.965,
+     "fin": 2.3
+    },
+    {
+     "w": "Reed",
+     "ini": 2.36,
+     "fin": 2.66
+    },
+    {
+     "w": "Hastings",
+     "ini": 2.72,
+     "fin": 3.16
+    },
+    {
+     "w": "y",
+     "ini": 3.22,
+     "fin": 3.415
+    },
+    {
+     "w": "Marc",
+     "ini": 3.475,
+     "fin": 3.775
+    },
+    {
+     "w": "Randolph",
+     "ini": 3.835,
+     "fin": 4.275
+    },
+    {
+     "w": "la",
+     "ini": 4.335,
+     "fin": 4.565
+    },
+    {
+     "w": "fundaron",
+     "ini": 4.625,
+     "fin": 5.065
+    },
+    {
+     "w": "para",
+     "ini": 5.125,
+     "fin": 5.425
+    },
+    {
+     "w": "alquilar",
+     "ini": 5.485,
+     "fin": 5.925
+    },
+    {
+     "w": "películas",
+     "ini": 5.985,
+     "fin": 6.46
+    },
+    {
+     "w": "en",
+     "ini": 6.52,
+     "fin": 6.75
+    },
+    {
+     "w": "DVD",
+     "ini": 6.81,
+     "fin": 7.075
+    },
+    {
+     "w": "por",
+     "ini": 7.135,
+     "fin": 7.4
+    },
+    {
+     "w": "correo.",
+     "ini": 7.46,
+     "fin": 7.865
+    }
+   ]
+  },
+  {
+   "ini": 8.275,
+   "fin": 13.22,
+   "texto": "Pedías la película, te llegaba a la casa y la devolvías en un sobre.",
+   "palabras": [
+    {
+     "w": "Pedías",
+     "ini": 8.275,
+     "fin": 8.645
+    },
+    {
+     "w": "la",
+     "ini": 8.705,
+     "fin": 8.935
+    },
+    {
+     "w": "película,",
+     "ini": 8.995,
+     "fin": 9.47
+    },
+    {
+     "w": "te",
+     "ini": 9.53,
+     "fin": 9.76
+    },
+    {
+     "w": "llegaba",
+     "ini": 9.82,
+     "fin": 10.225
+    },
+    {
+     "w": "a",
+     "ini": 10.285,
+     "fin": 10.48
+    },
+    {
+     "w": "la",
+     "ini": 10.54,
+     "fin": 10.77
+    },
+    {
+     "w": "casa",
+     "ini": 10.83,
+     "fin": 11.13
+    },
+    {
+     "w": "y",
+     "ini": 11.19,
+     "fin": 11.385
+    },
+    {
+     "w": "la",
+     "ini": 11.445,
+     "fin": 11.675
+    },
+    {
+     "w": "devolvías",
+     "ini": 11.735,
+     "fin": 12.21
+    },
+    {
+     "w": "en",
+     "ini": 12.27,
+     "fin": 12.5
+    },
+    {
+     "w": "un",
+     "ini": 12.56,
+     "fin": 12.79
+    },
+    {
+     "w": "sobre.",
+     "ini": 12.85,
+     "fin": 13.22
+    }
+   ]
+  },
+  {
+   "ini": 13.63,
+   "fin": 16.765,
+   "texto": "En 2007 empezó a ofrecer películas por internet.",
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 13.63,
+     "fin": 13.86
+    },
+    {
+     "w": "2007",
+     "ini": 13.92,
+     "fin": 14.22
+    },
+    {
+     "w": "empezó",
+     "ini": 14.28,
+     "fin": 14.65
+    },
+    {
+     "w": "a",
+     "ini": 14.71,
+     "fin": 14.905
+    },
+    {
+     "w": "ofrecer",
+     "ini": 14.965,
+     "fin": 15.37
+    },
+    {
+     "w": "películas",
+     "ini": 15.43,
+     "fin": 15.905
+    },
+    {
+     "w": "por",
+     "ini": 15.965,
+     "fin": 16.23
+    },
+    {
+     "w": "internet.",
+     "ini": 16.29,
+     "fin": 16.765
+    }
+   ]
+  },
+  {
+   "ini": 17.175,
+   "fin": 21.17,
+   "texto": "La lección: cambió con la tecnología antes que su competencia.",
+   "palabras": [
+    {
+     "w": "La",
+     "ini": 17.175,
+     "fin": 17.405
+    },
+    {
+     "w": "lección:",
+     "ini": 17.465,
+     "fin": 17.905
+    },
+    {
+     "w": "cambió",
+     "ini": 17.965,
+     "fin": 18.335
+    },
+    {
+     "w": "con",
+     "ini": 18.395,
+     "fin": 18.66
+    },
+    {
+     "w": "la",
+     "ini": 18.72,
+     "fin": 18.95
+    },
+    {
+     "w": "tecnología",
+     "ini": 19.01,
+     "fin": 19.52
+    },
+    {
+     "w": "antes",
+     "ini": 19.58,
+     "fin": 19.915
+    },
+    {
+     "w": "que",
+     "ini": 19.975,
+     "fin": 20.24
+    },
+    {
+     "w": "su",
+     "ini": 20.3,
+     "fin": 20.53
+    },
+    {
+     "w": "competencia.",
+     "ini": 20.59,
+     "fin": 21.17
+    }
+   ]
+  },
+  {
+   "ini": 21.58,
+   "fin": 27.295,
+   "texto": "¿Qué empresa quieres que contemos? Coméntalo y síguenos para aprender algo nuevo cada día.",
+   "palabras": [
+    {
+     "w": "¿Qué",
+     "ini": 21.58,
+     "fin": 21.88
+    },
+    {
+     "w": "empresa",
+     "ini": 21.94,
+     "fin": 22.345
+    },
+    {
+     "w": "quieres",
+     "ini": 22.405,
+     "fin": 22.81
+    },
+    {
+     "w": "que",
+     "ini": 22.87,
+     "fin": 23.135
+    },
+    {
+     "w": "contemos?",
+     "ini": 23.195,
+     "fin": 23.67
+    },
+    {
+     "w": "Coméntalo",
+     "ini": 23.73,
+     "fin": 24.205
+    },
+    {
+     "w": "y",
+     "ini": 24.265,
+     "fin": 24.46
+    },
+    {
+     "w": "síguenos",
+     "ini": 24.52,
+     "fin": 24.96
+    },
+    {
+     "w": "para",
+     "ini": 25.02,
+     "fin": 25.32
+    },
+    {
+     "w": "aprender",
+     "ini": 25.38,
+     "fin": 25.82
+    },
+    {
+     "w": "algo",
+     "ini": 25.88,
+     "fin": 26.18
+    },
+    {
+     "w": "nuevo",
+     "ini": 26.24,
+     "fin": 26.575
+    },
+    {
+     "w": "cada",
+     "ini": 26.635,
+     "fin": 26.935
+    },
+    {
+     "w": "día.",
+     "ini": 26.995,
+     "fin": 27.295
+    }
+   ]
+  }
+ ]
+}

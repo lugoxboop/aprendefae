@@ -1,0 +1,45 @@
+{
+  "serie": "finanzas",
+  "host": "gato-gafas",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "grande": "¿POR QUÉ SUBE EL DÓLAR?",
+      "tam": 120
+    },
+    {
+      "tipo": "curva",
+      "forma": "cruce",
+      "ejes": [
+        "Dólares",
+        "Precio"
+      ],
+      "etiquetas": [
+        "Demanda",
+        "Oferta"
+      ]
+    },
+    {
+      "tipo": "vs",
+      "etiquetas": [
+        "LLEGAN POCOS",
+        "LLEGAN MUCHOS"
+      ],
+      "a": "Sube",
+      "b": "Baja"
+    },
+    {
+      "tipo": "lista",
+      "items": [
+        "El petróleo",
+        "Las exportaciones",
+        "La inversión extranjera",
+        "Las tasas de interés"
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "grande": "¿Lo sabías?"
+    }
+  ]
+}

@@ -1,0 +1,344 @@
+{
+ "audio": "voz/dofa-david.mp3",
+ "duracion": 26.245,
+ "ensayo": true,
+ "escenas": [
+  {
+   "ini": 0,
+   "fin": 3.285,
+   "texto": "¿Vas a montar un negocio? Empieza con una DOFA.",
+   "palabras": [
+    {
+     "w": "¿Vas",
+     "ini": 0,
+     "fin": 0.3
+    },
+    {
+     "w": "a",
+     "ini": 0.36,
+     "fin": 0.555
+    },
+    {
+     "w": "montar",
+     "ini": 0.615,
+     "fin": 0.985
+    },
+    {
+     "w": "un",
+     "ini": 1.045,
+     "fin": 1.275
+    },
+    {
+     "w": "negocio?",
+     "ini": 1.335,
+     "fin": 1.775
+    },
+    {
+     "w": "Empieza",
+     "ini": 1.835,
+     "fin": 2.24
+    },
+    {
+     "w": "con",
+     "ini": 2.3,
+     "fin": 2.565
+    },
+    {
+     "w": "una",
+     "ini": 2.625,
+     "fin": 2.89
+    },
+    {
+     "w": "DOFA.",
+     "ini": 2.95,
+     "fin": 3.285
+    }
+   ]
+  },
+  {
+   "ini": 3.695,
+   "fin": 7.565,
+   "texto": "Son cuatro letras: debilidades, oportunidades, fortalezas y amenazas.",
+   "palabras": [
+    {
+     "w": "Son",
+     "ini": 3.695,
+     "fin": 3.96
+    },
+    {
+     "w": "cuatro",
+     "ini": 4.02,
+     "fin": 4.39
+    },
+    {
+     "w": "letras:",
+     "ini": 4.45,
+     "fin": 4.855
+    },
+    {
+     "w": "debilidades,",
+     "ini": 4.915,
+     "fin": 5.495
+    },
+    {
+     "w": "oportunidades,",
+     "ini": 5.555,
+     "fin": 6.205
+    },
+    {
+     "w": "fortalezas",
+     "ini": 6.265,
+     "fin": 6.775
+    },
+    {
+     "w": "y",
+     "ini": 6.835,
+     "fin": 7.03
+    },
+    {
+     "w": "amenazas.",
+     "ini": 7.09,
+     "fin": 7.565
+    }
+   ]
+  },
+  {
+   "ini": 7.975,
+   "fin": 11.575,
+   "texto": "Fortalezas y debilidades son de adentro: dependen de ti.",
+   "palabras": [
+    {
+     "w": "Fortalezas",
+     "ini": 7.975,
+     "fin": 8.485
+    },
+    {
+     "w": "y",
+     "ini": 8.545,
+     "fin": 8.74
+    },
+    {
+     "w": "debilidades",
+     "ini": 8.8,
+     "fin": 9.345
+    },
+    {
+     "w": "son",
+     "ini": 9.405,
+     "fin": 9.67
+    },
+    {
+     "w": "de",
+     "ini": 9.73,
+     "fin": 9.96
+    },
+    {
+     "w": "adentro:",
+     "ini": 10.02,
+     "fin": 10.46
+    },
+    {
+     "w": "dependen",
+     "ini": 10.52,
+     "fin": 10.96
+    },
+    {
+     "w": "de",
+     "ini": 11.02,
+     "fin": 11.25
+    },
+    {
+     "w": "ti.",
+     "ini": 11.31,
+     "fin": 11.575
+    }
+   ]
+  },
+  {
+   "ini": 11.985,
+   "fin": 17.085,
+   "texto": "Oportunidades y amenazas vienen de afuera: el mercado, la competencia, la economía.",
+   "palabras": [
+    {
+     "w": "Oportunidades",
+     "ini": 11.985,
+     "fin": 12.6
+    },
+    {
+     "w": "y",
+     "ini": 12.66,
+     "fin": 12.855
+    },
+    {
+     "w": "amenazas",
+     "ini": 12.915,
+     "fin": 13.355
+    },
+    {
+     "w": "vienen",
+     "ini": 13.415,
+     "fin": 13.785
+    },
+    {
+     "w": "de",
+     "ini": 13.845,
+     "fin": 14.075
+    },
+    {
+     "w": "afuera:",
+     "ini": 14.135,
+     "fin": 14.54
+    },
+    {
+     "w": "el",
+     "ini": 14.6,
+     "fin": 14.83
+    },
+    {
+     "w": "mercado,",
+     "ini": 14.89,
+     "fin": 15.33
+    },
+    {
+     "w": "la",
+     "ini": 15.39,
+     "fin": 15.62
+    },
+    {
+     "w": "competencia,",
+     "ini": 15.68,
+     "fin": 16.26
+    },
+    {
+     "w": "la",
+     "ini": 16.32,
+     "fin": 16.55
+    },
+    {
+     "w": "economía.",
+     "ini": 16.61,
+     "fin": 17.085
+    }
+   ]
+  },
+  {
+   "ini": 17.495,
+   "fin": 20.385,
+   "texto": "Con las cuatro a la vista, decides mejor.",
+   "palabras": [
+    {
+     "w": "Con",
+     "ini": 17.495,
+     "fin": 17.76
+    },
+    {
+     "w": "las",
+     "ini": 17.82,
+     "fin": 18.085
+    },
+    {
+     "w": "cuatro",
+     "ini": 18.145,
+     "fin": 18.515
+    },
+    {
+     "w": "a",
+     "ini": 18.575,
+     "fin": 18.77
+    },
+    {
+     "w": "la",
+     "ini": 18.83,
+     "fin": 19.06
+    },
+    {
+     "w": "vista,",
+     "ini": 19.12,
+     "fin": 19.49
+    },
+    {
+     "w": "decides",
+     "ini": 19.55,
+     "fin": 19.955
+    },
+    {
+     "w": "mejor.",
+     "ini": 20.015,
+     "fin": 20.385
+    }
+   ]
+  },
+  {
+   "ini": 20.795,
+   "fin": 25.835,
+   "texto": "¿Ya hiciste la tuya? Coméntalo y síguenos para aprender algo nuevo cada día.",
+   "palabras": [
+    {
+     "w": "¿Ya",
+     "ini": 20.795,
+     "fin": 21.06
+    },
+    {
+     "w": "hiciste",
+     "ini": 21.12,
+     "fin": 21.525
+    },
+    {
+     "w": "la",
+     "ini": 21.585,
+     "fin": 21.815
+    },
+    {
+     "w": "tuya?",
+     "ini": 21.875,
+     "fin": 22.21
+    },
+    {
+     "w": "Coméntalo",
+     "ini": 22.27,
+     "fin": 22.745
+    },
+    {
+     "w": "y",
+     "ini": 22.805,
+     "fin": 23
+    },
+    {
+     "w": "síguenos",
+     "ini": 23.06,
+     "fin": 23.5
+    },
+    {
+     "w": "para",
+     "ini": 23.56,
+     "fin": 23.86
+    },
+    {
+     "w": "aprender",
+     "ini": 23.92,
+     "fin": 24.36
+    },
+    {
+     "w": "algo",
+     "ini": 24.42,
+     "fin": 24.72
+    },
+    {
+     "w": "nuevo",
+     "ini": 24.78,
+     "fin": 25.115
+    },
+    {
+     "w": "cada",
+     "ini": 25.175,
+     "fin": 25.475
+    },
+    {
+     "w": "día.",
+     "ini": 25.535,
+     "fin": 25.835
+    }
+   ]
+  }
+ ]
+}

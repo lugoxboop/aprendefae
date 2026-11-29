@@ -1,0 +1,55 @@
+{
+  "serie": "contabilidad",
+  "host": "huron-corbata",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "grande": "DEBE Y HABER",
+      "chico": "Sin enredos"
+    },
+    {
+      "tipo": "vs",
+      "etiquetas": [
+        "IZQUIERDA",
+        "DERECHA"
+      ],
+      "a": "Debe",
+      "b": "Haber",
+      "medio": "T"
+    },
+    {
+      "tipo": "tarjeta",
+      "icono": "libro",
+      "titulo": "Partida doble",
+      "nota": "Todo movimiento toca dos cuentas"
+    },
+    {
+      "tipo": "vs",
+      "etiquetas": [
+        "DEBE",
+        "HABER"
+      ],
+      "a": "Entra el computador",
+      "b": "Sale la plata"
+    },
+    {
+      "tipo": "ecuacion",
+      "partes": [
+        [
+          "Debe",
+          "verde"
+        ],
+        "=",
+        [
+          "Haber",
+          "azul"
+        ]
+      ],
+      "nota": "Siempre cuadra"
+    },
+    {
+      "tipo": "cierre",
+      "grande": "¿Te lo explicaron así?"
+    }
+  ]
+}

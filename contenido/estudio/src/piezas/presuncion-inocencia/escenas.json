@@ -1,0 +1,41 @@
+{
+  "serie": "derecho",
+  "host": "panda-traje",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "grande": "INOCENTE HASTA QUE...",
+      "tam": 124
+    },
+    {
+      "tipo": "tarjeta",
+      "icono": "balanza",
+      "titulo": "Presunción de inocencia"
+    },
+    {
+      "tipo": "numero",
+      "valor": "Art. 29",
+      "fijo": true,
+      "nota": "Constitución Política de Colombia"
+    },
+    {
+      "tipo": "vs",
+      "etiquetas": [
+        "SIN SENTENCIA",
+        "CON SENTENCIA"
+      ],
+      "a": "Inocente",
+      "b": "Culpable solo si un juez lo dice"
+    },
+    {
+      "tipo": "tarjeta",
+      "icono": "martillo",
+      "titulo": "Quien acusa, prueba",
+      "nota": "No le toca al acusado"
+    },
+    {
+      "tipo": "cierre",
+      "grande": "¿Lo sabías?"
+    }
+  ]
+}

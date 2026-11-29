@@ -1,0 +1,409 @@
+{
+ "audio": "voz/pib-javier.mp3",
+ "duracion": 28.475,
+ "ensayo": true,
+ "escenas": [
+  {
+   "ini": 0,
+   "fin": 3.11,
+   "texto": "Todo el mundo habla del PIB. ¿Pero qué es?",
+   "palabras": [
+    {
+     "w": "Todo",
+     "ini": 0,
+     "fin": 0.3
+    },
+    {
+     "w": "el",
+     "ini": 0.36,
+     "fin": 0.59
+    },
+    {
+     "w": "mundo",
+     "ini": 0.65,
+     "fin": 0.985
+    },
+    {
+     "w": "habla",
+     "ini": 1.045,
+     "fin": 1.38
+    },
+    {
+     "w": "del",
+     "ini": 1.44,
+     "fin": 1.705
+    },
+    {
+     "w": "PIB.",
+     "ini": 1.765,
+     "fin": 2.065
+    },
+    {
+     "w": "¿Pero",
+     "ini": 2.125,
+     "fin": 2.46
+    },
+    {
+     "w": "qué",
+     "ini": 2.52,
+     "fin": 2.785
+    },
+    {
+     "w": "es?",
+     "ini": 2.845,
+     "fin": 3.11
+    }
+   ]
+  },
+  {
+   "ini": 3.52,
+   "fin": 9.58,
+   "texto": "Es el producto interno bruto: el valor de todo lo que un país produce en un periodo.",
+   "palabras": [
+    {
+     "w": "Es",
+     "ini": 3.52,
+     "fin": 3.75
+    },
+    {
+     "w": "el",
+     "ini": 3.81,
+     "fin": 4.04
+    },
+    {
+     "w": "producto",
+     "ini": 4.1,
+     "fin": 4.54
+    },
+    {
+     "w": "interno",
+     "ini": 4.6,
+     "fin": 5.005
+    },
+    {
+     "w": "bruto:",
+     "ini": 5.065,
+     "fin": 5.435
+    },
+    {
+     "w": "el",
+     "ini": 5.495,
+     "fin": 5.725
+    },
+    {
+     "w": "valor",
+     "ini": 5.785,
+     "fin": 6.12
+    },
+    {
+     "w": "de",
+     "ini": 6.18,
+     "fin": 6.41
+    },
+    {
+     "w": "todo",
+     "ini": 6.47,
+     "fin": 6.77
+    },
+    {
+     "w": "lo",
+     "ini": 6.83,
+     "fin": 7.06
+    },
+    {
+     "w": "que",
+     "ini": 7.12,
+     "fin": 7.385
+    },
+    {
+     "w": "un",
+     "ini": 7.445,
+     "fin": 7.675
+    },
+    {
+     "w": "país",
+     "ini": 7.735,
+     "fin": 8.035
+    },
+    {
+     "w": "produce",
+     "ini": 8.095,
+     "fin": 8.5
+    },
+    {
+     "w": "en",
+     "ini": 8.56,
+     "fin": 8.79
+    },
+    {
+     "w": "un",
+     "ini": 8.85,
+     "fin": 9.08
+    },
+    {
+     "w": "periodo.",
+     "ini": 9.14,
+     "fin": 9.58
+    }
+   ]
+  },
+  {
+   "ini": 9.99,
+   "fin": 13.195,
+   "texto": "Arepas, carros, cortes de pelo, clases: todo suma.",
+   "palabras": [
+    {
+     "w": "Arepas,",
+     "ini": 9.99,
+     "fin": 10.395
+    },
+    {
+     "w": "carros,",
+     "ini": 10.455,
+     "fin": 10.86
+    },
+    {
+     "w": "cortes",
+     "ini": 10.92,
+     "fin": 11.29
+    },
+    {
+     "w": "de",
+     "ini": 11.35,
+     "fin": 11.58
+    },
+    {
+     "w": "pelo,",
+     "ini": 11.64,
+     "fin": 11.975
+    },
+    {
+     "w": "clases:",
+     "ini": 12.035,
+     "fin": 12.44
+    },
+    {
+     "w": "todo",
+     "ini": 12.5,
+     "fin": 12.8
+    },
+    {
+     "w": "suma.",
+     "ini": 12.86,
+     "fin": 13.195
+    }
+   ]
+  },
+  {
+   "ini": 13.605,
+   "fin": 19.42,
+   "texto": "Pero solo lo final, para no contar dos veces la harina que ya va en la arepa.",
+   "palabras": [
+    {
+     "w": "Pero",
+     "ini": 13.605,
+     "fin": 13.905
+    },
+    {
+     "w": "solo",
+     "ini": 13.965,
+     "fin": 14.265
+    },
+    {
+     "w": "lo",
+     "ini": 14.325,
+     "fin": 14.555
+    },
+    {
+     "w": "final,",
+     "ini": 14.615,
+     "fin": 14.985
+    },
+    {
+     "w": "para",
+     "ini": 15.045,
+     "fin": 15.345
+    },
+    {
+     "w": "no",
+     "ini": 15.405,
+     "fin": 15.635
+    },
+    {
+     "w": "contar",
+     "ini": 15.695,
+     "fin": 16.065
+    },
+    {
+     "w": "dos",
+     "ini": 16.125,
+     "fin": 16.39
+    },
+    {
+     "w": "veces",
+     "ini": 16.45,
+     "fin": 16.785
+    },
+    {
+     "w": "la",
+     "ini": 16.845,
+     "fin": 17.075
+    },
+    {
+     "w": "harina",
+     "ini": 17.135,
+     "fin": 17.505
+    },
+    {
+     "w": "que",
+     "ini": 17.565,
+     "fin": 17.83
+    },
+    {
+     "w": "ya",
+     "ini": 17.89,
+     "fin": 18.12
+    },
+    {
+     "w": "va",
+     "ini": 18.18,
+     "fin": 18.41
+    },
+    {
+     "w": "en",
+     "ini": 18.47,
+     "fin": 18.7
+    },
+    {
+     "w": "la",
+     "ini": 18.76,
+     "fin": 18.99
+    },
+    {
+     "w": "arepa.",
+     "ini": 19.05,
+     "fin": 19.42
+    }
+   ]
+  },
+  {
+   "ini": 19.83,
+   "fin": 23.3,
+   "texto": "Si el PIB crece, el país produjo más que antes.",
+   "palabras": [
+    {
+     "w": "Si",
+     "ini": 19.83,
+     "fin": 20.06
+    },
+    {
+     "w": "el",
+     "ini": 20.12,
+     "fin": 20.35
+    },
+    {
+     "w": "PIB",
+     "ini": 20.41,
+     "fin": 20.675
+    },
+    {
+     "w": "crece,",
+     "ini": 20.735,
+     "fin": 21.105
+    },
+    {
+     "w": "el",
+     "ini": 21.165,
+     "fin": 21.395
+    },
+    {
+     "w": "país",
+     "ini": 21.455,
+     "fin": 21.755
+    },
+    {
+     "w": "produjo",
+     "ini": 21.815,
+     "fin": 22.22
+    },
+    {
+     "w": "más",
+     "ini": 22.28,
+     "fin": 22.545
+    },
+    {
+     "w": "que",
+     "ini": 22.605,
+     "fin": 22.87
+    },
+    {
+     "w": "antes.",
+     "ini": 22.93,
+     "fin": 23.3
+    }
+   ]
+  },
+  {
+   "ini": 23.71,
+   "fin": 28.065,
+   "texto": "¿Lo sabías? Coméntalo y síguenos para aprender algo nuevo cada día.",
+   "palabras": [
+    {
+     "w": "¿Lo",
+     "ini": 23.71,
+     "fin": 23.975
+    },
+    {
+     "w": "sabías?",
+     "ini": 24.035,
+     "fin": 24.44
+    },
+    {
+     "w": "Coméntalo",
+     "ini": 24.5,
+     "fin": 24.975
+    },
+    {
+     "w": "y",
+     "ini": 25.035,
+     "fin": 25.23
+    },
+    {
+     "w": "síguenos",
+     "ini": 25.29,
+     "fin": 25.73
+    },
+    {
+     "w": "para",
+     "ini": 25.79,
+     "fin": 26.09
+    },
+    {
+     "w": "aprender",
+     "ini": 26.15,
+     "fin": 26.59
+    },
+    {
+     "w": "algo",
+     "ini": 26.65,
+     "fin": 26.95
+    },
+    {
+     "w": "nuevo",
+     "ini": 27.01,
+     "fin": 27.345
+    },
+    {
+     "w": "cada",
+     "ini": 27.405,
+     "fin": 27.705
+    },
+    {
+     "w": "día.",
+     "ini": 27.765,
+     "fin": 28.065
+    }
+   ]
+  }
+ ]
+}

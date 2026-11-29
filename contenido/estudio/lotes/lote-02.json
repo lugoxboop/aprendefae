@@ -1,0 +1,83 @@
+{
+  "lote": "02",
+  "fecha": "2026-11-29",
+  "piezas": [
+    {
+      "id": "pib", "voz": "javier", "serie": "economia", "host": "perro-corbatin",
+      "pie": "¿Qué es el PIB? 📊\n\nEl producto interno bruto es el valor de todo lo que un país produce en un periodo: arepas, carros, cortes de pelo, clases... Solo cuenta lo final, para no sumar dos veces.\n\nSi el PIB crece, el país produjo más que antes.\n\n¿Lo sabías? Coméntalo 👇 y síguenos para aprender algo nuevo cada día.\n\n#economia #macroeconomia #pib #estudiantes #universidad #aprendefae #economiafacil",
+      "fuentes": "- PIB: valor de mercado de todos los bienes y servicios finales producidos en un país durante un periodo (Mankiw, Principios de economía, cap. 10; DANE, «Producto interno bruto»).",
+      "escenas": [
+        { "frase": "Todo el mundo habla del PIB. ¿Pero qué es?", "tipo": "gancho", "grande": "¿QUÉ ES EL PIB?" },
+        { "frase": "Es el producto interno bruto: el valor de todo lo que un país produce en un periodo.", "tipo": "tarjeta", "icono": "globo", "titulo": "Producto interno bruto", "nota": "Todo lo que un país produce" },
+        { "frase": "Arepas, carros, cortes de pelo, clases: todo suma.", "tipo": "lista", "titulo": "TODO SUMA", "items": ["Arepas y carros", "Cortes de pelo", "Clases"] },
+        { "frase": "Pero solo lo final, para no contar dos veces la harina que ya va en la arepa.", "tipo": "vs", "etiquetas": ["NO SE SUMA", "SÍ SE SUMA"], "a": "La harina", "b": "La arepa", "gana": "B" },
+        { "frase": "Si el PIB crece, el país produjo más que antes.", "tipo": "curva", "forma": "oferta", "ejes": ["Años", "PIB"], "etiquetas": ["PIB"], "nota": "Crece = se produjo más" },
+        { "frase": "¿Lo sabías? Coméntalo y síguenos para aprender algo nuevo cada día.", "tipo": "cierre", "grande": "¿Lo sabías?" }
+      ]
+    },
+    {
+      "id": "presuncion-inocencia", "voz": "gaby", "serie": "derecho", "host": "panda-traje",
+      "pie": "Inocente hasta que se demuestre lo contrario. ⚖️\n\nEso es la presunción de inocencia. En Colombia está en el artículo 29 de la Constitución: toda persona se presume inocente mientras un juez no la declare culpable.\n\nPor eso quien acusa es quien debe probar.\n\n¿Lo sabías? Coméntalo 👇 y síguenos para aprender algo nuevo cada día.\n\n#derecho #constitucion #presunciondeinocencia #estudiantesdederecho #colombia #aprendefae #derechoconstitucional",
+      "fuentes": "- Constitución Política de Colombia, artículo 29: «Toda persona se presume inocente mientras no se la haya declarado judicialmente culpable».\n- La carga de la prueba en materia penal corresponde al acusador (Ley 906 de 2004, art. 7).",
+      "escenas": [
+        { "frase": "Inocente hasta que se demuestre lo contrario. ¿De dónde sale eso?", "tipo": "gancho", "grande": "INOCENTE HASTA QUE...", "tam": 124 },
+        { "frase": "Se llama presunción de inocencia.", "tipo": "tarjeta", "icono": "balanza", "titulo": "Presunción de inocencia" },
+        { "frase": "En Colombia está en el artículo 29 de la Constitución.", "tipo": "numero", "valor": "Art. 29", "fijo": true, "nota": "Constitución Política de Colombia" },
+        { "frase": "Toda persona se presume inocente mientras un juez no la declare culpable.", "tipo": "vs", "etiquetas": ["SIN SENTENCIA", "CON SENTENCIA"], "a": "Inocente", "b": "Culpable solo si un juez lo dice" },
+        { "frase": "Por eso quien acusa es quien tiene que probar.", "tipo": "tarjeta", "icono": "martillo", "titulo": "Quien acusa, prueba", "nota": "No le toca al acusado" },
+        { "frase": "¿Lo sabías? Coméntalo y síguenos para aprender algo nuevo cada día.", "tipo": "cierre", "grande": "¿Lo sabías?" }
+      ]
+    },
+    {
+      "id": "dofa", "voz": "david", "serie": "administracion", "host": "conejo-casco",
+      "pie": "¿Vas a montar un negocio? Empieza con una DOFA. 📋\n\nD: debilidades, lo que te falta.\nO: oportunidades, lo que pasa afuera y te sirve.\nF: fortalezas, en lo que eres bueno.\nA: amenazas, lo de afuera que te puede afectar.\n\nAdentro, lo que controlas; afuera, lo que no.\n\n¿Ya hiciste la tuya? Coméntalo 👇 y síguenos para aprender algo nuevo cada día.\n\n#administraciondeempresas #emprendimiento #dofa #foda #negocios #aprendefae #emprender",
+      "fuentes": "- Análisis DOFA (FODA o SWOT): herramienta de planeación estratégica que cruza factores internos (fortalezas y debilidades) con externos (oportunidades y amenazas). Harvard Business School Online, «What is a SWOT analysis».",
+      "escenas": [
+        { "frase": "¿Vas a montar un negocio? Empieza con una DOFA.", "tipo": "gancho", "grande": "HAZ UNA DOFA", "chico": "Antes de montar tu negocio" },
+        { "frase": "Son cuatro letras: debilidades, oportunidades, fortalezas y amenazas.", "tipo": "lista", "letras": ["D", "O", "F", "A"], "items": ["Debilidades", "Oportunidades", "Fortalezas", "Amenazas"] },
+        { "frase": "Fortalezas y debilidades son de adentro: dependen de ti.", "tipo": "vs", "etiquetas": ["ADENTRO", "ADENTRO"], "a": "Fortalezas", "b": "Debilidades", "medio": "+/−" },
+        { "frase": "Oportunidades y amenazas vienen de afuera: el mercado, la competencia, la economía.", "tipo": "vs", "etiquetas": ["AFUERA", "AFUERA"], "a": "Oportunidades", "b": "Amenazas", "medio": "+/−" },
+        { "frase": "Con las cuatro a la vista, decides mejor.", "tipo": "tarjeta", "icono": "bombilla", "titulo": "Decide con las cuatro", "nota": "Lo que controlas y lo que no" },
+        { "frase": "¿Ya hiciste la tuya? Coméntalo y síguenos para aprender algo nuevo cada día.", "tipo": "cierre", "grande": "¿Ya hiciste la tuya?" }
+      ]
+    },
+    {
+      "id": "netflix", "voz": "alma", "serie": "empresas", "host": "zorro-corbata",
+      "pie": "Así empezó Netflix. 🎬\n\n1997: Reed Hastings y Marc Randolph la fundan para alquilar películas en DVD por correo.\n2007: empieza a ofrecer películas por internet.\n\nNo nació como plataforma de streaming: cambió con la tecnología antes que su competencia.\n\n¿Qué empresa quieres que contemos? Coméntalo 👇 y síguenos para aprender algo nuevo cada día.\n\n#emprendimiento #historiadeempresas #netflix #innovacion #negocios #aprendefae #emprender",
+      "fuentes": "- Netflix, «About Netflix» (fundada en 1997 por Reed Hastings y Marc Randolph; DVD por correo; streaming desde 2007).\n- Britannica, «Netflix, Inc.».",
+      "escenas": [
+        { "frase": "¿Cómo empezó Netflix?", "tipo": "gancho", "grande": "ASÍ EMPEZÓ NETFLIX", "tam": 124, "chico": "Spoiler: no por internet" },
+        { "frase": "En 1997, Reed Hastings y Marc Randolph la fundaron para alquilar películas en DVD por correo.", "tipo": "numero", "valor": "1997", "anio": true, "nota": "Películas en DVD, por correo" },
+        { "frase": "Pedías la película, te llegaba a la casa y la devolvías en un sobre.", "tipo": "lista", "items": ["La pides", "Te llega a la casa", "La devuelves en un sobre"] },
+        { "frase": "En 2007 empezó a ofrecer películas por internet.", "tipo": "linea", "hitos": [["1997", "DVD por correo"], ["2007", "Por internet"]] },
+        { "frase": "La lección: cambió con la tecnología antes que su competencia.", "tipo": "tarjeta", "icono": "flecha", "titulo": "Cambiar a tiempo", "nota": "Antes que la competencia" },
+        { "frase": "¿Qué empresa quieres que contemos? Coméntalo y síguenos para aprender algo nuevo cada día.", "tipo": "cierre", "grande": "¿Cuál sigue?" }
+      ]
+    },
+    {
+      "id": "debe-haber", "voz": "brian", "serie": "contabilidad", "host": "huron-corbata",
+      "pie": "Debe y haber, sin enredos. 📒\n\nEn contabilidad, cada cuenta tiene dos lados: el debe a la izquierda y el haber a la derecha. Y cada movimiento se anota al menos en dos cuentas: es la partida doble.\n\nEjemplo: compras un computador de contado. Entra el computador, sale la plata.\n\n¿Te lo explicaron así? Coméntalo 👇 y síguenos para aprender algo nuevo cada día.\n\n#contabilidad #contaduria #debeyhaber #partidadoble #estudiantesdecontaduria #aprendefae #contabilidadbasica",
+      "fuentes": "- Partida doble y cuentas T (debe a la izquierda, haber a la derecha): principio básico de la contabilidad (Luca Pacioli, Summa de arithmetica, 1494; cualquier texto de contabilidad general).",
+      "escenas": [
+        { "frase": "Debe y haber: lo que nadie te explicó bien.", "tipo": "gancho", "grande": "DEBE Y HABER", "chico": "Sin enredos" },
+        { "frase": "Cada cuenta tiene dos lados: el debe a la izquierda y el haber a la derecha.", "tipo": "vs", "etiquetas": ["IZQUIERDA", "DERECHA"], "a": "Debe", "b": "Haber", "medio": "T" },
+        { "frase": "Y cada movimiento se anota al menos en dos cuentas. Eso es la partida doble.", "tipo": "tarjeta", "icono": "libro", "titulo": "Partida doble", "nota": "Todo movimiento toca dos cuentas" },
+        { "frase": "Si compras un computador de contado, entra el computador y sale la plata.", "tipo": "vs", "etiquetas": ["DEBE", "HABER"], "a": "Entra el computador", "b": "Sale la plata" },
+        { "frase": "Lo que va al debe, va también al haber: siempre cuadra.", "tipo": "ecuacion", "partes": [["Debe", "verde"], "=", ["Haber", "azul"]], "nota": "Siempre cuadra" },
+        { "frase": "¿Te lo explicaron así? Coméntalo y síguenos para aprender algo nuevo cada día.", "tipo": "cierre", "grande": "¿Te lo explicaron así?" }
+      ]
+    },
+    {
+      "id": "dolar", "voz": "isabel", "serie": "finanzas", "host": "gato-gafas",
+      "pie": "¿Por qué sube el dólar? 💵\n\nEl dólar también tiene precio, y lo mueven la oferta y la demanda. Si muchos quieren dólares y llegan pocos, el dólar sube. Si llegan muchos, baja.\n\nY lo que mueve eso: exportaciones, importaciones, inversión extranjera, el precio del petróleo y las tasas de interés.\n\n¿Lo sabías? Coméntalo 👇 y síguenos para aprender algo nuevo cada día.\n\n#finanzas #dolar #economiacolombiana #tasadecambio #finanzasinternacionales #aprendefae #educacionfinanciera",
+      "fuentes": "- En Colombia la tasa de cambio es flexible y la determinan la oferta y la demanda de divisas (Banco de la República, «Tasa de cambio del peso colombiano (TRM)» y sección de educación económica).\n- Entre los factores que la mueven están las exportaciones e importaciones, la inversión extranjera, el precio del petróleo y las tasas de interés (Banco de la República, «¿Por qué varía la tasa de cambio?»).",
+      "escenas": [
+        { "frase": "¿Por qué sube el dólar?", "tipo": "gancho", "grande": "¿POR QUÉ SUBE EL DÓLAR?", "tam": 120 },
+        { "frase": "Porque el dólar también tiene precio, y lo mueven la oferta y la demanda.", "tipo": "curva", "forma": "cruce", "ejes": ["Dólares", "Precio"], "etiquetas": ["Demanda", "Oferta"] },
+        { "frase": "Si muchos quieren dólares y llegan pocos, sube. Si llegan muchos, baja.", "tipo": "vs", "etiquetas": ["LLEGAN POCOS", "LLEGAN MUCHOS"], "a": "Sube", "b": "Baja" },
+        { "frase": "Y lo que mueve eso: el petróleo, las exportaciones, la inversión extranjera y las tasas de interés.", "tipo": "lista", "items": ["El petróleo", "Las exportaciones", "La inversión extranjera", "Las tasas de interés"] },
+        { "frase": "¿Lo sabías? Coméntalo y síguenos para aprender algo nuevo cada día.", "tipo": "cierre", "grande": "¿Lo sabías?" }
+      ]
+    }
+  ]
+}

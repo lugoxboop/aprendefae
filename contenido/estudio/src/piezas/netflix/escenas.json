@@ -1,0 +1,49 @@
+{
+  "serie": "empresas",
+  "host": "zorro-corbata",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "grande": "ASÍ EMPEZÓ NETFLIX",
+      "tam": 124,
+      "chico": "Spoiler: no por internet"
+    },
+    {
+      "tipo": "numero",
+      "valor": "1997",
+      "anio": true,
+      "nota": "Películas en DVD, por correo"
+    },
+    {
+      "tipo": "lista",
+      "items": [
+        "La pides",
+        "Te llega a la casa",
+        "La devuelves en un sobre"
+      ]
+    },
+    {
+      "tipo": "linea",
+      "hitos": [
+        [
+          "1997",
+          "DVD por correo"
+        ],
+        [
+          "2007",
+          "Por internet"
+        ]
+      ]
+    },
+    {
+      "tipo": "tarjeta",
+      "icono": "flecha",
+      "titulo": "Cambiar a tiempo",
+      "nota": "Antes que la competencia"
+    },
+    {
+      "tipo": "cierre",
+      "grande": "¿Cuál sigue?"
+    }
+  ]
+}

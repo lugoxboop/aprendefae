@@ -107,19 +107,19 @@ function Vs({ e, p, ser }) {
     const q = clamp01((p - k * 0.12) * 3);
     const g = (e.gana === letra ? gana : 0), pierde = e.gana && e.gana !== letra ? gana : 0;
     return (
-      <Tarjeta p={q} ancho={430} giro={k ? 4 : -4} fondo={color} estilo={{ minHeight: 380, display: "flex", flexDirection: "column", justifyContent: "center", transform: `scale(${1 + 0.08 * g - 0.08 * pierde})`, opacity: 1 - 0.45 * pierde }}>
-        <div style={{ ...txtT(36, 800, "#fff"), opacity: 0.9, marginBottom: 12 }}>{e.etiquetas?.[k] || letra}</div>
-        <div style={{ ...txtT(txt.length > 30 ? 52 : 64, 800, "#fff") }}>{txt}</div>
+      <Tarjeta p={q} ancho={420} giro={k ? 4 : -4} fondo={color} estilo={{ minHeight: 380, display: "flex", flexDirection: "column", justifyContent: "center", transform: `scale(${1 + 0.08 * g - 0.08 * pierde})`, opacity: 1 - 0.45 * pierde }}>
+        <div style={{ ...txtT(34, 800, "#fff"), opacity: 0.9, marginBottom: 12, textAlign: "center" }}>{e.etiquetas?.[k] || letra}</div>
+        <div style={{ ...txtT(Math.min(txt.length > 30 ? 52 : 64, Math.floor(330 / (0.6 * Math.max(...txt.split(" ").map((w) => w.length))))), 800, "#fff"), textAlign: "center" }}>{txt}</div>
       </Tarjeta>
     );
   };
   return (
     <Centro>
-      <div style={{ display: "flex", gap: 40, alignItems: "stretch" }}>
+      <div style={{ display: "flex", gap: 70, alignItems: "stretch" }}>
         {lado(e.a, CORAL, 0, "A")}
         {lado(e.b, AZUL, 1, "B")}
       </div>
-      <div style={{ position: "absolute", left: CAJA.width / 2 - 70, top: CAJA.height / 2 - 70, width: 140, height: 140, borderRadius: "50%", background: ser.acento, border: `8px solid ${TINTA}`, display: "flex", alignItems: "center", justifyContent: "center", ...txtT(56, 800, TINTA), transform: `scale(${rebote(clamp01((p - 0.2) * 3))})` }}>{e.medio || "VS"}</div>
+      <div style={{ position: "absolute", left: CAJA.width / 2 - 70, top: CAJA.height / 2 - 70, width: 140, height: 140, borderRadius: "50%", background: ser.acento, border: `8px solid ${TINTA}`, display: "flex", alignItems: "center", justifyContent: "center", ...txtT(56, 800, ser.oscuro ? "#fff" : TINTA), transform: `scale(${rebote(clamp01((p - 0.2) * 3))})` }}>{e.medio || "VS"}</div>
     </Centro>
   );
 }

@@ -1,0 +1,51 @@
+{
+  "serie": "economia",
+  "host": "perro-corbatin",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "grande": "¿QUÉ ES EL PIB?"
+    },
+    {
+      "tipo": "tarjeta",
+      "icono": "globo",
+      "titulo": "Producto interno bruto",
+      "nota": "Todo lo que un país produce"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "TODO SUMA",
+      "items": [
+        "Arepas y carros",
+        "Cortes de pelo",
+        "Clases"
+      ]
+    },
+    {
+      "tipo": "vs",
+      "etiquetas": [
+        "NO SE SUMA",
+        "SÍ SE SUMA"
+      ],
+      "a": "La harina",
+      "b": "La arepa",
+      "gana": "B"
+    },
+    {
+      "tipo": "curva",
+      "forma": "oferta",
+      "ejes": [
+        "Años",
+        "PIB"
+      ],
+      "etiquetas": [
+        "PIB"
+      ],
+      "nota": "Crece = se produjo más"
+    },
+    {
+      "tipo": "cierre",
+      "grande": "¿Lo sabías?"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "serie": "administracion",
+  "host": "conejo-casco",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "grande": "HAZ UNA DOFA",
+      "chico": "Antes de montar tu negocio"
+    },
+    {
+      "tipo": "lista",
+      "letras": [
+        "D",
+        "O",
+        "F",
+        "A"
+      ],
+      "items": [
+        "Debilidades",
+        "Oportunidades",
+        "Fortalezas",
+        "Amenazas"
+      ]
+    },
+    {
+      "tipo": "vs",
+      "etiquetas": [
+        "ADENTRO",
+        "ADENTRO"
+      ],
+      "a": "Fortalezas",
+      "b": "Debilidades",
+      "medio": "+/−"
+    },
+    {
+      "tipo": "vs",
+      "etiquetas": [
+        "AFUERA",
+        "AFUERA"
+      ],
+      "a": "Oportunidades",
+      "b": "Amenazas",
+      "medio": "+/−"
+    },
+    {
+      "tipo": "tarjeta",
+      "icono": "bombilla",
+      "titulo": "Decide con las cuatro",
+      "nota": "Lo que controlas y lo que no"
+    },
+    {
+      "tipo": "cierre",
+      "grande": "¿Ya hiciste la tuya?"
+    }
+  ]
+}
