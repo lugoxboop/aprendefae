@@ -1,0 +1,367 @@
+{
+ "audio": "voz/costo-oportunidad-brian.mp3",
+ "duracion": 26.375,
+ "ensayo": true,
+ "escenas": [
+  {
+   "ini": 0,
+   "fin": 3.865,
+   "texto": "¿Cuánto te cuesta ir a la fiesta? No solo la entrada.",
+   "palabras": [
+    {
+     "w": "¿Cuánto",
+     "ini": 0,
+     "fin": 0.405
+    },
+    {
+     "w": "te",
+     "ini": 0.465,
+     "fin": 0.695
+    },
+    {
+     "w": "cuesta",
+     "ini": 0.755,
+     "fin": 1.125
+    },
+    {
+     "w": "ir",
+     "ini": 1.185,
+     "fin": 1.415
+    },
+    {
+     "w": "a",
+     "ini": 1.475,
+     "fin": 1.67
+    },
+    {
+     "w": "la",
+     "ini": 1.73,
+     "fin": 1.96
+    },
+    {
+     "w": "fiesta?",
+     "ini": 2.02,
+     "fin": 2.425
+    },
+    {
+     "w": "No",
+     "ini": 2.485,
+     "fin": 2.715
+    },
+    {
+     "w": "solo",
+     "ini": 2.775,
+     "fin": 3.075
+    },
+    {
+     "w": "la",
+     "ini": 3.135,
+     "fin": 3.365
+    },
+    {
+     "w": "entrada.",
+     "ini": 3.425,
+     "fin": 3.865
+    }
+   ]
+  },
+  {
+   "ini": 4.275,
+   "fin": 9.605,
+   "texto": "También te cuesta lo que dejas de hacer: dormir, estudiar o trabajar ese turno.",
+   "palabras": [
+    {
+     "w": "También",
+     "ini": 4.275,
+     "fin": 4.68
+    },
+    {
+     "w": "te",
+     "ini": 4.74,
+     "fin": 4.97
+    },
+    {
+     "w": "cuesta",
+     "ini": 5.03,
+     "fin": 5.4
+    },
+    {
+     "w": "lo",
+     "ini": 5.46,
+     "fin": 5.69
+    },
+    {
+     "w": "que",
+     "ini": 5.75,
+     "fin": 6.015
+    },
+    {
+     "w": "dejas",
+     "ini": 6.075,
+     "fin": 6.41
+    },
+    {
+     "w": "de",
+     "ini": 6.47,
+     "fin": 6.7
+    },
+    {
+     "w": "hacer:",
+     "ini": 6.76,
+     "fin": 7.13
+    },
+    {
+     "w": "dormir,",
+     "ini": 7.19,
+     "fin": 7.595
+    },
+    {
+     "w": "estudiar",
+     "ini": 7.655,
+     "fin": 8.095
+    },
+    {
+     "w": "o",
+     "ini": 8.155,
+     "fin": 8.35
+    },
+    {
+     "w": "trabajar",
+     "ini": 8.41,
+     "fin": 8.85
+    },
+    {
+     "w": "ese",
+     "ini": 8.91,
+     "fin": 9.175
+    },
+    {
+     "w": "turno.",
+     "ini": 9.235,
+     "fin": 9.605
+    }
+   ]
+  },
+  {
+   "ini": 10.015,
+   "fin": 16.18,
+   "texto": "En economía eso se llama costo de oportunidad: el valor de lo mejor a lo que renuncias.",
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 10.015,
+     "fin": 10.245
+    },
+    {
+     "w": "economía",
+     "ini": 10.305,
+     "fin": 10.745
+    },
+    {
+     "w": "eso",
+     "ini": 10.805,
+     "fin": 11.07
+    },
+    {
+     "w": "se",
+     "ini": 11.13,
+     "fin": 11.36
+    },
+    {
+     "w": "llama",
+     "ini": 11.42,
+     "fin": 11.755
+    },
+    {
+     "w": "costo",
+     "ini": 11.815,
+     "fin": 12.15
+    },
+    {
+     "w": "de",
+     "ini": 12.21,
+     "fin": 12.44
+    },
+    {
+     "w": "oportunidad:",
+     "ini": 12.5,
+     "fin": 13.08
+    },
+    {
+     "w": "el",
+     "ini": 13.14,
+     "fin": 13.37
+    },
+    {
+     "w": "valor",
+     "ini": 13.43,
+     "fin": 13.765
+    },
+    {
+     "w": "de",
+     "ini": 13.825,
+     "fin": 14.055
+    },
+    {
+     "w": "lo",
+     "ini": 14.115,
+     "fin": 14.345
+    },
+    {
+     "w": "mejor",
+     "ini": 14.405,
+     "fin": 14.74
+    },
+    {
+     "w": "a",
+     "ini": 14.8,
+     "fin": 14.995
+    },
+    {
+     "w": "lo",
+     "ini": 15.055,
+     "fin": 15.285
+    },
+    {
+     "w": "que",
+     "ini": 15.345,
+     "fin": 15.61
+    },
+    {
+     "w": "renuncias.",
+     "ini": 15.67,
+     "fin": 16.18
+    }
+   ]
+  },
+  {
+   "ini": 16.59,
+   "fin": 20.12,
+   "texto": "Por eso elegir siempre cuesta, aunque algo sea gratis.",
+   "palabras": [
+    {
+     "w": "Por",
+     "ini": 16.59,
+     "fin": 16.855
+    },
+    {
+     "w": "eso",
+     "ini": 16.915,
+     "fin": 17.18
+    },
+    {
+     "w": "elegir",
+     "ini": 17.24,
+     "fin": 17.61
+    },
+    {
+     "w": "siempre",
+     "ini": 17.67,
+     "fin": 18.075
+    },
+    {
+     "w": "cuesta,",
+     "ini": 18.135,
+     "fin": 18.54
+    },
+    {
+     "w": "aunque",
+     "ini": 18.6,
+     "fin": 18.97
+    },
+    {
+     "w": "algo",
+     "ini": 19.03,
+     "fin": 19.33
+    },
+    {
+     "w": "sea",
+     "ini": 19.39,
+     "fin": 19.655
+    },
+    {
+     "w": "gratis.",
+     "ini": 19.715,
+     "fin": 20.12
+    }
+   ]
+  },
+  {
+   "ini": 20.53,
+   "fin": 25.965,
+   "texto": "¿Qué dejaste de hacer hoy? Coméntalo y síguenos para aprender algo nuevo cada día.",
+   "palabras": [
+    {
+     "w": "¿Qué",
+     "ini": 20.53,
+     "fin": 20.83
+    },
+    {
+     "w": "dejaste",
+     "ini": 20.89,
+     "fin": 21.295
+    },
+    {
+     "w": "de",
+     "ini": 21.355,
+     "fin": 21.585
+    },
+    {
+     "w": "hacer",
+     "ini": 21.645,
+     "fin": 21.98
+    },
+    {
+     "w": "hoy?",
+     "ini": 22.04,
+     "fin": 22.34
+    },
+    {
+     "w": "Coméntalo",
+     "ini": 22.4,
+     "fin": 22.875
+    },
+    {
+     "w": "y",
+     "ini": 22.935,
+     "fin": 23.13
+    },
+    {
+     "w": "síguenos",
+     "ini": 23.19,
+     "fin": 23.63
+    },
+    {
+     "w": "para",
+     "ini": 23.69,
+     "fin": 23.99
+    },
+    {
+     "w": "aprender",
+     "ini": 24.05,
+     "fin": 24.49
+    },
+    {
+     "w": "algo",
+     "ini": 24.55,
+     "fin": 24.85
+    },
+    {
+     "w": "nuevo",
+     "ini": 24.91,
+     "fin": 25.245
+    },
+    {
+     "w": "cada",
+     "ini": 25.305,
+     "fin": 25.605
+    },
+    {
+     "w": "día.",
+     "ini": 25.665,
+     "fin": 25.965
+    }
+   ]
+  }
+ ]
+}

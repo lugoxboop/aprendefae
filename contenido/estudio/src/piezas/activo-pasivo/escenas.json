@@ -1,0 +1,53 @@
+{
+  "serie": "contabilidad",
+  "host": "huron-corbata",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "grande": "ACTIVO O PASIVO",
+      "chico": "Empecemos por tu celular"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "ACTIVO",
+      "items": [
+        "La plata en tu cuenta",
+        "Tu celular",
+        "Tu computador"
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "PASIVO",
+      "items": [
+        "La tarjeta de crédito",
+        "El préstamo",
+        "Las cuotas que faltan"
+      ]
+    },
+    {
+      "tipo": "ecuacion",
+      "partes": [
+        [
+          "Activo",
+          "verde"
+        ],
+        "−",
+        [
+          "Pasivo",
+          "coral"
+        ],
+        "=",
+        [
+          "Patrimonio",
+          "azul"
+        ]
+      ],
+      "nota": "Lo que de verdad es tuyo"
+    },
+    {
+      "tipo": "cierre",
+      "grande": "¿Cuál tienes más?"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "serie": "economia",
+  "host": "perro-corbatin",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "grande": "SUBEN LAS EMPANADAS",
+      "chico": "¿Compras las mismas?"
+    },
+    {
+      "tipo": "tarjeta",
+      "icono": "grafica",
+      "titulo": "Ley de la demanda",
+      "nota": "Más caro, compramos menos"
+    },
+    {
+      "tipo": "curva",
+      "forma": "demanda",
+      "punto": [
+        0.75,
+        0.22
+      ],
+      "ejes": [
+        "Cantidad",
+        "Precio"
+      ],
+      "etiquetas": [
+        "Demanda"
+      ],
+      "nota": "Sube el precio, baja la cantidad"
+    },
+    {
+      "tipo": "vs",
+      "etiquetas": [
+        "SUBE EL PRECIO",
+        "BAJA EL PRECIO"
+      ],
+      "a": "Compras menos",
+      "b": "Compras más"
+    },
+    {
+      "tipo": "cierre",
+      "grande": "¿Qué dejarías de comprar?"
+    }
+  ]
+}

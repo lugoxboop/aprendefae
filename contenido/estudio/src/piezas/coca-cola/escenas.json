@@ -1,0 +1,40 @@
+{
+  "serie": "empresas",
+  "host": "zorro-corbata",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "grande": "ASÍ EMPEZÓ COCA-COLA",
+      "tam": 120,
+      "chico": "Una historia de 1886"
+    },
+    {
+      "tipo": "numero",
+      "valor": "1886",
+      "anio": true,
+      "nota": "John Pemberton la vendía por vaso"
+    },
+    {
+      "tipo": "numero",
+      "valor": "9",
+      "antes": "El primer año",
+      "nota": "vasos al día, en promedio"
+    },
+    {
+      "tipo": "tarjeta",
+      "icono": "personas",
+      "titulo": "Asa Candler",
+      "nota": "Compró los derechos y apostó por la publicidad"
+    },
+    {
+      "tipo": "tarjeta",
+      "icono": "bombilla",
+      "titulo": "Que te conozcan",
+      "nota": "Un buen producto no basta"
+    },
+    {
+      "tipo": "cierre",
+      "grande": "¿Cuál sigue?"
+    }
+  ]
+}

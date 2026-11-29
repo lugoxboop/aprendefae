@@ -1,0 +1,434 @@
+{
+ "audio": "voz/talion-javier.mp3",
+ "duracion": 31.08,
+ "ensayo": true,
+ "escenas": [
+  {
+   "ini": 0,
+   "fin": 3.715,
+   "texto": "Ojo por ojo, diente por diente. ¿Sabes de dónde viene?",
+   "palabras": [
+    {
+     "w": "Ojo",
+     "ini": 0,
+     "fin": 0.265
+    },
+    {
+     "w": "por",
+     "ini": 0.325,
+     "fin": 0.59
+    },
+    {
+     "w": "ojo,",
+     "ini": 0.65,
+     "fin": 0.95
+    },
+    {
+     "w": "diente",
+     "ini": 1.01,
+     "fin": 1.38
+    },
+    {
+     "w": "por",
+     "ini": 1.44,
+     "fin": 1.705
+    },
+    {
+     "w": "diente.",
+     "ini": 1.765,
+     "fin": 2.17
+    },
+    {
+     "w": "¿Sabes",
+     "ini": 2.23,
+     "fin": 2.6
+    },
+    {
+     "w": "de",
+     "ini": 2.66,
+     "fin": 2.89
+    },
+    {
+     "w": "dónde",
+     "ini": 2.95,
+     "fin": 3.285
+    },
+    {
+     "w": "viene?",
+     "ini": 3.345,
+     "fin": 3.715
+    }
+   ]
+  },
+  {
+   "ini": 4.125,
+   "fin": 10.72,
+   "texto": "Es la ley del talión, y aparece en el Código de Hammurabi, en Babilonia, hace casi 3.800 años.",
+   "palabras": [
+    {
+     "w": "Es",
+     "ini": 4.125,
+     "fin": 4.355
+    },
+    {
+     "w": "la",
+     "ini": 4.415,
+     "fin": 4.645
+    },
+    {
+     "w": "ley",
+     "ini": 4.705,
+     "fin": 4.97
+    },
+    {
+     "w": "del",
+     "ini": 5.03,
+     "fin": 5.295
+    },
+    {
+     "w": "talión,",
+     "ini": 5.355,
+     "fin": 5.76
+    },
+    {
+     "w": "y",
+     "ini": 5.82,
+     "fin": 6.015
+    },
+    {
+     "w": "aparece",
+     "ini": 6.075,
+     "fin": 6.48
+    },
+    {
+     "w": "en",
+     "ini": 6.54,
+     "fin": 6.77
+    },
+    {
+     "w": "el",
+     "ini": 6.83,
+     "fin": 7.06
+    },
+    {
+     "w": "Código",
+     "ini": 7.12,
+     "fin": 7.49
+    },
+    {
+     "w": "de",
+     "ini": 7.55,
+     "fin": 7.78
+    },
+    {
+     "w": "Hammurabi,",
+     "ini": 7.84,
+     "fin": 8.35
+    },
+    {
+     "w": "en",
+     "ini": 8.41,
+     "fin": 8.64
+    },
+    {
+     "w": "Babilonia,",
+     "ini": 8.7,
+     "fin": 9.21
+    },
+    {
+     "w": "hace",
+     "ini": 9.27,
+     "fin": 9.57
+    },
+    {
+     "w": "casi",
+     "ini": 9.63,
+     "fin": 9.93
+    },
+    {
+     "w": "3.800",
+     "ini": 9.99,
+     "fin": 10.325
+    },
+    {
+     "w": "años.",
+     "ini": 10.385,
+     "fin": 10.72
+    }
+   ]
+  },
+  {
+   "ini": 11.13,
+   "fin": 15.995,
+   "texto": "Suena cruel, pero era un límite: antes, la venganza podía no tener fin.",
+   "palabras": [
+    {
+     "w": "Suena",
+     "ini": 11.13,
+     "fin": 11.465
+    },
+    {
+     "w": "cruel,",
+     "ini": 11.525,
+     "fin": 11.895
+    },
+    {
+     "w": "pero",
+     "ini": 11.955,
+     "fin": 12.255
+    },
+    {
+     "w": "era",
+     "ini": 12.315,
+     "fin": 12.58
+    },
+    {
+     "w": "un",
+     "ini": 12.64,
+     "fin": 12.87
+    },
+    {
+     "w": "límite:",
+     "ini": 12.93,
+     "fin": 13.335
+    },
+    {
+     "w": "antes,",
+     "ini": 13.395,
+     "fin": 13.765
+    },
+    {
+     "w": "la",
+     "ini": 13.825,
+     "fin": 14.055
+    },
+    {
+     "w": "venganza",
+     "ini": 14.115,
+     "fin": 14.555
+    },
+    {
+     "w": "podía",
+     "ini": 14.615,
+     "fin": 14.95
+    },
+    {
+     "w": "no",
+     "ini": 15.01,
+     "fin": 15.24
+    },
+    {
+     "w": "tener",
+     "ini": 15.3,
+     "fin": 15.635
+    },
+    {
+     "w": "fin.",
+     "ini": 15.695,
+     "fin": 15.995
+    }
+   ]
+  },
+  {
+   "ini": 16.405,
+   "fin": 20.595,
+   "texto": "Con el talión, el castigo no podía ser mayor que el daño.",
+   "palabras": [
+    {
+     "w": "Con",
+     "ini": 16.405,
+     "fin": 16.67
+    },
+    {
+     "w": "el",
+     "ini": 16.73,
+     "fin": 16.96
+    },
+    {
+     "w": "talión,",
+     "ini": 17.02,
+     "fin": 17.425
+    },
+    {
+     "w": "el",
+     "ini": 17.485,
+     "fin": 17.715
+    },
+    {
+     "w": "castigo",
+     "ini": 17.775,
+     "fin": 18.18
+    },
+    {
+     "w": "no",
+     "ini": 18.24,
+     "fin": 18.47
+    },
+    {
+     "w": "podía",
+     "ini": 18.53,
+     "fin": 18.865
+    },
+    {
+     "w": "ser",
+     "ini": 18.925,
+     "fin": 19.19
+    },
+    {
+     "w": "mayor",
+     "ini": 19.25,
+     "fin": 19.585
+    },
+    {
+     "w": "que",
+     "ini": 19.645,
+     "fin": 19.91
+    },
+    {
+     "w": "el",
+     "ini": 19.97,
+     "fin": 20.2
+    },
+    {
+     "w": "daño.",
+     "ini": 20.26,
+     "fin": 20.595
+    }
+   ]
+  },
+  {
+   "ini": 21.005,
+   "fin": 25.905,
+   "texto": "Esa idea de medida sigue viva: el castigo debe ser proporcional al daño.",
+   "palabras": [
+    {
+     "w": "Esa",
+     "ini": 21.005,
+     "fin": 21.27
+    },
+    {
+     "w": "idea",
+     "ini": 21.33,
+     "fin": 21.63
+    },
+    {
+     "w": "de",
+     "ini": 21.69,
+     "fin": 21.92
+    },
+    {
+     "w": "medida",
+     "ini": 21.98,
+     "fin": 22.35
+    },
+    {
+     "w": "sigue",
+     "ini": 22.41,
+     "fin": 22.745
+    },
+    {
+     "w": "viva:",
+     "ini": 22.805,
+     "fin": 23.14
+    },
+    {
+     "w": "el",
+     "ini": 23.2,
+     "fin": 23.43
+    },
+    {
+     "w": "castigo",
+     "ini": 23.49,
+     "fin": 23.895
+    },
+    {
+     "w": "debe",
+     "ini": 23.955,
+     "fin": 24.255
+    },
+    {
+     "w": "ser",
+     "ini": 24.315,
+     "fin": 24.58
+    },
+    {
+     "w": "proporcional",
+     "ini": 24.64,
+     "fin": 25.22
+    },
+    {
+     "w": "al",
+     "ini": 25.28,
+     "fin": 25.51
+    },
+    {
+     "w": "daño.",
+     "ini": 25.57,
+     "fin": 25.905
+    }
+   ]
+  },
+  {
+   "ini": 26.315,
+   "fin": 30.67,
+   "texto": "¿Lo sabías? Coméntalo y síguenos para aprender algo nuevo cada día.",
+   "palabras": [
+    {
+     "w": "¿Lo",
+     "ini": 26.315,
+     "fin": 26.58
+    },
+    {
+     "w": "sabías?",
+     "ini": 26.64,
+     "fin": 27.045
+    },
+    {
+     "w": "Coméntalo",
+     "ini": 27.105,
+     "fin": 27.58
+    },
+    {
+     "w": "y",
+     "ini": 27.64,
+     "fin": 27.835
+    },
+    {
+     "w": "síguenos",
+     "ini": 27.895,
+     "fin": 28.335
+    },
+    {
+     "w": "para",
+     "ini": 28.395,
+     "fin": 28.695
+    },
+    {
+     "w": "aprender",
+     "ini": 28.755,
+     "fin": 29.195
+    },
+    {
+     "w": "algo",
+     "ini": 29.255,
+     "fin": 29.555
+    },
+    {
+     "w": "nuevo",
+     "ini": 29.615,
+     "fin": 29.95
+    },
+    {
+     "w": "cada",
+     "ini": 30.01,
+     "fin": 30.31
+    },
+    {
+     "w": "día.",
+     "ini": 30.37,
+     "fin": 30.67
+    }
+   ]
+  }
+ ]
+}

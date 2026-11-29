@@ -1,0 +1,50 @@
+{
+  "serie": "empresas",
+  "host": "zorro-corbata",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "grande": "ASÍ EMPEZÓ FORD",
+      "chico": "Una historia de 1903"
+    },
+    {
+      "tipo": "numero",
+      "valor": "1903",
+      "anio": true,
+      "nota": "Henry Ford y once socios, en Detroit"
+    },
+    {
+      "tipo": "tarjeta",
+      "icono": "auto",
+      "titulo": "Modelo T",
+      "nota": "Sencillo y para más gente"
+    },
+    {
+      "tipo": "linea",
+      "hitos": [
+        [
+          "1903",
+          "Nace Ford"
+        ],
+        [
+          "1908",
+          "Modelo T"
+        ],
+        [
+          "1913",
+          "Línea de montaje"
+        ]
+      ]
+    },
+    {
+      "tipo": "tarjeta",
+      "icono": "fabrica",
+      "titulo": "No inventó el carro",
+      "nota": "Lo hizo más barato y más rápido"
+    },
+    {
+      "tipo": "cierre",
+      "grande": "¿Cuál sigue?"
+    }
+  ]
+}

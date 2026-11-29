@@ -1,0 +1,347 @@
+{
+ "audio": "voz/interes-compuesto-juan.mp3",
+ "duracion": 24.795,
+ "ensayo": true,
+ "escenas": [
+  {
+   "ini": 0,
+   "fin": 3.17,
+   "texto": "¿Por qué una deuda pequeña puede volverse enorme?",
+   "palabras": [
+    {
+     "w": "¿Por",
+     "ini": 0,
+     "fin": 0.3
+    },
+    {
+     "w": "qué",
+     "ini": 0.36,
+     "fin": 0.625
+    },
+    {
+     "w": "una",
+     "ini": 0.685,
+     "fin": 0.95
+    },
+    {
+     "w": "deuda",
+     "ini": 1.01,
+     "fin": 1.345
+    },
+    {
+     "w": "pequeña",
+     "ini": 1.405,
+     "fin": 1.81
+    },
+    {
+     "w": "puede",
+     "ini": 1.87,
+     "fin": 2.205
+    },
+    {
+     "w": "volverse",
+     "ini": 2.265,
+     "fin": 2.705
+    },
+    {
+     "w": "enorme?",
+     "ini": 2.765,
+     "fin": 3.17
+    }
+   ]
+  },
+  {
+   "ini": 3.58,
+   "fin": 7.215,
+   "texto": "Por el interés compuesto: pagas interés sobre el interés.",
+   "palabras": [
+    {
+     "w": "Por",
+     "ini": 3.58,
+     "fin": 3.845
+    },
+    {
+     "w": "el",
+     "ini": 3.905,
+     "fin": 4.135
+    },
+    {
+     "w": "interés",
+     "ini": 4.195,
+     "fin": 4.6
+    },
+    {
+     "w": "compuesto:",
+     "ini": 4.66,
+     "fin": 5.17
+    },
+    {
+     "w": "pagas",
+     "ini": 5.23,
+     "fin": 5.565
+    },
+    {
+     "w": "interés",
+     "ini": 5.625,
+     "fin": 6.03
+    },
+    {
+     "w": "sobre",
+     "ini": 6.09,
+     "fin": 6.425
+    },
+    {
+     "w": "el",
+     "ini": 6.485,
+     "fin": 6.715
+    },
+    {
+     "w": "interés.",
+     "ini": 6.775,
+     "fin": 7.215
+    }
+   ]
+  },
+  {
+   "ini": 7.625,
+   "fin": 15.24,
+   "texto": "Si no pagas, el interés de este mes se suma a la deuda, y el próximo mes te cobran interés sobre todo.",
+   "palabras": [
+    {
+     "w": "Si",
+     "ini": 7.625,
+     "fin": 7.855
+    },
+    {
+     "w": "no",
+     "ini": 7.915,
+     "fin": 8.145
+    },
+    {
+     "w": "pagas,",
+     "ini": 8.205,
+     "fin": 8.575
+    },
+    {
+     "w": "el",
+     "ini": 8.635,
+     "fin": 8.865
+    },
+    {
+     "w": "interés",
+     "ini": 8.925,
+     "fin": 9.33
+    },
+    {
+     "w": "de",
+     "ini": 9.39,
+     "fin": 9.62
+    },
+    {
+     "w": "este",
+     "ini": 9.68,
+     "fin": 9.98
+    },
+    {
+     "w": "mes",
+     "ini": 10.04,
+     "fin": 10.305
+    },
+    {
+     "w": "se",
+     "ini": 10.365,
+     "fin": 10.595
+    },
+    {
+     "w": "suma",
+     "ini": 10.655,
+     "fin": 10.955
+    },
+    {
+     "w": "a",
+     "ini": 11.015,
+     "fin": 11.21
+    },
+    {
+     "w": "la",
+     "ini": 11.27,
+     "fin": 11.5
+    },
+    {
+     "w": "deuda,",
+     "ini": 11.56,
+     "fin": 11.93
+    },
+    {
+     "w": "y",
+     "ini": 11.99,
+     "fin": 12.185
+    },
+    {
+     "w": "el",
+     "ini": 12.245,
+     "fin": 12.475
+    },
+    {
+     "w": "próximo",
+     "ini": 12.535,
+     "fin": 12.94
+    },
+    {
+     "w": "mes",
+     "ini": 13,
+     "fin": 13.265
+    },
+    {
+     "w": "te",
+     "ini": 13.325,
+     "fin": 13.555
+    },
+    {
+     "w": "cobran",
+     "ini": 13.615,
+     "fin": 13.985
+    },
+    {
+     "w": "interés",
+     "ini": 14.045,
+     "fin": 14.45
+    },
+    {
+     "w": "sobre",
+     "ini": 14.51,
+     "fin": 14.845
+    },
+    {
+     "w": "todo.",
+     "ini": 14.905,
+     "fin": 15.24
+    }
+   ]
+  },
+  {
+   "ini": 15.65,
+   "fin": 19.62,
+   "texto": "Lo bueno: con el ahorro funciona igual, pero a tu favor.",
+   "palabras": [
+    {
+     "w": "Lo",
+     "ini": 15.65,
+     "fin": 15.88
+    },
+    {
+     "w": "bueno:",
+     "ini": 15.94,
+     "fin": 16.31
+    },
+    {
+     "w": "con",
+     "ini": 16.37,
+     "fin": 16.635
+    },
+    {
+     "w": "el",
+     "ini": 16.695,
+     "fin": 16.925
+    },
+    {
+     "w": "ahorro",
+     "ini": 16.985,
+     "fin": 17.355
+    },
+    {
+     "w": "funciona",
+     "ini": 17.415,
+     "fin": 17.855
+    },
+    {
+     "w": "igual,",
+     "ini": 17.915,
+     "fin": 18.285
+    },
+    {
+     "w": "pero",
+     "ini": 18.345,
+     "fin": 18.645
+    },
+    {
+     "w": "a",
+     "ini": 18.705,
+     "fin": 18.9
+    },
+    {
+     "w": "tu",
+     "ini": 18.96,
+     "fin": 19.19
+    },
+    {
+     "w": "favor.",
+     "ini": 19.25,
+     "fin": 19.62
+    }
+   ]
+  },
+  {
+   "ini": 20.03,
+   "fin": 24.385,
+   "texto": "¿Lo sabías? Coméntalo y síguenos para aprender algo nuevo cada día.",
+   "palabras": [
+    {
+     "w": "¿Lo",
+     "ini": 20.03,
+     "fin": 20.295
+    },
+    {
+     "w": "sabías?",
+     "ini": 20.355,
+     "fin": 20.76
+    },
+    {
+     "w": "Coméntalo",
+     "ini": 20.82,
+     "fin": 21.295
+    },
+    {
+     "w": "y",
+     "ini": 21.355,
+     "fin": 21.55
+    },
+    {
+     "w": "síguenos",
+     "ini": 21.61,
+     "fin": 22.05
+    },
+    {
+     "w": "para",
+     "ini": 22.11,
+     "fin": 22.41
+    },
+    {
+     "w": "aprender",
+     "ini": 22.47,
+     "fin": 22.91
+    },
+    {
+     "w": "algo",
+     "ini": 22.97,
+     "fin": 23.27
+    },
+    {
+     "w": "nuevo",
+     "ini": 23.33,
+     "fin": 23.665
+    },
+    {
+     "w": "cada",
+     "ini": 23.725,
+     "fin": 24.025
+    },
+    {
+     "w": "día.",
+     "ini": 24.085,
+     "fin": 24.385
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+  "serie": "economia",
+  "host": "hamster-gorra",
+  "etiqueta": "ECONOMÍA DE TODOS LOS DÍAS",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "grande": "¿CUÁNTO CUESTA LA FIESTA?",
+      "tam": 120,
+      "chico": "No solo la entrada"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "LO QUE DEJAS",
+      "items": [
+        "Dormir",
+        "Estudiar",
+        "Trabajar ese turno"
+      ]
+    },
+    {
+      "tipo": "tarjeta",
+      "icono": "reloj",
+      "titulo": "Costo de oportunidad",
+      "nota": "Lo mejor a lo que renuncias"
+    },
+    {
+      "tipo": "gancho",
+      "grande": "NADA ES GRATIS",
+      "chico": "Elegir siempre cuesta"
+    },
+    {
+      "tipo": "cierre",
+      "grande": "¿Qué dejaste hoy?"
+    }
+  ]
+}

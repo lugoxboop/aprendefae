@@ -1,0 +1,43 @@
+{
+  "serie": "finanzas",
+  "host": "gato-gafas",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "grande": "LA DEUDA QUE CRECE SOLA",
+      "tam": 124
+    },
+    {
+      "tipo": "tarjeta",
+      "icono": "tarjeta",
+      "titulo": "Interés compuesto",
+      "nota": "Interés sobre el interés"
+    },
+    {
+      "tipo": "curva",
+      "forma": "crece",
+      "ejes": [
+        "Meses",
+        "Deuda"
+      ],
+      "etiquetas": [
+        "Tu deuda"
+      ],
+      "nota": "Cada mes crece sobre lo que ya creció"
+    },
+    {
+      "tipo": "vs",
+      "etiquetas": [
+        "DEUDA",
+        "AHORRO"
+      ],
+      "a": "Crece en tu contra",
+      "b": "Crece a tu favor",
+      "gana": "B"
+    },
+    {
+      "tipo": "cierre",
+      "grande": "¿Lo sabías?"
+    }
+  ]
+}

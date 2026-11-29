@@ -1,0 +1,93 @@
+{
+  "lote": "01",
+  "fecha": "2026-11-29",
+  "piezas": [
+    {
+      "id": "talion", "voz": "javier", "serie": "derecho", "host": "panda-traje",
+      "pie": "Ojo por ojo, diente por diente. ⚖️\n\nLa ley del talión aparece en el Código de Hammurabi, en Babilonia, hace casi 3.800 años. Suena cruel, pero era un límite: el castigo no podía ser mayor que el daño.\n\nEsa idea de medida sigue viva: el castigo debe ser proporcional al daño.\n\n¿Lo sabías? Coméntalo 👇 y síguenos para aprender algo nuevo cada día.\n\n#derecho #historia #leydeltalion #hammurabi #estudiantesdederecho #aprendefae #datoscuriosos",
+      "fuentes": "- Código de Hammurabi (c. 1754 a. C.), leyes 196 a 200: «ojo por ojo» entre iguales. Encyclopaedia Britannica, «Code of Hammurabi» y «lex talionis».\n- La lectura del talión como límite a la venganza (proporcionalidad) es la interpretación habitual en historia del derecho (Britannica, «lex talionis»).",
+      "escenas": [
+        { "frase": "Ojo por ojo, diente por diente. ¿Sabes de dónde viene?", "tipo": "gancho", "grande": "OJO POR OJO", "chico": "¿De dónde viene?" },
+        { "frase": "Es la ley del talión, y aparece en el Código de Hammurabi, en Babilonia, hace casi 3.800 años.", "tipo": "tarjeta", "icono": "libro", "titulo": "Código de Hammurabi", "nota": "Babilonia, hace casi 3.800 años" },
+        { "frase": "Suena cruel, pero era un límite: antes, la venganza podía no tener fin.", "tipo": "vs", "a": "Venganza sin fin", "b": "Un límite", "etiquetas": ["ANTES", "TALIÓN"], "gana": "B" },
+        { "frase": "Con el talión, el castigo no podía ser mayor que el daño.", "tipo": "ecuacion", "partes": [["Castigo", "coral"], "=", ["Daño", "azul"]], "nota": "Ni más, ni menos" },
+        { "frase": "Esa idea de medida sigue viva: el castigo debe ser proporcional al daño.", "tipo": "tarjeta", "icono": "balanza", "titulo": "Proporcionalidad", "nota": "La pena se mide por el daño" },
+        { "frase": "¿Lo sabías? Coméntalo y síguenos para aprender algo nuevo cada día.", "tipo": "cierre", "grande": "¿Lo sabías?" }
+      ]
+    },
+    {
+      "id": "demanda", "voz": "gaby", "serie": "economia", "host": "perro-corbatin",
+      "pie": "Si las empanadas suben, ¿compras las mismas? 🥟\n\nSeguro compras menos. Eso es la ley de la demanda: cuando el precio sube, la cantidad que la gente quiere comprar baja (si todo lo demás sigue igual). Y al revés: por eso existen las promociones.\n\n¿Qué dejarías de comprar si sube? Coméntalo 👇 y síguenos para aprender algo nuevo cada día.\n\n#economia #microeconomia #leydelademanda #estudiantes #universidad #aprendefae #economiafacil",
+      "fuentes": "- Ley de la demanda: definición estándar de los textos de introducción a la economía (Mankiw, Principios de economía, cap. 4: «manteniéndose todo lo demás constante, cuando el precio de un bien sube, la cantidad demandada baja»).",
+      "escenas": [
+        { "frase": "Si las empanadas suben de precio, ¿compras las mismas?", "tipo": "gancho", "grande": "SUBEN LAS EMPANADAS", "chico": "¿Compras las mismas?" },
+        { "frase": "Seguro compras menos. Eso es la ley de la demanda.", "tipo": "tarjeta", "icono": "grafica", "titulo": "Ley de la demanda", "nota": "Más caro, compramos menos" },
+        { "frase": "Cuando el precio sube, la cantidad que la gente quiere comprar baja, si todo lo demás sigue igual.", "tipo": "curva", "forma": "demanda", "punto": [0.75, 0.22], "ejes": ["Cantidad", "Precio"], "etiquetas": ["Demanda"], "nota": "Sube el precio, baja la cantidad" },
+        { "frase": "Y al revés: cuando algo baja de precio, compramos más. Por eso existen las promociones.", "tipo": "vs", "etiquetas": ["SUBE EL PRECIO", "BAJA EL PRECIO"], "a": "Compras menos", "b": "Compras más" },
+        { "frase": "¿Qué dejarías de comprar si sube? Coméntalo y síguenos para aprender algo nuevo cada día.", "tipo": "cierre", "grande": "¿Qué dejarías de comprar?" }
+      ]
+    },
+    {
+      "id": "ford", "voz": "david", "serie": "empresas", "host": "zorro-corbata",
+      "pie": "Así empezó Ford. 🚗\n\n1903: Henry Ford funda su empresa en Detroit con once socios.\n1908: lanza el Modelo T, un carro sencillo que más gente podía pagar.\n1913: llega la cadena de montaje móvil y armar un carro pasa de más de doce horas a cerca de hora y media.\n\nNo inventó el carro: lo hizo más barato y más rápido de fabricar.\n\n¿Qué empresa quieres que contemos? Coméntalo 👇 y síguenos para aprender algo nuevo cada día.\n\n#emprendimiento #historiadeempresas #ford #administraciondeempresas #negocios #aprendefae #emprender",
+      "fuentes": "- Ford Motor Company, «Our History» (fundación el 16 de junio de 1903; Henry Ford y 11 inversionistas).\n- History.com, «Ford's assembly line starts rolling» (1913): el tiempo de armar un Modelo T pasó de unas 12 horas a cerca de 1,5 horas (93 minutos).\n- El Modelo T salió en 1908 (Britannica, «Model T»).",
+      "escenas": [
+        { "frase": "¿Cómo empezó Ford, una de las marcas de carros más grandes del mundo?", "tipo": "gancho", "grande": "ASÍ EMPEZÓ FORD", "chico": "Una historia de 1903" },
+        { "frase": "En 1903, Henry Ford fundó su empresa en Detroit, junto con once socios.", "tipo": "numero", "valor": "1903", "anio": true, "nota": "Henry Ford y once socios, en Detroit" },
+        { "frase": "En 1908 lanzó el Modelo T: un carro sencillo que más gente podía pagar.", "tipo": "tarjeta", "icono": "auto", "titulo": "Modelo T", "nota": "Sencillo y para más gente" },
+        { "frase": "Y en 1913 trajo la cadena de montaje móvil: armar un carro pasó de más de doce horas a cerca de hora y media.", "tipo": "linea", "hitos": [["1903", "Nace Ford"], ["1908", "Modelo T"], ["1913", "Línea de montaje"]] },
+        { "frase": "No inventó el carro: lo hizo más barato y más rápido de fabricar.", "tipo": "tarjeta", "icono": "fabrica", "titulo": "No inventó el carro", "nota": "Lo hizo más barato y más rápido" },
+        { "frase": "¿Qué empresa quieres que contemos? Coméntalo y síguenos para aprender algo nuevo cada día.", "tipo": "cierre", "grande": "¿Cuál sigue?" }
+      ]
+    },
+    {
+      "id": "activo-pasivo", "voz": "alma", "serie": "contabilidad", "host": "huron-corbata",
+      "pie": "Tu celular es un activo. La deuda con la que lo compraste es un pasivo. 📱\n\nActivo: lo que tienes y te sirve.\nPasivo: lo que debes.\nActivo − pasivo = tu patrimonio, lo que de verdad es tuyo.\n\n¿Tú cuál tienes más? Coméntalo 👇 y síguenos para aprender algo nuevo cada día.\n\n#contabilidad #finanzaspersonales #activos #pasivos #contaduria #aprendefae #educacionfinanciera",
+      "fuentes": "- Ecuación contable básica: Activo = Pasivo + Patrimonio, es decir, Patrimonio = Activo − Pasivo (Marco Conceptual de las NIIF, definiciones de activo, pasivo y patrimonio).",
+      "escenas": [
+        { "frase": "Tu celular es un activo. La deuda con la que lo compraste es un pasivo.", "tipo": "gancho", "grande": "ACTIVO O PASIVO", "chico": "Empecemos por tu celular" },
+        { "frase": "Activo es lo que tienes y te sirve: la plata, el celular, el computador.", "tipo": "lista", "titulo": "ACTIVO", "items": ["La plata en tu cuenta", "Tu celular", "Tu computador"] },
+        { "frase": "Pasivo es lo que debes: la tarjeta de crédito, el préstamo, las cuotas que faltan.", "tipo": "lista", "titulo": "PASIVO", "items": ["La tarjeta de crédito", "El préstamo", "Las cuotas que faltan"] },
+        { "frase": "Y lo que de verdad es tuyo es la resta: activo menos pasivo es tu patrimonio.", "tipo": "ecuacion", "partes": [["Activo", "verde"], "−", ["Pasivo", "coral"], "=", ["Patrimonio", "azul"]], "nota": "Lo que de verdad es tuyo" },
+        { "frase": "¿Tú cuál tienes más? Coméntalo y síguenos para aprender algo nuevo cada día.", "tipo": "cierre", "grande": "¿Cuál tienes más?" }
+      ]
+    },
+    {
+      "id": "costo-oportunidad", "voz": "brian", "serie": "economia", "host": "hamster-gorra", "etiqueta": "ECONOMÍA DE TODOS LOS DÍAS",
+      "pie": "¿Cuánto te cuesta ir a la fiesta? 🎉\n\nNo solo la entrada. También lo que dejas de hacer: dormir, estudiar o trabajar ese turno. En economía eso se llama costo de oportunidad: el valor de lo mejor a lo que renuncias.\n\nPor eso elegir siempre cuesta, aunque algo sea gratis.\n\n¿Qué dejaste de hacer hoy? Coméntalo 👇 y síguenos para aprender algo nuevo cada día.\n\n#economia #costodeoportunidad #microeconomia #estudiantes #universidad #aprendefae #economiafacil",
+      "fuentes": "- Costo de oportunidad: «aquello a lo que se renuncia para obtener algo» (Mankiw, Principios de economía, cap. 1, principio 2).",
+      "escenas": [
+        { "frase": "¿Cuánto te cuesta ir a la fiesta? No solo la entrada.", "tipo": "gancho", "grande": "¿CUÁNTO CUESTA LA FIESTA?", "tam": 120, "chico": "No solo la entrada" },
+        { "frase": "También te cuesta lo que dejas de hacer: dormir, estudiar o trabajar ese turno.", "tipo": "lista", "titulo": "LO QUE DEJAS", "items": ["Dormir", "Estudiar", "Trabajar ese turno"] },
+        { "frase": "En economía eso se llama costo de oportunidad: el valor de lo mejor a lo que renuncias.", "tipo": "tarjeta", "icono": "reloj", "titulo": "Costo de oportunidad", "nota": "Lo mejor a lo que renuncias" },
+        { "frase": "Por eso elegir siempre cuesta, aunque algo sea gratis.", "tipo": "gancho", "grande": "NADA ES GRATIS", "chico": "Elegir siempre cuesta" },
+        { "frase": "¿Qué dejaste de hacer hoy? Coméntalo y síguenos para aprender algo nuevo cada día.", "tipo": "cierre", "grande": "¿Qué dejaste hoy?" }
+      ]
+    },
+    {
+      "id": "coca-cola", "voz": "isabel", "serie": "empresas", "host": "zorro-corbata",
+      "pie": "Así empezó Coca-Cola. 🥤\n\n1886, Atlanta: el farmaceuta John Pemberton la vendía por vaso en una farmacia. El primer año vendía en promedio unos nueve vasos al día.\n\nDespués, el empresario Asa Candler compró los derechos y la llevó a todas partes con publicidad.\n\nMoraleja: un buen producto también necesita que la gente lo conozca.\n\n¿Qué empresa quieres que contemos? Coméntalo 👇 y síguenos para aprender algo nuevo cada día.\n\n#emprendimiento #historiadeempresas #marketing #negocios #administraciondeempresas #aprendefae #emprender",
+      "fuentes": "- The Coca-Cola Company, «The history of the Coca-Cola contour bottle / Our history»: creada en 1886 en Atlanta por el farmaceuta John S. Pemberton; se vendía en la farmacia Jacobs; ventas promedio de 9 vasos al día el primer año.\n- Asa G. Candler adquirió el control de la fórmula y la marca entre 1888 y 1891 e impulsó la publicidad (The Coca-Cola Company; Britannica, «Coca-Cola»).",
+      "escenas": [
+        { "frase": "¿Cómo empezó Coca-Cola?", "tipo": "gancho", "grande": "ASÍ EMPEZÓ COCA-COLA", "tam": 120, "chico": "Una historia de 1886" },
+        { "frase": "En 1886, en Atlanta, un farmaceuta llamado John Pemberton la vendía por vaso, en una farmacia.", "tipo": "numero", "valor": "1886", "anio": true, "nota": "John Pemberton la vendía por vaso" },
+        { "frase": "El primer año vendía, en promedio, unos nueve vasos al día.", "tipo": "numero", "valor": "9", "antes": "El primer año", "nota": "vasos al día, en promedio" },
+        { "frase": "Después, un empresario, Asa Candler, compró los derechos y la llevó a todas partes con publicidad.", "tipo": "tarjeta", "icono": "personas", "titulo": "Asa Candler", "nota": "Compró los derechos y apostó por la publicidad" },
+        { "frase": "Moraleja: un buen producto también necesita que la gente lo conozca.", "tipo": "tarjeta", "icono": "bombilla", "titulo": "Que te conozcan", "nota": "Un buen producto no basta" },
+        { "frase": "¿Qué empresa quieres que contemos? Coméntalo y síguenos para aprender algo nuevo cada día.", "tipo": "cierre", "grande": "¿Cuál sigue?" }
+      ]
+    },
+    {
+      "id": "interes-compuesto", "voz": "juan", "serie": "finanzas", "host": "gato-gafas",
+      "pie": "¿Por qué una deuda pequeña puede volverse enorme? 💳\n\nPor el interés compuesto: pagas interés sobre el interés. Si no pagas, el interés de este mes se suma a la deuda y el próximo mes cobran interés sobre todo.\n\nLo bueno: con el ahorro funciona igual, pero a tu favor.\n\n¿Lo sabías? Coméntalo 👇 y síguenos para aprender algo nuevo cada día.\n\n#finanzaspersonales #interescompuesto #educacionfinanciera #ahorro #deudas #aprendefae #finanzas",
+      "fuentes": "- Interés compuesto: los intereses se suman al capital y generan a su vez intereses (Banco de la República de Colombia, «¿Qué es el interés?», sección de educación económica).",
+      "escenas": [
+        { "frase": "¿Por qué una deuda pequeña puede volverse enorme?", "tipo": "gancho", "grande": "LA DEUDA QUE CRECE SOLA", "tam": 124 },
+        { "frase": "Por el interés compuesto: pagas interés sobre el interés.", "tipo": "tarjeta", "icono": "tarjeta", "titulo": "Interés compuesto", "nota": "Interés sobre el interés" },
+        { "frase": "Si no pagas, el interés de este mes se suma a la deuda, y el próximo mes te cobran interés sobre todo.", "tipo": "curva", "forma": "crece", "ejes": ["Meses", "Deuda"], "etiquetas": ["Tu deuda"], "nota": "Cada mes crece sobre lo que ya creció" },
+        { "frase": "Lo bueno: con el ahorro funciona igual, pero a tu favor.", "tipo": "vs", "etiquetas": ["DEUDA", "AHORRO"], "a": "Crece en tu contra", "b": "Crece a tu favor", "gana": "B" },
+        { "frase": "¿Lo sabías? Coméntalo y síguenos para aprender algo nuevo cada día.", "tipo": "cierre", "grande": "¿Lo sabías?" }
+      ]
+    }
+  ]
+}

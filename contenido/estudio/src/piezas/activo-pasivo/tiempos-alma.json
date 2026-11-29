@@ -1,0 +1,407 @@
+{
+ "audio": "voz/activo-pasivo-alma.mp3",
+ "duracion": 28.66,
+ "ensayo": true,
+ "escenas": [
+  {
+   "ini": 0,
+   "fin": 5.235,
+   "texto": "Tu celular es un activo. La deuda con la que lo compraste es un pasivo.",
+   "palabras": [
+    {
+     "w": "Tu",
+     "ini": 0,
+     "fin": 0.23
+    },
+    {
+     "w": "celular",
+     "ini": 0.29,
+     "fin": 0.695
+    },
+    {
+     "w": "es",
+     "ini": 0.755,
+     "fin": 0.985
+    },
+    {
+     "w": "un",
+     "ini": 1.045,
+     "fin": 1.275
+    },
+    {
+     "w": "activo.",
+     "ini": 1.335,
+     "fin": 1.74
+    },
+    {
+     "w": "La",
+     "ini": 1.8,
+     "fin": 2.03
+    },
+    {
+     "w": "deuda",
+     "ini": 2.09,
+     "fin": 2.425
+    },
+    {
+     "w": "con",
+     "ini": 2.485,
+     "fin": 2.75
+    },
+    {
+     "w": "la",
+     "ini": 2.81,
+     "fin": 3.04
+    },
+    {
+     "w": "que",
+     "ini": 3.1,
+     "fin": 3.365
+    },
+    {
+     "w": "lo",
+     "ini": 3.425,
+     "fin": 3.655
+    },
+    {
+     "w": "compraste",
+     "ini": 3.715,
+     "fin": 4.19
+    },
+    {
+     "w": "es",
+     "ini": 4.25,
+     "fin": 4.48
+    },
+    {
+     "w": "un",
+     "ini": 4.54,
+     "fin": 4.77
+    },
+    {
+     "w": "pasivo.",
+     "ini": 4.83,
+     "fin": 5.235
+    }
+   ]
+  },
+  {
+   "ini": 5.645,
+   "fin": 10.73,
+   "texto": "Activo es lo que tienes y te sirve: la plata, el celular, el computador.",
+   "palabras": [
+    {
+     "w": "Activo",
+     "ini": 5.645,
+     "fin": 6.015
+    },
+    {
+     "w": "es",
+     "ini": 6.075,
+     "fin": 6.305
+    },
+    {
+     "w": "lo",
+     "ini": 6.365,
+     "fin": 6.595
+    },
+    {
+     "w": "que",
+     "ini": 6.655,
+     "fin": 6.92
+    },
+    {
+     "w": "tienes",
+     "ini": 6.98,
+     "fin": 7.35
+    },
+    {
+     "w": "y",
+     "ini": 7.41,
+     "fin": 7.605
+    },
+    {
+     "w": "te",
+     "ini": 7.665,
+     "fin": 7.895
+    },
+    {
+     "w": "sirve:",
+     "ini": 7.955,
+     "fin": 8.325
+    },
+    {
+     "w": "la",
+     "ini": 8.385,
+     "fin": 8.615
+    },
+    {
+     "w": "plata,",
+     "ini": 8.675,
+     "fin": 9.045
+    },
+    {
+     "w": "el",
+     "ini": 9.105,
+     "fin": 9.335
+    },
+    {
+     "w": "celular,",
+     "ini": 9.395,
+     "fin": 9.835
+    },
+    {
+     "w": "el",
+     "ini": 9.895,
+     "fin": 10.125
+    },
+    {
+     "w": "computador.",
+     "ini": 10.185,
+     "fin": 10.73
+    }
+   ]
+  },
+  {
+   "ini": 11.14,
+   "fin": 16.76,
+   "texto": "Pasivo es lo que debes: la tarjeta de crédito, el préstamo, las cuotas que faltan.",
+   "palabras": [
+    {
+     "w": "Pasivo",
+     "ini": 11.14,
+     "fin": 11.51
+    },
+    {
+     "w": "es",
+     "ini": 11.57,
+     "fin": 11.8
+    },
+    {
+     "w": "lo",
+     "ini": 11.86,
+     "fin": 12.09
+    },
+    {
+     "w": "que",
+     "ini": 12.15,
+     "fin": 12.415
+    },
+    {
+     "w": "debes:",
+     "ini": 12.475,
+     "fin": 12.845
+    },
+    {
+     "w": "la",
+     "ini": 12.905,
+     "fin": 13.135
+    },
+    {
+     "w": "tarjeta",
+     "ini": 13.195,
+     "fin": 13.6
+    },
+    {
+     "w": "de",
+     "ini": 13.66,
+     "fin": 13.89
+    },
+    {
+     "w": "crédito,",
+     "ini": 13.95,
+     "fin": 14.39
+    },
+    {
+     "w": "el",
+     "ini": 14.45,
+     "fin": 14.68
+    },
+    {
+     "w": "préstamo,",
+     "ini": 14.74,
+     "fin": 15.215
+    },
+    {
+     "w": "las",
+     "ini": 15.275,
+     "fin": 15.54
+    },
+    {
+     "w": "cuotas",
+     "ini": 15.6,
+     "fin": 15.97
+    },
+    {
+     "w": "que",
+     "ini": 16.03,
+     "fin": 16.295
+    },
+    {
+     "w": "faltan.",
+     "ini": 16.355,
+     "fin": 16.76
+    }
+   ]
+  },
+  {
+   "ini": 17.17,
+   "fin": 22.8,
+   "texto": "Y lo que de verdad es tuyo es la resta: activo menos pasivo es tu patrimonio.",
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 17.17,
+     "fin": 17.365
+    },
+    {
+     "w": "lo",
+     "ini": 17.425,
+     "fin": 17.655
+    },
+    {
+     "w": "que",
+     "ini": 17.715,
+     "fin": 17.98
+    },
+    {
+     "w": "de",
+     "ini": 18.04,
+     "fin": 18.27
+    },
+    {
+     "w": "verdad",
+     "ini": 18.33,
+     "fin": 18.7
+    },
+    {
+     "w": "es",
+     "ini": 18.76,
+     "fin": 18.99
+    },
+    {
+     "w": "tuyo",
+     "ini": 19.05,
+     "fin": 19.35
+    },
+    {
+     "w": "es",
+     "ini": 19.41,
+     "fin": 19.64
+    },
+    {
+     "w": "la",
+     "ini": 19.7,
+     "fin": 19.93
+    },
+    {
+     "w": "resta:",
+     "ini": 19.99,
+     "fin": 20.36
+    },
+    {
+     "w": "activo",
+     "ini": 20.42,
+     "fin": 20.79
+    },
+    {
+     "w": "menos",
+     "ini": 20.85,
+     "fin": 21.185
+    },
+    {
+     "w": "pasivo",
+     "ini": 21.245,
+     "fin": 21.615
+    },
+    {
+     "w": "es",
+     "ini": 21.675,
+     "fin": 21.905
+    },
+    {
+     "w": "tu",
+     "ini": 21.965,
+     "fin": 22.195
+    },
+    {
+     "w": "patrimonio.",
+     "ini": 22.255,
+     "fin": 22.8
+    }
+   ]
+  },
+  {
+   "ini": 23.21,
+   "fin": 28.25,
+   "texto": "¿Tú cuál tienes más? Coméntalo y síguenos para aprender algo nuevo cada día.",
+   "palabras": [
+    {
+     "w": "¿Tú",
+     "ini": 23.21,
+     "fin": 23.475
+    },
+    {
+     "w": "cuál",
+     "ini": 23.535,
+     "fin": 23.835
+    },
+    {
+     "w": "tienes",
+     "ini": 23.895,
+     "fin": 24.265
+    },
+    {
+     "w": "más?",
+     "ini": 24.325,
+     "fin": 24.625
+    },
+    {
+     "w": "Coméntalo",
+     "ini": 24.685,
+     "fin": 25.16
+    },
+    {
+     "w": "y",
+     "ini": 25.22,
+     "fin": 25.415
+    },
+    {
+     "w": "síguenos",
+     "ini": 25.475,
+     "fin": 25.915
+    },
+    {
+     "w": "para",
+     "ini": 25.975,
+     "fin": 26.275
+    },
+    {
+     "w": "aprender",
+     "ini": 26.335,
+     "fin": 26.775
+    },
+    {
+     "w": "algo",
+     "ini": 26.835,
+     "fin": 27.135
+    },
+    {
+     "w": "nuevo",
+     "ini": 27.195,
+     "fin": 27.53
+    },
+    {
+     "w": "cada",
+     "ini": 27.59,
+     "fin": 27.89
+    },
+    {
+     "w": "día.",
+     "ini": 27.95,
+     "fin": 28.25
+    }
+   ]
+  }
+ ]
+}

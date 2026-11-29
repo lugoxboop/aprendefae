@@ -1,0 +1,52 @@
+{
+  "serie": "derecho",
+  "host": "panda-traje",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "grande": "OJO POR OJO",
+      "chico": "¿De dónde viene?"
+    },
+    {
+      "tipo": "tarjeta",
+      "icono": "libro",
+      "titulo": "Código de Hammurabi",
+      "nota": "Babilonia, hace casi 3.800 años"
+    },
+    {
+      "tipo": "vs",
+      "a": "Venganza sin fin",
+      "b": "Un límite",
+      "etiquetas": [
+        "ANTES",
+        "TALIÓN"
+      ],
+      "gana": "B"
+    },
+    {
+      "tipo": "ecuacion",
+      "partes": [
+        [
+          "Castigo",
+          "coral"
+        ],
+        "=",
+        [
+          "Daño",
+          "azul"
+        ]
+      ],
+      "nota": "Ni más, ni menos"
+    },
+    {
+      "tipo": "tarjeta",
+      "icono": "balanza",
+      "titulo": "Proporcionalidad",
+      "nota": "La pena se mide por el daño"
+    },
+    {
+      "tipo": "cierre",
+      "grande": "¿Lo sabías?"
+    }
+  ]
+}
