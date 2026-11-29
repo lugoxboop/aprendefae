@@ -27,7 +27,7 @@ import qrcode from "qrcode-generator";
 
 const CLAVE_SALA = "fae-vivo-sala";
 
-const NOMBRE_MATERIA = { macroeconomia: "Macroeconomía", contabilidad: "Contabilidad" };
+const NOMBRE_MATERIA = { macroeconomia: "Macroeconomía", "gestion-proyectos": "Gestión de Proyectos" };
 
 export default function VivoProfesor({ materiaInicial = null, onBack }) {
   const acceso = useAccesoDocente();
@@ -89,7 +89,7 @@ function Marco({ children, onBack, ancho = false }) {
 /* ═══════════ PREPARAR ═══════════ */
 
 function Preparar({ materiaInicial, onBack, alCrear }) {
-  const [materia, setMateria] = useState(MATERIAS_EN_VIVO.includes(materiaInicial) ? materiaInicial : "contabilidad");
+  const [materia, setMateria] = useState(MATERIAS_EN_VIVO.includes(materiaInicial) ? materiaInicial : MATERIAS_EN_VIVO[0]);
   const temas = useMemo(() => temasEnVivo(materia), [materia]);
   const [tema, setTema] = useState(null);
   const [cantidad, setCantidad] = useState(8);

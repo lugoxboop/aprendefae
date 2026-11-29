@@ -1,5 +1,3 @@
-import { ID_REPASO_CONTABILIDAD, TEMAS_DEL_POOL_CONTABILIDAD } from "./repaso.js";
-import { POOL_CONTABILIDAD } from "./contabilidad/index.js";
 import { ID_REPASO_MACRO, POOL_MACRO, TEMAS_DEL_POOL_MACRO, ajustarItems } from "../macro2026/repaso/pool.js";
 import { ID_REPASO_GP, TEMAS_DEL_POOL_GP } from "../gestion-proyectos/repaso/alta.js";
 
@@ -29,6 +27,8 @@ import { ID_REPASO_GP, TEMAS_DEL_POOL_GP } from "../gestion-proyectos/repaso/alt
  *                 dentro de vistaPreviaDelDia para que el banner y la partida
  *                 sigan saliendo de la misma tirada.
  *
+ * El 28-nov-2026 salió el de Contabilidad con toda la materia (0284; orden
+ * de Mateo): su fila es lápida y su pool se fue con el código.
  * El 29-nov-2026 entró el de Gestión de Proyectos, con una tercera opción:
  *
  *   soloVistos    del pool entra un ítem solo si su actividad está hecha Y el
@@ -40,12 +40,11 @@ import { ID_REPASO_GP, TEMAS_DEL_POOL_GP } from "../gestion-proyectos/repaso/alt
  *   id         la actividad transversal (ACTIVIDADES_TRANSVERSALES)
  *   materiaId  la materia a la que vuelve y cuyo fondo pinta
  *   temas      los temas que alimentan el pool, en su orden
- *   pool       los ítems (src/repaso/contabilidad/, por tema)
+ *   pool       los ítems de cada actividad, por tema
  *   poolCompleto, ajustar   opcionales; ver arriba
  * ═══════════════════════════════════════════════════════════════════════════
  */
 export const REPASOS = {
-  [ID_REPASO_CONTABILIDAD]: { id: ID_REPASO_CONTABILIDAD, materiaId: "contabilidad", temas: TEMAS_DEL_POOL_CONTABILIDAD, pool: POOL_CONTABILIDAD },
   [ID_REPASO_MACRO]: { id: ID_REPASO_MACRO, materiaId: "macroeconomia", temas: TEMAS_DEL_POOL_MACRO, pool: POOL_MACRO, poolCompleto: true, ajustar: ajustarItems },
   /* Su pool llega al importar src/gestion-proyectos/repaso/pool.js (registrarPool): ver alta.js. */
   [ID_REPASO_GP]: { id: ID_REPASO_GP, materiaId: "gestion-proyectos", temas: TEMAS_DEL_POOL_GP, pool: [], soloVistos: true },

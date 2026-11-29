@@ -49,8 +49,6 @@ const { default: AvisoFP } = await import("../AvisoFP.jsx");
 const { emitirFP } = await import("../../../fp/aviso.js");
 const { useRecompensa } = await import("../RecompensaCierre.jsx");
 const { clasificacionDe } = await import("../../../data/subjects.js");
-const T2 = await import("../../mecanicas/libros/actividades.jsx");
-const { FILAS_A_RESOLVER } = await import("../../../contabilidad/cuadroDinamicas.js");
 const { AuthContext } = await import("../../../auth/AuthProvider.jsx");
 const CON_CUENTA = { usuario: { id: "u-prueba" } };
 
@@ -97,8 +95,9 @@ const TEAL_O_AMBAR = /#2a9d8f|rgb\(42,\s*157,\s*143\)|#e9c46a|rgb\(233,\s*196,\s
 
 /* ═══════════════════ EL INTERRUPTOR ═══════════════════ */
 
-test("★★★ interruptor por materia: encendido en Contabilidad y Macroeconomía, apagado por defecto", () => {
-  assert.equal(R.pantallaResumenEncendida("contabilidad"), true);
+test("★★★ interruptor por materia: encendido en Macroeconomía, apagado por defecto", () => {
+  /* Contabilidad salió entera el 28-nov-2026 (0284): su línea se fue con ella. */
+  assert.equal(R.pantallaResumenEncendida("contabilidad"), false);
   /* Reencendida en su propio PR. Regla con Levi: si algo se ve mal en Macro, se apaga. */
   assert.equal(R.pantallaResumenEncendida("macroeconomia"), true);
   assert.equal(R.pantallaResumenEncendida("pensamiento-estrategico"), false, "una materia que no está en la lista debe quedar apagada");
@@ -108,15 +107,16 @@ test("★★★ interruptor por materia: encendido en Contabilidad y Macroeconom
   /* Una línea por materia: apagarla es poner su línea en false. */
   const fuente = readFileSync(new URL("../../../hacer/pantallaResumen.js", import.meta.url), "utf8");
   assert.match(fuente, /^  macroeconomia: true,$/m);
-  assert.match(fuente, /^  contabilidad: true,$/m);
-  assert.equal(R.usaPantallaResumen("contabilidad", "cu-cuadro-dinamicas"), true);
-  assert.equal(R.usaPantallaResumen("contabilidad", "t1-desde-donde-preguntan"), true);
+  assert.doesNotMatch(fuente, /^  contabilidad: true,$/m);
 });
 
 test("★★ la actividad con panel propio no cambia, aunque su materia esté encendida", () => {
-  /* Eran seis; las cinco de Macroeconomía salieron con la materia el 22-nov-2026 (0258). */
-  assert.deepEqual([...R.CON_PANEL_PROPIO].sort(), ["ciclo-completo"]);
-  assert.equal(R.usaPantallaResumen("contabilidad", "ciclo-completo"), false);
+  /*
+   * Eran seis; las cinco de Macroeconomía salieron con la materia el
+   * 22-nov-2026 (0258) y «El ciclo completo», con Contabilidad el 28-nov (0284).
+   * La regla sigue: se prueba con una de mentira, al final del archivo.
+   */
+  assert.deepEqual([...R.CON_PANEL_PROPIO], []);
 });
 
 /* ═══════════════════ CON EL INTERRUPTOR APAGADO, IGUAL QUE ANTES ═══════════════════ */
@@ -454,59 +454,11 @@ test("★★ estilo: sin coral, cifras en blanco (ni verde azulado ni ámbar), s
 /* ═══════════════════ DE PUNTA A PUNTA, CON UNA ACTIVIDAD DE VERDAD ═══════════════════ */
 
 /*
- * Lo que hace la vista de Contabilidad, con el servidor sustituido por una
- * respuesta fija: la pantalla se arma con el detalle real de la partida y la
- * fila que «devolvió» registrar_fp. Nada aquí escribe en ningún sitio.
+ * «El Cuadro, de punta a punta» jugaba una actividad real de Contabilidad
+ * (Las cuentas, el debe y el haber). Salió con la materia el 28-nov-2026
+ * (0284). El recorrido —celebración, pantalla con lo guardado, texto propio y
+ * «Repetir»— se prueba con la mecánica mínima de más abajo.
  */
-function VistaContabilidad({ respuesta, onRegistro, aviso = undefined }) {
-  const [recompensa, celebrar, celebrando] = useRecompensa();
-  const resumen = useResumenDePartida("contabilidad", celebrando);
-  const clas = clasificacionDe("contabilidad", "cuentas-debe-haber", "cu-cuadro-dinamicas");
-  const completar = async (pct, ms, detalle) => {
-    celebrar(clas.dificultad, "cu-cuadro-dinamicas");
-    await resumen.registrar({ actividadId: "cu-cuadro-dinamicas", clasificacion: clas, pct, detalle }, async () => {
-      onRegistro?.({ pct, detalle });
-      /* Lo que hace otorgarFP al volver del servidor: emitir el aviso. */
-      const datos = aviso !== undefined ? aviso : { fp: respuesta.fp, repetida: respuesta.repetida, actividadId: "cu-cuadro-dinamicas", materiaId: "contabilidad" };
-      if (respuesta.ok && datos) emitirFP(datos);
-      return respuesta;
-    });
-  };
-  return h("div", null, recompensa,
-    h(ContextoResumen.Provider, { value: resumen.contexto("cu-cuadro-dinamicas", () => {}) },
-      h(T2.CuadroDinamicas, { onCompletar: completar })));
-}
-const vistaContabilidad = (props, auth = CON_CUENTA) => h(AuthContext.Provider, { value: auth }, h(VistaContabilidad, props));
-
-test("★★★ El Cuadro, de punta a punta: la celebración, luego la pantalla con lo guardado y su texto propio", async () => {
-  let enviado = null;
-  const respuesta = { ok: true, fp: 20, repetida: false, registro: fila(20, 0, 80) };
-  const m = montar(vistaContabilidad({ respuesta, onRegistro: (x) => { enviado = x; } }));
-  try {
-    const boton = (t) => [...m.caja.querySelectorAll("button")].find((b) => new RegExp(t).test(b.textContent));
-    FILAS_A_RESOLVER.forEach((f, k) => {
-      /* La primera fila, mal a la primera y bien al segundo intento. */
-      if (k === 0) tocar([...m.caja.querySelectorAll("[data-ficha]")].find((x) => x.getAttribute("data-ficha") !== f.debito));
-      tocar([...m.caja.querySelectorAll("[data-ficha]")].find((x) => x.getAttribute("data-ficha") === f.debito));
-      tocar(boton(k + 1 === FILAS_A_RESOLVER.length ? "Ver el cuadro completo" : "Siguiente fila"));
-    });
-    tocar(boton("Ver el resultado"));
-    /* Mientras suena la celebración, ni el recuadro viejo ni la pantalla. */
-    assert.equal(m.caja.querySelector("[data-pantalla-resumen]"), null);
-    assert.ok(!m.caja.textContent.includes("RESULTADO"), "salió el recuadro de resultado de antes");
-    await esperar(() => m.caja.querySelector("[data-pantalla-resumen]"), 6000);
-    assert.equal(valor(m.caja, "bien"), `4 de 5`);
-    assert.equal(R.conteoGuardado(enviado.detalle).n, 5);
-    assert.equal(valor(m.caja, "puntos"), "20");
-    assert.equal(m.caja.querySelector("[data-pantalla-resumen] h3").textContent, "Esto ya lo manejas.");
-    assert.ok(m.caja.querySelector("[data-recuadro]").textContent.includes("4 de 5 al primer intento"), "falta el texto de cierre propio");
-    assert.ok(m.caja.querySelector("[data-repetir]"));
-    /* «Repetir» vuelve a empezar la actividad, sin pantalla. */
-    tocar(m.caja.querySelector("[data-repetir]"));
-    assert.equal(m.caja.querySelector("[data-pantalla-resumen]"), null);
-    assert.ok(m.caja.querySelector("[data-fila]"), "Repetir no volvió a la actividad");
-  } finally { m.desmontar(); }
-});
 
 /* ═══════════════════ LA FIGURA FACETADA (Xeno, con las correcciones de Levi) ═══════════════════ */
 
@@ -669,11 +621,7 @@ test("★★ con movimiento reducido: la figura aparece ya en reposo, sin crecer
   } finally { m.desmontar(); }
 });
 
-test("★★ T1-4: la línea del 16.67 % ahora dice cuántos hechos hay y que valen lo mismo", () => {
-  const fuente = readFileSync(new URL("../../mecanicas/libros/tema1/QueLePasaACadaUno.jsx", import.meta.url), "utf8");
-  assert.doesNotMatch(fuente, /Cada hecho valía/);
-  assert.match(fuente, /Cada uno de los \{cuantas\} hechos vale lo mismo en tu resultado\./);
-});
+/* «T1-4», la línea del 16.67 % de una actividad de Contabilidad, salió con la materia el 28-nov-2026 (0284). */
 
 /* ═══════════════════ MACROECONOMÍA: LA SALVAGUARDA Y LA FUENTE DE LOS PUNTOS (Levi) ═══════════════════ */
 
@@ -752,8 +700,21 @@ test("★★★ salvaguarda: cada caso cae al cierre de siempre, con su recuadro
   } finally { bien.desmontar(); }
 }));
 
-test("★★★ la salvaguarda vale también para Contabilidad", async () => {
-  const m = await jugarPrueba({ materia: "contabilidad", actividadId: "cu-debita-o-acredita", detalle: [] });
+test("★★★ de punta a punta: pantalla con lo guardado, el texto propio de la actividad y «Repetir»", () => conMacroEncendida(async () => {
+  const m = await jugarPrueba({ aviso: { fp: 20, repetida: false }, respuesta: { ok: true, fp: 20, repetida: false, registro: fila(20, 0, 80) } });
+  try {
+    assert.ok(m.caja.querySelector("[data-pantalla-resumen]"), "no salió la pantalla");
+    assert.equal(valor(m.caja, "bien"), "4 de 5");
+    assert.equal(valor(m.caja, "puntos"), "20");
+    assert.ok(m.caja.querySelector("[data-recuadro]").textContent.includes("Texto propio."), "falta el texto de cierre propio");
+    tocar(m.caja.querySelector("[data-repetir]"));
+    assert.equal(m.caja.querySelector("[data-pantalla-resumen]"), null);
+    assert.ok(m.caja.querySelector("[data-terminar]"), "Repetir no volvió a la actividad");
+  } finally { m.desmontar(); }
+}));
+
+test("★★★ una materia retirada (Contabilidad) cierra con el cierre de siempre", async () => {
+  const m = await jugarPrueba({ materia: "contabilidad", actividadId: "cu-debita-o-acredita" });
   try { assert.ok(esCierreDeSiempre(m.caja)); } finally { m.desmontar(); }
 });
 
@@ -785,30 +746,27 @@ test("★★★ ninguna actividad de Macroeconomía queda sin formato", () => {
   assert.deepEqual(Object.keys(R.FORMATO_MACRO).sort(), [...ids].sort(), "hay formatos para actividades que no existen");
 });
 
-test("★★★ la actividad con panel propio no cambia: sin pantalla, sin partida y con su aviso", async () => {
-  for (const id of R.CON_PANEL_PROPIO) {
-    assert.equal(R.usaPantallaResumen("macroeconomia", id), false, id);
-    assert.equal(R.usaPantallaResumen("contabilidad", id), false, id);
-  }
-  /* Su registro pasa tal cual, y el aviso sale como siempre. */
+test("★★★ la actividad con panel propio no cambia: sin pantalla, sin partida y con su aviso", () => conMacroEncendida(async () => {
+  /*
+   * Hoy no queda ninguna (la última, «El ciclo completo», salió con
+   * Contabilidad el 28-nov-2026). La regla se prueba con una de mentira,
+   * metida y sacada aquí mismo.
+   */
+  const ID = "panel-propio-de-prueba";
+  R.CON_PANEL_PROPIO.add(ID);
   let resumen = null;
-  /* Era el Memorama de Macro, retirado en la 0258; ahora, El ciclo completo de Contabilidad. */
-  function Arnes() { resumen = useResumenDePartida("contabilidad", false); return h(AvisoFP); }
+  function Arnes() { resumen = useResumenDePartida("macroeconomia", false); return h(AvisoFP); }
   const m = montar(h(AuthContext.Provider, { value: CON_CUENTA }, h(Arnes)));
   try {
+    assert.equal(R.usaPantallaResumen("macroeconomia", ID), false);
     await act(async () => {
-      await resumen.registrar({ actividadId: "ciclo-completo", clasificacion: CLAS_EXPLORATORIA, pct: 100, detalle: filas(4, 0) }, async () => {
-        emitirFP({ fp: 10, repetida: false, actividadId: "ciclo-completo", materiaId: "contabilidad" });
+      await resumen.registrar({ actividadId: ID, clasificacion: CLAS_EXPLORATORIA, pct: 100, detalle: filas(4, 0) }, async () => {
+        emitirFP({ fp: 10, repetida: false, actividadId: ID, materiaId: "macroeconomia" });
         return { ok: true, fp: 10 };
       });
     });
-    assert.equal(resumen.contexto("ciclo-completo", () => {}).activa, false);
-    assert.equal(resumen.contexto("ciclo-completo", () => {}).partida, null);
+    assert.equal(resumen.contexto(ID, () => {}).activa, false);
+    assert.equal(resumen.contexto(ID, () => {}).partida, null);
     assert.ok(m.caja.textContent.includes("+10 FP"));
-  } finally { m.desmontar(); }
-  /* Ninguno de sus cierres pasa por la pantalla: no usan el envoltorio. */
-  for (const archivo of ["../../mecanicas/libros/ciclo/ElCicloCompleto.jsx"]) {
-    const fuente = readFileSync(new URL(archivo, import.meta.url), "utf8");
-    assert.doesNotMatch(fuente, /CierreConResumen/, archivo);
-  }
-});
+  } finally { m.desmontar(); R.CON_PANEL_PROPIO.delete(ID); }
+}));

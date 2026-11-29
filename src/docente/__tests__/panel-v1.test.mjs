@@ -18,13 +18,13 @@ const est = (id, o = {}) => ({
 });
 
 test("★★★ B1 · «Actividades hechas»: hechas entre total por tema, promediado, solo con los temas que ve el estudiante", () => {
-  const porTema = [{ id: "a", total: 4, hechas: 8 }, { id: "b", total: 2, hechas: 0 }, { id: "repaso-capitulo-5", total: 5, hechas: 20 }];
-  /* Cohorte de 4: el tema a va en 8 de 16 (50 %), el b en 0 de 8; el repaso se oculta al estudiante y no cuenta. */
-  assert.equal(V1.avanceDeClase(porTema, 4, "contabilidad"), 25);
+  const porTema = [{ id: "a", total: 4, hechas: 8 }, { id: "b", total: 2, hechas: 0 }, { id: "c", total: 5, hechas: 20 }];
+  /* Cohorte de 4: el tema a va en 8 de 16 (50 %), el b en 0 de 8 y el c en 20 de 20; media simple de los tres. */
   assert.equal(Math.round(V1.avanceDeClase(porTema, 4, "macroeconomia") * 100) / 100, Math.round(((50 + 0 + 100) / 3) * 100) / 100);
-  assert.equal(V1.avanceDeClase(porTema, 0, "contabilidad"), null);
-  assert.equal(V1.avanceDeClase([], 4, "contabilidad"), null);
-  assert.deepEqual(V1.TEMAS_OCULTOS_AL_ESTUDIANTE.contabilidad, ["activos-financieros", "cuentas-por-cobrar", "inventarios-periodico", "inventarios-permanente", "inventarios-descuentos-nic2", "repaso-capitulo-5"]);
+  assert.equal(V1.avanceDeClase(porTema, 0, "macroeconomia"), null);
+  assert.equal(V1.avanceDeClase([], 4, "macroeconomia"), null);
+  /* Los seis temas ocultos eran de Contabilidad, que salió entera el 28-nov-2026 (0284): hoy no hay ninguno. */
+  assert.deepEqual(V1.TEMAS_OCULTOS_AL_ESTUDIANTE, {});
 });
 
 test("★★★ B2 · una fila por estudiante, con su alerta más grave, en el orden de alertasDelGrupo; los motivos, sin cifras y en seis palabras o menos", () => {

@@ -2,7 +2,8 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { vistaPreviaDelDia, semillaDelDia, faltanActividades } from "../seleccion.js";
 import { unidadesDe } from "../seleccion.js";
-import { MINIMO_ACTIVIDADES, ID_REPASO_CONTABILIDAD } from "../repaso.js";
+import { MINIMO_ACTIVIDADES } from "../repaso.js";
+import { REPASO_DE_PRUEBA, ID_REPASO_DE_PRUEBA, HECHAS_DE_PRUEBA } from "./repaso-de-prueba.mjs";
 import { REPASOS, poolDel } from "../repasos.js";
 import { barajadorDe, hash32 } from "../../utils/barajar.js";
 
@@ -19,17 +20,13 @@ import { barajadorDe, hash32 } from "../../utils/barajar.js";
 
 /*
  * Hasta el 22-nov-2026 esto se probaba con el Repaso de Macro, retirado con
- * la materia (0258). Ahora, con el de Contabilidad: el motor es el mismo.
+ * la materia (0258); después con el de Contabilidad, que salió el 28-nov-2026
+ * (0284). Ahora con el pool de Gestión de Proyectos (repaso-de-prueba.mjs):
+ * el motor es el mismo.
  */
-const CONTA = REPASOS[ID_REPASO_CONTABILIDAD];
-const SUFIJO = `:${ID_REPASO_CONTABILIDAD}`;
-
-/* Seis actividades de tres temas distintos: pool de sobra y tres materias. */
-const HECHAS = new Set([
-  "t1-un-dia-o-un-ano", "t1-en-cual-estado-aparece", "t1-que-entro-y-que-salio",
-  "cu-de-que-familia", "cu-cuadro-dinamicas",
-  "t4-entra-o-sale-de-caja",
-]);
+const CONTA = REPASO_DE_PRUEBA;
+const SUFIJO = `:${ID_REPASO_DE_PRUEBA}`;
+const HECHAS = HECHAS_DE_PRUEBA;
 
 const AHORA = new Date("2026-09-22T15:00:00Z"); // 10:00 en Bogotá
 const huella = (r) => r.items.map((x) => x.clave).join("|");
@@ -73,7 +70,7 @@ test("devuelve diez ítems y los temas de los que salen, sin repetir tema", () =
 
 test("NO tiene efectos secundarios: las entradas quedan intactas", () => {
   const hechas = new Set(HECHAS);
-  const historial = new Map([["t4-entra-o-sale-de-caja:x1", { ultimoEn: "2026-09-01T10:00:00Z", ultimoOk: false, veces: 1 }]]);
+  const historial = new Map([["gp26-cie-c04-h09-breakers:x1", { ultimoEn: "2026-09-01T10:00:00Z", ultimoOk: false, veces: 1 }]]);
   const copiaHechas = new Set(hechas);
   const copiaHistorial = new Map(historial);
 
@@ -86,8 +83,8 @@ test("NO tiene efectos secundarios: las entradas quedan intactas", () => {
 
 test("faltanActividades cuenta hacia atrás y se queda en cero", () => {
   assert.equal(faltanActividades(new Set(), CONTA), MINIMO_ACTIVIDADES);
-  assert.equal(faltanActividades(new Set(["t1-un-dia-o-un-ano"]), CONTA), MINIMO_ACTIVIDADES - 1);
-  assert.equal(faltanActividades(new Set(["t1-un-dia-o-un-ano", "cu-de-que-familia"]), CONTA), MINIMO_ACTIVIDADES - 2);
+  assert.equal(faltanActividades(new Set(["gp26-fun-h01-bandeja"]), CONTA), MINIMO_ACTIVIDADES - 1);
+  assert.equal(faltanActividades(new Set(["gp26-fun-h01-bandeja", "gp26-ini-c04-h01-acta"]), CONTA), MINIMO_ACTIVIDADES - 2);
   assert.equal(faltanActividades(HECHAS, CONTA), 0, "con seis ya no falta ninguna");
   /* Las de fuera del pool no cuentan para desbloquearlo. */
   assert.equal(faltanActividades(new Set(["asedio-estrategico", "mapa-causal"]), CONTA), MINIMO_ACTIVIDADES);

@@ -9,12 +9,20 @@
 -- Lo que se comprueba:
 --   1 · las tres quedaron retiradas, y SIGUEN en el catálogo (retiro blando:
 --       no se borró nada)
---   2 · H4 quedó evaluativa · difícil · 50 · 1 etapa, y no retirada
+--   2 · H4 quedó evaluativa · difícil · 50 · 1 etapa
 --   3 · H4 al 100 % paga 50
 --   4 · llamar a una retirada (un cliente con caché vieja) responde en vez de
 --       reventar, como la lápida de la 0015
 --   5 · las otras de T4 (H1, H3, H7, H8) siguen como las dejaron sus
---       migraciones, y no retiradas
+--       migraciones
+--
+-- DESDE LA 0284 TODO T4 ESTÁ RETIRADO: Contabilidad salió entera de la
+-- plataforma el 28-nov-2026 (orden de Mateo). Los pasos 2 y 5 exigían además
+-- `not retirada`; ya no, y la lápida de las siete la vigila el paso 2 de
+-- retiro_test.sql. Lo que la 0208 y la 0209 les dieron —modalidad,
+-- dificultad y puntos— sigue igual y se sigue comprobando aquí: la lápida
+-- conserva la fila tal cual, que es lo que hace que el FP ya ganado valga lo
+-- mismo.
 --   6 · correr la 0208 y la 0209 otra vez no cambia nada (idempotentes)
 --   7 · la prueba no movió una sola fila de fp_history fuera de su usuario
 --
@@ -60,10 +68,10 @@ insert into res select 1, 'H2, H5 y H6 retiradas, sin borrar', '3 de 3',
       and retirada);
 
 -- ── 2. H4 difícil con 50 ──────────────────────────────────────────────────
-insert into res select 2, 'H4 quedó evaluativa · difícil · 50 · 1 etapa, sin retirar', 'evaluativa/dificil/50/1/false',
-  coalesce((select modalidad || '/' || dificultad || '/' || fp_base || '/' || etapas || '/' || retirada
+insert into res select 2, 'H4 quedó evaluativa · difícil · 50 · 1 etapa', 'evaluativa/dificil/50/1',
+  coalesce((select modalidad || '/' || dificultad || '/' || fp_base || '/' || etapas
               from public.actividad_catalogo where activity_id = 't4-el-arqueo-de-rosa'), 'NO ESTÁ'),
-  (select modalidad = 'evaluativa' and dificultad = 'dificil' and fp_base = 50 and etapas = 1 and not retirada
+  (select modalidad = 'evaluativa' and dificultad = 'dificil' and fp_base = 50 and etapas = 1
      from public.actividad_catalogo where activity_id = 't4-el-arqueo-de-rosa');
 
 -- ── 3. H4 paga 50 ─────────────────────────────────────────────────────────
@@ -96,13 +104,13 @@ insert into res select 4, 'llamar a H5 (retirada) responde en vez de reventar', 
 -- ── 5. Las otras de T4, intactas ──────────────────────────────────────────
 insert into res select 5, 'H1, H3, H7 y H8 siguen como las dejaron sus migraciones', '4 de 4',
   (select count(*)::text || ' de 4' from public.actividad_catalogo
-    where not retirada and (
+    where (
          (activity_id = 't4-entra-o-sale-de-caja'   and modalidad = 'exploratoria' and dificultad = 'facil'   and fp_base = 10)
       or (activity_id = 't4-se-mueve-la-caja-menor' and modalidad = 'evaluativa'   and dificultad = 'medio'   and fp_base = 25)
       or (activity_id = 't4-concilia-la-cuenta'     and modalidad = 'evaluativa'   and dificultad = 'dificil' and fp_base = 50)
       or (activity_id = 't4-se-asienta-o-no'        and modalidad = 'evaluativa'   and dificultad = 'experto' and fp_base = 90))),
   (select count(*) = 4 from public.actividad_catalogo
-    where not retirada and (
+    where (
          (activity_id = 't4-entra-o-sale-de-caja'   and modalidad = 'exploratoria' and dificultad = 'facil'   and fp_base = 10)
       or (activity_id = 't4-se-mueve-la-caja-menor' and modalidad = 'evaluativa'   and dificultad = 'medio'   and fp_base = 25)
       or (activity_id = 't4-concilia-la-cuenta'     and modalidad = 'evaluativa'   and dificultad = 'dificil' and fp_base = 50)

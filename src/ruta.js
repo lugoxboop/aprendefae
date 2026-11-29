@@ -47,7 +47,6 @@ export const VISTAS = new Set([
   "home",
   "macroeconomia",
   "pensamiento-estrategico",
-  "contabilidad",
   /*
    * Temas. Los cinco de Macroeconomía —camino-da, grifos-da,
    * politica-economica, politica-fiscal y politica-monetaria— salieron el
@@ -62,21 +61,14 @@ export const VISTAS = new Set([
   "pensamiento-sistemico",
   "modelo-iceberg",
   "fuerzas-porter",
-  "introduccion-contabilidad",
-  "cuentas-debe-haber",
-  "ingresos-gastos-y-caja",
-  "efectivo-caja-menor-bancos",
-  "activos-financieros",
-  "cuentas-por-cobrar",
-  "inventarios-periodico",
-  "inventarios-permanente",
-  "inventarios-descuentos-nic2",
-  /* El repaso del capítulo 5 (Célula E): siempre el último tema de Contabilidad. */
-  "repaso-capitulo-5",
+  /*
+   * Aquí estaban «contabilidad», sus diez temas y su Repaso Diario. Salieron
+   * con la materia el 28-nov-2026 (0284): quien tenga uno de esos enlaces
+   * guardado cae en la portada, como con cualquier hash desconocido.
+   */
   /* Transversales: no son un tema, pero se entra igual desde el índice. El de
      Macro viejo, «repaso-diario», salió con su pool el 22-nov-2026; el
      nuevo tiene id propio desde el 25-nov. */
-  "repaso-diario-contabilidad",
   "repaso-diario-macro",
   /* El de Gestión de Proyectos (29-nov-2026): solo pregunta lo ya respondido. */
   "repaso-diario-gestion-proyectos",

@@ -13,14 +13,11 @@ import { alertasDelGrupo, NIVEL } from "./alertas.js";
  */
 
 /*
- * Los temas que el estudiante no ve (Mateo, 23 oct: Contabilidad se recorta
- * a los cuatro primeros). Lo oculta otra célula; mientras su lista no esté en
- * main, se nombran aquí y solo los usa el avance de la clase. El avance por
- * tema sigue mostrándolos todos, como siempre.
+ * Los temas que el estudiante no ve, por materia: solo los usa el avance de
+ * la clase. Hoy ninguno. Los seis que había eran de Contabilidad, que salió
+ * entera el 28-nov-2026 (0284).
  */
-export const TEMAS_OCULTOS_AL_ESTUDIANTE = {
-  contabilidad: ["activos-financieros", "cuentas-por-cobrar", "inventarios-periodico", "inventarios-permanente", "inventarios-descuentos-nic2", "repaso-capitulo-5"],
-};
+export const TEMAS_OCULTOS_AL_ESTUDIANTE = {};
 
 /*
  * B1 · «Actividades hechas» (decisión de Yujiro sobre los textos de Katsumi):

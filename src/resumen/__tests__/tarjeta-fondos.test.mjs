@@ -29,8 +29,15 @@ test("todas las materias del sitio tienen su propio fondo declarado", () => {
   assert.deepEqual(sinFondo, [], "materias que caerían en el fondo de otra");
 });
 
+/*
+ * Las materias que salieron de la plataforma pero cuyo FP sigue en el
+ * historial: el resumen de semestre de quien las jugó las sigue dibujando.
+ * Contabilidad, desde el 28-nov-2026 (0284).
+ */
+const RETIRADAS_CON_HISTORIAL = new Set(["contabilidad"]);
+
 test("y ningún fondo sobra: no hay materias fantasma en el registro", () => {
-  const fantasmas = Object.keys(FONDOS_DE_MATERIA).filter((id) => !(id in SUBJECTS));
+  const fantasmas = Object.keys(FONDOS_DE_MATERIA).filter((id) => !(id in SUBJECTS) && !RETIRADAS_CON_HISTORIAL.has(id));
   assert.deepEqual(fantasmas, [], "el registro nombra materias que ya no existen");
 });
 

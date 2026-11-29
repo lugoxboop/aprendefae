@@ -40,17 +40,40 @@ const { bloquesDe, BLOQUES } = await import("../../../hacer/bloques.js");
 const { nodosDe, useCompletadas } = await import("../../../hacer/completadas.js");
 const { emitirFP } = await import("../../../fp/aviso.js");
 const { SUBJECTS, HACER, actividadesDeTipo } = await import("../../../data/subjects.js");
-const { conIcono } = await import("../../../data/contabilidadIconos.js");
 
 /*
  * Hasta el 22-nov-2026 estas pruebas recorrían los cuatro caminos de
- * Macroeconomía, que salieron con la materia (0258). Ahora recorren tres de
- * Contabilidad con los cuatro bloques: el camino por bloques es el mismo
- * componente, y Las cuentas, el debe y el haber lo pinta así en producción.
+ * Macroeconomía, que salieron con la materia (0258); después, tres de
+ * Contabilidad con los cuatro bloques, que salió entera el 28-nov-2026 (0284).
+ *
+ * Hoy ningún tema publicado tiene los cuatro bloques (Macro y Gestión de
+ * Proyectos llegan hasta Análisis), pero el camino por bloques sigue vivo: lo
+ * pinta Gestión de Proyectos. Así que los tres caminos se arman con
+ * actividades REALES de Fundamentos —ids del catálogo, para que el tono salga
+ * de su tarjeta— y se les reparte la dificultad con los mismos repartos que
+ * se midieron en Contabilidad: 2-4-2-1, 2-2-2-1 y 2-2-4-1.
  */
-const TEMAS = ["introduccion-contabilidad", "cuentas-debe-haber", "ingresos-gastos-y-caja"];
-const temaDe = (id) => SUBJECTS.contabilidad.topics.find((t) => t.id === id);
+const FUNDAMENTOS = SUBJECTS["gestion-proyectos"].topics.find((t) => t.id === "gp-fundamentos");
+const REALES = actividadesDeTipo(FUNDAMENTOS, HACER);
+function temaSintetico(id, reparto) {
+  let k = 0;
+  const actividades = reparto.flatMap((n, b) => Array.from({ length: n }, () => {
+    const a = REALES[k++];
+    return { ...a, clasificacion: { ...a.clasificacion, dificultad: BLOQUES[b].dificultad } };
+  }));
+  return { id, actividades };
+}
+const SINTETICOS = {
+  "reparto-2-4-2-1": temaSintetico("reparto-2-4-2-1", [2, 4, 2, 1]),
+  "reparto-2-2-2-1": temaSintetico("reparto-2-2-2-1", [2, 2, 2, 1]),
+  "reparto-2-2-4-1": temaSintetico("reparto-2-2-4-1", [2, 2, 4, 1]),
+};
+const TEMAS = Object.keys(SINTETICOS);
+const temaDe = (id) => SINTETICOS[id];
 const nodosDelTema = (id, hechas = new Set()) => nodosDe(actividadesDeTipo(temaDe(id), HACER), hechas);
+/* El de 2-2-2-1, el que hacía de «Las cuentas, el debe y el haber». */
+const DOS_DOS = SINTETICOS["reparto-2-2-2-1"].actividades;
+const idDe = (dificultad, k = 0) => DOS_DOS.filter((a) => a.clasificacion.dificultad === dificultad)[k].id;
 
 /* Las frases de los separadores que se quitaron: no pueden volver a aparecer en el camino. */
 const FRASES_QUITADAS = [
@@ -227,9 +250,13 @@ test("los nodos con icono propio lo pintan; una sin icono enseña su número y n
   /*
    * Las 57 de Macroeconomía tenían su icono en ICONOS_ACTIVIDAD; salieron con
    * la materia el 22-nov-2026 (0258) y el registro quedó vacío. Contabilidad
-   * trae el suyo en el nodo (contabilidadIconos.js), y eso es lo que se pinta.
+   * traía el suyo en el nodo y salió el 28-nov-2026 (0284). La vía del icono
+   * en el nodo sigue en el componente: se prueba con iconos de mentira.
    */
-  const nodos = conIcono(nodosDelTema("cuentas-debe-haber"));
+  const nodos = nodosDelTema("reparto-2-2-2-1").map((n, k) => {
+    const Icono = ({ size }) => React.createElement("rect", { width: size, height: size, "data-k": k });
+    return { ...n, icono: Icono };
+  });
   for (const n of nodos) assert.ok(n.icono, `${n.id} sin icono`);
   assert.equal(new Set(nodos.map((n) => n.icono)).size, nodos.length, "ningún icono repetido en el camino");
   {
@@ -254,7 +281,7 @@ test("los nodos con icono propio lo pintan; una sin icono enseña su número y n
 test("el anillo de cada bloque dice la fracción como texto y se pone al día con el canal de FP, sin recargar", () => {
   function Arnes() {
     const hechas = useCompletadas();
-    return camino(nodosDelTema("cuentas-debe-haber", hechas));
+    return camino(nodosDelTema("reparto-2-2-2-1", hechas));
   }
   const m = montar(React.createElement(Arnes));
   const anillo = (id) => m.cont.querySelector(`[data-cabeza-bloque="${id}"] [role="img"]`);
@@ -264,13 +291,13 @@ test("el anillo de cada bloque dice la fracción como texto y se pone al día co
   assert.equal(anillo("cimientos").querySelector("[data-fraccion]").textContent, "0/2");
 
   /* Lo que emite otorgarFP cuando el servidor confirma. */
-  act(() => emitirFP({ actividadId: "cu-cuadro-dinamicas", fp: 25, repetida: false }));
+  act(() => emitirFP({ actividadId: idDe("medio"), fp: 25, repetida: false }));
   assert.equal(anillo("aplicacion").querySelector("[data-fraccion]").textContent, "1/2");
   assert.equal(anillo("aplicacion").getAttribute("aria-label"), "1 de 2 completadas");
   assert.equal(anillo("analisis").querySelector("[data-fraccion]").textContent, "0/2", "solo cambia su bloque");
 
   /* Y una Fácil llena su anillo como cualquier otra. */
-  act(() => emitirFP({ actividadId: "cu-izquierda-o-derecha", fp: 10, repetida: false }));
+  act(() => emitirFP({ actividadId: idDe("facil"), fp: 10, repetida: false }));
   assert.equal(anillo("cimientos").querySelector("[data-fraccion]").textContent, "1/2");
   /* Y el tramo recorrido de la línea llega al siguiente nodo. */
   assert.equal(m.cont.querySelectorAll("path[data-recorrido]").length, 1);
@@ -278,23 +305,24 @@ test("el anillo de cada bloque dice la fracción como texto y se pone al día co
 });
 
 test("el color de los bloques es el de su tema (el de su tarjeta), nunca coral", () => {
-  const nodos = nodosDelTema("cuentas-debe-haber", new Set(["cu-cuadro-dinamicas", "cu-debita-o-acredita"]));
+  const nodos = nodosDelTema("reparto-2-2-2-1", new Set([idDe("medio", 0), idDe("medio", 1)]));
   const m = montar(camino(nodos));
   /* Y el aro del nodo sugerido, que era coral y ahora cae sobre una Fácil. */
   assert.ok(m.cont.querySelector("[data-sugerido]"), "hay un nodo sugerido");
   const cromo = [...m.cont.querySelectorAll("[data-cabeza-bloque], path[data-recorrido], [data-sugerido]")].map((e) => e.outerHTML).join("");
   assert.ok(cromo.length > 0);
   assert.ok(!/E76F51|231,\s*111,\s*81/i.test(cromo), "coral en un título, un anillo o el recorrido");
-  /* Las cuentas, el debe y el haber es «cielo» en el índice: el mismo tono en su camino. */
+  /* Fundamentos tiene su tono en el índice: el mismo en su camino, y no es el teal de respaldo. */
   const tono = tonoDelCamino(nodos);
-  assert.equal(tono.base, "#4CB8E8");
+  assert.notEqual(tono.base, "#2A9D8F");
   assert.ok(cromo.includes(tono.rgb) || cromo.includes(tono.base), "el tono del tema no está en el camino");
   m.desmontar();
 });
 
 test("cada camino toma el tono de la tarjeta de su tema; uno fuera del catálogo se queda en teal", () => {
-  assert.equal(tonoDelCamino([{ id: "cu-izquierda-o-derecha" }]).base, tonoDelCamino([{ id: "cu-arma-el-asiento" }]).base, "dos nodos del mismo tema, un tono");
-  assert.notEqual(tonoDelCamino([{ id: "cu-izquierda-o-derecha" }]).base, tonoDelCamino([{ id: "t1-desde-donde-preguntan" }]).base, "dos temas vecinos, dos tonos");
+  const inicio = actividadesDeTipo(SUBJECTS["gestion-proyectos"].topics.find((t) => t.id === "gp-inicio"), HACER);
+  assert.equal(tonoDelCamino([{ id: REALES[0].id }]).base, tonoDelCamino([{ id: REALES[1].id }]).base, "dos nodos del mismo tema, un tono");
+  assert.notEqual(tonoDelCamino([{ id: REALES[0].id }]).base, tonoDelCamino([{ id: inicio[0].id }]).base, "dos temas vecinos, dos tonos");
   assert.equal(tonoDelCamino([{ id: "no-existe" }]).base, "#2A9D8F");
   assert.equal(tonoDelCamino([]).base, "#2A9D8F");
 });
@@ -313,7 +341,7 @@ test("el cierre crece con la dificultad, no atrapa a nadie y se va solo", (t) =>
   let css = "";
   for (const [dificultad, deberia] of Object.entries(esperado)) {
     let terminado = 0;
-    const m = montar(React.createElement(RecompensaCierre, { dificultad, actividadId: "cu-arma-el-asiento", onFin: () => terminado++ }));
+    const m = montar(React.createElement(RecompensaCierre, { dificultad, actividadId: REALES[0].id, onFin: () => terminado++ }));
     css ||= [...m.cont.querySelectorAll("style")].map((s) => s.textContent).join("");
     const hay = piezas(m.cont);
     for (const [pieza, si] of Object.entries(deberia)) assert.equal(hay.has(pieza), si, `${dificultad}: ${pieza}`);

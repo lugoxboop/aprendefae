@@ -31,29 +31,17 @@ test("★★★ la regla de global.css usa el mismo número que FICHA_RESERVA (8
   assert.match(regla[1], new RegExp(`scroll-margin-top:\\s*${FICHA_RESERVA}px`));
 });
 
-test("★★★ todas las vistas de Contabilidad llevan la reserva, y ninguna de Macro", () => {
-  const app = leer("../App.jsx");
-  const bloque = app.match(/const VISTAS_CONTABILIDAD = new Set\(\[([\s\S]*?)\]\);/);
-  assert.ok(bloque, "falta VISTAS_CONTABILIDAD en App.jsx");
-  const vistas = new Set([...bloque[1].matchAll(/"([^"]+)"/g)].map((m) => m[1]));
-  /* Un tema nuevo de Contabilidad no puede quedarse fuera sin que esto lo diga. */
-  for (const tema of SUBJECTS.contabilidad.topics) assert.ok(vistas.has(tema.id), `${tema.id} no lleva la reserva`);
-  for (const tema of SUBJECTS.macroeconomia.topics) assert.ok(!vistas.has(tema.id), `${tema.id} es de Macro y no se toca`);
+test("★★★ Contabilidad salió (28-nov-2026, 0284): ninguna vista lleva ya la reserva", () => {
   /*
-   * Y que el envoltorio de verdad le ponga la clase a esas vistas. Se busca
-   * la clase y la condición por separado, no la línea entera: el 28-oct ese
-   * div pasó a llevar también la entrada de vista y perdió el
-   * `display: contents` —lo que no genera caja no se puede animar—, y una
-   * prueba que afirmaba la línea letra por letra se cayó por un cambio que
-   * no tenía nada que ver con la reserva.
-   *
-   * Lo que de verdad importa es esto: que la clase dependa de
-   * VISTAS_CONTABILIDAD y de nada más.
+   * La reserva era solo de las vistas de Contabilidad. Con la materia fuera,
+   * App.jsx ya no tiene lista ni pone la clase: si volviera a aparecer sin
+   * una materia que la pida, desplazaría 84 px de más en Macro o en GP.
+   * La regla de global.css se queda para la próxima materia que la necesite.
    */
-  const envoltorio = app.match(/className=\{`fae-vista-entra\$\{([^}]*)\}`\}/);
-  assert.ok(envoltorio, "falta el envoltorio de vista en App.jsx");
-  assert.match(envoltorio[1], /VISTAS_CONTABILIDAD\.has\(view\)/, "la reserva depende de la lista, no de otra cosa");
-  assert.match(envoltorio[1], /fae-reserva-ficha/, "y pone esa clase");
+  const app = leer("../App.jsx");
+  assert.doesNotMatch(app, /VISTAS_CONTABILIDAD/);
+  assert.doesNotMatch(app, /fae-reserva-ficha/);
+  assert.ok(!("contabilidad" in SUBJECTS), "Contabilidad ya no está en el registro");
 });
 
 test("★★★ la reserva sigue valiendo con caja: el selector es de descendientes", () => {

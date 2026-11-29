@@ -258,9 +258,14 @@ test("ninguna pantalla lleva su propia copia del avance o de la opción", () => 
 
 test("Repaso Diario: después de fallar, el coral está SOLO en la opción incorrecta y en su devolución", async () => {
   const { default: PartidaRepaso } = await import("../../repaso/PartidaRepaso.jsx");
-  /* Era un ítem del Repaso de Macro, retirado en la 0258; ahora, el primero del de Contabilidad. */
-  const { POOL_CONTABILIDAD } = await import("../../../repaso/contabilidad/index.js");
-  const item = POOL_CONTABILIDAD[0];
+  /*
+   * Era un ítem del Repaso de Macro, retirado en la 0258, y después el primero
+   * del de Contabilidad, retirado en la 0284. Ahora, el primero del de Gestión
+   * de Proyectos cuya opción incorrecta trae explicación.
+   */
+  const { POOL_GP } = await import("../../../gestion-proyectos/repaso/pool.js");
+  const mala = (x) => x.opciones.find((o) => o.id !== x.correcta).id;
+  const item = POOL_GP.find((x) => x.devolucion(mala(x)).some((b) => b.tipo === "retro"));
   const textoMalo = item.opciones.find((o) => o.id !== item.correcta).texto;
   const m = montar(React.createElement(PartidaRepaso, { items: [item], historial: new Map(), onTerminar: () => {} }));
   try {
