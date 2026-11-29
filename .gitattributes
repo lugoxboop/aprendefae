@@ -6,3 +6,4 @@
 # Binarios: que Git no intente normalizar finales de línea dentro de ellos.
 *.png binary
 *.jpg binary
+contenido/registro/*.md merge=union
