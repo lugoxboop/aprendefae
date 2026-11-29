@@ -14,7 +14,7 @@
  * de resumen común.
  * ═══════════════════════════════════════════════════════════════════════════
  */
-import { lazy, Suspense, useEffect, useState } from "react";
+import { lazy, Suspense, useEffect, useMemo, useState } from "react";
 import { HACER, clasificacionDe } from "../data/subjects.js";
 import { serializar } from "../ruta.js";
 import CaminoHacer from "../components/shared/CaminoHacer.jsx";
@@ -29,6 +29,8 @@ import FondoGP from "./comun/FondoGP.jsx";
 import { MATERIA } from "./estructura.js";
 import { PIEZAS, estaPublicada, todasLasPiezas } from "./catalogo.js";
 import { capituloDePieza } from "./temas.js";
+import { videoDeRepaso } from "./repaso.js";
+import { ProveedorRepaso, ChipRepasar, TarjetaRepasar } from "../components/shared/repaso/Repaso.jsx";
 
 /* Qué componente pinta cada id. Una pieza sin componente aquí no se abre. */
 export const COMPONENTES_GP = {
@@ -210,12 +212,13 @@ export function CaminoHacerGP({ moduloId, onAbrir = null }) {
 }
 
 function FilaVolver({ children }) {
-  return <div className="fae-cabecera-titulo" style={{ display: "flex", alignItems: "center", maxWidth: 640, margin: "0 auto 12px" }}>{children}</div>;
+  return <div className="fae-cabecera-titulo" style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 8, maxWidth: 640, margin: "0 auto 12px" }}>{children}</div>;
 }
 
 function Reto({ pieza, onVolver }) {
   const { id, moduloId } = pieza;
   const Componente = COMPONENTES_GP[id];
+  const video = useMemo(() => videoDeRepaso(id), [id]);
   const { pedirCuenta } = useAuth();
   const [recompensa, celebrar, celebrando] = useRecompensa();
   const resumen = useResumenDePartida(MATERIA, celebrando);
@@ -252,6 +255,7 @@ function Reto({ pieza, onVolver }) {
           <Boton onClick={repetir}>Repetir</Boton>
           <Boton primario onClick={volver}>Volver a los retos</Boton>
         </div>
+        <TarjetaRepasar pct={cerrada.pct} />
       </div>
     );
   } else {
@@ -260,16 +264,18 @@ function Reto({ pieza, onVolver }) {
         <ContextoResumen.Provider value={ctx}>
           <PantallaResumen onRepetir={repetir} />
         </ContextoResumen.Provider>
+        <TarjetaRepasar pct={cerrada.pct} />
       </div>
     );
   }
 
+  /* «Repasar»: el microvideo del tema, encima del reto (repaso.js). */
   return (
-    <>
-      <FilaVolver><Boton onClick={volver} data-volver-camino>‹ Retos</Boton></FilaVolver>
+    <ProveedorRepaso video={video}>
+      <FilaVolver><Boton onClick={volver} data-volver-camino>‹ Retos</Boton><ChipRepasar /></FilaVolver>
       {recompensa}
       {cuerpo}
-    </>
+    </ProveedorRepaso>
   );
 }
 

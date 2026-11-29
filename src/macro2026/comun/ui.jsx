@@ -18,6 +18,7 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
 import { BORDE, CORAL, FONDO, GRIS, INK, INK_2, SUPERFICIE, SUPERFICIE_2, TINTA_SOBRE_COLOR } from "./colores-da.js";
 import { CSS_ESCENA, Escenario } from "./Escenario.jsx";
+import { BotonRepasarError } from "../../components/shared/repaso/Repaso.jsx";
 
 export const CURVA = "cubic-bezier(.3,.9,.4,1)";
 export const DUR = 280;
@@ -229,13 +230,20 @@ export function Boton({ children, primario = false, className = "", ...resto }) 
   );
 }
 
-/** La retroalimentación. Coral solo con estado «mal». */
+/**
+ * La retroalimentación. Coral solo con estado «mal». Con «mal», si el reto
+ * tiene video de repaso (<ProveedorRepaso>), debajo va «Repasa el video»;
+ * sin proveedor no pinta nada más.
+ */
 export function Retro({ estado = "info", children, ...resto }) {
   if (!children) return <div role="status" aria-live="polite" className="da26-solo-lector" />;
   return (
-    <div role="status" aria-live="polite" className="da26-retro da26-entra" data-estado={estado} data-retro {...resto}>
-      {children}
-    </div>
+    <>
+      <div role="status" aria-live="polite" className="da26-retro da26-entra" data-estado={estado} data-retro {...resto}>
+        {children}
+      </div>
+      {estado === "mal" && <BotonRepasarError />}
+    </>
   );
 }
 
