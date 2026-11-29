@@ -584,7 +584,7 @@ const etiquetaAria = (nodo, marcas, prefijo = "") =>
  * sale la geometría, que vale para cualquier materia: así una vista nueva no
  * tiene que saber nada de esto para verse bien.
  */
-export default function CaminoHacer({ nodos = [], onAbrir: alAbrir, vacio, especial = null, resaltado = null, marcas = null, porBloques = false, tema = null, mascotas = null }) {
+export default function CaminoHacer({ nodos = [], onAbrir: alAbrir, vacio, especial = null, resaltado = null, marcas = null, porBloques = false, bloques = null, tema = null, mascotas = null }) {
   /* Abrir una actividad acerca la pantalla (sistema de movimiento: «abre»). */
   const onAbrir = alAbrir ? (id) => conTransicion(() => alAbrir(id), "abre") : undefined;
   const n = nodos.length;
@@ -662,7 +662,7 @@ export default function CaminoHacer({ nodos = [], onAbrir: alAbrir, vacio, espec
         <style>{CSS_VIDA}</style>
         {especial && <style>{CSS_ESPECIAL}</style>}
         {resaltado && <style>{CSS_RESALTADO}</style>}
-        <CaminoPorBloques {...comunes} especial={especial} />
+        <CaminoPorBloques {...comunes} especial={especial} bloquesPropios={bloques} />
       </div>
     );
   }
@@ -1158,8 +1158,8 @@ function Hecha({ x, y, r, tono = TONO_RESPALDO }) {
  * dificultad escritos.
  */
 const NIVELES = { cimientos: 0.55, aplicacion: 0.7, analisis: 0.88, maestria: 1.2, otras: 0.55 };
-export function tonoDeBloque(tono, bloqueId) {
-  const nivel = NIVELES[bloqueId] ?? NIVELES.otras;
+export function tonoDeBloque(tono, bloqueId, nivelPropio = null) {
+  const nivel = nivelPropio ?? NIVELES[bloqueId] ?? NIVELES.otras;
   const a = Math.min(1, nivel);
   return {
     nivel,
@@ -1171,8 +1171,13 @@ export function tonoDeBloque(tono, bloqueId) {
 
 const OCULTO = { position: "absolute", width: "1px", height: "1px", overflow: "hidden", clipPath: "inset(50%)", whiteSpace: "nowrap" };
 
-function CaminoPorBloques({ nodos, onAbrir, especial, resaltado, marcas, tema = null, tono = TONO_RESPALDO }) {
-  const bloques = bloquesDe(nodos);
+function CaminoPorBloques({ nodos, onAbrir, especial, resaltado, marcas, tema = null, tono = TONO_RESPALDO, bloquesPropios = null }) {
+  /*
+   * BLOQUES PROPIOS (opt-in). Una materia puede traer su propio reparto —Gestión
+   * de Proyectos parte su camino por capítulo de la guía, no por dificultad—.
+   * Sin la prop, todo sigue como siempre: bloquesDe(nodos).
+   */
+  const bloques = bloquesPropios ?? bloquesDe(nodos);
   const orden = bloques.flatMap((b) => b.nodos);
   /*
    * Tocar un nodo abre su panel —con la previsualización— y «Empezar» abre la
@@ -1222,7 +1227,7 @@ function LienzoPorBloques({ bloques, onAbrir, resaltado, marcas, tema = null, to
   const orden = bloques.flatMap((b) => b.nodos);
   const { m, puntos, cabeceras } = disposicionPorBloques(bloques, orden.length);
   const bloqueDe = new Map(bloques.flatMap((b) => b.nodos.map((n) => [n.id, b])));
-  const tonoDe = (id) => tonoDeBloque(tono, bloqueDe.get(id)?.id);
+  const tonoDe = (id) => tonoDeBloque(tono, bloqueDe.get(id)?.id, bloqueDe.get(id)?.nivel);
   /* El siguiente sugerido: el primero sin hacer en el orden del camino. */
   const sugerido = orden.findIndex((x) => !x.completada);
   /* Lo recorrido, cada tramo del tono del bloque al que entra. */
@@ -1275,7 +1280,7 @@ function LienzoPorBloques({ bloques, onAbrir, resaltado, marcas, tema = null, to
             aria-labelledby={`fae-cb-${c.id}`}
             style={{ position: "absolute", top: pct(c.y + 6, m.alto), maxWidth: "58%", ...(c.lado < 0 ? { left: 0 } : { right: 0 }) }}
           >
-            <CabezaBloque bloque={b} tono={tono} tonoBloque={tonoDeBloque(tono, b.id)} alDerecha={c.lado > 0} />
+            <CabezaBloque bloque={b} tono={tono} tonoBloque={tonoDeBloque(tono, b.id, b.nivel)} alDerecha={c.lado > 0} />
           </section>
         );
       })}
