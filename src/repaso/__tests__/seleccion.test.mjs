@@ -6,20 +6,21 @@ import {
 import { MENSAJES, topePorMateria } from "../repaso.js";
 import { ubicacionDeActividad } from "../../data/subjects.js";
 import { REPASOS } from "../repasos.js";
-import { ID_REPASO_CONTABILIDAD } from "../repaso.js";
-import { FUERA_DEL_POOL_CONTABILIDAD } from "../contabilidad/index.js";
+import { REPASO_DE_PRUEBA, ID_REPASO_DE_PRUEBA } from "./repaso-de-prueba.mjs";
 
 /*
  * El sorteo (B4) y el desbloqueo (B5), con fechas fijas y sin azar: `mezclar`
  * se inyecta como la identidad salvo donde se prueba el orden.
  *
  * Hasta el 22-nov-2026 el desbloqueo se probaba con el Repaso de Macro, que
- * se retiró con la materia (0258). Ahora se prueba con el de Contabilidad, el
- * único que queda, y lo que dependía de un banco de Macro (las dos lecturas
+ * se retiró con la materia (0258); después con el de Contabilidad, que salió
+ * entera el 28-nov-2026 (0284). Ahora, con el de Gestión de Proyectos en la
+ * forma clásica del motor (repaso-de-prueba.mjs), y lo que dependía de un banco de Macro (las dos lecturas
  * del Electrocardiograma) se prueba con un pool de mentira que tiene la misma
  * forma: dos variantes por clave.
  */
-const CONTA = REPASOS[ID_REPASO_CONTABILIDAD];
+const CONTA = REPASO_DE_PRUEBA;
+const ID_DEL_REPASO = ID_REPASO_DE_PRUEBA;
 
 const AHORA = new Date("2026-09-16T17:00:00Z"); // mediodía en Bogotá
 const haceDias = (n, horas = 0) => new Date(AHORA.getTime() - n * 86400000 - horas * 3600000).toISOString();
@@ -49,18 +50,29 @@ test("el día es el de Bogotá: las 23:30 del 16 allá ya son el 17 en UTC", () 
 });
 
 test("desbloqueo: 3 actividades de sus temas y al menos 10 claves en el pool", () => {
-  const estado = (ids, hechoHoy = false) => estadoRepaso({ hechas: new Set(ids), hechoHoy }, CONTA);
-  assert.equal(estado(["t1-un-dia-o-un-ano", "t4-entra-o-sale-de-caja"]), "pocas-actividades");
+  /*
+   * Un pool a medida sobre actividades REALES de Gestión de Proyectos (el
+   * desbloqueo pregunta en qué tema vive cada una): tres de un solo ítem, dos
+   * de seis y una de los temas del pool que no aporta ninguno.
+   */
+  const item = (actividad, n) => ({ clave: `${actividad}:${n}`, actividad, materia: ubicacionDeActividad(actividad).temaId });
+  const varios = (actividad, cuantos) => Array.from({ length: cuantos }, (_, k) => item(actividad, k));
+  const [uno, dos, tres] = ["gp26-fun-h01-bandeja", "gp26-fun-h02-reloj", "gp26-ini-c04-h01-acta"];
+  const [grande1, grande2] = ["gp26-fun-h03-sellos", "gp26-ini-c04-h02-expositor"];
+  const noAporta = "gp26-cie-c04-h09-breakers";
+  const repaso = { ...CONTA, pool: [item(uno, 0), item(dos, 0), item(tres, 0), ...varios(grande1, 6), ...varios(grande2, 6)] };
+  assert.ok(repaso.temas.includes(ubicacionDeActividad(noAporta)?.temaId), "la que no aporta es de los temas del pool");
+
+  const estado = (ids, hechoHoy = false) => estadoRepaso({ hechas: new Set(ids), hechoHoy }, repaso);
+  assert.equal(estado([uno, dos]), "pocas-actividades");
   /* Lo que no es de sus temas no cuenta, ni el propio Repaso. */
-  assert.equal(estado(["t1-un-dia-o-un-ano", "t4-entra-o-sale-de-caja", "modelo-iceberg", ID_REPASO_CONTABILIDAD]), "pocas-actividades");
+  assert.equal(estado([uno, dos, "modelo-iceberg", ID_DEL_REPASO]), "pocas-actividades");
   /* Tres actividades de una sola pregunta: desbloquea el conteo, pero el pool no llega a diez. */
-  assert.equal(estado(["t3-a1-vender-no-es-cobrar", "t3-a3-lo-que-ya-paso", "t3-a4-lo-que-ya-se-pago"]), "pool-corto");
+  assert.equal(estado([uno, dos, tres]), "pool-corto");
   /* Una actividad que no aporta cuenta para las tres, no para el pool. */
-  const noAporta = FUERA_DEL_POOL_CONTABILIDAD.map((f) => f.id).find((id) => CONTA.temas.includes(ubicacionDeActividad(id)?.temaId));
-  assert.ok(noAporta, "hace falta una actividad de los temas del pool que no aporte ítems");
-  assert.equal(estado([noAporta, "t3-a1-vender-no-es-cobrar", "t3-a3-lo-que-ya-paso"]), "pool-corto");
-  assert.equal(estado([noAporta, "t1-en-cual-estado-aparece", "cu-de-que-familia"]), "listo");
-  assert.equal(estado([noAporta, "t1-en-cual-estado-aparece", "cu-de-que-familia"], true), "hecho-hoy");
+  assert.equal(estado([noAporta, uno, dos]), "pool-corto");
+  assert.equal(estado([noAporta, grande1, grande2]), "listo");
+  assert.equal(estado([noAporta, grande1, grande2], true), "hecho-hoy");
 });
 
 test("el pool se mide en claves: las dos lecturas de un término cuentan una vez", () => {
@@ -74,10 +86,10 @@ test("el pool se mide en claves: las dos lecturas de un término cuentan una vez
 
 test("materias completadas, en orden fijo y sin contar el Repaso", () => {
   assert.deepEqual(
-    materiasCompletadas(new Set(["t4-entra-o-sale-de-caja", ID_REPASO_CONTABILIDAD, "t1-un-dia-o-un-ano", "modelo-iceberg"]), CONTA),
-    ["introduccion-contabilidad", "efectivo-caja-menor-bancos"],
+    materiasCompletadas(new Set(["gp26-cie-c04-h09-breakers", ID_DEL_REPASO, "gp26-fun-h01-bandeja", "modelo-iceberg"]), CONTA),
+    ["gp-fundamentos", "gp-cierre"],
   );
-  assert.deepEqual(actividadesDelPool(new Set([ID_REPASO_CONTABILIDAD, "modelo-iceberg"]), CONTA), []);
+  assert.deepEqual(actividadesDelPool(new Set([ID_DEL_REPASO, "modelo-iceberg"]), CONTA), []);
 });
 
 test("tope por materia: sin tope con una, 5 con dos, 4 con tres o cuatro", () => {

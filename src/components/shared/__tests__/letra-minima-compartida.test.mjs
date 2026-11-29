@@ -37,10 +37,8 @@ const enCarpeta = (dir) =>
 
 const ARCHIVOS = [
   ...enCarpeta("src/components/shared/"),
-  "src/components/mecanicas/libros/piezas.jsx",
   "src/components/mecanicas/corazon/juego.jsx",
-  /* Vive en tema1/ pero la usan B, C, D y E: es el encabezado de Hacer de todos (#542). */
-  "src/components/mecanicas/libros/tema1/encabezado.jsx",
+  /* Aquí estaban libros/piezas.jsx y libros/tema1/encabezado.jsx: salieron con Contabilidad el 28-nov-2026 (0284). */
 ];
 
 /* Los mismos patrones que usa la Célula C, a propósito: dos guardias que
@@ -58,10 +56,6 @@ const PISO = 12;
  * permiten y por qué. El número importa: si aparece una más, salta.
  */
 const CEJILLAS = {
-  "src/components/mecanicas/libros/piezas.jsx": {
-    cuantas: 1,
-    razon: "«EL ASIENTO CORRECTO» y demás rótulos de AsientoEnLineas: etiquetan el asiento que está justo debajo y se entiende sin ellos.",
-  },
 
 };
 

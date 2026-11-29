@@ -25,7 +25,6 @@ import MomentoRacha from "./components/racha/MomentoRacha.jsx";
  */
 const MacroTopicIndex = lazy(() => import("./components/MacroTopicIndex.jsx"));
 const EstrategiaTopicIndex = lazy(() => import("./components/EstrategiaTopicIndex.jsx"));
-const ContabilidadTopicIndex = lazy(() => import("./components/ContabilidadTopicIndex.jsx"));
 const PensamientoSistemicoView = lazy(() => import("./components/PensamientoSistemicoView.jsx"));
 const IcebergView = lazy(() => import("./components/IcebergView.jsx"));
 const PorterView = lazy(() => import("./components/PorterView.jsx"));
@@ -33,18 +32,6 @@ const PerfilView = lazy(() => import("./components/PerfilView.jsx"));
 const TiendaView = lazy(() => import("./components/tienda/TiendaView.jsx"));
 const AmigosView = lazy(() => import("./components/social/AmigosView.jsx"));
 const SalasView = lazy(() => import("./components/entreno/SalasView.jsx"));
-const IntroContabilidadView = lazy(() => import("./components/IntroContabilidadView.jsx"));
-const CuentasDebeHaberView = lazy(() => import("./components/CuentasDebeHaberView.jsx"));
-const ContabilidadTema3View = lazy(() => import("./components/ContabilidadTema3View.jsx"));
-const ContabilidadT4View = lazy(() => import("./components/ContabilidadT4View.jsx"));
-const ContabilidadTema5View = lazy(() => import("./components/ContabilidadTema5View.jsx"));
-const ContabilidadTema6View = lazy(() => import("./components/ContabilidadTema6View.jsx"));
-const ContabilidadT7_1View = lazy(() => import("./components/ContabilidadT7_1View.jsx"));
-const ContabilidadT7_2View = lazy(() => import("./components/ContabilidadT7_2View.jsx"));
-const ContabilidadT7_3View = lazy(() => import("./components/ContabilidadT7_3View.jsx"));
-/* El repaso del capítulo 5 (Célula E): el banco de ejercicios, solo Hacer. */
-const RepasoCapitulo5View = lazy(() => import("./components/RepasoCapitulo5View.jsx"));
-const RepasoView = lazy(() => import("./components/repaso/RepasoView.jsx"));
 const PanelDocente = lazy(() => import("./components/docente/PanelDocente.jsx"));
 const VivoEstudiante = lazy(() => import("./components/vivo/VivoEstudiante.jsx"));
 const VivoProfesor = lazy(() => import("./components/vivo/VivoProfesor.jsx"));
@@ -82,37 +69,19 @@ const RepasoMacroView = lazy(() => import("./macro2026/repaso/RepasoMacroView.js
  * ancho como las de actividad. Queda anotado porque la regla general, leída al
  * pie de la letra, los incluiría.
  */
-/* Las vistas de Contabilidad: llevan la reserva de la banda de la ficha (#349). */
-const VISTAS_CONTABILIDAD = new Set([
-  "contabilidad", "introduccion-contabilidad", "cuentas-debe-haber", "ingresos-gastos-y-caja",
-  "efectivo-caja-menor-bancos", "activos-financieros", "cuentas-por-cobrar",
-  "inventarios-periodico", "inventarios-permanente", "inventarios-descuentos-nic2", "repaso-capitulo-5",
-]);
-
 /* Bruno no sale en el inicio, los índices de materia ni las páginas de cuenta: ahí no hay actividad que orientar. */
-const VISTAS_SIN_BRUNO = new Set(["home", "macroeconomia", "pensamiento-estrategico", "contabilidad", "docente", "que-es", "perfil", "tienda", "vivo", "vivo-profesor", "salas", "macro-2026", "gestion-proyectos", "gp-fundamentos", "gp-inicio", "gp-planificacion", "gp-ejecucion", "gp-monitoreo-control", "gp-cierre", "repaso-diario-gestion-proyectos"]);
+const VISTAS_SIN_BRUNO = new Set(["home", "macroeconomia", "pensamiento-estrategico", "docente", "que-es", "perfil", "tienda", "vivo", "vivo-profesor", "salas", "macro-2026", "gestion-proyectos", "gp-fundamentos", "gp-inicio", "gp-planificacion", "gp-ejecucion", "gp-monitoreo-control", "gp-cierre", "repaso-diario-gestion-proyectos"]);
 const VISTAS_PE = new Set(["pensamiento-sistemico", "modelo-iceberg", "fuerzas-porter"]);
-const materiaDeVista = (v) => (VISTAS_CONTABILIDAD.has(v) || v === "repaso-diario-contabilidad" ? "Contabilidad" : VISTAS_PE.has(v) ? "Pensamiento Estratégico" : "Macroeconomía");
+const materiaDeVista = (v) => (VISTAS_PE.has(v) ? "Pensamiento Estratégico" : "Macroeconomía");
 
 const VISTAS_CON_TITULO = new Set([
-  "macroeconomia", "pensamiento-estrategico", "contabilidad",
+  "macroeconomia", "pensamiento-estrategico",
   "demanda-agregada",
   "politica-economica",
   "politica-fiscal",
   "politica-monetaria",
   "politica-cambiaria",
   "pensamiento-sistemico", "modelo-iceberg", "fuerzas-porter",
-  "introduccion-contabilidad",
-  "cuentas-debe-haber",
-  "ingresos-gastos-y-caja",
-  "efectivo-caja-menor-bancos",
-  "activos-financieros",
-  "cuentas-por-cobrar",
-  "inventarios-periodico",
-  "inventarios-permanente",
-  "inventarios-descuentos-nic2",
-  "repaso-capitulo-5",
-  "repaso-diario-contabilidad",
   "repaso-diario-macro",
   "repaso-diario-gestion-proyectos",
 ]);
@@ -179,29 +148,12 @@ export default function App() {
   const wrap = (node) => (
     <NavigationContext.Provider value={navigation}>
       {/*
-        * La banda de la ficha de FP (#349). En Contabilidad todo destino de un
-        * desplazamiento automático —scrollIntoView, o un focus() que mueve la
-        * pantalla— aterriza 84 px más abajo, fuera de la ficha. Va por CSS y
-        * no destino por destino porque son casi cien. Macro no entra.
-        *
-        * EL ENVOLTORIO YA NO LLEVA `display: contents`, y es a propósito: un
-        * elemento con contents no genera caja, y lo que no tiene caja no se
-        * puede animar. Como la entrada de vista vive en este mismo div, hacía
-        * falta una caja de verdad. Un div en flujo normal alrededor de una
-        * vista que ya trae su propio `min-height: 100vh` no cambia nada del
-        * diseño, y el selector de la reserva es `.fae-reserva-ficha *`, que
-        * funciona igual con caja que sin ella.
-        */}
-      {/*
         * La entrada de CUALQUIER vista, incluidas las que nadie coreografió.
         * `key={view}` es lo que la hace funcionar: sin ella React reutiliza el
         * div al cambiar de pantalla, la animación no se reinicia y solo se
         * vería la primera vez de la sesión.
-        *
-        * La clase va DENTRO del envoltorio de la ficha y no fuera, para no
-        * meter un elemento entre `display: contents` y la vista.
         */}
-      <div className={`fae-vista-entra${VISTAS_CONTABILIDAD.has(view) ? " fae-reserva-ficha" : ""}`} key={view}>
+      <div className="fae-vista-entra" key={view}>
         {node}
       </div>
       <AccountControl conTitulo={VISTAS_CON_TITULO.has(view)} />
@@ -297,113 +249,6 @@ export default function App() {
     );
   }
 
-  if (view === "contabilidad") {
-    return wrap(
-      <Suspense fallback={siteFallback}>
-        <ContabilidadTopicIndex onOpenTopic={abrirTema} />
-      </Suspense>
-    );
-  }
-
-  /*
-   * El primer tema de Contabilidad, con sus dos mitades como los demás.
-   *
-   * Y AHORA TAMBIÉN CON `wrap`, que le faltaba. Era la única de las 23 vistas
-   * que devolvía sin envolver, así que al entrar aquí desaparecían la ficha de
-   * la cuenta, el aviso de FP, el momento de racha, el diálogo de acceso y el
-   * contexto de navegación. Lo peor no era la ficha: este tema tiene siete
-   * juegos que dan FP, y quien los ganaba aquí no veía ninguna confirmación.
-   * Se notó midiendo la ficha para #349 — en T1 no aparecía, y la causa no
-   * era la ficha.
-   */
-  if (view === "introduccion-contabilidad") {
-    return wrap(
-      <Suspense fallback={siteFallback}>
-        <IntroContabilidadView modo={modoTema} nodoInicial={ruta.extra} onBack={() => setView("contabilidad")} />
-      </Suspense>
-    );
-  }
-
-  if (view === "cuentas-debe-haber") {
-    return wrap(
-      <Suspense fallback={siteFallback}>
-        <CuentasDebeHaberView modo={modoTema} nodoInicial={ruta.extra} onBack={() => setView("contabilidad")} />
-      </Suspense>
-    );
-  }
-
-  /* El Tema 3 de Contabilidad: por ahora, su primera pieza de Aprender. */
-  if (view === "ingresos-gastos-y-caja") {
-    return wrap(
-      <Suspense fallback={siteFallback}>
-        <ContabilidadTema3View modo={modoTema} nodoInicial={ruta.extra} onBack={() => setView("contabilidad")} />
-      </Suspense>
-    );
-  }
-
-  /* T4 de Contabilidad (Célula D): sus piezas de Aprender, A0 y A1. */
-  if (view === "efectivo-caja-menor-bancos") {
-    return wrap(
-      <Suspense fallback={siteFallback}>
-        <ContabilidadT4View modo={modoTema} nodoInicial={ruta.extra} onBack={() => setView("contabilidad")} />
-      </Suspense>
-    );
-  }
-
-  /* El Tema 5 de Contabilidad (Célula B): por ahora, su pieza 1 de Aprender. Catálogo: decide Erwin. */
-  if (view === "activos-financieros") {
-    return wrap(
-      <Suspense fallback={siteFallback}>
-        <ContabilidadTema5View modo={modoTema} nodoInicial={ruta.extra} onBack={() => setView("contabilidad")} />
-      </Suspense>
-    );
-  }
-
-  /* El Tema 6 de Contabilidad (Célula B): su pieza 1 de Aprender y su act. 1 de Hacer. Catálogo: decide Erwin. */
-  if (view === "cuentas-por-cobrar") {
-    return wrap(
-      <Suspense fallback={siteFallback}>
-        <ContabilidadTema6View modo={modoTema} nodoInicial={ruta.extra} onBack={() => setView("contabilidad")} />
-      </Suspense>
-    );
-  }
-
-  /* T7-1 de Contabilidad (Célula C): por ahora, su pieza 1 de Aprender. */
-  if (view === "inventarios-periodico") {
-    return wrap(
-      <Suspense fallback={siteFallback}>
-        <ContabilidadT7_1View modo={modoTema} nodoInicial={ruta.extra} onBack={() => setView("contabilidad")} />
-      </Suspense>
-    );
-  }
-
-  /* T7-2 de Contabilidad (Célula C): sus piezas de Aprender y sus actividades de Hacer. */
-  if (view === "inventarios-permanente") {
-    return wrap(
-      <Suspense fallback={siteFallback}>
-        <ContabilidadT7_2View modo={modoTema} nodoInicial={ruta.extra} onBack={() => setView("contabilidad")} />
-      </Suspense>
-    );
-  }
-
-  /* T7-3 de Contabilidad (Célula C): sus piezas de Aprender y sus actividades de Hacer. */
-  if (view === "inventarios-descuentos-nic2") {
-    return wrap(
-      <Suspense fallback={siteFallback}>
-        <ContabilidadT7_3View modo={modoTema} nodoInicial={ruta.extra} onBack={() => setView("contabilidad")} />
-      </Suspense>
-    );
-  }
-
-  /* El repaso del capítulo 5 (Célula E): solo Hacer, así que no lleva modo. */
-  if (view === "repaso-capitulo-5") {
-    return wrap(
-      <Suspense fallback={siteFallback}>
-        <RepasoCapitulo5View nodoInicial={ruta.extra} onBack={() => setView("contabilidad")} />
-      </Suspense>
-    );
-  }
-
   if (view === "pensamiento-sistemico") {
     return wrap(
       <Suspense fallback={siteFallback}>
@@ -416,15 +261,6 @@ export default function App() {
     return wrap(
       <Suspense fallback={siteFallback}>
         <IcebergView modo={modoTema} nodoInicial={ruta.extra} onBack={() => setView("pensamiento-estrategico")} />
-      </Suspense>
-    );
-  }
-
-  /* El Repaso Diario de Contabilidad: el mismo motor, su propio pool (repasos.js). */
-  if (view === "repaso-diario-contabilidad") {
-    return wrap(
-      <Suspense fallback={siteFallback}>
-        <RepasoView idRepaso="repaso-diario-contabilidad" onBack={() => setView("contabilidad")} />
       </Suspense>
     );
   }

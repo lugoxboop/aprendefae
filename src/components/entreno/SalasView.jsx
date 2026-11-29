@@ -10,6 +10,7 @@ import { ESTILO_AMIGOS, Escenario, Carita, Boton, perfilDeTarjeta } from "../soc
 import { crearSala, unirse, entrar, rechazar, limpiarCodigo, mensajeSala, amigosParaInvitar, useMisSalas, leerEstado } from "../../entreno/datos.js";
 import { CSS_SALAS } from "./estilo-salas.js";
 import { ElegirActividad, ElegirAmigos, paqueteDeActividad, separarElegidos, Seccion, Pasos, NOMBRE_MATERIA } from "./piezas-sala.jsx";
+import { MATERIAS_EN_VIVO } from "../../vivo/banco.js";
 import Sala, { Arena } from "./Sala.jsx";
 
 /*
@@ -212,7 +213,7 @@ function Inicio({ yo, aviso, setAviso, onCrear, onAbrir }) {
 /* ═══════════ CREAR UNA SALA (O UN DUELO) ═══════════ */
 
 function Crear({ yo, duelo = null, onCreada, onCancelar }) {
-  const [valor, setValor] = useState({ materia: "contabilidad", tema: null, cantidad: duelo ? 5 : 8, duracion: 30 });
+  const [valor, setValor] = useState({ materia: MATERIAS_EN_VIVO[0], tema: null, cantidad: duelo ? 5 : 8, duracion: 30 });
   const [amigos, setAmigos] = useState([]);
   const [cargando, setCargando] = useState(true);
   const [elegidos, setElegidos] = useState(() => new Set(duelo ? [duelo] : []));

@@ -23,10 +23,6 @@ import {
 import { MEMORAMAS, CLASIFICACIONES } from "../../data/retiradas/macro-2025/cimientos.js";
 import * as PM from "../../data/retiradas/macro-2025/politicaMonetaria.js";
 import * as PMI from "../../data/retiradas/macro-2025/pmInstrumentos.js";
-import * as CU from "../../contabilidad/bancos.js";
-import * as CUA from "../../data/contabilidadActividades.js";
-import { transaccionesDe, renglonesDe } from "../../components/mecanicas/libros/LaMayorizacion.jsx";
-import { mayorConSaldos } from "../../data/contabilidad.js";
 import {
   CAMBIOS_ACERCA, CASO_GABINETE, CASO_CONSEJO, RONDAS_AUGE, RONDAS_AJUSTE,
   EXPLICA_PACIENTE, EXPLICA_CONTRIBUYENTE, SALA_ESPERA, COMITE_PRESUPUESTO,
@@ -152,29 +148,6 @@ const IDS = {
   "la-tasa-que-muerde": PMI.itemsDe("la-tasa-que-muerde"),
   "repo-o-definitiva": PMI.itemsDe("repo-o-definitiva"),
   "el-freno-del-encaje": PMI.itemsDe("el-freno-del-encaje"),
-
-  /*
-   * Contabilidad · Las cuentas, el debe y el haber (0042). Las cinco que ya
-   * tienen mecánica; las otras siete y el desafío van marcadas `pendiente` en
-   * subjects.js y entran aquí con su mecánica.
-   */
-  "cu-izquierda-o-derecha": CU.BANCO_IZQUIERDA_O_DERECHA.items.map((x) => x.id),
-  "cu-de-que-familia": CU.BANCO_DE_QUE_FAMILIA.items.map((x) => x.id),
-  "cu-cuadro-dinamicas": CU.BANCO_CUADRO_DINAMICAS.items.map((x) => x.id),
-  "cu-debita-o-acredita": CU.BANCO_DEBITA_O_ACREDITA.items.map((x) => x.id),
-  "cu-corriente-de-cuentas": CU.BANCO_CORRIENTE_DE_CUENTAS.items.map((x) => x.id),
-  "cu-saldo-de-la-cuenta": CUA.SALDO_DE_LA_CUENTA.items.flatMap((x) => [`${x.id}:saldo`, `${x.id}:lado`]),
-  "cu-simple-o-compuesto": CUA.SIMPLE_O_COMPUESTO.items.flatMap((x) => [`${x.id}:clase`, `${x.id}:cuentas`]),
-  "cu-arma-el-asiento": CUA.ARMA_EL_ASIENTO.items.map((x) => x.id),
-  "cu-asiento-compuesto": CUA.ASIENTO_COMPUESTO.items.map((x) => x.id),
-  "cu-cuadra-o-no": CUA.CUADRA_O_NO.asientos.flatMap((x) => [`${x.id}:juicio`, `${x.id}:cifra`]),
-  "cu-mayorizacion": CUA.MAYORIZACION.sets.flatMap((s) => {
-    const ts = transaccionesDe(s);
-    return [
-      ...renglonesDe(ts).flatMap((r) => [`${r.transaccion}:${r.cuenta}:cuenta`, `${r.transaccion}:${r.cuenta}:lado`]),
-      ...mayorConSaldos(ts).flatMap((c) => [`saldo:${c.cuenta}:cifra`, `saldo:${c.cuenta}:lado`]),
-    ];
-  }),
 };
 
 test("todo id derivado de los bancos se puede nombrar", () => {
@@ -352,18 +325,12 @@ test("el recorte no parte palabras y marca que cortó", () => {
  * Lo que la prueba sigue cazando es una regla para un id que NUNCA existió —un
  * nombre mal escrito, un copiar y pegar— porque ese no está en esta lista.
  */
-const RETIRADAS_DE_CONTABILIDAD = [
-  "cu-simple-o-compuesto",
-  "cu-cuadra-o-no",
-  "cu-corriente-de-cuentas",
-  "cu-mayorizacion",
-  "cu-error-escondido",
-  /* Los cuatro Hacer de T7 que retiró la 0115. */
-  "t7-2-debe-o-haber",
-  "t7-2-periodico-o-permanente",
-  "t7-3-comercial-o-condicionado",
-  "t7-3-que-entra-al-costo",
-];
+/*
+ * LAS DE CONTABILIDAD, en cambio, salieron con la materia el 28-nov-2026
+ * (0284): el panel ya no ofrece Contabilidad, así que nadie puede pedirles una
+ * etiqueta (ver etiquetasItem.js). Sus respuestas siguen en fp_detalle.
+ */
+const PREFIJOS_DE_CONTABILIDAD = /^(cu-|t1-|t3-|t4-|t5-|t7-|b5-|r5-|repaso-diario-contabilidad$)/;
 
 /*
  * LAS DE MACROECONOMÍA, retiradas enteras el 22-nov-2026 (0258), por la misma
@@ -406,16 +373,13 @@ test("ninguna regla sobra, salvo las de las actividades retiradas", () => {
    */
   const sobran = Object.keys(REGLAS)
     .filter((id) => nombreDeActividad(id) === null)
-    .filter((id) => !RETIRADAS_DE_CONTABILIDAD.includes(id))
     .filter((id) => !RETIRADAS_DE_MACRO.includes(id));
   assert.deepEqual(sobran, [], `reglas de actividades que ya no existen: ${sobran.join(", ")}`);
 });
 
-test("★ las nueve retiradas conservan su regla, para las respuestas que ya existen", () => {
-  for (const id of RETIRADAS_DE_CONTABILIDAD) {
-    assert.ok(REGLAS[id], `${id} perdió su regla y el panel enseñaría el id crudo`);
-    assert.equal(nombreDeActividad(id), null, `${id} sigue en el camino: esta lista sobra`);
-  }
+test("★ Contabilidad salió entera: no le queda ni una regla", () => {
+  const quedan = Object.keys(REGLAS).filter((id) => PREFIJOS_DE_CONTABILIDAD.test(id));
+  assert.deepEqual(quedan, []);
 });
 
 test("★★★ las de Macroeconomía, retiradas, conservan su regla: el panel sigue leyendo sus partidas viejas", () => {

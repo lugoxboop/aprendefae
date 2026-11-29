@@ -11,8 +11,8 @@ import { MAX_JUGADORES } from "../../entreno/datos.js";
  * elegir a quién invitar.
  */
 
-export const NOMBRE_MATERIA = { macroeconomia: "Macroeconomía", contabilidad: "Contabilidad" };
-const ICONO_MATERIA = { macroeconomia: "📈", contabilidad: "📒" };
+export const NOMBRE_MATERIA = { macroeconomia: "Macroeconomía", "gestion-proyectos": "Gestión de Proyectos" };
+const ICONO_MATERIA = { macroeconomia: "📈", "gestion-proyectos": "🗂️" };
 
 export function Seccion({ titulo, children, extra = null }) {
   return (
@@ -27,7 +27,7 @@ export function Seccion({ titulo, children, extra = null }) {
 }
 
 /** La actividad que se va a jugar. `valor` = { materia, tema, cantidad, duracion }. */
-export function ElegirActividad({ valor, onCambio, materiaInicial = "contabilidad" }) {
+export function ElegirActividad({ valor, onCambio, materiaInicial = MATERIAS_EN_VIVO[0] }) {
   const materia = valor.materia ?? materiaInicial;
   const temas = useMemo(() => temasEnVivo(materia), [materia]);
   useEffect(() => {
@@ -139,7 +139,7 @@ export function separarElegidos(elegidos) {
 /** Una tarjeta de «cómo funciona» de tres pasos, para la portada de las salas. */
 export function Pasos() {
   const pasos = [
-    ["1", "Arma tu sala", "Elige un tema de Macro o Contabilidad y cuántas preguntas."],
+    ["1", "Arma tu sala", "Elige un tema de Gestión de Proyectos y cuántas preguntas."],
     ["2", "Llama a tu equipo", "Invita a tus amigos o pásales el código. Entran con su mascota."],
     ["3", "¡A jugar!", "Todos responden a la vez contra el reloj. Gana quien más sabe."],
   ];

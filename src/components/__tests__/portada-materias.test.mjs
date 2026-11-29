@@ -71,9 +71,12 @@ test("★★★ la portada sí ofrece las dos materias en curso", async () => {
   const p = await portada();
   try {
     const etiquetas = [...p.caja.querySelectorAll("[aria-label]")].map((e) => e.getAttribute("aria-label"));
-    for (const esperada of [/macro/i, /contabilidad/i]) {
+    for (const esperada of [/macro/i, /gesti[oó]n de proyectos/i]) {
       assert.ok(etiquetas.some((e) => esperada.test(e)), `la portada ofrece ${esperada}`);
     }
+    /* Contabilidad salió de la plataforma el 28-nov-2026 (0284): ni tarjeta ni texto. */
+    assert.ok(!etiquetas.some((e) => /contabilidad/i.test(e)), "la portada no ofrece Contabilidad");
+    assert.ok(!/contabilidad/i.test(p.caja.textContent), "ni la nombra");
   } finally { p.desmontar(); }
 });
 

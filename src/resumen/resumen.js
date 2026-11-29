@@ -43,6 +43,13 @@ function temasCompletos(materiaId, hechas) {
   return { hechos, total };
 }
 
+/*
+ * Las materias que salieron de la plataforma pero cuyo FP sigue en el
+ * historial del estudiante: su resumen de semestre las nombra igual, porque
+ * ese FP lo ganó él. Contabilidad salió el 28-nov-2026 (0284).
+ */
+const NOMBRE_DE_MATERIA_RETIRADA = { contabilidad: "Contabilidad" };
+
 export async function cargarResumen() {
   if (!supabase) return { hay: false, error: "sin-configuracion" };
 
@@ -78,7 +85,7 @@ export async function cargarResumen() {
     const { hechos, total } = temasCompletos(f.subject_id, porMateriaSet[f.subject_id] ?? new Set());
     return {
       id: f.subject_id,
-      nombre: SUBJECTS[f.subject_id]?.name ?? f.subject_id,
+      nombre: SUBJECTS[f.subject_id]?.name ?? NOMBRE_DE_MATERIA_RETIRADA[f.subject_id] ?? f.subject_id,
       fp: Number(f.fp ?? 0),
       actividades: Number(f.actividades ?? 0),
       temasHechos: hechos,

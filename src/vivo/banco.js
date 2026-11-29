@@ -1,5 +1,6 @@
 import { REPASOS } from "../repaso/repasos.js";
-import { ID_REPASO_CONTABILIDAD } from "../repaso/repaso.js";
+/* Importarlo registra el pool de GP en REPASOS (ver gestion-proyectos/repaso/alta.js). */
+import { ID_REPASO_GP } from "../gestion-proyectos/repaso/pool.js";
 import { SUBJECTS } from "../data/subjects.js";
 
 /*
@@ -16,8 +17,15 @@ import { SUBJECTS } from "../data/subjects.js";
  * ═══════════════════════════════════════════════════════════════════════════
  */
 
-/* Macroeconomía salió el 22-nov-2026 con su Repaso: su banco de preguntas era ese pool. Vuelve cuando el Macro nuevo tenga el suyo. */
-const REPASO_DE_MATERIA = { contabilidad: ID_REPASO_CONTABILIDAD };
+/*
+ * Macroeconomía salió el 22-nov-2026 con su Repaso: su banco de preguntas era
+ * ese pool, y el Macro nuevo sortea cifras en plantillas, no trae ítems de un
+ * toque. Contabilidad, que era la única que quedaba, salió el 28-nov-2026 con
+ * toda la materia (0284). Desde entonces la clase en vivo y las salas de
+ * entrenamiento preguntan de Gestión de Proyectos: su pool tiene la misma
+ * forma (enunciado, opciones, correcta) y 1.245 ítems en sus seis temas.
+ */
+const REPASO_DE_MATERIA = { "gestion-proyectos": ID_REPASO_GP };
 
 export const MATERIAS_EN_VIVO = Object.keys(REPASO_DE_MATERIA);
 
