@@ -9,6 +9,7 @@
 - Antes de abrir nada: primero `orquestador/INDICE.md`, luego el buscador del canon (regla k).
 
 ## En qué estoy ahora
+- 2026-11-28 20:50 — Retiro de Contabilidad (pedido de Mateo, «elimínala»): fuera de portada, rutas, Repaso, panel docente y medallas por materia; 0284 marca sus 64 actividades como retiradas (retiro blando, sin borrar puntos ni historial; la medalla ganada se conserva). Salas y Clase en vivo pasan a preguntar de Gestión de Proyectos. Respaldo y lista en orquestador/conocimiento/contabilidad-retiro/respaldo-retiro.md (commit 72fe3f6). PR abierto, espera visto bueno de Mateo.
 - 2026-11-28 — Gestión de Proyectos como Macro (pedido de Mateo): índice de temas con TopicIndexView (6 tarjetas con tono y dibujo), cada tema con Aprender (piezas reales + «Próximamente» por proceso) y Hacer (camino por capítulo de la guía, vuelve al mismo capítulo). La página única de antes queda en #/gestion-proyectos/pagina. PR #798, visto bueno de Mateo («push») el 28-nov 23:00.
 - 2026-11-27 12:18 — Gestión de Proyectos (PMBOK V6), pedido de Mateo: esqueleto de la materia (fundamentos caps. 1-2 + 5 grupos de procesos, 49 procesos con sus documentos) y espacios vacíos para las piezas de Jane y Gen, en src/gestion-proyectos/. Oculta: solo #/gestion-proyectos, fuera de subjects.js y de la portada (una prueba lo vigila). Plan y contrato común en orquestador/conocimiento/gestion-proyectos/plan.md. Guía V6 recibida y cotejada (nombres y salidas exactos, PR #787). Falta solo el syllabus (Mateo aún no lo tiene).
 - 2026-11-25 12:53 — Racha con la mascota (pedido de Mateo): el momento de racha ya no es el teseracto del piloto; sale la mascota del estudiante feliz delante de una llama redonda viva, el número sube de ayer a hoy y la semana va en llamitas. La llama pequeña (ficha de cuenta y Repaso) también pasa a redonda. Conteo y disparo intactos. Video 320/375 + verificador: PASA. PR abierto, espera visto bueno de Mateo.
@@ -25,6 +26,7 @@
 - Gestión de Proyectos: con el syllabus, ajustar nombre exacto, módulos y subtemas en estructura.js.
 
 ## Lo que aprendí que no hay que repetir
+- 2026-11-28 — Retirar una materia: además de subjects.js, mirar quién la usa de «ejemplo» (salas y clase en vivo dependían SOLO del banco de Contabilidad; muchas pruebas compartidas la usaban de muestra). La medida es un grafo de alcance desde src/main.jsx (esbuild metafile), no un grep.
 - 2026-11-27 — Una materia nueva NO va a subjects.js hasta publicarse: medallas.js, el panel docente y el banner de Repaso recorren todas las materias de SUBJECTS, así que solo estar ahí ya la hace visible.
 - 2026-11-25 — Banco de video de un componente: página Vite en scripts/<tema>/capturas/ que monta el componente real; grabar con Playwright, recortar el calentamiento con ffmpeg y sacar hojas de contacto a 8 fps para el verificador. Una transición CSS puesta desde el primer cuadro anima la medida inicial (el bloque «bajaba» al abrir): ponerla solo cuando hace falta.
 - Los amigos de demostración NO son cuentas (tabla aparte): así no salen en ranking, ligas, panel docente ni búsqueda. Sembrar cuentas falsas en auth.users ensuciaría todo eso.

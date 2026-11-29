@@ -135,8 +135,55 @@ function materiaCompleta(hechasPorMateria) {
   });
 }
 
+/*
+ * LAS MATERIAS QUE SALIERON ENTERAS DE LA PLATAFORMA. Contabilidad, el
+ * 28-nov-2026 (orden de Mateo, 0284). Ya no está en SUBJECTS, así que
+ * materiaCompleta no la ve; pero quien completó sus 63 juegos ganó su medalla
+ * y la conserva. Solo se enseña a quien la ganó: a los demás no se les ofrece
+ * una medalla de una materia que ya no pueden jugar.
+ */
+const MATERIAS_RETIRADAS = [
+  {
+    id: "contabilidad",
+    name: "Contabilidad",
+    juegos: [
+    "t1-desde-donde-preguntan", "t1-que-entro-y-que-salio", "t1-quien-pregunta-esto", "t1-donde-se-rompio",
+    "t1-que-le-pasa-a-cada-uno", "t1-un-dia-o-un-ano", "t1-la-ecuacion-en-movimiento", "t1-en-cual-estado-aparece",
+    "t1-la-articulacion", "cu-izquierda-o-derecha", "cu-de-que-familia", "cu-cuadro-dinamicas", "cu-debita-o-acredita",
+    "cu-saldo-de-la-cuenta", "cu-arma-el-asiento", "cu-asiento-compuesto", "ciclo-completo", "t3-ingreso-o-cobro",
+    "t3-gasto-o-pago", "t3-cuando-se-causa", "t3-ajuste-acumulado", "t3-ajuste-diferido", "t3-mismo-hecho",
+    "t3-que-le-toca", "t3-del-resultado-a-la-caja", "t3-cierre-completo", "t4-entra-o-sale-de-caja",
+    "t4-se-mueve-la-caja-menor", "t4-el-arqueo-de-rosa", "t4-concilia-la-cuenta", "t4-se-asienta-o-no", "b5-t5-a1",
+    "t5-temporal-o-largo-plazo", "t5-revision-que-falta", "t5-el-interes-del-periodo", "t5-gano-o-perdio",
+    "t5-a-que-cuenta-va", "b5-t5-a2", "b5-t6-a1", "b5-t6-a4", "b5-t6-a2", "b5-t6-a6", "b5-t6-a3",
+    "t7-1-que-cuenta-se-mueve", "t7-1-arma-la-factura", "t7-1-cuanto-vale-lo-que-sobro", "t7-1-cierra-el-mes",
+    "t7-1-costo-o-gasto", "t7-1-devolucion-dos-libros", "t7-1-que-control-falta", "t7-2-dos-asientos",
+    "t7-2-llena-el-kardex", "t7-2-flete-y-devolucion", "t7-3-descuento-en-factura", "t7-3-cadena-de-descuentos",
+    "t7-3-pago-a-tiempo", "t7-3-ajuste-por-conteo", "t7-3-costo-o-vnr", "r5-1", "r5-2", "r5-3", "r5-4", "r5-5",
+    ],
+  },
+];
+
+function materiaRetiradaCompleta(hechasPorMateria) {
+  return MATERIAS_RETIRADAS.flatMap((materia) => {
+    const hechas = hechasPorMateria[materia.id] ?? new Set();
+    if (!materia.juegos.every((id) => hechas.has(id))) return [];
+    return [{
+      codigo: `materia-completa-${materia.id}`,
+      familia: "materia",
+      titulo: `${materia.name} al día`,
+      descripcion: `Completaste los ${materia.juegos.length} juegos que daban FP de ${materia.name}.`,
+      rareza: "media",
+      subject_id: materia.id,
+      obtenida: true,
+      progreso: materia.juegos.length,
+      meta: materia.juegos.length,
+    }];
+  });
+}
+
 /* Se exporta para la prueba: lo que hay que poder comprobar es la regla, no la consulta. */
-export { materiaCompleta, AGREGADAS_DESPUES, GANADAS_ANTES_DEL_RETIRO };
+export { materiaCompleta, materiaRetiradaCompleta, MATERIAS_RETIRADAS, AGREGADAS_DESPUES, GANADAS_ANTES_DEL_RETIRO };
 
 /** Todas las medallas del estudiante, ganadas y por ganar. */
 export async function cargarMedallas() {
@@ -156,7 +203,7 @@ export async function cargarMedallas() {
     (porMateria[f.subject_id] ??= new Set()).add(f.activity_id);
   }
 
-  const todas = [...(base ?? []), ...materiaCompleta(porMateria)];
+  const todas = [...(base ?? []), ...materiaCompleta(porMateria), ...materiaRetiradaCompleta(porMateria)];
 
   /* Primero las ganadas, y dentro de cada grupo por rareza descendente. */
   todas.sort((a, b) => {

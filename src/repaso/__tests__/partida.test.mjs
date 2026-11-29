@@ -25,7 +25,7 @@ const { createRoot } = await import("react-dom/client");
 const act = React.act ?? (await import("react-dom/test-utils")).act;
 
 const { default: PartidaRepaso } = await import("../../components/repaso/PartidaRepaso.jsx");
-const { POOL_CONTABILIDAD: POOL } = await import("../contabilidad/index.js");
+const { POOL_GP: POOL, ID_REPASO_GP } = await import("../../gestion-proyectos/repaso/pool.js");
 const { MENSAJES, ID_REPASO_CONTABILIDAD } = await import("../repaso.js");
 const { SUBJECTS, ACTIVIDADES_TRANSVERSALES, ubicacionDeActividad } = await import("../../data/subjects.js");
 const { VISTAS, vistaDeTema } = await import("../../ruta.js");
@@ -46,16 +46,23 @@ const botones = (caja) => [...caja.querySelectorAll("button")];
 
 /* ─────────────────────────── Dónde vive la entrada ─────────────────────────── */
 
-test("el Repaso no está en ningún camino ni bloque: su entrada es del índice de Contabilidad", () => {
+test("el Repaso no está en ningún camino ni bloque: su entrada es del índice de Gestión de Proyectos", () => {
   for (const materia of Object.values(SUBJECTS))
     for (const tema of materia.topics)
-      assert.ok(!(tema.actividades ?? []).some((a) => a.id === ID_REPASO_CONTABILIDAD), `${tema.id} lo tiene en su camino`);
-  const repaso = ACTIVIDADES_TRANSVERSALES.find((a) => a.id === ID_REPASO_CONTABILIDAD);
-  assert.equal(repaso.indice, "contabilidad");
-  assert.deepEqual(ubicacionDeActividad(ID_REPASO_CONTABILIDAD), { materiaId: "contabilidad", temaId: ID_REPASO_CONTABILIDAD });
-  assert.ok(VISTAS.has(ID_REPASO_CONTABILIDAD));
-  assert.equal(vistaDeTema(ID_REPASO_CONTABILIDAD), ID_REPASO_CONTABILIDAD);
+      assert.ok(!(tema.actividades ?? []).some((a) => a.id === ID_REPASO_GP), `${tema.id} lo tiene en su camino`);
+  const repaso = ACTIVIDADES_TRANSVERSALES.find((a) => a.id === ID_REPASO_GP);
+  assert.equal(repaso.indice, "gestion-proyectos");
+  assert.deepEqual(ubicacionDeActividad(ID_REPASO_GP), { materiaId: "gestion-proyectos", temaId: ID_REPASO_GP });
+  assert.ok(VISTAS.has(ID_REPASO_GP));
   assert.deepEqual(repaso.clasificacion, { tipo: "hacer", modalidad: "evaluativa", dificultad: "medio", fpBase: 60, renovableDiario: true });
+});
+
+test("el Repaso de Contabilidad está retirado: sin entrada, sin vista, y un enlace viejo no abre nada", () => {
+  /* Salió con la materia el 28-nov-2026 (0284); su fila sigue en el servidor. */
+  assert.equal(ACTIVIDADES_TRANSVERSALES.find((a) => a.id === ID_REPASO_CONTABILIDAD), undefined);
+  assert.equal(ubicacionDeActividad(ID_REPASO_CONTABILIDAD), null);
+  assert.ok(!VISTAS.has(ID_REPASO_CONTABILIDAD));
+  assert.equal(vistaDeTema(ID_REPASO_CONTABILIDAD), null);
 });
 
 test("el Repaso de Macro está retirado: sin entrada, sin vista, y un enlace viejo no abre nada", () => {
@@ -71,7 +78,8 @@ test("el Repaso de Macro está retirado: sin entrada, sin vista, y un enlace vie
 /*
  * Diez ítems de diez actividades distintas, en un orden fijo: el primero de
  * cada una. Hasta el 22-nov-2026 eran del pool de Macro, retirado con la
- * materia (0258); la partida es la misma para los dos.
+ * materia (0258), y luego del de Contabilidad (0284); ahora del de Gestión de
+ * Proyectos. La partida es la misma para todos.
  */
 const ACTIVIDADES = [...new Set(POOL.map((x) => x.actividad))].slice(0, 10);
 const CLAVES = ACTIVIDADES.map((a) => POOL.find((x) => x.actividad === a).clave);

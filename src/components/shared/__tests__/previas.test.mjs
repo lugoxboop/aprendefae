@@ -13,7 +13,7 @@
  * de Macroeconomía y salieron con la materia (0258), y con ellas las pruebas
  * que las recorrían (texto, coral, parejas, el medidor del tablero). El panel
  * es el mismo para todas las materias, así que sus pruebas siguen aquí con un
- * camino de Contabilidad.
+ * camino de Macro 2026 (era de Contabilidad, que salió el 28-nov-2026, 0284).
  * ═══════════════════════════════════════════════════════════════════════════
  */
 import { test } from "node:test";
@@ -50,8 +50,8 @@ const { default: PreviaActividad, PREVIAS } = await import("../previas/PreviaAct
 const { nodosDe } = await import("../../../hacer/completadas.js");
 const { SUBJECTS, HACER, actividadesDeTipo } = await import("../../../data/subjects.js");
 
-const TEMAS = ["cuentas-debe-haber"];
-const temaDe = (id) => SUBJECTS.contabilidad.topics.find((t) => t.id === id);
+const TEMAS = ["politica-fiscal"];
+const temaDe = (id) => SUBJECTS.macroeconomia.topics.find((t) => t.id === id);
 const nodosDelTema = (id) => nodosDe(actividadesDeTipo(temaDe(id), HACER), new Set());
 const temaDeActividad = (actividadId) => TEMAS.find((t) => actividadesDeTipo(temaDe(t), HACER).some((a) => a.id === actividadId));
 
@@ -82,7 +82,7 @@ test("toda previsualización registrada es de una actividad de Hacer que existe;
     if (p.tipo === "estatica") assert.ok(p.razon?.length > 60, `${id}: la razón va escrita`);
   }
   const respaldo = React.createElement("i", { "data-respaldo": true });
-  const m = montar(React.createElement(PreviaActividad, { actividadId: "cu-arma-el-asiento", respaldo }));
+  const m = montar(React.createElement(PreviaActividad, { actividadId: "pf26-h1-moneda", respaldo }));
   assert.ok(m.cont.querySelector("[data-respaldo]"), "una actividad sin previsualización enseña su respaldo");
   m.desmontar();
 });
@@ -92,7 +92,7 @@ test("toda previsualización registrada es de una actividad de Hacer que existe;
 test("tocar un nodo abre su panel con el icono quieto; la animación llega después; «Empezar» abre la actividad", async () => {
   reducirMovimiento = false;
   const abiertas = [];
-  const m = abrirPanel("cu-arma-el-asiento", (id) => abiertas.push(id));
+  const m = abrirPanel("pf26-h1-moneda", (id) => abiertas.push(id));
   /*
    * Desde el 30-oct el panel se cuelga del body, no del camino: la máscara
    * con la que el camino se revela recortaba el pintado de su velo y el fondo
@@ -104,7 +104,7 @@ test("tocar un nodo abre su panel con el icono quieto; la animación llega despu
 
   assert.ok(panel(), "el toque abre el panel");
   assert.equal(m.cont.querySelector('[role="dialog"]'), null, "el panel no puede colgar del camino: la máscara le recorta el velo");
-  assert.equal(panel().querySelector("h3").textContent, "Arma el Asiento");
+  assert.equal(panel().querySelector("h3").textContent, "Echa la moneda");
   assert.deepEqual(abiertas, [], "el toque ya no entra directo");
   assert.ok(panel().querySelector("[data-estatico]"), "el panel sale con el icono quieto");
   assert.equal(document.querySelectorAll("[data-previa]").length, 0, "y sin animación todavía");
@@ -117,7 +117,7 @@ test("tocar un nodo abre su panel con el icono quieto; la animación llega despu
   assert.equal(document.querySelectorAll("[data-previa]").length, 0, "y no se monta nada");
 
   tocar([...panel().querySelectorAll("button")].find((b) => b.textContent === "Empezar"));
-  assert.deepEqual(abiertas, ["cu-arma-el-asiento"]);
+  assert.deepEqual(abiertas, ["pf26-h1-moneda"]);
   assert.equal(document.querySelector('[role="dialog"]'), null);
   assert.equal(document.querySelectorAll("[data-previa]").length, 0, "al empezar, el bucle se acaba");
   m.desmontar();
@@ -125,7 +125,7 @@ test("tocar un nodo abre su panel con el icono quieto; la animación llega despu
 
 test("Escape y «Cerrar» cierran el panel y desmontan la animación", async () => {
   reducirMovimiento = false;
-  const m = abrirPanel("cu-cuadro-dinamicas");
+  const m = abrirPanel("pf26-h2-cajero");
   await esperar();
   await esperar();
   assert.ok(document.querySelector('[role="dialog"]'));
@@ -133,7 +133,7 @@ test("Escape y «Cerrar» cierran el panel y desmontan la animación", async () 
   assert.equal(document.querySelector('[role="dialog"]'), null);
   assert.equal(document.querySelectorAll("[data-previa]").length, 0);
 
-  tocar(m.cont.querySelector('g[data-nodo="cu-saldo-de-la-cuenta"]'));
+  tocar(m.cont.querySelector('g[data-nodo="pf26-h3-factura"]'));
   tocar([...document.querySelectorAll('[role="dialog"] button')].find((b) => b.textContent === "Cerrar"));
   assert.equal(document.querySelector('[role="dialog"]'), null);
   m.desmontar();
@@ -144,7 +144,7 @@ test("en el teléfono, deslizar la hoja hacia abajo la cierra; un roce corto sig
   estrecho = true;
   try {
     const abiertas = [];
-    const m = abrirPanel("cu-saldo-de-la-cuenta", (id) => abiertas.push(id));
+    const m = abrirPanel("pf26-h3-factura", (id) => abiertas.push(id));
     const hoja = () => document.querySelector('[role="dialog"]');
 
     puntero(hoja(), "pointerdown", 500);
@@ -165,7 +165,7 @@ test("en el teléfono, deslizar la hoja hacia abajo la cierra; un roce corto sig
     estrecho = false;
   }
 
-  const m = abrirPanel("cu-saldo-de-la-cuenta");
+  const m = abrirPanel("pf26-h3-factura");
   const hoja = document.querySelector('[role="dialog"]');
   puntero(hoja, "pointerdown", 500);
   puntero(hoja, "pointermove", 640);
@@ -179,7 +179,7 @@ test("en el teléfono, deslizar la hoja hacia abajo la cierra; un roce corto sig
 test("con «reducir movimiento», icono quieto y ninguna animación montada", async () => {
   reducirMovimiento = true;
   try {
-    const m = abrirPanel("cu-debita-o-acredita");
+    const m = abrirPanel("pf26-h4-expande");
     await esperar();
     await esperar();
     assert.ok(document.querySelector('[role="dialog"] [data-estatico]'));

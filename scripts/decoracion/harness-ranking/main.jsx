@@ -3,11 +3,11 @@
  * scripts/decoracion/medir-tablas-hanayama.mjs con sus CASOS en el hash:
  *
  *   #r:<estado>:<materia>   RankingFP     estado: sin-sesion · n0 · n1 · n3 · n10 · n10-fuera
- *                                        materia: conta · macro · est · general (el del perfil)
+ *                                        materia: macro · est · general (el del perfil)
  *   #l:<estado>:est         LigaBoard     estado: sin-sesion · vacia · sin-niveles · normal ·
  *                                        ascenso · ascenso2 · reparto · elite
  *   #p:<n10|n3>:est         el índice de Estratégico: la liga y el ranking juntos
- *   #v:<n10|n3>:<materia>   la pantalla real del índice de la materia (conta · macro · est), con
+ *   #v:<n10|n3>:<materia>   la pantalla real del índice de la materia (macro · est), con
  *                           su fondo. Necesita el sustituto de src/lib/supabase.js que pone
  *                           scripts/decoracion/medir-decoracion.mjs: lee window.__RPC
  *
@@ -26,8 +26,8 @@ import { decoracionDe } from "../../../src/data/decoracionTablas.js";
 
 const [tipo, estado, materia] = location.hash.slice(1).split(":");
 const BANDA = new URLSearchParams(location.search).has("banda");
-const SUBJECT = { conta: "contabilidad", macro: "macroeconomia", est: "pensamiento-estrategico", general: null };
-const NOMBRE = { conta: "Contabilidad", macro: "Macroeconomía", est: "Pensamiento Estratégico" };
+const SUBJECT = { macro: "macroeconomia", est: "pensamiento-estrategico", general: null };
+const NOMBRE = { macro: "Macroeconomía", est: "Pensamiento Estratégico" };
 
 /* 20 caracteres, el tope del esquema. */
 const apodo = (n) => `estudiante_largo_${String(n).padStart(3, "0")}`.slice(0, 20);
@@ -73,7 +73,6 @@ function Columna({ ancho, children }) {
 }
 
 const VISTA = {
-  conta: lazy(() => import("../../../src/components/ContabilidadTopicIndex.jsx")),
   macro: lazy(() => import("../../../src/components/MacroTopicIndex.jsx")),
   est: lazy(() => import("../../../src/components/EstrategiaTopicIndex.jsx")),
 };

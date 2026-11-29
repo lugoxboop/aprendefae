@@ -87,7 +87,7 @@ test("★ el sistema está enchufado: hoja e instalación en main, y la salida y
   const main = readFileSync(new URL("../../main.jsx", import.meta.url), "utf8");
   assert.match(main, /styles\/movimiento\.css/);
   assert.match(main, /instalarMovimiento\(document\)/);
-  for (const f of ["components/shared/CaminoHacer.jsx", "components/shared/PantallaResumen.jsx", "components/mecanicas/libros/JuegoConTutorial.jsx", "ruta.js"]) {
+  for (const f of ["components/shared/CaminoHacer.jsx", "components/shared/PantallaResumen.jsx", "ruta.js"]) {
     assert.match(readFileSync(new URL(`../../${f}`, import.meta.url), "utf8"), /conTransicion\(/, f);
   }
 });

@@ -51,17 +51,21 @@ function indice(subjectId) {
   return { ...m, abiertos };
 }
 
-/* Hasta el 22-nov-2026 se probaba en Macroeconomía, cuyo Repaso se retiró con la materia (0258). */
-const REPASO = ACTIVIDADES_TRANSVERSALES.find((a) => a.id === "repaso-diario-contabilidad");
+/*
+ * Hasta el 22-nov-2026 se probaba en Macroeconomía, cuyo Repaso se retiró con
+ * la materia (0258); después en Contabilidad, que salió entera el 28-nov-2026
+ * (0284). Ahora en Gestión de Proyectos: el banner es el mismo.
+ */
+const REPASO = ACTIVIDADES_TRANSVERSALES.find((a) => a.id === "repaso-diario-gestion-proyectos");
 
-test("Contabilidad: el banner va encima de la rejilla de temas y fuera de ella", () => {
-  const m = indice("contabilidad");
+test("Gestión de Proyectos: el banner va encima de la rejilla de temas y fuera de ella", () => {
+  const m = indice("gestion-proyectos");
   try {
-    const banners = m.caja.querySelectorAll('[data-banner="repaso-diario-contabilidad"]');
+    const banners = m.caja.querySelectorAll('[data-banner="repaso-diario-gestion-proyectos"]');
     assert.equal(banners.length, 1);
     const banner = banners[0];
     /* La tarjeta de un tema cualquiera, y su rejilla. */
-    const titulo = SUBJECTS.contabilidad.topics[0].title;
+    const titulo = SUBJECTS["gestion-proyectos"].topics[0].title;
     const tarjeta = [...m.caja.querySelectorAll("button")].find((b) => b !== banner && b.textContent.includes(titulo));
     assert.ok(tarjeta, "hay tarjetas de tema");
     const rejilla = tarjeta.closest('div[style*="grid"]');
@@ -87,6 +91,10 @@ test("Contabilidad: el banner va encima de la rejilla de temas y fuera de ella",
 test("Macroeconomía tiene un solo banner, el del Repaso nuevo: el viejo salió con la materia", () => {
   /* El de 2025 («repaso-diario») es lápida desde la 0258; el de 2026 entró el 25-nov con id propio. */
   assert.deepEqual(ACTIVIDADES_TRANSVERSALES.filter((a) => a.indice === "macroeconomia").map((a) => a.id), ["repaso-diario-macro"]);
+});
+
+test("Contabilidad salió entera (28-nov-2026, 0284): ya no hay Repaso con su índice", () => {
+  assert.deepEqual(ACTIVIDADES_TRANSVERSALES.filter((a) => a.indice === "contabilidad"), []);
 });
 
 test("es por materia: Pensamiento Estratégico no tiene banner ni hueco para uno", () => {

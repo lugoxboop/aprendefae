@@ -130,16 +130,9 @@ export default function HomeScreen({ onSelectSubject, onQueEs }) {
               />
               </Entrada>
             )}
-            <Entrada orden={3} modo="crece" estira>
-            <SubjectCard
-              materia="contabilidad"
-              title="Contabilidad"
-              label="Card Contabilidad"
-              onClick={() => onSelectSubject("contabilidad")}
-            />
-            </Entrada>
+            {/* Contabilidad salió de la plataforma el 28-nov-2026 (orden de Mateo, 0284). */}
             {/* Gestión de Proyectos, publicada por orden de Mateo el 27-nov-2026. */}
-            <Entrada orden={4} modo="crece" estira>
+            <Entrada orden={3} modo="crece" estira>
             <SubjectCard
               materia="gestion-proyectos"
               title="Gestión de Proyectos"

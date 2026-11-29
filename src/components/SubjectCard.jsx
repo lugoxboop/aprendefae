@@ -1,5 +1,5 @@
 import { FAE } from "../theme.js";
-import { ArrowRight, TrendingUp, Scale, Compass, ClipboardCheck } from "lucide-react";
+import { ArrowRight, TrendingUp, Compass, ClipboardCheck } from "lucide-react";
 import { CaraTema, LucesTema, TONOS, variablesDeTono } from "./shared/TarjetaTema.jsx";
 import { SUBJECTS, temasVisibles, actividadesDeTipo, APRENDER, HACER } from "../data/subjects.js";
 
@@ -114,8 +114,8 @@ export default function SubjectCard({ icon, title, accent, hoverBg, hoverBorder,
  *
  * LOS TONOS. Coral y teal no son tonos de tarjeta (coral es «error», teal es
  * «correcto»/«debe»), así que Macro pasa al durazno —el pariente cálido del
- * coral, la materia se sigue reconociendo— y Contabilidad sigue en ámbar.
- * Estrategia, oculta hoy, va en menta para cuando vuelva.
+ * coral, la materia se sigue reconociendo— Contabilidad, que iba
+ * en ámbar, salió de la plataforma el 28-nov-2026. Estrategia, oculta hoy, va en menta para cuando vuelva.
  *
  * El rótulo dice cuántos temas hay y el conteo cuánto hay dentro: el
  * estudiante sabe qué le espera antes de entrar.
@@ -123,7 +123,6 @@ export default function SubjectCard({ icon, title, accent, hoverBg, hoverBorder,
  */
 const MATERIAS = {
   macroeconomia: { tono: "durazno", Glifo: TrendingUp, Icono: () => <MacroIcon color="#fff" /> },
-  contabilidad: { tono: "ambar", Glifo: Scale, Icono: () => <ContabilidadIcon enPastilla /> },
   "pensamiento-estrategico": { tono: "menta", Glifo: Compass, Icono: () => <EstrategiaIcon enPastilla /> },
   /* Gestión de Proyectos (27-nov-2026): aún sin entrada en subjects.js, su rótulo llega por props. */
   "gestion-proyectos": { tono: "cielo", Glifo: ClipboardCheck, Icono: () => <ClipboardCheck size={34} color="#fff" strokeWidth={2.2} aria-hidden="true" focusable="false" /> },
@@ -213,46 +212,3 @@ export function EstrategiaIcon({ enPastilla = false }) {
   );
 }
 
-/*
- * Una cuenta T — Contabilidad.
- *
- * La forma más corta de decir «contabilidad»: la horizontal, la vertical que
- * la cruza, y una marca a cada lado. La de la izquierda en teal es el DEBE; la
- * de la derecha en ámbar, el HABER. Es el mismo par de colores que usa el
- * fondo para los dos lados de cada asiento, así que el ícono y el fondo dicen
- * lo mismo.
- *
- * SIN SIGNOS, aquí tampoco. El debe no es más ni el haber menos.
- *
- * Los otros dos íconos son divs; este es SVG porque una T con dos marcas no se
- * hace con rectángulos, pero ocupa los mismos 34 px.
- */
-export function ContabilidadIcon({ enPastilla = false }) {
-  /*
-   * LA T ES ESTRUCTURA; LAS MARCAS SON LOS ASIENTOS.
-   *
-   * Por eso la T va en ámbar atenuado y las dos marcas a plena intensidad. Con
-   * la T al 100 % la marca del haber —ámbar sobre ámbar— se perdía, y el ícono
-   * pasaba a tener una sola marca visible: justo la mitad de lo que tiene que
-   * decir. Se vio comparándolo con los otros dos en la portada.
-   *
-   * Y va con trazo grueso: al lado de las barras de Macro y de la rejilla de
-   * Estrategia, que son formas macizas, una T de línea fina se veía endeble.
-   */
-  return (
-    <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true" style={{ display: "block" }}>
-      <path
-        d="M3 8 H31 M17 8 V31"
-        fill="none"
-        stroke={enPastilla ? "#fff" : FAE.ambar}
-        strokeOpacity={enPastilla ? 1 : 0.5}
-        strokeWidth="3"
-        strokeLinecap="round"
-      />
-      {/* Debe a la izquierda en teal, haber a la derecha en ámbar. */}
-      {/* En la pastilla ámbar, el haber en ámbar desaparecería: las dos marcas van en navy. */}
-      <rect x="5" y="14" width="9" height="3.6" rx="1.8" fill={enPastilla ? FAE.bg : FAE.teal} />
-      <rect x="20" y="21" width="9" height="3.6" rx="1.8" fill={enPastilla ? FAE.bg : FAE.ambar} />
-    </svg>
-  );
-}

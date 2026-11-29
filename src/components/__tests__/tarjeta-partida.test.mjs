@@ -44,10 +44,12 @@ const { SUBJECTS, HACER } = await import("../../data/subjects.js");
 
 /*
  * La tarjeta de muestra era Política Monetaria, que salió con todo
- * Macroeconomía el 22-nov-2026 (0258). Ahora es un tema de Contabilidad con
- * Aprender y Hacer: la tarjeta es la misma para las dos materias.
+ * Macroeconomía el 22-nov-2026 (0258); luego fue «Las cuentas, el debe y el
+ * haber», que salió con Contabilidad el 28-nov-2026 (0284). Ahora es la
+ * Política fiscal de Macro 2026, con Aprender y Hacer: la tarjeta es la misma
+ * para todas las materias.
  */
-const TEMA = SUBJECTS.contabilidad.topics.find((t) => t.id === "cuentas-debe-haber");
+const TEMA = SUBJECTS.macroeconomia.topics.find((t) => t.id === "politica-fiscal");
 const SIN_HACER = { ...TEMA, actividades: TEMA.actividades.filter((a) => a.clasificacion?.tipo !== HACER) };
 
 const abrir = async (topic) => {

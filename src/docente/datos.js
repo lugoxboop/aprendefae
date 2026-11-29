@@ -1,4 +1,5 @@
 import { supabase } from "../lib/supabase.js";
+import { SUBJECTS } from "../data/subjects.js";
 
 /*
  * Acceso a los datos del panel docente.
@@ -41,7 +42,14 @@ export async function accesoDocente(cliente = supabase) {
     if (error || !es) return cerrado;
 
     const { data: materias } = await cliente.rpc("materias_docente");
-    return { esDocente: true, materias: Array.isArray(materias) ? materias : [] };
+    /*
+     * Solo las materias que existen en el sitio. La autorización de una
+     * materia retirada (Contabilidad, 28-nov-2026) sigue en el servidor, pero
+     * el panel ya no la ofrece: abrirla pintaría ids crudos y temas que nadie
+     * puede ver. Los datos de sus estudiantes no se tocan.
+     */
+    const vivas = Array.isArray(materias) ? materias.filter((m) => m in SUBJECTS) : [];
+    return { esDocente: true, materias: vivas };
   } catch (e) {
     /*
      * Una excepción —red caída, cliente a medio inicializar— salía de aquí sin

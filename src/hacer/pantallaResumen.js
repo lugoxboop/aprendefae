@@ -17,18 +17,18 @@
  * ═══════════════════════════════════════════════════════════════════════════
  */
 export const PANTALLA_RESUMEN = {
-  contabilidad: true,
+  /* Contabilidad tenía la suya encendida; salió entera el 28-nov-2026 (0284). */
   macroeconomia: true,
 };
 
 /*
- * Las actividades con panel de cierre propio (hoy una; eran seis). No usan el recuadro
- * compartido, así que la pantalla no las toca, y su aviso de FP sigue saliendo
- * aunque su materia tenga el interruptor encendido.
+ * Las actividades con panel de cierre propio (hoy ninguna; eran seis). No usan
+ * el recuadro compartido, así que la pantalla no las toca, y su aviso de FP
+ * sigue saliendo aunque su materia tenga el interruptor encendido.
  */
 export const CON_PANEL_PROPIO = new Set([
-  /* Los cuatro memoramas de Macro y «El Comité de NOVA» salieron el 22-nov-2026 con la materia. */
-  "ciclo-completo",
+  /* Los cuatro memoramas de Macro y «El Comité de NOVA» salieron el 22-nov-2026 con la materia (0258). */
+  /* «El ciclo completo» salió con Contabilidad el 28-nov-2026 (0284). */
 ]);
 
 export const pantallaResumenEncendida = (materiaId) => PANTALLA_RESUMEN[materiaId] === true;

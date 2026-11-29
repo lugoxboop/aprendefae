@@ -99,10 +99,22 @@ test("★ el celular del estudiante no carga los bancos de preguntas (solo el ta
 });
 
 test("★ en vivo la correcta no se queda en la A: las opciones se barajan siempre", () => {
-  let enA = 0, total = 0;
+  /*
+   * Barajando de verdad, la correcta cae en la A con probabilidad 1/n en una
+   * pregunta de n opciones. El tope fijo de un tercio valía para el banco de
+   * Contabilidad; el de Gestión de Proyectos (desde el 28-nov-2026) tiene
+   * muchas de dos opciones, donde la mitad en la A es lo justo. Así que se
+   * compara con lo que da el azar, con tres desviaciones de margen.
+   */
+  let enA = 0, total = 0, esperado = 0, varianza = 0;
   for (const m of MATERIAS_EN_VIVO) for (const t of temasEnVivo(m)) for (const p of armarPreguntas(m, t.id, 30, semilla(5))) {
     total++;
+    const q = 1 / p.opciones.length;
+    esperado += q;
+    varianza += q * (1 - q);
     if (p.opciones[0].id === p.correcta) enA++;
   }
-  assert.ok(enA / total < 0.33, `la correcta quedó en la A ${enA} de ${total} veces`);
+  assert.ok(total > 0, "no salió ni una pregunta");
+  assert.ok(enA <= esperado + 3 * Math.sqrt(varianza),
+    `la correcta quedó en la A ${enA} de ${total} veces; barajando, lo esperado es ${esperado.toFixed(1)}`);
 });

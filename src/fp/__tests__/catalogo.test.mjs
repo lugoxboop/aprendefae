@@ -270,6 +270,8 @@ test("renovable a diario: las mismas en el cliente y en el servidor, y solo los 
   assert.deepEqual(vivas.sort(), [...cliente].sort());
   assert.ok(renovablesDelServidor().has("repaso-diario") && retiradas.has("repaso-diario"),
     "el Repaso de Macro tiene que seguir marcado y retirado en el servidor");
-  /* El de Contabilidad (0152), el Macro 2026 (0275) y, desde el 29-nov-2026, el de Gestión de Proyectos (0283), y nada más. */
-  assert.deepEqual([...cliente].sort(), ["repaso-diario-contabilidad", "repaso-diario-gestion-proyectos", "repaso-diario-macro"]);
+  /* El Macro 2026 (0275) y el de Gestión de Proyectos (0283), y nada más. El de Contabilidad (0152) salió con la materia el 28-nov-2026 (0284): marcado y retirado, como el de Macro viejo. */
+  assert.deepEqual([...cliente].sort(), ["repaso-diario-gestion-proyectos", "repaso-diario-macro"]);
+  assert.ok(renovablesDelServidor().has("repaso-diario-contabilidad") && retiradas.has("repaso-diario-contabilidad"),
+    "el Repaso de Contabilidad tiene que seguir marcado y retirado en el servidor");
 });
