@@ -18,6 +18,8 @@ import TopicIndexView from "../components/TopicIndexView.jsx";
 import { CapaFondoGP } from "./comun/FondoGP.jsx";
 import { Compass } from "lucide-react";
 import { SIMULADORES } from "./temas.js";
+/* El pool del Repaso Diario, para que su banner (TopicIndexView) lo encuentre: ver repaso/alta.js. */
+import "./repaso/pool.js";
 
 export default function IndiceGP({ onOpenTopic }) {
   const materia = SUBJECTS["gestion-proyectos"];

@@ -60,6 +60,8 @@ const ArmaTuActa = lazy(() => import("./gestion-proyectos/simulador/ArmaTuActa.j
 const HacerGestionProyectos = lazy(() => import("./gestion-proyectos/Hacer.jsx"));
 /* Gestión de Proyectos como Macroeconomía (28-nov): índice de temas y cada tema con Aprender y Hacer. */
 const IndiceGestionProyectos = lazy(() => import("./gestion-proyectos/IndiceGP.jsx"));
+/* Su Repaso Diario (29-nov): RepasoView con el pool de GP ya registrado. */
+const RepasoGestionProyectos = lazy(() => import("./gestion-proyectos/repaso/RepasoGP.jsx"));
 const TemaGestionProyectos = lazy(() => import("./gestion-proyectos/TemaGP.jsx"));
 const TEMAS_GP = new Set(["gp-fundamentos", "gp-inicio", "gp-planificacion", "gp-ejecucion", "gp-monitoreo-control", "gp-cierre"]);
 /* Macroeconomía 2026, lo publicado de cada tema: solo las piezas de PUBLICADAS_T1 / PUBLICADAS_T2. */
@@ -88,7 +90,7 @@ const VISTAS_CONTABILIDAD = new Set([
 ]);
 
 /* Bruno no sale en el inicio, los índices de materia ni las páginas de cuenta: ahí no hay actividad que orientar. */
-const VISTAS_SIN_BRUNO = new Set(["home", "macroeconomia", "pensamiento-estrategico", "contabilidad", "docente", "que-es", "perfil", "tienda", "vivo", "vivo-profesor", "salas", "macro-2026", "gestion-proyectos", "gp-fundamentos", "gp-inicio", "gp-planificacion", "gp-ejecucion", "gp-monitoreo-control", "gp-cierre"]);
+const VISTAS_SIN_BRUNO = new Set(["home", "macroeconomia", "pensamiento-estrategico", "contabilidad", "docente", "que-es", "perfil", "tienda", "vivo", "vivo-profesor", "salas", "macro-2026", "gestion-proyectos", "gp-fundamentos", "gp-inicio", "gp-planificacion", "gp-ejecucion", "gp-monitoreo-control", "gp-cierre", "repaso-diario-gestion-proyectos"]);
 const VISTAS_PE = new Set(["pensamiento-sistemico", "modelo-iceberg", "fuerzas-porter"]);
 const materiaDeVista = (v) => (VISTAS_CONTABILIDAD.has(v) || v === "repaso-diario-contabilidad" ? "Contabilidad" : VISTAS_PE.has(v) ? "Pensamiento Estratégico" : "Macroeconomía");
 
@@ -112,6 +114,7 @@ const VISTAS_CON_TITULO = new Set([
   "repaso-capitulo-5",
   "repaso-diario-contabilidad",
   "repaso-diario-macro",
+  "repaso-diario-gestion-proyectos",
 ]);
 
 export default function App() {
@@ -431,6 +434,15 @@ export default function App() {
     return wrap(
       <Suspense fallback={siteFallback}>
         <RepasoMacroView onBack={() => setView("macroeconomia")} />
+      </Suspense>
+    );
+  }
+
+  /* El Repaso Diario de Gestión de Proyectos: el mismo motor, solo con lo que el estudiante ya respondió (repasos.js · soloVistos). */
+  if (view === "repaso-diario-gestion-proyectos") {
+    return wrap(
+      <Suspense fallback={siteFallback}>
+        <RepasoGestionProyectos onBack={() => navegar("gestion-proyectos")} />
       </Suspense>
     );
   }
