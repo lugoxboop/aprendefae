@@ -15,9 +15,11 @@ import { GP_C11_H05, AMPLIACION_C11, cifra } from "./textos-c11.js";
 
 export const ID = GP_C11_H05.id;
 
-// imagen-pendiente: bandeja-cata · taza-cata · repisa · ficha-granos
+// imagen-pendiente: bandeja-cata · taza-cata
 const BANDEJA = primero("bandeja-cata", "bandeja-madera");
 const TAZA = primero("taza-cata", "taza-cafe");
+const REPISA = primero("repisa");
+const FICHA = primero("ficha-granos");
 
 const FILAS = [0.9, 0.7, 0.5, 0.3, 0.1].map((v) => ({ id: `p${Math.round(v * 100)}`, nombre: cifra(v.toFixed(2)) }));
 const COLUMNAS = [0.05, 0.1, 0.2, 0.4, 0.8].map((v) => ({ id: `i${Math.round(v * 100)}`, nombre: cifra(v.toFixed(2)) }));
@@ -60,7 +62,8 @@ export const ESCENA = {
   objeto: { id: TAZA, alto: 56 },
   antes: () => <EstiloLote6 />,
   encima: (e) => <Bandeja {...e} />,
-  etapas: [{}, { mesa: "tu", objetos: [BANDEJA].filter(Boolean), objetoTarjeta: TAZA }],
+  /* Etapa 2: las tazas se alinean en la repisa; la ficha de zona va bajo cada taza. */
+  etapas: [{}, { mesa: "tu", objetos: [BANDEJA, REPISA].filter(Boolean), objetoTarjeta: TAZA, objetoDe: (p) => (p.tipo === "casillas" && FICHA ? { id: FICHA, alto: 56 } : null) }],
 };
 
 export default function C11H05Cata({ onTerminar, rng = null }) {

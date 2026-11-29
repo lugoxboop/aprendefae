@@ -7,15 +7,16 @@
  * estudiante pone el cursor (empieza en $2.900). Etapa 2: el tornado.
  */
 import Partida from "../comun/Partida.jsx";
-import { primero } from "../comun/objetos.jsx";
+import { Objeto, primero } from "../comun/objetos.jsx";
 import { EstiloLote6, Lamina, Barras, BarraH, CurvaCursor, resuelto } from "../comun/lote6.jsx";
 import { GP_C11_H08, AMPLIACION_C11, cifra } from "./textos-c11.js";
 
 export const ID = GP_C11_H08.id;
 
-// imagen-pendiente: tablero-galton · probeta · granos-cafe
+// imagen-pendiente: tablero-galton · probeta
 const GALTON = primero("tablero-galton", "frasco-contador");
 const PROBETA = primero("probeta", "frasco-etiqueta");
+const GRANOS = primero("granos-cafe");
 const C = AMPLIACION_C11.curva;
 
 /* Las ocho probetas: lo que cae entre un punto de la curva y el siguiente (el primero, hasta $2.900). */
@@ -26,7 +27,12 @@ function Tablero(estado) {
   return (
     <>
       <Lamina titulo={lleno ? "Las probetas · % de las 5.000 corridas por rango (miles)" : "La tolva, cerrada · 5.000 granos"} data-probetas={lleno ? "llenas" : "vacias"}>
-        {lleno ? <Barras barras={PROBETAS} max={25} alto={130} /> : <small>Cada grano = un resultado simulado del costo.</small>}
+        {lleno ? <Barras barras={PROBETAS} max={25} alto={130} /> : (
+          <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
+            <Objeto id={GRANOS} alto={44} data-granos style={{ flex: "none" }} />
+            <small>Cada grano = un resultado simulado del costo.</small>
+          </div>
+        )}
       </Lamina>
       {estado.paso.curva && (
         <Lamina titulo="La curva S · mueve el cursor y lee el %">

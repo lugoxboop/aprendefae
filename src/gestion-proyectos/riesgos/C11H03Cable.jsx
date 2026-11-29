@@ -14,10 +14,11 @@ import { GP_C11_H03 } from "./textos-c11.js";
 
 export const ID = GP_C11_H03.id;
 
-// imagen-pendiente: torre-cable · cabina-cable · estacion-cable
+// imagen-pendiente: torre-cable · cabina-cable
 const TORRE = primero("torre-cable", "estacion-tranvia");
 const CABINA = primero("cabina-cable", "tranvia");
 const BANDEJA = primero("bandeja-madera");
+const ESTACION = primero("estacion-cable");
 const sinComillas = (t) => t.replace(/^«|»$/g, "").replace(/\.$/, "");
 
 function Cabinas(estado) {
@@ -47,7 +48,8 @@ export const ESCENA = {
   nombre: "cable", fondo: ["#20354a", "#0a121b"], acento: "#a8dadc", luz: "rgba(168,218,220,.18)",
   portada: TORRE,
   mesa: "practicante",
-  objeto: { id: TORRE, alto: 72, lugar: "detras" },
+  /* El practicante espera en la estación, al pie del cable. */
+  objeto: { id: ESTACION ?? TORRE, alto: 72, lugar: "detras" },
   anim: "abre",
   antes: () => <EstiloLote6 />,
   encima: (e) => <Cabinas {...e} />,
