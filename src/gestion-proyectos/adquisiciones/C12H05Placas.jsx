@@ -8,22 +8,39 @@
  * rayadas; la buena se graba nítida y se atornilla.
  */
 import Partida from "../comun/Partida.jsx";
-import { primero } from "../comun/objetos.jsx";
+import { Objeto, primero } from "../comun/objetos.jsx";
 import { colocados } from "../comun/lote2.jsx";
 import { EstiloLote6 } from "../comun/lote6.jsx";
 import { GP_C12_H05 } from "./textos-c12.js";
 
 export const ID = GP_C12_H05.id;
 
-// imagen-pendiente: tostadora · placa-nitida · placa-rayada · tornillo · soporte-metal
+// imagen-pendiente: tostadora
 const TOSTADORA = primero("tostadora", "despulpadora", "tolva");
+const SOPORTE = primero("soporte-metal");
+const TORNILLO = primero("tornillo");
+const NITIDA = primero("placa-nitida");
+const RAYADA = primero("placa-rayada");
+const VAGAS = /^c12h05-1[1-4]$/;
+
+/* Etapa 2: la placa borrosa y rayada; con el reemplazo bueno se graba nítida y se atornilla. */
+function Placa(estado) {
+  if (!VAGAS.test(estado.paso.id ?? "")) return null;
+  const lista = Boolean(estado.encaja);
+  return (
+    <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 6, marginTop: 8 }} data-placa={lista ? "nitida" : "rayada"}>
+      <Objeto id={lista ? NITIDA : RAYADA} alto={56} />
+      {lista && <Objeto id={TORNILLO} alto={30} className="da26-entra" data-tornillo />}
+    </div>
+  );
+}
 
 function Soportes(estado) {
   if ((estado.paso.destinos?.length ?? 0) !== 7) return null;
   const puestas = new Set(colocados(estado).map((x) => x.destino));
   return (
     <div className="gp5-chips" style={{ marginTop: 8 }} data-soportes={puestas.size}>
-      {estado.paso.destinos.map((d) => <span key={d.id} className="gp5-chip" data-on={puestas.has(d.id) ? "1" : undefined}>{puestas.has(d.id) ? "✓ " : ""}{d.nombre}</span>)}
+      {estado.paso.destinos.map((d) => <span key={d.id} className="gp5-chip" data-on={puestas.has(d.id) ? "1" : undefined} style={{ display: "inline-flex", alignItems: "center", gap: 3 }}>{puestas.has(d.id) && <Objeto id={TORNILLO} alto={16} style={{ flex: "none" }} />}{puestas.has(d.id) ? "✓ " : ""}{d.nombre}</span>)}
     </div>
   );
 }
@@ -37,7 +54,8 @@ export const ESCENA = {
   disposicion: "tablero",
   antes: () => <EstiloLote6 />,
   encima: (e) => <Soportes {...e} />,
-  etapas: [{}, { mesa: "tu", disposicion: "columna" }],
+  destinos: { "*": { objeto: SOPORTE, alto: 28 } },
+  etapas: [{}, { mesa: "tu", disposicion: "columna", destinos: {}, encima: (e) => <Placa {...e} /> }],
 };
 
 export default function C12H05Placas({ onTerminar, rng = null }) {

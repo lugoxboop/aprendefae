@@ -8,16 +8,17 @@
  * comprobar la cifra (etapa 2).
  */
 import Partida from "../comun/Partida.jsx";
-import { primero } from "../comun/objetos.jsx";
+import { Objeto, primero } from "../comun/objetos.jsx";
 import { EstiloLote6, Lamina } from "../comun/lote6.jsx";
 import { GP_C12_H03, TOSTADORA_C12 } from "./textos-c12.js";
 
 export const ID = GP_C12_H03.id;
 
-// imagen-pendiente: rampa-canicas · canica · maletin (caja-paquete y maleta ya existen)
+// imagen-pendiente: rampa-canicas · maletin (caja-paquete y maleta ya existen)
 const RAMPA = primero("rampa-canicas", "canal-madera");
 const CAJA = primero("caja-paquete");
 const MALETIN = primero("maletin", "maleta");
+const CANICA = primero("canica");
 const REPARTO = "Pago = costo real + honorario objetivo, ajustado con el reparto 80/20 de la desviación.";
 const REGLA = {
   ffp: "Pago = precio pactado.",
@@ -39,7 +40,7 @@ function Rampa(estado) {
   const paga = TOSTADORA_C12.contratos[caso]?.paga;
   return (
     <Lamina titulo="La rampa · cada canica = $10 M" data-rampa={caso}>
-      <div className="gp5-chips"><span className="gp5-chip">Costo estimado u objetivo: ${TOSTADORA_C12.objetivo} M</span></div>
+      <div className="gp5-chips" style={{ alignItems: "center" }}><Objeto id={CANICA} alto={28} data-canica style={{ flex: "none" }} /><span className="gp5-chip">Costo estimado u objetivo: ${TOSTADORA_C12.objetivo} M</span></div>
       <details style={{ marginTop: 6 }} data-regla>
         <summary style={{ cursor: "pointer", minHeight: 32, font: "700 13px/32px var(--planck-font-sans, system-ui, sans-serif)" }}>Ver la regla</summary>
         <small>{REGLA[caso]}</small>
