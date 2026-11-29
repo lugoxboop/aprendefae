@@ -1,337 +1,342 @@
 {
- "audio": "voz/dolar-isabel.mp3",
- "duracion": 24.495,
- "ensayo": true,
- "escenas": [
-  {
-   "ini": 0,
-   "fin": 1.705,
-   "texto": "¿Por qué sube el dólar?",
-   "palabras": [
+  "audio": "voz/dolar-isabel.mp3",
+  "duracion": 25.263,
+  "hash": "de184a6953fbd575",
+  "voz": "Isabel - Soft, Calm and Meditative",
+  "voice_id": "ChvF2eSRaJsHDVJhdmbG",
+  "genero": "female",
+  "modelo": "eleven_v4",
+  "caracteres": 341,
+  "escenas": [
     {
-     "w": "¿Por",
-     "ini": 0,
-     "fin": 0.3
+      "ini": 0,
+      "fin": 1.56,
+      "texto": "¿Por qué sube el dólar?",
+      "palabras": [
+        {
+          "w": "¿Por",
+          "ini": 0,
+          "fin": 0.16
+        },
+        {
+          "w": "qué",
+          "ini": 0.24,
+          "fin": 0.32
+        },
+        {
+          "w": "sube",
+          "ini": 0.4,
+          "fin": 0.72
+        },
+        {
+          "w": "el",
+          "ini": 0.76,
+          "fin": 0.8
+        },
+        {
+          "w": "dólar?",
+          "ini": 0.88,
+          "fin": 1.56
+        }
+      ]
     },
     {
-     "w": "qué",
-     "ini": 0.36,
-     "fin": 0.625
+      "ini": 1.84,
+      "fin": 6.92,
+      "texto": "Porque el dólar también tiene precio, y lo mueven la oferta y la demanda.",
+      "palabras": [
+        {
+          "w": "Porque",
+          "ini": 1.84,
+          "fin": 2.04
+        },
+        {
+          "w": "el",
+          "ini": 2.08,
+          "fin": 2.12
+        },
+        {
+          "w": "dólar",
+          "ini": 2.16,
+          "fin": 2.56
+        },
+        {
+          "w": "también",
+          "ini": 2.64,
+          "fin": 3.12
+        },
+        {
+          "w": "tiene",
+          "ini": 3.16,
+          "fin": 3.36
+        },
+        {
+          "w": "precio,",
+          "ini": 3.44,
+          "fin": 4.24
+        },
+        {
+          "w": "y",
+          "ini": 4.28,
+          "fin": 4.32
+        },
+        {
+          "w": "lo",
+          "ini": 4.4,
+          "fin": 4.48
+        },
+        {
+          "w": "mueven",
+          "ini": 4.56,
+          "fin": 4.96
+        },
+        {
+          "w": "la",
+          "ini": 5.04,
+          "fin": 5.12
+        },
+        {
+          "w": "oferta",
+          "ini": 5.24,
+          "fin": 5.68
+        },
+        {
+          "w": "y",
+          "ini": 5.84,
+          "fin": 5.92
+        },
+        {
+          "w": "la",
+          "ini": 5.96,
+          "fin": 6
+        },
+        {
+          "w": "demanda.",
+          "ini": 6.08,
+          "fin": 6.92
+        }
+      ]
     },
     {
-     "w": "sube",
-     "ini": 0.685,
-     "fin": 0.985
+      "ini": 7.2,
+      "fin": 12.8,
+      "texto": "Si muchos quieren dólares y llegan pocos, sube. Si llegan muchos, baja.",
+      "palabras": [
+        {
+          "w": "Si",
+          "ini": 7.2,
+          "fin": 7.28
+        },
+        {
+          "w": "muchos",
+          "ini": 7.36,
+          "fin": 7.6
+        },
+        {
+          "w": "quieren",
+          "ini": 7.68,
+          "fin": 7.92
+        },
+        {
+          "w": "dólares",
+          "ini": 8,
+          "fin": 8.48
+        },
+        {
+          "w": "y",
+          "ini": 8.56,
+          "fin": 8.64
+        },
+        {
+          "w": "llegan",
+          "ini": 8.68,
+          "fin": 9.04
+        },
+        {
+          "w": "pocos,",
+          "ini": 9.08,
+          "fin": 9.84
+        },
+        {
+          "w": "sube.",
+          "ini": 9.92,
+          "fin": 10.56
+        },
+        {
+          "w": "Si",
+          "ini": 10.8,
+          "fin": 10.88
+        },
+        {
+          "w": "llegan",
+          "ini": 10.96,
+          "fin": 11.28
+        },
+        {
+          "w": "muchos,",
+          "ini": 11.44,
+          "fin": 12.08
+        },
+        {
+          "w": "baja.",
+          "ini": 12.16,
+          "fin": 12.8
+        }
+      ]
     },
     {
-     "w": "el",
-     "ini": 1.045,
-     "fin": 1.275
+      "ini": 13.04,
+      "fin": 20.04,
+      "texto": "Y lo que mueve eso: el petróleo, las exportaciones, la inversión extranjera y las tasas de interés.",
+      "palabras": [
+        {
+          "w": "Y",
+          "ini": 13.04,
+          "fin": 13.12
+        },
+        {
+          "w": "lo",
+          "ini": 13.2,
+          "fin": 13.28
+        },
+        {
+          "w": "que",
+          "ini": 13.32,
+          "fin": 13.36
+        },
+        {
+          "w": "mueve",
+          "ini": 13.44,
+          "fin": 13.68
+        },
+        {
+          "w": "eso:",
+          "ini": 13.76,
+          "fin": 14.56
+        },
+        {
+          "w": "el",
+          "ini": 14.6,
+          "fin": 14.64
+        },
+        {
+          "w": "petróleo,",
+          "ini": 14.72,
+          "fin": 15.6
+        },
+        {
+          "w": "las",
+          "ini": 15.68,
+          "fin": 15.76
+        },
+        {
+          "w": "exportaciones,",
+          "ini": 15.84,
+          "fin": 17.04
+        },
+        {
+          "w": "la",
+          "ini": 17.12,
+          "fin": 17.16
+        },
+        {
+          "w": "inversión",
+          "ini": 17.2,
+          "fin": 17.52
+        },
+        {
+          "w": "extranjera",
+          "ini": 17.6,
+          "fin": 18.32
+        },
+        {
+          "w": "y",
+          "ini": 18.48,
+          "fin": 18.56
+        },
+        {
+          "w": "las",
+          "ini": 18.64,
+          "fin": 18.72
+        },
+        {
+          "w": "tasas",
+          "ini": 18.8,
+          "fin": 19.04
+        },
+        {
+          "w": "de",
+          "ini": 19.12,
+          "fin": 19.16
+        },
+        {
+          "w": "interés.",
+          "ini": 19.2,
+          "fin": 20.04
+        }
+      ]
     },
     {
-     "w": "dólar?",
-     "ini": 1.335,
-     "fin": 1.705
+      "ini": 20.32,
+      "fin": 25.28,
+      "texto": "¿Lo sabías? Coméntalo y síguenos para aprender algo nuevo cada día.",
+      "palabras": [
+        {
+          "w": "¿Lo",
+          "ini": 20.32,
+          "fin": 20.48
+        },
+        {
+          "w": "sabías?",
+          "ini": 20.52,
+          "fin": 21.32
+        },
+        {
+          "w": "Coméntalo",
+          "ini": 21.52,
+          "fin": 22.16
+        },
+        {
+          "w": "y",
+          "ini": 22.32,
+          "fin": 22.4
+        },
+        {
+          "w": "síguenos",
+          "ini": 22.48,
+          "fin": 22.96
+        },
+        {
+          "w": "para",
+          "ini": 23.04,
+          "fin": 23.12
+        },
+        {
+          "w": "aprender",
+          "ini": 23.16,
+          "fin": 23.52
+        },
+        {
+          "w": "algo",
+          "ini": 23.64,
+          "fin": 23.76
+        },
+        {
+          "w": "nuevo",
+          "ini": 23.84,
+          "fin": 24.16
+        },
+        {
+          "w": "cada",
+          "ini": 24.32,
+          "fin": 24.56
+        },
+        {
+          "w": "día.",
+          "ini": 24.72,
+          "fin": 25.28
+        }
+      ]
     }
-   ]
-  },
-  {
-   "ini": 2.115,
-   "fin": 7.235,
-   "texto": "Porque el dólar también tiene precio, y lo mueven la oferta y la demanda.",
-   "palabras": [
-    {
-     "w": "Porque",
-     "ini": 2.115,
-     "fin": 2.485
-    },
-    {
-     "w": "el",
-     "ini": 2.545,
-     "fin": 2.775
-    },
-    {
-     "w": "dólar",
-     "ini": 2.835,
-     "fin": 3.17
-    },
-    {
-     "w": "también",
-     "ini": 3.23,
-     "fin": 3.635
-    },
-    {
-     "w": "tiene",
-     "ini": 3.695,
-     "fin": 4.03
-    },
-    {
-     "w": "precio,",
-     "ini": 4.09,
-     "fin": 4.495
-    },
-    {
-     "w": "y",
-     "ini": 4.555,
-     "fin": 4.75
-    },
-    {
-     "w": "lo",
-     "ini": 4.81,
-     "fin": 5.04
-    },
-    {
-     "w": "mueven",
-     "ini": 5.1,
-     "fin": 5.47
-    },
-    {
-     "w": "la",
-     "ini": 5.53,
-     "fin": 5.76
-    },
-    {
-     "w": "oferta",
-     "ini": 5.82,
-     "fin": 6.19
-    },
-    {
-     "w": "y",
-     "ini": 6.25,
-     "fin": 6.445
-    },
-    {
-     "w": "la",
-     "ini": 6.505,
-     "fin": 6.735
-    },
-    {
-     "w": "demanda.",
-     "ini": 6.795,
-     "fin": 7.235
-    }
-   ]
-  },
-  {
-   "ini": 7.645,
-   "fin": 12.325,
-   "texto": "Si muchos quieren dólares y llegan pocos, sube. Si llegan muchos, baja.",
-   "palabras": [
-    {
-     "w": "Si",
-     "ini": 7.645,
-     "fin": 7.875
-    },
-    {
-     "w": "muchos",
-     "ini": 7.935,
-     "fin": 8.305
-    },
-    {
-     "w": "quieren",
-     "ini": 8.365,
-     "fin": 8.77
-    },
-    {
-     "w": "dólares",
-     "ini": 8.83,
-     "fin": 9.235
-    },
-    {
-     "w": "y",
-     "ini": 9.295,
-     "fin": 9.49
-    },
-    {
-     "w": "llegan",
-     "ini": 9.55,
-     "fin": 9.92
-    },
-    {
-     "w": "pocos,",
-     "ini": 9.98,
-     "fin": 10.35
-    },
-    {
-     "w": "sube.",
-     "ini": 10.41,
-     "fin": 10.745
-    },
-    {
-     "w": "Si",
-     "ini": 10.805,
-     "fin": 11.035
-    },
-    {
-     "w": "llegan",
-     "ini": 11.095,
-     "fin": 11.465
-    },
-    {
-     "w": "muchos,",
-     "ini": 11.525,
-     "fin": 11.93
-    },
-    {
-     "w": "baja.",
-     "ini": 11.99,
-     "fin": 12.325
-    }
-   ]
-  },
-  {
-   "ini": 12.735,
-   "fin": 19.32,
-   "texto": "Y lo que mueve eso: el petróleo, las exportaciones, la inversión extranjera y las tasas de interés.",
-   "palabras": [
-    {
-     "w": "Y",
-     "ini": 12.735,
-     "fin": 12.93
-    },
-    {
-     "w": "lo",
-     "ini": 12.99,
-     "fin": 13.22
-    },
-    {
-     "w": "que",
-     "ini": 13.28,
-     "fin": 13.545
-    },
-    {
-     "w": "mueve",
-     "ini": 13.605,
-     "fin": 13.94
-    },
-    {
-     "w": "eso:",
-     "ini": 14,
-     "fin": 14.3
-    },
-    {
-     "w": "el",
-     "ini": 14.36,
-     "fin": 14.59
-    },
-    {
-     "w": "petróleo,",
-     "ini": 14.65,
-     "fin": 15.125
-    },
-    {
-     "w": "las",
-     "ini": 15.185,
-     "fin": 15.45
-    },
-    {
-     "w": "exportaciones,",
-     "ini": 15.51,
-     "fin": 16.16
-    },
-    {
-     "w": "la",
-     "ini": 16.22,
-     "fin": 16.45
-    },
-    {
-     "w": "inversión",
-     "ini": 16.51,
-     "fin": 16.985
-    },
-    {
-     "w": "extranjera",
-     "ini": 17.045,
-     "fin": 17.555
-    },
-    {
-     "w": "y",
-     "ini": 17.615,
-     "fin": 17.81
-    },
-    {
-     "w": "las",
-     "ini": 17.87,
-     "fin": 18.135
-    },
-    {
-     "w": "tasas",
-     "ini": 18.195,
-     "fin": 18.53
-    },
-    {
-     "w": "de",
-     "ini": 18.59,
-     "fin": 18.82
-    },
-    {
-     "w": "interés.",
-     "ini": 18.88,
-     "fin": 19.32
-    }
-   ]
-  },
-  {
-   "ini": 19.73,
-   "fin": 24.085,
-   "texto": "¿Lo sabías? Coméntalo y síguenos para aprender algo nuevo cada día.",
-   "palabras": [
-    {
-     "w": "¿Lo",
-     "ini": 19.73,
-     "fin": 19.995
-    },
-    {
-     "w": "sabías?",
-     "ini": 20.055,
-     "fin": 20.46
-    },
-    {
-     "w": "Coméntalo",
-     "ini": 20.52,
-     "fin": 20.995
-    },
-    {
-     "w": "y",
-     "ini": 21.055,
-     "fin": 21.25
-    },
-    {
-     "w": "síguenos",
-     "ini": 21.31,
-     "fin": 21.75
-    },
-    {
-     "w": "para",
-     "ini": 21.81,
-     "fin": 22.11
-    },
-    {
-     "w": "aprender",
-     "ini": 22.17,
-     "fin": 22.61
-    },
-    {
-     "w": "algo",
-     "ini": 22.67,
-     "fin": 22.97
-    },
-    {
-     "w": "nuevo",
-     "ini": 23.03,
-     "fin": 23.365
-    },
-    {
-     "w": "cada",
-     "ini": 23.425,
-     "fin": 23.725
-    },
-    {
-     "w": "día.",
-     "ini": 23.785,
-     "fin": 24.085
-    }
-   ]
-  }
- ]
+  ]
 }

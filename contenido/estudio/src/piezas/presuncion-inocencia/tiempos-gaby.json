@@ -1,339 +1,344 @@
 {
- "audio": "voz/presuncion-inocencia-gaby.mp3",
- "duracion": 24.87,
- "ensayo": true,
- "escenas": [
-  {
-   "ini": 0,
-   "fin": 4.285,
-   "texto": "Inocente hasta que se demuestre lo contrario. ¿De dónde sale eso?",
-   "palabras": [
+  "audio": "voz/presuncion-inocencia-gaby.mp3",
+  "duracion": 22.154,
+  "hash": "254ab2f634a42d30",
+  "voz": "Gaby - Natura & Casual",
+  "voice_id": "p5EUznrYaWnafKvUkNiR",
+  "genero": "female",
+  "modelo": "eleven_v4",
+  "caracteres": 348,
+  "escenas": [
     {
-     "w": "Inocente",
-     "ini": 0,
-     "fin": 0.44
+      "ini": 0,
+      "fin": 4.32,
+      "texto": "Inocente hasta que se demuestre lo contrario. ¿De dónde sale eso?",
+      "palabras": [
+        {
+          "w": "Inocente",
+          "ini": 0,
+          "fin": 0.64
+        },
+        {
+          "w": "hasta",
+          "ini": 0.8,
+          "fin": 1.04
+        },
+        {
+          "w": "que",
+          "ini": 1.12,
+          "fin": 1.16
+        },
+        {
+          "w": "se",
+          "ini": 1.2,
+          "fin": 1.28
+        },
+        {
+          "w": "demuestre",
+          "ini": 1.36,
+          "fin": 1.84
+        },
+        {
+          "w": "lo",
+          "ini": 1.92,
+          "fin": 2
+        },
+        {
+          "w": "contrario.",
+          "ini": 2.12,
+          "fin": 2.76
+        },
+        {
+          "w": "¿De",
+          "ini": 2.96,
+          "fin": 3.12
+        },
+        {
+          "w": "dónde",
+          "ini": 3.16,
+          "fin": 3.36
+        },
+        {
+          "w": "sale",
+          "ini": 3.44,
+          "fin": 3.68
+        },
+        {
+          "w": "eso?",
+          "ini": 3.88,
+          "fin": 4.32
+        }
+      ]
     },
     {
-     "w": "hasta",
-     "ini": 0.5,
-     "fin": 0.835
+      "ini": 4.56,
+      "fin": 6.72,
+      "texto": "Se llama presunción de inocencia.",
+      "palabras": [
+        {
+          "w": "Se",
+          "ini": 4.56,
+          "fin": 4.64
+        },
+        {
+          "w": "llama",
+          "ini": 4.72,
+          "fin": 4.96
+        },
+        {
+          "w": "presunción",
+          "ini": 5.12,
+          "fin": 5.76
+        },
+        {
+          "w": "de",
+          "ini": 5.84,
+          "fin": 5.88
+        },
+        {
+          "w": "inocencia.",
+          "ini": 5.92,
+          "fin": 6.72
+        }
+      ]
     },
     {
-     "w": "que",
-     "ini": 0.895,
-     "fin": 1.16
+      "ini": 6.88,
+      "fin": 10.16,
+      "texto": "En Colombia está en el artículo 29 de la Constitución.",
+      "palabras": [
+        {
+          "w": "En",
+          "ini": 6.88,
+          "fin": 6.96
+        },
+        {
+          "w": "Colombia",
+          "ini": 7.04,
+          "fin": 7.52
+        },
+        {
+          "w": "está",
+          "ini": 7.6,
+          "fin": 7.787
+        },
+        {
+          "w": "en",
+          "ini": 7.813,
+          "fin": 7.84
+        },
+        {
+          "w": "el",
+          "ini": 7.88,
+          "fin": 7.92
+        },
+        {
+          "w": "artículo",
+          "ini": 8,
+          "fin": 8.4
+        },
+        {
+          "w": "29",
+          "ini": 8.48,
+          "fin": 9.04
+        },
+        {
+          "w": "de",
+          "ini": 9.12,
+          "fin": 9.2
+        },
+        {
+          "w": "la",
+          "ini": 9.24,
+          "fin": 9.28
+        },
+        {
+          "w": "Constitución.",
+          "ini": 9.36,
+          "fin": 10.16
+        }
+      ]
     },
     {
-     "w": "se",
-     "ini": 1.22,
-     "fin": 1.45
+      "ini": 10.32,
+      "fin": 14.8,
+      "texto": "Toda persona se presume inocente mientras un juez no la declare culpable.",
+      "palabras": [
+        {
+          "w": "Toda",
+          "ini": 10.32,
+          "fin": 10.48
+        },
+        {
+          "w": "persona",
+          "ini": 10.56,
+          "fin": 10.96
+        },
+        {
+          "w": "se",
+          "ini": 11.04,
+          "fin": 11.12
+        },
+        {
+          "w": "presume",
+          "ini": 11.24,
+          "fin": 11.52
+        },
+        {
+          "w": "inocente",
+          "ini": 11.56,
+          "fin": 12.08
+        },
+        {
+          "w": "mientras",
+          "ini": 12.16,
+          "fin": 12.48
+        },
+        {
+          "w": "un",
+          "ini": 12.64,
+          "fin": 12.8
+        },
+        {
+          "w": "juez",
+          "ini": 12.88,
+          "fin": 13.2
+        },
+        {
+          "w": "no",
+          "ini": 13.36,
+          "fin": 13.44
+        },
+        {
+          "w": "la",
+          "ini": 13.52,
+          "fin": 13.6
+        },
+        {
+          "w": "declare",
+          "ini": 13.8,
+          "fin": 14
+        },
+        {
+          "w": "culpable.",
+          "ini": 14.04,
+          "fin": 14.8
+        }
+      ]
     },
     {
-     "w": "demuestre",
-     "ini": 1.51,
-     "fin": 1.985
+      "ini": 14.84,
+      "fin": 17.6,
+      "texto": "Por eso quien acusa es quien tiene que probar.",
+      "palabras": [
+        {
+          "w": "Por",
+          "ini": 14.84,
+          "fin": 14.88
+        },
+        {
+          "w": "eso",
+          "ini": 14.96,
+          "fin": 15.2
+        },
+        {
+          "w": "quien",
+          "ini": 15.36,
+          "fin": 15.52
+        },
+        {
+          "w": "acusa",
+          "ini": 15.64,
+          "fin": 16.08
+        },
+        {
+          "w": "es",
+          "ini": 16.16,
+          "fin": 16.32
+        },
+        {
+          "w": "quien",
+          "ini": 16.36,
+          "fin": 16.48
+        },
+        {
+          "w": "tiene",
+          "ini": 16.64,
+          "fin": 16.88
+        },
+        {
+          "w": "que",
+          "ini": 16.96,
+          "fin": 17.04
+        },
+        {
+          "w": "probar.",
+          "ini": 17.12,
+          "fin": 17.6
+        }
+      ]
     },
     {
-     "w": "lo",
-     "ini": 2.045,
-     "fin": 2.275
-    },
-    {
-     "w": "contrario.",
-     "ini": 2.335,
-     "fin": 2.845
-    },
-    {
-     "w": "¿De",
-     "ini": 2.905,
-     "fin": 3.17
-    },
-    {
-     "w": "dónde",
-     "ini": 3.23,
-     "fin": 3.565
-    },
-    {
-     "w": "sale",
-     "ini": 3.625,
-     "fin": 3.925
-    },
-    {
-     "w": "eso?",
-     "ini": 3.985,
-     "fin": 4.285
+      "ini": 17.76,
+      "fin": 22.16,
+      "texto": "¿Lo sabías? Coméntalo y síguenos para aprender algo nuevo cada día.",
+      "palabras": [
+        {
+          "w": "¿Lo",
+          "ini": 17.76,
+          "fin": 17.92
+        },
+        {
+          "w": "sabías?",
+          "ini": 17.96,
+          "fin": 18.72
+        },
+        {
+          "w": "Coméntalo",
+          "ini": 18.84,
+          "fin": 19.36
+        },
+        {
+          "w": "y",
+          "ini": 19.44,
+          "fin": 19.52
+        },
+        {
+          "w": "síguenos",
+          "ini": 19.6,
+          "fin": 20
+        },
+        {
+          "w": "para",
+          "ini": 20.08,
+          "fin": 20.16
+        },
+        {
+          "w": "aprender",
+          "ini": 20.2,
+          "fin": 20.56
+        },
+        {
+          "w": "algo",
+          "ini": 20.64,
+          "fin": 20.88
+        },
+        {
+          "w": "nuevo",
+          "ini": 20.96,
+          "fin": 21.2
+        },
+        {
+          "w": "cada",
+          "ini": 21.36,
+          "fin": 21.6
+        },
+        {
+          "w": "día.",
+          "ini": 21.68,
+          "fin": 22.16
+        }
+      ]
     }
-   ]
-  },
-  {
-   "ini": 4.695,
-   "fin": 6.75,
-   "texto": "Se llama presunción de inocencia.",
-   "palabras": [
-    {
-     "w": "Se",
-     "ini": 4.695,
-     "fin": 4.925
-    },
-    {
-     "w": "llama",
-     "ini": 4.985,
-     "fin": 5.32
-    },
-    {
-     "w": "presunción",
-     "ini": 5.38,
-     "fin": 5.89
-    },
-    {
-     "w": "de",
-     "ini": 5.95,
-     "fin": 6.18
-    },
-    {
-     "w": "inocencia.",
-     "ini": 6.24,
-     "fin": 6.75
-    }
-   ]
-  },
-  {
-   "ini": 7.16,
-   "fin": 10.875,
-   "texto": "En Colombia está en el artículo 29 de la Constitución.",
-   "palabras": [
-    {
-     "w": "En",
-     "ini": 7.16,
-     "fin": 7.39
-    },
-    {
-     "w": "Colombia",
-     "ini": 7.45,
-     "fin": 7.89
-    },
-    {
-     "w": "está",
-     "ini": 7.95,
-     "fin": 8.25
-    },
-    {
-     "w": "en",
-     "ini": 8.31,
-     "fin": 8.54
-    },
-    {
-     "w": "el",
-     "ini": 8.6,
-     "fin": 8.83
-    },
-    {
-     "w": "artículo",
-     "ini": 8.89,
-     "fin": 9.33
-    },
-    {
-     "w": "29",
-     "ini": 9.39,
-     "fin": 9.62
-    },
-    {
-     "w": "de",
-     "ini": 9.68,
-     "fin": 9.91
-    },
-    {
-     "w": "la",
-     "ini": 9.97,
-     "fin": 10.2
-    },
-    {
-     "w": "Constitución.",
-     "ini": 10.26,
-     "fin": 10.875
-    }
-   ]
-  },
-  {
-   "ini": 11.285,
-   "fin": 16.035,
-   "texto": "Toda persona se presume inocente mientras un juez no la declare culpable.",
-   "palabras": [
-    {
-     "w": "Toda",
-     "ini": 11.285,
-     "fin": 11.585
-    },
-    {
-     "w": "persona",
-     "ini": 11.645,
-     "fin": 12.05
-    },
-    {
-     "w": "se",
-     "ini": 12.11,
-     "fin": 12.34
-    },
-    {
-     "w": "presume",
-     "ini": 12.4,
-     "fin": 12.805
-    },
-    {
-     "w": "inocente",
-     "ini": 12.865,
-     "fin": 13.305
-    },
-    {
-     "w": "mientras",
-     "ini": 13.365,
-     "fin": 13.805
-    },
-    {
-     "w": "un",
-     "ini": 13.865,
-     "fin": 14.095
-    },
-    {
-     "w": "juez",
-     "ini": 14.155,
-     "fin": 14.455
-    },
-    {
-     "w": "no",
-     "ini": 14.515,
-     "fin": 14.745
-    },
-    {
-     "w": "la",
-     "ini": 14.805,
-     "fin": 15.035
-    },
-    {
-     "w": "declare",
-     "ini": 15.095,
-     "fin": 15.5
-    },
-    {
-     "w": "culpable.",
-     "ini": 15.56,
-     "fin": 16.035
-    }
-   ]
-  },
-  {
-   "ini": 16.445,
-   "fin": 19.695,
-   "texto": "Por eso quien acusa es quien tiene que probar.",
-   "palabras": [
-    {
-     "w": "Por",
-     "ini": 16.445,
-     "fin": 16.71
-    },
-    {
-     "w": "eso",
-     "ini": 16.77,
-     "fin": 17.035
-    },
-    {
-     "w": "quien",
-     "ini": 17.095,
-     "fin": 17.43
-    },
-    {
-     "w": "acusa",
-     "ini": 17.49,
-     "fin": 17.825
-    },
-    {
-     "w": "es",
-     "ini": 17.885,
-     "fin": 18.115
-    },
-    {
-     "w": "quien",
-     "ini": 18.175,
-     "fin": 18.51
-    },
-    {
-     "w": "tiene",
-     "ini": 18.57,
-     "fin": 18.905
-    },
-    {
-     "w": "que",
-     "ini": 18.965,
-     "fin": 19.23
-    },
-    {
-     "w": "probar.",
-     "ini": 19.29,
-     "fin": 19.695
-    }
-   ]
-  },
-  {
-   "ini": 20.105,
-   "fin": 24.46,
-   "texto": "¿Lo sabías? Coméntalo y síguenos para aprender algo nuevo cada día.",
-   "palabras": [
-    {
-     "w": "¿Lo",
-     "ini": 20.105,
-     "fin": 20.37
-    },
-    {
-     "w": "sabías?",
-     "ini": 20.43,
-     "fin": 20.835
-    },
-    {
-     "w": "Coméntalo",
-     "ini": 20.895,
-     "fin": 21.37
-    },
-    {
-     "w": "y",
-     "ini": 21.43,
-     "fin": 21.625
-    },
-    {
-     "w": "síguenos",
-     "ini": 21.685,
-     "fin": 22.125
-    },
-    {
-     "w": "para",
-     "ini": 22.185,
-     "fin": 22.485
-    },
-    {
-     "w": "aprender",
-     "ini": 22.545,
-     "fin": 22.985
-    },
-    {
-     "w": "algo",
-     "ini": 23.045,
-     "fin": 23.345
-    },
-    {
-     "w": "nuevo",
-     "ini": 23.405,
-     "fin": 23.74
-    },
-    {
-     "w": "cada",
-     "ini": 23.8,
-     "fin": 24.1
-    },
-    {
-     "w": "día.",
-     "ini": 24.16,
-     "fin": 24.46
-    }
-   ]
-  }
- ]
+  ]
 }

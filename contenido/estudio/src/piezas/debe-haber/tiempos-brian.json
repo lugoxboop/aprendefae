@@ -1,434 +1,439 @@
 {
- "audio": "voz/debe-haber-brian.mp3",
- "duracion": 30.59,
- "ensayo": true,
- "escenas": [
-  {
-   "ini": 0,
-   "fin": 3.145,
-   "texto": "Debe y haber: lo que nadie te explicó bien.",
-   "palabras": [
+  "audio": "voz/debe-haber-brian.mp3",
+  "duracion": 29.495,
+  "hash": "cdb33fd88a71f8fe",
+  "voz": "Brian - Warm, Smooth, Confident",
+  "voice_id": "jBlmi27XRORxjPquUeCh",
+  "genero": "male",
+  "modelo": "eleven_v4",
+  "caracteres": 411,
+  "escenas": [
     {
-     "w": "Debe",
-     "ini": 0,
-     "fin": 0.3
+      "ini": 0,
+      "fin": 3.44,
+      "texto": "Debe y haber: lo que nadie te explicó bien.",
+      "palabras": [
+        {
+          "w": "Debe",
+          "ini": 0,
+          "fin": 0.35
+        },
+        {
+          "w": "y",
+          "ini": 0.4,
+          "fin": 0.56
+        },
+        {
+          "w": "haber:",
+          "ini": 0.64,
+          "fin": 1.12
+        },
+        {
+          "w": "lo",
+          "ini": 1.52,
+          "fin": 1.64
+        },
+        {
+          "w": "que",
+          "ini": 1.68,
+          "fin": 1.893
+        },
+        {
+          "w": "nadie",
+          "ini": 1.92,
+          "fin": 2.4
+        },
+        {
+          "w": "te",
+          "ini": 2.48,
+          "fin": 2.56
+        },
+        {
+          "w": "explicó",
+          "ini": 2.64,
+          "fin": 3.04
+        },
+        {
+          "w": "bien.",
+          "ini": 3.08,
+          "fin": 3.44
+        }
+      ]
     },
     {
-     "w": "y",
-     "ini": 0.36,
-     "fin": 0.555
+      "ini": 3.92,
+      "fin": 9.12,
+      "texto": "Cada cuenta tiene dos lados: el debe a la izquierda y el haber a la derecha.",
+      "palabras": [
+        {
+          "w": "Cada",
+          "ini": 3.92,
+          "fin": 4.16
+        },
+        {
+          "w": "cuenta",
+          "ini": 4.24,
+          "fin": 4.64
+        },
+        {
+          "w": "tiene",
+          "ini": 4.72,
+          "fin": 4.96
+        },
+        {
+          "w": "dos",
+          "ini": 5.12,
+          "fin": 5.36
+        },
+        {
+          "w": "lados:",
+          "ini": 5.44,
+          "fin": 6.24
+        },
+        {
+          "w": "el",
+          "ini": 6.32,
+          "fin": 6.4
+        },
+        {
+          "w": "debe",
+          "ini": 6.48,
+          "fin": 6.72
+        },
+        {
+          "w": "a",
+          "ini": 6.76,
+          "fin": 6.8
+        },
+        {
+          "w": "la",
+          "ini": 6.84,
+          "fin": 6.88
+        },
+        {
+          "w": "izquierda",
+          "ini": 6.96,
+          "fin": 7.44
+        },
+        {
+          "w": "y",
+          "ini": 7.68,
+          "fin": 7.76
+        },
+        {
+          "w": "el",
+          "ini": 7.84,
+          "fin": 7.92
+        },
+        {
+          "w": "haber",
+          "ini": 8,
+          "fin": 8.24
+        },
+        {
+          "w": "a",
+          "ini": 8.4,
+          "fin": 8.44
+        },
+        {
+          "w": "la",
+          "ini": 8.48,
+          "fin": 8.56
+        },
+        {
+          "w": "derecha.",
+          "ini": 8.64,
+          "fin": 9.12
+        }
+      ]
     },
     {
-     "w": "haber:",
-     "ini": 0.615,
-     "fin": 0.985
+      "ini": 9.52,
+      "fin": 14.96,
+      "texto": "Y cada movimiento se anota al menos en dos cuentas. Eso es la partida doble.",
+      "palabras": [
+        {
+          "w": "Y",
+          "ini": 9.52,
+          "fin": 9.6
+        },
+        {
+          "w": "cada",
+          "ini": 9.76,
+          "fin": 10
+        },
+        {
+          "w": "movimiento",
+          "ini": 10.08,
+          "fin": 10.72
+        },
+        {
+          "w": "se",
+          "ini": 10.8,
+          "fin": 10.88
+        },
+        {
+          "w": "anota",
+          "ini": 10.92,
+          "fin": 11.2
+        },
+        {
+          "w": "al",
+          "ini": 11.32,
+          "fin": 11.44
+        },
+        {
+          "w": "menos",
+          "ini": 11.56,
+          "fin": 11.84
+        },
+        {
+          "w": "en",
+          "ini": 11.92,
+          "fin": 12.08
+        },
+        {
+          "w": "dos",
+          "ini": 12.16,
+          "fin": 12.32
+        },
+        {
+          "w": "cuentas.",
+          "ini": 12.4,
+          "fin": 13.16
+        },
+        {
+          "w": "Eso",
+          "ini": 13.36,
+          "fin": 13.68
+        },
+        {
+          "w": "es",
+          "ini": 13.84,
+          "fin": 13.92
+        },
+        {
+          "w": "la",
+          "ini": 13.96,
+          "fin": 14
+        },
+        {
+          "w": "partida",
+          "ini": 14.08,
+          "fin": 14.48
+        },
+        {
+          "w": "doble.",
+          "ini": 14.56,
+          "fin": 14.96
+        }
+      ]
     },
     {
-     "w": "lo",
-     "ini": 1.045,
-     "fin": 1.275
+      "ini": 15.44,
+      "fin": 19.88,
+      "texto": "Si compras un computador de contado, entra el computador y sale la plata.",
+      "palabras": [
+        {
+          "w": "Si",
+          "ini": 15.44,
+          "fin": 15.52
+        },
+        {
+          "w": "compras",
+          "ini": 15.6,
+          "fin": 15.92
+        },
+        {
+          "w": "un",
+          "ini": 15.96,
+          "fin": 16
+        },
+        {
+          "w": "computador",
+          "ini": 16.08,
+          "fin": 16.56
+        },
+        {
+          "w": "de",
+          "ini": 16.6,
+          "fin": 16.64
+        },
+        {
+          "w": "contado,",
+          "ini": 16.72,
+          "fin": 17.44
+        },
+        {
+          "w": "entra",
+          "ini": 17.52,
+          "fin": 17.76
+        },
+        {
+          "w": "el",
+          "ini": 17.8,
+          "fin": 17.84
+        },
+        {
+          "w": "computador",
+          "ini": 17.92,
+          "fin": 18.48
+        },
+        {
+          "w": "y",
+          "ini": 18.64,
+          "fin": 18.72
+        },
+        {
+          "w": "sale",
+          "ini": 18.88,
+          "fin": 19.12
+        },
+        {
+          "w": "la",
+          "ini": 19.16,
+          "fin": 19.2
+        },
+        {
+          "w": "plata.",
+          "ini": 19.28,
+          "fin": 19.88
+        }
+      ]
     },
     {
-     "w": "que",
-     "ini": 1.335,
-     "fin": 1.6
+      "ini": 20.08,
+      "fin": 23.68,
+      "texto": "Lo que va al debe, va también al haber: siempre cuadra.",
+      "palabras": [
+        {
+          "w": "Lo",
+          "ini": 20.08,
+          "fin": 20.16
+        },
+        {
+          "w": "que",
+          "ini": 20.24,
+          "fin": 20.32
+        },
+        {
+          "w": "va",
+          "ini": 20.4,
+          "fin": 20.48
+        },
+        {
+          "w": "al",
+          "ini": 20.56,
+          "fin": 20.64
+        },
+        {
+          "w": "debe,",
+          "ini": 20.72,
+          "fin": 21.2
+        },
+        {
+          "w": "va",
+          "ini": 21.28,
+          "fin": 21.36
+        },
+        {
+          "w": "también",
+          "ini": 21.44,
+          "fin": 21.84
+        },
+        {
+          "w": "al",
+          "ini": 21.88,
+          "fin": 21.92
+        },
+        {
+          "w": "haber:",
+          "ini": 22,
+          "fin": 22.72
+        },
+        {
+          "w": "siempre",
+          "ini": 22.8,
+          "fin": 23.2
+        },
+        {
+          "w": "cuadra.",
+          "ini": 23.28,
+          "fin": 23.68
+        }
+      ]
     },
     {
-     "w": "nadie",
-     "ini": 1.66,
-     "fin": 1.995
-    },
-    {
-     "w": "te",
-     "ini": 2.055,
-     "fin": 2.285
-    },
-    {
-     "w": "explicó",
-     "ini": 2.345,
-     "fin": 2.75
-    },
-    {
-     "w": "bien.",
-     "ini": 2.81,
-     "fin": 3.145
+      "ini": 24.16,
+      "fin": 29.52,
+      "texto": "¿Te lo explicaron así? Coméntalo y síguenos para aprender algo nuevo cada día.",
+      "palabras": [
+        {
+          "w": "¿Te",
+          "ini": 24.16,
+          "fin": 24.24
+        },
+        {
+          "w": "lo",
+          "ini": 24.32,
+          "fin": 24.36
+        },
+        {
+          "w": "explicaron",
+          "ini": 24.4,
+          "fin": 24.88
+        },
+        {
+          "w": "así?",
+          "ini": 24.96,
+          "fin": 25.28
+        },
+        {
+          "w": "Coméntalo",
+          "ini": 25.68,
+          "fin": 26.24
+        },
+        {
+          "w": "y",
+          "ini": 26.4,
+          "fin": 26.48
+        },
+        {
+          "w": "síguenos",
+          "ini": 26.56,
+          "fin": 26.96
+        },
+        {
+          "w": "para",
+          "ini": 27.04,
+          "fin": 27.12
+        },
+        {
+          "w": "aprender",
+          "ini": 27.2,
+          "fin": 27.6
+        },
+        {
+          "w": "algo",
+          "ini": 27.76,
+          "fin": 28
+        },
+        {
+          "w": "nuevo",
+          "ini": 28.16,
+          "fin": 28.48
+        },
+        {
+          "w": "cada",
+          "ini": 28.64,
+          "fin": 28.88
+        },
+        {
+          "w": "día.",
+          "ini": 28.96,
+          "fin": 29.52
+        }
+      ]
     }
-   ]
-  },
-  {
-   "ini": 3.555,
-   "fin": 9.15,
-   "texto": "Cada cuenta tiene dos lados: el debe a la izquierda y el haber a la derecha.",
-   "palabras": [
-    {
-     "w": "Cada",
-     "ini": 3.555,
-     "fin": 3.855
-    },
-    {
-     "w": "cuenta",
-     "ini": 3.915,
-     "fin": 4.285
-    },
-    {
-     "w": "tiene",
-     "ini": 4.345,
-     "fin": 4.68
-    },
-    {
-     "w": "dos",
-     "ini": 4.74,
-     "fin": 5.005
-    },
-    {
-     "w": "lados:",
-     "ini": 5.065,
-     "fin": 5.435
-    },
-    {
-     "w": "el",
-     "ini": 5.495,
-     "fin": 5.725
-    },
-    {
-     "w": "debe",
-     "ini": 5.785,
-     "fin": 6.085
-    },
-    {
-     "w": "a",
-     "ini": 6.145,
-     "fin": 6.34
-    },
-    {
-     "w": "la",
-     "ini": 6.4,
-     "fin": 6.63
-    },
-    {
-     "w": "izquierda",
-     "ini": 6.69,
-     "fin": 7.165
-    },
-    {
-     "w": "y",
-     "ini": 7.225,
-     "fin": 7.42
-    },
-    {
-     "w": "el",
-     "ini": 7.48,
-     "fin": 7.71
-    },
-    {
-     "w": "haber",
-     "ini": 7.77,
-     "fin": 8.105
-    },
-    {
-     "w": "a",
-     "ini": 8.165,
-     "fin": 8.36
-    },
-    {
-     "w": "la",
-     "ini": 8.42,
-     "fin": 8.65
-    },
-    {
-     "w": "derecha.",
-     "ini": 8.71,
-     "fin": 9.15
-    }
-   ]
-  },
-  {
-   "ini": 9.56,
-   "fin": 14.97,
-   "texto": "Y cada movimiento se anota al menos en dos cuentas. Eso es la partida doble.",
-   "palabras": [
-    {
-     "w": "Y",
-     "ini": 9.56,
-     "fin": 9.755
-    },
-    {
-     "w": "cada",
-     "ini": 9.815,
-     "fin": 10.115
-    },
-    {
-     "w": "movimiento",
-     "ini": 10.175,
-     "fin": 10.685
-    },
-    {
-     "w": "se",
-     "ini": 10.745,
-     "fin": 10.975
-    },
-    {
-     "w": "anota",
-     "ini": 11.035,
-     "fin": 11.37
-    },
-    {
-     "w": "al",
-     "ini": 11.43,
-     "fin": 11.66
-    },
-    {
-     "w": "menos",
-     "ini": 11.72,
-     "fin": 12.055
-    },
-    {
-     "w": "en",
-     "ini": 12.115,
-     "fin": 12.345
-    },
-    {
-     "w": "dos",
-     "ini": 12.405,
-     "fin": 12.67
-    },
-    {
-     "w": "cuentas.",
-     "ini": 12.73,
-     "fin": 13.17
-    },
-    {
-     "w": "Eso",
-     "ini": 13.23,
-     "fin": 13.495
-    },
-    {
-     "w": "es",
-     "ini": 13.555,
-     "fin": 13.785
-    },
-    {
-     "w": "la",
-     "ini": 13.845,
-     "fin": 14.075
-    },
-    {
-     "w": "partida",
-     "ini": 14.135,
-     "fin": 14.54
-    },
-    {
-     "w": "doble.",
-     "ini": 14.6,
-     "fin": 14.97
-    }
-   ]
-  },
-  {
-   "ini": 15.38,
-   "fin": 20.315,
-   "texto": "Si compras un computador de contado, entra el computador y sale la plata.",
-   "palabras": [
-    {
-     "w": "Si",
-     "ini": 15.38,
-     "fin": 15.61
-    },
-    {
-     "w": "compras",
-     "ini": 15.67,
-     "fin": 16.075
-    },
-    {
-     "w": "un",
-     "ini": 16.135,
-     "fin": 16.365
-    },
-    {
-     "w": "computador",
-     "ini": 16.425,
-     "fin": 16.935
-    },
-    {
-     "w": "de",
-     "ini": 16.995,
-     "fin": 17.225
-    },
-    {
-     "w": "contado,",
-     "ini": 17.285,
-     "fin": 17.725
-    },
-    {
-     "w": "entra",
-     "ini": 17.785,
-     "fin": 18.12
-    },
-    {
-     "w": "el",
-     "ini": 18.18,
-     "fin": 18.41
-    },
-    {
-     "w": "computador",
-     "ini": 18.47,
-     "fin": 18.98
-    },
-    {
-     "w": "y",
-     "ini": 19.04,
-     "fin": 19.235
-    },
-    {
-     "w": "sale",
-     "ini": 19.295,
-     "fin": 19.595
-    },
-    {
-     "w": "la",
-     "ini": 19.655,
-     "fin": 19.885
-    },
-    {
-     "w": "plata.",
-     "ini": 19.945,
-     "fin": 20.315
-    }
-   ]
-  },
-  {
-   "ini": 20.725,
-   "fin": 24.66,
-   "texto": "Lo que va al debe, va también al haber: siempre cuadra.",
-   "palabras": [
-    {
-     "w": "Lo",
-     "ini": 20.725,
-     "fin": 20.955
-    },
-    {
-     "w": "que",
-     "ini": 21.015,
-     "fin": 21.28
-    },
-    {
-     "w": "va",
-     "ini": 21.34,
-     "fin": 21.57
-    },
-    {
-     "w": "al",
-     "ini": 21.63,
-     "fin": 21.86
-    },
-    {
-     "w": "debe,",
-     "ini": 21.92,
-     "fin": 22.255
-    },
-    {
-     "w": "va",
-     "ini": 22.315,
-     "fin": 22.545
-    },
-    {
-     "w": "también",
-     "ini": 22.605,
-     "fin": 23.01
-    },
-    {
-     "w": "al",
-     "ini": 23.07,
-     "fin": 23.3
-    },
-    {
-     "w": "haber:",
-     "ini": 23.36,
-     "fin": 23.73
-    },
-    {
-     "w": "siempre",
-     "ini": 23.79,
-     "fin": 24.195
-    },
-    {
-     "w": "cuadra.",
-     "ini": 24.255,
-     "fin": 24.66
-    }
-   ]
-  },
-  {
-   "ini": 25.07,
-   "fin": 30.18,
-   "texto": "¿Te lo explicaron así? Coméntalo y síguenos para aprender algo nuevo cada día.",
-   "palabras": [
-    {
-     "w": "¿Te",
-     "ini": 25.07,
-     "fin": 25.335
-    },
-    {
-     "w": "lo",
-     "ini": 25.395,
-     "fin": 25.625
-    },
-    {
-     "w": "explicaron",
-     "ini": 25.685,
-     "fin": 26.195
-    },
-    {
-     "w": "así?",
-     "ini": 26.255,
-     "fin": 26.555
-    },
-    {
-     "w": "Coméntalo",
-     "ini": 26.615,
-     "fin": 27.09
-    },
-    {
-     "w": "y",
-     "ini": 27.15,
-     "fin": 27.345
-    },
-    {
-     "w": "síguenos",
-     "ini": 27.405,
-     "fin": 27.845
-    },
-    {
-     "w": "para",
-     "ini": 27.905,
-     "fin": 28.205
-    },
-    {
-     "w": "aprender",
-     "ini": 28.265,
-     "fin": 28.705
-    },
-    {
-     "w": "algo",
-     "ini": 28.765,
-     "fin": 29.065
-    },
-    {
-     "w": "nuevo",
-     "ini": 29.125,
-     "fin": 29.46
-    },
-    {
-     "w": "cada",
-     "ini": 29.52,
-     "fin": 29.82
-    },
-    {
-     "w": "día.",
-     "ini": 29.88,
-     "fin": 30.18
-    }
-   ]
-  }
- ]
+  ]
 }
