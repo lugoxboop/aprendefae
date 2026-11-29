@@ -127,6 +127,8 @@ const TEMAS = [
 ];
 /* Franja sin mascota: la pieza ya tiene varias en el cuerpo (pedido del coordinador). */
 const SIN_MASCOTA = new Set(["pc26-a2-subasta", "pc26-h4-a-quien-sirve"]);
+/* Retiradas de lo publicado que conservan su escena (siguen en la vista previa; no se borra). */
+const RETIRADAS = new Set(["da26-a0-ley-demanda"]);
 
 test("cada pieza publicada de T1 a T5 tiene escena, con tema, hora, lado y mascota que existen", () => {
   for (const { tema, publicadas, textos } of TEMAS) {
@@ -142,7 +144,7 @@ test("cada pieza publicada de T1 a T5 tiene escena, con tema, hora, lado y masco
         assert.ok(MASCOTAS[e.mascota.id].poses[e.mascota.pose], `${id}: pose ${e.mascota.pose}`);
       }
     }
-    assert.deepEqual(Object.keys(textos.ESCENAS).sort(), [...publicadas].sort(), "ni de más ni de menos");
+    assert.deepEqual(Object.keys(textos.ESCENAS).filter((id) => !RETIRADAS.has(id)).sort(), [...publicadas].sort(), "ni de más ni de menos");
   }
 });
 

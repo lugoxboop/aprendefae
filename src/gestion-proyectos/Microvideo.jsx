@@ -8,7 +8,7 @@ import { MICROVIDEOS } from "./microvideos.js";
 import { FUENTES } from "./fuentes.js";
 import Fuente from "../fuentes/Fuente.jsx";
 
-export default function Microvideo({ id, preload = "metadata", ancho = 320 }) {
+export default function Microvideo({ id, preload = "metadata", ancho = 320, onTerminar }) {
   const v = MICROVIDEOS[id];
   if (!v) return null;
   return (
@@ -21,6 +21,7 @@ export default function Microvideo({ id, preload = "metadata", ancho = 320 }) {
         width={360}
         height={640}
         poster={v.poster}
+        onEnded={onTerminar}
         aria-label={`Microvideo: ${v.titulo} (${v.segundos} segundos, con subtítulos)`}
         style={{ width: "100%", height: "auto", borderRadius: 14, background: "#2A1E17", display: "block" }}
       >
