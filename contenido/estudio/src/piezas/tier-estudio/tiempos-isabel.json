@@ -1,300 +1,305 @@
 {
- "audio": "voz/tier-estudio-isabel.mp3",
- "duracion": 22.09,
- "ensayo": true,
- "escenas": [
-  {
-   "ini": 0,
-   "fin": 3.39,
-   "texto": "Tier list de métodos de estudio, según la ciencia.",
-   "palabras": [
+  "audio": "voz/tier-estudio-isabel.mp3",
+  "duracion": 25.498,
+  "hash": "068bf4a61334a052",
+  "voz": "Isabel - Soft, Calm and Meditative",
+  "voice_id": "ChvF2eSRaJsHDVJhdmbG",
+  "genero": "female",
+  "modelo": "eleven_v4",
+  "caracteres": 313,
+  "escenas": [
     {
-     "w": "Tier",
-     "ini": 0,
-     "fin": 0.3
+      "ini": 0,
+      "fin": 3.36,
+      "texto": "Tier list de métodos de estudio, según la ciencia.",
+      "palabras": [
+        {
+          "w": "Tier",
+          "ini": 0,
+          "fin": 0.24
+        },
+        {
+          "w": "list",
+          "ini": 0.32,
+          "fin": 0.64
+        },
+        {
+          "w": "de",
+          "ini": 0.8,
+          "fin": 0.88
+        },
+        {
+          "w": "métodos",
+          "ini": 0.96,
+          "fin": 1.36
+        },
+        {
+          "w": "de",
+          "ini": 1.4,
+          "fin": 1.44
+        },
+        {
+          "w": "estudio,",
+          "ini": 1.56,
+          "fin": 2.16
+        },
+        {
+          "w": "según",
+          "ini": 2.28,
+          "fin": 2.48
+        },
+        {
+          "w": "la",
+          "ini": 2.56,
+          "fin": 2.64
+        },
+        {
+          "w": "ciencia.",
+          "ini": 2.72,
+          "fin": 3.36
+        }
+      ]
     },
     {
-     "w": "list",
-     "ini": 0.36,
-     "fin": 0.66
+      "ini": 4,
+      "fin": 17.48,
+      "texto": "Arriba: ponerte a prueba y repasar en varios días. En la mitad: mezclar temas, preguntarte por qué y explicártelo. Y abajo: subrayar, resumir y releer.",
+      "palabras": [
+        {
+          "w": "Arriba:",
+          "ini": 4,
+          "fin": 4.56
+        },
+        {
+          "w": "ponerte",
+          "ini": 4.96,
+          "fin": 5.36
+        },
+        {
+          "w": "a",
+          "ini": 5.4,
+          "fin": 5.44
+        },
+        {
+          "w": "prueba",
+          "ini": 5.52,
+          "fin": 5.92
+        },
+        {
+          "w": "y",
+          "ini": 6.08,
+          "fin": 6.12
+        },
+        {
+          "w": "repasar",
+          "ini": 6.16,
+          "fin": 6.64
+        },
+        {
+          "w": "en",
+          "ini": 6.68,
+          "fin": 6.72
+        },
+        {
+          "w": "varios",
+          "ini": 6.8,
+          "fin": 7.04
+        },
+        {
+          "w": "días.",
+          "ini": 7.12,
+          "fin": 7.6
+        },
+        {
+          "w": "En",
+          "ini": 8.16,
+          "fin": 8.24
+        },
+        {
+          "w": "la",
+          "ini": 8.32,
+          "fin": 8.4
+        },
+        {
+          "w": "mitad:",
+          "ini": 8.52,
+          "fin": 8.96
+        },
+        {
+          "w": "mezclar",
+          "ini": 9.36,
+          "fin": 9.76
+        },
+        {
+          "w": "temas,",
+          "ini": 9.84,
+          "fin": 10.48
+        },
+        {
+          "w": "preguntarte",
+          "ini": 10.56,
+          "fin": 11.04
+        },
+        {
+          "w": "por",
+          "ini": 11.2,
+          "fin": 11.36
+        },
+        {
+          "w": "qué",
+          "ini": 11.44,
+          "fin": 11.68
+        },
+        {
+          "w": "y",
+          "ini": 11.84,
+          "fin": 11.88
+        },
+        {
+          "w": "explicártelo.",
+          "ini": 11.92,
+          "fin": 12.88
+        },
+        {
+          "w": "Y",
+          "ini": 13.36,
+          "fin": 13.44
+        },
+        {
+          "w": "abajo:",
+          "ini": 13.72,
+          "fin": 14.2
+        },
+        {
+          "w": "subrayar,",
+          "ini": 14.4,
+          "fin": 15.36
+        },
+        {
+          "w": "resumir",
+          "ini": 15.44,
+          "fin": 16.08
+        },
+        {
+          "w": "y",
+          "ini": 16.32,
+          "fin": 16.4
+        },
+        {
+          "w": "releer.",
+          "ini": 16.48,
+          "fin": 17.48
+        }
+      ]
     },
     {
-     "w": "de",
-     "ini": 0.72,
-     "fin": 0.95
+      "ini": 17.92,
+      "fin": 22.32,
+      "texto": "Así las calificó una revisión de diez técnicas de estudio, en 2013.",
+      "palabras": [
+        {
+          "w": "Así",
+          "ini": 17.92,
+          "fin": 18.16
+        },
+        {
+          "w": "las",
+          "ini": 18.24,
+          "fin": 18.32
+        },
+        {
+          "w": "calificó",
+          "ini": 18.4,
+          "fin": 18.8
+        },
+        {
+          "w": "una",
+          "ini": 18.88,
+          "fin": 19.04
+        },
+        {
+          "w": "revisión",
+          "ini": 19.12,
+          "fin": 19.52
+        },
+        {
+          "w": "de",
+          "ini": 19.6,
+          "fin": 19.76
+        },
+        {
+          "w": "diez",
+          "ini": 19.84,
+          "fin": 20.08
+        },
+        {
+          "w": "técnicas",
+          "ini": 20.16,
+          "fin": 20.56
+        },
+        {
+          "w": "de",
+          "ini": 20.64,
+          "fin": 20.68
+        },
+        {
+          "w": "estudio,",
+          "ini": 20.72,
+          "fin": 21.28
+        },
+        {
+          "w": "en",
+          "ini": 21.32,
+          "fin": 21.36
+        },
+        {
+          "w": "2013.",
+          "ini": 21.44,
+          "fin": 22.32
+        }
+      ]
     },
     {
-     "w": "métodos",
-     "ini": 1.01,
-     "fin": 1.415
-    },
-    {
-     "w": "de",
-     "ini": 1.475,
-     "fin": 1.705
-    },
-    {
-     "w": "estudio,",
-     "ini": 1.765,
-     "fin": 2.205
-    },
-    {
-     "w": "según",
-     "ini": 2.265,
-     "fin": 2.6
-    },
-    {
-     "w": "la",
-     "ini": 2.66,
-     "fin": 2.89
-    },
-    {
-     "w": "ciencia.",
-     "ini": 2.95,
-     "fin": 3.39
+      "ini": 22.96,
+      "fin": 25.52,
+      "texto": "Mándaselo al que subraya todo el libro.",
+      "palabras": [
+        {
+          "w": "Mándaselo",
+          "ini": 22.96,
+          "fin": 23.52
+        },
+        {
+          "w": "al",
+          "ini": 23.56,
+          "fin": 23.6
+        },
+        {
+          "w": "que",
+          "ini": 23.64,
+          "fin": 23.68
+        },
+        {
+          "w": "subraya",
+          "ini": 23.76,
+          "fin": 24.24
+        },
+        {
+          "w": "todo",
+          "ini": 24.4,
+          "fin": 24.64
+        },
+        {
+          "w": "el",
+          "ini": 24.68,
+          "fin": 24.72
+        },
+        {
+          "w": "libro.",
+          "ini": 24.8,
+          "fin": 25.52
+        }
+      ]
     }
-   ]
-  },
-  {
-   "ini": 3.8,
-   "fin": 13.685,
-   "texto": "Arriba: ponerte a prueba y repasar en varios días. En la mitad: mezclar temas, preguntarte por qué y explicártelo. Y abajo: subrayar, resumir y releer.",
-   "palabras": [
-    {
-     "w": "Arriba:",
-     "ini": 3.8,
-     "fin": 4.205
-    },
-    {
-     "w": "ponerte",
-     "ini": 4.265,
-     "fin": 4.67
-    },
-    {
-     "w": "a",
-     "ini": 4.73,
-     "fin": 4.925
-    },
-    {
-     "w": "prueba",
-     "ini": 4.985,
-     "fin": 5.355
-    },
-    {
-     "w": "y",
-     "ini": 5.415,
-     "fin": 5.61
-    },
-    {
-     "w": "repasar",
-     "ini": 5.67,
-     "fin": 6.075
-    },
-    {
-     "w": "en",
-     "ini": 6.135,
-     "fin": 6.365
-    },
-    {
-     "w": "varios",
-     "ini": 6.425,
-     "fin": 6.795
-    },
-    {
-     "w": "días.",
-     "ini": 6.855,
-     "fin": 7.19
-    },
-    {
-     "w": "En",
-     "ini": 7.25,
-     "fin": 7.48
-    },
-    {
-     "w": "la",
-     "ini": 7.54,
-     "fin": 7.77
-    },
-    {
-     "w": "mitad:",
-     "ini": 7.83,
-     "fin": 8.2
-    },
-    {
-     "w": "mezclar",
-     "ini": 8.26,
-     "fin": 8.665
-    },
-    {
-     "w": "temas,",
-     "ini": 8.725,
-     "fin": 9.095
-    },
-    {
-     "w": "preguntarte",
-     "ini": 9.155,
-     "fin": 9.7
-    },
-    {
-     "w": "por",
-     "ini": 9.76,
-     "fin": 10.025
-    },
-    {
-     "w": "qué",
-     "ini": 10.085,
-     "fin": 10.35
-    },
-    {
-     "w": "y",
-     "ini": 10.41,
-     "fin": 10.605
-    },
-    {
-     "w": "explicártelo.",
-     "ini": 10.665,
-     "fin": 11.28
-    },
-    {
-     "w": "Y",
-     "ini": 11.34,
-     "fin": 11.535
-    },
-    {
-     "w": "abajo:",
-     "ini": 11.595,
-     "fin": 11.965
-    },
-    {
-     "w": "subrayar,",
-     "ini": 12.025,
-     "fin": 12.5
-    },
-    {
-     "w": "resumir",
-     "ini": 12.56,
-     "fin": 12.965
-    },
-    {
-     "w": "y",
-     "ini": 13.025,
-     "fin": 13.22
-    },
-    {
-     "w": "releer.",
-     "ini": 13.28,
-     "fin": 13.685
-    }
-   ]
-  },
-  {
-   "ini": 14.095,
-   "fin": 18.635,
-   "texto": "Así las calificó una revisión de diez técnicas de estudio, en 2013.",
-   "palabras": [
-    {
-     "w": "Así",
-     "ini": 14.095,
-     "fin": 14.36
-    },
-    {
-     "w": "las",
-     "ini": 14.42,
-     "fin": 14.685
-    },
-    {
-     "w": "calificó",
-     "ini": 14.745,
-     "fin": 15.185
-    },
-    {
-     "w": "una",
-     "ini": 15.245,
-     "fin": 15.51
-    },
-    {
-     "w": "revisión",
-     "ini": 15.57,
-     "fin": 16.01
-    },
-    {
-     "w": "de",
-     "ini": 16.07,
-     "fin": 16.3
-    },
-    {
-     "w": "diez",
-     "ini": 16.36,
-     "fin": 16.66
-    },
-    {
-     "w": "técnicas",
-     "ini": 16.72,
-     "fin": 17.16
-    },
-    {
-     "w": "de",
-     "ini": 17.22,
-     "fin": 17.45
-    },
-    {
-     "w": "estudio,",
-     "ini": 17.51,
-     "fin": 17.95
-    },
-    {
-     "w": "en",
-     "ini": 18.01,
-     "fin": 18.24
-    },
-    {
-     "w": "2013.",
-     "ini": 18.3,
-     "fin": 18.635
-    }
-   ]
-  },
-  {
-   "ini": 19.045,
-   "fin": 21.68,
-   "texto": "Mándaselo al que subraya todo el libro.",
-   "palabras": [
-    {
-     "w": "Mándaselo",
-     "ini": 19.045,
-     "fin": 19.52
-    },
-    {
-     "w": "al",
-     "ini": 19.58,
-     "fin": 19.81
-    },
-    {
-     "w": "que",
-     "ini": 19.87,
-     "fin": 20.135
-    },
-    {
-     "w": "subraya",
-     "ini": 20.195,
-     "fin": 20.6
-    },
-    {
-     "w": "todo",
-     "ini": 20.66,
-     "fin": 20.96
-    },
-    {
-     "w": "el",
-     "ini": 21.02,
-     "fin": 21.25
-    },
-    {
-     "w": "libro.",
-     "ini": 21.31,
-     "fin": 21.68
-    }
-   ]
-  }
- ]
+  ]
 }
