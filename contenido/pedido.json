@@ -1,32 +1,44 @@
 {
   "_ayuda": "Cambiar este archivo y empujarlo dispara .github/workflows/contenido.yml. Acciones, en orden: diagnostico, voces, bucket, voz, render, subir. voz: alias de la lista de confianza o «todas». Ver contenido/README.md. Varias piezas de una vez: \"piezas\": [{\"pieza\",\"voz\"}] (voz, render y subir recorren la lista).",
-  "n": 35,
-  "pieza": "anime-capsula",
+  "n": 36,
+  "pieza": "talion",
   "acciones": [
+    "voz",
     "render",
     "subir"
   ],
   "piezas": [
     {
-      "pieza": "anime-capsula"
+      "pieza": "talion",
+      "voz": "javier"
     },
     {
-      "pieza": "anime-escasez"
+      "pieza": "demanda",
+      "voz": "gaby"
     },
     {
-      "pieza": "anime-tripulacion"
+      "pieza": "ford",
+      "voz": "david"
     },
     {
-      "pieza": "tier-estudio"
+      "pieza": "activo-pasivo",
+      "voz": "alma"
     },
     {
-      "pieza": "top-garajes"
+      "pieza": "costo-oportunidad",
+      "voz": "brian"
     },
     {
-      "pieza": "top-derechos-laborales"
+      "pieza": "coca-cola",
+      "voz": "isabel"
     },
     {
-      "pieza": "top-herramientas-empresa"
+      "pieza": "interes-compuesto",
+      "voz": "juan"
+    },
+    {
+      "pieza": "pib",
+      "voz": "javier"
     }
   ]
 }
