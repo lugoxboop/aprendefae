@@ -1,392 +1,397 @@
 {
- "audio": "voz/anime-ventana-rota-juan.mp3",
- "duracion": 28,
- "ensayo": true,
- "escenas": [
-  {
-   "ini": 0,
-   "fin": 5.515,
-   "texto": "Si en Dragon Ball destruyen la ciudad cada semana, ¿el país se vuelve más rico?",
-   "palabras": [
+  "audio": "voz/anime-ventana-rota-juan.mp3",
+  "duracion": 26.386,
+  "hash": "0ec7a9c729f5a63f",
+  "voz": "Juan - Clear & Expressive",
+  "voice_id": "FA1FBP9TKxnBiw45fHmS",
+  "genero": "male",
+  "modelo": "eleven_v4",
+  "caracteres": 383,
+  "escenas": [
     {
-     "w": "Si",
-     "ini": 0,
-     "fin": 0.23
+      "ini": 0,
+      "fin": 5.12,
+      "texto": "Si en Dragon Ball destruyen la ciudad cada semana, ¿el país se vuelve más rico?",
+      "palabras": [
+        {
+          "w": "Si",
+          "ini": 0,
+          "fin": 0.16
+        },
+        {
+          "w": "en",
+          "ini": 0.2,
+          "fin": 0.24
+        },
+        {
+          "w": "Dragon",
+          "ini": 0.32,
+          "fin": 0.64
+        },
+        {
+          "w": "Ball",
+          "ini": 0.72,
+          "fin": 0.88
+        },
+        {
+          "w": "destruyen",
+          "ini": 0.96,
+          "fin": 1.44
+        },
+        {
+          "w": "la",
+          "ini": 1.48,
+          "fin": 1.52
+        },
+        {
+          "w": "ciudad",
+          "ini": 1.6,
+          "fin": 1.92
+        },
+        {
+          "w": "cada",
+          "ini": 2.08,
+          "fin": 2.32
+        },
+        {
+          "w": "semana,",
+          "ini": 2.4,
+          "fin": 3.2
+        },
+        {
+          "w": "¿el",
+          "ini": 3.24,
+          "fin": 3.36
+        },
+        {
+          "w": "país",
+          "ini": 3.44,
+          "fin": 3.76
+        },
+        {
+          "w": "se",
+          "ini": 3.84,
+          "fin": 3.92
+        },
+        {
+          "w": "vuelve",
+          "ini": 3.96,
+          "fin": 4.24
+        },
+        {
+          "w": "más",
+          "ini": 4.28,
+          "fin": 4.4
+        },
+        {
+          "w": "rico?",
+          "ini": 4.48,
+          "fin": 5.12
+        }
+      ]
     },
     {
-     "w": "en",
-     "ini": 0.29,
-     "fin": 0.52
+      "ini": 5.44,
+      "fin": 9.52,
+      "texto": "Reconstruir da trabajo a muchos, y hasta puede subir el PIB.",
+      "palabras": [
+        {
+          "w": "Reconstruir",
+          "ini": 5.44,
+          "fin": 6.16
+        },
+        {
+          "w": "da",
+          "ini": 6.24,
+          "fin": 6.4
+        },
+        {
+          "w": "trabajo",
+          "ini": 6.48,
+          "fin": 6.88
+        },
+        {
+          "w": "a",
+          "ini": 6.92,
+          "fin": 6.96
+        },
+        {
+          "w": "muchos,",
+          "ini": 7.12,
+          "fin": 7.68
+        },
+        {
+          "w": "y",
+          "ini": 7.72,
+          "fin": 7.76
+        },
+        {
+          "w": "hasta",
+          "ini": 7.8,
+          "fin": 8
+        },
+        {
+          "w": "puede",
+          "ini": 8.08,
+          "fin": 8.32
+        },
+        {
+          "w": "subir",
+          "ini": 8.44,
+          "fin": 8.64
+        },
+        {
+          "w": "el",
+          "ini": 8.68,
+          "fin": 8.72
+        },
+        {
+          "w": "PIB.",
+          "ini": 8.8,
+          "fin": 9.52
+        }
+      ]
     },
     {
-     "w": "Dragon",
-     "ini": 0.58,
-     "fin": 0.95
+      "ini": 9.76,
+      "fin": 16.52,
+      "texto": "Pero el país no gana: esa plata pudo ir a cosas nuevas, y ahora solo recupera lo que ya tenía.",
+      "palabras": [
+        {
+          "w": "Pero",
+          "ini": 9.76,
+          "fin": 9.92
+        },
+        {
+          "w": "el",
+          "ini": 9.96,
+          "fin": 10
+        },
+        {
+          "w": "país",
+          "ini": 10.08,
+          "fin": 10.48
+        },
+        {
+          "w": "no",
+          "ini": 10.64,
+          "fin": 10.8
+        },
+        {
+          "w": "gana:",
+          "ini": 10.84,
+          "fin": 11.6
+        },
+        {
+          "w": "esa",
+          "ini": 11.72,
+          "fin": 11.84
+        },
+        {
+          "w": "plata",
+          "ini": 11.92,
+          "fin": 12.24
+        },
+        {
+          "w": "pudo",
+          "ini": 12.32,
+          "fin": 12.56
+        },
+        {
+          "w": "ir",
+          "ini": 12.64,
+          "fin": 12.72
+        },
+        {
+          "w": "a",
+          "ini": 12.747,
+          "fin": 12.773
+        },
+        {
+          "w": "cosas",
+          "ini": 12.8,
+          "fin": 13.12
+        },
+        {
+          "w": "nuevas,",
+          "ini": 13.2,
+          "fin": 13.92
+        },
+        {
+          "w": "y",
+          "ini": 13.96,
+          "fin": 14
+        },
+        {
+          "w": "ahora",
+          "ini": 14.12,
+          "fin": 14.4
+        },
+        {
+          "w": "solo",
+          "ini": 14.56,
+          "fin": 14.8
+        },
+        {
+          "w": "recupera",
+          "ini": 14.92,
+          "fin": 15.36
+        },
+        {
+          "w": "lo",
+          "ini": 15.44,
+          "fin": 15.52
+        },
+        {
+          "w": "que",
+          "ini": 15.56,
+          "fin": 15.6
+        },
+        {
+          "w": "ya",
+          "ini": 15.68,
+          "fin": 15.84
+        },
+        {
+          "w": "tenía.",
+          "ini": 15.92,
+          "fin": 16.52
+        }
+      ]
     },
     {
-     "w": "Ball",
-     "ini": 1.01,
-     "fin": 1.31
+      "ini": 16.72,
+      "fin": 20.16,
+      "texto": "En economía se llama la falacia de la ventana rota.",
+      "palabras": [
+        {
+          "w": "En",
+          "ini": 16.72,
+          "fin": 16.88
+        },
+        {
+          "w": "economía",
+          "ini": 16.92,
+          "fin": 17.44
+        },
+        {
+          "w": "se",
+          "ini": 17.52,
+          "fin": 17.68
+        },
+        {
+          "w": "llama",
+          "ini": 17.72,
+          "fin": 18
+        },
+        {
+          "w": "la",
+          "ini": 18.16,
+          "fin": 18.24
+        },
+        {
+          "w": "falacia",
+          "ini": 18.4,
+          "fin": 18.96
+        },
+        {
+          "w": "de",
+          "ini": 19,
+          "fin": 19.04
+        },
+        {
+          "w": "la",
+          "ini": 19.12,
+          "fin": 19.16
+        },
+        {
+          "w": "ventana",
+          "ini": 19.2,
+          "fin": 19.68
+        },
+        {
+          "w": "rota.",
+          "ini": 19.76,
+          "fin": 20.16
+        }
+      ]
     },
     {
-     "w": "destruyen",
-     "ini": 1.37,
-     "fin": 1.845
-    },
-    {
-     "w": "la",
-     "ini": 1.905,
-     "fin": 2.135
-    },
-    {
-     "w": "ciudad",
-     "ini": 2.195,
-     "fin": 2.565
-    },
-    {
-     "w": "cada",
-     "ini": 2.625,
-     "fin": 2.925
-    },
-    {
-     "w": "semana,",
-     "ini": 2.985,
-     "fin": 3.39
-    },
-    {
-     "w": "¿el",
-     "ini": 3.45,
-     "fin": 3.715
-    },
-    {
-     "w": "país",
-     "ini": 3.775,
-     "fin": 4.075
-    },
-    {
-     "w": "se",
-     "ini": 4.135,
-     "fin": 4.365
-    },
-    {
-     "w": "vuelve",
-     "ini": 4.425,
-     "fin": 4.795
-    },
-    {
-     "w": "más",
-     "ini": 4.855,
-     "fin": 5.12
-    },
-    {
-     "w": "rico?",
-     "ini": 5.18,
-     "fin": 5.515
+      "ini": 20.64,
+      "fin": 26.4,
+      "texto": "¿Qué anime quieres que expliquemos? Coméntalo y síguenos para aprender algo nuevo cada día.",
+      "palabras": [
+        {
+          "w": "¿Qué",
+          "ini": 20.64,
+          "fin": 20.8
+        },
+        {
+          "w": "anime",
+          "ini": 20.96,
+          "fin": 21.12
+        },
+        {
+          "w": "quieres",
+          "ini": 21.2,
+          "fin": 21.36
+        },
+        {
+          "w": "que",
+          "ini": 21.44,
+          "fin": 21.48
+        },
+        {
+          "w": "expliquemos?",
+          "ini": 21.52,
+          "fin": 22.56
+        },
+        {
+          "w": "Coméntalo",
+          "ini": 22.64,
+          "fin": 23.2
+        },
+        {
+          "w": "y",
+          "ini": 23.28,
+          "fin": 23.36
+        },
+        {
+          "w": "síguenos",
+          "ini": 23.44,
+          "fin": 23.92
+        },
+        {
+          "w": "para",
+          "ini": 24,
+          "fin": 24.16
+        },
+        {
+          "w": "aprender",
+          "ini": 24.24,
+          "fin": 24.64
+        },
+        {
+          "w": "algo",
+          "ini": 24.72,
+          "fin": 24.96
+        },
+        {
+          "w": "nuevo",
+          "ini": 25.04,
+          "fin": 25.36
+        },
+        {
+          "w": "cada",
+          "ini": 25.52,
+          "fin": 25.76
+        },
+        {
+          "w": "día.",
+          "ini": 25.84,
+          "fin": 26.4
+        }
+      ]
     }
-   ]
-  },
-  {
-   "ini": 5.925,
-   "fin": 10.035,
-   "texto": "Reconstruir da trabajo a muchos, y hasta puede subir el PIB.",
-   "palabras": [
-    {
-     "w": "Reconstruir",
-     "ini": 5.925,
-     "fin": 6.47
-    },
-    {
-     "w": "da",
-     "ini": 6.53,
-     "fin": 6.76
-    },
-    {
-     "w": "trabajo",
-     "ini": 6.82,
-     "fin": 7.225
-    },
-    {
-     "w": "a",
-     "ini": 7.285,
-     "fin": 7.48
-    },
-    {
-     "w": "muchos,",
-     "ini": 7.54,
-     "fin": 7.945
-    },
-    {
-     "w": "y",
-     "ini": 8.005,
-     "fin": 8.2
-    },
-    {
-     "w": "hasta",
-     "ini": 8.26,
-     "fin": 8.595
-    },
-    {
-     "w": "puede",
-     "ini": 8.655,
-     "fin": 8.99
-    },
-    {
-     "w": "subir",
-     "ini": 9.05,
-     "fin": 9.385
-    },
-    {
-     "w": "el",
-     "ini": 9.445,
-     "fin": 9.675
-    },
-    {
-     "w": "PIB.",
-     "ini": 9.735,
-     "fin": 10.035
-    }
-   ]
-  },
-  {
-   "ini": 10.445,
-   "fin": 17.41,
-   "texto": "Pero el país no gana: esa plata pudo ir a cosas nuevas, y ahora solo recupera lo que ya tenía.",
-   "palabras": [
-    {
-     "w": "Pero",
-     "ini": 10.445,
-     "fin": 10.745
-    },
-    {
-     "w": "el",
-     "ini": 10.805,
-     "fin": 11.035
-    },
-    {
-     "w": "país",
-     "ini": 11.095,
-     "fin": 11.395
-    },
-    {
-     "w": "no",
-     "ini": 11.455,
-     "fin": 11.685
-    },
-    {
-     "w": "gana:",
-     "ini": 11.745,
-     "fin": 12.08
-    },
-    {
-     "w": "esa",
-     "ini": 12.14,
-     "fin": 12.405
-    },
-    {
-     "w": "plata",
-     "ini": 12.465,
-     "fin": 12.8
-    },
-    {
-     "w": "pudo",
-     "ini": 12.86,
-     "fin": 13.16
-    },
-    {
-     "w": "ir",
-     "ini": 13.22,
-     "fin": 13.45
-    },
-    {
-     "w": "a",
-     "ini": 13.51,
-     "fin": 13.705
-    },
-    {
-     "w": "cosas",
-     "ini": 13.765,
-     "fin": 14.1
-    },
-    {
-     "w": "nuevas,",
-     "ini": 14.16,
-     "fin": 14.565
-    },
-    {
-     "w": "y",
-     "ini": 14.625,
-     "fin": 14.82
-    },
-    {
-     "w": "ahora",
-     "ini": 14.88,
-     "fin": 15.215
-    },
-    {
-     "w": "solo",
-     "ini": 15.275,
-     "fin": 15.575
-    },
-    {
-     "w": "recupera",
-     "ini": 15.635,
-     "fin": 16.075
-    },
-    {
-     "w": "lo",
-     "ini": 16.135,
-     "fin": 16.365
-    },
-    {
-     "w": "que",
-     "ini": 16.425,
-     "fin": 16.69
-    },
-    {
-     "w": "ya",
-     "ini": 16.75,
-     "fin": 16.98
-    },
-    {
-     "w": "tenía.",
-     "ini": 17.04,
-     "fin": 17.41
-    }
-   ]
-  },
-  {
-   "ini": 17.82,
-   "fin": 21.43,
-   "texto": "En economía se llama la falacia de la ventana rota.",
-   "palabras": [
-    {
-     "w": "En",
-     "ini": 17.82,
-     "fin": 18.05
-    },
-    {
-     "w": "economía",
-     "ini": 18.11,
-     "fin": 18.55
-    },
-    {
-     "w": "se",
-     "ini": 18.61,
-     "fin": 18.84
-    },
-    {
-     "w": "llama",
-     "ini": 18.9,
-     "fin": 19.235
-    },
-    {
-     "w": "la",
-     "ini": 19.295,
-     "fin": 19.525
-    },
-    {
-     "w": "falacia",
-     "ini": 19.585,
-     "fin": 19.99
-    },
-    {
-     "w": "de",
-     "ini": 20.05,
-     "fin": 20.28
-    },
-    {
-     "w": "la",
-     "ini": 20.34,
-     "fin": 20.57
-    },
-    {
-     "w": "ventana",
-     "ini": 20.63,
-     "fin": 21.035
-    },
-    {
-     "w": "rota.",
-     "ini": 21.095,
-     "fin": 21.43
-    }
-   ]
-  },
-  {
-   "ini": 21.84,
-   "fin": 27.59,
-   "texto": "¿Qué anime quieres que expliquemos? Coméntalo y síguenos para aprender algo nuevo cada día.",
-   "palabras": [
-    {
-     "w": "¿Qué",
-     "ini": 21.84,
-     "fin": 22.14
-    },
-    {
-     "w": "anime",
-     "ini": 22.2,
-     "fin": 22.535
-    },
-    {
-     "w": "quieres",
-     "ini": 22.595,
-     "fin": 23
-    },
-    {
-     "w": "que",
-     "ini": 23.06,
-     "fin": 23.325
-    },
-    {
-     "w": "expliquemos?",
-     "ini": 23.385,
-     "fin": 23.965
-    },
-    {
-     "w": "Coméntalo",
-     "ini": 24.025,
-     "fin": 24.5
-    },
-    {
-     "w": "y",
-     "ini": 24.56,
-     "fin": 24.755
-    },
-    {
-     "w": "síguenos",
-     "ini": 24.815,
-     "fin": 25.255
-    },
-    {
-     "w": "para",
-     "ini": 25.315,
-     "fin": 25.615
-    },
-    {
-     "w": "aprender",
-     "ini": 25.675,
-     "fin": 26.115
-    },
-    {
-     "w": "algo",
-     "ini": 26.175,
-     "fin": 26.475
-    },
-    {
-     "w": "nuevo",
-     "ini": 26.535,
-     "fin": 26.87
-    },
-    {
-     "w": "cada",
-     "ini": 26.93,
-     "fin": 27.23
-    },
-    {
-     "w": "día.",
-     "ini": 27.29,
-     "fin": 27.59
-    }
-   ]
-  }
- ]
+  ]
 }

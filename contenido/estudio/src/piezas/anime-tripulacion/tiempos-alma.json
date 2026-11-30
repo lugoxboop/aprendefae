@@ -1,352 +1,357 @@
 {
- "audio": "voz/anime-tripulacion-alma.mp3",
- "duracion": 24.805,
- "ensayo": true,
- "escenas": [
-  {
-   "ini": 0,
-   "fin": 3.795,
-   "texto": "En One Piece, Luffy no navega, no cocina y no cura.",
-   "palabras": [
+  "audio": "voz/anime-tripulacion-alma.mp3",
+  "duracion": 23.905,
+  "hash": "098bb67c7ca8db61",
+  "voz": "Alma - Soothing & Warm",
+  "voice_id": "8gK5gnQBZnJWm1ta8R8X",
+  "genero": "female",
+  "modelo": "eleven_v4",
+  "caracteres": 334,
+  "escenas": [
     {
-     "w": "En",
-     "ini": 0,
-     "fin": 0.23
+      "ini": 0,
+      "fin": 4.2,
+      "texto": "En One Piece, Luffy no navega, no cocina y no cura.",
+      "palabras": [
+        {
+          "w": "En",
+          "ini": 0,
+          "fin": 0.16
+        },
+        {
+          "w": "One",
+          "ini": 0.24,
+          "fin": 0.32
+        },
+        {
+          "w": "Piece,",
+          "ini": 0.4,
+          "fin": 0.96
+        },
+        {
+          "w": "Luffy",
+          "ini": 1.04,
+          "fin": 1.44
+        },
+        {
+          "w": "no",
+          "ini": 1.52,
+          "fin": 1.6
+        },
+        {
+          "w": "navega,",
+          "ini": 1.68,
+          "fin": 2.4
+        },
+        {
+          "w": "no",
+          "ini": 2.48,
+          "fin": 2.56
+        },
+        {
+          "w": "cocina",
+          "ini": 2.64,
+          "fin": 3.12
+        },
+        {
+          "w": "y",
+          "ini": 3.36,
+          "fin": 3.44
+        },
+        {
+          "w": "no",
+          "ini": 3.52,
+          "fin": 3.6
+        },
+        {
+          "w": "cura.",
+          "ini": 3.68,
+          "fin": 4.2
+        }
+      ]
     },
     {
-     "w": "One",
-     "ini": 0.29,
-     "fin": 0.555
+      "ini": 4.4,
+      "fin": 7.2,
+      "texto": "Para eso tiene a Nami, a Sanji y a Chopper.",
+      "palabras": [
+        {
+          "w": "Para",
+          "ini": 4.4,
+          "fin": 4.56
+        },
+        {
+          "w": "eso",
+          "ini": 4.68,
+          "fin": 4.8
+        },
+        {
+          "w": "tiene",
+          "ini": 4.88,
+          "fin": 5.12
+        },
+        {
+          "w": "a",
+          "ini": 5.16,
+          "fin": 5.2
+        },
+        {
+          "w": "Nami,",
+          "ini": 5.24,
+          "fin": 5.76
+        },
+        {
+          "w": "a",
+          "ini": 5.8,
+          "fin": 5.84
+        },
+        {
+          "w": "Sanji",
+          "ini": 5.92,
+          "fin": 6.4
+        },
+        {
+          "w": "y",
+          "ini": 6.44,
+          "fin": 6.48
+        },
+        {
+          "w": "a",
+          "ini": 6.52,
+          "fin": 6.56
+        },
+        {
+          "w": "Chopper.",
+          "ini": 6.64,
+          "fin": 7.2
+        }
+      ]
     },
     {
-     "w": "Piece,",
-     "ini": 0.615,
-     "fin": 0.985
+      "ini": 7.36,
+      "fin": 10.76,
+      "texto": "Cada uno hace lo suyo, y juntos llegan más lejos.",
+      "palabras": [
+        {
+          "w": "Cada",
+          "ini": 7.36,
+          "fin": 7.6
+        },
+        {
+          "w": "uno",
+          "ini": 7.68,
+          "fin": 7.84
+        },
+        {
+          "w": "hace",
+          "ini": 7.88,
+          "fin": 8.08
+        },
+        {
+          "w": "lo",
+          "ini": 8.16,
+          "fin": 8.24
+        },
+        {
+          "w": "suyo,",
+          "ini": 8.28,
+          "fin": 8.88
+        },
+        {
+          "w": "y",
+          "ini": 8.92,
+          "fin": 8.96
+        },
+        {
+          "w": "juntos",
+          "ini": 9.04,
+          "fin": 9.52
+        },
+        {
+          "w": "llegan",
+          "ini": 9.68,
+          "fin": 9.92
+        },
+        {
+          "w": "más",
+          "ini": 10,
+          "fin": 10.08
+        },
+        {
+          "w": "lejos.",
+          "ini": 10.16,
+          "fin": 10.76
+        }
+      ]
     },
     {
-     "w": "Luffy",
-     "ini": 1.045,
-     "fin": 1.38
+      "ini": 10.96,
+      "fin": 18.2,
+      "texto": "Eso es la división del trabajo: lo explicó Adam Smith en 1776, con una fábrica de alfileres.",
+      "palabras": [
+        {
+          "w": "Eso",
+          "ini": 10.96,
+          "fin": 11.28
+        },
+        {
+          "w": "es",
+          "ini": 11.36,
+          "fin": 11.44
+        },
+        {
+          "w": "la",
+          "ini": 11.52,
+          "fin": 11.6
+        },
+        {
+          "w": "división",
+          "ini": 11.68,
+          "fin": 12
+        },
+        {
+          "w": "del",
+          "ini": 12.08,
+          "fin": 12.16
+        },
+        {
+          "w": "trabajo:",
+          "ini": 12.24,
+          "fin": 13.04
+        },
+        {
+          "w": "lo",
+          "ini": 13.12,
+          "fin": 13.2
+        },
+        {
+          "w": "explicó",
+          "ini": 13.32,
+          "fin": 13.68
+        },
+        {
+          "w": "Adam",
+          "ini": 13.84,
+          "fin": 14.08
+        },
+        {
+          "w": "Smith",
+          "ini": 14.16,
+          "fin": 14.48
+        },
+        {
+          "w": "en",
+          "ini": 14.56,
+          "fin": 14.72
+        },
+        {
+          "w": "1776,",
+          "ini": 14.8,
+          "fin": 16.48
+        },
+        {
+          "w": "con",
+          "ini": 16.56,
+          "fin": 16.64
+        },
+        {
+          "w": "una",
+          "ini": 16.72,
+          "fin": 16.8
+        },
+        {
+          "w": "fábrica",
+          "ini": 16.88,
+          "fin": 17.2
+        },
+        {
+          "w": "de",
+          "ini": 17.28,
+          "fin": 17.36
+        },
+        {
+          "w": "alfileres.",
+          "ini": 17.44,
+          "fin": 18.2
+        }
+      ]
     },
     {
-     "w": "no",
-     "ini": 1.44,
-     "fin": 1.67
-    },
-    {
-     "w": "navega,",
-     "ini": 1.73,
-     "fin": 2.135
-    },
-    {
-     "w": "no",
-     "ini": 2.195,
-     "fin": 2.425
-    },
-    {
-     "w": "cocina",
-     "ini": 2.485,
-     "fin": 2.855
-    },
-    {
-     "w": "y",
-     "ini": 2.915,
-     "fin": 3.11
-    },
-    {
-     "w": "no",
-     "ini": 3.17,
-     "fin": 3.4
-    },
-    {
-     "w": "cura.",
-     "ini": 3.46,
-     "fin": 3.795
+      "ini": 18.48,
+      "fin": 23.92,
+      "texto": "¿Qué anime quieres que expliquemos? Coméntalo y síguenos para aprender algo nuevo cada día.",
+      "palabras": [
+        {
+          "w": "¿Qué",
+          "ini": 18.48,
+          "fin": 18.56
+        },
+        {
+          "w": "anime",
+          "ini": 18.64,
+          "fin": 18.96
+        },
+        {
+          "w": "quieres",
+          "ini": 19.04,
+          "fin": 19.2
+        },
+        {
+          "w": "que",
+          "ini": 19.28,
+          "fin": 19.32
+        },
+        {
+          "w": "expliquemos?",
+          "ini": 19.36,
+          "fin": 20.4
+        },
+        {
+          "w": "Coméntalo",
+          "ini": 20.48,
+          "fin": 20.96
+        },
+        {
+          "w": "y",
+          "ini": 21.12,
+          "fin": 21.2
+        },
+        {
+          "w": "síguenos",
+          "ini": 21.28,
+          "fin": 21.76
+        },
+        {
+          "w": "para",
+          "ini": 21.84,
+          "fin": 21.92
+        },
+        {
+          "w": "aprender",
+          "ini": 22,
+          "fin": 22.4
+        },
+        {
+          "w": "algo",
+          "ini": 22.52,
+          "fin": 22.64
+        },
+        {
+          "w": "nuevo",
+          "ini": 22.72,
+          "fin": 22.96
+        },
+        {
+          "w": "cada",
+          "ini": 23.12,
+          "fin": 23.36
+        },
+        {
+          "w": "día.",
+          "ini": 23.52,
+          "fin": 23.92
+        }
+      ]
     }
-   ]
-  },
-  {
-   "ini": 4.205,
-   "fin": 7.535,
-   "texto": "Para eso tiene a Nami, a Sanji y a Chopper.",
-   "palabras": [
-    {
-     "w": "Para",
-     "ini": 4.205,
-     "fin": 4.505
-    },
-    {
-     "w": "eso",
-     "ini": 4.565,
-     "fin": 4.83
-    },
-    {
-     "w": "tiene",
-     "ini": 4.89,
-     "fin": 5.225
-    },
-    {
-     "w": "a",
-     "ini": 5.285,
-     "fin": 5.48
-    },
-    {
-     "w": "Nami,",
-     "ini": 5.54,
-     "fin": 5.875
-    },
-    {
-     "w": "a",
-     "ini": 5.935,
-     "fin": 6.13
-    },
-    {
-     "w": "Sanji",
-     "ini": 6.19,
-     "fin": 6.525
-    },
-    {
-     "w": "y",
-     "ini": 6.585,
-     "fin": 6.78
-    },
-    {
-     "w": "a",
-     "ini": 6.84,
-     "fin": 7.035
-    },
-    {
-     "w": "Chopper.",
-     "ini": 7.095,
-     "fin": 7.535
-    }
-   ]
-  },
-  {
-   "ini": 7.945,
-   "fin": 11.485,
-   "texto": "Cada uno hace lo suyo, y juntos llegan más lejos.",
-   "palabras": [
-    {
-     "w": "Cada",
-     "ini": 7.945,
-     "fin": 8.245
-    },
-    {
-     "w": "uno",
-     "ini": 8.305,
-     "fin": 8.57
-    },
-    {
-     "w": "hace",
-     "ini": 8.63,
-     "fin": 8.93
-    },
-    {
-     "w": "lo",
-     "ini": 8.99,
-     "fin": 9.22
-    },
-    {
-     "w": "suyo,",
-     "ini": 9.28,
-     "fin": 9.615
-    },
-    {
-     "w": "y",
-     "ini": 9.675,
-     "fin": 9.87
-    },
-    {
-     "w": "juntos",
-     "ini": 9.93,
-     "fin": 10.3
-    },
-    {
-     "w": "llegan",
-     "ini": 10.36,
-     "fin": 10.73
-    },
-    {
-     "w": "más",
-     "ini": 10.79,
-     "fin": 11.055
-    },
-    {
-     "w": "lejos.",
-     "ini": 11.115,
-     "fin": 11.485
-    }
-   ]
-  },
-  {
-   "ini": 11.895,
-   "fin": 18.235,
-   "texto": "Eso es la división del trabajo: lo explicó Adam Smith en 1776, con una fábrica de alfileres.",
-   "palabras": [
-    {
-     "w": "Eso",
-     "ini": 11.895,
-     "fin": 12.16
-    },
-    {
-     "w": "es",
-     "ini": 12.22,
-     "fin": 12.45
-    },
-    {
-     "w": "la",
-     "ini": 12.51,
-     "fin": 12.74
-    },
-    {
-     "w": "división",
-     "ini": 12.8,
-     "fin": 13.24
-    },
-    {
-     "w": "del",
-     "ini": 13.3,
-     "fin": 13.565
-    },
-    {
-     "w": "trabajo:",
-     "ini": 13.625,
-     "fin": 14.065
-    },
-    {
-     "w": "lo",
-     "ini": 14.125,
-     "fin": 14.355
-    },
-    {
-     "w": "explicó",
-     "ini": 14.415,
-     "fin": 14.82
-    },
-    {
-     "w": "Adam",
-     "ini": 14.88,
-     "fin": 15.18
-    },
-    {
-     "w": "Smith",
-     "ini": 15.24,
-     "fin": 15.575
-    },
-    {
-     "w": "en",
-     "ini": 15.635,
-     "fin": 15.865
-    },
-    {
-     "w": "1776,",
-     "ini": 15.925,
-     "fin": 16.26
-    },
-    {
-     "w": "con",
-     "ini": 16.32,
-     "fin": 16.585
-    },
-    {
-     "w": "una",
-     "ini": 16.645,
-     "fin": 16.91
-    },
-    {
-     "w": "fábrica",
-     "ini": 16.97,
-     "fin": 17.375
-    },
-    {
-     "w": "de",
-     "ini": 17.435,
-     "fin": 17.665
-    },
-    {
-     "w": "alfileres.",
-     "ini": 17.725,
-     "fin": 18.235
-    }
-   ]
-  },
-  {
-   "ini": 18.645,
-   "fin": 24.395,
-   "texto": "¿Qué anime quieres que expliquemos? Coméntalo y síguenos para aprender algo nuevo cada día.",
-   "palabras": [
-    {
-     "w": "¿Qué",
-     "ini": 18.645,
-     "fin": 18.945
-    },
-    {
-     "w": "anime",
-     "ini": 19.005,
-     "fin": 19.34
-    },
-    {
-     "w": "quieres",
-     "ini": 19.4,
-     "fin": 19.805
-    },
-    {
-     "w": "que",
-     "ini": 19.865,
-     "fin": 20.13
-    },
-    {
-     "w": "expliquemos?",
-     "ini": 20.19,
-     "fin": 20.77
-    },
-    {
-     "w": "Coméntalo",
-     "ini": 20.83,
-     "fin": 21.305
-    },
-    {
-     "w": "y",
-     "ini": 21.365,
-     "fin": 21.56
-    },
-    {
-     "w": "síguenos",
-     "ini": 21.62,
-     "fin": 22.06
-    },
-    {
-     "w": "para",
-     "ini": 22.12,
-     "fin": 22.42
-    },
-    {
-     "w": "aprender",
-     "ini": 22.48,
-     "fin": 22.92
-    },
-    {
-     "w": "algo",
-     "ini": 22.98,
-     "fin": 23.28
-    },
-    {
-     "w": "nuevo",
-     "ini": 23.34,
-     "fin": 23.675
-    },
-    {
-     "w": "cada",
-     "ini": 23.735,
-     "fin": 24.035
-    },
-    {
-     "w": "día.",
-     "ini": 24.095,
-     "fin": 24.395
-    }
-   ]
-  }
- ]
+  ]
 }

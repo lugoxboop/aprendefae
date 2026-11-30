@@ -1,392 +1,397 @@
 {
- "audio": "voz/anime-escasez-david.mp3",
- "duracion": 28,
- "ensayo": true,
- "escenas": [
-  {
-   "ini": 0,
-   "fin": 4.26,
-   "texto": "En Jujutsu Kaisen, Gojo es el más fuerte. Pero es uno solo.",
-   "palabras": [
+  "audio": "voz/anime-escasez-david.mp3",
+  "duracion": 25.577,
+  "hash": "fb7817fa6cbdc095",
+  "voz": "David - Deep, Attractive, Mysterious",
+  "voice_id": "K3TeN3ZVK8WnOeJ0NYqZ",
+  "genero": "male",
+  "modelo": "eleven_v4",
+  "caracteres": 383,
+  "escenas": [
     {
-     "w": "En",
-     "ini": 0,
-     "fin": 0.23
+      "ini": 0,
+      "fin": 4.6,
+      "texto": "En Jujutsu Kaisen, Gojo es el más fuerte. Pero es uno solo.",
+      "palabras": [
+        {
+          "w": "En",
+          "ini": 0,
+          "fin": 0.16
+        },
+        {
+          "w": "Jujutsu",
+          "ini": 0.213,
+          "fin": 0.56
+        },
+        {
+          "w": "Kaisen,",
+          "ini": 0.6,
+          "fin": 1.28
+        },
+        {
+          "w": "Gojo",
+          "ini": 1.44,
+          "fin": 1.84
+        },
+        {
+          "w": "es",
+          "ini": 1.92,
+          "fin": 2.08
+        },
+        {
+          "w": "el",
+          "ini": 2.2,
+          "fin": 2.32
+        },
+        {
+          "w": "más",
+          "ini": 2.4,
+          "fin": 2.56
+        },
+        {
+          "w": "fuerte.",
+          "ini": 2.64,
+          "fin": 3.12
+        },
+        {
+          "w": "Pero",
+          "ini": 3.52,
+          "fin": 3.68
+        },
+        {
+          "w": "es",
+          "ini": 3.76,
+          "fin": 3.84
+        },
+        {
+          "w": "uno",
+          "ini": 3.92,
+          "fin": 4
+        },
+        {
+          "w": "solo.",
+          "ini": 4.08,
+          "fin": 4.6
+        }
+      ]
     },
     {
-     "w": "Jujutsu",
-     "ini": 0.29,
-     "fin": 0.695
+      "ini": 4.8,
+      "fin": 7.52,
+      "texto": "Si lo mandas a una misión, no puede estar en otra.",
+      "palabras": [
+        {
+          "w": "Si",
+          "ini": 4.8,
+          "fin": 4.88
+        },
+        {
+          "w": "lo",
+          "ini": 4.96,
+          "fin": 5.04
+        },
+        {
+          "w": "mandas",
+          "ini": 5.12,
+          "fin": 5.36
+        },
+        {
+          "w": "a",
+          "ini": 5.4,
+          "fin": 5.44
+        },
+        {
+          "w": "una",
+          "ini": 5.52,
+          "fin": 5.6
+        },
+        {
+          "w": "misión,",
+          "ini": 5.8,
+          "fin": 6.24
+        },
+        {
+          "w": "no",
+          "ini": 6.28,
+          "fin": 6.32
+        },
+        {
+          "w": "puede",
+          "ini": 6.48,
+          "fin": 6.72
+        },
+        {
+          "w": "estar",
+          "ini": 6.88,
+          "fin": 7.04
+        },
+        {
+          "w": "en",
+          "ini": 7.08,
+          "fin": 7.12
+        },
+        {
+          "w": "otra.",
+          "ini": 7.2,
+          "fin": 7.52
+        }
+      ]
     },
     {
-     "w": "Kaisen,",
-     "ini": 0.755,
-     "fin": 1.16
+      "ini": 8,
+      "fin": 15.44,
+      "texto": "Eso es escasez: los recursos no alcanzan para todo. Y lo que dejas de cubrir es el costo de oportunidad.",
+      "palabras": [
+        {
+          "w": "Eso",
+          "ini": 8,
+          "fin": 8.32
+        },
+        {
+          "w": "es",
+          "ini": 8.4,
+          "fin": 8.48
+        },
+        {
+          "w": "escasez:",
+          "ini": 8.56,
+          "fin": 9.52
+        },
+        {
+          "w": "los",
+          "ini": 9.6,
+          "fin": 9.68
+        },
+        {
+          "w": "recursos",
+          "ini": 9.76,
+          "fin": 10.4
+        },
+        {
+          "w": "no",
+          "ini": 10.56,
+          "fin": 10.64
+        },
+        {
+          "w": "alcanzan",
+          "ini": 10.76,
+          "fin": 11.28
+        },
+        {
+          "w": "para",
+          "ini": 11.36,
+          "fin": 11.44
+        },
+        {
+          "w": "todo.",
+          "ini": 11.52,
+          "fin": 12.16
+        },
+        {
+          "w": "Y",
+          "ini": 12.2,
+          "fin": 12.24
+        },
+        {
+          "w": "lo",
+          "ini": 12.32,
+          "fin": 12.36
+        },
+        {
+          "w": "que",
+          "ini": 12.4,
+          "fin": 12.48
+        },
+        {
+          "w": "dejas",
+          "ini": 12.56,
+          "fin": 12.8
+        },
+        {
+          "w": "de",
+          "ini": 12.84,
+          "fin": 12.88
+        },
+        {
+          "w": "cubrir",
+          "ini": 12.96,
+          "fin": 13.36
+        },
+        {
+          "w": "es",
+          "ini": 13.44,
+          "fin": 13.6
+        },
+        {
+          "w": "el",
+          "ini": 13.72,
+          "fin": 13.84
+        },
+        {
+          "w": "costo",
+          "ini": 14,
+          "fin": 14.2
+        },
+        {
+          "w": "de",
+          "ini": 14.24,
+          "fin": 14.267
+        },
+        {
+          "w": "oportunidad.",
+          "ini": 14.293,
+          "fin": 15.44
+        }
+      ]
     },
     {
-     "w": "Gojo",
-     "ini": 1.22,
-     "fin": 1.52
+      "ini": 15.6,
+      "fin": 20.04,
+      "texto": "Administrar es decidir dónde pones a tu mejor gente para que rinda más.",
+      "palabras": [
+        {
+          "w": "Administrar",
+          "ini": 15.6,
+          "fin": 16.24
+        },
+        {
+          "w": "es",
+          "ini": 16.32,
+          "fin": 16.4
+        },
+        {
+          "w": "decidir",
+          "ini": 16.48,
+          "fin": 16.96
+        },
+        {
+          "w": "dónde",
+          "ini": 17,
+          "fin": 17.28
+        },
+        {
+          "w": "pones",
+          "ini": 17.36,
+          "fin": 17.6
+        },
+        {
+          "w": "a",
+          "ini": 17.68,
+          "fin": 17.72
+        },
+        {
+          "w": "tu",
+          "ini": 17.76,
+          "fin": 17.84
+        },
+        {
+          "w": "mejor",
+          "ini": 17.92,
+          "fin": 18.16
+        },
+        {
+          "w": "gente",
+          "ini": 18.24,
+          "fin": 18.64
+        },
+        {
+          "w": "para",
+          "ini": 18.72,
+          "fin": 18.8
+        },
+        {
+          "w": "que",
+          "ini": 18.88,
+          "fin": 18.96
+        },
+        {
+          "w": "rinda",
+          "ini": 19.04,
+          "fin": 19.36
+        },
+        {
+          "w": "más.",
+          "ini": 19.44,
+          "fin": 20.04
+        }
+      ]
     },
     {
-     "w": "es",
-     "ini": 1.58,
-     "fin": 1.81
-    },
-    {
-     "w": "el",
-     "ini": 1.87,
-     "fin": 2.1
-    },
-    {
-     "w": "más",
-     "ini": 2.16,
-     "fin": 2.425
-    },
-    {
-     "w": "fuerte.",
-     "ini": 2.485,
-     "fin": 2.89
-    },
-    {
-     "w": "Pero",
-     "ini": 2.95,
-     "fin": 3.25
-    },
-    {
-     "w": "es",
-     "ini": 3.31,
-     "fin": 3.54
-    },
-    {
-     "w": "uno",
-     "ini": 3.6,
-     "fin": 3.865
-    },
-    {
-     "w": "solo.",
-     "ini": 3.925,
-     "fin": 4.26
+      "ini": 20.32,
+      "fin": 25.6,
+      "texto": "¿Qué anime quieres que expliquemos? Coméntalo y síguenos para aprender algo nuevo cada día.",
+      "palabras": [
+        {
+          "w": "¿Qué",
+          "ini": 20.32,
+          "fin": 20.4
+        },
+        {
+          "w": "anime",
+          "ini": 20.48,
+          "fin": 20.72
+        },
+        {
+          "w": "quieres",
+          "ini": 20.8,
+          "fin": 21.04
+        },
+        {
+          "w": "que",
+          "ini": 21.08,
+          "fin": 21.12
+        },
+        {
+          "w": "expliquemos?",
+          "ini": 21.24,
+          "fin": 22.16
+        },
+        {
+          "w": "Coméntalo",
+          "ini": 22.24,
+          "fin": 22.88
+        },
+        {
+          "w": "y",
+          "ini": 22.92,
+          "fin": 22.96
+        },
+        {
+          "w": "síguenos",
+          "ini": 23.04,
+          "fin": 23.52
+        },
+        {
+          "w": "para",
+          "ini": 23.6,
+          "fin": 23.68
+        },
+        {
+          "w": "aprender",
+          "ini": 23.72,
+          "fin": 24.08
+        },
+        {
+          "w": "algo",
+          "ini": 24.16,
+          "fin": 24.24
+        },
+        {
+          "w": "nuevo",
+          "ini": 24.32,
+          "fin": 24.72
+        },
+        {
+          "w": "cada",
+          "ini": 24.8,
+          "fin": 25.04
+        },
+        {
+          "w": "día.",
+          "ini": 25.12,
+          "fin": 25.6
+        }
+      ]
     }
-   ]
-  },
-  {
-   "ini": 4.67,
-   "fin": 8.43,
-   "texto": "Si lo mandas a una misión, no puede estar en otra.",
-   "palabras": [
-    {
-     "w": "Si",
-     "ini": 4.67,
-     "fin": 4.9
-    },
-    {
-     "w": "lo",
-     "ini": 4.96,
-     "fin": 5.19
-    },
-    {
-     "w": "mandas",
-     "ini": 5.25,
-     "fin": 5.62
-    },
-    {
-     "w": "a",
-     "ini": 5.68,
-     "fin": 5.875
-    },
-    {
-     "w": "una",
-     "ini": 5.935,
-     "fin": 6.2
-    },
-    {
-     "w": "misión,",
-     "ini": 6.26,
-     "fin": 6.665
-    },
-    {
-     "w": "no",
-     "ini": 6.725,
-     "fin": 6.955
-    },
-    {
-     "w": "puede",
-     "ini": 7.015,
-     "fin": 7.35
-    },
-    {
-     "w": "estar",
-     "ini": 7.41,
-     "fin": 7.745
-    },
-    {
-     "w": "en",
-     "ini": 7.805,
-     "fin": 8.035
-    },
-    {
-     "w": "otra.",
-     "ini": 8.095,
-     "fin": 8.43
-    }
-   ]
-  },
-  {
-   "ini": 8.84,
-   "fin": 16.155,
-   "texto": "Eso es escasez: los recursos no alcanzan para todo. Y lo que dejas de cubrir es el costo de oportunidad.",
-   "palabras": [
-    {
-     "w": "Eso",
-     "ini": 8.84,
-     "fin": 9.105
-    },
-    {
-     "w": "es",
-     "ini": 9.165,
-     "fin": 9.395
-    },
-    {
-     "w": "escasez:",
-     "ini": 9.455,
-     "fin": 9.895
-    },
-    {
-     "w": "los",
-     "ini": 9.955,
-     "fin": 10.22
-    },
-    {
-     "w": "recursos",
-     "ini": 10.28,
-     "fin": 10.72
-    },
-    {
-     "w": "no",
-     "ini": 10.78,
-     "fin": 11.01
-    },
-    {
-     "w": "alcanzan",
-     "ini": 11.07,
-     "fin": 11.51
-    },
-    {
-     "w": "para",
-     "ini": 11.57,
-     "fin": 11.87
-    },
-    {
-     "w": "todo.",
-     "ini": 11.93,
-     "fin": 12.265
-    },
-    {
-     "w": "Y",
-     "ini": 12.325,
-     "fin": 12.52
-    },
-    {
-     "w": "lo",
-     "ini": 12.58,
-     "fin": 12.81
-    },
-    {
-     "w": "que",
-     "ini": 12.87,
-     "fin": 13.135
-    },
-    {
-     "w": "dejas",
-     "ini": 13.195,
-     "fin": 13.53
-    },
-    {
-     "w": "de",
-     "ini": 13.59,
-     "fin": 13.82
-    },
-    {
-     "w": "cubrir",
-     "ini": 13.88,
-     "fin": 14.25
-    },
-    {
-     "w": "es",
-     "ini": 14.31,
-     "fin": 14.54
-    },
-    {
-     "w": "el",
-     "ini": 14.6,
-     "fin": 14.83
-    },
-    {
-     "w": "costo",
-     "ini": 14.89,
-     "fin": 15.225
-    },
-    {
-     "w": "de",
-     "ini": 15.285,
-     "fin": 15.515
-    },
-    {
-     "w": "oportunidad.",
-     "ini": 15.575,
-     "fin": 16.155
-    }
-   ]
-  },
-  {
-   "ini": 16.565,
-   "fin": 21.43,
-   "texto": "Administrar es decidir dónde pones a tu mejor gente para que rinda más.",
-   "palabras": [
-    {
-     "w": "Administrar",
-     "ini": 16.565,
-     "fin": 17.11
-    },
-    {
-     "w": "es",
-     "ini": 17.17,
-     "fin": 17.4
-    },
-    {
-     "w": "decidir",
-     "ini": 17.46,
-     "fin": 17.865
-    },
-    {
-     "w": "dónde",
-     "ini": 17.925,
-     "fin": 18.26
-    },
-    {
-     "w": "pones",
-     "ini": 18.32,
-     "fin": 18.655
-    },
-    {
-     "w": "a",
-     "ini": 18.715,
-     "fin": 18.91
-    },
-    {
-     "w": "tu",
-     "ini": 18.97,
-     "fin": 19.2
-    },
-    {
-     "w": "mejor",
-     "ini": 19.26,
-     "fin": 19.595
-    },
-    {
-     "w": "gente",
-     "ini": 19.655,
-     "fin": 19.99
-    },
-    {
-     "w": "para",
-     "ini": 20.05,
-     "fin": 20.35
-    },
-    {
-     "w": "que",
-     "ini": 20.41,
-     "fin": 20.675
-    },
-    {
-     "w": "rinda",
-     "ini": 20.735,
-     "fin": 21.07
-    },
-    {
-     "w": "más.",
-     "ini": 21.13,
-     "fin": 21.43
-    }
-   ]
-  },
-  {
-   "ini": 21.84,
-   "fin": 27.59,
-   "texto": "¿Qué anime quieres que expliquemos? Coméntalo y síguenos para aprender algo nuevo cada día.",
-   "palabras": [
-    {
-     "w": "¿Qué",
-     "ini": 21.84,
-     "fin": 22.14
-    },
-    {
-     "w": "anime",
-     "ini": 22.2,
-     "fin": 22.535
-    },
-    {
-     "w": "quieres",
-     "ini": 22.595,
-     "fin": 23
-    },
-    {
-     "w": "que",
-     "ini": 23.06,
-     "fin": 23.325
-    },
-    {
-     "w": "expliquemos?",
-     "ini": 23.385,
-     "fin": 23.965
-    },
-    {
-     "w": "Coméntalo",
-     "ini": 24.025,
-     "fin": 24.5
-    },
-    {
-     "w": "y",
-     "ini": 24.56,
-     "fin": 24.755
-    },
-    {
-     "w": "síguenos",
-     "ini": 24.815,
-     "fin": 25.255
-    },
-    {
-     "w": "para",
-     "ini": 25.315,
-     "fin": 25.615
-    },
-    {
-     "w": "aprender",
-     "ini": 25.675,
-     "fin": 26.115
-    },
-    {
-     "w": "algo",
-     "ini": 26.175,
-     "fin": 26.475
-    },
-    {
-     "w": "nuevo",
-     "ini": 26.535,
-     "fin": 26.87
-    },
-    {
-     "w": "cada",
-     "ini": 26.93,
-     "fin": 27.23
-    },
-    {
-     "w": "día.",
-     "ini": 27.29,
-     "fin": 27.59
-    }
-   ]
-  }
- ]
+  ]
 }
