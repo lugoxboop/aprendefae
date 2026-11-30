@@ -359,10 +359,13 @@ function Fondo({ t, ser, titulo }) {
 }
 
 /* Construye el Reel de una pieza «Explica» */
-export function hazExplica(DATOS, spec, { ritmo = 1.06 } = {}) {
+/* v2 de retención (30-nov, lectura del primer día: 3 a 6 s de visualización media):
+   voz más rápida, pausas cortas, gancho visible desde el cuadro 0, un «corte» de cámara
+   cada ~1,4 s dentro de cada escena y un final que empalma con el gancho (bucle). */
+export function hazExplica(DATOS, spec, { ritmo = spec.ritmo ?? 1.12 } = {}) {
   const n = spec.escenas.length;
   if (DATOS.escenas.length !== n) console.warn(`escenas.json tiene ${n} escenas y el guion ${DATOS.escenas.length}`);
-  const T = crearTiempo(DATOS, { extra: spec.escenas.map((e, i) => (i === 0 ? 0.1 : e.pausa ?? 0.22)), cola: 2.0, recorta: true, ritmo });
+  const T = crearTiempo(DATOS, { extra: spec.escenas.map((e, i) => (i === 0 ? 0.05 : e.pausa ?? 0.12)), cola: 1.1, recorta: true, ritmo });
   const ser = SERIES[spec.serie] || SERIES.economia;
   const ini = (i) => T.TRAMOS[i].v;
   const fin = (i) => (i + 1 < n ? ini(i + 1) : T.DURACION_S);
@@ -376,7 +379,15 @@ export function hazExplica(DATOS, spec, { ritmo = 1.06 } = {}) {
     const e = spec.escenas[i];
     const d = fin(i) - ini(i);
     const lento = ["lista", "linea", "curva", "gancho", "tier"].includes(e.tipo);
-    const p = clamp01((t - ini(i)) / (lento ? Math.max(0.5, d) : Math.min(d, 1.8)));
+    let p = clamp01((t - ini(i)) / (lento ? Math.max(0.5, d) : Math.min(d, 1.8)));
+    if (i === 0) p = Math.max(p, 0.62);   // el gancho ya se lee en el primer cuadro
+    /* corte de cámara cada 1,4 s: salto de encuadre alterno (simula un corte) */
+    const kc = Math.floor(Math.max(0, t - ini(i)) / 1.4);
+    const dc = Math.max(0, t - ini(i)) - kc * 1.4;
+    const zoom = kc === 0 ? 1 : (kc % 2 ? 1.07 : 1.0) + 0.03 * Math.exp(-dc * 9);
+    const dx = kc === 0 ? 0 : (kc % 2 ? -18 : 14);
+    /* bucle: los últimos 0,35 s vuelven al gancho */
+    const bucle = clamp01((t - (T.DURACION_S - 0.35)) / 0.3);
     const sal = clamp01((fin(i) - t) / 0.18);
     const Comp = ESCENAS[e.tipo] || Gancho;
     const habla = T.TRAMOS.some((tr) => t >= tr.habla && t <= tr.calla);
@@ -385,9 +396,10 @@ export function hazExplica(DATOS, spec, { ritmo = 1.06 } = {}) {
     return (
       <AbsoluteFill>
         <Fondo t={t} ser={ser} titulo={spec.etiqueta} />
-        <AbsoluteFill style={{ opacity: i === n - 1 ? 1 : sal, transform: `scale(${1 - 0.04 * (1 - sal)})` }}>
+        <AbsoluteFill style={{ opacity: (i === n - 1 ? 1 : sal) * (1 - bucle), transform: `scale(${(1 - 0.04 * (1 - sal)) * zoom}) translateX(${dx}px)` }}>
           <Comp e={e} p={p} t={t} d={d} ser={ser} />
         </AbsoluteFill>
+        {bucle > 0 && <AbsoluteFill style={{ opacity: bucle }}>{(() => { const G = ESCENAS[spec.escenas[0].tipo] || Gancho; return <G e={spec.escenas[0]} p={1} t={t} d={10} ser={ser} />; })()}</AbsoluteFill>}
         {/* host: a la derecha, reacciona a cada escena */}
         <Sombra x={spec.hostX ?? 860} y={1300} w={260} />
         {spec.disfraz && <Disfraz tipo={spec.disfraz} color={spec.disfrazColor} x={spec.hostX ?? 860} y={1300 - 14 * golpe} h={esCierre ? 420 : 360} t={t} capa />}
@@ -401,7 +413,7 @@ export function hazExplica(DATOS, spec, { ritmo = 1.06 } = {}) {
   }
   const planos = [{ desde: 0, nombre: "todo" }];
   const ultimo = ini(n - 1);
-  const encima = (t) => <Invita p={rampa(t, T.E(n) + 0.15, 0.3)} y={1330} tam={spec.pide && spec.pide.length > 22 ? 54 : 64}>{spec.pide || "Coméntalo y síguenos"}</Invita>;
+  const encima = (t) => <Invita p={rampa(t, T.E(n) + 0.5, 0.25)} y={1330} tam={spec.pide && spec.pide.length > 22 ? 54 : 64}>{spec.pide || "Coméntalo y síguenos"}</Invita>;
   const Video = ({ sinSonido = false, zonas = false }) => (
     <Reel T={T} planos={planos} pinta={pinta} sfx={sfx} arte={ARTE_MARCA} musica={spec.musica ?? "lofi"} musicaBase={0.42} sinSonido={sinSonido} zonas={zonas} encima={encima} subY={1405} />
   );
