@@ -112,16 +112,16 @@ export function Disfraz({ tipo, x, y, h, t, capa = false, color }) {
 
 /* ---------- piezas de texto ---------- */
 const sombraTxt = { WebkitTextStroke: `12px ${TINTA}`, paintOrder: "stroke fill", filter: "drop-shadow(0 8px 0 rgba(20,14,10,.35))" };
-function Grande({ children, tam = 120, color = "#fff", p = 1, estilo = {} }) {
+export function Grande({ children, tam = 120, color = "#fff", p = 1, estilo = {} }) {
   return <div style={{ fontFamily: "Sora", fontWeight: 800, fontSize: tam, lineHeight: 1.02, letterSpacing: "-0.02em", color, textAlign: "center", textWrap: "balance", ...sombraTxt, opacity: Math.min(1, p * 2), transform: `scale(${0.7 + 0.3 * rebote(p)})`, ...estilo }}>{children}</div>;
 }
-function Tarjeta({ children, ancho = 880, p = 1, giro = 0, fondo = CREMA, estilo = {} }) {
+export function Tarjeta({ children, ancho = 880, p = 1, giro = 0, fondo = CREMA, estilo = {} }) {
   const e = sale(p);
   return (
     <div style={{ width: ancho, background: fondo, border: `8px solid ${TINTA}`, borderRadius: 40, boxShadow: "0 16px 0 rgba(0,0,0,.25)", padding: "34px 40px", boxSizing: "border-box", opacity: Math.min(1, p * 2.5), transform: `translateY(${(1 - e) * 80}px) rotate(${giro * (1 - e) + giro * 0.2}deg)`, ...estilo }}>{children}</div>
   );
 }
-const txtT = (tam, peso = 800, color = TINTA) => ({ fontFamily: peso >= 800 ? "Sora" : "Inter", fontWeight: peso, fontSize: tam, color, lineHeight: 1.12, textWrap: "balance" });
+export const txtT = (tam, peso = 800, color = TINTA) => ({ fontFamily: peso >= 800 ? "Sora" : "Inter", fontWeight: peso, fontSize: tam, color, lineHeight: 1.12, textWrap: "balance" });
 
 /* ---------- escenas ---------- */
 const CAJA = { left: 70, width: 940, top: 378, height: 545 };   // donde vive el contenido (sobre el host)

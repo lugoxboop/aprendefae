@@ -1,0 +1,14 @@
+{
+  "serie": "contabilidad",
+  "host": "zorro-corbata",
+  "etiqueta": "SALVA TU FINAL",
+  "laminas": [
+    { "tipo": "portada", "grande": "5 ERRORES QUE TE TUMBAN EL BALANCE", "resalta": [0, 4], "tam": 116, "chico": "Contabilidad básica, sin enredos" },
+    { "tipo": "idea", "icono": "libro", "titulo": "1. Creer que «debe» es lo que debes", "texto": "El debe es solo el lado izquierdo de la cuenta, y el haber, el derecho. No significan deuda ni ganancia.", "rotulo": "OJO", "ejemplo": "La caja aumenta por el debe… y la caja es plata que tienes." },
+    { "tipo": "idea", "icono": "balanza", "titulo": "2. Anotar en una sola cuenta", "texto": "Cada hecho toca al menos dos cuentas, y el debe siempre suma lo mismo que el haber. Es la partida doble.", "ejemplo": "Compras un computador de contado:\nDebe: Equipo $2.000.000\nHaber: Caja $2.000.000" },
+    { "tipo": "idea", "icono": "flecha", "titulo": "3. Confundir la naturaleza", "texto": "No todas las cuentas suben por el mismo lado. Si lo confundes, el balance no te va a cuadrar.", "rotulo": "RECUÉRDALO", "ejemplo": "Suben por el debe: activos y gastos.\nSuben por el haber: pasivos, patrimonio e ingresos." },
+    { "tipo": "idea", "icono": "grafica", "titulo": "4. Que no cuadre la ecuación", "texto": "Siempre se cumple: Activo = Pasivo + Patrimonio. Si no cuadra, hay un registro mal hecho.", "ejemplo": "Activo $10.000.000\n= Pasivo $4.000.000 + Patrimonio $6.000.000" },
+    { "tipo": "idea", "icono": "edificio", "titulo": "5. Llamar gasto a lo que es activo", "texto": "Si lo vas a usar varios años, como un computador, es un activo: su costo se reparte en el tiempo con la depreciación.", "ejemplo": "Papelería del mes: gasto.\nComputador para 5 años: activo." },
+    { "tipo": "cierre", "grande": "Guárdalo para el parcial", "texto": "Y síguenos: contabilidad que sí se entiende." }
+  ]
+}

@@ -7,9 +7,11 @@ import * as repa from "./piezas/repartir/Video.jsx";
 import * as musi from "./piezas/musica/Video.jsx";
 import * as celu from "./piezas/celular/Video.jsx";
 import { EXPLICA } from "./piezas/explica.js";
+import { CARRUSELES } from "./carruseles/index.js";
 const FPS = 30;
 const V = [["prueba-01", p01.Prueba01, p01.DURACION], ["corrientazo", corr.Corrientazo, corr.DURACION], ["capacitar", capa.Capacitar, capa.DURACION], ["subrayar", subr.Subrayar, subr.DURACION], ["repartir", repa.Repartir, repa.DURACION], ["musica", musi.Musica, musi.DURACION], ["celular", celu.Celular, celu.DURACION], ...EXPLICA];
 const Root = () => (<>{V.map(([id, C, d]) => (
   <Composition key={id} id={id} component={C} durationInFrames={Math.round(d * FPS)} fps={FPS} width={1080} height={1920} defaultProps={{ sinSonido: false, zonas: false }} />
-))}</>);
+))}
+  {CARRUSELES.map(([id, C, n]) => <Composition key={id} id={id} component={C} durationInFrames={n} fps={FPS} width={1080} height={1350} />)}</>);
 registerRoot(Root);

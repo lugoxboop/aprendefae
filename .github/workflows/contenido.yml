@@ -104,7 +104,7 @@ jobs:
           fi
 
       - name: Instalar el estudio (Remotion)
-        if: contains(steps.pedido.outputs.acciones, 'render') || contains(steps.pedido.outputs.acciones, 'video-ia')
+        if: contains(steps.pedido.outputs.acciones, 'render') || contains(steps.pedido.outputs.acciones, 'video-ia') || contains(steps.pedido.outputs.acciones, 'carrusel')
         working-directory: contenido/estudio
         run: |
           npm ci && npx remotion browser ensure
@@ -137,6 +137,19 @@ jobs:
           for p in ${{ steps.pedido.outputs.lista }}; do
             node contenido/scripts/subir.mjs "contenido/estudio/salida/$p.mp4" "reels/$fecha-$p.mp4"
             node contenido/scripts/subir.mjs "contenido/estudio/salida/$p-portada.jpg" "reels/$fecha-$p-portada.jpg"
+          done
+
+      # Carruseles «Salva tu final»: "carruseles": ["id", ...] en el pedido → láminas JPG 1080×1350
+      # al bucket, en carruseles/<fecha>-<id>-01.jpg, -02.jpg… (src/carruseles/<id>.json).
+      - name: carrusel
+        if: contains(steps.pedido.outputs.acciones, 'carrusel')
+        run: |
+          fecha=$(TZ=America/Bogota date +%Y-%m-%d)
+          for c in $(jq -r '.carruseles[]?' contenido/pedido.json); do
+            (cd contenido/estudio && node laminas.mjs "$c" "salida/car-$c")
+            for f in contenido/estudio/salida/car-$c/*.jpg; do
+              node contenido/scripts/subir.mjs "$f" "carruseles/$fecha-$c-$(basename "$f")"
+            done
           done
 
       # Voz, tiempos, voz.json y registro vuelven a la rama: son fuentes, pesan poco.
