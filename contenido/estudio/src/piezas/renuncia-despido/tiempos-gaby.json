@@ -1,0 +1,342 @@
+{
+ "audio": "voz/renuncia-despido-gaby.mp3",
+ "duracion": 25.485,
+ "ensayo": true,
+ "escenas": [
+  {
+   "ini": 0,
+   "fin": 2.565,
+   "texto": "¿Renuncias, o esperas a que te echen?",
+   "palabras": [
+    {
+     "w": "¿Renuncias,",
+     "ini": 0,
+     "fin": 0.545
+    },
+    {
+     "w": "o",
+     "ini": 0.605,
+     "fin": 0.8
+    },
+    {
+     "w": "esperas",
+     "ini": 0.86,
+     "fin": 1.265
+    },
+    {
+     "w": "a",
+     "ini": 1.325,
+     "fin": 1.52
+    },
+    {
+     "w": "que",
+     "ini": 1.58,
+     "fin": 1.845
+    },
+    {
+     "w": "te",
+     "ini": 1.905,
+     "fin": 2.135
+    },
+    {
+     "w": "echen?",
+     "ini": 2.195,
+     "fin": 2.565
+    }
+   ]
+  },
+  {
+   "ini": 2.975,
+   "fin": 9.515,
+   "texto": "Si renuncias, te pagan solo la liquidación. Si te echan sin justa causa, liquidación más indemnización.",
+   "palabras": [
+    {
+     "w": "Si",
+     "ini": 2.975,
+     "fin": 3.205
+    },
+    {
+     "w": "renuncias,",
+     "ini": 3.265,
+     "fin": 3.775
+    },
+    {
+     "w": "te",
+     "ini": 3.835,
+     "fin": 4.065
+    },
+    {
+     "w": "pagan",
+     "ini": 4.125,
+     "fin": 4.46
+    },
+    {
+     "w": "solo",
+     "ini": 4.52,
+     "fin": 4.82
+    },
+    {
+     "w": "la",
+     "ini": 4.88,
+     "fin": 5.11
+    },
+    {
+     "w": "liquidación.",
+     "ini": 5.17,
+     "fin": 5.75
+    },
+    {
+     "w": "Si",
+     "ini": 5.81,
+     "fin": 6.04
+    },
+    {
+     "w": "te",
+     "ini": 6.1,
+     "fin": 6.33
+    },
+    {
+     "w": "echan",
+     "ini": 6.39,
+     "fin": 6.725
+    },
+    {
+     "w": "sin",
+     "ini": 6.785,
+     "fin": 7.05
+    },
+    {
+     "w": "justa",
+     "ini": 7.11,
+     "fin": 7.445
+    },
+    {
+     "w": "causa,",
+     "ini": 7.505,
+     "fin": 7.875
+    },
+    {
+     "w": "liquidación",
+     "ini": 7.935,
+     "fin": 8.48
+    },
+    {
+     "w": "más",
+     "ini": 8.54,
+     "fin": 8.805
+    },
+    {
+     "w": "indemnización.",
+     "ini": 8.865,
+     "fin": 9.515
+    }
+   ]
+  },
+  {
+   "ini": 9.925,
+   "fin": 14.57,
+   "texto": "Con contrato indefinido, son treinta días de sueldo por el primer año.",
+   "palabras": [
+    {
+     "w": "Con",
+     "ini": 9.925,
+     "fin": 10.19
+    },
+    {
+     "w": "contrato",
+     "ini": 10.25,
+     "fin": 10.69
+    },
+    {
+     "w": "indefinido,",
+     "ini": 10.75,
+     "fin": 11.295
+    },
+    {
+     "w": "son",
+     "ini": 11.355,
+     "fin": 11.62
+    },
+    {
+     "w": "treinta",
+     "ini": 11.68,
+     "fin": 12.085
+    },
+    {
+     "w": "días",
+     "ini": 12.145,
+     "fin": 12.445
+    },
+    {
+     "w": "de",
+     "ini": 12.505,
+     "fin": 12.735
+    },
+    {
+     "w": "sueldo",
+     "ini": 12.795,
+     "fin": 13.165
+    },
+    {
+     "w": "por",
+     "ini": 13.225,
+     "fin": 13.49
+    },
+    {
+     "w": "el",
+     "ini": 13.55,
+     "fin": 13.78
+    },
+    {
+     "w": "primer",
+     "ini": 13.84,
+     "fin": 14.21
+    },
+    {
+     "w": "año.",
+     "ini": 14.27,
+     "fin": 14.57
+    }
+   ]
+  },
+  {
+   "ini": 14.98,
+   "fin": 20.495,
+   "texto": "Y veinte días más por cada año adicional. Lo dice el artículo sesenta y cuatro.",
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 14.98,
+     "fin": 15.175
+    },
+    {
+     "w": "veinte",
+     "ini": 15.235,
+     "fin": 15.605
+    },
+    {
+     "w": "días",
+     "ini": 15.665,
+     "fin": 15.965
+    },
+    {
+     "w": "más",
+     "ini": 16.025,
+     "fin": 16.29
+    },
+    {
+     "w": "por",
+     "ini": 16.35,
+     "fin": 16.615
+    },
+    {
+     "w": "cada",
+     "ini": 16.675,
+     "fin": 16.975
+    },
+    {
+     "w": "año",
+     "ini": 17.035,
+     "fin": 17.3
+    },
+    {
+     "w": "adicional.",
+     "ini": 17.36,
+     "fin": 17.87
+    },
+    {
+     "w": "Lo",
+     "ini": 17.93,
+     "fin": 18.16
+    },
+    {
+     "w": "dice",
+     "ini": 18.22,
+     "fin": 18.52
+    },
+    {
+     "w": "el",
+     "ini": 18.58,
+     "fin": 18.81
+    },
+    {
+     "w": "artículo",
+     "ini": 18.87,
+     "fin": 19.31
+    },
+    {
+     "w": "sesenta",
+     "ini": 19.37,
+     "fin": 19.775
+    },
+    {
+     "w": "y",
+     "ini": 19.835,
+     "fin": 20.03
+    },
+    {
+     "w": "cuatro.",
+     "ini": 20.09,
+     "fin": 20.495
+    }
+   ]
+  },
+  {
+   "ini": 20.905,
+   "fin": 25.075,
+   "texto": "Entonces: ¿renuncias o te echan? Mándaselo al que quiere renunciar.",
+   "palabras": [
+    {
+     "w": "Entonces:",
+     "ini": 20.905,
+     "fin": 21.38
+    },
+    {
+     "w": "¿renuncias",
+     "ini": 21.44,
+     "fin": 21.95
+    },
+    {
+     "w": "o",
+     "ini": 22.01,
+     "fin": 22.205
+    },
+    {
+     "w": "te",
+     "ini": 22.265,
+     "fin": 22.495
+    },
+    {
+     "w": "echan?",
+     "ini": 22.555,
+     "fin": 22.925
+    },
+    {
+     "w": "Mándaselo",
+     "ini": 22.985,
+     "fin": 23.46
+    },
+    {
+     "w": "al",
+     "ini": 23.52,
+     "fin": 23.75
+    },
+    {
+     "w": "que",
+     "ini": 23.81,
+     "fin": 24.075
+    },
+    {
+     "w": "quiere",
+     "ini": 24.135,
+     "fin": 24.505
+    },
+    {
+     "w": "renunciar.",
+     "ini": 24.565,
+     "fin": 25.075
+    }
+   ]
+  }
+ ]
+}

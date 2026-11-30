@@ -1,0 +1,240 @@
+{
+  "lote": "06-dilemas",
+  "fecha": "2026-11-30",
+  "_regla": "Reglas de retención (29-nov): gancho en pregunta o dilema antes de 2 s, 15-20 s, cierre que vuelve al inicio. Cierres permitidos: «Mándaselo a…», pregunta abierta, «Guárdalo», «Sigue para la parte N». Franjas desde el 7-dic: 9:30, 12:00, 14:30, 17:00, 19:30.",
+  "piezas": [
+    {
+      "id": "renuncia-despido",
+      "voz": "gaby",
+      "serie": "derecho",
+      "host": "perro-corbatin",
+      "pide": "Mándaselo al que quiere renunciar",
+      "pie": "¿Renuncias o esperas a que te echen? 🤔\n\nSi renuncias, te pagan la liquidación: cesantías, intereses, prima y vacaciones pendientes.\n\nSi te despiden sin justa causa, además te deben una indemnización. Con contrato indefinido y salario menor a 10 mínimos: 30 días por el primer año y 20 días por cada año adicional.\n\nMándaselo al que está pensando en renunciar 📲\n\n#derecholaboral #liquidacion #indemnizacion #colombia #trabajo #aprendefae #educacionfinanciera",
+      "fuentes": "- Código Sustantivo del Trabajo, art. 64 (modificado por la Ley 789 de 2002, art. 28): indemnización por despido sin justa causa en contrato a término indefinido; salario inferior a 10 SMMLV: 30 días por el primer año y 20 días por cada año adicional.\n- La liquidación (cesantías, intereses, prima, vacaciones) se paga en ambos casos: CST arts. 249, 306, 186; Ley 52 de 1975.",
+      "escenas": [
+        {
+          "frase": "¿Renuncias, o esperas a que te echen?",
+          "tipo": "gancho",
+          "grande": "¿RENUNCIAS O TE ECHAN?",
+          "tam": 112,
+          "chico": "Ojo con la plata"
+        },
+        {
+          "frase": "Si renuncias, solo liquidación. Si te echan sin justa causa, liquidación más indemnización.",
+          "tipo": "vs",
+          "etiquetas": [
+            "RENUNCIAS",
+            "TE ECHAN"
+          ],
+          "a": "Solo liquidación",
+          "b": "Liquidación + indemnización"
+        },
+        {
+          "frase": "Con contrato indefinido, son treinta días de sueldo por el primer año.",
+          "tipo": "numero",
+          "antes": "Primer año trabajado",
+          "valor": "30 días",
+          "nota": "Contrato indefinido, menos de 10 mínimos"
+        },
+        {
+          "frase": "Y veinte días más por cada año adicional. Artículo sesenta y cuatro.",
+          "tipo": "tarjeta",
+          "icono": "balanza",
+          "titulo": "+20 días por año",
+          "nota": "Código Sustantivo del Trabajo, art. 64"
+        },
+        {
+          "frase": "Entonces: ¿renuncias o te echan? Mándaselo al que quiere renunciar.",
+          "tipo": "cierre",
+          "grande": "Mándaselo al que quiere renunciar"
+        }
+      ]
+    },
+    {
+      "id": "agua-diamante",
+      "voz": "javier",
+      "serie": "economia",
+      "host": "gato-gafas",
+      "pide": "Mándaselo a tu profe de micro",
+      "pie": "¿Qué vale más: el agua o un diamante? 💧💎\n\nSin agua te mueres. Sin diamantes no pasa nada. Y aun así el diamante cuesta una fortuna.\n\nEs la paradoja del valor, de Adam Smith (1776). La resolvió la utilidad marginal (Jevons y Menger, 1871): no importa cuánto sirve el agua en total, sino cuánto vale el siguiente vaso. Y el agua sobra; los diamantes escasean.\n\nMándaselo a tu profe de micro 📲\n\n#microeconomia #economia #utilidadmarginal #adamsmith #estudiantes #aprendefae",
+      "fuentes": "- Adam Smith, «La riqueza de las naciones» (1776), libro I, cap. IV: el ejemplo del agua y el diamante.\n- Revolución marginalista: W. S. Jevons, «The Theory of Political Economy» (1871); C. Menger, «Principios de economía» (1871).",
+      "escenas": [
+        {
+          "frase": "¿Qué vale más, el agua o un diamante?",
+          "tipo": "gancho",
+          "grande": "¿AGUA O DIAMANTE?",
+          "tam": 118,
+          "chico": "Piénsalo 2 segundos"
+        },
+        {
+          "frase": "Sin agua te mueres; sin diamantes, no. Y el diamante cuesta una fortuna.",
+          "tipo": "vs",
+          "etiquetas": [
+            "AGUA",
+            "DIAMANTE"
+          ],
+          "a": "Vital y barata",
+          "b": "Inútil y carísimo"
+        },
+        {
+          "frase": "Adam Smith lo llamó la paradoja del valor, en mil setecientos setenta y seis.",
+          "tipo": "tarjeta",
+          "icono": "libro",
+          "titulo": "Paradoja del valor",
+          "nota": "Adam Smith, 1776"
+        },
+        {
+          "frase": "La clave: no cuenta toda el agua, sino el siguiente vaso. Y el agua sobra.",
+          "tipo": "tarjeta",
+          "icono": "botella",
+          "titulo": "Utilidad marginal",
+          "nota": "Lo que vale la siguiente unidad"
+        },
+        {
+          "frase": "Entonces: ¿agua o diamante? Mándaselo a tu profe de micro.",
+          "tipo": "cierre",
+          "grande": "Mándaselo a tu profe de micro"
+        }
+      ]
+    },
+    {
+      "id": "colchon-banco",
+      "voz": "david",
+      "serie": "finanzas",
+      "host": "panda-traje",
+      "pide": "Mándaselo al que guarda plata en una media",
+      "pie": "¿Ahorras debajo del colchón o en el banco? 🛏️🏦\n\nDebajo del colchón tu plata no crece, y la inflación se come cada año lo que puede comprar.\n\nEn una cuenta que paga intereses o en un CDT, al menos se defiende. Y si el banco quiebra, el seguro de depósitos de Fogafín cubre hasta $50 millones por persona en cada entidad.\n\nMándaselo al que guarda la plata en una media 📲\n\n#ahorro #inflacion #fogafin #cdt #finanzaspersonales #aprendefae #educacionfinanciera",
+      "fuentes": "- Seguro de depósitos de Fogafín: cubre hasta $50.000.000 por persona por entidad (Fogafín; La República y Noticias Caracol, 2024).\n- La inflación reduce el poder de compra del dinero que no rinde (Banco de la República, «¿Qué es la inflación?»).",
+      "escenas": [
+        {
+          "frase": "¿Ahorras debajo del colchón, o en el banco?",
+          "tipo": "gancho",
+          "grande": "¿COLCHÓN O BANCO?",
+          "tam": 118,
+          "chico": "Tus ahorros"
+        },
+        {
+          "frase": "En el colchón, la inflación se come tu plata. En el banco, al menos gana intereses.",
+          "tipo": "vs",
+          "etiquetas": [
+            "COLCHÓN",
+            "BANCO"
+          ],
+          "a": "La inflación se la come",
+          "b": "Gana intereses"
+        },
+        {
+          "frase": "¿Y si el banco quiebra? Fogafín te cubre hasta cincuenta millones.",
+          "tipo": "numero",
+          "antes": "Seguro de depósitos",
+          "valor": "$50 millones",
+          "nota": "Por persona, en cada entidad"
+        },
+        {
+          "frase": "Ojo: debe ser una entidad vigilada por la Superfinanciera.",
+          "tipo": "tarjeta",
+          "icono": "candado",
+          "titulo": "Entidad vigilada",
+          "nota": "Fogafín respalda bancos inscritos"
+        },
+        {
+          "frase": "Entonces: ¿colchón o banco? Mándaselo al que guarda la plata en una media.",
+          "tipo": "cierre",
+          "grande": "Mándaselo al que ahorra en una media"
+        }
+      ]
+    },
+    {
+      "id": "diciembre-5-cuotas",
+      "voz": "alma",
+      "serie": "finanzas",
+      "etiqueta": "DICIEMBRE EN NÚMEROS · 5",
+      "host": "zorro-corbata",
+      "pide": "Sigue para la parte 6",
+      "pie": "Diciembre en números · Parte 5: ¿a 1 cuota o a 12? 💳\n\nA 1 cuota, normalmente la tarjeta no te cobra intereses. A 12 cuotas, pagas intereses cada mes.\n\nEl techo legal es la tasa de usura: en noviembre de 2026 fue 28,34 % efectivo anual para crédito de consumo. Un regalo a 12 cuotas puede salirte bastante más caro.\n\nDiciembre se paga después. Sigue la cuenta para la parte 6 mañana: por qué enero es cuesta arriba.\n\n#tarjetadecredito #cuotas #diciembre #tasadeusura #finanzaspersonales #aprendefae #educacionfinanciera",
+      "fuentes": "- Tasa de usura de noviembre de 2026: 28,34 % efectivo anual, certificada por la Superintendencia Financiera (Portafolio y Semana, octubre de 2026).\n- Compras a una cuota sin intereses: práctica habitual de los emisores; revisa las condiciones de tu tarjeta.",
+      "escenas": [
+        {
+          "frase": "¿Pagas el regalo a una cuota, o a doce?",
+          "tipo": "gancho",
+          "grande": "¿A 1 CUOTA O A 12?",
+          "tam": 116,
+          "chico": "Diciembre en números · 5"
+        },
+        {
+          "frase": "A una cuota casi nunca pagas intereses. A doce, pagas intereses cada mes.",
+          "tipo": "vs",
+          "etiquetas": [
+            "1 CUOTA",
+            "12 CUOTAS"
+          ],
+          "a": "Casi siempre sin intereses",
+          "b": "Intereses cada mes"
+        },
+        {
+          "frase": "El techo legal es la tasa de usura: veintiocho coma treinta y cuatro por ciento al año.",
+          "tipo": "numero",
+          "antes": "Tasa de usura, nov. 2026",
+          "valor": "28,34 %",
+          "nota": "Efectivo anual"
+        },
+        {
+          "frase": "Diciembre se disfruta ahora, pero se paga después.",
+          "tipo": "tarjeta",
+          "icono": "tarjeta",
+          "titulo": "Diciembre se paga después",
+          "nota": "Mira el número de cuotas"
+        },
+        {
+          "frase": "Mañana, la última parte: por qué enero es cuesta arriba.",
+          "tipo": "cierre",
+          "grande": "Parte 6 mañana"
+        }
+      ]
+    },
+    {
+      "id": "nokia-apple",
+      "voz": "brian",
+      "serie": "empresas",
+      "host": "huron-corbata",
+      "pide": "¿Cuál será la próxima Nokia?",
+      "pie": "¿Nokia o Apple? En 2007 la respuesta parecía obvia. 📱\n\nA finales de 2007, Nokia vendía cerca de 4 de cada 10 celulares del mundo. Ese mismo año salió el primer iPhone.\n\nNokia no se adaptó a la pantalla táctil, y en 2013 vendió su negocio de celulares a Microsoft.\n\nLa lección para cualquier empresa: ser el líder hoy no garantiza nada mañana.\n\n¿Qué marca crees que es la próxima Nokia? 🤔\n\n#nokia #apple #negocios #emprendimiento #estrategia #aprendefae",
+      "fuentes": "- Participación de Nokia en ventas mundiales de celulares, 4.º trimestre de 2007: cerca del 40 % (Gartner, citado por TechRadar y Softpedia).\n- Lanzamiento del iPhone: 9 de enero de 2007 (Apple).\n- Venta del negocio de dispositivos de Nokia a Microsoft: anunciada en septiembre de 2013 (Microsoft).",
+      "escenas": [
+        {
+          "frase": "¿Nokia o Apple? En dos mil siete parecía obvio.",
+          "tipo": "gancho",
+          "grande": "¿NOKIA O APPLE?",
+          "tam": 118,
+          "chico": "Año 2007"
+        },
+        {
+          "frase": "Nokia vendía cerca de cuatro de cada diez celulares del mundo.",
+          "tipo": "numero",
+          "antes": "Nokia, finales de 2007",
+          "valor": "40 %",
+          "nota": "De los celulares vendidos"
+        },
+        {
+          "frase": "Ese mismo año salió el iPhone. Nokia no creyó en la pantalla táctil.",
+          "tipo": "tarjeta",
+          "icono": "reloj",
+          "titulo": "2007: llega el iPhone",
+          "nota": "Nokia no se adaptó"
+        },
+        {
+          "frase": "En dos mil trece, Nokia vendió sus celulares a Microsoft.",
+          "tipo": "tarjeta",
+          "icono": "grafica",
+          "titulo": "2013: vende a Microsoft",
+          "nota": "Ser líder no garantiza nada"
+        },
+        {
+          "frase": "Entonces: ¿cuál será la próxima Nokia?",
+          "tipo": "cierre",
+          "grande": "¿Cuál será la próxima Nokia?"
+        }
+      ]
+    }
+  ]
+}

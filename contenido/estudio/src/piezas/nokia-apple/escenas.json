@@ -1,0 +1,35 @@
+{
+  "serie": "empresas",
+  "host": "huron-corbata",
+  "pide": "¿Cuál será la próxima Nokia?",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "grande": "¿NOKIA O APPLE?",
+      "tam": 118,
+      "chico": "Año 2007"
+    },
+    {
+      "tipo": "numero",
+      "antes": "Nokia, finales de 2007",
+      "valor": "40 %",
+      "nota": "De los celulares vendidos"
+    },
+    {
+      "tipo": "tarjeta",
+      "icono": "reloj",
+      "titulo": "2007: llega el iPhone",
+      "nota": "Nokia no se adaptó"
+    },
+    {
+      "tipo": "tarjeta",
+      "icono": "grafica",
+      "titulo": "2013: vende a Microsoft",
+      "nota": "Ser líder no garantiza nada"
+    },
+    {
+      "tipo": "cierre",
+      "grande": "¿Cuál será la próxima Nokia?"
+    }
+  ]
+}

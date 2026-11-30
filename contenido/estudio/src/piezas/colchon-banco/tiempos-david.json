@@ -1,0 +1,327 @@
+{
+ "audio": "voz/colchon-banco-david.mp3",
+ "duracion": 23.81,
+ "ensayo": true,
+ "escenas": [
+  {
+   "ini": 0,
+   "fin": 2.96,
+   "texto": "¿Ahorras debajo del colchón, o en el banco?",
+   "palabras": [
+    {
+     "w": "¿Ahorras",
+     "ini": 0,
+     "fin": 0.44
+    },
+    {
+     "w": "debajo",
+     "ini": 0.5,
+     "fin": 0.87
+    },
+    {
+     "w": "del",
+     "ini": 0.93,
+     "fin": 1.195
+    },
+    {
+     "w": "colchón,",
+     "ini": 1.255,
+     "fin": 1.695
+    },
+    {
+     "w": "o",
+     "ini": 1.755,
+     "fin": 1.95
+    },
+    {
+     "w": "en",
+     "ini": 2.01,
+     "fin": 2.24
+    },
+    {
+     "w": "el",
+     "ini": 2.3,
+     "fin": 2.53
+    },
+    {
+     "w": "banco?",
+     "ini": 2.59,
+     "fin": 2.96
+    }
+   ]
+  },
+  {
+   "ini": 3.37,
+   "fin": 9.21,
+   "texto": "En el colchón, la inflación se come tu plata. En el banco, al menos gana intereses.",
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 3.37,
+     "fin": 3.6
+    },
+    {
+     "w": "el",
+     "ini": 3.66,
+     "fin": 3.89
+    },
+    {
+     "w": "colchón,",
+     "ini": 3.95,
+     "fin": 4.39
+    },
+    {
+     "w": "la",
+     "ini": 4.45,
+     "fin": 4.68
+    },
+    {
+     "w": "inflación",
+     "ini": 4.74,
+     "fin": 5.215
+    },
+    {
+     "w": "se",
+     "ini": 5.275,
+     "fin": 5.505
+    },
+    {
+     "w": "come",
+     "ini": 5.565,
+     "fin": 5.865
+    },
+    {
+     "w": "tu",
+     "ini": 5.925,
+     "fin": 6.155
+    },
+    {
+     "w": "plata.",
+     "ini": 6.215,
+     "fin": 6.585
+    },
+    {
+     "w": "En",
+     "ini": 6.645,
+     "fin": 6.875
+    },
+    {
+     "w": "el",
+     "ini": 6.935,
+     "fin": 7.165
+    },
+    {
+     "w": "banco,",
+     "ini": 7.225,
+     "fin": 7.595
+    },
+    {
+     "w": "al",
+     "ini": 7.655,
+     "fin": 7.885
+    },
+    {
+     "w": "menos",
+     "ini": 7.945,
+     "fin": 8.28
+    },
+    {
+     "w": "gana",
+     "ini": 8.34,
+     "fin": 8.64
+    },
+    {
+     "w": "intereses.",
+     "ini": 8.7,
+     "fin": 9.21
+    }
+   ]
+  },
+  {
+   "ini": 9.62,
+   "fin": 13.94,
+   "texto": "¿Y si el banco quiebra? Fogafín te cubre hasta cincuenta millones.",
+   "palabras": [
+    {
+     "w": "¿Y",
+     "ini": 9.62,
+     "fin": 9.85
+    },
+    {
+     "w": "si",
+     "ini": 9.91,
+     "fin": 10.14
+    },
+    {
+     "w": "el",
+     "ini": 10.2,
+     "fin": 10.43
+    },
+    {
+     "w": "banco",
+     "ini": 10.49,
+     "fin": 10.825
+    },
+    {
+     "w": "quiebra?",
+     "ini": 10.885,
+     "fin": 11.325
+    },
+    {
+     "w": "Fogafín",
+     "ini": 11.385,
+     "fin": 11.79
+    },
+    {
+     "w": "te",
+     "ini": 11.85,
+     "fin": 12.08
+    },
+    {
+     "w": "cubre",
+     "ini": 12.14,
+     "fin": 12.475
+    },
+    {
+     "w": "hasta",
+     "ini": 12.535,
+     "fin": 12.87
+    },
+    {
+     "w": "cincuenta",
+     "ini": 12.93,
+     "fin": 13.405
+    },
+    {
+     "w": "millones.",
+     "ini": 13.465,
+     "fin": 13.94
+    }
+   ]
+  },
+  {
+   "ini": 14.35,
+   "fin": 18.02,
+   "texto": "Ojo: debe ser una entidad vigilada por la Superfinanciera.",
+   "palabras": [
+    {
+     "w": "Ojo:",
+     "ini": 14.35,
+     "fin": 14.65
+    },
+    {
+     "w": "debe",
+     "ini": 14.71,
+     "fin": 15.01
+    },
+    {
+     "w": "ser",
+     "ini": 15.07,
+     "fin": 15.335
+    },
+    {
+     "w": "una",
+     "ini": 15.395,
+     "fin": 15.66
+    },
+    {
+     "w": "entidad",
+     "ini": 15.72,
+     "fin": 16.125
+    },
+    {
+     "w": "vigilada",
+     "ini": 16.185,
+     "fin": 16.625
+    },
+    {
+     "w": "por",
+     "ini": 16.685,
+     "fin": 16.95
+    },
+    {
+     "w": "la",
+     "ini": 17.01,
+     "fin": 17.24
+    },
+    {
+     "w": "Superfinanciera.",
+     "ini": 17.3,
+     "fin": 18.02
+    }
+   ]
+  },
+  {
+   "ini": 18.43,
+   "fin": 23.4,
+   "texto": "Entonces: ¿colchón o banco? Mándaselo al que guarda la plata en una media.",
+   "palabras": [
+    {
+     "w": "Entonces:",
+     "ini": 18.43,
+     "fin": 18.905
+    },
+    {
+     "w": "¿colchón",
+     "ini": 18.965,
+     "fin": 19.405
+    },
+    {
+     "w": "o",
+     "ini": 19.465,
+     "fin": 19.66
+    },
+    {
+     "w": "banco?",
+     "ini": 19.72,
+     "fin": 20.09
+    },
+    {
+     "w": "Mándaselo",
+     "ini": 20.15,
+     "fin": 20.625
+    },
+    {
+     "w": "al",
+     "ini": 20.685,
+     "fin": 20.915
+    },
+    {
+     "w": "que",
+     "ini": 20.975,
+     "fin": 21.24
+    },
+    {
+     "w": "guarda",
+     "ini": 21.3,
+     "fin": 21.67
+    },
+    {
+     "w": "la",
+     "ini": 21.73,
+     "fin": 21.96
+    },
+    {
+     "w": "plata",
+     "ini": 22.02,
+     "fin": 22.355
+    },
+    {
+     "w": "en",
+     "ini": 22.415,
+     "fin": 22.645
+    },
+    {
+     "w": "una",
+     "ini": 22.705,
+     "fin": 22.97
+    },
+    {
+     "w": "media.",
+     "ini": 23.03,
+     "fin": 23.4
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+  "serie": "derecho",
+  "host": "perro-corbatin",
+  "pide": "Mándaselo al que quiere renunciar",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "grande": "¿RENUNCIAS O TE ECHAN?",
+      "tam": 112,
+      "chico": "Ojo con la plata"
+    },
+    {
+      "tipo": "vs",
+      "etiquetas": [
+        "RENUNCIAS",
+        "TE ECHAN"
+      ],
+      "a": "Solo liquidación",
+      "b": "Liquidación + indemnización"
+    },
+    {
+      "tipo": "numero",
+      "antes": "Primer año trabajado",
+      "valor": "30 días",
+      "nota": "Contrato indefinido, menos de 10 mínimos"
+    },
+    {
+      "tipo": "tarjeta",
+      "icono": "balanza",
+      "titulo": "+20 días por año",
+      "nota": "Código Sustantivo del Trabajo, art. 64"
+    },
+    {
+      "tipo": "cierre",
+      "grande": "Mándaselo al que quiere renunciar"
+    }
+  ]
+}

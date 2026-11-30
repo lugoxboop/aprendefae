@@ -1,0 +1,39 @@
+{
+  "serie": "finanzas",
+  "host": "zorro-corbata",
+  "etiqueta": "DICIEMBRE EN NÚMEROS · 5",
+  "pide": "Sigue para la parte 6",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "grande": "¿A 1 CUOTA O A 12?",
+      "tam": 116,
+      "chico": "Diciembre en números · 5"
+    },
+    {
+      "tipo": "vs",
+      "etiquetas": [
+        "1 CUOTA",
+        "12 CUOTAS"
+      ],
+      "a": "Casi siempre sin intereses",
+      "b": "Intereses cada mes"
+    },
+    {
+      "tipo": "numero",
+      "antes": "Tasa de usura, nov. 2026",
+      "valor": "28,34 %",
+      "nota": "Efectivo anual"
+    },
+    {
+      "tipo": "tarjeta",
+      "icono": "tarjeta",
+      "titulo": "Diciembre se paga después",
+      "nota": "Mira el número de cuotas"
+    },
+    {
+      "tipo": "cierre",
+      "grande": "Parte 6 mañana"
+    }
+  ]
+}

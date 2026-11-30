@@ -1,0 +1,38 @@
+{
+  "serie": "finanzas",
+  "host": "panda-traje",
+  "pide": "Mándaselo al que guarda plata en una media",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "grande": "¿COLCHÓN O BANCO?",
+      "tam": 118,
+      "chico": "Tus ahorros"
+    },
+    {
+      "tipo": "vs",
+      "etiquetas": [
+        "COLCHÓN",
+        "BANCO"
+      ],
+      "a": "La inflación se la come",
+      "b": "Gana intereses"
+    },
+    {
+      "tipo": "numero",
+      "antes": "Seguro de depósitos",
+      "valor": "$50 millones",
+      "nota": "Por persona, en cada entidad"
+    },
+    {
+      "tipo": "tarjeta",
+      "icono": "candado",
+      "titulo": "Entidad vigilada",
+      "nota": "Fogafín respalda bancos inscritos"
+    },
+    {
+      "tipo": "cierre",
+      "grande": "Mándaselo al que ahorra en una media"
+    }
+  ]
+}

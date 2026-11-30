@@ -1,0 +1,38 @@
+{
+  "serie": "economia",
+  "host": "gato-gafas",
+  "pide": "Mándaselo a tu profe de micro",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "grande": "¿AGUA O DIAMANTE?",
+      "tam": 118,
+      "chico": "Piénsalo 2 segundos"
+    },
+    {
+      "tipo": "vs",
+      "etiquetas": [
+        "AGUA",
+        "DIAMANTE"
+      ],
+      "a": "Vital y barata",
+      "b": "Inútil y carísimo"
+    },
+    {
+      "tipo": "tarjeta",
+      "icono": "libro",
+      "titulo": "Paradoja del valor",
+      "nota": "Adam Smith, 1776"
+    },
+    {
+      "tipo": "tarjeta",
+      "icono": "botella",
+      "titulo": "Utilidad marginal",
+      "nota": "Lo que vale la siguiente unidad"
+    },
+    {
+      "tipo": "cierre",
+      "grande": "Mándaselo a tu profe de micro"
+    }
+  ]
+}

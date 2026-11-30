@@ -1,0 +1,327 @@
+{
+ "audio": "voz/diciembre-5-cuotas-alma.mp3",
+ "duracion": 23.145,
+ "ensayo": true,
+ "escenas": [
+  {
+   "ini": 0,
+   "fin": 3.005,
+   "texto": "¿Pagas el regalo a una cuota, o a doce?",
+   "palabras": [
+    {
+     "w": "¿Pagas",
+     "ini": 0,
+     "fin": 0.37
+    },
+    {
+     "w": "el",
+     "ini": 0.43,
+     "fin": 0.66
+    },
+    {
+     "w": "regalo",
+     "ini": 0.72,
+     "fin": 1.09
+    },
+    {
+     "w": "a",
+     "ini": 1.15,
+     "fin": 1.345
+    },
+    {
+     "w": "una",
+     "ini": 1.405,
+     "fin": 1.67
+    },
+    {
+     "w": "cuota,",
+     "ini": 1.73,
+     "fin": 2.1
+    },
+    {
+     "w": "o",
+     "ini": 2.16,
+     "fin": 2.355
+    },
+    {
+     "w": "a",
+     "ini": 2.415,
+     "fin": 2.61
+    },
+    {
+     "w": "doce?",
+     "ini": 2.67,
+     "fin": 3.005
+    }
+   ]
+  },
+  {
+   "ini": 3.415,
+   "fin": 8.35,
+   "texto": "A una cuota casi nunca pagas intereses. A doce, pagas intereses cada mes.",
+   "palabras": [
+    {
+     "w": "A",
+     "ini": 3.415,
+     "fin": 3.61
+    },
+    {
+     "w": "una",
+     "ini": 3.67,
+     "fin": 3.935
+    },
+    {
+     "w": "cuota",
+     "ini": 3.995,
+     "fin": 4.33
+    },
+    {
+     "w": "casi",
+     "ini": 4.39,
+     "fin": 4.69
+    },
+    {
+     "w": "nunca",
+     "ini": 4.75,
+     "fin": 5.085
+    },
+    {
+     "w": "pagas",
+     "ini": 5.145,
+     "fin": 5.48
+    },
+    {
+     "w": "intereses.",
+     "ini": 5.54,
+     "fin": 6.05
+    },
+    {
+     "w": "A",
+     "ini": 6.11,
+     "fin": 6.305
+    },
+    {
+     "w": "doce,",
+     "ini": 6.365,
+     "fin": 6.7
+    },
+    {
+     "w": "pagas",
+     "ini": 6.76,
+     "fin": 7.095
+    },
+    {
+     "w": "intereses",
+     "ini": 7.155,
+     "fin": 7.63
+    },
+    {
+     "w": "cada",
+     "ini": 7.69,
+     "fin": 7.99
+    },
+    {
+     "w": "mes.",
+     "ini": 8.05,
+     "fin": 8.35
+    }
+   ]
+  },
+  {
+   "ini": 8.76,
+   "fin": 14.925,
+   "texto": "El techo legal es la tasa de usura: veintiocho coma treinta y cuatro por ciento al año.",
+   "palabras": [
+    {
+     "w": "El",
+     "ini": 8.76,
+     "fin": 8.99
+    },
+    {
+     "w": "techo",
+     "ini": 9.05,
+     "fin": 9.385
+    },
+    {
+     "w": "legal",
+     "ini": 9.445,
+     "fin": 9.78
+    },
+    {
+     "w": "es",
+     "ini": 9.84,
+     "fin": 10.07
+    },
+    {
+     "w": "la",
+     "ini": 10.13,
+     "fin": 10.36
+    },
+    {
+     "w": "tasa",
+     "ini": 10.42,
+     "fin": 10.72
+    },
+    {
+     "w": "de",
+     "ini": 10.78,
+     "fin": 11.01
+    },
+    {
+     "w": "usura:",
+     "ini": 11.07,
+     "fin": 11.44
+    },
+    {
+     "w": "veintiocho",
+     "ini": 11.5,
+     "fin": 12.01
+    },
+    {
+     "w": "coma",
+     "ini": 12.07,
+     "fin": 12.37
+    },
+    {
+     "w": "treinta",
+     "ini": 12.43,
+     "fin": 12.835
+    },
+    {
+     "w": "y",
+     "ini": 12.895,
+     "fin": 13.09
+    },
+    {
+     "w": "cuatro",
+     "ini": 13.15,
+     "fin": 13.52
+    },
+    {
+     "w": "por",
+     "ini": 13.58,
+     "fin": 13.845
+    },
+    {
+     "w": "ciento",
+     "ini": 13.905,
+     "fin": 14.275
+    },
+    {
+     "w": "al",
+     "ini": 14.335,
+     "fin": 14.565
+    },
+    {
+     "w": "año.",
+     "ini": 14.625,
+     "fin": 14.925
+    }
+   ]
+  },
+  {
+   "ini": 15.335,
+   "fin": 18.54,
+   "texto": "Diciembre se disfruta ahora, pero se paga después.",
+   "palabras": [
+    {
+     "w": "Diciembre",
+     "ini": 15.335,
+     "fin": 15.81
+    },
+    {
+     "w": "se",
+     "ini": 15.87,
+     "fin": 16.1
+    },
+    {
+     "w": "disfruta",
+     "ini": 16.16,
+     "fin": 16.6
+    },
+    {
+     "w": "ahora,",
+     "ini": 16.66,
+     "fin": 17.03
+    },
+    {
+     "w": "pero",
+     "ini": 17.09,
+     "fin": 17.39
+    },
+    {
+     "w": "se",
+     "ini": 17.45,
+     "fin": 17.68
+    },
+    {
+     "w": "paga",
+     "ini": 17.74,
+     "fin": 18.04
+    },
+    {
+     "w": "después.",
+     "ini": 18.1,
+     "fin": 18.54
+    }
+   ]
+  },
+  {
+   "ini": 18.95,
+   "fin": 22.735,
+   "texto": "Mañana, la última parte: por qué enero es cuesta arriba.",
+   "palabras": [
+    {
+     "w": "Mañana,",
+     "ini": 18.95,
+     "fin": 19.355
+    },
+    {
+     "w": "la",
+     "ini": 19.415,
+     "fin": 19.645
+    },
+    {
+     "w": "última",
+     "ini": 19.705,
+     "fin": 20.075
+    },
+    {
+     "w": "parte:",
+     "ini": 20.135,
+     "fin": 20.505
+    },
+    {
+     "w": "por",
+     "ini": 20.565,
+     "fin": 20.83
+    },
+    {
+     "w": "qué",
+     "ini": 20.89,
+     "fin": 21.155
+    },
+    {
+     "w": "enero",
+     "ini": 21.215,
+     "fin": 21.55
+    },
+    {
+     "w": "es",
+     "ini": 21.61,
+     "fin": 21.84
+    },
+    {
+     "w": "cuesta",
+     "ini": 21.9,
+     "fin": 22.27
+    },
+    {
+     "w": "arriba.",
+     "ini": 22.33,
+     "fin": 22.735
+    }
+   ]
+  }
+ ]
+}
