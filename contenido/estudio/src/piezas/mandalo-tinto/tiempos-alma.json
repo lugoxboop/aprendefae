@@ -1,312 +1,317 @@
 {
- "audio": "voz/mandalo-tinto-alma.mp3",
- "duracion": 21.75,
- "ensayo": true,
- "escenas": [
-  {
-   "ini": 0,
-   "fin": 3.04,
-   "texto": "Tu amigo el del tinto de todos los días.",
-   "palabras": [
+  "audio": "voz/mandalo-tinto-alma.mp3",
+  "duracion": 19.516,
+  "hash": "0dae1f4253f27df0",
+  "voz": "Alma - Soothing & Warm",
+  "voice_id": "8gK5gnQBZnJWm1ta8R8X",
+  "genero": "female",
+  "modelo": "eleven_v4",
+  "caracteres": 289,
+  "escenas": [
     {
-     "w": "Tu",
-     "ini": 0,
-     "fin": 0.23
+      "ini": 0,
+      "fin": 2.4,
+      "texto": "Tu amigo el del tinto de todos los días.",
+      "palabras": [
+        {
+          "w": "Tu",
+          "ini": 0,
+          "fin": 0.16
+        },
+        {
+          "w": "amigo",
+          "ini": 0.24,
+          "fin": 0.48
+        },
+        {
+          "w": "el",
+          "ini": 0.52,
+          "fin": 0.56
+        },
+        {
+          "w": "del",
+          "ini": 0.64,
+          "fin": 0.8
+        },
+        {
+          "w": "tinto",
+          "ini": 0.88,
+          "fin": 1.2
+        },
+        {
+          "w": "de",
+          "ini": 1.24,
+          "fin": 1.28
+        },
+        {
+          "w": "todos",
+          "ini": 1.44,
+          "fin": 1.76
+        },
+        {
+          "w": "los",
+          "ini": 1.84,
+          "fin": 1.92
+        },
+        {
+          "w": "días.",
+          "ini": 1.96,
+          "fin": 2.4
+        }
+      ]
     },
     {
-     "w": "amigo",
-     "ini": 0.29,
-     "fin": 0.625
+      "ini": 2.88,
+      "fin": 7.76,
+      "texto": "Seis mil pesos por veinte días hábiles: ciento veinte mil pesos al mes.",
+      "palabras": [
+        {
+          "w": "Seis",
+          "ini": 2.88,
+          "fin": 3.04
+        },
+        {
+          "w": "mil",
+          "ini": 3.12,
+          "fin": 3.28
+        },
+        {
+          "w": "pesos",
+          "ini": 3.36,
+          "fin": 3.68
+        },
+        {
+          "w": "por",
+          "ini": 3.76,
+          "fin": 3.92
+        },
+        {
+          "w": "veinte",
+          "ini": 4,
+          "fin": 4.24
+        },
+        {
+          "w": "días",
+          "ini": 4.32,
+          "fin": 4.64
+        },
+        {
+          "w": "hábiles:",
+          "ini": 4.693,
+          "fin": 5.52
+        },
+        {
+          "w": "ciento",
+          "ini": 5.6,
+          "fin": 5.92
+        },
+        {
+          "w": "veinte",
+          "ini": 6,
+          "fin": 6.32
+        },
+        {
+          "w": "mil",
+          "ini": 6.48,
+          "fin": 6.56
+        },
+        {
+          "w": "pesos",
+          "ini": 6.72,
+          "fin": 7.04
+        },
+        {
+          "w": "al",
+          "ini": 7.12,
+          "fin": 7.2
+        },
+        {
+          "w": "mes.",
+          "ini": 7.28,
+          "fin": 7.76
+        }
+      ]
     },
     {
-     "w": "el",
-     "ini": 0.685,
-     "fin": 0.915
+      "ini": 7.92,
+      "fin": 10.88,
+      "texto": "Y en un año, un millón cuatrocientos cuarenta mil.",
+      "palabras": [
+        {
+          "w": "Y",
+          "ini": 7.92,
+          "fin": 8
+        },
+        {
+          "w": "en",
+          "ini": 8.04,
+          "fin": 8.08
+        },
+        {
+          "w": "un",
+          "ini": 8.16,
+          "fin": 8.24
+        },
+        {
+          "w": "año,",
+          "ini": 8.32,
+          "fin": 8.72
+        },
+        {
+          "w": "un",
+          "ini": 8.88,
+          "fin": 8.96
+        },
+        {
+          "w": "millón",
+          "ini": 9.04,
+          "fin": 9.36
+        },
+        {
+          "w": "cuatrocientos",
+          "ini": 9.52,
+          "fin": 10.16
+        },
+        {
+          "w": "cuarenta",
+          "ini": 10.24,
+          "fin": 10.56
+        },
+        {
+          "w": "mil.",
+          "ini": 10.64,
+          "fin": 10.88
+        }
+      ]
     },
     {
-     "w": "del",
-     "ini": 0.975,
-     "fin": 1.24
+      "ini": 11.28,
+      "fin": 17.52,
+      "texto": "Eso es un gasto hormiga: pequeño, pero suma. No está mal, solo sabe cuánto te cuesta.",
+      "palabras": [
+        {
+          "w": "Eso",
+          "ini": 11.28,
+          "fin": 11.52
+        },
+        {
+          "w": "es",
+          "ini": 11.6,
+          "fin": 11.68
+        },
+        {
+          "w": "un",
+          "ini": 11.72,
+          "fin": 11.76
+        },
+        {
+          "w": "gasto",
+          "ini": 11.8,
+          "fin": 12.08
+        },
+        {
+          "w": "hormiga:",
+          "ini": 12.16,
+          "fin": 12.88
+        },
+        {
+          "w": "pequeño,",
+          "ini": 12.96,
+          "fin": 13.6
+        },
+        {
+          "w": "pero",
+          "ini": 13.68,
+          "fin": 13.84
+        },
+        {
+          "w": "suma.",
+          "ini": 13.92,
+          "fin": 14.44
+        },
+        {
+          "w": "No",
+          "ini": 14.64,
+          "fin": 14.72
+        },
+        {
+          "w": "está",
+          "ini": 14.8,
+          "fin": 14.92
+        },
+        {
+          "w": "mal,",
+          "ini": 14.96,
+          "fin": 15.52
+        },
+        {
+          "w": "solo",
+          "ini": 15.6,
+          "fin": 15.84
+        },
+        {
+          "w": "sabe",
+          "ini": 15.88,
+          "fin": 16.08
+        },
+        {
+          "w": "cuánto",
+          "ini": 16.24,
+          "fin": 16.56
+        },
+        {
+          "w": "te",
+          "ini": 16.6,
+          "fin": 16.64
+        },
+        {
+          "w": "cuesta.",
+          "ini": 16.72,
+          "fin": 17.52
+        }
+      ]
     },
     {
-     "w": "tinto",
-     "ini": 1.3,
-     "fin": 1.635
-    },
-    {
-     "w": "de",
-     "ini": 1.695,
-     "fin": 1.925
-    },
-    {
-     "w": "todos",
-     "ini": 1.985,
-     "fin": 2.32
-    },
-    {
-     "w": "los",
-     "ini": 2.38,
-     "fin": 2.645
-    },
-    {
-     "w": "días.",
-     "ini": 2.705,
-     "fin": 3.04
+      "ini": 17.6,
+      "fin": 19.52,
+      "texto": "Mándaselo al del tinto de las diez.",
+      "palabras": [
+        {
+          "w": "Mándaselo",
+          "ini": 17.6,
+          "fin": 18.08
+        },
+        {
+          "w": "al",
+          "ini": 18.16,
+          "fin": 18.24
+        },
+        {
+          "w": "del",
+          "ini": 18.32,
+          "fin": 18.4
+        },
+        {
+          "w": "tinto",
+          "ini": 18.48,
+          "fin": 18.72
+        },
+        {
+          "w": "de",
+          "ini": 18.76,
+          "fin": 18.8
+        },
+        {
+          "w": "las",
+          "ini": 18.88,
+          "fin": 18.96
+        },
+        {
+          "w": "diez.",
+          "ini": 19.04,
+          "fin": 19.52
+        }
+      ]
     }
-   ]
-  },
-  {
-   "ini": 3.45,
-   "fin": 8.315,
-   "texto": "Seis mil pesos por veinte días hábiles: ciento veinte mil pesos al mes.",
-   "palabras": [
-    {
-     "w": "Seis",
-     "ini": 3.45,
-     "fin": 3.75
-    },
-    {
-     "w": "mil",
-     "ini": 3.81,
-     "fin": 4.075
-    },
-    {
-     "w": "pesos",
-     "ini": 4.135,
-     "fin": 4.47
-    },
-    {
-     "w": "por",
-     "ini": 4.53,
-     "fin": 4.795
-    },
-    {
-     "w": "veinte",
-     "ini": 4.855,
-     "fin": 5.225
-    },
-    {
-     "w": "días",
-     "ini": 5.285,
-     "fin": 5.585
-    },
-    {
-     "w": "hábiles:",
-     "ini": 5.645,
-     "fin": 6.085
-    },
-    {
-     "w": "ciento",
-     "ini": 6.145,
-     "fin": 6.515
-    },
-    {
-     "w": "veinte",
-     "ini": 6.575,
-     "fin": 6.945
-    },
-    {
-     "w": "mil",
-     "ini": 7.005,
-     "fin": 7.27
-    },
-    {
-     "w": "pesos",
-     "ini": 7.33,
-     "fin": 7.665
-    },
-    {
-     "w": "al",
-     "ini": 7.725,
-     "fin": 7.955
-    },
-    {
-     "w": "mes.",
-     "ini": 8.015,
-     "fin": 8.315
-    }
-   ]
-  },
-  {
-   "ini": 8.725,
-   "fin": 12.115,
-   "texto": "Y en un año, un millón cuatrocientos cuarenta mil.",
-   "palabras": [
-    {
-     "w": "Y",
-     "ini": 8.725,
-     "fin": 8.92
-    },
-    {
-     "w": "en",
-     "ini": 8.98,
-     "fin": 9.21
-    },
-    {
-     "w": "un",
-     "ini": 9.27,
-     "fin": 9.5
-    },
-    {
-     "w": "año,",
-     "ini": 9.56,
-     "fin": 9.86
-    },
-    {
-     "w": "un",
-     "ini": 9.92,
-     "fin": 10.15
-    },
-    {
-     "w": "millón",
-     "ini": 10.21,
-     "fin": 10.58
-    },
-    {
-     "w": "cuatrocientos",
-     "ini": 10.64,
-     "fin": 11.255
-    },
-    {
-     "w": "cuarenta",
-     "ini": 11.315,
-     "fin": 11.755
-    },
-    {
-     "w": "mil.",
-     "ini": 11.815,
-     "fin": 12.115
-    }
-   ]
-  },
-  {
-   "ini": 12.525,
-   "fin": 18.435,
-   "texto": "Eso es un gasto hormiga: pequeño, pero suma. No está mal, solo sabe cuánto te cuesta.",
-   "palabras": [
-    {
-     "w": "Eso",
-     "ini": 12.525,
-     "fin": 12.79
-    },
-    {
-     "w": "es",
-     "ini": 12.85,
-     "fin": 13.08
-    },
-    {
-     "w": "un",
-     "ini": 13.14,
-     "fin": 13.37
-    },
-    {
-     "w": "gasto",
-     "ini": 13.43,
-     "fin": 13.765
-    },
-    {
-     "w": "hormiga:",
-     "ini": 13.825,
-     "fin": 14.265
-    },
-    {
-     "w": "pequeño,",
-     "ini": 14.325,
-     "fin": 14.765
-    },
-    {
-     "w": "pero",
-     "ini": 14.825,
-     "fin": 15.125
-    },
-    {
-     "w": "suma.",
-     "ini": 15.185,
-     "fin": 15.52
-    },
-    {
-     "w": "No",
-     "ini": 15.58,
-     "fin": 15.81
-    },
-    {
-     "w": "está",
-     "ini": 15.87,
-     "fin": 16.17
-    },
-    {
-     "w": "mal,",
-     "ini": 16.23,
-     "fin": 16.53
-    },
-    {
-     "w": "solo",
-     "ini": 16.59,
-     "fin": 16.89
-    },
-    {
-     "w": "sabe",
-     "ini": 16.95,
-     "fin": 17.25
-    },
-    {
-     "w": "cuánto",
-     "ini": 17.31,
-     "fin": 17.68
-    },
-    {
-     "w": "te",
-     "ini": 17.74,
-     "fin": 17.97
-    },
-    {
-     "w": "cuesta.",
-     "ini": 18.03,
-     "fin": 18.435
-    }
-   ]
-  },
-  {
-   "ini": 18.845,
-   "fin": 21.34,
-   "texto": "Mándaselo al del tinto de las diez.",
-   "palabras": [
-    {
-     "w": "Mándaselo",
-     "ini": 18.845,
-     "fin": 19.32
-    },
-    {
-     "w": "al",
-     "ini": 19.38,
-     "fin": 19.61
-    },
-    {
-     "w": "del",
-     "ini": 19.67,
-     "fin": 19.935
-    },
-    {
-     "w": "tinto",
-     "ini": 19.995,
-     "fin": 20.33
-    },
-    {
-     "w": "de",
-     "ini": 20.39,
-     "fin": 20.62
-    },
-    {
-     "w": "las",
-     "ini": 20.68,
-     "fin": 20.945
-    },
-    {
-     "w": "diez.",
-     "ini": 21.005,
-     "fin": 21.34
-    }
-   ]
-  }
- ]
+  ]
 }
