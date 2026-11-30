@@ -39,14 +39,42 @@ El Reel es tu formato principal; el carrusel es para lo que se guarda y se repas
 ### Zonas seguras (Reel e historia)
 La interfaz de Instagram tapa los bordes. En un lienzo de 1080×1920, deja libres unos **250 px arriba** (nombre de cuenta), unos **420 px abajo** (pie de foto y música) y unos **140 px a la derecha** (botones de me gusta y comentar). Subtítulos, cifras y caras de las mascotas van dentro de esa zona central. Compruébalo con una plantilla de zonas seguras sobre cuadros reales, no a ojo.
 
-### El gancho de redes (0–2 s)
-En Instagram el primer segundo decide si la persona se queda. El gancho es una contradicción, una pregunta o una imagen rara, nunca un logo ni un saludo.
-- **Escena reconocible:** «Son las 2 a. m. y el parcial es a las 7.»
-- **Contradicción:** «Toby estudió diez horas. Y no se acuerda de nada.»
-- **Lo que nadie dice:** «Nadie te cuenta esto de primer semestre.»
-- **Imagen absurda:** una montaña de fotocopias que se le viene encima a Toby.
+### El gancho de redes (0–2 s) — estilo anime, nada básico
+En Instagram el primer segundo decide si la persona se queda. **Orden de Mateo (30-nov-2026):** los ganchos se escriben como el arranque de un anime: una premisa imposible o exagerada, dicha con total seriedad, que obliga a quedarse para ver qué pasa. Nunca un logo, un saludo ni una frase de cartelera («¿Sabías que…?», «Hoy te enseño…», «Tips para…»): eso es lo básico que todo el mundo hace y no nos diferencia.
+
+**Las cinco fórmulas (rota entre ellas; no repitas la misma dos piezas seguidas):**
+1. **«¿Qué pasaría si…?»** — una regla del mundo cambia y la seguimos hasta el final. «¿Qué pasaría si el peso colombiano tuviera barra de vida?»
+2. **«Si tal cosa…, entonces…»** — una condición absurda con consecuencia lógica. «Si cada café de la U costara lo que de verdad cuesta, Toby estaría en quiebra el miércoles.»
+3. **Despertar en otro mundo (isekai)** — la mascota renace o despierta en un lugar ajeno. «Rufo despertó en 1999 con 50.000 pesos en el bolsillo. Y era millonario.»
+4. **Poder o regla secreta** — alguien descubre una habilidad o una ley oculta. «Toby descubrió que podía ver la inflación. Literalmente.»
+5. **Cuenta regresiva o duelo** — hay una amenaza con tiempo, o un rival. «Quedan 3 horas para el parcial. El rival final: un balance que no cuadra.»
+
+**Cómo se dice y cómo se ve (el tono anime):**
+- **Seriedad total ante lo absurdo.** El narrador lo cuenta como si fuera el fin del mundo; ahí está el humor.
+- **Imagen de impacto en el cuadro 1:** zoom de golpe a los ojos de la mascota, líneas de velocidad, pantalla partida, fondo que cambia de color con el golpe de tensión, letrero en pantalla tipo título de episodio («EPISODIO 1: EL DÍA QUE EL PESO TUVO VIDA»).
+- **Sonido de golpe** (whoosh, impacto, latido) justo con la primera palabra.
+- **Corta antes de resolver:** el gancho abre una pregunta que solo el final contesta.
+- **Una sola premisa por pieza**, verdadera en el fondo: la exageración es el envoltorio; lo que se explica de economía o contabilidad tiene que ser cierto.
+
+**Banco de premisas para arrancar (ampliarlo en `contenido/lo-que-funciona.md` con lo que funcione):**
+- ¿Qué pasaría si las notas se pagaran en dólares y el dólar subiera la semana de parciales?
+- Si tu cuenta de ahorros hablara, ¿qué te gritaría el día 15?
+- Toby despierta en el mundo donde todo cuesta lo que costaba en el 2000. Primera misión: almorzar.
+- ¿Qué pasaría si el Banco de la República fuera un jefe final y su ataque especial fuera subir las tasas?
+- Rufo obtiene el poder de ver el costo de oportunidad de cada decisión. Se arrepiente en 10 segundos.
+- Si un grupo de trabajo fuera un equipo de anime, ¿quién es el que nunca aparece hasta la batalla final?
+- ¿Qué pasaría si la inflación fuera un monstruo que se come un pedazo de tu almuerzo cada año?
+- El último día antes del cierre contable. Un activo no cuadra. Nadie sale vivo de la oficina.
+
+**Prueba del gancho (si falla una, se reescribe):** ¿alguien lo había visto así en otra cuenta? (si sí, no sirve) · ¿se entiende sin sonido con el texto en pantalla? · ¿deja una pregunta abierta? · ¿la mascota está haciendo algo desde el cuadro 1?
 
 El gancho va en voz, en subtítulo grande y en la imagen a la vez, desde el cuadro 1. Nada de fundidos de entrada: el video empieza ya en movimiento.
+
+### Sin marca de agua (orden de Mateo, 30-nov-2026)
+- **Ningún video, carrusel ni historia lleva marca de agua**: ni logo fijo en una esquina, ni usuario superpuesto, ni texto de marca flotando durante la pieza.
+- **Tampoco marcas de las herramientas** (versiones de prueba de editores o generadores de video e imagen). Si una herramienta la impone, no se usa esa exportación: se cambia de plan o de herramienta.
+- La marca vive en las mascotas, la paleta y el estilo. El único lugar donde puede aparecer el logo es el cierre (sección 4.6), dentro de la escena.
+- Si se encuentra una pieza ya hecha con marca de agua, se vuelve a exportar sin ella antes de publicarla o reutilizarla.
 
 ### Cómo se vuelve interactivo y didáctico
 La interacción en Instagram vive en la pieza y en la conversación, no en un botón. Usa al menos una de estas en cada pieza:
@@ -66,7 +94,7 @@ Un video cuenta una historia; no es una diapositiva que se mueve. El primer inte
 Flujo de una pieza: **guion → storyboard → voz (guion aprobado) → animación → sonido → render → QC**, con dos aprobaciones (guion y pieza final). La voz solo se genera cuando el guion está aprobado, y nada sale a Instagram sin el sí de Mateo según el modelo de aprobación de la sección 2.
 
 ### 4.1 Guion: historia primero, mensaje después
-- **Gancho (0–2 s):** la escena reconocible o la contradicción (sección 3).
+- **Gancho (0–2 s):** una premisa estilo anime («¿qué pasaría si…?», «si tal cosa…», isekai, poder secreto o cuenta regresiva), según la sección 3. Nada básico.
 - **Personaje con nombre y objetivo:** «Toby quiere pasar el parcial de mañana». El nombre y las ganas hacen que importe lo que le pasa.
 - **Complicación:** algo sale mal (se va la luz, la fotocopia está ilegible, el profesor adelanta la fecha) y vemos cómo reacciona.
 - **Giro o remate:** lo que resuelve la historia, con humor. Si aparece AprendeFAE, aparece aquí, como parte de la historia y no como anuncio.
@@ -149,7 +177,8 @@ Para animar la cara, pide la cabeza **sin** ojos, nariz ni boca, y las bocas **s
 
 ### Lista antes de enviarle una pieza a Mateo
 ☐ Una sola idea, verdadera y distinta de los Aprender
-☐ Gancho en los primeros 2 segundos, en voz, subtítulo e imagen
+☐ Gancho en los primeros 2 segundos, en voz, subtítulo e imagen, con premisa estilo anime y que no se haya visto en otra cuenta
+☐ Sin marca de agua en ningún cuadro (ni logo fijo ni marca de la herramienta)
 ☐ Personaje con nombre, objetivo y complicación
 ☐ El mensaje llega después de la historia, no como anuncio al principio
 ☐ Cada frase del narrador es una escena; las mascotas actúan, el narrador explica
@@ -167,7 +196,7 @@ Para animar la cara, pide la cabeza **sin** ojos, nariz ni boca, y las bocas **s
 
 | # | s | Voz del narrador | Lo que se ve | Cámara y sonido |
 |---|---|---|---|---|
-| 1 | 0–3 | Son las dos de la mañana. El parcial de Toby es a las siete. | Toby en su escritorio, con montañas de fotocopias; el reloj marca 2:00. | Primer plano de los ojos de Toby; tictac. |
+| 1 | 0–3 | Quedan cinco horas para el parcial. El rival final: una montaña de fotocopias. | Rótulo de episodio «EPISODIO 1: LA NOCHE ANTES»; Toby frente a la pila, que se alza como un jefe final; el reloj marca 2:00. | Zoom de golpe a los ojos de Toby con líneas de velocidad; impacto y tictac. |
 | 2 | 3–8 | Toby tiene un plan: leer todo esto. | Las fotocopias crecen hasta el techo; a Toby se le caen las orejas, desde la base. | Alejamiento rápido que revela la pila; papeles. |
 | 3 | 8–12 | Pausa aquí: ¿qué crees que hace Toby? | Tres opciones grandes: A, llorar; B, café; C, llamar a Rufo. | Cámara fija; la música baja; conteo. |
 | 4 | 12–18 | Llama a Rufo. Y Rufo le manda una sola cosa. | Rufo, en piyama, le muestra el celular con AprendeFAE abierto. | Pantalla partida entre los dos; vibración. |
