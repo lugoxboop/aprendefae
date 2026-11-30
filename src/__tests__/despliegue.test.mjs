@@ -152,3 +152,45 @@ test("el .htaccess no cae en las exclusiones del FTP", () => {
     );
   }
 });
+
+/*
+ * ═══════════════════════════════════════════════════════════════════════════
+ * LA COPIA EN CLOUDFLARE PAGES (mudanza de Hostinger, 30-nov)
+ *
+ * Mientras el sitio viva en los dos sitios, Cloudflare lee public/_headers y
+ * Hostinger public/.htaccess. Si uno se actualiza y el otro no, la política de
+ * seguridad diverge sin que nadie lo note: por eso se compara letra por letra.
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+const HEADERS = readFileSync("public/_headers", "utf8");
+
+test("la política de seguridad (CSP) es idéntica en el .htaccess y en _headers", () => {
+  const enHtaccess = HTACCESS.match(/Content-Security-Policy "([^"]+)"/)?.[1];
+  const enHeaders = HEADERS.match(/^\s*Content-Security-Policy:\s*(.+)$/m)?.[1]?.trim();
+  assert.ok(enHtaccess, "no se encontró la CSP en el .htaccess");
+  assert.equal(enHeaders, enHtaccess);
+});
+
+test("_headers trae las mismas cabeceras de seguridad que el .htaccess", () => {
+  for (const nombre of [
+    "X-Frame-Options",
+    "X-Content-Type-Options",
+    "Referrer-Policy",
+    "Strict-Transport-Security",
+    "Permissions-Policy",
+  ]) {
+    const a = HTACCESS.match(new RegExp(`${nombre} "([^"]+)"`))?.[1];
+    const b = HEADERS.match(new RegExp(`^\\s*${nombre}:\\s*(.+)$`, "m"))?.[1]?.trim();
+    assert.ok(a, `${nombre} no está en el .htaccess`);
+    assert.equal(b, a, `${nombre} difiere entre .htaccess y _headers`);
+  }
+});
+
+test("Cloudflare va DESPUÉS del FTP y no puede tumbar el despliegue de Hostinger", () => {
+  const ftp = DEPLOY.indexOf("name: Subir a Hostinger por FTP");
+  const cf = DEPLOY.indexOf("name: Publicar copia en Cloudflare Pages");
+  assert.ok(ftp > 0 && cf > ftp, "el paso de Cloudflare debe ir después del FTP");
+  const paso = DEPLOY.slice(cf, DEPLOY.indexOf("- name:", cf + 10));
+  assert.match(paso, /continue-on-error: true/);
+  assert.match(paso, /wrangler@\d+\.\d+\.\d+/, "wrangler debe ir con versión exacta");
+});

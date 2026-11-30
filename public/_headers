@@ -1,0 +1,22 @@
+# Cabeceras para Cloudflare Pages: el gemelo de public/.htaccess.
+#
+# Hostinger (LiteSpeed) lee el .htaccess; Cloudflare Pages no lo entiende y
+# lee ESTE archivo. Mientras el sitio viva en los dos sitios, los dos tienen
+# que decir lo mismo: src/__tests__/despliegue.test.mjs comprueba que la
+# política de seguridad (CSP) sea idéntica letra por letra en ambos.
+#
+# Las reglas se suman: «/*» aplica a todo, y las de abajo afinan.
+
+/*
+  X-Frame-Options: SAMEORIGIN
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Strict-Transport-Security: max-age=31536000
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-TAOxLNe1AkEgVF4xBMsZZga8lkws91+W6Br58t1EGh4=' https://accounts.google.com/gsi/client; style-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/style https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; media-src 'self' data: blob:; connect-src 'self' https://nlebxuyxilmyrgergxrc.supabase.co wss://nlebxuyxilmyrgergxrc.supabase.co https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/ https://www.youtube-nocookie.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'
+
+# Los bundles llevan hash en el nombre: un nombre nunca cambia de contenido,
+# así que se guardan mucho tiempo (Hostinger daba una semana).
+/assets/*
+  Cache-Control: public, max-age=604800, immutable
+

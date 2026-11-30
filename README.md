@@ -396,6 +396,8 @@ Cómo se decide que una prueba falla: los archivos no devuelven código de salid
 
 **La ruta de destino es `/domains/aprendefae.com/public_html/`, no `/public_html/`.** aprendefae.com es un dominio adicional de la cuenta, así que cuelga de `domains/`. El primer despliegue fue a la raíz equivocada y salió **en verde con el sitio sin cambiar**: FTP crea la carpeta que le pidan y no tiene forma de saber que nadie la sirve. Por eso el workflow imprime su destino en cada ejecución.
 
+**Copia en paralelo en Cloudflare Pages (desde el 30-nov-2026).** Tras el FTP, el mismo `dist/` se publica en Cloudflare Pages (`aprendefae.pages.dev`) para preparar la salida de Hostinger. El dominio sigue en Hostinger hasta que Mateo apruebe el cambio. Ese paso no hace nada sin los secretos `CLOUDFLARE_API_TOKEN` y `CLOUDFLARE_ACCOUNT_ID`, y no puede tumbar el despliegue (`continue-on-error`). En Cloudflare las cabeceras salen de `public/_headers`, gemelo del `.htaccess`; una prueba exige que digan lo mismo.
+
 Nadie sube archivos por el gestor de Hostinger. Lo que está en vivo es siempre el build que sale de este repositorio, y por eso `dist/` sigue en `.gitignore`: si se versionara, la versión publicada dependería de quién compiló de último en su computador.
 
 **Seis secretos del repositorio**, en *Settings → Secrets and variables → Actions*:
