@@ -1,287 +1,292 @@
 {
- "audio": "voz/nokia-apple-brian.mp3",
- "duracion": 20.51,
- "ensayo": true,
- "escenas": [
-  {
-   "ini": 0,
-   "fin": 3.285,
-   "texto": "¿Nokia o Apple? En dos mil siete parecía obvio.",
-   "palabras": [
+  "audio": "voz/nokia-apple-brian.mp3",
+  "duracion": 20.875,
+  "hash": "b864f94c8e7e5cb3",
+  "voz": "Brian - Warm, Smooth, Confident",
+  "voice_id": "jBlmi27XRORxjPquUeCh",
+  "genero": "male",
+  "modelo": "eleven_v4",
+  "caracteres": 280,
+  "escenas": [
     {
-     "w": "¿Nokia",
-     "ini": 0,
-     "fin": 0.37
+      "ini": 0,
+      "fin": 4.12,
+      "texto": "¿Nokia o Apple? En dos mil siete parecía obvio.",
+      "palabras": [
+        {
+          "w": "¿Nokia",
+          "ini": 0,
+          "fin": 0.46
+        },
+        {
+          "w": "o",
+          "ini": 0.56,
+          "fin": 0.8
+        },
+        {
+          "w": "Apple?",
+          "ini": 0.96,
+          "fin": 1.76
+        },
+        {
+          "w": "En",
+          "ini": 2,
+          "fin": 2.08
+        },
+        {
+          "w": "dos",
+          "ini": 2.16,
+          "fin": 2.24
+        },
+        {
+          "w": "mil",
+          "ini": 2.32,
+          "fin": 2.4
+        },
+        {
+          "w": "siete",
+          "ini": 2.56,
+          "fin": 2.8
+        },
+        {
+          "w": "parecía",
+          "ini": 2.96,
+          "fin": 3.44
+        },
+        {
+          "w": "obvio.",
+          "ini": 3.52,
+          "fin": 4.12
+        }
+      ]
     },
     {
-     "w": "o",
-     "ini": 0.43,
-     "fin": 0.625
+      "ini": 4.32,
+      "fin": 8.4,
+      "texto": "Nokia vendía cerca de cuatro de cada diez celulares del mundo.",
+      "palabras": [
+        {
+          "w": "Nokia",
+          "ini": 4.32,
+          "fin": 4.72
+        },
+        {
+          "w": "vendía",
+          "ini": 4.8,
+          "fin": 5.12
+        },
+        {
+          "w": "cerca",
+          "ini": 5.2,
+          "fin": 5.44
+        },
+        {
+          "w": "de",
+          "ini": 5.52,
+          "fin": 5.76
+        },
+        {
+          "w": "cuatro",
+          "ini": 5.84,
+          "fin": 6.16
+        },
+        {
+          "w": "de",
+          "ini": 6.24,
+          "fin": 6.4
+        },
+        {
+          "w": "cada",
+          "ini": 6.44,
+          "fin": 6.64
+        },
+        {
+          "w": "diez",
+          "ini": 6.8,
+          "fin": 7.04
+        },
+        {
+          "w": "celulares",
+          "ini": 7.12,
+          "fin": 7.6
+        },
+        {
+          "w": "del",
+          "ini": 7.68,
+          "fin": 7.76
+        },
+        {
+          "w": "mundo.",
+          "ini": 7.84,
+          "fin": 8.4
+        }
+      ]
     },
     {
-     "w": "Apple?",
-     "ini": 0.685,
-     "fin": 1.055
+      "ini": 8.64,
+      "fin": 13.44,
+      "texto": "Ese mismo año salió el iPhone. Nokia no creyó en la pantalla táctil.",
+      "palabras": [
+        {
+          "w": "Ese",
+          "ini": 8.64,
+          "fin": 8.88
+        },
+        {
+          "w": "mismo",
+          "ini": 8.96,
+          "fin": 9.2
+        },
+        {
+          "w": "año",
+          "ini": 9.28,
+          "fin": 9.6
+        },
+        {
+          "w": "salió",
+          "ini": 9.68,
+          "fin": 10
+        },
+        {
+          "w": "el",
+          "ini": 10.04,
+          "fin": 10.08
+        },
+        {
+          "w": "iPhone.",
+          "ini": 10.24,
+          "fin": 10.84
+        },
+        {
+          "w": "Nokia",
+          "ini": 11.04,
+          "fin": 11.52
+        },
+        {
+          "w": "no",
+          "ini": 11.68,
+          "fin": 11.84
+        },
+        {
+          "w": "creyó",
+          "ini": 11.96,
+          "fin": 12.24
+        },
+        {
+          "w": "en",
+          "ini": 12.28,
+          "fin": 12.32
+        },
+        {
+          "w": "la",
+          "ini": 12.4,
+          "fin": 12.48
+        },
+        {
+          "w": "pantalla",
+          "ini": 12.52,
+          "fin": 12.88
+        },
+        {
+          "w": "táctil.",
+          "ini": 12.96,
+          "fin": 13.44
+        }
+      ]
     },
     {
-     "w": "En",
-     "ini": 1.115,
-     "fin": 1.345
+      "ini": 13.84,
+      "fin": 17.44,
+      "texto": "En dos mil trece, Nokia vendió sus celulares a Microsoft.",
+      "palabras": [
+        {
+          "w": "En",
+          "ini": 13.84,
+          "fin": 14
+        },
+        {
+          "w": "dos",
+          "ini": 14.08,
+          "fin": 14.16
+        },
+        {
+          "w": "mil",
+          "ini": 14.24,
+          "fin": 14.32
+        },
+        {
+          "w": "trece,",
+          "ini": 14.4,
+          "fin": 15.04
+        },
+        {
+          "w": "Nokia",
+          "ini": 15.12,
+          "fin": 15.44
+        },
+        {
+          "w": "vendió",
+          "ini": 15.48,
+          "fin": 15.84
+        },
+        {
+          "w": "sus",
+          "ini": 15.92,
+          "fin": 16
+        },
+        {
+          "w": "celulares",
+          "ini": 16.08,
+          "fin": 16.56
+        },
+        {
+          "w": "a",
+          "ini": 16.6,
+          "fin": 16.64
+        },
+        {
+          "w": "Microsoft.",
+          "ini": 16.72,
+          "fin": 17.44
+        }
+      ]
     },
     {
-     "w": "dos",
-     "ini": 1.405,
-     "fin": 1.67
-    },
-    {
-     "w": "mil",
-     "ini": 1.73,
-     "fin": 1.995
-    },
-    {
-     "w": "siete",
-     "ini": 2.055,
-     "fin": 2.39
-    },
-    {
-     "w": "parecía",
-     "ini": 2.45,
-     "fin": 2.855
-    },
-    {
-     "w": "obvio.",
-     "ini": 2.915,
-     "fin": 3.285
+      "ini": 17.84,
+      "fin": 20.88,
+      "texto": "Entonces: ¿cuál será la próxima Nokia?",
+      "palabras": [
+        {
+          "w": "Entonces:",
+          "ini": 17.84,
+          "fin": 18.56
+        },
+        {
+          "w": "¿cuál",
+          "ini": 18.88,
+          "fin": 19.12
+        },
+        {
+          "w": "será",
+          "ini": 19.2,
+          "fin": 19.44
+        },
+        {
+          "w": "la",
+          "ini": 19.48,
+          "fin": 19.52
+        },
+        {
+          "w": "próxima",
+          "ini": 19.68,
+          "fin": 20.08
+        },
+        {
+          "w": "Nokia?",
+          "ini": 20.16,
+          "fin": 20.88
+        }
+      ]
     }
-   ]
-  },
-  {
-   "ini": 3.695,
-   "fin": 7.875,
-   "texto": "Nokia vendía cerca de cuatro de cada diez celulares del mundo.",
-   "palabras": [
-    {
-     "w": "Nokia",
-     "ini": 3.695,
-     "fin": 4.03
-    },
-    {
-     "w": "vendía",
-     "ini": 4.09,
-     "fin": 4.46
-    },
-    {
-     "w": "cerca",
-     "ini": 4.52,
-     "fin": 4.855
-    },
-    {
-     "w": "de",
-     "ini": 4.915,
-     "fin": 5.145
-    },
-    {
-     "w": "cuatro",
-     "ini": 5.205,
-     "fin": 5.575
-    },
-    {
-     "w": "de",
-     "ini": 5.635,
-     "fin": 5.865
-    },
-    {
-     "w": "cada",
-     "ini": 5.925,
-     "fin": 6.225
-    },
-    {
-     "w": "diez",
-     "ini": 6.285,
-     "fin": 6.585
-    },
-    {
-     "w": "celulares",
-     "ini": 6.645,
-     "fin": 7.12
-    },
-    {
-     "w": "del",
-     "ini": 7.18,
-     "fin": 7.445
-    },
-    {
-     "w": "mundo.",
-     "ini": 7.505,
-     "fin": 7.875
-    }
-   ]
-  },
-  {
-   "ini": 8.285,
-   "fin": 13.045,
-   "texto": "Ese mismo año salió el iPhone. Nokia no creyó en la pantalla táctil.",
-   "palabras": [
-    {
-     "w": "Ese",
-     "ini": 8.285,
-     "fin": 8.55
-    },
-    {
-     "w": "mismo",
-     "ini": 8.61,
-     "fin": 8.945
-    },
-    {
-     "w": "año",
-     "ini": 9.005,
-     "fin": 9.27
-    },
-    {
-     "w": "salió",
-     "ini": 9.33,
-     "fin": 9.665
-    },
-    {
-     "w": "el",
-     "ini": 9.725,
-     "fin": 9.955
-    },
-    {
-     "w": "iPhone.",
-     "ini": 10.015,
-     "fin": 10.42
-    },
-    {
-     "w": "Nokia",
-     "ini": 10.48,
-     "fin": 10.815
-    },
-    {
-     "w": "no",
-     "ini": 10.875,
-     "fin": 11.105
-    },
-    {
-     "w": "creyó",
-     "ini": 11.165,
-     "fin": 11.5
-    },
-    {
-     "w": "en",
-     "ini": 11.56,
-     "fin": 11.79
-    },
-    {
-     "w": "la",
-     "ini": 11.85,
-     "fin": 12.08
-    },
-    {
-     "w": "pantalla",
-     "ini": 12.14,
-     "fin": 12.58
-    },
-    {
-     "w": "táctil.",
-     "ini": 12.64,
-     "fin": 13.045
-    }
-   ]
-  },
-  {
-   "ini": 13.455,
-   "fin": 17.275,
-   "texto": "En dos mil trece, Nokia vendió sus celulares a Microsoft.",
-   "palabras": [
-    {
-     "w": "En",
-     "ini": 13.455,
-     "fin": 13.685
-    },
-    {
-     "w": "dos",
-     "ini": 13.745,
-     "fin": 14.01
-    },
-    {
-     "w": "mil",
-     "ini": 14.07,
-     "fin": 14.335
-    },
-    {
-     "w": "trece,",
-     "ini": 14.395,
-     "fin": 14.765
-    },
-    {
-     "w": "Nokia",
-     "ini": 14.825,
-     "fin": 15.16
-    },
-    {
-     "w": "vendió",
-     "ini": 15.22,
-     "fin": 15.59
-    },
-    {
-     "w": "sus",
-     "ini": 15.65,
-     "fin": 15.915
-    },
-    {
-     "w": "celulares",
-     "ini": 15.975,
-     "fin": 16.45
-    },
-    {
-     "w": "a",
-     "ini": 16.51,
-     "fin": 16.705
-    },
-    {
-     "w": "Microsoft.",
-     "ini": 16.765,
-     "fin": 17.275
-    }
-   ]
-  },
-  {
-   "ini": 17.685,
-   "fin": 20.1,
-   "texto": "Entonces: ¿cuál será la próxima Nokia?",
-   "palabras": [
-    {
-     "w": "Entonces:",
-     "ini": 17.685,
-     "fin": 18.16
-    },
-    {
-     "w": "¿cuál",
-     "ini": 18.22,
-     "fin": 18.555
-    },
-    {
-     "w": "será",
-     "ini": 18.615,
-     "fin": 18.915
-    },
-    {
-     "w": "la",
-     "ini": 18.975,
-     "fin": 19.205
-    },
-    {
-     "w": "próxima",
-     "ini": 19.265,
-     "fin": 19.67
-    },
-    {
-     "w": "Nokia?",
-     "ini": 19.73,
-     "fin": 20.1
-    }
-   ]
-  }
- ]
+  ]
 }
