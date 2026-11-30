@@ -1,404 +1,409 @@
 {
- "audio": "voz/coca-cola-isabel.mp3",
- "duracion": 30.565,
- "ensayo": true,
- "escenas": [
-  {
-   "ini": 0,
-   "fin": 1.335,
-   "texto": "¿Cómo empezó Coca-Cola?",
-   "palabras": [
+  "audio": "voz/coca-cola-isabel.mp3",
+  "duracion": 34.145,
+  "hash": "e83379f93184d60c",
+  "voz": "Isabel - Soft, Calm and Meditative",
+  "voice_id": "ChvF2eSRaJsHDVJhdmbG",
+  "genero": "female",
+  "modelo": "eleven_v4",
+  "caracteres": 442,
+  "escenas": [
     {
-     "w": "¿Cómo",
-     "ini": 0,
-     "fin": 0.335
+      "ini": 0,
+      "fin": 1.76,
+      "texto": "¿Cómo empezó Coca-Cola?",
+      "palabras": [
+        {
+          "w": "¿Cómo",
+          "ini": 0,
+          "fin": 0.24
+        },
+        {
+          "w": "empezó",
+          "ini": 0.32,
+          "fin": 0.64
+        },
+        {
+          "w": "Coca-Cola?",
+          "ini": 0.72,
+          "fin": 1.76
+        }
+      ]
     },
     {
-     "w": "empezó",
-     "ini": 0.395,
-     "fin": 0.765
+      "ini": 2.08,
+      "fin": 10.24,
+      "texto": "En 1886, en Atlanta, un farmaceuta llamado John Pemberton la vendía por vaso, en una farmacia.",
+      "palabras": [
+        {
+          "w": "En",
+          "ini": 2.08,
+          "fin": 2.24
+        },
+        {
+          "w": "1886,",
+          "ini": 2.32,
+          "fin": 4.12
+        },
+        {
+          "w": "en",
+          "ini": 4.24,
+          "fin": 4.32
+        },
+        {
+          "w": "Atlanta,",
+          "ini": 4.64,
+          "fin": 5.28
+        },
+        {
+          "w": "un",
+          "ini": 5.36,
+          "fin": 5.44
+        },
+        {
+          "w": "farmaceuta",
+          "ini": 5.56,
+          "fin": 6.08
+        },
+        {
+          "w": "llamado",
+          "ini": 6.16,
+          "fin": 6.56
+        },
+        {
+          "w": "John",
+          "ini": 6.72,
+          "fin": 6.96
+        },
+        {
+          "w": "Pemberton",
+          "ini": 7.04,
+          "fin": 7.68
+        },
+        {
+          "w": "la",
+          "ini": 7.84,
+          "fin": 7.92
+        },
+        {
+          "w": "vendía",
+          "ini": 7.96,
+          "fin": 8.32
+        },
+        {
+          "w": "por",
+          "ini": 8.4,
+          "fin": 8.56
+        },
+        {
+          "w": "vaso,",
+          "ini": 8.72,
+          "fin": 9.28
+        },
+        {
+          "w": "en",
+          "ini": 9.32,
+          "fin": 9.36
+        },
+        {
+          "w": "una",
+          "ini": 9.44,
+          "fin": 9.6
+        },
+        {
+          "w": "farmacia.",
+          "ini": 9.68,
+          "fin": 10.24
+        }
+      ]
     },
     {
-     "w": "Coca-Cola?",
-     "ini": 0.825,
-     "fin": 1.335
+      "ini": 10.8,
+      "fin": 15.04,
+      "texto": "El primer año vendía, en promedio, unos nueve vasos al día.",
+      "palabras": [
+        {
+          "w": "El",
+          "ini": 10.8,
+          "fin": 10.88
+        },
+        {
+          "w": "primer",
+          "ini": 10.96,
+          "fin": 11.2
+        },
+        {
+          "w": "año",
+          "ini": 11.28,
+          "fin": 11.52
+        },
+        {
+          "w": "vendía,",
+          "ini": 11.56,
+          "fin": 12.16
+        },
+        {
+          "w": "en",
+          "ini": 12.24,
+          "fin": 12.32
+        },
+        {
+          "w": "promedio,",
+          "ini": 12.44,
+          "fin": 13.12
+        },
+        {
+          "w": "unos",
+          "ini": 13.28,
+          "fin": 13.44
+        },
+        {
+          "w": "nueve",
+          "ini": 13.52,
+          "fin": 13.76
+        },
+        {
+          "w": "vasos",
+          "ini": 13.84,
+          "fin": 14.16
+        },
+        {
+          "w": "al",
+          "ini": 14.24,
+          "fin": 14.32
+        },
+        {
+          "w": "día.",
+          "ini": 14.4,
+          "fin": 15.04
+        }
+      ]
+    },
+    {
+      "ini": 15.36,
+      "fin": 22.08,
+      "texto": "Después, un empresario, Asa Candler, compró los derechos y la llevó a todas partes con publicidad.",
+      "palabras": [
+        {
+          "w": "Después,",
+          "ini": 15.36,
+          "fin": 16.08
+        },
+        {
+          "w": "un",
+          "ini": 16.12,
+          "fin": 16.16
+        },
+        {
+          "w": "empresario,",
+          "ini": 16.24,
+          "fin": 17.2
+        },
+        {
+          "w": "Asa",
+          "ini": 17.32,
+          "fin": 17.52
+        },
+        {
+          "w": "Candler,",
+          "ini": 17.6,
+          "fin": 18.4
+        },
+        {
+          "w": "compró",
+          "ini": 18.52,
+          "fin": 18.8
+        },
+        {
+          "w": "los",
+          "ini": 18.88,
+          "fin": 18.96
+        },
+        {
+          "w": "derechos",
+          "ini": 19.08,
+          "fin": 19.52
+        },
+        {
+          "w": "y",
+          "ini": 19.6,
+          "fin": 19.64
+        },
+        {
+          "w": "la",
+          "ini": 19.68,
+          "fin": 19.76
+        },
+        {
+          "w": "llevó",
+          "ini": 19.84,
+          "fin": 20.08
+        },
+        {
+          "w": "a",
+          "ini": 20.12,
+          "fin": 20.16
+        },
+        {
+          "w": "todas",
+          "ini": 20.4,
+          "fin": 20.72
+        },
+        {
+          "w": "partes",
+          "ini": 20.8,
+          "fin": 21.12
+        },
+        {
+          "w": "con",
+          "ini": 21.2,
+          "fin": 21.28
+        },
+        {
+          "w": "publicidad.",
+          "ini": 21.36,
+          "fin": 22.08
+        }
+      ]
+    },
+    {
+      "ini": 22.88,
+      "fin": 27.92,
+      "texto": "Moraleja: un buen producto también necesita que la gente lo conozca.",
+      "palabras": [
+        {
+          "w": "Moraleja:",
+          "ini": 22.88,
+          "fin": 24
+        },
+        {
+          "w": "un",
+          "ini": 24.08,
+          "fin": 24.16
+        },
+        {
+          "w": "buen",
+          "ini": 24.24,
+          "fin": 24.4
+        },
+        {
+          "w": "producto",
+          "ini": 24.68,
+          "fin": 24.96
+        },
+        {
+          "w": "también",
+          "ini": 25.12,
+          "fin": 25.6
+        },
+        {
+          "w": "necesita",
+          "ini": 25.68,
+          "fin": 26.16
+        },
+        {
+          "w": "que",
+          "ini": 26.24,
+          "fin": 26.32
+        },
+        {
+          "w": "la",
+          "ini": 26.36,
+          "fin": 26.4
+        },
+        {
+          "w": "gente",
+          "ini": 26.48,
+          "fin": 26.72
+        },
+        {
+          "w": "lo",
+          "ini": 26.8,
+          "fin": 26.88
+        },
+        {
+          "w": "conozca.",
+          "ini": 26.96,
+          "fin": 27.92
+        }
+      ]
+    },
+    {
+      "ini": 28.4,
+      "fin": 34.16,
+      "texto": "¿Qué empresa quieres que contemos? Coméntalo y síguenos para aprender algo nuevo cada día.",
+      "palabras": [
+        {
+          "w": "¿Qué",
+          "ini": 28.4,
+          "fin": 28.48
+        },
+        {
+          "w": "empresa",
+          "ini": 28.68,
+          "fin": 28.88
+        },
+        {
+          "w": "quieres",
+          "ini": 28.96,
+          "fin": 29.2
+        },
+        {
+          "w": "que",
+          "ini": 29.24,
+          "fin": 29.28
+        },
+        {
+          "w": "contemos?",
+          "ini": 29.36,
+          "fin": 30.4
+        },
+        {
+          "w": "Coméntalo",
+          "ini": 30.52,
+          "fin": 31.12
+        },
+        {
+          "w": "y",
+          "ini": 31.2,
+          "fin": 31.28
+        },
+        {
+          "w": "síguenos",
+          "ini": 31.36,
+          "fin": 31.84
+        },
+        {
+          "w": "para",
+          "ini": 31.92,
+          "fin": 32
+        },
+        {
+          "w": "aprender",
+          "ini": 32.08,
+          "fin": 32.4
+        },
+        {
+          "w": "algo",
+          "ini": 32.48,
+          "fin": 32.64
+        },
+        {
+          "w": "nuevo",
+          "ini": 32.72,
+          "fin": 33.04
+        },
+        {
+          "w": "cada",
+          "ini": 33.2,
+          "fin": 33.44
+        },
+        {
+          "w": "día.",
+          "ini": 33.6,
+          "fin": 34.16
+        }
+      ]
     }
-   ]
-  },
-  {
-   "ini": 1.745,
-   "fin": 7.97,
-   "texto": "En 1886, en Atlanta, un farmaceuta llamado John Pemberton la vendía por vaso, en una farmacia.",
-   "palabras": [
-    {
-     "w": "En",
-     "ini": 1.745,
-     "fin": 1.975
-    },
-    {
-     "w": "1886,",
-     "ini": 2.035,
-     "fin": 2.37
-    },
-    {
-     "w": "en",
-     "ini": 2.43,
-     "fin": 2.66
-    },
-    {
-     "w": "Atlanta,",
-     "ini": 2.72,
-     "fin": 3.16
-    },
-    {
-     "w": "un",
-     "ini": 3.22,
-     "fin": 3.45
-    },
-    {
-     "w": "farmaceuta",
-     "ini": 3.51,
-     "fin": 4.02
-    },
-    {
-     "w": "llamado",
-     "ini": 4.08,
-     "fin": 4.485
-    },
-    {
-     "w": "John",
-     "ini": 4.545,
-     "fin": 4.845
-    },
-    {
-     "w": "Pemberton",
-     "ini": 4.905,
-     "fin": 5.38
-    },
-    {
-     "w": "la",
-     "ini": 5.44,
-     "fin": 5.67
-    },
-    {
-     "w": "vendía",
-     "ini": 5.73,
-     "fin": 6.1
-    },
-    {
-     "w": "por",
-     "ini": 6.16,
-     "fin": 6.425
-    },
-    {
-     "w": "vaso,",
-     "ini": 6.485,
-     "fin": 6.82
-    },
-    {
-     "w": "en",
-     "ini": 6.88,
-     "fin": 7.11
-    },
-    {
-     "w": "una",
-     "ini": 7.17,
-     "fin": 7.435
-    },
-    {
-     "w": "farmacia.",
-     "ini": 7.495,
-     "fin": 7.97
-    }
-   ]
-  },
-  {
-   "ini": 8.38,
-   "fin": 12.455,
-   "texto": "El primer año vendía, en promedio, unos nueve vasos al día.",
-   "palabras": [
-    {
-     "w": "El",
-     "ini": 8.38,
-     "fin": 8.61
-    },
-    {
-     "w": "primer",
-     "ini": 8.67,
-     "fin": 9.04
-    },
-    {
-     "w": "año",
-     "ini": 9.1,
-     "fin": 9.365
-    },
-    {
-     "w": "vendía,",
-     "ini": 9.425,
-     "fin": 9.83
-    },
-    {
-     "w": "en",
-     "ini": 9.89,
-     "fin": 10.12
-    },
-    {
-     "w": "promedio,",
-     "ini": 10.18,
-     "fin": 10.655
-    },
-    {
-     "w": "unos",
-     "ini": 10.715,
-     "fin": 11.015
-    },
-    {
-     "w": "nueve",
-     "ini": 11.075,
-     "fin": 11.41
-    },
-    {
-     "w": "vasos",
-     "ini": 11.47,
-     "fin": 11.805
-    },
-    {
-     "w": "al",
-     "ini": 11.865,
-     "fin": 12.095
-    },
-    {
-     "w": "día.",
-     "ini": 12.155,
-     "fin": 12.455
-    }
-   ]
-  },
-  {
-   "ini": 12.865,
-   "fin": 19.23,
-   "texto": "Después, un empresario, Asa Candler, compró los derechos y la llevó a todas partes con publicidad.",
-   "palabras": [
-    {
-     "w": "Después,",
-     "ini": 12.865,
-     "fin": 13.305
-    },
-    {
-     "w": "un",
-     "ini": 13.365,
-     "fin": 13.595
-    },
-    {
-     "w": "empresario,",
-     "ini": 13.655,
-     "fin": 14.2
-    },
-    {
-     "w": "Asa",
-     "ini": 14.26,
-     "fin": 14.525
-    },
-    {
-     "w": "Candler,",
-     "ini": 14.585,
-     "fin": 15.025
-    },
-    {
-     "w": "compró",
-     "ini": 15.085,
-     "fin": 15.455
-    },
-    {
-     "w": "los",
-     "ini": 15.515,
-     "fin": 15.78
-    },
-    {
-     "w": "derechos",
-     "ini": 15.84,
-     "fin": 16.28
-    },
-    {
-     "w": "y",
-     "ini": 16.34,
-     "fin": 16.535
-    },
-    {
-     "w": "la",
-     "ini": 16.595,
-     "fin": 16.825
-    },
-    {
-     "w": "llevó",
-     "ini": 16.885,
-     "fin": 17.22
-    },
-    {
-     "w": "a",
-     "ini": 17.28,
-     "fin": 17.475
-    },
-    {
-     "w": "todas",
-     "ini": 17.535,
-     "fin": 17.87
-    },
-    {
-     "w": "partes",
-     "ini": 17.93,
-     "fin": 18.3
-    },
-    {
-     "w": "con",
-     "ini": 18.36,
-     "fin": 18.625
-    },
-    {
-     "w": "publicidad.",
-     "ini": 18.685,
-     "fin": 19.23
-    }
-   ]
-  },
-  {
-   "ini": 19.64,
-   "fin": 24.03,
-   "texto": "Moraleja: un buen producto también necesita que la gente lo conozca.",
-   "palabras": [
-    {
-     "w": "Moraleja:",
-     "ini": 19.64,
-     "fin": 20.115
-    },
-    {
-     "w": "un",
-     "ini": 20.175,
-     "fin": 20.405
-    },
-    {
-     "w": "buen",
-     "ini": 20.465,
-     "fin": 20.765
-    },
-    {
-     "w": "producto",
-     "ini": 20.825,
-     "fin": 21.265
-    },
-    {
-     "w": "también",
-     "ini": 21.325,
-     "fin": 21.73
-    },
-    {
-     "w": "necesita",
-     "ini": 21.79,
-     "fin": 22.23
-    },
-    {
-     "w": "que",
-     "ini": 22.29,
-     "fin": 22.555
-    },
-    {
-     "w": "la",
-     "ini": 22.615,
-     "fin": 22.845
-    },
-    {
-     "w": "gente",
-     "ini": 22.905,
-     "fin": 23.24
-    },
-    {
-     "w": "lo",
-     "ini": 23.3,
-     "fin": 23.53
-    },
-    {
-     "w": "conozca.",
-     "ini": 23.59,
-     "fin": 24.03
-    }
-   ]
-  },
-  {
-   "ini": 24.44,
-   "fin": 30.155,
-   "texto": "¿Qué empresa quieres que contemos? Coméntalo y síguenos para aprender algo nuevo cada día.",
-   "palabras": [
-    {
-     "w": "¿Qué",
-     "ini": 24.44,
-     "fin": 24.74
-    },
-    {
-     "w": "empresa",
-     "ini": 24.8,
-     "fin": 25.205
-    },
-    {
-     "w": "quieres",
-     "ini": 25.265,
-     "fin": 25.67
-    },
-    {
-     "w": "que",
-     "ini": 25.73,
-     "fin": 25.995
-    },
-    {
-     "w": "contemos?",
-     "ini": 26.055,
-     "fin": 26.53
-    },
-    {
-     "w": "Coméntalo",
-     "ini": 26.59,
-     "fin": 27.065
-    },
-    {
-     "w": "y",
-     "ini": 27.125,
-     "fin": 27.32
-    },
-    {
-     "w": "síguenos",
-     "ini": 27.38,
-     "fin": 27.82
-    },
-    {
-     "w": "para",
-     "ini": 27.88,
-     "fin": 28.18
-    },
-    {
-     "w": "aprender",
-     "ini": 28.24,
-     "fin": 28.68
-    },
-    {
-     "w": "algo",
-     "ini": 28.74,
-     "fin": 29.04
-    },
-    {
-     "w": "nuevo",
-     "ini": 29.1,
-     "fin": 29.435
-    },
-    {
-     "w": "cada",
-     "ini": 29.495,
-     "fin": 29.795
-    },
-    {
-     "w": "día.",
-     "ini": 29.855,
-     "fin": 30.155
-    }
-   ]
-  }
- ]
+  ]
 }
