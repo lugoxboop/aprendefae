@@ -21,6 +21,7 @@ export const SERIES = {
   empresas: { nombre: "ASÍ EMPEZARON", fondo: "#1D3557", tinte: "#12233B", acento: MANGO },
   contabilidad: { nombre: "CONTABILIDAD DE LA VIDA REAL", fondo: "#2FA36B", tinte: "#21804F", acento: "#FFE14D" },
   finanzas: { nombre: "FINANZAS DEL MUNDO", fondo: "#7B4FD6", tinte: "#5E37B0", acento: MANGO },
+  heroes: { nombre: "¿Y SI FUERA SUPERHÉROE?", fondo: "#D62839", tinte: "#A81D2C", acento: "#FFE14D" },
   anime: { nombre: "¿Y SI FUERA ANIME?", fondo: "#E8467C", tinte: "#C23262", acento: "#FFE14D" },
   administracion: { nombre: "ADMINISTRA COMO PRO", fondo: "#F5B82E", tinte: "#D99A12", acento: "#1D3557", oscuro: true },
 };
@@ -52,6 +53,61 @@ const ICONOS = {
 export function Icono({ nombre, tam = 200, color = MANGO }) {
   const f = ICONOS[nombre] || ICONOS.bombilla;
   return <svg width={tam} height={tam} viewBox="0 0 120 120" style={{ display: "block", overflow: "visible" }}>{f(color)}</svg>;
+}
+
+
+/* ---------- disfraces (serie anime/héroes, Mateo 30-nov): la mascota se «disfraza» al
+   estilo de la casa; medidas en fracciones del alto (h) desde los pies (x, y). Calibrado
+   con el zorro: ojos a 0,61 h, coronilla a 0,8 h. ---------- */
+export function Disfraz({ tipo, x, y, h, t, capa = false, color }) {
+  const cx = x + h * 0.04;
+  const sv = (w, hh, left, top, kids, z) => (
+    <svg width={w} height={hh} viewBox={`0 0 ${w} ${hh}`} style={{ position: "absolute", left, top, overflow: "visible" }}>{kids}</svg>
+  );
+  if (capa) {
+    if (tipo !== "capa") return null;
+    const w = h * 0.62, top = y - h * 0.46, alto = h * 0.5, ond = Math.sin(t * 5) * h * 0.04;
+    return sv(w, alto, cx - w / 2 + h * 0.05, top, <path d={`M${w * 0.32} 0 L${w * 0.68} 0 Q${w + ond} ${alto * 0.6} ${w * 0.98 + ond * 1.5} ${alto} Q${w / 2} ${alto * 0.9 + ond} ${w * 0.02 - ond} ${alto} Q${-ond} ${alto * 0.6} ${w * 0.32} 0 Z`} fill={color || "#E63946"} stroke={TINTA} strokeWidth="6" strokeLinejoin="round" />);
+  }
+  if (tipo === "puntas") {
+    const w = h * 0.62, hh = h * 0.3, top = y - h * 1.0;
+    const c = color || "#1D1D1D";
+    return sv(w, hh, cx - w / 2, top, <path d={`M${w * 0.06} ${hh} L${w * 0.0} ${hh * 0.45} L${w * 0.2} ${hh * 0.62} L${w * 0.16} ${hh * 0.1} L${w * 0.36} ${hh * 0.48} L${w * 0.46} ${hh * 0.0} L${w * 0.56} ${hh * 0.46} L${w * 0.8} ${hh * 0.08} L${w * 0.78} ${hh * 0.6} L${w * 1.0} ${hh * 0.4} L${w * 0.94} ${hh} Q${w / 2} ${hh * 0.78} ${w * 0.06} ${hh} Z`} fill={c} stroke={TINTA} strokeWidth="6" strokeLinejoin="round" />);
+  }
+  if (tipo === "venda") {
+    const w = h * 0.5, hh = h * 0.1, top = y - h * 0.61 - hh / 2;
+    return (<>
+      {sv(h * 0.5, h * 0.2, cx - h * 0.25, y - h * 0.98, <path d={`M${h * 0.05} ${h * 0.2} L${h * 0.08} ${h * 0.06} L${h * 0.16} ${h * 0.13} L${h * 0.25} 0 L${h * 0.33} ${h * 0.13} L${h * 0.42} ${h * 0.06} L${h * 0.45} ${h * 0.2} Z`} fill="#F4F6FA" stroke={TINTA} strokeWidth="6" strokeLinejoin="round" />)}
+      {sv(w, hh, cx - w / 2, top, <rect x="0" y="0" width={w} height={hh} rx={hh * 0.35} fill="#F4F6FA" stroke={TINTA} strokeWidth="6" />)}
+    </>);
+  }
+  if (tipo === "sombrero") {
+    const w = h * 0.66, hh = h * 0.26, top = y - h * 0.98;
+    return sv(w, hh, cx - w / 2, top, <g stroke={TINTA} strokeWidth="6" strokeLinejoin="round">
+      <ellipse cx={w / 2} cy={hh * 0.78} rx={w / 2} ry={hh * 0.18} fill="#F2C84B" />
+      <path d={`M${w * 0.22} ${hh * 0.78} Q${w * 0.22} ${hh * 0.05} ${w / 2} ${hh * 0.05} Q${w * 0.78} ${hh * 0.05} ${w * 0.78} ${hh * 0.78} Z`} fill="#F2C84B" />
+      <path d={`M${w * 0.22} ${hh * 0.62} Q${w / 2} ${hh * 0.7} ${w * 0.78} ${hh * 0.62} L${w * 0.78} ${hh * 0.78} Q${w / 2} ${hh * 0.86} ${w * 0.22} ${hh * 0.78} Z`} fill="#D62839" />
+    </g>);
+  }
+  if (tipo === "coleta") {
+    const w = h * 0.6, hh = h * 0.32, top = y - h * 0.98;
+    const c = color || "#2EC4B6";
+    return sv(w, hh, cx - w / 2, top, <g stroke={TINTA} strokeWidth="6" strokeLinejoin="round">
+      <path d={`M${w * 0.12} ${hh * 0.95} Q${w * 0.1} ${hh * 0.2} ${w / 2} ${hh * 0.18} Q${w * 0.9} ${hh * 0.2} ${w * 0.88} ${hh * 0.95} Q${w / 2} ${hh * 0.62} ${w * 0.12} ${hh * 0.95} Z`} fill={c} />
+      <path d={`M${w * 0.84} ${hh * 0.35} Q${w * 1.08} ${hh * 0.2} ${w * 1.02} ${hh * 0.7} Q${w * 0.98} ${hh * 0.5} ${w * 0.86} ${hh * 0.55} Z`} fill={c} />
+      <circle cx={w * 0.86} cy={hh * 0.42} r={hh * 0.07} fill="#E63946" />
+    </g>);
+  }
+  if (tipo === "antifaz") {
+    const w = h * 0.5, hh = h * 0.14, top = y - h * 0.61 - hh / 2;
+    const c = color || "#D62839";
+    return sv(w, hh, cx - w / 2, top, <g stroke={TINTA} strokeWidth="6" strokeLinejoin="round">
+      <path d={`M0 ${hh * 0.3} Q${w / 2} ${-hh * 0.1} ${w} ${hh * 0.3} L${w * 0.95} ${hh * 0.8} Q${w / 2} ${hh * 1.05} ${w * 0.05} ${hh * 0.8} Z`} fill={c} />
+      <ellipse cx={w * 0.32} cy={hh * 0.48} rx={w * 0.1} ry={hh * 0.26} fill="#FFFFFF" />
+      <ellipse cx={w * 0.68} cy={hh * 0.48} rx={w * 0.1} ry={hh * 0.26} fill="#FFFFFF" />
+    </g>);
+  }
+  return null;
 }
 
 /* ---------- piezas de texto ---------- */
@@ -293,10 +349,12 @@ export function hazExplica(DATOS, spec, { ritmo = 1.06 } = {}) {
         </AbsoluteFill>
         {/* host: a la derecha, reacciona a cada escena */}
         <Sombra x={spec.hostX ?? 860} y={1300} w={260} />
+        {spec.disfraz && <Disfraz tipo={spec.disfraz} color={spec.disfrazColor} x={spec.hostX ?? 860} y={1300 - 14 * golpe} h={esCierre ? 420 : 360} t={t} capa />}
         <Mascota esp={host} x={spec.hostX ?? 860} y={1300} alto={esCierre ? 420 : 360} t={t} semilla={2}
           cara={esCierre ? "feliz" : e.cara || (golpe > 0.3 ? "feliz" : "tranquila")}
           bd={esCierre ? -120 + 20 * Math.sin(t * 10) : habla ? -30 - 30 * Math.abs(Math.sin(t * 5)) : -10}
           bi={habla ? 10 * Math.sin(t * 4) : 0} cab={6 * Math.sin(t * 2.2)} salto={14 * golpe} espejo />
+        {spec.disfraz && <Disfraz tipo={spec.disfraz} color={spec.disfrazColor} x={spec.hostX ?? 860} y={1300 - 14 * golpe} h={esCierre ? 420 : 360} t={t} />}
       </AbsoluteFill>
     );
   }

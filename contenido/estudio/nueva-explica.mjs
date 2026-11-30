@@ -15,7 +15,7 @@ for (const pz of lote.piezas) {
   fs.mkdirSync(dir, { recursive: true });
   const frases = pz.escenas.map((e) => e.frase.trim());
   fs.writeFileSync(path.join(dir, "guion.txt"), frases.join("\n") + "\n");
-  const spec = { serie: pz.serie, host: pz.host, etiqueta: pz.etiqueta, pide: pz.pide, musica: pz.musica, escenas: pz.escenas.map(({ frase, ...e }) => e) };
+  const spec = { serie: pz.serie, host: pz.host, etiqueta: pz.etiqueta, pide: pz.pide, musica: pz.musica, disfraz: pz.disfraz, disfrazColor: pz.disfrazColor, escenas: pz.escenas.map(({ frase, ...e }) => e) };
   fs.writeFileSync(path.join(dir, "escenas.json"), JSON.stringify(spec, null, 2) + "\n");
   fs.writeFileSync(path.join(dir, "tiempos.js"), `// Qué voz usa la pieza.\nimport DATOS from "./tiempos-${pz.voz}.json";\nexport const VOZ = "${pz.voz}";\nexport default DATOS;\n`);
   fs.writeFileSync(path.join(dir, "Video.jsx"), `/* ${pz.id} · Reel «Explica» (${pz.serie}). Voz: ${pz.voz}. Todo el contenido está en escenas.json y guion.txt. */\nimport DATOS from "./tiempos.js";\nimport spec from "./escenas.json";\nimport { hazExplica } from "../../comun/explica.jsx";\nexport const { Video, DURACION } = hazExplica(DATOS, spec);\n`);

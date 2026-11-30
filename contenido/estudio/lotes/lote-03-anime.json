@@ -52,7 +52,8 @@
           "tipo": "cierre",
           "grande": "¿Qué anime sigue?"
         }
-      ]
+      ],
+      "disfraz": "puntas"
     },
     {
       "id": "anime-capsula",
@@ -103,7 +104,8 @@
           "tipo": "cierre",
           "grande": "¿Qué anime sigue?"
         }
-      ]
+      ],
+      "disfraz": "coleta"
     },
     {
       "id": "anime-escasez",
@@ -152,7 +154,8 @@
           "tipo": "cierre",
           "grande": "¿Qué anime sigue?"
         }
-      ]
+      ],
+      "disfraz": "venda"
     },
     {
       "id": "anime-tripulacion",
@@ -206,7 +209,8 @@
           "tipo": "cierre",
           "grande": "¿Qué anime sigue?"
         }
-      ]
+      ],
+      "disfraz": "sombrero"
     }
   ]
 }

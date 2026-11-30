@@ -2,6 +2,7 @@
   "serie": "anime",
   "host": "zorro",
   "pide": "¿Qué anime sigue?",
+  "disfraz": "venda",
   "escenas": [
     {
       "tipo": "gancho",
