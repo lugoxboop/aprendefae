@@ -27,7 +27,7 @@ import qrcode from "qrcode-generator";
 
 const CLAVE_SALA = "fae-vivo-sala";
 
-const NOMBRE_MATERIA = { macroeconomia: "Macroeconomía", "gestion-proyectos": "Gestión de Proyectos" };
+const NOMBRE_MATERIA = { macroeconomia: "Macroeconomía", "gestion-proyectos": "Formulación y Desarrollo de Proyectos" };
 
 export default function VivoProfesor({ materiaInicial = null, onBack }) {
   const acceso = useAccesoDocente();

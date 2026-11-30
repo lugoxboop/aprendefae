@@ -285,7 +285,7 @@ export default function ArmaTuActa({ onBack }) {
     <div className="gpa" data-simulador="gp26-acta">
       <style>{CSS}</style>
       <header className="gpa-cabeza">
-        <button type="button" className="gpa-fantasma" onClick={onBack}>← Gestión de Proyectos</button>
+        <button type="button" className="gpa-fantasma" onClick={onBack}>← Formulación y Desarrollo de Proyectos</button>
         <div className="gpa-cabeza-txt">
           <h1>Arma tu acta</h1>
           <p>El acta de constitución de tu proyecto, componente por componente, con la Guía del PMBOK® 6.ª ed. (4.1.3.1).</p>

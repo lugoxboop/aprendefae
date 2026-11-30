@@ -40,7 +40,7 @@
 
 export const MATERIA = "gestion-proyectos";
 /* Provisional: el nombre exacto es el del syllabus (Mateo, 27-nov). */
-export const NOMBRE_MATERIA = "Gestión de Proyectos";
+export const NOMBRE_MATERIA = "Formulación y Desarrollo de Proyectos";
 export const GUIA = "Guía de los Fundamentos para la Dirección de Proyectos (Guía del PMBOK®), 6.ª edición";
 
 /* Las diez áreas de conocimiento de la guía V6 (capítulos 4 a 13). */
