@@ -20,3 +20,12 @@ Problema concreto con plazo («capacita a 20 personas para el viernes») → el 
 | capacitar (clientes) | 7:30 p. m. | 137 | ~45 | Venta directa + «Escríbenos CAPACITACIÓN» |
 | corrientazo | 8:30 p. m. | 126 | ~60 | Dato (inflación) sin dilema; 2 h de vida |
 Lectura: gana el **dilema A/B de vida universitaria en el primer segundo**. La venta y el dato frío rinden 3-4 veces menos por hora. Conversión a seguidores ≈ 0,1 % (2.450 vistas → 2 seguidores): la bio todavía habla a clientes. No hay evidencia oficial de castigo por publicar seguido (Mosseri: más publicaciones, más alcance; Buffer: el alcance por pieza sube con la frecuencia); se espacian ≥ 2,5 h para medir cada pieza por separado. Repetir el corte a 24 h y 72 h.
+
+### Insights reales (Instagram, 22:40 del 29-nov; los 2 seguidores son del equipo: 0 orgánicos)
+| Reel | Vistas | Espectadores | Tiempo medio | Me gusta (% de espectadores) | Guardados | Compartidos | Visitas al perfil |
+|---|---|---|---|---|---|---|---|
+| prueba-01 | 1.392 | 1.090 | 0:04 | 60 (5,5 %) | 4 | 0 | 0 |
+| subrayar | 844 | 679 | 0:03 | 30 (4,4 %) | 3 | 0 | 0 |
+| capacitar | 137 | 123 | 0:04 | 4 (3,3 %) | 0 | 0 | 0 |
+| corrientazo | 126 | 109 | 0:06 | 1 (0,9 %) | 0 | 0 | 0 |
+Lectura: el problema común es la **retención** (3-6 s de media en Reels de 25-35 s), no la frecuencia. Los dos primeros pasaron la prueba inicial por tasa de me gusta (4-5 %); los dos últimos no. Cero compartidos y cero visitas al perfil: nadie llega al cierre. Cambios: la imagen que engancha en el primer segundo (sin introducción), cortes cada 1-2 s, 15-20 s de duración, final que empalme con el inicio (bucle) y una razón para seguir («Parte 2 mañana»).
