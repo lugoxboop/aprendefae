@@ -1,0 +1,245 @@
+{
+ "audio": "voz/mandalo-ancla-david.mp3",
+ "duracion": 17.745,
+ "ensayo": true,
+ "escenas": [
+  {
+   "ini": 0,
+   "fin": 2.95,
+   "texto": "¿Compraste algo solo porque estaba en descuento?",
+   "palabras": [
+    {
+     "w": "¿Compraste",
+     "ini": 0,
+     "fin": 0.51
+    },
+    {
+     "w": "algo",
+     "ini": 0.57,
+     "fin": 0.87
+    },
+    {
+     "w": "solo",
+     "ini": 0.93,
+     "fin": 1.23
+    },
+    {
+     "w": "porque",
+     "ini": 1.29,
+     "fin": 1.66
+    },
+    {
+     "w": "estaba",
+     "ini": 1.72,
+     "fin": 2.09
+    },
+    {
+     "w": "en",
+     "ini": 2.15,
+     "fin": 2.38
+    },
+    {
+     "w": "descuento?",
+     "ini": 2.44,
+     "fin": 2.95
+    }
+   ]
+  },
+  {
+   "ini": 3.36,
+   "fin": 6.25,
+   "texto": "Ese precio tachado no está ahí de adorno.",
+   "palabras": [
+    {
+     "w": "Ese",
+     "ini": 3.36,
+     "fin": 3.625
+    },
+    {
+     "w": "precio",
+     "ini": 3.685,
+     "fin": 4.055
+    },
+    {
+     "w": "tachado",
+     "ini": 4.115,
+     "fin": 4.52
+    },
+    {
+     "w": "no",
+     "ini": 4.58,
+     "fin": 4.81
+    },
+    {
+     "w": "está",
+     "ini": 4.87,
+     "fin": 5.17
+    },
+    {
+     "w": "ahí",
+     "ini": 5.23,
+     "fin": 5.495
+    },
+    {
+     "w": "de",
+     "ini": 5.555,
+     "fin": 5.785
+    },
+    {
+     "w": "adorno.",
+     "ini": 5.845,
+     "fin": 6.25
+    }
+   ]
+  },
+  {
+   "ini": 6.66,
+   "fin": 13.43,
+   "texto": "Se llama precio ancla: el primer número que ves se vuelve tu comparación, y lo demás parece barato.",
+   "palabras": [
+    {
+     "w": "Se",
+     "ini": 6.66,
+     "fin": 6.89
+    },
+    {
+     "w": "llama",
+     "ini": 6.95,
+     "fin": 7.285
+    },
+    {
+     "w": "precio",
+     "ini": 7.345,
+     "fin": 7.715
+    },
+    {
+     "w": "ancla:",
+     "ini": 7.775,
+     "fin": 8.145
+    },
+    {
+     "w": "el",
+     "ini": 8.205,
+     "fin": 8.435
+    },
+    {
+     "w": "primer",
+     "ini": 8.495,
+     "fin": 8.865
+    },
+    {
+     "w": "número",
+     "ini": 8.925,
+     "fin": 9.295
+    },
+    {
+     "w": "que",
+     "ini": 9.355,
+     "fin": 9.62
+    },
+    {
+     "w": "ves",
+     "ini": 9.68,
+     "fin": 9.945
+    },
+    {
+     "w": "se",
+     "ini": 10.005,
+     "fin": 10.235
+    },
+    {
+     "w": "vuelve",
+     "ini": 10.295,
+     "fin": 10.665
+    },
+    {
+     "w": "tu",
+     "ini": 10.725,
+     "fin": 10.955
+    },
+    {
+     "w": "comparación,",
+     "ini": 11.015,
+     "fin": 11.595
+    },
+    {
+     "w": "y",
+     "ini": 11.655,
+     "fin": 11.85
+    },
+    {
+     "w": "lo",
+     "ini": 11.91,
+     "fin": 12.14
+    },
+    {
+     "w": "demás",
+     "ini": 12.2,
+     "fin": 12.535
+    },
+    {
+     "w": "parece",
+     "ini": 12.595,
+     "fin": 12.965
+    },
+    {
+     "w": "barato.",
+     "ini": 13.025,
+     "fin": 13.43
+    }
+   ]
+  },
+  {
+   "ini": 13.84,
+   "fin": 17.335,
+   "texto": "Mándaselo al que compró tres cosas que no necesitaba.",
+   "palabras": [
+    {
+     "w": "Mándaselo",
+     "ini": 13.84,
+     "fin": 14.315
+    },
+    {
+     "w": "al",
+     "ini": 14.375,
+     "fin": 14.605
+    },
+    {
+     "w": "que",
+     "ini": 14.665,
+     "fin": 14.93
+    },
+    {
+     "w": "compró",
+     "ini": 14.99,
+     "fin": 15.36
+    },
+    {
+     "w": "tres",
+     "ini": 15.42,
+     "fin": 15.72
+    },
+    {
+     "w": "cosas",
+     "ini": 15.78,
+     "fin": 16.115
+    },
+    {
+     "w": "que",
+     "ini": 16.175,
+     "fin": 16.44
+    },
+    {
+     "w": "no",
+     "ini": 16.5,
+     "fin": 16.73
+    },
+    {
+     "w": "necesitaba.",
+     "ini": 16.79,
+     "fin": 17.335
+    }
+   ]
+  }
+ ]
+}

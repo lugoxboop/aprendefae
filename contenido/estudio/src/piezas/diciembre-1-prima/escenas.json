@@ -1,0 +1,37 @@
+{
+  "serie": "finanzas",
+  "host": "zorro-corbata",
+  "etiqueta": "DICIEMBRE EN NÚMEROS · 1",
+  "pide": "Sigue para la parte 2",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "grande": "TE LLEGÓ LA PRIMA",
+      "tam": 124,
+      "chico": "Diciembre en números · 1"
+    },
+    {
+      "tipo": "numero",
+      "valor": "30 días",
+      "nota": "de salario al año, en dos pagos"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "LOS DOS PAGOS",
+      "items": [
+        "Mitad: 30 de junio",
+        "Mitad: 20 de diciembre"
+      ]
+    },
+    {
+      "tipo": "tarjeta",
+      "icono": "libro",
+      "titulo": "Código del Trabajo, art. 306",
+      "nota": "Solo con contrato laboral"
+    },
+    {
+      "tipo": "cierre",
+      "grande": "Parte 2 mañana"
+    }
+  ]
+}

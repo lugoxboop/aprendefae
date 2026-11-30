@@ -8,10 +8,20 @@ import * as x_coca_cola from "./coca-cola/Video.jsx";
 import * as x_costo_oportunidad from "./costo-oportunidad/Video.jsx";
 import * as x_debe_haber from "./debe-haber/Video.jsx";
 import * as x_demanda from "./demanda/Video.jsx";
+import * as x_diciembre_1_prima from "./diciembre-1-prima/Video.jsx";
+import * as x_diciembre_2_regalo from "./diciembre-2-regalo/Video.jsx";
+import * as x_diciembre_3_aguinaldo from "./diciembre-3-aguinaldo/Video.jsx";
+import * as x_diciembre_4_regla from "./diciembre-4-regla/Video.jsx";
 import * as x_dofa from "./dofa/Video.jsx";
 import * as x_dolar from "./dolar/Video.jsx";
 import * as x_ford from "./ford/Video.jsx";
 import * as x_interes_compuesto from "./interes-compuesto/Video.jsx";
+import * as x_mandalo_ancla from "./mandalo-ancla/Video.jsx";
+import * as x_mandalo_cobrar from "./mandalo-cobrar/Video.jsx";
+import * as x_mandalo_cobrar_b from "./mandalo-cobrar-b/Video.jsx";
+import * as x_mandalo_polizon from "./mandalo-polizon/Video.jsx";
+import * as x_mandalo_presente from "./mandalo-presente/Video.jsx";
+import * as x_mandalo_tinto from "./mandalo-tinto/Video.jsx";
 import * as x_netflix from "./netflix/Video.jsx";
 import * as x_pib from "./pib/Video.jsx";
 import * as x_presuncion_inocencia from "./presuncion-inocencia/Video.jsx";
@@ -26,10 +36,20 @@ export const EXPLICA = [
   ["costo-oportunidad", x_costo_oportunidad.Video, x_costo_oportunidad.DURACION],
   ["debe-haber", x_debe_haber.Video, x_debe_haber.DURACION],
   ["demanda", x_demanda.Video, x_demanda.DURACION],
+  ["diciembre-1-prima", x_diciembre_1_prima.Video, x_diciembre_1_prima.DURACION],
+  ["diciembre-2-regalo", x_diciembre_2_regalo.Video, x_diciembre_2_regalo.DURACION],
+  ["diciembre-3-aguinaldo", x_diciembre_3_aguinaldo.Video, x_diciembre_3_aguinaldo.DURACION],
+  ["diciembre-4-regla", x_diciembre_4_regla.Video, x_diciembre_4_regla.DURACION],
   ["dofa", x_dofa.Video, x_dofa.DURACION],
   ["dolar", x_dolar.Video, x_dolar.DURACION],
   ["ford", x_ford.Video, x_ford.DURACION],
   ["interes-compuesto", x_interes_compuesto.Video, x_interes_compuesto.DURACION],
+  ["mandalo-ancla", x_mandalo_ancla.Video, x_mandalo_ancla.DURACION],
+  ["mandalo-cobrar", x_mandalo_cobrar.Video, x_mandalo_cobrar.DURACION],
+  ["mandalo-cobrar-b", x_mandalo_cobrar_b.Video, x_mandalo_cobrar_b.DURACION],
+  ["mandalo-polizon", x_mandalo_polizon.Video, x_mandalo_polizon.DURACION],
+  ["mandalo-presente", x_mandalo_presente.Video, x_mandalo_presente.DURACION],
+  ["mandalo-tinto", x_mandalo_tinto.Video, x_mandalo_tinto.DURACION],
   ["netflix", x_netflix.Video, x_netflix.DURACION],
   ["pib", x_pib.Video, x_pib.DURACION],
   ["presuncion-inocencia", x_presuncion_inocencia.Video, x_presuncion_inocencia.DURACION],

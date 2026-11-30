@@ -1,0 +1,42 @@
+{
+  "serie": "finanzas",
+  "host": "huron-corbata",
+  "pide": "Mándaselo y que te muestre en enero",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "grande": "«EN DICIEMBRE SÍ AHORRO»",
+      "tam": 112,
+      "chico": "Ese amigo"
+    },
+    {
+      "tipo": "vs",
+      "etiquetas": [
+        "HOY",
+        "ENERO"
+      ],
+      "a": "Plan, regalo y rumba",
+      "b": "El ahorro",
+      "gana": "A"
+    },
+    {
+      "tipo": "tarjeta",
+      "icono": "cerebro",
+      "titulo": "Sesgo del presente",
+      "nota": "Lo de hoy pesa más"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "EL TRUCO",
+      "items": [
+        "Te pagan",
+        "Separas el ahorro",
+        "Gastas lo que queda"
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "grande": "Mándaselo y que te muestre en enero"
+    }
+  ]
+}

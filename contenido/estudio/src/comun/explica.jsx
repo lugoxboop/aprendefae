@@ -213,7 +213,7 @@ function Numero({ e, p, ser }) {
   return (
     <Centro>
       {e.antes && <div style={{ ...txtT(58, 800, ser.oscuro ? TINTA : CREMA), textAlign: "center", opacity: clamp01(p * 4) }}>{e.antes}</div>}
-      <Grande tam={e.tam || 230} p={clamp01(p * 3)} color={ser.acento}>{mostrar}</Grande>
+      <Grande tam={e.tam || Math.min(230, Math.floor(880 / (0.6 * String(e.valor).length)))} p={clamp01(p * 3)} color={ser.acento}>{mostrar}</Grande>
       {e.nota && <Tarjeta p={clamp01((p - 0.25) * 3)} ancho={840}><div style={{ ...txtT(50), textAlign: "center" }}>{e.nota}</div></Tarjeta>}
       {e.fuente && <div style={{ ...txtT(32, 700, ser.oscuro ? TINTA : CREMA), opacity: 0.85 * clamp01((p - 0.4) * 3) }}>Fuente: {e.fuente}</div>}
     </Centro>

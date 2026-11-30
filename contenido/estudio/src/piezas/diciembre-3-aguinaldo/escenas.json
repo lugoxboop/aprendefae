@@ -1,0 +1,33 @@
+{
+  "serie": "finanzas",
+  "host": "zorro-corbata",
+  "etiqueta": "DICIEMBRE EN NÚMEROS · 3",
+  "pide": "Sigue para la parte 4",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "grande": "¿PRIMA O AGUINALDO?",
+      "tam": 120,
+      "chico": "Diciembre en números · 3"
+    },
+    {
+      "tipo": "vs",
+      "etiquetas": [
+        "PRIMA",
+        "BONO"
+      ],
+      "a": "La manda la ley",
+      "b": "Lo decide la empresa"
+    },
+    {
+      "tipo": "tarjeta",
+      "icono": "moneda",
+      "titulo": "La prima es obligatoria",
+      "nota": "El bono es un extra"
+    },
+    {
+      "tipo": "cierre",
+      "grande": "Parte 4 mañana"
+    }
+  ]
+}

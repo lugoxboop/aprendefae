@@ -1,0 +1,31 @@
+{
+  "serie": "economia",
+  "host": "gato-gafas",
+  "pide": "Mándaselo a tu grupo",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "grande": "EL QUE NO HIZO NADA",
+      "tam": 118,
+      "chico": "Trabajo en grupo"
+    },
+    {
+      "tipo": "tarjeta",
+      "icono": "personas",
+      "titulo": "Problema del polizón",
+      "nota": "En inglés, free rider"
+    },
+    {
+      "tipo": "lista",
+      "items": [
+        "Se beneficia",
+        "No aporta",
+        "Nadie lo puede excluir"
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "grande": "Mándaselo a tu grupo"
+    }
+  ]
+}

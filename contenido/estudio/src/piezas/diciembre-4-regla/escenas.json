@@ -1,0 +1,39 @@
+{
+  "serie": "finanzas",
+  "host": "zorro-corbata",
+  "etiqueta": "DICIEMBRE EN NÚMEROS · 4",
+  "pide": "Sigue para la parte 5",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "grande": "NO LLEGUES A ENERO EN CEROS",
+      "tam": 108,
+      "chico": "Diciembre en números · 4"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "REGLA 50/30/20",
+      "items": [
+        "50 %: lo necesario",
+        "30 %: tus gustos",
+        "20 %: ahorro o deudas"
+      ]
+    },
+    {
+      "tipo": "numero",
+      "antes": "Prima de $1.000.000",
+      "valor": "$200.000",
+      "nota": "Para ahorro o deudas"
+    },
+    {
+      "tipo": "tarjeta",
+      "icono": "alcancia",
+      "titulo": "Una guía, no una ley",
+      "nota": "Warren y Tyagi, 2005"
+    },
+    {
+      "tipo": "cierre",
+      "grande": "Parte 5 mañana"
+    }
+  ]
+}

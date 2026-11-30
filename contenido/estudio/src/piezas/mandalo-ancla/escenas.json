@@ -1,0 +1,33 @@
+{
+  "serie": "economia",
+  "host": "panda-traje",
+  "pide": "Mándaselo al que compró de más",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "grande": "«ES QUE ESTABA EN DESCUENTO»",
+      "tam": 104,
+      "chico": "Ese amigo"
+    },
+    {
+      "tipo": "vs",
+      "etiquetas": [
+        "TACHADO",
+        "AHORA"
+      ],
+      "a": "$200.000",
+      "b": "$120.000",
+      "medio": "→"
+    },
+    {
+      "tipo": "tarjeta",
+      "icono": "tarjeta",
+      "titulo": "Precio ancla",
+      "nota": "El primer número manda"
+    },
+    {
+      "tipo": "cierre",
+      "grande": "Mándaselo al que compró de más"
+    }
+  ]
+}

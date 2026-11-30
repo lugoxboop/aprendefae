@@ -1,0 +1,32 @@
+{
+  "serie": "contabilidad",
+  "host": "zorro-corbata",
+  "pide": "Mándaselo al que te debe",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "grande": "«YO PAGO Y LUEGO ME PASAS»",
+      "tam": 108,
+      "chico": "Ese amigo"
+    },
+    {
+      "tipo": "tarjeta",
+      "icono": "billete",
+      "titulo": "Cuenta por cobrar",
+      "nota": "Un derecho a que te paguen"
+    },
+    {
+      "tipo": "vs",
+      "etiquetas": [
+        "TÚ",
+        "TU AMIGO"
+      ],
+      "a": "Activo: te deben",
+      "b": "Pasivo: debe"
+    },
+    {
+      "tipo": "cierre",
+      "grande": "Mándaselo al que te debe"
+    }
+  ]
+}

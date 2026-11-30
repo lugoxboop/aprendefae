@@ -1,0 +1,35 @@
+{
+  "serie": "finanzas",
+  "host": "perro-corbatin",
+  "pide": "Mándaselo al del tinto",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "grande": "EL DEL TINTO DE TODOS LOS DÍAS",
+      "tam": 104,
+      "chico": "Ese amigo"
+    },
+    {
+      "tipo": "numero",
+      "antes": "$6.000 × 20 días",
+      "valor": "$120.000",
+      "nota": "Al mes"
+    },
+    {
+      "tipo": "numero",
+      "antes": "$120.000 × 12",
+      "valor": "$1.440.000",
+      "nota": "Al año"
+    },
+    {
+      "tipo": "tarjeta",
+      "icono": "alcancia",
+      "titulo": "Gasto hormiga",
+      "nota": "Pequeño, pero suma"
+    },
+    {
+      "tipo": "cierre",
+      "grande": "Mándaselo al del tinto"
+    }
+  ]
+}

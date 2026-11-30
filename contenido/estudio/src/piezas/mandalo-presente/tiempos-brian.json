@@ -1,0 +1,297 @@
+{
+ "audio": "voz/mandalo-presente-brian.mp3",
+ "duracion": 20.145,
+ "ensayo": true,
+ "escenas": [
+  {
+   "ini": 0,
+   "fin": 2.53,
+   "texto": "El que dice: en diciembre sí ahorro.",
+   "palabras": [
+    {
+     "w": "El",
+     "ini": 0,
+     "fin": 0.23
+    },
+    {
+     "w": "que",
+     "ini": 0.29,
+     "fin": 0.555
+    },
+    {
+     "w": "dice:",
+     "ini": 0.615,
+     "fin": 0.95
+    },
+    {
+     "w": "en",
+     "ini": 1.01,
+     "fin": 1.24
+    },
+    {
+     "w": "diciembre",
+     "ini": 1.3,
+     "fin": 1.775
+    },
+    {
+     "w": "sí",
+     "ini": 1.835,
+     "fin": 2.065
+    },
+    {
+     "w": "ahorro.",
+     "ini": 2.125,
+     "fin": 2.53
+    }
+   ]
+  },
+  {
+   "ini": 2.94,
+   "fin": 5.76,
+   "texto": "Pero llega diciembre, y gana lo de hoy.",
+   "palabras": [
+    {
+     "w": "Pero",
+     "ini": 2.94,
+     "fin": 3.24
+    },
+    {
+     "w": "llega",
+     "ini": 3.3,
+     "fin": 3.635
+    },
+    {
+     "w": "diciembre,",
+     "ini": 3.695,
+     "fin": 4.205
+    },
+    {
+     "w": "y",
+     "ini": 4.265,
+     "fin": 4.46
+    },
+    {
+     "w": "gana",
+     "ini": 4.52,
+     "fin": 4.82
+    },
+    {
+     "w": "lo",
+     "ini": 4.88,
+     "fin": 5.11
+    },
+    {
+     "w": "de",
+     "ini": 5.17,
+     "fin": 5.4
+    },
+    {
+     "w": "hoy.",
+     "ini": 5.46,
+     "fin": 5.76
+    }
+   ]
+  },
+  {
+   "ini": 6.17,
+   "fin": 12.24,
+   "texto": "Se llama sesgo del presente: le damos más valor a lo de hoy que a lo de mañana.",
+   "palabras": [
+    {
+     "w": "Se",
+     "ini": 6.17,
+     "fin": 6.4
+    },
+    {
+     "w": "llama",
+     "ini": 6.46,
+     "fin": 6.795
+    },
+    {
+     "w": "sesgo",
+     "ini": 6.855,
+     "fin": 7.19
+    },
+    {
+     "w": "del",
+     "ini": 7.25,
+     "fin": 7.515
+    },
+    {
+     "w": "presente:",
+     "ini": 7.575,
+     "fin": 8.05
+    },
+    {
+     "w": "le",
+     "ini": 8.11,
+     "fin": 8.34
+    },
+    {
+     "w": "damos",
+     "ini": 8.4,
+     "fin": 8.735
+    },
+    {
+     "w": "más",
+     "ini": 8.795,
+     "fin": 9.06
+    },
+    {
+     "w": "valor",
+     "ini": 9.12,
+     "fin": 9.455
+    },
+    {
+     "w": "a",
+     "ini": 9.515,
+     "fin": 9.71
+    },
+    {
+     "w": "lo",
+     "ini": 9.77,
+     "fin": 10
+    },
+    {
+     "w": "de",
+     "ini": 10.06,
+     "fin": 10.29
+    },
+    {
+     "w": "hoy",
+     "ini": 10.35,
+     "fin": 10.615
+    },
+    {
+     "w": "que",
+     "ini": 10.675,
+     "fin": 10.94
+    },
+    {
+     "w": "a",
+     "ini": 11,
+     "fin": 11.195
+    },
+    {
+     "w": "lo",
+     "ini": 11.255,
+     "fin": 11.485
+    },
+    {
+     "w": "de",
+     "ini": 11.545,
+     "fin": 11.775
+    },
+    {
+     "w": "mañana.",
+     "ini": 11.835,
+     "fin": 12.24
+    }
+   ]
+  },
+  {
+   "ini": 12.65,
+   "fin": 16.76,
+   "texto": "El truco: separa el ahorro apenas te pagan, antes de gastar.",
+   "palabras": [
+    {
+     "w": "El",
+     "ini": 12.65,
+     "fin": 12.88
+    },
+    {
+     "w": "truco:",
+     "ini": 12.94,
+     "fin": 13.31
+    },
+    {
+     "w": "separa",
+     "ini": 13.37,
+     "fin": 13.74
+    },
+    {
+     "w": "el",
+     "ini": 13.8,
+     "fin": 14.03
+    },
+    {
+     "w": "ahorro",
+     "ini": 14.09,
+     "fin": 14.46
+    },
+    {
+     "w": "apenas",
+     "ini": 14.52,
+     "fin": 14.89
+    },
+    {
+     "w": "te",
+     "ini": 14.95,
+     "fin": 15.18
+    },
+    {
+     "w": "pagan,",
+     "ini": 15.24,
+     "fin": 15.61
+    },
+    {
+     "w": "antes",
+     "ini": 15.67,
+     "fin": 16.005
+    },
+    {
+     "w": "de",
+     "ini": 16.065,
+     "fin": 16.295
+    },
+    {
+     "w": "gastar.",
+     "ini": 16.355,
+     "fin": 16.76
+    }
+   ]
+  },
+  {
+   "ini": 17.17,
+   "fin": 19.735,
+   "texto": "Mándaselo, y que te muestre en enero.",
+   "palabras": [
+    {
+     "w": "Mándaselo,",
+     "ini": 17.17,
+     "fin": 17.68
+    },
+    {
+     "w": "y",
+     "ini": 17.74,
+     "fin": 17.935
+    },
+    {
+     "w": "que",
+     "ini": 17.995,
+     "fin": 18.26
+    },
+    {
+     "w": "te",
+     "ini": 18.32,
+     "fin": 18.55
+    },
+    {
+     "w": "muestre",
+     "ini": 18.61,
+     "fin": 19.015
+    },
+    {
+     "w": "en",
+     "ini": 19.075,
+     "fin": 19.305
+    },
+    {
+     "w": "enero.",
+     "ini": 19.365,
+     "fin": 19.735
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+  "serie": "finanzas",
+  "host": "zorro-corbata",
+  "etiqueta": "DICIEMBRE EN NÚMEROS · 2",
+  "pide": "Sigue para la parte 3",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "grande": "LA PRIMA NO ES UN REGALO",
+      "tam": 116,
+      "chico": "Diciembre en números · 2"
+    },
+    {
+      "tipo": "tarjeta",
+      "icono": "martillo",
+      "titulo": "Prestación social",
+      "nota": "Te la ganas trabajando"
+    },
+    {
+      "tipo": "numero",
+      "antes": "3 de 6 meses",
+      "valor": "50 %",
+      "nota": "de la prima del semestre"
+    },
+    {
+      "tipo": "cierre",
+      "grande": "Parte 3 mañana"
+    }
+  ]
+}

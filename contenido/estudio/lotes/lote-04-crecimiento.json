@@ -1,0 +1,131 @@
+{
+  "lote": "04-crecimiento",
+  "fecha": "2026-11-29",
+  "_regla": "Plan de crecimiento aprobado por Mateo el 29-nov. Cierres permitidos: «Mándaselo a…», pregunta abierta, «Guárdalo», «Sigue para la parte N». Prohibido «comenta PALABRA» y «escríbenos CAPACITACIÓN».",
+  "piezas": [
+    {
+      "id": "mandalo-cobrar", "voz": "juan", "serie": "contabilidad", "host": "zorro-corbata",
+      "pide": "Mándaselo al que te debe",
+      "pie": "Tu amigo el de «yo pago y luego me pasas». 💸\n\nPara ti esa plata no se perdió: en contabilidad es una cuenta por cobrar. Es un derecho a que te paguen, y por eso va en tu activo. Para tu amigo es lo contrario: un pasivo, una deuda.\n\nMándaselo al que te debe 📲 y síguenos para entender tu plata en 30 segundos.\n\n#contabilidad #cuentasporcobrar #finanzaspersonales #contaduria #estudiantes #aprendefae #educacionfinanciera",
+      "fuentes": "- Cuenta por cobrar: derecho a recibir efectivo de un tercero; es un activo financiero (NIIF para las Pymes, sección 11; Marco Conceptual, definición de activo).\n- Para el deudor es un pasivo: obligación presente de entregar recursos (Marco Conceptual de las NIIF, 4.26).",
+      "escenas": [
+        { "frase": "Tu amigo el de: yo pago y luego me pasas.", "tipo": "gancho", "grande": "«YO PAGO Y LUEGO ME PASAS»", "tam": 108, "chico": "Ese amigo" },
+        { "frase": "Para ti, esa plata no se perdió: en contabilidad es una cuenta por cobrar.", "tipo": "tarjeta", "icono": "billete", "titulo": "Cuenta por cobrar", "nota": "Un derecho a que te paguen" },
+        { "frase": "Va en tu activo, porque es un derecho. Para tu amigo, en cambio, es un pasivo: una deuda.", "tipo": "vs", "etiquetas": ["TÚ", "TU AMIGO"], "a": "Activo: te deben", "b": "Pasivo: debe" },
+        { "frase": "Mándaselo al que te debe.", "tipo": "cierre", "grande": "Mándaselo al que te debe" }
+      ]
+    },
+    {
+      "id": "mandalo-cobrar-b", "voz": "juan", "serie": "contabilidad", "host": "zorro-corbata",
+      "pide": "Mándaselo al que te debe",
+      "pie": "¿Quién te debe plata ahora mismo? 💸\n\nPara ti esa plata no se perdió: en contabilidad es una cuenta por cobrar. Es un derecho a que te paguen, y por eso va en tu activo. Para el que te debe es lo contrario: un pasivo.\n\nMándaselo al que te debe 📲 y síguenos para entender tu plata en 30 segundos.\n\n#contabilidad #cuentasporcobrar #finanzaspersonales #contaduria #estudiantes #aprendefae #educacionfinanciera",
+      "fuentes": "- Versión B del experimento de Trial Reels: igual a mandalo-cobrar, solo cambia el gancho.\n- Cuenta por cobrar: NIIF para las Pymes, sección 11; pasivo: Marco Conceptual de las NIIF, 4.26.",
+      "escenas": [
+        { "frase": "¿Quién te debe plata ahora mismo?", "tipo": "gancho", "grande": "¿QUIÉN TE DEBE PLATA?", "tam": 118, "chico": "Ahora mismo" },
+        { "frase": "Para ti, esa plata no se perdió: en contabilidad es una cuenta por cobrar.", "tipo": "tarjeta", "icono": "billete", "titulo": "Cuenta por cobrar", "nota": "Un derecho a que te paguen" },
+        { "frase": "Va en tu activo, porque es un derecho. Para el que te debe, en cambio, es un pasivo: una deuda.", "tipo": "vs", "etiquetas": ["TÚ", "EL QUE DEBE"], "a": "Activo: te deben", "b": "Pasivo: debe" },
+        { "frase": "Mándaselo al que te debe.", "tipo": "cierre", "grande": "Mándaselo al que te debe" }
+      ]
+    },
+    {
+      "id": "mandalo-polizon", "voz": "gaby", "serie": "economia", "host": "gato-gafas",
+      "pide": "Mándaselo a tu grupo",
+      "pie": "En todo trabajo en grupo hay uno que no hace nada… y sale con la misma nota. 😤\n\nEn economía tiene nombre: el problema del polizón (free rider). Es quien se beneficia de algo sin aportar, porque no lo pueden dejar por fuera.\n\nPor eso también es difícil cobrar por cosas que disfrutan todos, como el alumbrado de la calle.\n\nMándaselo a tu grupo (ya saben quién es) 📲 y síguenos para aprender algo nuevo cada día.\n\n#economia #microeconomia #trabajoengrupo #universidad #estudiantes #aprendefae #economiafacil",
+      "fuentes": "- Problema del polizón (free rider): persona que recibe el beneficio de un bien sin pagar por él; aparece con bienes no excluibles como el alumbrado público (Mankiw, Principios de economía, cap. 11, «Bienes públicos y recursos comunes»).",
+      "escenas": [
+        { "frase": "En todo grupo hay uno que no hace nada, y sale con la misma nota.", "tipo": "gancho", "grande": "EL QUE NO HIZO NADA", "tam": 118, "chico": "Trabajo en grupo" },
+        { "frase": "En economía tiene nombre: el problema del polizón.", "tipo": "tarjeta", "icono": "personas", "titulo": "Problema del polizón", "nota": "En inglés, free rider" },
+        { "frase": "Se beneficia de algo sin aportar, porque no lo pueden dejar por fuera. Como el alumbrado de la calle.", "tipo": "lista", "items": ["Se beneficia", "No aporta", "Nadie lo puede excluir"] },
+        { "frase": "Mándaselo a tu grupo. Ellos ya saben quién es.", "tipo": "cierre", "grande": "Mándaselo a tu grupo" }
+      ]
+    },
+    {
+      "id": "mandalo-ancla", "voz": "david", "serie": "economia", "host": "panda-traje",
+      "pide": "Mándaselo al que compró de más",
+      "pie": "«Es que estaba en descuento.» 🏷️\n\nEse precio tachado no está de adorno. El primer número que ves se vuelve tu punto de comparación, y todo lo que venga después parece barato. Se llama precio ancla (o efecto ancla).\n\nAntes de comprar, pregúntate: ¿lo pagaría si nunca hubiera visto el precio tachado?\n\nMándaselo al que compró tres cosas que no necesitaba 📲 y síguenos para aprender algo nuevo cada día.\n\n#economia #blackfriday #finanzaspersonales #economiadelcomportamiento #estudiantes #aprendefae #consumo",
+      "fuentes": "- Efecto ancla: las personas estiman a partir de un valor inicial y ajustan poco desde él (Tversky y Kahneman, 1974, «Judgment under Uncertainty: Heuristics and Biases», Science 185).\n- Uso del precio de referencia tachado en ventas: aplicación comercial del anclaje.",
+      "escenas": [
+        { "frase": "¿Compraste algo solo porque estaba en descuento?", "tipo": "gancho", "grande": "«ES QUE ESTABA EN DESCUENTO»", "tam": 104, "chico": "Ese amigo" },
+        { "frase": "Ese precio tachado no está ahí de adorno.", "tipo": "vs", "etiquetas": ["TACHADO", "AHORA"], "a": "$200.000", "b": "$120.000", "medio": "→" },
+        { "frase": "Se llama precio ancla: el primer número que ves se vuelve tu comparación, y lo demás parece barato.", "tipo": "tarjeta", "icono": "tarjeta", "titulo": "Precio ancla", "nota": "El primer número manda" },
+        { "frase": "Mándaselo al que compró tres cosas que no necesitaba.", "tipo": "cierre", "grande": "Mándaselo al que compró de más" }
+      ]
+    },
+    {
+      "id": "mandalo-tinto", "voz": "alma", "serie": "finanzas", "host": "perro-corbatin",
+      "pide": "Mándaselo al del tinto",
+      "pie": "Tu amigo el del café de todos los días. ☕\n\n$6.000 × 20 días hábiles = $120.000 al mes.\n$120.000 × 12 = $1.440.000 al año.\n\nEso es un gasto hormiga: pequeño, pero suma. No está mal tomarse el café; lo importante es saber cuánto te cuesta y decidirlo a conciencia.\n\nMándaselo al del tinto de las 10 📲 y síguenos para entender tu plata en 30 segundos.\n\n#finanzaspersonales #gastohormiga #ahorro #educacionfinanciera #estudiantes #aprendefae #plata",
+      "fuentes": "- Cuenta aritmética, no estadística: 6.000 COP diarios × 20 días hábiles = 120.000 COP al mes; × 12 = 1.440.000 COP al año. El precio de 6.000 COP es un ejemplo.\n- «Gasto hormiga»: término de uso común en educación financiera para gastos pequeños y frecuentes.",
+      "escenas": [
+        { "frase": "Tu amigo el del tinto de todos los días.", "tipo": "gancho", "grande": "EL DEL TINTO DE TODOS LOS DÍAS", "tam": 104, "chico": "Ese amigo" },
+        { "frase": "Seis mil pesos por veinte días hábiles: ciento veinte mil pesos al mes.", "tipo": "numero", "antes": "$6.000 × 20 días", "valor": "$120.000", "nota": "Al mes" },
+        { "frase": "Y en un año, un millón cuatrocientos cuarenta mil.", "tipo": "numero", "antes": "$120.000 × 12", "valor": "$1.440.000", "nota": "Al año" },
+        { "frase": "Eso es un gasto hormiga: pequeño, pero suma. No está mal, solo sabe cuánto te cuesta.", "tipo": "tarjeta", "icono": "alcancia", "titulo": "Gasto hormiga", "nota": "Pequeño, pero suma" },
+        { "frase": "Mándaselo al del tinto de las diez.", "tipo": "cierre", "grande": "Mándaselo al del tinto" }
+      ]
+    },
+    {
+      "id": "mandalo-presente", "voz": "brian", "serie": "finanzas", "host": "huron-corbata",
+      "pide": "Mándaselo y que te muestre en enero",
+      "pie": "El que dice «en diciembre sí ahorro». 🎄\n\nY llega diciembre y gana el plan, el regalo y la rumba. No es falta de voluntad: se llama sesgo del presente. Le damos más valor a lo de hoy que a lo de mañana, aunque lo de mañana valga más.\n\nEl truco: separa el ahorro apenas te pagan, antes de gastar.\n\nMándaselo y que te muestre en enero 📲 y síguenos para entender tu plata en 30 segundos.\n\n#finanzaspersonales #ahorro #diciembre #economiadelcomportamiento #educacionfinanciera #aprendefae #prima",
+      "fuentes": "- Sesgo del presente (preferencias con descuento hiperbólico): Laibson (1997), «Golden Eggs and Hyperbolic Discounting», QJE; O'Donoghue y Rabin (1999), «Doing It Now or Later», AER.\n- «Págate primero» (ahorrar antes de gastar): recomendación común de educación financiera; Thaler y Benartzi (2004), «Save More Tomorrow», JPE.",
+      "escenas": [
+        { "frase": "El que dice: en diciembre sí ahorro.", "tipo": "gancho", "grande": "«EN DICIEMBRE SÍ AHORRO»", "tam": 112, "chico": "Ese amigo" },
+        { "frase": "Pero llega diciembre, y gana lo de hoy.", "tipo": "vs", "etiquetas": ["HOY", "ENERO"], "a": "Plan, regalo y rumba", "b": "El ahorro", "gana": "A" },
+        { "frase": "Se llama sesgo del presente: le damos más valor a lo de hoy que a lo de mañana.", "tipo": "tarjeta", "icono": "cerebro", "titulo": "Sesgo del presente", "nota": "Lo de hoy pesa más" },
+        { "frase": "El truco: separa el ahorro apenas te pagan, antes de gastar.", "tipo": "lista", "titulo": "EL TRUCO", "items": ["Te pagan", "Separas el ahorro", "Gastas lo que queda"] },
+        { "frase": "Mándaselo, y que te muestre en enero.", "tipo": "cierre", "grande": "Mándaselo y que te muestre en enero" }
+      ]
+    },
+    {
+      "id": "diciembre-1-prima", "voz": "isabel", "serie": "finanzas", "etiqueta": "DICIEMBRE EN NÚMEROS · 1", "host": "zorro-corbata",
+      "pide": "Sigue para la parte 2",
+      "pie": "Diciembre en números · Parte 1: la prima. 🎁\n\nPor ley son 30 días de salario al año, pagados en dos partes: la mitad a más tardar el 30 de junio y la otra mitad a más tardar el 20 de diciembre.\n\nOjo: es para quien tiene contrato de trabajo. Si estás por prestación de servicios, no te toca.\n\nSigue la cuenta para la parte 2 mañana: por qué la prima no es un regalo.\n\n#prima #primadeservicios #diciembre #finanzaspersonales #derecholaboral #aprendefae #colombia",
+      "fuentes": "- Código Sustantivo del Trabajo, art. 306 (modificado por la Ley 1788 de 2016): prima de servicios de 30 días de salario por año, la mitad máximo el 30 de junio y la otra mitad a más tardar los primeros veinte días de diciembre, proporcional al tiempo trabajado.\n- El contrato de prestación de servicios no genera prestaciones sociales (Ley 80 de 1993, art. 32, num. 3).",
+      "escenas": [
+        { "frase": "Te llegó la prima. ¿Sabes de dónde sale?", "tipo": "gancho", "grande": "TE LLEGÓ LA PRIMA", "tam": 124, "chico": "Diciembre en números · 1" },
+        { "frase": "Por ley son treinta días de salario al año, pagados en dos partes.", "tipo": "numero", "valor": "30 días", "nota": "de salario al año, en dos pagos" },
+        { "frase": "La primera, a más tardar el treinta de junio. La segunda, a más tardar el veinte de diciembre.", "tipo": "lista", "titulo": "LOS DOS PAGOS", "items": ["Mitad: 30 de junio", "Mitad: 20 de diciembre"] },
+        { "frase": "Es para quien tiene contrato de trabajo. Por prestación de servicios, no te toca.", "tipo": "tarjeta", "icono": "libro", "titulo": "Código del Trabajo, art. 306", "nota": "Solo con contrato laboral" },
+        { "frase": "Mañana, parte dos: por qué la prima no es un regalo.", "tipo": "cierre", "grande": "Parte 2 mañana" }
+      ]
+    },
+    {
+      "id": "diciembre-2-regalo", "voz": "javier", "serie": "finanzas", "etiqueta": "DICIEMBRE EN NÚMEROS · 2", "host": "zorro-corbata",
+      "pide": "Sigue para la parte 3",
+      "pie": "Diciembre en números · Parte 2: la prima no es un regalo. 💼\n\nEs una prestación social: te la ganas con el trabajo del semestre. Por eso es proporcional: si trabajaste 3 de los 6 meses, te toca la mitad.\n\nY no depende de que a la empresa le haya ido bien: es obligatoria.\n\nSigue la cuenta para la parte 3 mañana: ¿prima o aguinaldo?\n\n#prima #primadeservicios #diciembre #derecholaboral #finanzaspersonales #aprendefae #colombia",
+      "fuentes": "- Código Sustantivo del Trabajo, art. 306 (Ley 1788 de 2016): la prima de servicios es una prestación social a cargo del empleador, proporcional al tiempo trabajado en el semestre.",
+      "escenas": [
+        { "frase": "Tu jefe no te regala la prima.", "tipo": "gancho", "grande": "LA PRIMA NO ES UN REGALO", "tam": 116, "chico": "Diciembre en números · 2" },
+        { "frase": "Es una prestación social: te la ganas con el trabajo del semestre.", "tipo": "tarjeta", "icono": "martillo", "titulo": "Prestación social", "nota": "Te la ganas trabajando" },
+        { "frase": "Por eso es proporcional: si trabajaste tres de los seis meses, te toca la mitad.", "tipo": "numero", "antes": "3 de 6 meses", "valor": "50 %", "nota": "de la prima del semestre" },
+        { "frase": "Mañana, parte tres: ¿prima o aguinaldo?", "tipo": "cierre", "grande": "Parte 3 mañana" }
+      ]
+    },
+    {
+      "id": "diciembre-3-aguinaldo", "voz": "gaby", "serie": "finanzas", "etiqueta": "DICIEMBRE EN NÚMEROS · 3", "host": "zorro-corbata",
+      "pide": "Sigue para la parte 4",
+      "pie": "Diciembre en números · Parte 3: ¿prima o aguinaldo? 🎄\n\nNo son lo mismo. La prima la manda la ley. Un bono o aguinaldo de fin de año que da la empresa por gusto es voluntario: puede darlo o no.\n\nSi te dan los dos, la prima es la obligatoria y el bono es un extra.\n\nSigue la cuenta para la parte 4 mañana: la regla para no llegar a enero en ceros.\n\n#prima #aguinaldo #diciembre #derecholaboral #finanzaspersonales #aprendefae #colombia",
+      "fuentes": "- Prima de servicios obligatoria: Código Sustantivo del Trabajo, art. 306 (Ley 1788 de 2016).\n- Pagos ocasionales por mera liberalidad del empleador, como bonificaciones de Navidad: CST, art. 128 (no constituyen salario).\n- En el sector público existe además una «prima de navidad» legal (Decreto 1045 de 1978); el Reel habla del sector privado.",
+      "escenas": [
+        { "frase": "¿Prima o aguinaldo? No son lo mismo.", "tipo": "gancho", "grande": "¿PRIMA O AGUINALDO?", "tam": 120, "chico": "Diciembre en números · 3" },
+        { "frase": "La prima la manda la ley. Un bono de fin de año que la empresa da por gusto es voluntario.", "tipo": "vs", "etiquetas": ["PRIMA", "BONO"], "a": "La manda la ley", "b": "Lo decide la empresa" },
+        { "frase": "Si te dan los dos, la prima es la obligatoria y el bono es un extra.", "tipo": "tarjeta", "icono": "moneda", "titulo": "La prima es obligatoria", "nota": "El bono es un extra" },
+        { "frase": "Mañana, parte cuatro: la regla para no llegar a enero en ceros.", "tipo": "cierre", "grande": "Parte 4 mañana" }
+      ]
+    },
+    {
+      "id": "diciembre-4-regla", "voz": "david", "serie": "finanzas", "etiqueta": "DICIEMBRE EN NÚMEROS · 4", "host": "zorro-corbata",
+      "pide": "Sigue para la parte 5",
+      "pie": "Diciembre en números · Parte 4: no llegues a enero en ceros. 🧮\n\nUna regla práctica es la 50/30/20: 50 % para lo necesario, 30 % para tus gustos y 20 % para ahorro o deudas.\n\nCon una prima de $1.000.000, son $200.000 para ahorrar o pagar deudas.\n\nNo es ley: es una guía. Lo importante es separar el ahorro primero.\n\nSigue la cuenta para la parte 5 mañana: las cuotas de diciembre se pagan en febrero.\n\n#prima #ahorro #diciembre #finanzaspersonales #regla503020 #aprendefae #educacionfinanciera",
+      "fuentes": "- Regla 50/30/20: Elizabeth Warren y Amelia Warren Tyagi, «All Your Worth: The Ultimate Lifetime Money Plan» (2005).\n- Ejemplo: 20 % de 1.000.000 COP = 200.000 COP (cuenta aritmética).",
+      "escenas": [
+        { "frase": "La regla para no llegar a enero en ceros.", "tipo": "gancho", "grande": "NO LLEGUES A ENERO EN CEROS", "tam": 108, "chico": "Diciembre en números · 4" },
+        { "frase": "Cincuenta por ciento para lo necesario, treinta para tus gustos y veinte para ahorro o deudas.", "tipo": "lista", "titulo": "REGLA 50/30/20", "items": ["50 %: lo necesario", "30 %: tus gustos", "20 %: ahorro o deudas"] },
+        { "frase": "Con una prima de un millón, son doscientos mil para ahorrar.", "tipo": "numero", "antes": "Prima de $1.000.000", "valor": "$200.000", "nota": "Para ahorro o deudas" },
+        { "frase": "No es ley, es una guía. Lo importante es separar el ahorro primero.", "tipo": "tarjeta", "icono": "alcancia", "titulo": "Una guía, no una ley", "nota": "Warren y Tyagi, 2005" },
+        { "frase": "Mañana, parte cinco: las cuotas de diciembre se pagan en febrero.", "tipo": "cierre", "grande": "Parte 5 mañana" }
+      ]
+    }
+  ]
+}

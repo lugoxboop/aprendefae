@@ -1,0 +1,290 @@
+{
+ "audio": "voz/mandalo-polizon-gaby.mp3",
+ "duracion": 20.145,
+ "ensayo": true,
+ "escenas": [
+  {
+   "ini": 0,
+   "fin": 5.025,
+   "texto": "En todo grupo hay uno que no hace nada, y sale con la misma nota.",
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 0,
+     "fin": 0.23
+    },
+    {
+     "w": "todo",
+     "ini": 0.29,
+     "fin": 0.59
+    },
+    {
+     "w": "grupo",
+     "ini": 0.65,
+     "fin": 0.985
+    },
+    {
+     "w": "hay",
+     "ini": 1.045,
+     "fin": 1.31
+    },
+    {
+     "w": "uno",
+     "ini": 1.37,
+     "fin": 1.635
+    },
+    {
+     "w": "que",
+     "ini": 1.695,
+     "fin": 1.96
+    },
+    {
+     "w": "no",
+     "ini": 2.02,
+     "fin": 2.25
+    },
+    {
+     "w": "hace",
+     "ini": 2.31,
+     "fin": 2.61
+    },
+    {
+     "w": "nada,",
+     "ini": 2.67,
+     "fin": 3.005
+    },
+    {
+     "w": "y",
+     "ini": 3.065,
+     "fin": 3.26
+    },
+    {
+     "w": "sale",
+     "ini": 3.32,
+     "fin": 3.62
+    },
+    {
+     "w": "con",
+     "ini": 3.68,
+     "fin": 3.945
+    },
+    {
+     "w": "la",
+     "ini": 4.005,
+     "fin": 4.235
+    },
+    {
+     "w": "misma",
+     "ini": 4.295,
+     "fin": 4.63
+    },
+    {
+     "w": "nota.",
+     "ini": 4.69,
+     "fin": 5.025
+    }
+   ]
+  },
+  {
+   "ini": 5.435,
+   "fin": 8.64,
+   "texto": "En economía tiene nombre: el problema del polizón.",
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 5.435,
+     "fin": 5.665
+    },
+    {
+     "w": "economía",
+     "ini": 5.725,
+     "fin": 6.165
+    },
+    {
+     "w": "tiene",
+     "ini": 6.225,
+     "fin": 6.56
+    },
+    {
+     "w": "nombre:",
+     "ini": 6.62,
+     "fin": 7.025
+    },
+    {
+     "w": "el",
+     "ini": 7.085,
+     "fin": 7.315
+    },
+    {
+     "w": "problema",
+     "ini": 7.375,
+     "fin": 7.815
+    },
+    {
+     "w": "del",
+     "ini": 7.875,
+     "fin": 8.14
+    },
+    {
+     "w": "polizón.",
+     "ini": 8.2,
+     "fin": 8.64
+    }
+   ]
+  },
+  {
+   "ini": 9.05,
+   "fin": 16.075,
+   "texto": "Se beneficia de algo sin aportar, porque no lo pueden dejar por fuera. Como el alumbrado de la calle.",
+   "palabras": [
+    {
+     "w": "Se",
+     "ini": 9.05,
+     "fin": 9.28
+    },
+    {
+     "w": "beneficia",
+     "ini": 9.34,
+     "fin": 9.815
+    },
+    {
+     "w": "de",
+     "ini": 9.875,
+     "fin": 10.105
+    },
+    {
+     "w": "algo",
+     "ini": 10.165,
+     "fin": 10.465
+    },
+    {
+     "w": "sin",
+     "ini": 10.525,
+     "fin": 10.79
+    },
+    {
+     "w": "aportar,",
+     "ini": 10.85,
+     "fin": 11.29
+    },
+    {
+     "w": "porque",
+     "ini": 11.35,
+     "fin": 11.72
+    },
+    {
+     "w": "no",
+     "ini": 11.78,
+     "fin": 12.01
+    },
+    {
+     "w": "lo",
+     "ini": 12.07,
+     "fin": 12.3
+    },
+    {
+     "w": "pueden",
+     "ini": 12.36,
+     "fin": 12.73
+    },
+    {
+     "w": "dejar",
+     "ini": 12.79,
+     "fin": 13.125
+    },
+    {
+     "w": "por",
+     "ini": 13.185,
+     "fin": 13.45
+    },
+    {
+     "w": "fuera.",
+     "ini": 13.51,
+     "fin": 13.88
+    },
+    {
+     "w": "Como",
+     "ini": 13.94,
+     "fin": 14.24
+    },
+    {
+     "w": "el",
+     "ini": 14.3,
+     "fin": 14.53
+    },
+    {
+     "w": "alumbrado",
+     "ini": 14.59,
+     "fin": 15.065
+    },
+    {
+     "w": "de",
+     "ini": 15.125,
+     "fin": 15.355
+    },
+    {
+     "w": "la",
+     "ini": 15.415,
+     "fin": 15.645
+    },
+    {
+     "w": "calle.",
+     "ini": 15.705,
+     "fin": 16.075
+    }
+   ]
+  },
+  {
+   "ini": 16.485,
+   "fin": 19.735,
+   "texto": "Mándaselo a tu grupo. Ellos ya saben quién es.",
+   "palabras": [
+    {
+     "w": "Mándaselo",
+     "ini": 16.485,
+     "fin": 16.96
+    },
+    {
+     "w": "a",
+     "ini": 17.02,
+     "fin": 17.215
+    },
+    {
+     "w": "tu",
+     "ini": 17.275,
+     "fin": 17.505
+    },
+    {
+     "w": "grupo.",
+     "ini": 17.565,
+     "fin": 17.935
+    },
+    {
+     "w": "Ellos",
+     "ini": 17.995,
+     "fin": 18.33
+    },
+    {
+     "w": "ya",
+     "ini": 18.39,
+     "fin": 18.62
+    },
+    {
+     "w": "saben",
+     "ini": 18.68,
+     "fin": 19.015
+    },
+    {
+     "w": "quién",
+     "ini": 19.075,
+     "fin": 19.41
+    },
+    {
+     "w": "es.",
+     "ini": 19.47,
+     "fin": 19.735
+    }
+   ]
+  }
+ ]
+}

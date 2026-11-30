@@ -1,0 +1,270 @@
+{
+ "audio": "voz/mandalo-cobrar-juan.mp3",
+ "duracion": 18.25,
+ "ensayo": true,
+ "escenas": [
+  {
+   "ini": 0,
+   "fin": 3.26,
+   "texto": "Tu amigo el de: yo pago y luego me pasas.",
+   "palabras": [
+    {
+     "w": "Tu",
+     "ini": 0,
+     "fin": 0.23
+    },
+    {
+     "w": "amigo",
+     "ini": 0.29,
+     "fin": 0.625
+    },
+    {
+     "w": "el",
+     "ini": 0.685,
+     "fin": 0.915
+    },
+    {
+     "w": "de:",
+     "ini": 0.975,
+     "fin": 1.24
+    },
+    {
+     "w": "yo",
+     "ini": 1.3,
+     "fin": 1.53
+    },
+    {
+     "w": "pago",
+     "ini": 1.59,
+     "fin": 1.89
+    },
+    {
+     "w": "y",
+     "ini": 1.95,
+     "fin": 2.145
+    },
+    {
+     "w": "luego",
+     "ini": 2.205,
+     "fin": 2.54
+    },
+    {
+     "w": "me",
+     "ini": 2.6,
+     "fin": 2.83
+    },
+    {
+     "w": "pasas.",
+     "ini": 2.89,
+     "fin": 3.26
+    }
+   ]
+  },
+  {
+   "ini": 3.67,
+   "fin": 8.825,
+   "texto": "Para ti, esa plata no se perdió: en contabilidad es una cuenta por cobrar.",
+   "palabras": [
+    {
+     "w": "Para",
+     "ini": 3.67,
+     "fin": 3.97
+    },
+    {
+     "w": "ti,",
+     "ini": 4.03,
+     "fin": 4.295
+    },
+    {
+     "w": "esa",
+     "ini": 4.355,
+     "fin": 4.62
+    },
+    {
+     "w": "plata",
+     "ini": 4.68,
+     "fin": 5.015
+    },
+    {
+     "w": "no",
+     "ini": 5.075,
+     "fin": 5.305
+    },
+    {
+     "w": "se",
+     "ini": 5.365,
+     "fin": 5.595
+    },
+    {
+     "w": "perdió:",
+     "ini": 5.655,
+     "fin": 6.06
+    },
+    {
+     "w": "en",
+     "ini": 6.12,
+     "fin": 6.35
+    },
+    {
+     "w": "contabilidad",
+     "ini": 6.41,
+     "fin": 6.99
+    },
+    {
+     "w": "es",
+     "ini": 7.05,
+     "fin": 7.28
+    },
+    {
+     "w": "una",
+     "ini": 7.34,
+     "fin": 7.605
+    },
+    {
+     "w": "cuenta",
+     "ini": 7.665,
+     "fin": 8.035
+    },
+    {
+     "w": "por",
+     "ini": 8.095,
+     "fin": 8.36
+    },
+    {
+     "w": "cobrar.",
+     "ini": 8.42,
+     "fin": 8.825
+    }
+   ]
+  },
+  {
+   "ini": 9.235,
+   "fin": 15.655,
+   "texto": "Va en tu activo, porque es un derecho. Para tu amigo, en cambio, es un pasivo: una deuda.",
+   "palabras": [
+    {
+     "w": "Va",
+     "ini": 9.235,
+     "fin": 9.465
+    },
+    {
+     "w": "en",
+     "ini": 9.525,
+     "fin": 9.755
+    },
+    {
+     "w": "tu",
+     "ini": 9.815,
+     "fin": 10.045
+    },
+    {
+     "w": "activo,",
+     "ini": 10.105,
+     "fin": 10.51
+    },
+    {
+     "w": "porque",
+     "ini": 10.57,
+     "fin": 10.94
+    },
+    {
+     "w": "es",
+     "ini": 11,
+     "fin": 11.23
+    },
+    {
+     "w": "un",
+     "ini": 11.29,
+     "fin": 11.52
+    },
+    {
+     "w": "derecho.",
+     "ini": 11.58,
+     "fin": 12.02
+    },
+    {
+     "w": "Para",
+     "ini": 12.08,
+     "fin": 12.38
+    },
+    {
+     "w": "tu",
+     "ini": 12.44,
+     "fin": 12.67
+    },
+    {
+     "w": "amigo,",
+     "ini": 12.73,
+     "fin": 13.1
+    },
+    {
+     "w": "en",
+     "ini": 13.16,
+     "fin": 13.39
+    },
+    {
+     "w": "cambio,",
+     "ini": 13.45,
+     "fin": 13.855
+    },
+    {
+     "w": "es",
+     "ini": 13.915,
+     "fin": 14.145
+    },
+    {
+     "w": "un",
+     "ini": 14.205,
+     "fin": 14.435
+    },
+    {
+     "w": "pasivo:",
+     "ini": 14.495,
+     "fin": 14.9
+    },
+    {
+     "w": "una",
+     "ini": 14.96,
+     "fin": 15.225
+    },
+    {
+     "w": "deuda.",
+     "ini": 15.285,
+     "fin": 15.655
+    }
+   ]
+  },
+  {
+   "ini": 16.065,
+   "fin": 17.84,
+   "texto": "Mándaselo al que te debe.",
+   "palabras": [
+    {
+     "w": "Mándaselo",
+     "ini": 16.065,
+     "fin": 16.54
+    },
+    {
+     "w": "al",
+     "ini": 16.6,
+     "fin": 16.83
+    },
+    {
+     "w": "que",
+     "ini": 16.89,
+     "fin": 17.155
+    },
+    {
+     "w": "te",
+     "ini": 17.215,
+     "fin": 17.445
+    },
+    {
+     "w": "debe.",
+     "ini": 17.505,
+     "fin": 17.84
+    }
+   ]
+  }
+ ]
+}
