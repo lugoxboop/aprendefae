@@ -1,270 +1,275 @@
 {
- "audio": "voz/mandalo-cobrar-juan.mp3",
- "duracion": 18.25,
- "ensayo": true,
- "escenas": [
-  {
-   "ini": 0,
-   "fin": 3.26,
-   "texto": "Tu amigo el de: yo pago y luego me pasas.",
-   "palabras": [
+  "audio": "voz/mandalo-cobrar-juan.mp3",
+  "duracion": 17.27,
+  "hash": "35fa1c5c01da3f0a",
+  "voz": "Juan - Clear & Expressive",
+  "voice_id": "FA1FBP9TKxnBiw45fHmS",
+  "genero": "male",
+  "modelo": "eleven_v4",
+  "caracteres": 235,
+  "escenas": [
     {
-     "w": "Tu",
-     "ini": 0,
-     "fin": 0.23
+      "ini": 0,
+      "fin": 3.36,
+      "texto": "Tu amigo el de: yo pago y luego me pasas.",
+      "palabras": [
+        {
+          "w": "Tu",
+          "ini": 0,
+          "fin": 0.16
+        },
+        {
+          "w": "amigo",
+          "ini": 0.24,
+          "fin": 0.56
+        },
+        {
+          "w": "el",
+          "ini": 0.64,
+          "fin": 0.72
+        },
+        {
+          "w": "de:",
+          "ini": 0.8,
+          "fin": 1.12
+        },
+        {
+          "w": "yo",
+          "ini": 1.44,
+          "fin": 1.6
+        },
+        {
+          "w": "pago",
+          "ini": 1.68,
+          "fin": 2
+        },
+        {
+          "w": "y",
+          "ini": 2.16,
+          "fin": 2.24
+        },
+        {
+          "w": "luego",
+          "ini": 2.4,
+          "fin": 2.64
+        },
+        {
+          "w": "me",
+          "ini": 2.72,
+          "fin": 2.8
+        },
+        {
+          "w": "pasas.",
+          "ini": 2.92,
+          "fin": 3.36
+        }
+      ]
     },
     {
-     "w": "amigo",
-     "ini": 0.29,
-     "fin": 0.625
+      "ini": 3.84,
+      "fin": 8.96,
+      "texto": "Para ti, esa plata no se perdió: en contabilidad es una cuenta por cobrar.",
+      "palabras": [
+        {
+          "w": "Para",
+          "ini": 3.84,
+          "fin": 4
+        },
+        {
+          "w": "ti,",
+          "ini": 4.08,
+          "fin": 4.48
+        },
+        {
+          "w": "esa",
+          "ini": 4.6,
+          "fin": 4.72
+        },
+        {
+          "w": "plata",
+          "ini": 4.8,
+          "fin": 5.2
+        },
+        {
+          "w": "no",
+          "ini": 5.28,
+          "fin": 5.36
+        },
+        {
+          "w": "se",
+          "ini": 5.44,
+          "fin": 5.6
+        },
+        {
+          "w": "perdió:",
+          "ini": 5.68,
+          "fin": 6.48
+        },
+        {
+          "w": "en",
+          "ini": 6.52,
+          "fin": 6.56
+        },
+        {
+          "w": "contabilidad",
+          "ini": 6.64,
+          "fin": 7.44
+        },
+        {
+          "w": "es",
+          "ini": 7.52,
+          "fin": 7.6
+        },
+        {
+          "w": "una",
+          "ini": 7.68,
+          "fin": 7.76
+        },
+        {
+          "w": "cuenta",
+          "ini": 7.92,
+          "fin": 8.24
+        },
+        {
+          "w": "por",
+          "ini": 8.32,
+          "fin": 8.4
+        },
+        {
+          "w": "cobrar.",
+          "ini": 8.48,
+          "fin": 8.96
+        }
+      ]
     },
     {
-     "w": "el",
-     "ini": 0.685,
-     "fin": 0.915
+      "ini": 9.36,
+      "fin": 15.52,
+      "texto": "Va en tu activo, porque es un derecho. Para tu amigo, en cambio, es un pasivo: una deuda.",
+      "palabras": [
+        {
+          "w": "Va",
+          "ini": 9.36,
+          "fin": 9.44
+        },
+        {
+          "w": "en",
+          "ini": 9.52,
+          "fin": 9.6
+        },
+        {
+          "w": "tu",
+          "ini": 9.64,
+          "fin": 9.68
+        },
+        {
+          "w": "activo,",
+          "ini": 9.92,
+          "fin": 10.4
+        },
+        {
+          "w": "porque",
+          "ini": 10.48,
+          "fin": 10.64
+        },
+        {
+          "w": "es",
+          "ini": 10.72,
+          "fin": 10.8
+        },
+        {
+          "w": "un",
+          "ini": 10.84,
+          "fin": 10.88
+        },
+        {
+          "w": "derecho.",
+          "ini": 10.96,
+          "fin": 11.44
+        },
+        {
+          "w": "Para",
+          "ini": 11.84,
+          "fin": 12
+        },
+        {
+          "w": "tu",
+          "ini": 12.08,
+          "fin": 12.16
+        },
+        {
+          "w": "amigo,",
+          "ini": 12.24,
+          "fin": 12.6
+        },
+        {
+          "w": "en",
+          "ini": 12.64,
+          "fin": 12.8
+        },
+        {
+          "w": "cambio,",
+          "ini": 12.933,
+          "fin": 13.36
+        },
+        {
+          "w": "es",
+          "ini": 13.44,
+          "fin": 13.52
+        },
+        {
+          "w": "un",
+          "ini": 13.6,
+          "fin": 13.68
+        },
+        {
+          "w": "pasivo:",
+          "ini": 13.76,
+          "fin": 14.56
+        },
+        {
+          "w": "una",
+          "ini": 14.68,
+          "fin": 14.8
+        },
+        {
+          "w": "deuda.",
+          "ini": 14.88,
+          "fin": 15.52
+        }
+      ]
     },
     {
-     "w": "de:",
-     "ini": 0.975,
-     "fin": 1.24
-    },
-    {
-     "w": "yo",
-     "ini": 1.3,
-     "fin": 1.53
-    },
-    {
-     "w": "pago",
-     "ini": 1.59,
-     "fin": 1.89
-    },
-    {
-     "w": "y",
-     "ini": 1.95,
-     "fin": 2.145
-    },
-    {
-     "w": "luego",
-     "ini": 2.205,
-     "fin": 2.54
-    },
-    {
-     "w": "me",
-     "ini": 2.6,
-     "fin": 2.83
-    },
-    {
-     "w": "pasas.",
-     "ini": 2.89,
-     "fin": 3.26
+      "ini": 15.76,
+      "fin": 17.28,
+      "texto": "Mándaselo al que te debe.",
+      "palabras": [
+        {
+          "w": "Mándaselo",
+          "ini": 15.76,
+          "fin": 16.24
+        },
+        {
+          "w": "al",
+          "ini": 16.32,
+          "fin": 16.4
+        },
+        {
+          "w": "que",
+          "ini": 16.44,
+          "fin": 16.48
+        },
+        {
+          "w": "te",
+          "ini": 16.56,
+          "fin": 16.64
+        },
+        {
+          "w": "debe.",
+          "ini": 16.72,
+          "fin": 17.28
+        }
+      ]
     }
-   ]
-  },
-  {
-   "ini": 3.67,
-   "fin": 8.825,
-   "texto": "Para ti, esa plata no se perdió: en contabilidad es una cuenta por cobrar.",
-   "palabras": [
-    {
-     "w": "Para",
-     "ini": 3.67,
-     "fin": 3.97
-    },
-    {
-     "w": "ti,",
-     "ini": 4.03,
-     "fin": 4.295
-    },
-    {
-     "w": "esa",
-     "ini": 4.355,
-     "fin": 4.62
-    },
-    {
-     "w": "plata",
-     "ini": 4.68,
-     "fin": 5.015
-    },
-    {
-     "w": "no",
-     "ini": 5.075,
-     "fin": 5.305
-    },
-    {
-     "w": "se",
-     "ini": 5.365,
-     "fin": 5.595
-    },
-    {
-     "w": "perdió:",
-     "ini": 5.655,
-     "fin": 6.06
-    },
-    {
-     "w": "en",
-     "ini": 6.12,
-     "fin": 6.35
-    },
-    {
-     "w": "contabilidad",
-     "ini": 6.41,
-     "fin": 6.99
-    },
-    {
-     "w": "es",
-     "ini": 7.05,
-     "fin": 7.28
-    },
-    {
-     "w": "una",
-     "ini": 7.34,
-     "fin": 7.605
-    },
-    {
-     "w": "cuenta",
-     "ini": 7.665,
-     "fin": 8.035
-    },
-    {
-     "w": "por",
-     "ini": 8.095,
-     "fin": 8.36
-    },
-    {
-     "w": "cobrar.",
-     "ini": 8.42,
-     "fin": 8.825
-    }
-   ]
-  },
-  {
-   "ini": 9.235,
-   "fin": 15.655,
-   "texto": "Va en tu activo, porque es un derecho. Para tu amigo, en cambio, es un pasivo: una deuda.",
-   "palabras": [
-    {
-     "w": "Va",
-     "ini": 9.235,
-     "fin": 9.465
-    },
-    {
-     "w": "en",
-     "ini": 9.525,
-     "fin": 9.755
-    },
-    {
-     "w": "tu",
-     "ini": 9.815,
-     "fin": 10.045
-    },
-    {
-     "w": "activo,",
-     "ini": 10.105,
-     "fin": 10.51
-    },
-    {
-     "w": "porque",
-     "ini": 10.57,
-     "fin": 10.94
-    },
-    {
-     "w": "es",
-     "ini": 11,
-     "fin": 11.23
-    },
-    {
-     "w": "un",
-     "ini": 11.29,
-     "fin": 11.52
-    },
-    {
-     "w": "derecho.",
-     "ini": 11.58,
-     "fin": 12.02
-    },
-    {
-     "w": "Para",
-     "ini": 12.08,
-     "fin": 12.38
-    },
-    {
-     "w": "tu",
-     "ini": 12.44,
-     "fin": 12.67
-    },
-    {
-     "w": "amigo,",
-     "ini": 12.73,
-     "fin": 13.1
-    },
-    {
-     "w": "en",
-     "ini": 13.16,
-     "fin": 13.39
-    },
-    {
-     "w": "cambio,",
-     "ini": 13.45,
-     "fin": 13.855
-    },
-    {
-     "w": "es",
-     "ini": 13.915,
-     "fin": 14.145
-    },
-    {
-     "w": "un",
-     "ini": 14.205,
-     "fin": 14.435
-    },
-    {
-     "w": "pasivo:",
-     "ini": 14.495,
-     "fin": 14.9
-    },
-    {
-     "w": "una",
-     "ini": 14.96,
-     "fin": 15.225
-    },
-    {
-     "w": "deuda.",
-     "ini": 15.285,
-     "fin": 15.655
-    }
-   ]
-  },
-  {
-   "ini": 16.065,
-   "fin": 17.84,
-   "texto": "Mándaselo al que te debe.",
-   "palabras": [
-    {
-     "w": "Mándaselo",
-     "ini": 16.065,
-     "fin": 16.54
-    },
-    {
-     "w": "al",
-     "ini": 16.6,
-     "fin": 16.83
-    },
-    {
-     "w": "que",
-     "ini": 16.89,
-     "fin": 17.155
-    },
-    {
-     "w": "te",
-     "ini": 17.215,
-     "fin": 17.445
-    },
-    {
-     "w": "debe.",
-     "ini": 17.505,
-     "fin": 17.84
-    }
-   ]
-  }
- ]
+  ]
 }

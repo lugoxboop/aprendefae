@@ -1,362 +1,367 @@
 {
- "audio": "voz/diciembre-1-prima-isabel.mp3",
- "duracion": 25.42,
- "ensayo": true,
- "escenas": [
-  {
-   "ini": 0,
-   "fin": 2.855,
-   "texto": "Te llegó la prima. ¿Sabes de dónde sale?",
-   "palabras": [
+  "audio": "voz/diciembre-1-prima-isabel.mp3",
+  "duracion": 25.577,
+  "hash": "494c7169d194e656",
+  "voz": "Isabel - Soft, Calm and Meditative",
+  "voice_id": "ChvF2eSRaJsHDVJhdmbG",
+  "genero": "female",
+  "modelo": "eleven_v4",
+  "caracteres": 341,
+  "escenas": [
     {
-     "w": "Te",
-     "ini": 0,
-     "fin": 0.23
+      "ini": 0,
+      "fin": 2.84,
+      "texto": "Te llegó la prima. ¿Sabes de dónde sale?",
+      "palabras": [
+        {
+          "w": "Te",
+          "ini": 0,
+          "fin": 0.08
+        },
+        {
+          "w": "llegó",
+          "ini": 0.16,
+          "fin": 0.4
+        },
+        {
+          "w": "la",
+          "ini": 0.44,
+          "fin": 0.48
+        },
+        {
+          "w": "prima.",
+          "ini": 0.56,
+          "fin": 1.16
+        },
+        {
+          "w": "¿Sabes",
+          "ini": 1.36,
+          "fin": 1.68
+        },
+        {
+          "w": "de",
+          "ini": 1.76,
+          "fin": 1.84
+        },
+        {
+          "w": "dónde",
+          "ini": 1.88,
+          "fin": 2.08
+        },
+        {
+          "w": "sale?",
+          "ini": 2.16,
+          "fin": 2.84
+        }
+      ]
     },
     {
-     "w": "llegó",
-     "ini": 0.29,
-     "fin": 0.625
+      "ini": 3.12,
+      "fin": 7.68,
+      "texto": "Por ley son treinta días de salario al año, pagados en dos partes.",
+      "palabras": [
+        {
+          "w": "Por",
+          "ini": 3.12,
+          "fin": 3.28
+        },
+        {
+          "w": "ley",
+          "ini": 3.36,
+          "fin": 3.6
+        },
+        {
+          "w": "son",
+          "ini": 3.72,
+          "fin": 3.84
+        },
+        {
+          "w": "treinta",
+          "ini": 4,
+          "fin": 4.32
+        },
+        {
+          "w": "días",
+          "ini": 4.4,
+          "fin": 4.64
+        },
+        {
+          "w": "de",
+          "ini": 4.68,
+          "fin": 4.72
+        },
+        {
+          "w": "salario",
+          "ini": 4.8,
+          "fin": 5.2
+        },
+        {
+          "w": "al",
+          "ini": 5.28,
+          "fin": 5.36
+        },
+        {
+          "w": "año,",
+          "ini": 5.44,
+          "fin": 5.92
+        },
+        {
+          "w": "pagados",
+          "ini": 6,
+          "fin": 6.4
+        },
+        {
+          "w": "en",
+          "ini": 6.48,
+          "fin": 6.56
+        },
+        {
+          "w": "dos",
+          "ini": 6.64,
+          "fin": 6.8
+        },
+        {
+          "w": "partes.",
+          "ini": 6.88,
+          "fin": 7.68
+        }
+      ]
     },
     {
-     "w": "la",
-     "ini": 0.685,
-     "fin": 0.915
+      "ini": 7.92,
+      "fin": 14.64,
+      "texto": "La primera, a más tardar el treinta de junio. La segunda, a más tardar el veinte de diciembre.",
+      "palabras": [
+        {
+          "w": "La",
+          "ini": 7.92,
+          "fin": 8
+        },
+        {
+          "w": "primera,",
+          "ini": 8.08,
+          "fin": 8.72
+        },
+        {
+          "w": "a",
+          "ini": 8.8,
+          "fin": 8.88
+        },
+        {
+          "w": "más",
+          "ini": 8.96,
+          "fin": 9.12
+        },
+        {
+          "w": "tardar",
+          "ini": 9.2,
+          "fin": 9.52
+        },
+        {
+          "w": "el",
+          "ini": 9.6,
+          "fin": 9.68
+        },
+        {
+          "w": "treinta",
+          "ini": 9.76,
+          "fin": 10.08
+        },
+        {
+          "w": "de",
+          "ini": 10.16,
+          "fin": 10.24
+        },
+        {
+          "w": "junio.",
+          "ini": 10.32,
+          "fin": 10.96
+        },
+        {
+          "w": "La",
+          "ini": 11.2,
+          "fin": 11.28
+        },
+        {
+          "w": "segunda,",
+          "ini": 11.36,
+          "fin": 12.08
+        },
+        {
+          "w": "a",
+          "ini": 12.12,
+          "fin": 12.16
+        },
+        {
+          "w": "más",
+          "ini": 12.32,
+          "fin": 12.48
+        },
+        {
+          "w": "tardar",
+          "ini": 12.56,
+          "fin": 12.96
+        },
+        {
+          "w": "el",
+          "ini": 13.12,
+          "fin": 13.2
+        },
+        {
+          "w": "veinte",
+          "ini": 13.28,
+          "fin": 13.52
+        },
+        {
+          "w": "de",
+          "ini": 13.6,
+          "fin": 13.68
+        },
+        {
+          "w": "diciembre.",
+          "ini": 13.76,
+          "fin": 14.64
+        }
+      ]
     },
     {
-     "w": "prima.",
-     "ini": 0.975,
-     "fin": 1.345
+      "ini": 14.88,
+      "fin": 19.76,
+      "texto": "Es para quien tiene contrato de trabajo. Por prestación de servicios, no te toca.",
+      "palabras": [
+        {
+          "w": "Es",
+          "ini": 14.88,
+          "fin": 15.04
+        },
+        {
+          "w": "para",
+          "ini": 15.12,
+          "fin": 15.2
+        },
+        {
+          "w": "quien",
+          "ini": 15.28,
+          "fin": 15.44
+        },
+        {
+          "w": "tiene",
+          "ini": 15.52,
+          "fin": 15.68
+        },
+        {
+          "w": "contrato",
+          "ini": 15.76,
+          "fin": 16.16
+        },
+        {
+          "w": "de",
+          "ini": 16.24,
+          "fin": 16.28
+        },
+        {
+          "w": "trabajo.",
+          "ini": 16.32,
+          "fin": 17.08
+        },
+        {
+          "w": "Por",
+          "ini": 17.28,
+          "fin": 17.36
+        },
+        {
+          "w": "prestación",
+          "ini": 17.44,
+          "fin": 17.92
+        },
+        {
+          "w": "de",
+          "ini": 17.96,
+          "fin": 18
+        },
+        {
+          "w": "servicios,",
+          "ini": 18.08,
+          "fin": 18.96
+        },
+        {
+          "w": "no",
+          "ini": 19.04,
+          "fin": 19.12
+        },
+        {
+          "w": "te",
+          "ini": 19.2,
+          "fin": 19.28
+        },
+        {
+          "w": "toca.",
+          "ini": 19.36,
+          "fin": 19.76
+        }
+      ]
     },
     {
-     "w": "¿Sabes",
-     "ini": 1.405,
-     "fin": 1.775
-    },
-    {
-     "w": "de",
-     "ini": 1.835,
-     "fin": 2.065
-    },
-    {
-     "w": "dónde",
-     "ini": 2.125,
-     "fin": 2.46
-    },
-    {
-     "w": "sale?",
-     "ini": 2.52,
-     "fin": 2.855
+      "ini": 20.72,
+      "fin": 25.6,
+      "texto": "Mañana, parte dos: por qué la prima no es un regalo.",
+      "palabras": [
+        {
+          "w": "Mañana,",
+          "ini": 20.72,
+          "fin": 21.44
+        },
+        {
+          "w": "parte",
+          "ini": 21.6,
+          "fin": 21.92
+        },
+        {
+          "w": "dos:",
+          "ini": 22,
+          "fin": 22.88
+        },
+        {
+          "w": "por",
+          "ini": 22.96,
+          "fin": 23.04
+        },
+        {
+          "w": "qué",
+          "ini": 23.12,
+          "fin": 23.28
+        },
+        {
+          "w": "la",
+          "ini": 23.36,
+          "fin": 23.44
+        },
+        {
+          "w": "prima",
+          "ini": 23.52,
+          "fin": 23.92
+        },
+        {
+          "w": "no",
+          "ini": 24.16,
+          "fin": 24.32
+        },
+        {
+          "w": "es",
+          "ini": 24.4,
+          "fin": 24.56
+        },
+        {
+          "w": "un",
+          "ini": 24.64,
+          "fin": 24.72
+        },
+        {
+          "w": "regalo.",
+          "ini": 24.8,
+          "fin": 25.6
+        }
+      ]
     }
-   ]
-  },
-  {
-   "ini": 3.265,
-   "fin": 7.955,
-   "texto": "Por ley son treinta días de salario al año, pagados en dos partes.",
-   "palabras": [
-    {
-     "w": "Por",
-     "ini": 3.265,
-     "fin": 3.53
-    },
-    {
-     "w": "ley",
-     "ini": 3.59,
-     "fin": 3.855
-    },
-    {
-     "w": "son",
-     "ini": 3.915,
-     "fin": 4.18
-    },
-    {
-     "w": "treinta",
-     "ini": 4.24,
-     "fin": 4.645
-    },
-    {
-     "w": "días",
-     "ini": 4.705,
-     "fin": 5.005
-    },
-    {
-     "w": "de",
-     "ini": 5.065,
-     "fin": 5.295
-    },
-    {
-     "w": "salario",
-     "ini": 5.355,
-     "fin": 5.76
-    },
-    {
-     "w": "al",
-     "ini": 5.82,
-     "fin": 6.05
-    },
-    {
-     "w": "año,",
-     "ini": 6.11,
-     "fin": 6.41
-    },
-    {
-     "w": "pagados",
-     "ini": 6.47,
-     "fin": 6.875
-    },
-    {
-     "w": "en",
-     "ini": 6.935,
-     "fin": 7.165
-    },
-    {
-     "w": "dos",
-     "ini": 7.225,
-     "fin": 7.49
-    },
-    {
-     "w": "partes.",
-     "ini": 7.55,
-     "fin": 7.955
-    }
-   ]
-  },
-  {
-   "ini": 8.365,
-   "fin": 14.96,
-   "texto": "La primera, a más tardar el treinta de junio. La segunda, a más tardar el veinte de diciembre.",
-   "palabras": [
-    {
-     "w": "La",
-     "ini": 8.365,
-     "fin": 8.595
-    },
-    {
-     "w": "primera,",
-     "ini": 8.655,
-     "fin": 9.095
-    },
-    {
-     "w": "a",
-     "ini": 9.155,
-     "fin": 9.35
-    },
-    {
-     "w": "más",
-     "ini": 9.41,
-     "fin": 9.675
-    },
-    {
-     "w": "tardar",
-     "ini": 9.735,
-     "fin": 10.105
-    },
-    {
-     "w": "el",
-     "ini": 10.165,
-     "fin": 10.395
-    },
-    {
-     "w": "treinta",
-     "ini": 10.455,
-     "fin": 10.86
-    },
-    {
-     "w": "de",
-     "ini": 10.92,
-     "fin": 11.15
-    },
-    {
-     "w": "junio.",
-     "ini": 11.21,
-     "fin": 11.58
-    },
-    {
-     "w": "La",
-     "ini": 11.64,
-     "fin": 11.87
-    },
-    {
-     "w": "segunda,",
-     "ini": 11.93,
-     "fin": 12.37
-    },
-    {
-     "w": "a",
-     "ini": 12.43,
-     "fin": 12.625
-    },
-    {
-     "w": "más",
-     "ini": 12.685,
-     "fin": 12.95
-    },
-    {
-     "w": "tardar",
-     "ini": 13.01,
-     "fin": 13.38
-    },
-    {
-     "w": "el",
-     "ini": 13.44,
-     "fin": 13.67
-    },
-    {
-     "w": "veinte",
-     "ini": 13.73,
-     "fin": 14.1
-    },
-    {
-     "w": "de",
-     "ini": 14.16,
-     "fin": 14.39
-    },
-    {
-     "w": "diciembre.",
-     "ini": 14.45,
-     "fin": 14.96
-    }
-   ]
-  },
-  {
-   "ini": 15.37,
-   "fin": 20.77,
-   "texto": "Es para quien tiene contrato de trabajo. Por prestación de servicios, no te toca.",
-   "palabras": [
-    {
-     "w": "Es",
-     "ini": 15.37,
-     "fin": 15.6
-    },
-    {
-     "w": "para",
-     "ini": 15.66,
-     "fin": 15.96
-    },
-    {
-     "w": "quien",
-     "ini": 16.02,
-     "fin": 16.355
-    },
-    {
-     "w": "tiene",
-     "ini": 16.415,
-     "fin": 16.75
-    },
-    {
-     "w": "contrato",
-     "ini": 16.81,
-     "fin": 17.25
-    },
-    {
-     "w": "de",
-     "ini": 17.31,
-     "fin": 17.54
-    },
-    {
-     "w": "trabajo.",
-     "ini": 17.6,
-     "fin": 18.04
-    },
-    {
-     "w": "Por",
-     "ini": 18.1,
-     "fin": 18.365
-    },
-    {
-     "w": "prestación",
-     "ini": 18.425,
-     "fin": 18.935
-    },
-    {
-     "w": "de",
-     "ini": 18.995,
-     "fin": 19.225
-    },
-    {
-     "w": "servicios,",
-     "ini": 19.285,
-     "fin": 19.795
-    },
-    {
-     "w": "no",
-     "ini": 19.855,
-     "fin": 20.085
-    },
-    {
-     "w": "te",
-     "ini": 20.145,
-     "fin": 20.375
-    },
-    {
-     "w": "toca.",
-     "ini": 20.435,
-     "fin": 20.77
-    }
-   ]
-  },
-  {
-   "ini": 21.18,
-   "fin": 25.01,
-   "texto": "Mañana, parte dos: por qué la prima no es un regalo.",
-   "palabras": [
-    {
-     "w": "Mañana,",
-     "ini": 21.18,
-     "fin": 21.585
-    },
-    {
-     "w": "parte",
-     "ini": 21.645,
-     "fin": 21.98
-    },
-    {
-     "w": "dos:",
-     "ini": 22.04,
-     "fin": 22.34
-    },
-    {
-     "w": "por",
-     "ini": 22.4,
-     "fin": 22.665
-    },
-    {
-     "w": "qué",
-     "ini": 22.725,
-     "fin": 22.99
-    },
-    {
-     "w": "la",
-     "ini": 23.05,
-     "fin": 23.28
-    },
-    {
-     "w": "prima",
-     "ini": 23.34,
-     "fin": 23.675
-    },
-    {
-     "w": "no",
-     "ini": 23.735,
-     "fin": 23.965
-    },
-    {
-     "w": "es",
-     "ini": 24.025,
-     "fin": 24.255
-    },
-    {
-     "w": "un",
-     "ini": 24.315,
-     "fin": 24.545
-    },
-    {
-     "w": "regalo.",
-     "ini": 24.605,
-     "fin": 25.01
-    }
-   ]
-  }
- ]
+  ]
 }
