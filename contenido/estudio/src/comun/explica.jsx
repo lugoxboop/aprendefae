@@ -21,6 +21,7 @@ export const SERIES = {
   empresas: { nombre: "ASÍ EMPEZARON", fondo: "#1D3557", tinte: "#12233B", acento: MANGO },
   contabilidad: { nombre: "CONTABILIDAD DE LA VIDA REAL", fondo: "#2FA36B", tinte: "#21804F", acento: "#FFE14D" },
   finanzas: { nombre: "FINANZAS DEL MUNDO", fondo: "#7B4FD6", tinte: "#5E37B0", acento: MANGO },
+  anime: { nombre: "¿Y SI FUERA ANIME?", fondo: "#E8467C", tinte: "#C23262", acento: "#FFE14D" },
   administracion: { nombre: "ADMINISTRA COMO PRO", fondo: "#F5B82E", tinte: "#D99A12", acento: "#1D3557", oscuro: true },
 };
 

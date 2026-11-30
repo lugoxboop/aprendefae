@@ -1,0 +1,40 @@
+{
+  "serie": "anime",
+  "host": "zorro",
+  "pide": "¿Qué anime sigue?",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "grande": "EL MÁS FUERTE ES UNO SOLO",
+      "tam": 118,
+      "chico": "Jujutsu Kaisen · Gojo"
+    },
+    {
+      "tipo": "vs",
+      "etiquetas": [
+        "MISIÓN 1",
+        "MISIÓN 2"
+      ],
+      "a": "Va el más fuerte",
+      "b": "Se queda sin él",
+      "gana": "A"
+    },
+    {
+      "tipo": "lista",
+      "items": [
+        "Escasez: no alcanza para todo",
+        "Costo de oportunidad: lo que dejas"
+      ]
+    },
+    {
+      "tipo": "tarjeta",
+      "icono": "personas",
+      "titulo": "Administrar es elegir",
+      "nota": "Tu mejor gente, donde más rinde"
+    },
+    {
+      "tipo": "cierre",
+      "grande": "¿Qué anime sigue?"
+    }
+  ]
+}

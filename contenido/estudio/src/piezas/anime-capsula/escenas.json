@@ -1,0 +1,42 @@
+{
+  "serie": "anime",
+  "host": "zorro",
+  "pide": "¿Qué anime sigue?",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "grande": "¿QUÉ VALE MÁS EN UNA CÁPSULA?",
+      "tam": 112,
+      "chico": "Dragon Ball · Bulma"
+    },
+    {
+      "tipo": "vs",
+      "etiquetas": [
+        "SE TOCA",
+        "NO SE TOCA"
+      ],
+      "a": "El metal",
+      "b": "La idea",
+      "gana": "B"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "INTANGIBLES",
+      "items": [
+        "Una patente",
+        "Una marca",
+        "Un software"
+      ]
+    },
+    {
+      "tipo": "tarjeta",
+      "icono": "bombilla",
+      "titulo": "Activo intangible",
+      "nota": "No se toca, pero vale"
+    },
+    {
+      "tipo": "cierre",
+      "grande": "¿Qué anime sigue?"
+    }
+  ]
+}

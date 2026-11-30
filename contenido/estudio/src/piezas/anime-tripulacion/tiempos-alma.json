@@ -1,0 +1,352 @@
+{
+ "audio": "voz/anime-tripulacion-alma.mp3",
+ "duracion": 24.805,
+ "ensayo": true,
+ "escenas": [
+  {
+   "ini": 0,
+   "fin": 3.795,
+   "texto": "En One Piece, Luffy no navega, no cocina y no cura.",
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 0,
+     "fin": 0.23
+    },
+    {
+     "w": "One",
+     "ini": 0.29,
+     "fin": 0.555
+    },
+    {
+     "w": "Piece,",
+     "ini": 0.615,
+     "fin": 0.985
+    },
+    {
+     "w": "Luffy",
+     "ini": 1.045,
+     "fin": 1.38
+    },
+    {
+     "w": "no",
+     "ini": 1.44,
+     "fin": 1.67
+    },
+    {
+     "w": "navega,",
+     "ini": 1.73,
+     "fin": 2.135
+    },
+    {
+     "w": "no",
+     "ini": 2.195,
+     "fin": 2.425
+    },
+    {
+     "w": "cocina",
+     "ini": 2.485,
+     "fin": 2.855
+    },
+    {
+     "w": "y",
+     "ini": 2.915,
+     "fin": 3.11
+    },
+    {
+     "w": "no",
+     "ini": 3.17,
+     "fin": 3.4
+    },
+    {
+     "w": "cura.",
+     "ini": 3.46,
+     "fin": 3.795
+    }
+   ]
+  },
+  {
+   "ini": 4.205,
+   "fin": 7.535,
+   "texto": "Para eso tiene a Nami, a Sanji y a Chopper.",
+   "palabras": [
+    {
+     "w": "Para",
+     "ini": 4.205,
+     "fin": 4.505
+    },
+    {
+     "w": "eso",
+     "ini": 4.565,
+     "fin": 4.83
+    },
+    {
+     "w": "tiene",
+     "ini": 4.89,
+     "fin": 5.225
+    },
+    {
+     "w": "a",
+     "ini": 5.285,
+     "fin": 5.48
+    },
+    {
+     "w": "Nami,",
+     "ini": 5.54,
+     "fin": 5.875
+    },
+    {
+     "w": "a",
+     "ini": 5.935,
+     "fin": 6.13
+    },
+    {
+     "w": "Sanji",
+     "ini": 6.19,
+     "fin": 6.525
+    },
+    {
+     "w": "y",
+     "ini": 6.585,
+     "fin": 6.78
+    },
+    {
+     "w": "a",
+     "ini": 6.84,
+     "fin": 7.035
+    },
+    {
+     "w": "Chopper.",
+     "ini": 7.095,
+     "fin": 7.535
+    }
+   ]
+  },
+  {
+   "ini": 7.945,
+   "fin": 11.485,
+   "texto": "Cada uno hace lo suyo, y juntos llegan más lejos.",
+   "palabras": [
+    {
+     "w": "Cada",
+     "ini": 7.945,
+     "fin": 8.245
+    },
+    {
+     "w": "uno",
+     "ini": 8.305,
+     "fin": 8.57
+    },
+    {
+     "w": "hace",
+     "ini": 8.63,
+     "fin": 8.93
+    },
+    {
+     "w": "lo",
+     "ini": 8.99,
+     "fin": 9.22
+    },
+    {
+     "w": "suyo,",
+     "ini": 9.28,
+     "fin": 9.615
+    },
+    {
+     "w": "y",
+     "ini": 9.675,
+     "fin": 9.87
+    },
+    {
+     "w": "juntos",
+     "ini": 9.93,
+     "fin": 10.3
+    },
+    {
+     "w": "llegan",
+     "ini": 10.36,
+     "fin": 10.73
+    },
+    {
+     "w": "más",
+     "ini": 10.79,
+     "fin": 11.055
+    },
+    {
+     "w": "lejos.",
+     "ini": 11.115,
+     "fin": 11.485
+    }
+   ]
+  },
+  {
+   "ini": 11.895,
+   "fin": 18.235,
+   "texto": "Eso es la división del trabajo: lo explicó Adam Smith en 1776, con una fábrica de alfileres.",
+   "palabras": [
+    {
+     "w": "Eso",
+     "ini": 11.895,
+     "fin": 12.16
+    },
+    {
+     "w": "es",
+     "ini": 12.22,
+     "fin": 12.45
+    },
+    {
+     "w": "la",
+     "ini": 12.51,
+     "fin": 12.74
+    },
+    {
+     "w": "división",
+     "ini": 12.8,
+     "fin": 13.24
+    },
+    {
+     "w": "del",
+     "ini": 13.3,
+     "fin": 13.565
+    },
+    {
+     "w": "trabajo:",
+     "ini": 13.625,
+     "fin": 14.065
+    },
+    {
+     "w": "lo",
+     "ini": 14.125,
+     "fin": 14.355
+    },
+    {
+     "w": "explicó",
+     "ini": 14.415,
+     "fin": 14.82
+    },
+    {
+     "w": "Adam",
+     "ini": 14.88,
+     "fin": 15.18
+    },
+    {
+     "w": "Smith",
+     "ini": 15.24,
+     "fin": 15.575
+    },
+    {
+     "w": "en",
+     "ini": 15.635,
+     "fin": 15.865
+    },
+    {
+     "w": "1776,",
+     "ini": 15.925,
+     "fin": 16.26
+    },
+    {
+     "w": "con",
+     "ini": 16.32,
+     "fin": 16.585
+    },
+    {
+     "w": "una",
+     "ini": 16.645,
+     "fin": 16.91
+    },
+    {
+     "w": "fábrica",
+     "ini": 16.97,
+     "fin": 17.375
+    },
+    {
+     "w": "de",
+     "ini": 17.435,
+     "fin": 17.665
+    },
+    {
+     "w": "alfileres.",
+     "ini": 17.725,
+     "fin": 18.235
+    }
+   ]
+  },
+  {
+   "ini": 18.645,
+   "fin": 24.395,
+   "texto": "¿Qué anime quieres que expliquemos? Coméntalo y síguenos para aprender algo nuevo cada día.",
+   "palabras": [
+    {
+     "w": "¿Qué",
+     "ini": 18.645,
+     "fin": 18.945
+    },
+    {
+     "w": "anime",
+     "ini": 19.005,
+     "fin": 19.34
+    },
+    {
+     "w": "quieres",
+     "ini": 19.4,
+     "fin": 19.805
+    },
+    {
+     "w": "que",
+     "ini": 19.865,
+     "fin": 20.13
+    },
+    {
+     "w": "expliquemos?",
+     "ini": 20.19,
+     "fin": 20.77
+    },
+    {
+     "w": "Coméntalo",
+     "ini": 20.83,
+     "fin": 21.305
+    },
+    {
+     "w": "y",
+     "ini": 21.365,
+     "fin": 21.56
+    },
+    {
+     "w": "síguenos",
+     "ini": 21.62,
+     "fin": 22.06
+    },
+    {
+     "w": "para",
+     "ini": 22.12,
+     "fin": 22.42
+    },
+    {
+     "w": "aprender",
+     "ini": 22.48,
+     "fin": 22.92
+    },
+    {
+     "w": "algo",
+     "ini": 22.98,
+     "fin": 23.28
+    },
+    {
+     "w": "nuevo",
+     "ini": 23.34,
+     "fin": 23.675
+    },
+    {
+     "w": "cada",
+     "ini": 23.735,
+     "fin": 24.035
+    },
+    {
+     "w": "día.",
+     "ini": 24.095,
+     "fin": 24.395
+    }
+   ]
+  }
+ ]
+}

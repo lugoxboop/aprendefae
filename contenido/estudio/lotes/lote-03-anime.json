@@ -1,0 +1,212 @@
+{
+  "lote": "03-anime",
+  "fecha": "2026-11-29",
+  "_regla": "Serie «¿Y si fuera anime?»: nuestras mascotas plantean y responden la pregunta. El anime se nombra solo en la voz y el texto, como referencia; nunca se dibujan personajes, logos ni escenas de las series, ni se usa su música.",
+  "piezas": [
+    {
+      "id": "anime-ventana-rota",
+      "voz": "juan",
+      "serie": "anime",
+      "host": "zorro",
+      "pide": "¿Qué anime sigue?",
+      "pie": "Si en Dragon Ball destruyen la ciudad cada semana, ¿el país se vuelve más rico? 💥\n\nReconstruir da trabajo y hasta puede subir el PIB. Pero el país no gana: esa plata pudo ir a cosas nuevas, y ahora solo recupera lo que ya tenía.\n\nEn economía se llama la falacia de la ventana rota (Frédéric Bastiat, 1850).\n\n¿Qué anime quieres que expliquemos? Coméntalo 👇 y síguenos para aprender algo nuevo cada día.\n\n#anime #dragonball #economia #animeyeconomia #estudiantes #aprendefae #otaku",
+      "fuentes": "- Frédéric Bastiat, «Lo que se ve y lo que no se ve» (1850), parábola de la ventana rota.\n- El PIB mide producción, no riqueza acumulada; la reconstrucción suma al PIB aunque reponga lo destruido (Mankiw, Principios de economía, cap. 10, «lo que el PIB no mide»).\n- Referencia al anime solo en texto y voz; sin imágenes de la serie.",
+      "escenas": [
+        {
+          "frase": "Si en Dragon Ball destruyen la ciudad cada semana, ¿el país se vuelve más rico?",
+          "tipo": "gancho",
+          "grande": "¿MÁS RICOS DESPUÉS DE LA PELEA?",
+          "tam": 112,
+          "chico": "Dragon Ball"
+        },
+        {
+          "frase": "Reconstruir da trabajo a muchos, y hasta puede subir el PIB.",
+          "tipo": "lista",
+          "titulo": "LO QUE SE VE",
+          "items": [
+            "Obreros con trabajo",
+            "Más cemento vendido",
+            "El PIB puede subir"
+          ]
+        },
+        {
+          "frase": "Pero el país no gana: esa plata pudo ir a cosas nuevas, y ahora solo recupera lo que ya tenía.",
+          "tipo": "vs",
+          "etiquetas": [
+            "SIN PELEA",
+            "CON PELEA"
+          ],
+          "a": "Un hospital nuevo",
+          "b": "La misma ciudad otra vez",
+          "gana": "A"
+        },
+        {
+          "frase": "En economía se llama la falacia de la ventana rota.",
+          "tipo": "tarjeta",
+          "icono": "casa",
+          "titulo": "Falacia de la ventana rota",
+          "nota": "Frédéric Bastiat, 1850"
+        },
+        {
+          "frase": "¿Qué anime quieres que expliquemos? Coméntalo y síguenos para aprender algo nuevo cada día.",
+          "tipo": "cierre",
+          "grande": "¿Qué anime sigue?"
+        }
+      ]
+    },
+    {
+      "id": "anime-capsula",
+      "voz": "gaby",
+      "serie": "anime",
+      "host": "zorro",
+      "pide": "¿Qué anime sigue?",
+      "pie": "En Dragon Ball, la empresa de la familia de Bulma vende cápsulas que guardan una casa entera. ¿Qué es lo que más vale ahí? 💊\n\nNo es el metal: es la idea. En contabilidad, una patente, una marca o un software son activos intangibles: no los puedes tocar, pero valen y se pueden registrar.\n\nPor eso hay empresas que valen mucho más de lo que tienen en bodega.\n\n¿Qué anime quieres que expliquemos? Coméntalo 👇 y síguenos para aprender algo nuevo cada día.\n\n#anime #dragonball #contabilidad #activosintangibles #emprendimiento #aprendefae #otaku",
+      "fuentes": "- Activo intangible: activo identificable, de carácter no monetario y sin apariencia física, como patentes, marcas o programas informáticos (NIC 38, Activos intangibles).\n- Referencia al anime solo en texto y voz; sin imágenes de la serie.",
+      "escenas": [
+        {
+          "frase": "En Dragon Ball, la empresa de la familia de Bulma vende cápsulas que guardan una casa entera.",
+          "tipo": "gancho",
+          "grande": "¿QUÉ VALE MÁS EN UNA CÁPSULA?",
+          "tam": 112,
+          "chico": "Dragon Ball · Bulma"
+        },
+        {
+          "frase": "¿Qué es lo que más vale ahí? No es el metal: es la idea.",
+          "tipo": "vs",
+          "etiquetas": [
+            "SE TOCA",
+            "NO SE TOCA"
+          ],
+          "a": "El metal",
+          "b": "La idea",
+          "gana": "B"
+        },
+        {
+          "frase": "En contabilidad, una patente, una marca o un software son activos intangibles.",
+          "tipo": "lista",
+          "titulo": "INTANGIBLES",
+          "items": [
+            "Una patente",
+            "Una marca",
+            "Un software"
+          ]
+        },
+        {
+          "frase": "No los puedes tocar, pero valen, y por eso hay empresas que valen más de lo que tienen en bodega.",
+          "tipo": "tarjeta",
+          "icono": "bombilla",
+          "titulo": "Activo intangible",
+          "nota": "No se toca, pero vale"
+        },
+        {
+          "frase": "¿Qué anime quieres que expliquemos? Coméntalo y síguenos para aprender algo nuevo cada día.",
+          "tipo": "cierre",
+          "grande": "¿Qué anime sigue?"
+        }
+      ]
+    },
+    {
+      "id": "anime-escasez",
+      "voz": "david",
+      "serie": "anime",
+      "host": "zorro",
+      "pide": "¿Qué anime sigue?",
+      "pie": "En Jujutsu Kaisen, Gojo es el más fuerte. Pero es uno solo. 🌀\n\nSi lo mandas a una misión, no puede estar en otra. Eso es escasez: los recursos no alcanzan para todo. Y lo que dejas de cubrir es el costo de oportunidad.\n\nAdministrar es decidir dónde pones a tu mejor gente para que rinda más.\n\n¿Qué anime quieres que expliquemos? Coméntalo 👇 y síguenos para aprender algo nuevo cada día.\n\n#anime #jujutsukaisen #administraciondeempresas #economia #estudiantes #aprendefae #otaku",
+      "fuentes": "- Escasez y costo de oportunidad: principios 1 y 2 de Mankiw, Principios de economía, cap. 1.\n- Referencia al anime solo en texto y voz; sin imágenes de la serie.",
+      "escenas": [
+        {
+          "frase": "En Jujutsu Kaisen, Gojo es el más fuerte. Pero es uno solo.",
+          "tipo": "gancho",
+          "grande": "EL MÁS FUERTE ES UNO SOLO",
+          "tam": 118,
+          "chico": "Jujutsu Kaisen · Gojo"
+        },
+        {
+          "frase": "Si lo mandas a una misión, no puede estar en otra.",
+          "tipo": "vs",
+          "etiquetas": [
+            "MISIÓN 1",
+            "MISIÓN 2"
+          ],
+          "a": "Va el más fuerte",
+          "b": "Se queda sin él",
+          "gana": "A"
+        },
+        {
+          "frase": "Eso es escasez: los recursos no alcanzan para todo. Y lo que dejas de cubrir es el costo de oportunidad.",
+          "tipo": "lista",
+          "items": [
+            "Escasez: no alcanza para todo",
+            "Costo de oportunidad: lo que dejas"
+          ]
+        },
+        {
+          "frase": "Administrar es decidir dónde pones a tu mejor gente para que rinda más.",
+          "tipo": "tarjeta",
+          "icono": "personas",
+          "titulo": "Administrar es elegir",
+          "nota": "Tu mejor gente, donde más rinde"
+        },
+        {
+          "frase": "¿Qué anime quieres que expliquemos? Coméntalo y síguenos para aprender algo nuevo cada día.",
+          "tipo": "cierre",
+          "grande": "¿Qué anime sigue?"
+        }
+      ]
+    },
+    {
+      "id": "anime-tripulacion",
+      "voz": "alma",
+      "serie": "anime",
+      "host": "zorro",
+      "pide": "¿Qué anime sigue?",
+      "pie": "En One Piece, Luffy no navega, no cocina y no cura. ⛵\n\nPara eso tiene a Nami, a Sanji y a Chopper. Cada uno hace lo suyo, y juntos llegan más lejos.\n\nEso es la división del trabajo: cuando cada quien se especializa, el equipo produce más. Lo explicó Adam Smith en 1776 con una fábrica de alfileres.\n\n¿Qué anime quieres que expliquemos? Coméntalo 👇 y síguenos para aprender algo nuevo cada día.\n\n#anime #onepiece #administraciondeempresas #trabajoenequipo #economia #aprendefae #otaku",
+      "fuentes": "- Adam Smith, «La riqueza de las naciones» (1776), libro I, cap. 1: la división del trabajo y el ejemplo de la fábrica de alfileres.\n- Roles de la tripulación (navegante, cocinero, médico) según la serie; referencia solo en texto y voz, sin imágenes.",
+      "escenas": [
+        {
+          "frase": "En One Piece, Luffy no navega, no cocina y no cura.",
+          "tipo": "gancho",
+          "grande": "EL CAPITÁN NO LO HACE TODO",
+          "tam": 118,
+          "chico": "One Piece · Luffy"
+        },
+        {
+          "frase": "Para eso tiene a Nami, a Sanji y a Chopper.",
+          "tipo": "lista",
+          "items": [
+            "Nami navega",
+            "Sanji cocina",
+            "Chopper cura"
+          ]
+        },
+        {
+          "frase": "Cada uno hace lo suyo, y juntos llegan más lejos.",
+          "tipo": "ecuacion",
+          "partes": [
+            [
+              "Cada uno lo suyo",
+              "azul"
+            ],
+            "=",
+            [
+              "Más lejos",
+              "verde"
+            ]
+          ]
+        },
+        {
+          "frase": "Eso es la división del trabajo: lo explicó Adam Smith en 1776, con una fábrica de alfileres.",
+          "tipo": "numero",
+          "valor": "1776",
+          "anio": true,
+          "nota": "Adam Smith: la división del trabajo"
+        },
+        {
+          "frase": "¿Qué anime quieres que expliquemos? Coméntalo y síguenos para aprender algo nuevo cada día.",
+          "tipo": "cierre",
+          "grande": "¿Qué anime sigue?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "serie": "anime",
+  "host": "zorro",
+  "pide": "¿Qué anime sigue?",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "grande": "¿MÁS RICOS DESPUÉS DE LA PELEA?",
+      "tam": 112,
+      "chico": "Dragon Ball"
+    },
+    {
+      "tipo": "lista",
+      "titulo": "LO QUE SE VE",
+      "items": [
+        "Obreros con trabajo",
+        "Más cemento vendido",
+        "El PIB puede subir"
+      ]
+    },
+    {
+      "tipo": "vs",
+      "etiquetas": [
+        "SIN PELEA",
+        "CON PELEA"
+      ],
+      "a": "Un hospital nuevo",
+      "b": "La misma ciudad otra vez",
+      "gana": "A"
+    },
+    {
+      "tipo": "tarjeta",
+      "icono": "casa",
+      "titulo": "Falacia de la ventana rota",
+      "nota": "Frédéric Bastiat, 1850"
+    },
+    {
+      "tipo": "cierre",
+      "grande": "¿Qué anime sigue?"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "serie": "anime",
+  "host": "zorro",
+  "pide": "¿Qué anime sigue?",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "grande": "EL CAPITÁN NO LO HACE TODO",
+      "tam": 118,
+      "chico": "One Piece · Luffy"
+    },
+    {
+      "tipo": "lista",
+      "items": [
+        "Nami navega",
+        "Sanji cocina",
+        "Chopper cura"
+      ]
+    },
+    {
+      "tipo": "ecuacion",
+      "partes": [
+        [
+          "Cada uno lo suyo",
+          "azul"
+        ],
+        "=",
+        [
+          "Más lejos",
+          "verde"
+        ]
+      ]
+    },
+    {
+      "tipo": "numero",
+      "valor": "1776",
+      "anio": true,
+      "nota": "Adam Smith: la división del trabajo"
+    },
+    {
+      "tipo": "cierre",
+      "grande": "¿Qué anime sigue?"
+    }
+  ]
+}

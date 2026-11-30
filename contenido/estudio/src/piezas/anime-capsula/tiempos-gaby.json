@@ -1,0 +1,427 @@
+{
+ "audio": "voz/anime-capsula-gaby.mp3",
+ "duracion": 30.695,
+ "ensayo": true,
+ "escenas": [
+  {
+   "ini": 0,
+   "fin": 6.375,
+   "texto": "En Dragon Ball, la empresa de la familia de Bulma vende cápsulas que guardan una casa entera.",
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 0,
+     "fin": 0.23
+    },
+    {
+     "w": "Dragon",
+     "ini": 0.29,
+     "fin": 0.66
+    },
+    {
+     "w": "Ball,",
+     "ini": 0.72,
+     "fin": 1.055
+    },
+    {
+     "w": "la",
+     "ini": 1.115,
+     "fin": 1.345
+    },
+    {
+     "w": "empresa",
+     "ini": 1.405,
+     "fin": 1.81
+    },
+    {
+     "w": "de",
+     "ini": 1.87,
+     "fin": 2.1
+    },
+    {
+     "w": "la",
+     "ini": 2.16,
+     "fin": 2.39
+    },
+    {
+     "w": "familia",
+     "ini": 2.45,
+     "fin": 2.855
+    },
+    {
+     "w": "de",
+     "ini": 2.915,
+     "fin": 3.145
+    },
+    {
+     "w": "Bulma",
+     "ini": 3.205,
+     "fin": 3.54
+    },
+    {
+     "w": "vende",
+     "ini": 3.6,
+     "fin": 3.935
+    },
+    {
+     "w": "cápsulas",
+     "ini": 3.995,
+     "fin": 4.435
+    },
+    {
+     "w": "que",
+     "ini": 4.495,
+     "fin": 4.76
+    },
+    {
+     "w": "guardan",
+     "ini": 4.82,
+     "fin": 5.225
+    },
+    {
+     "w": "una",
+     "ini": 5.285,
+     "fin": 5.55
+    },
+    {
+     "w": "casa",
+     "ini": 5.61,
+     "fin": 5.91
+    },
+    {
+     "w": "entera.",
+     "ini": 5.97,
+     "fin": 6.375
+    }
+   ]
+  },
+  {
+   "ini": 6.785,
+   "fin": 11.31,
+   "texto": "¿Qué es lo que más vale ahí? No es el metal: es la idea.",
+   "palabras": [
+    {
+     "w": "¿Qué",
+     "ini": 6.785,
+     "fin": 7.085
+    },
+    {
+     "w": "es",
+     "ini": 7.145,
+     "fin": 7.375
+    },
+    {
+     "w": "lo",
+     "ini": 7.435,
+     "fin": 7.665
+    },
+    {
+     "w": "que",
+     "ini": 7.725,
+     "fin": 7.99
+    },
+    {
+     "w": "más",
+     "ini": 8.05,
+     "fin": 8.315
+    },
+    {
+     "w": "vale",
+     "ini": 8.375,
+     "fin": 8.675
+    },
+    {
+     "w": "ahí?",
+     "ini": 8.735,
+     "fin": 9.035
+    },
+    {
+     "w": "No",
+     "ini": 9.095,
+     "fin": 9.325
+    },
+    {
+     "w": "es",
+     "ini": 9.385,
+     "fin": 9.615
+    },
+    {
+     "w": "el",
+     "ini": 9.675,
+     "fin": 9.905
+    },
+    {
+     "w": "metal:",
+     "ini": 9.965,
+     "fin": 10.335
+    },
+    {
+     "w": "es",
+     "ini": 10.395,
+     "fin": 10.625
+    },
+    {
+     "w": "la",
+     "ini": 10.685,
+     "fin": 10.915
+    },
+    {
+     "w": "idea.",
+     "ini": 10.975,
+     "fin": 11.31
+    }
+   ]
+  },
+  {
+   "ini": 11.72,
+   "fin": 16.645,
+   "texto": "En contabilidad, una patente, una marca o un software son activos intangibles.",
+   "palabras": [
+    {
+     "w": "En",
+     "ini": 11.72,
+     "fin": 11.95
+    },
+    {
+     "w": "contabilidad,",
+     "ini": 12.01,
+     "fin": 12.625
+    },
+    {
+     "w": "una",
+     "ini": 12.685,
+     "fin": 12.95
+    },
+    {
+     "w": "patente,",
+     "ini": 13.01,
+     "fin": 13.45
+    },
+    {
+     "w": "una",
+     "ini": 13.51,
+     "fin": 13.775
+    },
+    {
+     "w": "marca",
+     "ini": 13.835,
+     "fin": 14.17
+    },
+    {
+     "w": "o",
+     "ini": 14.23,
+     "fin": 14.425
+    },
+    {
+     "w": "un",
+     "ini": 14.485,
+     "fin": 14.715
+    },
+    {
+     "w": "software",
+     "ini": 14.775,
+     "fin": 15.215
+    },
+    {
+     "w": "son",
+     "ini": 15.275,
+     "fin": 15.54
+    },
+    {
+     "w": "activos",
+     "ini": 15.6,
+     "fin": 16.005
+    },
+    {
+     "w": "intangibles.",
+     "ini": 16.065,
+     "fin": 16.645
+    }
+   ]
+  },
+  {
+   "ini": 17.055,
+   "fin": 24.125,
+   "texto": "No los puedes tocar, pero valen, y por eso hay empresas que valen más de lo que tienen en bodega.",
+   "palabras": [
+    {
+     "w": "No",
+     "ini": 17.055,
+     "fin": 17.285
+    },
+    {
+     "w": "los",
+     "ini": 17.345,
+     "fin": 17.61
+    },
+    {
+     "w": "puedes",
+     "ini": 17.67,
+     "fin": 18.04
+    },
+    {
+     "w": "tocar,",
+     "ini": 18.1,
+     "fin": 18.47
+    },
+    {
+     "w": "pero",
+     "ini": 18.53,
+     "fin": 18.83
+    },
+    {
+     "w": "valen,",
+     "ini": 18.89,
+     "fin": 19.26
+    },
+    {
+     "w": "y",
+     "ini": 19.32,
+     "fin": 19.515
+    },
+    {
+     "w": "por",
+     "ini": 19.575,
+     "fin": 19.84
+    },
+    {
+     "w": "eso",
+     "ini": 19.9,
+     "fin": 20.165
+    },
+    {
+     "w": "hay",
+     "ini": 20.225,
+     "fin": 20.49
+    },
+    {
+     "w": "empresas",
+     "ini": 20.55,
+     "fin": 20.99
+    },
+    {
+     "w": "que",
+     "ini": 21.05,
+     "fin": 21.315
+    },
+    {
+     "w": "valen",
+     "ini": 21.375,
+     "fin": 21.71
+    },
+    {
+     "w": "más",
+     "ini": 21.77,
+     "fin": 22.035
+    },
+    {
+     "w": "de",
+     "ini": 22.095,
+     "fin": 22.325
+    },
+    {
+     "w": "lo",
+     "ini": 22.385,
+     "fin": 22.615
+    },
+    {
+     "w": "que",
+     "ini": 22.675,
+     "fin": 22.94
+    },
+    {
+     "w": "tienen",
+     "ini": 23,
+     "fin": 23.37
+    },
+    {
+     "w": "en",
+     "ini": 23.43,
+     "fin": 23.66
+    },
+    {
+     "w": "bodega.",
+     "ini": 23.72,
+     "fin": 24.125
+    }
+   ]
+  },
+  {
+   "ini": 24.535,
+   "fin": 30.285,
+   "texto": "¿Qué anime quieres que expliquemos? Coméntalo y síguenos para aprender algo nuevo cada día.",
+   "palabras": [
+    {
+     "w": "¿Qué",
+     "ini": 24.535,
+     "fin": 24.835
+    },
+    {
+     "w": "anime",
+     "ini": 24.895,
+     "fin": 25.23
+    },
+    {
+     "w": "quieres",
+     "ini": 25.29,
+     "fin": 25.695
+    },
+    {
+     "w": "que",
+     "ini": 25.755,
+     "fin": 26.02
+    },
+    {
+     "w": "expliquemos?",
+     "ini": 26.08,
+     "fin": 26.66
+    },
+    {
+     "w": "Coméntalo",
+     "ini": 26.72,
+     "fin": 27.195
+    },
+    {
+     "w": "y",
+     "ini": 27.255,
+     "fin": 27.45
+    },
+    {
+     "w": "síguenos",
+     "ini": 27.51,
+     "fin": 27.95
+    },
+    {
+     "w": "para",
+     "ini": 28.01,
+     "fin": 28.31
+    },
+    {
+     "w": "aprender",
+     "ini": 28.37,
+     "fin": 28.81
+    },
+    {
+     "w": "algo",
+     "ini": 28.87,
+     "fin": 29.17
+    },
+    {
+     "w": "nuevo",
+     "ini": 29.23,
+     "fin": 29.565
+    },
+    {
+     "w": "cada",
+     "ini": 29.625,
+     "fin": 29.925
+    },
+    {
+     "w": "día.",
+     "ini": 29.985,
+     "fin": 30.285
+    }
+   ]
+  }
+ ]
+}
