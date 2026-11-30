@@ -1,342 +1,347 @@
 {
- "audio": "voz/diciembre-4-regla-david.mp3",
- "duracion": 24.47,
- "ensayo": true,
- "escenas": [
-  {
-   "ini": 0,
-   "fin": 3.075,
-   "texto": "La regla para no llegar a enero en ceros.",
-   "palabras": [
+  "audio": "voz/diciembre-4-regla-david.mp3",
+  "duracion": 23.095,
+  "hash": "eeae5a9abaec9623",
+  "voz": "David - Deep, Attractive, Mysterious",
+  "voice_id": "K3TeN3ZVK8WnOeJ0NYqZ",
+  "genero": "male",
+  "modelo": "eleven_v4",
+  "caracteres": 335,
+  "escenas": [
     {
-     "w": "La",
-     "ini": 0,
-     "fin": 0.23
+      "ini": 0,
+      "fin": 2.56,
+      "texto": "La regla para no llegar a enero en ceros.",
+      "palabras": [
+        {
+          "w": "La",
+          "ini": 0,
+          "fin": 0.12
+        },
+        {
+          "w": "regla",
+          "ini": 0.16,
+          "fin": 0.48
+        },
+        {
+          "w": "para",
+          "ini": 0.56,
+          "fin": 0.76
+        },
+        {
+          "w": "no",
+          "ini": 0.8,
+          "fin": 1
+        },
+        {
+          "w": "llegar",
+          "ini": 1.04,
+          "fin": 1.36
+        },
+        {
+          "w": "a",
+          "ini": 1.44,
+          "fin": 1.48
+        },
+        {
+          "w": "enero",
+          "ini": 1.52,
+          "fin": 1.84
+        },
+        {
+          "w": "en",
+          "ini": 1.88,
+          "fin": 1.96
+        },
+        {
+          "w": "ceros.",
+          "ini": 2,
+          "fin": 2.56
+        }
+      ]
     },
     {
-     "w": "regla",
-     "ini": 0.29,
-     "fin": 0.625
+      "ini": 2.8,
+      "fin": 9.24,
+      "texto": "Cincuenta por ciento para lo necesario, treinta para tus gustos y veinte para ahorro o deudas.",
+      "palabras": [
+        {
+          "w": "Cincuenta",
+          "ini": 2.8,
+          "fin": 3.44
+        },
+        {
+          "w": "por",
+          "ini": 3.52,
+          "fin": 3.6
+        },
+        {
+          "w": "ciento",
+          "ini": 3.68,
+          "fin": 3.92
+        },
+        {
+          "w": "para",
+          "ini": 4.08,
+          "fin": 4.24
+        },
+        {
+          "w": "lo",
+          "ini": 4.28,
+          "fin": 4.32
+        },
+        {
+          "w": "necesario,",
+          "ini": 4.4,
+          "fin": 5.36
+        },
+        {
+          "w": "treinta",
+          "ini": 5.44,
+          "fin": 5.76
+        },
+        {
+          "w": "para",
+          "ini": 5.84,
+          "fin": 5.92
+        },
+        {
+          "w": "tus",
+          "ini": 6,
+          "fin": 6.16
+        },
+        {
+          "w": "gustos",
+          "ini": 6.24,
+          "fin": 6.64
+        },
+        {
+          "w": "y",
+          "ini": 6.96,
+          "fin": 7.04
+        },
+        {
+          "w": "veinte",
+          "ini": 7.12,
+          "fin": 7.44
+        },
+        {
+          "w": "para",
+          "ini": 7.52,
+          "fin": 7.76
+        },
+        {
+          "w": "ahorro",
+          "ini": 7.84,
+          "fin": 8.24
+        },
+        {
+          "w": "o",
+          "ini": 8.32,
+          "fin": 8.4
+        },
+        {
+          "w": "deudas.",
+          "ini": 8.48,
+          "fin": 9.24
+        }
+      ]
     },
     {
-     "w": "para",
-     "ini": 0.685,
-     "fin": 0.985
+      "ini": 9.44,
+      "fin": 12.8,
+      "texto": "Con una prima de un millón, son doscientos mil para ahorrar.",
+      "palabras": [
+        {
+          "w": "Con",
+          "ini": 9.44,
+          "fin": 9.52
+        },
+        {
+          "w": "una",
+          "ini": 9.6,
+          "fin": 9.68
+        },
+        {
+          "w": "prima",
+          "ini": 9.76,
+          "fin": 10
+        },
+        {
+          "w": "de",
+          "ini": 10.08,
+          "fin": 10.16
+        },
+        {
+          "w": "un",
+          "ini": 10.24,
+          "fin": 10.32
+        },
+        {
+          "w": "millón,",
+          "ini": 10.4,
+          "fin": 10.96
+        },
+        {
+          "w": "son",
+          "ini": 11.04,
+          "fin": 11.2
+        },
+        {
+          "w": "doscientos",
+          "ini": 11.28,
+          "fin": 11.76
+        },
+        {
+          "w": "mil",
+          "ini": 11.92,
+          "fin": 12.08
+        },
+        {
+          "w": "para",
+          "ini": 12.16,
+          "fin": 12.32
+        },
+        {
+          "w": "ahorrar.",
+          "ini": 12.36,
+          "fin": 12.8
+        }
+      ]
     },
     {
-     "w": "no",
-     "ini": 1.045,
-     "fin": 1.275
+      "ini": 13.2,
+      "fin": 17.68,
+      "texto": "No es ley, es una guía. Lo importante es separar el ahorro primero.",
+      "palabras": [
+        {
+          "w": "No",
+          "ini": 13.2,
+          "fin": 13.28
+        },
+        {
+          "w": "es",
+          "ini": 13.36,
+          "fin": 13.44
+        },
+        {
+          "w": "ley,",
+          "ini": 13.6,
+          "fin": 14
+        },
+        {
+          "w": "es",
+          "ini": 14.08,
+          "fin": 14.16
+        },
+        {
+          "w": "una",
+          "ini": 14.24,
+          "fin": 14.32
+        },
+        {
+          "w": "guía.",
+          "ini": 14.4,
+          "fin": 14.8
+        },
+        {
+          "w": "Lo",
+          "ini": 15.12,
+          "fin": 15.2
+        },
+        {
+          "w": "importante",
+          "ini": 15.36,
+          "fin": 15.84
+        },
+        {
+          "w": "es",
+          "ini": 16,
+          "fin": 16.08
+        },
+        {
+          "w": "separar",
+          "ini": 16.2,
+          "fin": 16.64
+        },
+        {
+          "w": "el",
+          "ini": 16.68,
+          "fin": 16.72
+        },
+        {
+          "w": "ahorro",
+          "ini": 16.8,
+          "fin": 17.12
+        },
+        {
+          "w": "primero.",
+          "ini": 17.2,
+          "fin": 17.68
+        }
+      ]
     },
     {
-     "w": "llegar",
-     "ini": 1.335,
-     "fin": 1.705
-    },
-    {
-     "w": "a",
-     "ini": 1.765,
-     "fin": 1.96
-    },
-    {
-     "w": "enero",
-     "ini": 2.02,
-     "fin": 2.355
-    },
-    {
-     "w": "en",
-     "ini": 2.415,
-     "fin": 2.645
-    },
-    {
-     "w": "ceros.",
-     "ini": 2.705,
-     "fin": 3.075
+      "ini": 18.32,
+      "fin": 23.12,
+      "texto": "Mañana, parte cinco: las cuotas de diciembre se pagan en febrero.",
+      "palabras": [
+        {
+          "w": "Mañana,",
+          "ini": 18.32,
+          "fin": 18.96
+        },
+        {
+          "w": "parte",
+          "ini": 19.08,
+          "fin": 19.28
+        },
+        {
+          "w": "cinco:",
+          "ini": 19.36,
+          "fin": 20.16
+        },
+        {
+          "w": "las",
+          "ini": 20.24,
+          "fin": 20.4
+        },
+        {
+          "w": "cuotas",
+          "ini": 20.48,
+          "fin": 20.8
+        },
+        {
+          "w": "de",
+          "ini": 20.84,
+          "fin": 20.88
+        },
+        {
+          "w": "diciembre",
+          "ini": 20.92,
+          "fin": 21.44
+        },
+        {
+          "w": "se",
+          "ini": 21.52,
+          "fin": 21.68
+        },
+        {
+          "w": "pagan",
+          "ini": 21.84,
+          "fin": 22.16
+        },
+        {
+          "w": "en",
+          "ini": 22.2,
+          "fin": 22.24
+        },
+        {
+          "w": "febrero.",
+          "ini": 22.32,
+          "fin": 23.12
+        }
+      ]
     }
-   ]
-  },
-  {
-   "ini": 3.485,
-   "fin": 9.71,
-   "texto": "Cincuenta por ciento para lo necesario, treinta para tus gustos y veinte para ahorro o deudas.",
-   "palabras": [
-    {
-     "w": "Cincuenta",
-     "ini": 3.485,
-     "fin": 3.96
-    },
-    {
-     "w": "por",
-     "ini": 4.02,
-     "fin": 4.285
-    },
-    {
-     "w": "ciento",
-     "ini": 4.345,
-     "fin": 4.715
-    },
-    {
-     "w": "para",
-     "ini": 4.775,
-     "fin": 5.075
-    },
-    {
-     "w": "lo",
-     "ini": 5.135,
-     "fin": 5.365
-    },
-    {
-     "w": "necesario,",
-     "ini": 5.425,
-     "fin": 5.935
-    },
-    {
-     "w": "treinta",
-     "ini": 5.995,
-     "fin": 6.4
-    },
-    {
-     "w": "para",
-     "ini": 6.46,
-     "fin": 6.76
-    },
-    {
-     "w": "tus",
-     "ini": 6.82,
-     "fin": 7.085
-    },
-    {
-     "w": "gustos",
-     "ini": 7.145,
-     "fin": 7.515
-    },
-    {
-     "w": "y",
-     "ini": 7.575,
-     "fin": 7.77
-    },
-    {
-     "w": "veinte",
-     "ini": 7.83,
-     "fin": 8.2
-    },
-    {
-     "w": "para",
-     "ini": 8.26,
-     "fin": 8.56
-    },
-    {
-     "w": "ahorro",
-     "ini": 8.62,
-     "fin": 8.99
-    },
-    {
-     "w": "o",
-     "ini": 9.05,
-     "fin": 9.245
-    },
-    {
-     "w": "deudas.",
-     "ini": 9.305,
-     "fin": 9.71
-    }
-   ]
-  },
-  {
-   "ini": 10.12,
-   "fin": 14.23,
-   "texto": "Con una prima de un millón, son doscientos mil para ahorrar.",
-   "palabras": [
-    {
-     "w": "Con",
-     "ini": 10.12,
-     "fin": 10.385
-    },
-    {
-     "w": "una",
-     "ini": 10.445,
-     "fin": 10.71
-    },
-    {
-     "w": "prima",
-     "ini": 10.77,
-     "fin": 11.105
-    },
-    {
-     "w": "de",
-     "ini": 11.165,
-     "fin": 11.395
-    },
-    {
-     "w": "un",
-     "ini": 11.455,
-     "fin": 11.685
-    },
-    {
-     "w": "millón,",
-     "ini": 11.745,
-     "fin": 12.15
-    },
-    {
-     "w": "son",
-     "ini": 12.21,
-     "fin": 12.475
-    },
-    {
-     "w": "doscientos",
-     "ini": 12.535,
-     "fin": 13.045
-    },
-    {
-     "w": "mil",
-     "ini": 13.105,
-     "fin": 13.37
-    },
-    {
-     "w": "para",
-     "ini": 13.43,
-     "fin": 13.73
-    },
-    {
-     "w": "ahorrar.",
-     "ini": 13.79,
-     "fin": 14.23
-    }
-   ]
-  },
-  {
-   "ini": 14.64,
-   "fin": 19.365,
-   "texto": "No es ley, es una guía. Lo importante es separar el ahorro primero.",
-   "palabras": [
-    {
-     "w": "No",
-     "ini": 14.64,
-     "fin": 14.87
-    },
-    {
-     "w": "es",
-     "ini": 14.93,
-     "fin": 15.16
-    },
-    {
-     "w": "ley,",
-     "ini": 15.22,
-     "fin": 15.52
-    },
-    {
-     "w": "es",
-     "ini": 15.58,
-     "fin": 15.81
-    },
-    {
-     "w": "una",
-     "ini": 15.87,
-     "fin": 16.135
-    },
-    {
-     "w": "guía.",
-     "ini": 16.195,
-     "fin": 16.53
-    },
-    {
-     "w": "Lo",
-     "ini": 16.59,
-     "fin": 16.82
-    },
-    {
-     "w": "importante",
-     "ini": 16.88,
-     "fin": 17.39
-    },
-    {
-     "w": "es",
-     "ini": 17.45,
-     "fin": 17.68
-    },
-    {
-     "w": "separar",
-     "ini": 17.74,
-     "fin": 18.145
-    },
-    {
-     "w": "el",
-     "ini": 18.205,
-     "fin": 18.435
-    },
-    {
-     "w": "ahorro",
-     "ini": 18.495,
-     "fin": 18.865
-    },
-    {
-     "w": "primero.",
-     "ini": 18.925,
-     "fin": 19.365
-    }
-   ]
-  },
-  {
-   "ini": 19.775,
-   "fin": 24.06,
-   "texto": "Mañana, parte cinco: las cuotas de diciembre se pagan en febrero.",
-   "palabras": [
-    {
-     "w": "Mañana,",
-     "ini": 19.775,
-     "fin": 20.18
-    },
-    {
-     "w": "parte",
-     "ini": 20.24,
-     "fin": 20.575
-    },
-    {
-     "w": "cinco:",
-     "ini": 20.635,
-     "fin": 21.005
-    },
-    {
-     "w": "las",
-     "ini": 21.065,
-     "fin": 21.33
-    },
-    {
-     "w": "cuotas",
-     "ini": 21.39,
-     "fin": 21.76
-    },
-    {
-     "w": "de",
-     "ini": 21.82,
-     "fin": 22.05
-    },
-    {
-     "w": "diciembre",
-     "ini": 22.11,
-     "fin": 22.585
-    },
-    {
-     "w": "se",
-     "ini": 22.645,
-     "fin": 22.875
-    },
-    {
-     "w": "pagan",
-     "ini": 22.935,
-     "fin": 23.27
-    },
-    {
-     "w": "en",
-     "ini": 23.33,
-     "fin": 23.56
-    },
-    {
-     "w": "febrero.",
-     "ini": 23.62,
-     "fin": 24.06
-    }
-   ]
-  }
- ]
+  ]
 }

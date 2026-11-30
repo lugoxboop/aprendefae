@@ -1,310 +1,315 @@
 {
- "audio": "voz/diciembre-3-aguinaldo-gaby.mp3",
- "duracion": 20.71,
- "ensayo": true,
- "escenas": [
-  {
-   "ini": 0,
-   "fin": 2.53,
-   "texto": "¿Prima o aguinaldo? No son lo mismo.",
-   "palabras": [
+  "audio": "voz/diciembre-3-aguinaldo-gaby.mp3",
+  "duracion": 17.818,
+  "hash": "df8ab46a61c813c0",
+  "voz": "Gaby - Natura & Casual",
+  "voice_id": "p5EUznrYaWnafKvUkNiR",
+  "genero": "female",
+  "modelo": "eleven_v4",
+  "caracteres": 263,
+  "escenas": [
     {
-     "w": "¿Prima",
-     "ini": 0,
-     "fin": 0.37
+      "ini": 0,
+      "fin": 2.8,
+      "texto": "¿Prima o aguinaldo? No son lo mismo.",
+      "palabras": [
+        {
+          "w": "¿Prima",
+          "ini": 0,
+          "fin": 0.4
+        },
+        {
+          "w": "o",
+          "ini": 0.56,
+          "fin": 0.64
+        },
+        {
+          "w": "aguinaldo?",
+          "ini": 0.72,
+          "fin": 1.52
+        },
+        {
+          "w": "No",
+          "ini": 1.76,
+          "fin": 1.92
+        },
+        {
+          "w": "son",
+          "ini": 2,
+          "fin": 2.08
+        },
+        {
+          "w": "lo",
+          "ini": 2.16,
+          "fin": 2.24
+        },
+        {
+          "w": "mismo.",
+          "ini": 2.32,
+          "fin": 2.8
+        }
+      ]
     },
     {
-     "w": "o",
-     "ini": 0.43,
-     "fin": 0.625
+      "ini": 2.96,
+      "fin": 8.48,
+      "texto": "La prima la manda la ley. Un bono de fin de año que la empresa da por gusto es voluntario.",
+      "palabras": [
+        {
+          "w": "La",
+          "ini": 2.96,
+          "fin": 3.12
+        },
+        {
+          "w": "prima",
+          "ini": 3.2,
+          "fin": 3.52
+        },
+        {
+          "w": "la",
+          "ini": 3.6,
+          "fin": 3.68
+        },
+        {
+          "w": "manda",
+          "ini": 3.8,
+          "fin": 3.92
+        },
+        {
+          "w": "la",
+          "ini": 4,
+          "fin": 4.08
+        },
+        {
+          "w": "ley.",
+          "ini": 4.16,
+          "fin": 4.56
+        },
+        {
+          "w": "Un",
+          "ini": 4.72,
+          "fin": 4.8
+        },
+        {
+          "w": "bono",
+          "ini": 4.88,
+          "fin": 5.04
+        },
+        {
+          "w": "de",
+          "ini": 5.12,
+          "fin": 5.2
+        },
+        {
+          "w": "fin",
+          "ini": 5.28,
+          "fin": 5.36
+        },
+        {
+          "w": "de",
+          "ini": 5.44,
+          "fin": 5.52
+        },
+        {
+          "w": "año",
+          "ini": 5.6,
+          "fin": 5.76
+        },
+        {
+          "w": "que",
+          "ini": 5.84,
+          "fin": 5.92
+        },
+        {
+          "w": "la",
+          "ini": 5.96,
+          "fin": 6
+        },
+        {
+          "w": "empresa",
+          "ini": 6.2,
+          "fin": 6.4
+        },
+        {
+          "w": "da",
+          "ini": 6.44,
+          "fin": 6.48
+        },
+        {
+          "w": "por",
+          "ini": 6.56,
+          "fin": 6.72
+        },
+        {
+          "w": "gusto",
+          "ini": 6.8,
+          "fin": 7.2
+        },
+        {
+          "w": "es",
+          "ini": 7.36,
+          "fin": 7.44
+        },
+        {
+          "w": "voluntario.",
+          "ini": 7.52,
+          "fin": 8.48
+        }
+      ]
     },
     {
-     "w": "aguinaldo?",
-     "ini": 0.685,
-     "fin": 1.195
+      "ini": 8.52,
+      "fin": 13,
+      "texto": "Si te dan los dos, la prima es la obligatoria y el bono es un extra.",
+      "palabras": [
+        {
+          "w": "Si",
+          "ini": 8.52,
+          "fin": 8.56
+        },
+        {
+          "w": "te",
+          "ini": 8.64,
+          "fin": 8.72
+        },
+        {
+          "w": "dan",
+          "ini": 8.8,
+          "fin": 8.88
+        },
+        {
+          "w": "los",
+          "ini": 8.96,
+          "fin": 9.04
+        },
+        {
+          "w": "dos,",
+          "ini": 9.12,
+          "fin": 9.68
+        },
+        {
+          "w": "la",
+          "ini": 9.72,
+          "fin": 9.76
+        },
+        {
+          "w": "prima",
+          "ini": 9.92,
+          "fin": 10.24
+        },
+        {
+          "w": "es",
+          "ini": 10.32,
+          "fin": 10.4
+        },
+        {
+          "w": "la",
+          "ini": 10.48,
+          "fin": 10.52
+        },
+        {
+          "w": "obligatoria",
+          "ini": 10.56,
+          "fin": 11.2
+        },
+        {
+          "w": "y",
+          "ini": 11.36,
+          "fin": 11.4
+        },
+        {
+          "w": "el",
+          "ini": 11.44,
+          "fin": 11.52
+        },
+        {
+          "w": "bono",
+          "ini": 11.6,
+          "fin": 11.92
+        },
+        {
+          "w": "es",
+          "ini": 12,
+          "fin": 12.08
+        },
+        {
+          "w": "un",
+          "ini": 12.12,
+          "fin": 12.16
+        },
+        {
+          "w": "extra.",
+          "ini": 12.24,
+          "fin": 13
+        }
+      ]
     },
     {
-     "w": "No",
-     "ini": 1.255,
-     "fin": 1.485
-    },
-    {
-     "w": "son",
-     "ini": 1.545,
-     "fin": 1.81
-    },
-    {
-     "w": "lo",
-     "ini": 1.87,
-     "fin": 2.1
-    },
-    {
-     "w": "mismo.",
-     "ini": 2.16,
-     "fin": 2.53
+      "ini": 13.44,
+      "fin": 17.84,
+      "texto": "Mañana, parte cuatro: la regla para no llegar a enero en ceros.",
+      "palabras": [
+        {
+          "w": "Mañana,",
+          "ini": 13.44,
+          "fin": 14.08
+        },
+        {
+          "w": "parte",
+          "ini": 14.2,
+          "fin": 14.48
+        },
+        {
+          "w": "cuatro:",
+          "ini": 14.52,
+          "fin": 15.2
+        },
+        {
+          "w": "la",
+          "ini": 15.24,
+          "fin": 15.28
+        },
+        {
+          "w": "regla",
+          "ini": 15.44,
+          "fin": 15.76
+        },
+        {
+          "w": "para",
+          "ini": 15.84,
+          "fin": 16
+        },
+        {
+          "w": "no",
+          "ini": 16.16,
+          "fin": 16.24
+        },
+        {
+          "w": "llegar",
+          "ini": 16.32,
+          "fin": 16.56
+        },
+        {
+          "w": "a",
+          "ini": 16.587,
+          "fin": 16.613
+        },
+        {
+          "w": "enero",
+          "ini": 16.64,
+          "fin": 16.92
+        },
+        {
+          "w": "en",
+          "ini": 16.96,
+          "fin": 17.12
+        },
+        {
+          "w": "ceros.",
+          "ini": 17.24,
+          "fin": 17.84
+        }
+      ]
     }
-   ]
-  },
-  {
-   "ini": 2.94,
-   "fin": 9.765,
-   "texto": "La prima la manda la ley. Un bono de fin de año que la empresa da por gusto es voluntario.",
-   "palabras": [
-    {
-     "w": "La",
-     "ini": 2.94,
-     "fin": 3.17
-    },
-    {
-     "w": "prima",
-     "ini": 3.23,
-     "fin": 3.565
-    },
-    {
-     "w": "la",
-     "ini": 3.625,
-     "fin": 3.855
-    },
-    {
-     "w": "manda",
-     "ini": 3.915,
-     "fin": 4.25
-    },
-    {
-     "w": "la",
-     "ini": 4.31,
-     "fin": 4.54
-    },
-    {
-     "w": "ley.",
-     "ini": 4.6,
-     "fin": 4.9
-    },
-    {
-     "w": "Un",
-     "ini": 4.96,
-     "fin": 5.19
-    },
-    {
-     "w": "bono",
-     "ini": 5.25,
-     "fin": 5.55
-    },
-    {
-     "w": "de",
-     "ini": 5.61,
-     "fin": 5.84
-    },
-    {
-     "w": "fin",
-     "ini": 5.9,
-     "fin": 6.165
-    },
-    {
-     "w": "de",
-     "ini": 6.225,
-     "fin": 6.455
-    },
-    {
-     "w": "año",
-     "ini": 6.515,
-     "fin": 6.78
-    },
-    {
-     "w": "que",
-     "ini": 6.84,
-     "fin": 7.105
-    },
-    {
-     "w": "la",
-     "ini": 7.165,
-     "fin": 7.395
-    },
-    {
-     "w": "empresa",
-     "ini": 7.455,
-     "fin": 7.86
-    },
-    {
-     "w": "da",
-     "ini": 7.92,
-     "fin": 8.15
-    },
-    {
-     "w": "por",
-     "ini": 8.21,
-     "fin": 8.475
-    },
-    {
-     "w": "gusto",
-     "ini": 8.535,
-     "fin": 8.87
-    },
-    {
-     "w": "es",
-     "ini": 8.93,
-     "fin": 9.16
-    },
-    {
-     "w": "voluntario.",
-     "ini": 9.22,
-     "fin": 9.765
-    }
-   ]
-  },
-  {
-   "ini": 10.175,
-   "fin": 15.49,
-   "texto": "Si te dan los dos, la prima es la obligatoria y el bono es un extra.",
-   "palabras": [
-    {
-     "w": "Si",
-     "ini": 10.175,
-     "fin": 10.405
-    },
-    {
-     "w": "te",
-     "ini": 10.465,
-     "fin": 10.695
-    },
-    {
-     "w": "dan",
-     "ini": 10.755,
-     "fin": 11.02
-    },
-    {
-     "w": "los",
-     "ini": 11.08,
-     "fin": 11.345
-    },
-    {
-     "w": "dos,",
-     "ini": 11.405,
-     "fin": 11.705
-    },
-    {
-     "w": "la",
-     "ini": 11.765,
-     "fin": 11.995
-    },
-    {
-     "w": "prima",
-     "ini": 12.055,
-     "fin": 12.39
-    },
-    {
-     "w": "es",
-     "ini": 12.45,
-     "fin": 12.68
-    },
-    {
-     "w": "la",
-     "ini": 12.74,
-     "fin": 12.97
-    },
-    {
-     "w": "obligatoria",
-     "ini": 13.03,
-     "fin": 13.575
-    },
-    {
-     "w": "y",
-     "ini": 13.635,
-     "fin": 13.83
-    },
-    {
-     "w": "el",
-     "ini": 13.89,
-     "fin": 14.12
-    },
-    {
-     "w": "bono",
-     "ini": 14.18,
-     "fin": 14.48
-    },
-    {
-     "w": "es",
-     "ini": 14.54,
-     "fin": 14.77
-    },
-    {
-     "w": "un",
-     "ini": 14.83,
-     "fin": 15.06
-    },
-    {
-     "w": "extra.",
-     "ini": 15.12,
-     "fin": 15.49
-    }
-   ]
-  },
-  {
-   "ini": 15.9,
-   "fin": 20.3,
-   "texto": "Mañana, parte cuatro: la regla para no llegar a enero en ceros.",
-   "palabras": [
-    {
-     "w": "Mañana,",
-     "ini": 15.9,
-     "fin": 16.305
-    },
-    {
-     "w": "parte",
-     "ini": 16.365,
-     "fin": 16.7
-    },
-    {
-     "w": "cuatro:",
-     "ini": 16.76,
-     "fin": 17.165
-    },
-    {
-     "w": "la",
-     "ini": 17.225,
-     "fin": 17.455
-    },
-    {
-     "w": "regla",
-     "ini": 17.515,
-     "fin": 17.85
-    },
-    {
-     "w": "para",
-     "ini": 17.91,
-     "fin": 18.21
-    },
-    {
-     "w": "no",
-     "ini": 18.27,
-     "fin": 18.5
-    },
-    {
-     "w": "llegar",
-     "ini": 18.56,
-     "fin": 18.93
-    },
-    {
-     "w": "a",
-     "ini": 18.99,
-     "fin": 19.185
-    },
-    {
-     "w": "enero",
-     "ini": 19.245,
-     "fin": 19.58
-    },
-    {
-     "w": "en",
-     "ini": 19.64,
-     "fin": 19.87
-    },
-    {
-     "w": "ceros.",
-     "ini": 19.93,
-     "fin": 20.3
-    }
-   ]
-  }
- ]
+  ]
 }
