@@ -26,6 +26,10 @@ import * as x_netflix from "./netflix/Video.jsx";
 import * as x_pib from "./pib/Video.jsx";
 import * as x_presuncion_inocencia from "./presuncion-inocencia/Video.jsx";
 import * as x_talion from "./talion/Video.jsx";
+import * as x_tier_estudio from "./tier-estudio/Video.jsx";
+import * as x_top_derechos_laborales from "./top-derechos-laborales/Video.jsx";
+import * as x_top_garajes from "./top-garajes/Video.jsx";
+import * as x_top_herramientas_empresa from "./top-herramientas-empresa/Video.jsx";
 export const EXPLICA = [
   ["activo-pasivo", x_activo_pasivo.Video, x_activo_pasivo.DURACION],
   ["anime-capsula", x_anime_capsula.Video, x_anime_capsula.DURACION],
@@ -54,4 +58,8 @@ export const EXPLICA = [
   ["pib", x_pib.Video, x_pib.DURACION],
   ["presuncion-inocencia", x_presuncion_inocencia.Video, x_presuncion_inocencia.DURACION],
   ["talion", x_talion.Video, x_talion.DURACION],
+  ["tier-estudio", x_tier_estudio.Video, x_tier_estudio.DURACION],
+  ["top-derechos-laborales", x_top_derechos_laborales.Video, x_top_derechos_laborales.DURACION],
+  ["top-garajes", x_top_garajes.Video, x_top_garajes.DURACION],
+  ["top-herramientas-empresa", x_top_herramientas_empresa.Video, x_top_herramientas_empresa.DURACION],
 ];

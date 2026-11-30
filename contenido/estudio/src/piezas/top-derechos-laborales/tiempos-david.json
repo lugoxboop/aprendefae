@@ -1,0 +1,391 @@
+{
+ "audio": "voz/top-derechos-laborales-david.mp3",
+ "duracion": 28.845,
+ "ensayo": true,
+ "escenas": [
+  {
+   "ini": 0,
+   "fin": 4.4,
+   "texto": "Cinco cosas que te tocan por ley si tienes contrato de trabajo.",
+   "palabras": [
+    {
+     "w": "Cinco",
+     "ini": 0,
+     "fin": 0.335
+    },
+    {
+     "w": "cosas",
+     "ini": 0.395,
+     "fin": 0.73
+    },
+    {
+     "w": "que",
+     "ini": 0.79,
+     "fin": 1.055
+    },
+    {
+     "w": "te",
+     "ini": 1.115,
+     "fin": 1.345
+    },
+    {
+     "w": "tocan",
+     "ini": 1.405,
+     "fin": 1.74
+    },
+    {
+     "w": "por",
+     "ini": 1.8,
+     "fin": 2.065
+    },
+    {
+     "w": "ley",
+     "ini": 2.125,
+     "fin": 2.39
+    },
+    {
+     "w": "si",
+     "ini": 2.45,
+     "fin": 2.68
+    },
+    {
+     "w": "tienes",
+     "ini": 2.74,
+     "fin": 3.11
+    },
+    {
+     "w": "contrato",
+     "ini": 3.17,
+     "fin": 3.61
+    },
+    {
+     "w": "de",
+     "ini": 3.67,
+     "fin": 3.9
+    },
+    {
+     "w": "trabajo.",
+     "ini": 3.96,
+     "fin": 4.4
+    }
+   ]
+  },
+  {
+   "ini": 4.81,
+   "fin": 9.095,
+   "texto": "Dotación: tres veces al año, si ganas hasta dos salarios mínimos.",
+   "palabras": [
+    {
+     "w": "Dotación:",
+     "ini": 4.81,
+     "fin": 5.285
+    },
+    {
+     "w": "tres",
+     "ini": 5.345,
+     "fin": 5.645
+    },
+    {
+     "w": "veces",
+     "ini": 5.705,
+     "fin": 6.04
+    },
+    {
+     "w": "al",
+     "ini": 6.1,
+     "fin": 6.33
+    },
+    {
+     "w": "año,",
+     "ini": 6.39,
+     "fin": 6.69
+    },
+    {
+     "w": "si",
+     "ini": 6.75,
+     "fin": 6.98
+    },
+    {
+     "w": "ganas",
+     "ini": 7.04,
+     "fin": 7.375
+    },
+    {
+     "w": "hasta",
+     "ini": 7.435,
+     "fin": 7.77
+    },
+    {
+     "w": "dos",
+     "ini": 7.83,
+     "fin": 8.095
+    },
+    {
+     "w": "salarios",
+     "ini": 8.155,
+     "fin": 8.595
+    },
+    {
+     "w": "mínimos.",
+     "ini": 8.655,
+     "fin": 9.095
+    }
+   ]
+  },
+  {
+   "ini": 9.505,
+   "fin": 12.49,
+   "texto": "Auxilio de transporte, también hasta dos mínimos.",
+   "palabras": [
+    {
+     "w": "Auxilio",
+     "ini": 9.505,
+     "fin": 9.91
+    },
+    {
+     "w": "de",
+     "ini": 9.97,
+     "fin": 10.2
+    },
+    {
+     "w": "transporte,",
+     "ini": 10.26,
+     "fin": 10.805
+    },
+    {
+     "w": "también",
+     "ini": 10.865,
+     "fin": 11.27
+    },
+    {
+     "w": "hasta",
+     "ini": 11.33,
+     "fin": 11.665
+    },
+    {
+     "w": "dos",
+     "ini": 11.725,
+     "fin": 11.99
+    },
+    {
+     "w": "mínimos.",
+     "ini": 12.05,
+     "fin": 12.49
+    }
+   ]
+  },
+  {
+   "ini": 12.9,
+   "fin": 16.21,
+   "texto": "Vacaciones: quince días hábiles pagados por cada año.",
+   "palabras": [
+    {
+     "w": "Vacaciones:",
+     "ini": 12.9,
+     "fin": 13.445
+    },
+    {
+     "w": "quince",
+     "ini": 13.505,
+     "fin": 13.875
+    },
+    {
+     "w": "días",
+     "ini": 13.935,
+     "fin": 14.235
+    },
+    {
+     "w": "hábiles",
+     "ini": 14.295,
+     "fin": 14.7
+    },
+    {
+     "w": "pagados",
+     "ini": 14.76,
+     "fin": 15.165
+    },
+    {
+     "w": "por",
+     "ini": 15.225,
+     "fin": 15.49
+    },
+    {
+     "w": "cada",
+     "ini": 15.55,
+     "fin": 15.85
+    },
+    {
+     "w": "año.",
+     "ini": 15.91,
+     "fin": 16.21
+    }
+   ]
+  },
+  {
+   "ini": 16.62,
+   "fin": 20.08,
+   "texto": "Cesantías: un mes de salario por cada año trabajado.",
+   "palabras": [
+    {
+     "w": "Cesantías:",
+     "ini": 16.62,
+     "fin": 17.13
+    },
+    {
+     "w": "un",
+     "ini": 17.19,
+     "fin": 17.42
+    },
+    {
+     "w": "mes",
+     "ini": 17.48,
+     "fin": 17.745
+    },
+    {
+     "w": "de",
+     "ini": 17.805,
+     "fin": 18.035
+    },
+    {
+     "w": "salario",
+     "ini": 18.095,
+     "fin": 18.5
+    },
+    {
+     "w": "por",
+     "ini": 18.56,
+     "fin": 18.825
+    },
+    {
+     "w": "cada",
+     "ini": 18.885,
+     "fin": 19.185
+    },
+    {
+     "w": "año",
+     "ini": 19.245,
+     "fin": 19.51
+    },
+    {
+     "w": "trabajado.",
+     "ini": 19.57,
+     "fin": 20.08
+    }
+   ]
+  },
+  {
+   "ini": 20.49,
+   "fin": 24.565,
+   "texto": "Y sobre tus cesantías, doce por ciento de intereses al año.",
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 20.49,
+     "fin": 20.685
+    },
+    {
+     "w": "sobre",
+     "ini": 20.745,
+     "fin": 21.08
+    },
+    {
+     "w": "tus",
+     "ini": 21.14,
+     "fin": 21.405
+    },
+    {
+     "w": "cesantías,",
+     "ini": 21.465,
+     "fin": 21.975
+    },
+    {
+     "w": "doce",
+     "ini": 22.035,
+     "fin": 22.335
+    },
+    {
+     "w": "por",
+     "ini": 22.395,
+     "fin": 22.66
+    },
+    {
+     "w": "ciento",
+     "ini": 22.72,
+     "fin": 23.09
+    },
+    {
+     "w": "de",
+     "ini": 23.15,
+     "fin": 23.38
+    },
+    {
+     "w": "intereses",
+     "ini": 23.44,
+     "fin": 23.915
+    },
+    {
+     "w": "al",
+     "ini": 23.975,
+     "fin": 24.205
+    },
+    {
+     "w": "año.",
+     "ini": 24.265,
+     "fin": 24.565
+    }
+   ]
+  },
+  {
+   "ini": 24.975,
+   "fin": 28.435,
+   "texto": "Mándaselo al que acaba de firmar su primer contrato.",
+   "palabras": [
+    {
+     "w": "Mándaselo",
+     "ini": 24.975,
+     "fin": 25.45
+    },
+    {
+     "w": "al",
+     "ini": 25.51,
+     "fin": 25.74
+    },
+    {
+     "w": "que",
+     "ini": 25.8,
+     "fin": 26.065
+    },
+    {
+     "w": "acaba",
+     "ini": 26.125,
+     "fin": 26.46
+    },
+    {
+     "w": "de",
+     "ini": 26.52,
+     "fin": 26.75
+    },
+    {
+     "w": "firmar",
+     "ini": 26.81,
+     "fin": 27.18
+    },
+    {
+     "w": "su",
+     "ini": 27.24,
+     "fin": 27.47
+    },
+    {
+     "w": "primer",
+     "ini": 27.53,
+     "fin": 27.9
+    },
+    {
+     "w": "contrato.",
+     "ini": 27.96,
+     "fin": 28.435
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,411 @@
+{
+ "audio": "voz/top-herramientas-empresa-alma.mp3",
+ "duracion": 29.795,
+ "ensayo": true,
+ "escenas": [
+  {
+   "ini": 0,
+   "fin": 2.625,
+   "texto": "Cinco herramientas para arrancar tu empresa.",
+   "palabras": [
+    {
+     "w": "Cinco",
+     "ini": 0,
+     "fin": 0.335
+    },
+    {
+     "w": "herramientas",
+     "ini": 0.395,
+     "fin": 0.975
+    },
+    {
+     "w": "para",
+     "ini": 1.035,
+     "fin": 1.335
+    },
+    {
+     "w": "arrancar",
+     "ini": 1.395,
+     "fin": 1.835
+    },
+    {
+     "w": "tu",
+     "ini": 1.895,
+     "fin": 2.125
+    },
+    {
+     "w": "empresa.",
+     "ini": 2.185,
+     "fin": 2.625
+    }
+   ]
+  },
+  {
+   "ini": 3.035,
+   "fin": 7.365,
+   "texto": "El lienzo del modelo de negocio: tu empresa en una sola hoja.",
+   "palabras": [
+    {
+     "w": "El",
+     "ini": 3.035,
+     "fin": 3.265
+    },
+    {
+     "w": "lienzo",
+     "ini": 3.325,
+     "fin": 3.695
+    },
+    {
+     "w": "del",
+     "ini": 3.755,
+     "fin": 4.02
+    },
+    {
+     "w": "modelo",
+     "ini": 4.08,
+     "fin": 4.45
+    },
+    {
+     "w": "de",
+     "ini": 4.51,
+     "fin": 4.74
+    },
+    {
+     "w": "negocio:",
+     "ini": 4.8,
+     "fin": 5.24
+    },
+    {
+     "w": "tu",
+     "ini": 5.3,
+     "fin": 5.53
+    },
+    {
+     "w": "empresa",
+     "ini": 5.59,
+     "fin": 5.995
+    },
+    {
+     "w": "en",
+     "ini": 6.055,
+     "fin": 6.285
+    },
+    {
+     "w": "una",
+     "ini": 6.345,
+     "fin": 6.61
+    },
+    {
+     "w": "sola",
+     "ini": 6.67,
+     "fin": 6.97
+    },
+    {
+     "w": "hoja.",
+     "ini": 7.03,
+     "fin": 7.365
+    }
+   ]
+  },
+  {
+   "ini": 7.775,
+   "fin": 11.805,
+   "texto": "El producto mínimo viable: lanza algo pequeño y aprende rápido.",
+   "palabras": [
+    {
+     "w": "El",
+     "ini": 7.775,
+     "fin": 8.005
+    },
+    {
+     "w": "producto",
+     "ini": 8.065,
+     "fin": 8.505
+    },
+    {
+     "w": "mínimo",
+     "ini": 8.565,
+     "fin": 8.935
+    },
+    {
+     "w": "viable:",
+     "ini": 8.995,
+     "fin": 9.4
+    },
+    {
+     "w": "lanza",
+     "ini": 9.46,
+     "fin": 9.795
+    },
+    {
+     "w": "algo",
+     "ini": 9.855,
+     "fin": 10.155
+    },
+    {
+     "w": "pequeño",
+     "ini": 10.215,
+     "fin": 10.62
+    },
+    {
+     "w": "y",
+     "ini": 10.68,
+     "fin": 10.875
+    },
+    {
+     "w": "aprende",
+     "ini": 10.935,
+     "fin": 11.34
+    },
+    {
+     "w": "rápido.",
+     "ini": 11.4,
+     "fin": 11.805
+    }
+   ]
+  },
+  {
+   "ini": 12.215,
+   "fin": 15.71,
+   "texto": "El punto de equilibrio: cuánto vender para no perder.",
+   "palabras": [
+    {
+     "w": "El",
+     "ini": 12.215,
+     "fin": 12.445
+    },
+    {
+     "w": "punto",
+     "ini": 12.505,
+     "fin": 12.84
+    },
+    {
+     "w": "de",
+     "ini": 12.9,
+     "fin": 13.13
+    },
+    {
+     "w": "equilibrio:",
+     "ini": 13.19,
+     "fin": 13.735
+    },
+    {
+     "w": "cuánto",
+     "ini": 13.795,
+     "fin": 14.165
+    },
+    {
+     "w": "vender",
+     "ini": 14.225,
+     "fin": 14.595
+    },
+    {
+     "w": "para",
+     "ini": 14.655,
+     "fin": 14.955
+    },
+    {
+     "w": "no",
+     "ini": 15.015,
+     "fin": 15.245
+    },
+    {
+     "w": "perder.",
+     "ini": 15.305,
+     "fin": 15.71
+    }
+   ]
+  },
+  {
+   "ini": 16.12,
+   "fin": 20.195,
+   "texto": "El flujo de caja: para no quedarte sin plata aunque vendas.",
+   "palabras": [
+    {
+     "w": "El",
+     "ini": 16.12,
+     "fin": 16.35
+    },
+    {
+     "w": "flujo",
+     "ini": 16.41,
+     "fin": 16.745
+    },
+    {
+     "w": "de",
+     "ini": 16.805,
+     "fin": 17.035
+    },
+    {
+     "w": "caja:",
+     "ini": 17.095,
+     "fin": 17.43
+    },
+    {
+     "w": "para",
+     "ini": 17.49,
+     "fin": 17.79
+    },
+    {
+     "w": "no",
+     "ini": 17.85,
+     "fin": 18.08
+    },
+    {
+     "w": "quedarte",
+     "ini": 18.14,
+     "fin": 18.58
+    },
+    {
+     "w": "sin",
+     "ini": 18.64,
+     "fin": 18.905
+    },
+    {
+     "w": "plata",
+     "ini": 18.965,
+     "fin": 19.3
+    },
+    {
+     "w": "aunque",
+     "ini": 19.36,
+     "fin": 19.73
+    },
+    {
+     "w": "vendas.",
+     "ini": 19.79,
+     "fin": 20.195
+    }
+   ]
+  },
+  {
+   "ini": 20.605,
+   "fin": 25.26,
+   "texto": "Y el RUT y la matrícula mercantil: tu empresa existe ante la ley.",
+   "palabras": [
+    {
+     "w": "Y",
+     "ini": 20.605,
+     "fin": 20.8
+    },
+    {
+     "w": "el",
+     "ini": 20.86,
+     "fin": 21.09
+    },
+    {
+     "w": "RUT",
+     "ini": 21.15,
+     "fin": 21.415
+    },
+    {
+     "w": "y",
+     "ini": 21.475,
+     "fin": 21.67
+    },
+    {
+     "w": "la",
+     "ini": 21.73,
+     "fin": 21.96
+    },
+    {
+     "w": "matrícula",
+     "ini": 22.02,
+     "fin": 22.495
+    },
+    {
+     "w": "mercantil:",
+     "ini": 22.555,
+     "fin": 23.065
+    },
+    {
+     "w": "tu",
+     "ini": 23.125,
+     "fin": 23.355
+    },
+    {
+     "w": "empresa",
+     "ini": 23.415,
+     "fin": 23.82
+    },
+    {
+     "w": "existe",
+     "ini": 23.88,
+     "fin": 24.25
+    },
+    {
+     "w": "ante",
+     "ini": 24.31,
+     "fin": 24.61
+    },
+    {
+     "w": "la",
+     "ini": 24.67,
+     "fin": 24.9
+    },
+    {
+     "w": "ley.",
+     "ini": 24.96,
+     "fin": 25.26
+    }
+   ]
+  },
+  {
+   "ini": 25.67,
+   "fin": 29.385,
+   "texto": "Mándaselo al que siempre dice que va a montar negocio.",
+   "palabras": [
+    {
+     "w": "Mándaselo",
+     "ini": 25.67,
+     "fin": 26.145
+    },
+    {
+     "w": "al",
+     "ini": 26.205,
+     "fin": 26.435
+    },
+    {
+     "w": "que",
+     "ini": 26.495,
+     "fin": 26.76
+    },
+    {
+     "w": "siempre",
+     "ini": 26.82,
+     "fin": 27.225
+    },
+    {
+     "w": "dice",
+     "ini": 27.285,
+     "fin": 27.585
+    },
+    {
+     "w": "que",
+     "ini": 27.645,
+     "fin": 27.91
+    },
+    {
+     "w": "va",
+     "ini": 27.97,
+     "fin": 28.2
+    },
+    {
+     "w": "a",
+     "ini": 28.26,
+     "fin": 28.455
+    },
+    {
+     "w": "montar",
+     "ini": 28.515,
+     "fin": 28.885
+    },
+    {
+     "w": "negocio.",
+     "ini": 28.945,
+     "fin": 29.385
+    }
+   ]
+  }
+ ]
+}

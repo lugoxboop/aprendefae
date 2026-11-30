@@ -1,0 +1,48 @@
+{
+  "serie": "empresas",
+  "host": "perro-corbatin",
+  "etiqueta": "TOP 5 · ASÍ EMPEZARON",
+  "pide": "¿Cuál te sorprendió más?",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "grande": "NACIERON EN UN GARAJE",
+      "tam": 120,
+      "chico": "Top 5"
+    },
+    {
+      "tipo": "top",
+      "puesto": 5,
+      "titulo": "Disney",
+      "nota": "1923 · Los Ángeles"
+    },
+    {
+      "tipo": "top",
+      "puesto": 4,
+      "titulo": "Mattel",
+      "nota": "1945 · California"
+    },
+    {
+      "tipo": "top",
+      "puesto": 3,
+      "titulo": "HP",
+      "nota": "1939 · Palo Alto"
+    },
+    {
+      "tipo": "top",
+      "puesto": 2,
+      "titulo": "Amazon",
+      "nota": "1994 · Bellevue"
+    },
+    {
+      "tipo": "top",
+      "puesto": 1,
+      "titulo": "Google",
+      "nota": "1998 · Menlo Park"
+    },
+    {
+      "tipo": "cierre",
+      "grande": "¿Cuál te sorprendió más?"
+    }
+  ]
+}

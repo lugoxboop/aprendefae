@@ -23,6 +23,7 @@ export const SERIES = {
   finanzas: { nombre: "FINANZAS DEL MUNDO", fondo: "#7B4FD6", tinte: "#5E37B0", acento: MANGO },
   heroes: { nombre: "¿Y SI FUERA SUPERHÉROE?", fondo: "#D62839", tinte: "#A81D2C", acento: "#FFE14D" },
   anime: { nombre: "¿Y SI FUERA ANIME?", fondo: "#E8467C", tinte: "#C23262", acento: "#FFE14D" },
+  tops: { nombre: "TOP Y TIER LIST", fondo: "#0F8B8D", tinte: "#0A6869", acento: "#FFE14D" },
   administracion: { nombre: "ADMINISTRA COMO PRO", fondo: "#F5B82E", tinte: "#D99A12", acento: "#1D3557", oscuro: true },
 };
 
@@ -300,7 +301,47 @@ function Cierre({ p, e, ser }) {
   );
 }
 
-const ESCENAS = { gancho: Gancho, tarjeta: EscTarjeta, vs: Vs, lista: Lista, numero: Numero, linea: Linea, curva: Curva, ecuacion: Ecuacion, cierre: Cierre };
+
+/* Tier list (Mateo, 29-nov): filas S, A, B, C… con los elementos que van cayendo en orden.
+   { tipo: "tier", filas: [{ nivel: "S", items: ["…"] }, …] } */
+const TIER = { S: "#FF5D5D", A: "#FF9F43", B: "#FFD43B", C: "#8CE08A", D: "#7FB3FF" };
+function Tier({ e, p, ser }) {
+  const todos = e.filas.flatMap((f) => f.items).length;
+  let k = 0;
+  const alto = Math.min(175, Math.floor(620 / e.filas.length) - 14);
+  return (
+    <Centro top={360} height={640}>
+      {e.filas.map((f, i) => (
+        <div key={f.nivel} style={{ display: "flex", alignItems: "stretch", width: 940, height: alto, background: "rgba(20,14,10,.55)", border: `6px solid ${TINTA}`, borderRadius: 26, overflow: "hidden", opacity: clamp01(p * 6 - i * 0.4) }}>
+          <div style={{ flex: "0 0 120px", background: TIER[f.nivel] || CREMA, borderRight: `6px solid ${TINTA}`, display: "flex", alignItems: "center", justifyContent: "center", ...txtT(76, 800) }}>{f.nivel}</div>
+          <div style={{ flex: 1, display: "flex", flexWrap: "wrap", alignItems: "center", alignContent: "center", gap: 12, padding: "8px 16px" }}>
+            {f.items.map((it) => {
+              const q = clamp01((p - 0.1 - (k++ / todos) * 0.75) * 6);
+              return <div key={it} style={{ background: CREMA, border: `5px solid ${TINTA}`, borderRadius: 16, padding: "6px 16px 9px", ...txtT(f.items.length > 2 ? 40 : 48), opacity: Math.min(1, q * 2), transform: `translateY(${(1 - sale(q)) * -60}px) scale(${0.8 + 0.2 * rebote(q)})` }}>{it}</div>;
+            })}
+          </div>
+        </div>
+      ))}
+    </Centro>
+  );
+}
+
+/* Top N: una escena por puesto, con el número enorme. { tipo: "top", puesto: 5, titulo, nota } */
+function Top({ e, p, ser }) {
+  return (
+    <Centro>
+      <div style={{ display: "flex", alignItems: "center", gap: 34 }}>
+        <Grande tam={250} p={clamp01(p * 3)} color={ser.acento}>#{e.puesto}</Grande>
+        <Tarjeta p={clamp01((p - 0.12) * 3)} ancho={560} giro={-2}>
+          <div style={{ ...txtT(e.titulo.length > 22 ? 52 : 60), textAlign: "center" }}>{e.titulo}</div>
+          {e.nota && <div style={{ ...txtT(38, 600, "#4A4F57"), textAlign: "center", marginTop: 12 }}>{e.nota}</div>}
+        </Tarjeta>
+      </div>
+    </Centro>
+  );
+}
+
+const ESCENAS = { tier: Tier, top: Top, gancho: Gancho, tarjeta: EscTarjeta, vs: Vs, lista: Lista, numero: Numero, linea: Linea, curva: Curva, ecuacion: Ecuacion, cierre: Cierre };
 
 /* Fondo de la serie: color plano, puntos sutiles y la etiqueta arriba */
 function Fondo({ t, ser, titulo }) {
@@ -334,7 +375,7 @@ export function hazExplica(DATOS, spec, { ritmo = 1.06 } = {}) {
     for (let k = 0; k < n; k++) if (t >= ini(k) - 0.05) i = k;
     const e = spec.escenas[i];
     const d = fin(i) - ini(i);
-    const lento = ["lista", "linea", "curva", "gancho"].includes(e.tipo);
+    const lento = ["lista", "linea", "curva", "gancho", "tier"].includes(e.tipo);
     const p = clamp01((t - ini(i)) / (lento ? Math.max(0.5, d) : Math.min(d, 1.8)));
     const sal = clamp01((fin(i) - t) / 0.18);
     const Comp = ESCENAS[e.tipo] || Gancho;

@@ -1,0 +1,64 @@
+{
+  "lote": "05-tops",
+  "fecha": "2026-11-29",
+  "_regla": "Formato de Mateo (29-nov): tops y tier lists. Ideas propias de Nino; datos con fuente. Cierres: «Mándaselo a…» o pregunta abierta.",
+  "piezas": [
+    {
+      "id": "tier-estudio", "voz": "isabel", "serie": "tops", "etiqueta": "TIER LIST · ESTUDIO", "host": "gato-gafas",
+      "pide": "Mándaselo al que subraya todo",
+      "pie": "Tier list de métodos de estudio, según la ciencia. 📚\n\nS: ponerte a prueba (quiz, tarjetas, ejercicios sin mirar) y repasar en varios días.\nA: mezclar temas, preguntarte por qué y explicártelo a ti mismo.\nC: subrayar, resumir y releer. Se sienten productivos, pero rinden poco.\n\nAsí calificó estas técnicas una revisión científica de 2013.\n\nMándaselo al que subraya todo el libro 📲 y síguenos para estudiar mejor.\n\n#tecnicasdeestudio #tierlist #universidad #estudiantes #parciales #aprendefae #tipsdeestudio",
+      "fuentes": "- Dunlosky, Rawson, Marsh, Nathan y Willingham (2013), «Improving Students' Learning With Effective Learning Techniques», Psychological Science in the Public Interest 14(1). Utilidad alta: practice testing y distributed practice. Moderada: elaborative interrogation, self-explanation, interleaved practice. Baja: summarization, highlighting, rereading (entre otras).",
+      "escenas": [
+        { "frase": "Tier list de métodos de estudio, según la ciencia.", "tipo": "gancho", "grande": "TIER LIST: MÉTODOS DE ESTUDIO", "tam": 108, "chico": "Según la ciencia" },
+        { "frase": "Arriba: ponerte a prueba y repasar en varios días. En la mitad: mezclar temas, preguntarte por qué y explicártelo. Y abajo: subrayar, resumir y releer.", "tipo": "tier", "filas": [ { "nivel": "S", "items": ["Ponerte a prueba", "Repaso espaciado"] }, { "nivel": "A", "items": ["Mezclar temas", "Preguntarte por qué", "Explicártelo"] }, { "nivel": "C", "items": ["Subrayar", "Resumir", "Releer"] } ] },
+        { "frase": "Así las calificó una revisión de diez técnicas de estudio, en 2013.", "tipo": "tarjeta", "icono": "libro", "titulo": "Dunlosky y otros, 2013", "nota": "10 técnicas evaluadas" },
+        { "frase": "Mándaselo al que subraya todo el libro.", "tipo": "cierre", "grande": "Mándaselo al que subraya todo" }
+      ]
+    },
+    {
+      "id": "top-garajes", "voz": "juan", "serie": "empresas", "etiqueta": "TOP 5 · ASÍ EMPEZARON", "host": "perro-corbatin",
+      "pide": "¿Cuál te sorprendió más?",
+      "pie": "Top 5 empresas gigantes que nacieron en un garaje. 🏠\n\n5. Disney: 1923, en el garaje del tío de Walt, en Los Ángeles.\n4. Mattel (la de Barbie): 1945, en un taller de garaje en California.\n3. HP: 1939, en un garaje de Palo Alto.\n2. Amazon: 1994, en el garaje de Jeff Bezos, en Bellevue.\n1. Google: 1998, en un garaje alquilado en Menlo Park.\n\nNo necesitas una oficina para empezar.\n\n¿Cuál te sorprendió más? Síguenos para más historias de empresas.\n\n#emprendimiento #historiadeempresas #top5 #negocios #startups #aprendefae #emprender",
+      "fuentes": "- Disney: Walt y Roy Disney empezaron en 1923 en el garaje de su tío Robert Disney, en Los Ángeles (The Walt Disney Family Museum).\n- Mattel: fundada en 1945 por Harold Matson y Elliot y Ruth Handler, en un taller de garaje en el sur de California (historia corporativa de Mattel).\n- HP: Bill Hewlett y Dave Packard, 1939, garaje de 367 Addison Avenue, Palo Alto; hoy hito histórico de California n.º 976.\n- Amazon: fundada en 1994 en el garaje de la casa que Bezos alquilaba en Bellevue, Washington.\n- Google: en 1998 Page y Brin alquilaron el garaje de Susan Wojcicki en Menlo Park, California.",
+      "escenas": [
+        { "frase": "Cinco empresas gigantes que nacieron en un garaje.", "tipo": "gancho", "grande": "NACIERON EN UN GARAJE", "tam": 120, "chico": "Top 5" },
+        { "frase": "Disney, en 1923, en el garaje de un tío de Walt.", "tipo": "top", "puesto": 5, "titulo": "Disney", "nota": "1923 · Los Ángeles" },
+        { "frase": "Mattel, la de Barbie, en 1945, en un taller de garaje.", "tipo": "top", "puesto": 4, "titulo": "Mattel", "nota": "1945 · California" },
+        { "frase": "Hewlett-Packard, en 1939, en un garaje de Palo Alto.", "tipo": "top", "puesto": 3, "titulo": "HP", "nota": "1939 · Palo Alto" },
+        { "frase": "Amazon, en 1994, en el garaje de Jeff Bezos.", "tipo": "top", "puesto": 2, "titulo": "Amazon", "nota": "1994 · Bellevue" },
+        { "frase": "Y Google, en 1998, en un garaje alquilado en Menlo Park.", "tipo": "top", "puesto": 1, "titulo": "Google", "nota": "1998 · Menlo Park" },
+        { "frase": "¿Cuál te sorprendió más?", "tipo": "cierre", "grande": "¿Cuál te sorprendió más?" }
+      ]
+    },
+    {
+      "id": "top-derechos-laborales", "voz": "david", "serie": "derecho", "etiqueta": "TOP 5 · DERECHO LABORAL", "host": "conejo-casco",
+      "pide": "Mándaselo al del primer contrato",
+      "pie": "Top 5 cosas que te tocan por ley si tienes contrato de trabajo en Colombia. ⚖️\n\n5. Dotación: 3 veces al año, si ganas hasta 2 salarios mínimos.\n4. Auxilio de transporte: también si ganas hasta 2 mínimos.\n3. Vacaciones: 15 días hábiles pagados por cada año.\n2. Cesantías: un mes de salario por cada año trabajado.\n1. Intereses sobre las cesantías: 12 % al año.\n\nMándaselo al que acaba de firmar su primer contrato 📲 y síguenos para aprender algo nuevo cada día.\n\n#derecholaboral #trabajo #cesantias #vacaciones #colombia #aprendefae #primerempleo",
+      "fuentes": "- Dotación: Código Sustantivo del Trabajo, art. 230 (hasta 2 SMMLV; entregas cada cuatro meses, tras tres meses de servicio).\n- Auxilio de transporte: Ley 15 de 1959 y Ley 1 de 1963 (hasta 2 SMMLV).\n- Vacaciones: CST, art. 186 (15 días hábiles consecutivos por año).\n- Cesantías: CST, art. 249 (un mes de salario por cada año).\n- Intereses sobre cesantías: Ley 52 de 1975 (12 % anual).",
+      "escenas": [
+        { "frase": "Cinco cosas que te tocan por ley si tienes contrato de trabajo.", "tipo": "gancho", "grande": "TOP 5: LO QUE TE TOCA POR LEY", "tam": 108, "chico": "Contrato laboral · Colombia" },
+        { "frase": "Dotación: tres veces al año, si ganas hasta dos salarios mínimos.", "tipo": "top", "puesto": 5, "titulo": "Dotación", "nota": "3 veces al año" },
+        { "frase": "Auxilio de transporte, también hasta dos mínimos.", "tipo": "top", "puesto": 4, "titulo": "Auxilio de transporte", "nota": "Hasta 2 mínimos" },
+        { "frase": "Vacaciones: quince días hábiles pagados por cada año.", "tipo": "top", "puesto": 3, "titulo": "Vacaciones", "nota": "15 días hábiles al año" },
+        { "frase": "Cesantías: un mes de salario por cada año trabajado.", "tipo": "top", "puesto": 2, "titulo": "Cesantías", "nota": "1 mes de salario por año" },
+        { "frase": "Y sobre tus cesantías, doce por ciento de intereses al año.", "tipo": "top", "puesto": 1, "titulo": "Intereses de cesantías", "nota": "12 % al año" },
+        { "frase": "Mándaselo al que acaba de firmar su primer contrato.", "tipo": "cierre", "grande": "Mándaselo al del primer contrato" }
+      ]
+    },
+    {
+      "id": "top-herramientas-empresa", "voz": "alma", "serie": "administracion", "etiqueta": "TOP 5 · EMPRENDER", "host": "panda-traje",
+      "pide": "Mándaselo al que va a emprender",
+      "pie": "Top 5 herramientas para arrancar tu empresa. 🚀\n\n5. Lienzo del modelo de negocio (Canvas): tu negocio en una hoja.\n4. Producto mínimo viable: lanza algo pequeño y aprende antes de invertir en grande.\n3. Punto de equilibrio: cuánto tienes que vender para no perder.\n2. Flujo de caja: para no quedarte sin plata aunque estés vendiendo.\n1. RUT y matrícula mercantil: para que tu empresa exista ante la ley.\n\nMándaselo al que siempre dice que va a montar negocio 📲 y síguenos para aprender algo nuevo cada día.\n\n#emprendimiento #administraciondeempresas #top5 #negocios #emprender #aprendefae #startups",
+      "fuentes": "- Lienzo del modelo de negocio: Osterwalder y Pigneur, «Business Model Generation» (2010).\n- Producto mínimo viable: Eric Ries, «The Lean Startup» (2011).\n- Punto de equilibrio y flujo de caja: conceptos básicos de contabilidad de costos y finanzas (Horngren, Contabilidad de costos).\n- RUT: Estatuto Tributario, art. 555-2. Matrícula mercantil: Código de Comercio, art. 19, num. 1.",
+      "escenas": [
+        { "frase": "Cinco herramientas para arrancar tu empresa.", "tipo": "gancho", "grande": "TOP 5 PARA ARRANCAR TU EMPRESA", "tam": 108, "chico": "Emprender" },
+        { "frase": "El lienzo del modelo de negocio: tu empresa en una sola hoja.", "tipo": "top", "puesto": 5, "titulo": "Lienzo Canvas", "nota": "Tu negocio en una hoja" },
+        { "frase": "El producto mínimo viable: lanza algo pequeño y aprende rápido.", "tipo": "top", "puesto": 4, "titulo": "Producto mínimo viable", "nota": "Prueba antes de invertir" },
+        { "frase": "El punto de equilibrio: cuánto vender para no perder.", "tipo": "top", "puesto": 3, "titulo": "Punto de equilibrio", "nota": "Cuánto vender para no perder" },
+        { "frase": "El flujo de caja: para no quedarte sin plata aunque vendas.", "tipo": "top", "puesto": 2, "titulo": "Flujo de caja", "nota": "La plata que entra y sale" },
+        { "frase": "Y el RUT y la matrícula mercantil: tu empresa existe ante la ley.", "tipo": "top", "puesto": 1, "titulo": "RUT y matrícula mercantil", "nota": "Tu empresa, legal" },
+        { "frase": "Mándaselo al que siempre dice que va a montar negocio.", "tipo": "cierre", "grande": "Mándaselo al que va a emprender" }
+      ]
+    }
+  ]
+}

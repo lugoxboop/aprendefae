@@ -1,0 +1,52 @@
+{
+  "serie": "tops",
+  "host": "gato-gafas",
+  "etiqueta": "TIER LIST · ESTUDIO",
+  "pide": "Mándaselo al que subraya todo",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "grande": "TIER LIST: MÉTODOS DE ESTUDIO",
+      "tam": 108,
+      "chico": "Según la ciencia"
+    },
+    {
+      "tipo": "tier",
+      "filas": [
+        {
+          "nivel": "S",
+          "items": [
+            "Ponerte a prueba",
+            "Repaso espaciado"
+          ]
+        },
+        {
+          "nivel": "A",
+          "items": [
+            "Mezclar temas",
+            "Preguntarte por qué",
+            "Explicártelo"
+          ]
+        },
+        {
+          "nivel": "C",
+          "items": [
+            "Subrayar",
+            "Resumir",
+            "Releer"
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "tarjeta",
+      "icono": "libro",
+      "titulo": "Dunlosky y otros, 2013",
+      "nota": "10 técnicas evaluadas"
+    },
+    {
+      "tipo": "cierre",
+      "grande": "Mándaselo al que subraya todo"
+    }
+  ]
+}

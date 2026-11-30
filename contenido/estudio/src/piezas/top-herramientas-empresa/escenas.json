@@ -1,0 +1,48 @@
+{
+  "serie": "administracion",
+  "host": "panda-traje",
+  "etiqueta": "TOP 5 · EMPRENDER",
+  "pide": "Mándaselo al que va a emprender",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "grande": "TOP 5 PARA ARRANCAR TU EMPRESA",
+      "tam": 108,
+      "chico": "Emprender"
+    },
+    {
+      "tipo": "top",
+      "puesto": 5,
+      "titulo": "Lienzo Canvas",
+      "nota": "Tu negocio en una hoja"
+    },
+    {
+      "tipo": "top",
+      "puesto": 4,
+      "titulo": "Producto mínimo viable",
+      "nota": "Prueba antes de invertir"
+    },
+    {
+      "tipo": "top",
+      "puesto": 3,
+      "titulo": "Punto de equilibrio",
+      "nota": "Cuánto vender para no perder"
+    },
+    {
+      "tipo": "top",
+      "puesto": 2,
+      "titulo": "Flujo de caja",
+      "nota": "La plata que entra y sale"
+    },
+    {
+      "tipo": "top",
+      "puesto": 1,
+      "titulo": "RUT y matrícula mercantil",
+      "nota": "Tu empresa, legal"
+    },
+    {
+      "tipo": "cierre",
+      "grande": "Mándaselo al que va a emprender"
+    }
+  ]
+}

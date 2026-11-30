@@ -1,0 +1,48 @@
+{
+  "serie": "derecho",
+  "host": "conejo-casco",
+  "etiqueta": "TOP 5 · DERECHO LABORAL",
+  "pide": "Mándaselo al del primer contrato",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "grande": "TOP 5: LO QUE TE TOCA POR LEY",
+      "tam": 108,
+      "chico": "Contrato laboral · Colombia"
+    },
+    {
+      "tipo": "top",
+      "puesto": 5,
+      "titulo": "Dotación",
+      "nota": "3 veces al año"
+    },
+    {
+      "tipo": "top",
+      "puesto": 4,
+      "titulo": "Auxilio de transporte",
+      "nota": "Hasta 2 mínimos"
+    },
+    {
+      "tipo": "top",
+      "puesto": 3,
+      "titulo": "Vacaciones",
+      "nota": "15 días hábiles al año"
+    },
+    {
+      "tipo": "top",
+      "puesto": 2,
+      "titulo": "Cesantías",
+      "nota": "1 mes de salario por año"
+    },
+    {
+      "tipo": "top",
+      "puesto": 1,
+      "titulo": "Intereses de cesantías",
+      "nota": "12 % al año"
+    },
+    {
+      "tipo": "cierre",
+      "grande": "Mándaselo al del primer contrato"
+    }
+  ]
+}
