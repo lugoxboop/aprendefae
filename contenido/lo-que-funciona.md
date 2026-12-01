@@ -29,3 +29,12 @@ Lectura: gana el **dilema A/B de vida universitaria en el primer segundo**. La v
 | capacitar | 137 | 123 | 0:04 | 4 (3,3 %) | 0 | 0 | 0 |
 | corrientazo | 126 | 109 | 0:06 | 1 (0,9 %) | 0 | 0 | 0 |
 Lectura: el problema común es la **retención** (3-6 s de media en Reels de 25-35 s), no la frecuencia. Los dos primeros pasaron la prueba inicial por tasa de me gusta (4-5 %); los dos últimos no. Cero compartidos y cero visitas al perfil: nadie llega al cierre. Cambios: la imagen que engancha en el primer segundo (sin introducción), cortes cada 1-2 s, 15-20 s de duración, final que empalme con el inicio (bucle) y una razón para seguir («Parte 2 mañana»).
+
+### Corte a 24 h (Metricool/API, 30-nov 21:10 Bogotá) · corrige la lectura anterior
+| Reel | Duración | Vistas | Alcance | Tiempo medio | Se van en 3 s | Me gusta | Guardados | Compartidos |
+|---|---|---|---|---|---|---|---|---|
+| prueba-01 | 21 s | 1.396 | 1.066 | 10,8 s (~51 %) | 32,9 % | 60 | 4 | 0 |
+| subrayar | 28 s | 1.216 | 1.049 | 12,5 s (~45 %) | 43,3 % | 42 | 5 | 0 |
+| capacitar | 27 s | 137 | 121 | 10,4 s | 39,8 % | 4 | 0 | 0 |
+| corrientazo | 27 s | 363 | 295 | 11,9 s | 34,9 % | 3 | 0 | 0 |
+**Corrección:** el «0:04» de la página web de insights no era el tiempo medio; la API da 10-12 s (40-50 % del video), retención aceptable. Corrientazo casi triplicó (126 → 363): anoche era sobre todo que llevaba 2 h. Lo que sí se sostiene: la venta (capacitar) se estancó; **cero compartidos en los 4** (es lo que más empuja a no seguidores) y entre un tercio y 43 % se va en los primeros 3 s. Prioridad: gancho más fuerte en el primer segundo y cierre «Mándaselo a…».
