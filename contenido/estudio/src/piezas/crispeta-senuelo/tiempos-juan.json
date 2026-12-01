@@ -1,0 +1,478 @@
+{
+  "audio": "voz/crispeta-senuelo-juan.mp3",
+  "duracion": 35.425,
+  "hash": "692656654d21b777",
+  "voz": "Juan - Clear & Expressive",
+  "voice_id": "FA1FBP9TKxnBiw45fHmS",
+  "genero": "male",
+  "modelo": "eleven_v4",
+  "caracteres": 481,
+  "escenas": [
+    {
+      "ini": 0,
+      "fin": 2.88,
+      "texto": "¿Crispeta pequeña, mediana o grande?",
+      "palabras": [
+        {
+          "w": "¿Crispeta",
+          "ini": 0,
+          "fin": 0.56
+        },
+        {
+          "w": "pequeña,",
+          "ini": 0.64,
+          "fin": 1.44
+        },
+        {
+          "w": "mediana",
+          "ini": 1.52,
+          "fin": 2.08
+        },
+        {
+          "w": "o",
+          "ini": 2.24,
+          "fin": 2.32
+        },
+        {
+          "w": "grande?",
+          "ini": 2.4,
+          "fin": 2.88
+        }
+      ]
+    },
+    {
+      "ini": 3.36,
+      "fin": 9.24,
+      "texto": "Pequeña, diez mil. Mediana, diecisiete mil. Grande, dieciocho mil.",
+      "palabras": [
+        {
+          "w": "Pequeña,",
+          "ini": 3.36,
+          "fin": 4.16
+        },
+        {
+          "w": "diez",
+          "ini": 4.24,
+          "fin": 4.4
+        },
+        {
+          "w": "mil.",
+          "ini": 4.48,
+          "fin": 5.12
+        },
+        {
+          "w": "Mediana,",
+          "ini": 5.2,
+          "fin": 5.84
+        },
+        {
+          "w": "diecisiete",
+          "ini": 5.96,
+          "fin": 6.48
+        },
+        {
+          "w": "mil.",
+          "ini": 6.64,
+          "fin": 7.28
+        },
+        {
+          "w": "Grande,",
+          "ini": 7.36,
+          "fin": 8
+        },
+        {
+          "w": "dieciocho",
+          "ini": 8.12,
+          "fin": 8.56
+        },
+        {
+          "w": "mil.",
+          "ini": 8.72,
+          "fin": 9.24
+        }
+      ]
+    },
+    {
+      "ini": 9.52,
+      "fin": 11.28,
+      "texto": "Pausa. ¿Cuál escoges tú?",
+      "palabras": [
+        {
+          "w": "Pausa.",
+          "ini": 9.52,
+          "fin": 10.16
+        },
+        {
+          "w": "¿Cuál",
+          "ini": 10.4,
+          "fin": 10.56
+        },
+        {
+          "w": "escoges",
+          "ini": 10.64,
+          "fin": 10.96
+        },
+        {
+          "w": "tú?",
+          "ini": 11.04,
+          "fin": 11.28
+        }
+      ]
+    },
+    {
+      "ini": 11.92,
+      "fin": 15.68,
+      "texto": "Toby pidió la grande. Por mil pesos más, ¿quién no?",
+      "palabras": [
+        {
+          "w": "Toby",
+          "ini": 11.92,
+          "fin": 12.24
+        },
+        {
+          "w": "pidió",
+          "ini": 12.32,
+          "fin": 12.56
+        },
+        {
+          "w": "la",
+          "ini": 12.64,
+          "fin": 12.72
+        },
+        {
+          "w": "grande.",
+          "ini": 12.8,
+          "fin": 13.2
+        },
+        {
+          "w": "Por",
+          "ini": 13.52,
+          "fin": 13.6
+        },
+        {
+          "w": "mil",
+          "ini": 13.68,
+          "fin": 13.84
+        },
+        {
+          "w": "pesos",
+          "ini": 13.92,
+          "fin": 14.16
+        },
+        {
+          "w": "más,",
+          "ini": 14.24,
+          "fin": 14.64
+        },
+        {
+          "w": "¿quién",
+          "ini": 14.667,
+          "fin": 14.88
+        },
+        {
+          "w": "no?",
+          "ini": 14.96,
+          "fin": 15.68
+        }
+      ]
+    },
+    {
+      "ini": 15.72,
+      "fin": 21.2,
+      "texto": "Pero la mediana no está ahí para que la compres. Está para que la grande parezca una ganga.",
+      "palabras": [
+        {
+          "w": "Pero",
+          "ini": 15.72,
+          "fin": 15.92
+        },
+        {
+          "w": "la",
+          "ini": 15.96,
+          "fin": 16
+        },
+        {
+          "w": "mediana",
+          "ini": 16.08,
+          "fin": 16.56
+        },
+        {
+          "w": "no",
+          "ini": 16.72,
+          "fin": 16.8
+        },
+        {
+          "w": "está",
+          "ini": 16.88,
+          "fin": 17.12
+        },
+        {
+          "w": "ahí",
+          "ini": 17.2,
+          "fin": 17.32
+        },
+        {
+          "w": "para",
+          "ini": 17.36,
+          "fin": 17.52
+        },
+        {
+          "w": "que",
+          "ini": 17.6,
+          "fin": 17.68
+        },
+        {
+          "w": "la",
+          "ini": 17.72,
+          "fin": 17.76
+        },
+        {
+          "w": "compres.",
+          "ini": 17.84,
+          "fin": 18.48
+        },
+        {
+          "w": "Está",
+          "ini": 18.64,
+          "fin": 18.96
+        },
+        {
+          "w": "para",
+          "ini": 19.12,
+          "fin": 19.28
+        },
+        {
+          "w": "que",
+          "ini": 19.36,
+          "fin": 19.44
+        },
+        {
+          "w": "la",
+          "ini": 19.48,
+          "fin": 19.52
+        },
+        {
+          "w": "grande",
+          "ini": 19.6,
+          "fin": 20
+        },
+        {
+          "w": "parezca",
+          "ini": 20.08,
+          "fin": 20.48
+        },
+        {
+          "w": "una",
+          "ini": 20.56,
+          "fin": 20.72
+        },
+        {
+          "w": "ganga.",
+          "ini": 20.8,
+          "fin": 21.2
+        }
+      ]
+    },
+    {
+      "ini": 21.6,
+      "fin": 23.52,
+      "texto": "Se llama efecto señuelo.",
+      "palabras": [
+        {
+          "w": "Se",
+          "ini": 21.6,
+          "fin": 21.76
+        },
+        {
+          "w": "llama",
+          "ini": 21.84,
+          "fin": 22.08
+        },
+        {
+          "w": "efecto",
+          "ini": 22.32,
+          "fin": 22.88
+        },
+        {
+          "w": "señuelo.",
+          "ini": 22.96,
+          "fin": 23.52
+        }
+      ]
+    },
+    {
+      "ini": 24,
+      "fin": 33.12,
+      "texto": "En un experimento de Dan Ariely, con señuelo, el ochenta y cuatro por ciento eligió la opción cara. Sin señuelo, solo el treinta y dos.",
+      "palabras": [
+        {
+          "w": "En",
+          "ini": 24,
+          "fin": 24.08
+        },
+        {
+          "w": "un",
+          "ini": 24.12,
+          "fin": 24.16
+        },
+        {
+          "w": "experimento",
+          "ini": 24.24,
+          "fin": 24.88
+        },
+        {
+          "w": "de",
+          "ini": 24.96,
+          "fin": 25.04
+        },
+        {
+          "w": "Dan",
+          "ini": 25.12,
+          "fin": 25.28
+        },
+        {
+          "w": "Ariely,",
+          "ini": 25.36,
+          "fin": 26
+        },
+        {
+          "w": "con",
+          "ini": 26.08,
+          "fin": 26.16
+        },
+        {
+          "w": "señuelo,",
+          "ini": 26.24,
+          "fin": 27.04
+        },
+        {
+          "w": "el",
+          "ini": 27.12,
+          "fin": 27.2
+        },
+        {
+          "w": "ochenta",
+          "ini": 27.28,
+          "fin": 27.6
+        },
+        {
+          "w": "y",
+          "ini": 27.68,
+          "fin": 27.76
+        },
+        {
+          "w": "cuatro",
+          "ini": 27.84,
+          "fin": 28.08
+        },
+        {
+          "w": "por",
+          "ini": 28.24,
+          "fin": 28.32
+        },
+        {
+          "w": "ciento",
+          "ini": 28.4,
+          "fin": 28.72
+        },
+        {
+          "w": "eligió",
+          "ini": 28.88,
+          "fin": 29.24
+        },
+        {
+          "w": "la",
+          "ini": 29.28,
+          "fin": 29.32
+        },
+        {
+          "w": "opción",
+          "ini": 29.36,
+          "fin": 29.68
+        },
+        {
+          "w": "cara.",
+          "ini": 29.76,
+          "fin": 30.08
+        },
+        {
+          "w": "Sin",
+          "ini": 30.48,
+          "fin": 30.64
+        },
+        {
+          "w": "señuelo,",
+          "ini": 30.72,
+          "fin": 31.44
+        },
+        {
+          "w": "solo",
+          "ini": 31.48,
+          "fin": 31.68
+        },
+        {
+          "w": "el",
+          "ini": 31.76,
+          "fin": 31.84
+        },
+        {
+          "w": "treinta",
+          "ini": 31.92,
+          "fin": 32.16
+        },
+        {
+          "w": "y",
+          "ini": 32.24,
+          "fin": 32.28
+        },
+        {
+          "w": "dos.",
+          "ini": 32.32,
+          "fin": 33.12
+        }
+      ]
+    },
+    {
+      "ini": 33.16,
+      "fin": 35.44,
+      "texto": "Mándaselo al que siempre pide la grande.",
+      "palabras": [
+        {
+          "w": "Mándaselo",
+          "ini": 33.16,
+          "fin": 33.6
+        },
+        {
+          "w": "al",
+          "ini": 33.64,
+          "fin": 33.68
+        },
+        {
+          "w": "que",
+          "ini": 33.76,
+          "fin": 33.84
+        },
+        {
+          "w": "siempre",
+          "ini": 33.92,
+          "fin": 34.32
+        },
+        {
+          "w": "pide",
+          "ini": 34.4,
+          "fin": 34.64
+        },
+        {
+          "w": "la",
+          "ini": 34.68,
+          "fin": 34.72
+        },
+        {
+          "w": "grande.",
+          "ini": 34.8,
+          "fin": 35.44
+        }
+      ]
+    }
+  ]
+}
