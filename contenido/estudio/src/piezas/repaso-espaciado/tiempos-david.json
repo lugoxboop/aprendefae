@@ -1,0 +1,513 @@
+{
+  "audio": "voz/repaso-espaciado-david.mp3",
+  "duracion": 32.943,
+  "hash": "fd67984b75f6b678",
+  "voz": "David - Deep, Attractive, Mysterious",
+  "voice_id": "K3TeN3ZVK8WnOeJ0NYqZ",
+  "genero": "male",
+  "modelo": "eleven_v4",
+  "caracteres": 485,
+  "escenas": [
+    {
+      "ini": 0,
+      "fin": 4.64,
+      "texto": "¿Seis horas la noche antes, o una hora durante seis días?",
+      "palabras": [
+        {
+          "w": "¿Seis",
+          "ini": 0,
+          "fin": 0.32
+        },
+        {
+          "w": "horas",
+          "ini": 0.4,
+          "fin": 0.64
+        },
+        {
+          "w": "la",
+          "ini": 0.72,
+          "fin": 0.8
+        },
+        {
+          "w": "noche",
+          "ini": 0.88,
+          "fin": 1.12
+        },
+        {
+          "w": "antes,",
+          "ini": 1.2,
+          "fin": 1.92
+        },
+        {
+          "w": "o",
+          "ini": 2.04,
+          "fin": 2.16
+        },
+        {
+          "w": "una",
+          "ini": 2.4,
+          "fin": 2.56
+        },
+        {
+          "w": "hora",
+          "ini": 2.64,
+          "fin": 2.8
+        },
+        {
+          "w": "durante",
+          "ini": 2.88,
+          "fin": 3.2
+        },
+        {
+          "w": "seis",
+          "ini": 3.36,
+          "fin": 3.6
+        },
+        {
+          "w": "días?",
+          "ini": 3.68,
+          "fin": 4.64
+        }
+      ]
+    },
+    {
+      "ini": 4.72,
+      "fin": 9,
+      "texto": "Son las dos de la mañana, y Toby va a leerse todo de una vez.",
+      "palabras": [
+        {
+          "w": "Son",
+          "ini": 4.72,
+          "fin": 4.88
+        },
+        {
+          "w": "las",
+          "ini": 4.96,
+          "fin": 5.04
+        },
+        {
+          "w": "dos",
+          "ini": 5.12,
+          "fin": 5.28
+        },
+        {
+          "w": "de",
+          "ini": 5.32,
+          "fin": 5.36
+        },
+        {
+          "w": "la",
+          "ini": 5.4,
+          "fin": 5.44
+        },
+        {
+          "w": "mañana,",
+          "ini": 5.52,
+          "fin": 6.24
+        },
+        {
+          "w": "y",
+          "ini": 6.32,
+          "fin": 6.4
+        },
+        {
+          "w": "Toby",
+          "ini": 6.48,
+          "fin": 6.8
+        },
+        {
+          "w": "va",
+          "ini": 6.88,
+          "fin": 6.96
+        },
+        {
+          "w": "a",
+          "ini": 7,
+          "fin": 7.04
+        },
+        {
+          "w": "leerse",
+          "ini": 7.12,
+          "fin": 7.44
+        },
+        {
+          "w": "todo",
+          "ini": 7.68,
+          "fin": 8
+        },
+        {
+          "w": "de",
+          "ini": 8.08,
+          "fin": 8.16
+        },
+        {
+          "w": "una",
+          "ini": 8.24,
+          "fin": 8.32
+        },
+        {
+          "w": "vez.",
+          "ini": 8.4,
+          "fin": 9
+        }
+      ]
+    },
+    {
+      "ini": 9.28,
+      "fin": 11.68,
+      "texto": "Pausa. ¿Quién recuerda más en el parcial?",
+      "palabras": [
+        {
+          "w": "Pausa.",
+          "ini": 9.28,
+          "fin": 9.76
+        },
+        {
+          "w": "¿Quién",
+          "ini": 10.16,
+          "fin": 10.32
+        },
+        {
+          "w": "recuerda",
+          "ini": 10.4,
+          "fin": 10.72
+        },
+        {
+          "w": "más",
+          "ini": 10.8,
+          "fin": 10.96
+        },
+        {
+          "w": "en",
+          "ini": 11,
+          "fin": 11.04
+        },
+        {
+          "w": "el",
+          "ini": 11.12,
+          "fin": 11.16
+        },
+        {
+          "w": "parcial?",
+          "ini": 11.2,
+          "fin": 11.68
+        }
+      ]
+    },
+    {
+      "ini": 12.24,
+      "fin": 17.44,
+      "texto": "Ebbinghaus midió que en un día se olvida cerca de dos tercios de lo que se acaba de aprender.",
+      "palabras": [
+        {
+          "w": "Ebbinghaus",
+          "ini": 12.24,
+          "fin": 12.8
+        },
+        {
+          "w": "midió",
+          "ini": 12.92,
+          "fin": 13.12
+        },
+        {
+          "w": "que",
+          "ini": 13.2,
+          "fin": 13.28
+        },
+        {
+          "w": "en",
+          "ini": 13.36,
+          "fin": 13.44
+        },
+        {
+          "w": "un",
+          "ini": 13.52,
+          "fin": 13.6
+        },
+        {
+          "w": "día",
+          "ini": 13.76,
+          "fin": 13.92
+        },
+        {
+          "w": "se",
+          "ini": 14,
+          "fin": 14.08
+        },
+        {
+          "w": "olvida",
+          "ini": 14.16,
+          "fin": 14.4
+        },
+        {
+          "w": "cerca",
+          "ini": 14.48,
+          "fin": 14.8
+        },
+        {
+          "w": "de",
+          "ini": 14.88,
+          "fin": 15.04
+        },
+        {
+          "w": "dos",
+          "ini": 15.16,
+          "fin": 15.28
+        },
+        {
+          "w": "tercios",
+          "ini": 15.44,
+          "fin": 15.84
+        },
+        {
+          "w": "de",
+          "ini": 15.88,
+          "fin": 15.92
+        },
+        {
+          "w": "lo",
+          "ini": 16,
+          "fin": 16.04
+        },
+        {
+          "w": "que",
+          "ini": 16.08,
+          "fin": 16.16
+        },
+        {
+          "w": "se",
+          "ini": 16.2,
+          "fin": 16.24
+        },
+        {
+          "w": "acaba",
+          "ini": 16.32,
+          "fin": 16.56
+        },
+        {
+          "w": "de",
+          "ini": 16.64,
+          "fin": 16.68
+        },
+        {
+          "w": "aprender.",
+          "ini": 16.72,
+          "fin": 17.44
+        }
+      ]
+    },
+    {
+      "ini": 17.68,
+      "fin": 21.52,
+      "texto": "Pero si repasas un poquito cada día, la curva se frena.",
+      "palabras": [
+        {
+          "w": "Pero",
+          "ini": 17.68,
+          "fin": 17.84
+        },
+        {
+          "w": "si",
+          "ini": 17.88,
+          "fin": 17.92
+        },
+        {
+          "w": "repasas",
+          "ini": 18,
+          "fin": 18.56
+        },
+        {
+          "w": "un",
+          "ini": 18.68,
+          "fin": 18.8
+        },
+        {
+          "w": "poquito",
+          "ini": 18.84,
+          "fin": 19.28
+        },
+        {
+          "w": "cada",
+          "ini": 19.36,
+          "fin": 19.6
+        },
+        {
+          "w": "día,",
+          "ini": 19.68,
+          "fin": 20.16
+        },
+        {
+          "w": "la",
+          "ini": 20.24,
+          "fin": 20.32
+        },
+        {
+          "w": "curva",
+          "ini": 20.4,
+          "fin": 20.72
+        },
+        {
+          "w": "se",
+          "ini": 20.8,
+          "fin": 20.88
+        },
+        {
+          "w": "frena.",
+          "ini": 20.96,
+          "fin": 21.52
+        }
+      ]
+    },
+    {
+      "ini": 21.76,
+      "fin": 26.52,
+      "texto": "Se llama práctica espaciada, y más de trescientos experimentos la respaldan.",
+      "palabras": [
+        {
+          "w": "Se",
+          "ini": 21.76,
+          "fin": 21.84
+        },
+        {
+          "w": "llama",
+          "ini": 21.88,
+          "fin": 22.08
+        },
+        {
+          "w": "práctica",
+          "ini": 22.24,
+          "fin": 22.64
+        },
+        {
+          "w": "espaciada,",
+          "ini": 22.72,
+          "fin": 23.6
+        },
+        {
+          "w": "y",
+          "ini": 23.64,
+          "fin": 23.68
+        },
+        {
+          "w": "más",
+          "ini": 23.76,
+          "fin": 23.92
+        },
+        {
+          "w": "de",
+          "ini": 23.96,
+          "fin": 24
+        },
+        {
+          "w": "trescientos",
+          "ini": 24.16,
+          "fin": 24.72
+        },
+        {
+          "w": "experimentos",
+          "ini": 24.8,
+          "fin": 25.44
+        },
+        {
+          "w": "la",
+          "ini": 25.52,
+          "fin": 25.6
+        },
+        {
+          "w": "respaldan.",
+          "ini": 25.72,
+          "fin": 26.52
+        }
+      ]
+    },
+    {
+      "ini": 26.8,
+      "fin": 29.84,
+      "texto": "Mismo tiempo de estudio. Mucha más memoria.",
+      "palabras": [
+        {
+          "w": "Mismo",
+          "ini": 26.8,
+          "fin": 27.12
+        },
+        {
+          "w": "tiempo",
+          "ini": 27.2,
+          "fin": 27.44
+        },
+        {
+          "w": "de",
+          "ini": 27.48,
+          "fin": 27.52
+        },
+        {
+          "w": "estudio.",
+          "ini": 27.6,
+          "fin": 28.28
+        },
+        {
+          "w": "Mucha",
+          "ini": 28.48,
+          "fin": 28.88
+        },
+        {
+          "w": "más",
+          "ini": 29.04,
+          "fin": 29.2
+        },
+        {
+          "w": "memoria.",
+          "ini": 29.28,
+          "fin": 29.84
+        }
+      ]
+    },
+    {
+      "ini": 30.24,
+      "fin": 32.96,
+      "texto": "Mándaselo al que estudia todo la noche antes.",
+      "palabras": [
+        {
+          "w": "Mándaselo",
+          "ini": 30.24,
+          "fin": 30.72
+        },
+        {
+          "w": "al",
+          "ini": 30.76,
+          "fin": 30.8
+        },
+        {
+          "w": "que",
+          "ini": 30.84,
+          "fin": 30.88
+        },
+        {
+          "w": "estudia",
+          "ini": 30.96,
+          "fin": 31.28
+        },
+        {
+          "w": "todo",
+          "ini": 31.44,
+          "fin": 31.68
+        },
+        {
+          "w": "la",
+          "ini": 31.76,
+          "fin": 31.84
+        },
+        {
+          "w": "noche",
+          "ini": 31.88,
+          "fin": 32.16
+        },
+        {
+          "w": "antes.",
+          "ini": 32.4,
+          "fin": 32.96
+        }
+      ]
+    }
+  ]
+}
