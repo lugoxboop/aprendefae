@@ -285,7 +285,48 @@ jobs:
             $CLI functions deploy "$nombre" --remote="$REF" --yes
           done
 
-      - name: Subir a Hostinger por FTP
+      # ═══════════════════════════════════════════════════════════════════════
+      # PRODUCCIÓN: CLOUDFLARE PAGES (desde el 1-dic-2026)
+      #
+      # aprendefae.com apunta a Cloudflare desde el 1 de diciembre de 2026
+      # (nameservers aron/rex.ns.cloudflare.com; proyecto Pages «aprendefae»).
+      # Este paso ES el despliegue a producción: si falla, el job falla.
+      #
+      # VA ANTES DEL FTP. Hostinger quedó solo como respaldo mientras dura el
+      # último mes pagado; cuando se cancele el hosting, el FTP fallará y por
+      # eso ese paso lleva continue-on-error. Volver atrás = devolver los
+      # nameservers a aurora/nebula.dns-parking.com en Hostinger.
+      #
+      # MIENTRAS NO EXISTAN LOS SECRETOS, NO HACE NADA. Hacen falta
+      # CLOUDFLARE_API_TOKEN (permiso «Cloudflare Pages: Edit») y
+      # CLOUDFLARE_ACCOUNT_ID.
+      #
+      # Versión de wrangler fijada exacta, por lo mismo que la CLI de Supabase.
+      # Las cabeceras en Cloudflare las pone public/_headers, no el .htaccess.
+      # ═══════════════════════════════════════════════════════════════════════
+      - name: Publicar en Cloudflare Pages (producción)
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          PROYECTO_PAGES: aprendefae
+        run: |
+          set -euo pipefail
+          if [ -z "${CLOUDFLARE_API_TOKEN:-}" ] || [ -z "${CLOUDFLARE_ACCOUNT_ID:-}" ]; then
+            echo "FALTA CLOUDFLARE_API_TOKEN o CLOUDFLARE_ACCOUNT_ID: sin ellos no se publica producción."
+            exit 1
+          fi
+          test -f dist/_headers || { echo "Falta dist/_headers (¿se borró public/_headers?)"; exit 1; }
+          W="npx --yes wrangler@4.158.0"
+          # Crea el proyecto la primera vez; si ya existe, sigue.
+          $W pages project create "$PROYECTO_PAGES" --production-branch main \
+            || echo "El proyecto ya existía (o no se pudo crear; el paso siguiente lo dirá)."
+          $W pages deploy dist --project-name "$PROYECTO_PAGES" --branch main \
+            --commit-hash "$GITHUB_SHA" --commit-dirty=true
+
+      # RESPALDO EN HOSTINGER mientras siga el hosting (ver el paso anterior).
+      # No puede tumbar el despliegue: producción ya salió por Cloudflare.
+      - name: Subir a Hostinger por FTP (respaldo)
+        continue-on-error: true
         uses: SamKirkland/FTP-Deploy-Action@110f9186c050f71550953127052e77650219c287 # v4.4.0
         with:
           server: ${{ secrets.FTP_SERVER }}
@@ -310,45 +351,6 @@ jobs:
             **/.git*/**
             **/node_modules/**
             **/.DS_Store
-
-      # ═══════════════════════════════════════════════════════════════════════
-      # COPIA EN PARALELO EN CLOUDFLARE PAGES (mudanza de Hostinger, 30-nov)
-      #
-      # El mismo dist/ que acaba de subir a Hostinger se publica también en
-      # Cloudflare Pages, en la dirección de prueba aprendefae.pages.dev. El
-      # dominio aprendefae.com SIGUE apuntando a Hostinger: esto no cambia
-      # nada de lo que ven los estudiantes. El cambio de dominio es un paso
-      # aparte y solo con el visto bueno de Mateo.
-      #
-      # VA DESPUÉS DEL FTP Y NO PUEDE TUMBAR EL DESPLIEGUE: si Cloudflare
-      # falla, Hostinger ya quedó publicado (continue-on-error).
-      #
-      # MIENTRAS NO EXISTAN LOS SECRETOS, NO HACE NADA. Hacen falta
-      # CLOUDFLARE_API_TOKEN (permiso «Cloudflare Pages: Edit») y
-      # CLOUDFLARE_ACCOUNT_ID.
-      #
-      # Versión de wrangler fijada exacta, por lo mismo que la CLI de Supabase.
-      # Las cabeceras en Cloudflare las pone public/_headers, no el .htaccess.
-      # ═══════════════════════════════════════════════════════════════════════
-      - name: Publicar copia en Cloudflare Pages
-        continue-on-error: true
-        env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          PROYECTO_PAGES: aprendefae
-        run: |
-          set -euo pipefail
-          if [ -z "${CLOUDFLARE_API_TOKEN:-}" ] || [ -z "${CLOUDFLARE_ACCOUNT_ID:-}" ]; then
-            echo "Sin CLOUDFLARE_API_TOKEN o CLOUDFLARE_ACCOUNT_ID: no se publica en Cloudflare."
-            exit 0
-          fi
-          test -f dist/_headers || { echo "Falta dist/_headers (¿se borró public/_headers?)"; exit 1; }
-          W="npx --yes wrangler@4.158.0"
-          # Crea el proyecto la primera vez; si ya existe, sigue.
-          $W pages project create "$PROYECTO_PAGES" --production-branch main \
-            || echo "El proyecto ya existía (o no se pudo crear; el paso siguiente lo dirá)."
-          $W pages deploy dist --project-name "$PROYECTO_PAGES" --branch main \
-            --commit-hash "$GITHUB_SHA" --commit-dirty=true
 
       # ═══════════════════════════════════════════════════════════════════════
       # SONDA DE POSTDESPLIEGUE — que el index.html llegue con Cache-Control

@@ -186,13 +186,15 @@ test("_headers trae las mismas cabeceras de seguridad que el .htaccess", () => {
   }
 });
 
-test("Cloudflare va DESPUÉS del FTP y no puede tumbar el despliegue de Hostinger", () => {
-  const ftp = DEPLOY.indexOf("name: Subir a Hostinger por FTP");
-  const cf = DEPLOY.indexOf("name: Publicar copia en Cloudflare Pages");
-  assert.ok(ftp > 0 && cf > ftp, "el paso de Cloudflare debe ir después del FTP");
-  const paso = DEPLOY.slice(cf, DEPLOY.indexOf("- name:", cf + 10));
-  assert.match(paso, /continue-on-error: true/);
-  assert.match(paso, /wrangler@\d+\.\d+\.\d+/, "wrangler debe ir con versión exacta");
+test("Cloudflare es producción: va ANTES del FTP, no se salta un fallo y Hostinger es solo respaldo", () => {
+  const cf = DEPLOY.indexOf("name: Publicar en Cloudflare Pages (producción)");
+  const ftp = DEPLOY.indexOf("name: Subir a Hostinger por FTP (respaldo)");
+  assert.ok(cf > 0 && ftp > cf, "Cloudflare debe ir antes del FTP");
+  const pasoCf = DEPLOY.slice(cf, DEPLOY.indexOf("- name:", cf + 10));
+  assert.doesNotMatch(pasoCf, /continue-on-error/, "un fallo de producción debe tumbar el job");
+  assert.match(pasoCf, /wrangler@\d+\.\d+\.\d+/, "wrangler debe ir con versión exacta");
+  const pasoFtp = DEPLOY.slice(ftp, DEPLOY.indexOf("- name:", ftp + 10));
+  assert.match(pasoFtp, /continue-on-error: true/, "el FTP es respaldo: no puede tumbar el despliegue");
 });
 
 test("en Cloudflare la portada revalida (no-cache) y los bundles no heredan esa cabecera", () => {
