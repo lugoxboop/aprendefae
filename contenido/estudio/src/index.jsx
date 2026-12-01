@@ -8,10 +8,11 @@ import * as musi from "./piezas/musica/Video.jsx";
 import * as celu from "./piezas/celular/Video.jsx";
 import * as cuot from "./piezas/cuotas-toby/Video.jsx";
 import * as cris from "./piezas/crispeta-senuelo/Video.jsx";
+import * as rep6 from "./piezas/repaso-espaciado/Video.jsx";
 import { EXPLICA } from "./piezas/explica.js";
 import { CARRUSELES } from "./carruseles/index.js";
 const FPS = 30;
-const V = [["prueba-01", p01.Prueba01, p01.DURACION], ["corrientazo", corr.Corrientazo, corr.DURACION], ["capacitar", capa.Capacitar, capa.DURACION], ["subrayar", subr.Subrayar, subr.DURACION], ["repartir", repa.Repartir, repa.DURACION], ["musica", musi.Musica, musi.DURACION], ["celular", celu.Celular, celu.DURACION], ["cuotas-toby", cuot.CuotasToby, cuot.DURACION], ["crispeta-senuelo", cris.CrispetaSenuelo, cris.DURACION], ...EXPLICA];
+const V = [["prueba-01", p01.Prueba01, p01.DURACION], ["corrientazo", corr.Corrientazo, corr.DURACION], ["capacitar", capa.Capacitar, capa.DURACION], ["subrayar", subr.Subrayar, subr.DURACION], ["repartir", repa.Repartir, repa.DURACION], ["musica", musi.Musica, musi.DURACION], ["celular", celu.Celular, celu.DURACION], ["cuotas-toby", cuot.CuotasToby, cuot.DURACION], ["crispeta-senuelo", cris.CrispetaSenuelo, cris.DURACION], ["repaso-espaciado", rep6.RepasoEspaciado, rep6.DURACION], ...EXPLICA];
 const Root = () => (<>{V.map(([id, C, d]) => (
   <Composition key={id} id={id} component={C} durationInFrames={Math.round(d * FPS)} fps={FPS} width={1080} height={1920} defaultProps={{ sinSonido: false, zonas: false }} />
 ))}
