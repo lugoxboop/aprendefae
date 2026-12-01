@@ -130,6 +130,14 @@ jobs:
             npx remotion ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate:format=duration -of compact "salida/$p.mp4"
           done
 
+      # Limpieza (Mateo, 1-dic): "limpiar": ["reels/"] en el pedido borra esa carpeta del bucket.
+      - name: limpiar
+        if: contains(steps.pedido.outputs.acciones, 'limpiar')
+        run: |
+          jq -r '.limpiar[]' contenido/pedido.json | while read -r c; do
+            node contenido/scripts/limpia.mjs "$c"
+          done
+
       - name: subir
         if: contains(steps.pedido.outputs.acciones, 'subir')
         run: |
