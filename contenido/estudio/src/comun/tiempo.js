@@ -28,8 +28,11 @@ export function crearTiempo(DATOS, { extra = [], manual = {}, cola = 1.4, pausa 
     v += extra[i] ?? (i === 0 ? 0.35 : pausa);
     /* recorta (Nino, Reels): cada tramo es solo la frase y un margen; el silencio entre
        frases lo pone `pausa`, no la voz. Así el Reel no arrastra pausas largas. */
-    const a0 = recorta ? Math.max(0, e.ini - 0.06) : corte[i];
-    const a1 = recorta ? Math.min(DATOS.duracion ?? e.fin + 0.2, e.fin + 0.14) : corte[i + 1];
+    /* nunca más allá de la mitad del hueco con la frase vecina: si dos frases van casi
+       pegadas (hueco < 0,2 s), el margen metía el comienzo de la siguiente y se oía repetido
+       (Mateo, 1-dic: «el audio se traba, repite cositas»). */
+    const a0 = recorta ? Math.max(0, e.ini - 0.06, i > 0 ? (ESC[i - 1].fin + e.ini) / 2 : 0) : corte[i];
+    const a1 = recorta ? Math.min(DATOS.duracion ?? e.fin + 0.2, e.fin + 0.14, i < ESC.length - 1 ? (e.fin + ESC[i + 1].ini) / 2 : Infinity) : corte[i + 1];
     TRAMOS.push({ v, a0, a1, habla: v + (e.ini - a0) / r, calla: v + (e.fin - a0) / r });
     v += (a1 - a0) / r;
   });
