@@ -20,3 +20,15 @@
 /assets/*
   Cache-Control: public, max-age=604800, immutable
 
+# Las páginas HTML revalidan en cada visita, como en Hostinger (.htaccess):
+# la sonda de postdespliegue exige «no-cache» en la portada. Solo se nombran
+# las páginas HTML (el sitio navega con #, así que son pocas) para no sumar
+# esta cabecera a la de los bundles: Cloudflare une con coma las repetidas.
+/
+  Cache-Control: no-cache, must-revalidate
+/index.html
+  Cache-Control: no-cache, must-revalidate
+/privacidad/*
+  Cache-Control: no-cache, must-revalidate
+/turnos-7k/*
+  Cache-Control: no-cache, must-revalidate
