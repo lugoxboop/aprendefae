@@ -194,3 +194,11 @@ test("Cloudflare va DESPUÉS del FTP y no puede tumbar el despliegue de Hostinge
   assert.match(paso, /continue-on-error: true/);
   assert.match(paso, /wrangler@\d+\.\d+\.\d+/, "wrangler debe ir con versión exacta");
 });
+
+test("en Cloudflare la portada revalida (no-cache) y los bundles no heredan esa cabecera", () => {
+  const bloques = HEADERS.split(/\n(?=\S)/).filter((b) => !b.startsWith("#"));
+  const regla = (ruta) => bloques.find((b) => b.split("\n")[0].trim() === ruta) || "";
+  assert.match(regla("/"), /Cache-Control: no-cache/);
+  assert.doesNotMatch(regla("/*"), /Cache-Control/, "una Cache-Control en /* se sumaría a la de /assets/*");
+  assert.match(regla("/assets/*"), /max-age=[1-9]/);
+});
