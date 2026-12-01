@@ -1,0 +1,573 @@
+{
+  "audio": "voz/empanada-saiyajin-brian.mp3",
+  "duracion": 43.836,
+  "hash": "2c2a5a9773dbb948",
+  "voz": "Brian - Warm, Smooth, Confident",
+  "voice_id": "jBlmi27XRORxjPquUeCh",
+  "genero": "male",
+  "modelo": "eleven_v4",
+  "caracteres": 585,
+  "escenas": [
+    {
+      "ini": 0,
+      "fin": 4.24,
+      "texto": "¿Por qué la primera empanada sabe a gloria y la décima ya no te cabe?",
+      "palabras": [
+        {
+          "w": "¿Por",
+          "ini": 0,
+          "fin": 0.16
+        },
+        {
+          "w": "qué",
+          "ini": 0.2,
+          "fin": 0.24
+        },
+        {
+          "w": "la",
+          "ini": 0.32,
+          "fin": 0.4
+        },
+        {
+          "w": "primera",
+          "ini": 0.52,
+          "fin": 0.72
+        },
+        {
+          "w": "empanada",
+          "ini": 0.8,
+          "fin": 1.28
+        },
+        {
+          "w": "sabe",
+          "ini": 1.36,
+          "fin": 1.6
+        },
+        {
+          "w": "a",
+          "ini": 1.64,
+          "fin": 1.68
+        },
+        {
+          "w": "gloria",
+          "ini": 1.76,
+          "fin": 2.32
+        },
+        {
+          "w": "y",
+          "ini": 2.48,
+          "fin": 2.56
+        },
+        {
+          "w": "la",
+          "ini": 2.64,
+          "fin": 2.72
+        },
+        {
+          "w": "décima",
+          "ini": 2.8,
+          "fin": 3.28
+        },
+        {
+          "w": "ya",
+          "ini": 3.44,
+          "fin": 3.52
+        },
+        {
+          "w": "no",
+          "ini": 3.6,
+          "fin": 3.68
+        },
+        {
+          "w": "te",
+          "ini": 3.76,
+          "fin": 3.84
+        },
+        {
+          "w": "cabe?",
+          "ini": 3.88,
+          "fin": 4.24
+        }
+      ]
+    },
+    {
+      "ini": 4.88,
+      "fin": 10.96,
+      "texto": "Toby se transforma en Saiyajin, con veinte empanadas en la mesa, y prende su rastreador de felicidad.",
+      "palabras": [
+        {
+          "w": "Toby",
+          "ini": 4.88,
+          "fin": 5.12
+        },
+        {
+          "w": "se",
+          "ini": 5.2,
+          "fin": 5.28
+        },
+        {
+          "w": "transforma",
+          "ini": 5.52,
+          "fin": 5.8
+        },
+        {
+          "w": "en",
+          "ini": 5.84,
+          "fin": 5.92
+        },
+        {
+          "w": "Saiyajin,",
+          "ini": 6,
+          "fin": 6.88
+        },
+        {
+          "w": "con",
+          "ini": 7,
+          "fin": 7.12
+        },
+        {
+          "w": "veinte",
+          "ini": 7.2,
+          "fin": 7.52
+        },
+        {
+          "w": "empanadas",
+          "ini": 7.6,
+          "fin": 8.08
+        },
+        {
+          "w": "en",
+          "ini": 8.16,
+          "fin": 8.2
+        },
+        {
+          "w": "la",
+          "ini": 8.24,
+          "fin": 8.32
+        },
+        {
+          "w": "mesa,",
+          "ini": 8.4,
+          "fin": 8.8
+        },
+        {
+          "w": "y",
+          "ini": 8.84,
+          "fin": 8.88
+        },
+        {
+          "w": "prende",
+          "ini": 9.04,
+          "fin": 9.36
+        },
+        {
+          "w": "su",
+          "ini": 9.44,
+          "fin": 9.52
+        },
+        {
+          "w": "rastreador",
+          "ini": 9.56,
+          "fin": 10.08
+        },
+        {
+          "w": "de",
+          "ini": 10.16,
+          "fin": 10.2
+        },
+        {
+          "w": "felicidad.",
+          "ini": 10.24,
+          "fin": 10.96
+        }
+      ]
+    },
+    {
+      "ini": 11.52,
+      "fin": 14.48,
+      "texto": "Pausa. ¿Cuánta felicidad le dará la décima?",
+      "palabras": [
+        {
+          "w": "Pausa.",
+          "ini": 11.52,
+          "fin": 12.2
+        },
+        {
+          "w": "¿Cuánta",
+          "ini": 12.48,
+          "fin": 12.76
+        },
+        {
+          "w": "felicidad",
+          "ini": 12.8,
+          "fin": 13.36
+        },
+        {
+          "w": "le",
+          "ini": 13.44,
+          "fin": 13.52
+        },
+        {
+          "w": "dará",
+          "ini": 13.6,
+          "fin": 13.76
+        },
+        {
+          "w": "la",
+          "ini": 13.84,
+          "fin": 13.92
+        },
+        {
+          "w": "décima?",
+          "ini": 13.96,
+          "fin": 14.48
+        }
+      ]
+    },
+    {
+      "ini": 14.96,
+      "fin": 21.2,
+      "texto": "Primera: ¡más de nueve mil! Segunda: seis mil. Tercera: tres mil.",
+      "palabras": [
+        {
+          "w": "Primera:",
+          "ini": 14.96,
+          "fin": 15.84
+        },
+        {
+          "w": "¡más",
+          "ini": 15.867,
+          "fin": 16.08
+        },
+        {
+          "w": "de",
+          "ini": 16.16,
+          "fin": 16.24
+        },
+        {
+          "w": "nueve",
+          "ini": 16.32,
+          "fin": 16.56
+        },
+        {
+          "w": "mil!",
+          "ini": 16.72,
+          "fin": 17.12
+        },
+        {
+          "w": "Segunda:",
+          "ini": 17.6,
+          "fin": 18.4
+        },
+        {
+          "w": "seis",
+          "ini": 18.48,
+          "fin": 18.64
+        },
+        {
+          "w": "mil.",
+          "ini": 18.8,
+          "fin": 19.44
+        },
+        {
+          "w": "Tercera:",
+          "ini": 19.52,
+          "fin": 20.24
+        },
+        {
+          "w": "tres",
+          "ini": 20.32,
+          "fin": 20.4
+        },
+        {
+          "w": "mil.",
+          "ini": 20.56,
+          "fin": 21.2
+        }
+      ]
+    },
+    {
+      "ini": 21.24,
+      "fin": 26.64,
+      "texto": "Quinta: ochocientos. Décima: cero. Y la once ya le resta.",
+      "palabras": [
+        {
+          "w": "Quinta:",
+          "ini": 21.24,
+          "fin": 21.92
+        },
+        {
+          "w": "ochocientos.",
+          "ini": 22,
+          "fin": 23.12
+        },
+        {
+          "w": "Décima:",
+          "ini": 23.2,
+          "fin": 24.08
+        },
+        {
+          "w": "cero.",
+          "ini": 24.16,
+          "fin": 24.88
+        },
+        {
+          "w": "Y",
+          "ini": 24.92,
+          "fin": 24.96
+        },
+        {
+          "w": "la",
+          "ini": 25.04,
+          "fin": 25.12
+        },
+        {
+          "w": "once",
+          "ini": 25.2,
+          "fin": 25.6
+        },
+        {
+          "w": "ya",
+          "ini": 25.84,
+          "fin": 25.92
+        },
+        {
+          "w": "le",
+          "ini": 26,
+          "fin": 26.08
+        },
+        {
+          "w": "resta.",
+          "ini": 26.16,
+          "fin": 26.64
+        }
+      ]
+    },
+    {
+      "ini": 27.12,
+      "fin": 33.6,
+      "texto": "En economía se llama utilidad marginal decreciente: cada unidad extra te da menos que la anterior.",
+      "palabras": [
+        {
+          "w": "En",
+          "ini": 27.12,
+          "fin": 27.2
+        },
+        {
+          "w": "economía",
+          "ini": 27.28,
+          "fin": 27.76
+        },
+        {
+          "w": "se",
+          "ini": 27.84,
+          "fin": 27.92
+        },
+        {
+          "w": "llama",
+          "ini": 27.96,
+          "fin": 28.24
+        },
+        {
+          "w": "utilidad",
+          "ini": 28.4,
+          "fin": 28.96
+        },
+        {
+          "w": "marginal",
+          "ini": 29.04,
+          "fin": 29.52
+        },
+        {
+          "w": "decreciente:",
+          "ini": 29.6,
+          "fin": 30.64
+        },
+        {
+          "w": "cada",
+          "ini": 30.68,
+          "fin": 30.88
+        },
+        {
+          "w": "unidad",
+          "ini": 30.96,
+          "fin": 31.28
+        },
+        {
+          "w": "extra",
+          "ini": 31.44,
+          "fin": 31.84
+        },
+        {
+          "w": "te",
+          "ini": 31.92,
+          "fin": 32
+        },
+        {
+          "w": "da",
+          "ini": 32.08,
+          "fin": 32.24
+        },
+        {
+          "w": "menos",
+          "ini": 32.32,
+          "fin": 32.64
+        },
+        {
+          "w": "que",
+          "ini": 32.72,
+          "fin": 32.8
+        },
+        {
+          "w": "la",
+          "ini": 32.84,
+          "fin": 32.88
+        },
+        {
+          "w": "anterior.",
+          "ini": 32.96,
+          "fin": 33.6
+        }
+      ]
+    },
+    {
+      "ini": 33.76,
+      "fin": 40.72,
+      "texto": "La describió Hermann Gossen en 1854. Por eso el segundo tinto nunca sabe como el primero.",
+      "palabras": [
+        {
+          "w": "La",
+          "ini": 33.76,
+          "fin": 33.84
+        },
+        {
+          "w": "describió",
+          "ini": 33.96,
+          "fin": 34.4
+        },
+        {
+          "w": "Hermann",
+          "ini": 34.56,
+          "fin": 34.88
+        },
+        {
+          "w": "Gossen",
+          "ini": 34.96,
+          "fin": 35.44
+        },
+        {
+          "w": "en",
+          "ini": 35.52,
+          "fin": 35.68
+        },
+        {
+          "w": "1854.",
+          "ini": 35.76,
+          "fin": 37.6
+        },
+        {
+          "w": "Por",
+          "ini": 37.64,
+          "fin": 37.68
+        },
+        {
+          "w": "eso",
+          "ini": 37.76,
+          "fin": 38
+        },
+        {
+          "w": "el",
+          "ini": 38.08,
+          "fin": 38.16
+        },
+        {
+          "w": "segundo",
+          "ini": 38.24,
+          "fin": 38.56
+        },
+        {
+          "w": "tinto",
+          "ini": 38.64,
+          "fin": 39.04
+        },
+        {
+          "w": "nunca",
+          "ini": 39.2,
+          "fin": 39.52
+        },
+        {
+          "w": "sabe",
+          "ini": 39.68,
+          "fin": 39.92
+        },
+        {
+          "w": "como",
+          "ini": 40,
+          "fin": 40.08
+        },
+        {
+          "w": "el",
+          "ini": 40.16,
+          "fin": 40.2
+        },
+        {
+          "w": "primero.",
+          "ini": 40.24,
+          "fin": 40.72
+        }
+      ]
+    },
+    {
+      "ini": 41.12,
+      "fin": 43.84,
+      "texto": "Mándaselo al que dice que se come diez empanadas.",
+      "palabras": [
+        {
+          "w": "Mándaselo",
+          "ini": 41.12,
+          "fin": 41.52
+        },
+        {
+          "w": "al",
+          "ini": 41.6,
+          "fin": 41.68
+        },
+        {
+          "w": "que",
+          "ini": 41.72,
+          "fin": 41.76
+        },
+        {
+          "w": "dice",
+          "ini": 41.84,
+          "fin": 42
+        },
+        {
+          "w": "que",
+          "ini": 42.08,
+          "fin": 42.16
+        },
+        {
+          "w": "se",
+          "ini": 42.24,
+          "fin": 42.32
+        },
+        {
+          "w": "come",
+          "ini": 42.44,
+          "fin": 42.56
+        },
+        {
+          "w": "diez",
+          "ini": 42.64,
+          "fin": 42.84
+        },
+        {
+          "w": "empanadas.",
+          "ini": 42.88,
+          "fin": 43.84
+        }
+      ]
+    }
+  ]
+}
