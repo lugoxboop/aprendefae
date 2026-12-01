@@ -252,7 +252,7 @@ export default function TemaGP({ moduloId, modo = null, extra = null, onBack, on
           <div className="fae-cabecera-titulo" style={{ display: "flex", alignItems: "center", maxWidth: 640, margin: "0 auto 12px" }}>
             {video
               ? <Boton onClick={() => onIr(moduloId, "aprender")} data-volver-lista>‹ {mod.titulo}</Boton>
-              : <Boton onClick={onBack} data-volver-indice>‹ Gestión de Proyectos</Boton>}
+              : <Boton onClick={onBack} data-volver-indice>‹ Formulación y Desarrollo de Proyectos</Boton>}
           </div>
           <div className="gpt" style={{ "--gpt-acento": ACENTO[moduloId] ?? "#86E0C3" }}>
             <style>{CSS}</style>

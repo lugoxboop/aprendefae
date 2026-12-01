@@ -71,7 +71,7 @@ test("★★★ la portada sí ofrece las dos materias en curso", async () => {
   const p = await portada();
   try {
     const etiquetas = [...p.caja.querySelectorAll("[aria-label]")].map((e) => e.getAttribute("aria-label"));
-    for (const esperada of [/macro/i, /gesti[oó]n de proyectos/i]) {
+    for (const esperada of [/macro/i, /formulaci[oó]n y desarrollo de proyectos/i]) {
       assert.ok(etiquetas.some((e) => esperada.test(e)), `la portada ofrece ${esperada}`);
     }
     /* Contabilidad salió de la plataforma el 28-nov-2026 (0284): ni tarjeta ni texto. */

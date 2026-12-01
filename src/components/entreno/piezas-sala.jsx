@@ -11,7 +11,7 @@ import { MAX_JUGADORES } from "../../entreno/datos.js";
  * elegir a quién invitar.
  */
 
-export const NOMBRE_MATERIA = { macroeconomia: "Macroeconomía", "gestion-proyectos": "Gestión de Proyectos" };
+export const NOMBRE_MATERIA = { macroeconomia: "Macroeconomía", "gestion-proyectos": "Formulación y Desarrollo de Proyectos" };
 const ICONO_MATERIA = { macroeconomia: "📈", "gestion-proyectos": "🗂️" };
 
 export function Seccion({ titulo, children, extra = null }) {
@@ -139,7 +139,7 @@ export function separarElegidos(elegidos) {
 /** Una tarjeta de «cómo funciona» de tres pasos, para la portada de las salas. */
 export function Pasos() {
   const pasos = [
-    ["1", "Arma tu sala", "Elige un tema de Gestión de Proyectos y cuántas preguntas."],
+    ["1", "Arma tu sala", "Elige un tema de Formulación y Desarrollo de Proyectos y cuántas preguntas."],
     ["2", "Llama a tu equipo", "Invita a tus amigos o pásales el código. Entran con su mascota."],
     ["3", "¡A jugar!", "Todos responden a la vez contra el reloj. Gana quien más sabe."],
   ];

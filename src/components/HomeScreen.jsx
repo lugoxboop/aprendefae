@@ -135,8 +135,8 @@ export default function HomeScreen({ onSelectSubject, onQueEs }) {
             <Entrada orden={3} modo="crece" estira>
             <SubjectCard
               materia="gestion-proyectos"
-              title="Gestión de Proyectos"
-              label="Card Gestión de Proyectos"
+              title="Formulación y Desarrollo de Proyectos"
+              label="Card Formulación y Desarrollo de Proyectos"
               resumen={{ rotulo: "Nueva", conteo: "1 video · 18 retos · 1 simulador" }}
               onClick={() => onSelectSubject("gestion-proyectos")}
             />
