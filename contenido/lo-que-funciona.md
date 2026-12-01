@@ -38,3 +38,6 @@ Lectura: el problema común es la **retención** (3-6 s de media en Reels de 25-
 | capacitar | 27 s | 137 | 121 | 10,4 s | 39,8 % | 4 | 0 | 0 |
 | corrientazo | 27 s | 363 | 295 | 11,9 s | 34,9 % | 3 | 0 | 0 |
 **Corrección:** el «0:04» de la página web de insights no era el tiempo medio; la API da 10-12 s (40-50 % del video), retención aceptable. Corrientazo casi triplicó (126 → 363): anoche era sobre todo que llevaba 2 h. Lo que sí se sostiene: la venta (capacitar) se estancó; **cero compartidos en los 4** (es lo que más empuja a no seguidores) y entre un tercio y 43 % se va en los primeros 3 s. Prioridad: gancho más fuerte en el primer segundo y cierre «Mándaselo a…».
+
+## 2026-12-01 · Contra el promedio del mercado (investigación de mercado)
+Terceros: en cuentas pequeñas se va 60-65 % en 3 s y el tiempo medio de un Reel es ~8,5 s; nosotros, 33-43 % y 10-12 s. **El gancho no es lo peor; lo peor son los 0 compartidos.** Duración: en 140 mil Reels (ene-jun 2026) 30-60 s da más alcance y 45-60 s más interacción; los nuestros duran 21-28 s y esa franja está sin probar. Desde el 28-oct no se pueden enlazar Reels en serie: la «Parte N» va en portada y texto. Detalle: `tendencias/2026-12-01-mercado.md`.
