@@ -1,0 +1,463 @@
+{
+  "audio": "voz/cuotas-toby-brian.mp3",
+  "duracion": 31.898,
+  "hash": "5cb8f7aa0a117a8a",
+  "voz": "Brian - Warm, Smooth, Confident",
+  "voice_id": "jBlmi27XRORxjPquUeCh",
+  "genero": "male",
+  "modelo": "eleven_v4",
+  "caracteres": 433,
+  "escenas": [
+    {
+      "ini": 0,
+      "fin": 5.24,
+      "texto": "¿Por qué Toby pagó seiscientos ochenta y cinco mil por unos audífonos de seiscientos?",
+      "palabras": [
+        {
+          "w": "¿Por",
+          "ini": 0,
+          "fin": 0.16
+        },
+        {
+          "w": "qué",
+          "ini": 0.2,
+          "fin": 0.24
+        },
+        {
+          "w": "Toby",
+          "ini": 0.4,
+          "fin": 0.72
+        },
+        {
+          "w": "pagó",
+          "ini": 0.8,
+          "fin": 1.04
+        },
+        {
+          "w": "seiscientos",
+          "ini": 1.12,
+          "fin": 1.76
+        },
+        {
+          "w": "ochenta",
+          "ini": 1.84,
+          "fin": 2.16
+        },
+        {
+          "w": "y",
+          "ini": 2.2,
+          "fin": 2.24
+        },
+        {
+          "w": "cinco",
+          "ini": 2.32,
+          "fin": 2.48
+        },
+        {
+          "w": "mil",
+          "ini": 2.72,
+          "fin": 2.88
+        },
+        {
+          "w": "por",
+          "ini": 3.04,
+          "fin": 3.2
+        },
+        {
+          "w": "unos",
+          "ini": 3.32,
+          "fin": 3.44
+        },
+        {
+          "w": "audífonos",
+          "ini": 3.52,
+          "fin": 4
+        },
+        {
+          "w": "de",
+          "ini": 4.08,
+          "fin": 4.16
+        },
+        {
+          "w": "seiscientos?",
+          "ini": 4.2,
+          "fin": 5.24
+        }
+      ]
+    },
+    {
+      "ini": 5.52,
+      "fin": 9.12,
+      "texto": "En la tienda, Rufo le preguntó: ¿a cuántas cuotas?",
+      "palabras": [
+        {
+          "w": "En",
+          "ini": 5.52,
+          "fin": 5.6
+        },
+        {
+          "w": "la",
+          "ini": 5.64,
+          "fin": 5.68
+        },
+        {
+          "w": "tienda,",
+          "ini": 5.76,
+          "fin": 6.4
+        },
+        {
+          "w": "Rufo",
+          "ini": 6.48,
+          "fin": 6.72
+        },
+        {
+          "w": "le",
+          "ini": 6.8,
+          "fin": 6.88
+        },
+        {
+          "w": "preguntó:",
+          "ini": 6.96,
+          "fin": 7.44
+        },
+        {
+          "w": "¿a",
+          "ini": 7.84,
+          "fin": 7.96
+        },
+        {
+          "w": "cuántas",
+          "ini": 8,
+          "fin": 8.32
+        },
+        {
+          "w": "cuotas?",
+          "ini": 8.36,
+          "fin": 9.12
+        }
+      ]
+    },
+    {
+      "ini": 9.16,
+      "fin": 12.32,
+      "texto": "Y Toby dijo: a doce, así se siente menos.",
+      "palabras": [
+        {
+          "w": "Y",
+          "ini": 9.16,
+          "fin": 9.2
+        },
+        {
+          "w": "Toby",
+          "ini": 9.28,
+          "fin": 9.52
+        },
+        {
+          "w": "dijo:",
+          "ini": 9.6,
+          "fin": 10.12
+        },
+        {
+          "w": "a",
+          "ini": 10.32,
+          "fin": 10.4
+        },
+        {
+          "w": "doce,",
+          "ini": 10.52,
+          "fin": 11.12
+        },
+        {
+          "w": "así",
+          "ini": 11.2,
+          "fin": 11.36
+        },
+        {
+          "w": "se",
+          "ini": 11.44,
+          "fin": 11.52
+        },
+        {
+          "w": "siente",
+          "ini": 11.627,
+          "fin": 11.84
+        },
+        {
+          "w": "menos.",
+          "ini": 11.96,
+          "fin": 12.32
+        }
+      ]
+    },
+    {
+      "ini": 12.8,
+      "fin": 17.2,
+      "texto": "Pero cada cuota trae intereses. Mes a mes, la cuenta sube.",
+      "palabras": [
+        {
+          "w": "Pero",
+          "ini": 12.8,
+          "fin": 13.04
+        },
+        {
+          "w": "cada",
+          "ini": 13.12,
+          "fin": 13.36
+        },
+        {
+          "w": "cuota",
+          "ini": 13.52,
+          "fin": 13.84
+        },
+        {
+          "w": "trae",
+          "ini": 13.92,
+          "fin": 14.16
+        },
+        {
+          "w": "intereses.",
+          "ini": 14.32,
+          "fin": 14.96
+        },
+        {
+          "w": "Mes",
+          "ini": 15.36,
+          "fin": 15.6
+        },
+        {
+          "w": "a",
+          "ini": 15.64,
+          "fin": 15.68
+        },
+        {
+          "w": "mes,",
+          "ini": 15.76,
+          "fin": 16.16
+        },
+        {
+          "w": "la",
+          "ini": 16.2,
+          "fin": 16.24
+        },
+        {
+          "w": "cuenta",
+          "ini": 16.4,
+          "fin": 16.72
+        },
+        {
+          "w": "sube.",
+          "ini": 16.8,
+          "fin": 17.2
+        }
+      ]
+    },
+    {
+      "ini": 17.52,
+      "fin": 22.52,
+      "texto": "Si su tarjeta cobra la tasa máxima, pagó ochenta y cinco mil de más.",
+      "palabras": [
+        {
+          "w": "Si",
+          "ini": 17.52,
+          "fin": 17.6
+        },
+        {
+          "w": "su",
+          "ini": 17.68,
+          "fin": 17.76
+        },
+        {
+          "w": "tarjeta",
+          "ini": 17.84,
+          "fin": 18.16
+        },
+        {
+          "w": "cobra",
+          "ini": 18.24,
+          "fin": 18.48
+        },
+        {
+          "w": "la",
+          "ini": 18.56,
+          "fin": 18.64
+        },
+        {
+          "w": "tasa",
+          "ini": 18.72,
+          "fin": 18.96
+        },
+        {
+          "w": "máxima,",
+          "ini": 19.04,
+          "fin": 19.68
+        },
+        {
+          "w": "pagó",
+          "ini": 19.8,
+          "fin": 20
+        },
+        {
+          "w": "ochenta",
+          "ini": 20.08,
+          "fin": 20.56
+        },
+        {
+          "w": "y",
+          "ini": 20.64,
+          "fin": 20.72
+        },
+        {
+          "w": "cinco",
+          "ini": 20.8,
+          "fin": 21.04
+        },
+        {
+          "w": "mil",
+          "ini": 21.28,
+          "fin": 21.44
+        },
+        {
+          "w": "de",
+          "ini": 21.52,
+          "fin": 21.68
+        },
+        {
+          "w": "más.",
+          "ini": 21.72,
+          "fin": 22.52
+        }
+      ]
+    },
+    {
+      "ini": 22.96,
+      "fin": 25.6,
+      "texto": "Pausa. ¿Qué debió hacer Toby?",
+      "palabras": [
+        {
+          "w": "Pausa.",
+          "ini": 22.96,
+          "fin": 23.44
+        },
+        {
+          "w": "¿Qué",
+          "ini": 23.92,
+          "fin": 24.08
+        },
+        {
+          "w": "debió",
+          "ini": 24.16,
+          "fin": 24.4
+        },
+        {
+          "w": "hacer",
+          "ini": 24.48,
+          "fin": 24.64
+        },
+        {
+          "w": "Toby?",
+          "ini": 24.72,
+          "fin": 25.6
+        }
+      ]
+    },
+    {
+      "ini": 25.64,
+      "fin": 28.72,
+      "texto": "A una cuota, casi nunca te cobran intereses.",
+      "palabras": [
+        {
+          "w": "A",
+          "ini": 25.64,
+          "fin": 25.68
+        },
+        {
+          "w": "una",
+          "ini": 25.76,
+          "fin": 25.92
+        },
+        {
+          "w": "cuota,",
+          "ini": 26,
+          "fin": 26.56
+        },
+        {
+          "w": "casi",
+          "ini": 26.6,
+          "fin": 26.88
+        },
+        {
+          "w": "nunca",
+          "ini": 27.04,
+          "fin": 27.36
+        },
+        {
+          "w": "te",
+          "ini": 27.44,
+          "fin": 27.52
+        },
+        {
+          "w": "cobran",
+          "ini": 27.6,
+          "fin": 27.84
+        },
+        {
+          "w": "intereses.",
+          "ini": 28,
+          "fin": 28.72
+        }
+      ]
+    },
+    {
+      "ini": 28.88,
+      "fin": 31.92,
+      "texto": "Mándaselo al que todo lo paga a doce cuotas.",
+      "palabras": [
+        {
+          "w": "Mándaselo",
+          "ini": 28.88,
+          "fin": 29.36
+        },
+        {
+          "w": "al",
+          "ini": 29.44,
+          "fin": 29.52
+        },
+        {
+          "w": "que",
+          "ini": 29.56,
+          "fin": 29.6
+        },
+        {
+          "w": "todo",
+          "ini": 29.76,
+          "fin": 30
+        },
+        {
+          "w": "lo",
+          "ini": 30.08,
+          "fin": 30.16
+        },
+        {
+          "w": "paga",
+          "ini": 30.24,
+          "fin": 30.48
+        },
+        {
+          "w": "a",
+          "ini": 30.64,
+          "fin": 30.72
+        },
+        {
+          "w": "doce",
+          "ini": 30.8,
+          "fin": 31.04
+        },
+        {
+          "w": "cuotas.",
+          "ini": 31.12,
+          "fin": 31.92
+        }
+      ]
+    }
+  ]
+}
