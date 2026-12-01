@@ -126,7 +126,8 @@ jobs:
           mkdir -p salida
           for p in ${{ steps.pedido.outputs.lista }}; do
             node render.mjs "$p" "salida/$p.mp4"
-            node portada.mjs "$p" "salida/$p-portada.jpg"
+            seg=$(jq -r --arg p "$p" '[.piezas[]? | select(.pieza == $p) | .portada // empty][0] // 1' ../pedido.json 2>/dev/null || echo 1)
+            node portada.mjs "$p" "salida/$p-portada.jpg" "$seg"
             npx remotion ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate:format=duration -of compact "salida/$p.mp4"
           done
 
@@ -143,6 +144,10 @@ jobs:
         run: |
           fecha=$(TZ=America/Bogota date +%Y-%m-%d)
           for p in ${{ steps.pedido.outputs.lista }}; do
+            # volumen al nivel de Instagram (-14 LUFS) antes de subir; el video no se recodifica
+            if command -v ffmpeg >/dev/null; then
+              ffmpeg -loglevel error -y -i "contenido/estudio/salida/$p.mp4" -c:v copy -af loudnorm=I=-14:TP=-1.5:LRA=9 -c:a aac -b:a 192k -ar 48000 "contenido/estudio/salida/$p-n.mp4" && mv "contenido/estudio/salida/$p-n.mp4" "contenido/estudio/salida/$p.mp4"
+            fi
             node contenido/scripts/subir.mjs "contenido/estudio/salida/$p.mp4" "reels/$fecha-$p.mp4"
             node contenido/scripts/subir.mjs "contenido/estudio/salida/$p-portada.jpg" "reels/$fecha-$p-portada.jpg"
           done
