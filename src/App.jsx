@@ -1,4 +1,4 @@
-import { useState, useCallback, lazy, Suspense } from "react";
+import { useState, useCallback, useLayoutEffect, lazy, Suspense } from "react";
 import Bruno from "./bruno/Bruno.jsx";
 import { FAE } from "./theme.js";
 import { NavigationContext } from "./navigation.js";
@@ -50,6 +50,8 @@ const IndiceGestionProyectos = lazy(() => import("./gestion-proyectos/IndiceGP.j
 /* Su Repaso Diario (29-nov): RepasoView con el pool de GP ya registrado. */
 const RepasoGestionProyectos = lazy(() => import("./gestion-proyectos/repaso/RepasoGP.jsx"));
 const TemaGestionProyectos = lazy(() => import("./gestion-proyectos/TemaGP.jsx"));
+/* Logística (1-dic-2026): el índice de la materia, «En construcción» hasta la primera pieza publicada. */
+const IndiceLogistica = lazy(() => import("./logistica/IndiceLogistica.jsx"));
 const TEMAS_GP = new Set(["gp-fundamentos", "gp-inicio", "gp-planificacion", "gp-ejecucion", "gp-monitoreo-control", "gp-cierre"]);
 /* Macroeconomía 2026, lo publicado de cada tema: solo las piezas de PUBLICADAS_T1 / PUBLICADAS_T2. */
 const TemaMacro2026 = lazy(() => import("./macro2026/TemaMacro2026.jsx"));
@@ -70,7 +72,7 @@ const RepasoMacroView = lazy(() => import("./macro2026/repaso/RepasoMacroView.js
  * pie de la letra, los incluiría.
  */
 /* Bruno no sale en el inicio, los índices de materia ni las páginas de cuenta: ahí no hay actividad que orientar. */
-const VISTAS_SIN_BRUNO = new Set(["home", "macroeconomia", "pensamiento-estrategico", "docente", "que-es", "perfil", "tienda", "vivo", "vivo-profesor", "salas", "macro-2026", "gestion-proyectos", "gp-fundamentos", "gp-inicio", "gp-planificacion", "gp-ejecucion", "gp-monitoreo-control", "gp-cierre", "repaso-diario-gestion-proyectos"]);
+const VISTAS_SIN_BRUNO = new Set(["home", "macroeconomia", "pensamiento-estrategico", "docente", "que-es", "perfil", "tienda", "vivo", "vivo-profesor", "salas", "macro-2026", "gestion-proyectos", "gp-fundamentos", "gp-inicio", "gp-planificacion", "gp-ejecucion", "gp-monitoreo-control", "gp-cierre", "repaso-diario-gestion-proyectos", "logistica"]);
 const VISTAS_PE = new Set(["pensamiento-sistemico", "modelo-iceberg", "fuerzas-porter"]);
 const materiaDeVista = (v) => (VISTAS_PE.has(v) ? "Pensamiento Estratégico" : "Macroeconomía");
 
@@ -102,6 +104,18 @@ export default function App() {
   const [ruta, navegar] = useRuta();
   const view = ruta.vista;
   const setView = useCallback((vista) => navegar(vista, null), [navegar]);
+
+  /*
+   * PANTALLA NUEVA, ARRIBA DEL TODO (Erwin, 1-dic-2026). Nada devolvía el
+   * desplazamiento al cambiar de vista: la pantalla nueva heredaba el de la
+   * anterior y solo quedaba arriba si por casualidad la espera de carga la
+   * acortaba. Medido a 320: de la portada bajada a Logística, se abría en el
+   * tema 2, sin cabecera. Es de layout para que pase antes de la foto de la
+   * transición de vista, que corre dentro del mismo flushSync.
+   */
+  useLayoutEffect(() => {
+    if (typeof window !== "undefined") window.scrollTo(0, 0);
+  }, [view]);
 
   /* A dónde vuelve el perfil o el panel docente: a donde estaba, no al inicio. */
   const [prevView, setPrevView] = useState("home");
@@ -204,6 +218,14 @@ export default function App() {
                 /* La página única de antes (27-nov), por dirección: no se borra. */
                 ? <MateriaGestionProyectos onBack={goHome} onAbrirHacer={(id) => navegar("gestion-proyectos", "hacer", { extra: id })} onSimulador={() => navegar("gestion-proyectos", null, { extra: "acta" })} />
                 : <IndiceGestionProyectos onOpenTopic={abrirTema} />}
+      </Suspense>
+    );
+  }
+
+  if (view === "logistica") {
+    return wrap(
+      <Suspense fallback={siteFallback}>
+        <IndiceLogistica onOpenTopic={abrirTema} />
       </Suspense>
     );
   }

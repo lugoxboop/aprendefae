@@ -141,6 +141,16 @@ export default function HomeScreen({ onSelectSubject, onQueEs }) {
               onClick={() => onSelectSubject("gestion-proyectos")}
             />
             </Entrada>
+            {/* Logística, creada el 1-dic-2026 (Erwin): «En construcción» hasta que se publique la primera pieza. */}
+            <Entrada orden={4} modo="crece" estira>
+            <SubjectCard
+              materia="logistica"
+              title="Logística"
+              label="Card Logística"
+              resumen={{ rotulo: "En construcción", conteo: "7 temas en camino" }}
+              onClick={() => onSelectSubject("logistica")}
+            />
+            </Entrada>
           </div>
         </div>
 
