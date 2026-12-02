@@ -321,3 +321,28 @@
 - Narración gp66-controlar-adquisiciones: ya existe.
 - Narración gp67-monitorear-involucramiento: ya existe.
 - Narración gp68-cerrar-proyecto: ya existe.
+
+## 2026-12-02T00:31:28.440Z
+- Cupo: plan creator, 63965 de 122261 créditos usados.
+- Narración lg01-mismo-techo: lista con eleven_v3 (831 caracteres).
+- Transcripción lg01-mismo-techo: 141 palabras.
+- Narración lg02-ocho-palancas: lista con eleven_v3 (797 caracteres).
+- Transcripción lg02-ocho-palancas: 128 palabras.
+- Narración lg03-perseguir-nivelar: lista con eleven_v3 (803 caracteres).
+- Transcripción lg03-perseguir-nivelar: 141 palabras.
+- Narración lg04-cincuenta-al-dia: lista con eleven_v3 (915 caracteres).
+- Transcripción lg04-cincuenta-al-dia: 133 palabras.
+- Narración lg05-plan1-bodega: lista con eleven_v3 (993 caracteres).
+- Transcripción lg05-plan1-bodega: 141 palabras.
+- Narración lg06-plan2-subcontratar: lista con eleven_v3 (840 caracteres).
+- Transcripción lg06-plan2-subcontratar: 109 palabras.
+- Narración lg07-plan3-perseguir: lista con eleven_v3 (988 caracteres).
+- Transcripción lg07-plan3-perseguir: 132 palabras.
+- Narración lg08-promedio-movil: lista con eleven_v3 (880 caracteres).
+- Transcripción lg08-promedio-movil: 139 palabras.
+- Narración lg09-ponderado: lista con eleven_v3 (830 caracteres).
+- Transcripción lg09-ponderado: 122 palabras.
+- Narración lg10-suavizacion: lista con eleven_v3 (864 caracteres).
+- Transcripción lg10-suavizacion: 136 palabras.
+- Narración lg11-medir-error: lista con eleven_v3 (980 caracteres).
+- Transcripción lg11-medir-error: 149 palabras.

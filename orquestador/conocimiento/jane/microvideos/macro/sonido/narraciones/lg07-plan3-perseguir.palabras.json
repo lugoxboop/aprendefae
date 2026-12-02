@@ -1,0 +1,665 @@
+{
+ "texto": "Contratar en abril, despedir en junio. Perseguir la demanda tiene un precio. En el plan tres, Tomás produce cada mes exactamente su demanda diaria. Cada unidad cuesta 16 dólares de mano de obra, 1,6 horas a 10 dólares. En total, 99 200. Subir el ritmo una unidad diaria cuesta 300 dólares en contratar y capacitar. Bajarlo, 600 en despidos. En abril, sube de 38 a 57. 19 por 300, 5 700. En mayo, sube 11 más, 3 300. Contratar suma 9 000. Febrero y marzo bajan tres. Junio baja 13. Despedir suma 9 600. Tres planes, tres costos. ¿Cuál gana? Plan uno: 108 450. Plan tres: 117 800. Gana el plan dos: 105 152 dólares. Ahora tú, el problema resuelto. 13.1 propone ocho trabajadores con horas extra. Ármalo en Excel y compáralo.",
+ "palabras": [
+  {
+   "w": "Contratar",
+   "ini": 0.06,
+   "fin": 0.54
+  },
+  {
+   "w": "en",
+   "ini": 0.58,
+   "fin": 0.64
+  },
+  {
+   "w": "abril,",
+   "ini": 0.68,
+   "fin": 1
+  },
+  {
+   "w": "despedir",
+   "ini": 1.54,
+   "fin": 1.98
+  },
+  {
+   "w": "en",
+   "ini": 2,
+   "fin": 2.1
+  },
+  {
+   "w": "junio.",
+   "ini": 2.16,
+   "fin": 2.5
+  },
+  {
+   "w": "Perseguir",
+   "ini": 3.02,
+   "fin": 3.52
+  },
+  {
+   "w": "la",
+   "ini": 3.56,
+   "fin": 3.62
+  },
+  {
+   "w": "demanda",
+   "ini": 3.66,
+   "fin": 4.08
+  },
+  {
+   "w": "tiene",
+   "ini": 4.22,
+   "fin": 4.48
+  },
+  {
+   "w": "un",
+   "ini": 4.52,
+   "fin": 4.6
+  },
+  {
+   "w": "precio.",
+   "ini": 4.62,
+   "fin": 5.02
+  },
+  {
+   "w": "En",
+   "ini": 6.04,
+   "fin": 6.1
+  },
+  {
+   "w": "el",
+   "ini": 6.14,
+   "fin": 6.22
+  },
+  {
+   "w": "plan",
+   "ini": 6.28,
+   "fin": 6.46
+  },
+  {
+   "w": "tres,",
+   "ini": 6.54,
+   "fin": 6.78
+  },
+  {
+   "w": "Tomás",
+   "ini": 7.2,
+   "fin": 7.48
+  },
+  {
+   "w": "produce",
+   "ini": 7.56,
+   "fin": 7.96
+  },
+  {
+   "w": "cada",
+   "ini": 8.02,
+   "fin": 8.2
+  },
+  {
+   "w": "mes",
+   "ini": 8.26,
+   "fin": 8.44
+  },
+  {
+   "w": "exactamente",
+   "ini": 8.6,
+   "fin": 9.4
+  },
+  {
+   "w": "su",
+   "ini": 9.48,
+   "fin": 9.56
+  },
+  {
+   "w": "demanda",
+   "ini": 9.62,
+   "fin": 9.98
+  },
+  {
+   "w": "diaria.",
+   "ini": 10.02,
+   "fin": 10.38
+  },
+  {
+   "w": "Cada",
+   "ini": 10.98,
+   "fin": 11.16
+  },
+  {
+   "w": "unidad",
+   "ini": 11.22,
+   "fin": 11.6
+  },
+  {
+   "w": "cuesta",
+   "ini": 11.9,
+   "fin": 12.24
+  },
+  {
+   "w": "16",
+   "ini": 12.28,
+   "fin": 12.84
+  },
+  {
+   "w": "dólares",
+   "ini": 12.88,
+   "fin": 13.24
+  },
+  {
+   "w": "de",
+   "ini": 13.26,
+   "fin": 13.32
+  },
+  {
+   "w": "mano",
+   "ini": 13.38,
+   "fin": 13.56
+  },
+  {
+   "w": "de",
+   "ini": 13.6,
+   "fin": 13.66
+  },
+  {
+   "w": "obra,",
+   "ini": 13.72,
+   "fin": 13.94
+  },
+  {
+   "w": "1,6",
+   "ini": 14.62,
+   "fin": 15.28
+  },
+  {
+   "w": "horas",
+   "ini": 15.34,
+   "fin": 15.6
+  },
+  {
+   "w": "a",
+   "ini": 15.86,
+   "fin": 15.9
+  },
+  {
+   "w": "10",
+   "ini": 15.96,
+   "fin": 16.18
+  },
+  {
+   "w": "dólares.",
+   "ini": 16.219,
+   "fin": 16.6
+  },
+  {
+   "w": "En",
+   "ini": 17.12,
+   "fin": 17.2
+  },
+  {
+   "w": "total,",
+   "ini": 17.26,
+   "fin": 17.62
+  },
+  {
+   "w": "99",
+   "ini": 18.16,
+   "fin": 18.68
+  },
+  {
+   "w": "200.",
+   "ini": 18.68,
+   "fin": 19.56
+  },
+  {
+   "w": "Subir",
+   "ini": 20.42,
+   "fin": 20.64
+  },
+  {
+   "w": "el",
+   "ini": 20.68,
+   "fin": 20.76
+  },
+  {
+   "w": "ritmo",
+   "ini": 20.82,
+   "fin": 21.12
+  },
+  {
+   "w": "una",
+   "ini": 21.3,
+   "fin": 21.44
+  },
+  {
+   "w": "unidad",
+   "ini": 21.5,
+   "fin": 21.84
+  },
+  {
+   "w": "diaria",
+   "ini": 21.9,
+   "fin": 22.28
+  },
+  {
+   "w": "cuesta",
+   "ini": 22.6,
+   "fin": 22.9
+  },
+  {
+   "w": "300",
+   "ini": 23.16,
+   "fin": 23.54
+  },
+  {
+   "w": "dólares",
+   "ini": 23.6,
+   "fin": 23.96
+  },
+  {
+   "w": "en",
+   "ini": 24,
+   "fin": 24.08
+  },
+  {
+   "w": "contratar",
+   "ini": 24.12,
+   "fin": 24.58
+  },
+  {
+   "w": "y",
+   "ini": 24.6,
+   "fin": 24.64
+  },
+  {
+   "w": "capacitar.",
+   "ini": 24.7,
+   "fin": 25.3
+  },
+  {
+   "w": "Bajarlo,",
+   "ini": 25.88,
+   "fin": 26.34
+  },
+  {
+   "w": "600",
+   "ini": 26.9,
+   "fin": 27.32
+  },
+  {
+   "w": "en",
+   "ini": 27.36,
+   "fin": 27.44
+  },
+  {
+   "w": "despidos.",
+   "ini": 27.46,
+   "fin": 27.98
+  },
+  {
+   "w": "En",
+   "ini": 28.68,
+   "fin": 28.76
+  },
+  {
+   "w": "abril,",
+   "ini": 28.82,
+   "fin": 29.14
+  },
+  {
+   "w": "sube",
+   "ini": 29.38,
+   "fin": 29.58
+  },
+  {
+   "w": "de",
+   "ini": 29.62,
+   "fin": 29.7
+  },
+  {
+   "w": "38",
+   "ini": 29.88,
+   "fin": 30.44
+  },
+  {
+   "w": "a",
+   "ini": 30.58,
+   "fin": 30.62
+  },
+  {
+   "w": "57.",
+   "ini": 30.96,
+   "fin": 31.58
+  },
+  {
+   "w": "19",
+   "ini": 32.06,
+   "fin": 32.619
+  },
+  {
+   "w": "por",
+   "ini": 32.68,
+   "fin": 32.8
+  },
+  {
+   "w": "300,",
+   "ini": 33.04,
+   "fin": 33.52
+  },
+  {
+   "w": "5",
+   "ini": 34.14,
+   "fin": 34.2
+  },
+  {
+   "w": "700.",
+   "ini": 34.68,
+   "fin": 35.18
+  },
+  {
+   "w": "En",
+   "ini": 35.78,
+   "fin": 35.88
+  },
+  {
+   "w": "mayo,",
+   "ini": 35.96,
+   "fin": 36.26
+  },
+  {
+   "w": "sube",
+   "ini": 36.58,
+   "fin": 36.84
+  },
+  {
+   "w": "11",
+   "ini": 36.9,
+   "fin": 37.16
+  },
+  {
+   "w": "más,",
+   "ini": 37.2,
+   "fin": 37.42
+  },
+  {
+   "w": "3",
+   "ini": 37.78,
+   "fin": 37.98
+  },
+  {
+   "w": "300.",
+   "ini": 38,
+   "fin": 38.84
+  },
+  {
+   "w": "Contratar",
+   "ini": 39.4,
+   "fin": 39.88
+  },
+  {
+   "w": "suma",
+   "ini": 40,
+   "fin": 40.26
+  },
+  {
+   "w": "9",
+   "ini": 40.62,
+   "fin": 40.66
+  },
+  {
+   "w": "000.",
+   "ini": 40.7,
+   "fin": 40.92
+  },
+  {
+   "w": "Febrero",
+   "ini": 41.62,
+   "fin": 41.98
+  },
+  {
+   "w": "y",
+   "ini": 42.02,
+   "fin": 42.04
+  },
+  {
+   "w": "marzo",
+   "ini": 42.12,
+   "fin": 42.44
+  },
+  {
+   "w": "bajan",
+   "ini": 42.5,
+   "fin": 42.78
+  },
+  {
+   "w": "tres.",
+   "ini": 42.86,
+   "fin": 43.14
+  },
+  {
+   "w": "Junio",
+   "ini": 43.74,
+   "fin": 44.12
+  },
+  {
+   "w": "baja",
+   "ini": 44.34,
+   "fin": 44.58
+  },
+  {
+   "w": "13.",
+   "ini": 44.66,
+   "fin": 45
+  },
+  {
+   "w": "Despedir",
+   "ini": 45.54,
+   "fin": 46.02
+  },
+  {
+   "w": "suma",
+   "ini": 46.22,
+   "fin": 46.46
+  },
+  {
+   "w": "9",
+   "ini": 46.82,
+   "fin": 46.86
+  },
+  {
+   "w": "600.",
+   "ini": 47.32,
+   "fin": 47.82
+  },
+  {
+   "w": "Tres",
+   "ini": 48.5,
+   "fin": 48.68
+  },
+  {
+   "w": "planes,",
+   "ini": 48.76,
+   "fin": 49.14
+  },
+  {
+   "w": "tres",
+   "ini": 49.64,
+   "fin": 49.84
+  },
+  {
+   "w": "costos.",
+   "ini": 49.92,
+   "fin": 50.36
+  },
+  {
+   "w": "¿Cuál",
+   "ini": 50.94,
+   "fin": 51.12
+  },
+  {
+   "w": "gana?",
+   "ini": 51.2,
+   "fin": 51.44
+  },
+  {
+   "w": "Plan",
+   "ini": 52.62,
+   "fin": 52.8
+  },
+  {
+   "w": "uno:",
+   "ini": 52.88,
+   "fin": 53.06
+  },
+  {
+   "w": "108",
+   "ini": 53.54,
+   "fin": 54.14
+  },
+  {
+   "w": "450.",
+   "ini": 54.72,
+   "fin": 55.7
+  },
+  {
+   "w": "Plan",
+   "ini": 56.4,
+   "fin": 56.58
+  },
+  {
+   "w": "tres:",
+   "ini": 56.66,
+   "fin": 56.94
+  },
+  {
+   "w": "117",
+   "ini": 57.46,
+   "fin": 58.48
+  },
+  {
+   "w": "800.",
+   "ini": 58.48,
+   "fin": 59.42
+  },
+  {
+   "w": "Gana",
+   "ini": 60.28,
+   "fin": 60.52
+  },
+  {
+   "w": "el",
+   "ini": 60.56,
+   "fin": 60.62
+  },
+  {
+   "w": "plan",
+   "ini": 60.7,
+   "fin": 60.9
+  },
+  {
+   "w": "dos:",
+   "ini": 60.96,
+   "fin": 61.18
+  },
+  {
+   "w": "105",
+   "ini": 61.76,
+   "fin": 62.46
+  },
+  {
+   "w": "152",
+   "ini": 62.5,
+   "fin": 64.099
+  },
+  {
+   "w": "dólares.",
+   "ini": 64.14,
+   "fin": 64.58
+  },
+  {
+   "w": "Ahora",
+   "ini": 65.48,
+   "fin": 65.72
+  },
+  {
+   "w": "tú,",
+   "ini": 65.8,
+   "fin": 65.94
+  },
+  {
+   "w": "el",
+   "ini": 66.52,
+   "fin": 66.6
+  },
+  {
+   "w": "problema",
+   "ini": 66.68,
+   "fin": 67.08
+  },
+  {
+   "w": "resuelto.",
+   "ini": 67.14,
+   "fin": 67.64
+  },
+  {
+   "w": "13.1",
+   "ini": 68.4,
+   "fin": 69.3
+  },
+  {
+   "w": "propone",
+   "ini": 69.6,
+   "fin": 69.98
+  },
+  {
+   "w": "ocho",
+   "ini": 70.16,
+   "fin": 70.38
+  },
+  {
+   "w": "trabajadores",
+   "ini": 70.46,
+   "fin": 71.12
+  },
+  {
+   "w": "con",
+   "ini": 71.2,
+   "fin": 71.34
+  },
+  {
+   "w": "horas",
+   "ini": 71.36,
+   "fin": 71.56
+  },
+  {
+   "w": "extra.",
+   "ini": 71.62,
+   "fin": 71.96
+  },
+  {
+   "w": "Ármalo",
+   "ini": 72.62,
+   "fin": 72.92
+  },
+  {
+   "w": "en",
+   "ini": 72.94,
+   "fin": 73.04
+  },
+  {
+   "w": "Excel",
+   "ini": 73.06,
+   "fin": 73.48
+  },
+  {
+   "w": "y",
+   "ini": 73.68,
+   "fin": 73.72
+  },
+  {
+   "w": "compáralo.",
+   "ini": 73.82,
+   "fin": 74.3
+  }
+ ]
+}
