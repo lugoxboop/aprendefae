@@ -346,3 +346,43 @@
 - Transcripción lg10-suavizacion: 136 palabras.
 - Narración lg11-medir-error: lista con eleven_v3 (980 caracteres).
 - Transcripción lg11-medir-error: 149 palabras.
+
+## 2026-12-02T03:40:45.771Z
+- Cupo: plan creator, 68702 de 122261 créditos usados.
+- Narración lg01-mismo-techo: ya existe.
+- Narración lg02-ocho-palancas: ya existe.
+- Narración lg03-perseguir-nivelar: ya existe.
+- Narración lg04-cincuenta-al-dia: ya existe.
+- Narración lg05-plan1-bodega: ya existe.
+- Narración lg06-plan2-subcontratar: ya existe.
+- Narración lg07-plan3-perseguir: ya existe.
+- Narración lg08-promedio-movil: ya existe.
+- Narración lg09-ponderado: ya existe.
+- Narración lg10-suavizacion: ya existe.
+- Narración lg11-medir-error: ya existe.
+- Narración lg12-plan4-tiempo-extra: lista con eleven_v3 (1067 caracteres).
+- Transcripción lg12-plan4-tiempo-extra: 141 palabras.
+- Narración lg13-colchon-caj: lista con eleven_v3 (867 caracteres).
+- Transcripción lg13-colchon-caj: 132 palabras.
+- Narración lg14-tipos-componentes: lista con eleven_v3 (1022 caracteres).
+- Transcripción lg14-tipos-componentes: 171 palabras.
+- Narración lg15-tendencia: lista con eleven_v3 (977 caracteres).
+- Transcripción lg15-tendencia: 139 palabras.
+- Narración lg16-regresion-estaciones: lista con eleven_v3 (932 caracteres).
+- Transcripción lg16-regresion-estaciones: 125 palabras.
+- Narración lg17-cualitativas: lista con eleven_v3 (883 caracteres).
+- Transcripción lg17-cualitativas: 140 palabras.
+- Narración lg18-tipos-inventario: lista con eleven_v3 (808 caracteres).
+- Transcripción lg18-tipos-inventario: 129 palabras.
+- Narración lg19-abc-conteo: lista con eleven_v3 (1027 caracteres).
+- Transcripción lg19-abc-conteo: 166 palabras.
+- Narración lg20-eoq: lista con eleven_v3 (927 caracteres).
+- Transcripción lg20-eoq: 158 palabras.
+- Narración lg21-punto-reorden: lista con eleven_v3 (764 caracteres).
+- Transcripción lg21-punto-reorden: 129 palabras.
+- Narración lg22-producir-descuentos: lista con eleven_v3 (1009 caracteres).
+- Transcripción lg22-producir-descuentos: 158 palabras.
+- Narración lg23-inventario-seguridad: lista con eleven_v3 (1077 caracteres).
+- Transcripción lg23-inventario-seguridad: 163 palabras.
+- Narración lg24-sistemas-q-p: lista con eleven_v3 (1017 caracteres).
+- Transcripción lg24-sistemas-q-p: 162 palabras.
