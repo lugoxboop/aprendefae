@@ -1,6 +1,7 @@
 import {
   ArrowRight, ShoppingCart, Landmark, Coins, PiggyBank, Network, Mountain, Swords, Sparkles,
-  Compass, Flag, ClipboardList, Hammer, Gauge, CircleCheckBig,
+  Compass, Flag, ClipboardList, Hammer, Gauge, CircleCheckBig, Factory, TrendingUp,
+  Warehouse,
 } from "lucide-react";
 import { APRENDER, HACER, actividadesDeTipo } from "../../data/subjects.js";
 import IdentificadorDeTema, { tieneIdentificador } from "./IdentificadorDeTema.jsx";
@@ -59,6 +60,10 @@ const IDENTIDAD = {
   "gestion-proyectos/gp-ejecucion": { tono: "durazno", Glifo: Hammer },
   "gestion-proyectos/gp-monitoreo-control": { tono: "violeta", Glifo: Gauge },
   "gestion-proyectos/gp-cierre": { tono: "rosa", Glifo: CircleCheckBig },
+  /* Logística (2-dic-2026). */
+  "logistica/log-planeacion": { tono: "durazno", Glifo: Factory },
+  "logistica/log-pronosticos": { tono: "cielo", Glifo: TrendingUp },
+  "logistica/log-inventarios": { tono: "menta", Glifo: Warehouse },
   "pensamiento-estrategico/pensamiento-sistemico": { tono: "indigo", Glifo: Network },
   "pensamiento-estrategico/modelo-iceberg": { tono: "cielo", Glifo: Mountain },
   "pensamiento-estrategico/fuerzas-porter": { tono: "rosa", Glifo: Swords },

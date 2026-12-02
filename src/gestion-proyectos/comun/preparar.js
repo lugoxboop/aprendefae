@@ -44,6 +44,7 @@
  * ═══════════════════════════════════════════════════════════════════════════
  */
 import { barajar, sortear } from "../../macro2026/comun/azar.js";
+import { celdasDeHoja, itemsDeHoja } from "./motores/hoja-calc.js";
 
 /* La retro que se lee al soltar `item` en `destino` (que no es su clave). */
 export function retroDe(paso, destino) {
@@ -216,6 +217,7 @@ export const prepararPieza = (pieza, rng = Math.random) => pieza.etapas.map((e) 
 export function itemsDePaso(paso) {
   if (paso.tipo === "explorar") return 0;
   if (paso.tipo === "decidir" && paso.apuesta) return 0;
+  if (paso.tipo === "hoja") return itemsDeHoja(paso);
   if (paso.tipo === "decidir" || paso.tipo === "casillas") return 1;
   if (paso.tipo === "emparejar") return paso.rieles.length;
   if (paso.tipo === "ordenar") return paso.puntuaPosiciones ? paso.items.length : paso.puntuaPares ? paso.items.length - 1 : 1;
@@ -240,6 +242,12 @@ export function itemsDePieza(pieza) {
     /* Lote 6: un orden por posiciones manda «<paso>:<ítem>» por cada tarjeta. */
     if (m.puntuaPosiciones) m.items.forEach((x, k) => { out[`${m.id}:${x.id}`] = `Posición ${k + 1}: ${x.texto}`; });
   };
+  /* Logística: una hoja manda «<paso>:<fila>» por celda y «<paso>:total». */
+  const ponHoja = (m) => {
+    const col = m.columnas.find((c) => c.id === m.llenar)?.nombre ?? m.llenar;
+    for (const f of celdasDeHoja(m)) out[`${m.id}:${f.id}`] = `${col}, ${f.nombre}`;
+    if (m.total) out[`${m.id}:total`] = m.total.nombre;
+  };
   for (const e of pieza.etapas) {
     if (e.tipo === "clasificar") {
       /* Lote 5: un ítem sin tarjeta (la pregunta especial al final del banco) se nombra por su pregunta. */
@@ -251,6 +259,7 @@ export function itemsDePieza(pieza) {
     } else if (e.tipo === "micros") {
       for (const m of e.pasos) {
         if (m.tipo === "ordenar") ponOrden(m);
+        else if (m.tipo === "hoja") ponHoja(m);
         else if (m.items) {
           /* Lote 3: un ítem sin texto (dos versiones a elegir) se nombra por sus destinos. */
           for (const x of m.items) out[x.id] = x.texto ?? (x.destinos ? x.destinos.map((d) => d.nombre).join(" / ") : [x.contexto, x.consigna ?? m.consigna].filter(Boolean).join(" "));

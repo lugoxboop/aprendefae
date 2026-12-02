@@ -64,6 +64,34 @@ function fondoProyectos(ctx) {
   ctx.restore();
 }
 
+/* Logística: una ruta punteada que une paradas, con una caja y el pin de destino. */
+function fondoLogistica(ctx) {
+  ctx.save();
+  ctx.strokeStyle = "rgba(233,196,106,0.16)";
+  ctx.fillStyle = "rgba(233,196,106,0.12)";
+  ctx.lineWidth = 10;
+  ctx.lineCap = "round";
+  ctx.setLineDash?.([2, 30]);
+  ctx.beginPath();
+  ctx.moveTo(W * 0.1, H * 0.86);
+  ctx.bezierCurveTo(W * 0.45, H * 0.86, W * 0.4, H * 0.62, W * 0.62, H * 0.62);
+  ctx.bezierCurveTo(W * 0.8, H * 0.62, W * 0.78, H * 0.5, W * 0.86, H * 0.5);
+  ctx.stroke();
+  ctx.setLineDash?.([]);
+  for (const [x, y] of [[0.1, 0.86], [0.62, 0.62]]) {
+    ctx.beginPath();
+    ctx.arc(W * x, H * y, 18, 0, Math.PI * 2);
+    ctx.fill();
+  }
+  ctx.fillRect(W * 0.3, H * 0.7, 80, 66);
+  ctx.beginPath();
+  ctx.arc(W * 0.86, H * 0.46, 26, Math.PI, 0);
+  ctx.lineTo(W * 0.86, H * 0.53);
+  ctx.closePath();
+  ctx.fill();
+  ctx.restore();
+}
+
 function fondoOfertaDemanda(ctx) {
   ctx.save();
   ctx.lineWidth = 10;
@@ -182,6 +210,7 @@ const FONDOS_DE_MATERIA = {
   "pensamiento-estrategico": fondoAjedrez,
   contabilidad: fondoContabilidad,
   "gestion-proyectos": fondoProyectos,
+  logistica: fondoLogistica,
 };
 
 const POR_DEFECTO = fondoOfertaDemanda;

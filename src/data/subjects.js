@@ -23,6 +23,7 @@
  */
 
 import { materiaParaRegistro } from "../gestion-proyectos/catalogo.js";
+import { materiaParaRegistro as materiaLogistica } from "../logistica/catalogo.js";
 
 export const APRENDER = "aprender";
 export const HACER = "hacer";
@@ -386,6 +387,12 @@ export const SUBJECTS = {
    * donde se anota cada pieza: no hay copia que se pueda separar.
    */
   "gestion-proyectos": materiaParaRegistro(),
+  /*
+   * LOGÍSTICA (2-dic-2026), curso del profesor Andrés Botero: planeación
+   * agregada, pronósticos e inventarios. Sale de src/logistica/catalogo.js;
+   * las filas de sus Hacer están en la 0285.
+   */
+  logistica: materiaLogistica(),
 };
 
 /*

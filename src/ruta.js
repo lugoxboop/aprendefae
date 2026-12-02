@@ -111,6 +111,14 @@ export const VISTAS = new Set([
   "gp-monitoreo-control",
   "gp-cierre",
   /*
+   * Logística (src/logistica/, 2-dic-2026): el índice #/logistica, cada reto
+   * en #/logistica/hacer/<id> y cada tema con sus dos mitades.
+   */
+  "logistica",
+  "log-planeacion",
+  "log-pronosticos",
+  "log-inventarios",
+  /*
    * Macroeconomía 2026, lo PUBLICADO (src/macro2026/TemaMacro2026.jsx): las
    * piezas de PUBLICADAS_T1 a PUBLICADAS_T5. #/<tema>/aprender[/<id>] y
    * #/<tema>/hacer[/<id>].

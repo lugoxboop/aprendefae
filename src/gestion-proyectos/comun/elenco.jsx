@@ -14,6 +14,16 @@ export const ELENCO = {
   pmo: { especie: "perro", puestos: ["corbatin"], rol: "PMO" },
   practicante: { especie: "huron", puestos: ["gorra"], rol: "Practicante" },
   cliente: { especie: "conejo", puestos: [], rol: "Cliente" },
+  /* Logística (2-dic-2026): el elenco de los tres temas. Nombre = posición objetiva. */
+  "log-plan": { especie: "zorro", puestos: ["gorra"], rol: "Tú · Planeación de operaciones" },
+  "log-pron": { especie: "zorro", puestos: ["gafas"], rol: "Tú · Analista de demanda" },
+  "log-inv": { especie: "zorro", puestos: ["corbatin"], rol: "Tú · Jefe(a) de inventarios" },
+  "log-planta": { especie: "gato", puestos: ["gafas"], rol: "Gerente de planta" },
+  "log-ventas": { especie: "conejo", puestos: ["corbata"], rol: "Ventas" },
+  "log-finanzas": { especie: "panda", puestos: ["traje"], rol: "Finanzas" },
+  "log-practicante": { especie: "huron", puestos: [], rol: "Practicante" },
+  "log-compras": { especie: "perro", puestos: ["corbatin"], rol: "Compras" },
+  "log-bodega": { especie: "hamster", puestos: ["gorra"], rol: "Bodega" },
 };
 
 export const ALTO_MINIMO = 120;

@@ -141,6 +141,15 @@ export default function HomeScreen({ onSelectSubject, onQueEs }) {
               onClick={() => onSelectSubject("gestion-proyectos")}
             />
             </Entrada>
+            {/* Logística, publicada por orden de Mateo el 2-dic-2026 (curso del profesor Andrés Botero). */}
+            <Entrada orden={4} modo="crece" estira>
+            <SubjectCard
+              materia="logistica"
+              title="Logística"
+              label="Card Logística"
+              onClick={() => onSelectSubject("logistica")}
+            />
+            </Entrada>
           </div>
         </div>
 

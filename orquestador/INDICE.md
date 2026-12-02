@@ -9,7 +9,7 @@ buscador (`node scripts/canon.mjs "<término>"`) → y solo al final abrir el
 archivo, y solo si vas a editarlo.** Quien cree, mueva o renombre un documento
 **actualiza su línea aquí en el mismo cambio**.
 
-Última actualización: 2026-11-22 (Miku).
+Última actualización: 2026-12-01 (Erwin).
 
 ---
 
@@ -53,6 +53,11 @@ archivo, y solo si vas a editarlo.** Quien cree, mueva o renombre un documento
 | Archivo | Qué contiene | Cuándo leerlo |
 |---|---|---|
 | `orquestador/conocimiento/gestion-proyectos/plan.md` | Plan con casillas, dónde vive cada cosa (esqueleto, espacios, vista previa) y cómo se publica | Jane, Gen o quien construya, antes de tocar la materia |
+
+## Logística (la materia, desde el 1-dic-2026)
+| Archivo | Qué contiene | Cuándo leerlo |
+|---|---|---|
+| `orquestador/conocimiento/logistica/plan.md` | Brief de arranque: dónde vive cada cosa, los 7 módulos, la estética fija (ámbar, «la ruta del producto») y las casillas | Gen, Jane o quien construya, antes de tocar la materia |
 
 ## Material pesado (buscar, casi nunca abrir entero)
 | Carpeta | Qué contiene | Cuándo leerlo |
