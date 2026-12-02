@@ -6,7 +6,7 @@ import fs from "node:fs";
 const [id, dir, paso = "2", ...extra] = process.argv.slice(2);
 fs.mkdirSync(dir, { recursive: true });
 const exe = "/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell";
-const serveUrl = await bundle({ entryPoint: path.resolve("src/index.jsx") });
+const serveUrl = await bundle({ entryPoint: path.resolve("src", process.env.ENTRADA || "index.jsx") });
 const comp = await selectComposition({ serveUrl, id, browserExecutable: exe, inputProps: { sinSonido: true } });
 const dur = comp.durationInFrames / 30;
 console.log(id, "duración", dur.toFixed(1));
