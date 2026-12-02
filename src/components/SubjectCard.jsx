@@ -1,5 +1,5 @@
 import { FAE } from "../theme.js";
-import { ArrowRight, TrendingUp, Compass, ClipboardCheck } from "lucide-react";
+import { ArrowRight, TrendingUp, Compass, ClipboardCheck, Truck } from "lucide-react";
 import { CaraTema, LucesTema, TONOS, variablesDeTono } from "./shared/TarjetaTema.jsx";
 import { SUBJECTS, temasVisibles, actividadesDeTipo, APRENDER, HACER } from "../data/subjects.js";
 
@@ -126,6 +126,8 @@ const MATERIAS = {
   "pensamiento-estrategico": { tono: "menta", Glifo: Compass, Icono: () => <EstrategiaIcon enPastilla /> },
   /* Gestión de Proyectos (27-nov-2026): aún sin entrada en subjects.js, su rótulo llega por props. */
   "gestion-proyectos": { tono: "cielo", Glifo: ClipboardCheck, Icono: () => <ClipboardCheck size={34} color="#fff" strokeWidth={2.2} aria-hidden="true" focusable="false" /> },
+  /* Logística (2-dic-2026, profesor Andrés Botero). */
+  logistica: { tono: "violeta", Glifo: Truck, Icono: () => <Truck size={34} color="#fff" strokeWidth={2.2} aria-hidden="true" focusable="false" /> },
 };
 
 export function resumenDeMateria(id) {

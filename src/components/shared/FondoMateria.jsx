@@ -29,6 +29,8 @@ const FONDOS = {
   "pensamiento-estrategico": ChessBackground,
   /* Gestión de Proyectos: su trama de Gantt (src/gestion-proyectos/comun/FondoGP.jsx). */
   "gestion-proyectos": GanttBackground,
+  /* Logística (2-dic-2026): la misma trama de planeación, por ahora. */
+  logistica: GanttBackground,
 };
 
 export default function FondoMateria({ materiaId, children }) {

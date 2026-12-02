@@ -64,6 +64,29 @@ function fondoProyectos(ctx) {
   ctx.restore();
 }
 
+/* Logística: el diente de sierra del inventario (Render 12) sobre una fila de cajas. */
+function fondoLogistica(ctx) {
+  ctx.save();
+  ctx.lineWidth = 9;
+  ctx.lineJoin = "round";
+  ctx.strokeStyle = "rgba(134,224,195,0.17)";
+  ctx.beginPath();
+  const base = H * 0.86;
+  const alto = H * 0.24;
+  const paso = W * 0.2;
+  ctx.moveTo(W * 0.06, base - alto);
+  for (let k = 0; k < 4; k++) {
+    const x = W * 0.06 + k * paso;
+    ctx.lineTo(x + paso, base);
+    ctx.lineTo(x + paso, base - alto);
+  }
+  ctx.stroke();
+  ctx.fillStyle = "rgba(242,193,78,0.12)";
+  for (let k = 0; k < 3; k++) ctx.fillRect(W * (0.62 + k * 0.1), H * 0.52, W * 0.085, W * 0.085);
+  ctx.fillRect(W * 0.67, H * 0.52 - W * 0.095, W * 0.085, W * 0.085);
+  ctx.restore();
+}
+
 function fondoOfertaDemanda(ctx) {
   ctx.save();
   ctx.lineWidth = 10;
@@ -182,6 +205,8 @@ const FONDOS_DE_MATERIA = {
   "pensamiento-estrategico": fondoAjedrez,
   contabilidad: fondoContabilidad,
   "gestion-proyectos": fondoProyectos,
+  /* Logística (2-dic-2026): el diente de sierra del inventario. */
+  logistica: fondoLogistica,
 };
 
 const POR_DEFECTO = fondoOfertaDemanda;
