@@ -40,6 +40,19 @@ export const OBRAS = {
       "Presentación del profesor «Política económica», curso Política y Entorno Macroeconómico (2026).",
     unidad: ["diap.", "diap."],
   },
+  /* Logística (prof. Andrés Botero): los capítulos que dejó de lectura. Jane los abrió y citó por página (2-dic-2026). */
+  render2014: {
+    corta: "Heizer y Render (2014)",
+    completa:
+      "Heizer, J. y Render, B. (2014). Principios de administración de operaciones. México: Pearson. Caps. 12 (Administración de inventarios) y 13 (Planeación agregada y S&OP).",
+    unidad: ["pág.", "págs."],
+  },
+  jacobs2018: {
+    corta: "Jacobs y Chase (2018)",
+    completa:
+      "Jacobs, F. R. y Chase, R. B. (2018). Administración de operaciones: producción y cadena de suministros. México: McGraw-Hill. Caps. 18 (Pronósticos) y 19 (Planificación de ventas y operaciones).",
+    unidad: ["pág.", "págs."],
+  },
 };
 
 /* ¿El localizador nombra una sola página/diapositiva o varias? «5» → una; «4–5», «4 y 16» → varias. */
