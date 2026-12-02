@@ -1,7 +1,7 @@
 /*
  * Logística · LG-11 «Medir el error» (lg11-medir-error).
  * Una idea: DMA y EPMA miden cuánto falla un pronóstico; la señal de rastreo, hacia qué lado.
- * Jacobs y Chase 2014, cap. 18, «Errores de pronóstico» (pp. 500-503), ilustración 18.10:
+ * Jacobs y Chase 2014, cap. 18, «Errores de pronóstico» (pp. 465-467):
  * pronóstico 1.000 por mes durante 6 meses; real 950, 1.070, 1.100, 960, 1.090, 1.050;
  * desviaciones −50, +70, +100, −40, +90, +50; DMA = 400 / 6 = 66,7; suma corriente de errores de
  * pronóstico (SCEP) = 220; señal de rastreo = 220 / 66,7 = 3,3. EPMA = promedio de |error| / real × 100.
@@ -115,7 +115,7 @@ function Meses({ t }) {
                 <div style={{ position: "absolute", left: GX(k) - 5, top: Math.min(y0, y1), width: 10, height: Math.abs(y1 - y0) * sale(p), background: col, transformOrigin: up ? "50% 100%" : "50% 0%", borderRadius: 5 }} />
                 <div style={{ position: "absolute", left: GX(k) - 20, top: y1 - 20, width: 40, height: 40, borderRadius: "50%", background: col, border: `6px solid ${TINTA}`, transform: `scale(${rebote(p)})` }} />
                 <div style={{ position: "absolute", left: GX(k) - 60, width: 120, top: up ? y1 - 76 : y1 + 26, textAlign: "center", fontFamily: "Sora", fontWeight: 800, fontSize: 42, color: col, transform: `scale(${rebote(p)})` }}>{etiqueta}</div>
-                <div style={{ position: "absolute", left: GX(k) - 60, width: 120,                 {kS >= k && <div style={{ position: "absolute", left: GX(k) - 70, width: 140, top: 622, textAlign: "center", fontFamily: "Sora", fontWeight: 800, fontSize: 32, color: TINTA, background: "#FFF1C4", borderRadius: 12, border: `4px solid ${TINTA}`, transform: `scale(${rebote(rampa(t, M.corriente - 0.3 + k * 0.35, 0.3))})` }}>{SUMA[k] > 0 ? "+" : SUMA[k] < 0 ? "−" : ""}{Math.abs(SUMA[k])}</div>}
+                {kS >= k && <div style={{ position: "absolute", left: GX(k) - 70, width: 140, top: 622, textAlign: "center", fontFamily: "Sora", fontWeight: 800, fontSize: 32, color: TINTA, background: "#FFF1C4", borderRadius: 12, border: `4px solid ${TINTA}`, transform: `scale(${rebote(rampa(t, M.corriente - 0.3 + k * 0.35, 0.3))})` }}>{SUMA[k] > 0 ? "+" : SUMA[k] < 0 ? "−" : ""}{Math.abs(SUMA[k])}</div>}
               </div>
             );
           })}

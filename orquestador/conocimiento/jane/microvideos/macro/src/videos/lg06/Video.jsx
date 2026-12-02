@@ -1,7 +1,7 @@
 /*
  * Logística · LG-06 «Plan 2: subcontratar» (lg06-plan2-subcontratar).
  * Una idea: fuerza de trabajo para el mes más bajo y subcontratar el resto.
- * Render 2014, cap. 13, ejemplo 3 (pp. 529-530): marzo, mes más bajo, 38 unidades/día →
+ * Render 2014, cap. 13, ejemplo 3: marzo, mes más bajo, 38 unidades/día →
  * 7,6 trabajadores (7 de tiempo completo y 1 de medio tiempo); 38 × 124 = 4.712 unidades en casa;
  * subcontratadas 6.200 − 4.712 = 1.488 × 20 $ = 29.760 $; mano de obra 7,6 × 80 $ × 124 = 75.392 $;
  * costo total 105.152 $ (sin costo de inventario).

@@ -1,7 +1,7 @@
 /*
  * Logística · LG-05 «Plan 1: la bodega» (lg05-plan1-bodega).
  * Una idea: plan de fuerza de trabajo constante; el inventario absorbe la diferencia y se paga.
- * Render 2014, cap. 13, ejemplo 2 (pp. 527-529), tabla 13.3 y 13.4: 1,6 h por unidad, 8 h por día
+ * Render 2014, cap. 13, ejemplo 2, tabla 13.3: 1,6 h por unidad, 8 h por día
  * → 5 unidades por trabajador; 50 al día → 10 trabajadores. Producción 1.100, 900, 1.050, 1.050,
  * 1.100, 1.000; inventario al cierre 200, 400, 650, 500, 100, 0 = 1.850 unidades × 5 $ = 9.250 $;
  * mano de obra 10 × 80 $ × 124 días = 99.200 $; costo total 108.450 $.

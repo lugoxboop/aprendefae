@@ -1,11 +1,11 @@
 /*
  * Logística · LG-07 «Plan 3: perseguir la demanda» (lg07-plan3-perseguir).
  * Una idea: el plan de persecución paga por contratar y despedir; comparación de los tres planes.
- * Render 2014, cap. 13, ejemplo 4 (pp. 530-531), tabla 13.5: producción = demanda diaria;
+ * Render 2014, cap. 13, ejemplo 4, tabla 13.5: producción = demanda diaria;
  * mano de obra 6.200 × 1,6 h × 10 $ = 99.200 $; contratar 300 $ y despedir 600 $ por unidad de
  * cambio en la tasa diaria: abril +19 (5.700 $), mayo +11 (3.300 $) = 9.000 $; febrero −2, marzo −1,
  * junio −13 = 16 × 600 $ = 9.600 $; total 117.800 $. Comparación: plan 1 108.450 $, plan 2 105.152 $,
- * plan 3 117.800 $. Problema resuelto 13.1 (p. 541): 8 trabajadores con horas extra.
+ * plan 3 117.800 $. Problema resuelto 13.1: 8 trabajadores con horas extra.
  */
 import { CREMA, MANGO, TINTA } from "../../comun/base.jsx";
 import { crearTiempo } from "../../comun/tiempo.js";

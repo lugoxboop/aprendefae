@@ -1,7 +1,7 @@
 /*
  * Logística · LG-09 «Ponderado» (lg09-ponderado).
  * Una idea: promedio móvil ponderado; los pesos suman 1 y lo reciente pesa más.
- * Jacobs y Chase 2014, cap. 18, «Promedio móvil ponderado» (pp. 489-490), ejemplo: pesos 0,4 (t−1),
+ * Jacobs y Chase 2014, cap. 18, «Promedio móvil ponderado» (p. 452), ejemplo: pesos 0,4 (t−1),
  * 0,3 (t−2), 0,2 (t−3), 0,1 (t−4); ventas meses 1-4: 100, 90, 105, 95 → F5 = 0,4·95 + 0,3·105 +
  * 0,2·90 + 0,1·100 = 97,5; si el mes 5 vende 110 → F6 = 0,4·110 + 0,3·95 + 0,2·105 + 0,1·90 = 102,5.
  * «La experiencia y el método de prueba y error son las formas más sencillas de elegir los pesos.»

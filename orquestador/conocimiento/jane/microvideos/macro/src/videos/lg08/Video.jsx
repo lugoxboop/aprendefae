@@ -1,7 +1,7 @@
 /*
  * Logística · LG-08 «Promedio móvil» (lg08-promedio-movil).
  * Una idea: promedio móvil simple y el efecto del número de periodos.
- * Jacobs y Chase 2014, cap. 18, «Promedio móvil simple» (pp. 487-489), ilustración 18.4:
+ * Jacobs y Chase 2014, cap. 18, «Promedio móvil simple» (pp. 450-451) y ejercicio de las cafeteras (p. 488):
  * cafeteras en Atlanta; semanas −3 a −1: 30, 58, 37 → promedio de 3 semanas = 41,67; semanas 1 a 13:
  * 33, 45, 37, 38, 55, 30, 18, 58, 47, 37, 23, 55, 40. «Cuanto más largo el periodo, más se suavizan
  * los elementos aleatorios, pero más lento responde a los cambios.»
