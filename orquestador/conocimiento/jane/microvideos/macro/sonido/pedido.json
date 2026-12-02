@@ -243,6 +243,12 @@
       "voz": "jBlmi27XRORxjPquUeCh",
       "modelo": "eleven_v3",
       "texto": "Una bodega pide cuando baja el saldo. La otra, cada dos semanas, pase lo que pase. ¿Cuál necesita más colchón?\n\nEn el sistema Q, la cantidad es fija: siempre doscientas, en cuanto el saldo toca el punto de reorden. Hay que vigilar el saldo todo el tiempo.\n\nEn el sistema P, el periodo es fijo: cada dos semanas se revisa y se pide lo que falte para llegar a la meta.\n\nEntre revisiones nadie mira. Por eso el sistema P necesita más inventario de seguridad.\n\nY hay productos que solo sirven un día: los periódicos de Chris.\n\nLos vende a uno veinticinco, le cuestan setenta centavos, y los que sobran se recuperan a treinta.\n\nFaltar le hace perder cincuenta y cinco centavos. Sobrar, cuarenta.\n\nNivel de servicio: cincuenta y cinco, entre cincuenta y cinco más cuarenta. Cero coma cinco siete nueve.\n\nVende ciento veinte en promedio. ¿Pide más, o menos de ciento veinte?\n\nUn poco más: Z es cero coma veinte. Ciento veinte, más cero coma veinte por quince: ciento veintitrés.\n\nAhora tú: clasifica cada bodega en Q o en P."
+    },
+    {
+      "id": "lg14-cuatro-anios",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Unos preguntan cuántas cafeteras pedir la próxima semana. Otros, si hace falta otra planta en tres años. ¿Es el mismo pronóstico?\n\nLía pronostica la demanda de una marca de cafeteras, y le llegan pedidos de todas las áreas.\n\nCorto plazo y un solo artículo, como cuántas pedir para Atlanta la próxima semana: eso es un pronóstico táctico.\n\nMediano y largo plazo, con la demanda sumada, como cuánto se venderá el próximo año: eso es estratégico.\n\nPara pronosticar, Lía mira cuatro años de ventas, y ve seis caras.\n\nUn nivel alrededor del que todo se mueve: el promedio. Un crecimiento sostenido: la tendencia.\n\nAlgo que se repite cada diciembre: lo estacional. Una caída cada varios años, con la economía: lo cíclico.\n\nUna semana vende treinta y la otra cincuenta y cinco, sin causa. ¿Eso es estacional, o aleatorio?\n\nAleatorio: no se repite, y nadie lo explica.\n\nY la sexta cara: si una semana vende alto, la siguiente suele vender alto también. Eso es autocorrelación.\n\nAhora tú: clasifica cada pedido, y cada nota de ventas."
     }
   ]
 }

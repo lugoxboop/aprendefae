@@ -32,12 +32,13 @@ const RETO = { t0: E(8) + 0.2, a: "Estacional", b: "Aleatorio", gana: "b", y: 44
 const GOLPES = [{ t: 0.1, f: 1 }, { t: M.tactico, f: 0.5 }, { t: M.estrategico, f: 0.5 }, { t: M.caras, f: 0.6 }, { t: RETO.t0 + RETO_S, f: 0.8 }, { t: M.auto, f: 0.6 }];
 const im = golpe(GOLPES);
 
-/* dos años de ventas ilustrativas: promedio 40, tendencia, diciembre alto, una recesión y ruido */
+/* cuatro años de ventas ilustrativas (como la ilustración 18.1 de Jacobs): tendencia, diciembre alto, una recesión en el año 3 y ruido */
 const EST = [0, -2, -1, 0, 1, 2, 1, 0, 1, 3, 6, 14];
-const RUIDO = [2, -3, 4, -1, -4, 3, 0, 5, -2, -3, 1, 0, -1, 4, -3, 2, 1, -4, 3, -2, 0, 2, -1, 1];
-const VENTAS = Array.from({ length: 24 }, (_, i) => 36 + 0.45 * i + EST[i % 12] + (i >= 13 && i <= 17 ? -6 * Math.sin(((i - 12) / 6) * Math.PI) : 0) + RUIDO[i]);
-const GW = 1000, GH = 640, GTOP = 140, GMIN = 20, GMAX = 72;
-const gx = (i) => 70 + (i * (GW - 140)) / 23;
+const RUIDO = [2, -3, 4, -1, -4, 3, 0, 5, -2, -3, 1, 0, -1, 4, -3, 2, 1, -4, 3, -2, 0, 2, -1, 1, 3, -2, 1, -3, 2, 0, -4, 3, 1, -1, 2, -2, 0, 3, -3, 1, 4, 3, -2, 0, 2, -3, 1, 0];
+const N = 48;
+const VENTAS = Array.from({ length: N }, (_, i) => 34 + 0.4 * i + EST[i % 12] + (i >= 25 && i <= 33 ? -8 * Math.sin(((i - 24) / 10) * Math.PI) : 0) + RUIDO[i]);
+const GW = 1000, GH = 640, GTOP = 140, GMIN = 18, GMAX = 76;
+const gx = (i) => 70 + (i * (GW - 140)) / (N - 1);
 const gy = (v) => GH - 70 - ((GH - 70 - GTOP) * (v - GMIN)) / (GMAX - GMIN);
 
 const PLANOS = [
@@ -101,21 +102,21 @@ function Caras({ t }) {
   const ox = 40, oy = 170;
   return (
     <EscenaV3 cam={cam} mundo="bodega" t={t} dx={g.dx} dy={g.dy}>
-      <Pizarron x={540} y={oy} w={GW} h={GH} p={rampa(t, S(5) - 0.3, 0.35)} titulo="2 años de ventas">
-        <Lineas w={GW} h={GH} min={GMIN} max={GMAX} top={GTOP} series={[{ vals: VENTAS, color: TINTA, p: pG, grosor: 7, puntos: 9 }]} etiq={VENTAS.map((_, i) => (i % 12 === 0 ? `año ${i / 12 + 1}` : null))} />
+      <Pizarron x={540} y={oy} w={GW} h={GH} p={rampa(t, S(5) - 0.3, 0.35)} titulo="4 años de ventas">
+        <Lineas w={GW} h={GH} min={GMIN} max={GMAX} top={GTOP} series={[{ vals: VENTAS, color: TINTA, p: pG, grosor: 6, puntos: 6 }]} etiq={VENTAS.map((_, i) => (i % 12 === 0 ? `año ${i / 12 + 1}` : null))} />
         <svg width={GW} height={GH} style={{ position: "absolute", inset: 0, overflow: "visible" }}>
           {/* promedio */}
-          {pc(0) > 0 && <line x1={70} x2={70 + (GW - 140) * sale(pc(0))} y1={gy(41)} y2={gy(41)} stroke={AZUL3} strokeWidth={8} strokeDasharray="22 14" />}
+          {pc(0) > 0 && <line x1={70} x2={70 + (GW - 140) * sale(pc(0))} y1={gy(44)} y2={gy(44)} stroke={AZUL3} strokeWidth={8} strokeDasharray="22 14" />}
           {/* tendencia */}
-          {pc(1) > 0 && <line x1={gx(0)} y1={gy(36)} x2={lerp(gx(0), gx(23), sale(pc(1)))} y2={lerp(gy(36), gy(36 + 0.45 * 23), sale(pc(1)))} stroke={VERDE3} strokeWidth={10} strokeLinecap="round" />}
+          {pc(1) > 0 && <line x1={gx(0)} y1={gy(36)} x2={lerp(gx(0), gx(N - 1), sale(pc(1)))} y2={lerp(gy(36), gy(36 + 0.4 * (N - 1)), sale(pc(1)))} stroke={VERDE3} strokeWidth={10} strokeLinecap="round" />}
           {/* estacional: diciembres */}
-          {[11, 23].map((i) => pc(2) > 0 && <circle key={i} cx={gx(i)} cy={gy(VENTAS[i])} r={34 + 8 * pulso(t, M.estacional - 0.2, 0.8)} fill="none" stroke={MANGO} strokeWidth={9} opacity={sale(pc(2))} />)}
+          {[11, 23, 35, 47].map((i) => pc(2) > 0 && <circle key={i} cx={gx(i)} cy={gy(VENTAS[i])} r={26 + 6 * pulso(t, M.estacional - 0.2, 0.8)} fill="none" stroke={MANGO} strokeWidth={9} opacity={sale(pc(2))} />)}
           {/* cíclico: la recesión */}
-          {pc(3) > 0 && <path d={`M${gx(12.5)},${gy(30)} Q${gx(15)},${gy(16)} ${gx(17.5)},${gy(30)}`} fill="none" stroke={TEJA} strokeWidth={9} strokeDasharray="1 1" pathLength="1" strokeDashoffset={1 - sale(pc(3))} />}
+          {pc(3) > 0 && <path d={`M${gx(24)},${gy(38)} Q${gx(29)},${gy(16)} ${gx(34)},${gy(38)}`} fill="none" stroke={TEJA} strokeWidth={9} strokeDasharray="1 1" pathLength="1" strokeDashoffset={1 - sale(pc(3))} />}
           {/* aleatorio: dos saltos sin causa */}
-          {(t > S(8) - 0.2) && [[3, 4]].map(([a, b]) => <g key={a} opacity={sale(rampa(t, S(8) - 0.2, 0.3))}><circle cx={gx(a)} cy={gy(VENTAS[a])} r={24} fill="none" stroke={ROJO3} strokeWidth={8} /><circle cx={gx(b)} cy={gy(VENTAS[b])} r={24} fill="none" stroke={ROJO3} strokeWidth={8} /></g>)}
+          {(t > S(8) - 0.2) && [[3, 4]].map(([a, b]) => <g key={a} opacity={sale(rampa(t, S(8) - 0.2, 0.3))}><circle cx={gx(a)} cy={gy(VENTAS[a])} r={20} fill="none" stroke={ROJO3} strokeWidth={8} /><circle cx={gx(b)} cy={gy(VENTAS[b])} r={20} fill="none" stroke={ROJO3} strokeWidth={8} /></g>)}
           {/* autocorrelación: alto, y luego alto */}
-          {pc(5) > 0 && <path d={`M${gx(20)},${gy(VENTAS[20]) - 30} Q${gx(20.5)},${gy(VENTAS[20]) - 90} ${gx(21)},${gy(VENTAS[21]) - 30}`} fill="none" stroke="#8E5CD9" strokeWidth={8} pathLength="1" strokeDasharray="1 1" strokeDashoffset={1 - sale(pc(5))} />}
+          {pc(5) > 0 && <path d={`M${gx(40)},${gy(VENTAS[40]) - 30} Q${gx(40.5)},${gy(VENTAS[40]) - 90} ${gx(41)},${gy(VENTAS[41]) - 30}`} fill="none" stroke="#8E5CD9" strokeWidth={8} pathLength="1" strokeDasharray="1 1" strokeDashoffset={1 - sale(pc(5))} />}
         </svg>
       </Pizarron>
       <Cifra x={540} y={140} txt="6 caras" p={rampa(t, M.caras - 0.3, 0.3) * (1 - rampa(t, S(6) + 0.3, 0.3))} tam={90} color={MANGO} />
