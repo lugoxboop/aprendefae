@@ -1,7 +1,7 @@
 /*
  * Logística · LG-13 «El colchón de CA&J» (lg13-colchon-caj).
  * Una idea: requerimiento de producción = demanda + inventario de seguridad − inventario inicial.
- * Jacobs y Chase 2014, cap. 19, caso CA&J (planeación con inventario de seguridad del 25 % de la demanda):
+ * Jacobs y Chase 2018, cap. 19, caso CA&J (planeación con inventario de seguridad del 25 % de la demanda):
  * demanda 1.800, 1.500, 1.100, 900, 1.100, 1.600; seguridad 450, 375, 275, 225, 275, 400; inicial 400, 450,
  * 375, 275, 225, 275; requerimiento 1.850, 1.425, 1.000, 850, 1.150, 1.725 = 8.000 (= demanda total).
  * Mismos datos que la actividad de Gen log26-pla-h10-requerimiento.

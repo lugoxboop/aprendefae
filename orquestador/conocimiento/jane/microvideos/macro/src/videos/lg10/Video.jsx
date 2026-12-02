@@ -1,7 +1,7 @@
 /*
  * Logística · LG-10 «Suavización exponencial» (lg10-suavizacion).
  * Una idea: el nuevo pronóstico corrige solo una fracción alfa del error.
- * Jacobs y Chase 2014, cap. 18, «Suavización exponencial» (pp. 452-453): Ft = Ft−1 + α(At−1 − Ft−1);
+ * Jacobs y Chase 2018, cap. 18, «Suavización exponencial» (pp. 452-453): Ft = Ft−1 + α(At−1 − Ft−1);
  * ejemplo: Ft−1 = 1.050, At−1 = 1.000, α = 0,05 → Ft = 1.050 + 0,05(1.000 − 1.050) = 1.047,5.
  * Cuanto mayor es α, más rápido responde a los cambios; solo requiere el pronóstico anterior, la
  * demanda real y α. La gráfica de las escenas 8-9 es ilustrativa (demanda que sube de nivel).

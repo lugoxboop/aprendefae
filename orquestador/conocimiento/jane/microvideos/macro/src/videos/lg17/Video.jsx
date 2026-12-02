@@ -1,7 +1,7 @@
 /*
  * Logística · LG-17 «Sin historia: técnicas cualitativas y CPFR» (lg17-cualitativas).
  * Una idea: sin datos de ventas se pronostica con juicio organizado.
- * Jacobs y Chase 2014, cap. 18, «Técnicas cualitativas»: investigación de mercado, consenso de panel, analogía
+ * Jacobs y Chase 2018, cap. 18, «Técnicas cualitativas»: investigación de mercado, consenso de panel, analogía
  * histórica y método Delphi (anónimo, por rondas); CPFR: planeación, pronóstico y resurtido en colaboración.
  * Mismos casos que la actividad de Gen log26-pro-h11-cualitativas.
  */

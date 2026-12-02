@@ -1,7 +1,7 @@
 /*
  * Logística · LG-15 «Suavización con tendencia» (lg15-tendencia).
  * Una idea: si la demanda sube, al suavizamiento hay que sumarle la tendencia (α para el nivel, δ para la subida).
- * Jacobs y Chase 2014, cap. 18, ejemplo 18.1: PIT anterior 110, T anterior 10, real 115, α 0,2, δ 0,3 →
+ * Jacobs y Chase 2018, cap. 18, ejemplo 18.1: PIT anterior 110, T anterior 10, real 115, α 0,2, δ 0,3 →
  * F = 110 + 0,2(115 − 110) = 111; T = 10 + 0,3(111 − 110) = 10,3; PIT = 121,3. Mes siguiente con real 120:
  * F 121,04, T 10,22, PIT 131,26. Las gráficas de las escenas 1 y 10 son ilustrativas.
  * Mismos datos que la actividad de Gen log26-pro-h07-tendencia.

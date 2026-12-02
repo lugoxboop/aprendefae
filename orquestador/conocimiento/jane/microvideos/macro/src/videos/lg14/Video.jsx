@@ -1,7 +1,7 @@
 /*
  * Logística · LG-14 «Táctico o estratégico, y las seis caras de la demanda» (lg14-tipos-componentes).
  * Dos ideas cortas que van juntas en la actividad: el horizonte del pronóstico y los componentes de la demanda.
- * Jacobs y Chase 2014, cap. 18: pronósticos estratégicos (mediano y largo plazo, demanda agregada) y tácticos
+ * Jacobs y Chase 2018, cap. 18: pronósticos estratégicos (mediano y largo plazo, demanda agregada) y tácticos
  * (corto plazo, un artículo); componentes: promedio, tendencia, estacional, cíclico, aleatorio y autocorrelación.
  * La gráfica de ventas es ilustrativa (no son datos del libro). Actividades de Gen log26-pro-h01 y h02.
  */
@@ -168,4 +168,4 @@ fx(S(11) - 0.3, "whoosh", 0.35); fx(M.nota - 0.4, "papel", 0.3); fx(E(11) - 0.9,
 const CLAVE = /^(táctico|estratégico|promedio|tendencia|estacional|cíclico|aleatorio|autocorrelación)[.,:;?…!¡»]*$/i;
 export const DURACION = T.DURACION_S;
 export const RETO_SILENCIO = [RETO.t0 - 0.2, RETO.t0 + RETO_S];
-export const LG14 = marcoLG({ T, planos: PLANOS, pinta, sfx: SFX, clave: CLAVE, audio: "audio/lg14-tipos-componentes.mp3", golpes: GOLPES, reto: RETO });
+export const LG14 = marcoLG({ T, planos: PLANOS, pinta, sfx: SFX, clave: CLAVE, audio: "audio/lg14-cuatro-anios.mp3", golpes: GOLPES, reto: RETO });

@@ -1,7 +1,7 @@
 /*
  * Logística · LG-16 «La recta y las estaciones» (lg16-regresion-estaciones).
  * Una idea: la regresión da la tendencia (Y = a + bt) y el factor estacional la reparte por temporada.
- * Jacobs y Chase 2014, cap. 18, ejemplo 18.2 (12 trimestres: 600, 1.550, 1.500, 1.500, 2.400, 3.100, 2.600,
+ * Jacobs y Chase 2018, cap. 18, ejemplo 18.2 (12 trimestres: 600, 1.550, 1.500, 1.500, 2.400, 3.100, 2.600,
  * 2.900, 3.800, 4.500, 4.000, 4.900; Σty 268.200, Σt² 650; b = 359,6; a = 441,67; Y13 = 5.116,5) y ejemplo 18.3
  * (estaciones 200, 350, 300, 150 de un año de 1.000 → factores 0,8, 1,4, 1,2, 0,6; con 1.100 al año: 220, 385,
  * 330, 165). Mismos datos que la actividad de Gen log26-pro-h10-regresion.
