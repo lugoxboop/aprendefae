@@ -23,6 +23,7 @@
  */
 
 import { materiaParaRegistro } from "../gestion-proyectos/catalogo.js";
+import { materiaParaRegistro as registroLogistica } from "../logistica/catalogo.js";
 
 export const APRENDER = "aprender";
 export const HACER = "hacer";
@@ -386,6 +387,12 @@ export const SUBJECTS = {
    * donde se anota cada pieza: no hay copia que se pueda separar.
    */
   "gestion-proyectos": materiaParaRegistro(),
+  /*
+   * LOGÍSTICA (1-dic-2026, Erwin). Mismo patrón que Proyectos: la entrada sale
+   * de src/logistica/catalogo.js y solo trae lo que está en PUBLICADAS. Hoy
+   * nada: la tarjeta de la portada dice «En construcción».
+   */
+  logistica: registroLogistica(),
 };
 
 /*
