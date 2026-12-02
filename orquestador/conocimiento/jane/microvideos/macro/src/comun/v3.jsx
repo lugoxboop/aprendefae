@@ -181,6 +181,8 @@ const CAPAS = {
  */
 export function EscenaV3({ cam, mundo = "fabrica", t, children, dx = 0, dy = 0, sinCerca = false, desenfoque = 0, letrero }) {
   const C = CAPAS[mundo];
+  /* cámara que respira: deriva lenta y continua para que ningún plano quede quieto (v3: nada estático > 2 s) */
+  cam = { s: cam.s * (1 + 0.012 * Math.sin(t * 0.55)), x: cam.x + 14 * Math.sin(t * 0.8), y: cam.y + 9 * Math.sin(t * 0.63 + 1) };
   const capa = (f, contenido, extra = {}) => {
     const s = 1 + (cam.s - 1) * f;
     const tx = 540 - (540 + (cam.x - 540) * f) * s + dx * f;
