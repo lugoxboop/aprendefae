@@ -165,6 +165,84 @@
       "voz": "jBlmi27XRORxjPquUeCh",
       "modelo": "eleven_v3",
       "texto": "Dos pronósticos fallan por diez. Uno es un desastre; el otro, casi perfecto. ¿Cómo así?\n\nSi vendes veinte, fallar por diez es un cincuenta por ciento. Si vendes mil, es un uno por ciento.\n\nEso mide el error porcentual medio absoluto, e, pe, eme, a: el error como porcentaje de lo real.\n\nLía pronosticó mil cafeteras cada mes, durante seis meses.\n\nLo real se alejó: cincuenta, setenta, cien, cuarenta, noventa y cincuenta.\n\nSin importar el signo, el promedio de esas distancias es la desviación media absoluta, de, eme, a: sesenta y seis coma siete.\n\nCon signo, cuentan otra historia: casi siempre vendió de más.\n\nLa suma corriente de errores llega a doscientos veinte. Entre la de, eme, a, ¿da cero coma tres o tres coma tres?\n\nTres coma tres: es la señal de rastreo. Lejos de cero: el pronóstico está sesgado, se queda corto.\n\nDe, eme, a y e, pe, eme, a dicen cuánto se equivoca. La señal de rastreo dice hacia qué lado.\n\nAhora tú: evalúa con las tres los pronósticos del taller."
+    },
+    {
+      "id": "lg12-plan4-tiempo-extra",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Ocho trabajadores fijos, y cuando falte, horas extra. ¿Será este el plan ganador?\n\nEs el plan cuatro, el del problema resuelto trece punto uno. Tomás deja ocho trabajadores: cuarenta unidades al día.\n\nEnero: veintidós días por cuarenta, ochocientas ochenta. Pide novecientas. Faltan veinte.\n\nLo que falta se hace en tiempo extra. Lo que sobra va a la bodega.\n\nAbril arranca con sesenta en bodega, produce ochocientas cuarenta y pide mil doscientas. Faltan trescientas.\n\nEn el semestre son mil doscientas cuarenta unidades en tiempo extra.\n\nCada una toma uno coma seis horas, y la hora extra cuesta diecisiete dólares. ¿Cuánto cuesta el tiempo extra?\n\nMil doscientas cuarenta por uno coma seis: mil novecientas ochenta y cuatro horas. Por diecisiete: treinta y tres mil setecientos veintiocho dólares.\n\nSúmale la nómina regular, setenta y nueve mil trescientos sesenta, y cuatrocientos de bodega.\n\nPlan cuatro: ciento trece mil cuatrocientos ochenta y ocho. El plan dos sigue ganando.\n\nAhora tú: arma esta hoja en Excel. Ocho trabajadores, y cuando falte, horas extra."
+    },
+    {
+      "id": "lg13-colchon-caj",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Siempre guarda un colchón. ¿Entonces tiene que producir más de lo que vende?\n\nCA y J, otra fábrica, nunca deja la bodega vacía: guarda un inventario de seguridad del veinticinco por ciento de la demanda del mes.\n\nEnero pide mil ochocientas. Su colchón: cuatrocientas cincuenta.\n\nY arranca el mes con cuatrocientas en bodega.\n\nEntonces produce la demanda, más el colchón, menos lo que ya tiene. ¿Cuánto produce en enero?\n\nMil ochocientas, más cuatrocientas cincuenta, menos cuatrocientas: mil ochocientas cincuenta.\n\nEso se llama requerimiento de producción.\n\nFebrero arranca con el colchón de enero, cuatrocientas cincuenta. Y así, mes a mes.\n\nAl sumar el semestre, el requerimiento da ocho mil: lo mismo que la demanda.\n\nEl colchón no se pierde: pasa de un mes al siguiente.\n\nAhora tú: calcula los seis meses en Excel. Demanda, más colchón, menos inventario inicial."
+    },
+    {
+      "id": "lg14-tipos-componentes",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Unos preguntan cuántas cafeteras pedir la próxima semana. Otros, si hace falta otra planta en tres años. ¿Es el mismo pronóstico?\n\nLía pronostica la demanda de una marca de cafeteras, y le llegan pedidos de todas las áreas.\n\nCorto plazo y un solo artículo, como cuántas pedir para Atlanta la próxima semana: eso es un pronóstico táctico.\n\nMediano y largo plazo, con la demanda sumada, como cuánto se venderá el próximo año: eso es estratégico.\n\nPara pronosticar, Lía mira dos años de ventas, y ve seis caras.\n\nUn nivel alrededor del que todo se mueve: el promedio. Un crecimiento sostenido: la tendencia.\n\nAlgo que se repite cada diciembre: lo estacional. Una caída cada varios años, con la economía: lo cíclico.\n\nUna semana vende treinta y la otra cincuenta y cinco, sin causa. ¿Eso es estacional, o aleatorio?\n\nAleatorio: no se repite, y nadie lo explica.\n\nY la sexta cara: si una semana vende alto, la siguiente suele vender alto también. Eso es autocorrelación.\n\nAhora tú: clasifica cada pedido, y cada nota de ventas."
+    },
+    {
+      "id": "lg15-tendencia",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Las ventas suben cada mes, y el pronóstico siempre llega tarde. ¿Qué le falta?\n\nLía usa suavización exponencial, pero sus cafeteras se venden más y más. El pronóstico simple se queda atrás.\n\nLe falta la tendencia: cuánto sube cada mes.\n\nEl mes pasado pronosticó ciento diez, con una tendencia de diez. Se vendieron ciento quince.\n\nPrimero suaviza como siempre, con alfa cero coma dos: ciento diez, más cero coma dos por cinco. Ciento once.\n\nLuego corrige la tendencia con delta, cero coma tres: diez, más cero coma tres por lo que subió, de ciento diez a ciento once. Diez coma tres.\n\n¿El pronóstico del próximo mes es ciento once, o ciento veintiuno coma tres?\n\nCiento veintiuno coma tres: ciento once, más la tendencia, diez coma tres.\n\nEso es la suavización exponencial con tendencia: alfa para el nivel, y delta para la subida.\n\nAhora el pronóstico persigue la subida, en vez de quedarse atrás.\n\nAhora tú: el mes siguiente se vendieron ciento veinte. Repite los tres pasos."
+    },
+    {
+      "id": "lg16-regresion-estaciones",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Doce trimestres de ventas que crecen. ¿Cuánto se venderá en el trimestre trece?\n\nLía traza una recta por los doce puntos: la regresión lineal. Y es igual a a, más b por t.\n\nLa pendiente, b, dice cuánto sube cada trimestre: trescientos cincuenta y nueve coma seis.\n\nLa intersección, a: cuatrocientos cuarenta y uno coma sesenta y siete.\n\nPara el trimestre trece: a, más b por trece. Cinco mil ciento dieciséis coma cinco.\n\nPero las ventas no suben parejo: en verano se vende más que en invierno.\n\nUn año vendió mil: doscientas cincuenta por estación, en promedio. El verano vendió trescientas cincuenta.\n\nSu factor estacional: trescientos cincuenta entre doscientos cincuenta. Uno coma cuatro.\n\nSi el año próximo se esperan mil cien, ¿cuánto se pronostica para el verano?\n\nMil cien entre cuatro, doscientas setenta y cinco, por uno coma cuatro: trescientas ochenta y cinco.\n\nAhora tú: calcula la recta y los cuatro factores en Excel."
+    },
+    {
+      "id": "lg17-cualitativas",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Una cafetera nueva. Cero ventas en la historia. ¿Cómo se pronostica lo que nunca se ha vendido?\n\nLía no tiene datos, así que usa el juicio. Pero organizado.\n\nUno: preguntarle al cliente. Encuestar a quinientas personas: investigación de mercado.\n\nDos: sentar a ventas, finanzas y gerencia hasta acordar una cifra: consenso de panel.\n\nTres: mirar un producto parecido, como la tostadora: analogía histórica.\n\nCuatro: expertos anónimos responden por rondas. ¿Eso es consenso de panel, o Delphi?\n\nDelphi: anónimo y por rondas, hasta que las cifras se acercan. Así nadie se deja llevar por el jefe.\n\nY algo más: la cadena de tiendas y la marca comparten sus pronósticos, y planean juntas el resurtido.\n\nEso es C-P-F-R: planeación, pronóstico y resurtido en colaboración.\n\nSin historia no se adivina: se pronostica con juicio organizado.\n\nAhora tú: identifica qué técnica usa cada equipo."
+    },
+    {
+      "id": "lg18-tipos-inventario",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Láminas de acero, cafeteras a medio armar, aceite para las máquinas y cajas listas para enviar. Todo es inventario. ¿Todo es igual?\n\nRita es jefa de inventarios de una distribuidora. Hoy recorre la fábrica de un cliente.\n\nAl entrar: láminas y tornillos que aún no se transforman. Materia prima.\n\nEn la línea: carcasas pintadas, esperando el motor. Trabajo en proceso.\n\nJunto a las máquinas: repuestos, guantes y aceite. ¿Eso es materia prima, o M-R-O?\n\nM-R-O: mantenimiento, reparación y operación. No va dentro de la cafetera, pero sin eso la planta se detiene.\n\nY al final: cafeteras empacadas, listas para enviar. Producto terminado.\n\nCuatro tipos, y todos cuestan: guardarlos inmoviliza dinero, espacio y cuidado.\n\nPor eso Rita no controla todo igual.\n\nAhora tú: recorre la fábrica y clasifica cada cosa."
+    },
+    {
+      "id": "lg19-abc-conteo",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Diez artículos en la bodega. Dos de ellos mueven casi tres cuartas partes del dinero. ¿Cuáles vigilarías?\n\nSilicon Chips le pide a Rita ordenar su inventario. Para cada artículo: unidades al año, por costo. Su volumen anual en dinero.\n\nOrdenados de mayor a menor, la sorpresa: dos artículos suman el setenta y dos por ciento del dinero. Esos son clase A.\n\nLos tres siguientes, el veintitrés por ciento: clase B.\n\nY la mitad de los artículos, apenas el cinco por ciento: clase C.\n\nEso es el análisis A-B-C: pocos artículos valen mucho, y muchos valen poco.\n\nY sirve para contar. Cole's Trucks tiene cinco mil artículos, y no quiere cerrar la bodega para hacer inventario.\n\nCuenta un poco cada día: los A cada mes, los B cada trimestre, los C cada seis meses. Eso es el conteo cíclico.\n\nQuinientos A en veinte días: veinticinco al día. ¿Y los mil setecientos cincuenta B, en sesenta días?\n\nVeintinueve al día. Con veintitrés C, son setenta y siete artículos diarios.\n\nAhora tú: calcula el volumen de Silicon Chips, y clasifícalo."
+    },
+    {
+      "id": "lg20-eoq",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Pedir mucho llena la bodega. Pedir poco te tiene pidiendo todo el tiempo. ¿Cuánto pedir?\n\nSharp vende mil cajas de agujas al año. Cada pedido le cuesta diez dólares. Guardar una caja un año, cincuenta centavos.\n\nSi pide más seguido, sube el costo de ordenar. Si pide en lotes grandes, sube el de mantener.\n\nEl punto justo es donde los dos se cruzan: la cantidad económica de pedido, E-O-Q.\n\nRaíz de: dos, por la demanda, por el costo de ordenar, entre el costo de mantener.\n\nRaíz de dos por mil por diez, entre cero coma cinco. ¿Cuarenta mil, o doscientas?\n\nDoscientas: hay que sacar la raíz. Son cinco pedidos al año, uno cada cincuenta días.\n\nOrdenar cuesta cincuenta dólares. Mantener, cincuenta. Total: cien.\n\nY si la demanda real resulta de mil quinientas, pedir de a doscientas cuesta ciento veinticinco: apenas dos por ciento más que lo mejor posible. El modelo es robusto.\n\nAhora tú: calcula la E-O-Q de Sharp en Excel."
+    },
+    {
+      "id": "lg21-punto-reorden",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "¿Con cuántos iPods en el estante hay que volver a pedir? No es cuando se acaban.\n\nUna tienda vende ocho mil iPods al año, en doscientos cincuenta días hábiles. Treinta y dos al día.\n\nEl proveedor tarda tres días en entregar.\n\nSi Rita pide cuando el estante queda vacío, pasa tres días sin nada que vender.\n\nTiene que pedir antes: con lo justo para cubrir esos tres días.\n\n¿Pide con treinta y dos en el estante, o con noventa y seis?\n\nNoventa y seis: treinta y dos al día, por tres días de entrega.\n\nEse es el punto de reorden: demanda diaria, por tiempo de entrega.\n\nY si quiere un día de colchón, suma treinta y dos más: pide con ciento veintiocho.\n\nEl punto de reorden dice cuándo pedir. La E-O-Q dice cuánto.\n\nAhora tú: calcula el punto de reorden de la tienda."
+    },
+    {
+      "id": "lg22-producir-descuentos",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Doscientos tapones llegan de golpe. Pero si los fabricas tú, llegan de a poco. ¿El lote debe cambiar?\n\nNathan produce ocho tapones al día, mientras vende cuatro. La bodega se llena despacio, porque mientras produce, también vende.\n\nPor eso la fórmula se ajusta: el costo de mantener se multiplica por uno menos d entre p. Uno menos cuatro octavos: cero coma cinco.\n\nEl lote económico sube de doscientos a doscientos ochenta y tres. Y la bodega nunca pasa de ciento cuarenta y uno.\n\nOtro caso: Wohl's compra cinco mil carritos al año, y el proveedor baja el precio si pide mil, o dos mil.\n\nCon cada precio se calcula la E-O-Q, y si no alcanza el descuento, sube al mínimo del rango.\n\nSetecientos a cinco dólares: veinticinco mil setecientos al año. Mil a cuatro ochenta: veinticuatro mil setecientos veinticinco.\n\n¿Pedir dos mil a cuatro setenta y cinco sale más barato?\n\nNo: guardar dos mil sube el total a veinticuatro mil ochocientos veintidós. Gana pedir mil.\n\nAhora tú: costea las tres opciones de Wohl's."
+    },
+    {
+      "id": "lg23-inventario-seguridad",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Quedarse sin un marco cuesta cuarenta dólares. Guardar uno de más, cinco. ¿Cuánto colchón vale la pena?\n\nUna óptica pide con punto de reorden de cincuenta, pero la demanda durante la entrega varía: de treinta a setenta.\n\nSin colchón, faltan marcos cuando la demanda es sesenta o setenta. Al año, eso cuesta novecientos sesenta dólares.\n\nCon un colchón de diez, solo faltan si llega a setenta: doscientos noventa en total.\n\nCon veinte, nunca faltan. Solo se paga guardarlos: cien dólares.\n\nGana el colchón de veinte. El nuevo punto de reorden: cincuenta más veinte, setenta.\n\nA veces no hay un costo de faltante, sino una meta: un hospital quiere tener el producto el noventa y cinco por ciento de las veces.\n\nPara ese nivel de servicio, Z es uno coma sesenta y cinco. ¿Más nivel de servicio pide más colchón, o menos?\n\nMás. Inventario de seguridad: Z por la desviación. Uno coma sesenta y cinco por diez: dieciséis coma cinco.\n\nCon una demanda media de trescientos cincuenta, el hospital pide con trescientos sesenta y siete.\n\nAhora tú: compara los tres colchones de la óptica."
+    },
+    {
+      "id": "lg24-sistemas-q-p",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Una bodega pide cuando baja el saldo. La otra, cada dos semanas, pase lo que pase. ¿Cuál necesita más colchón?\n\nEn el sistema Q, la cantidad es fija: siempre doscientas, en cuanto el saldo toca el punto de reorden. Hay que vigilar el saldo todo el tiempo.\n\nEn el sistema P, el periodo es fijo: cada dos semanas se revisa y se pide lo que falte para llegar a la meta.\n\nEntre revisiones nadie mira. Por eso el sistema P necesita más inventario de seguridad.\n\nY hay productos que solo sirven un día: los periódicos de Chris.\n\nLos vende a uno veinticinco, le cuestan setenta centavos, y los que sobran se recuperan a treinta.\n\nFaltar le hace perder cincuenta y cinco centavos. Sobrar, cuarenta.\n\nNivel de servicio: cincuenta y cinco, entre cincuenta y cinco más cuarenta. Cero coma cinco siete nueve.\n\nVende ciento veinte en promedio. ¿Pide más, o menos de ciento veinte?\n\nUn poco más: Z es cero coma veinte. Ciento veinte, más cero coma veinte por quince: ciento veintitrés.\n\nAhora tú: clasifica cada bodega en Q o en P."
     }
   ]
 }
