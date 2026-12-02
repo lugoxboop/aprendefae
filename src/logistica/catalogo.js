@@ -14,7 +14,7 @@
  */
 import { MATERIA, NOMBRE_MATERIA, TEMAS } from "./estructura.js";
 
-const hacer = (dificultad, fpBase, { etapas = 1, modalidad = "evaluativa" } = {}) => ({
+export const hacer = (dificultad, fpBase, { etapas = 1, modalidad = "evaluativa" } = {}) => ({
   tipo: "hacer", modalidad, dificultad, fpBase, ...(etapas > 1 ? { etapas } : {}),
 });
 const a = (id, nombre, subtemas) => ({ id, tipo: "aprender", nombre, subtemas });
@@ -105,4 +105,9 @@ export function materiaParaRegistro() {
         .map((pz) => ({ id: pz.id, nombre: pz.nombre, clasificacion: pz.clasificacion ?? { tipo: "aprender" } })),
     })).filter((t) => t.actividades.length > 0),
   };
+}
+
+/* Cuántas piezas tiene cada subtema (lo que una vista de construcción marca como hueco). */
+export function coberturaDe(subtemaId) {
+  return todasLasPiezas().filter((pz) => (pz.subtemas ?? []).includes(subtemaId)).length;
 }

@@ -22,6 +22,9 @@
 
 export const MATERIA = "logistica";
 export const NOMBRE_MATERIA = "Logística";
+/* El corte ya es el del profesor (sus seis PDFs, 2-dic-2026): reemplaza el esqueleto provisional de 7 módulos del 1-dic. */
+export const CONFIRMADO = true;
+export const LEMA = "Del proveedor a la puerta del cliente: el viaje de cada producto.";
 export const FUENTES = "Render y Heizer, caps. 12 y 13 · Jacobs y Chase, caps. 18 y 19";
 
 const s = (id, nombre) => ({ id, nombre });
@@ -74,3 +77,6 @@ export const TEMAS = Object.freeze([
 
 export const temaDe = (id) => TEMAS.find((t) => t.id === id) ?? null;
 export const SUBTEMAS = Object.freeze(Object.fromEntries(TEMAS.flatMap((t) => t.subtemas.map((x) => [x.id, { ...x, tema: t.id }]))));
+
+/* Alias para el índice (IndiceLogistica.jsx) y la identidad visual: un módulo = un tema. */
+export const MODULOS = TEMAS;

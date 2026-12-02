@@ -64,26 +64,31 @@ function fondoProyectos(ctx) {
   ctx.restore();
 }
 
-/* Logística: el diente de sierra del inventario (Render 12) sobre una fila de cajas. */
+/* Logística: una ruta punteada que une paradas, con una caja y el pin de destino. */
 function fondoLogistica(ctx) {
   ctx.save();
-  ctx.lineWidth = 9;
-  ctx.lineJoin = "round";
-  ctx.strokeStyle = "rgba(134,224,195,0.17)";
+  ctx.strokeStyle = "rgba(233,196,106,0.16)";
+  ctx.fillStyle = "rgba(233,196,106,0.12)";
+  ctx.lineWidth = 10;
+  ctx.lineCap = "round";
+  ctx.setLineDash?.([2, 30]);
   ctx.beginPath();
-  const base = H * 0.86;
-  const alto = H * 0.24;
-  const paso = W * 0.2;
-  ctx.moveTo(W * 0.06, base - alto);
-  for (let k = 0; k < 4; k++) {
-    const x = W * 0.06 + k * paso;
-    ctx.lineTo(x + paso, base);
-    ctx.lineTo(x + paso, base - alto);
-  }
+  ctx.moveTo(W * 0.1, H * 0.86);
+  ctx.bezierCurveTo(W * 0.45, H * 0.86, W * 0.4, H * 0.62, W * 0.62, H * 0.62);
+  ctx.bezierCurveTo(W * 0.8, H * 0.62, W * 0.78, H * 0.5, W * 0.86, H * 0.5);
   ctx.stroke();
-  ctx.fillStyle = "rgba(242,193,78,0.12)";
-  for (let k = 0; k < 3; k++) ctx.fillRect(W * (0.62 + k * 0.1), H * 0.52, W * 0.085, W * 0.085);
-  ctx.fillRect(W * 0.67, H * 0.52 - W * 0.095, W * 0.085, W * 0.085);
+  ctx.setLineDash?.([]);
+  for (const [x, y] of [[0.1, 0.86], [0.62, 0.62]]) {
+    ctx.beginPath();
+    ctx.arc(W * x, H * y, 18, 0, Math.PI * 2);
+    ctx.fill();
+  }
+  ctx.fillRect(W * 0.3, H * 0.7, 80, 66);
+  ctx.beginPath();
+  ctx.arc(W * 0.86, H * 0.46, 26, Math.PI, 0);
+  ctx.lineTo(W * 0.86, H * 0.53);
+  ctx.closePath();
+  ctx.fill();
   ctx.restore();
 }
 
@@ -205,7 +210,6 @@ const FONDOS_DE_MATERIA = {
   "pensamiento-estrategico": fondoAjedrez,
   contabilidad: fondoContabilidad,
   "gestion-proyectos": fondoProyectos,
-  /* Logística (2-dic-2026): el diente de sierra del inventario. */
   logistica: fondoLogistica,
 };
 

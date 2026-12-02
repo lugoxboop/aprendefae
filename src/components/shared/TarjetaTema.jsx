@@ -1,6 +1,7 @@
 import {
   ArrowRight, ShoppingCart, Landmark, Coins, PiggyBank, Network, Mountain, Swords, Sparkles,
-  Compass, Flag, ClipboardList, Hammer, Gauge, CircleCheckBig, Factory, TrendingUp, Warehouse,
+  Compass, Flag, ClipboardList, Hammer, Gauge, CircleCheckBig, Factory, TrendingUp,
+  Warehouse,
 } from "lucide-react";
 import { APRENDER, HACER, actividadesDeTipo } from "../../data/subjects.js";
 import IdentificadorDeTema, { tieneIdentificador } from "./IdentificadorDeTema.jsx";

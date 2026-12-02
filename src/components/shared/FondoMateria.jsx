@@ -22,6 +22,7 @@ import BackgroundVeil from "./BackgroundVeil.jsx";
 
 const SupplyDemandBackground = lazy(() => import("../backgrounds/SupplyDemandBackground.jsx"));
 const ChessBackground = lazy(() => import("../backgrounds/ChessBackground.jsx"));
+const RutasBackground = lazy(() => import("../../logistica/comun/FondoLogistica.jsx").then((m) => ({ default: m.CapaFondoLogistica })));
 const GanttBackground = lazy(() => import("../../gestion-proyectos/comun/FondoGP.jsx").then((m) => ({ default: m.CapaFondoGP })));
 
 const FONDOS = {
@@ -29,8 +30,8 @@ const FONDOS = {
   "pensamiento-estrategico": ChessBackground,
   /* Gestión de Proyectos: su trama de Gantt (src/gestion-proyectos/comun/FondoGP.jsx). */
   "gestion-proyectos": GanttBackground,
-  /* Logística (2-dic-2026): la misma trama de planeación, por ahora. */
-  logistica: GanttBackground,
+  /* Logística: su mapa de rutas (src/logistica/comun/FondoLogistica.jsx). */
+  logistica: RutasBackground,
 };
 
 export default function FondoMateria({ materiaId, children }) {

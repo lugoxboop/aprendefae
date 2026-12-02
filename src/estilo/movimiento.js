@@ -336,6 +336,21 @@ export const hayTransicion = () => enTransicion;
  * ficha de FP (todo lo `position: fixed`) no se descolocan. Sin soporte, o con
  * movimiento reducido, el cambio pasa igual, sin transición.
  */
+/*
+ * La vista que ya entró no vuelve a entrar (Erwin, 1-dic-2026).
+ *
+ * Mientras corre una transición, movimiento.css apaga la entrada de la vista
+ * (`.fae-vista-entra`) para que la foto no se funda dos veces. Pero al quitar
+ * `data-mv-transicion` la regla vuelve, y un `animation` que pasa de `none` a
+ * un nombre ARRANCA DE CERO: la página, ya pintada entera, se apagaba y volvía
+ * a entrar (el verificador lo vio en el video de Logística y pasaba igual en
+ * Proyectos y en cada «siguiente» de una actividad). Se marca la vista como
+ * ya entrada antes de soltar el atributo, y esa marca la deja quieta.
+ */
+function yaEntraron(doc) {
+  doc?.querySelectorAll?.(".fae-vista-entra").forEach((el) => { el.dataset.mvEntro = ""; });
+}
+
 export function conTransicion(cambiar, tipo = "avanza") {
   const doc = globalThis.document;
   if (!doc?.startViewTransition || reducido() || enTransicion || doc.visibilityState === "hidden") {
@@ -360,7 +375,7 @@ export function conTransicion(cambiar, tipo = "avanza") {
     aplicar();
     return;
   }
-  const fin = () => { enTransicion = false; delete raiz.dataset.mvTransicion; };
+  const fin = () => { yaEntraron(doc); enTransicion = false; delete raiz.dataset.mvTransicion; };
   /* Si la transición se salta (otra empezó, nombres repetidos…), el cambio igual tiene que pasar. */
   t.updateCallbackDone?.catch(() => aplicar());
   (t.finished ?? Promise.resolve()).then(fin, fin);
@@ -492,6 +507,7 @@ export function instalarMovimiento(doc = globalThis.document) {
       try { flushSync(() => boton.dispatchEvent(otro)); } catch { boton.dispatchEvent(otro); }
     };
     const fin = () => {
+      yaEntraron(doc);
       enTransicion = false;
       delete raiz.dataset.mvTransicion;
       caja.style.viewTransitionName = antes;

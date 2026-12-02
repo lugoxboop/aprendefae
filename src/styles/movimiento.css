@@ -81,6 +81,8 @@
 
   /* Mientras la foto se anima, la vista no se funde por debajo otra vez. */
   :root[data-mv-transicion] .fae-vista-entra { animation: none; }
+  /* …ni cuando la transición termina: ver yaEntraron() en movimiento.js. */
+  .fae-vista-entra[data-mv-entro] { animation: none; }
 
   /* ═══════════ 3. ENTRAR A UNA ACTIVIDAD (staging · arcos · pose to pose) ═══════════
    *
