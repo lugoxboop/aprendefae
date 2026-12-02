@@ -1,0 +1,11 @@
+Dos pronósticos fallan por 10. Uno es un desastre; el otro, casi perfecto. ¿Cómo así?
+Si vendes 20, fallar por 10 es un 50 %. Si vendes 1.000, es un 1 %.
+Eso mide el error porcentual medio absoluto, EPMA: el error como porcentaje de lo real.
+Lía pronosticó 1.000 cafeteras cada mes, durante 6 meses.
+Lo real se alejó: 50, 70, 100, 40, 90 y 50.
+Sin importar el signo, el promedio de esas distancias es la desviación media absoluta, DMA: 66,7.
+Con signo, cuentan otra historia: casi siempre vendió de más.
+La suma corriente de errores llega a 220. Entre la DMA, ¿da 0,3 o 3,3?
+3,3: es la señal de rastreo. Lejos de 0: el pronóstico está sesgado, se queda corto.
+DMA y EPMA dicen cuánto se equivoca. La señal de rastreo dice hacia qué lado.
+Ahora tú: evalúa con las tres los pronósticos del taller.

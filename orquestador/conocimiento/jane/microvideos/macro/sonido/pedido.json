@@ -101,28 +101,70 @@
   },
   "narrar": [
     {
-      "id": "gp65-monitorear-riesgos",
+      "id": "lg01-mismo-techo",
       "voz": "jBlmi27XRORxjPquUeCh",
       "modelo": "eleven_v3",
-      "texto": "El horno ya se arregló. Pero ahora el pronóstico anuncia lluvia el día de la feria.\n\nLos riesgos no se quedan quietos.\n\nMonitorear los riesgos es monitorear la implementación de los planes acordados de respuesta, hacer seguimiento a los riesgos identificados, e identificar y analizar nuevos riesgos.\n\nY también evaluar si el proceso de gestión de los riesgos funciona.\n\nSe pregunta: ¿las respuestas son efectivas? ¿Cambió el nivel de riesgo? ¿Hay riesgos nuevos?\n\nEl análisis de reserva compara la reserva para contingencias que queda con el riesgo que queda.\n\n¿Alcanza la reserva? Si no, hay que actuar.\n\nEn las revisiones de riesgos se reevalúan los riesgos actuales y se cierran los obsoletos.\n\nPía cierra el riesgo del horno, y agrega uno nuevo: la lluvia.\n\nSi hace falta, salen solicitudes de cambio, con acciones correctivas o preventivas.\n\nAhora te toca: revisa un riesgo de tu proyecto. ¿Sigue igual, cambió o ya se puede cerrar?"
+      "texto": "Mil quinientos pedidos en mayo. Setecientos en febrero. Y la fábrica es la misma.\n\nTomás dirige una fábrica de materiales para techos. Su demanda sube y baja cada mes.\n\nÉl no planea producto por producto: suma toda la familia en una sola cifra.\n\nEso es planear en agregado: la demanda total de la familia.\n\nY lo hace a mediano plazo: de tres a dieciocho meses hacia adelante.\n\nSu meta: cubrir la demanda pronosticada al menor costo posible.\n\nPara lograrlo mueve sus palancas: producción, personal, inventario, horas extra y subcontratación.\n\n¿Quién arma ese plan? ¿Solo producción, o toda la empresa?\n\nToda la empresa: ventas y operaciones en la misma mesa. Eso es la planeación de ventas y operaciones.\n\nLo que sale de esa mesa es el plan agregado.\n\nY en mayo vuelven los mil quinientos pedidos. ¿Con qué palanca los cubrirías tú?"
     },
     {
-      "id": "gp66-controlar-adquisiciones",
+      "id": "lg02-ocho-palancas",
       "voz": "jBlmi27XRORxjPquUeCh",
       "modelo": "eleven_v3",
-      "texto": "Por fin llegaron los toldos. Pero uno viene roto.\n\n¿Y ahora? El contrato ya está firmado.\n\nControlar las adquisiciones es gestionar las relaciones de adquisiciones, monitorear la ejecución de los contratos, efectuar cambios y correcciones, y cerrar los contratos.\n\nAsí el vendedor y el comprador cumplen lo acordado.\n\nUna herramienta es la inspección: revisar el trabajo del vendedor, a veces en el mismo lugar.\n\nOtra, la revisión del desempeño: calidad, recursos, cronograma y costos frente al acuerdo.\n\nSi no se ponen de acuerdo sobre un cambio, nace una reclamación.\n\nEl método preferido para resolver reclamaciones es la negociación.\n\nPía y el vendedor negocian: él cambia el toldo roto sin costo.\n\nAl final, la adquisición se cierra con una notificación formal por escrito, sin reclamaciones ni pagos pendientes.\n\nAhora te toca: piensa en algo que compraste y salió mal. ¿Cómo lo habrías reclamado?"
+      "texto": "Hay ocho formas de cubrir una demanda que sube y baja. Tres ni siquiera tocan la fábrica.\n\nLas primeras cinco mueven la capacidad: lo que Tomás puede producir.\n\nUno: guardar inventario en los meses flojos para vender en los meses pico.\n\nDos: contratar o despedir gente.\n\nTres: el mismo personal, con horas extra o con tiempo ocioso.\n\nCuatro: subcontratar a otra fábrica en los picos. Cinco: trabajadores de tiempo parcial.\n\nLas otras tres mueven la demanda.\n\nFebrero está flojo y Tomás lanza descuentos. ¿Eso mueve la capacidad o la demanda?\n\nLa demanda: es influir en ella con precios, publicidad o promociones.\n\nLas otras dos: aceptar órdenes pendientes para entregar después, y mezclar productos de temporada opuesta.\n\nNinguna palanca es gratis: cada una tiene su costo. ¿Cuál moverías primero?"
     },
     {
-      "id": "gp67-monitorear-involucramiento",
+      "id": "lg03-perseguir-nivelar",
       "voz": "jBlmi27XRORxjPquUeCh",
       "modelo": "eleven_v3",
-      "texto": "Al principio, Don Tito apoyaba la feria. Ahora casi no contesta.\n\n¿Qué cambió?\n\nMonitorear el involucramiento de los interesados es monitorear sus relaciones y adaptar las estrategias para involucrarlos.\n\nAsí se mantiene o se incrementa la eficiencia y la eficacia de su participación, mientras el proyecto cambia.\n\nLa matriz de evaluación del involucramiento sigue los cambios en el nivel de participación de cada interesado.\n\nDon Tito pasó del nivel de apoyo al neutral. Pía lo nota en la matriz.\n\nCon el análisis de causa raíz, busca el motivo de fondo: nadie le contó los nuevos horarios.\n\nAyudan escuchar de forma activa, la retroalimentación y el liderazgo.\n\nPía lo visita, lo escucha y le explica el plan. Don Tito vuelve a apoyar.\n\nSi hace falta, sale una solicitud de cambio, con acciones correctivas o preventivas para mejorar el involucramiento.\n\nAhora te toca: elige un interesado de tu proyecto y anota su nivel de participación actual y el deseado."
+      "texto": "Dos fábricas, la misma demanda. Una cambia de ritmo cada mes. La otra, nunca.\n\nLa primera persigue la demanda: cada mes produce justo lo que se pronosticó.\n\nSi los pedidos suben, contrata o pone horas extra. Si bajan, despide o deja gente ociosa.\n\nEs la estrategia de persecución: no guarda inventario de más, pero mueve mucho a su gente.\n\nLa segunda produce lo mismo todos los días: es la estrategia de nivelación.\n\nEn los meses flojos su bodega se llena. En los meses pico, se vacía.\n\nSu gente está estable, pero guardar inventario cuesta.\n\n¿Cuál es mejor: perseguir o nivelar?\n\nDepende de los costos. Y casi nunca gana ninguna de las dos pura.\n\nPor eso se combinan: una estrategia mixta usa dos o más palancas a la vez.\n\nEn los siguientes videos, Tomás pone a competir tres planes con números reales."
     },
     {
-      "id": "gp68-cerrar-proyecto",
+      "id": "lg04-cincuenta-al-dia",
       "voz": "jBlmi27XRORxjPquUeCh",
       "modelo": "eleven_v3",
-      "texto": "La feria fue un éxito. Pía quiere irse a dormir.\n\nPero un proyecto no termina cuando termina el trabajo.\n\nCerrar el proyecto o fase es finalizar todas las actividades del proyecto, fase o contrato.\n\nAsí la información se archiva, el trabajo planificado se completa y los recursos del equipo se liberan.\n\nSe confirma que los entregables fueron aceptados y se verifica que no quede ningún incidente abierto.\n\nSe recopilan las lecciones aprendidas, se mide la satisfacción de los interesados, y se celebra el éxito.\n\nUna salida clave es la transferencia del resultado a quien lo va a operar y mantener.\n\nPía entrega los toldos y el horno nuevo al equipo de la panadería.\n\nLa otra es el informe final: un resumen del desempeño del proyecto.\n\nAlcance, calidad, costos, cronograma, y los riesgos e incidentes, y cómo se abordaron.\n\nAhora te toca: cierra tu proyecto. Escribe tu informe final en cinco líneas, y celebra."
+      "texto": "Marzo pide más unidades que febrero. Pero febrero aprieta más a la fábrica. ¿Cómo así?\n\nFebrero tiene dieciocho días de trabajo. Marzo, veintiuno.\n\nSetecientas entre dieciocho da treinta y nueve al día. Ochocientas entre veintiuno, solo treinta y ocho.\n\nPor eso Tomás divide cada mes entre sus días de producción: es la demanda diaria.\n\nEnero, cuarenta y uno. Abril, cincuenta y siete. Mayo, sesenta y ocho. Junio, cincuenta y cinco.\n\nEn el semestre: seis mil doscientas unidades en ciento veinticuatro días.\n\nSi quiere producir parejo, ¿cuántas por día? ¿Cuarenta y cinco o cincuenta?\n\nCincuenta: seis mil doscientas entre ciento veinticuatro. Es el requerimiento promedio.\n\nDe enero a marzo la demanda queda por debajo de esa línea. De abril a junio, por encima.\n\nEsa brecha es justo lo que el plan agregado tiene que cubrir.\n\nSon los datos del ejemplo uno del libro de Render. Ármalos en Excel y mira la gráfica."
+    },
+    {
+      "id": "lg05-plan1-bodega",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Diez trabajadores, cincuenta unidades al día, todos los días. ¿Cuánto cuesta no cambiar nunca?\n\nEs el plan uno de Tomás: fuerza de trabajo constante, sin horas extra ni subcontratación.\n\nCada unidad toma uno coma seis horas. En ocho horas, cada trabajador hace cinco. Para cincuenta al día, se necesitan diez.\n\nEn enero produce mil cien y vende novecientas: sobran doscientas.\n\nFebrero suma doscientas más y marzo, doscientas cincuenta. La bodega llega a seiscientas cincuenta.\n\nDe abril a junio la demanda supera la producción y la bodega se vacía: quinientas, cien, cero.\n\nLo que quedó guardado al cierre de cada mes suma mil ochocientas cincuenta unidades.\n\nGuardar cada una cuesta cinco dólares al mes. ¿Cuánto paga Tomás por la bodega?\n\nNueve mil doscientos cincuenta dólares.\n\nMás la nómina: diez trabajadores, por ochenta dólares, por ciento veinticuatro días: noventa y nueve mil doscientos.\n\nTotal del plan uno: ciento ocho mil cuatrocientos cincuenta dólares. ¿Habrá algo más barato?"
+    },
+    {
+      "id": "lg06-plan2-subcontratar",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Menos personal y cero bodega. Suena barato. ¿Lo es?\n\nEn el plan dos, Tomás deja solo la gente que necesita su mes más flojo: marzo.\n\nMarzo pide ochocientas en veintiún días: treinta y ocho al día. Eso son siete coma seis trabajadores.\n\nSiete de tiempo completo y uno de tiempo parcial.\n\nEn ciento veinticuatro días, la fábrica produce cuatro mil setecientas doce unidades.\n\nPero el semestre pide seis mil doscientas. Faltan mil cuatrocientas ochenta y ocho.\n\nEsas las hace otra fábrica: subcontratación, a veinte dólares cada una.\n\n¿Cuánto paga Tomás por subcontratar?\n\nVeintinueve mil setecientos sesenta dólares.\n\nLa nómina baja: siete coma seis, por ochenta, por ciento veinticuatro días: setenta y cinco mil trescientos noventa y dos.\n\nTotal: ciento cinco mil ciento cincuenta y dos. Más barato que el plan uno. ¿Le ganará el plan tres?"
+    },
+    {
+      "id": "lg07-plan3-perseguir",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Contratar en abril, despedir en junio. Perseguir la demanda tiene un precio.\n\nEn el plan tres, Tomás produce cada mes exactamente su demanda diaria.\n\nCada unidad cuesta dieciséis dólares de mano de obra: uno coma seis horas a diez dólares. En total, noventa y nueve mil doscientos.\n\nSubir el ritmo una unidad diaria cuesta trescientos dólares en contratar y capacitar. Bajarlo, seiscientos en despidos.\n\nEn abril sube de treinta y ocho a cincuenta y siete: diecinueve por trescientos, cinco mil setecientos.\n\nEn mayo sube once más: tres mil trescientos. Contratar suma nueve mil.\n\nFebrero y marzo bajan tres. Junio baja trece. Despedir suma nueve mil seiscientos.\n\nTres planes, tres costos. ¿Cuál gana?\n\nPlan uno: ciento ocho mil cuatrocientos cincuenta. Plan tres: ciento diecisiete mil ochocientos.\n\nGana el plan dos: ciento cinco mil ciento cincuenta y dos dólares.\n\nAhora tú: el problema resuelto trece punto uno propone ocho trabajadores con horas extra. Ármalo en Excel y compáralo."
+    },
+    {
+      "id": "lg08-promedio-movil",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Treinta, cincuenta y ocho, treinta y siete. ¿Cuántas cafeteras se venderán la próxima semana?\n\nLía maneja la bodega de cafeteras de Atlanta y tiene que pedir antes de saberlo.\n\nSu idea más simple: promediar las últimas semanas.\n\nTreinta más cincuenta y ocho más treinta y siete, entre tres: cuarenta y uno coma sesenta y siete.\n\nEso es un promedio móvil simple de tres semanas.\n\nMóvil, porque cada semana entra el dato nuevo y sale el más viejo.\n\nLlega la semana y se venden treinta y tres. El promedio suelta el treinta y suma el treinta y tres.\n\n¿Y si promedia cinco semanas en vez de tres? ¿Reacciona más rápido o más lento?\n\nMás lento: con más semanas el pronóstico es más suave, pero tarda en notar un cambio.\n\nCon pocas semanas responde rápido, pero también se deja llevar por el ruido.\n\nAhora tú: calcula en Excel las trece semanas del taller, con tres y con cinco semanas."
+    },
+    {
+      "id": "lg09-ponderado",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Lo que se vendió el mes pasado, ¿pesa igual que lo de hace cuatro meses?\n\nLía cree que no. Lo reciente dice más del futuro.\n\nAsí que le da un peso a cada mes: cuarenta por ciento al último, treinta al anterior, veinte y diez a los más viejos.\n\nLos pesos tienen que sumar uno: el cien por ciento.\n\nLas ventas fueron cien, noventa, ciento cinco y noventa y cinco.\n\nNoventa y cinco por cero coma cuatro: treinta y ocho. Ciento cinco por cero coma tres: treinta y uno coma cinco.\n\nNoventa por cero coma dos: dieciocho. Cien por cero coma uno: diez.\n\n¿Cuánto da el pronóstico del mes cinco?\n\nNoventa y siete coma cinco. Eso es un promedio móvil ponderado.\n\nSi el mes cinco vende ciento diez, todo corre un puesto y el mes seis da ciento dos coma cinco.\n\n¿Cómo se eligen los pesos? Con experiencia, y probando cuáles se equivocan menos."
+    },
+    {
+      "id": "lg10-suavizacion",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Pronosticó mil cincuenta. Llegaron mil. ¿Corrige todo el error, o solo un pedacito?\n\nLa suavización exponencial corrige con un solo número: alfa.\n\nNuevo pronóstico: el anterior, más alfa por el error.\n\nEl error es lo real menos lo pronosticado: mil menos mil cincuenta, menos cincuenta.\n\nCon alfa de cero coma cero cinco: mil cincuenta más cero coma cero cinco por menos cincuenta.\n\nMil cuarenta y siete coma cinco. Corrigió apenas dos y medio.\n\nAlfa va de cero a uno. ¿Un alfa de cero coma cuatro corrige más o menos que uno de cero coma dos?\n\nMás: un alfa alto reacciona rápido a los cambios. Uno bajo es estable y lento.\n\nPor eso un producto estable usa un alfa pequeño, y uno que crece, uno más grande.\n\nY solo necesita tres datos: el pronóstico anterior, la demanda real y alfa.\n\nAhora tú: en el taller prueba alfa cero coma dos y cero coma cuatro, y compara."
+    },
+    {
+      "id": "lg11-medir-error",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Dos pronósticos fallan por diez. Uno es un desastre; el otro, casi perfecto. ¿Cómo así?\n\nSi vendes veinte, fallar por diez es un cincuenta por ciento. Si vendes mil, es un uno por ciento.\n\nEso mide el error porcentual medio absoluto, e, pe, eme, a: el error como porcentaje de lo real.\n\nLía pronosticó mil cafeteras cada mes, durante seis meses.\n\nLo real se alejó: cincuenta, setenta, cien, cuarenta, noventa y cincuenta.\n\nSin importar el signo, el promedio de esas distancias es la desviación media absoluta, de, eme, a: sesenta y seis coma siete.\n\nCon signo, cuentan otra historia: casi siempre vendió de más.\n\nLa suma corriente de errores llega a doscientos veinte. Entre la de, eme, a, ¿da cero coma tres o tres coma tres?\n\nTres coma tres: es la señal de rastreo. Lejos de cero: el pronóstico está sesgado, se queda corto.\n\nDe, eme, a y e, pe, eme, a dicen cuánto se equivoca. La señal de rastreo dice hacia qué lado.\n\nAhora tú: evalúa con las tres los pronósticos del taller."
     }
   ]
 }

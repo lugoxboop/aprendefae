@@ -1,0 +1,11 @@
+Lo que se vendió el mes pasado, ¿pesa igual que lo de hace cuatro meses?
+Lía cree que no. Lo reciente dice más del futuro.
+Así que le da un peso a cada mes: 40 % al último, 30 % al anterior, 20 y 10 a los más viejos.
+Los pesos tienen que sumar 1: el 100 %.
+Las ventas fueron 100, 90, 105 y 95.
+95 por 0,4: 38. 105 por 0,3: 31,5.
+90 por 0,2: 18. 100 por 0,1: 10.
+¿Cuánto da el pronóstico del mes 5?
+97,5. Eso es un promedio móvil ponderado.
+Si el mes 5 vende 110, todo corre un puesto y el mes 6 da 102,5.
+¿Cómo se eligen los pesos? Con experiencia, y probando cuáles se equivocan menos.

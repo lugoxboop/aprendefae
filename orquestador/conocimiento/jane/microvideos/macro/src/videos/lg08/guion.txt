@@ -1,0 +1,11 @@
+30, 58, 37. ¿Cuántas cafeteras se venderán la próxima semana?
+Lía maneja la bodega de cafeteras de Atlanta y tiene que pedir antes de saberlo.
+Su idea más simple: promediar las últimas semanas.
+30 más 58 más 37, entre 3: 41,67.
+Eso es un promedio móvil simple de 3 semanas.
+Móvil, porque cada semana entra el dato nuevo y sale el más viejo.
+Llega la semana y se venden 33. El promedio suelta el 30 y suma el 33.
+¿Y si promedia 5 semanas en vez de 3? ¿Reacciona más rápido o más lento?
+Más lento: con más semanas el pronóstico es más suave, pero tarda en notar un cambio.
+Con pocas semanas responde rápido, pero también se deja llevar por el ruido.
+Ahora tú: calcula en Excel las 13 semanas del taller, con 3 y con 5 semanas.

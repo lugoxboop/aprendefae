@@ -1,0 +1,11 @@
+Marzo pide más unidades que febrero. Pero febrero aprieta más a la fábrica. ¿Cómo así?
+Febrero tiene 18 días de trabajo. Marzo, 21.
+700 entre 18 da 39 al día. 800 entre 21, solo 38.
+Por eso Tomás divide cada mes entre sus días de producción: es la demanda diaria.
+Enero, 41. Abril, 57. Mayo, 68. Junio, 55.
+En el semestre: 6.200 unidades en 124 días.
+Si quiere producir parejo, ¿cuántas por día? ¿45 o 50?
+50: 6.200 entre 124. Es el requerimiento promedio.
+De enero a marzo la demanda queda por debajo de esa línea. De abril a junio, por encima.
+Esa brecha es justo lo que el plan agregado tiene que cubrir.
+Son los datos del ejemplo 1 del libro de Render. Ármalos en Excel y mira la gráfica.

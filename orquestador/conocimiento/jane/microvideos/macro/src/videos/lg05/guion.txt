@@ -1,0 +1,11 @@
+10 trabajadores, 50 unidades al día, todos los días. ¿Cuánto cuesta no cambiar nunca?
+Es el plan 1 de Tomás: fuerza de trabajo constante, sin horas extra ni subcontratación.
+Cada unidad toma 1,6 horas. En 8 horas, cada trabajador hace 5. Para 50 al día, se necesitan 10.
+En enero produce 1.100 y vende 900: sobran 200.
+Febrero suma 200 más y marzo, 250. La bodega llega a 650.
+De abril a junio la demanda supera la producción y la bodega se vacía: 500, 100, 0.
+Lo que quedó guardado al cierre de cada mes suma 1.850 unidades.
+Guardar cada una cuesta 5 dólares al mes. ¿Cuánto paga Tomás por la bodega?
+9.250 dólares.
+Más la nómina: 10 trabajadores, por 80 dólares, por 124 días: 99.200.
+Total del plan 1: 108.450 dólares. ¿Habrá algo más barato?

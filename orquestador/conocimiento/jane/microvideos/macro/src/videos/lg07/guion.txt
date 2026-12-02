@@ -1,0 +1,11 @@
+Contratar en abril, despedir en junio. Perseguir la demanda tiene un precio.
+En el plan 3, Tomás produce cada mes exactamente su demanda diaria.
+Cada unidad cuesta 16 dólares de mano de obra: 1,6 horas a 10 dólares. En total, 99.200.
+Subir el ritmo una unidad diaria cuesta 300 dólares en contratar y capacitar. Bajarlo, 600 en despidos.
+En abril sube de 38 a 57: 19 por 300, 5.700.
+En mayo sube 11 más: 3.300. Contratar suma 9.000.
+Febrero y marzo bajan 3. Junio baja 13. Despedir suma 9.600.
+Tres planes, tres costos. ¿Cuál gana?
+Plan 1: 108.450. Plan 3: 117.800.
+Gana el plan 2: 105.152 dólares.
+Ahora tú: el problema resuelto 13.1 propone 8 trabajadores con horas extra. Ármalo en Excel y compáralo.
