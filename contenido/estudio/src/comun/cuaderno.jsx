@@ -405,7 +405,8 @@ export function volumenPiano(T, { base = 0.55, baja = 0.3, silencios = [] } = {}
   };
 }
 
-/* El cierre de marca: el cuadrito azul vuela y completa el logo de planck, estampado en la hoja. */
+/* El cierre de marca: el cuadrito azul vuela y completa el logo de planck, estampado en la hoja.
+   Solo «planck», nada más: sin AprendeFAE ni eslogan (Mateo, 2-dic, lo ha pedido varias veces). */
 export function FirmaPlanck({ p, desde = [540, 900], x = 540, y = 700, ancho = 560 }) {
   if (p <= 0) return null;
   const alto = (ancho * 94) / 348;
@@ -415,17 +416,11 @@ export function FirmaPlanck({ p, desde = [540, 900], x = 540, y = 700, ancho = 5
   const qx = lerp(desde[0], cx, vuela), qy = lerp(desde[1], cy, vuela) - 220 * Math.sin(Math.PI * vuela);
   const lado = lerp(CELDA - 3, (18 / 348) * ancho, vuela);
   const tinta = clamp01((p - 0.42) / 0.12);
-  const invita = clamp01((p - 0.6) / 0.25);
   return (
     <>
       <div style={{ position: "absolute", left: x - ancho / 2, top: y, width: ancho, height: alto, opacity: tinta * 0.92, transform: `scale(${1 + 0.08 * (1 - tinta)}) rotate(-2deg)`, mixBlendMode: "multiply",
         WebkitMaskImage: `url(${staticFile("planck/planck-logo-claro.svg")})`, WebkitMaskSize: "100% 100%", background: GRAFITO }} />
       <div style={{ position: "absolute", left: qx - lado / 2, top: qy - lado / 2, width: lado, height: lado, background: vuela >= 1 ? BOLI : CUADRITO, transform: `rotate(${(1 - vuela) * 200 - 2}deg)`, boxShadow: `0 0 ${24 * (1 - tinta)}px rgba(111,134,255,.9)` }} />
-      {invita > 0 && (
-        <div style={{ position: "absolute", left: x, top: y + alto + 26, transform: "translateX(-50%) rotate(-2deg)", opacity: invita, fontFamily: "Caveat", fontWeight: 700, fontSize: 58, color: GRAFITO, whiteSpace: "nowrap", mixBlendMode: "multiply" }}>
-          AprendeFAE es de planck
-        </div>
-      )}
     </>
   );
 }
