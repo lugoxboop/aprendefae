@@ -479,3 +479,83 @@
   .fae-tema:hover .fae-tema__flecha svg { transform: none; }
   .fae-tema:hover .fae-tema__brillo { transform: none; }
 }
+
+/*
+ * ═══════════════════════════════════════════════════════════════════════════
+ * LA CUADRÍCULA DE MATERIAS DE LA PORTADA (Erwin, 2-dic-2026).
+ *
+ * Una columna en el teléfono; de 640 px en adelante, dos; y desde 980, tres
+ * en fila cuando las materias son tres (o seis). Todas las filas miden lo
+ * mismo (grid-auto-rows: 1fr) y, si al final queda una sola tarjeta, va
+ * centrada y del mismo ancho que las demás, nunca estirada ni con un hueco
+ * al lado.
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+.fae-materias {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-auto-rows: 1fr;
+  gap: 20px;
+  width: 100%;
+  max-width: 460px;
+}
+@media (min-width: 640px) {
+  .fae-materias { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 760px; }
+  .fae-materias > :last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc((100% - 20px) / 2);
+  }
+}
+@media (min-width: 980px) {
+  .fae-materias[data-columnas="3"] { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 1060px; }
+  .fae-materias[data-columnas="3"] > :last-child:nth-child(odd) { grid-column: auto; width: auto; justify-self: stretch; }
+}
+
+/* El esqueleto fijo: arriba la pastilla, el texto a la misma altura en todas, la base abajo. */
+.fae-materia .fae-tema__pie { flex: 1; margin-top: clamp(20px, 3vh, 30px); }
+.fae-materia .fae-tema__titulo {
+  font-size: clamp(23px, 2.3vw, 27px);
+  line-height: 1.12;
+  /* Dos líneas reservadas: con una palabra o con seis, la base queda en el mismo sitio. */
+  min-height: 2.24em;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+  hyphens: manual;
+}
+.fae-materia .fae-tema__titulo[data-largo] { font-size: clamp(19px, 1.85vw, 22px); min-height: calc(2.24em * 27 / 22); line-height: 1.15; }
+@media (min-width: 640px) and (max-width: 979px) {
+  .fae-materia .fae-tema__titulo[data-largo] { font-size: 21px; }
+}
+.fae-materia .fae-tema__base { margin-top: auto; padding-top: 16px; }
+
+/* La marca de agua, en el mismo sitio y del mismo peso en todas. */
+.fae-materia .fae-tema__marca-agua { right: -22px; bottom: -30px; opacity: 0.07; }
+.fae-materia:hover .fae-tema__marca-agua { opacity: 0.14; }
+
+/* La cinta «Nueva»: del tono de la tarjeta, arriba a la derecha, sin robarle el sitio al rótulo. */
+.fae-materia__nueva {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px 5px 9px;
+  border-radius: 999px;
+  font-family: Sora, sans-serif;
+  font-weight: 700;
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--tono-claro);
+  background: rgba(var(--tono-rgb), 0.14);
+  border: 1px solid rgba(var(--tono-rgb), 0.4);
+  box-shadow: 0 0 18px -6px rgba(var(--tono-rgb), 0.8);
+}
+.fae-materia__nueva::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--tono);
+  box-shadow: 0 0 8px rgba(var(--tono-rgb), 0.9);
+}

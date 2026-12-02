@@ -18,6 +18,9 @@ import RespaldoPlanck from "./RespaldoPlanck.jsx";
  */
 export const PORTADA_ESTRATEGICO = false;
 
+/* Cuántas tarjetas enseña la portada: decide si van de a 3 o de a 2 por fila. */
+const MATERIAS_EN_PORTADA = 3 + (PORTADA_ESTRATEGICO ? 1 : 0);
+
 /* Pantalla de entrada: degradado en malla + titular rotativo + las materias en curso. */
 export default function HomeScreen({ onSelectSubject, onQueEs }) {
   return (
@@ -93,15 +96,12 @@ export default function HomeScreen({ onSelectSubject, onQueEs }) {
             */}
           <FilaAmigos orden={2} />
 
-          <div
-            style={{
-              display: "grid",
-              gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))",
-              gap: "20px",
-              width: "100%",
-              maxWidth: "760px",
-            }}
-          >
+          {/*
+            * La cuadrícula de materias: el número de columnas sale de cuántas
+            * hay (ver .fae-materias en home.css). Al agregar o quitar una
+            * materia, actualizar MATERIAS_EN_PORTADA.
+            */}
+          <div className="fae-materias" data-columnas={MATERIAS_EN_PORTADA % 3 === 0 ? 3 : 2}>
             <Entrada orden={2} modo="crece" estira>
             <SubjectCard
               materia="macroeconomia"
@@ -137,7 +137,7 @@ export default function HomeScreen({ onSelectSubject, onQueEs }) {
               materia="gestion-proyectos"
               title="Formulación y Desarrollo de Proyectos"
               label="Card Formulación y Desarrollo de Proyectos"
-              resumen={{ rotulo: "Nueva", conteo: "1 video · 18 retos · 1 simulador" }}
+              nueva
               onClick={() => onSelectSubject("gestion-proyectos")}
             />
             </Entrada>
@@ -147,6 +147,7 @@ export default function HomeScreen({ onSelectSubject, onQueEs }) {
               materia="logistica"
               title="Logística"
               label="Card Logística"
+              nueva
               onClick={() => onSelectSubject("logistica")}
             />
             </Entrada>
