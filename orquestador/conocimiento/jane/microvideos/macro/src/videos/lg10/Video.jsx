@@ -44,7 +44,7 @@ const PLANOS = [
 /* ── recta numérica 990 – 1.060 ── */
 const RX0 = 120, RX1 = 900, V0 = 985, V1 = 1065;
 const rx = (v) => RX0 + ((v - V0) * (RX1 - RX0)) / (V1 - V0);
-function Recta({ y, p, F, A, N, pN, pErr }) {
+function Recta({ y, p, F, A, N, pN, pErr, punto = null }) {
   if (p <= 0) return null;
   const marca = (v, color, txt, arriba, q) => q <= 0 ? null : (
     <div style={{ position: "absolute", left: rx(v), top: y, transform: `translate(-50%, ${arriba ? "-100%" : "0"}) scale(${rebote(Math.min(1, q))})`, transformOrigin: arriba ? "50% 100%" : "50% 0%" }}>
@@ -59,7 +59,8 @@ function Recta({ y, p, F, A, N, pN, pErr }) {
       <div style={{ position: "absolute", left: RX0 - 30, top: y - 8, width: (RX1 - RX0 + 60) * sale(p), height: 16, background: TINTA, borderRadius: 8 }} />
       {[1000, 1010, 1020, 1030, 1040, 1050].map((v) => <div key={v} style={{ position: "absolute", left: rx(v) - 3, top: y - 22, width: 6, height: 44, background: TINTA, opacity: sale(p) }} />)}
       {pErr > 0 && <div style={{ position: "absolute", left: rx(A), top: y + 90, width: (rx(F) - rx(A)) * sale(pErr), height: 0, borderTop: `10px dashed ${ROJO3}` }} />}
-      {pErr > 0 && <div style={{ position: "absolute", left: (rx(A) + rx(F)) / 2 - 160, width: 320, top: y + 110, textAlign: "center", fontFamily: "Sora", fontWeight: 800, fontSize: 52, color: ROJO3, opacity: rampa(pErr, 0.5, 0.5) }}>error −50</div>}
+      {pErr > 0 && <div style={{ position: "absolute", left: (rx(A) + rx(F)) / 2 - 160, width: 320, top: y + 160, textAlign: "center", fontFamily: "Sora", fontWeight: 800, fontSize: 52, color: ROJO3, opacity: rampa(pErr, 0.5, 0.5) }}>error −50</div>}
+      {punto != null && <div style={{ position: "absolute", left: rx(punto) - 26, top: y - 26, width: 52, height: 52, borderRadius: "50%", background: VERDE3, border: `7px solid ${TINTA}`, boxSizing: "border-box" }} />}
       {marca(F, TEJA, `pronóstico ${miles(F)}`, true, 1)}
       {marca(A, AZUL3, `real ${miles(A)}`, false, rampa(p, 0.3, 0.3) * (A ? 1 : 0))}
       {pN > 0 && marca(N, VERDE3, miles(N, N % 1 ? 1 : 0), false, pN)}
@@ -81,7 +82,7 @@ function Gancho({ t, cierre = false }) {
     <EscenaV3 cam={cam} mundo="bodega" t={t} dx={g.dx} dy={g.dy}>
       <Pizarron x={540} y={180} w={1010} h={560} p={1}>
         <div style={{ position: "absolute", inset: 0 }}>
-          <Recta y={300} p={cierre ? 1 : rampa(t, -0.05, 0.35)} F={1050} A={pA > 0 ? 1000 : 0} N={N} pN={duda * (t < S(2) ? 1 : 0)} pErr={0} />
+          <Recta y={300} p={cierre ? 1 : rampa(t, -0.05, 0.35)} F={1050} A={pA > 0 ? 1000 : 0} N={N} pN={0} pErr={0} punto={duda > 0 && t < S(2) ? N : null} />
         </div>
       </Pizarron>
       {!cierre && <Rotulo x={540} y={820} txt="¿corrige todo o un pedacito?" p={duda * (1 - rampa(t, M.suav - 0.3, 0.3))} tam={46} fondo={ROJO3} color="#fff" giro={-2} />}
@@ -102,8 +103,12 @@ function Perilla({ x, y, v, p }) {
       <svg width="300" height="300" style={{ overflow: "visible" }}>
         <circle cx="150" cy="150" r="130" fill="#5C6770" stroke={TINTA} strokeWidth="10" />
         <path d={`M ${150 + 112 * Math.cos((-225 * Math.PI) / 180)} ${150 + 112 * Math.sin((-225 * Math.PI) / 180)} A 112 112 0 1 1 ${150 + 112 * Math.cos((45 * Math.PI) / 180)} ${150 + 112 * Math.sin((45 * Math.PI) / 180)}`} fill="none" stroke="#9AA5AD" strokeWidth="10" />
+        {v > 0.004 && <path d={`M ${150 + 112 * Math.cos((135 * Math.PI) / 180)} ${150 + 112 * Math.sin((135 * Math.PI) / 180)} A 112 112 0 ${v > 2 / 3 ? 1 : 0} 1 ${150 + 112 * Math.cos(((135 + 270 * clamp01(v)) * Math.PI) / 180)} ${150 + 112 * Math.sin(((135 + 270 * clamp01(v)) * Math.PI) / 180)}`} fill="none" stroke={MANGO} strokeWidth="16" strokeLinecap="round" />}
+        {[0, 0.5, 1].map((m) => { const a = ((135 + 270 * m) * Math.PI) / 180; return <line key={m} x1={150 + 96 * Math.cos(a)} y1={150 + 96 * Math.sin(a)} x2={150 + 128 * Math.cos(a)} y2={150 + 128 * Math.sin(a)} stroke={TINTA} strokeWidth="7" />; })}
         <circle cx="150" cy="150" r="84" fill={CREMA} stroke={TINTA} strokeWidth="9" />
         <line x1="150" y1="150" x2={150 + 70 * Math.cos(((ang - 90) * Math.PI) / 180)} y2={150 + 70 * Math.sin(((ang - 90) * Math.PI) / 180)} stroke={ROJO3} strokeWidth="14" strokeLinecap="round" />
+        <circle cx="150" cy="150" r="22" fill={TINTA} />
+        <circle cx={150 + 74 * Math.cos(((ang - 90) * Math.PI) / 180)} cy={150 + 74 * Math.sin(((ang - 90) * Math.PI) / 180)} r="10" fill={ROJO3} stroke={TINTA} strokeWidth="4" />
         <text x="40" y="290" fontFamily="Sora" fontWeight="800" fontSize="40" fill={TINTA}>0</text>
         <text x="240" y="290" fontFamily="Sora" fontWeight="800" fontSize="40" fill={TINTA}>1</text>
       </svg>
@@ -128,7 +133,7 @@ function Formula({ t }) {
         <Calculo x={540} y={850} partes="nuevo = anterior + α × error" res="" p={rampa(t, M.nuevo - 0.3, 0.35)} pr={0} tam={46} fondo="#FFF1C4" />
         <Calculo x={540} y={990} partes="error = 1.000 − 1.050 =" res="−50" p={rampa(t, M.err - 0.3, 0.3) * (1 - rampa(t, M.a005 - 0.5, 0.3))} pr={rampa(t, M.m50 - 0.3, 0.3)} tam={46} />
         <Calculo x={540} y={990} partes="1.050 + 0,05 × (−50) =" res="1.047,5" p={rampa(t, M.a005 - 0.3, 0.3)} pr={rampa(t, M.r - 0.3, 0.3)} tam={46} />
-        <Rotulo x={560} y={640} txt="corrigió apenas 2,5" p={rampa(t, M.apenas - 0.3, 0.3) * (1 - rampa(t, S(7) - 0.4, 0.3))} tam={44} fondo={VERDE3} color="#fff" giro={-3} />
+        <Rotulo x={560} y={700} txt="corrigió apenas 2,5" p={rampa(t, M.apenas - 0.3, 0.3) * (1 - rampa(t, S(7) - 0.4, 0.3))} tam={44} fondo={VERDE3} color="#fff" giro={-3} />
         <Perilla x={540} y={1250} v={t > M.va - 0.3 ? 0.05 + 0.95 * pulso(t, M.cero - 0.2, 1.6) : 0.05} p={rampa(t, M.con - 0.4, 0.35)} />
       </div>
       <Actor esp="conejo" x={920} t={t} alto={280} cara={t > M.r ? "feliz" : "tranquila"} bi={-40 * pulso(t, M.r - 0.2, 1)} semilla={4} />

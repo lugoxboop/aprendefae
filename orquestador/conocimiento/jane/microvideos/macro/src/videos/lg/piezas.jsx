@@ -58,7 +58,7 @@ export function Barras({ w, h, vals, max, pB, linea, pL = 0, etiq = MESES, txt =
       })}
       {linea != null && pL > 0 && (
         <div style={{ position: "absolute", left: 50, top: base - alto(linea) - 3, width: (w - 100) * sale(pL), height: 0, borderTop: `7px dashed ${AZUL3}` }}>
-          <div style={{ position: "absolute", right: -6, top: -56, background: AZUL3, color: "#fff", borderRadius: 14, padding: "2px 14px 6px", fontSize: 36, opacity: clamp01(pL * 2 - 1) }}>{linea}</div>
+          <div style={{ position: "absolute", right: -48, top: -30, background: AZUL3, color: "#fff", borderRadius: 14, padding: "2px 14px 6px", fontSize: 36, opacity: clamp01(pL * 2 - 1) }}>{linea}</div>
         </div>
       )}
     </div>
@@ -138,7 +138,7 @@ export function Palanca({ x, y, ic, txt, p, activa = 0, tam = 1 }) {
         <div style={{ position: "absolute", left: -22, top: -40, width: 50, height: 50, borderRadius: "50%", background: activa > 0.5 ? VERDE3 : ROJO3, border: `5px solid ${TINTA}` }} />
       </div>
       <div style={{ position: "absolute", left: 0, right: 0, top: 128, textAlign: "center", fontSize: 54 }}>{ic}</div>
-      <div style={{ position: "absolute", left: -40, right: -40, top: 236, textAlign: "center", fontFamily: "Sora", fontWeight: 800, fontSize: 32, color: TINTA, background: CREMA, border: `5px solid ${TINTA}`, borderRadius: 14, padding: "2px 6px 6px" }}>{txt}</div>
+      <div style={{ position: "absolute", left: -4, right: -4, top: 236, textAlign: "center", fontFamily: "Sora", fontWeight: 800, fontSize: 30, lineHeight: 1.05, color: TINTA, background: CREMA, border: `5px solid ${TINTA}`, borderRadius: 14, padding: "4px 6px 7px", whiteSpace: "normal", overflowWrap: "normal" }}>{txt}</div>
     </div>
   );
 }

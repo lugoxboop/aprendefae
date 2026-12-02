@@ -57,13 +57,13 @@ function Gancho({ t, cierre = false }) {
   const cam = cierre ? mover(t, { s: 1.0, x: 540, y: 968 }, [{ a: S(11), b: T.DURACION_S, s: 1.05, x: 540, y: 950 }])
     : mover(t, { s: 1.06, x: 540, y: 940 }, [{ a: 0.2, b: E(1), s: 1.0, x: 540, y: 968 }, { a: S(2), b: E(2), s: 1.04, x: 700, y: 1000 }, { a: S(3), b: E(3), s: 1.0, x: 540, y: 968 }]);
   const tB = [0, 0.15, 0.3];
-  const pB = (k) => (cierre ? 1 : k < 3 ? rampa(t, tB[k], 0.35) : 0);
-  const preg = cierre ? 0 : rampa(t, 0.45, 0.3);
+  const pB = (k) => (k < 3 ? (cierre ? 1 : rampa(t, tB[k], 0.35)) : 0);
+  const preg = cierre ? 1 : rampa(t, 0.45, 0.3);
   return (
     <EscenaV3 cam={cam} mundo="bodega" t={t} dx={g.dx} dy={g.dy}>
       <Pizarron x={540} y={170} w={BW} h={BH} p={cierre ? 1 : rampa(t, -0.05, 0.3)} titulo="cafeteras vendidas por semana">
         <Barras w={BW} h={BH} vals={[30, 58, 37, 0]} max={BMAX} pB={pB} etiq={["sem −3", "sem −2", "sem −1", "próxima"]} txt={(v) => v} color={() => TEJA} top={BTOP} />
-        {!cierre && preg > 0 && <div style={{ position: "absolute", left: bx(3, 4), width: (BW - 120) / 4, top: 200, textAlign: "center", fontFamily: "Sora", fontWeight: 800, fontSize: 190, color: ROJO3, transform: `scale(${rebote(preg)}) rotate(${6 * Math.sin(t * 5)}deg)` }}>?</div>}
+        {preg > 0 && <div style={{ position: "absolute", left: bx(3, 4), width: (BW - 120) / 4, top: 200, textAlign: "center", fontFamily: "Sora", fontWeight: 800, fontSize: 190, color: ROJO3, transform: `scale(${rebote(preg)}) rotate(${6 * Math.sin(t * 5)}deg)` }}>?</div>}
       </Pizarron>
       {cierre && <Hoja x={540} y={830} titulo="Excel · taller: 13 semanas" cols={["Sem.", "Real", "Prom. 3", "Prom. 5"]} anchos={[110, 140, 190, 190]} filas={SEM.slice(0, 5).map((v, i) => [i + 1, v, "?", "?"]).concat([["…", "", "", ""]])} p={rampa(t, S(11) - 0.1, 0.35)} pf={(i) => rampa(t, M.excel - 0.3 + i * 0.1, 0.3)} tam={32} />}
       <Rotulo x={700} y={890} txt="📦 hay que pedir antes de saberlo" p={cierre ? 0 : rampa(t, M.pedir - 0.3, 0.3) * (1 - rampa(t, S(3) - 0.3, 0.3))} tam={38} fondo="#FFE1D8" giro={-2} />

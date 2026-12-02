@@ -76,7 +76,7 @@ function Persigue({ t }) {
   const g = im(t);
   const cam = mover(t, { s: 1.0, x: 540, y: 968 }, [{ a: S(3), b: E(3), s: 1.03, x: 540, y: 990 }, { a: S(4), b: E(4), s: 1.0, x: 540, y: 968 }]);
   const mes = Math.min(5, Math.floor(clamp01((t - M.suben + 0.6) / (E(3) - M.suben + 0.6)) * 6));
-  const gente = [8, 8, 8, 11, 14, 11][mes];
+  const gente = [8.2, 7.8, 7.6, 11.4, 13.6, 11][mes];
   const sube = mes >= 3 && mes <= 4;
   return (
     <EscenaV3 cam={cam} mundo="fabrica" t={t} dx={g.dx} dy={g.dy}>
@@ -84,7 +84,7 @@ function Persigue({ t }) {
         <Barras w={980} h={560} vals={DIARIA} max={75} pB={(k) => rampa(t, M.persigue - 0.2 + k * 0.1, 0.4)} color={() => ROJO3} txt={(v) => v} marca={t > M.suben - 0.5 && t < E(3) ? mes : -1} top={120} />
       </Pizarron>
       {t > M.suben - 0.6 && t < S(4) - 0.2 && <Cuadrilla x={200} y={1300} n={gente} t={t} alto={150} sep={78} col={9} />}
-      {t > M.suben - 0.6 && t < S(4) - 0.2 && <Rotulo x={540} y={930} txt={sube ? `${MESES[mes]}: contrata ➕ · horas extra` : `${MESES[mes]}: despide ➖ · tiempo ocioso`} p={1} tam={40} fondo={sube ? "#E3F6EC" : "#FFE1D8"} />}
+      {t > M.suben - 0.6 && t < S(4) - 0.2 && <Rotulo x={540} y={930} txt={mes === 0 ? `${MESES[mes]}: arranca con su gente` : sube ? `${MESES[mes]}: contrata ➕` : `${MESES[mes]}: despide ➖`} p={1} tam={40} fondo={mes === 0 ? CREMA : sube ? "#E3F6EC" : "#FFE1D8"} />}
       <Cifra x={540} y={960} txt="PERSECUCIÓN" p={rampa(t, M.persecucion - 0.2, 0.3)} tam={110} color={ROJO3} giro={-3} />
       <Rotulo x={540} y={1110} txt="inventario de más: 0" p={rampa(t, M.inventario4 - 0.3, 0.3)} tam={44} fondo="#E3F6EC" />
       <Rotulo x={540} y={1220} txt="movimiento de personal: mucho 👥↕" p={rampa(t, M.mueve - 0.3, 0.3)} tam={40} fondo="#FFE1D8" />
@@ -128,7 +128,7 @@ function Mixta({ t }) {
       <Rotulo x={540} y={380} txt="casi nunca gana una pura" p={rampa(t, M.pura - 0.5, 0.3)} tam={42} />
       <Pizarron x={540} y={520} w={980} h={520} p={pM} titulo="mixta: dos o más palancas">
         {DIARIA.map((v, k) => {
-          const base = 44, extra = Math.max(0, v - base);
+          const base = 38, extra = Math.max(0, v - base);
           const x = 90 + k * 140, B = 450, esc = 4.4;
           const q = sale(rampa(t, M.combinan - 0.2 + k * 0.08, 0.4));
           return (
@@ -140,9 +140,9 @@ function Mixta({ t }) {
           );
         })}
       </Pizarron>
-      <Rotulo x={300} y={1130} txt="🟦 personal estable" p={rampa(t, M.mixta, 0.3)} tam={38} fondo="#DDE3FF" />
-      <Rotulo x={780} y={1130} txt="🟨 + subcontratar en el pico" p={rampa(t, M.palancas - 0.3, 0.3)} tam={38} fondo="#FFF1C4" />
-      <Actor esp="zorro-corbata" x={540} t={t} alto={300} cara="feliz" bi={-50 * pulso(t, M.mixta, 1)} semilla={2} />
+      <Rotulo x={540} y={1100} txt="🟦 personal estable" p={rampa(t, M.mixta, 0.3)} tam={38} fondo="#DDE3FF" />
+      <Rotulo x={540} y={1190} txt="🟨 + subcontratar lo que falta" p={rampa(t, M.palancas - 0.3, 0.3)} tam={38} fondo="#FFF1C4" />
+      <Actor esp="zorro-corbata" x={920} t={t} alto={280} cara="feliz" bi={-50 * pulso(t, M.mixta, 1)} semilla={2} />
     </EscenaV3>
   );
 }

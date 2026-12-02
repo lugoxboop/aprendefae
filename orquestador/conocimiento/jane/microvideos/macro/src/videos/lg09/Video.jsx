@@ -49,8 +49,8 @@ function Balanza({ x, y, ang, izq, der, p = 1 }) {
       <line x1={-80} y1={0} x2={0} y2={-150} stroke={TINTA} strokeWidth={5} />
       <line x1={80} y1={0} x2={0} y2={-150} stroke={TINTA} strokeWidth={5} />
       <path d="M-130,0 L130,0 Q110,50 0,54 Q-110,50 -130,0 Z" fill="#B8C2CA" stroke={TINTA} strokeWidth={8} />
-      <rect x={-120} y={-118} width={240} height={110} rx={18} fill={color} stroke={TINTA} strokeWidth={7} />
-      <text x={0} y={-50} textAnchor="middle" fontFamily="Sora" fontWeight={800} fontSize={40} fill="#fff">{txt}</text>
+      <rect x={-145} y={-118} width={290} height={110} rx={18} fill={color} stroke={TINTA} strokeWidth={7} />
+      <text x={0} y={-50} textAnchor="middle" fontFamily="Sora" fontWeight={800} fontSize={36} fill="#fff">{txt}</text>
     </g>
   );
   return (
@@ -135,11 +135,11 @@ function Pesos({ t }) {
           const p = k < 4 ? rampa(t, tV[k] - 0.3, 0.3) : rampa(t, M.v110 - 0.4, 0.3);
           if (p <= 0) return null;
           return (
-            <div key={k} style={{ position: "absolute", left: xx - 85, top: yCaja - (yPesa - yCaja) - 110, width: 170, height: 120, transform: `scale(${rebote(Math.min(1, p))})`, background: "#E2B984", border: `7px solid ${TINTA}`, borderRadius: 14, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: "Sora", fontWeight: 800, fontSize: 64, color: TINTA, boxShadow: "0 10px 0 rgba(30,18,10,.25)" }}>{v}</div>
+            <div key={k} style={{ position: "absolute", left: xx - 85, top: yCaja - (yPesa - yCaja) - 110, width: 170, height: 120, transform: `scale(${rebote(Math.min(1, p))})`, background: "#E2B984", border: `7px solid ${TINTA}`, borderRadius: 14, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: "Sora", fontWeight: 800, fontSize: 64, color: TINTA, boxShadow: "0 10px 0 rgba(30,18,10,.25)" }}>{v}<div style={{ position: "absolute", left: 0, right: 0, top: -50, textAlign: "center", fontSize: 32, color: TINTA }}>mes {k + 1}</div></div>
           );
         })}
-        <Rotulo x={540} y={230} txt="ventas por mes" p={rampa(t, M.v100 - 0.5, 0.3) * (1 - corre)} tam={36} />
-        <Rotulo x={540} y={230} txt="todo corre un puesto ⬅" p={rampa(t, M.corre - 0.3, 0.3)} tam={38} fondo="#FFF1C4" />
+        <Rotulo x={540} y={215} txt="ventas por mes" p={rampa(t, M.v100 - 0.5, 0.3) * (1 - corre)} tam={36} />
+        <Rotulo x={540} y={215} txt="todo corre un puesto ⬅" p={rampa(t, M.corre - 0.3, 0.3)} tam={38} fondo="#FFF1C4" />
         <Calculo x={540} y={830} partes="0,1 + 0,2 + 0,3 + 0,4 =" res="1 = 100 %" p={rampa(t, M.sumar - 0.3, 0.3) * (1 - rampa(t, M.v100 - 0.6, 0.3))} pr={rampa(t, M.cien - 0.4, 0.3)} tam={46} />
         {/* productos */}
         {[3, 2, 1, 0].map((k, j) => (

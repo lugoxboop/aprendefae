@@ -30,7 +30,7 @@ const M = {
   gana: W(10, "Gana", 0.05), p2: W(10, "105.152", 0.6),
   ahora: W(11, "Ahora", 0.05), r131: W(11, "13.1", 0.3), ocho: W(11, "8", 0.5), extra: W(11, "extra.", 0.7), excel: W(11, "Excel", 0.85),
 };
-const RETO = { t0: E(8) + 0.2, a: "Perseguir", b: "Subcontratar", gana: "b", y: 470, pregunta: "¿Cuál sale más barato?" };
+const RETO = { t0: E(8) + 0.2, a: "Más barato", b: "Más caro", gana: "b", y: 440, pregunta: "El plan 3, frente al plan 2…" };
 const GOLPES = [{ t: 0.1, f: 1 }, { t: M.despedir, f: 0.6 }, { t: M.precio, f: 0.6 }, { t: M.u99, f: 0.5 }, { t: M.suma9, f: 0.5 }, { t: M.suma96, f: 0.6 }, { t: RETO.t0 + RETO_S, f: 0.8 }, { t: M.p3, f: 0.5 }, { t: M.p2, f: 1 }];
 const im = golpe(GOLPES);
 
@@ -57,7 +57,7 @@ function Gancho({ t, cierre = false }) {
         <Rotulo x={760} y={500} txt="✖ despedir · junio" p={rampa(t, M.despedir - 0.25, 0.3)} tam={44} fondo="#FFE1D8" giro={3} />
         <Cifra x={540} y={760} txt="$ ?" p={rampa(t, M.precio - 0.3, 0.3)} tam={170} color={MANGO} />
       </>}
-      {cierre && <Hoja x={540} y={170} titulo="Excel · problema resuelto 13.1" cols={["Mes", "Demanda", "8 trab.", "Horas extra"]} anchos={[130, 200, 180, 230]} filas={MESES.map((m, k) => [m, miles(DEM[k]), "?", "?"])} p={rampa(t, S(11) - 0.1, 0.35)} pf={(i) => rampa(t, M.r131 - 0.2 + i * 0.1, 0.3)} tam={34} />}
+      {cierre && <Hoja x={540} y={170} titulo="Excel · problema resuelto 13.1" cols={["Mes", "Demanda", "8 trab.", "Horas extra"]} anchos={[150, 240, 200, 260]} filas={MESES.map((m, k) => [m, miles(DEM[k]), "?", "?"])} p={rampa(t, S(11) - 0.1, 0.35)} pf={(i) => rampa(t, M.r131 - 0.2 + i * 0.1, 0.3)} tam={40} />}
       {cierre && <Rotulo x={540} y={830} txt="¿más barato que $105.152?" p={rampa(t, M.excel - 0.3, 0.3)} tam={42} fondo={MANGO} giro={-2} />}
       <Cuadrilla x={110} y={1400} n={Math.round(n)} t={t} alto={200} sep={120} col={5} entra={entran} sale={salen} />
       <Actor esp="zorro-corbata" x={950} t={t} alto={280} cara={cierre ? "guino" : t > M.precio - 0.3 ? "triste" : "tranquila"} cab={10 * pulso(t, M.precio - 0.2, 1.2)} semilla={2} />
@@ -108,6 +108,12 @@ function Cambios({ t }) {
         <Calculo x={540} y={830} partes="19 × $300 =" res="$5.700" p={rampa(t, M.a19 - 0.2, 0.3) * (1 - rampa(t, M.mayo - 0.3, 0.3))} pr={rampa(t, M.a5700 - 0.3, 0.3)} tam={50} />
         <Calculo x={540} y={830} partes="11 × $300 =" res="$3.300" p={rampa(t, M.mayo - 0.2, 0.3) * (1 - rampa(t, M.suma9 - 0.4, 0.3))} pr={rampa(t, M.a3300 - 0.3, 0.3)} tam={50} />
         <Calculo x={540} y={830} partes="contratar: 30 × $300 =" res="$9.000" p={rampa(t, M.suma9 - 0.4, 0.3)} pr={rampa(t, M.suma9 - 0.2, 0.3)} tam={46} fondo="#DDF5E6" />
+      </div>
+      <div style={{ opacity: rampa(t, S(8) - 0.3, 0.3) * (1 - rampa(t, RETO.t0 + RETO_S + 2.4, 0.3)) }}>
+        <Rotulo x={540} y={1110} txt="plan 1: $108.450 · plan 2: $105.152" p={rampa(t, M.tres - 0.3, 0.3)} tam={40} />
+        <Rotulo x={540} y={1210} txt="plan 3: 99.200 + 9.000 + 9.600 = ?" p={rampa(t, M.tres + 0.2, 0.3)} tam={40} fondo="#FFF1C4" />
+      </div>
+      <div style={{ opacity: enReto ? 0.15 : 1 }}>
         <Calculo x={540} y={970} partes="despedir: 16 × $600 =" res="$9.600" p={rampa(t, M.febmar - 0.3, 0.3)} pr={rampa(t, M.suma96 - 0.3, 0.3)} tam={46} fondo="#FFE1D8" />
         <Cuadrilla x={110} y={1400} n={10} t={t} alto={190} sep={115} col={5} entra={1} sale={t > M.b13 - 0.2 ? 3 : 0} />
       </div>

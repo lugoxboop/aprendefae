@@ -35,7 +35,7 @@ const im = golpe(GOLPES);
 
 /* las ocho palancas en el tablero: 5 de capacidad (arriba) y 3 de demanda (abajo) */
 const PAL = [
-  ["📦", "inventario", () => M.uno], ["👥", "contratar", () => M.dos], ["⏰", "horas extra", () => M.tresb], ["🚚", "subcontratar", () => M.cuatro], ["🕓", "tiempo parcial", () => M.cincob],
+  ["📦", "inven\u00ADtario", () => M.uno], ["👥", "contratar", () => M.dos], ["⏰", "horas extra", () => M.tresb], ["🚚", "subcon\u00ADtratar", () => M.cuatro], ["🕓", "tiempo parcial", () => M.cincob],
   ["📣", "influir", () => M.influir], ["📝", "pendientes", () => M.ordenes], ["❄️☀️", "mezcla", () => M.mezclar],
 ];
 const posPal = (k) => (k < 5 ? [130 + k * 205, 360] : [335 + (k - 5) * 205, 700]);

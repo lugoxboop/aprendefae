@@ -144,7 +144,7 @@ const CAPAS = {
         <text x="650" y="362" textAnchor="middle" fontFamily="Sora" fontWeight={800} fontSize={48} fill="#fff">{letrero}</text>
       </svg>
     ),
-    medio: () => (
+    medio: (t, icono = "☕") => (
       <svg width="1300" height="2100" viewBox="0 0 1300 2100">
         {[0, 1].map((s) => {
           const x0 = s ? 760 : 40;
@@ -153,7 +153,7 @@ const CAPAS = {
               {[620, 900, 1180].map((y) => <rect key={y} x={x0} y={y} width={480} height={22} fill="#E07A2E" stroke={TINTA} strokeWidth={5} />)}
               <rect x={x0} y={520} width={24} height={800} fill="#2F5DA8" stroke={TINTA} strokeWidth={5} />
               <rect x={x0 + 456} y={520} width={24} height={800} fill="#2F5DA8" stroke={TINTA} strokeWidth={5} />
-              {[620, 900, 1180].map((y, r) => Array.from({ length: 3 }, (_, c) => <Caja key={y + "-" + c} x={x0 + 40 + c * 140} y={y - 120 - (c + r + s) % 2 * 0} w={124} h={120} etiqueta="☕" color={(c + r + s) % 2 ? "#D9A86C" : "#CF9A5C"} />))}
+              {[620, 900, 1180].map((y, r) => Array.from({ length: 3 }, (_, c) => <Caja key={y + "-" + c} x={x0 + 40 + c * 140} y={y - 120 - (c + r + s) % 2 * 0} w={124} h={120} etiqueta={icono} color={(c + r + s) % 2 ? "#D9A86C" : "#CF9A5C"} />))}
             </g>
           );
         })}
@@ -166,10 +166,10 @@ const CAPAS = {
         <rect x="0" y="100" width="1300" height="22" fill={MANGO} />
       </svg>
     ),
-    cerca: () => (
+    cerca: (t, icono = "☕") => (
       <svg width="1300" height="2100" viewBox="0 0 1300 2100">
-        <Caja x={-60} y={1800} w={240} h={200} etiqueta="☕" />
-        <Caja x={1140} y={1840} w={220} h={180} etiqueta="☕" color="#CF9A5C" />
+        <Caja x={-60} y={1800} w={240} h={200} etiqueta={icono} />
+        <Caja x={1140} y={1840} w={220} h={180} etiqueta={icono} color="#CF9A5C" />
       </svg>
     ),
   },
@@ -179,7 +179,7 @@ const CAPAS = {
  * Escena con capas. cam = {s, x, y}; cada capa se corre según su profundidad (f):
  * lejos 0.35, medio 0.7, piso y personajes 1, cerca 1.35. dx, dy = temblor.
  */
-export function EscenaV3({ cam, mundo = "fabrica", t, children, dx = 0, dy = 0, sinCerca = false, desenfoque = 0, letrero }) {
+export function EscenaV3({ cam, mundo = "fabrica", t, children, dx = 0, dy = 0, sinCerca = false, desenfoque = 0, letrero, icono }) {
   const C = CAPAS[mundo];
   /* cámara que respira: deriva lenta y continua para que ningún plano quede quieto (v3: nada estático > 2 s) */
   cam = { s: cam.s * (1 + 0.012 * Math.sin(t * 0.55)), x: cam.x + 14 * Math.sin(t * 0.8), y: cam.y + 9 * Math.sin(t * 0.63 + 1) };
@@ -192,10 +192,10 @@ export function EscenaV3({ cam, mundo = "fabrica", t, children, dx = 0, dy = 0, 
   return (
     <AbsoluteFill style={{ background: TINTA, overflow: "hidden" }}>
       {capa(0.35, C.lejos(t, letrero), { filter: `blur(${2 + desenfoque}px)` })}
-      {capa(0.7, C.medio(t), { filter: `blur(${1 + desenfoque * 0.7}px)` })}
+      {capa(0.7, C.medio(t, icono), { filter: `blur(${1 + desenfoque * 0.7}px)` })}
       {capa(1, <div style={{ position: "absolute", left: 0, top: 1490, width: 1300, height: 700 }}>{C.piso(t)}</div>)}
       {capa(1, <div style={{ position: "absolute", left: 110, top: 90, width: 1080, height: 1935 }}>{children}</div>)}
-      {!sinCerca && capa(1.35, C.cerca(t), { filter: "blur(5px)" })}
+      {!sinCerca && capa(1.35, C.cerca(t, icono), { filter: "blur(5px)" })}
     </AbsoluteFill>
   );
 }

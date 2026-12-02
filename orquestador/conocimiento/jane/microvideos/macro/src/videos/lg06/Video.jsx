@@ -80,7 +80,7 @@ function Marzo({ t }) {
       <Calculo x={540} y={790} partes="800 ÷ 21 =" res="38 al día" p={rampa(t, M.m800 - 0.3, 0.3)} pr={rampa(t, M.m38 - 0.2, 0.3)} tam={54} />
       <Calculo x={540} y={940} partes="38 ÷ 5 =" res="7,6 trabajadores" p={rampa(t, M.m38 + 0.6, 0.3)} pr={rampa(t, M.m76 - 0.2, 0.3)} tam={54} />
       <Rotulo x={290} y={1130} txt="7 tiempo completo" p={rampa(t, M.siete - 0.2, 0.3)} tam={36} fondo="#DDE3FF" />
-      <Rotulo x={760} y={1130} txt="+ 1 medio tiempo" p={rampa(t, M.parcial - 0.4, 0.3)} tam={36} fondo="#FFF1C4" />
+      <Rotulo x={760} y={1130} txt="+ 1 tiempo parcial (0,6)" p={rampa(t, M.parcial - 0.4, 0.3)} tam={36} fondo="#FFF1C4" />
       <Cuadrilla x={110} y={1400} n={7.6} t={t} alto={200} sep={120} col={5} entra={llega} />
       <Actor esp="zorro-corbata" x={950} t={t} alto={280} cara={t > M.m76 ? "feliz" : "tranquila"} bi={-50 * pulso(t, M.m76 - 0.2, 1)} semilla={2} />
     </EscenaV3>
@@ -125,8 +125,8 @@ function Falta({ t }) {
 function Total({ t }) {
   const g = im(t);
   const cam = mover(t, { s: 1.0, x: 540, y: 968 }, [{ a: S(11), b: M.t105 + 1, s: 1.06, x: 540, y: 880 }, { a: M.plan3 - 1.2, b: E(11), s: 1.0, x: 540, y: 968 }]);
-  const v = cuenta(t, M.t105 - 0.8, 1.6, 0, 105152);
-  const partes = `${t > M.n76 - 0.2 ? "7,6" : ""}${t > M.n80 - 0.2 ? " × $80" : ""}${t > M.n124 - 0.2 ? " × 124 =" : ""}` || "nómina";
+  const v = cuenta(t, M.t105 - 1.1, 1.0, 0, 105152);
+  const partes = `${t > M.n76 - 0.2 ? "7,6" : ""}${t > M.n80 - 0.2 ? " × $80" : ""}${t > M.n124 - 0.2 ? " × 124 =" : ""}` || "…";
   return (
     <EscenaV3 cam={cam} mundo="fabrica" t={t} dx={g.dx} dy={g.dy}>
       <Calculo x={540} y={250} partes="subcontratar" res="$29.760" p={rampa(t, S(10) - 0.2, 0.3)} pr={1} tam={52} fondo="#FFF1C4" />

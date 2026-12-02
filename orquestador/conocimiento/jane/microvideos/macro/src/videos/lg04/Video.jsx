@@ -66,7 +66,7 @@ function Gancho({ t, cierre = false }) {
       <Cifra x={780} y={420} txt="800" p={pM} tam={130} color={TEJA} />
       <Rotulo x={780} y={520} txt="marzo" p={pM} tam={42} />
       {!cierre && <Rotulo x={300} y={680} txt="🔥 aprieta más" p={aprieta} tam={46} fondo={ROJO3} color="#fff" giro={-5} />}
-      {cierre && <Hoja x={540} y={180} titulo="Excel · ejemplo 1 (Render)" cols={["Mes", "Demanda", "Días", "Por día"]} anchos={[150, 210, 140, 200]} filas={MESES.map((m, k) => [m, DEM[k], DIAS[k], DIARIA[k]])} p={rampa(t, M.excel - 0.5, 0.35)} pf={(i) => rampa(t, M.excel - 0.3 + i * 0.1, 0.3)} tam={32} />}
+      {cierre && <Hoja x={540} y={180} titulo="Excel · ejemplo 1 (Render)" cols={["Mes", "Demanda", "Días", "Por día"]} anchos={[170, 260, 170, 230]} filas={MESES.map((m, k) => [m, DEM[k], DIAS[k], DIARIA[k]])} p={rampa(t, M.excel - 0.5, 0.35)} pf={(i) => rampa(t, M.excel - 0.3 + i * 0.1, 0.3)} tam={42} />}
       <Actor esp="zorro-corbata" x={540} t={t} alto={360} cara={cierre ? "guino" : t > M.como - 0.4 ? "triste" : "tranquila"} cab={cierre ? 0 : 10 * pulso(t, M.como - 0.3, 1.2)} semilla={2} />
     </EscenaV3>
   );
@@ -124,9 +124,9 @@ function Grafica({ t }) {
       <Rotulo x={780} y={1060} txt="días" p={rampa(t, M.t124, 0.3) * (enReto ? 0 : 1) * (1 - rampa(t, M.debajo - 0.6, 0.3))} tam={36} />
       <Calculo x={540} y={1180} partes="6.200 ÷ 124 =" res="50" p={rampa(t, M.entre - 0.3, 0.3) * (1 - rampa(t, M.debajo - 0.4, 0.3))} pr={rampa(t, M.entre + 0.4, 0.3)} tam={60} />
       <Rotulo x={540} y={1180} txt="requerimiento promedio" p={rampa(t, M.requerimiento - 0.3, 0.3) * (1 - rampa(t, M.debajo - 0.4, 0.3)) * 0} tam={40} />
-      <Rotulo x={330} y={1010} txt="ene-mar: por debajo ⬇" p={rampa(t, M.debajo - 0.3, 0.3)} tam={40} fondo="#DDE3FF" />
-      <Rotulo x={750} y={1010} txt="abr-jun: por encima ⬆" p={rampa(t, M.encima - 0.5, 0.3)} tam={40} fondo="#FFE1D8" />
-      <Rotulo x={540} y={1130} txt="esa brecha la cubre el plan agregado" p={rampa(t, M.brecha - 0.2, 0.3)} tam={38} fondo={MANGO} />
+      <Rotulo x={540} y={1000} txt="ene-mar: por debajo ⬇" p={rampa(t, M.debajo - 0.3, 0.3)} tam={40} fondo="#DDE3FF" />
+      <Rotulo x={540} y={1090} txt="abr-jun: por encima ⬆" p={rampa(t, M.encima - 0.5, 0.3)} tam={40} fondo="#FFE1D8" />
+      <Rotulo x={540} y={1190} txt="esa brecha la cubre el plan agregado" p={rampa(t, M.brecha - 0.2, 0.3)} tam={38} fondo={MANGO} />
       <Actor esp="zorro-corbata" x={150} t={t} alto={300} cara="feliz" bd={-50 * pulso(t, M.cincuenta - 0.2, 1)} semilla={2} />
     </EscenaV3>
   );

@@ -83,7 +83,7 @@ function Gancho({ t, cierre = false }) {
       {cierre && [["🏭", 170, 640], ["👥", 330, 760], ["📦", 540, 800], ["⏰", 750, 760], ["🚚", 910, 640]].map(([ic, x, y], k) => (
         <div key={k} style={{ position: "absolute", left: x - 50, top: y - 50, fontSize: 90, transform: `scale(${rebote(rampa(t, M.palanca11 - 0.3 + k * 0.08, 0.3))}) translateY(${8 * Math.sin(t * 3 + k)}px)` }}>{ic}</div>
       ))}
-      <Actor esp="zorro-corbata" x={cierre ? 540 : 540} t={t} alto={430} cara={cierre ? (t > M.palanca11 ? "feliz" : "triste") : t < M.tomas ? "triste" : "tranquila"} salto={cierre ? 30 * pulso(t, M.mil11, 0.5) : 40 * pulso(t, 0.1, 0.5)} cab={6 * Math.sin(t * 2)} semilla={2} />
+      <Actor esp="zorro-corbata" x={cierre ? 540 : lerp(540, 920, sale(pPiz))} t={t} alto={cierre ? 430 : lerp(430, 300, sale(pPiz))} cara={cierre ? (t > M.palanca11 ? "feliz" : "triste") : t < M.tomas ? "triste" : "tranquila"} salto={cierre ? 30 * pulso(t, M.mil11, 0.5) : 40 * pulso(t, 0.1, 0.5)} cab={6 * Math.sin(t * 2)} semilla={2} />
       {!cierre && <Placa x={300} y={1080} nombre="Tomás" rol="jefe de planta" p={rampa(t, M.tomas - 0.2, 0.35) * (1 - rampa(t, M.techos + 0.6, 0.3))} />}
     </EscenaV3>
   );

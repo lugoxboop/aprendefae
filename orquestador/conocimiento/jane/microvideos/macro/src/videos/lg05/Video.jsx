@@ -102,7 +102,7 @@ function BodegaEsc({ t }) {
   const pf = (i) => rampa(t, TMES[i] - 0.3, 0.3);
   const marcaSuma = rampa(t, M.suma - 0.3, 0.4);
   return (
-    <EscenaV3 cam={cam} mundo="bodega" t={t} dx={g.dx} dy={g.dy} letrero="TEJAS">
+    <EscenaV3 cam={cam} mundo="bodega" t={t} dx={g.dx} dy={g.dy} letrero="TEJAS" icono="▲">
       <Bodega x={280} y={1340} w={420} h={600} nivel={nivel} max={700} />
       {mes >= 0 && mes <= 5 && t < S(7) - 0.2 && (
         <Rotulo x={330} y={560} txt={`${MESES[mes]}: hace ${miles(PROD[mes])} · vende ${miles(DEM[mes])}`} p={rampa(t, TMES[mes] - 0.6, 0.25)} tam={32} fondo={flujo >= 0 ? "#DDE3FF" : "#FFE1D8"} />
@@ -125,11 +125,11 @@ function BodegaEsc({ t }) {
 function Total({ t }) {
   const g = im(t);
   const cam = mover(t, { s: 1.0, x: 540, y: 968 }, [{ a: S(11), b: M.t108 + 1, s: 1.06, x: 540, y: 880 }, { a: M.barato - 0.3, b: E(11), s: 1.0, x: 540, y: 968 }]);
-  const v = cuenta(t, M.t108 - 0.8, 1.6, 0, 108450);
+  const v = cuenta(t, M.t108 - 1.4, 1.3, 0, 108450);
   return (
     <EscenaV3 cam={cam} mundo="fabrica" t={t} dx={g.dx} dy={g.dy}>
       <Calculo x={540} y={250} partes="bodega" res="$9.250" p={rampa(t, S(10) - 0.2, 0.3)} pr={1} tam={54} fondo="#FFF1C4" />
-      <Calculo x={540} y={440} partes={`${t > M.n10 - 0.2 ? "10" : ""}${t > M.n80 - 0.2 ? " × $80" : ""}${t > M.n124 - 0.2 ? " × 124 =" : ""}` || "nómina"} res="$99.200" p={rampa(t, M.nomina - 0.3, 0.3)} pr={rampa(t, M.n99 - 0.2, 0.3)} tam={54} />
+      <Calculo x={540} y={440} partes={`${t > M.n10 - 0.2 ? "10" : ""}${t > M.n80 - 0.2 ? " × $80" : ""}${t > M.n124 - 0.2 ? " × 124 =" : ""}` || "…"} res="$99.200" p={rampa(t, M.nomina - 0.3, 0.3)} pr={rampa(t, M.n99 - 0.2, 0.3)} tam={54} />
       <Rotulo x={540} y={560} txt="nómina" p={rampa(t, M.nomina, 0.3)} tam={34} />
       <div style={{ position: "absolute", left: 140, top: 640, width: 800, height: 0, borderTop: `8px solid ${TINTA}`, transform: `scaleX(${sale(rampa(t, S(11) - 0.2, 0.4))})` }} />
       <Cifra x={540} y={790} txt={`$${miles(v)}`} p={rampa(t, M.t108 - 0.8, 0.3)} tam={140} color={MANGO} />

@@ -52,9 +52,9 @@ function Columna({ x, venta, escala, p, pE, txt, pct, pP, color }) {
   return (
     <div style={{ opacity: Math.min(1, p * 2) }}>
       <div style={{ position: "absolute", left: x - 130, top: base - H * sale(p), width: 260, height: H * sale(p), background: color, border: `8px solid ${TINTA}`, borderRadius: "18px 18px 0 0", boxSizing: "border-box" }} />
-      <div style={{ position: "absolute", left: x - 130, top: base - H - (hE - 8) * sale(pE), width: 260, height: (hE + 8) * sale(pE), background: `repeating-linear-gradient(45deg, ${ROJO3} 0 14px, #ff8f92 14px 28px)`, border: `6px solid ${TINTA}`, boxSizing: "border-box", borderRadius: 10 }} />
+      <div style={{ position: "absolute", left: x - 130, top: base - H, width: 260, height: hE * sale(pE), background: `repeating-linear-gradient(45deg, ${ROJO3} 0 14px, #ff8f92 14px 28px)`, border: `6px solid ${TINTA}`, boxSizing: "border-box", borderRadius: 10 }} />
       <div style={{ position: "absolute", left: x - 150, width: 300, top: base + 20, textAlign: "center", fontFamily: "Sora", fontWeight: 800, fontSize: 44, color: TINTA }}>{txt}</div>
-      <Cifra x={x} y={base - H - Math.max(hE, 10) - 80} txt={pP > 0 ? pct : "−10"} p={pE} tam={96} color={pP > 0 ? MANGO : ROJO3} />
+      <Cifra x={x} y={base - H - 75} txt={pP > 0 ? pct : "−10"} p={pE} tam={96} color={pP > 0 ? MANGO : ROJO3} />
     </div>
   );
 }
@@ -69,9 +69,10 @@ function Gancho({ t, cierre = false }) {
     <EscenaV3 cam={cam} mundo="bodega" t={t} dx={g.dx} dy={g.dy}>
       <Columna x={290} venta={20} p={pC} pE={pE} txt="vende 20" pct="50 %" pP={cierre ? 1 : rampa(t, M.c50 - 0.3, 0.3)} color="#E2B984" />
       <Columna x={790} venta={1000} p={pC} pE={pE} txt="vende 1.000" pct="1 %" pP={cierre ? 1 : rampa(t, M.c1 - 0.3, 0.3)} color="#E2B984" />
-      {!cierre && <Rotulo x={290} y={400} txt="💥 desastre" p={rampa(t, M.desastre - 0.3, 0.3)} tam={44} fondo={ROJO3} color="#fff" giro={-4} />}
-      {!cierre && <Rotulo x={790} y={680} txt="👌 casi perfecto" p={rampa(t, M.perfecto - 0.4, 0.3)} tam={44} fondo={VERDE3} color="#fff" giro={3} />}
-      <Rotulo x={540} y={240} txt="EPMA: el error como % de lo real" p={cierre ? 0 : rampa(t, M.epma - 0.3, 0.3)} tam={42} fondo={MANGO} giro={-2} />
+      <Rotulo x={540} y={480} txt="cada barra = todo lo que vendió" p={cierre ? 1 : rampa(t, M.v20 - 0.3, 0.3)} tam={36} />
+      {!cierre && <Rotulo x={290} y={660} txt="💥 desastre" p={rampa(t, M.desastre - 0.3, 0.3)} tam={44} fondo={ROJO3} color="#fff" giro={-4} />}
+      {!cierre && <Rotulo x={790} y={660} txt="👌 casi perfecto" p={rampa(t, M.perfecto - 0.4, 0.3)} tam={44} fondo={VERDE3} color="#fff" giro={3} />}
+      <Rotulo x={540} y={300} txt="EPMA: el error como % de lo real" p={cierre ? 0 : rampa(t, M.epma - 0.3, 0.3)} tam={42} fondo={MANGO} giro={-2} />
       {cierre && <Rotulo x={540} y={230} txt="taller: evalúa con DMA, EPMA y señal" p={rampa(t, M.evalua - 0.3, 0.3)} tam={40} fondo="#DDF5E6" giro={-2} />}
       <Actor esp="conejo" x={540} t={t} alto={240} cara={cierre ? "guino" : t > M.como - 0.3 && t < S(2) ? "triste" : "feliz"} cab={10 * pulso(t, M.como - 0.2, 1.2)} semilla={4} />
     </EscenaV3>
