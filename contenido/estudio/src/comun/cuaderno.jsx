@@ -350,6 +350,10 @@ function Planos({ t, planos, pinta }) {
   );
 }
 
+/* Volumen de los efectos (Mateo, 2-dic: «bajarle un poquito a los efectos, que no molesten»).
+   La voz y el piano mandan; la papelería acompaña por debajo. */
+export const GANANCIA_SFX = { "c-hoja": 0.45, "c-sticker": 0.55, "c-sello": 0.6, "c-tacha": 0.6, "c-resalta": 0.6, "c-lapiz": 0.65, "c-firma": 0.9, "c-nota": 0.8, otros: 0.6 };
+
 /* zonas seguras (solo para revisar) */
 const Zonas = () => (
   <AbsoluteFill style={{ pointerEvents: "none" }}>
@@ -383,7 +387,7 @@ export function ReelCuaderno({ T, planos, pinta, sfx, arte = [], volMusica, sinS
       {!sinSonido && volMusica && <Audio src={staticFile("sfx/c-piano.wav")} volume={(f) => volMusica(f / FPS)} />}
       {!sinSonido && sfx.map((s, i) => (
         <Sequence key={"fx" + i} from={Math.max(0, Math.round(s.t * FPS))}>
-          <Audio src={staticFile(`sfx/${s.f}.wav`)} volume={s.vol} />
+          <Audio src={staticFile(`sfx/${s.f}.wav`)} volume={s.vol * (GANANCIA_SFX[s.f] ?? GANANCIA_SFX.otros)} />
         </Sequence>
       ))}
     </AbsoluteFill>

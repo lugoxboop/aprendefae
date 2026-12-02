@@ -107,7 +107,7 @@ export function Reel({ T, planos, pinta, sfx, arte = [], musica, musicaBase = 0.
       {!sinSonido && musica && <Audio src={staticFile(`sfx/${musica}.wav`)} volume={(f) => volumenMusica(f / FPS, T, musicaBase, musicaBaja)} />}
       {!sinSonido && sfx.map((s, i) => (
         <Sequence key={"fx" + i} from={Math.max(0, Math.round(s.t * FPS))}>
-          <Audio src={staticFile(`sfx/${s.f}.wav`)} volume={s.vol} />
+          <Audio src={staticFile(`sfx/${s.f}.wav`)} volume={s.vol * 0.7} />{/* Mateo, 2-dic: efectos un poco más bajos */}
         </Sequence>
       ))}
     </AbsoluteFill>
