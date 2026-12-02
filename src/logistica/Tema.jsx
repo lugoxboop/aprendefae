@@ -7,7 +7,8 @@
  * interactivas del tema; al abrir una, la lección (aprender/Leccion.jsx) y,
  * al terminar, queda «Vista» en este dispositivo y se pasa a la siguiente.
  * HACER: el camino de retos (CaminoHacer); cada reto se abre en
- * #/logistica/hacer/<id> (Hacer.jsx).
+ * #/logistica/hacer/<id> (Hacer.jsx). Cada lección abre con su microvideo de
+ * Jane (aprender/VideosLeccion.jsx, cruce en microvideos.js).
  * ═══════════════════════════════════════════════════════════════════════════
  */
 import { useMemo } from "react";
@@ -24,6 +25,7 @@ import { hacerVisibles } from "./Hacer.jsx";
 import { LECCIONES } from "./lecciones.js";
 import { PALETA_TEMA } from "./escenas.js";
 import Leccion from "./aprender/Leccion.jsx";
+import VideosLeccion from "./aprender/VideosLeccion.jsx";
 
 export const ACENTO_LOG = { "log-planeacion": "#F8C595", "log-pronosticos": "#8FD3F2", "log-inventarios": "#86E0C3" };
 const FONDO_TEMA = { "log-planeacion": "/macro2026/fondos/plaza.webp", "log-pronosticos": "/macro2026/fondos/despacho.webp", "log-inventarios": "/macro2026/fondos/puerto.webp" };
@@ -122,6 +124,7 @@ export default function TemaLogistica({ temaId, modo = null, extra = null, onBac
                   <p className="lgt-ceja">{tema.titulo.toUpperCase()} · APRENDER</p>
                   <h1 className="lgt-titulo" style={{ fontSize: 22, lineHeight: "27px" }}>{abierta.nombre}</h1>
                 </header>
+                <VideosLeccion key={`v-${abierta.id}`} aprenderId={abierta.id} />
                 <Leccion key={abierta.id} leccion={LECCIONES[abierta.id]} paleta={PALETA_TEMA[temaId]} onTerminar={terminar} />
               </>
             ) : (

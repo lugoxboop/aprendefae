@@ -1,0 +1,10 @@
+Pedir mucho llena la bodega. Pedir poco te tiene pidiendo todo el tiempo. ¿Cuánto pedir?
+Sharp vende 1.000 cajas de agujas al año. Cada pedido le cuesta 10 dólares. Guardar una caja un año, 50 centavos.
+Si pide más seguido, sube el costo de ordenar. Si pide en lotes grandes, sube el de mantener.
+El punto justo es donde los dos se cruzan: la cantidad económica de pedido, EOQ.
+Raíz de: 2, por la demanda, por el costo de ordenar, entre el costo de mantener.
+Raíz de 2 por 1.000 por 10, entre 0,5. ¿40.000, o 200?
+200: hay que sacar la raíz. Son 5 pedidos al año, uno cada 50 días.
+Ordenar cuesta 50 dólares. Mantener, 50. Total: 100.
+Y si la demanda real resulta de 1.500, pedir de a 200 cuesta 125: apenas 2 % más que lo mejor posible. El modelo es robusto.
+Ahora tú: calcula la EOQ de Sharp en Excel.

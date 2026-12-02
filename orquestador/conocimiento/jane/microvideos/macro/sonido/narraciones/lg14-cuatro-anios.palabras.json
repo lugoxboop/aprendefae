@@ -1,0 +1,860 @@
+{
+ "texto": "Unos preguntan cuántas cafeteras pedir la próxima semana, otros, si hace falta otra planta en 3 años. ¿Es el mismo pronóstico? LIA pronostica la demanda de una marca de cafeteras y le llegan pedidos de todas las áreas. Corto plazo y un solo artículo, como cuántas pedir para Atlanta la próxima semana, eso es un pronóstico táctico. Mediano y largo plazo con la demanda sumada, como cuánto se venderá el próximo año, eso es estratégico. Para pronosticar, LIA mira 4 años de ventas y ve seis caras, un nivel alrededor del que todo se mueve, el promedio. Un crecimiento sostenido, la tendencia. Algo que se repite cada diciembre, lo estacional. Una caída cada varios años con la economía, lo cíclico. Una semana vende 30 y la otra 55, sin causa. ¿Eso es estacional o aleatorio? Aleatorio, no se repite y nadie lo explica. Y la sexta cara, si una semana vende alto, la siguiente suele vender alto también. Eso es autocorrelación. Ahora tú, clasifica cada pedido y cada nota de ventas.",
+ "palabras": [
+  {
+   "w": "Unos",
+   "ini": 0.1,
+   "fin": 0.28
+  },
+  {
+   "w": "preguntan",
+   "ini": 0.34,
+   "fin": 0.88
+  },
+  {
+   "w": "cuántas",
+   "ini": 1.04,
+   "fin": 1.38
+  },
+  {
+   "w": "cafeteras",
+   "ini": 1.44,
+   "fin": 2
+  },
+  {
+   "w": "pedir",
+   "ini": 2.06,
+   "fin": 2.34
+  },
+  {
+   "w": "la",
+   "ini": 2.38,
+   "fin": 2.44
+  },
+  {
+   "w": "próxima",
+   "ini": 2.52,
+   "fin": 2.88
+  },
+  {
+   "w": "semana,",
+   "ini": 2.98,
+   "fin": 3.3
+  },
+  {
+   "w": "otros,",
+   "ini": 3.94,
+   "fin": 4.24
+  },
+  {
+   "w": "si",
+   "ini": 4.52,
+   "fin": 4.6
+  },
+  {
+   "w": "hace",
+   "ini": 4.66,
+   "fin": 4.88
+  },
+  {
+   "w": "falta",
+   "ini": 4.94,
+   "fin": 5.22
+  },
+  {
+   "w": "otra",
+   "ini": 5.28,
+   "fin": 5.46
+  },
+  {
+   "w": "planta",
+   "ini": 5.56,
+   "fin": 5.9
+  },
+  {
+   "w": "en",
+   "ini": 5.94,
+   "fin": 6.04
+  },
+  {
+   "w": "3",
+   "ini": 6.08,
+   "fin": 6.28
+  },
+  {
+   "w": "años.",
+   "ini": 6.36,
+   "fin": 6.66
+  },
+  {
+   "w": "¿Es",
+   "ini": 7.52,
+   "fin": 7.66
+  },
+  {
+   "w": "el",
+   "ini": 7.7,
+   "fin": 7.78
+  },
+  {
+   "w": "mismo",
+   "ini": 7.86,
+   "fin": 8.119
+  },
+  {
+   "w": "pronóstico?",
+   "ini": 8.2,
+   "fin": 8.8
+  },
+  {
+   "w": "LIA",
+   "ini": 10.04,
+   "fin": 10.22
+  },
+  {
+   "w": "pronostica",
+   "ini": 10.3,
+   "fin": 10.82
+  },
+  {
+   "w": "la",
+   "ini": 10.88,
+   "fin": 10.92
+  },
+  {
+   "w": "demanda",
+   "ini": 10.96,
+   "fin": 11.34
+  },
+  {
+   "w": "de",
+   "ini": 11.38,
+   "fin": 11.44
+  },
+  {
+   "w": "una",
+   "ini": 11.5,
+   "fin": 11.6
+  },
+  {
+   "w": "marca",
+   "ini": 11.68,
+   "fin": 11.92
+  },
+  {
+   "w": "de",
+   "ini": 11.96,
+   "fin": 12
+  },
+  {
+   "w": "cafeteras",
+   "ini": 12.06,
+   "fin": 12.6
+  },
+  {
+   "w": "y",
+   "ini": 12.92,
+   "fin": 12.96
+  },
+  {
+   "w": "le",
+   "ini": 13.02,
+   "fin": 13.08
+  },
+  {
+   "w": "llegan",
+   "ini": 13.12,
+   "fin": 13.36
+  },
+  {
+   "w": "pedidos",
+   "ini": 13.42,
+   "fin": 13.82
+  },
+  {
+   "w": "de",
+   "ini": 14,
+   "fin": 14.08
+  },
+  {
+   "w": "todas",
+   "ini": 14.2,
+   "fin": 14.52
+  },
+  {
+   "w": "las",
+   "ini": 14.58,
+   "fin": 14.72
+  },
+  {
+   "w": "áreas.",
+   "ini": 14.8,
+   "fin": 15.14
+  },
+  {
+   "w": "Corto",
+   "ini": 15.88,
+   "fin": 16.1
+  },
+  {
+   "w": "plazo",
+   "ini": 16.2,
+   "fin": 16.54
+  },
+  {
+   "w": "y",
+   "ini": 16.72,
+   "fin": 16.76
+  },
+  {
+   "w": "un",
+   "ini": 16.84,
+   "fin": 16.92
+  },
+  {
+   "w": "solo",
+   "ini": 17.02,
+   "fin": 17.2
+  },
+  {
+   "w": "artículo,",
+   "ini": 17.24,
+   "fin": 17.72
+  },
+  {
+   "w": "como",
+   "ini": 18.1,
+   "fin": 18.26
+  },
+  {
+   "w": "cuántas",
+   "ini": 18.34,
+   "fin": 18.68
+  },
+  {
+   "w": "pedir",
+   "ini": 18.74,
+   "fin": 18.96
+  },
+  {
+   "w": "para",
+   "ini": 19.04,
+   "fin": 19.18
+  },
+  {
+   "w": "Atlanta",
+   "ini": 19.22,
+   "fin": 19.62
+  },
+  {
+   "w": "la",
+   "ini": 19.68,
+   "fin": 19.74
+  },
+  {
+   "w": "próxima",
+   "ini": 19.8,
+   "fin": 20.16
+  },
+  {
+   "w": "semana,",
+   "ini": 20.24,
+   "fin": 20.6
+  },
+  {
+   "w": "eso",
+   "ini": 21.14,
+   "fin": 21.36
+  },
+  {
+   "w": "es",
+   "ini": 21.58,
+   "fin": 21.68
+  },
+  {
+   "w": "un",
+   "ini": 21.72,
+   "fin": 21.8
+  },
+  {
+   "w": "pronóstico",
+   "ini": 21.84,
+   "fin": 22.44
+  },
+  {
+   "w": "táctico.",
+   "ini": 22.58,
+   "fin": 23.1
+  },
+  {
+   "w": "Mediano",
+   "ini": 24,
+   "fin": 24.38
+  },
+  {
+   "w": "y",
+   "ini": 24.42,
+   "fin": 24.44
+  },
+  {
+   "w": "largo",
+   "ini": 24.48,
+   "fin": 24.72
+  },
+  {
+   "w": "plazo",
+   "ini": 24.8,
+   "fin": 25.14
+  },
+  {
+   "w": "con",
+   "ini": 25.3,
+   "fin": 25.42
+  },
+  {
+   "w": "la",
+   "ini": 25.44,
+   "fin": 25.5
+  },
+  {
+   "w": "demanda",
+   "ini": 25.56,
+   "fin": 25.92
+  },
+  {
+   "w": "sumada,",
+   "ini": 26,
+   "fin": 26.38
+  },
+  {
+   "w": "como",
+   "ini": 26.74,
+   "fin": 26.98
+  },
+  {
+   "w": "cuánto",
+   "ini": 27.18,
+   "fin": 27.48
+  },
+  {
+   "w": "se",
+   "ini": 27.56,
+   "fin": 27.64
+  },
+  {
+   "w": "venderá",
+   "ini": 27.68,
+   "fin": 28
+  },
+  {
+   "w": "el",
+   "ini": 28.04,
+   "fin": 28.1
+  },
+  {
+   "w": "próximo",
+   "ini": 28.16,
+   "fin": 28.56
+  },
+  {
+   "w": "año,",
+   "ini": 28.66,
+   "fin": 28.86
+  },
+  {
+   "w": "eso",
+   "ini": 29.46,
+   "fin": 29.7
+  },
+  {
+   "w": "es",
+   "ini": 29.76,
+   "fin": 29.88
+  },
+  {
+   "w": "estratégico.",
+   "ini": 29.94,
+   "fin": 30.72
+  },
+  {
+   "w": "Para",
+   "ini": 31.7,
+   "fin": 31.84
+  },
+  {
+   "w": "pronosticar,",
+   "ini": 31.92,
+   "fin": 32.58
+  },
+  {
+   "w": "LIA",
+   "ini": 32.92,
+   "fin": 33.12
+  },
+  {
+   "w": "mira",
+   "ini": 33.18,
+   "fin": 33.36
+  },
+  {
+   "w": "4",
+   "ini": 33.48,
+   "fin": 33.78
+  },
+  {
+   "w": "años",
+   "ini": 33.84,
+   "fin": 34.06
+  },
+  {
+   "w": "de",
+   "ini": 34.1,
+   "fin": 34.16
+  },
+  {
+   "w": "ventas",
+   "ini": 34.2,
+   "fin": 34.6
+  },
+  {
+   "w": "y",
+   "ini": 34.78,
+   "fin": 34.84
+  },
+  {
+   "w": "ve",
+   "ini": 34.92,
+   "fin": 35.06
+  },
+  {
+   "w": "seis",
+   "ini": 35.22,
+   "fin": 35.44
+  },
+  {
+   "w": "caras,",
+   "ini": 35.54,
+   "fin": 35.86
+  },
+  {
+   "w": "un",
+   "ini": 36.44,
+   "fin": 36.5
+  },
+  {
+   "w": "nivel",
+   "ini": 36.54,
+   "fin": 36.8
+  },
+  {
+   "w": "alrededor",
+   "ini": 36.84,
+   "fin": 37.36
+  },
+  {
+   "w": "del",
+   "ini": 37.42,
+   "fin": 37.54
+  },
+  {
+   "w": "que",
+   "ini": 37.6,
+   "fin": 37.68
+  },
+  {
+   "w": "todo",
+   "ini": 37.82,
+   "fin": 38.06
+  },
+  {
+   "w": "se",
+   "ini": 38.14,
+   "fin": 38.24
+  },
+  {
+   "w": "mueve,",
+   "ini": 38.28,
+   "fin": 38.58
+  },
+  {
+   "w": "el",
+   "ini": 39.06,
+   "fin": 39.12
+  },
+  {
+   "w": "promedio.",
+   "ini": 39.2,
+   "fin": 39.7
+  },
+  {
+   "w": "Un",
+   "ini": 40.5,
+   "fin": 40.58
+  },
+  {
+   "w": "crecimiento",
+   "ini": 40.62,
+   "fin": 41.24
+  },
+  {
+   "w": "sostenido,",
+   "ini": 41.32,
+   "fin": 41.9
+  },
+  {
+   "w": "la",
+   "ini": 42.36,
+   "fin": 42.44
+  },
+  {
+   "w": "tendencia.",
+   "ini": 42.5,
+   "fin": 43.1
+  },
+  {
+   "w": "Algo",
+   "ini": 43.94,
+   "fin": 44.16
+  },
+  {
+   "w": "que",
+   "ini": 44.18,
+   "fin": 44.28
+  },
+  {
+   "w": "se",
+   "ini": 44.32,
+   "fin": 44.4
+  },
+  {
+   "w": "repite",
+   "ini": 44.44,
+   "fin": 44.86
+  },
+  {
+   "w": "cada",
+   "ini": 44.9,
+   "fin": 45.12
+  },
+  {
+   "w": "diciembre,",
+   "ini": 45.16,
+   "fin": 45.66
+  },
+  {
+   "w": "lo",
+   "ini": 46.12,
+   "fin": 46.2
+  },
+  {
+   "w": "estacional.",
+   "ini": 46.24,
+   "fin": 46.92
+  },
+  {
+   "w": "Una",
+   "ini": 47.8,
+   "fin": 47.92
+  },
+  {
+   "w": "caída",
+   "ini": 47.98,
+   "fin": 48.32
+  },
+  {
+   "w": "cada",
+   "ini": 48.4,
+   "fin": 48.6
+  },
+  {
+   "w": "varios",
+   "ini": 48.64,
+   "fin": 48.92
+  },
+  {
+   "w": "años",
+   "ini": 49.02,
+   "fin": 49.3
+  },
+  {
+   "w": "con",
+   "ini": 49.5,
+   "fin": 49.6
+  },
+  {
+   "w": "la",
+   "ini": 49.62,
+   "fin": 49.68
+  },
+  {
+   "w": "economía,",
+   "ini": 49.72,
+   "fin": 50.26
+  },
+  {
+   "w": "lo",
+   "ini": 50.9,
+   "fin": 50.98
+  },
+  {
+   "w": "cíclico.",
+   "ini": 51.06,
+   "fin": 51.56
+  },
+  {
+   "w": "Una",
+   "ini": 52.34,
+   "fin": 52.44
+  },
+  {
+   "w": "semana",
+   "ini": 52.52,
+   "fin": 52.86
+  },
+  {
+   "w": "vende",
+   "ini": 52.9,
+   "fin": 53.2
+  },
+  {
+   "w": "30",
+   "ini": 53.24,
+   "fin": 53.64
+  },
+  {
+   "w": "y",
+   "ini": 53.84,
+   "fin": 53.86
+  },
+  {
+   "w": "la",
+   "ini": 53.92,
+   "fin": 54.02
+  },
+  {
+   "w": "otra",
+   "ini": 54.08,
+   "fin": 54.3
+  },
+  {
+   "w": "55,",
+   "ini": 54.66,
+   "fin": 55.3
+  },
+  {
+   "w": "sin",
+   "ini": 55.56,
+   "fin": 55.68
+  },
+  {
+   "w": "causa.",
+   "ini": 55.76,
+   "fin": 56.14
+  },
+  {
+   "w": "¿Eso",
+   "ini": 56.78,
+   "fin": 57.02
+  },
+  {
+   "w": "es",
+   "ini": 57.06,
+   "fin": 57.16
+  },
+  {
+   "w": "estacional",
+   "ini": 57.22,
+   "fin": 57.88
+  },
+  {
+   "w": "o",
+   "ini": 58.14,
+   "fin": 58.18
+  },
+  {
+   "w": "aleatorio?",
+   "ini": 58.24,
+   "fin": 58.78
+  },
+  {
+   "w": "Aleatorio,",
+   "ini": 59.76,
+   "fin": 60.34
+  },
+  {
+   "w": "no",
+   "ini": 60.64,
+   "fin": 60.72
+  },
+  {
+   "w": "se",
+   "ini": 60.78,
+   "fin": 60.88
+  },
+  {
+   "w": "repite",
+   "ini": 60.92,
+   "fin": 61.54
+  },
+  {
+   "w": "y",
+   "ini": 61.58,
+   "fin": 61.64
+  },
+  {
+   "w": "nadie",
+   "ini": 61.72,
+   "fin": 61.98
+  },
+  {
+   "w": "lo",
+   "ini": 62,
+   "fin": 62.06
+  },
+  {
+   "w": "explica.",
+   "ini": 62.08,
+   "fin": 62.58
+  },
+  {
+   "w": "Y",
+   "ini": 63.46,
+   "fin": 63.5
+  },
+  {
+   "w": "la",
+   "ini": 63.54,
+   "fin": 63.6
+  },
+  {
+   "w": "sexta",
+   "ini": 63.7,
+   "fin": 64
+  },
+  {
+   "w": "cara,",
+   "ini": 64.08,
+   "fin": 64.3
+  },
+  {
+   "w": "si",
+   "ini": 64.66,
+   "fin": 64.739
+  },
+  {
+   "w": "una",
+   "ini": 64.8,
+   "fin": 64.92
+  },
+  {
+   "w": "semana",
+   "ini": 65,
+   "fin": 65.36
+  },
+  {
+   "w": "vende",
+   "ini": 65.4,
+   "fin": 65.64
+  },
+  {
+   "w": "alto,",
+   "ini": 65.72,
+   "fin": 65.96
+  },
+  {
+   "w": "la",
+   "ini": 66.2,
+   "fin": 66.26
+  },
+  {
+   "w": "siguiente",
+   "ini": 66.34,
+   "fin": 66.86
+  },
+  {
+   "w": "suele",
+   "ini": 67.06,
+   "fin": 67.32
+  },
+  {
+   "w": "vender",
+   "ini": 67.34,
+   "fin": 67.64
+  },
+  {
+   "w": "alto",
+   "ini": 67.7,
+   "fin": 67.9
+  },
+  {
+   "w": "también.",
+   "ini": 67.96,
+   "fin": 68.38
+  },
+  {
+   "w": "Eso",
+   "ini": 68.98,
+   "fin": 69.22
+  },
+  {
+   "w": "es",
+   "ini": 69.3,
+   "fin": 69.62
+  },
+  {
+   "w": "autocorrelación.",
+   "ini": 69.72,
+   "fin": 70.74
+  },
+  {
+   "w": "Ahora",
+   "ini": 71.72,
+   "fin": 71.94
+  },
+  {
+   "w": "tú,",
+   "ini": 72.02,
+   "fin": 72.16
+  },
+  {
+   "w": "clasifica",
+   "ini": 72.5,
+   "fin": 73.08
+  },
+  {
+   "w": "cada",
+   "ini": 73.18,
+   "fin": 73.36
+  },
+  {
+   "w": "pedido",
+   "ini": 73.44,
+   "fin": 73.94
+  },
+  {
+   "w": "y",
+   "ini": 73.98,
+   "fin": 74.04
+  },
+  {
+   "w": "cada",
+   "ini": 74.14,
+   "fin": 74.34
+  },
+  {
+   "w": "nota",
+   "ini": 74.42,
+   "fin": 74.64
+  },
+  {
+   "w": "de",
+   "ini": 74.68,
+   "fin": 74.76
+  },
+  {
+   "w": "ventas.",
+   "ini": 74.8,
+   "fin": 75.18
+  }
+ ]
+}

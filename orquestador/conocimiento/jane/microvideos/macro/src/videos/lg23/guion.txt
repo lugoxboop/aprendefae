@@ -1,0 +1,11 @@
+Quedarse sin un marco cuesta 40 dólares. Guardar uno de más, 5. ¿Cuánto colchón vale la pena?
+Una óptica pide con punto de reorden de 50, pero la demanda durante la entrega varía: de 30 a 70.
+Sin colchón, faltan marcos cuando la demanda es 60 o 70. Al año, eso cuesta 960 dólares.
+Con un colchón de 10, solo faltan si llega a 70: 290 en total.
+Con 20, nunca faltan. Solo se paga guardarlos: 100 dólares.
+Gana el colchón de 20. El nuevo punto de reorden: 50 más 20, 70.
+A veces no hay un costo de faltante, sino una meta: un hospital quiere tener el producto el 95 % de las veces.
+Para ese nivel de servicio, Z es 1,65. ¿Más nivel de servicio pide más colchón, o menos?
+Más. Inventario de seguridad: Z por la desviación. 1,65 por 10: 16,5.
+Con una demanda media de 350, el hospital pide con 367.
+Ahora tú: compara los 3 colchones de la óptica.

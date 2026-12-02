@@ -18,8 +18,14 @@ la voz, antes y después.
 """
 import argparse, json, subprocess, tempfile, os
 import numpy as np
-import pyloudnorm as pyln
-from scipy.ndimage import maximum_filter1d, minimum_filter1d, uniform_filter1d
+try:
+    import pyloudnorm as pyln
+    from scipy.ndimage import maximum_filter1d, minimum_filter1d, uniform_filter1d
+except ImportError:  # máquina sin scipy/pyloudnorm: respaldo con numpy + ffmpeg (mismos resultados)
+    import sys
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import _sinscipy as pyln
+    from _sinscipy import maximum_filter1d, minimum_filter1d, uniform_filter1d
 
 SR = 44100
 VOZ_LUFS = -18.0
@@ -109,6 +115,14 @@ def mezcla(a):
     t = np.arange(n) / SR
     fundido = np.clip(t / 0.6, 0, 1) * np.clip((t[-1] - t) / 1.4, 0, 1)
     mu *= (10 ** (g_mu / 20) * fundido)[:, None]
+    # v3: la música calla en la tensión (la cuenta regresiva del reto): --silencio "a-b,c-d"
+    if getattr(a, "silencio", None):
+        calla = np.zeros(n)
+        for tramo in a.silencio.split(","):
+            i0, i1 = (float(v) for v in tramo.split("-"))
+            calla[int(i0 * SR):int(i1 * SR)] = 1
+        calla = uniform_filter1d(calla, size=int(0.3 * SR), mode="nearest")
+        mu *= (1 - 0.94 * calla)[:, None]
 
     # el techo del fondo en cada instante: el nivel momentáneo de la voz (400 ms) o, en las
     # pausas y entre palabras, el nivel típico de la voz; menos FX_BAJO_VOZ dB
@@ -165,7 +179,7 @@ def mezcla(a):
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("--voz", required=True); p.add_argument("--fx"); p.add_argument("--musica")
-    p.add_argument("--video"); p.add_argument("--salida"); p.add_argument("--informe"); p.add_argument("--pistas")
+    p.add_argument("--video"); p.add_argument("--salida"); p.add_argument("--informe"); p.add_argument("--pistas"); p.add_argument("--silencio")
     p.add_argument("--medir", action="store_true"); p.add_argument("--fondo", nargs="*")
     a = p.parse_args()
     if a.medir:

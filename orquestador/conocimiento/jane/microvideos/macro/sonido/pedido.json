@@ -101,28 +101,154 @@
   },
   "narrar": [
     {
-      "id": "gp65-monitorear-riesgos",
+      "id": "lg01-mismo-techo",
       "voz": "jBlmi27XRORxjPquUeCh",
       "modelo": "eleven_v3",
-      "texto": "El horno ya se arregló. Pero ahora el pronóstico anuncia lluvia el día de la feria.\n\nLos riesgos no se quedan quietos.\n\nMonitorear los riesgos es monitorear la implementación de los planes acordados de respuesta, hacer seguimiento a los riesgos identificados, e identificar y analizar nuevos riesgos.\n\nY también evaluar si el proceso de gestión de los riesgos funciona.\n\nSe pregunta: ¿las respuestas son efectivas? ¿Cambió el nivel de riesgo? ¿Hay riesgos nuevos?\n\nEl análisis de reserva compara la reserva para contingencias que queda con el riesgo que queda.\n\n¿Alcanza la reserva? Si no, hay que actuar.\n\nEn las revisiones de riesgos se reevalúan los riesgos actuales y se cierran los obsoletos.\n\nPía cierra el riesgo del horno, y agrega uno nuevo: la lluvia.\n\nSi hace falta, salen solicitudes de cambio, con acciones correctivas o preventivas.\n\nAhora te toca: revisa un riesgo de tu proyecto. ¿Sigue igual, cambió o ya se puede cerrar?"
+      "texto": "Mil quinientos pedidos en mayo. Setecientos en febrero. Y la fábrica es la misma.\n\nTomás dirige una fábrica de materiales para techos. Su demanda sube y baja cada mes.\n\nÉl no planea producto por producto: suma toda la familia en una sola cifra.\n\nEso es planear en agregado: la demanda total de la familia.\n\nY lo hace a mediano plazo: de tres a dieciocho meses hacia adelante.\n\nSu meta: cubrir la demanda pronosticada al menor costo posible.\n\nPara lograrlo mueve sus palancas: producción, personal, inventario, horas extra y subcontratación.\n\n¿Quién arma ese plan? ¿Solo producción, o toda la empresa?\n\nToda la empresa: ventas y operaciones en la misma mesa. Eso es la planeación de ventas y operaciones.\n\nLo que sale de esa mesa es el plan agregado.\n\nY en mayo vuelven los mil quinientos pedidos. ¿Con qué palanca los cubrirías tú?"
     },
     {
-      "id": "gp66-controlar-adquisiciones",
+      "id": "lg02-ocho-palancas",
       "voz": "jBlmi27XRORxjPquUeCh",
       "modelo": "eleven_v3",
-      "texto": "Por fin llegaron los toldos. Pero uno viene roto.\n\n¿Y ahora? El contrato ya está firmado.\n\nControlar las adquisiciones es gestionar las relaciones de adquisiciones, monitorear la ejecución de los contratos, efectuar cambios y correcciones, y cerrar los contratos.\n\nAsí el vendedor y el comprador cumplen lo acordado.\n\nUna herramienta es la inspección: revisar el trabajo del vendedor, a veces en el mismo lugar.\n\nOtra, la revisión del desempeño: calidad, recursos, cronograma y costos frente al acuerdo.\n\nSi no se ponen de acuerdo sobre un cambio, nace una reclamación.\n\nEl método preferido para resolver reclamaciones es la negociación.\n\nPía y el vendedor negocian: él cambia el toldo roto sin costo.\n\nAl final, la adquisición se cierra con una notificación formal por escrito, sin reclamaciones ni pagos pendientes.\n\nAhora te toca: piensa en algo que compraste y salió mal. ¿Cómo lo habrías reclamado?"
+      "texto": "Hay ocho formas de cubrir una demanda que sube y baja. Tres ni siquiera tocan la fábrica.\n\nLas primeras cinco mueven la capacidad: lo que Tomás puede producir.\n\nUno: guardar inventario en los meses flojos para vender en los meses pico.\n\nDos: contratar o despedir gente.\n\nTres: el mismo personal, con horas extra o con tiempo ocioso.\n\nCuatro: subcontratar a otra fábrica en los picos. Cinco: trabajadores de tiempo parcial.\n\nLas otras tres mueven la demanda.\n\nFebrero está flojo y Tomás lanza descuentos. ¿Eso mueve la capacidad o la demanda?\n\nLa demanda: es influir en ella con precios, publicidad o promociones.\n\nLas otras dos: aceptar órdenes pendientes para entregar después, y mezclar productos de temporada opuesta.\n\nNinguna palanca es gratis: cada una tiene su costo. ¿Cuál moverías primero?"
     },
     {
-      "id": "gp67-monitorear-involucramiento",
+      "id": "lg03-perseguir-nivelar",
       "voz": "jBlmi27XRORxjPquUeCh",
       "modelo": "eleven_v3",
-      "texto": "Al principio, Don Tito apoyaba la feria. Ahora casi no contesta.\n\n¿Qué cambió?\n\nMonitorear el involucramiento de los interesados es monitorear sus relaciones y adaptar las estrategias para involucrarlos.\n\nAsí se mantiene o se incrementa la eficiencia y la eficacia de su participación, mientras el proyecto cambia.\n\nLa matriz de evaluación del involucramiento sigue los cambios en el nivel de participación de cada interesado.\n\nDon Tito pasó del nivel de apoyo al neutral. Pía lo nota en la matriz.\n\nCon el análisis de causa raíz, busca el motivo de fondo: nadie le contó los nuevos horarios.\n\nAyudan escuchar de forma activa, la retroalimentación y el liderazgo.\n\nPía lo visita, lo escucha y le explica el plan. Don Tito vuelve a apoyar.\n\nSi hace falta, sale una solicitud de cambio, con acciones correctivas o preventivas para mejorar el involucramiento.\n\nAhora te toca: elige un interesado de tu proyecto y anota su nivel de participación actual y el deseado."
+      "texto": "Dos fábricas, la misma demanda. Una cambia de ritmo cada mes. La otra, nunca.\n\nLa primera persigue la demanda: cada mes produce justo lo que se pronosticó.\n\nSi los pedidos suben, contrata o pone horas extra. Si bajan, despide o deja gente ociosa.\n\nEs la estrategia de persecución: no guarda inventario de más, pero mueve mucho a su gente.\n\nLa segunda produce lo mismo todos los días: es la estrategia de nivelación.\n\nEn los meses flojos su bodega se llena. En los meses pico, se vacía.\n\nSu gente está estable, pero guardar inventario cuesta.\n\n¿Cuál es mejor: perseguir o nivelar?\n\nDepende de los costos. Y casi nunca gana ninguna de las dos pura.\n\nPor eso se combinan: una estrategia mixta usa dos o más palancas a la vez.\n\nEn los siguientes videos, Tomás pone a competir tres planes con números reales."
     },
     {
-      "id": "gp68-cerrar-proyecto",
+      "id": "lg04-cincuenta-al-dia",
       "voz": "jBlmi27XRORxjPquUeCh",
       "modelo": "eleven_v3",
-      "texto": "La feria fue un éxito. Pía quiere irse a dormir.\n\nPero un proyecto no termina cuando termina el trabajo.\n\nCerrar el proyecto o fase es finalizar todas las actividades del proyecto, fase o contrato.\n\nAsí la información se archiva, el trabajo planificado se completa y los recursos del equipo se liberan.\n\nSe confirma que los entregables fueron aceptados y se verifica que no quede ningún incidente abierto.\n\nSe recopilan las lecciones aprendidas, se mide la satisfacción de los interesados, y se celebra el éxito.\n\nUna salida clave es la transferencia del resultado a quien lo va a operar y mantener.\n\nPía entrega los toldos y el horno nuevo al equipo de la panadería.\n\nLa otra es el informe final: un resumen del desempeño del proyecto.\n\nAlcance, calidad, costos, cronograma, y los riesgos e incidentes, y cómo se abordaron.\n\nAhora te toca: cierra tu proyecto. Escribe tu informe final en cinco líneas, y celebra."
+      "texto": "Marzo pide más unidades que febrero. Pero febrero aprieta más a la fábrica. ¿Cómo así?\n\nFebrero tiene dieciocho días de trabajo. Marzo, veintiuno.\n\nSetecientas entre dieciocho da treinta y nueve al día. Ochocientas entre veintiuno, solo treinta y ocho.\n\nPor eso Tomás divide cada mes entre sus días de producción: es la demanda diaria.\n\nEnero, cuarenta y uno. Abril, cincuenta y siete. Mayo, sesenta y ocho. Junio, cincuenta y cinco.\n\nEn el semestre: seis mil doscientas unidades en ciento veinticuatro días.\n\nSi quiere producir parejo, ¿cuántas por día? ¿Cuarenta y cinco o cincuenta?\n\nCincuenta: seis mil doscientas entre ciento veinticuatro. Es el requerimiento promedio.\n\nDe enero a marzo la demanda queda por debajo de esa línea. De abril a junio, por encima.\n\nEsa brecha es justo lo que el plan agregado tiene que cubrir.\n\nSon los datos del ejemplo uno del libro de Render. Ármalos en Excel y mira la gráfica."
+    },
+    {
+      "id": "lg05-plan1-bodega",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Diez trabajadores, cincuenta unidades al día, todos los días. ¿Cuánto cuesta no cambiar nunca?\n\nEs el plan uno de Tomás: fuerza de trabajo constante, sin horas extra ni subcontratación.\n\nCada unidad toma uno coma seis horas. En ocho horas, cada trabajador hace cinco. Para cincuenta al día, se necesitan diez.\n\nEn enero produce mil cien y vende novecientas: sobran doscientas.\n\nFebrero suma doscientas más y marzo, doscientas cincuenta. La bodega llega a seiscientas cincuenta.\n\nDe abril a junio la demanda supera la producción y la bodega se vacía: quinientas, cien, cero.\n\nLo que quedó guardado al cierre de cada mes suma mil ochocientas cincuenta unidades.\n\nGuardar cada una cuesta cinco dólares al mes. ¿Cuánto paga Tomás por la bodega?\n\nNueve mil doscientos cincuenta dólares.\n\nMás la nómina: diez trabajadores, por ochenta dólares, por ciento veinticuatro días: noventa y nueve mil doscientos.\n\nTotal del plan uno: ciento ocho mil cuatrocientos cincuenta dólares. ¿Habrá algo más barato?"
+    },
+    {
+      "id": "lg06-plan2-subcontratar",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Menos personal y cero bodega. Suena barato. ¿Lo es?\n\nEn el plan dos, Tomás deja solo la gente que necesita su mes más flojo: marzo.\n\nMarzo pide ochocientas en veintiún días: treinta y ocho al día. Eso son siete coma seis trabajadores.\n\nSiete de tiempo completo y uno de tiempo parcial.\n\nEn ciento veinticuatro días, la fábrica produce cuatro mil setecientas doce unidades.\n\nPero el semestre pide seis mil doscientas. Faltan mil cuatrocientas ochenta y ocho.\n\nEsas las hace otra fábrica: subcontratación, a veinte dólares cada una.\n\n¿Cuánto paga Tomás por subcontratar?\n\nVeintinueve mil setecientos sesenta dólares.\n\nLa nómina baja: siete coma seis, por ochenta, por ciento veinticuatro días: setenta y cinco mil trescientos noventa y dos.\n\nTotal: ciento cinco mil ciento cincuenta y dos. Más barato que el plan uno. ¿Le ganará el plan tres?"
+    },
+    {
+      "id": "lg07-plan3-perseguir",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Contratar en abril, despedir en junio. Perseguir la demanda tiene un precio.\n\nEn el plan tres, Tomás produce cada mes exactamente su demanda diaria.\n\nCada unidad cuesta dieciséis dólares de mano de obra: uno coma seis horas a diez dólares. En total, noventa y nueve mil doscientos.\n\nSubir el ritmo una unidad diaria cuesta trescientos dólares en contratar y capacitar. Bajarlo, seiscientos en despidos.\n\nEn abril sube de treinta y ocho a cincuenta y siete: diecinueve por trescientos, cinco mil setecientos.\n\nEn mayo sube once más: tres mil trescientos. Contratar suma nueve mil.\n\nFebrero y marzo bajan tres. Junio baja trece. Despedir suma nueve mil seiscientos.\n\nTres planes, tres costos. ¿Cuál gana?\n\nPlan uno: ciento ocho mil cuatrocientos cincuenta. Plan tres: ciento diecisiete mil ochocientos.\n\nGana el plan dos: ciento cinco mil ciento cincuenta y dos dólares.\n\nAhora tú: el problema resuelto trece punto uno propone ocho trabajadores con horas extra. Ármalo en Excel y compáralo."
+    },
+    {
+      "id": "lg08-promedio-movil",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Treinta, cincuenta y ocho, treinta y siete. ¿Cuántas cafeteras se venderán la próxima semana?\n\nLía maneja la bodega de cafeteras de Atlanta y tiene que pedir antes de saberlo.\n\nSu idea más simple: promediar las últimas semanas.\n\nTreinta más cincuenta y ocho más treinta y siete, entre tres: cuarenta y uno coma sesenta y siete.\n\nEso es un promedio móvil simple de tres semanas.\n\nMóvil, porque cada semana entra el dato nuevo y sale el más viejo.\n\nLlega la semana y se venden treinta y tres. El promedio suelta el treinta y suma el treinta y tres.\n\n¿Y si promedia cinco semanas en vez de tres? ¿Reacciona más rápido o más lento?\n\nMás lento: con más semanas el pronóstico es más suave, pero tarda en notar un cambio.\n\nCon pocas semanas responde rápido, pero también se deja llevar por el ruido.\n\nAhora tú: calcula en Excel las trece semanas del taller, con tres y con cinco semanas."
+    },
+    {
+      "id": "lg09-ponderado",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Lo que se vendió el mes pasado, ¿pesa igual que lo de hace cuatro meses?\n\nLía cree que no. Lo reciente dice más del futuro.\n\nAsí que le da un peso a cada mes: cuarenta por ciento al último, treinta al anterior, veinte y diez a los más viejos.\n\nLos pesos tienen que sumar uno: el cien por ciento.\n\nLas ventas fueron cien, noventa, ciento cinco y noventa y cinco.\n\nNoventa y cinco por cero coma cuatro: treinta y ocho. Ciento cinco por cero coma tres: treinta y uno coma cinco.\n\nNoventa por cero coma dos: dieciocho. Cien por cero coma uno: diez.\n\n¿Cuánto da el pronóstico del mes cinco?\n\nNoventa y siete coma cinco. Eso es un promedio móvil ponderado.\n\nSi el mes cinco vende ciento diez, todo corre un puesto y el mes seis da ciento dos coma cinco.\n\n¿Cómo se eligen los pesos? Con experiencia, y probando cuáles se equivocan menos."
+    },
+    {
+      "id": "lg10-suavizacion",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Pronosticó mil cincuenta. Llegaron mil. ¿Corrige todo el error, o solo un pedacito?\n\nLa suavización exponencial corrige con un solo número: alfa.\n\nNuevo pronóstico: el anterior, más alfa por el error.\n\nEl error es lo real menos lo pronosticado: mil menos mil cincuenta, menos cincuenta.\n\nCon alfa de cero coma cero cinco: mil cincuenta más cero coma cero cinco por menos cincuenta.\n\nMil cuarenta y siete coma cinco. Corrigió apenas dos y medio.\n\nAlfa va de cero a uno. ¿Un alfa de cero coma cuatro corrige más o menos que uno de cero coma dos?\n\nMás: un alfa alto reacciona rápido a los cambios. Uno bajo es estable y lento.\n\nPor eso un producto estable usa un alfa pequeño, y uno que crece, uno más grande.\n\nY solo necesita tres datos: el pronóstico anterior, la demanda real y alfa.\n\nAhora tú: en el taller prueba alfa cero coma dos y cero coma cuatro, y compara."
+    },
+    {
+      "id": "lg11-medir-error",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Dos pronósticos fallan por diez. Uno es un desastre; el otro, casi perfecto. ¿Cómo así?\n\nSi vendes veinte, fallar por diez es un cincuenta por ciento. Si vendes mil, es un uno por ciento.\n\nEso mide el error porcentual medio absoluto, e, pe, eme, a: el error como porcentaje de lo real.\n\nLía pronosticó mil cafeteras cada mes, durante seis meses.\n\nLo real se alejó: cincuenta, setenta, cien, cuarenta, noventa y cincuenta.\n\nSin importar el signo, el promedio de esas distancias es la desviación media absoluta, de, eme, a: sesenta y seis coma siete.\n\nCon signo, cuentan otra historia: casi siempre vendió de más.\n\nLa suma corriente de errores llega a doscientos veinte. Entre la de, eme, a, ¿da cero coma tres o tres coma tres?\n\nTres coma tres: es la señal de rastreo. Lejos de cero: el pronóstico está sesgado, se queda corto.\n\nDe, eme, a y e, pe, eme, a dicen cuánto se equivoca. La señal de rastreo dice hacia qué lado.\n\nAhora tú: evalúa con las tres los pronósticos del taller."
+    },
+    {
+      "id": "lg12-plan4-tiempo-extra",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Ocho trabajadores fijos, y cuando falte, horas extra. ¿Será este el plan ganador?\n\nEs el plan cuatro, el del problema resuelto trece punto uno. Tomás deja ocho trabajadores: cuarenta unidades al día.\n\nEnero: veintidós días por cuarenta, ochocientas ochenta. Pide novecientas. Faltan veinte.\n\nLo que falta se hace en tiempo extra. Lo que sobra va a la bodega.\n\nAbril arranca con sesenta en bodega, produce ochocientas cuarenta y pide mil doscientas. Faltan trescientas.\n\nEn el semestre son mil doscientas cuarenta unidades en tiempo extra.\n\nCada una toma uno coma seis horas, y la hora extra cuesta diecisiete dólares. ¿Cuánto cuesta el tiempo extra?\n\nMil doscientas cuarenta por uno coma seis: mil novecientas ochenta y cuatro horas. Por diecisiete: treinta y tres mil setecientos veintiocho dólares.\n\nSúmale la nómina regular, setenta y nueve mil trescientos sesenta, y cuatrocientos de bodega.\n\nPlan cuatro: ciento trece mil cuatrocientos ochenta y ocho. El plan dos sigue ganando.\n\nAhora tú: arma esta hoja en Excel. Ocho trabajadores, y cuando falte, horas extra."
+    },
+    {
+      "id": "lg13-colchon-caj",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Siempre guarda un colchón. ¿Entonces tiene que producir más de lo que vende?\n\nCA y J, otra fábrica, nunca deja la bodega vacía: guarda un inventario de seguridad del veinticinco por ciento de la demanda del mes.\n\nEnero pide mil ochocientas. Su colchón: cuatrocientas cincuenta.\n\nY arranca el mes con cuatrocientas en bodega.\n\nEntonces produce la demanda, más el colchón, menos lo que ya tiene. ¿Cuánto produce en enero?\n\nMil ochocientas, más cuatrocientas cincuenta, menos cuatrocientas: mil ochocientas cincuenta.\n\nEso se llama requerimiento de producción.\n\nFebrero arranca con el colchón de enero, cuatrocientas cincuenta. Y así, mes a mes.\n\nAl sumar el semestre, el requerimiento da ocho mil: lo mismo que la demanda.\n\nEl colchón no se pierde: pasa de un mes al siguiente.\n\nAhora tú: calcula los seis meses en Excel. Demanda, más colchón, menos inventario inicial."
+    },
+    {
+      "id": "lg14-tipos-componentes",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Unos preguntan cuántas cafeteras pedir la próxima semana. Otros, si hace falta otra planta en tres años. ¿Es el mismo pronóstico?\n\nLía pronostica la demanda de una marca de cafeteras, y le llegan pedidos de todas las áreas.\n\nCorto plazo y un solo artículo, como cuántas pedir para Atlanta la próxima semana: eso es un pronóstico táctico.\n\nMediano y largo plazo, con la demanda sumada, como cuánto se venderá el próximo año: eso es estratégico.\n\nPara pronosticar, Lía mira dos años de ventas, y ve seis caras.\n\nUn nivel alrededor del que todo se mueve: el promedio. Un crecimiento sostenido: la tendencia.\n\nAlgo que se repite cada diciembre: lo estacional. Una caída cada varios años, con la economía: lo cíclico.\n\nUna semana vende treinta y la otra cincuenta y cinco, sin causa. ¿Eso es estacional, o aleatorio?\n\nAleatorio: no se repite, y nadie lo explica.\n\nY la sexta cara: si una semana vende alto, la siguiente suele vender alto también. Eso es autocorrelación.\n\nAhora tú: clasifica cada pedido, y cada nota de ventas."
+    },
+    {
+      "id": "lg15-tendencia",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Las ventas suben cada mes, y el pronóstico siempre llega tarde. ¿Qué le falta?\n\nLía usa suavización exponencial, pero sus cafeteras se venden más y más. El pronóstico simple se queda atrás.\n\nLe falta la tendencia: cuánto sube cada mes.\n\nEl mes pasado pronosticó ciento diez, con una tendencia de diez. Se vendieron ciento quince.\n\nPrimero suaviza como siempre, con alfa cero coma dos: ciento diez, más cero coma dos por cinco. Ciento once.\n\nLuego corrige la tendencia con delta, cero coma tres: diez, más cero coma tres por lo que subió, de ciento diez a ciento once. Diez coma tres.\n\n¿El pronóstico del próximo mes es ciento once, o ciento veintiuno coma tres?\n\nCiento veintiuno coma tres: ciento once, más la tendencia, diez coma tres.\n\nEso es la suavización exponencial con tendencia: alfa para el nivel, y delta para la subida.\n\nAhora el pronóstico persigue la subida, en vez de quedarse atrás.\n\nAhora tú: el mes siguiente se vendieron ciento veinte. Repite los tres pasos."
+    },
+    {
+      "id": "lg16-regresion-estaciones",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Doce trimestres de ventas que crecen. ¿Cuánto se venderá en el trimestre trece?\n\nLía traza una recta por los doce puntos: la regresión lineal. Y es igual a a, más b por t.\n\nLa pendiente, b, dice cuánto sube cada trimestre: trescientos cincuenta y nueve coma seis.\n\nLa intersección, a: cuatrocientos cuarenta y uno coma sesenta y siete.\n\nPara el trimestre trece: a, más b por trece. Cinco mil ciento dieciséis coma cinco.\n\nPero las ventas no suben parejo: en verano se vende más que en invierno.\n\nUn año vendió mil: doscientas cincuenta por estación, en promedio. El verano vendió trescientas cincuenta.\n\nSu factor estacional: trescientos cincuenta entre doscientos cincuenta. Uno coma cuatro.\n\nSi el año próximo se esperan mil cien, ¿cuánto se pronostica para el verano?\n\nMil cien entre cuatro, doscientas setenta y cinco, por uno coma cuatro: trescientas ochenta y cinco.\n\nAhora tú: calcula la recta y los cuatro factores en Excel."
+    },
+    {
+      "id": "lg17-cualitativas",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Una cafetera nueva. Cero ventas en la historia. ¿Cómo se pronostica lo que nunca se ha vendido?\n\nLía no tiene datos, así que usa el juicio. Pero organizado.\n\nUno: preguntarle al cliente. Encuestar a quinientas personas: investigación de mercado.\n\nDos: sentar a ventas, finanzas y gerencia hasta acordar una cifra: consenso de panel.\n\nTres: mirar un producto parecido, como la tostadora: analogía histórica.\n\nCuatro: expertos anónimos responden por rondas. ¿Eso es consenso de panel, o Delphi?\n\nDelphi: anónimo y por rondas, hasta que las cifras se acercan. Así nadie se deja llevar por el jefe.\n\nY algo más: la cadena de tiendas y la marca comparten sus pronósticos, y planean juntas el resurtido.\n\nEso es C-P-F-R: planeación, pronóstico y resurtido en colaboración.\n\nSin historia no se adivina: se pronostica con juicio organizado.\n\nAhora tú: identifica qué técnica usa cada equipo."
+    },
+    {
+      "id": "lg18-tipos-inventario",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Láminas de acero, cafeteras a medio armar, aceite para las máquinas y cajas listas para enviar. Todo es inventario. ¿Todo es igual?\n\nRita es jefa de inventarios de una distribuidora. Hoy recorre la fábrica de un cliente.\n\nAl entrar: láminas y tornillos que aún no se transforman. Materia prima.\n\nEn la línea: carcasas pintadas, esperando el motor. Trabajo en proceso.\n\nJunto a las máquinas: repuestos, guantes y aceite. ¿Eso es materia prima, o M-R-O?\n\nM-R-O: mantenimiento, reparación y operación. No va dentro de la cafetera, pero sin eso la planta se detiene.\n\nY al final: cafeteras empacadas, listas para enviar. Producto terminado.\n\nCuatro tipos, y todos cuestan: guardarlos inmoviliza dinero, espacio y cuidado.\n\nPor eso Rita no controla todo igual.\n\nAhora tú: recorre la fábrica y clasifica cada cosa."
+    },
+    {
+      "id": "lg19-abc-conteo",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Diez artículos en la bodega. Dos de ellos mueven casi tres cuartas partes del dinero. ¿Cuáles vigilarías?\n\nSilicon Chips le pide a Rita ordenar su inventario. Para cada artículo: unidades al año, por costo. Su volumen anual en dinero.\n\nOrdenados de mayor a menor, la sorpresa: dos artículos suman el setenta y dos por ciento del dinero. Esos son clase A.\n\nLos tres siguientes, el veintitrés por ciento: clase B.\n\nY la mitad de los artículos, apenas el cinco por ciento: clase C.\n\nEso es el análisis A-B-C: pocos artículos valen mucho, y muchos valen poco.\n\nY sirve para contar. Cole's Trucks tiene cinco mil artículos, y no quiere cerrar la bodega para hacer inventario.\n\nCuenta un poco cada día: los A cada mes, los B cada trimestre, los C cada seis meses. Eso es el conteo cíclico.\n\nQuinientos A en veinte días: veinticinco al día. ¿Y los mil setecientos cincuenta B, en sesenta días?\n\nVeintinueve al día. Con veintitrés C, son setenta y siete artículos diarios.\n\nAhora tú: calcula el volumen de Silicon Chips, y clasifícalo."
+    },
+    {
+      "id": "lg20-eoq",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Pedir mucho llena la bodega. Pedir poco te tiene pidiendo todo el tiempo. ¿Cuánto pedir?\n\nSharp vende mil cajas de agujas al año. Cada pedido le cuesta diez dólares. Guardar una caja un año, cincuenta centavos.\n\nSi pide más seguido, sube el costo de ordenar. Si pide en lotes grandes, sube el de mantener.\n\nEl punto justo es donde los dos se cruzan: la cantidad económica de pedido, E-O-Q.\n\nRaíz de: dos, por la demanda, por el costo de ordenar, entre el costo de mantener.\n\nRaíz de dos por mil por diez, entre cero coma cinco. ¿Cuarenta mil, o doscientas?\n\nDoscientas: hay que sacar la raíz. Son cinco pedidos al año, uno cada cincuenta días.\n\nOrdenar cuesta cincuenta dólares. Mantener, cincuenta. Total: cien.\n\nY si la demanda real resulta de mil quinientas, pedir de a doscientas cuesta ciento veinticinco: apenas dos por ciento más que lo mejor posible. El modelo es robusto.\n\nAhora tú: calcula la E-O-Q de Sharp en Excel."
+    },
+    {
+      "id": "lg21-punto-reorden",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "¿Con cuántos iPods en el estante hay que volver a pedir? No es cuando se acaban.\n\nUna tienda vende ocho mil iPods al año, en doscientos cincuenta días hábiles. Treinta y dos al día.\n\nEl proveedor tarda tres días en entregar.\n\nSi Rita pide cuando el estante queda vacío, pasa tres días sin nada que vender.\n\nTiene que pedir antes: con lo justo para cubrir esos tres días.\n\n¿Pide con treinta y dos en el estante, o con noventa y seis?\n\nNoventa y seis: treinta y dos al día, por tres días de entrega.\n\nEse es el punto de reorden: demanda diaria, por tiempo de entrega.\n\nY si quiere un día de colchón, suma treinta y dos más: pide con ciento veintiocho.\n\nEl punto de reorden dice cuándo pedir. La E-O-Q dice cuánto.\n\nAhora tú: calcula el punto de reorden de la tienda."
+    },
+    {
+      "id": "lg22-producir-descuentos",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Doscientos tapones llegan de golpe. Pero si los fabricas tú, llegan de a poco. ¿El lote debe cambiar?\n\nNathan produce ocho tapones al día, mientras vende cuatro. La bodega se llena despacio, porque mientras produce, también vende.\n\nPor eso la fórmula se ajusta: el costo de mantener se multiplica por uno menos d entre p. Uno menos cuatro octavos: cero coma cinco.\n\nEl lote económico sube de doscientos a doscientos ochenta y tres. Y la bodega nunca pasa de ciento cuarenta y uno.\n\nOtro caso: Wohl's compra cinco mil carritos al año, y el proveedor baja el precio si pide mil, o dos mil.\n\nCon cada precio se calcula la E-O-Q, y si no alcanza el descuento, sube al mínimo del rango.\n\nSetecientos a cinco dólares: veinticinco mil setecientos al año. Mil a cuatro ochenta: veinticuatro mil setecientos veinticinco.\n\n¿Pedir dos mil a cuatro setenta y cinco sale más barato?\n\nNo: guardar dos mil sube el total a veinticuatro mil ochocientos veintidós. Gana pedir mil.\n\nAhora tú: costea las tres opciones de Wohl's."
+    },
+    {
+      "id": "lg23-inventario-seguridad",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Quedarse sin un marco cuesta cuarenta dólares. Guardar uno de más, cinco. ¿Cuánto colchón vale la pena?\n\nUna óptica pide con punto de reorden de cincuenta, pero la demanda durante la entrega varía: de treinta a setenta.\n\nSin colchón, faltan marcos cuando la demanda es sesenta o setenta. Al año, eso cuesta novecientos sesenta dólares.\n\nCon un colchón de diez, solo faltan si llega a setenta: doscientos noventa en total.\n\nCon veinte, nunca faltan. Solo se paga guardarlos: cien dólares.\n\nGana el colchón de veinte. El nuevo punto de reorden: cincuenta más veinte, setenta.\n\nA veces no hay un costo de faltante, sino una meta: un hospital quiere tener el producto el noventa y cinco por ciento de las veces.\n\nPara ese nivel de servicio, Z es uno coma sesenta y cinco. ¿Más nivel de servicio pide más colchón, o menos?\n\nMás. Inventario de seguridad: Z por la desviación. Uno coma sesenta y cinco por diez: dieciséis coma cinco.\n\nCon una demanda media de trescientos cincuenta, el hospital pide con trescientos sesenta y siete.\n\nAhora tú: compara los tres colchones de la óptica."
+    },
+    {
+      "id": "lg24-sistemas-q-p",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Una bodega pide cuando baja el saldo. La otra, cada dos semanas, pase lo que pase. ¿Cuál necesita más colchón?\n\nEn el sistema Q, la cantidad es fija: siempre doscientas, en cuanto el saldo toca el punto de reorden. Hay que vigilar el saldo todo el tiempo.\n\nEn el sistema P, el periodo es fijo: cada dos semanas se revisa y se pide lo que falte para llegar a la meta.\n\nEntre revisiones nadie mira. Por eso el sistema P necesita más inventario de seguridad.\n\nY hay productos que solo sirven un día: los periódicos de Chris.\n\nLos vende a uno veinticinco, le cuestan setenta centavos, y los que sobran se recuperan a treinta.\n\nFaltar le hace perder cincuenta y cinco centavos. Sobrar, cuarenta.\n\nNivel de servicio: cincuenta y cinco, entre cincuenta y cinco más cuarenta. Cero coma cinco siete nueve.\n\nVende ciento veinte en promedio. ¿Pide más, o menos de ciento veinte?\n\nUn poco más: Z es cero coma veinte. Ciento veinte, más cero coma veinte por quince: ciento veintitrés.\n\nAhora tú: clasifica cada bodega en Q o en P."
+    },
+    {
+      "id": "lg14-cuatro-anios",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Unos preguntan cuántas cafeteras pedir la próxima semana. Otros, si hace falta otra planta en tres años. ¿Es el mismo pronóstico?\n\nLía pronostica la demanda de una marca de cafeteras, y le llegan pedidos de todas las áreas.\n\nCorto plazo y un solo artículo, como cuántas pedir para Atlanta la próxima semana: eso es un pronóstico táctico.\n\nMediano y largo plazo, con la demanda sumada, como cuánto se venderá el próximo año: eso es estratégico.\n\nPara pronosticar, Lía mira cuatro años de ventas, y ve seis caras.\n\nUn nivel alrededor del que todo se mueve: el promedio. Un crecimiento sostenido: la tendencia.\n\nAlgo que se repite cada diciembre: lo estacional. Una caída cada varios años, con la economía: lo cíclico.\n\nUna semana vende treinta y la otra cincuenta y cinco, sin causa. ¿Eso es estacional, o aleatorio?\n\nAleatorio: no se repite, y nadie lo explica.\n\nY la sexta cara: si una semana vende alto, la siguiente suele vender alto también. Eso es autocorrelación.\n\nAhora tú: clasifica cada pedido, y cada nota de ventas."
     }
   ]
 }

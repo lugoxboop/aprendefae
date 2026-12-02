@@ -1,0 +1,11 @@
+Dos fábricas, la misma demanda. Una cambia de ritmo cada mes. La otra, nunca.
+La primera persigue la demanda: cada mes produce justo lo que se pronosticó.
+Si los pedidos suben, contrata o pone horas extra. Si bajan, despide o deja gente ociosa.
+Es la estrategia de persecución: no guarda inventario de más, pero mueve mucho a su gente.
+La segunda produce lo mismo todos los días: es la estrategia de nivelación.
+En los meses flojos su bodega se llena. En los meses pico, se vacía.
+Su gente está estable, pero guardar inventario cuesta.
+¿Cuál es mejor: perseguir o nivelar?
+Depende de los costos. Y casi nunca gana ninguna de las dos pura.
+Por eso se combinan: una estrategia mixta usa dos o más palancas a la vez.
+En los siguientes videos, Tomás pone a competir tres planes con números reales.

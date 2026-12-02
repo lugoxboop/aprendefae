@@ -1,0 +1,710 @@
+{
+ "texto": "Diez trabajadores, 50 unidades al día, todos los días. ¿Cuánto cuesta no cambiar nunca? Es el plan uno de Tomás. Fuerza de trabajo constante, sin horas extra ni subcontratación. Cada unidad toma 1,6 horas. En 8 horas, cada trabajador hace cinco. Para 50 al día, se necesitan 10. En enero, produce 1 100 y vende 900. Sobran 200. Febrero suma 200 más y marzo, 250. La bodega llega a 650. De abril a junio, la demanda supera la producción y la bodega se vacía: 500, 100, cero. Lo que quedó guardado al cierre de cada mes suma 1 850 unidades. Guardar cada una cuesta 5 dólares al mes. ¿Cuánto paga Tomás por la bodega? 9 250 dólares, más la nómina: 10 trabajadores por 80 dólares por 124 días: 99 200. Total del plan uno: 108 450 dólares. ¿Habrá algo más barato?",
+ "palabras": [
+  {
+   "w": "Diez",
+   "ini": 0.08,
+   "fin": 0.28
+  },
+  {
+   "w": "trabajadores,",
+   "ini": 0.34,
+   "fin": 1
+  },
+  {
+   "w": "50",
+   "ini": 1.3,
+   "fin": 1.8
+  },
+  {
+   "w": "unidades",
+   "ini": 1.84,
+   "fin": 2.3
+  },
+  {
+   "w": "al",
+   "ini": 2.34,
+   "fin": 2.44
+  },
+  {
+   "w": "día,",
+   "ini": 2.48,
+   "fin": 2.68
+  },
+  {
+   "w": "todos",
+   "ini": 3.04,
+   "fin": 3.36
+  },
+  {
+   "w": "los",
+   "ini": 3.4,
+   "fin": 3.52
+  },
+  {
+   "w": "días.",
+   "ini": 3.56,
+   "fin": 3.88
+  },
+  {
+   "w": "¿Cuánto",
+   "ini": 4.42,
+   "fin": 4.66
+  },
+  {
+   "w": "cuesta",
+   "ini": 4.76,
+   "fin": 5.18
+  },
+  {
+   "w": "no",
+   "ini": 5.5,
+   "fin": 5.62
+  },
+  {
+   "w": "cambiar",
+   "ini": 5.7,
+   "fin": 6.06
+  },
+  {
+   "w": "nunca?",
+   "ini": 6.14,
+   "fin": 6.48
+  },
+  {
+   "w": "Es",
+   "ini": 7.68,
+   "fin": 7.8
+  },
+  {
+   "w": "el",
+   "ini": 7.84,
+   "fin": 7.92
+  },
+  {
+   "w": "plan",
+   "ini": 8,
+   "fin": 8.18
+  },
+  {
+   "w": "uno",
+   "ini": 8.28,
+   "fin": 8.48
+  },
+  {
+   "w": "de",
+   "ini": 8.66,
+   "fin": 8.74
+  },
+  {
+   "w": "Tomás.",
+   "ini": 8.8,
+   "fin": 9.22
+  },
+  {
+   "w": "Fuerza",
+   "ini": 9.68,
+   "fin": 9.96
+  },
+  {
+   "w": "de",
+   "ini": 10,
+   "fin": 10.06
+  },
+  {
+   "w": "trabajo",
+   "ini": 10.12,
+   "fin": 10.5
+  },
+  {
+   "w": "constante,",
+   "ini": 10.58,
+   "fin": 11.18
+  },
+  {
+   "w": "sin",
+   "ini": 11.54,
+   "fin": 11.68
+  },
+  {
+   "w": "horas",
+   "ini": 11.72,
+   "fin": 11.94
+  },
+  {
+   "w": "extra",
+   "ini": 12.02,
+   "fin": 12.36
+  },
+  {
+   "w": "ni",
+   "ini": 12.56,
+   "fin": 12.66
+  },
+  {
+   "w": "subcontratación.",
+   "ini": 12.74,
+   "fin": 13.74
+  },
+  {
+   "w": "Cada",
+   "ini": 14.54,
+   "fin": 14.72
+  },
+  {
+   "w": "unidad",
+   "ini": 14.76,
+   "fin": 15.12
+  },
+  {
+   "w": "toma",
+   "ini": 15.26,
+   "fin": 15.52
+  },
+  {
+   "w": "1,6",
+   "ini": 15.74,
+   "fin": 16.46
+  },
+  {
+   "w": "horas.",
+   "ini": 16.48,
+   "fin": 16.8
+  },
+  {
+   "w": "En",
+   "ini": 17.3,
+   "fin": 17.38
+  },
+  {
+   "w": "8",
+   "ini": 17.46,
+   "fin": 17.62
+  },
+  {
+   "w": "horas,",
+   "ini": 17.68,
+   "fin": 17.96
+  },
+  {
+   "w": "cada",
+   "ini": 18.28,
+   "fin": 18.44
+  },
+  {
+   "w": "trabajador",
+   "ini": 18.5,
+   "fin": 19
+  },
+  {
+   "w": "hace",
+   "ini": 19.12,
+   "fin": 19.42
+  },
+  {
+   "w": "cinco.",
+   "ini": 19.48,
+   "fin": 19.82
+  },
+  {
+   "w": "Para",
+   "ini": 20.32,
+   "fin": 20.48
+  },
+  {
+   "w": "50",
+   "ini": 20.84,
+   "fin": 21.02
+  },
+  {
+   "w": "al",
+   "ini": 21.06,
+   "fin": 21.16
+  },
+  {
+   "w": "día,",
+   "ini": 21.22,
+   "fin": 21.42
+  },
+  {
+   "w": "se",
+   "ini": 21.76,
+   "fin": 21.84
+  },
+  {
+   "w": "necesitan",
+   "ini": 21.88,
+   "fin": 22.54
+  },
+  {
+   "w": "10.",
+   "ini": 22.6,
+   "fin": 22.94
+  },
+  {
+   "w": "En",
+   "ini": 23.84,
+   "fin": 23.92
+  },
+  {
+   "w": "enero,",
+   "ini": 23.96,
+   "fin": 24.26
+  },
+  {
+   "w": "produce",
+   "ini": 24.56,
+   "fin": 25.02
+  },
+  {
+   "w": "1",
+   "ini": 25.26,
+   "fin": 25.5
+  },
+  {
+   "w": "100",
+   "ini": 25.56,
+   "fin": 25.84
+  },
+  {
+   "w": "y",
+   "ini": 26.2,
+   "fin": 26.24
+  },
+  {
+   "w": "vende",
+   "ini": 26.32,
+   "fin": 26.58
+  },
+  {
+   "w": "900.",
+   "ini": 26.88,
+   "fin": 27.38
+  },
+  {
+   "w": "Sobran",
+   "ini": 27.74,
+   "fin": 28.06
+  },
+  {
+   "w": "200.",
+   "ini": 28.24,
+   "fin": 28.74
+  },
+  {
+   "w": "Febrero",
+   "ini": 29.54,
+   "fin": 29.92
+  },
+  {
+   "w": "suma",
+   "ini": 30.04,
+   "fin": 30.3
+  },
+  {
+   "w": "200",
+   "ini": 30.52,
+   "fin": 30.94
+  },
+  {
+   "w": "más",
+   "ini": 31,
+   "fin": 31.22
+  },
+  {
+   "w": "y",
+   "ini": 31.62,
+   "fin": 31.66
+  },
+  {
+   "w": "marzo,",
+   "ini": 31.76,
+   "fin": 32.119
+  },
+  {
+   "w": "250.",
+   "ini": 32.72,
+   "fin": 33.66
+  },
+  {
+   "w": "La",
+   "ini": 34.3,
+   "fin": 34.36
+  },
+  {
+   "w": "bodega",
+   "ini": 34.42,
+   "fin": 34.76
+  },
+  {
+   "w": "llega",
+   "ini": 34.84,
+   "fin": 35.1
+  },
+  {
+   "w": "a",
+   "ini": 35.14,
+   "fin": 35.24
+  },
+  {
+   "w": "650.",
+   "ini": 35.5,
+   "fin": 36.48
+  },
+  {
+   "w": "De",
+   "ini": 37.32,
+   "fin": 37.38
+  },
+  {
+   "w": "abril",
+   "ini": 37.42,
+   "fin": 37.66
+  },
+  {
+   "w": "a",
+   "ini": 37.7,
+   "fin": 37.74
+  },
+  {
+   "w": "junio,",
+   "ini": 37.8,
+   "fin": 38.12
+  },
+  {
+   "w": "la",
+   "ini": 38.44,
+   "fin": 38.5
+  },
+  {
+   "w": "demanda",
+   "ini": 38.56,
+   "fin": 38.92
+  },
+  {
+   "w": "supera",
+   "ini": 39,
+   "fin": 39.34
+  },
+  {
+   "w": "la",
+   "ini": 39.38,
+   "fin": 39.44
+  },
+  {
+   "w": "producción",
+   "ini": 39.5,
+   "fin": 40.08
+  },
+  {
+   "w": "y",
+   "ini": 40.34,
+   "fin": 40.38
+  },
+  {
+   "w": "la",
+   "ini": 40.42,
+   "fin": 40.48
+  },
+  {
+   "w": "bodega",
+   "ini": 40.54,
+   "fin": 40.92
+  },
+  {
+   "w": "se",
+   "ini": 41.1,
+   "fin": 41.2
+  },
+  {
+   "w": "vacía:",
+   "ini": 41.24,
+   "fin": 41.64
+  },
+  {
+   "w": "500,",
+   "ini": 42.1,
+   "fin": 42.82
+  },
+  {
+   "w": "100,",
+   "ini": 43.3,
+   "fin": 43.66
+  },
+  {
+   "w": "cero.",
+   "ini": 44.5,
+   "fin": 44.78
+  },
+  {
+   "w": "Lo",
+   "ini": 45.94,
+   "fin": 46
+  },
+  {
+   "w": "que",
+   "ini": 46.08,
+   "fin": 46.16
+  },
+  {
+   "w": "quedó",
+   "ini": 46.22,
+   "fin": 46.44
+  },
+  {
+   "w": "guardado",
+   "ini": 46.46,
+   "fin": 46.88
+  },
+  {
+   "w": "al",
+   "ini": 46.9,
+   "fin": 46.98
+  },
+  {
+   "w": "cierre",
+   "ini": 47.06,
+   "fin": 47.34
+  },
+  {
+   "w": "de",
+   "ini": 47.38,
+   "fin": 47.44
+  },
+  {
+   "w": "cada",
+   "ini": 47.5,
+   "fin": 47.7
+  },
+  {
+   "w": "mes",
+   "ini": 47.76,
+   "fin": 47.96
+  },
+  {
+   "w": "suma",
+   "ini": 48.32,
+   "fin": 48.62
+  },
+  {
+   "w": "1",
+   "ini": 48.88,
+   "fin": 48.88
+  },
+  {
+   "w": "850",
+   "ini": 49.46,
+   "fin": 50.38
+  },
+  {
+   "w": "unidades.",
+   "ini": 50.42,
+   "fin": 50.98
+  },
+  {
+   "w": "Guardar",
+   "ini": 51.48,
+   "fin": 51.82
+  },
+  {
+   "w": "cada",
+   "ini": 51.9,
+   "fin": 52.12
+  },
+  {
+   "w": "una",
+   "ini": 52.22,
+   "fin": 52.38
+  },
+  {
+   "w": "cuesta",
+   "ini": 52.68,
+   "fin": 53.04
+  },
+  {
+   "w": "5",
+   "ini": 53.22,
+   "fin": 53.58
+  },
+  {
+   "w": "dólares",
+   "ini": 53.62,
+   "fin": 54.02
+  },
+  {
+   "w": "al",
+   "ini": 54.06,
+   "fin": 54.16
+  },
+  {
+   "w": "mes.",
+   "ini": 54.22,
+   "fin": 54.5
+  },
+  {
+   "w": "¿Cuánto",
+   "ini": 55.26,
+   "fin": 55.54
+  },
+  {
+   "w": "paga",
+   "ini": 55.64,
+   "fin": 55.84
+  },
+  {
+   "w": "Tomás",
+   "ini": 55.94,
+   "fin": 56.3
+  },
+  {
+   "w": "por",
+   "ini": 56.4,
+   "fin": 56.52
+  },
+  {
+   "w": "la",
+   "ini": 56.56,
+   "fin": 56.62
+  },
+  {
+   "w": "bodega?",
+   "ini": 56.66,
+   "fin": 57.02
+  },
+  {
+   "w": "9",
+   "ini": 58.08,
+   "fin": 58.12
+  },
+  {
+   "w": "250",
+   "ini": 58.12,
+   "fin": 59.72
+  },
+  {
+   "w": "dólares,",
+   "ini": 59.78,
+   "fin": 60.22
+  },
+  {
+   "w": "más",
+   "ini": 60.68,
+   "fin": 60.86
+  },
+  {
+   "w": "la",
+   "ini": 60.92,
+   "fin": 61
+  },
+  {
+   "w": "nómina:",
+   "ini": 61.06,
+   "fin": 61.42
+  },
+  {
+   "w": "10",
+   "ini": 61.94,
+   "fin": 62.2
+  },
+  {
+   "w": "trabajadores",
+   "ini": 62.24,
+   "fin": 62.94
+  },
+  {
+   "w": "por",
+   "ini": 63.24,
+   "fin": 63.36
+  },
+  {
+   "w": "80",
+   "ini": 63.58,
+   "fin": 63.78
+  },
+  {
+   "w": "dólares",
+   "ini": 63.82,
+   "fin": 64.2
+  },
+  {
+   "w": "por",
+   "ini": 64.599,
+   "fin": 64.72
+  },
+  {
+   "w": "124",
+   "ini": 64.819,
+   "fin": 65.84
+  },
+  {
+   "w": "días:",
+   "ini": 65.88,
+   "fin": 66.2
+  },
+  {
+   "w": "99",
+   "ini": 66.7,
+   "fin": 67.52
+  },
+  {
+   "w": "200.",
+   "ini": 67.52,
+   "fin": 68.46
+  },
+  {
+   "w": "Total",
+   "ini": 69.06,
+   "fin": 69.36
+  },
+  {
+   "w": "del",
+   "ini": 69.4,
+   "fin": 69.52
+  },
+  {
+   "w": "plan",
+   "ini": 69.6,
+   "fin": 69.78
+  },
+  {
+   "w": "uno:",
+   "ini": 69.86,
+   "fin": 70.02
+  },
+  {
+   "w": "108",
+   "ini": 70.5,
+   "fin": 71.1
+  },
+  {
+   "w": "450",
+   "ini": 71.66,
+   "fin": 72.82
+  },
+  {
+   "w": "dólares.",
+   "ini": 72.86,
+   "fin": 73.3
+  },
+  {
+   "w": "¿Habrá",
+   "ini": 73.96,
+   "fin": 74.24
+  },
+  {
+   "w": "algo",
+   "ini": 74.28,
+   "fin": 74.54
+  },
+  {
+   "w": "más",
+   "ini": 74.66,
+   "fin": 74.84
+  },
+  {
+   "w": "barato?",
+   "ini": 74.9,
+   "fin": 75.28
+  }
+ ]
+}

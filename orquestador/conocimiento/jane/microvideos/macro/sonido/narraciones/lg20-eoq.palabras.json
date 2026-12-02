@@ -1,0 +1,795 @@
+{
+ "texto": "Pedir mucho llena la bodega. Pedir poco te tiene pidiendo todo el tiempo. ¿Cuánto pedir? Sharp vende 1 000 cajas de agujas al año. Cada pedido le cuesta 10 dólares. Guardar una caja un año, 50 centavos. Si pide más seguido, sube el costo de ordenar. Si pide en lotes grandes, sube el de mantener. El punto justo es donde los dos se cruzan: la cantidad económica de pedido, EOQ. Raíz de 2 por la demanda, por el costo de ordenar, entre el costo de mantener. Raíz de 2 por 1 000 por 10 entre 0,5. ¿40 000 o 200? 200. Hay que sacar la raíz. Son cinco pedidos al año, uno cada 50 días. Ordenar cuesta 50 dólares. Mantener, 50. Total, 100. Y si la demanda real resulta de 1 500, pedir de a 200 cuesta 125, apenas 2% más que lo mejor posible. El modelo es robusto. Ahora tú, calcula la EOQ de Sharp en Excel.",
+ "palabras": [
+  {
+   "w": "Pedir",
+   "ini": 0.12,
+   "fin": 0.38
+  },
+  {
+   "w": "mucho",
+   "ini": 0.48,
+   "fin": 0.8
+  },
+  {
+   "w": "llena",
+   "ini": 1.14,
+   "fin": 1.42
+  },
+  {
+   "w": "la",
+   "ini": 1.46,
+   "fin": 1.52
+  },
+  {
+   "w": "bodega.",
+   "ini": 1.56,
+   "fin": 1.96
+  },
+  {
+   "w": "Pedir",
+   "ini": 2.72,
+   "fin": 2.98
+  },
+  {
+   "w": "poco",
+   "ini": 3.1,
+   "fin": 3.4
+  },
+  {
+   "w": "te",
+   "ini": 3.72,
+   "fin": 3.84
+  },
+  {
+   "w": "tiene",
+   "ini": 3.9,
+   "fin": 4.18
+  },
+  {
+   "w": "pidiendo",
+   "ini": 4.24,
+   "fin": 4.76
+  },
+  {
+   "w": "todo",
+   "ini": 4.88,
+   "fin": 5.12
+  },
+  {
+   "w": "el",
+   "ini": 5.18,
+   "fin": 5.26
+  },
+  {
+   "w": "tiempo.",
+   "ini": 5.34,
+   "fin": 5.7
+  },
+  {
+   "w": "¿Cuánto",
+   "ini": 5.7,
+   "fin": 7.04
+  },
+  {
+   "w": "pedir?",
+   "ini": 7.12,
+   "fin": 7.44
+  },
+  {
+   "w": "Sharp",
+   "ini": 8.56,
+   "fin": 9.14
+  },
+  {
+   "w": "vende",
+   "ini": 9.22,
+   "fin": 9.54
+  },
+  {
+   "w": "1",
+   "ini": 9.6,
+   "fin": 9.6
+  },
+  {
+   "w": "000",
+   "ini": 9.62,
+   "fin": 9.84
+  },
+  {
+   "w": "cajas",
+   "ini": 9.9,
+   "fin": 10.18
+  },
+  {
+   "w": "de",
+   "ini": 10.22,
+   "fin": 10.26
+  },
+  {
+   "w": "agujas",
+   "ini": 10.3,
+   "fin": 10.64
+  },
+  {
+   "w": "al",
+   "ini": 10.7,
+   "fin": 10.78
+  },
+  {
+   "w": "año.",
+   "ini": 10.84,
+   "fin": 11.06
+  },
+  {
+   "w": "Cada",
+   "ini": 11.72,
+   "fin": 11.9
+  },
+  {
+   "w": "pedido",
+   "ini": 11.98,
+   "fin": 12.44
+  },
+  {
+   "w": "le",
+   "ini": 12.5,
+   "fin": 12.6
+  },
+  {
+   "w": "cuesta",
+   "ini": 12.64,
+   "fin": 13
+  },
+  {
+   "w": "10",
+   "ini": 13.06,
+   "fin": 13.32
+  },
+  {
+   "w": "dólares.",
+   "ini": 13.38,
+   "fin": 13.78
+  },
+  {
+   "w": "Guardar",
+   "ini": 14.54,
+   "fin": 14.82
+  },
+  {
+   "w": "una",
+   "ini": 14.88,
+   "fin": 15.02
+  },
+  {
+   "w": "caja",
+   "ini": 15.06,
+   "fin": 15.36
+  },
+  {
+   "w": "un",
+   "ini": 15.58,
+   "fin": 15.68
+  },
+  {
+   "w": "año,",
+   "ini": 15.78,
+   "fin": 15.98
+  },
+  {
+   "w": "50",
+   "ini": 16.64,
+   "fin": 16.82
+  },
+  {
+   "w": "centavos.",
+   "ini": 16.86,
+   "fin": 17.38
+  },
+  {
+   "w": "Si",
+   "ini": 18.36,
+   "fin": 18.44
+  },
+  {
+   "w": "pide",
+   "ini": 18.5,
+   "fin": 18.72
+  },
+  {
+   "w": "más",
+   "ini": 18.76,
+   "fin": 18.88
+  },
+  {
+   "w": "seguido,",
+   "ini": 18.92,
+   "fin": 19.28
+  },
+  {
+   "w": "sube",
+   "ini": 19.64,
+   "fin": 19.82
+  },
+  {
+   "w": "el",
+   "ini": 19.84,
+   "fin": 19.9
+  },
+  {
+   "w": "costo",
+   "ini": 19.98,
+   "fin": 20.28
+  },
+  {
+   "w": "de",
+   "ini": 20.3,
+   "fin": 20.36
+  },
+  {
+   "w": "ordenar.",
+   "ini": 20.4,
+   "fin": 20.78
+  },
+  {
+   "w": "Si",
+   "ini": 21.48,
+   "fin": 21.56
+  },
+  {
+   "w": "pide",
+   "ini": 21.66,
+   "fin": 21.86
+  },
+  {
+   "w": "en",
+   "ini": 21.88,
+   "fin": 21.98
+  },
+  {
+   "w": "lotes",
+   "ini": 22.04,
+   "fin": 22.34
+  },
+  {
+   "w": "grandes,",
+   "ini": 22.38,
+   "fin": 22.8
+  },
+  {
+   "w": "sube",
+   "ini": 23.16,
+   "fin": 23.54
+  },
+  {
+   "w": "el",
+   "ini": 23.6,
+   "fin": 23.68
+  },
+  {
+   "w": "de",
+   "ini": 23.7,
+   "fin": 23.76
+  },
+  {
+   "w": "mantener.",
+   "ini": 23.8,
+   "fin": 24.26
+  },
+  {
+   "w": "El",
+   "ini": 25.08,
+   "fin": 25.14
+  },
+  {
+   "w": "punto",
+   "ini": 25.2,
+   "fin": 25.42
+  },
+  {
+   "w": "justo",
+   "ini": 25.52,
+   "fin": 25.82
+  },
+  {
+   "w": "es",
+   "ini": 26.12,
+   "fin": 26.24
+  },
+  {
+   "w": "donde",
+   "ini": 26.26,
+   "fin": 26.52
+  },
+  {
+   "w": "los",
+   "ini": 26.56,
+   "fin": 26.68
+  },
+  {
+   "w": "dos",
+   "ini": 26.74,
+   "fin": 26.94
+  },
+  {
+   "w": "se",
+   "ini": 27.18,
+   "fin": 27.28
+  },
+  {
+   "w": "cruzan:",
+   "ini": 27.36,
+   "fin": 27.8
+  },
+  {
+   "w": "la",
+   "ini": 28.34,
+   "fin": 28.4
+  },
+  {
+   "w": "cantidad",
+   "ini": 28.48,
+   "fin": 28.92
+  },
+  {
+   "w": "económica",
+   "ini": 28.98,
+   "fin": 29.56
+  },
+  {
+   "w": "de",
+   "ini": 29.6,
+   "fin": 29.66
+  },
+  {
+   "w": "pedido,",
+   "ini": 29.74,
+   "fin": 30.1
+  },
+  {
+   "w": "EOQ.",
+   "ini": 30.76,
+   "fin": 31.84
+  },
+  {
+   "w": "Raíz",
+   "ini": 32.82,
+   "fin": 33.12
+  },
+  {
+   "w": "de",
+   "ini": 33.2,
+   "fin": 33.36
+  },
+  {
+   "w": "2",
+   "ini": 34.1,
+   "fin": 34.44
+  },
+  {
+   "w": "por",
+   "ini": 34.88,
+   "fin": 35
+  },
+  {
+   "w": "la",
+   "ini": 35.04,
+   "fin": 35.12
+  },
+  {
+   "w": "demanda,",
+   "ini": 35.16,
+   "fin": 35.64
+  },
+  {
+   "w": "por",
+   "ini": 35.94,
+   "fin": 36.04
+  },
+  {
+   "w": "el",
+   "ini": 36.08,
+   "fin": 36.16
+  },
+  {
+   "w": "costo",
+   "ini": 36.24,
+   "fin": 36.54
+  },
+  {
+   "w": "de",
+   "ini": 36.58,
+   "fin": 36.64
+  },
+  {
+   "w": "ordenar,",
+   "ini": 36.68,
+   "fin": 37.08
+  },
+  {
+   "w": "entre",
+   "ini": 37.46,
+   "fin": 37.84
+  },
+  {
+   "w": "el",
+   "ini": 37.92,
+   "fin": 38
+  },
+  {
+   "w": "costo",
+   "ini": 38.1,
+   "fin": 38.42
+  },
+  {
+   "w": "de",
+   "ini": 38.46,
+   "fin": 38.52
+  },
+  {
+   "w": "mantener.",
+   "ini": 38.56,
+   "fin": 39.02
+  },
+  {
+   "w": "Raíz",
+   "ini": 40,
+   "fin": 40.34
+  },
+  {
+   "w": "de",
+   "ini": 40.4,
+   "fin": 40.5
+  },
+  {
+   "w": "2",
+   "ini": 40.64,
+   "fin": 40.94
+  },
+  {
+   "w": "por",
+   "ini": 41.16,
+   "fin": 41.28
+  },
+  {
+   "w": "1",
+   "ini": 41.36,
+   "fin": 41.38
+  },
+  {
+   "w": "000",
+   "ini": 41.4,
+   "fin": 41.64
+  },
+  {
+   "w": "por",
+   "ini": 41.8,
+   "fin": 41.92
+  },
+  {
+   "w": "10",
+   "ini": 41.98,
+   "fin": 42.34
+  },
+  {
+   "w": "entre",
+   "ini": 42.78,
+   "fin": 43.12
+  },
+  {
+   "w": "0,5.",
+   "ini": 43.56,
+   "fin": 44.28
+  },
+  {
+   "w": "¿40",
+   "ini": 44.28,
+   "fin": 45.72
+  },
+  {
+   "w": "000",
+   "ini": 45.76,
+   "fin": 46.02
+  },
+  {
+   "w": "o",
+   "ini": 46.42,
+   "fin": 46.46
+  },
+  {
+   "w": "200?",
+   "ini": 46.96,
+   "fin": 47.44
+  },
+  {
+   "w": "200.",
+   "ini": 48.54,
+   "fin": 49.18
+  },
+  {
+   "w": "Hay",
+   "ini": 49.58,
+   "fin": 49.7
+  },
+  {
+   "w": "que",
+   "ini": 49.76,
+   "fin": 49.86
+  },
+  {
+   "w": "sacar",
+   "ini": 49.9,
+   "fin": 50.22
+  },
+  {
+   "w": "la",
+   "ini": 50.28,
+   "fin": 50.34
+  },
+  {
+   "w": "raíz.",
+   "ini": 50.4,
+   "fin": 50.78
+  },
+  {
+   "w": "Son",
+   "ini": 51.44,
+   "fin": 51.62
+  },
+  {
+   "w": "cinco",
+   "ini": 51.72,
+   "fin": 52
+  },
+  {
+   "w": "pedidos",
+   "ini": 52.08,
+   "fin": 52.46
+  },
+  {
+   "w": "al",
+   "ini": 52.5,
+   "fin": 52.6
+  },
+  {
+   "w": "año,",
+   "ini": 52.66,
+   "fin": 52.88
+  },
+  {
+   "w": "uno",
+   "ini": 53.3,
+   "fin": 53.48
+  },
+  {
+   "w": "cada",
+   "ini": 53.62,
+   "fin": 53.82
+  },
+  {
+   "w": "50",
+   "ini": 54.18,
+   "fin": 54.36
+  },
+  {
+   "w": "días.",
+   "ini": 54.42,
+   "fin": 54.74
+  },
+  {
+   "w": "Ordenar",
+   "ini": 55.7,
+   "fin": 56.1
+  },
+  {
+   "w": "cuesta",
+   "ini": 56.2,
+   "fin": 56.48
+  },
+  {
+   "w": "50",
+   "ini": 56.88,
+   "fin": 57.08
+  },
+  {
+   "w": "dólares.",
+   "ini": 57.12,
+   "fin": 57.54
+  },
+  {
+   "w": "Mantener,",
+   "ini": 58.1,
+   "fin": 58.54
+  },
+  {
+   "w": "50.",
+   "ini": 59.22,
+   "fin": 59.48
+  },
+  {
+   "w": "Total,",
+   "ini": 60.12,
+   "fin": 60.52
+  },
+  {
+   "w": "100.",
+   "ini": 60.98,
+   "fin": 61.36
+  },
+  {
+   "w": "Y",
+   "ini": 62.2,
+   "fin": 62.22
+  },
+  {
+   "w": "si",
+   "ini": 62.3,
+   "fin": 62.38
+  },
+  {
+   "w": "la",
+   "ini": 62.42,
+   "fin": 62.48
+  },
+  {
+   "w": "demanda",
+   "ini": 62.52,
+   "fin": 62.86
+  },
+  {
+   "w": "real",
+   "ini": 62.94,
+   "fin": 63.24
+  },
+  {
+   "w": "resulta",
+   "ini": 63.5,
+   "fin": 63.92
+  },
+  {
+   "w": "de",
+   "ini": 63.96,
+   "fin": 64.04
+  },
+  {
+   "w": "1",
+   "ini": 64.14,
+   "fin": 64.319
+  },
+  {
+   "w": "500,",
+   "ini": 64.44,
+   "fin": 64.94
+  },
+  {
+   "w": "pedir",
+   "ini": 65.42,
+   "fin": 65.7
+  },
+  {
+   "w": "de",
+   "ini": 65.76,
+   "fin": 65.82
+  },
+  {
+   "w": "a",
+   "ini": 65.84,
+   "fin": 65.88
+  },
+  {
+   "w": "200",
+   "ini": 66.06,
+   "fin": 66.52
+  },
+  {
+   "w": "cuesta",
+   "ini": 66.9,
+   "fin": 67.24
+  },
+  {
+   "w": "125,",
+   "ini": 67.38,
+   "fin": 68.4
+  },
+  {
+   "w": "apenas",
+   "ini": 68.94,
+   "fin": 69.32
+  },
+  {
+   "w": "2%",
+   "ini": 69.42,
+   "fin": 70.12
+  },
+  {
+   "w": "más",
+   "ini": 70.2,
+   "fin": 70.4
+  },
+  {
+   "w": "que",
+   "ini": 70.56,
+   "fin": 70.64
+  },
+  {
+   "w": "lo",
+   "ini": 70.68,
+   "fin": 70.74
+  },
+  {
+   "w": "mejor",
+   "ini": 70.78,
+   "fin": 71.06
+  },
+  {
+   "w": "posible.",
+   "ini": 71.14,
+   "fin": 71.6
+  },
+  {
+   "w": "El",
+   "ini": 72.4,
+   "fin": 72.48
+  },
+  {
+   "w": "modelo",
+   "ini": 72.54,
+   "fin": 72.94
+  },
+  {
+   "w": "es",
+   "ini": 73.2,
+   "fin": 73.36
+  },
+  {
+   "w": "robusto.",
+   "ini": 73.56,
+   "fin": 74.08
+  },
+  {
+   "w": "Ahora",
+   "ini": 75.1,
+   "fin": 75.34
+  },
+  {
+   "w": "tú,",
+   "ini": 75.42,
+   "fin": 75.56
+  },
+  {
+   "w": "calcula",
+   "ini": 76.16,
+   "fin": 76.64
+  },
+  {
+   "w": "la",
+   "ini": 76.68,
+   "fin": 76.82
+  },
+  {
+   "w": "EOQ",
+   "ini": 77.08,
+   "fin": 77.84
+  },
+  {
+   "w": "de",
+   "ini": 78,
+   "fin": 78.08
+  },
+  {
+   "w": "Sharp",
+   "ini": 78.16,
+   "fin": 78.52
+  },
+  {
+   "w": "en",
+   "ini": 78.74,
+   "fin": 78.84
+  },
+  {
+   "w": "Excel.",
+   "ini": 78.88,
+   "fin": 79.3
+  }
+ ]
+}

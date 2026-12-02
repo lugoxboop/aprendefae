@@ -1,0 +1,11 @@
+Las ventas suben cada mes, y el pronóstico siempre llega tarde. ¿Qué le falta?
+Lía usa suavización exponencial, pero sus cafeteras se venden más y más. El pronóstico simple se queda atrás.
+Le falta la tendencia: cuánto sube cada mes.
+El mes pasado pronosticó 110, con una tendencia de 10. Se vendieron 115.
+Primero suaviza como siempre, con alfa 0,2: 110, más 0,2 por 5. 111.
+Luego corrige la tendencia con delta, 0,3: 10, más 0,3 por lo que subió, de 110 a 111. 10,3.
+¿El pronóstico del próximo mes es 111, o 121,3?
+121,3: 111, más la tendencia, 10,3.
+Eso es la suavización exponencial con tendencia: alfa para el nivel, y delta para la subida.
+Ahora el pronóstico persigue la subida, en vez de quedarse atrás.
+Ahora tú: el mes siguiente se vendieron 120. Repite los 3 pasos.

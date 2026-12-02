@@ -1,0 +1,705 @@
+{
+ "texto": "Una cafetera nueva, cero ventas en la historia. ¿Cómo se pronostica lo que nunca se ha vendido? Lía no tiene datos, así que usa el juicio, pero organizado. Uno: preguntarle al cliente, encuestar a 500 personas, investigación de mercado. Dos: sentar a ventas, finanzas y gerencia hasta acordar una cifra, consenso de panel. Tres: mirar un producto parecido, como la tostadora, analogía histórica. Cuatro: expertos anónimos responden por rondas. ¿Eso es consenso de panel o Delphi? Delphi: anónimo y por rondas, hasta que las cifras se acercan, así nadie se deja llevar por el jefe. Y algo más: la cadena de tiendas y la marca comparten sus pronósticos y planean juntas el resurtido. Eso es CPFR: planeación, pronóstico y resurtido en colaboración. Sin historia no se adivina, se pronostica con juicio organizado. Ahora tú, identifica qué técnica usa cada equipo.",
+ "palabras": [
+  {
+   "w": "Una",
+   "ini": 0.12,
+   "fin": 0.28
+  },
+  {
+   "w": "cafetera",
+   "ini": 0.36,
+   "fin": 0.86
+  },
+  {
+   "w": "nueva,",
+   "ini": 0.94,
+   "fin": 1.24
+  },
+  {
+   "w": "cero",
+   "ini": 1.96,
+   "fin": 2.16
+  },
+  {
+   "w": "ventas",
+   "ini": 2.2,
+   "fin": 2.58
+  },
+  {
+   "w": "en",
+   "ini": 2.64,
+   "fin": 2.72
+  },
+  {
+   "w": "la",
+   "ini": 2.74,
+   "fin": 2.8
+  },
+  {
+   "w": "historia.",
+   "ini": 2.84,
+   "fin": 3.32
+  },
+  {
+   "w": "¿Cómo",
+   "ini": 4.14,
+   "fin": 4.36
+  },
+  {
+   "w": "se",
+   "ini": 4.42,
+   "fin": 4.52
+  },
+  {
+   "w": "pronostica",
+   "ini": 4.56,
+   "fin": 5.24
+  },
+  {
+   "w": "lo",
+   "ini": 5.28,
+   "fin": 5.36
+  },
+  {
+   "w": "que",
+   "ini": 5.44,
+   "fin": 5.56
+  },
+  {
+   "w": "nunca",
+   "ini": 5.64,
+   "fin": 5.96
+  },
+  {
+   "w": "se",
+   "ini": 6.02,
+   "fin": 6.08
+  },
+  {
+   "w": "ha",
+   "ini": 6.1,
+   "fin": 6.16
+  },
+  {
+   "w": "vendido?",
+   "ini": 6.2,
+   "fin": 6.62
+  },
+  {
+   "w": "Lía",
+   "ini": 7.66,
+   "fin": 7.9
+  },
+  {
+   "w": "no",
+   "ini": 8.16,
+   "fin": 8.26
+  },
+  {
+   "w": "tiene",
+   "ini": 8.34,
+   "fin": 8.56
+  },
+  {
+   "w": "datos,",
+   "ini": 8.6,
+   "fin": 8.94
+  },
+  {
+   "w": "así",
+   "ini": 9.32,
+   "fin": 9.52
+  },
+  {
+   "w": "que",
+   "ini": 9.56,
+   "fin": 9.68
+  },
+  {
+   "w": "usa",
+   "ini": 9.76,
+   "fin": 9.96
+  },
+  {
+   "w": "el",
+   "ini": 10,
+   "fin": 10.1
+  },
+  {
+   "w": "juicio,",
+   "ini": 10.16,
+   "fin": 10.56
+  },
+  {
+   "w": "pero",
+   "ini": 11.14,
+   "fin": 11.56
+  },
+  {
+   "w": "organizado.",
+   "ini": 11.64,
+   "fin": 12.32
+  },
+  {
+   "w": "Uno:",
+   "ini": 13.12,
+   "fin": 13.28
+  },
+  {
+   "w": "preguntarle",
+   "ini": 13.76,
+   "fin": 14.36
+  },
+  {
+   "w": "al",
+   "ini": 14.38,
+   "fin": 14.46
+  },
+  {
+   "w": "cliente,",
+   "ini": 14.54,
+   "fin": 14.96
+  },
+  {
+   "w": "encuestar",
+   "ini": 15.52,
+   "fin": 16.02
+  },
+  {
+   "w": "a",
+   "ini": 16.059,
+   "fin": 16.14
+  },
+  {
+   "w": "500",
+   "ini": 16.28,
+   "fin": 16.74
+  },
+  {
+   "w": "personas,",
+   "ini": 16.78,
+   "fin": 17.32
+  },
+  {
+   "w": "investigación",
+   "ini": 17.66,
+   "fin": 18.38
+  },
+  {
+   "w": "de",
+   "ini": 18.4,
+   "fin": 18.46
+  },
+  {
+   "w": "mercado.",
+   "ini": 18.5,
+   "fin": 18.94
+  },
+  {
+   "w": "Dos:",
+   "ini": 19.9,
+   "fin": 20.14
+  },
+  {
+   "w": "sentar",
+   "ini": 20.74,
+   "fin": 21.08
+  },
+  {
+   "w": "a",
+   "ini": 21.12,
+   "fin": 21.16
+  },
+  {
+   "w": "ventas,",
+   "ini": 21.22,
+   "fin": 21.66
+  },
+  {
+   "w": "finanzas",
+   "ini": 21.84,
+   "fin": 22.48
+  },
+  {
+   "w": "y",
+   "ini": 22.54,
+   "fin": 22.58
+  },
+  {
+   "w": "gerencia",
+   "ini": 22.64,
+   "fin": 23.16
+  },
+  {
+   "w": "hasta",
+   "ini": 23.5,
+   "fin": 23.76
+  },
+  {
+   "w": "acordar",
+   "ini": 23.82,
+   "fin": 24.24
+  },
+  {
+   "w": "una",
+   "ini": 24.3,
+   "fin": 24.46
+  },
+  {
+   "w": "cifra,",
+   "ini": 24.5,
+   "fin": 24.82
+  },
+  {
+   "w": "consenso",
+   "ini": 25.22,
+   "fin": 25.8
+  },
+  {
+   "w": "de",
+   "ini": 25.84,
+   "fin": 25.9
+  },
+  {
+   "w": "panel.",
+   "ini": 25.98,
+   "fin": 26.36
+  },
+  {
+   "w": "Tres:",
+   "ini": 27.26,
+   "fin": 27.54
+  },
+  {
+   "w": "mirar",
+   "ini": 28.12,
+   "fin": 28.34
+  },
+  {
+   "w": "un",
+   "ini": 28.38,
+   "fin": 28.46
+  },
+  {
+   "w": "producto",
+   "ini": 28.5,
+   "fin": 28.94
+  },
+  {
+   "w": "parecido,",
+   "ini": 29.02,
+   "fin": 29.52
+  },
+  {
+   "w": "como",
+   "ini": 29.74,
+   "fin": 29.92
+  },
+  {
+   "w": "la",
+   "ini": 29.96,
+   "fin": 30.02
+  },
+  {
+   "w": "tostadora,",
+   "ini": 30.08,
+   "fin": 30.6
+  },
+  {
+   "w": "analogía",
+   "ini": 31.06,
+   "fin": 31.6
+  },
+  {
+   "w": "histórica.",
+   "ini": 31.64,
+   "fin": 32.22
+  },
+  {
+   "w": "Cuatro:",
+   "ini": 33.1,
+   "fin": 33.42
+  },
+  {
+   "w": "expertos",
+   "ini": 33.94,
+   "fin": 34.5
+  },
+  {
+   "w": "anónimos",
+   "ini": 34.54,
+   "fin": 35.06
+  },
+  {
+   "w": "responden",
+   "ini": 35.3,
+   "fin": 35.9
+  },
+  {
+   "w": "por",
+   "ini": 35.98,
+   "fin": 36.1
+  },
+  {
+   "w": "rondas.",
+   "ini": 36.16,
+   "fin": 36.6
+  },
+  {
+   "w": "¿Eso",
+   "ini": 37.1,
+   "fin": 37.34
+  },
+  {
+   "w": "es",
+   "ini": 37.4,
+   "fin": 37.58
+  },
+  {
+   "w": "consenso",
+   "ini": 37.7,
+   "fin": 38.24
+  },
+  {
+   "w": "de",
+   "ini": 38.28,
+   "fin": 38.36
+  },
+  {
+   "w": "panel",
+   "ini": 38.44,
+   "fin": 38.82
+  },
+  {
+   "w": "o",
+   "ini": 39.06,
+   "fin": 39.22
+  },
+  {
+   "w": "Delphi?",
+   "ini": 39.4,
+   "fin": 39.8
+  },
+  {
+   "w": "Delphi:",
+   "ini": 40.9,
+   "fin": 41.26
+  },
+  {
+   "w": "anónimo",
+   "ini": 41.74,
+   "fin": 42.42
+  },
+  {
+   "w": "y",
+   "ini": 42.48,
+   "fin": 42.52
+  },
+  {
+   "w": "por",
+   "ini": 42.62,
+   "fin": 42.74
+  },
+  {
+   "w": "rondas,",
+   "ini": 42.8,
+   "fin": 43.22
+  },
+  {
+   "w": "hasta",
+   "ini": 43.46,
+   "fin": 43.66
+  },
+  {
+   "w": "que",
+   "ini": 43.72,
+   "fin": 43.8
+  },
+  {
+   "w": "las",
+   "ini": 43.82,
+   "fin": 43.94
+  },
+  {
+   "w": "cifras",
+   "ini": 43.98,
+   "fin": 44.3
+  },
+  {
+   "w": "se",
+   "ini": 44.32,
+   "fin": 44.38
+  },
+  {
+   "w": "acercan,",
+   "ini": 44.42,
+   "fin": 44.88
+  },
+  {
+   "w": "así",
+   "ini": 45.3,
+   "fin": 45.54
+  },
+  {
+   "w": "nadie",
+   "ini": 45.62,
+   "fin": 45.96
+  },
+  {
+   "w": "se",
+   "ini": 46.02,
+   "fin": 46.12
+  },
+  {
+   "w": "deja",
+   "ini": 46.14,
+   "fin": 46.36
+  },
+  {
+   "w": "llevar",
+   "ini": 46.4,
+   "fin": 46.72
+  },
+  {
+   "w": "por",
+   "ini": 46.82,
+   "fin": 46.92
+  },
+  {
+   "w": "el",
+   "ini": 46.94,
+   "fin": 47.02
+  },
+  {
+   "w": "jefe.",
+   "ini": 47.12,
+   "fin": 47.44
+  },
+  {
+   "w": "Y",
+   "ini": 48.22,
+   "fin": 48.28
+  },
+  {
+   "w": "algo",
+   "ini": 48.34,
+   "fin": 48.52
+  },
+  {
+   "w": "más:",
+   "ini": 48.6,
+   "fin": 48.82
+  },
+  {
+   "w": "la",
+   "ini": 49.32,
+   "fin": 49.38
+  },
+  {
+   "w": "cadena",
+   "ini": 49.46,
+   "fin": 49.78
+  },
+  {
+   "w": "de",
+   "ini": 49.82,
+   "fin": 49.88
+  },
+  {
+   "w": "tiendas",
+   "ini": 49.96,
+   "fin": 50.38
+  },
+  {
+   "w": "y",
+   "ini": 50.48,
+   "fin": 50.52
+  },
+  {
+   "w": "la",
+   "ini": 50.58,
+   "fin": 50.64
+  },
+  {
+   "w": "marca",
+   "ini": 50.72,
+   "fin": 51.04
+  },
+  {
+   "w": "comparten",
+   "ini": 51.22,
+   "fin": 51.74
+  },
+  {
+   "w": "sus",
+   "ini": 51.8,
+   "fin": 51.94
+  },
+  {
+   "w": "pronósticos",
+   "ini": 52,
+   "fin": 52.68
+  },
+  {
+   "w": "y",
+   "ini": 53.06,
+   "fin": 53.1
+  },
+  {
+   "w": "planean",
+   "ini": 53.2,
+   "fin": 53.6
+  },
+  {
+   "w": "juntas",
+   "ini": 53.7,
+   "fin": 54.16
+  },
+  {
+   "w": "el",
+   "ini": 54.3,
+   "fin": 54.4
+  },
+  {
+   "w": "resurtido.",
+   "ini": 54.46,
+   "fin": 55.08
+  },
+  {
+   "w": "Eso",
+   "ini": 55.88,
+   "fin": 56.14
+  },
+  {
+   "w": "es",
+   "ini": 56.22,
+   "fin": 56.44
+  },
+  {
+   "w": "CPFR:",
+   "ini": 56.74,
+   "fin": 58.08
+  },
+  {
+   "w": "planeación,",
+   "ini": 58.54,
+   "fin": 59.24
+  },
+  {
+   "w": "pronóstico",
+   "ini": 59.46,
+   "fin": 60.2
+  },
+  {
+   "w": "y",
+   "ini": 60.24,
+   "fin": 60.3
+  },
+  {
+   "w": "resurtido",
+   "ini": 60.38,
+   "fin": 60.98
+  },
+  {
+   "w": "en",
+   "ini": 61.16,
+   "fin": 61.26
+  },
+  {
+   "w": "colaboración.",
+   "ini": 61.3,
+   "fin": 62.12
+  },
+  {
+   "w": "Sin",
+   "ini": 62.82,
+   "fin": 62.96
+  },
+  {
+   "w": "historia",
+   "ini": 62.98,
+   "fin": 63.42
+  },
+  {
+   "w": "no",
+   "ini": 63.52,
+   "fin": 63.62
+  },
+  {
+   "w": "se",
+   "ini": 63.68,
+   "fin": 63.76
+  },
+  {
+   "w": "adivina,",
+   "ini": 63.78,
+   "fin": 64.22
+  },
+  {
+   "w": "se",
+   "ini": 64.58,
+   "fin": 64.66
+  },
+  {
+   "w": "pronostica",
+   "ini": 64.739,
+   "fin": 65.42
+  },
+  {
+   "w": "con",
+   "ini": 65.54,
+   "fin": 65.72
+  },
+  {
+   "w": "juicio",
+   "ini": 65.78,
+   "fin": 66.14
+  },
+  {
+   "w": "organizado.",
+   "ini": 66.2,
+   "fin": 66.88
+  },
+  {
+   "w": "Ahora",
+   "ini": 67.62,
+   "fin": 67.86
+  },
+  {
+   "w": "tú,",
+   "ini": 67.94,
+   "fin": 68.06
+  },
+  {
+   "w": "identifica",
+   "ini": 68.54,
+   "fin": 69.22
+  },
+  {
+   "w": "qué",
+   "ini": 69.42,
+   "fin": 69.54
+  },
+  {
+   "w": "técnica",
+   "ini": 69.64,
+   "fin": 70.16
+  },
+  {
+   "w": "usa",
+   "ini": 70.4,
+   "fin": 70.64
+  },
+  {
+   "w": "cada",
+   "ini": 70.74,
+   "fin": 70.96
+  },
+  {
+   "w": "equipo.",
+   "ini": 71,
+   "fin": 71.4
+  }
+ ]
+}

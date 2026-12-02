@@ -1,0 +1,11 @@
+Pronosticó 1.050. Llegaron 1.000. ¿Corrige todo el error, o solo un pedacito?
+La suavización exponencial corrige con un solo número: alfa.
+Nuevo pronóstico: el anterior, más alfa por el error.
+El error es lo real menos lo pronosticado: 1.000 menos 1.050, menos 50.
+Con alfa de 0,05: 1.050 más 0,05 por menos 50.
+1.047,5. Corrigió apenas 2 y medio.
+Alfa va de 0 a 1. ¿Un alfa de 0,4 corrige más o menos que uno de 0,2?
+Más: un alfa alto reacciona rápido a los cambios. Uno bajo es estable y lento.
+Por eso un producto estable usa un alfa pequeño, y uno que crece, uno más grande.
+Y solo necesita tres datos: el pronóstico anterior, la demanda real y alfa.
+Ahora tú: en el taller prueba alfa 0,2 y 0,4, y compara.

@@ -1,0 +1,10 @@
+200 tapones llegan de golpe. Pero si los fabricas tú, llegan de a poco. ¿El lote debe cambiar?
+Nathan produce 8 tapones al día, mientras vende 4. La bodega se llena despacio, porque mientras produce, también vende.
+Por eso la fórmula se ajusta: el costo de mantener se multiplica por 1 menos d entre p. 1 menos 4 octavos: 0,5.
+El lote económico sube de 200 a 283. Y la bodega nunca pasa de 141.
+Otro caso: Wohl's compra 5.000 carritos al año, y el proveedor baja el precio si pide 1.000, o 2.000.
+Con cada precio se calcula la EOQ, y si no alcanza el descuento, sube al mínimo del rango.
+700 a 5 dólares: 25.700 al año. 1.000 a 4,80: 24.725.
+¿Pedir 2.000 a 4,75 sale más barato?
+No: guardar 2.000 sube el total a 24.822. Gana pedir 1.000.
+Ahora tú: costea las 3 opciones de Wohl's.

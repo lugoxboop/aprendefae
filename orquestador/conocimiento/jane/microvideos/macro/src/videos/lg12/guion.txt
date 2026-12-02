@@ -1,0 +1,11 @@
+8 trabajadores fijos, y cuando falte, horas extra. ¿Será este el plan ganador?
+Es el plan 4, el del problema resuelto 13.1. Tomás deja 8 trabajadores: 40 unidades al día.
+Enero: 22 días por 40, 880. Pide 900. Faltan 20.
+Lo que falta se hace en tiempo extra. Lo que sobra va a la bodega.
+Abril arranca con 60 en bodega, produce 840 y pide 1.200. Faltan 300.
+En el semestre son 1.240 unidades en tiempo extra.
+Cada una toma 1,6 horas, y la hora extra cuesta 17 dólares. ¿Cuánto cuesta el tiempo extra?
+1.240 por 1,6: 1.984 horas. Por 17: 33.728 dólares.
+Súmale la nómina regular, 79.360, y 400 de bodega.
+Plan 4: 113.488. El plan 2 sigue ganando.
+Ahora tú: arma esta hoja en Excel. 8 trabajadores, y cuando falte, horas extra.

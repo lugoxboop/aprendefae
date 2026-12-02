@@ -1,0 +1,815 @@
+{
+ "texto": "Una bodega pide cuando baja el saldo. La otra, cada dos semanas, pase lo que pase. ¿Cuál necesita más colchón? En el sistema Q, la cantidad es fija, siempre 200, en cuanto el saldo toca el punto de reorden. Hay que vigilar el saldo todo el tiempo. En el sistema P, el periodo es fijo. Cada dos semanas se revisa y se pide lo que falte para llegar a la meta. Entre revisiones, nadie mira. Por eso el sistema P necesita más inventario de seguridad. Y hay productos que solo sirven un día, los periódicos de Cris. Los vende a 1,25, le cuestan 70 centavos y los que sobran se recuperan a 30. Faltar le hace perder 55 centavos, sobrar 40. Nivel de servicio: 55 entre 55 más 40. 0,579. Vende 120 en promedio. ¿Pide más o menos de 120? Un poco más. Z es 0,20. 120 más 0,20 por 15: 123. Ahora tú, clasifica cada bodega en Q o en P.",
+ "palabras": [
+  {
+   "w": "Una",
+   "ini": 0.08,
+   "fin": 0.22
+  },
+  {
+   "w": "bodega",
+   "ini": 0.28,
+   "fin": 0.7
+  },
+  {
+   "w": "pide",
+   "ini": 1,
+   "fin": 1.24
+  },
+  {
+   "w": "cuando",
+   "ini": 1.28,
+   "fin": 1.6
+  },
+  {
+   "w": "baja",
+   "ini": 1.64,
+   "fin": 1.92
+  },
+  {
+   "w": "el",
+   "ini": 1.96,
+   "fin": 2.04
+  },
+  {
+   "w": "saldo.",
+   "ini": 2.14,
+   "fin": 2.48
+  },
+  {
+   "w": "La",
+   "ini": 3.16,
+   "fin": 3.28
+  },
+  {
+   "w": "otra,",
+   "ini": 3.34,
+   "fin": 3.6
+  },
+  {
+   "w": "cada",
+   "ini": 3.92,
+   "fin": 4.14
+  },
+  {
+   "w": "dos",
+   "ini": 4.18,
+   "fin": 4.34
+  },
+  {
+   "w": "semanas,",
+   "ini": 4.4,
+   "fin": 4.84
+  },
+  {
+   "w": "pase",
+   "ini": 5.18,
+   "fin": 5.5
+  },
+  {
+   "w": "lo",
+   "ini": 5.54,
+   "fin": 5.6
+  },
+  {
+   "w": "que",
+   "ini": 5.66,
+   "fin": 5.8
+  },
+  {
+   "w": "pase.",
+   "ini": 5.84,
+   "fin": 6.16
+  },
+  {
+   "w": "¿Cuál",
+   "ini": 6.86,
+   "fin": 7.02
+  },
+  {
+   "w": "necesita",
+   "ini": 7.06,
+   "fin": 7.68
+  },
+  {
+   "w": "más",
+   "ini": 7.84,
+   "fin": 8.02
+  },
+  {
+   "w": "colchón?",
+   "ini": 8.08,
+   "fin": 8.5
+  },
+  {
+   "w": "En",
+   "ini": 9.64,
+   "fin": 9.72
+  },
+  {
+   "w": "el",
+   "ini": 9.76,
+   "fin": 9.84
+  },
+  {
+   "w": "sistema",
+   "ini": 9.9,
+   "fin": 10.26
+  },
+  {
+   "w": "Q,",
+   "ini": 10.4,
+   "fin": 10.54
+  },
+  {
+   "w": "la",
+   "ini": 10.84,
+   "fin": 10.9
+  },
+  {
+   "w": "cantidad",
+   "ini": 10.98,
+   "fin": 11.42
+  },
+  {
+   "w": "es",
+   "ini": 11.46,
+   "fin": 11.58
+  },
+  {
+   "w": "fija,",
+   "ini": 11.64,
+   "fin": 11.9
+  },
+  {
+   "w": "siempre",
+   "ini": 12.44,
+   "fin": 12.82
+  },
+  {
+   "w": "200,",
+   "ini": 13,
+   "fin": 13.46
+  },
+  {
+   "w": "en",
+   "ini": 13.72,
+   "fin": 13.82
+  },
+  {
+   "w": "cuanto",
+   "ini": 13.86,
+   "fin": 14.1
+  },
+  {
+   "w": "el",
+   "ini": 14.12,
+   "fin": 14.2
+  },
+  {
+   "w": "saldo",
+   "ini": 14.26,
+   "fin": 14.56
+  },
+  {
+   "w": "toca",
+   "ini": 14.64,
+   "fin": 14.88
+  },
+  {
+   "w": "el",
+   "ini": 14.9,
+   "fin": 14.98
+  },
+  {
+   "w": "punto",
+   "ini": 15.08,
+   "fin": 15.36
+  },
+  {
+   "w": "de",
+   "ini": 15.4,
+   "fin": 15.46
+  },
+  {
+   "w": "reorden.",
+   "ini": 15.54,
+   "fin": 16.04
+  },
+  {
+   "w": "Hay",
+   "ini": 16.64,
+   "fin": 16.78
+  },
+  {
+   "w": "que",
+   "ini": 16.84,
+   "fin": 16.92
+  },
+  {
+   "w": "vigilar",
+   "ini": 16.96,
+   "fin": 17.34
+  },
+  {
+   "w": "el",
+   "ini": 17.38,
+   "fin": 17.46
+  },
+  {
+   "w": "saldo",
+   "ini": 17.54,
+   "fin": 17.86
+  },
+  {
+   "w": "todo",
+   "ini": 18,
+   "fin": 18.22
+  },
+  {
+   "w": "el",
+   "ini": 18.26,
+   "fin": 18.34
+  },
+  {
+   "w": "tiempo.",
+   "ini": 18.4,
+   "fin": 18.74
+  },
+  {
+   "w": "En",
+   "ini": 19.6,
+   "fin": 19.66
+  },
+  {
+   "w": "el",
+   "ini": 19.7,
+   "fin": 19.78
+  },
+  {
+   "w": "sistema",
+   "ini": 19.82,
+   "fin": 20.18
+  },
+  {
+   "w": "P,",
+   "ini": 20.34,
+   "fin": 20.48
+  },
+  {
+   "w": "el",
+   "ini": 20.78,
+   "fin": 20.84
+  },
+  {
+   "w": "periodo",
+   "ini": 20.92,
+   "fin": 21.32
+  },
+  {
+   "w": "es",
+   "ini": 21.38,
+   "fin": 21.5
+  },
+  {
+   "w": "fijo.",
+   "ini": 21.56,
+   "fin": 21.86
+  },
+  {
+   "w": "Cada",
+   "ini": 22.28,
+   "fin": 22.5
+  },
+  {
+   "w": "dos",
+   "ini": 22.54,
+   "fin": 22.64
+  },
+  {
+   "w": "semanas",
+   "ini": 22.7,
+   "fin": 23.14
+  },
+  {
+   "w": "se",
+   "ini": 23.3,
+   "fin": 23.38
+  },
+  {
+   "w": "revisa",
+   "ini": 23.44,
+   "fin": 23.86
+  },
+  {
+   "w": "y",
+   "ini": 23.9,
+   "fin": 23.94
+  },
+  {
+   "w": "se",
+   "ini": 24,
+   "fin": 24.08
+  },
+  {
+   "w": "pide",
+   "ini": 24.18,
+   "fin": 24.42
+  },
+  {
+   "w": "lo",
+   "ini": 24.46,
+   "fin": 24.52
+  },
+  {
+   "w": "que",
+   "ini": 24.58,
+   "fin": 24.7
+  },
+  {
+   "w": "falte",
+   "ini": 24.76,
+   "fin": 25.1
+  },
+  {
+   "w": "para",
+   "ini": 25.14,
+   "fin": 25.28
+  },
+  {
+   "w": "llegar",
+   "ini": 25.32,
+   "fin": 25.58
+  },
+  {
+   "w": "a",
+   "ini": 25.62,
+   "fin": 25.64
+  },
+  {
+   "w": "la",
+   "ini": 25.68,
+   "fin": 25.74
+  },
+  {
+   "w": "meta.",
+   "ini": 25.8,
+   "fin": 26.1
+  },
+  {
+   "w": "Entre",
+   "ini": 26.82,
+   "fin": 27.1
+  },
+  {
+   "w": "revisiones,",
+   "ini": 27.16,
+   "fin": 27.78
+  },
+  {
+   "w": "nadie",
+   "ini": 28.16,
+   "fin": 28.48
+  },
+  {
+   "w": "mira.",
+   "ini": 28.54,
+   "fin": 28.8
+  },
+  {
+   "w": "Por",
+   "ini": 29.58,
+   "fin": 29.68
+  },
+  {
+   "w": "eso",
+   "ini": 29.74,
+   "fin": 29.86
+  },
+  {
+   "w": "el",
+   "ini": 29.9,
+   "fin": 29.96
+  },
+  {
+   "w": "sistema",
+   "ini": 30.02,
+   "fin": 30.36
+  },
+  {
+   "w": "P",
+   "ini": 30.52,
+   "fin": 30.72
+  },
+  {
+   "w": "necesita",
+   "ini": 30.78,
+   "fin": 31.26
+  },
+  {
+   "w": "más",
+   "ini": 31.36,
+   "fin": 31.52
+  },
+  {
+   "w": "inventario",
+   "ini": 31.58,
+   "fin": 32.159
+  },
+  {
+   "w": "de",
+   "ini": 32.2,
+   "fin": 32.259
+  },
+  {
+   "w": "seguridad.",
+   "ini": 32.32,
+   "fin": 32.92
+  },
+  {
+   "w": "Y",
+   "ini": 33.7,
+   "fin": 33.76
+  },
+  {
+   "w": "hay",
+   "ini": 33.8,
+   "fin": 33.96
+  },
+  {
+   "w": "productos",
+   "ini": 34,
+   "fin": 34.56
+  },
+  {
+   "w": "que",
+   "ini": 34.62,
+   "fin": 34.72
+  },
+  {
+   "w": "solo",
+   "ini": 34.76,
+   "fin": 34.96
+  },
+  {
+   "w": "sirven",
+   "ini": 35.02,
+   "fin": 35.32
+  },
+  {
+   "w": "un",
+   "ini": 35.38,
+   "fin": 35.46
+  },
+  {
+   "w": "día,",
+   "ini": 35.5,
+   "fin": 35.74
+  },
+  {
+   "w": "los",
+   "ini": 36.18,
+   "fin": 36.3
+  },
+  {
+   "w": "periódicos",
+   "ini": 36.38,
+   "fin": 36.94
+  },
+  {
+   "w": "de",
+   "ini": 36.98,
+   "fin": 37.06
+  },
+  {
+   "w": "Cris.",
+   "ini": 37.14,
+   "fin": 37.48
+  },
+  {
+   "w": "Los",
+   "ini": 38.1,
+   "fin": 38.24
+  },
+  {
+   "w": "vende",
+   "ini": 38.3,
+   "fin": 38.74
+  },
+  {
+   "w": "a",
+   "ini": 38.82,
+   "fin": 38.88
+  },
+  {
+   "w": "1,25,",
+   "ini": 39.02,
+   "fin": 39.78
+  },
+  {
+   "w": "le",
+   "ini": 40.28,
+   "fin": 40.34
+  },
+  {
+   "w": "cuestan",
+   "ini": 40.44,
+   "fin": 40.84
+  },
+  {
+   "w": "70",
+   "ini": 41.12,
+   "fin": 41.3
+  },
+  {
+   "w": "centavos",
+   "ini": 41.36,
+   "fin": 41.88
+  },
+  {
+   "w": "y",
+   "ini": 42.26,
+   "fin": 42.3
+  },
+  {
+   "w": "los",
+   "ini": 42.36,
+   "fin": 42.48
+  },
+  {
+   "w": "que",
+   "ini": 42.52,
+   "fin": 42.62
+  },
+  {
+   "w": "sobran",
+   "ini": 42.66,
+   "fin": 43.02
+  },
+  {
+   "w": "se",
+   "ini": 43.2,
+   "fin": 43.28
+  },
+  {
+   "w": "recuperan",
+   "ini": 43.34,
+   "fin": 43.82
+  },
+  {
+   "w": "a",
+   "ini": 43.84,
+   "fin": 43.92
+  },
+  {
+   "w": "30.",
+   "ini": 44.1,
+   "fin": 44.34
+  },
+  {
+   "w": "Faltar",
+   "ini": 45.12,
+   "fin": 45.56
+  },
+  {
+   "w": "le",
+   "ini": 45.78,
+   "fin": 45.84
+  },
+  {
+   "w": "hace",
+   "ini": 45.88,
+   "fin": 46.08
+  },
+  {
+   "w": "perder",
+   "ini": 46.14,
+   "fin": 46.56
+  },
+  {
+   "w": "55",
+   "ini": 46.94,
+   "fin": 47.6
+  },
+  {
+   "w": "centavos,",
+   "ini": 47.66,
+   "fin": 48.24
+  },
+  {
+   "w": "sobrar",
+   "ini": 48.58,
+   "fin": 48.98
+  },
+  {
+   "w": "40.",
+   "ini": 49.54,
+   "fin": 49.82
+  },
+  {
+   "w": "Nivel",
+   "ini": 50.8,
+   "fin": 51.08
+  },
+  {
+   "w": "de",
+   "ini": 51.12,
+   "fin": 51.18
+  },
+  {
+   "w": "servicio:",
+   "ini": 51.24,
+   "fin": 51.74
+  },
+  {
+   "w": "55",
+   "ini": 52.34,
+   "fin": 52.96
+  },
+  {
+   "w": "entre",
+   "ini": 53.36,
+   "fin": 53.62
+  },
+  {
+   "w": "55",
+   "ini": 53.98,
+   "fin": 54.64
+  },
+  {
+   "w": "más",
+   "ini": 54.92,
+   "fin": 55.08
+  },
+  {
+   "w": "40.",
+   "ini": 55.38,
+   "fin": 55.66
+  },
+  {
+   "w": "0,579.",
+   "ini": 56.6,
+   "fin": 58.46
+  },
+  {
+   "w": "Vende",
+   "ini": 59.38,
+   "fin": 59.66
+  },
+  {
+   "w": "120",
+   "ini": 59.78,
+   "fin": 60.46
+  },
+  {
+   "w": "en",
+   "ini": 60.5,
+   "fin": 60.56
+  },
+  {
+   "w": "promedio.",
+   "ini": 60.62,
+   "fin": 61.1
+  },
+  {
+   "w": "¿Pide",
+   "ini": 61.64,
+   "fin": 61.88
+  },
+  {
+   "w": "más",
+   "ini": 61.96,
+   "fin": 62.24
+  },
+  {
+   "w": "o",
+   "ini": 62.46,
+   "fin": 62.52
+  },
+  {
+   "w": "menos",
+   "ini": 62.6,
+   "fin": 62.9
+  },
+  {
+   "w": "de",
+   "ini": 62.98,
+   "fin": 63.06
+  },
+  {
+   "w": "120?",
+   "ini": 63.12,
+   "fin": 63.8
+  },
+  {
+   "w": "Un",
+   "ini": 64.44,
+   "fin": 64.519
+  },
+  {
+   "w": "poco",
+   "ini": 64.599,
+   "fin": 64.8
+  },
+  {
+   "w": "más.",
+   "ini": 64.879,
+   "fin": 65.16
+  },
+  {
+   "w": "Z",
+   "ini": 65.72,
+   "fin": 65.74
+  },
+  {
+   "w": "es",
+   "ini": 66.28,
+   "fin": 66.44
+  },
+  {
+   "w": "0,20.",
+   "ini": 66.96,
+   "fin": 67.74
+  },
+  {
+   "w": "120",
+   "ini": 68.88,
+   "fin": 69.64
+  },
+  {
+   "w": "más",
+   "ini": 70.06,
+   "fin": 70.26
+  },
+  {
+   "w": "0,20",
+   "ini": 70.64,
+   "fin": 71.4
+  },
+  {
+   "w": "por",
+   "ini": 71.46,
+   "fin": 71.58
+  },
+  {
+   "w": "15:",
+   "ini": 71.66,
+   "fin": 72.04
+  },
+  {
+   "w": "123.",
+   "ini": 72.76,
+   "fin": 73.88
+  },
+  {
+   "w": "Ahora",
+   "ini": 74.66,
+   "fin": 74.9
+  },
+  {
+   "w": "tú,",
+   "ini": 75.02,
+   "fin": 75.16
+  },
+  {
+   "w": "clasifica",
+   "ini": 75.68,
+   "fin": 76.26
+  },
+  {
+   "w": "cada",
+   "ini": 76.38,
+   "fin": 76.58
+  },
+  {
+   "w": "bodega",
+   "ini": 76.62,
+   "fin": 77.02
+  },
+  {
+   "w": "en",
+   "ini": 77.06,
+   "fin": 77.2
+  },
+  {
+   "w": "Q",
+   "ini": 77.32,
+   "fin": 77.48
+  },
+  {
+   "w": "o",
+   "ini": 77.8,
+   "fin": 77.88
+  },
+  {
+   "w": "en",
+   "ini": 77.92,
+   "fin": 78.02
+  },
+  {
+   "w": "P.",
+   "ini": 78.12,
+   "fin": 78.2
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+Siempre guarda un colchón. ¿Entonces tiene que producir más de lo que vende?
+CA&J, otra fábrica, nunca deja la bodega vacía: guarda un inventario de seguridad del 25 % de la demanda del mes.
+Enero pide 1.800. Su colchón: 450.
+Y arranca el mes con 400 en bodega.
+Entonces produce la demanda, más el colchón, menos lo que ya tiene. ¿Cuánto produce en enero?
+1.800, más 450, menos 400: 1.850.
+Eso se llama requerimiento de producción.
+Febrero arranca con el colchón de enero, 450. Y así, mes a mes.
+Al sumar el semestre, el requerimiento da 8.000: lo mismo que la demanda.
+El colchón no se pierde: pasa de un mes al siguiente.
+Ahora tú: calcula los 6 meses en Excel. Demanda, más colchón, menos inventario inicial.

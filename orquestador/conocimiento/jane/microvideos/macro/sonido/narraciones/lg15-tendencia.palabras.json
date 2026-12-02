@@ -1,0 +1,700 @@
+{
+ "texto": "Las ventas suben cada mes y el pronóstico siempre llega tarde. ¿Qué le falta? Lía usa suavización exponencial, pero sus cafeteras se venden más y más. El pronóstico simple se queda atrás. Le falta la tendencia. ¿Cuánto sube cada mes? El mes pasado pronosticó 110 con una tendencia de 10. Se vendieron 115. Primero suaviza como siempre, con alfa 0,2. 110 más 0,2 por 5: 111. Luego, corrige la tendencia con delta 0,3. 10 más 0,3 por lo que subió, de 110 a 111: 10,3. ¿El pronóstico del próximo mes es 111 o 121,3? 121,3. 111 más la tendencia, 10,3. Eso es la suavización exponencial con tendencia. Alfa para el nivel y delta para la subida. Ahora el pronóstico persigue la subida en vez de quedarse atrás. Ahora tú. El mes siguiente se vendieron 120. Repite los tres pasos.",
+ "palabras": [
+  {
+   "w": "Las",
+   "ini": 0.1,
+   "fin": 0.22
+  },
+  {
+   "w": "ventas",
+   "ini": 0.28,
+   "fin": 0.64
+  },
+  {
+   "w": "suben",
+   "ini": 0.82,
+   "fin": 1.08
+  },
+  {
+   "w": "cada",
+   "ini": 1.14,
+   "fin": 1.34
+  },
+  {
+   "w": "mes",
+   "ini": 1.4,
+   "fin": 1.62
+  },
+  {
+   "w": "y",
+   "ini": 1.86,
+   "fin": 1.88
+  },
+  {
+   "w": "el",
+   "ini": 1.94,
+   "fin": 2.04
+  },
+  {
+   "w": "pronóstico",
+   "ini": 2.06,
+   "fin": 2.72
+  },
+  {
+   "w": "siempre",
+   "ini": 2.98,
+   "fin": 3.36
+  },
+  {
+   "w": "llega",
+   "ini": 3.44,
+   "fin": 3.64
+  },
+  {
+   "w": "tarde.",
+   "ini": 3.72,
+   "fin": 4.04
+  },
+  {
+   "w": "¿Qué",
+   "ini": 4.46,
+   "fin": 4.56
+  },
+  {
+   "w": "le",
+   "ini": 4.6,
+   "fin": 4.7
+  },
+  {
+   "w": "falta?",
+   "ini": 4.76,
+   "fin": 5.12
+  },
+  {
+   "w": "Lía",
+   "ini": 6.24,
+   "fin": 6.48
+  },
+  {
+   "w": "usa",
+   "ini": 6.9,
+   "fin": 7.1
+  },
+  {
+   "w": "suavización",
+   "ini": 7.18,
+   "fin": 7.84
+  },
+  {
+   "w": "exponencial,",
+   "ini": 7.9,
+   "fin": 8.58
+  },
+  {
+   "w": "pero",
+   "ini": 8.96,
+   "fin": 9.1
+  },
+  {
+   "w": "sus",
+   "ini": 9.16,
+   "fin": 9.32
+  },
+  {
+   "w": "cafeteras",
+   "ini": 9.36,
+   "fin": 9.88
+  },
+  {
+   "w": "se",
+   "ini": 10.06,
+   "fin": 10.16
+  },
+  {
+   "w": "venden",
+   "ini": 10.2,
+   "fin": 10.6
+  },
+  {
+   "w": "más",
+   "ini": 10.68,
+   "fin": 10.96
+  },
+  {
+   "w": "y",
+   "ini": 11.14,
+   "fin": 11.2
+  },
+  {
+   "w": "más.",
+   "ini": 11.28,
+   "fin": 11.54
+  },
+  {
+   "w": "El",
+   "ini": 12,
+   "fin": 12.08
+  },
+  {
+   "w": "pronóstico",
+   "ini": 12.12,
+   "fin": 12.66
+  },
+  {
+   "w": "simple",
+   "ini": 12.76,
+   "fin": 13.1
+  },
+  {
+   "w": "se",
+   "ini": 13.32,
+   "fin": 13.4
+  },
+  {
+   "w": "queda",
+   "ini": 13.48,
+   "fin": 13.68
+  },
+  {
+   "w": "atrás.",
+   "ini": 13.7,
+   "fin": 14.08
+  },
+  {
+   "w": "Le",
+   "ini": 14.88,
+   "fin": 14.96
+  },
+  {
+   "w": "falta",
+   "ini": 15.08,
+   "fin": 15.42
+  },
+  {
+   "w": "la",
+   "ini": 15.46,
+   "fin": 15.52
+  },
+  {
+   "w": "tendencia.",
+   "ini": 15.58,
+   "fin": 16.18
+  },
+  {
+   "w": "¿Cuánto",
+   "ini": 16.6,
+   "fin": 16.96
+  },
+  {
+   "w": "sube",
+   "ini": 17.08,
+   "fin": 17.34
+  },
+  {
+   "w": "cada",
+   "ini": 17.42,
+   "fin": 17.62
+  },
+  {
+   "w": "mes?",
+   "ini": 17.68,
+   "fin": 17.88
+  },
+  {
+   "w": "El",
+   "ini": 18.8,
+   "fin": 18.88
+  },
+  {
+   "w": "mes",
+   "ini": 18.94,
+   "fin": 19.06
+  },
+  {
+   "w": "pasado",
+   "ini": 19.14,
+   "fin": 19.54
+  },
+  {
+   "w": "pronosticó",
+   "ini": 19.62,
+   "fin": 20.24
+  },
+  {
+   "w": "110",
+   "ini": 20.42,
+   "fin": 21.12
+  },
+  {
+   "w": "con",
+   "ini": 21.44,
+   "fin": 21.54
+  },
+  {
+   "w": "una",
+   "ini": 21.58,
+   "fin": 21.7
+  },
+  {
+   "w": "tendencia",
+   "ini": 21.78,
+   "fin": 22.3
+  },
+  {
+   "w": "de",
+   "ini": 22.36,
+   "fin": 22.44
+  },
+  {
+   "w": "10.",
+   "ini": 22.48,
+   "fin": 22.74
+  },
+  {
+   "w": "Se",
+   "ini": 23.3,
+   "fin": 23.36
+  },
+  {
+   "w": "vendieron",
+   "ini": 23.42,
+   "fin": 23.92
+  },
+  {
+   "w": "115.",
+   "ini": 24.16,
+   "fin": 25.02
+  },
+  {
+   "w": "Primero",
+   "ini": 25.7,
+   "fin": 26.02
+  },
+  {
+   "w": "suaviza",
+   "ini": 26.1,
+   "fin": 26.5
+  },
+  {
+   "w": "como",
+   "ini": 26.58,
+   "fin": 26.74
+  },
+  {
+   "w": "siempre,",
+   "ini": 26.82,
+   "fin": 27.16
+  },
+  {
+   "w": "con",
+   "ini": 27.52,
+   "fin": 27.66
+  },
+  {
+   "w": "alfa",
+   "ini": 27.72,
+   "fin": 28.02
+  },
+  {
+   "w": "0,2.",
+   "ini": 28.36,
+   "fin": 28.88
+  },
+  {
+   "w": "110",
+   "ini": 29.72,
+   "fin": 30.44
+  },
+  {
+   "w": "más",
+   "ini": 30.86,
+   "fin": 31.08
+  },
+  {
+   "w": "0,2",
+   "ini": 31.46,
+   "fin": 32.1
+  },
+  {
+   "w": "por",
+   "ini": 32.2,
+   "fin": 32.32
+  },
+  {
+   "w": "5:",
+   "ini": 32.42,
+   "fin": 32.759
+  },
+  {
+   "w": "111.",
+   "ini": 33.5,
+   "fin": 34.3
+  },
+  {
+   "w": "Luego,",
+   "ini": 35.16,
+   "fin": 35.46
+  },
+  {
+   "w": "corrige",
+   "ini": 35.76,
+   "fin": 36.1
+  },
+  {
+   "w": "la",
+   "ini": 36.14,
+   "fin": 36.2
+  },
+  {
+   "w": "tendencia",
+   "ini": 36.26,
+   "fin": 36.76
+  },
+  {
+   "w": "con",
+   "ini": 36.82,
+   "fin": 36.98
+  },
+  {
+   "w": "delta",
+   "ini": 37.02,
+   "fin": 37.4
+  },
+  {
+   "w": "0,3.",
+   "ini": 37.88,
+   "fin": 38.48
+  },
+  {
+   "w": "10",
+   "ini": 39.3,
+   "fin": 39.64
+  },
+  {
+   "w": "más",
+   "ini": 40.04,
+   "fin": 40.26
+  },
+  {
+   "w": "0,3",
+   "ini": 40.66,
+   "fin": 41.24
+  },
+  {
+   "w": "por",
+   "ini": 41.32,
+   "fin": 41.44
+  },
+  {
+   "w": "lo",
+   "ini": 41.48,
+   "fin": 41.54
+  },
+  {
+   "w": "que",
+   "ini": 41.6,
+   "fin": 41.68
+  },
+  {
+   "w": "subió,",
+   "ini": 41.74,
+   "fin": 42.06
+  },
+  {
+   "w": "de",
+   "ini": 42.52,
+   "fin": 42.6
+  },
+  {
+   "w": "110",
+   "ini": 42.68,
+   "fin": 43.38
+  },
+  {
+   "w": "a",
+   "ini": 43.64,
+   "fin": 43.66
+  },
+  {
+   "w": "111:",
+   "ini": 43.78,
+   "fin": 44.54
+  },
+  {
+   "w": "10,3.",
+   "ini": 45.32,
+   "fin": 46.24
+  },
+  {
+   "w": "¿El",
+   "ini": 46.24,
+   "fin": 47.2
+  },
+  {
+   "w": "pronóstico",
+   "ini": 47.26,
+   "fin": 47.8
+  },
+  {
+   "w": "del",
+   "ini": 47.84,
+   "fin": 47.94
+  },
+  {
+   "w": "próximo",
+   "ini": 48.02,
+   "fin": 48.4
+  },
+  {
+   "w": "mes",
+   "ini": 48.48,
+   "fin": 48.7
+  },
+  {
+   "w": "es",
+   "ini": 49,
+   "fin": 49.24
+  },
+  {
+   "w": "111",
+   "ini": 49.32,
+   "fin": 50.14
+  },
+  {
+   "w": "o",
+   "ini": 50.6,
+   "fin": 50.72
+  },
+  {
+   "w": "121,3?",
+   "ini": 50.94,
+   "fin": 52.5
+  },
+  {
+   "w": "121,3.",
+   "ini": 53.52,
+   "fin": 55.08
+  },
+  {
+   "w": "111",
+   "ini": 55.88,
+   "fin": 56.64
+  },
+  {
+   "w": "más",
+   "ini": 57.02,
+   "fin": 57.18
+  },
+  {
+   "w": "la",
+   "ini": 57.24,
+   "fin": 57.3
+  },
+  {
+   "w": "tendencia,",
+   "ini": 57.38,
+   "fin": 57.96
+  },
+  {
+   "w": "10,3.",
+   "ini": 58.3,
+   "fin": 59.16
+  },
+  {
+   "w": "Eso",
+   "ini": 59.74,
+   "fin": 60
+  },
+  {
+   "w": "es",
+   "ini": 60.06,
+   "fin": 60.22
+  },
+  {
+   "w": "la",
+   "ini": 60.28,
+   "fin": 60.34
+  },
+  {
+   "w": "suavización",
+   "ini": 60.4,
+   "fin": 61.06
+  },
+  {
+   "w": "exponencial",
+   "ini": 61.1,
+   "fin": 61.84
+  },
+  {
+   "w": "con",
+   "ini": 61.9,
+   "fin": 62.02
+  },
+  {
+   "w": "tendencia.",
+   "ini": 62.1,
+   "fin": 62.7
+  },
+  {
+   "w": "Alfa",
+   "ini": 63.34,
+   "fin": 63.6
+  },
+  {
+   "w": "para",
+   "ini": 63.7,
+   "fin": 63.82
+  },
+  {
+   "w": "el",
+   "ini": 63.86,
+   "fin": 63.92
+  },
+  {
+   "w": "nivel",
+   "ini": 63.96,
+   "fin": 64.319
+  },
+  {
+   "w": "y",
+   "ini": 64.68,
+   "fin": 64.72
+  },
+  {
+   "w": "delta",
+   "ini": 64.8,
+   "fin": 65.12
+  },
+  {
+   "w": "para",
+   "ini": 65.2,
+   "fin": 65.36
+  },
+  {
+   "w": "la",
+   "ini": 65.379,
+   "fin": 65.459
+  },
+  {
+   "w": "subida.",
+   "ini": 65.519,
+   "fin": 65.9
+  },
+  {
+   "w": "Ahora",
+   "ini": 66.68,
+   "fin": 66.88
+  },
+  {
+   "w": "el",
+   "ini": 66.9,
+   "fin": 66.96
+  },
+  {
+   "w": "pronóstico",
+   "ini": 67.02,
+   "fin": 67.58
+  },
+  {
+   "w": "persigue",
+   "ini": 67.68,
+   "fin": 68.12
+  },
+  {
+   "w": "la",
+   "ini": 68.16,
+   "fin": 68.22
+  },
+  {
+   "w": "subida",
+   "ini": 68.28,
+   "fin": 68.68
+  },
+  {
+   "w": "en",
+   "ini": 68.96,
+   "fin": 69.08
+  },
+  {
+   "w": "vez",
+   "ini": 69.12,
+   "fin": 69.3
+  },
+  {
+   "w": "de",
+   "ini": 69.34,
+   "fin": 69.4
+  },
+  {
+   "w": "quedarse",
+   "ini": 69.46,
+   "fin": 69.84
+  },
+  {
+   "w": "atrás.",
+   "ini": 69.88,
+   "fin": 70.22
+  },
+  {
+   "w": "Ahora",
+   "ini": 71.12,
+   "fin": 71.36
+  },
+  {
+   "w": "tú.",
+   "ini": 71.46,
+   "fin": 71.6
+  },
+  {
+   "w": "El",
+   "ini": 72.1,
+   "fin": 72.16
+  },
+  {
+   "w": "mes",
+   "ini": 72.22,
+   "fin": 72.36
+  },
+  {
+   "w": "siguiente",
+   "ini": 72.4,
+   "fin": 72.84
+  },
+  {
+   "w": "se",
+   "ini": 73.14,
+   "fin": 73.22
+  },
+  {
+   "w": "vendieron",
+   "ini": 73.26,
+   "fin": 73.78
+  },
+  {
+   "w": "120.",
+   "ini": 73.84,
+   "fin": 74.62
+  },
+  {
+   "w": "Repite",
+   "ini": 75.2,
+   "fin": 75.64
+  },
+  {
+   "w": "los",
+   "ini": 75.68,
+   "fin": 75.84
+  },
+  {
+   "w": "tres",
+   "ini": 75.92,
+   "fin": 76.14
+  },
+  {
+   "w": "pasos.",
+   "ini": 76.24,
+   "fin": 76.66
+  }
+ ]
+}
