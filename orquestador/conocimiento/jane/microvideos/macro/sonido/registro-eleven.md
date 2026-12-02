@@ -415,3 +415,31 @@
 - Narración lg24-sistemas-q-p: ya existe.
 - Narración lg14-cuatro-anios: lista con eleven_v3 (1025 caracteres).
 - Transcripción lg14-cuatro-anios: 171 palabras.
+
+## 2026-12-02T06:10:39.344Z
+- Cupo: plan creator, 74915 de 122261 créditos usados.
+- Narración lg01-mismo-techo: ya existe.
+- Narración lg02-ocho-palancas: ya existe.
+- Narración lg03-perseguir-nivelar: ya existe.
+- Narración lg04-cincuenta-al-dia: ya existe.
+- Narración lg05-plan1-bodega: ya existe.
+- Narración lg06-plan2-subcontratar: ya existe.
+- Narración lg07-plan3-perseguir: ya existe.
+- Narración lg08-promedio-movil: ya existe.
+- Narración lg09-ponderado: ya existe.
+- Narración lg10-suavizacion: ya existe.
+- Narración lg11-medir-error: ya existe.
+- Narración lg12-plan4-tiempo-extra: ya existe.
+- Narración lg13-colchon-caj: ya existe.
+- Narración lg14-tipos-componentes: ya existe.
+- Narración lg15-tendencia: ya existe.
+- Narración lg16-regresion-estaciones: ya existe.
+- Narración lg17-cualitativas: ya existe.
+- Narración lg18-tipos-inventario: ya existe.
+- Narración lg19-abc-conteo: ya existe.
+- Narración lg20-eoq: ya existe.
+- Narración lg21-punto-reorden: ya existe.
+- Narración lg22-producir-descuentos: ya existe.
+- Narración lg23-inventario-seguridad: ya existe.
+- Narración lg24-sistemas-q-p: ya existe.
+- Narración lg14-cuatro-anios: ya existe.
