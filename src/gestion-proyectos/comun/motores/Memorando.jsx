@@ -89,11 +89,11 @@ export default function Memorando({ paso, escena = {}, alTerminar }) {
       <div className="gp-visual" data-visual="memorando" style={{ "--gp-a": escena.fondo?.[0], "--gp-b": escena.fondo?.[1], "--gp-acento": escena.acento }}>
         <div className="gp-memo-pie">
           <span style={{ position: "relative", display: "block" }}>
-            <Personaje quien="practicante" alto={120} />
+            <Personaje quien={escena.autor ?? "practicante"} alto={120} />
             {escena.enLaMano && <Objeto id={escena.enLaMano} alto={44} data-en-la-mano style={{ position: "absolute", right: -6, bottom: 34, transform: "rotate(-24deg)" }} />}
           </span>
           <span className="da26-rotulo da26-mono" data-corregidas>{corregidas} / {errores.length} errores corregidos</span>
-          <Personaje quien="pmo" alto={120} animo={corregidas === errores.length ? "feliz" : "quieta"} />
+          <Personaje quien={escena.revisor ?? "pmo"} alto={120} animo={corregidas === errores.length ? "feliz" : "quieta"} />
           {escena.junto && <span style={{ flex: "1 0 100%", display: "flex", justifyContent: "center" }}><Objeto id={escena.junto} alto={56} data-junto /></span>}
         </div>
         <div className="gp-memo" data-memo style={{ backgroundImage: papel ? `url(${papel.src})` : undefined, background: papel ? undefined : "#fbf7ee" }}>

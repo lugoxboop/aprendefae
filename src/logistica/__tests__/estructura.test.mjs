@@ -1,9 +1,9 @@
 /*
  * Logística: el esqueleto se sostiene y las piezas que entren cumplen el contrato.
  *
- *   1. Siete módulos en el orden del viaje del producto, ids de subtema únicos
- *      y con el prefijo de su materia.
- *   2. Un espacio por módulo; cada pieza con prefijo lg26-, sin chocar con
+ *   1. Los tres temas del profesor (2-dic: reemplazan el esqueleto de siete
+ *      módulos del 1-dic), ids de subtema únicos y con el prefijo de su materia.
+ *   2. Un espacio por módulo; cada pieza con prefijo log26-, sin chocar con
  *      ningún id del sitio (ni retirado) y con subtemas que existen.
  *   3. Lo que no está en PUBLICADAS no llega a subjects.js.
  *   4. Cada módulo tiene su tono y su dibujo, y la materia su tarjeta y fondos.
@@ -17,26 +17,24 @@ import { NOMBRE_DE_RETIRADA } from "../../data/retiradas.js";
 import { identidadDeTema } from "../../components/shared/TarjetaTema.jsx";
 import { FONDOS_DE_MATERIA } from "../../resumen/tarjeta.js";
 
-test("siete módulos, en el orden del viaje del producto", () => {
-  assert.deepEqual(MODULOS.map((m) => m.id), [
-    "lg-fundamentos", "lg-abastecimiento", "lg-inventarios", "lg-almacenamiento",
-    "lg-transporte", "lg-servicio-indicadores", "lg-inversa",
-  ]);
+test("los tres temas del profesor, en el orden del curso", () => {
+  assert.deepEqual(MODULOS.map((m) => m.id), ["log-planeacion", "log-pronosticos", "log-inventarios"]);
   for (const m of MODULOS) {
     assert.ok(m.titulo && m.resumen, `${m.id} sin título o resumen`);
     assert.ok(m.subtemas.length > 0, `${m.id} sin subtemas`);
   }
 });
 
-test("subtemas únicos y con prefijo lg-", () => {
-  const ids = SUBTEMAS.map((s) => s.id);
+test("subtemas únicos y con prefijo log-", () => {
+  const ids = MODULOS.flatMap((m) => m.subtemas.map((s) => s.id));
   assert.equal(new Set(ids).size, ids.length);
-  for (const id of ids) assert.match(id, /^lg-[a-z]{3}-[a-z0-9-]+$/);
+  assert.deepEqual([...ids].sort(), Object.keys(SUBTEMAS).sort());
+  for (const id of ids) assert.match(id, /^log-[a-z]{3}-[a-z0-9-]+$/);
 });
 
 test("un espacio por módulo; las piezas cumplen el contrato", () => {
   assert.deepEqual(Object.keys(PIEZAS), MODULOS.map((m) => m.id));
-  const subtemas = new Set(SUBTEMAS.map((s) => s.id));
+  const subtemas = new Set(Object.keys(SUBTEMAS));
   const otros = new Set();
   for (const [mid, materia] of Object.entries(SUBJECTS)) {
     if (mid === MATERIA) continue;

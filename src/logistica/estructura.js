@@ -1,85 +1,82 @@
 /*
  * ═══════════════════════════════════════════════════════════════════════════
- * LOGÍSTICA — EL ESQUELETO DE LA MATERIA
+ * LOGÍSTICA — EL ESQUELETO DE LA MATERIA (orden de Mateo, 1 y 2-dic-2026)
  *
- * Encargo de Mateo, 1-dic-2026 (Erwin): «crea la materia de logística para que
- * los agentes empiecen a trabajar: el espacio, la temática, la estética».
+ * Materia nueva para el curso del profesor Andrés Botero. El profesor no
+ * explica estos temas en clase: los estudiantes los estudian solos y hacen un
+ * taller en Excel reproduciendo el ejemplo largo de cada libro. Lo que más le
+ * importa: que entiendan los conceptos y que sepan hacer los números.
  *
- * Este archivo es el CONTRATO COMÚN de quien construya la materia: módulos
- * (= temas del índice) y subtemas (= etiquetas con las que cada pieza dice qué
- * enseña). NO es el currículo cerrado: el recorte fino sale del syllabus o del
- * material del profesor que pase Mateo. Hasta entonces `CONFIRMADO = false` y
- * el corte es el de un curso estándar de logística y cadena de suministro.
+ * Tres temas, en el orden que pidió el profesor (y Mateo: «incluye todos los
+ * PDF»):
+ *   1. Planeación agregada (Render cap. 13 + Jacobs cap. 19)
+ *   2. Pronósticos (Jacobs cap. 18)
+ *   3. Inventarios (Render cap. 12)
  *
- * Si el syllabus pide otro corte (unir, partir u ordenar distinto), se cambia
- * AQUÍ una vez y todos lo heredan. Gen y Jane no crean su propia lista.
+ * tema → un TEMA del índice (tarjeta). subtema → la etiqueta con que cada
+ * pieza dice qué enseña y con que el panel docente ve en qué falla un grupo.
  *
- * LOS IDS NO SE CAMBIAN UNA VEZ PUBLICADOS: una pieza etiquetada con un
- * subtema y respondida por estudiantes queda atada a ese id. Mientras nada
- * esté publicado se pueden renombrar libremente.
- *
- * La identidad visual (tono y dibujo de cada módulo) vive en
- * src/components/shared/TarjetaTema.jsx (IDENTIDAD, «logistica/…»); la de la
- * materia, en SubjectCard.jsx; el fondo, en comun/FondoLogistica.jsx.
- * El brief completo: orquestador/conocimiento/logistica/plan.md.
+ * LOS IDS NO SE CAMBIAN UNA VEZ PUBLICADOS (quedan en fp_detalle).
  * ═══════════════════════════════════════════════════════════════════════════
  */
 
 export const MATERIA = "logistica";
 export const NOMBRE_MATERIA = "Logística";
-/* false hasta que llegue el syllabus o el material del profesor. */
-export const CONFIRMADO = false;
+/* El corte ya es el del profesor (sus seis PDFs, 2-dic-2026): reemplaza el esqueleto provisional de 7 módulos del 1-dic. */
+export const CONFIRMADO = true;
 export const LEMA = "Del proveedor a la puerta del cliente: el viaje de cada producto.";
+export const FUENTES = "Render y Heizer, caps. 12 y 13 · Jacobs y Chase, caps. 18 y 19";
 
-/* Un módulo = un tema del índice. Un subtema = una etiqueta de pieza. */
-const modulo = (id, titulo, resumen, subtemas) => ({
-  id,
-  titulo,
-  resumen,
-  subtemas: subtemas.map(([sid, nombre]) => ({ id: sid, nombre, moduloId: id })),
-});
+const s = (id, nombre) => ({ id, nombre });
 
-export const MODULOS = Object.freeze([
-  modulo("lg-fundamentos", "La cadena de suministro", "Qué es la logística, quién está en la cadena y cómo viaja un producto de punta a punta.", [
-    ["lg-fun-que-es", "Qué es la logística y para qué sirve"],
-    ["lg-fun-cadena", "Eslabones y flujos de la cadena (producto, información, dinero)"],
-    ["lg-fun-actividades", "Actividades clave y de soporte"],
-    ["lg-fun-integracion", "Integración y colaboración entre eslabones"],
-  ]),
-  modulo("lg-abastecimiento", "Compras y abastecimiento", "Elegir proveedores, negociar y comprar lo justo, a tiempo y al costo correcto.", [
-    ["lg-aba-proceso", "El proceso de compras"],
-    ["lg-aba-proveedores", "Selección y evaluación de proveedores"],
-    ["lg-aba-costo-total", "Costo total de adquisición"],
-    ["lg-aba-incoterms", "Compras internacionales e Incoterms"],
-  ]),
-  modulo("lg-inventarios", "Inventarios", "Cuánto pedir, cuándo pedir y cuánto guardar sin quedarte sin producto ni ahogarte en bodega.", [
-    ["lg-inv-tipos", "Tipos y funciones del inventario"],
-    ["lg-inv-abc", "Clasificación ABC"],
-    ["lg-inv-eoq", "Cantidad económica de pedido (EOQ)"],
-    ["lg-inv-reorden", "Punto de reorden e inventario de seguridad"],
-    ["lg-inv-demanda", "Pronóstico de la demanda"],
-  ]),
-  modulo("lg-almacenamiento", "Almacenamiento", "Cómo se recibe, se ubica, se alista y se despacha la mercancía en un centro de distribución.", [
-    ["lg-alm-funciones", "Funciones de la bodega y del centro de distribución"],
-    ["lg-alm-layout", "Distribución física y ubicación (layout)"],
-    ["lg-alm-picking", "Alistamiento (picking) y despacho"],
-    ["lg-alm-cross-docking", "Cross-docking"],
-  ]),
-  modulo("lg-transporte", "Transporte y distribución", "Modos de transporte, rutas y la última milla hasta la puerta del cliente.", [
-    ["lg-tra-modos", "Modos de transporte y cuándo usar cada uno"],
-    ["lg-tra-rutas", "Ruteo y consolidación de carga"],
-    ["lg-tra-redes", "Redes de distribución"],
-    ["lg-tra-ultima-milla", "Última milla y comercio electrónico"],
-  ]),
-  modulo("lg-servicio-indicadores", "Servicio, costos e indicadores", "Medir lo que importa: nivel de servicio, costo logístico y los KPI de la operación.", [
-    ["lg-ind-servicio", "Servicio al cliente y pedido perfecto"],
-    ["lg-ind-costos", "Costos logísticos y sus compensaciones"],
-    ["lg-ind-kpi", "Indicadores (KPI) de la operación"],
-  ]),
-  modulo("lg-inversa", "Logística inversa y sostenible", "Devoluciones, reciclaje y una cadena que contamina menos.", [
-    ["lg-rev-devoluciones", "Devoluciones y logística inversa"],
-    ["lg-rev-sostenible", "Logística verde y economía circular"],
-  ]),
+export const TEMAS = Object.freeze([
+  {
+    id: "log-planeacion",
+    titulo: "Planeación agregada",
+    resumen: "Cuánto producir mes a mes y con qué palancas, al menor costo (Render 13, Jacobs 19).",
+    libro: "Render, cap. 13 · Jacobs, cap. 19",
+    subtemas: [
+      s("log-pla-horizontes", "Horizontes, plan agregado y programa maestro"),
+      s("log-pla-alternativas", "Las ocho alternativas de capacidad y demanda"),
+      s("log-pla-estrategias", "Persecución, nivelación y estrategia mixta"),
+      s("log-pla-costos", "Costear los planes (método gráfico)"),
+      s("log-pla-pvyo", "Planeación de ventas y operaciones (caso CA&J)"),
+    ],
+  },
+  {
+    id: "log-pronosticos",
+    titulo: "Pronósticos",
+    resumen: "Promedios móviles, suavizamiento exponencial y cómo medir el error (Jacobs 18).",
+    libro: "Jacobs, cap. 18",
+    subtemas: [
+      s("log-pro-tipos", "Tipos y horizontes de pronóstico"),
+      s("log-pro-componentes", "Componentes de la demanda"),
+      s("log-pro-promedios", "Promedio móvil simple y ponderado"),
+      s("log-pro-suavizamiento", "Suavizamiento exponencial (y con tendencia)"),
+      s("log-pro-errores", "Error del pronóstico: DMA, EPMA y señal de rastreo"),
+      s("log-pro-regresion", "Regresión lineal y estacionalidad"),
+      s("log-pro-cualitativos", "Técnicas cualitativas y CPFR"),
+    ],
+  },
+  {
+    id: "log-inventarios",
+    titulo: "Inventarios",
+    resumen: "Cuánto pedir y cuándo: ABC, cantidad económica y punto de reorden (Render 12).",
+    libro: "Render, cap. 12",
+    subtemas: [
+      s("log-inv-funciones", "Funciones, tipos y costos del inventario"),
+      s("log-inv-abc", "Análisis ABC y conteo cíclico"),
+      s("log-inv-eoq", "Cantidad económica a ordenar (EOQ)"),
+      s("log-inv-rop", "Punto de reorden"),
+      s("log-inv-produccion", "Cantidad económica a producir y descuentos"),
+      s("log-inv-probabilisticos", "Inventario de seguridad y nivel de servicio"),
+      s("log-inv-sistemas", "Sistemas Q y P, un solo periodo"),
+    ],
+  },
 ]);
 
-export const SUBTEMAS = Object.freeze(MODULOS.flatMap((m) => m.subtemas));
+export const temaDe = (id) => TEMAS.find((t) => t.id === id) ?? null;
+export const SUBTEMAS = Object.freeze(Object.fromEntries(TEMAS.flatMap((t) => t.subtemas.map((x) => [x.id, { ...x, tema: t.id }]))));
+
+/* Alias para el índice (IndiceLogistica.jsx) y la identidad visual: un módulo = un tema. */
+export const MODULOS = TEMAS;

@@ -100,8 +100,6 @@ export const VISTAS = new Set([
    * #/gestion-proyectos/hacer/<id> cada Hacer publicada.
    */
   "gestion-proyectos",
-  /* Logística (src/logistica/, 1-dic-2026): el índice de la materia. Sus temas entran aquí cuando tengan página. */
-  "logistica",
   /*
    * Gestión de Proyectos, cada tema con sus dos mitades (TemaGP.jsx, 28-nov,
    * como Macroeconomía): #/<módulo>/aprender[/<id>] y #/<módulo>/hacer[/cap-N].
@@ -112,6 +110,14 @@ export const VISTAS = new Set([
   "gp-ejecucion",
   "gp-monitoreo-control",
   "gp-cierre",
+  /*
+   * Logística (src/logistica/, 2-dic-2026): el índice #/logistica, cada reto
+   * en #/logistica/hacer/<id> y cada tema con sus dos mitades.
+   */
+  "logistica",
+  "log-planeacion",
+  "log-pronosticos",
+  "log-inventarios",
   /*
    * Macroeconomía 2026, lo PUBLICADO (src/macro2026/TemaMacro2026.jsx): las
    * piezas de PUBLICADAS_T1 a PUBLICADAS_T5. #/<tema>/aprender[/<id>] y
