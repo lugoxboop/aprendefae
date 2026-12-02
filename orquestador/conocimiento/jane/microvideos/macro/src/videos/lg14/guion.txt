@@ -1,0 +1,11 @@
+Unos preguntan cuántas cafeteras pedir la próxima semana. Otros, si hace falta otra planta en 3 años. ¿Es el mismo pronóstico?
+Lía pronostica la demanda de una marca de cafeteras, y le llegan pedidos de todas las áreas.
+Corto plazo y un solo artículo, como cuántas pedir para Atlanta la próxima semana: eso es un pronóstico táctico.
+Mediano y largo plazo, con la demanda sumada, como cuánto se venderá el próximo año: eso es estratégico.
+Para pronosticar, Lía mira 2 años de ventas, y ve 6 caras.
+Un nivel alrededor del que todo se mueve: el promedio. Un crecimiento sostenido: la tendencia.
+Algo que se repite cada diciembre: lo estacional. Una caída cada varios años, con la economía: lo cíclico.
+Una semana vende 30 y la otra 55, sin causa. ¿Eso es estacional, o aleatorio?
+Aleatorio: no se repite, y nadie lo explica.
+Y la sexta cara: si una semana vende alto, la siguiente suele vender alto también. Eso es autocorrelación.
+Ahora tú: clasifica cada pedido, y cada nota de ventas.

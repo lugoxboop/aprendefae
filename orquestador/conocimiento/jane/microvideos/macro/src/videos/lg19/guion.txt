@@ -1,0 +1,11 @@
+10 artículos en la bodega. 2 de ellos mueven casi tres cuartas partes del dinero. ¿Cuáles vigilarías?
+Silicon Chips le pide a Rita ordenar su inventario. Para cada artículo: unidades al año, por costo. Su volumen anual en dinero.
+Ordenados de mayor a menor, la sorpresa: 2 artículos suman el 72 % del dinero. Esos son clase A.
+Los 3 siguientes, el 23 %: clase B.
+Y la mitad de los artículos, apenas el 5 %: clase C.
+Eso es el análisis ABC: pocos artículos valen mucho, y muchos valen poco.
+Y sirve para contar. Cole's Trucks tiene 5.000 artículos, y no quiere cerrar la bodega para hacer inventario.
+Cuenta un poco cada día: los A cada mes, los B cada trimestre, los C cada 6 meses. Eso es el conteo cíclico.
+500 A en 20 días: 25 al día. ¿Y los 1.750 B, en 60 días?
+29 al día. Con 23 C, son 77 artículos diarios.
+Ahora tú: calcula el volumen de Silicon Chips, y clasifícalo.

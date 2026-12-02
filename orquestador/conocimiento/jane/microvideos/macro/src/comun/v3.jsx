@@ -140,8 +140,8 @@ const CAPAS = {
         {Array.from({ length: 14 }, (_, k) => <rect key={k} x={k * 100} y={0} width={50} height={2100} fill="#D2DADF" />)}
         <rect x="0" y="0" width="1300" height="90" fill="#5D6B75" />
         {[220, 650, 1080].map((x, k) => <g key={k}><rect x={x - 70} y={90} width={140} height={26} fill="#FFFBEA" stroke={TINTA} strokeWidth={5} /><polygon points={`${x - 70},116 ${x + 70},116 ${x + 200},900 ${x - 200},900`} fill="#FFF6D0" opacity={0.25 + 0.04 * Math.sin(t + k)} /></g>)}
-        <rect x="540" y="300" width="220" height="90" rx="10" fill={VERDE3} stroke={TINTA} strokeWidth={6} />
-        <text x="650" y="362" textAnchor="middle" fontFamily="Sora" fontWeight={800} fontSize={48} fill="#fff">{letrero}</text>
+        {letrero !== null && <><rect x="540" y="300" width="220" height="90" rx="10" fill={VERDE3} stroke={TINTA} strokeWidth={6} />
+        <text x="650" y="362" textAnchor="middle" fontFamily="Sora" fontWeight={800} fontSize={48} fill="#fff">{letrero}</text></>}
       </svg>
     ),
     medio: (t, icono = "☕") => (

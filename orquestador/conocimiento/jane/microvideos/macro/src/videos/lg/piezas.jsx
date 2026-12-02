@@ -199,3 +199,16 @@ export function Lineas({ w, h, series, min = 0, max, top = 100, etiq = [], n: nT
 }
 
 export { clamp01, lerp, sale, rampa, rebote, pulso };
+
+/* Tarjeta con icono, título y pie (tipos, técnicas, notas de ventas). marca: borde de color cuando se elige. */
+export function Tarjeta({ x, y, w = 420, ic, titulo, sub, p, fondo = CREMA, marca = null, giro = 0, tam = 44 }) {
+  if (p <= 0) return null;
+  return (
+    <div style={{ position: "absolute", left: x - w / 2, top: y, width: w, transform: `scale(${rebote(Math.min(1, p))}) rotate(${giro}deg)`, transformOrigin: "50% 50%", opacity: Math.min(1, p * 3),
+      background: fondo, border: `7px solid ${TINTA}`, borderRadius: 24, boxShadow: marca ? `0 0 0 9px ${marca}, 0 12px 0 rgba(30,18,10,.25)` : "0 12px 0 rgba(30,18,10,.25)", padding: "14px 18px 18px", boxSizing: "border-box", textAlign: "center", fontFamily: "Sora", fontWeight: 800, color: TINTA }}>
+      {ic && <div style={{ fontSize: tam * 1.5, lineHeight: 1.1 }}>{ic}</div>}
+      {titulo && <div style={{ fontSize: tam, lineHeight: 1.1 }}>{titulo}</div>}
+      {sub && <div style={{ fontFamily: "Inter", fontWeight: 700, fontSize: tam * 0.62, lineHeight: 1.2, marginTop: 6, color: "#5A4A3E" }}>{sub}</div>}
+    </div>
+  );
+}

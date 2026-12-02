@@ -1,0 +1,11 @@
+¿Con cuántos iPods en el estante hay que volver a pedir? No es cuando se acaban.
+Una tienda vende 8.000 iPods al año, en 250 días hábiles. 32 al día.
+El proveedor tarda 3 días en entregar.
+Si Rita pide cuando el estante queda vacío, pasa 3 días sin nada que vender.
+Tiene que pedir antes: con lo justo para cubrir esos 3 días.
+¿Pide con 32 en el estante, o con 96?
+96: 32 al día, por 3 días de entrega.
+Ese es el punto de reorden: demanda diaria, por tiempo de entrega.
+Y si quiere un día de colchón, suma 32 más: pide con 128.
+El punto de reorden dice cuándo pedir. La EOQ dice cuánto.
+Ahora tú: calcula el punto de reorden de la tienda.

@@ -10,8 +10,21 @@ import * as lg08 from "./videos/lg08/Video.jsx";
 import * as lg09 from "./videos/lg09/Video.jsx";
 import * as lg10 from "./videos/lg10/Video.jsx";
 import * as lg11 from "./videos/lg11/Video.jsx";
+import * as lg12 from "./videos/lg12/Video.jsx";
+import * as lg13 from "./videos/lg13/Video.jsx";
+import * as lg14 from "./videos/lg14/Video.jsx";
+import * as lg15 from "./videos/lg15/Video.jsx";
+import * as lg16 from "./videos/lg16/Video.jsx";
+import * as lg17 from "./videos/lg17/Video.jsx";
+import * as lg18 from "./videos/lg18/Video.jsx";
+import * as lg19 from "./videos/lg19/Video.jsx";
+import * as lg20 from "./videos/lg20/Video.jsx";
+import * as lg21 from "./videos/lg21/Video.jsx";
+import * as lg22 from "./videos/lg22/Video.jsx";
+import * as lg23 from "./videos/lg23/Video.jsx";
+import * as lg24 from "./videos/lg24/Video.jsx";
 const FPS = 30;
-export const V = [["LG01", lg01], ["LG02", lg02], ["LG03", lg03], ["LG04", lg04], ["LG05", lg05], ["LG06", lg06], ["LG07", lg07], ["LG08", lg08], ["LG09", lg09], ["LG10", lg10], ["LG11", lg11]];
+export const V = [["LG01", lg01], ["LG02", lg02], ["LG03", lg03], ["LG04", lg04], ["LG05", lg05], ["LG06", lg06], ["LG07", lg07], ["LG08", lg08], ["LG09", lg09], ["LG10", lg10], ["LG11", lg11], ["LG12", lg12], ["LG13", lg13], ["LG14", lg14], ["LG15", lg15], ["LG16", lg16], ["LG17", lg17], ["LG18", lg18], ["LG19", lg19], ["LG20", lg20], ["LG21", lg21], ["LG22", lg22], ["LG23", lg23], ["LG24", lg24]];
 const Root = () => (<>
   {V.map(([id, m]) => <Composition key={id} id={id} component={m[id]} durationInFrames={Math.round(m.DURACION * FPS)} fps={FPS} width={1080} height={1920} defaultProps={{ sinSonido: false, retoSilencio: m.RETO_SILENCIO }} />)}
 </>);

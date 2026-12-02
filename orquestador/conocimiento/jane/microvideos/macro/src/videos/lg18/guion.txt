@@ -1,0 +1,10 @@
+Láminas de acero, cafeteras a medio armar, aceite para las máquinas y cajas listas para enviar. Todo es inventario. ¿Todo es igual?
+Rita es jefa de inventarios de una distribuidora. Hoy recorre la fábrica de un cliente.
+Al entrar: láminas y tornillos que aún no se transforman. Materia prima.
+En la línea: carcasas pintadas, esperando el motor. Trabajo en proceso.
+Junto a las máquinas: repuestos, guantes y aceite. ¿Eso es materia prima, o MRO?
+MRO: mantenimiento, reparación y operación. No va dentro de la cafetera, pero sin eso la planta se detiene.
+Y al final: cafeteras empacadas, listas para enviar. Producto terminado.
+Cuatro tipos, y todos cuestan: guardarlos inmoviliza dinero, espacio y cuidado.
+Por eso Rita no controla todo igual.
+Ahora tú: recorre la fábrica y clasifica cada cosa.

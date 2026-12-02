@@ -1,0 +1,11 @@
+12 trimestres de ventas que crecen. ¿Cuánto se venderá en el trimestre 13?
+Lía traza una recta por los 12 puntos: la regresión lineal. Y es igual a a, más b por t.
+La pendiente, b, dice cuánto sube cada trimestre: 359,6.
+La intersección, a: 441,67.
+Para el trimestre 13: a, más b por 13. 5.116,5.
+Pero las ventas no suben parejo: en verano se vende más que en invierno.
+Un año vendió 1.000: 250 por estación, en promedio. El verano vendió 350.
+Su factor estacional: 350 entre 250. 1,4.
+Si el año próximo se esperan 1.100, ¿cuánto se pronostica para el verano?
+1.100 entre 4, 275, por 1,4: 385.
+Ahora tú: calcula la recta y los 4 factores en Excel.

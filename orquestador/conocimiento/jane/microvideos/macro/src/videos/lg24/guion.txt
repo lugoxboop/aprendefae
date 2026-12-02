@@ -1,0 +1,11 @@
+Una bodega pide cuando baja el saldo. La otra, cada 2 semanas, pase lo que pase. ¿Cuál necesita más colchón?
+En el sistema Q, la cantidad es fija: siempre 200, en cuanto el saldo toca el punto de reorden. Hay que vigilar el saldo todo el tiempo.
+En el sistema P, el periodo es fijo: cada 2 semanas se revisa y se pide lo que falte para llegar a la meta.
+Entre revisiones nadie mira. Por eso el sistema P necesita más inventario de seguridad.
+Y hay productos que solo sirven un día: los periódicos de Chris.
+Los vende a 1,25, le cuestan 70 centavos, y los que sobran se recuperan a 30.
+Faltar le hace perder 55 centavos. Sobrar, 40.
+Nivel de servicio: 55, entre 55 más 40. 0,579.
+Vende 120 en promedio. ¿Pide más, o menos de 120?
+Un poco más: Z es 0,20. 120, más 0,20 por 15: 123.
+Ahora tú: clasifica cada bodega en Q o en P.
