@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { Crown, Copy, Check, X as Equis, Play, UserPlus, LogOut, Clock, Repeat, BookOpen, Swords, Plus, Users, Smile } from "lucide-react";
 import { FAE } from "../../theme.js";
@@ -28,6 +28,10 @@ import { ORO, VERDE } from "./estilo-salas.js";
 export default function Sala({ salaId, inicial = null, onSalir }) {
   const { estado, hacer, refrescar, desfase, error } = useSalaEntreno(salaId, { inicial });
   const fase = estado?.estado;
+
+  /* Cada pantalla nueva (lobby, caso, resultado, podio) arranca arriba: sin esto se abría donde quedó la anterior. */
+  const pantalla = `${fase}-${estado?.ronda}-${estado?.indice}`;
+  useLayoutEffect(() => { window.scrollTo(0, 0); }, [pantalla]);
 
   if (!estado) {
     return error
@@ -447,24 +451,19 @@ function Partida({ estado, hacer, refrescar, desfase, onSalir }) {
         <TiraJugadores jugadores={estado.jugadores} modo="pregunta" />
         <Reloj restante={restante} duracion={estado.duracion_s} />
         <div className="vivo-entra"><CasoPregunta pregunta={estado.pregunta} /></div>
+        {/* Las opciones se quedan en su sitio al responder (antes las cambiaba una tarjeta más baja y la página daba un tirón). */}
+        <Opciones pregunta={estado.pregunta} alElegir={elegir} elegida={elegida} bloqueadas={Boolean(elegida) || restante <= 0} />
         {elegida ? (
-          <div className="vivo-tarjeta vivo-pop" style={{ display: "flex", alignItems: "center", gap: "14px" }} data-sal-enviada>
-            <span style={{ flex: "none", width: "46px", height: "46px", borderRadius: "50%", display: "flex", alignItems: "center", justifyContent: "center", background: "rgba(111,134,255,.2)", border: "2px solid #8EA0FF" }}>
-              <Check size={22} color="#D6DCFF" />
-            </span>
-            <div>
-              <p style={{ margin: 0, fontFamily: "Sora, sans-serif", fontWeight: 800, fontSize: "18px" }}>Respuesta enviada</p>
-              <p className="vivo-nota">{faltan > 0 ? `Esperando a ${faltan} ${faltan === 1 ? "jugador" : "jugadores"}…` : "Ya casi: cerrando la pregunta…"}</p>
-            </div>
+          <div className="vivo-tarjeta vivo-pop" style={{ display: "flex", alignItems: "center", gap: "12px", padding: "12px 16px" }} data-sal-enviada>
+            <Check size={20} color="#D6DCFF" aria-hidden="true" />
+            <p className="vivo-nota" style={{ color: FAE.text }}><b>Respuesta enviada.</b> {faltan > 0 ? `Esperando a ${faltan} ${faltan === 1 ? "jugador" : "jugadores"}…` : "Cerrando el caso…"}</p>
           </div>
         ) : restante <= 0 ? (
-          <div className="vivo-tarjeta vivo-pop" style={{ display: "flex", alignItems: "center", gap: "12px" }}>
-            <Clock size={24} color={FAE.ambar} aria-hidden="true" />
-            <p className="vivo-nota" style={{ color: FAE.text }}>Se acabó el tiempo de esta pregunta.</p>
+          <div className="vivo-tarjeta vivo-pop" style={{ display: "flex", alignItems: "center", gap: "12px", padding: "12px 16px" }}>
+            <Clock size={20} color={FAE.ambar} aria-hidden="true" />
+            <p className="vivo-nota" style={{ color: FAE.text }}>Se acabó el tiempo de este caso.</p>
           </div>
-        ) : (
-          <Opciones pregunta={estado.pregunta} alElegir={elegir} elegida={elegida} />
-        )}
+        ) : null}
         {aviso && <p className="vivo-nota" role="alert" style={{ color: FAE.ambar }}>{aviso}</p>}
       </section>
     );
@@ -583,7 +582,7 @@ function Final({ estado: crudo, hacer, onSalir }) {
       <div className="sal-barra" style={{ justifyContent: "center" }}>
         {estado.soy_anfitrion ? (
           <Boton tono="oro" grande className="sal-principal sal-brilla" onClick={() => setHoja(true)} etiqueta="Jugar otra partida" data-sal-otra>
-            <Swords size={17} /> Otra partida con el mismo grupo
+            <Swords size={17} /> Otra partida<span className="sal-txt"> con el mismo grupo</span>
           </Boton>
         ) : (
           <p className="sal-nota" style={{ flex: "1 1 220px", textAlign: "center" }}>Quédate: si el anfitrión arma otra partida, vuelves al lobby solo.</p>

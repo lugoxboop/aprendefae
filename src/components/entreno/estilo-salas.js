@@ -20,7 +20,7 @@ export const VERDE = "#3DDC97";
 export const CSS_SALAS = `
 .sal, .sal * { box-sizing: border-box; }
 .sal-marco { position: relative; z-index: 1; max-width: 1080px; margin: 0 auto;
-  padding: clamp(16px, 3vh, 28px) clamp(16px, 3vw, 28px) 120px; display: flex; flex-direction: column; gap: 18px; }
+  padding: clamp(16px, 3vh, 28px) clamp(16px, 3vw, 28px) 24px; display: flex; flex-direction: column; gap: 18px; }
 @media (max-width: 360px) { .sal-largo { display: none; } }
 .sal-h1 { margin: 0; font-family: Sora, sans-serif; font-weight: 800; letter-spacing: -0.03em; line-height: 1.05; color: ${FAE.text}; text-wrap: balance; }
 .sal-cejilla { font-family: Sora, sans-serif; font-size: 11.5px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: #9FB4FF; }
@@ -145,7 +145,7 @@ button.sal-hueco:focus-visible { outline: 2px solid ${FAE.text}; outline-offset:
   background: radial-gradient(60% 50% at 50% 45%, rgba(111,134,255,.35), rgba(6,12,22,.94)); text-align: center; }
 .sal-numero { font-family: Sora, sans-serif; font-weight: 800; font-size: clamp(110px, 28vw, 190px); line-height: 1; color: ${FAE.text};
   text-shadow: 0 0 40px rgba(159,180,255,.8); animation: sal-numero .9s cubic-bezier(.3,1.4,.5,1) both; }
-@keyframes sal-numero { 0% { opacity: 0; transform: scale(2.2); } 40% { opacity: 1; transform: scale(.92); } 100% { transform: none; } }
+@keyframes sal-numero { 0% { opacity: .35; transform: scale(1.8); } 40% { opacity: 1; transform: scale(.92); } 100% { transform: none; } }
 
 .sal-fila-t { display: flex; align-items: center; gap: 10px; padding: 8px 12px; border-radius: 14px; background: rgba(248,249,250,.05); border: 1px solid rgba(248,249,250,.1); }
 .sal-fila-t[data-yo] { background: rgba(111,134,255,.14); border-color: rgba(111,134,255,.45); }

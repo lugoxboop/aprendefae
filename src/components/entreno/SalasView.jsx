@@ -1,4 +1,4 @@
-import { useContext, useEffect, useMemo, useRef, useState } from "react";
+import { useContext, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { ChevronLeft, Play, LogIn, Swords, Users, Gamepad2, ArrowRight, Check, X as Equis } from "lucide-react";
 import { FAE } from "../../theme.js";
 import Logo from "../Logo.jsx";
@@ -44,6 +44,8 @@ export default function SalasView({ extra = null, onBack }) {
   const [sala, setSala] = useState(() => (pedido.tipo === "sala" ? { id: pedido.valor, inicial: null } : null));
   const [aviso, setAviso] = useState(null);
   const intentado = useRef(false);
+  /* Cambiar de pantalla (portada, crear, sala) es cambiar de vista: arranca arriba. */
+  useLayoutEffect(() => { window.scrollTo(0, 0); }, [pantalla, sala?.id]);
 
   /* Al estar en una sala, la dirección la recuerda (sin empujar historial). */
   const abrirSala = (estado) => {
@@ -272,10 +274,9 @@ function Crear({ yo, duelo = null, onCreada, onCancelar }) {
   const apodo = yo?.nickname ?? "";
   const listo = [Boolean(valor.materia), Boolean(valor.tema), true];
 
-  const ir = (k) => {
-    setPaso(k);
-    requestAnimationFrame(() => arriba.current?.scrollIntoView({ block: "start", behavior: "smooth" }));
-  };
+  const ir = (k) => setPaso(k);
+  /* Cada paso arranca arriba, de una vez (el desplazamiento suave dejaba la barra flotando a media pantalla). */
+  useLayoutEffect(() => { window.scrollTo(0, 0); }, [paso]);
   const elegirMateria = (m) => { setValor((v) => ({ ...v, materia: m, tema: v.materia === m ? v.tema : null })); ir(1); };
 
   const crear = async () => {
