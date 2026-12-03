@@ -53,11 +53,11 @@ select set_config('request.jwt.claims',
 -- ── 1. La marca existe y solo la lleva el Repaso ───────────────────────────
 -- Desde la 0152 son dos: el de Macro y el de Contabilidad. Desde la 0275, tres:
 -- el Macro 2026 entra con id propio (el viejo es lápida y conserva su marca).
--- Desde la 0283, cuatro: el de Gestión de Proyectos.
-insert into res select 1, 'renovable_diario solo en los cuatro Repasos', 'repaso-diario, repaso-diario-contabilidad, repaso-diario-gestion-proyectos, repaso-diario-macro',
+-- Desde la 0283, cuatro: el de Gestión de Proyectos. Desde la 0286, cinco: el de Logística.
+insert into res select 1, 'renovable_diario solo en los cinco Repasos', 'repaso-diario, repaso-diario-contabilidad, repaso-diario-gestion-proyectos, repaso-diario-logistica, repaso-diario-macro',
   coalesce((select string_agg(activity_id, ', ' order by activity_id)
               from public.actividad_catalogo where renovable_diario), 'ninguna'),
-  (select coalesce(array_agg(activity_id order by activity_id), '{}') = array['repaso-diario', 'repaso-diario-contabilidad', 'repaso-diario-gestion-proyectos', 'repaso-diario-macro']
+  (select coalesce(array_agg(activity_id order by activity_id), '{}') = array['repaso-diario', 'repaso-diario-contabilidad', 'repaso-diario-gestion-proyectos', 'repaso-diario-logistica', 'repaso-diario-macro']
      from public.actividad_catalogo where renovable_diario);
 
 -- ── 2. La fila del catálogo ────────────────────────────────────────────────
