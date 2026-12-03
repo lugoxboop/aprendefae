@@ -1,0 +1,4 @@
+{
+  "_regla": "R-01: nada llega a estudiantes sin que Mateo apruebe ESE archivo exacto. Aquí se anota la huella sha256 del mp4 que Mateo aprobó, quién lo pasó y cuándo. Si el archivo cambia (voz, render, un cuadro), la huella cambia y hay que volver a mostrárselo.",
+  "aprobados": []
+}

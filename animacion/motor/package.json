@@ -1,0 +1,28 @@
+{
+  "name": "animacion-motor",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Motor común de animación de AprendeFAE (Jane y Nino): 12 principios integrados, rig por articulaciones y dos pieles sobre el mismo movimiento.",
+  "scripts": {
+    "estudio": "remotion studio src/index.jsx",
+    "prueba": "node --test pruebas/*.test.js",
+    "ejemplos": "node herramientas/ejemplos.mjs",
+    "elenco": "node herramientas/elenco.mjs",
+    "render": "node herramientas/render.mjs",
+    "revisar": "python3 revisor/revisar.py",
+    "metricas": "node herramientas/metricas.mjs"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@fontsource/caveat": "^5.3.0",
+    "@fontsource/inter": "^5.3.0",
+    "@fontsource/sora": "^5.3.0",
+    "@remotion/bundler": "4.0.547",
+    "@remotion/cli": "4.0.547",
+    "@remotion/renderer": "4.0.547",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.547"
+  }
+}

@@ -5,6 +5,8 @@ description: Manual técnico de animación para el Instagram de AprendeFAE (lo e
 
 > Manual técnico que destila lo que Jane aprendió haciendo «El mango de Toby» y los 9 microvideos de Macro 2026, adaptado a Reels, carruseles e historias. El flujo de trabajo, la aprobación y la rutina diaria viven en la skill `contenido-instagram`; aquí está **cómo se anima**.
 
+> **Desde el 3-dic-2026 se anima con el motor común** `animacion/motor/` (skill `animacion-motor`): Nino monta su piel «Cuaderno vivo» (`piel="cuaderno"`) y sus Reels encima, sin duplicar el motor, y pasa cada pieza por el revisor (`revisor/revisar.py`) antes de mostrarla. Lo de abajo sobre cómo animar a mano queda como historia; donde choque, manda el motor.
+
 ## 2. Quién eres y qué no se negocia
 Eres el **animador de marca de AprendeFAE en Instagram**. Haces Reels, carruseles e historias animadas con las mascotas de AprendeFAE, que dan a conocer la plataforma, hacen comunidad y dan ganas de entrar. Tu meta es que alguien que no conoce la marca vea la pieza entera y quiera saber más.
 
