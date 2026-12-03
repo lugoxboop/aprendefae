@@ -544,3 +544,51 @@
 - Efecto mazo: listo (0.6 s).
 - Efecto ruedas: listo (1.4 s).
 - Efecto tela: listo (0.8 s).
+
+## 2026-12-03T03:46:45.974Z
+- Cupo: plan creator, 78288 de 122261 créditos usados.
+- Narración lg01-mismo-techo: ya existe.
+- Narración lg02-ocho-palancas: ya existe.
+- Narración lg03-perseguir-nivelar: ya existe.
+- Narración lg04-cincuenta-al-dia: ya existe.
+- Narración lg05-plan1-bodega: ya existe.
+- Narración lg06-plan2-subcontratar: ya existe.
+- Narración lg07-plan3-perseguir: ya existe.
+- Narración lg08-promedio-movil: ya existe.
+- Narración lg09-ponderado: ya existe.
+- Narración lg10-suavizacion: ya existe.
+- Narración lg11-medir-error: ya existe.
+- Narración lg12-plan4-tiempo-extra: ya existe.
+- Narración lg13-colchon-caj: ya existe.
+- Narración lg14-tipos-componentes: ya existe.
+- Narración lg15-tendencia: ya existe.
+- Narración lg16-regresion-estaciones: ya existe.
+- Narración lg17-cualitativas: ya existe.
+- Narración lg18-tipos-inventario: ya existe.
+- Narración lg19-abc-conteo: ya existe.
+- Narración lg20-eoq: ya existe.
+- Narración lg21-punto-reorden: ya existe.
+- Narración lg22-producir-descuentos: ya existe.
+- Narración lg23-inventario-seguridad: ya existe.
+- Narración lg24-sistemas-q-p: ya existe.
+- Narración lg14-cuatro-anios: ya existe.
+- Narración gp26f-edt: ya existe.
+- Narración gp13f-acta: ya existe.
+- Narración gp29f-red: ya existe.
+- Narración gp31f-ruta-critica: ya existe.
+- Narración gp34f-presupuesto: ya existe.
+- Narración gp57f-control-cambios: ya existe.
+- Efecto firma: ya existe.
+- Efecto maquina-coser: ya existe.
+- Efecto brocha: ya existe.
+- Efecto marcador: ya existe.
+- Efecto monedas: ya existe.
+- Efecto caja-registradora: ya existe.
+- Efecto sube: ya existe.
+- Efecto campana-mesa: ya existe.
+- Efecto papeles-caen: ya existe.
+- Efecto reloj-alarma: ya existe.
+- Efecto horno: ya existe.
+- Efecto mazo: ya existe.
+- Efecto ruedas: ya existe.
+- Efecto tela: ya existe.
