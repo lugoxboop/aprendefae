@@ -1,16 +1,15 @@
 {
   "_ayuda": "Cambiar este archivo y empujarlo dispara .github/workflows/contenido.yml. Acciones, en orden: diagnostico, voces, bucket, voz, render, subir. voz: alias de la lista de confianza o «todas». Ver contenido/README.md. Varias piezas de una vez: \"piezas\": [{\"pieza\",\"voz\"}] (voz, render y subir recorren la lista).",
-  "n": 54,
-  "pieza": "regla-72",
+  "n": 55,
+  "pieza": "inventa-banco",
   "acciones": [
-    "render",
-    "subir"
+    "voz"
   ],
   "piezas": [
     {
-      "pieza": "regla-72",
-      "voz": "juan",
-      "portada": 2.0
+      "pieza": "inventa-banco",
+      "voz": "david",
+      "portada": 0.8
     }
   ]
 }
