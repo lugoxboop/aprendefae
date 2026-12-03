@@ -1,0 +1,536 @@
+{
+  "audio": "voz/aversion-perdida-brian.mp3",
+  "duracion": 38.559,
+  "hash": "11b1ed30eb4c1655",
+  "voz": "Brian - Warm, Smooth, Confident",
+  "voice_id": "jBlmi27XRORxjPquUeCh",
+  "genero": "male",
+  "modelo": "eleven_v4",
+  "caracteres": 538,
+  "escenas": [
+    {
+      "ini": 0,
+      "fin": 8.88,
+      "texto": "Episodio dos. Toby se encuentra cincuenta mil pesos en la calle. El rastreador mide su felicidad: ¡más de nueve mil!",
+      "palabras": [
+        {
+          "w": "Episodio",
+          "ini": 0,
+          "fin": 0.64
+        },
+        {
+          "w": "dos.",
+          "ini": 0.8,
+          "fin": 1.28
+        },
+        {
+          "w": "Toby",
+          "ini": 1.76,
+          "fin": 2.08
+        },
+        {
+          "w": "se",
+          "ini": 2.12,
+          "fin": 2.16
+        },
+        {
+          "w": "encuentra",
+          "ini": 2.24,
+          "fin": 2.72
+        },
+        {
+          "w": "cincuenta",
+          "ini": 2.76,
+          "fin": 3.28
+        },
+        {
+          "w": "mil",
+          "ini": 3.44,
+          "fin": 3.6
+        },
+        {
+          "w": "pesos",
+          "ini": 3.76,
+          "fin": 4.08
+        },
+        {
+          "w": "en",
+          "ini": 4.12,
+          "fin": 4.16
+        },
+        {
+          "w": "la",
+          "ini": 4.24,
+          "fin": 4.32
+        },
+        {
+          "w": "calle.",
+          "ini": 4.4,
+          "fin": 4.92
+        },
+        {
+          "w": "El",
+          "ini": 5.12,
+          "fin": 5.28
+        },
+        {
+          "w": "rastreador",
+          "ini": 5.32,
+          "fin": 5.92
+        },
+        {
+          "w": "mide",
+          "ini": 6.16,
+          "fin": 6.4
+        },
+        {
+          "w": "su",
+          "ini": 6.48,
+          "fin": 6.56
+        },
+        {
+          "w": "felicidad:",
+          "ini": 6.64,
+          "fin": 7.6
+        },
+        {
+          "w": "¡más",
+          "ini": 7.64,
+          "fin": 7.84
+        },
+        {
+          "w": "de",
+          "ini": 7.92,
+          "fin": 8
+        },
+        {
+          "w": "nueve",
+          "ini": 8.08,
+          "fin": 8.32
+        },
+        {
+          "w": "mil!",
+          "ini": 8.48,
+          "fin": 8.88
+        }
+      ]
+    },
+    {
+      "ini": 9.36,
+      "fin": 16.4,
+      "texto": "Al otro día, a Toby se le caen cincuenta mil pesos. El rastreador marca: menos dieciocho mil.",
+      "palabras": [
+        {
+          "w": "Al",
+          "ini": 9.36,
+          "fin": 9.52
+        },
+        {
+          "w": "otro",
+          "ini": 9.56,
+          "fin": 9.76
+        },
+        {
+          "w": "día,",
+          "ini": 9.84,
+          "fin": 10.32
+        },
+        {
+          "w": "a",
+          "ini": 10.36,
+          "fin": 10.4
+        },
+        {
+          "w": "Toby",
+          "ini": 10.48,
+          "fin": 10.72
+        },
+        {
+          "w": "se",
+          "ini": 10.8,
+          "fin": 10.88
+        },
+        {
+          "w": "le",
+          "ini": 10.92,
+          "fin": 10.96
+        },
+        {
+          "w": "caen",
+          "ini": 11.04,
+          "fin": 11.28
+        },
+        {
+          "w": "cincuenta",
+          "ini": 11.36,
+          "fin": 11.92
+        },
+        {
+          "w": "mil",
+          "ini": 12.08,
+          "fin": 12.24
+        },
+        {
+          "w": "pesos.",
+          "ini": 12.4,
+          "fin": 13.08
+        },
+        {
+          "w": "El",
+          "ini": 13.28,
+          "fin": 13.44
+        },
+        {
+          "w": "rastreador",
+          "ini": 13.48,
+          "fin": 14
+        },
+        {
+          "w": "marca:",
+          "ini": 14.08,
+          "fin": 14.72
+        },
+        {
+          "w": "menos",
+          "ini": 14.96,
+          "fin": 15.2
+        },
+        {
+          "w": "dieciocho",
+          "ini": 15.28,
+          "fin": 15.76
+        },
+        {
+          "w": "mil.",
+          "ini": 15.84,
+          "fin": 16.4
+        }
+      ]
+    },
+    {
+      "ini": 16.64,
+      "fin": 21.6,
+      "texto": "Mismo billete. Pero perderlo duele el doble de lo que alegra encontrarlo.",
+      "palabras": [
+        {
+          "w": "Mismo",
+          "ini": 16.64,
+          "fin": 16.96
+        },
+        {
+          "w": "billete.",
+          "ini": 17.04,
+          "fin": 17.6
+        },
+        {
+          "w": "Pero",
+          "ini": 17.92,
+          "fin": 18.08
+        },
+        {
+          "w": "perderlo",
+          "ini": 18.16,
+          "fin": 18.72
+        },
+        {
+          "w": "duele",
+          "ini": 18.88,
+          "fin": 19.2
+        },
+        {
+          "w": "el",
+          "ini": 19.28,
+          "fin": 19.36
+        },
+        {
+          "w": "doble",
+          "ini": 19.52,
+          "fin": 19.84
+        },
+        {
+          "w": "de",
+          "ini": 19.92,
+          "fin": 20
+        },
+        {
+          "w": "lo",
+          "ini": 20.04,
+          "fin": 20.08
+        },
+        {
+          "w": "que",
+          "ini": 20.16,
+          "fin": 20.24
+        },
+        {
+          "w": "alegra",
+          "ini": 20.36,
+          "fin": 20.64
+        },
+        {
+          "w": "encontrarlo.",
+          "ini": 20.72,
+          "fin": 21.6
+        }
+      ]
+    },
+    {
+      "ini": 21.84,
+      "fin": 26,
+      "texto": "¡Felicidades! Acabas de descubrir la aversión a la pérdida.",
+      "palabras": [
+        {
+          "w": "¡Felicidades!",
+          "ini": 21.84,
+          "fin": 22.88
+        },
+        {
+          "w": "Acabas",
+          "ini": 23.12,
+          "fin": 23.68
+        },
+        {
+          "w": "de",
+          "ini": 23.72,
+          "fin": 23.76
+        },
+        {
+          "w": "descubrir",
+          "ini": 23.88,
+          "fin": 24.32
+        },
+        {
+          "w": "la",
+          "ini": 24.4,
+          "fin": 24.48
+        },
+        {
+          "w": "aversión",
+          "ini": 24.56,
+          "fin": 25.12
+        },
+        {
+          "w": "a",
+          "ini": 25.16,
+          "fin": 25.2
+        },
+        {
+          "w": "la",
+          "ini": 25.24,
+          "fin": 25.28
+        },
+        {
+          "w": "pérdida.",
+          "ini": 25.36,
+          "fin": 26
+        }
+      ]
+    },
+    {
+      "ini": 26.16,
+      "fin": 33.04,
+      "texto": "Por eso te cuesta vender lo que ya no usas, y por eso la prueba gratis funciona: cuando te la quitan, duele.",
+      "palabras": [
+        {
+          "w": "Por",
+          "ini": 26.16,
+          "fin": 26.24
+        },
+        {
+          "w": "eso",
+          "ini": 26.32,
+          "fin": 26.48
+        },
+        {
+          "w": "te",
+          "ini": 26.56,
+          "fin": 26.64
+        },
+        {
+          "w": "cuesta",
+          "ini": 26.72,
+          "fin": 26.88
+        },
+        {
+          "w": "vender",
+          "ini": 26.96,
+          "fin": 27.28
+        },
+        {
+          "w": "lo",
+          "ini": 27.36,
+          "fin": 27.44
+        },
+        {
+          "w": "que",
+          "ini": 27.48,
+          "fin": 27.52
+        },
+        {
+          "w": "ya",
+          "ini": 27.6,
+          "fin": 27.76
+        },
+        {
+          "w": "no",
+          "ini": 27.84,
+          "fin": 27.92
+        },
+        {
+          "w": "usas,",
+          "ini": 28.04,
+          "fin": 28.64
+        },
+        {
+          "w": "y",
+          "ini": 28.68,
+          "fin": 28.72
+        },
+        {
+          "w": "por",
+          "ini": 28.8,
+          "fin": 28.96
+        },
+        {
+          "w": "eso",
+          "ini": 29.04,
+          "fin": 29.28
+        },
+        {
+          "w": "la",
+          "ini": 29.36,
+          "fin": 29.44
+        },
+        {
+          "w": "prueba",
+          "ini": 29.6,
+          "fin": 29.84
+        },
+        {
+          "w": "gratis",
+          "ini": 29.92,
+          "fin": 30.32
+        },
+        {
+          "w": "funciona:",
+          "ini": 30.44,
+          "fin": 31.2
+        },
+        {
+          "w": "cuando",
+          "ini": 31.24,
+          "fin": 31.44
+        },
+        {
+          "w": "te",
+          "ini": 31.52,
+          "fin": 31.56
+        },
+        {
+          "w": "la",
+          "ini": 31.6,
+          "fin": 31.68
+        },
+        {
+          "w": "quitan,",
+          "ini": 31.76,
+          "fin": 32.48
+        },
+        {
+          "w": "duele.",
+          "ini": 32.56,
+          "fin": 33.04
+        }
+      ]
+    },
+    {
+      "ini": 33.36,
+      "fin": 35.2,
+      "texto": "Kahneman ganó el Nobel por esto.",
+      "palabras": [
+        {
+          "w": "Kahneman",
+          "ini": 33.36,
+          "fin": 33.76
+        },
+        {
+          "w": "ganó",
+          "ini": 33.88,
+          "fin": 34.08
+        },
+        {
+          "w": "el",
+          "ini": 34.12,
+          "fin": 34.16
+        },
+        {
+          "w": "Nobel",
+          "ini": 34.32,
+          "fin": 34.64
+        },
+        {
+          "w": "por",
+          "ini": 34.72,
+          "fin": 34.8
+        },
+        {
+          "w": "esto.",
+          "ini": 34.96,
+          "fin": 35.2
+        }
+      ]
+    },
+    {
+      "ini": 35.6,
+      "fin": 38.56,
+      "texto": "Mándaselo al que no bota nada «por si acaso».",
+      "palabras": [
+        {
+          "w": "Mándaselo",
+          "ini": 35.6,
+          "fin": 36.08
+        },
+        {
+          "w": "al",
+          "ini": 36.12,
+          "fin": 36.16
+        },
+        {
+          "w": "que",
+          "ini": 36.24,
+          "fin": 36.32
+        },
+        {
+          "w": "no",
+          "ini": 36.4,
+          "fin": 36.48
+        },
+        {
+          "w": "bota",
+          "ini": 36.56,
+          "fin": 36.8
+        },
+        {
+          "w": "nada",
+          "ini": 36.84,
+          "fin": 37.2
+        },
+        {
+          "w": "«por",
+          "ini": 37.44,
+          "fin": 37.6
+        },
+        {
+          "w": "si",
+          "ini": 37.68,
+          "fin": 37.76
+        },
+        {
+          "w": "acaso».",
+          "ini": 37.84,
+          "fin": 38.56
+        }
+      ]
+    }
+  ]
+}

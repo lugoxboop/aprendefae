@@ -1,0 +1,501 @@
+{
+  "audio": "voz/precio-900-isabel.mp3",
+  "duracion": 35.66,
+  "hash": "40eb8e0a3fc3debe",
+  "voz": "Isabel - Soft, Calm and Meditative",
+  "voice_id": "ChvF2eSRaJsHDVJhdmbG",
+  "genero": "female",
+  "modelo": "eleven_v4",
+  "caracteres": 520,
+  "escenas": [
+    {
+      "ini": 0,
+      "fin": 4.4,
+      "texto": "¿Por qué casi todo cuesta diecinueve mil novecientos y no veinte mil?",
+      "palabras": [
+        {
+          "w": "¿Por",
+          "ini": 0,
+          "fin": 0.24
+        },
+        {
+          "w": "qué",
+          "ini": 0.28,
+          "fin": 0.32
+        },
+        {
+          "w": "casi",
+          "ini": 0.4,
+          "fin": 0.64
+        },
+        {
+          "w": "todo",
+          "ini": 0.8,
+          "fin": 1.04
+        },
+        {
+          "w": "cuesta",
+          "ini": 1.12,
+          "fin": 1.44
+        },
+        {
+          "w": "diecinueve",
+          "ini": 1.52,
+          "fin": 2
+        },
+        {
+          "w": "mil",
+          "ini": 2.16,
+          "fin": 2.24
+        },
+        {
+          "w": "novecientos",
+          "ini": 2.32,
+          "fin": 3.2
+        },
+        {
+          "w": "y",
+          "ini": 3.36,
+          "fin": 3.44
+        },
+        {
+          "w": "no",
+          "ini": 3.52,
+          "fin": 3.68
+        },
+        {
+          "w": "veinte",
+          "ini": 3.72,
+          "fin": 4
+        },
+        {
+          "w": "mil?",
+          "ini": 4.08,
+          "fin": 4.4
+        }
+      ]
+    },
+    {
+      "ini": 5.04,
+      "fin": 7.76,
+      "texto": "Vas a vender tu calculadora y quieres veinte mil.",
+      "palabras": [
+        {
+          "w": "Vas",
+          "ini": 5.04,
+          "fin": 5.2
+        },
+        {
+          "w": "a",
+          "ini": 5.227,
+          "fin": 5.253
+        },
+        {
+          "w": "vender",
+          "ini": 5.28,
+          "fin": 5.52
+        },
+        {
+          "w": "tu",
+          "ini": 5.6,
+          "fin": 5.68
+        },
+        {
+          "w": "calculadora",
+          "ini": 5.84,
+          "fin": 6.4
+        },
+        {
+          "w": "y",
+          "ini": 6.48,
+          "fin": 6.56
+        },
+        {
+          "w": "quieres",
+          "ini": 6.64,
+          "fin": 6.88
+        },
+        {
+          "w": "veinte",
+          "ini": 6.92,
+          "fin": 7.2
+        },
+        {
+          "w": "mil.",
+          "ini": 7.28,
+          "fin": 7.76
+        }
+      ]
+    },
+    {
+      "ini": 8,
+      "fin": 12.24,
+      "texto": "Le quitas solo cien pesos: diecinueve mil novecientos.",
+      "palabras": [
+        {
+          "w": "Le",
+          "ini": 8,
+          "fin": 8.08
+        },
+        {
+          "w": "quitas",
+          "ini": 8.16,
+          "fin": 8.48
+        },
+        {
+          "w": "solo",
+          "ini": 8.52,
+          "fin": 8.8
+        },
+        {
+          "w": "cien",
+          "ini": 8.88,
+          "fin": 9.04
+        },
+        {
+          "w": "pesos:",
+          "ini": 9.2,
+          "fin": 10.08
+        },
+        {
+          "w": "diecinueve",
+          "ini": 10.16,
+          "fin": 10.56
+        },
+        {
+          "w": "mil",
+          "ini": 10.72,
+          "fin": 10.8
+        },
+        {
+          "w": "novecientos.",
+          "ini": 10.88,
+          "fin": 12.24
+        }
+      ]
+    },
+    {
+      "ini": 12.32,
+      "fin": 18.6,
+      "texto": "Tu cliente lee de izquierda a derecha, ve un diecinueve, y su cerebro redondea hacia abajo.",
+      "palabras": [
+        {
+          "w": "Tu",
+          "ini": 12.32,
+          "fin": 12.4
+        },
+        {
+          "w": "cliente",
+          "ini": 12.68,
+          "fin": 12.96
+        },
+        {
+          "w": "lee",
+          "ini": 13.04,
+          "fin": 13.28
+        },
+        {
+          "w": "de",
+          "ini": 13.32,
+          "fin": 13.36
+        },
+        {
+          "w": "izquierda",
+          "ini": 13.44,
+          "fin": 13.92
+        },
+        {
+          "w": "a",
+          "ini": 14,
+          "fin": 14.04
+        },
+        {
+          "w": "derecha,",
+          "ini": 14.08,
+          "fin": 14.96
+        },
+        {
+          "w": "ve",
+          "ini": 15.04,
+          "fin": 15.12
+        },
+        {
+          "w": "un",
+          "ini": 15.2,
+          "fin": 15.24
+        },
+        {
+          "w": "diecinueve,",
+          "ini": 15.28,
+          "fin": 16.24
+        },
+        {
+          "w": "y",
+          "ini": 16.28,
+          "fin": 16.32
+        },
+        {
+          "w": "su",
+          "ini": 16.4,
+          "fin": 16.48
+        },
+        {
+          "w": "cerebro",
+          "ini": 16.52,
+          "fin": 17.04
+        },
+        {
+          "w": "redondea",
+          "ini": 17.16,
+          "fin": 17.6
+        },
+        {
+          "w": "hacia",
+          "ini": 17.68,
+          "fin": 17.84
+        },
+        {
+          "w": "abajo.",
+          "ini": 17.92,
+          "fin": 18.6
+        }
+      ]
+    },
+    {
+      "ini": 18.88,
+      "fin": 22.68,
+      "texto": "¡Felicidades! Acabas de crear un precio psicológico.",
+      "palabras": [
+        {
+          "w": "¡Felicidades!",
+          "ini": 18.88,
+          "fin": 19.96
+        },
+        {
+          "w": "Acabas",
+          "ini": 20.08,
+          "fin": 20.56
+        },
+        {
+          "w": "de",
+          "ini": 20.64,
+          "fin": 20.72
+        },
+        {
+          "w": "crear",
+          "ini": 20.88,
+          "fin": 21.04
+        },
+        {
+          "w": "un",
+          "ini": 21.08,
+          "fin": 21.12
+        },
+        {
+          "w": "precio",
+          "ini": 21.28,
+          "fin": 21.6
+        },
+        {
+          "w": "psicológico.",
+          "ini": 21.64,
+          "fin": 22.68
+        }
+      ]
+    },
+    {
+      "ini": 22.88,
+      "fin": 31.68,
+      "texto": "Se llama efecto del dígito izquierdo. En un experimento, el mismo vestido vendió más a treinta y nueve dólares que a treinta y cuatro.",
+      "palabras": [
+        {
+          "w": "Se",
+          "ini": 22.88,
+          "fin": 23.04
+        },
+        {
+          "w": "llama",
+          "ini": 23.12,
+          "fin": 23.44
+        },
+        {
+          "w": "efecto",
+          "ini": 23.6,
+          "fin": 24.24
+        },
+        {
+          "w": "del",
+          "ini": 24.32,
+          "fin": 24.4
+        },
+        {
+          "w": "dígito",
+          "ini": 24.48,
+          "fin": 24.8
+        },
+        {
+          "w": "izquierdo.",
+          "ini": 24.88,
+          "fin": 25.72
+        },
+        {
+          "w": "En",
+          "ini": 26,
+          "fin": 26.08
+        },
+        {
+          "w": "un",
+          "ini": 26.16,
+          "fin": 26.24
+        },
+        {
+          "w": "experimento,",
+          "ini": 26.6,
+          "fin": 27.2
+        },
+        {
+          "w": "el",
+          "ini": 27.28,
+          "fin": 27.44
+        },
+        {
+          "w": "mismo",
+          "ini": 27.52,
+          "fin": 27.76
+        },
+        {
+          "w": "vestido",
+          "ini": 27.84,
+          "fin": 28.32
+        },
+        {
+          "w": "vendió",
+          "ini": 28.36,
+          "fin": 28.72
+        },
+        {
+          "w": "más",
+          "ini": 28.76,
+          "fin": 28.96
+        },
+        {
+          "w": "a",
+          "ini": 29.04,
+          "fin": 29.12
+        },
+        {
+          "w": "treinta",
+          "ini": 29.2,
+          "fin": 29.52
+        },
+        {
+          "w": "y",
+          "ini": 29.56,
+          "fin": 29.6
+        },
+        {
+          "w": "nueve",
+          "ini": 29.68,
+          "fin": 29.84
+        },
+        {
+          "w": "dólares",
+          "ini": 30,
+          "fin": 30.48
+        },
+        {
+          "w": "que",
+          "ini": 30.64,
+          "fin": 30.72
+        },
+        {
+          "w": "a",
+          "ini": 30.747,
+          "fin": 30.773
+        },
+        {
+          "w": "treinta",
+          "ini": 30.8,
+          "fin": 31.12
+        },
+        {
+          "w": "y",
+          "ini": 31.173,
+          "fin": 31.227
+        },
+        {
+          "w": "cuatro.",
+          "ini": 31.28,
+          "fin": 31.68
+        }
+      ]
+    },
+    {
+      "ini": 32.24,
+      "fin": 35.68,
+      "texto": "Mándaselo al que dice que a él no lo engaña un novecientos.",
+      "palabras": [
+        {
+          "w": "Mándaselo",
+          "ini": 32.24,
+          "fin": 32.72
+        },
+        {
+          "w": "al",
+          "ini": 32.76,
+          "fin": 32.8
+        },
+        {
+          "w": "que",
+          "ini": 32.88,
+          "fin": 32.96
+        },
+        {
+          "w": "dice",
+          "ini": 33.08,
+          "fin": 33.2
+        },
+        {
+          "w": "que",
+          "ini": 33.28,
+          "fin": 33.36
+        },
+        {
+          "w": "a",
+          "ini": 33.4,
+          "fin": 33.44
+        },
+        {
+          "w": "él",
+          "ini": 33.52,
+          "fin": 33.68
+        },
+        {
+          "w": "no",
+          "ini": 33.84,
+          "fin": 33.92
+        },
+        {
+          "w": "lo",
+          "ini": 34,
+          "fin": 34.04
+        },
+        {
+          "w": "engaña",
+          "ini": 34.08,
+          "fin": 34.4
+        },
+        {
+          "w": "un",
+          "ini": 34.48,
+          "fin": 34.56
+        },
+        {
+          "w": "novecientos.",
+          "ini": 34.64,
+          "fin": 35.68
+        }
+      ]
+    }
+  ]
+}

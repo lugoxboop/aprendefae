@@ -1,0 +1,603 @@
+{
+  "audio": "voz/tecnica-feynman-juan.mp3",
+  "duracion": 41.59,
+  "hash": "fb748f083626bb77",
+  "voz": "Juan - Clear & Expressive",
+  "voice_id": "FA1FBP9TKxnBiw45fHmS",
+  "genero": "male",
+  "modelo": "eleven_v4",
+  "caracteres": 606,
+  "escenas": [
+    {
+      "ini": 0,
+      "fin": 4.48,
+      "texto": "Leíste el capítulo tres veces, y en el parcial, mente en blanco.",
+      "palabras": [
+        {
+          "w": "Leíste",
+          "ini": 0,
+          "fin": 0.4
+        },
+        {
+          "w": "el",
+          "ini": 0.44,
+          "fin": 0.48
+        },
+        {
+          "w": "capítulo",
+          "ini": 0.56,
+          "fin": 1.04
+        },
+        {
+          "w": "tres",
+          "ini": 1.2,
+          "fin": 1.44
+        },
+        {
+          "w": "veces,",
+          "ini": 1.6,
+          "fin": 2.32
+        },
+        {
+          "w": "y",
+          "ini": 2.36,
+          "fin": 2.4
+        },
+        {
+          "w": "en",
+          "ini": 2.44,
+          "fin": 2.48
+        },
+        {
+          "w": "el",
+          "ini": 2.52,
+          "fin": 2.56
+        },
+        {
+          "w": "parcial,",
+          "ini": 2.64,
+          "fin": 3.32
+        },
+        {
+          "w": "mente",
+          "ini": 3.52,
+          "fin": 3.84
+        },
+        {
+          "w": "en",
+          "ini": 3.88,
+          "fin": 3.92
+        },
+        {
+          "w": "blanco.",
+          "ini": 4,
+          "fin": 4.48
+        }
+      ]
+    },
+    {
+      "ini": 4.96,
+      "fin": 8.4,
+      "texto": "Prueba esto. Hoja en blanco, y arriba, el tema.",
+      "palabras": [
+        {
+          "w": "Prueba",
+          "ini": 4.96,
+          "fin": 5.2
+        },
+        {
+          "w": "esto.",
+          "ini": 5.28,
+          "fin": 5.68
+        },
+        {
+          "w": "Hoja",
+          "ini": 6.08,
+          "fin": 6.24
+        },
+        {
+          "w": "en",
+          "ini": 6.32,
+          "fin": 6.36
+        },
+        {
+          "w": "blanco,",
+          "ini": 6.4,
+          "fin": 7.04
+        },
+        {
+          "w": "y",
+          "ini": 7.08,
+          "fin": 7.12
+        },
+        {
+          "w": "arriba,",
+          "ini": 7.2,
+          "fin": 7.76
+        },
+        {
+          "w": "el",
+          "ini": 7.84,
+          "fin": 7.92
+        },
+        {
+          "w": "tema.",
+          "ini": 8,
+          "fin": 8.4
+        }
+      ]
+    },
+    {
+      "ini": 8.8,
+      "fin": 13.44,
+      "texto": "Explícalo como si le enseñaras a alguien de primer semestre, sin mirar nada.",
+      "palabras": [
+        {
+          "w": "Explícalo",
+          "ini": 8.8,
+          "fin": 9.44
+        },
+        {
+          "w": "como",
+          "ini": 9.56,
+          "fin": 9.68
+        },
+        {
+          "w": "si",
+          "ini": 9.72,
+          "fin": 9.76
+        },
+        {
+          "w": "le",
+          "ini": 9.84,
+          "fin": 9.88
+        },
+        {
+          "w": "enseñaras",
+          "ini": 9.92,
+          "fin": 10.48
+        },
+        {
+          "w": "a",
+          "ini": 10.52,
+          "fin": 10.56
+        },
+        {
+          "w": "alguien",
+          "ini": 10.64,
+          "fin": 10.88
+        },
+        {
+          "w": "de",
+          "ini": 10.96,
+          "fin": 11.04
+        },
+        {
+          "w": "primer",
+          "ini": 11.12,
+          "fin": 11.44
+        },
+        {
+          "w": "semestre,",
+          "ini": 11.52,
+          "fin": 12.32
+        },
+        {
+          "w": "sin",
+          "ini": 12.4,
+          "fin": 12.56
+        },
+        {
+          "w": "mirar",
+          "ini": 12.64,
+          "fin": 12.96
+        },
+        {
+          "w": "nada.",
+          "ini": 13.12,
+          "fin": 13.44
+        }
+      ]
+    },
+    {
+      "ini": 13.92,
+      "fin": 18.24,
+      "texto": "Donde te trabes, ahí está el hueco. Vuelves al libro solo por eso.",
+      "palabras": [
+        {
+          "w": "Donde",
+          "ini": 13.92,
+          "fin": 14.16
+        },
+        {
+          "w": "te",
+          "ini": 14.24,
+          "fin": 14.32
+        },
+        {
+          "w": "trabes,",
+          "ini": 14.36,
+          "fin": 15.04
+        },
+        {
+          "w": "ahí",
+          "ini": 15.16,
+          "fin": 15.36
+        },
+        {
+          "w": "está",
+          "ini": 15.44,
+          "fin": 15.627
+        },
+        {
+          "w": "el",
+          "ini": 15.653,
+          "fin": 15.68
+        },
+        {
+          "w": "hueco.",
+          "ini": 15.76,
+          "fin": 16.28
+        },
+        {
+          "w": "Vuelves",
+          "ini": 16.48,
+          "fin": 16.8
+        },
+        {
+          "w": "al",
+          "ini": 16.88,
+          "fin": 16.96
+        },
+        {
+          "w": "libro",
+          "ini": 17.04,
+          "fin": 17.28
+        },
+        {
+          "w": "solo",
+          "ini": 17.44,
+          "fin": 17.68
+        },
+        {
+          "w": "por",
+          "ini": 17.76,
+          "fin": 17.92
+        },
+        {
+          "w": "eso.",
+          "ini": 18.04,
+          "fin": 18.24
+        }
+      ]
+    },
+    {
+      "ini": 18.56,
+      "fin": 22.24,
+      "texto": "Y lo explicas otra vez, más corto y con un ejemplo.",
+      "palabras": [
+        {
+          "w": "Y",
+          "ini": 18.56,
+          "fin": 18.64
+        },
+        {
+          "w": "lo",
+          "ini": 18.68,
+          "fin": 18.72
+        },
+        {
+          "w": "explicas",
+          "ini": 18.84,
+          "fin": 19.2
+        },
+        {
+          "w": "otra",
+          "ini": 19.36,
+          "fin": 19.68
+        },
+        {
+          "w": "vez,",
+          "ini": 19.84,
+          "fin": 20.24
+        },
+        {
+          "w": "más",
+          "ini": 20.32,
+          "fin": 20.48
+        },
+        {
+          "w": "corto",
+          "ini": 20.56,
+          "fin": 20.96
+        },
+        {
+          "w": "y",
+          "ini": 21.12,
+          "fin": 21.2
+        },
+        {
+          "w": "con",
+          "ini": 21.28,
+          "fin": 21.36
+        },
+        {
+          "w": "un",
+          "ini": 21.44,
+          "fin": 21.52
+        },
+        {
+          "w": "ejemplo.",
+          "ini": 21.6,
+          "fin": 22.24
+        }
+      ]
+    },
+    {
+      "ini": 22.48,
+      "fin": 25.68,
+      "texto": "¡Felicidades! Acabas de usar la técnica Feynman.",
+      "palabras": [
+        {
+          "w": "¡Felicidades!",
+          "ini": 22.48,
+          "fin": 23.36
+        },
+        {
+          "w": "Acabas",
+          "ini": 23.6,
+          "fin": 24.08
+        },
+        {
+          "w": "de",
+          "ini": 24.12,
+          "fin": 24.16
+        },
+        {
+          "w": "usar",
+          "ini": 24.24,
+          "fin": 24.4
+        },
+        {
+          "w": "la",
+          "ini": 24.48,
+          "fin": 24.56
+        },
+        {
+          "w": "técnica",
+          "ini": 24.64,
+          "fin": 25.04
+        },
+        {
+          "w": "Feynman.",
+          "ini": 25.2,
+          "fin": 25.68
+        }
+      ]
+    },
+    {
+      "ini": 26.08,
+      "fin": 38.72,
+      "texto": "Funciona porque explicar te obliga a sacar la idea de tu cabeza, no a reconocerla en la hoja. En un estudio, quienes estudiaron pensando que iban a enseñar recordaron más que quienes estudiaron para un examen.",
+      "palabras": [
+        {
+          "w": "Funciona",
+          "ini": 26.08,
+          "fin": 26.56
+        },
+        {
+          "w": "porque",
+          "ini": 26.72,
+          "fin": 26.96
+        },
+        {
+          "w": "explicar",
+          "ini": 27.08,
+          "fin": 27.6
+        },
+        {
+          "w": "te",
+          "ini": 27.76,
+          "fin": 27.84
+        },
+        {
+          "w": "obliga",
+          "ini": 27.92,
+          "fin": 28.24
+        },
+        {
+          "w": "a",
+          "ini": 28.28,
+          "fin": 28.32
+        },
+        {
+          "w": "sacar",
+          "ini": 28.4,
+          "fin": 28.72
+        },
+        {
+          "w": "la",
+          "ini": 28.76,
+          "fin": 28.8
+        },
+        {
+          "w": "idea",
+          "ini": 28.88,
+          "fin": 29.12
+        },
+        {
+          "w": "de",
+          "ini": 29.16,
+          "fin": 29.2
+        },
+        {
+          "w": "tu",
+          "ini": 29.28,
+          "fin": 29.36
+        },
+        {
+          "w": "cabeza,",
+          "ini": 29.44,
+          "fin": 30.16
+        },
+        {
+          "w": "no",
+          "ini": 30.32,
+          "fin": 30.48
+        },
+        {
+          "w": "a",
+          "ini": 30.52,
+          "fin": 30.56
+        },
+        {
+          "w": "reconocerla",
+          "ini": 30.64,
+          "fin": 31.227
+        },
+        {
+          "w": "en",
+          "ini": 31.253,
+          "fin": 31.28
+        },
+        {
+          "w": "la",
+          "ini": 31.36,
+          "fin": 31.44
+        },
+        {
+          "w": "hoja.",
+          "ini": 31.52,
+          "fin": 31.76
+        },
+        {
+          "w": "En",
+          "ini": 32.32,
+          "fin": 32.4
+        },
+        {
+          "w": "un",
+          "ini": 32.44,
+          "fin": 32.48
+        },
+        {
+          "w": "estudio,",
+          "ini": 32.56,
+          "fin": 33.2
+        },
+        {
+          "w": "quienes",
+          "ini": 33.24,
+          "fin": 33.52
+        },
+        {
+          "w": "estudiaron",
+          "ini": 33.6,
+          "fin": 34.08
+        },
+        {
+          "w": "pensando",
+          "ini": 34.16,
+          "fin": 34.72
+        },
+        {
+          "w": "que",
+          "ini": 34.8,
+          "fin": 34.88
+        },
+        {
+          "w": "iban",
+          "ini": 34.96,
+          "fin": 35.12
+        },
+        {
+          "w": "a",
+          "ini": 35.16,
+          "fin": 35.2
+        },
+        {
+          "w": "enseñar",
+          "ini": 35.32,
+          "fin": 35.68
+        },
+        {
+          "w": "recordaron",
+          "ini": 35.92,
+          "fin": 36.48
+        },
+        {
+          "w": "más",
+          "ini": 36.64,
+          "fin": 36.8
+        },
+        {
+          "w": "que",
+          "ini": 36.88,
+          "fin": 36.96
+        },
+        {
+          "w": "quienes",
+          "ini": 37.04,
+          "fin": 37.28
+        },
+        {
+          "w": "estudiaron",
+          "ini": 37.36,
+          "fin": 37.92
+        },
+        {
+          "w": "para",
+          "ini": 38,
+          "fin": 38.08
+        },
+        {
+          "w": "un",
+          "ini": 38.12,
+          "fin": 38.16
+        },
+        {
+          "w": "examen.",
+          "ini": 38.24,
+          "fin": 38.72
+        }
+      ]
+    },
+    {
+      "ini": 39.2,
+      "fin": 41.6,
+      "texto": "Mándaselo al que relee y relee.",
+      "palabras": [
+        {
+          "w": "Mándaselo",
+          "ini": 39.2,
+          "fin": 39.68
+        },
+        {
+          "w": "al",
+          "ini": 39.76,
+          "fin": 39.84
+        },
+        {
+          "w": "que",
+          "ini": 39.88,
+          "fin": 39.92
+        },
+        {
+          "w": "relee",
+          "ini": 40,
+          "fin": 40.48
+        },
+        {
+          "w": "y",
+          "ini": 40.64,
+          "fin": 40.72
+        },
+        {
+          "w": "relee.",
+          "ini": 40.8,
+          "fin": 41.6
+        }
+      ]
+    }
+  ]
+}

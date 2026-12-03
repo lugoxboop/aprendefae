@@ -1,0 +1,548 @@
+{
+  "audio": "voz/inventa-seguro-gaby.mp3",
+  "duracion": 31.663,
+  "hash": "0e3e1605f41d96a5",
+  "voz": "Gaby - Natura & Casual",
+  "voice_id": "p5EUznrYaWnafKvUkNiR",
+  "genero": "female",
+  "modelo": "eleven_v4",
+  "caracteres": 528,
+  "escenas": [
+    {
+      "ini": 0,
+      "fin": 2.12,
+      "texto": "¿Y si inventas un seguro con tus amigos?",
+      "palabras": [
+        {
+          "w": "¿Y",
+          "ini": 0,
+          "fin": 0.08
+        },
+        {
+          "w": "si",
+          "ini": 0.16,
+          "fin": 0.24
+        },
+        {
+          "w": "inventas",
+          "ini": 0.32,
+          "fin": 0.64
+        },
+        {
+          "w": "un",
+          "ini": 0.72,
+          "fin": 0.8
+        },
+        {
+          "w": "seguro",
+          "ini": 0.88,
+          "fin": 1.12
+        },
+        {
+          "w": "con",
+          "ini": 1.2,
+          "fin": 1.28
+        },
+        {
+          "w": "tus",
+          "ini": 1.333,
+          "fin": 1.44
+        },
+        {
+          "w": "amigos?",
+          "ini": 1.52,
+          "fin": 2.12
+        }
+      ]
+    },
+    {
+      "ini": 2.32,
+      "fin": 8.56,
+      "texto": "Son cien estudiantes. Cada año, a uno se le rompe el celular, y arreglarlo cuesta un millón.",
+      "palabras": [
+        {
+          "w": "Son",
+          "ini": 2.32,
+          "fin": 2.56
+        },
+        {
+          "w": "cien",
+          "ini": 2.64,
+          "fin": 2.8
+        },
+        {
+          "w": "estudiantes.",
+          "ini": 2.88,
+          "fin": 3.72
+        },
+        {
+          "w": "Cada",
+          "ini": 3.84,
+          "fin": 4.08
+        },
+        {
+          "w": "año,",
+          "ini": 4.16,
+          "fin": 4.64
+        },
+        {
+          "w": "a",
+          "ini": 4.72,
+          "fin": 4.8
+        },
+        {
+          "w": "uno",
+          "ini": 4.88,
+          "fin": 5.04
+        },
+        {
+          "w": "se",
+          "ini": 5.12,
+          "fin": 5.2
+        },
+        {
+          "w": "le",
+          "ini": 5.24,
+          "fin": 5.28
+        },
+        {
+          "w": "rompe",
+          "ini": 5.36,
+          "fin": 5.52
+        },
+        {
+          "w": "el",
+          "ini": 5.56,
+          "fin": 5.6
+        },
+        {
+          "w": "celular,",
+          "ini": 5.68,
+          "fin": 6.32
+        },
+        {
+          "w": "y",
+          "ini": 6.36,
+          "fin": 6.4
+        },
+        {
+          "w": "arreglarlo",
+          "ini": 6.44,
+          "fin": 7.04
+        },
+        {
+          "w": "cuesta",
+          "ini": 7.12,
+          "fin": 7.44
+        },
+        {
+          "w": "un",
+          "ini": 7.6,
+          "fin": 7.76
+        },
+        {
+          "w": "millón.",
+          "ini": 7.84,
+          "fin": 8.56
+        }
+      ]
+    },
+    {
+      "ini": 8.6,
+      "fin": 11.36,
+      "texto": "Si te toca a ti solo, ese millón te quiebra.",
+      "palabras": [
+        {
+          "w": "Si",
+          "ini": 8.6,
+          "fin": 8.64
+        },
+        {
+          "w": "te",
+          "ini": 8.68,
+          "fin": 8.72
+        },
+        {
+          "w": "toca",
+          "ini": 8.8,
+          "fin": 8.96
+        },
+        {
+          "w": "a",
+          "ini": 9,
+          "fin": 9.04
+        },
+        {
+          "w": "ti",
+          "ini": 9.12,
+          "fin": 9.2
+        },
+        {
+          "w": "solo,",
+          "ini": 9.24,
+          "fin": 9.76
+        },
+        {
+          "w": "ese",
+          "ini": 9.88,
+          "fin": 10
+        },
+        {
+          "w": "millón",
+          "ini": 10.12,
+          "fin": 10.32
+        },
+        {
+          "w": "te",
+          "ini": 10.44,
+          "fin": 10.56
+        },
+        {
+          "w": "quiebra.",
+          "ini": 10.6,
+          "fin": 11.36
+        }
+      ]
+    },
+    {
+      "ini": 11.48,
+      "fin": 14.48,
+      "texto": "Entonces cada uno pone diez mil pesos en un fondo.",
+      "palabras": [
+        {
+          "w": "Entonces",
+          "ini": 11.48,
+          "fin": 12
+        },
+        {
+          "w": "cada",
+          "ini": 12.08,
+          "fin": 12.32
+        },
+        {
+          "w": "uno",
+          "ini": 12.4,
+          "fin": 12.56
+        },
+        {
+          "w": "pone",
+          "ini": 12.68,
+          "fin": 12.8
+        },
+        {
+          "w": "diez",
+          "ini": 12.88,
+          "fin": 13.04
+        },
+        {
+          "w": "mil",
+          "ini": 13.12,
+          "fin": 13.28
+        },
+        {
+          "w": "pesos",
+          "ini": 13.36,
+          "fin": 13.6
+        },
+        {
+          "w": "en",
+          "ini": 13.68,
+          "fin": 13.76
+        },
+        {
+          "w": "un",
+          "ini": 13.84,
+          "fin": 13.92
+        },
+        {
+          "w": "fondo.",
+          "ini": 14.027,
+          "fin": 14.48
+        }
+      ]
+    },
+    {
+      "ini": 14.52,
+      "fin": 17.6,
+      "texto": "Al que se le rompa, el fondo le paga el millón completo.",
+      "palabras": [
+        {
+          "w": "Al",
+          "ini": 14.52,
+          "fin": 14.56
+        },
+        {
+          "w": "que",
+          "ini": 14.64,
+          "fin": 14.72
+        },
+        {
+          "w": "se",
+          "ini": 14.76,
+          "fin": 14.8
+        },
+        {
+          "w": "le",
+          "ini": 14.88,
+          "fin": 14.96
+        },
+        {
+          "w": "rompa,",
+          "ini": 15.08,
+          "fin": 15.52
+        },
+        {
+          "w": "el",
+          "ini": 15.56,
+          "fin": 15.6
+        },
+        {
+          "w": "fondo",
+          "ini": 15.76,
+          "fin": 16
+        },
+        {
+          "w": "le",
+          "ini": 16.08,
+          "fin": 16.16
+        },
+        {
+          "w": "paga",
+          "ini": 16.213,
+          "fin": 16.32
+        },
+        {
+          "w": "el",
+          "ini": 16.36,
+          "fin": 16.4
+        },
+        {
+          "w": "millón",
+          "ini": 16.48,
+          "fin": 16.72
+        },
+        {
+          "w": "completo.",
+          "ini": 16.84,
+          "fin": 17.6
+        }
+      ]
+    },
+    {
+      "ini": 17.64,
+      "fin": 20.4,
+      "texto": "¡Felicidades! Acabas de crear un seguro.",
+      "palabras": [
+        {
+          "w": "¡Felicidades!",
+          "ini": 17.64,
+          "fin": 18.56
+        },
+        {
+          "w": "Acabas",
+          "ini": 18.64,
+          "fin": 19.12
+        },
+        {
+          "w": "de",
+          "ini": 19.2,
+          "fin": 19.28
+        },
+        {
+          "w": "crear",
+          "ini": 19.4,
+          "fin": 19.52
+        },
+        {
+          "w": "un",
+          "ini": 19.56,
+          "fin": 19.6
+        },
+        {
+          "w": "seguro.",
+          "ini": 19.68,
+          "fin": 20.4
+        }
+      ]
+    },
+    {
+      "ini": 20.44,
+      "fin": 28.56,
+      "texto": "Lo que pones se llama prima. Lo que te pagan cuando pasa algo, indemnización. Y repartir el golpe entre muchos tiene nombre: mutualidad.",
+      "palabras": [
+        {
+          "w": "Lo",
+          "ini": 20.44,
+          "fin": 20.48
+        },
+        {
+          "w": "que",
+          "ini": 20.52,
+          "fin": 20.56
+        },
+        {
+          "w": "pones",
+          "ini": 20.72,
+          "fin": 21.04
+        },
+        {
+          "w": "se",
+          "ini": 21.12,
+          "fin": 21.2
+        },
+        {
+          "w": "llama",
+          "ini": 21.28,
+          "fin": 21.52
+        },
+        {
+          "w": "prima.",
+          "ini": 21.6,
+          "fin": 22.16
+        },
+        {
+          "w": "Lo",
+          "ini": 22.2,
+          "fin": 22.24
+        },
+        {
+          "w": "que",
+          "ini": 22.32,
+          "fin": 22.36
+        },
+        {
+          "w": "te",
+          "ini": 22.4,
+          "fin": 22.56
+        },
+        {
+          "w": "pagan",
+          "ini": 22.64,
+          "fin": 22.8
+        },
+        {
+          "w": "cuando",
+          "ini": 22.88,
+          "fin": 23.12
+        },
+        {
+          "w": "pasa",
+          "ini": 23.2,
+          "fin": 23.36
+        },
+        {
+          "w": "algo,",
+          "ini": 23.52,
+          "fin": 23.92
+        },
+        {
+          "w": "indemnización.",
+          "ini": 24,
+          "fin": 24.96
+        },
+        {
+          "w": "Y",
+          "ini": 25,
+          "fin": 25.04
+        },
+        {
+          "w": "repartir",
+          "ini": 25.12,
+          "fin": 25.52
+        },
+        {
+          "w": "el",
+          "ini": 25.56,
+          "fin": 25.6
+        },
+        {
+          "w": "golpe",
+          "ini": 25.68,
+          "fin": 25.84
+        },
+        {
+          "w": "entre",
+          "ini": 25.92,
+          "fin": 26.16
+        },
+        {
+          "w": "muchos",
+          "ini": 26.28,
+          "fin": 26.48
+        },
+        {
+          "w": "tiene",
+          "ini": 26.56,
+          "fin": 26.8
+        },
+        {
+          "w": "nombre:",
+          "ini": 26.96,
+          "fin": 27.44
+        },
+        {
+          "w": "mutualidad.",
+          "ini": 27.56,
+          "fin": 28.56
+        }
+      ]
+    },
+    {
+      "ini": 28.64,
+      "fin": 31.68,
+      "texto": "Mándaselo al amigo que ya rompió dos pantallas este año.",
+      "palabras": [
+        {
+          "w": "Mándaselo",
+          "ini": 28.64,
+          "fin": 29.04
+        },
+        {
+          "w": "al",
+          "ini": 29.08,
+          "fin": 29.12
+        },
+        {
+          "w": "amigo",
+          "ini": 29.2,
+          "fin": 29.44
+        },
+        {
+          "w": "que",
+          "ini": 29.48,
+          "fin": 29.52
+        },
+        {
+          "w": "ya",
+          "ini": 29.6,
+          "fin": 29.76
+        },
+        {
+          "w": "rompió",
+          "ini": 29.84,
+          "fin": 30.16
+        },
+        {
+          "w": "dos",
+          "ini": 30.28,
+          "fin": 30.4
+        },
+        {
+          "w": "pantallas",
+          "ini": 30.48,
+          "fin": 30.88
+        },
+        {
+          "w": "este",
+          "ini": 31,
+          "fin": 31.12
+        },
+        {
+          "w": "año.",
+          "ini": 31.2,
+          "fin": 31.68
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,533 @@
+{
+  "audio": "voz/inventa-accion-david.mp3",
+  "duracion": 33.439,
+  "hash": "295c33f77c1c3934",
+  "voz": "David - Deep, Attractive, Mysterious",
+  "voice_id": "K3TeN3ZVK8WnOeJ0NYqZ",
+  "genero": "male",
+  "modelo": "eleven_v4",
+  "caracteres": 498,
+  "escenas": [
+    {
+      "ini": 0,
+      "fin": 3.04,
+      "texto": "¿Y si inventas una acción para tu negocio de empanadas?",
+      "palabras": [
+        {
+          "w": "¿Y",
+          "ini": 0,
+          "fin": 0.16
+        },
+        {
+          "w": "si",
+          "ini": 0.24,
+          "fin": 0.32
+        },
+        {
+          "w": "inventas",
+          "ini": 0.4,
+          "fin": 0.8
+        },
+        {
+          "w": "una",
+          "ini": 0.84,
+          "fin": 0.88
+        },
+        {
+          "w": "acción",
+          "ini": 0.96,
+          "fin": 1.36
+        },
+        {
+          "w": "para",
+          "ini": 1.44,
+          "fin": 1.52
+        },
+        {
+          "w": "tu",
+          "ini": 1.6,
+          "fin": 1.68
+        },
+        {
+          "w": "negocio",
+          "ini": 1.76,
+          "fin": 2.08
+        },
+        {
+          "w": "de",
+          "ini": 2.107,
+          "fin": 2.133
+        },
+        {
+          "w": "empanadas?",
+          "ini": 2.16,
+          "fin": 3.04
+        }
+      ]
+    },
+    {
+      "ini": 3.28,
+      "fin": 6.28,
+      "texto": "Necesitas un horno de un millón, y no lo tienes.",
+      "palabras": [
+        {
+          "w": "Necesitas",
+          "ini": 3.28,
+          "fin": 3.76
+        },
+        {
+          "w": "un",
+          "ini": 3.84,
+          "fin": 3.92
+        },
+        {
+          "w": "horno",
+          "ini": 4,
+          "fin": 4.16
+        },
+        {
+          "w": "de",
+          "ini": 4.24,
+          "fin": 4.32
+        },
+        {
+          "w": "un",
+          "ini": 4.4,
+          "fin": 4.48
+        },
+        {
+          "w": "millón,",
+          "ini": 4.56,
+          "fin": 5.28
+        },
+        {
+          "w": "y",
+          "ini": 5.32,
+          "fin": 5.36
+        },
+        {
+          "w": "no",
+          "ini": 5.44,
+          "fin": 5.52
+        },
+        {
+          "w": "lo",
+          "ini": 5.6,
+          "fin": 5.68
+        },
+        {
+          "w": "tienes.",
+          "ini": 5.813,
+          "fin": 6.28
+        }
+      ]
+    },
+    {
+      "ini": 6.48,
+      "fin": 9.24,
+      "texto": "Partes tu negocio en diez pedazos iguales.",
+      "palabras": [
+        {
+          "w": "Partes",
+          "ini": 6.48,
+          "fin": 6.88
+        },
+        {
+          "w": "tu",
+          "ini": 6.92,
+          "fin": 6.96
+        },
+        {
+          "w": "negocio",
+          "ini": 7.08,
+          "fin": 7.44
+        },
+        {
+          "w": "en",
+          "ini": 7.52,
+          "fin": 7.6
+        },
+        {
+          "w": "diez",
+          "ini": 7.68,
+          "fin": 7.92
+        },
+        {
+          "w": "pedazos",
+          "ini": 8,
+          "fin": 8.4
+        },
+        {
+          "w": "iguales.",
+          "ini": 8.48,
+          "fin": 9.24
+        }
+      ]
+    },
+    {
+      "ini": 9.44,
+      "fin": 13.64,
+      "texto": "Le vendes un pedazo a cada amigo por cien mil. Ya tienes el horno.",
+      "palabras": [
+        {
+          "w": "Le",
+          "ini": 9.44,
+          "fin": 9.52
+        },
+        {
+          "w": "vendes",
+          "ini": 9.6,
+          "fin": 9.84
+        },
+        {
+          "w": "un",
+          "ini": 9.92,
+          "fin": 10
+        },
+        {
+          "w": "pedazo",
+          "ini": 10.08,
+          "fin": 10.4
+        },
+        {
+          "w": "a",
+          "ini": 10.48,
+          "fin": 10.56
+        },
+        {
+          "w": "cada",
+          "ini": 10.64,
+          "fin": 10.8
+        },
+        {
+          "w": "amigo",
+          "ini": 10.88,
+          "fin": 11.2
+        },
+        {
+          "w": "por",
+          "ini": 11.28,
+          "fin": 11.44
+        },
+        {
+          "w": "cien",
+          "ini": 11.52,
+          "fin": 11.68
+        },
+        {
+          "w": "mil.",
+          "ini": 11.84,
+          "fin": 12.32
+        },
+        {
+          "w": "Ya",
+          "ini": 12.56,
+          "fin": 12.72
+        },
+        {
+          "w": "tienes",
+          "ini": 12.8,
+          "fin": 13.04
+        },
+        {
+          "w": "el",
+          "ini": 13.08,
+          "fin": 13.12
+        },
+        {
+          "w": "horno.",
+          "ini": 13.16,
+          "fin": 13.64
+        }
+      ]
+    },
+    {
+      "ini": 13.84,
+      "fin": 19.32,
+      "texto": "Y cada fin de mes, repartes la ganancia: a cada uno le toca su décima parte.",
+      "palabras": [
+        {
+          "w": "Y",
+          "ini": 13.84,
+          "fin": 13.92
+        },
+        {
+          "w": "cada",
+          "ini": 14.08,
+          "fin": 14.32
+        },
+        {
+          "w": "fin",
+          "ini": 14.4,
+          "fin": 14.56
+        },
+        {
+          "w": "de",
+          "ini": 14.6,
+          "fin": 14.64
+        },
+        {
+          "w": "mes,",
+          "ini": 14.72,
+          "fin": 15.12
+        },
+        {
+          "w": "repartes",
+          "ini": 15.24,
+          "fin": 15.68
+        },
+        {
+          "w": "la",
+          "ini": 15.76,
+          "fin": 15.84
+        },
+        {
+          "w": "ganancia:",
+          "ini": 15.92,
+          "fin": 16.8
+        },
+        {
+          "w": "a",
+          "ini": 16.84,
+          "fin": 16.88
+        },
+        {
+          "w": "cada",
+          "ini": 17.04,
+          "fin": 17.28
+        },
+        {
+          "w": "uno",
+          "ini": 17.36,
+          "fin": 17.52
+        },
+        {
+          "w": "le",
+          "ini": 17.6,
+          "fin": 17.68
+        },
+        {
+          "w": "toca",
+          "ini": 17.76,
+          "fin": 18
+        },
+        {
+          "w": "su",
+          "ini": 18.08,
+          "fin": 18.16
+        },
+        {
+          "w": "décima",
+          "ini": 18.24,
+          "fin": 18.64
+        },
+        {
+          "w": "parte.",
+          "ini": 18.72,
+          "fin": 19.32
+        }
+      ]
+    },
+    {
+      "ini": 19.52,
+      "fin": 22.6,
+      "texto": "¡Felicidades! Acabas de crear acciones.",
+      "palabras": [
+        {
+          "w": "¡Felicidades!",
+          "ini": 19.52,
+          "fin": 20.4
+        },
+        {
+          "w": "Acabas",
+          "ini": 20.64,
+          "fin": 21.2
+        },
+        {
+          "w": "de",
+          "ini": 21.24,
+          "fin": 21.28
+        },
+        {
+          "w": "crear",
+          "ini": 21.36,
+          "fin": 21.68
+        },
+        {
+          "w": "acciones.",
+          "ini": 22.04,
+          "fin": 22.6
+        }
+      ]
+    },
+    {
+      "ini": 22.8,
+      "fin": 29.76,
+      "texto": "Cada pedazo es una acción. El que la compra es accionista. Y su parte de la ganancia se llama dividendo.",
+      "palabras": [
+        {
+          "w": "Cada",
+          "ini": 22.8,
+          "fin": 22.96
+        },
+        {
+          "w": "pedazo",
+          "ini": 23.04,
+          "fin": 23.52
+        },
+        {
+          "w": "es",
+          "ini": 23.68,
+          "fin": 23.84
+        },
+        {
+          "w": "una",
+          "ini": 23.88,
+          "fin": 23.92
+        },
+        {
+          "w": "acción.",
+          "ini": 24,
+          "fin": 24.48
+        },
+        {
+          "w": "El",
+          "ini": 24.8,
+          "fin": 24.88
+        },
+        {
+          "w": "que",
+          "ini": 24.96,
+          "fin": 25.04
+        },
+        {
+          "w": "la",
+          "ini": 25.08,
+          "fin": 25.12
+        },
+        {
+          "w": "compra",
+          "ini": 25.2,
+          "fin": 25.6
+        },
+        {
+          "w": "es",
+          "ini": 25.76,
+          "fin": 26
+        },
+        {
+          "w": "accionista.",
+          "ini": 26.16,
+          "fin": 26.72
+        },
+        {
+          "w": "Y",
+          "ini": 26.96,
+          "fin": 27.04
+        },
+        {
+          "w": "su",
+          "ini": 27.12,
+          "fin": 27.2
+        },
+        {
+          "w": "parte",
+          "ini": 27.28,
+          "fin": 27.52
+        },
+        {
+          "w": "de",
+          "ini": 27.6,
+          "fin": 27.627
+        },
+        {
+          "w": "la",
+          "ini": 27.653,
+          "fin": 27.68
+        },
+        {
+          "w": "ganancia",
+          "ini": 27.76,
+          "fin": 28.24
+        },
+        {
+          "w": "se",
+          "ini": 28.32,
+          "fin": 28.48
+        },
+        {
+          "w": "llama",
+          "ini": 28.52,
+          "fin": 28.8
+        },
+        {
+          "w": "dividendo.",
+          "ini": 29.04,
+          "fin": 29.76
+        }
+      ]
+    },
+    {
+      "ini": 30.24,
+      "fin": 33.44,
+      "texto": "Mándaselo al que dice que la bolsa es solo para ricos.",
+      "palabras": [
+        {
+          "w": "Mándaselo",
+          "ini": 30.24,
+          "fin": 30.72
+        },
+        {
+          "w": "al",
+          "ini": 30.8,
+          "fin": 30.88
+        },
+        {
+          "w": "que",
+          "ini": 30.92,
+          "fin": 30.96
+        },
+        {
+          "w": "dice",
+          "ini": 31.04,
+          "fin": 31.28
+        },
+        {
+          "w": "que",
+          "ini": 31.32,
+          "fin": 31.36
+        },
+        {
+          "w": "la",
+          "ini": 31.44,
+          "fin": 31.52
+        },
+        {
+          "w": "bolsa",
+          "ini": 31.6,
+          "fin": 31.88
+        },
+        {
+          "w": "es",
+          "ini": 31.92,
+          "fin": 32
+        },
+        {
+          "w": "solo",
+          "ini": 32.08,
+          "fin": 32.32
+        },
+        {
+          "w": "para",
+          "ini": 32.4,
+          "fin": 32.56
+        },
+        {
+          "w": "ricos.",
+          "ini": 32.64,
+          "fin": 33.44
+        }
+      ]
+    }
+  ]
+}
