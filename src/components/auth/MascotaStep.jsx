@@ -137,7 +137,7 @@ export default function MascotaStep() {
     : paso === 1
       ? "Seguir"
       : enviando ? "Guardando…" : listo ? `Crear a ${limpio}` : "Crear mi mascota";
-  const tamano = baja ? 138 : 176;
+  const tamano = baja ? 124 : 176;
 
   return (
     <div
@@ -184,7 +184,8 @@ export default function MascotaStep() {
         onPointerDown={alBajar}
         onPointerUp={alSubir}
         onPointerCancel={() => { toque.current = null; }}
-        style={{ position: "relative", display: "grid", placeItems: "center", height: `${tamano + 22}px`, touchAction: paso === 0 ? "pan-y" : "auto", userSelect: "none" }}
+        /* marginTop: al flotar, la mascota sube por encima de su caja; a 320 rozaba el título (3.ª ronda). */
+        style={{ position: "relative", display: "grid", placeItems: "center", height: `${tamano + 22}px`, marginTop: baja ? "14px" : "8px", touchAction: paso === 0 ? "pan-y" : "auto", userSelect: "none" }}
       >
         <div aria-hidden="true" style={{ position: "absolute", width: `${tamano + 34}px`, height: `${tamano + 34}px`, borderRadius: "50%", background: "rgba(255,255,255,0.16)", border: "3px dashed rgba(255,255,255,0.35)" }} />
         {/*
@@ -229,8 +230,9 @@ export default function MascotaStep() {
         ))}
       </div>
 
-      {/* Zona de alto fijo bajo la mascota: así la tarjeta no salta al pasar de un paso a otro. */}
-      <div style={{ flex: "1 0 auto", minHeight: baja ? "92px" : "100px", display: "flex", flexDirection: "column", justifyContent: "center", gap: "8px" }}>
+      {/* Zona de alto fijo bajo la mascota: así la tarjeta no salta al pasar de un paso a otro.
+          El alto cabe las dos filas de colores del animal que más tiene (el perro, 11). */}
+      <div style={{ flex: "1 0 auto", minHeight: baja ? "98px" : "126px", display: "flex", flexDirection: "column", justifyContent: "center", gap: "8px" }}>
       {paso === 0 && (
         <>
           <div style={{ textAlign: "center" }} aria-live="polite">
@@ -262,7 +264,7 @@ export default function MascotaStep() {
           <div style={{ textAlign: "center", fontFamily: "Sora, sans-serif", fontWeight: 700, fontSize: "16px", color: "#fff", marginBottom: "10px" }} aria-live="polite">
             {raza?.nombre ?? "Natural"}
           </div>
-          <div role="radiogroup" aria-label="Color de tu mascota" style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: baja ? "8px" : "10px" }}>
+          <div role="radiogroup" aria-label="Color de tu mascota" style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: baja ? "6px" : "10px" }}>
             {razas.map((p) => {
               const sel = color === p.id;
               return (
@@ -276,7 +278,7 @@ export default function MascotaStep() {
                   className="fae-msc-sw"
                   onClick={() => setColor(p.id)}
                   style={{
-                    width: baja ? "34px" : "40px", height: baja ? "34px" : "40px", borderRadius: "999px", cursor: "pointer", padding: 0,
+                    width: baja ? "30px" : "40px", height: baja ? "30px" : "40px", borderRadius: "999px", cursor: "pointer", padding: 0,
                     background: p.muestra,
                     border: sel ? "3px solid #fff" : "3px solid rgba(255,255,255,0.3)",
                     boxShadow: sel ? `0 0 0 3px ${FAE.teal}` : "none",
