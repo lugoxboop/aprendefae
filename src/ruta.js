@@ -86,6 +86,8 @@ export const VISTAS = new Set([
   "amigos",
   /* Las salas de entrenamiento (0172): lobby con mascotas y partida entre amigos. */
   "salas",
+  /* El Caso del Día y los parches (0179): #/jugar, #/jugar/caso-<materia>, #/jugar/parche-<id>. */
+  "jugar",
   "docente",
   /* La clase en vivo (0159): el celular del estudiante y el tablero del profesor. */
   "vivo",

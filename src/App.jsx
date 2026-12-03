@@ -32,6 +32,7 @@ const PerfilView = lazy(() => import("./components/PerfilView.jsx"));
 const TiendaView = lazy(() => import("./components/tienda/TiendaView.jsx"));
 const AmigosView = lazy(() => import("./components/social/AmigosView.jsx"));
 const SalasView = lazy(() => import("./components/entreno/SalasView.jsx"));
+const JugarView = lazy(() => import("./components/juego/JugarView.jsx"));
 const PanelDocente = lazy(() => import("./components/docente/PanelDocente.jsx"));
 const VivoEstudiante = lazy(() => import("./components/vivo/VivoEstudiante.jsx"));
 const VivoProfesor = lazy(() => import("./components/vivo/VivoProfesor.jsx"));
@@ -76,7 +77,7 @@ const RepasoMacroView = lazy(() => import("./macro2026/repaso/RepasoMacroView.js
  * pie de la letra, los incluiría.
  */
 /* Bruno no sale en el inicio, los índices de materia ni las páginas de cuenta: ahí no hay actividad que orientar. */
-const VISTAS_SIN_BRUNO = new Set(["home", "macroeconomia", "pensamiento-estrategico", "docente", "que-es", "perfil", "tienda", "vivo", "vivo-profesor", "salas", "macro-2026", "gestion-proyectos", "gp-fundamentos", "gp-inicio", "gp-planificacion", "gp-ejecucion", "gp-monitoreo-control", "gp-cierre", "repaso-diario-gestion-proyectos", "logistica", "log-planeacion", "log-pronosticos", "log-inventarios", "log-repaso", "repaso-diario-logistica"]);
+const VISTAS_SIN_BRUNO = new Set(["home", "macroeconomia", "pensamiento-estrategico", "docente", "que-es", "perfil", "tienda", "vivo", "vivo-profesor", "salas", "jugar", "macro-2026", "gestion-proyectos", "gp-fundamentos", "gp-inicio", "gp-planificacion", "gp-ejecucion", "gp-monitoreo-control", "gp-cierre", "repaso-diario-gestion-proyectos", "logistica", "log-planeacion", "log-pronosticos", "log-inventarios", "log-repaso", "repaso-diario-logistica"]);
 const VISTAS_PE = new Set(["pensamiento-sistemico", "modelo-iceberg", "fuerzas-porter"]);
 const materiaDeVista = (v) => (VISTAS_PE.has(v) ? "Pensamiento Estratégico" : "Macroeconomía");
 
@@ -422,6 +423,15 @@ export default function App() {
     return wrap(
       <Suspense fallback={siteFallback}>
         <SalasView extra={ruta.extra} onBack={() => setView(prevView === "salas" ? "amigos" : prevView)} />
+      </Suspense>
+    );
+  }
+
+  /* El Caso del Día y los parches (0179): #/jugar y sus pantallas en `extra`. */
+  if (view === "jugar") {
+    return wrap(
+      <Suspense fallback={siteFallback}>
+        <JugarView extra={ruta.extra} onBack={() => setView(prevView === "jugar" ? "home" : prevView)} />
       </Suspense>
     );
   }
