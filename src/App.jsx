@@ -82,6 +82,13 @@ const materiaDeVista = (v) => (VISTAS_PE.has(v) ? "Pensamiento Estratégico" : "
 
 const VISTAS_CON_TITULO = new Set([
   "macroeconomia", "pensamiento-estrategico",
+  /*
+   * Los índices de Proyectos y Logística (3-dic-2026): les faltaba estar
+   * aquí, así que la pastilla de FP salía completa y tapaba el «‹ Inicio»
+   * (captura de Mateo en Logística). Con título, la pastilla va compacta y
+   * la cabecera le reserva su hueco, igual que en Macroeconomía.
+   */
+  "gestion-proyectos", "logistica",
   "demanda-agregada",
   "politica-economica",
   "politica-fiscal",

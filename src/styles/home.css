@@ -559,3 +559,82 @@
   background: var(--tono);
   box-shadow: 0 0 8px rgba(var(--tono-rgb), 0.9);
 }
+
+/*
+ * ═══════════════════════════════════════════════════════════════════════════
+ * LA CUADRÍCULA DE TEMAS DENTRO DE CADA MATERIA (Magno, 3-dic-2026).
+ *
+ * Mateo: «me gusta mucho como está al principio; corrígelo dentro de las
+ * materias». Es la cuadrícula de la portada (.fae-materias) llevada al índice
+ * de temas (TopicIndexView), para todas las materias a la vez:
+ *
+ *   · una columna en el teléfono; dos desde 640 px; tres desde 980 cuando el
+ *     número de temas lo pide (columnasDeTemas en TopicIndexView.jsx);
+ *   · todas las filas miden lo mismo (grid-auto-rows: 1fr) y la base de cada
+ *     tarjeta —conteo y flecha— va pegada abajo: título, conteo y flecha
+ *     quedan en la misma línea de tarjeta a tarjeta;
+ *   · la fila que queda incompleta va CENTRADA y del mismo ancho que las
+ *     demás. Antes Logística dejaba su tercer tema solo a la izquierda, con
+ *     media pantalla vacía al lado. Para centrar sin estirar se usa una
+ *     rejilla del doble de columnas y cada tarjeta ocupa dos.
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+.fae-temas-ancho { width: 100%; max-width: 460px; }
+.fae-temas {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  /* En una columna cada tarjeta mide lo suyo: igualarlas dejaría huecos en las de título corto. */
+  grid-auto-rows: auto;
+  gap: 20px;
+  width: 100%;
+}
+/*
+ * A 320 px el margen baja a 16 (el de la portada): con 24 a cada lado la
+ * tarjeta quedaba en 272 y las insignias APRENDER · HACER se partían en dos
+ * renglones. Con 16 mide 288 y van en una sola fila.
+ */
+@media (max-width: 359px) {
+  .fae-indice-hoja { padding-left: 16px !important; padding-right: 16px !important; }
+}
+@media (min-width: 640px) {
+  .fae-temas-ancho { max-width: 760px; }
+  .fae-temas { grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: 1fr; }
+  .fae-temas > * { grid-column: span 2; }
+  .fae-temas > :last-child:nth-child(odd) { grid-column: 2 / span 2; }
+}
+@media (min-width: 980px) {
+  .fae-temas-ancho[data-columnas="3"] { max-width: 1060px; }
+  .fae-temas[data-columnas="3"] { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .fae-temas[data-columnas="3"] > :last-child:nth-child(odd) { grid-column: span 2; }
+  /* Sobra una: al centro. Sobran dos: centradas juntas. */
+  .fae-temas[data-columnas="3"] > :last-child:nth-child(3n+1) { grid-column: 3 / span 2; }
+  .fae-temas[data-columnas="3"] > :nth-last-child(2):nth-child(3n+1) { grid-column: 2 / span 2; }
+}
+
+/* El rótulo de la sección, el mismo de «Amigos (11)» en la portada. */
+.fae-temas__titulo {
+  margin: 0 0 14px 4px;
+  font-family: Sora, sans-serif;
+  font-weight: 700;
+  font-size: 17px;
+  letter-spacing: -0.01em;
+  color: #f8f9fa;
+}
+.fae-temas__titulo span { color: rgba(248, 249, 250, 0.62); font-weight: 600; }
+
+/* Cada tarjeta llena su celda; la marca de «Nuevo» no la deja encogerse. */
+.fae-temas [data-con-novedad] { display: grid; }
+.fae-temas .fae-card.fae-tema { height: 100%; }
+.fae-temas .fae-split > .fae-split__cara { min-height: 0; }
+
+/* El esqueleto fijo de la tarjeta de materia: el texto a la misma altura, la base abajo. */
+.fae-temas .fae-tema__pie { flex: 1; }
+.fae-temas .fae-tema__titulo {
+  font-size: clamp(23px, 2.3vw, 27px);
+  line-height: 1.12;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+}
+.fae-temas .fae-tema__base { margin-top: auto; padding-top: 16px; }
+.fae-temas .fae-tema__marca-agua { right: -22px; bottom: -30px; opacity: 0.07; }
+.fae-temas .fae-tema:hover .fae-tema__marca-agua { opacity: 0.14; }

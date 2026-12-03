@@ -129,6 +129,15 @@ const CSS = `
   font-size: 12px; font-weight: 600; line-height: 1.4; color: rgba(248, 249, 250, 0.92);
   max-width: 100%; box-sizing: border-box;
 }
+/*
+ * A 320 px la base del banner deja 196 px junto a la flecha y «Primer bono de
+ * racha a los 3 días» pedía 214: se partía y dejaba «días» sola (Mateo, 3-dic).
+ * Un punto menos y menos relleno: mide 194 y entra en una línea. No se fuerza
+ * nowrap: una frase más larga («120 días seguidos…») sigue pudiendo partirse.
+ */
+@media (max-width: 359px) {
+  .fae-repaso__dato { font-size: 11px; padding: 4px 8px; letter-spacing: -0.01em; }
+}
 
 /* La flecha en círculo de los temas; aquí además gira al abrir. */
 .fae-repaso__flecha svg { transition: transform 320ms cubic-bezier(0.34, 1.56, 0.64, 1); }
