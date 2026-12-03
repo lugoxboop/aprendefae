@@ -27,6 +27,8 @@ import Logo from "../components/Logo.jsx";
 import { identidadDeTema } from "../components/shared/TarjetaTema.jsx";
 import { CapaFondoLogistica, FONDO_LOGISTICA } from "./comun/FondoLogistica.jsx";
 import { LEMA, MATERIA, MODULOS, NOMBRE_MATERIA } from "./estructura.js";
+/* El pool del Repaso Diario, para que su banner (TopicIndexView) lo encuentre: ver repaso/alta.js. */
+import "./repaso/pool.js";
 
 const AMBAR = "#E9C46A";
 const TENUE = "rgba(248,249,250,0.74)";

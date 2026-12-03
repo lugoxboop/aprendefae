@@ -194,20 +194,44 @@ function Puntos({ fp, destacada, grande = false }) {
  * la mascota llena el 80 % del disco, así que encoge con la columna sin
  * desbordar. Se dibuja a 96 para que a cualquier tamaño salga nítida.
  */
-function PuestoPodio({ entrada, escalon, animo, retardo }) {
+/*
+ * La premiación (movimiento.css, «El podio»): primero el 3.º, luego el 2.º y
+ * al final el 1.º; cada mascota cae desde su lado. `--mv-d` es el retraso de
+ * cada columna y `--mv-x` el lado desde el que cae.
+ */
+const PREMIACION = [
+  { d: 220, x: 0 },    /* 1.º, al final y desde arriba */
+  { d: 110, x: -14 },  /* 2.º, desde la izquierda */
+  { d: 0, x: 14 },     /* 3.º, el primero en subir, desde la derecha */
+];
+
+/*
+ * Frecuencia de uso: la premiación se ve una vez por visita. Si la persona
+ * cambia de pestaña o vuelve al ranking, el podio entra con la subida corta
+ * de siempre: lo que se repite se mueve menos.
+ */
+let premiacionVista = false;
+/** Solo para las pruebas: que la siguiente carga vuelva a ser la primera de la visita. */
+export function reiniciarPremiacion() { premiacionVista = false; }
+
+function PuestoPodio({ entrada, escalon, animo, retardo, premiacion }) {
   const acento = ACENTO_PODIO[escalon];
   const destacada = entrada.es_tuyo;
   const conAnimo = !destacada && animo;
   const primero = escalon === 0;
+  const p = PREMIACION[escalon];
   return (
     <div
       data-fila-ranking
       data-podio-puesto={escalon + 1}
-      className="fae-rk__puesto fae-rk__entra"
-      style={{ animationDelay: `${retardo}ms` }}
+      data-mv-puesto
+      data-mv-campeon={primero ? "" : undefined}
+      className={premiacion ? "fae-rk__puesto" : "fae-rk__puesto fae-rk__entra"}
+      style={premiacion ? { "--mv-d": `${p.d}ms`, "--mv-x": `${p.x}px` } : { animationDelay: `${retardo}ms` }}
     >
       <div className="fae-rk__base">
         <div
+          data-mv-cae
           className="fae-rk__disco"
           style={{
             width: primero ? "min(100%, 112px)" : "min(100%, 84px)",
@@ -221,6 +245,7 @@ function PuestoPodio({ entrada, escalon, animo, retardo }) {
         </div>
         <div
           aria-hidden="true"
+          data-mv-pedestal
           className="fae-rk__pedestal"
           style={{
             height: ALTURA_PEDESTAL[escalon],
@@ -233,13 +258,14 @@ function PuestoPodio({ entrada, escalon, animo, retardo }) {
           {entrada.posicion}
         </div>
       </div>
-      <div className="fae-rk__datos">
+      <div className="fae-rk__datos" data-mv-datos>
         <div style={{ width: "100%" }}>
           <span
             data-apodo
             style={{
               display: "block",
-              fontSize: primero ? "14.5px" : "13.5px",
+              /* A 320 las columnas de los lados miden ~70 px: un apodo corto como «Santiago22» se partía en «Santiago2 / 2». Baja a 12 px solo en pantallas angostas. */
+              fontSize: primero ? "clamp(13px, 4.1vw, 14.5px)" : "clamp(12px, 3.75vw, 13.5px)",
               lineHeight: 1.25,
               fontWeight: 600,
               color: FAE.text,
@@ -413,7 +439,9 @@ export default function RankingFP({ subjectId = null, titulo = "Ranking", nota, 
       setEstado({ cargando: false, filas: null, error: error.message });
       return;
     }
-    setEstado({ cargando: false, filas: data ?? [], error: null });
+    const premiacion = !premiacionVista && (data ?? []).length > 0;
+    if (premiacion) premiacionVista = true;
+    setEstado({ cargando: false, filas: data ?? [], error: null, premiacion });
 
     /*
      * Los ánimos van en una segunda consulta, no dentro de ranking_fp: esa
@@ -552,7 +580,7 @@ export default function RankingFP({ subjectId = null, titulo = "Ranking", nota, 
         </Aviso>
       ) : (
         <div>
-          <div data-podio className="fae-rk__podio">
+          <div data-podio data-mv-podio={estado.premiacion ? "" : undefined} className="fae-rk__podio">
             {ORDEN_PODIO.map((escalon) => {
               const f = podio[escalon];
               if (!f) return <div key={`vacio-${escalon}`} aria-hidden="true" style={{ gridRow: "span 2" }} />;
@@ -563,6 +591,7 @@ export default function RankingFP({ subjectId = null, titulo = "Ranking", nota, 
                   escalon={escalon}
                   animo={animos[f.nickname]}
                   retardo={[120, 0, 220][escalon]}
+                  premiacion={estado.premiacion}
                 />
               );
             })}

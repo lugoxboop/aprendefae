@@ -48,6 +48,7 @@ export default function AuthDialog() {
     <div
       role="dialog"
       aria-modal="true"
+      data-mv-velo
       aria-label={necesitaApodo ? "Elige tu apodo" : pedirMascota ? "Elige tu mascota" : "Iniciar sesión"}
       onClick={() => puedeCerrar && cerrarDialogo()}
       style={{
@@ -65,6 +66,8 @@ export default function AuthDialog() {
     >
       <div
         onClick={(e) => e.stopPropagation()}
+        /* Se abre con anticipación y lo de adentro llega en fila (movimiento.css, «Ventanas»). */
+        data-mv-ventana
         style={{
           position: "relative",
           width: "100%",

@@ -73,6 +73,16 @@ export const TEMAS = Object.freeze([
       s("log-inv-sistemas", "Sistemas Q y P, un solo periodo"),
     ],
   },
+  /* Orden de Mateo (3-dic-2026): retos de repaso que cruzan los tres temas. Solo Hacer. */
+  {
+    id: "log-repaso",
+    titulo: "Repaso de todo el curso",
+    resumen: "Pronosticar, planear y controlar el inventario en un mismo caso.",
+    libro: "Render, caps. 12 y 13 · Jacobs, cap. 18",
+    subtemas: [
+      s("log-rep-integrador", "Los tres temas en un mismo caso"),
+    ],
+  },
 ]);
 
 export const temaDe = (id) => TEMAS.find((t) => t.id === id) ?? null;

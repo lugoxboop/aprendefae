@@ -1,5 +1,6 @@
 import { ID_REPASO_MACRO, POOL_MACRO, TEMAS_DEL_POOL_MACRO, ajustarItems } from "../macro2026/repaso/pool.js";
 import { ID_REPASO_GP, TEMAS_DEL_POOL_GP } from "../gestion-proyectos/repaso/alta.js";
+import { ID_REPASO_LOG, TEMAS_DEL_POOL_LOG } from "../logistica/repaso/alta.js";
 
 /*
  * ═══════════════════════════════════════════════════════════════════════════
@@ -48,6 +49,8 @@ export const REPASOS = {
   [ID_REPASO_MACRO]: { id: ID_REPASO_MACRO, materiaId: "macroeconomia", temas: TEMAS_DEL_POOL_MACRO, pool: POOL_MACRO, poolCompleto: true, ajustar: ajustarItems },
   /* Su pool llega al importar src/gestion-proyectos/repaso/pool.js (registrarPool): ver alta.js. */
   [ID_REPASO_GP]: { id: ID_REPASO_GP, materiaId: "gestion-proyectos", temas: TEMAS_DEL_POOL_GP, pool: [], soloVistos: true },
+  /* El de Logística (3-dic-2026), igual que el de GP: su pool llega con src/logistica/repaso/pool.js. */
+  [ID_REPASO_LOG]: { id: ID_REPASO_LOG, materiaId: "logistica", temas: TEMAS_DEL_POOL_LOG, pool: [], soloVistos: true },
 };
 
 /**

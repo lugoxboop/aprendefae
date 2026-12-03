@@ -1,15 +1,17 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { Crown, Copy, Check, X as Equis, Play, UserPlus, LogOut, Clock, Repeat, BookOpen, Swords, Plus, Users, Smile } from "lucide-react";
 import { FAE } from "../../theme.js";
 import { Escenario, Carita, Boton, perfilDeTarjeta, tonoDe, PANEL } from "../social/amigos-comun.jsx";
-import { Enunciado, Opciones, Reloj, miles } from "../vivo/piezas.jsx";
+import { Opciones, Reloj, miles } from "../vivo/piezas.jsx";
+import CasoPregunta from "./CasoPregunta.jsx";
+import { materiaSala, MATERIAS_SALAS, DURACIONES } from "../../entreno/banco-salas.js";
 import {
   useSalaEntreno, useReloj, avanzar, responder, marcarListo, salir, invitar, entrar, cambiarActividad, amigosParaInvitar,
   faltaParaAbrir, restanteMs, faltaSiguiente, tabla, esDuelo, mensajeSala, MAX_JUGADORES, PAUSA_RESULTADOS_MS,
   EMOTES, EMOTE_MS, emojiDe, hacerEmote, conEmoteLocal,
 } from "../../entreno/datos.js";
-import { NOMBRE_MATERIA, ElegirActividad, ElegirAmigos, paqueteDeActividad, claveAmigo, separarElegidos, Confeti } from "./piezas-sala.jsx";
+import { NOMBRE_MATERIA, ElegirActividad, ElegirAmigos, paqueteDeActividad, claveAmigo, separarElegidos, Confeti, temaDeSala } from "./piezas-sala.jsx";
 import { ORO, VERDE } from "./estilo-salas.js";
 
 /*
@@ -26,6 +28,10 @@ import { ORO, VERDE } from "./estilo-salas.js";
 export default function Sala({ salaId, inicial = null, onSalir }) {
   const { estado, hacer, refrescar, desfase, error } = useSalaEntreno(salaId, { inicial });
   const fase = estado?.estado;
+
+  /* Cada pantalla nueva (lobby, caso, resultado, podio) arranca arriba: sin esto se abría donde quedó la anterior. */
+  const pantalla = `${fase}-${estado?.ronda}-${estado?.indice}`;
+  useLayoutEffect(() => { window.scrollTo(0, 0); }, [pantalla]);
 
   if (!estado) {
     return error
@@ -241,18 +247,22 @@ function Lobby({ estado: crudo, hacer, refrescar, onSalir }) {
         </div>
       </Arena>
 
-      <div className="sal-panel" style={{ display: "flex", alignItems: "center", gap: "14px", flexWrap: "wrap" }} data-sal-actividad>
-        <span aria-hidden="true" style={{ flex: "none", width: "46px", height: "46px", borderRadius: "14px", display: "flex", alignItems: "center", justifyContent: "center",
-          background: "linear-gradient(180deg, rgba(111,134,255,.35), rgba(111,134,255,.15))", border: "1px solid rgba(111,134,255,.45)" }}>
-          <BookOpen size={22} color="#D6DCFF" />
-        </span>
+      <div className="sal-panel sal-reto" style={{ "--m": materiaSala(estado.materia)?.color ?? "111,134,255" }} data-sal-actividad>
+        <span className="sal-reto-icono" aria-hidden="true">{materiaSala(estado.materia)?.icono ?? <BookOpen size={22} color="#D6DCFF" />}</span>
         <div style={{ flex: "1 1 200px", minWidth: 0 }}>
-          <p className="sal-cejilla" style={{ margin: 0 }}>La actividad · {NOMBRE_MATERIA[estado.materia] ?? estado.materia}</p>
+          <p className="sal-cejilla" style={{ margin: 0 }}>El reto · {NOMBRE_MATERIA[estado.materia] ?? estado.materia}</p>
           <p style={{ margin: "2px 0 0", fontFamily: "Sora, sans-serif", fontWeight: 800, fontSize: "17px", color: FAE.text, overflowWrap: "anywhere" }}>{estado.tema_titulo}</p>
-          <p className="sal-nota" style={{ fontSize: "13px" }}>{estado.total} preguntas · {estado.duracion_s} s cada una{estado.ronda > 1 ? ` · partida ${estado.ronda}` : ""}</p>
+          <div className="sal-reto-datos">
+            <span>🧩 {estado.total} {estado.total === 1 ? "caso" : "casos"}</span>
+            <span>⏱️ {estado.duracion_s} s por caso</span>
+            {estado.ronda > 1 && <span>🔁 Partida {estado.ronda}</span>}
+          </div>
         </div>
-        {host && <Boton tono="neutro" onClick={() => setHoja("actividad")} etiqueta="Cambiar la actividad"><Repeat size={15} /> Cambiar</Boton>}
+        {host && <Boton tono="neutro" onClick={() => setHoja("actividad")} etiqueta="Cambiar el reto"><Repeat size={15} /> Cambiar</Boton>}
       </div>
+      <p className="sal-tip" data-sal-tip>
+        <b>Cómo se juega:</b> cada pregunta es un caso de las actividades. Lee tu papel y la situación, y elige. Si aciertas rápido, sumas más puntos.
+      </p>
 
       {aviso && <p role="alert" className="sal-nota" style={{ color: "#FFB4A2" }}>{aviso}</p>}
 
@@ -311,8 +321,13 @@ function HojaInvitar({ estado, hacer, onCerrar }) {
   );
 }
 
-function HojaActividad({ estado, hacer, onCerrar, titulo = "Cambiar la actividad", alListo = null }) {
-  const [valor, setValor] = useState({ materia: estado.materia, tema: estado.tema, cantidad: Math.min(10, estado.total) || 8, duracion: estado.duracion_s });
+function HojaActividad({ estado, hacer, onCerrar, titulo = "Cambiar el reto", alListo = null }) {
+  const [valor, setValor] = useState(() => ({
+    materia: MATERIAS_SALAS.some((m) => m.id === estado.materia) ? estado.materia : MATERIAS_SALAS[0].id,
+    tema: temaDeSala(estado.tema),
+    cantidad: [5, 8, 10].includes(estado.total) ? estado.total : 8,
+    duracion: DURACIONES.includes(estado.duracion_s) ? estado.duracion_s : 45,
+  }));
   const [guardando, setGuardando] = useState(false);
   const [error, setError] = useState(null);
   const guardar = async () => {
@@ -364,7 +379,8 @@ function CuentaAtras({ falta, estado }) {
     <div className="sal-velo" data-sal-cuenta-atras role="status" aria-live="assertive">
       <span className="sal-cejilla" style={{ fontSize: "13px" }}>{NOMBRE_MATERIA[estado.materia] ?? ""} · {estado.tema_titulo}</span>
       <span key={s} className="sal-numero">{s > 0 ? s : "¡YA!"}</span>
-      <p className="sal-h1" style={{ fontSize: "20px" }}>{estado.indice === 0 ? "¡La partida empieza!" : `Pregunta ${estado.indice + 1}`}</p>
+      <p className="sal-h1" style={{ fontSize: "20px" }}>{estado.indice === 0 ? "¡La partida empieza!" : `Caso ${estado.indice + 1} de ${estado.total}`}</p>
+      <p className="sal-nota" style={{ maxWidth: "320px" }}>{estado.indice === 0 ? "Lee tu papel y el caso antes de elegir." : "Prepárate: llega otro caso."}</p>
       <div style={{ display: "flex", gap: "6px", flexWrap: "wrap", justifyContent: "center", maxWidth: "420px" }}>
         {estado.jugadores.map((j) => <Carita key={j.id} perfil={perfilDeTarjeta(j)} tamano={44} titulo={j.apodo} />)}
       </div>
@@ -418,7 +434,7 @@ function Partida({ estado, hacer, refrescar, desfase, onSalir }) {
   const yo = estado.jugadores.find((j) => j.soy_yo);
   const cabecera = (
     <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: "10px", flexWrap: "wrap" }}>
-      <span className="sal-cejilla">Pregunta {estado.indice + 1} de {estado.total}</span>
+      <span className="sal-cejilla">Caso {estado.indice + 1} de {estado.total}</span>
       <span style={{ display: "inline-flex", alignItems: "center", gap: "6px", padding: "4px 12px", borderRadius: "999px", background: "rgba(233,185,73,.14)", border: "1px solid rgba(233,185,73,.4)",
         fontFamily: "Sora, sans-serif", fontWeight: 800, fontSize: "13px", color: "#FFE3A1", fontVariantNumeric: "tabular-nums" }} data-sal-mis-puntos>
         {miles(yo?.puntos ?? 0)} pts
@@ -434,25 +450,20 @@ function Partida({ estado, hacer, refrescar, desfase, onSalir }) {
         {cabecera}
         <TiraJugadores jugadores={estado.jugadores} modo="pregunta" />
         <Reloj restante={restante} duracion={estado.duracion_s} />
-        <div className="vivo-entra"><Enunciado pregunta={estado.pregunta} /></div>
+        <div className="vivo-entra"><CasoPregunta pregunta={estado.pregunta} /></div>
+        {/* Las opciones se quedan en su sitio al responder (antes las cambiaba una tarjeta más baja y la página daba un tirón). */}
+        <Opciones pregunta={estado.pregunta} alElegir={elegir} elegida={elegida} bloqueadas={Boolean(elegida) || restante <= 0} />
         {elegida ? (
-          <div className="vivo-tarjeta vivo-pop" style={{ display: "flex", alignItems: "center", gap: "14px" }} data-sal-enviada>
-            <span style={{ flex: "none", width: "46px", height: "46px", borderRadius: "50%", display: "flex", alignItems: "center", justifyContent: "center", background: "rgba(111,134,255,.2)", border: "2px solid #8EA0FF" }}>
-              <Check size={22} color="#D6DCFF" />
-            </span>
-            <div>
-              <p style={{ margin: 0, fontFamily: "Sora, sans-serif", fontWeight: 800, fontSize: "18px" }}>Respuesta enviada</p>
-              <p className="vivo-nota">{faltan > 0 ? `Esperando a ${faltan} ${faltan === 1 ? "jugador" : "jugadores"}…` : "Ya casi: cerrando la pregunta…"}</p>
-            </div>
+          <div className="vivo-tarjeta vivo-pop" style={{ display: "flex", alignItems: "center", gap: "12px", padding: "12px 16px" }} data-sal-enviada>
+            <Check size={20} color="#D6DCFF" aria-hidden="true" />
+            <p className="vivo-nota" style={{ color: FAE.text }}><b>Respuesta enviada.</b> {faltan > 0 ? `Esperando a ${faltan} ${faltan === 1 ? "jugador" : "jugadores"}…` : "Cerrando el caso…"}</p>
           </div>
         ) : restante <= 0 ? (
-          <div className="vivo-tarjeta vivo-pop" style={{ display: "flex", alignItems: "center", gap: "12px" }}>
-            <Clock size={24} color={FAE.ambar} aria-hidden="true" />
-            <p className="vivo-nota" style={{ color: FAE.text }}>Se acabó el tiempo de esta pregunta.</p>
+          <div className="vivo-tarjeta vivo-pop" style={{ display: "flex", alignItems: "center", gap: "12px", padding: "12px 16px" }}>
+            <Clock size={20} color={FAE.ambar} aria-hidden="true" />
+            <p className="vivo-nota" style={{ color: FAE.text }}>Se acabó el tiempo de este caso.</p>
           </div>
-        ) : (
-          <Opciones pregunta={estado.pregunta} alElegir={elegir} elegida={elegida} />
-        )}
+        ) : null}
         {aviso && <p className="vivo-nota" role="alert" style={{ color: FAE.ambar }}>{aviso}</p>}
       </section>
     );
@@ -480,6 +491,7 @@ function Partida({ estado, hacer, refrescar, desfase, onSalir }) {
           <p className="vivo-nota">Vas de {lista.find((j) => j.soy_yo)?.puesto ?? "–"}.º de {lista.length}</p>
         </div>
       </div>
+      <CasoPregunta pregunta={estado.pregunta} compacta />
       <Opciones pregunta={estado.pregunta} elegida={mia?.opcion ?? null} correcta={estado.correcta} />
       <div style={{ display: "flex", flexDirection: "column", gap: "6px" }} data-sal-tabla>
         {lista.slice(0, 5).map((j) => <FilaTabla key={j.id} j={j} />)}
@@ -487,12 +499,12 @@ function Partida({ estado, hacer, refrescar, desfase, onSalir }) {
       </div>
       <div className="sal-panel" style={{ display: "flex", alignItems: "center", gap: "12px", flexWrap: "wrap", padding: "12px 16px" }}>
         <div style={{ flex: "1 1 200px", minWidth: 0 }}>
-          <p className="sal-nota" style={{ fontSize: "13px", marginBottom: "6px" }}>{ultima ? "Ahora viene el podio…" : "Siguiente pregunta en un momento…"}</p>
+          <p className="sal-nota" style={{ fontSize: "13px", marginBottom: "6px" }}>{ultima ? "Ahora viene el podio…" : "El siguiente caso llega en un momento…"}</p>
           <div className="sal-cuenta" aria-hidden="true"><span style={{ transform: `scaleX(${parte})` }} /></div>
         </div>
         {estado.soy_anfitrion && (
           <Boton tono="si" onClick={() => hacer(avanzar(estado.sala_id, "siguiente"))} etiqueta={ultima ? "Ver el podio" : "Siguiente pregunta"}>
-            {ultima ? "Ver el podio" : "Siguiente"}
+            {ultima ? "Ver el podio" : "Siguiente caso"}
           </Boton>
         )}
       </div>
@@ -570,7 +582,7 @@ function Final({ estado: crudo, hacer, onSalir }) {
       <div className="sal-barra" style={{ justifyContent: "center" }}>
         {estado.soy_anfitrion ? (
           <Boton tono="oro" grande className="sal-principal sal-brilla" onClick={() => setHoja(true)} etiqueta="Jugar otra partida" data-sal-otra>
-            <Swords size={17} /> Otra partida con el mismo grupo
+            <Swords size={17} /> Otra partida<span className="sal-txt"> con el mismo grupo</span>
           </Boton>
         ) : (
           <p className="sal-nota" style={{ flex: "1 1 220px", textAlign: "center" }}>Quédate: si el anfitrión arma otra partida, vuelves al lobby solo.</p>

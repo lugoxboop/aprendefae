@@ -1,5 +1,8 @@
 /*
- * Sonda de las salas de entrenamiento (0172): juega una partida COMPLETA con
+ * Sonda de las salas de entrenamiento (0172). OJO: desde el 2-dic-2026 «crear
+ * sala» es paso a paso y las preguntas salen de las actividades; el recorrido
+ * nuevo, en video, está en rediseno.mjs (con semilla.sql).
+ * juega una partida COMPLETA con
  * la base de verdad (un Postgres local con todas las migraciones), no con
  * respuestas inventadas. Cada llamada rpc/<función> del sitio se ejecuta en
  * ese Postgres como el usuario con sesión; los demás jugadores actúan con
