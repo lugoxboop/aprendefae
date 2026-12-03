@@ -1,7 +1,6 @@
 {
   "acciones": [
     "narrar",
-    "efectos",
     "cupo"
   ],
   "musica": [
@@ -286,6 +285,36 @@
       "voz": "jBlmi27XRORxjPquUeCh",
       "modelo": "eleven_v3",
       "texto": "Ramón quiere cambiar el horno por uno más grande. Hoy mismo.\n\nSi cada quien cambia lo que quiere, el plan se desarma.\n\nPrimero, el cambio se pide por escrito, aunque se haya dicho de palabra: es una solicitud de cambio.\n\nLuego mides su impacto: en el tiempo, el costo, los recursos y los riesgos.\n\nSi hace falta, lo revisa un comité de control de cambios.\n\nAhora, una trampa. ¿El comité solo puede aprobar o rechazar?\n\nNo. También puede aplazar. Revisa, evalúa y decide.\n\nLo aprobado se implementa; lo aplazado o rechazado se comunica a quien lo pidió.\n\nY cada decisión queda en el registro de cambios.\n\nFelicidades: has creado un control integrado de cambios.\n\n¿Para qué te sirve? Cualquier cambio puede entrar, pero ninguno desarma el plan sin que nadie lo vea.\n\nAhora te toca: decide si apruebas, aplazas o rechazas un cambio de tu proyecto."
+    },
+    {
+      "id": "gp21f-interesados",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "El primer día, el carrito de Pía tapa el garaje de don Tito. Y él se queja en la alcaldía.\n\nNadie lo tuvo en cuenta. Mejor arma la lista antes de que te sorprendan.\n\nPrimero, anotas a todo el que pueda afectar el proyecto, verse afectado o sentirse afectado: Carmen, los clientes, la alcaldía, don Tito.\n\nLuego trazas dos ejes: cuánto poder tiene cada uno, y cuánto interés.\n\nY ubicas a cada uno en su casilla.\n\nAhora, una trampa. Don Tito tiene poco poder. ¿Lo puedes ignorar?\n\nNo. Tiene mucho interés, y se lo puede contar a quien sí tiene poder, como la alcaldía.\n\nDe cada uno anotas quién es, su rol, qué espera, cuánto influye, y si es interno o externo.\n\nTodo en una sola hoja, que se revisa durante todo el proyecto.\n\nFelicidades: has creado el registro de interesados.\n\n¿Para qué te sirve? Sabes con quién hablar primero, y nadie te sorprende el primer día.\n\nAhora te toca: arma el registro de interesados de tu proyecto."
+    },
+    {
+      "id": "gp24f-trazabilidad",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "«Queremos pan rico.» Suena bien. Pero, ¿cómo compruebas que lo cumpliste?\n\nAsí nadie sabe cuándo terminaste.\n\nPrimero, preguntas: entrevistas a los clientes, haces una encuesta y reúnes un grupo focal.\n\nLuego lo vuelves medible: no «pan rico», sino «pan caliente antes de las siete».\n\nAhora, una trampa. ¿Basta con escribirlo en la lista?\n\nNo. Cada requisito debe poder seguirse: de dónde salió y qué entregable lo cumple.\n\nTrazas una cuadrícula: en las filas, los requisitos; en las columnas, su origen y su entregable.\n\n«Pan caliente antes de las siete»: lo pidieron los clientes en la encuesta, y lo cumple el turno de horneado de las cinco.\n\nY lo sigues hasta el final, para comprobar que se entregó lo aprobado.\n\nFelicidades: has creado una matriz de trazabilidad de requisitos.\n\n¿Para qué te sirve? Ningún requisito se pierde en el camino, y cada entregable sabe por qué existe.\n\nAhora te toca: convierte «pan rico» en un requisito medible, y trázalo."
+    },
+    {
+      "id": "gp41f-probabilidad-impacto",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Pía tiene veinte riesgos anotados, y tiempo para atender solo tres. ¿Por cuál empieza?\n\nSi los atiende en orden de llegada, el más grave puede quedar de último.\n\nPrimero, a cada riesgo le preguntas: ¿qué tan probable es que pase?\n\nLuego: si pasa, ¿cuánto golpea el cronograma, el costo o la calidad? Eso es su impacto.\n\nCruzas las dos respuestas en una cuadrícula: probabilidad hacia arriba, impacto hacia la derecha.\n\nEl horno viejo: probable y grave. Arriba a la derecha, en rojo. Una llovizna: poco grave. Queda en verde.\n\nAhora, una trampa. ¿Un riesgo muy probable, pero de impacto mínimo, va en rojo?\n\nNo. Cuenta la combinación de las dos: muy probable pero leve no pasa delante de uno probable y grave.\n\nLa prioridad va al registro de riesgos, y los de baja prioridad, a una lista de observación.\n\nFelicidades: has creado una matriz de probabilidad e impacto.\n\n¿Para qué te sirve? Pones tu tiempo primero en los riesgos rojos.\n\nAhora te toca: ubica tres riesgos de tu proyecto en la matriz."
+    },
+    {
+      "id": "gp43f-respuestas",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "El horno viejo está en rojo. Si falla el día de la feria, no hay pan.\n\nQuedarse mirando no es un plan.\n\nPuedes evitarlo: cambias el horno, y la amenaza desaparece.\n\nPuedes transferirlo: un seguro carga con el golpe.\n\nPuedes mitigarlo: con mantenimiento, baja la probabilidad de que falle.\n\nO aceptarlo: lo reconoces, sin hacer nada por adelantado. Y si no le toca al proyecto, lo escalas.\n\nAhora, una trampa. ¿Transferir el riesgo hace que el horno ya no falle?\n\nNo. El horno puede fallar igual: solo cambia quién paga el daño.\n\nPía elige mitigar, le pone un dueño a la acción y la anota en el registro de riesgos.\n\nFelicidades: has planificado la respuesta a los riesgos.\n\n¿Para qué te sirve? Cada amenaza roja tiene una acción y un dueño antes de que pase.\n\nAhora te toca: elige una estrategia para la mayor amenaza de tu proyecto."
+    },
+    {
+      "id": "gp61f-valor-ganado",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Pía decora diez puestos para la feria, a cien pesos cada uno. ¿Va bien o va mal?\n\nMirar solo cuánto gastó no te lo dice.\n\nPrimero, el valor planificado: lo que debía estar hecho hoy, seis puestos. Seiscientos.\n\nLuego, el valor ganado: lo que de verdad terminó, cinco puestos. Quinientos.\n\nY el costo real: lo que ya gastó. Seiscientos cincuenta.\n\nValor ganado menos costo real: menos ciento cincuenta. Se pasó del presupuesto.\n\nAhora, una trampa. ¿Va atrasada o adelantada?\n\nAtrasada. Valor ganado menos valor planificado: menos cien.\n\nY valor ganado entre costo real da menos de uno: cada peso rinde menos de lo planificado.\n\nFelicidades: has hecho un análisis del valor ganado.\n\n¿Para qué te sirve? Con tres números sabes si vas tarde, si vas caro, o las dos.\n\nAhora te toca: calcula el valor ganado de tu proyecto."
     }
   ],
   "efectos": [
