@@ -17,8 +17,8 @@ import { NOMBRE_DE_RETIRADA } from "../../data/retiradas.js";
 import { identidadDeTema } from "../../components/shared/TarjetaTema.jsx";
 import { FONDOS_DE_MATERIA } from "../../resumen/tarjeta.js";
 
-test("los tres temas del profesor, en el orden del curso", () => {
-  assert.deepEqual(MODULOS.map((m) => m.id), ["log-planeacion", "log-pronosticos", "log-inventarios"]);
+test("los tres temas del profesor, en el orden del curso, y el repaso al final", () => {
+  assert.deepEqual(MODULOS.map((m) => m.id), ["log-planeacion", "log-pronosticos", "log-inventarios", "log-repaso"]);
   for (const m of MODULOS) {
     assert.ok(m.titulo && m.resumen, `${m.id} sin título o resumen`);
     assert.ok(m.subtemas.length > 0, `${m.id} sin subtemas`);

@@ -482,7 +482,7 @@ REGLAS["repaso-diario"] = (id) => {
 
 /* El de Gestión de Proyectos (0283) también: `<hacer>:<ítem>`, la regla de esa Hacer. */
 REGLAS["repaso-diario-gestion-proyectos"] = REGLAS["repaso-diario"];
-/* El de Logística (0286), igual: `<hacer>:<ítem>`, la regla de esa Hacer. */
+/* Y el de Logística (0286), igual. */
 REGLAS["repaso-diario-logistica"] = REGLAS["repaso-diario"];
 
 /*

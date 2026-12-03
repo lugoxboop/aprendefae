@@ -49,7 +49,7 @@ export const REPASOS = {
   [ID_REPASO_MACRO]: { id: ID_REPASO_MACRO, materiaId: "macroeconomia", temas: TEMAS_DEL_POOL_MACRO, pool: POOL_MACRO, poolCompleto: true, ajustar: ajustarItems },
   /* Su pool llega al importar src/gestion-proyectos/repaso/pool.js (registrarPool): ver alta.js. */
   [ID_REPASO_GP]: { id: ID_REPASO_GP, materiaId: "gestion-proyectos", temas: TEMAS_DEL_POOL_GP, pool: [], soloVistos: true },
-  /* El de Logística (3-dic-2026): el mismo de GP, con su pool en src/logistica/repaso/pool.js. */
+  /* El de Logística (3-dic-2026), igual que el de GP: su pool llega con src/logistica/repaso/pool.js. */
   [ID_REPASO_LOG]: { id: ID_REPASO_LOG, materiaId: "logistica", temas: TEMAS_DEL_POOL_LOG, pool: [], soloVistos: true },
 };
 

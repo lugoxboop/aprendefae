@@ -49,14 +49,13 @@ const HacerGestionProyectos = lazy(() => import("./gestion-proyectos/Hacer.jsx")
 const IndiceGestionProyectos = lazy(() => import("./gestion-proyectos/IndiceGP.jsx"));
 /* Su Repaso Diario (29-nov): RepasoView con el pool de GP ya registrado. */
 const RepasoGestionProyectos = lazy(() => import("./gestion-proyectos/repaso/RepasoGP.jsx"));
+const RepasoLogistica = lazy(() => import("./logistica/repaso/RepasoLog.jsx"));
 const TemaGestionProyectos = lazy(() => import("./gestion-proyectos/TemaGP.jsx"));
 /* Logística (2-dic-2026): índice, cada tema con Aprender y Hacer, y cada reto. */
 const IndiceLogistica = lazy(() => import("./logistica/IndiceLogistica.jsx"));
 const TemaLogistica = lazy(() => import("./logistica/Tema.jsx"));
 const HacerLogistica = lazy(() => import("./logistica/Hacer.jsx"));
-/* Su Repaso Diario (3-dic-2026): el mismo de GP, con el pool de Logística. */
-const RepasoLogistica = lazy(() => import("./logistica/repaso/RepasoLog.jsx"));
-const TEMAS_LOG = new Set(["log-planeacion", "log-pronosticos", "log-inventarios"]);
+const TEMAS_LOG = new Set(["log-planeacion", "log-pronosticos", "log-inventarios", "log-repaso"]);
 const TEMAS_GP = new Set(["gp-fundamentos", "gp-inicio", "gp-planificacion", "gp-ejecucion", "gp-monitoreo-control", "gp-cierre"]);
 /* Macroeconomía 2026, lo publicado de cada tema: solo las piezas de PUBLICADAS_T1 / PUBLICADAS_T2. */
 const TemaMacro2026 = lazy(() => import("./macro2026/TemaMacro2026.jsx"));
@@ -77,7 +76,7 @@ const RepasoMacroView = lazy(() => import("./macro2026/repaso/RepasoMacroView.js
  * pie de la letra, los incluiría.
  */
 /* Bruno no sale en el inicio, los índices de materia ni las páginas de cuenta: ahí no hay actividad que orientar. */
-const VISTAS_SIN_BRUNO = new Set(["home", "macroeconomia", "pensamiento-estrategico", "docente", "que-es", "perfil", "tienda", "vivo", "vivo-profesor", "salas", "macro-2026", "gestion-proyectos", "gp-fundamentos", "gp-inicio", "gp-planificacion", "gp-ejecucion", "gp-monitoreo-control", "gp-cierre", "repaso-diario-gestion-proyectos", "logistica", "repaso-diario-logistica", "log-planeacion", "log-pronosticos", "log-inventarios"]);
+const VISTAS_SIN_BRUNO = new Set(["home", "macroeconomia", "pensamiento-estrategico", "docente", "que-es", "perfil", "tienda", "vivo", "vivo-profesor", "salas", "macro-2026", "gestion-proyectos", "gp-fundamentos", "gp-inicio", "gp-planificacion", "gp-ejecucion", "gp-monitoreo-control", "gp-cierre", "repaso-diario-gestion-proyectos", "logistica", "log-planeacion", "log-pronosticos", "log-inventarios", "log-repaso", "repaso-diario-logistica"]);
 const VISTAS_PE = new Set(["pensamiento-sistemico", "modelo-iceberg", "fuerzas-porter"]);
 const materiaDeVista = (v) => (VISTAS_PE.has(v) ? "Pensamiento Estratégico" : "Macroeconomía");
 
@@ -336,7 +335,7 @@ export default function App() {
     );
   }
 
-  /* El Repaso Diario de Logística: el mismo motor, solo con lo que el estudiante ya respondió. */
+  /* El Repaso Diario de Logística: el mismo motor y la misma regla que el de GP. */
   if (view === "repaso-diario-logistica") {
     return wrap(
       <Suspense fallback={siteFallback}>

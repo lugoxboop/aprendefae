@@ -1,8 +1,7 @@
 /*
  * LOGÍSTICA · LA PÁGINA DEL REPASO DIARIO (#/repaso-diario-logistica).
- *
- * La vista de siempre (RepasoView). Esto solo asegura que el pool de Logística
- * esté registrado antes de pintarla: el import de pool.js lo registra.
+ * La vista de siempre (RepasoView); el import de pool.js registra el pool
+ * antes de pintarla (ver alta.js).
  */
 import "./pool.js";
 import RepasoView from "../../components/repaso/RepasoView.jsx";

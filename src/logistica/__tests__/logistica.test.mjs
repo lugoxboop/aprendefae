@@ -31,9 +31,10 @@ const hacer = todas.filter((p) => p.tipo === "hacer");
 const aprender = todas.filter((p) => p.tipo === "aprender");
 const subtemaIds = new Set(Object.keys(SUBTEMAS));
 
-test("tres temas, cada uno con Aprender y Hacer", () => {
-  assert.deepEqual(TEMAS.map((t) => t.id), ["log-planeacion", "log-pronosticos", "log-inventarios"]);
-  for (const t of TEMAS) {
+test("tres temas con Aprender y Hacer, y el repaso de todo el curso", () => {
+  assert.deepEqual(TEMAS.map((t) => t.id), ["log-planeacion", "log-pronosticos", "log-inventarios", "log-repaso"]);
+  assert.equal(PIEZAS["log-repaso"].filter((p) => p.tipo === "hacer").length, 2);
+  for (const t of TEMAS.filter((x) => x.id !== "log-repaso")) {
     assert.ok(PIEZAS[t.id].some((p) => p.tipo === "aprender"), `${t.id} sin Aprender`);
     assert.ok(PIEZAS[t.id].filter((p) => p.tipo === "hacer").length >= 10, `${t.id} con pocas Hacer`);
   }
@@ -52,7 +53,7 @@ test("ids únicos, con prefijo y subtemas reales", () => {
 });
 
 test("cada Hacer: textos, escena y etapas iguales a su clasificación y a la 0285", () => {
-  const sql = readFileSync("supabase/migrations/0285_logistica_hacer.sql", "utf8");
+  const sql = ["0285_logistica_hacer.sql", "0286_logistica_repaso.sql"].map((f) => readFileSync(`supabase/migrations/${f}`, "utf8")).join("\n");
   for (const p of hacer) {
     const t = TEXTOS_LOG[p.id];
     assert.ok(t, `${p.id} sin textos`);
@@ -60,7 +61,7 @@ test("cada Hacer: textos, escena y etapas iguales a su clasificación y a la 028
     const etapas = p.clasificacion.etapas ?? 1;
     assert.equal(t.etapas.length, etapas, `${p.id}: etapas`);
     const fila = new RegExp(`\\('${p.id}', 'logistica', '[a-z-]+', 'evaluativa', '${p.clasificacion.dificultad}', ${p.clasificacion.fpBase}, ${etapas}\\)`);
-    assert.match(sql, fila, `${p.id} en la 0285`);
+    assert.match(sql, fila, `${p.id} en la 0285 o la 0286`);
   }
 });
 
