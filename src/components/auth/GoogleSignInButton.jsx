@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { supabase, GOOGLE_CLIENT_ID } from "../../lib/supabase.js";
 import { FAE } from "../../theme.js";
+import { procesarIntento, mensajeSiEnPausa } from "../../auth/limiteEntrada.js";
 
 /*
  * Botón "Sign in with Google" renderizado por la propia librería de Google
@@ -85,11 +86,14 @@ export default function GoogleSignInButton({ size = "large", adaptable = false, 
         window.google.accounts.id.initialize({
           client_id: GOOGLE_CLIENT_ID,
           callback: async ({ credential }) => {
+            /* Límite generoso de intentos (src/auth/limiteEntrada.js). */
+            const enPausa = mensajeSiEnPausa();
+            if (enPausa) { setError(enPausa); return; }
             const { error: err } = await supabase.auth.signInWithIdToken({
               provider: "google",
               token: credential,
             });
-            if (err) setError(err.message);
+            setError(procesarIntento(err));
           },
         });
         window.google.accounts.id.renderButton(ancho.current, {
@@ -120,11 +124,14 @@ export default function GoogleSignInButton({ size = "large", adaptable = false, 
 
   /* Login por redirección: mismo resultado, sin imitar el botón de Google. */
   const entrarPorRedireccion = async () => {
+    const enPausa = mensajeSiEnPausa();
+    if (enPausa) { setError(enPausa); return; }
     const { error: err } = await supabase.auth.signInWithOAuth({
       provider: "google",
       options: { redirectTo: window.location.origin },
     });
-    if (err) setError(err.message);
+    /* Aquí solo falla el arranque de la redirección; el éxito se ve al volver. */
+    if (err) setError(procesarIntento(err));
   };
 
   return (
@@ -171,7 +178,7 @@ export default function GoogleSignInButton({ size = "large", adaptable = false, 
       )}
 
       {error && (
-        <p style={{ fontSize: "12.5px", color: FAE.coral, margin: "10px 0 0" }}>{error}</p>
+        <p role="alert" style={{ fontSize: "12.5px", color: FAE.coral, margin: "10px 0 0", maxWidth: "320px" }}>{error}</p>
       )}
     </div>
   );
