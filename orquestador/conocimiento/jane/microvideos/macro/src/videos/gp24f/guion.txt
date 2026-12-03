@@ -1,0 +1,12 @@
+«Queremos pan rico.» Suena bien. Pero, ¿cómo compruebas que lo cumpliste?
+Así nadie sabe cuándo terminaste.
+Primero, preguntas: entrevistas a los clientes, haces una encuesta y reúnes un grupo focal.
+Luego lo vuelves medible: no «pan rico», sino «pan caliente antes de las siete».
+Ahora, una trampa. ¿Basta con escribirlo en la lista?
+No. Cada requisito debe poder seguirse: de dónde salió y qué entregable lo cumple.
+Trazas una cuadrícula: en las filas, los requisitos; en las columnas, su origen y su entregable.
+«Pan caliente antes de las siete»: lo pidieron los clientes en la encuesta, y lo cumple el turno de horneado de las cinco.
+Y lo sigues hasta el final, para comprobar que se entregó lo aprobado.
+Felicidades: has creado una matriz de trazabilidad de requisitos.
+¿Para qué te sirve? Ningún requisito se pierde en el camino, y cada entregable sabe por qué existe.
+Ahora te toca: convierte «pan rico» en un requisito medible, y trázalo.

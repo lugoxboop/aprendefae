@@ -150,4 +150,26 @@ export function Globo({ x, y, w, txt, p, cx, tam = 44 }) {
   );
 }
 
+/* cuadrícula en la pared (matriz poder-interés, probabilidad-impacto, trazabilidad): se dibuja celda a celda.
+   color(f, c) da el fondo de cada celda (f = 0 es la fila de arriba); ejeX y ejeY rotulan los ejes con flecha. */
+export function Cuadricula({ x, y, w, h, filas, cols, p, t = 0, color = () => "#FFFDF6", ejeX, ejeY, brillo = 0, children }) {
+  if (p <= 0) return null;
+  const cw = w / cols, ch = h / filas;
+  const { dy, sq } = caida(Math.min(1, p * 1.4), 700);
+  return (
+    <div style={{ position: "absolute", left: x, top: y + dy, width: w, height: h, transformOrigin: "50% 100%", transform: `scale(${1 + sq * 0.5}, ${1 - sq})` }}>
+      <div style={{ position: "absolute", inset: -14, background: "#FFFDF6", border: `9px solid ${TINTA}`, borderRadius: 18,
+        boxShadow: `18px 24px 0 rgba(60,35,15,.22)${brillo ? `, 0 0 ${80 * brillo}px ${26 * brillo}px rgba(255,214,120,${0.8 * brillo})` : ""}` }} />
+      {Array.from({ length: filas * cols }, (_, k) => {
+        const f = Math.floor(k / cols), c = k % cols;
+        const e = clamp01((p - 0.3 - (k / (filas * cols)) * 0.5) * 6);
+        return <div key={k} style={{ position: "absolute", left: c * cw + 4, top: f * ch + 4, width: cw - 8, height: ch - 8, borderRadius: 10, background: color(f, c), border: `4px solid rgba(42,30,23,.35)`, opacity: e, transform: `scale(${0.6 + 0.4 * sale(e)})` }} />;
+      })}
+      {ejeY && <div style={{ position: "absolute", left: -110, top: h / 2, transform: "translate(-50%, -50%) rotate(-90deg)", whiteSpace: "nowrap", fontFamily: "Sora", fontWeight: 800, fontSize: 40, color: TINTA, opacity: clamp01(p * 2 - 0.4) }}>{ejeY} ➜</div>}
+      {ejeX && <div style={{ position: "absolute", left: w / 2, top: h + 34, transform: "translateX(-50%)", whiteSpace: "nowrap", fontFamily: "Sora", fontWeight: 800, fontSize: 40, color: TINTA, opacity: clamp01(p * 2 - 0.4) }}>{ejeX} ➜</div>}
+      {children}
+    </div>
+  );
+}
+
 export { ROJO3, VERDE3, AZUL3, TINTA, CREMA, MANGO };

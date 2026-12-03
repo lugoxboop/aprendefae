@@ -1,0 +1,745 @@
+{
+ "texto": "El horno viejo está en rojo. Si falla el día de la feria, no hay pan. Quedarse mirando no es un plan. Puedes evitarlo: cambias el horno y la amenaza desaparece. Puedes transferirlo: un seguro carga con el golpe. Puedes mitigarlo: con mantenimiento, baja la probabilidad de que falle. O aceptarlo: lo reconoces sin hacer nada por adelantado. Y si no le toca al proyecto, lo escalas. Ahora, una trampa. ¿Transferir el riesgo hace que el horno ya no falle? No, el horno puede fallar igual. Solo cambia quién paga el daño. Pía elige mitigar. Le pone un dueño a la acción y la anota en el registro de riesgos. Felicidades, has planificado la respuesta a los riesgos. ¿Para qué te sirve? Cada amenaza roja tiene una acción y un dueño antes de que pase. Ahora te toca. Elige una estrategia para la mayor amenaza de tu proyecto.",
+ "palabras": [
+  {
+   "w": "El",
+   "ini": 0.1,
+   "fin": 0.18
+  },
+  {
+   "w": "horno",
+   "ini": 0.22,
+   "fin": 0.48
+  },
+  {
+   "w": "viejo",
+   "ini": 0.52,
+   "fin": 0.88
+  },
+  {
+   "w": "está",
+   "ini": 0.96,
+   "fin": 1.18
+  },
+  {
+   "w": "en",
+   "ini": 1.22,
+   "fin": 1.32
+  },
+  {
+   "w": "rojo.",
+   "ini": 1.4,
+   "fin": 1.7
+  },
+  {
+   "w": "Si",
+   "ini": 2.36,
+   "fin": 2.5
+  },
+  {
+   "w": "falla",
+   "ini": 2.58,
+   "fin": 2.86
+  },
+  {
+   "w": "el",
+   "ini": 2.92,
+   "fin": 3
+  },
+  {
+   "w": "día",
+   "ini": 3.04,
+   "fin": 3.2
+  },
+  {
+   "w": "de",
+   "ini": 3.24,
+   "fin": 3.3
+  },
+  {
+   "w": "la",
+   "ini": 3.34,
+   "fin": 3.38
+  },
+  {
+   "w": "feria,",
+   "ini": 3.5,
+   "fin": 3.82
+  },
+  {
+   "w": "no",
+   "ini": 4.18,
+   "fin": 4.34
+  },
+  {
+   "w": "hay",
+   "ini": 4.38,
+   "fin": 4.58
+  },
+  {
+   "w": "pan.",
+   "ini": 4.64,
+   "fin": 4.96
+  },
+  {
+   "w": "Quedarse",
+   "ini": 5.6,
+   "fin": 5.98
+  },
+  {
+   "w": "mirando",
+   "ini": 6.02,
+   "fin": 6.46
+  },
+  {
+   "w": "no",
+   "ini": 6.7,
+   "fin": 6.84
+  },
+  {
+   "w": "es",
+   "ini": 6.92,
+   "fin": 7.04
+  },
+  {
+   "w": "un",
+   "ini": 7.1,
+   "fin": 7.18
+  },
+  {
+   "w": "plan.",
+   "ini": 7.24,
+   "fin": 7.56
+  },
+  {
+   "w": "Puedes",
+   "ini": 8.14,
+   "fin": 8.4
+  },
+  {
+   "w": "evitarlo:",
+   "ini": 8.48,
+   "fin": 8.92
+  },
+  {
+   "w": "cambias",
+   "ini": 9.48,
+   "fin": 9.84
+  },
+  {
+   "w": "el",
+   "ini": 9.88,
+   "fin": 9.96
+  },
+  {
+   "w": "horno",
+   "ini": 10,
+   "fin": 10.26
+  },
+  {
+   "w": "y",
+   "ini": 10.66,
+   "fin": 10.7
+  },
+  {
+   "w": "la",
+   "ini": 10.74,
+   "fin": 10.8
+  },
+  {
+   "w": "amenaza",
+   "ini": 10.86,
+   "fin": 11.36
+  },
+  {
+   "w": "desaparece.",
+   "ini": 11.4,
+   "fin": 12.08
+  },
+  {
+   "w": "Puedes",
+   "ini": 12.62,
+   "fin": 13
+  },
+  {
+   "w": "transferirlo:",
+   "ini": 13.1,
+   "fin": 13.82
+  },
+  {
+   "w": "un",
+   "ini": 14.36,
+   "fin": 14.44
+  },
+  {
+   "w": "seguro",
+   "ini": 14.52,
+   "fin": 14.92
+  },
+  {
+   "w": "carga",
+   "ini": 15.16,
+   "fin": 15.46
+  },
+  {
+   "w": "con",
+   "ini": 15.52,
+   "fin": 15.64
+  },
+  {
+   "w": "el",
+   "ini": 15.68,
+   "fin": 15.76
+  },
+  {
+   "w": "golpe.",
+   "ini": 15.82,
+   "fin": 16.14
+  },
+  {
+   "w": "Puedes",
+   "ini": 16.76,
+   "fin": 17.1
+  },
+  {
+   "w": "mitigarlo:",
+   "ini": 17.16,
+   "fin": 17.78
+  },
+  {
+   "w": "con",
+   "ini": 18.2,
+   "fin": 18.32
+  },
+  {
+   "w": "mantenimiento,",
+   "ini": 18.36,
+   "fin": 19.06
+  },
+  {
+   "w": "baja",
+   "ini": 19.52,
+   "fin": 19.76
+  },
+  {
+   "w": "la",
+   "ini": 19.82,
+   "fin": 19.92
+  },
+  {
+   "w": "probabilidad",
+   "ini": 20.02,
+   "fin": 20.74
+  },
+  {
+   "w": "de",
+   "ini": 20.8,
+   "fin": 20.88
+  },
+  {
+   "w": "que",
+   "ini": 20.92,
+   "fin": 21.04
+  },
+  {
+   "w": "falle.",
+   "ini": 21.1,
+   "fin": 21.4
+  },
+  {
+   "w": "O",
+   "ini": 22,
+   "fin": 22.06
+  },
+  {
+   "w": "aceptarlo:",
+   "ini": 22.14,
+   "fin": 22.72
+  },
+  {
+   "w": "lo",
+   "ini": 23.2,
+   "fin": 23.26
+  },
+  {
+   "w": "reconoces",
+   "ini": 23.32,
+   "fin": 23.94
+  },
+  {
+   "w": "sin",
+   "ini": 24.24,
+   "fin": 24.36
+  },
+  {
+   "w": "hacer",
+   "ini": 24.4,
+   "fin": 24.66
+  },
+  {
+   "w": "nada",
+   "ini": 24.72,
+   "fin": 24.96
+  },
+  {
+   "w": "por",
+   "ini": 25.06,
+   "fin": 25.16
+  },
+  {
+   "w": "adelantado.",
+   "ini": 25.2,
+   "fin": 25.8
+  },
+  {
+   "w": "Y",
+   "ini": 26.44,
+   "fin": 26.5
+  },
+  {
+   "w": "si",
+   "ini": 26.6,
+   "fin": 26.68
+  },
+  {
+   "w": "no",
+   "ini": 26.76,
+   "fin": 26.86
+  },
+  {
+   "w": "le",
+   "ini": 26.9,
+   "fin": 26.98
+  },
+  {
+   "w": "toca",
+   "ini": 27.06,
+   "fin": 27.3
+  },
+  {
+   "w": "al",
+   "ini": 27.32,
+   "fin": 27.4
+  },
+  {
+   "w": "proyecto,",
+   "ini": 27.46,
+   "fin": 27.94
+  },
+  {
+   "w": "lo",
+   "ini": 28.28,
+   "fin": 28.34
+  },
+  {
+   "w": "escalas.",
+   "ini": 28.38,
+   "fin": 28.92
+  },
+  {
+   "w": "Ahora,",
+   "ini": 29.54,
+   "fin": 29.84
+  },
+  {
+   "w": "una",
+   "ini": 30.18,
+   "fin": 30.32
+  },
+  {
+   "w": "trampa.",
+   "ini": 30.4,
+   "fin": 30.76
+  },
+  {
+   "w": "¿Transferir",
+   "ini": 31.4,
+   "fin": 31.9
+  },
+  {
+   "w": "el",
+   "ini": 31.94,
+   "fin": 32.02
+  },
+  {
+   "w": "riesgo",
+   "ini": 32.08,
+   "fin": 32.479
+  },
+  {
+   "w": "hace",
+   "ini": 32.659,
+   "fin": 32.94
+  },
+  {
+   "w": "que",
+   "ini": 33,
+   "fin": 33.08
+  },
+  {
+   "w": "el",
+   "ini": 33.12,
+   "fin": 33.2
+  },
+  {
+   "w": "horno",
+   "ini": 33.26,
+   "fin": 33.62
+  },
+  {
+   "w": "ya",
+   "ini": 33.84,
+   "fin": 33.94
+  },
+  {
+   "w": "no",
+   "ini": 33.98,
+   "fin": 34.06
+  },
+  {
+   "w": "falle?",
+   "ini": 34.16,
+   "fin": 34.44
+  },
+  {
+   "w": "No,",
+   "ini": 35.2,
+   "fin": 35.38
+  },
+  {
+   "w": "el",
+   "ini": 35.94,
+   "fin": 36.04
+  },
+  {
+   "w": "horno",
+   "ini": 36.1,
+   "fin": 36.36
+  },
+  {
+   "w": "puede",
+   "ini": 36.52,
+   "fin": 36.78
+  },
+  {
+   "w": "fallar",
+   "ini": 36.84,
+   "fin": 37.08
+  },
+  {
+   "w": "igual.",
+   "ini": 37.14,
+   "fin": 37.46
+  },
+  {
+   "w": "Solo",
+   "ini": 37.9,
+   "fin": 38.1
+  },
+  {
+   "w": "cambia",
+   "ini": 38.18,
+   "fin": 38.58
+  },
+  {
+   "w": "quién",
+   "ini": 38.78,
+   "fin": 39
+  },
+  {
+   "w": "paga",
+   "ini": 39.08,
+   "fin": 39.28
+  },
+  {
+   "w": "el",
+   "ini": 39.3,
+   "fin": 39.38
+  },
+  {
+   "w": "daño.",
+   "ini": 39.42,
+   "fin": 39.72
+  },
+  {
+   "w": "Pía",
+   "ini": 40.42,
+   "fin": 40.68
+  },
+  {
+   "w": "elige",
+   "ini": 40.74,
+   "fin": 41.14
+  },
+  {
+   "w": "mitigar.",
+   "ini": 41.2,
+   "fin": 41.66
+  },
+  {
+   "w": "Le",
+   "ini": 42.12,
+   "fin": 42.18
+  },
+  {
+   "w": "pone",
+   "ini": 42.26,
+   "fin": 42.46
+  },
+  {
+   "w": "un",
+   "ini": 42.5,
+   "fin": 42.58
+  },
+  {
+   "w": "dueño",
+   "ini": 42.62,
+   "fin": 42.92
+  },
+  {
+   "w": "a",
+   "ini": 42.96,
+   "fin": 43
+  },
+  {
+   "w": "la",
+   "ini": 43.04,
+   "fin": 43.06
+  },
+  {
+   "w": "acción",
+   "ini": 43.1,
+   "fin": 43.52
+  },
+  {
+   "w": "y",
+   "ini": 43.72,
+   "fin": 43.76
+  },
+  {
+   "w": "la",
+   "ini": 43.8,
+   "fin": 43.88
+  },
+  {
+   "w": "anota",
+   "ini": 43.94,
+   "fin": 44.34
+  },
+  {
+   "w": "en",
+   "ini": 44.38,
+   "fin": 44.46
+  },
+  {
+   "w": "el",
+   "ini": 44.5,
+   "fin": 44.58
+  },
+  {
+   "w": "registro",
+   "ini": 44.64,
+   "fin": 45.08
+  },
+  {
+   "w": "de",
+   "ini": 45.12,
+   "fin": 45.18
+  },
+  {
+   "w": "riesgos.",
+   "ini": 45.24,
+   "fin": 45.7
+  },
+  {
+   "w": "Felicidades,",
+   "ini": 46.26,
+   "fin": 47
+  },
+  {
+   "w": "has",
+   "ini": 47.32,
+   "fin": 47.46
+  },
+  {
+   "w": "planificado",
+   "ini": 47.52,
+   "fin": 48.18
+  },
+  {
+   "w": "la",
+   "ini": 48.22,
+   "fin": 48.28
+  },
+  {
+   "w": "respuesta",
+   "ini": 48.36,
+   "fin": 48.88
+  },
+  {
+   "w": "a",
+   "ini": 48.9,
+   "fin": 48.94
+  },
+  {
+   "w": "los",
+   "ini": 48.98,
+   "fin": 49.08
+  },
+  {
+   "w": "riesgos.",
+   "ini": 49.14,
+   "fin": 49.6
+  },
+  {
+   "w": "¿Para",
+   "ini": 50.18,
+   "fin": 50.36
+  },
+  {
+   "w": "qué",
+   "ini": 50.42,
+   "fin": 50.52
+  },
+  {
+   "w": "te",
+   "ini": 50.56,
+   "fin": 50.64
+  },
+  {
+   "w": "sirve?",
+   "ini": 50.72,
+   "fin": 51.02
+  },
+  {
+   "w": "Cada",
+   "ini": 51.64,
+   "fin": 51.86
+  },
+  {
+   "w": "amenaza",
+   "ini": 51.88,
+   "fin": 52.34
+  },
+  {
+   "w": "roja",
+   "ini": 52.4,
+   "fin": 52.7
+  },
+  {
+   "w": "tiene",
+   "ini": 52.84,
+   "fin": 53.06
+  },
+  {
+   "w": "una",
+   "ini": 53.12,
+   "fin": 53.2
+  },
+  {
+   "w": "acción",
+   "ini": 53.24,
+   "fin": 53.72
+  },
+  {
+   "w": "y",
+   "ini": 53.78,
+   "fin": 53.82
+  },
+  {
+   "w": "un",
+   "ini": 53.9,
+   "fin": 54
+  },
+  {
+   "w": "dueño",
+   "ini": 54.04,
+   "fin": 54.4
+  },
+  {
+   "w": "antes",
+   "ini": 54.64,
+   "fin": 54.92
+  },
+  {
+   "w": "de",
+   "ini": 54.96,
+   "fin": 55.02
+  },
+  {
+   "w": "que",
+   "ini": 55.06,
+   "fin": 55.2
+  },
+  {
+   "w": "pase.",
+   "ini": 55.24,
+   "fin": 55.52
+  },
+  {
+   "w": "Ahora",
+   "ini": 56.1,
+   "fin": 56.38
+  },
+  {
+   "w": "te",
+   "ini": 56.44,
+   "fin": 56.52
+  },
+  {
+   "w": "toca.",
+   "ini": 56.6,
+   "fin": 56.88
+  },
+  {
+   "w": "Elige",
+   "ini": 57.46,
+   "fin": 57.78
+  },
+  {
+   "w": "una",
+   "ini": 57.82,
+   "fin": 57.92
+  },
+  {
+   "w": "estrategia",
+   "ini": 57.94,
+   "fin": 58.54
+  },
+  {
+   "w": "para",
+   "ini": 58.62,
+   "fin": 58.76
+  },
+  {
+   "w": "la",
+   "ini": 58.78,
+   "fin": 58.84
+  },
+  {
+   "w": "mayor",
+   "ini": 58.92,
+   "fin": 59.22
+  },
+  {
+   "w": "amenaza",
+   "ini": 59.26,
+   "fin": 59.78
+  },
+  {
+   "w": "de",
+   "ini": 59.82,
+   "fin": 59.88
+  },
+  {
+   "w": "tu",
+   "ini": 59.94,
+   "fin": 60.02
+  },
+  {
+   "w": "proyecto.",
+   "ini": 60.08,
+   "fin": 60.54
+  }
+ ]
+}
