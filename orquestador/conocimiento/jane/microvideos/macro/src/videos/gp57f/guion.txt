@@ -1,0 +1,12 @@
+Ramón quiere cambiar el horno por uno más grande. Hoy mismo.
+Si cada quien cambia lo que quiere, el plan se desarma.
+Primero, el cambio se pide por escrito, aunque se haya dicho de palabra: es una solicitud de cambio.
+Luego mides su impacto: en el tiempo, el costo, los recursos y los riesgos.
+Si hace falta, lo revisa un comité de control de cambios.
+Ahora, una trampa. ¿El comité solo puede aprobar o rechazar?
+No. También puede aplazar. Revisa, evalúa y decide.
+Lo aprobado se implementa; lo aplazado o rechazado se comunica a quien lo pidió.
+Y cada decisión queda en el registro de cambios.
+Felicidades: has creado un control integrado de cambios.
+¿Para qué te sirve? Cualquier cambio puede entrar, pero ninguno desarma el plan sin que nadie lo vea.
+Ahora te toca: decide si apruebas, aplazas o rechazas un cambio de tu proyecto.

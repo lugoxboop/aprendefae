@@ -1,0 +1,11 @@
+El carrito debe estar listo el sábado. ¿Qué tarea no puede atrasarse ni un día?
+Tomas la red de Pía y a cada tarea le pones su duración.
+Primer camino: comprar la tela, dos días; coser el toldo, cinco. Suma siete.
+Segundo camino: pintar el carrito, cuatro días.
+Ahora, una trampa. ¿Cuál camino manda la fecha final: el de siete o el de cuatro?
+El de siete. El camino más largo determina la menor duración posible del proyecto.
+Si coser se atrasa un día, todo el proyecto se atrasa un día.
+La pintura, en cambio, tiene tres días de holgura: puede demorarse sin mover la entrega.
+Felicidades: has encontrado la ruta crítica.
+¿Para qué te sirve? Su holgura total suele ser cero, así que ahí pones el ojo primero.
+Ahora te toca: encuentra la ruta crítica de tu proyecto.

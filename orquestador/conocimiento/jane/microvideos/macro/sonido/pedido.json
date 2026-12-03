@@ -256,88 +256,108 @@
       "voz": "jBlmi27XRORxjPquUeCh",
       "modelo": "eleven_v3",
       "texto": "Pía quiere montar un carrito de comidas. Es tan grande que no sabe por dónde agarrarlo.\n\nPrimero, lo partes en sus entregables grandes: el carrito, el permiso y el menú.\n\nY uno más que siempre se olvida: la dirección del proyecto. Organizar también es trabajo.\n\nCada pedazo lo vuelves a partir. El carrito se vuelve estructura, toldo y vitrina.\n\nParas cuando ya puedes decir cuánto cuesta y cuánto tarda. Esa pieza es un paquete de trabajo.\n\nA cada pieza le pones su código: uno punto uno, uno punto dos.\n\nAhora, una trampa. ¿Qué va aquí: «el toldo» o «coser el toldo»?\n\nEl toldo. Aquí van entregables; coser es una actividad, y llega después, en el cronograma.\n\nÚltimo control: las piezas de abajo deben armar justo la de arriba.\n\nSi falta el permiso, queda un hueco. Si aparece un letrero de neón que nadie pidió, sobra.\n\nNi falta ni sobra: es la regla del cien por ciento.\n\nFelicidades: has creado una estructura de desglose del trabajo, la EDT.\n\n¿Para qué te sirve? Pía ya puede estimar, programar y controlar cada paquete por separado.\n\nAprobada, junto con su diccionario y el enunciado del alcance, es la línea base del alcance.\n\nAhora te toca: parte tu proyecto en paquetes de trabajo."
+    },
+    {
+      "id": "gp13f-acta",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Pía ya compró ruedas para su carrito de pan. Carmen, que pone la plata, le pregunta: «¿Y quién te autorizó?»\n\nSin un papel que lo diga, el proyecto no existe formalmente.\n\nTomas una hoja y escribes para qué es: vender pan en el barrio norte.\n\nAgregas un objetivo que se pueda medir: cien panes al día antes de diciembre.\n\nSumas los hitos, el riesgo general, la plata preaprobada y los interesados clave, entre otros puntos.\n\nY nombras a la directora: Pía.\n\nAhora, una trampa. ¿Quién la emite: Pía o Carmen?\n\nCarmen. Pía puede redactarla, pero la emite el patrocinador.\n\nCon su firma, el proyecto existe, y Pía recibe la autoridad para asignar los recursos: la plata, el horno, la gente.\n\nFelicidades: has creado el acta de constitución del proyecto.\n\n¿Para qué te sirve? Todos entienden lo mismo: qué se entrega, para qué y quién manda. No es el plan: es lo de alto nivel.\n\nAhora te toca: arma con Pía el acta de tu propio proyecto."
+    },
+    {
+      "id": "gp29f-red",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Ramón quiere coser el toldo hoy. Hay un problema: todavía no hay tela.\n\nPones cada actividad en una tarjeta: comprar la tela, coser el toldo, pintar el carrito.\n\nUnes con una flecha lo que debe ir antes: sin tela, no hay costura.\n\nEsa es la relación de final a inicio, la más usada: una termina y la otra puede empezar.\n\nLa de antes se llama predecesora; la de después, sucesora.\n\nAhora, una trampa. ¿Pintar el carrito tiene que esperar la tela?\n\nNo. Pintar va por su propio camino: puede hacerse al mismo tiempo.\n\nHay otras relaciones: de inicio a inicio, de final a final y, muy pocas veces, de inicio a final.\n\nFelicidades: has creado un diagrama de red del cronograma.\n\n¿Para qué te sirve? Ves de un vistazo qué espera a qué, antes de ponerle fechas.\n\nAhora te toca: ordena las actividades de tu proyecto y dibuja sus flechas."
+    },
+    {
+      "id": "gp31f-ruta-critica",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "El carrito debe estar listo el sábado. ¿Qué tarea no puede atrasarse ni un día?\n\nTomas la red de Pía y a cada tarea le pones su duración.\n\nPrimer camino: comprar la tela, dos días; coser el toldo, cinco. Suma siete.\n\nSegundo camino: pintar el carrito, cuatro días.\n\nAhora, una trampa. ¿Cuál camino manda la fecha final: el de siete o el de cuatro?\n\nEl de siete. El camino más largo determina la menor duración posible del proyecto.\n\nSi coser se atrasa un día, todo el proyecto se atrasa un día.\n\nLa pintura, en cambio, tiene tres días de holgura: puede demorarse sin mover la entrega.\n\nFelicidades: has encontrado la ruta crítica.\n\n¿Para qué te sirve? Su holgura total suele ser cero, así que ahí pones el ojo primero.\n\nAhora te toca: encuentra la ruta crítica de tu proyecto."
+    },
+    {
+      "id": "gp34f-presupuesto",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Carmen pregunta: «¿Cuánta plata necesito tener, y cuándo?» Pía no puede darle solo un número.\n\nEmpiezas por lo pequeño: el costo estimado de cada actividad.\n\nLos sumas en paquetes de trabajo: el toldo, la vitrina.\n\nY los paquetes, en cuentas de control.\n\nEn cada nivel agregas una reserva para contingencias: plata para los riesgos que ya identificaste.\n\nAprobado y repartido en el tiempo, eso es la línea base de costos. Dibujada, sube como una curva en S.\n\nAhora, una trampa. ¿Ya tienes todo el presupuesto?\n\nTodavía no. Falta la reserva de gestión: para trabajo no previsto dentro del alcance, lo que nadie vio venir.\n\nLínea base de costos más reserva de gestión.\n\nFelicidades: has creado el presupuesto del proyecto.\n\n¿Para qué te sirve? Carmen ya sabe cuánto dinero tener y cuándo: los requisitos de financiamiento.\n\nAhora te toca: arma la línea base de costos de tu proyecto."
+    },
+    {
+      "id": "gp57f-control-cambios",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Ramón quiere cambiar el horno por uno más grande. Hoy mismo.\n\nSi cada quien cambia lo que quiere, el plan se desarma.\n\nPrimero, el cambio se pide por escrito, aunque se haya dicho de palabra: es una solicitud de cambio.\n\nLuego mides su impacto: en el tiempo, el costo, los recursos y los riesgos.\n\nSi hace falta, lo revisa un comité de control de cambios.\n\nAhora, una trampa. ¿El comité solo puede aprobar o rechazar?\n\nNo. También puede aplazar. Revisa, evalúa y decide.\n\nLo aprobado se implementa; lo aplazado o rechazado se comunica a quien lo pidió.\n\nY cada decisión queda en el registro de cambios.\n\nFelicidades: has creado un control integrado de cambios.\n\n¿Para qué te sirve? Cualquier cambio puede entrar, pero ninguno desarma el plan sin que nadie lo vea.\n\nAhora te toca: decide si apruebas, aplazas o rechazas un cambio de tu proyecto."
     }
   ],
   "efectos": [
     {
-      "id": "caja-pesada",
-      "prompt": "A huge heavy wooden crate drops onto a wooden floor, deep thud with a short rattle, close mic, no reverb tail",
+      "id": "firma",
+      "prompt": "Pen signing a paper document with a confident quick flourish, scratchy ink on paper",
+      "duracion": 1.0
+    },
+    {
+      "id": "maquina-coser",
+      "prompt": "Sewing machine running fast for a moment then stopping",
+      "duracion": 1.5
+    },
+    {
+      "id": "brocha",
+      "prompt": "Paint brush strokes on wood, two wet swipes",
+      "duracion": 1.0
+    },
+    {
+      "id": "marcador",
+      "prompt": "Marker pen drawing a quick line on a whiteboard, squeak",
+      "duracion": 0.7
+    },
+    {
+      "id": "monedas",
+      "prompt": "Handful of coins dropping into a metal cash box, jingle",
+      "duracion": 1.0
+    },
+    {
+      "id": "caja-registradora",
+      "prompt": "Old cash register ka-ching with drawer opening",
       "duracion": 1.2
     },
     {
-      "id": "serrucho",
-      "prompt": "Hand saw quickly cutting through a wooden board, three fast strokes, then a crack as it splits",
+      "id": "sube",
+      "prompt": "Short rising whoosh with a soft shimmer, upward motion",
+      "duracion": 1.0
+    },
+    {
+      "id": "campana-mesa",
+      "prompt": "Single ding of a desk service bell",
+      "duracion": 0.8
+    },
+    {
+      "id": "papeles-caen",
+      "prompt": "A stack of papers and folders collapsing and sliding onto the floor",
       "duracion": 1.4
     },
     {
-      "id": "madera-cae",
-      "prompt": "Several small wooden blocks fall and land on a wooden table one after another, bouncy knocks",
+      "id": "reloj-alarma",
+      "prompt": "Short old mechanical alarm clock ring, two rings",
       "duracion": 1.2
     },
     {
-      "id": "bloque-cae",
-      "prompt": "A single medium wooden block lands on a wooden floor with a solid knock and a tiny bounce",
+      "id": "horno",
+      "prompt": "Industrial oven door closing with a heavy metal clunk",
+      "duracion": 1.0
+    },
+    {
+      "id": "mazo",
+      "prompt": "Wooden gavel striking a sound block once, decisive",
       "duracion": 0.6
     },
     {
-      "id": "sello",
-      "prompt": "Rubber stamp pressed firmly onto paper on a desk, a single crisp thump",
-      "duracion": 0.5
-    },
-    {
-      "id": "encaje",
-      "prompt": "A wooden puzzle piece snaps perfectly into place, satisfying click",
-      "duracion": 0.5
-    },
-    {
-      "id": "whoosh",
-      "prompt": "Soft airy whoosh transition, quick swipe, clean",
-      "duracion": 0.6
-    },
-    {
-      "id": "tictac",
-      "prompt": "Clock ticking, four clear ticks one per second, dry",
-      "duracion": 3.2
-    },
-    {
-      "id": "correcto",
-      "prompt": "Short warm positive two-note chime on a marimba, gentle",
-      "duracion": 0.8
-    },
-    {
-      "id": "hueco",
-      "prompt": "Hollow empty wooden knock, like knocking on a box with a missing piece, two knocks",
-      "duracion": 0.8
-    },
-    {
-      "id": "neon",
-      "prompt": "Neon sign flickering on with an electric buzz and crackle",
-      "duracion": 1.2
-    },
-    {
-      "id": "logro",
-      "prompt": "Short warm triumphant brass and strings sting, uplifting, not cartoonish",
-      "duracion": 1.6
-    },
-    {
-      "id": "luces",
-      "prompt": "Big stage lights switching on one after another, heavy clunk clunk clunk with low electric hum",
+      "id": "ruedas",
+      "prompt": "Small cart wheels rolling across a wooden floor briefly",
       "duracion": 1.4
     },
     {
-      "id": "papel",
-      "prompt": "Paper sheet slid across a desk and pages rustling, quick",
+      "id": "tela",
+      "prompt": "Fabric cloth unfolding and snapping in the air",
       "duracion": 0.8
-    },
-    {
-      "id": "pop-carta",
-      "prompt": "Light cardboard tag popping into view, soft paper pop",
-      "duracion": 0.4
-    },
-    {
-      "id": "esfuerzo-crujido",
-      "prompt": "Wooden crate creaking and straining as someone tries to lift it but fails, wood groan",
-      "duracion": 1.2
     }
   ]
 }
