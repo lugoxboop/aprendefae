@@ -104,7 +104,7 @@ function Cuerda({ x1, y1, x2, y2, p = 1, color = "#7A5638" }) {
 
 /* etiqueta colgante de costo y duración (lo que define al paquete de trabajo) */
 const Colgante = ({ ic, p, lado }) => p <= 0 ? null : (
-  <div style={{ position: "absolute", [lado]: -24, bottom: -54, width: 74, height: 74, borderRadius: 18, background: CREMA, border: `6px solid ${TINTA}`, display: "flex", alignItems: "center", justifyContent: "center",
+  <div style={{ position: "absolute", [lado]: 8, bottom: -58, width: 74, height: 74, borderRadius: 18, background: CREMA, border: `6px solid ${TINTA}`, display: "flex", alignItems: "center", justifyContent: "center",
     fontSize: 40, transformOrigin: "50% -30px", transform: `rotate(${(lado === "left" ? -1 : 1) * 14 * Math.exp(-3 * p) * Math.cos(p * 14)}deg) scale(${rebote(Math.min(1, p * 1.5))})`, boxShadow: "0 6px 0 rgba(30,18,10,.25)" }}>{ic}</div>
 );
 
@@ -118,7 +118,7 @@ const N1 = [
 ];
 const Y1 = 560, W1 = 220, H1 = 150;
 const N2 = [
-  { txt: "Estructura", x: 115, cod: "1.1.1" },
+  { txt: "Estructura", x: 115, cod: "1.1.1", tam: 30 },
   { txt: "Toldo", x: 325, cod: "1.1.2" },
   { txt: "Vitrina", x: 535, cod: "1.1.3" },
 ];
@@ -135,13 +135,14 @@ function Arbol({ t, fijo = false, brillo = 0, resaltaToldo = 0, iconos = 0 }) {
       {N1.map((n, i) => <Cuerda key={"r" + i} x1={RAIZ.x + (n.x - RAIZ.x) * 0.25} y1={RAIZ.y + RAIZ.h} x2={n.x} y2={Y1} p={ver(c1[i] - 0.45)} />)}
       {N2.map((n, i) => <Cuerda key={"s" + i} x1={N1[0].x + (n.x - N1[0].x) * 0.2} y1={Y1 + H1} x2={n.x} y2={Y2} p={ver(c2[i] - 0.45)} />)}
       {N2.map((n, i) => (
-        <Cajon key={n.txt} x={n.x} y={Y2} w={W2} h={H2} txt={n.txt} cod={n.cod} tam={36} p={fijo ? 1 : rampa(t, c2[i] - 0.3, 0.55)} alto={Y2 - Y1} color="#CF9A5C"
+        <Cajon key={n.txt} x={n.x} y={Y2} w={W2} h={H2} txt={n.txt} cod={n.cod} tam={n.tam || 36} p={fijo ? 1 : rampa(t, c2[i] - 0.3, 0.55)} alto={Y2 - Y1} color="#CF9A5C"
           sello={pSello(5 + i)} brillo={brillo} marca={pPaq > 0 ? `rgba(245,184,46,${pPaq})` : i === 1 && resaltaToldo > 0 ? `rgba(47,163,107,${resaltaToldo})` : null}
           etiquetas={<><Colgante ic="💲" lado="left" p={fijo ? (iconos ? 1 : 0) : rampa(t, M.cuesta - 0.1 + i * 0.08, 0.6)} /><Colgante ic="⏱️" lado="right" p={fijo ? (iconos ? 1 : 0) : rampa(t, M.tarda - 0.1 + i * 0.08, 0.6)} /></>} />
       ))}
       {N1.map((n, i) => (
         <Cajon key={n.k} x={n.x} y={Y1} w={W1} h={H1} txt={n.txt} cod={n.cod} tam={n.tam || 40} p={fijo ? 1 : rampa(t, c1[i] - 0.3, 0.55)} alto={Y1 - RAIZ.y}
-          color={i === 3 ? "#E8C07F" : "#D9A86C"} sello={pSello(1 + i)} brillo={brillo} />
+          color={i === 3 ? "#E8C07F" : "#D9A86C"} sello={pSello(1 + i)} brillo={brillo} marca={i > 0 && pPaq > 0 ? `rgba(245,184,46,${pPaq})` : null}
+          etiquetas={i > 0 ? <><Colgante ic="💲" lado="left" p={fijo ? (iconos ? 1 : 0) : rampa(t, M.cuesta + 0.25 + i * 0.08, 0.6)} /><Colgante ic="⏱️" lado="right" p={fijo ? (iconos ? 1 : 0) : rampa(t, M.tarda + 0.25 + i * 0.08, 0.6)} /></> : null} />
       ))}
       <Cajon {...RAIZ} txt="Carrito de comidas" cod="1" tam={50} p={1} sello={pSello(0)} brillo={brillo} />
     </>
@@ -164,15 +165,15 @@ function Taller({ t }) {
   const gig = { x: 420, y: 660, w: 600, h: 840 };
   const R = { x: lerp(gig.x, RAIZ.x, pR), y: lerp(gig.y, RAIZ.y, pR), w: lerp(gig.w, RAIZ.w, pR), h: lerp(gig.h, RAIZ.h, pR) };
   const enGancho = pR < 1;
-  const cam = mover(t, { s: 1.22, x: 520, y: 1100 }, [
+  const cam = mover(t, { s: 1.15, x: 600, y: 1090 }, [
     { a: 0.5, b: 1.6, s: 1.08, x: 600, y: 1050 },
     { a: M.grande - 0.3, b: M.grande + 0.3, s: 1.3, x: 820, y: 1180 },
     { a: M.agarrar - 0.1, b: M.agarrar + 0.5, s: 1.1, x: 600, y: 1050 },
     { a: M.partes - 0.1, b: M.partes + 0.7, s: 1.0, x: 540, y: 968 },
-    { a: M.dir - 0.3, b: M.dir + 0.3, s: 1.1, x: 780, y: 860 },
+    { a: M.dir - 0.3, b: M.dir + 0.3, s: 1.04, x: 560, y: 900 },
     { a: M.organizar + 0.3, b: S(4), s: 1.0, x: 540, y: 968 },
-    { a: M.partir - 0.3, b: M.partir + 0.3, s: 1.14, x: 330, y: 960 },
-    { a: M.e3 + 0.2, b: S(5), s: 1.06, x: 470, y: 1000 },
+    { a: M.partir - 0.3, b: M.partir + 0.3, s: 1.04, x: 520, y: 960 },
+    { a: M.e3 + 0.2, b: S(5), s: 1.03, x: 530, y: 990 },
     { a: S(6) - 0.2, b: S(6) + 0.5, s: 1.0, x: 540, y: 968 },
   ]);
   const tReto = t > RETO.t0 - 1 && t < M.toldo + 0.3;
@@ -207,7 +208,7 @@ function Taller({ t }) {
       <Rotulo x={335} y={Y2 - 70} txt="entregable ✓" p={rampa(t, M.entregables - 0.2, 0.3) * (1 - rampa(t, E(7), 0.3))} tam={36} fondo="#DDF5E6" giro={-3} />
       <Actor esp="hamster-gorra" x={enGancho ? 905 : tReto ? 940 : 875} y={1540} t={t} alto={enGancho ? 520 : 470} cara={cara} semilla={7}
         ladeo={enGancho ? -10 - 4 * Math.sin(t * 9) * pulso(t, M.grande - 0.3, 1.6) : 0} aplasta={enGancho ? 0.05 * Math.max(0, Math.sin(t * 9)) * pulso(t, M.grande - 0.3, 1.6) : 0}
-        bi={enGancho ? -70 : -60 * pulso(t, M.partes - 0.2, 0.8) - 60 * pulso(t, M.partir - 0.2, 0.9)}
+        bi={enGancho ? -70 : -60 * pulso(t, M.partes - 0.2, 0.8) - 60 * pulso(t, M.partir - 0.2, 0.9) + [M.c1, M.c2, M.c3, M.e1, M.e2, M.e3].reduce((a, x) => a + 25 * pulso(t, x - 0.5, 0.2) - 55 * pulso(t, x - 0.3, 0.5), 0)}
         bd={enGancho ? -70 : -40 * pulso(t, M.dir, 1)}
         salto={30 * pulso(t, M.paquete, 0.5) + 20 * pulso(t, M.toldo, 0.4)} />
     </EscenaV3>
@@ -223,8 +224,8 @@ const CUAD = [
 function Cien({ t }) {
   const g = im(t);
   const cam = mover(t, { s: 1.0, x: 540, y: 960 }, [
-    { a: M.falta - 0.2, b: M.falta + 0.4, s: 1.1, x: 700, y: 820 },
-    { a: M.si2 - 0.2, b: M.si2 + 0.4, s: 1.08, x: 800, y: 760 },
+    { a: M.falta - 0.2, b: M.falta + 0.4, s: 1.05, x: 590, y: 880 },
+    { a: M.si2 - 0.2, b: M.si2 + 0.4, s: 1.05, x: 620, y: 860 },
     { a: S(10) - 0.2, b: S(10) + 0.6, s: 1.0, x: 540, y: 900 },
   ]);
   const verde = rampa(t, M.ni - 0.1, 0.4);
@@ -242,7 +243,7 @@ function Cien({ t }) {
       <Rotulo x={CX} y={CY - 70} txt="1 · Carrito de comidas" p={1} tam={44} />
       {CUAD.map((c, i) => {
         const llega = sale(rampa(t, M.armar - 0.45 + i * 0.18, 0.5));
-        const sx = [120, 380, 700, 960][i], sy = 1450;
+        const sx = [140, 330, 520, 700][i], sy = 1200 + (i % 2) * 30;
         let x = lerp(sx, CX - half / 2 + c.dx * half, llega), y = lerp(sy, CY + c.dy * half, llega) - 220 * Math.sin(Math.PI * llega);
         let giro = (1 - llega) * (i % 2 ? 14 : -12);
         if (i === 1 && falta > 0) { y += falta * 1050; giro += falta * 18; }
@@ -259,7 +260,7 @@ function Cien({ t }) {
         </div>
       )}
       <Rotulo x={CX + half / 2} y={CY + half / 2 + 110} txt="falta" p={rampa(t, M.hueco - 0.3, 0.3) * (1 - rampa(t, M.si2 - 0.35, 0.3))} tam={50} fondo="#FFE1D8" giro={3} />
-      <Rotulo x={890} y={CY + half + 90} txt="sobra" p={rampa(t, M.sobra - 0.3, 0.3) * (1 - rampa(t, S(10), 0.3))} tam={50} fondo="#FFE1D8" giro={-3} />
+      <Rotulo x={880} y={CY - 10} txt="sobra" p={rampa(t, M.sobra - 0.3, 0.3) * (1 - rampa(t, M.sobra + 0.5, 0.3))} tam={50} fondo="#FFE1D8" giro={-3} />
       <Cifra x={CX} y={CY + CL + 140} txt="100 %" p={rampa(t, M.cien - 0.25, 0.35)} tam={150} color={VERDE3} />
       <Actor esp="hamster-gorra" x={880} y={1540} t={t} alto={420} semilla={7}
         cara={falta > 0.2 || (t > M.neon && t < M.sobra) ? "triste" : verde > 0 ? "feliz" : "tranquila"} bi={-60 * pulso(t, M.armar - 0.5, 1.2)} salto={36 * pulso(t, M.cien, 0.5)} />
@@ -292,7 +293,7 @@ function Felicidades({ t }) {
 /* ═════ 13 · Ahora tú (y el bucle: vuelve el cajón gigante) ═════ */
 function Cierre({ t }) {
   const g = im(t);
-  const cam = mover(t, { s: 1.0, x: 600, y: 1050 }, [{ a: M.ahora + 0.4, b: T.DURACION_S, s: 1.22, x: 520, y: 1100 }]);
+  const cam = mover(t, { s: 1.0, x: 600, y: 1050 }, [{ a: M.ahora + 0.4, b: T.DURACION_S, s: 1.15, x: 600, y: 1090 }]);
   return (
     <EscenaV3 cam={cam} mundo="taller" t={t} dx={g.dx} dy={g.dy}>
       <Cajon x={420} y={660} w={600} h={840} txt={<span>TU<br />PROYECTO</span>} tam={96} p={rampa(t, M.ahora + 0.1, 0.3)} alto={1400} piso={1500} />
