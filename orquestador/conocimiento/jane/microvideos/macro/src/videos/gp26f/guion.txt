@@ -1,0 +1,15 @@
+Pía quiere montar un carrito de comidas. Es tan grande que no sabe por dónde agarrarlo.
+Primero, lo partes en sus entregables grandes: el carrito, el permiso y el menú.
+Y uno más que siempre se olvida: la dirección del proyecto. Organizar también es trabajo.
+Cada pedazo lo vuelves a partir. El carrito se vuelve estructura, toldo y vitrina.
+Paras cuando ya puedes decir cuánto cuesta y cuánto tarda. Esa pieza es un paquete de trabajo.
+A cada pieza le pones su código: uno punto uno, uno punto dos.
+Ahora, una trampa. ¿Qué va aquí: «el toldo» o «coser el toldo»?
+El toldo. Aquí van entregables; coser es una actividad, y llega después, en el cronograma.
+Último control: las piezas de abajo deben armar justo la de arriba.
+Si falta el permiso, queda un hueco. Si aparece un letrero de neón que nadie pidió, sobra.
+Ni falta ni sobra: es la regla del cien por ciento.
+Felicidades: has creado una estructura de desglose del trabajo, la EDT.
+¿Para qué te sirve? Pía ya puede estimar, programar y controlar cada paquete por separado.
+Aprobada, junto con su diccionario y el enunciado del alcance, es la línea base del alcance.
+Ahora te toca: parte tu proyecto en paquetes de trabajo.

@@ -4,6 +4,7 @@
 //   musica  → pistas instrumentales nuevas (Eleven Music) en sonido/musica/<id>.mp3
 //   aislar  → la voz limpia de cada microvideo publicado (Voice Isolator) en sonido/_aislada/<video>.mp3
 //   voces   → la misma frase con varias voces, para que Mateo compare, en sonido/voces-muestra/
+//   efectos → efectos de sonido reales (Sound Effects, licencia comercial del plan) en sonido/efectos/<id>.mp3
 // La clave solo se lee del entorno; nunca se imprime ni se escribe.
 import fs from "node:fs";
 import path from "node:path";
@@ -156,6 +157,23 @@ if (acciones.includes("narrar")) {
         anota(`Transcripción ${n.id}: ${palabras.length} palabras.`);
       } catch (e) { anota(`Transcripción ${n.id}: no se pudo (${e.message.slice(0, 160)}).`); }
     }
+  }
+}
+
+if (acciones.includes("efectos")) {
+  // pedido.efectos = [{ id, prompt, duracion? }] → sonido/efectos/<id>.mp3 (idempotente)
+  for (const e of pedido.efectos || []) {
+    const f = path.join(AQUI, "efectos", `${e.id}.mp3`);
+    if (fs.existsSync(f)) { anota(`Efecto ${e.id}: ya existe.`); continue; }
+    try {
+      const cuerpo = { text: e.prompt, prompt_influence: e.influencia ?? 0.5 };
+      if (e.duracion) cuerpo.duration_seconds = e.duracion;
+      const r = await pide(`${API}/v1/sound-generation?output_format=mp3_44100_128`, {
+        method: "POST", headers: { ...H, "Content-Type": "application/json" }, body: JSON.stringify(cuerpo),
+      });
+      await guarda(r, f);
+      anota(`Efecto ${e.id}: listo (${e.duracion ?? "auto"} s).`);
+    } catch (err) { anota(`Efecto ${e.id}: no se pudo (${err.message.slice(0, 160)}).`); }
   }
 }
 
