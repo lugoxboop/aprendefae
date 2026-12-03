@@ -18,6 +18,13 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE ?? "playwright");
 const arg = (n, d) => process.argv.find((a) => a.startsWith(`--${n}=`))?.slice(n.length + 3) ?? d;
 const SALIDA = resolve(process.argv[2] ?? "video-ingreso");
 const ETIQ = arg("etiqueta", "ingreso");
+/*
+ * Una captura de pantalla DURANTE la grabación ensucia el video (cuadros grises
+ * o encogidos: lo vio el verificador el 3-dic). Por eso hay dos modos:
+ *   --modo=video  graba sin tomar ninguna foto (lo que se le da al verificador);
+ *   --modo=fotos  sin video: fotos por paso y ráfagas de los cambios.
+ */
+const MODO = arg("modo", "video");
 const TAMANOS = arg("tamanos", "320x568,375x667,1280x720").split(",").map((t) => t.split("x").map(Number));
 mkdirSync(join(SALIDA, "cuadros"), { recursive: true });
 
@@ -35,56 +42,79 @@ const informe = [];
 for (const [ancho, alto] of TAMANOS) {
   const movil = ancho < 600;
   const tmp = join(SALIDA, `tmp-${ancho}`);
-  const ctx = await nav.newContext({ viewport: { width: ancho, height: alto }, hasTouch: movil, isMobile: movil, recordVideo: { dir: tmp, size: { width: ancho, height: alto } } });
+  const ctx = await nav.newContext({ viewport: { width: ancho, height: alto }, hasTouch: movil, isMobile: movil, ...(MODO === "video" ? { recordVideo: { dir: tmp, size: { width: ancho, height: alto } } } : {}) });
   const pg = await ctx.newPage();
   const tVideo = Date.now();
   await pg.goto(base); await pg.waitForLoadState("networkidle");
-  await pg.reload(); await pg.waitForSelector("#paso-mascota-nombre");
+  await pg.reload(); await pg.waitForSelector("#paso-mascota-nombre, [data-paso-mascota]");
   const t0 = Date.now();
   let n = 0;
-  const foto = async (q) => pg.screenshot({ path: join(SALIDA, "cuadros", `${ETIQ}-${ancho}-${String(n++).padStart(2, "0")}-${q}.png`) });
+  const foto = async (q) => MODO === "video" ? null : pg.screenshot({ path: join(SALIDA, "cuadros", `${ETIQ}-${ancho}-${String(n++).padStart(2, "0")}-${q}.png`) });
   await pg.waitForTimeout(700); await foto("abre");
-  const medida = await pg.evaluate(() => {
-    const tarjeta = document.querySelector("[data-mv-ventana]").getBoundingClientRect();
-    const boton = [...document.querySelectorAll("button")].find((b) => /Crear mi mascota/.test(b.textContent)).getBoundingClientRect();
-    return { tarjetaAlto: Math.round(tarjeta.height), tarjetaArriba: Math.round(tarjeta.top), tarjetaAbajo: Math.round(tarjeta.bottom), botonAbajo: Math.round(boton.bottom), alto: innerHeight };
+  const caja = () => pg.evaluate(() => {
+    const t = document.querySelector("[data-mv-ventana]").getBoundingClientRect();
+    return { tarjetaAlto: Math.round(t.height), tarjetaArriba: Math.round(t.top), tarjetaAbajo: Math.round(t.bottom), alto: innerHeight };
   });
-  /* El dedo: arrastrar hacia arriba sobre la tarjeta para bajar (en escritorio, la rueda). */
-  const cx = Math.round(ancho / 2), cy = Math.round(alto * 0.7);
-  for (let i = 0; i < 3; i++) {
-    if (movil) {
-      const cdp = await ctx.newCDPSession(pg);
-      await cdp.send("Input.synthesizeScrollGesture", { x: cx, y: cy, yDistance: -Math.round(alto * 0.5), speed: 900 });
-    } else { await pg.mouse.move(cx, cy); await pg.mouse.wheel(0, alto * 0.5); }
-    await pg.waitForTimeout(350);
+  const medida = await caja();
+  /* ¿Se ve y recibe el toque sin bajar? Si no, se baja con el dedo y se anota. */
+  const enPantalla = async (loc) => loc.evaluate((el) => { const r = el.getBoundingClientRect(); const x = r.left + r.width / 2, y = r.top + r.height / 2; return r.top >= 0 && r.bottom <= innerHeight && el.contains(document.elementFromPoint(x, y)); });
+  const bajadas = [];
+  const tocar = async (loc, que) => {
+    for (let i = 0; i < 4 && !(await enPantalla(loc)); i++) {
+      bajadas.push(que);
+      if (movil) { const cdp = await ctx.newCDPSession(pg); await cdp.send("Input.synthesizeScrollGesture", { x: Math.round(ancho / 2), y: Math.round(alto * 0.7), yDistance: -Math.round(alto * 0.4), speed: 900 }); }
+      else { await pg.mouse.move(ancho / 2, alto * 0.7); await pg.mouse.wheel(0, alto * 0.4); }
+      await pg.waitForTimeout(300);
+    }
+    if (!(await enPantalla(loc))) return false;
+    await (movil ? loc.tap() : loc.click());
+    await pg.waitForTimeout(450);
+    return true;
+  };
+  const pasos = [];
+  const viejo = await pg.locator("[data-paso-mascota]").count() === 0;
+  let creo = false;
+  if (viejo) {
+    /* El formulario de una sola pantalla (antes del rediseño del 3-dic). */
+    pasos.push(await tocar(pg.getByRole("button", { name: "Panda" }), "panda")); await foto("panda");
+    const campo = pg.locator("#paso-mascota-nombre");
+    if (await tocar(campo, "nombre")) { await pg.keyboard.type("Kiko", { delay: 90 }); pasos.push(true); } else pasos.push(false);
+    await foto("nombre");
+    pasos.push(await tocar(pg.getByRole("button", { name: /Crear mi mascota/ }), "crear"));
+  } else {
+    /* «Paso a paso»: deslizar con el dedo al siguiente animal, flecha atrás hasta el panda, color, nombre. */
+    if (movil) { const cdp = await ctx.newCDPSession(pg); const e = await pg.locator(".fae-msc-flota").boundingBox(); await cdp.send("Input.synthesizeScrollGesture", { x: Math.round(e.x + e.width / 2), y: Math.round(e.y + e.height / 2), xDistance: -120, yDistance: 0, speed: 600, gestureSourceType: "touch" }); await pg.waitForTimeout(500); }
+    await foto("desliza");
+    const desliza = movil ? await pg.evaluate(() => document.querySelector(".fae-msc-flota svg, .fae-msc-flota [aria-label]")?.closest("[class]") && document.querySelector("[aria-pressed=true].fae-msc-punto")?.getAttribute("aria-label")) : null;
+    pasos.push(await tocar(pg.getByRole("button", { name: "Panda" }), "punto-panda"));
+    await foto("panda");
+    /* El salto a un animal nuevo, en ráfaga: un cuadro con el círculo vacío es un fallo (3-dic). */
+    await pg.getByRole("button", { name: "Hurón" }).click();
+    for (let k = 0; MODO !== "video" && k < 10; k++) await pg.screenshot({ clip: await pg.locator("[data-paso-mascota]").boundingBox(), path: join(SALIDA, "cuadros", `${ETIQ}-${ancho}-rafaga-${k}.png`) });
+    await pg.getByRole("button", { name: "Panda" }).click(); await pg.waitForTimeout(400);
+    pasos.push(await tocar(pg.getByRole("button", { name: /Elegir panda/ }), "elegir")); await foto("color");
+    const colores = pg.getByRole("radio");
+    pasos.push(await tocar(colores.nth(1), "color"));
+    for (let k = 0; MODO !== "video" && k < 10; k++) await pg.screenshot({ clip: await pg.locator("[data-paso-mascota]").boundingBox(), path: join(SALIDA, "cuadros", `${ETIQ}-${ancho}-rafagacolor-${k}.png`) });
+    await foto("color-elegido");
+    pasos.push(await tocar(pg.getByRole("button", { name: "Seguir" }), "seguir")); await foto("nombre");
+    await pg.keyboard.type("Kiko", { delay: 90 }); await foto("escrito");
+    pasos.push(await tocar(pg.getByRole("button", { name: /Crear a Kiko/ }), "crear"));
+    medida.deslizoA = desliza;
   }
-  await foto("tras-bajar");
-  const tras = await pg.evaluate(() => {
-    const b = [...document.querySelectorAll("button")].find((x) => /Crear mi mascota/.test(x.textContent)).getBoundingClientRect();
-    return { botonArriba: Math.round(b.top), botonAbajo: Math.round(b.bottom), visible: b.top >= 0 && b.bottom <= innerHeight };
-  });
-  /* Elegir el último animal (el panda) y escribir el nombre, como lo haría el estudiante. */
-  let tocoPanda = false, escribio = false, creo = false;
-  const panda = pg.getByRole("button", { name: "Panda" });
-  const enPantalla = async (loc) => loc.evaluate((el) => { const r = el.getBoundingClientRect(); const x = r.left + r.width / 2, y = r.top + r.height / 2; return y > 0 && y < innerHeight && el.contains(document.elementFromPoint(x, y)); });
-  if (await enPantalla(panda)) { await (movil ? panda.tap() : panda.click()); tocoPanda = true; }
-  await foto("panda");
-  const campo = pg.locator("#paso-mascota-nombre");
-  if (await enPantalla(campo)) { await (movil ? campo.tap() : campo.click()); await pg.keyboard.type("Kiko", { delay: 90 }); escribio = true; }
-  await foto("nombre");
-  const crear = pg.getByRole("button", { name: /Crear mi mascota/ });
-  if (await enPantalla(crear)) { await (movil ? crear.tap() : crear.click()); }
   await pg.waitForTimeout(500);
-  creo = await pg.evaluate(() => Boolean(window.__creada));
+  creo = await pg.evaluate(() => window.__creada ?? false);
   await foto("final");
-  informe.push({ tamano: `${ancho}x${alto}`, ...medida, trasBajar: tras, tocoPanda, escribio, creo, ms: Date.now() - t0 });
+  informe.push({ tamano: `${ancho}x${alto}`, ...medida, pasos, tuvoQueBajarPara: bajadas, creo, ms: Date.now() - t0 });
   await pg.waitForTimeout(600);
   await ctx.close();
+  if (MODO === "video") {
   const v = readdirSync(tmp).find((f) => f.endsWith(".webm"));
   const recorte = Math.max(0, (t0 - tVideo) / 1000 - 0.05);
   execFileSync("ffmpeg", ["-loglevel", "error", "-y", "-ss", recorte.toFixed(2), "-i", join(tmp, v), "-c:v", "libx264", "-pix_fmt", "yuv420p", "-vf", "pad=ceil(iw/2)*2:ceil(ih/2)*2", join(SALIDA, `${ETIQ}-${ancho}.mp4`)]);
   rmSync(tmp, { recursive: true });
+  }
 }
 await nav.close(); await s.close();
-writeFileSync(join(SALIDA, `${ETIQ}-medidas.json`), JSON.stringify(informe, null, 2));
+writeFileSync(join(SALIDA, `${ETIQ}-medidas-${MODO}.json`), JSON.stringify(informe, null, 2));
 console.log(JSON.stringify(informe, null, 2));
