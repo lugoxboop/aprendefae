@@ -48,17 +48,43 @@ Calidad antes que cantidad: un video trabajadísimo vale más que varios simples
 - **Luz y profundidad:** foco de luz, viñeta, grano suave; fondos en capas con parallax. Nunca un fondo borroso fijo detrás de tarjetas.
 - **Sombra en el piso** para cada personaje y cada objeto, que se achica cuando salta y crece cuando cae.
 - **Movimiento con peso:** anticipación antes de cada acción, caída con rebote, impacto con destello y temblor leve, números con volumen. Un corte o cambio visual cada 1 a 2 s.
-- **Mascotas grandes y actuando** (al menos un tercio de la altura en los planos de acción): agarran, cargan, encajan, se caen, celebran. Si la mascota solo está parada mirando tarjetas, la escena no sirve.
+- **Mascotas grandes y actuando** (alrededor de un cuarto de la altura o más en los planos de acción): agarran, cargan, encajan, se caen, celebran. Si la mascota solo está parada mirando tarjetas, la escena no sirve.
 - **Sonido propio por acción:** cada pieza que cae, encaja o aparece suena (clic, golpe de madera, metal, papel, moneda, «whoosh» de transición, «ding» de logro). La música baja o calla en la tensión y vuelve en el «Felicidades». Solo audio libre de derechos o generado con licencia (ElevenLabs Sound Effects con el plan pago).
 - **Pausa que reta:** pregunta «¿A o B?» con cuenta regresiva corta en el punto clave.
 - **Final en bucle:** el último cuadro empalma con el primero.
 - **Pocas tarjetas de texto:** lo que se puede dibujar como objeto en el mundo (una caja, un plano, una pieza) no va en una etiqueta.
 - **QA antes de entregar:** niveles de audio (efectos al menos 6 dB debajo de la voz, ver `sonido/README.md`), subtítulos en zonas seguras, ningún cuadro estático más de 2 s (mídelo, no lo supongas).
 
-### Catálogo de animaciones
-Mateo enviará una lista de animaciones posibles para el sistema. Cuando llegue, va aquí, cada una con: nombre, cuándo usarla, cómo se ve, y la pieza de `v3.jsx` (o el archivo) que la implementa.
+### Catálogo de animaciones (lista de Mateo, 3-dic-2026): obligatorio
+Cada principio se revisa en el QA de cada video. La columna «cómo» dice dónde vive ya en el código o cómo se hace.
 
-*(pendiente: lista de Mateo)*
+**Principios de animación (todo video)**
+| Principio | Qué es | Cómo lo hacemos |
+|---|---|---|
+| Aplastar y estirar | Lo que cae se aplasta al tocar y se estira al moverse rápido: da peso | `caida()` y `aplasta` de la mascota; escala (1+sq, 1−sq) con base en el piso |
+| Anticipación | Un pequeño retroceso antes del movimiento grande | La mascota se agacha o echa el brazo atrás 0,15–0,3 s antes de saltar, lanzar o cortar |
+| Puesta en escena | Un solo foco a la vez | Cámara hacia lo que habla el narrador; lo demás se oscurece o desenfoca; nunca dos cosas apareciendo a la vez en lados opuestos |
+| Pose a pose | Definir poses clave y dejar que el motor interpole | Claves de `mover()` y `rampa()` por palabra (`W()`); nada animado a mano cuadro a cuadro |
+| Continuidad del movimiento | Las partes siguen moviéndose cuando el cuerpo para, y luego se asientan | Etiquetas colgantes que se balancean, orejas y cola, rebote amortiguado (`Colgante`, `rebote`) |
+| Entrada y salida lentas | Acelera y frena; nunca velocidad constante | `sale`, `suave`, `rebote`; prohibido `lerp` lineal sin curva en algo visible |
+| Arcos | Moverse en curvas, no en línea recta | Lo que vuela sigue una parábola (x lineal, y con curva) o una Bézier |
+| Acción secundaria | Un detalle pequeño que refuerza la acción principal | Polvo al caer, destello al encajar, la lámpara que se mece, la cara de la mascota |
+| Ritmo ágil | La duración define la sensación | Apariciones de 0,25–0,6 s en video; en interfaz, menos de 300 ms |
+| Retroalimentación exagerada | Pasarse de lo real para que el momento pegue | Temblor y destello en los golpes (`impactos`), «Felicidades» con luz, salto y sonido |
+| Dibujo sólido en 3D | Dar volumen y profundidad a lo plano | `Cifra` con extrusión, cajas con canto y sombra, capas con parallax (`EscenaV3`) |
+| Atractivo general | La suma de cada detalle hecho con cuidado | La prueba final: ¿lo vería entero alguien que no estudia el tema? |
+
+**Leyes de interfaz (sobre todo en escenas interactivas incrustadas y en los Aprender)**
+| Ley | Qué dice | Cómo se aplica |
+|---|---|---|
+| Fitts | Lo grande y cercano se toca más rápido | Botones de respuesta grandes y en la mitad baja de la pantalla (zona del pulgar) |
+| Áreas de toque amplias | Lo clicable puede ser más grande de lo que se ve | Mínimo 48 × 48 px de área táctil aunque el dibujo sea menor |
+| Hick | Más opciones, decisión más lenta | Retos de 2 opciones («¿A o B?»), máximo 3 |
+| Miller | Se retienen unas 7 cosas a la vez | Agrupa: máximo 4–5 piezas nuevas por video; si hay más, se agrupan o son dos videos |
+| Umbral de Doherty | Responder en menos de 400 ms | Toda interacción da respuesta visual inmediata (< 100 ms) aunque el resultado tarde |
+| Postel | Acepta entrada desordenada, devuelve limpia | Respuestas escritas toleran mayúsculas, tildes, espacios y coma/punto decimal |
+| Jakob | La gente espera que funcione como las apps que ya usa | Gestos y controles estándar (tocar, deslizar, reproducir/pausar como en cualquier video) |
+| Frecuencia de uso | Lo que más se usa, menos debe animarse | Botones de navegación y controles repetidos: sin animación decorativa |
 
 ---
 
