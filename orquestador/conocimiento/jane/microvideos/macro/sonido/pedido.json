@@ -315,6 +315,36 @@
       "voz": "jBlmi27XRORxjPquUeCh",
       "modelo": "eleven_v3",
       "texto": "Pía decora diez puestos para la feria, a cien pesos cada uno. ¿Va bien o va mal?\n\nMirar solo cuánto gastó no te lo dice.\n\nPrimero, el valor planificado: lo que debía estar hecho hoy, seis puestos. Seiscientos.\n\nLuego, el valor ganado: lo que de verdad terminó, cinco puestos. Quinientos.\n\nY el costo real: lo que ya gastó. Seiscientos cincuenta.\n\nValor ganado menos costo real: menos ciento cincuenta. Se pasó del presupuesto.\n\nAhora, una trampa. ¿Va atrasada o adelantada?\n\nAtrasada. Valor ganado menos valor planificado: menos cien.\n\nY valor ganado entre costo real da menos de uno: cada peso rinde menos de lo planificado.\n\nFelicidades: has hecho un análisis del valor ganado.\n\n¿Para qué te sirve? Con tres números sabes si vas tarde, si vas caro, o las dos.\n\nAhora te toca: calcula el valor ganado de tu proyecto."
+    },
+    {
+      "id": "gp25f-enunciado",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "«Yo pensé que el carrito traía café», dice Carmen. Pero eso nunca se escribió.\n\nEl acta solo decía: «un carrito para vender pan». Muy poco para trabajar.\n\nPrimero, Pía describe el producto: un carrito con vitrina, toldo y caja.\n\nLuego, los entregables: el carrito listo, el permiso del parque y el menú impreso.\n\nDespués, los criterios de aceptación: lo que debe cumplirse para recibir cada uno. La vitrina cierra, y el toldo aguanta la lluvia.\n\nY las exclusiones: lo que queda fuera. Café: no incluido.\n\nAhora, una trampa. Carmen vuelve a pedir café. ¿Está dentro o fuera?\n\nFuera. Está en las exclusiones. Si lo quiere, tiene que pedir un cambio.\n\nFelicidades: has creado el enunciado del alcance del proyecto.\n\nEs más detallado que el acta, y guía al equipo mientras trabaja.\n\n¿Para qué te sirve? Todos entienden lo mismo, y sabes si algo nuevo está dentro o fuera.\n\nAhora te toca: escribe tres exclusiones de tu proyecto."
+    },
+    {
+      "id": "gp30f-duracion",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "«¿Cuánto tarda coser el toldo?» Ramón responde: «Un rato». Con eso no se puede planear.\n\nPía necesita un número de verdad.\n\nPrimero mira un proyecto parecido: el toldo de la otra sede tomó tres días. Es la estimación análoga.\n\nLuego usa una fórmula: dos metros por día y ocho metros de tela, cuatro días. Es la estimación paramétrica.\n\nY como hay dudas, usa tres valores: optimista, dos días; más probable, tres; pesimista, siete.\n\nLos suma y divide entre tres: doce entre tres, cuatro días.\n\nAhora, una trampa. ¿Pía promete tres días, o cuatro?\n\nCuatro. El tres solo mira el caso más probable; el promedio también cuenta lo que puede salir mal.\n\nY lo anota con su base: cómo lo calculó, sus supuestos y un rango, cuatro días, más o menos uno.\n\nFelicidades: has estimado la duración de una actividad.\n\n¿Para qué te sirve? Tu cronograma se arma con números que puedes explicar.\n\nAhora te toca: estima una actividad de tu proyecto con tres valores."
+    },
+    {
+      "id": "gp33f-costos",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "«¿Cuánto cuesta el carrito?» Al principio, Pía solo puede decir: entre poco y mucho.\n\nY es normal. Al inicio, el rango puede ir de menos veinticinco a más setenta y cinco por ciento.\n\nPrimero, Pía estima cada recurso: madera, tela, vitrina y mano de obra.\n\nLuego los suma: dos millones.\n\nY agrega una reserva para contingencias, por si sube la tela.\n\nCon más información, el rango se cierra: de menos cinco a más diez por ciento.\n\nAhora, una trampa. ¿Dos millones es un número exacto?\n\nNo. Toda estimación tiene un rango, y se refina a medida que se sabe más.\n\nPor eso la acompaña su base: cómo se calculó, supuestos, restricciones, rango y confianza.\n\nFelicidades: has estimado los costos del proyecto.\n\n¿Para qué te sirve? Sabes cuánta plata pedir, y cuánto te puedes equivocar.\n\nAhora te toca: estima el costo de tu proyecto, con su rango."
+    },
+    {
+      "id": "gp60f-controlar-cronograma",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Faltan diez días para la feria, y los toldos no llegan. ¿Todavía alcanzamos?\n\nPía no adivina: mide.\n\nPrimero compara lo real con lo planificado: los toldos van tres días tarde.\n\nLuego mira la ruta crítica. Los toldos están en ella: si se atrasan, se atrasa la feria.\n\nEn cambio, el letrero también va tarde, pero tiene holgura. Puede esperar.\n\nPara recuperar tiempo, Pía intensifica: suma otra costurera a los toldos.\n\nO hace ejecución rápida: monta el carrito en paralelo, sin esperar los toldos. Más rápido, pero con riesgo de retrabajo.\n\nAhora, una trampa. ¿Pía paga horas extra para el letrero?\n\nNo. Intensificar sirve en la ruta crítica; fuera de ella, es gastar sin ganar tiempo.\n\nFelicidades: has controlado el cronograma.\n\n¿Para qué te sirve? Sabes dónde actuar ya, y qué retraso puede esperar.\n\nAhora te toca: busca la tarea más crítica de tu proyecto y pronostica cuándo terminará."
+    },
+    {
+      "id": "gp68f-cierre",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "La feria fue un éxito. Pía quiere irse a dormir.\n\nPero un proyecto no termina cuando termina el trabajo.\n\nPrimero, confirma que los entregables fueron aceptados, y que no queda ningún incidente abierto.\n\nLuego, transfiere el resultado: los toldos y el horno pasan al equipo de la panadería.\n\nRecoge las lecciones aprendidas: qué salió bien, y qué haría distinto.\n\nEscribe el informe final: alcance, calidad, costos, cronograma y riesgos.\n\nArchiva la información, libera al equipo. Y celebra.\n\nAhora, una trampa. Si el proyecto se cancela a la mitad, ¿también se cierra?\n\nSí. Se documenta por qué se canceló, y se entrega lo terminado y lo que quedó sin terminar.\n\nFelicidades: has cerrado el proyecto.\n\n¿Para qué te sirve? Lo aprendido se queda en la organización para el próximo proyecto.\n\nAhora te toca: escribe tu informe final en cinco líneas, y celebra."
     }
   ],
   "efectos": [
