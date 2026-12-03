@@ -55,10 +55,22 @@ export default function AuthDialog() {
         position: "fixed",
         inset: 0,
         zIndex: 100,
+        /*
+         * EL VELO SE DESPLAZA (3-dic, «no es posible ingresar»).
+         *
+         * Antes centraba la tarjeta con align-items: center y sin overflow: si
+         * la tarjeta era más alta que la pantalla (el paso de la mascota mide
+         * más de 1.000 px), se cortaba por arriba Y por abajo, el cuerpo tiene
+         * overflow: hidden mientras el diálogo está abierto, y el botón
+         * «Crear mi mascota» quedaba inalcanzable a 320, 375 y 1280x720.
+         * Ahora el velo es el que se desplaza y la tarjeta se centra con
+         * margin: auto, que centra si cabe y, si no, arranca arriba.
+         */
         display: "flex",
-        alignItems: "center",
-        justifyContent: "center",
-        padding: "24px",
+        overflowY: "auto",
+        overscrollBehavior: "contain",
+        WebkitOverflowScrolling: "touch",
+        padding: "clamp(12px, 4vw, 24px)",
         background: "rgba(10,20,34,0.78)",
         backdropFilter: "blur(6px)",
         WebkitBackdropFilter: "blur(6px)",
@@ -72,6 +84,9 @@ export default function AuthDialog() {
           position: "relative",
           width: "100%",
           maxWidth: "420px",
+          margin: "auto",
+          flexShrink: 0,
+          boxSizing: "border-box",
           borderRadius: "20px",
           background: "#16233A",
           border: "1px solid rgba(248,249,250,0.14)",
