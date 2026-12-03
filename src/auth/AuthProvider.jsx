@@ -83,7 +83,7 @@ export function AuthProvider({ children }) {
    */
   const [leyendoPerfil, setLeyendoPerfil] = useState(false);
   /*
-   * ¿Aceptó la versión vigente de la política? (0179, Ley 1581)
+   * ¿Aceptó la versión vigente de la política? (0180, Ley 1581)
    * true | false | null. null = no se sabe (sin sesión, o la consulta falló):
    * con null no se pide nada, para no dejar a nadie afuera por un error de red.
    */

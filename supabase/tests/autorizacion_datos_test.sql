@@ -1,5 +1,5 @@
 -- ---------------------------------------------------------------------------
--- Prueba de la migración 0179 (autorización de datos, Ley 1581).
+-- Prueba de la migración 0180 (autorización de datos, Ley 1581).
 --
 -- 1. Sin aceptar, la versión no está vigente.
 -- 2. Aceptar la deja vigente, con hora del servidor.
