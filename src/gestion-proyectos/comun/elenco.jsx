@@ -24,6 +24,7 @@ export const ELENCO = {
   "log-practicante": { especie: "huron", puestos: [], rol: "Practicante" },
   "log-compras": { especie: "perro", puestos: ["corbatin"], rol: "Compras" },
   "log-bodega": { especie: "hamster", puestos: ["gorra"], rol: "Bodega" },
+  "log-analista": { especie: "zorro", puestos: ["corbata"], rol: "Tú · Analista de logística" },
 };
 
 export const ALTO_MINIMO = 120;

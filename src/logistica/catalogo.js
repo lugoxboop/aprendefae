@@ -85,6 +85,10 @@ export const PIEZAS = Object.freeze({
     h("log26-inv-h12-q-p", "¿Sistema Q o sistema P?", ["log-inv-sistemas"], hacer("medio", 25)),
     h("log26-inv-h13-memorando", "El memorando de inventarios", ["log-inv-abc", "log-inv-eoq", "log-inv-rop", "log-inv-funciones"], hacer("dificil", 50)),
   ],
+  "log-repaso": [
+    h("log26-rep-h01-caso-completo", "Del pronóstico a la bodega", ["log-rep-integrador", "log-pro-suavizamiento", "log-pla-costos", "log-inv-eoq"], hacer("dificil", 50, { etapas: 3 })),
+    h("log26-rep-h02-herramientas", "La caja de herramientas", ["log-rep-integrador", "log-pro-promedios", "log-pla-estrategias", "log-inv-probabilisticos"], hacer("medio", 25, { etapas: 2 })),
+  ],
 });
 
 export const PUBLICADAS = Object.freeze(TEMAS.flatMap((t) => PIEZAS[t.id] ?? []).map((pz) => pz.id));

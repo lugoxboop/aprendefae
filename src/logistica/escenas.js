@@ -11,7 +11,10 @@ const PLANTA = { fondo: ["#2b3a4a", "#121c28"], acento: "#f2c14e", luz: "rgba(24
 const DEMANDA = { fondo: ["#1f2f57", "#0c1530"], acento: "#8fd3f2", luz: "rgba(143,211,242,.2)" };
 const BODEGA = { fondo: ["#1f3b35", "#0b1a17"], acento: "#86e0c3", luz: "rgba(134,224,195,.2)" };
 
-export const PALETA_TEMA = { "log-planeacion": PLANTA, "log-pronosticos": DEMANDA, "log-inventarios": BODEGA };
+/* Repaso: violeta de cierre de curso. */
+const REPASO = { fondo: ["#33264f", "#140d24"], acento: "#c7a6ff", luz: "rgba(199,166,255,.2)" };
+
+export const PALETA_TEMA = { "log-planeacion": PLANTA, "log-pronosticos": DEMANDA, "log-inventarios": BODEGA, "log-repaso": REPASO };
 
 const e = (paleta, extra) => ({ ...paleta, ...extra });
 
@@ -93,7 +96,17 @@ export const ESCENAS = {
     destinos: { Q: { objeto: "estiba-cajas", alto: 46 }, P: { objeto: "calendario-pared", alto: 46 } },
   }),
   "log26-inv-h13-memorando": e(BODEGA, { nombre: "memorando-inv", portada: "memorando-clip", mesa: "log-practicante", enLaMano: "memorando-clip", autor: "log-practicante", revisor: "log-inv" }),
-};
 
+  /* ── Tema 4 · Repaso de todo el curso ── */
+  "log26-rep-h01-caso-completo": e(REPASO, { nombre: "caso-completo", portada: "cafetera-goteo", mesa: "log-ventas", objeto: { id: "cafetera-goteo", alto: 84 } }),
+  "log26-rep-h02-herramientas": e(REPASO, {
+    nombre: "herramientas", portada: "caja-herramientas", mesa: "log-practicante", objeto: { id: "caja-herramientas", alto: 84 },
+    destinos: {
+      pms: { objeto: "regla-madera", alto: 40 }, se: { objeto: "taza-cafe", alto: 40 }, reg: { objeto: "escalera", alto: 40 },
+      plan: { objeto: "calendario-pared", alto: 40 }, eoq: { objeto: "estiba-cajas", alto: 40 }, seg: { objeto: "saco-arena", alto: 40 },
+    },
+    enLaMano: "memorando-clip", autor: "log-practicante", revisor: "log-analista",
+  }),
+};
 
 export const escenaDe = (id) => ESCENAS[id] ?? null;
