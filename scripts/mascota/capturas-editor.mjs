@@ -9,6 +9,10 @@
  * Saca el editor a 1280 y a 375 con un perro vestido; con --pestanas, además
  * una foto por pestaña (Raza, Ojos, Cuerpo, Accesorios) y la rejilla de las
  * siete especies.
+ *
+ * Con --video (3-dic, ojos): graba a 320 y 375 la pestaña Ojos pasando por
+ * los colores y la heterocromía, y las poses Quieta/Feliz/Saluda/Baila con
+ * cada uno; <prefijo>-<ancho>.webm. --especie=perro,gato… para varias.
  */
 import { createRequire } from "node:module";
 import { mkdirSync } from "node:fs";
@@ -38,8 +42,8 @@ function sesion() {
   return { access_token: `${b64({ alg: "HS256", typ: "JWT" })}.${b64({ sub: USER.id, exp, role: "authenticated", aud: "authenticated" })}.f`, token_type: "bearer", expires_in: 3600, expires_at: exp, refresh_token: "r", user: USER };
 }
 
-async function abrir(nav, PERFIL, ancho, alto = 900) {
-  const ctx = await nav.newContext({ viewport: { width: ancho, height: alto }, deviceScaleFactor: 1 });
+async function abrir(nav, PERFIL, ancho, alto = 900, video = null) {
+  const ctx = await nav.newContext({ viewport: { width: ancho, height: alto }, deviceScaleFactor: 1, ...(video ? { recordVideo: { dir: video, size: { width: ancho, height: alto } } } : {}) });
   const page = await ctx.newPage();
   await page.route("**/*", async (route) => {
     const req = route.request();
@@ -73,7 +77,7 @@ async function abrir(nav, PERFIL, ancho, alto = 900) {
     return route.abort();
   });
   await page.addInitScript((s) => { try { localStorage.setItem("aprendefae-auth", s); } catch { /* */ } }, JSON.stringify(sesion()));
-  await page.emulateMedia({ reducedMotion: "reduce" });
+  if (!video) await page.emulateMedia({ reducedMotion: "reduce" });
   await page.goto(`${URL_BASE}/#/perfil/avatar`);
   if (!(await page.waitForSelector("svg.mta", { timeout: 15000 }).catch(() => null))) {
     await page.reload();
@@ -84,6 +88,45 @@ async function abrir(nav, PERFIL, ancho, alto = 900) {
 }
 
 const nav = await chromium.launch();
+if (process.argv.includes("--video")) {
+  const { readdirSync, renameSync: mover, rmSync } = await import("node:fs");
+  for (const ancho of [320, 375]) {
+    const dir = join(SALIDA, `tmp-${ancho}`);
+    const { ctx, page } = await abrir(nav, perfil(ESPECIE.split(",")[0]), ancho, 740, dir);
+    /* Toques por el DOM: el escenario se mueve y Playwright espera a que se quede quieto. */
+    const toca = (sel) => page.evaluate((q) => { [...document.querySelectorAll(q)].find((e) => e instanceof HTMLElement)?.click(); window.scrollTo(0, 0); }, sel);
+    for (const esp of ESPECIE.split(",")) {
+      await toca('[data-pose="tranquila"]');
+      if (esp !== ESPECIE.split(",")[0]) {
+        await toca('[data-pestana="animal"]');
+        await page.waitForTimeout(300);
+        await toca(`[data-especie="${esp}"]`);
+        await page.waitForTimeout(900);
+      }
+      await toca('[data-pestana="ojos"]');
+      await page.waitForTimeout(400);
+      for (const o of ["natural", "verde", "azul", "hielo", "rubi", "bicolor"]) {
+        await toca(`[data-ojos="${o}"]`);
+        await page.waitForTimeout(1000);
+      }
+      for (const pose of ["feliz", "saluda", "baila", "tranquila"]) {
+        await toca(`[data-pose="${pose}"]`);
+        await page.waitForTimeout(1600);
+      }
+      /* La rejilla de muestras de la pestaña Ojos. */
+      await page.evaluate(() => document.querySelector('[data-ojos="natural"]')?.scrollIntoView({ block: "center" }));
+      await page.waitForTimeout(1600);
+      await page.evaluate(() => window.scrollTo(0, 0));
+    }
+    await ctx.close();
+    const v = readdirSync(dir).find((f) => f.endsWith(".webm"));
+    mover(join(dir, v), join(SALIDA, `${PREFIJO}-${ancho}.webm`));
+    rmSync(dir, { recursive: true });
+    console.log("video", `${PREFIJO}-${ancho}.webm`);
+  }
+  await nav.close();
+  process.exit(0);
+}
 for (const ancho of [1280, 375]) {
   const { ctx, page } = await abrir(nav, perfil(ESPECIE), ancho);
   await page.screenshot({ path: join(SALIDA, `${PREFIJO}-${ancho}.png`), fullPage: true });

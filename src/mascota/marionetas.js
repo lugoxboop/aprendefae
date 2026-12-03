@@ -219,8 +219,8 @@ export const MARIONETAS = {
       orejas: [["oreja_i", 0, -10], ["oreja_d", 132, -10]],
       base: ["cabeza", 0, 0],
       nariz: ["nariz", 87, 108],
-      /* Sus ojos van sobre el antifaz café: el editor no les cambia el color. */
-      sinIris: true,
+      /* Sus ojos van sobre el antifaz café: el natural, más oscuro. */
+      irisNatural: "#3E2616",
       /*
        * 23-nov: el hurón traía la cara ENTERA por ánimo (antifaz, ojos, nariz
        * y boca en una pieza) sobre una cabeza que ya tenía antifaz y nariz: se
@@ -358,10 +358,57 @@ export function tablasIris(iris) {
   return t.map((x) => x.join(" "));
 }
 
-const filtroIris = (id, iris) => {
-  const [r, g, b] = tablasIris(iris);
-  return `<filter id="${id}" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values=".2126 .7152 .0722 0 0 .2126 .7152 .0722 0 0 .2126 .7152 .0722 0 0 0 0 0 1 0"/><feComponentTransfer><feFuncR type="table" tableValues="${r}"/><feFuncG type="table" tableValues="${g}"/><feFuncB type="table" tableValues="${b}"/></feComponentTransfer></filter>`;
-};
+/*
+ * EL OJO EN VECTOR (3-dic). En px de la cabeza: centro (cx, cy) y el ancho y
+ * alto de la pieza del arte a la que reemplaza. `forma`:
+ *   abierto  el ojo de siempre;
+ *   triste   párpado caído hacia fuera (el lado de dentro sube);
+ *   racha    párpado bajo y recto hacia dentro: decidido.
+ * `lado` es "i" (el de la izquierda de la pantalla) o "d": dice dónde queda
+ * el lado de dentro (hacia la nariz).
+ */
+export const TRAZO_OJO = "#2A1D15";
+export const IRIS_NATURAL = "#5E3A1E";
+const hexDe = (c) => "#" + c.map((x) => Math.round(Math.min(1, Math.max(0, x)) * 255).toString(16).padStart(2, "0")).join("");
+const n1 = (v) => +v.toFixed(2);
+export function ojoVector(id, cx, cy, w, h, iris, forma = "abierto", lado = "i") {
+  const rx = w * 0.42, ry = Math.max(h * 0.45, rx * 1.04);
+  const t = w * 0.062;
+  const c = hex(iris);
+  const hondo = hexDe(mezcla(c, [0.05, 0.03, 0.02], 0.45));
+  const luz = hexDe(mezcla(c, [1, 1, 1], 0.28));
+  let clip = "", parpado = "";
+  if (forma !== "abierto") {
+    const dentro = lado === "i" ? 1 : -1;
+    const [yFuera, yDentro] = forma === "triste" ? [cy - ry * 0.05, cy - ry * 0.6] : [cy - ry * 0.62, cy - ry * 0.2];
+    const xF = cx - dentro * rx * 1.25, xD = cx + dentro * rx * 1.25;
+    const abajo = cy + ry + t * 2;
+    clip = `<clipPath id="${id}"><path d="M${n1(xF)} ${n1(yFuera)} L${n1(xD)} ${n1(yDentro)} L${n1(xD)} ${n1(abajo)} L${n1(xF)} ${n1(abajo)}Z"/></clipPath>`;
+    /* La línea del párpado, del ancho del ojo, con el mismo trazo. */
+    const k = 0.98;
+    const x0 = cx - dentro * rx * k, x1 = cx + dentro * rx * k;
+    const y0 = yFuera + (yDentro - yFuera) * ((1 - k) / 2.5) / 1, y1 = yDentro - (yDentro - yFuera) * ((1 - k) / 2.5);
+    parpado = `<path d="M${n1(x0)} ${n1(y0)} L${n1(x1)} ${n1(y1)}" stroke="${TRAZO_OJO}" stroke-width="${n1(t * 1.35)}" stroke-linecap="round"/>`;
+  }
+  const dentroDe = clip ? ` clip-path="url(#${id})"` : "";
+  /* El iris llena casi todo el ojo, como en los animales; la luz va abajo. */
+  const cuerpo =
+    `<ellipse cx="${n1(cx)}" cy="${n1(cy)}" rx="${n1(rx)}" ry="${n1(ry)}" fill="${hondo}"/>` +
+    `<ellipse cx="${n1(cx)}" cy="${n1(cy + ry * 0.04)}" rx="${n1(rx * 0.86)}" ry="${n1(ry * 0.86)}" fill="${iris}"/>` +
+    /* La sombra del párpado de arriba sobre el iris: le quita lo de canica. */
+    `<path d="M${n1(cx - rx * 0.86)} ${n1(cy)} A${n1(rx * 0.86)} ${n1(ry * 0.86)} 0 0 1 ${n1(cx + rx * 0.86)} ${n1(cy)} Q${n1(cx)} ${n1(cy - ry * 0.42)} ${n1(cx - rx * 0.86)} ${n1(cy)}Z" fill="${hondo}" opacity=".55"/>` +
+    `<path d="M${n1(cx - rx * 0.62)} ${n1(cy + ry * 0.32)} Q${n1(cx)} ${n1(cy + ry * 0.98)} ${n1(cx + rx * 0.62)} ${n1(cy + ry * 0.32)} Q${n1(cx)} ${n1(cy + ry * 0.62)} ${n1(cx - rx * 0.62)} ${n1(cy + ry * 0.32)}Z" fill="${luz}"/>` +
+    `<ellipse cx="${n1(cx)}" cy="${n1(cy + ry * 0.02)}" rx="${n1(rx * 0.4)}" ry="${n1(ry * 0.46)}" fill="#120B07"/>` +
+    `<ellipse cx="${n1(cx - rx * 0.3)}" cy="${n1(cy - ry * 0.34)}" rx="${n1(rx * 0.22)}" ry="${n1(ry * 0.2)}" fill="#fff"/>` +
+    `<circle cx="${n1(cx + rx * 0.32)}" cy="${n1(cy + ry * 0.3)}" r="${n1(rx * 0.11)}" fill="#fff" opacity=".9"/>` +
+    `<ellipse cx="${n1(cx)}" cy="${n1(cy)}" rx="${n1(rx)}" ry="${n1(ry)}" fill="none" stroke="${TRAZO_OJO}" stroke-width="${n1(t)}"/>`;
+  return `<g data-ojo="${forma}">${clip}<g${dentroDe}>${cuerpo}</g>${parpado}</g>`;
+}
+/* El ojo feliz: un arquito ^ con el trazo de la mascota. */
+export function arcoVector(cx, cy, w, h, color = TRAZO_OJO) {
+  const rx = w * 0.42, y = cy + h * 0.12;
+  return `<path data-ojo="feliz" d="M${n1(cx - rx)} ${n1(y + h * 0.1)} Q${n1(cx)} ${n1(y - h * 0.62)} ${n1(cx + rx)} ${n1(y + h * 0.1)}" fill="none" stroke="${color}" stroke-width="${n1(w * 0.14)}" stroke-linecap="round"/>`;
+}
 
 /*
  * EL CUERPO A MEDIDA (0174). Devuelve una copia de la marioneta con la cabeza
@@ -456,10 +503,6 @@ export function svgMarioneta(especie, { tinte = null, uid = "m", busto = false, 
   if (!M0 || !P) return null;
   const { M, ancho, cx: torsoCx } = marionetaAjustada(M0, P, { complexion, cabeza: tamCabeza });
   const fid = `mta-pel-${uid}`;
-  /* Los ojos de otro color: los ojos abiertos pasan por el filtro del iris. El
-     hurón los lleva sobre el antifaz (sinIris): no se tiñen. */
-  const conIris = Boolean(iris) && !M.cabeza.ojosEn && !M.cabeza.sinIris;
-  const iid = `mta-iris-${uid}`;
 
   const img = (n, x, y, o = {}) => {
     const d = P.piezas[n];
@@ -490,10 +533,6 @@ export function svgMarioneta(especie, { tinte = null, uid = "m", busto = false, 
   if (tinte) {
     const [tr, tg, tb] = tablasPelaje(especie, tinte);
     defs += `<filter id="${fid}" color-interpolation-filters="sRGB" x="0" y="0" width="100%" height="100%"><feComponentTransfer><feFuncR type="table" tableValues="${tr}"/><feFuncG type="table" tableValues="${tg}"/><feFuncB type="table" tableValues="${tb}"/></feComponentTransfer></filter>`;
-  }
-  if (conIris) {
-    defs += filtroIris(iid, iris);
-    if (bicolor) defs += filtroIris(`${iid}-2`, IRIS_BICOLOR_OTRO);
   }
   if (M.ojosClaros) defs += `<filter id="mta-claro-${uid}" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 .98 0 0 0 0 .95 0 0 0 0 .88 0 0 0 1 0"/></filter>`;
   defs += `<radialGradient id="mta-aura-${uid}" cx="50%" cy="55%" r="50%"><stop offset="0" stop-color="#ffb347" stop-opacity=".85"/><stop offset=".55" stop-color="#ff7a1a" stop-opacity=".35"/><stop offset="1" stop-color="#ff5a00" stop-opacity="0"/></radialGradient>`;
@@ -557,17 +596,39 @@ export function svgMarioneta(especie, { tinte = null, uid = "m", busto = false, 
   const objetos = objetosI + objetosD;
   /* Las caras nuevas de los festejos (CARAS), con rubor. */
   const A = anclasCara(M, P);
-  /* Un ojo abierto, con el iris elegido (y el segundo color si es bicolor). */
-  const filtroDe = (i) => (conIris ? (bicolor && i === 1 ? `${iid}-2` : iid) : null);
-  const ojoAbierto = (p, i) => (p ? img(p[0], p[1], p[2], { ...(p[3] || {}), filtro: filtroDe(i) }) : "");
+  /*
+   * LOS OJOS, DIBUJADOS (3-dic, Mateo: «se ven horribles y artificiales»).
+   * Antes eran los ojitos del arte (≈35 px, estirados al doble) pasados por un
+   * filtro que volvía gris el ojo y le ponía el color encima: el contorno se
+   * teñía, salía un halo claro alrededor y quedaba una canica brillante y
+   * borrosa. Ahora cada ojo se dibuja en vector, con el trazo de la mascota:
+   * contorno oscuro grueso, iris plano del color elegido, pupila grande y dos
+   * brillos. Nítido a cualquier tamaño y del mismo color en todas las caras
+   * (quieta, triste, racha); los de felicidad son el arquito ^ del mismo trazo.
+   */
+  const colorOjo = (i) => (bicolor && i === 1 ? IRIS_BICOLOR_OTRO : iris || C.irisNatural || IRIS_NATURAL);
+  let nOjo = 0;
+  const ojoAbierto = (p, i, forma = "abierto") => {
+    if (!p) return "";
+    const d = P.piezas[p[0]] || [30, 30];
+    return ojoVector(`mta-oj-${uid}-${nOjo++}`, p[1] + d[0] / 2, p[2] + d[1] / 2, d[0], d[1], colorOjo(i), forma, i === 0 ? "i" : "d");
+  };
+  /* Los ojos de un ánimo (triste, racha) en el mismo sitio que los abiertos, con su párpado. */
+  const ojosCon = (forma) => C.tranquila.ojos.map((p, i) => ojoAbierto(p, i, forma)).join("");
+  const sinOjos = (lista) => lista.filter(([n]) => n.startsWith("boca") || n === "lagrima");
   const ow = A.ojos.ancho;
-  const ojosFeliz = C.feliz.filter(([n]) => !n.startsWith("boca"));
+  /* El ojo feliz: el arquito ^ con el trazo de la mascota (crema sobre la mancha del panda). */
+  const arcoFeliz = (p) => {
+    const d = P.piezas[p[0]] || [30, 30];
+    return arcoVector(p[1] + d[0] / 2, p[2] + d[1] / 2, d[0], d[1], M.ojosClaros ? "#F6EEDC" : TRAZO_OJO);
+  };
+  const ojosFelices = () => C.tranquila.ojos.map(arcoFeliz).join("");
   const ojoDe = (lado, que) => {
     const [x, y] = A.ojos[lado];
     if (que === "feliz") {
       if (C.ojosEn) return "";
-      const f = ojosFeliz.length === 2 ? ojosFeliz[lado === "i" ? 0 : 1] : ojosFeliz[0];
-      return f ? pieza(f) : "";
+      const p = C.tranquila.ojos[lado === "i" ? 0 : 1];
+      return p ? arcoFeliz(p) : "";
     }
     if (que === "abierto") return C.ojosEn ? "" : ojoAbierto(C.tranquila.ojos[lado === "i" ? 0 : 1], lado === "i" ? 0 : 1);
     const k = que.startsWith("guino") ? 0.82 : que.startsWith("corazon") ? 1.12 : 1.18;
@@ -596,10 +657,10 @@ export function svgMarioneta(especie, { tinte = null, uid = "m", busto = false, 
     (oi ? grupo("mta-oreja-i", pieza(oi)) : "") +
     (od ? grupo("mta-oreja-d", pieza(od)) : "") +
     pieza(C.base) +
-    grupo("mta-cara mta-c-tranquila", grupo("mta-ojos", C.tranquila.ojos.map(ojoAbierto).join("")) + caraDe(C.tranquila.resto || [])) +
-    grupo("mta-cara mta-c-feliz", caraDe(C.feliz)) +
-    grupo("mta-cara mta-c-triste", caraDe(C.triste) + lag) +
-    grupo("mta-cara mta-c-racha", caraDe(C.racha)) +
+    grupo("mta-cara mta-c-tranquila", grupo("mta-ojos", C.tranquila.ojos.map((p, i) => ojoAbierto(p, i)).join("")) + caraDe(C.tranquila.resto || [])) +
+    grupo("mta-cara mta-c-feliz", ojosFelices() + caraDe(sinOjos(C.feliz))) +
+    grupo("mta-cara mta-c-triste", ojosCon("triste") + caraDe(sinOjos(C.triste)) + lag) +
+    grupo("mta-cara mta-c-racha", ojosCon("racha") + caraDe(sinOjos(C.racha))) +
     carasNuevas +
     /* La nariz, una sola y siempre la misma: va encima de cualquier boca. */
     (C.nariz ? grupo("mta-nariz", pieza(C.nariz)) : "") +

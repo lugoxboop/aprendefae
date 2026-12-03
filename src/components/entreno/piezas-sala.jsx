@@ -219,7 +219,7 @@ export function separarElegidos(elegidos) {
 /** «Cómo se juega», en tres pasos: para la portada de las salas y el lobby. */
 export function Pasos({ compacto = false }) {
   const pasos = [
-    ["🎯", "Elige el reto", "Materia y tema. Las preguntas son los casos de tus actividades."],
+    ["🎯", "Elige el reto", "Materia y modo: relámpago, clásica o maratón. Son casos de tus actividades."],
     ["🐾", "Llama a tu equipo", "Invita a tus amigos o pásales el código. Entran con su mascota."],
     ["⚡", "Lee el caso y decide", "Tu papel, la situación y una pregunta. Acierta rápido y suma más."],
   ];
