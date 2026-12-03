@@ -392,8 +392,10 @@ export function ojoVector(id, cx, cy, w, h, iris, forma = "abierto", lado = "i")
   const [yF, yD, yC] =
     forma === "triste" ? [cy - ry * 0.02, cy - ry * 0.58, cy - ry * 0.42]
     : forma === "racha" ? [cy - ry * 0.64, cy - ry * 0.22, cy - ry * 0.56]
-    : [cy - ry * 0.56, cy - ry * 0.66, cy - ry * 1.26];
-  const xF = cx - dentro * rx * 0.99, xD = cx + dentro * rx * 0.97;
+    : [cy - ry * 0.62, cy - ry * 0.56, cy - ry * 1.2];
+  /* Por el lado de la nariz el párpado termina DENTRO del contorno (sin cola
+     que baje: se leía como ceño, verificador 3-dic). */
+  const xF = cx - dentro * rx * 0.99, xD = cx + dentro * rx * (forma === "abierto" ? 0.8 : 0.92);
   const lejos = rx * 1.2, abajo = cy + ry + t * 2;
   const curva = `M${n1(xF)} ${n1(yF)} Q${n1(cx)} ${n1(yC)} ${n1(xD)} ${n1(yD)}`;
   const clip = `<clipPath id="${id}"><path d="M${n1(xF - dentro * lejos)} ${n1(yF)} L${n1(xF)} ${n1(yF)} Q${n1(cx)} ${n1(yC)} ${n1(xD)} ${n1(yD)} L${n1(xD + dentro * lejos)} ${n1(yD)} L${n1(xD + dentro * lejos)} ${n1(abajo)} L${n1(xF - dentro * lejos)} ${n1(abajo)}Z"/></clipPath>`;
@@ -402,7 +404,7 @@ export function ojoVector(id, cx, cy, w, h, iris, forma = "abierto", lado = "i")
   /* Dos pestañitas cortas en la punta de fuera, abiertas en abanico. */
   const pestana = [[0.36, -0.2, 1], [0.2, -0.36, 0.8]].map(([dx, dy, g]) =>
     `<path d="M${n1(xF + dentro * rx * 0.04)} ${n1(yF)} Q${n1(xF + fuera * rx * dx * 0.5)} ${n1(yF + ry * dy * 0.2)} ${n1(xF + fuera * rx * dx)} ${n1(yF + ry * dy)}" fill="none" stroke="${TRAZO_OJO}" stroke-width="${n1(t * g)}" stroke-linecap="round"/>`).join("");
-  const parpado = `<path d="${curva}" fill="none" stroke="${TRAZO_OJO}" stroke-width="${n1(t * 1.35)}" stroke-linecap="round"/>` + pestana;
+  const parpado = `<path d="${curva}" fill="none" stroke="${TRAZO_OJO}" stroke-width="${n1(t * 1.2)}" stroke-linecap="round"/>` + pestana;
   const cuerpo =
     `<ellipse cx="${n1(cx)}" cy="${n1(cy)}" rx="${n1(rx)}" ry="${n1(ry)}" fill="${hondo}"/>` +
     `<ellipse cx="${n1(cx)}" cy="${n1(cy + ry * 0.06)}" rx="${n1(rx * 0.86)}" ry="${n1(ry * 0.84)}" fill="${base}"/>` +
