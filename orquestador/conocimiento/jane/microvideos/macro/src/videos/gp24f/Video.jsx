@@ -203,7 +203,7 @@ fx(S(6) - 0.3, "el-whoosh", 0.3); fx(M.salio - 0.3, "el-marcador", 0.28); fx(M.c
 fx(M.cuadricula - 0.4 + 0.28, "el-bloque-cae", 0.35);
 [M.filas, M.origen, M.entregable - 0.1].forEach((x) => fx(x - 0.3, "pop-suave", 0.26));
 [S(8) - 0.1, M.pidieron - 0.3, M.turno - 0.3].forEach((x) => fx(x, "el-marcador", 0.3));
-fx(M.sigues - 0.2, "el-tela", 0.3); fx(M.aprobado - 0.3, "el-sello", 0.4);
+fx(M.sigues - 0.2, "el-tela", 0.3); fx(M.aprobado - 0.3, "sello", 0.4);
 fx(M.feli - 0.2, "el-luces", 0.4); fx(M.feli, "el-logro", 0.45); fx(M.pierde - 0.3, "pop-suave", 0.28); fx(M.existe - 0.5, "pop-suave", 0.28);
 fx(S(12) - 0.3, "el-whoosh", 0.3); fx(S(12) - 0.3 + 0.28, "el-bloque-cae", 0.3); fx(M.medible12 - 0.1 + 0.28, "el-bloque-cae", 0.3);
 

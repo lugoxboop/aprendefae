@@ -194,7 +194,7 @@ fx(0.05, "el-reloj-alarma", 0.25); fx(M.falla - 0.2, "el-horno", 0.35); fx(M.pan
 fx(S(3) - 0.35, "el-whoosh", 0.3);
 MENU.forEach((m) => fx(m.t0 - 0.3, "pop-suave", 0.3));
 fx(M.cambias - 0.2, "el-ruedas", 0.3); fx(M.cambias + 0.2, "el-whoosh", 0.25); fx(M.desaparece - 0.3, "el-correcto", 0.3);
-fx(M.seguro - 0.3, "el-sello", 0.35); fx(M.golpe - 0.6, "el-whoosh", 0.22); fx(M.golpe - 0.1, "el-monedas", 0.3);
+fx(M.seguro - 0.3, "sello", 0.35); fx(M.golpe - 0.6, "el-whoosh", 0.22); fx(M.golpe - 0.1, "el-monedas", 0.3);
 fx(M.mantenimiento - 0.3, "el-serrucho", 0.22); fx(M.baja - 0.2, "el-sube", 0.25);
 fx(M.adelantado - 0.6, "pop-suave", 0.25); fx(M.toca6 - 0.3, "el-sube", 0.28);
 fx(M.trampa - 0.2, "el-hueco", 0.3);

@@ -202,7 +202,7 @@ const pinta = (p, t) => {
 
 const [SFX, fx] = hazSfx();
 fx(0.02, "el-ruedas", 0.4); fx(0.8, "el-bloque-cae", 0.3); fx(M.garaje - 0.2, "pop-suave", 0.3);
-fx(M.queja - 0.3, "el-papel", 0.3); fx(M.alcaldia - 0.45, "el-whoosh", 0.25); fx(M.alcaldia, "el-sello", 0.4);
+fx(M.queja - 0.3, "el-papel", 0.3); fx(M.alcaldia - 0.45, "el-whoosh", 0.25); fx(M.alcaldia, "sello", 0.4);
 fx(M.lista - 0.3 + 0.28, "el-papel", 0.35);
 fx(S(3) - 0.35, "el-whoosh", 0.3); fx(S(3) - 0.1, "pop-suave", 0.28);
 VERBOS.forEach(([, t0]) => fx(t0 - 0.3, "pop-suave", 0.26));
