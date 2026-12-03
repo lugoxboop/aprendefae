@@ -1,156 +1,332 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { FAE } from "../../theme.js";
 import { useAuth } from "../../auth/AuthProvider.jsx";
 import Mascota from "../Mascota.jsx";
 import { ESPECIES, NOMBRE_MAX, razasDe } from "../../mascota/mascotas.js";
 
 /*
- * El segundo paso del primer ingreso, después del apodo (0160). Como el apodo,
- * es parte del login y no se puede saltar: mientras el perfil no tenga mascota,
+ * El último paso del primer ingreso (0160): la mascota. Como el apodo, es
+ * parte del login y no se puede saltar: mientras el perfil no tenga mascota,
  * este paso sigue en pantalla. Sale a:
  *   · los estudiantes nuevos, apenas crean su perfil;
- *   · los que ya estaban activos antes de la mascota, la próxima vez que entren
- *     —su «crea tu mascotica»—.
+ *   · los que ya estaban activos antes de la mascota, la próxima vez que entren.
  *
- * Una sola pantalla: elegir la criatura y ponerle nombre. Las dos cosas llegan
- * juntas a mascota_elegir(), que es como las valida la base.
+ * «PASO A PASO» (dirección B que eligió Mateo el 3-dic). Tres pantallas
+ * cortas —animal, color, nombre— en vez de un formulario largo: cada una cabe
+ * sin bajar a 320x568, y la mascota se ve en grande mientras se elige. El
+ * fondo toma el color del animal. Las tres cosas llegan juntas a
+ * mascota_elegir(), igual que antes: los pasos son solo la forma de pedirlas.
+ *
+ * La barra de arriba es la de toda la cadena del primer ingreso, acordada con
+ * el hilo de la SIC: autorización → apodo → mascota. Aquí las dos primeras ya
+ * están hechas y el tercer tramo se llena con los tres sub-pasos.
+ *
+ * Los tonos son oscuros a propósito: el título y los textos van en blanco
+ * encima, y el claro (c1) solo es el halo detrás de la mascota.
  */
+const TONO = {
+  perro: { claro: "#F4A261", oscuro: "#5E3815" },
+  gato: { claro: "#8EA8FF", oscuro: "#25306A" },
+  hamster: { claro: "#FFB4A2", oscuro: "#6A2E22" },
+  huron: { claro: "#C3A6FF", oscuro: "#3D2A72" },
+  zorro: { claro: "#FF8A50", oscuro: "#6A250C" },
+  conejo: { claro: "#7ED8C3", oscuro: "#164F45" },
+  panda: { claro: "#9BE07A", oscuro: "#24491A" },
+};
+const TRAMOS = ["Autorización", "Apodo", "Mascota"];
+const TITULOS = ["¿Quién te va a acompañar?", "Elige su color", "¿Cómo se va a llamar?"];
+const ANIMO = ["saluda", "tranquila", "feliz"];
 
-const MIN = 1;
+/* El mismo relleno que el diálogo (AuthDialog): el paso pinta la tarjeta entera. */
+const RELLENO = "clamp(22px, 4vw, 30px)";
+
+const ESTILO = `
+.fae-msc{transition:background-color .35s ease}
+.fae-msc-flota{animation:fae-msc-flota 2.6s ease-in-out infinite}
+.fae-msc-entra-d{animation:fae-msc-entra-d .28s cubic-bezier(.3,.9,.4,1)}
+.fae-msc-entra-i{animation:fae-msc-entra-i .28s cubic-bezier(.3,.9,.4,1)}
+@keyframes fae-msc-flota{50%{transform:translateY(-6px)}}
+@keyframes fae-msc-entra-d{from{opacity:0;transform:translateX(28px)}}
+@keyframes fae-msc-entra-i{from{opacity:0;transform:translateX(-28px)}}
+.fae-msc-flecha:focus-visible,.fae-msc-punto:focus-visible,.fae-msc-sw:focus-visible,.fae-msc-boton:focus-visible{outline:3px solid #fff;outline-offset:2px}
+@media (prefers-reduced-motion: reduce){
+  .fae-msc,.fae-msc-flota,.fae-msc-entra-d,.fae-msc-entra-i{animation:none;transition:none}
+}
+`;
+
+/* Pantallas bajas (320x568 y parecidas): la mascota baja de tamaño para que todo quepa sin bajar. */
+function useBaja() {
+  const consulta = "(max-height: 700px)";
+  const [baja, setBaja] = useState(() => typeof window !== "undefined" && window.matchMedia?.(consulta).matches);
+  useEffect(() => {
+    const m = window.matchMedia?.(consulta);
+    if (!m) return undefined;
+    const al = () => setBaja(m.matches);
+    m.addEventListener?.("change", al);
+    return () => m.removeEventListener?.("change", al);
+  }, []);
+  return baja;
+}
 
 export default function MascotaStep() {
   const { elegirMascota, cerrarSesion } = useAuth();
-  const [especie, setEspecie] = useState(null);
-  const [nombre, setNombre] = useState("");
+  const [paso, setPaso] = useState(0);
+  const [indice, setIndice] = useState(0);
+  const [direccion, setDireccion] = useState("d");
   const [color, setColor] = useState("natural");
+  const [nombre, setNombre] = useState("");
   const [error, setError] = useState(null);
   const [enviando, setEnviando] = useState(false);
+  const toque = useRef(null);
+  const campo = useRef(null);
+  const baja = useBaja();
 
+  const especie = ESPECIES[indice];
+  const tono = TONO[especie.id] ?? TONO.perro;
   const limpio = nombre.trim();
-  const listo = Boolean(especie) && limpio.length >= MIN && limpio.length <= NOMBRE_MAX;
+  const listo = limpio.length >= 1 && limpio.length <= NOMBRE_MAX;
+  const razas = razasDe(especie.id, color);
+  const raza = razas.find((r) => r.id === color);
+
+  useEffect(() => {
+    if (paso === 2) campo.current?.focus({ preventScroll: true });
+  }, [paso]);
+
+  const mover = (delta) => {
+    setDireccion(delta > 0 ? "d" : "i");
+    setIndice((i) => (i + delta + ESPECIES.length) % ESPECIES.length);
+    setColor("natural");
+    setError(null);
+  };
+  const ir = (i) => {
+    if (i === indice) return;
+    setDireccion(i > indice ? "d" : "i");
+    setIndice(i);
+    setColor("natural");
+  };
+
+  /* Deslizar con el dedo cambia de animal (solo en el primer paso). */
+  const alBajar = (e) => { if (paso === 0) toque.current = e.clientX; };
+  const alSubir = (e) => {
+    if (toque.current == null) return;
+    const dx = e.clientX - toque.current;
+    toque.current = null;
+    if (Math.abs(dx) > 40) mover(dx < 0 ? 1 : -1);
+  };
 
   const enviar = async () => {
     if (!listo || enviando) return;
     setEnviando(true);
     setError(null);
-    const { error: err } = await elegirMascota(especie, limpio, color);
+    const { error: err } = await elegirMascota(especie.id, limpio, color);
     if (err) setError(err);
     setEnviando(false);
   };
 
+  const principal = () => (paso < 2 ? setPaso(paso + 1) : enviar());
+  const activo = paso < 2 || (listo && !enviando);
+  const textoBoton = paso === 0
+    ? `¡Este! Elegir ${especie.nombre.toLowerCase()}`
+    : paso === 1
+      ? "Seguir"
+      : enviando ? "Guardando…" : listo ? `Crear a ${limpio}` : "Crear mi mascota";
+  const tamano = baja ? 138 : 176;
+
   return (
-    <div>
-      <h2 style={{ fontFamily: "Sora, sans-serif", fontWeight: 700, fontSize: "22px", letterSpacing: "-0.025em", margin: "0 0 8px", color: FAE.text }}>
-        Elige tu mascotica
+    <div
+      className="fae-msc"
+      data-paso-mascota={paso + 1}
+      style={{
+        margin: `calc(-1 * ${RELLENO})`,
+        padding: `${RELLENO} ${RELLENO} calc(${RELLENO} - 6px)`,
+        borderRadius: "19px",
+        backgroundColor: tono.oscuro,
+        backgroundImage: `radial-gradient(85% 55% at 50% 45%, ${tono.claro}8C, transparent 70%)`,
+        color: FAE.text,
+        display: "flex", flexDirection: "column", gap: baja ? "10px" : "14px",
+      }}
+    >
+      <style>{ESTILO}</style>
+
+      {/* La barra de toda la cadena del primer ingreso; el último tramo avanza con los sub-pasos. */}
+      <div aria-label={`Paso 3 de 3: Mascota (${paso + 1} de 3)`} role="img" style={{ display: "flex", gap: "6px" }}>
+        {TRAMOS.map((t, k) => {
+          const lleno = k < 2 ? 1 : (paso + 1) / 3;
+          return (
+            <div key={t} style={{ flex: k === 0 ? 1.45 : 1, minWidth: 0 }}>
+              <div style={{ height: "6px", borderRadius: "9px", background: "rgba(255,255,255,0.25)", overflow: "hidden" }}>
+                <div style={{ height: "100%", width: `${lleno * 100}%`, background: "#fff", borderRadius: "9px", transition: "width .3s ease" }} />
+              </div>
+              <div style={{ fontFamily: "Sora, sans-serif", fontWeight: 700, fontSize: "10.5px", letterSpacing: ".05em", textTransform: "uppercase", marginTop: "6px", color: k === 2 ? "#fff" : "rgba(255,255,255,0.7)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
+                {t}
+              </div>
+            </div>
+          );
+        })}
+      </div>
+
+      <h2 style={{ fontFamily: "Sora, sans-serif", fontWeight: 800, fontSize: baja ? "22px" : "25px", lineHeight: 1.15, letterSpacing: "-0.02em", margin: "2px 0 0", color: "#fff" }}>
+        {TITULOS[paso]}
       </h2>
-      <p style={{ fontSize: "14.5px", lineHeight: 1.55, color: "rgba(248,249,250,0.65)", margin: "0 0 18px" }}>
-        Te acompaña en cada tema. Escógela y ponle nombre.
-      </p>
 
-      {/*
-        * Tres por fila (antes dos): con el panda son siete y en dos columnas
-        * la lista sola medía unos 560 px. Así el paso entero cabe en un
-        * computador sin bajar, y en el celular el botón queda a un deslizón.
-        */}
-      <div style={{ display: "grid", gridTemplateColumns: "repeat(3, minmax(0, 1fr))", gap: "8px", marginBottom: "16px" }}>
-        {ESPECIES.map((e) => {
-          const sel = especie === e.id;
-          return (
-            <button
-              key={e.id}
-              type="button"
-              onClick={() => { setEspecie(e.id); setError(null); }}
-              aria-pressed={sel}
-              aria-label={e.nombre}
-              style={{
-                display: "flex", flexDirection: "column", alignItems: "center", gap: "2px",
-                padding: "8px 4px 8px", borderRadius: "14px", cursor: "pointer", minWidth: 0,
-                background: sel ? "rgba(111,134,255,0.14)" : "rgba(248,249,250,0.04)",
-                border: `1.5px solid ${sel ? "#6F86FF" : "rgba(248,249,250,0.12)"}`,
-                transition: "border-color .15s, background .15s",
-              }}
-            >
-              <Mascota especie={e.id} paleta={color} tamano={48} />
-              <span style={{ fontFamily: "Sora, sans-serif", fontWeight: 600, fontSize: "13px", color: FAE.text }}>{e.nombre}</span>
-              <span style={{ fontSize: "11.5px", color: "rgba(248,249,250,0.45)" }}>{e.rasgo}</span>
-            </button>
-          );
-        })}
+      {/* El escenario: la mascota en grande. En el paso 1 se desliza para cambiar de animal. */}
+      <div
+        onPointerDown={alBajar}
+        onPointerUp={alSubir}
+        onPointerCancel={() => { toque.current = null; }}
+        style={{ position: "relative", display: "grid", placeItems: "center", height: `${tamano + 22}px`, touchAction: paso === 0 ? "pan-y" : "auto", userSelect: "none" }}
+      >
+        <div aria-hidden="true" style={{ position: "absolute", width: `${tamano + 34}px`, height: `${tamano + 34}px`, borderRadius: "50%", background: "rgba(255,255,255,0.16)", border: "3px dashed rgba(255,255,255,0.35)" }} />
+        <div key={`${especie.id}-${paso}`} className={paso === 0 ? `fae-msc-entra-${direccion}` : undefined} style={{ position: "relative" }}>
+          <div className="fae-msc-flota">
+            <Mascota especie={especie.id} paleta={color} tamano={tamano} animo={ANIMO[paso]} encuadre="cuerpo" titulo={especie.nombre} />
+          </div>
+        </div>
+        {paso === 0 && [-1, 1].map((d) => (
+          <button
+            key={d}
+            type="button"
+            className="fae-msc-flecha"
+            onClick={() => mover(d)}
+            aria-label={d < 0 ? "Animal anterior" : "Animal siguiente"}
+            style={{
+              position: "absolute", top: "50%", transform: "translateY(-50%)", [d < 0 ? "left" : "right"]: "-4px",
+              width: "44px", height: "44px", borderRadius: "999px", border: "none", cursor: "pointer",
+              background: "#fff", color: tono.oscuro, fontFamily: "Sora, sans-serif", fontWeight: 800, fontSize: "26px", lineHeight: 1,
+              boxShadow: `0 4px 0 rgba(0,0,0,0.25)`, display: "grid", placeItems: "center", paddingBottom: "3px",
+            }}
+          >
+            {d < 0 ? "‹" : "›"}
+          </button>
+        ))}
       </div>
 
-      <p style={{ fontFamily: "Sora, sans-serif", fontSize: "12.5px", color: "rgba(248,249,250,0.6)", margin: "0 0 8px" }}>
-        Su color
-      </p>
-      <div role="radiogroup" aria-label="Color de tu mascota" style={{ display: "flex", flexWrap: "wrap", gap: "9px", marginBottom: "18px" }}>
-        {/* Las razas del animal elegido (sin elegir aún, las del perro). */}
-        {razasDe(especie ?? "perro", color).map((p) => {
-          const sel = color === p.id;
-          return (
-            <button
-              key={p.id}
-              type="button"
-              role="radio"
-              aria-checked={sel}
-              aria-label={p.nombre}
-              title={`${p.nombre} · ${p.detalle}`}
-              onClick={() => setColor(p.id)}
-              style={{
-                width: "34px", height: "34px", borderRadius: "999px", cursor: "pointer", padding: 0,
-                background: p.muestra,
-                border: sel ? "2.5px solid #F8F9FA" : "2.5px solid rgba(248,249,250,0.18)",
-                boxShadow: sel ? "0 0 0 2px #6F86FF" : "none",
-              }}
-            />
-          );
-        })}
+      {/* Zona de alto fijo bajo la mascota: así la tarjeta no salta al pasar de un paso a otro. */}
+      <div style={{ minHeight: baja ? "92px" : "100px", display: "flex", flexDirection: "column", justifyContent: "center", gap: "8px" }}>
+      {paso === 0 && (
+        <>
+          <div style={{ textAlign: "center" }} aria-live="polite">
+            <div style={{ fontFamily: "Sora, sans-serif", fontWeight: 800, fontSize: "24px", color: "#fff" }}>{especie.nombre}</div>
+            <span style={{ display: "inline-block", marginTop: "4px", padding: "4px 12px", borderRadius: "999px", background: "#fff", color: tono.oscuro, fontFamily: "Sora, sans-serif", fontWeight: 700, fontSize: "13px" }}>
+              ✦ {especie.rasgo}
+            </span>
+          </div>
+          <div role="group" aria-label="Animales" style={{ display: "flex", justifyContent: "center", gap: "2px" }}>
+            {ESPECIES.map((e, k) => (
+              <button
+                key={e.id}
+                type="button"
+                className="fae-msc-punto"
+                onClick={() => ir(k)}
+                aria-label={e.nombre}
+                aria-pressed={k === indice}
+                style={{ width: k === indice ? "34px" : "24px", height: "24px", padding: 0, border: "none", background: "transparent", cursor: "pointer", display: "grid", placeItems: "center" }}
+              >
+                <span style={{ display: "block", width: k === indice ? "22px" : "8px", height: "8px", borderRadius: "9px", background: k === indice ? "#fff" : "rgba(255,255,255,0.45)", transition: "width .2s ease" }} />
+              </button>
+            ))}
+          </div>
+        </>
+      )}
+
+      {paso === 1 && (
+        <div>
+          <div style={{ textAlign: "center", fontFamily: "Sora, sans-serif", fontWeight: 700, fontSize: "16px", color: "#fff", marginBottom: "10px" }} aria-live="polite">
+            {raza?.nombre ?? "Natural"}
+          </div>
+          <div role="radiogroup" aria-label="Color de tu mascota" style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: baja ? "8px" : "10px" }}>
+            {razas.map((p) => {
+              const sel = color === p.id;
+              return (
+                <button
+                  key={p.id}
+                  type="button"
+                  role="radio"
+                  aria-checked={sel}
+                  aria-label={p.nombre}
+                  title={`${p.nombre} · ${p.detalle}`}
+                  className="fae-msc-sw"
+                  onClick={() => setColor(p.id)}
+                  style={{
+                    width: baja ? "34px" : "40px", height: baja ? "34px" : "40px", borderRadius: "999px", cursor: "pointer", padding: 0,
+                    background: p.muestra,
+                    border: sel ? "3px solid #fff" : "3px solid rgba(255,255,255,0.3)",
+                    boxShadow: sel ? `0 0 0 3px ${FAE.teal}` : "none",
+                  }}
+                />
+              );
+            })}
+          </div>
+        </div>
+      )}
+
+      {paso === 2 && (
+        <div>
+          <label htmlFor="paso-mascota-nombre" style={{ position: "absolute", width: 1, height: 1, overflow: "hidden", clip: "rect(0 0 0 0)" }}>
+            Nombre de tu mascota
+          </label>
+          <input
+            id="paso-mascota-nombre"
+            ref={campo}
+            value={nombre}
+            onChange={(e) => { setNombre(e.target.value); setError(null); }}
+            onKeyDown={(e) => e.key === "Enter" && enviar()}
+            placeholder="Escribe su nombre"
+            maxLength={NOMBRE_MAX}
+            autoComplete="off"
+            style={{
+              width: "100%", boxSizing: "border-box", padding: "13px 14px", borderRadius: "14px",
+              background: "#fff", color: tono.oscuro, fontSize: "19px", fontWeight: 800, textAlign: "center",
+              fontFamily: "Sora, sans-serif", border: `3px solid ${error ? FAE.coral : "#fff"}`, outline: "none",
+            }}
+          />
+          <div style={{ display: "flex", justifyContent: "space-between", gap: "12px", margin: "7px 4px 0" }}>
+            <span role={error ? "alert" : undefined} style={{ fontSize: "12.5px", color: error ? "#FFD2C6" : "rgba(255,255,255,0.75)" }}>
+              {error || `Hasta ${NOMBRE_MAX} caracteres.`}
+            </span>
+            <span style={{ fontSize: "12.5px", color: "rgba(255,255,255,0.75)" }}>{limpio.length}/{NOMBRE_MAX}</span>
+          </div>
+        </div>
+      )}
+
       </div>
 
-      <label htmlFor="paso-mascota-nombre" style={{ display: "block", fontFamily: "Sora, sans-serif", fontSize: "12.5px", color: "rgba(248,249,250,0.6)", margin: "0 0 7px" }}>
-        ¿Cómo se va a llamar?
-      </label>
-      <input
-        id="paso-mascota-nombre"
-        value={nombre}
-        onChange={(e) => { setNombre(e.target.value); setError(null); }}
-        onKeyDown={(e) => e.key === "Enter" && enviar()}
-        placeholder="Nombre de tu mascota"
-        maxLength={NOMBRE_MAX}
-        style={{
-          width: "100%", boxSizing: "border-box", padding: "13px 14px", borderRadius: "10px",
-          background: "rgba(248,249,250,0.05)", color: FAE.text, fontSize: "16px", fontFamily: "Inter, sans-serif",
-          border: `1px solid ${error ? FAE.coral : "rgba(248,249,250,0.18)"}`, outline: "none",
-        }}
-      />
-
-      <div style={{ display: "flex", justifyContent: "space-between", gap: "12px", margin: "8px 2px 18px" }}>
-        <span style={{ fontSize: "12.5px", color: error ? FAE.coral : "rgba(248,249,250,0.45)" }}>
-          {error || `Hasta ${NOMBRE_MAX} caracteres.`}
-        </span>
-        <span style={{ fontSize: "12.5px", color: "rgba(248,249,250,0.35)" }}>{limpio.length}/{NOMBRE_MAX}</span>
-      </div>
-
+      {/* El botón principal de toda la cadena (acordado con la SIC): píldora teal de 48 px. */}
       <button
         type="button"
-        onClick={enviar}
-        disabled={!listo || enviando}
+        className="fae-msc-boton"
+        onClick={principal}
+        disabled={!activo}
         style={{
-          width: "100%", fontFamily: "Sora, sans-serif", fontSize: "14.5px", fontWeight: 600,
-          padding: "13px", borderRadius: "999px", border: "none",
-          cursor: listo && !enviando ? "pointer" : "default",
-          backgroundColor: listo && !enviando ? FAE.teal : "rgba(248,249,250,0.08)",
-          color: listo && !enviando ? FAE.bg : "rgba(248,249,250,0.4)",
+          width: "100%", minHeight: "48px", fontFamily: "Sora, sans-serif", fontSize: "15px", fontWeight: 700,
+          padding: "12px 16px", borderRadius: "999px", border: "none", marginTop: "2px",
+          cursor: activo ? "pointer" : "default",
+          backgroundColor: activo ? FAE.teal : "rgba(255,255,255,0.1)",
+          color: activo ? "#06202A" : "rgba(255,255,255,0.45)",
+          boxShadow: activo ? "0 4px 0 rgba(0,0,0,0.25)" : "none",
         }}
       >
-        {enviando ? "Guardando…" : "Crear mi mascota"}
+        {textoBoton}
       </button>
 
-      <button
-        type="button"
-        onClick={cerrarSesion}
-        style={{ display: "block", margin: "14px auto 0", fontFamily: "Inter, sans-serif", fontSize: "12.5px", color: "rgba(248,249,250,0.45)", background: "transparent", border: "none", cursor: "pointer", textDecoration: "underline" }}
-      >
-        Cancelar y salir
-      </button>
+      <div style={{ display: "flex", justifyContent: paso > 0 ? "space-between" : "center", alignItems: "center" }}>
+        {paso > 0 && (
+          <button
+            type="button"
+            onClick={() => setPaso(paso - 1)}
+            style={{ minHeight: "44px", padding: "0 8px", fontFamily: "Sora, sans-serif", fontWeight: 600, fontSize: "14px", color: "#fff", background: "transparent", border: "none", cursor: "pointer" }}
+          >
+            ‹ Atrás
+          </button>
+        )}
+        <button
+          type="button"
+          onClick={cerrarSesion}
+          style={{ minHeight: "44px", padding: "0 8px", fontFamily: "Inter, sans-serif", fontSize: "12.5px", color: "rgba(255,255,255,0.7)", background: "transparent", border: "none", cursor: "pointer", textDecoration: "underline" }}
+        >
+          Cancelar y salir
+        </button>
+      </div>
     </div>
   );
 }
