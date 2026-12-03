@@ -1,0 +1,581 @@
+{
+  "audio": "voz/regla-72-juan.mp3",
+  "duracion": 38.455,
+  "hash": "1c43c9dbf7ae1354",
+  "voz": "Juan - Clear & Expressive",
+  "voice_id": "FA1FBP9TKxnBiw45fHmS",
+  "genero": "male",
+  "modelo": "eleven_v4",
+  "caracteres": 557,
+  "escenas": [
+    {
+      "ini": 0,
+      "fin": 4,
+      "texto": "¿En cuánto tiempo se duplica una deuda de tarjeta que no pagas?",
+      "palabras": [
+        {
+          "w": "¿En",
+          "ini": 0,
+          "fin": 0.16
+        },
+        {
+          "w": "cuánto",
+          "ini": 0.24,
+          "fin": 0.52
+        },
+        {
+          "w": "tiempo",
+          "ini": 0.56,
+          "fin": 0.96
+        },
+        {
+          "w": "se",
+          "ini": 1.04,
+          "fin": 1.12
+        },
+        {
+          "w": "duplica",
+          "ini": 1.253,
+          "fin": 1.6
+        },
+        {
+          "w": "una",
+          "ini": 1.72,
+          "fin": 1.84
+        },
+        {
+          "w": "deuda",
+          "ini": 1.92,
+          "fin": 2.24
+        },
+        {
+          "w": "de",
+          "ini": 2.28,
+          "fin": 2.32
+        },
+        {
+          "w": "tarjeta",
+          "ini": 2.4,
+          "fin": 2.88
+        },
+        {
+          "w": "que",
+          "ini": 3.04,
+          "fin": 3.12
+        },
+        {
+          "w": "no",
+          "ini": 3.28,
+          "fin": 3.36
+        },
+        {
+          "w": "pagas?",
+          "ini": 3.52,
+          "fin": 4
+        }
+      ]
+    },
+    {
+      "ini": 4.48,
+      "fin": 10.4,
+      "texto": "Hay un atajo que usan los banqueros desde hace siglos: la regla del setenta y dos.",
+      "palabras": [
+        {
+          "w": "Hay",
+          "ini": 4.48,
+          "fin": 4.56
+        },
+        {
+          "w": "un",
+          "ini": 4.64,
+          "fin": 4.72
+        },
+        {
+          "w": "atajo",
+          "ini": 4.84,
+          "fin": 5.12
+        },
+        {
+          "w": "que",
+          "ini": 5.2,
+          "fin": 5.28
+        },
+        {
+          "w": "usan",
+          "ini": 5.36,
+          "fin": 5.6
+        },
+        {
+          "w": "los",
+          "ini": 5.64,
+          "fin": 5.68
+        },
+        {
+          "w": "banqueros",
+          "ini": 5.76,
+          "fin": 6.24
+        },
+        {
+          "w": "desde",
+          "ini": 6.32,
+          "fin": 6.64
+        },
+        {
+          "w": "hace",
+          "ini": 6.72,
+          "fin": 6.96
+        },
+        {
+          "w": "siglos:",
+          "ini": 7.12,
+          "fin": 8.08
+        },
+        {
+          "w": "la",
+          "ini": 8.16,
+          "fin": 8.24
+        },
+        {
+          "w": "regla",
+          "ini": 8.4,
+          "fin": 8.72
+        },
+        {
+          "w": "del",
+          "ini": 8.8,
+          "fin": 8.88
+        },
+        {
+          "w": "setenta",
+          "ini": 8.96,
+          "fin": 9.36
+        },
+        {
+          "w": "y",
+          "ini": 9.44,
+          "fin": 9.52
+        },
+        {
+          "w": "dos.",
+          "ini": 9.64,
+          "fin": 10.4
+        }
+      ]
+    },
+    {
+      "ini": 10.48,
+      "fin": 16.08,
+      "texto": "Divides setenta y dos entre la tasa de interés anual, y te da los años que tarda en duplicarse.",
+      "palabras": [
+        {
+          "w": "Divides",
+          "ini": 10.48,
+          "fin": 10.8
+        },
+        {
+          "w": "setenta",
+          "ini": 10.88,
+          "fin": 11.28
+        },
+        {
+          "w": "y",
+          "ini": 11.36,
+          "fin": 11.44
+        },
+        {
+          "w": "dos",
+          "ini": 11.52,
+          "fin": 11.6
+        },
+        {
+          "w": "entre",
+          "ini": 11.84,
+          "fin": 12.08
+        },
+        {
+          "w": "la",
+          "ini": 12.16,
+          "fin": 12.24
+        },
+        {
+          "w": "tasa",
+          "ini": 12.32,
+          "fin": 12.56
+        },
+        {
+          "w": "de",
+          "ini": 12.6,
+          "fin": 12.64
+        },
+        {
+          "w": "interés",
+          "ini": 12.8,
+          "fin": 13.04
+        },
+        {
+          "w": "anual,",
+          "ini": 13.12,
+          "fin": 13.76
+        },
+        {
+          "w": "y",
+          "ini": 13.8,
+          "fin": 13.84
+        },
+        {
+          "w": "te",
+          "ini": 13.92,
+          "fin": 14
+        },
+        {
+          "w": "da",
+          "ini": 14.08,
+          "fin": 14.16
+        },
+        {
+          "w": "los",
+          "ini": 14.28,
+          "fin": 14.4
+        },
+        {
+          "w": "años",
+          "ini": 14.48,
+          "fin": 14.72
+        },
+        {
+          "w": "que",
+          "ini": 14.8,
+          "fin": 14.88
+        },
+        {
+          "w": "tarda",
+          "ini": 14.96,
+          "fin": 15.28
+        },
+        {
+          "w": "en",
+          "ini": 15.32,
+          "fin": 15.36
+        },
+        {
+          "w": "duplicarse.",
+          "ini": 15.467,
+          "fin": 16.08
+        }
+      ]
+    },
+    {
+      "ini": 16.64,
+      "fin": 20.96,
+      "texto": "Pausa. Con una tarjeta al veintiocho por ciento, ¿cuántos años?",
+      "palabras": [
+        {
+          "w": "Pausa.",
+          "ini": 16.64,
+          "fin": 17.32
+        },
+        {
+          "w": "Con",
+          "ini": 17.6,
+          "fin": 17.76
+        },
+        {
+          "w": "una",
+          "ini": 17.84,
+          "fin": 17.92
+        },
+        {
+          "w": "tarjeta",
+          "ini": 18,
+          "fin": 18.4
+        },
+        {
+          "w": "al",
+          "ini": 18.48,
+          "fin": 18.56
+        },
+        {
+          "w": "veintiocho",
+          "ini": 18.64,
+          "fin": 19.12
+        },
+        {
+          "w": "por",
+          "ini": 19.2,
+          "fin": 19.36
+        },
+        {
+          "w": "ciento,",
+          "ini": 19.44,
+          "fin": 20.16
+        },
+        {
+          "w": "¿cuántos",
+          "ini": 20.187,
+          "fin": 20.48
+        },
+        {
+          "w": "años?",
+          "ini": 20.56,
+          "fin": 20.96
+        }
+      ]
+    },
+    {
+      "ini": 21.52,
+      "fin": 29.6,
+      "texto": "Setenta y dos entre veintiocho da dos coma seis. En menos de tres años, tus dos millones se vuelven cuatro.",
+      "palabras": [
+        {
+          "w": "Setenta",
+          "ini": 21.52,
+          "fin": 21.92
+        },
+        {
+          "w": "y",
+          "ini": 22,
+          "fin": 22.08
+        },
+        {
+          "w": "dos",
+          "ini": 22.16,
+          "fin": 22.24
+        },
+        {
+          "w": "entre",
+          "ini": 22.4,
+          "fin": 22.64
+        },
+        {
+          "w": "veintiocho",
+          "ini": 22.72,
+          "fin": 23.28
+        },
+        {
+          "w": "da",
+          "ini": 23.52,
+          "fin": 23.68
+        },
+        {
+          "w": "dos",
+          "ini": 23.92,
+          "fin": 24.16
+        },
+        {
+          "w": "coma",
+          "ini": 24.24,
+          "fin": 24.48
+        },
+        {
+          "w": "seis.",
+          "ini": 24.56,
+          "fin": 25.04
+        },
+        {
+          "w": "En",
+          "ini": 25.44,
+          "fin": 25.6
+        },
+        {
+          "w": "menos",
+          "ini": 25.68,
+          "fin": 25.92
+        },
+        {
+          "w": "de",
+          "ini": 26,
+          "fin": 26.16
+        },
+        {
+          "w": "tres",
+          "ini": 26.28,
+          "fin": 26.4
+        },
+        {
+          "w": "años,",
+          "ini": 26.48,
+          "fin": 27.04
+        },
+        {
+          "w": "tus",
+          "ini": 27.093,
+          "fin": 27.2
+        },
+        {
+          "w": "dos",
+          "ini": 27.36,
+          "fin": 27.44
+        },
+        {
+          "w": "millones",
+          "ini": 27.52,
+          "fin": 28
+        },
+        {
+          "w": "se",
+          "ini": 28.16,
+          "fin": 28.24
+        },
+        {
+          "w": "vuelven",
+          "ini": 28.32,
+          "fin": 28.64
+        },
+        {
+          "w": "cuatro.",
+          "ini": 28.72,
+          "fin": 29.6
+        }
+      ]
+    },
+    {
+      "ini": 29.627,
+      "fin": 34.88,
+      "texto": "Y funciona a tu favor: un ahorro al ocho por ciento se duplica en unos nueve años.",
+      "palabras": [
+        {
+          "w": "Y",
+          "ini": 29.627,
+          "fin": 29.653
+        },
+        {
+          "w": "funciona",
+          "ini": 29.68,
+          "fin": 30.08
+        },
+        {
+          "w": "a",
+          "ini": 30.12,
+          "fin": 30.16
+        },
+        {
+          "w": "tu",
+          "ini": 30.24,
+          "fin": 30.32
+        },
+        {
+          "w": "favor:",
+          "ini": 30.52,
+          "fin": 31.12
+        },
+        {
+          "w": "un",
+          "ini": 31.2,
+          "fin": 31.28
+        },
+        {
+          "w": "ahorro",
+          "ini": 31.36,
+          "fin": 31.68
+        },
+        {
+          "w": "al",
+          "ini": 31.8,
+          "fin": 31.92
+        },
+        {
+          "w": "ocho",
+          "ini": 32,
+          "fin": 32.16
+        },
+        {
+          "w": "por",
+          "ini": 32.24,
+          "fin": 32.4
+        },
+        {
+          "w": "ciento",
+          "ini": 32.48,
+          "fin": 32.8
+        },
+        {
+          "w": "se",
+          "ini": 32.88,
+          "fin": 32.96
+        },
+        {
+          "w": "duplica",
+          "ini": 33.04,
+          "fin": 33.48
+        },
+        {
+          "w": "en",
+          "ini": 33.52,
+          "fin": 33.6
+        },
+        {
+          "w": "unos",
+          "ini": 33.68,
+          "fin": 33.92
+        },
+        {
+          "w": "nueve",
+          "ini": 34.08,
+          "fin": 34.4
+        },
+        {
+          "w": "años.",
+          "ini": 34.48,
+          "fin": 34.88
+        }
+      ]
+    },
+    {
+      "ini": 35.44,
+      "fin": 38.48,
+      "texto": "Mándaselo al que dice que la tarjeta la paga después.",
+      "palabras": [
+        {
+          "w": "Mándaselo",
+          "ini": 35.44,
+          "fin": 35.92
+        },
+        {
+          "w": "al",
+          "ini": 35.96,
+          "fin": 36
+        },
+        {
+          "w": "que",
+          "ini": 36.08,
+          "fin": 36.16
+        },
+        {
+          "w": "dice",
+          "ini": 36.24,
+          "fin": 36.4
+        },
+        {
+          "w": "que",
+          "ini": 36.48,
+          "fin": 36.56
+        },
+        {
+          "w": "la",
+          "ini": 36.6,
+          "fin": 36.64
+        },
+        {
+          "w": "tarjeta",
+          "ini": 36.72,
+          "fin": 37.12
+        },
+        {
+          "w": "la",
+          "ini": 37.2,
+          "fin": 37.28
+        },
+        {
+          "w": "paga",
+          "ini": 37.36,
+          "fin": 37.52
+        },
+        {
+          "w": "después.",
+          "ini": 37.6,
+          "fin": 38.48
+        }
+      ]
+    }
+  ]
+}
