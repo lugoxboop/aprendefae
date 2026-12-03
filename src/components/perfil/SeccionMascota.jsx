@@ -106,12 +106,12 @@ const POSES = [
 ];
 
 /* La muestra: los mismos ojos dibujados que lleva la mascota (ojoVector). */
-function MuestraOjo({ id }) {
+function MuestraOjo({ id, pestanas = false }) {
   const bicolor = id === "bicolor";
   const iris = id === "natural" ? IRIS_NATURAL : irisDe(id);
   /* Un disco de piel detrás, para que el párpado no quede flotando sobre el fondo oscuro. */
   const piel = (x) => `<circle cx="${x}" cy="19" r="18" fill="#E8C69A"/>`;
-  const svg = piel(19) + piel(57) + ojoVector(`mu-${id}-i`, 19, 19, 34, 34, iris, "abierto", "i") + ojoVector(`mu-${id}-d`, 57, 19, 34, 34, bicolor ? IRIS_BICOLOR_OTRO : iris, "abierto", "d");
+  const svg = piel(19) + piel(57) + ojoVector(`mu-${id}-i`, 19, 19, 34, 34, iris, "abierto", "i", pestanas) + ojoVector(`mu-${id}-d`, 57, 19, 34, 34, bicolor ? IRIS_BICOLOR_OTRO : iris, "abierto", "d", pestanas);
   return <svg className="fae-ed-ojos" viewBox="0 0 76 38" width="80" height="40" aria-hidden="true" dangerouslySetInnerHTML={{ __html: svg }} />;
 }
 
@@ -170,6 +170,7 @@ const CSS = `
 .fae-ed-carta b{font:700 12.5px Sora,sans-serif;text-align:center;line-height:1.25}
 .fae-ed-carta small{font-size:11px;color:#93A3B8;text-align:center;line-height:1.3}
 .fae-ed-marca{position:absolute;top:6px;right:6px;width:20px;height:20px;border-radius:999px;background:${FAE.teal};color:#06202A;font:800 12px/20px Sora,sans-serif;text-align:center}
+.fae-ed-sexo{display:flex;gap:8px;margin:2px 0 14px}
 .fae-ed-ojos{display:block;margin:12px auto 8px;filter:drop-shadow(0 2px 4px rgba(0,0,0,.35))}
 .fae-ed-regla{margin-bottom:20px}
 .fae-ed-regla-cab{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px}
@@ -215,6 +216,7 @@ export default function SeccionMascota({ perfil: perfilProp = null, completo = f
   const [nombre, setNombre] = useState(() => perfil?.mascota_nombre ?? "");
   const [paleta, setPaleta] = useState(() => perfil?.mascota_paleta ?? "natural");
   const [ojos, setOjos] = useState(() => perfil?.mascota_ojos ?? "natural");
+  const [sexo, setSexo] = useState(() => perfil?.mascota_sexo ?? null);
   const [cuerpo, setCuerpo] = useState(() => ajustesDe(perfil));
   const [pestana, setPestana] = useState(completo ? "animal" : "raza");
   const [pose, setPose] = useState("tranquila");
@@ -226,12 +228,14 @@ export default function SeccionMascota({ perfil: perfilProp = null, completo = f
   const pNom = perfil?.mascota_nombre ?? "";
   const pPal = perfil?.mascota_paleta ?? "natural";
   const pOjos = perfil?.mascota_ojos ?? "natural";
+  const pSexo = perfil?.mascota_sexo ?? null;
   const pCpx = perfil?.mascota_complexion ?? 0;
   const pCab = perfil?.mascota_cabeza ?? 0;
   useEffect(() => { setEspecie(pEsp); }, [pEsp]);
   useEffect(() => { setNombre(pNom); }, [pNom]);
   useEffect(() => { setPaleta(pPal); }, [pPal]);
   useEffect(() => { setOjos(pOjos); }, [pOjos]);
+  useEffect(() => { setSexo(pSexo); }, [pSexo]);
   useEffect(() => { setCuerpo(ajustesDe({ mascota_complexion: pCpx, mascota_cabeza: pCab })); }, [pCpx, pCab]);
 
   if (!perfil || (!completo && !perfil.mascota_especie)) return null;
@@ -254,6 +258,14 @@ export default function SeccionMascota({ perfil: perfilProp = null, completo = f
     const antes = ojos;
     setOjos(id);
     guardarCon(antes, setOjos, () => auth?.cambiarOjos?.(id));
+  };
+
+  /* Macho o hembra (0180): hembra lleva pestañas. */
+  const elegirSexo = (id) => {
+    if (id === sexo) return;
+    const antes = sexo;
+    setSexo(id);
+    guardarCon(antes, setSexo, () => auth?.cambiarSexo?.(id));
   };
 
   const ajustar = (campo, valor) => {
@@ -312,7 +324,7 @@ export default function SeccionMascota({ perfil: perfilProp = null, completo = f
   const comp = COMPLEXIONES.find((c) => c.valor === cuerpo.complexion)?.nombre;
   const cab = CABEZAS.find((c) => c.valor === cuerpo.cabeza)?.nombre;
   /* Lo que comparten todas las miniaturas: la mascota tal como va. */
-  const comoVa = { especie, paleta, ojos, complexion: cuerpo.complexion, cabeza: cuerpo.cabeza };
+  const comoVa = { especie, paleta, ojos, sexo, complexion: cuerpo.complexion, cabeza: cuerpo.cabeza };
 
   return (
     <div className="fae-ed" data-seccion-mascota style={{ "--ed-tono": rgb(raza?.muestra) }}>
@@ -439,6 +451,24 @@ export default function SeccionMascota({ perfil: perfilProp = null, completo = f
 
           {pestana === "ojos" && (
             <>
+              <p className="fae-ed-titulo">¿Macho o hembra?</p>
+              <p className="fae-ed-ayuda">Si es hembra, sus ojos llevan pestañas.</p>
+              <div className="fae-ed-sexo" role="radiogroup" aria-label="Macho o hembra">
+                {[{ id: "macho", nombre: "Macho" }, { id: "hembra", nombre: "Hembra" }].map((o) => (
+                  <button
+                    key={o.id}
+                    type="button"
+                    role="radio"
+                    className="fae-ed-pose"
+                    aria-checked={(sexo ?? "macho") === o.id}
+                    aria-pressed={(sexo ?? "macho") === o.id}
+                    data-sexo={o.id}
+                    onClick={() => elegirSexo(o.id)}
+                  >
+                    {o.nombre}
+                  </button>
+                ))}
+              </div>
               <p className="fae-ed-titulo">Color de ojos</p>
               <p className="fae-ed-ayuda">
                 Colores reales de animales. «Uno de cada color» es la heterocromía de los huskies y algunos gatos.
@@ -456,7 +486,7 @@ export default function SeccionMascota({ perfil: perfilProp = null, completo = f
                     onClick={() => elegirOjos(o.id)}
                   >
                     {ojos === o.id && <span className="fae-ed-marca" aria-hidden="true">✓</span>}
-                    <MuestraOjo id={o.id} />
+                    <MuestraOjo id={o.id} pestanas={sexo === "hembra"} />
                     <b>{o.nombre}</b>
                   </button>
                 ))}

@@ -20,11 +20,13 @@ import { asegurarEstiloMarioneta } from "../mascota/marioneta-estilo.js";
  * hueco. El SVG es estático y de la casa, así que va por dangerouslySetInnerHTML
  * sin riesgo —no entra texto de nadie—.
  */
-export default function Mascota({ especie, perfil, puestos, paleta, ojos, complexion, cabeza, tamano = 96, titulo, animo = "quieta", encuadre = null, style = null, ...resto }) {
+export default function Mascota({ especie, perfil, puestos, paleta, ojos, sexo, complexion, cabeza, tamano = 96, titulo, animo = "quieta", encuadre = null, style = null, ...resto }) {
   const esp = especie ?? perfil?.mascota_especie ?? null;
   if (!esp) return null;
   const pal = paleta ?? perfil?.mascota_paleta ?? null;
   const oj = ojos ?? perfil?.mascota_ojos ?? null;
+  /* 0180: hembra lleva pestañas; macho o sin elegir, no. */
+  const hembra = (sexo ?? perfil?.mascota_sexo ?? null) === "hembra";
   /* El cuerpo a medida (0174): los explícitos, o los del perfil. */
   const aj = ajustesDe(perfil);
   const cpx = complexion ?? aj.complexion;
@@ -55,11 +57,12 @@ export default function Mascota({ especie, perfil, puestos, paleta, ojos, comple
     const conOjos = oj && oj !== "natural";
     const { viewBox, inner } = svgMarioneta(esp, {
       tinte: tinteDe(pal),
-      uid: `${esp}-${pal || "natural"}-${conOjos ? oj : "o"}`,
+      uid: `${esp}-${pal || "natural"}-${conOjos ? oj : "o"}${hembra ? "-h" : ""}`,
       busto,
       puestos: pst,
       iris: conOjos ? irisDe(oj) : null,
       bicolor: oj === "bicolor",
+      pestanas: hembra,
       complexion: cpx,
       cabeza: cab,
     });
@@ -73,6 +76,7 @@ export default function Mascota({ especie, perfil, puestos, paleta, ojos, comple
         data-mascota={esp}
         data-paleta={pal || "natural"}
         data-ojos={oj || "natural"}
+        data-sexo={hembra ? "hembra" : "macho"}
         data-complexion={cpx}
         data-cabeza={cab}
         data-animo={mov}

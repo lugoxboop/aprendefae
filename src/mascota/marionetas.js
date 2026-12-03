@@ -371,7 +371,7 @@ export const TRAZO_OJO = "#2A1D15";
 export const IRIS_NATURAL = "#5E3A1E";
 const hexDe = (c) => "#" + c.map((x) => Math.round(Math.min(1, Math.max(0, x)) * 255).toString(16).padStart(2, "0")).join("");
 const n1 = (v) => +v.toFixed(2);
-export function ojoVector(id, cx, cy, w, h, iris, forma = "abierto", lado = "i") {
+export function ojoVector(id, cx, cy, w, h, iris, forma = "abierto", lado = "i", pestanas = false) {
   const rx = w * 0.42, ry = Math.max(h * 0.45, rx * 1.04);
   const t = w * 0.06;
   /*
@@ -404,16 +404,18 @@ export function ojoVector(id, cx, cy, w, h, iris, forma = "abierto", lado = "i")
   /* Dos pestañitas cortas en la punta de fuera, abiertas en abanico. */
   const pestana = [[0.36, -0.2, 1], [0.2, -0.36, 0.8]].map(([dx, dy, g]) =>
     `<path d="M${n1(xF + dentro * rx * 0.04)} ${n1(yF)} Q${n1(xF + fuera * rx * dx * 0.5)} ${n1(yF + ry * dy * 0.2)} ${n1(xF + fuera * rx * dx)} ${n1(yF + ry * dy)}" fill="none" stroke="${TRAZO_OJO}" stroke-width="${n1(t * g)}" stroke-linecap="round"/>`).join("");
-  const parpado = `<path d="${curva}" fill="none" stroke="${TRAZO_OJO}" stroke-width="${n1(t * 1.2)}" stroke-linecap="round"/>` + pestana;
+  /* Las pestañas, solo si la mascota es hembra (0180, Mateo 3-dic). */
+  const parpado = `<path d="${curva}" fill="none" stroke="${TRAZO_OJO}" stroke-width="${n1(t * 1.2)}" stroke-linecap="round"/>` + (pestanas ? pestana : "");
   const cuerpo =
     `<ellipse cx="${n1(cx)}" cy="${n1(cy)}" rx="${n1(rx)}" ry="${n1(ry)}" fill="${hondo}"/>` +
     `<ellipse cx="${n1(cx)}" cy="${n1(cy + ry * 0.06)}" rx="${n1(rx * 0.86)}" ry="${n1(ry * 0.84)}" fill="${base}"/>` +
     /* La sombra que deja el párpado sobre el iris. */
     `<path d="M${n1(cx - rx)} ${n1(cy - ry)} L${n1(cx + rx)} ${n1(cy - ry)} L${n1(cx + rx)} ${n1(cy + ry * 0.05)} Q${n1(cx)} ${n1(cy - ry * 0.3)} ${n1(cx - rx)} ${n1(cy + ry * 0.05)}Z" fill="${hondo}" opacity=".5"/>` +
     `<path d="M${n1(cx - rx * 0.6)} ${n1(cy + ry * 0.36)} Q${n1(cx)} ${n1(cy + ry * 0.96)} ${n1(cx + rx * 0.6)} ${n1(cy + ry * 0.36)} Q${n1(cx)} ${n1(cy + ry * 0.64)} ${n1(cx - rx * 0.6)} ${n1(cy + ry * 0.36)}Z" fill="${luz}" opacity=".85"/>` +
-    `<ellipse cx="${n1(cx)}" cy="${n1(cy + ry * 0.06)}" rx="${n1(rx * 0.38)}" ry="${n1(ry * 0.44)}" fill="#120B07"/>` +
-    `<ellipse cx="${n1(cx - rx * 0.28)}" cy="${n1(cy - ry * 0.1)}" rx="${n1(rx * 0.17)}" ry="${n1(ry * 0.16)}" fill="#fff" opacity=".95"/>` +
-    `<circle cx="${n1(cx + rx * 0.3)}" cy="${n1(cy + ry * 0.36)}" r="${n1(rx * 0.08)}" fill="#fff" opacity=".8"/>` +
+    `<ellipse cx="${n1(cx)}" cy="${n1(cy + ry * 0.06)}" rx="${n1(rx * 0.52)}" ry="${n1(ry * 0.58)}" fill="#120B07"/>` +
+        /* Tierno (3-dic): pupila grande y dos brillos redondos, uno grande arriba y uno chico abajo. */
+    `<ellipse cx="${n1(cx - rx * 0.26)}" cy="${n1(cy - ry * 0.08)}" rx="${n1(rx * 0.22)}" ry="${n1(ry * 0.21)}" fill="#fff"/>` +
+    `<circle cx="${n1(cx + rx * 0.26)}" cy="${n1(cy + ry * 0.34)}" r="${n1(rx * 0.1)}" fill="#fff" opacity=".9"/>` +
     `<ellipse cx="${n1(cx)}" cy="${n1(cy)}" rx="${n1(rx)}" ry="${n1(ry)}" fill="none" stroke="${TRAZO_OJO}" stroke-width="${n1(t)}"/>`;
   return `<g data-ojo="${forma}">${clip}<g clip-path="url(#${id})">${cuerpo}</g>${parpado}</g>`;
 }
@@ -510,7 +512,7 @@ export const tieneMarioneta = (especie) => Boolean(MARIONETAS[especie] && PIEZAS
  * Devuelve { viewBox, inner }. El ánimo NO va aquí: es una clase en el <svg>
  * (mta-<animo>), así cambiar de ánimo no vuelve a pintar nada.
  */
-export function svgMarioneta(especie, { tinte = null, uid = "m", busto = false, puestos = [], iris = null, bicolor = false, complexion = 0, cabeza: tamCabeza = 0 } = {}) {
+export function svgMarioneta(especie, { tinte = null, uid = "m", busto = false, puestos = [], iris = null, bicolor = false, pestanas = false, complexion = 0, cabeza: tamCabeza = 0 } = {}) {
   const M0 = MARIONETAS[especie];
   const P = PIEZAS[especie];
   if (!M0 || !P) return null;
@@ -624,7 +626,7 @@ export function svgMarioneta(especie, { tinte = null, uid = "m", busto = false, 
   const ojoAbierto = (p, i, forma = "abierto") => {
     if (!p) return "";
     const d = P.piezas[p[0]] || [30, 30];
-    return ojoVector(`mta-oj-${uid}-${nOjo++}`, p[1] + d[0] / 2, p[2] + d[1] / 2, d[0], d[1], colorOjo(i), forma, i === 0 ? "i" : "d");
+    return ojoVector(`mta-oj-${uid}-${nOjo++}`, p[1] + d[0] / 2, p[2] + d[1] / 2, d[0], d[1], colorOjo(i), forma, i === 0 ? "i" : "d", pestanas);
   };
   /* Los ojos de un ánimo (triste, racha) en el mismo sitio que los abiertos, con su párpado. */
   const ojosCon = (forma) => C.tranquila.ojos.map((p, i) => ojoAbierto(p, i, forma)).join("");

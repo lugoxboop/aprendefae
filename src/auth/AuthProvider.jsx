@@ -309,6 +309,18 @@ export function AuthProvider({ children }) {
     [session, aplicarPerfil],
   );
 
+  /* Macho o hembra (0180): con hembra los ojos llevan pestañas. */
+  const cambiarSexo = useCallback(
+    async (sexo) => {
+      if (!supabase || !session) return { error: "Sin sesión activa." };
+      const { data, error } = await supabase.rpc("mascota_sexo_elegir", { p_sexo: sexo ?? "" });
+      if (error) return { error: error.message };
+      aplicarPerfil(data);
+      return { data };
+    },
+    [session, aplicarPerfil],
+  );
+
   /* Comprar un accesorio de la mascota (0165). Descuenta cristales en la base. */
   const comprarAccesorio = useCallback(
     async (clave) => {
@@ -381,6 +393,7 @@ export function AuthProvider({ children }) {
       elegirMascota,
       personalizarMascota,
       cambiarOjos,
+      cambiarSexo,
       ajustarMascota,
       comprarAccesorio,
       equiparAccesorio,
@@ -390,7 +403,7 @@ export function AuthProvider({ children }) {
       apodoDisponible,
       cerrarSesion,
     }),
-    [cargando, leyendoPerfil, session, perfil, errorPerfil, necesitaApodo, necesitaMascota, motivoLogin, pedirCuenta, cerrarDialogo, crearPerfil, elegirMascota, personalizarMascota, cambiarOjos, ajustarMascota, comprarAccesorio, equiparAccesorio, guardarPerfil, aplicarPerfil, refrescarPerfil, apodoDisponible, cerrarSesion]
+    [cargando, leyendoPerfil, session, perfil, errorPerfil, necesitaApodo, necesitaMascota, motivoLogin, pedirCuenta, cerrarDialogo, crearPerfil, elegirMascota, personalizarMascota, cambiarOjos, cambiarSexo, ajustarMascota, comprarAccesorio, equiparAccesorio, guardarPerfil, aplicarPerfil, refrescarPerfil, apodoDisponible, cerrarSesion]
   );
 
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;
