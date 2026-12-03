@@ -32,7 +32,7 @@ const M = {
   sirve: W(11, "sirve", 0.1), actuar: W(11, "actuar", 0.4), esperar11: W(11, "esperar", 0.95),
   ahora: W(12, "Ahora", 0.05), critica12: W(12, "crítica", 0.4), pronostica: W(12, "pronostica", 0.75),
 };
-const RETO = { t0: E(8) + 0.2, a: "Sí", b: "No", gana: "b", y: 1170, pregunta: "¿Horas extra para el letrero?" };
+const RETO = { t0: E(8) + 0.2, a: "Sí", b: "No", gana: "b", y: 1000, pregunta: "¿Horas extra para el letrero?" };
 const GOLPES = [{ t: M.toldos1, f: 0.5 }, { t: M.mide, f: 0.4 }, { t: M.tarde3, f: 0.5 }, { t: M.feria4, f: 0.6 }, { t: M.costurera, f: 0.4 }, { t: M.paralelo, f: 0.4 }, { t: RETO.t0 + RETO_S, f: 0.6 }, { t: M.feli, f: 0.75 }, { t: M.ahora + 0.35, f: 0.6 }];
 const im = golpe(GOLPES);
 
@@ -45,16 +45,16 @@ const PLANOS = [
 const PIA = { esp: "hamster-gorra", semilla: 7 };
 const RAMON = { esp: "perro-corbatin", semilla: 9 };
 
-/* el diagrama de barras: días 0..13 */
-const GX = 250, DIA = 53, FERIA = 10, HOY = 4;
+/* el diagrama de barras: días 0..15; hoy es el día 4 y la feria el 14 (faltan diez días) */
+const GX = 250, DIA = 46, FERIA = 14, HOY = 4;
 const dx = (d) => GX + d * DIA;
 function estado(t) {
   const tarde = sale(rampa(t, M.tarde3 - 0.4, 0.8));            /* los toldos se alargan 3 días */
   const inten = sale(rampa(t, M.costurera - 0.4, 0.8));         /* intensificar: 2 días menos */
   const rapido = sale(rampa(t, M.paralelo - 0.3, 0.8));         /* ejecución rápida: el carrito arranca 1 día antes */
-  const toldoFin = 5 + 3 * tarde - 2 * inten;
+  const toldoFin = 7 + 3 * tarde - 2 * inten;
   const carritoIni = toldoFin - 1 * rapido;
-  return { tarde, inten, rapido, toldoFin, carritoIni, carritoFin: carritoIni + 4 };
+  return { tarde, inten, rapido, toldoFin, carritoIni, carritoFin: carritoIni + 5 };
 }
 function Barra({ fila, a, b, color, plan = false, critica = false, txt, op = 1 }) {
   return (
@@ -71,17 +71,21 @@ function Gantt({ t, p, foco = -1, critica = 0, holgura = 0, apagar = 1 }) {
   return (
     <Tablon x={540} y={170} w={1020} h={740} txt="" p={p} alto={700} color="#FFFDF6" giro={-0.6}>
       <div style={{ position: "absolute", left: 24, top: 18, fontFamily: "Sora", fontWeight: 800, fontSize: 50 }}>🗓️ cronograma</div>
-      {Array.from({ length: 14 }, (_, d) => <div key={d} style={{ position: "absolute", left: dx(d) - 22, top: 92, width: 44, textAlign: "center", fontFamily: "Inter", fontWeight: 800, fontSize: 28, color: "#8A7A68" }}>{d}</div>)}
+      <div style={{ position: "absolute", right: 30, top: 26, display: "flex", gap: 20, alignItems: "center", fontFamily: "Inter", fontWeight: 800, fontSize: 30, opacity: apagar }}>
+        <span style={{ display: "inline-block", width: 60, height: 20, border: `4px dashed ${TINTA}`, background: "rgba(90,70,54,.25)", borderRadius: 8 }} />plan
+        <span style={{ display: "inline-block", width: 60, height: 34, border: `5px solid ${TINTA}`, background: "#FFD9C2", borderRadius: 8 }} />real
+      </div>
+      {Array.from({ length: 8 }, (_, k) => k * 2).map((d) => <div key={d} style={{ position: "absolute", left: dx(d) - 30, top: 88, width: 60, textAlign: "center", fontFamily: "Inter", fontWeight: 800, fontSize: 34, color: "#8A7A68" }}>{d}</div>)}
       {FILAS.map(([ic, n], k) => <div key={n} style={{ position: "absolute", left: 18, top: 165 + k * 175, fontFamily: "Inter", fontWeight: 800, fontSize: 38, opacity: foco < 0 || foco === k ? 1 : 0.35 }}>{ic} {n}</div>)}
       {/* plan (línea punteada) y real (barra) */}
-      <Barra fila={0} a={0} b={5} plan op={apagar} />
+      <Barra fila={0} a={0} b={7} plan op={apagar} />
       <Barra fila={0} a={0} b={s.toldoFin} color={s.tarde > 0.5 && s.inten < 0.5 ? "#FFB3A8" : "#FFD9C2"} critica={critica > 0.5} txt={s.inten > 0.5 ? "🧵🧵" : ""} op={foco < 0 || foco === 0 ? 1 : 0.35} />
-      <Barra fila={1} a={5} b={9} plan op={apagar} />
+      <Barra fila={1} a={7} b={12} plan op={apagar} />
       <Barra fila={1} a={s.carritoIni} b={s.carritoFin} color="#D9A86C" critica={critica > 0.5} op={foco < 0 || foco === 1 ? 1 : 0.35} />
-      <Barra fila={2} a={2} b={4} plan op={apagar} />
-      <Barra fila={2} a={2} b={4 + 2 * s.tarde} color="#C9D7F2" op={foco < 0 || foco === 2 ? 1 : 0.35} />
-      {holgura > 0 && <div style={{ position: "absolute", left: dx(6), top: 150 + 2 * 175 + 130, width: (FERIA - 6) * DIA * sale(holgura), height: 18, borderTop: `6px dashed ${VERDE3}` }} />}
-      {holgura > 0.6 && <div style={{ position: "absolute", left: dx(7), top: 150 + 2 * 175 + 140, fontFamily: "Sora", fontWeight: 800, fontSize: 34, color: VERDE3 }}>holgura</div>}
+      <Barra fila={2} a={2} b={5} plan op={apagar} />
+      <Barra fila={2} a={2} b={5 + 2 * s.tarde} color="#C9D7F2" op={foco < 0 || foco === 2 ? 1 : 0.35} />
+      {holgura > 0 && <div style={{ position: "absolute", left: dx(7), top: 150 + 2 * 175 + 130, width: (FERIA - 7) * DIA * sale(holgura), height: 18, borderTop: `6px dashed ${VERDE3}` }} />}
+      {holgura > 0.6 && <div style={{ position: "absolute", left: dx(9), top: 150 + 2 * 175 + 140, fontFamily: "Sora", fontWeight: 800, fontSize: 34, color: VERDE3 }}>holgura</div>}
       {/* hoy */}
       <div style={{ position: "absolute", left: dx(HOY) - 3, top: 130, width: 6, height: 540, background: AZUL3, opacity: 0.8 }} />
       <div style={{ position: "absolute", left: dx(HOY) - 40, top: 668, width: 80, textAlign: "center", fontFamily: "Sora", fontWeight: 800, fontSize: 32, color: AZUL3 }}>hoy</div>

@@ -32,7 +32,7 @@ const M = {
   sirve: W(11, "sirve", 0.1), pedir: W(11, "pedir", 0.45), equivocar: W(11, "equivocar", 0.95),
   ahora: W(12, "Ahora", 0.05), estima: W(12, "estima", 0.25), rango12: W(12, "rango", 0.95),
 };
-const RETO = { t0: E(7) + 0.2, a: "Sí, exacto", b: "No, es un rango", gana: "b", y: 1150, pregunta: "¿Dos millones es un número exacto?" };
+const RETO = { t0: E(7) + 0.2, a: "Sí, exacto", b: "No, es un rango", gana: "b", y: 1000, pregunta: "¿2 millones es exacto?" };
 const GOLPES = [{ t: M.mucho, f: 0.5 }, { t: M.setenta, f: 0.4 }, { t: M.millones, f: 0.6 }, { t: M.contingencias, f: 0.4 }, { t: M.diez, f: 0.5 }, { t: RETO.t0 + RETO_S, f: 0.6 }, { t: M.refina, f: 0.4 }, { t: M.feli, f: 0.75 }, { t: M.ahora + 0.35, f: 0.6 }];
 const im = golpe(GOLPES);
 
@@ -108,13 +108,14 @@ function Pila({ t }) {
   return (
     <EscenaV3 cam={cam} mundo="taller" t={t} dx={g.dx} dy={g.dy}>
       {RECURSOS.map((r, k) => <Tablon key={r.txt} x={330} y={PISO - (k + 1) * BH} w={480} h={BH - 8} txt={`${r.ic} ${r.txt}`} sub={`$ ${r.v} mil`} tam={44} p={rampa(t, r.t0 - 0.35, 0.45)} alto={900} color={r.c} giro={[-1, 1, -0.5, 0.8][k]} />)}
-      <Tablon x={330} y={PISO - 5 * BH - 20} w={480} h={BH - 8} txt="🛡️ reserva" sub="para contingencias" tam={44} p={res} alto={900} color="#DDE3FF" giro={-1} />
+      <Tablon x={330} y={PISO - 5 * BH - 20} w={480} h={BH - 8} txt="🛡️ reserva + $ 200 mil" sub="para contingencias" tam={44} p={res} alto={900} color="#DDE3FF" giro={-1} />
       {res > 0 && <div style={{ position: "absolute", left: 82, top: PISO - 5 * BH - 30, width: 496, height: BH + 4, border: `7px dashed ${AZUL3}`, borderRadius: 20, opacity: res }} />}
       <Polvo x={330} y={PISO} w={480} t={t} t0={M.madera} />
-      <Cifra x={770} y={500} txt={`$ ${suma === 2000 ? "2.000" : suma} mil`} p={rampa(t, M.madera - 0.2, 0.3) * (1 - total)} tam={66} color="#FFFDF6" />
+      <Cifra x={770} y={500} txt={`$ ${String(suma).replace(/\B(?=(\d{3})+(?!\d))/g, ".")} mil`} p={rampa(t, M.madera - 0.2, 0.3) * (1 - total)} tam={66} color="#FFFDF6" />
       <Cifra x={770} y={480} txt="$ 2 M" p={total} tam={150} color={MANGO} />
+      <Rotulo x={770} y={630} txt="+ reserva $ 0,2 M" p={rampa(t, M.reserva - 0.2, 0.3)} tam={44} fondo="#DDE3FF" giro={-2} />
       <Rotulo x={770} y={330} txt="🧮 suma" p={total} tam={48} fondo="#FFF0C8" giro={2} />
-      <Chip x={790} y={720} ic="📈" txt="¿y si sube la tela?" p={rampa(t, M.sube - 0.4, 0.3)} tam={40} fondo="#FFE1D8" giro={-2} />
+      <Chip x={700} y={760} ic="📈" txt="¿y si sube la tela?" p={rampa(t, M.sube - 0.4, 0.3)} tam={40} fondo="#FFE1D8" giro={-2} />
       <Actor esp={PIA.esp} x={880} y={1600} t={t} alto={420} semilla={PIA.semilla} cara="feliz" bd={-80 * pulso(t, M.recurso - 0.2, 1)} salto={40 * pulso(t, M.millones - 0.2, 0.4)} />
     </EscenaV3>
   );
@@ -130,7 +131,7 @@ function Rango({ t }) {
       <Rotulo x={540} y={240} txt="📚 más información" p={rampa(t, S(6) - 0.3, 0.3)} tam={54} fondo="#DDF5E6" giro={-2} />
       <Eje y={480} p={rampa(t, S(6) - 0.3, 0.4)} banda={[lerp(1.5, 1.9, cierra), lerp(3.5, 2.2, cierra)]} centro={1}
         etiquetas={[t > M.cinco - 0.3 ? "−5 %" : "−25 %", t > M.diez - 0.3 ? "+10 %" : "+75 %"]} />
-      <Cifra x={540} y={900} txt="≈ $ 2 M" p={rampa(t, S(7) - 0.4, 0.4) * (enReto ? 0.3 : 1)} tam={120} color={MANGO} />
+      <Cifra x={540} y={900} txt="≈ $ 2 M" p={rampa(t, S(7) - 0.4, 0.4) * (enReto ? 0 : 1)} tam={120} color={MANGO} />
       <Rotulo x={540} y={1070} txt="🔍 se refina al saber más" p={rampa(t, M.refina - 0.3, 0.3)} tam={48} fondo="#FFF0C8" giro={2} />
       <Actor esp={CARMEN.esp} x={170} y={1600} t={t} alto={380} semilla={CARMEN.semilla} cara="feliz" op={enReto ? 0.6 : 1} />
       <Actor esp={PIA.esp} x={enReto ? 990 : 910} y={1600} t={t} alto={400} semilla={PIA.semilla} cara={t > M.no && t < E(8) ? "guino" : "feliz"}

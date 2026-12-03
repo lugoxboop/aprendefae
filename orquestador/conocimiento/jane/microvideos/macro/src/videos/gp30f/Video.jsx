@@ -27,12 +27,12 @@ const M = {
   suma: W(6, "suma", 0.1), doce: W(6, "doce", 0.55), cuatro6: W(6, "cuatro", 0.9),
   trampa: W(7, "trampa", 0.2),
   cuatro8: W(8, "Cuatro", 0.05), mira: W(8, "mira", 0.25), promedio: W(8, "promedio", 0.55), mal: W(8, "mal", 0.95),
-  base: W(9, "base", 0.15), calculo: W(9, "calculó", 0.35), supuestos: W(9, "supuestos", 0.5), rango: W(9, "rango", 0.65), uno: W(9, "uno", 0.95),
+  base: W(9, "base", 0.15), calculo: W(9, "calculó", 0.35), supuestos: W(9, "supuestos", 0.5), rango: W(9, "rango", 0.65), uno: W(9, "siete", 0.9),
   feli: W(10, "Felicidades", 0.05),
   sirve: W(11, "sirve", 0.1), cronograma: W(11, "cronograma", 0.4), explicar: W(11, "explicar", 0.9),
   ahora: W(12, "Ahora", 0.05), estima: W(12, "estima", 0.25), valores12: W(12, "valores", 0.9),
 };
-const RETO = { t0: E(7) + 0.2, a: "3 días", b: "4 días", gana: "b", y: 1150, pregunta: "¿Cuántos días promete Pía?" };
+const RETO = { t0: E(7) + 0.2, a: "3 días", b: "4 días", gana: "b", y: 1000, pregunta: "¿Cuántos días promete Pía?" };
 const GOLPES = [{ t: M.planear, f: 0.5 }, { t: M.analoga, f: 0.4 }, { t: M.cuatro4, f: 0.5 }, { t: M.siete, f: 0.4 }, { t: M.cuatro6, f: 0.7 }, { t: RETO.t0 + RETO_S, f: 0.6 }, { t: M.mal, f: 0.45 }, { t: M.feli, f: 0.75 }, { t: M.ahora + 0.35, f: 0.6 }];
 const im = golpe(GOLPES);
 
@@ -69,9 +69,9 @@ function Regla({ y, p, t }) {
 function Marca({ d, y, txt, color, p, sub, alto = 0 }) {
   if (p <= 0) return null;
   return (
-    <div style={{ position: "absolute", left: xd(d) - 90, top: y - 170 - alto, width: 180, textAlign: "center", transform: `scale(${rebote(Math.min(1, p))})`, transformOrigin: "50% 100%" }}>
-      <div style={{ display: "inline-block", background: color, color: "#fff", border: `6px solid ${TINTA}`, borderRadius: 20, padding: "6px 16px 10px", fontFamily: "Sora", fontWeight: 800, fontSize: 40, lineHeight: 1.05, boxShadow: "0 8px 0 rgba(30,18,10,.25)" }}>
-        {txt}{sub && <div style={{ fontFamily: "Inter", fontSize: 24, fontWeight: 700 }}>{sub}</div>}
+    <div style={{ position: "absolute", left: xd(d) - 130, top: y - 200 - alto, width: 260, textAlign: "center", transform: `scale(${rebote(Math.min(1, p))})`, transformOrigin: "50% 100%" }}>
+      <div style={{ display: "inline-block", background: color, color: "#fff", border: `6px solid ${TINTA}`, borderRadius: 20, padding: "6px 16px 10px", fontFamily: "Sora", fontWeight: 800, fontSize: 48, lineHeight: 1.05, boxShadow: "0 8px 0 rgba(30,18,10,.25)" }}>
+        {txt}{sub && <div style={{ fontFamily: "Inter", fontSize: 32, fontWeight: 800 }}>{sub}</div>}
       </div>
       <div style={{ margin: "0 auto", width: 0, height: 0, borderLeft: "16px solid transparent", borderRight: "16px solid transparent", borderTop: `${26 + alto}px solid ${TINTA}` }} />
     </div>
@@ -146,11 +146,11 @@ function Tres({ t }) {
       <Rotulo x={540} y={230} txt="🎯 tres valores" p={rampa(t, M.valores - 0.3, 0.3)} tam={60} fondo="#FFF0C8" giro={-2} />
       <Regla y={RY} p={rampa(t, S(5) - 0.2, 0.6)} t={t} />
       <Marca d={2} y={RY} txt="O · 2" sub="optimista" color={VERDE3} p={rampa(t, M.optimista - 0.3, 0.35)} />
-      <Marca d={3} y={RY} txt="M · 3" sub="más probable" color={AZUL3} p={rampa(t, M.probable - 0.3, 0.35)} alto={120} />
+      <Marca d={3} y={RY} txt="M · 3" sub="más probable" color={AZUL3} p={rampa(t, M.probable - 0.3, 0.35)} alto={150} />
       <Marca d={7} y={RY} txt="P · 7" sub="pesimista" color={ROJO3} p={rampa(t, M.pesimista - 0.3, 0.35)} />
       {malo > 0 && <div style={{ position: "absolute", left: xd(7) - 110, top: RY - 220, width: 220, height: 220, borderRadius: "50%", border: `10px solid ${ROJO3}`, opacity: malo, transform: `scale(${1 + 0.1 * malo})` }} />}
-      <Cifra x={540} y={940} txt="(2 + 3 + 7) ÷ 3" p={rampa(t, M.suma - 0.3, 0.4) * (enReto ? 0.3 : ocho)} tam={86} color="#FFFDF6" />
-      <Cifra x={540} y={1080} txt="= 4 días" p={media * (enReto ? 0.3 : ocho)} tam={130} color={MANGO} />
+      <Cifra x={540} y={940} txt="(2 + 3 + 7) ÷ 3" p={rampa(t, M.suma - 0.3, 0.4) * (enReto ? 0 : ocho)} tam={86} color="#FFFDF6" />
+      <Cifra x={540} y={1080} txt="= 4 días" p={media * (enReto ? 0 : ocho)} tam={130} color={MANGO} />
       {media > 0 && <div style={{ position: "absolute", left: xd(4) - 8, top: RY + 90, width: 16, height: 120 * sale(media), background: MANGO, border: `4px solid ${TINTA}`, borderRadius: 8 }} />}
       <Rotulo x={540} y={1000} txt="⛈️ cuenta lo que puede salir mal" p={rampa(t, M.promedio - 0.3, 0.3) * (1 - rampa(t, E(8) + 0.4, 0.3))} tam={50} fondo="#FFE1D8" giro={-1} />
       <Actor esp={RAMON.esp} x={170} y={1600} t={t} alto={380} semilla={RAMON.semilla} cara="tranquila" op={enReto ? 0.6 : 1} />
@@ -168,11 +168,11 @@ function BasePlano({ t }) {
   return (
     <EscenaV3 cam={cam} mundo="taller" t={t} dx={g.dx} dy={g.dy}>
       <Hoja x={540} y={120} w={900} h={520} titulo="📒 Base de la estimación" t={t} p={rampa(t, M.base - 0.5, 0.5)}
-        filas={[{ ic: "🧮", txt: "cómo: tres valores", t0: M.calculo - 0.2, y: 150, tam: 56 }, { ic: "📌", txt: "supuesto: una costurera", t0: M.supuestos - 0.2, y: 260, tam: 56 }, { ic: "↔️", txt: "rango: 4 días ± 1", t0: M.rango - 0.1, y: 370, tam: 56, color: "#8A2B2B" }]} giro={-1} />
+        filas={[{ ic: "🧮", txt: "cómo: tres valores", t0: M.calculo - 0.2, y: 150, tam: 56 }, { ic: "📌", txt: "supuesto: una costurera", t0: M.supuestos - 0.2, y: 260, tam: 56 }, { ic: "↔️", txt: "rango: de 2 a 7 días", t0: M.rango - 0.1, y: 370, tam: 56, color: "#8A2B2B" }]} giro={-1} />
       <Polvo x={540} y={640} w={900} t={t} t0={M.base - 0.2} />
       <Regla y={RY} p={rampa(t, M.rango - 0.5, 0.5)} t={t} />
-      {banda > 0 && <div style={{ position: "absolute", left: xd(3), top: RY - 30, width: (xd(5) - xd(3)) * sale(banda), height: 150, background: "rgba(245,184,46,.35)", border: `6px dashed ${TINTA}`, borderRadius: 18 }} />}
-      <Marca d={4} y={RY} txt="4 ± 1" color={MANGO} p={rampa(t, M.uno - 0.3, 0.35)} />
+      {banda > 0 && <div style={{ position: "absolute", left: xd(2), top: RY - 30, width: (xd(7) - xd(2)) * sale(banda), height: 150, background: "rgba(245,184,46,.35)", border: `6px dashed ${TINTA}`, borderRadius: 18 }} />}
+      <Marca d={4} y={RY} txt="≈ 4" color={MANGO} p={rampa(t, M.uno - 0.3, 0.35)} />
       <Actor esp={PIA.esp} x={900} y={1600} t={t} alto={420} semilla={PIA.semilla} cara="feliz" bd={-80 * pulso(t, M.base - 0.2, 1.2)} />
     </EscenaV3>
   );
@@ -187,7 +187,7 @@ function LogroPlano({ t }) {
   return (
     <EscenaV3 cam={cam} mundo="taller" t={t} dx={g.dx} dy={g.dy}>
       <Toldo x={540} y={260} w={560} p={1 - crono} cosido={1} t={t} />
-      <Logro t={t} t0={M.feli + 0.1} hasta={fin} termino="4 DÍAS ± 1" nombre="la duración de la actividad, estimada" x={540} y={820} tam={150} ancho={38} />
+      <Logro t={t} t0={M.feli + 0.1} hasta={fin} termino="≈ 4 DÍAS" nombre="entre 2 y 7: la duración, estimada" x={540} y={820} tam={150} ancho={40} />
       {/* el cronograma recibe la barra */}
       <Tablon x={540} y={220} w={940} h={520} txt="" p={crono} alto={700} color="#FFFDF6" giro={-1}>
         <div style={{ position: "absolute", left: 30, top: 22, fontFamily: "Sora", fontWeight: 800, fontSize: 46 }}>🗓️ cronograma</div>
@@ -195,7 +195,7 @@ function LogroPlano({ t }) {
           const w = [3, 4, 2][k], x0 = [0, 3, 7][k];
           const e = k === 1 ? sale(rampa(t, M.cronograma, 0.6)) : 1;
           return <div key={n}>
-            <div style={{ position: "absolute", left: 30, top: 120 + k * 120, fontFamily: "Inter", fontWeight: 700, fontSize: 36 }}>{n}</div>
+            <div style={{ position: "absolute", left: 30, top: 120 + k * 120, fontFamily: "Inter", fontWeight: 800, fontSize: 42 }}>{n}</div>
             <div style={{ position: "absolute", left: 250 + x0 * 62, top: 112 + k * 120, width: w * 62 * e, height: 70, background: k === 1 ? MANGO : "#C9D7F2", border: `5px solid ${TINTA}`, borderRadius: 12, fontFamily: "Sora", fontWeight: 800, fontSize: 30, lineHeight: "60px", textAlign: "center", overflow: "hidden" }}>{k === 1 ? "4 d" : ""}</div>
           </div>;
         })}
@@ -249,4 +249,4 @@ fx(S(12) - 0.3, "el-whoosh", 0.3); fx(S(12) - 0.3 + 0.28, "el-bloque-cae", 0.3);
 const CLAVE = /^(análoga\.?|paramétrica\.?|optimista,?|probable,?|pesimista,?|valores:?|Cuatro\.?|promedio|base:?|rango,?|duración|Felicidades:?)[.,:;?…!¡»]*$/i;
 export const DURACION = T.DURACION_S;
 export const RETO_SILENCIO = [RETO.t0 - 0.2, RETO.t0 + RETO_S];
-export const GP30F = marcoLG({ T, planos: PLANOS, pinta, sfx: SFX, clave: CLAVE, audio: "audio/gp30f-duracion.mp3", golpes: GOLPES, reto: RETO });
+export const GP30F = marcoLG({ T, planos: PLANOS, pinta, sfx: SFX, clave: CLAVE, audio: "audio/gp30f-duracion-v2.mp3", golpes: GOLPES, reto: RETO });

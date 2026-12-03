@@ -33,7 +33,7 @@ const M = {
   sirve: W(11, "sirve", 0.1), organizacion: W(11, "organización", 0.55), proximo: W(11, "próximo", 0.85),
   ahora: W(12, "Ahora", 0.05), informe12: W(12, "informe", 0.35), cinco: W(12, "cinco", 0.6), celebra12: W(12, "celebra", 0.95),
 };
-const RETO = { t0: E(8) + 0.2, a: "No, se abandona", b: "Sí, también", gana: "b", y: 1170, pregunta: "¿Cancelado, también se cierra?" };
+const RETO = { t0: E(8) + 0.2, a: "No, se abandona", b: "Sí, también", gana: "b", y: 1000, pregunta: "¿Cancelado, también se cierra?" };
 const GOLPES = [{ t: M.exito, f: 0.4 }, { t: M.termina, f: 0.5 }, { t: M.aceptados, f: 0.4 }, { t: M.panaderia, f: 0.4 }, { t: M.informe, f: 0.4 }, { t: M.celebra, f: 0.6 }, { t: RETO.t0 + RETO_S, f: 0.6 }, { t: M.feli, f: 0.75 }, { t: M.ahora + 0.35, f: 0.6 }];
 const im = golpe(GOLPES);
 
@@ -119,7 +119,7 @@ function ListaPlano({ t }) {
       {/* 4: transferir a la panadería */}
       {enTransf && vuela > 0 && vuela < 1 && <div style={{ position: "absolute", left: a1.x - 60, top: a1.y - 60, fontSize: 110, transform: `rotate(${a1.giro}deg)` }}>⛱️</div>}
       {enTransf && t > M.horno - 0.3 && t < M.horno + 0.7 && <div style={{ position: "absolute", left: a2.x - 60, top: a2.y - 60, fontSize: 110, transform: `rotate(${a2.giro}deg)` }}>🔥</div>}
-      <Chip x={300} y={940} ic="🥖" txt="equipo de la panadería" p={rampa(t, M.transfiere - 0.3, 0.3) * (1 - rampa(t, S(5) - 0.3, 0.3))} tam={46} fondo="#FFF0C8" giro={2} />
+      <Chip x={380} y={940} ic="🥖" txt="equipo de la panadería" p={rampa(t, M.transfiere - 0.3, 0.3) * (1 - rampa(t, S(5) - 0.3, 0.3))} tam={46} fondo="#FFF0C8" giro={2} />
       {/* 5: lecciones */}
       <Chip x={330} y={940} ic="👍" txt="salió bien" p={rampa(t, M.bien - 0.4, 0.3) * (1 - rampa(t, S(6) - 0.3, 0.3))} tam={54} fondo="#DDF5E6" giro={-3} />
       <Chip x={750} y={940} ic="🔁" txt="haría distinto" p={rampa(t, M.distinto - 0.5, 0.3) * (1 - rampa(t, S(6) - 0.3, 0.3))} tam={54} fondo="#FFE1D8" giro={3} />
@@ -129,8 +129,8 @@ function ListaPlano({ t }) {
         return <Chip key={n} x={[230, 540, 850, 360, 720][k]} y={k < 3 ? 930 : 1040} ic="" txt={n} p={rampa(t, m - 0.3, 0.3) * (1 - rampa(t, S(7) - 0.3, 0.3))} tam={46} fondo="#FFFDF6" giro={[-3, 2, -2, 3, -1][k]} />;
       })}
       {/* 7: archivo y celebración */}
-      <Chip x={330} y={940} ic="🗄️" txt="archivado" p={rampa(t, M.archiva - 0.3, 0.3) * (1 - rampa(t, E(7) + 0.4, 0.3))} tam={54} fondo="#EEE6FF" giro={-2} />
-      <Chip x={760} y={940} ic="👋" txt="equipo libre" p={rampa(t, M.libera - 0.3, 0.3) * (1 - rampa(t, E(7) + 0.4, 0.3))} tam={54} fondo="#DDF5E6" giro={2} />
+      <Chip x={280} y={940} ic="🗄️" txt="archivado" p={rampa(t, M.archiva - 0.3, 0.3) * (1 - rampa(t, E(7) + 0.4, 0.3))} tam={54} fondo="#EEE6FF" giro={-2} />
+      <Chip x={800} y={940} ic="👋" txt="equipo libre" p={rampa(t, M.libera - 0.3, 0.3) * (1 - rampa(t, E(7) + 0.4, 0.3))} tam={54} fondo="#DDF5E6" giro={2} />
       <Confeti t={t} t0={M.celebra - 0.3} />
       <Actor esp={RAMON.esp} x={170} y={1600} t={t} alto={400} semilla={RAMON.semilla} cara="feliz" salto={40 * pulso(t, M.panaderia - 0.3, 0.5) + 60 * pulso(t, M.celebra - 0.3, 0.5)} bi={-90 * pulso(t, M.toldos + 0.3, 1.2)} />
       <Actor esp={PIA.esp} x={910} y={1600} t={t} alto={420} semilla={PIA.semilla} cara={t > M.celebra - 0.3 ? "estrellas" : "feliz"}
@@ -154,7 +154,7 @@ function Cancela({ t }) {
       </div>
       {corte > 0 && <div style={{ position: "absolute", left: 520, top: 440, width: 40, height: 170, fontSize: 90, transform: `rotate(${-20 + 20 * corte}deg) scale(${rebote(corte)})` }}>✂️</div>}
       <Chip x={540} y={760} ic="📝" txt="por qué se canceló" p={rampa(t, M.por - 0.3, 0.3)} tam={48} fondo="#FFF0C8" giro={-2} op={enReto ? 0 : 1} />
-      <Chip x={330} y={920} ic="✅" txt="lo terminado" p={rampa(t, M.terminado - 0.3, 0.3)} tam={44} fondo="#DDF5E6" giro={-3} op={enReto ? 0 : 1} />
+      <Chip x={360} y={920} ic="✅" txt="lo terminado" p={rampa(t, M.terminado - 0.3, 0.3)} tam={44} fondo="#DDF5E6" giro={-3} op={enReto ? 0 : 1} />
       <Chip x={760} y={920} ic="🚧" txt="lo sin terminar" p={rampa(t, M.sin - 0.3, 0.3)} tam={44} fondo="#FFE1D8" giro={3} op={enReto ? 0 : 1} />
       <Actor esp={RAMON.esp} x={170} y={1600} t={t} alto={380} semilla={RAMON.semilla} cara="triste" op={enReto ? 0.6 : 1} />
       <Actor esp={PIA.esp} x={enReto ? 990 : 910} y={1600} t={t} alto={400} semilla={PIA.semilla} cara={t > M.si && t < E(9) ? "guino" : "tranquila"} bd={-80 * pulso(t, M.por - 0.3, 1.1)} />
@@ -190,7 +190,7 @@ function Cierre({ t }) {
   return (
     <EscenaV3 cam={cam} mundo="taller" t={t} dx={g.dx} dy={g.dy}>
       <Hoja x={540} y={150} w={780} h={760} titulo="📄 Tu informe final" t={t} p={rampa(t, S(12) - 0.3, 0.5)}
-        filas={[0, 1, 2, 3, 4].map((k) => ({ txt: `${k + 1}. ______________`, t0: M.cinco - 0.3 + k * 0.15, y: 150 + k * 110, tam: 56, d: 0.4 }))} giro={-1} />
+        filas={[0, 1, 2, 3, 4].map((k) => ({ txt: `${k + 1}. ______________`, t0: S(12) - 0.1 + k * 0.12, y: 150 + k * 110, tam: 56, d: 0.4 }))} giro={-1} />
       <Confeti t={t} t0={M.celebra12 - 0.3} />
       <Actor esp={PIA.esp} x={900} y={1540} t={t} alto={440} semilla={PIA.semilla} cara="guino" bd={-80 * pulso(t, M.ahora + 0.4, 1.4)} salto={60 * pulso(t, M.celebra12 - 0.2, 0.5)} />
     </EscenaV3>

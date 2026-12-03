@@ -32,7 +32,7 @@ const M = {
   sirve: W(11, "sirve", 0.1), mismo: W(11, "mismo", 0.4), dentro11: W(11, "dentro", 0.85),
   ahora: W(12, "Ahora", 0.05), tres: W(12, "tres", 0.4), exclusiones12: W(12, "exclusiones", 0.6),
 };
-const RETO = { t0: E(7) + 0.2, a: "Dentro", b: "Fuera", gana: "b", y: 1150, pregunta: "¿El café está dentro o fuera?" };
+const RETO = { t0: E(7) + 0.2, a: "Dentro", b: "Fuera", gana: "b", y: 1000, pregunta: "¿El café está dentro o fuera?" };
 const GOLPES = [{ t: M.nunca, f: 0.5 }, { t: M.producto, f: 0.4 }, { t: M.entregables, f: 0.4 }, { t: M.criterios, f: 0.4 }, { t: M.incluido, f: 0.6 }, { t: RETO.t0 + RETO_S, f: 0.6 }, { t: M.cambio, f: 0.45 }, { t: M.feli, f: 0.75 }, { t: M.ahora + 0.35, f: 0.6 }];
 const im = golpe(GOLPES);
 
