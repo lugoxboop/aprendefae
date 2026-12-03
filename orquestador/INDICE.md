@@ -59,6 +59,11 @@ archivo, y solo si vas a editarlo.** Quien cree, mueva o renombre un documento
 |---|---|---|
 | `orquestador/conocimiento/logistica/plan.md` | Brief de arranque: dónde vive cada cosa, los 7 módulos, la estética fija (ámbar, «la ruta del producto») y las casillas | Gen, Jane o quien construya, antes de tocar la materia |
 
+## Privacidad y datos personales
+| Archivo | Qué contiene | Cuándo leerlo |
+|---|---|---|
+| `orquestador/conocimiento/privacidad/cookies-sic.md` | Inventario de cookies/almacenamiento, brechas ante la SIC (Ley 1581) y plan | Antes de tocar cookies, autorización de datos, política o analítica |
+
 ## Material pesado (buscar, casi nunca abrir entero)
 | Carpeta | Qué contiene | Cuándo leerlo |
 |---|---|---|
