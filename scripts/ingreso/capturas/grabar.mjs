@@ -79,7 +79,12 @@ for (const [ancho, alto] of TAMANOS) {
     if (movil) { const cdp = await ctx.newCDPSession(pg); const e = await pg.locator(".fae-msc-flota").boundingBox(); await cdp.send("Input.synthesizeScrollGesture", { x: Math.round(e.x + e.width / 2), y: Math.round(e.y + e.height / 2), xDistance: -120, yDistance: 0, speed: 600, gestureSourceType: "touch" }); await pg.waitForTimeout(500); }
     await foto("desliza");
     const desliza = movil ? await pg.evaluate(() => document.querySelector(".fae-msc-flota svg, .fae-msc-flota [aria-label]")?.closest("[class]") && document.querySelector("[aria-pressed=true].fae-msc-punto")?.getAttribute("aria-label")) : null;
-    pasos.push(await tocar(pg.getByRole("button", { name: "Panda" }), "punto-panda")); await foto("panda");
+    pasos.push(await tocar(pg.getByRole("button", { name: "Panda" }), "punto-panda"));
+    await foto("panda");
+    /* El salto a un animal nuevo, en ráfaga: un cuadro con el círculo vacío es un fallo (3-dic). */
+    await pg.getByRole("button", { name: "Hurón" }).click();
+    for (let k = 0; k < 10; k++) await pg.locator("[data-paso-mascota]").screenshot({ path: join(SALIDA, "cuadros", `${ETIQ}-${ancho}-rafaga-${k}.png`) });
+    await pg.getByRole("button", { name: "Panda" }).click(); await pg.waitForTimeout(400);
     pasos.push(await tocar(pg.getByRole("button", { name: /Elegir panda/ }), "elegir")); await foto("color");
     const colores = pg.getByRole("radio");
     pasos.push(await tocar(colores.nth(1), "color")); await foto("color-elegido");

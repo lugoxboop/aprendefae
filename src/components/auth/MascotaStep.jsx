@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { FAE } from "../../theme.js";
 import { useAuth } from "../../auth/AuthProvider.jsx";
 import Mascota from "../Mascota.jsx";
@@ -80,6 +80,16 @@ export default function MascotaStep() {
   const toque = useRef(null);
   const campo = useRef(null);
   const baja = useBaja();
+  /*
+   * EL ALTO NO SALTA. Al pasar de «Animal» a «Color» el contenido es más
+   * corto y la tarjeta (centrada en el velo) se encogía y movía 16 px de golpe
+   * a 320 px. Se guarda el alto del primer paso como mínimo de los demás.
+   */
+  const raiz = useRef(null);
+  const [minAlto, setMinAlto] = useState(0);
+  useLayoutEffect(() => {
+    if (paso === 0 && raiz.current) setMinAlto(raiz.current.offsetHeight);
+  }, [paso, baja]);
 
   const especie = ESPECIES[indice];
   const tono = TONO[especie.id] ?? TONO.perro;
@@ -134,9 +144,11 @@ export default function MascotaStep() {
 
   return (
     <div
+      ref={raiz}
       className="fae-msc"
       data-paso-mascota={paso + 1}
       style={{
+        minHeight: paso === 0 ? undefined : `${minAlto}px`, boxSizing: "border-box",
         margin: `calc(-1 * ${RELLENO})`,
         padding: `${RELLENO} ${RELLENO} calc(${RELLENO} - 6px)`,
         borderRadius: "19px",
@@ -147,6 +159,18 @@ export default function MascotaStep() {
       }}
     >
       <style>{ESTILO}</style>
+
+      {/*
+        * PRECARGA. Cada animal se pinta con piezas de imagen que el navegador
+        * baja la primera vez que se ven: al saltar a un animal nuevo quedaba un
+        * cuadro con el círculo vacío. En el primer paso se pintan todos,
+        * quietos e invisibles, para que ya estén listos al cambiar.
+        */}
+      {paso === 0 && (
+        <div aria-hidden="true" style={{ position: "absolute", width: 1, height: 1, overflow: "hidden", opacity: 0, pointerEvents: "none" }}>
+          {ESPECIES.map((e) => <Mascota key={e.id} especie={e.id} tamano={tamano} encuadre="cuerpo" />)}
+        </div>
+      )}
 
       {/* La barra de toda la cadena del primer ingreso; el último tramo avanza con los sub-pasos. */}
       <div aria-label={`Paso 3 de 3: Mascota (${paso + 1} de 3)`} role="img" style={{ display: "flex", gap: "6px" }}>
@@ -174,7 +198,8 @@ export default function MascotaStep() {
         onPointerDown={alBajar}
         onPointerUp={alSubir}
         onPointerCancel={() => { toque.current = null; }}
-        style={{ position: "relative", display: "grid", placeItems: "center", height: `${tamano + 22}px`, touchAction: paso === 0 ? "pan-y" : "auto", userSelect: "none" }}
+        /* overflow: los corazones del saludo suben y tapaban el título: se quedan dentro del escenario. */
+        style={{ position: "relative", overflow: "hidden", display: "grid", placeItems: "center", height: `${tamano + 22}px`, touchAction: paso === 0 ? "pan-y" : "auto", userSelect: "none" }}
       >
         <div aria-hidden="true" style={{ position: "absolute", width: `${tamano + 34}px`, height: `${tamano + 34}px`, borderRadius: "50%", background: "rgba(255,255,255,0.16)", border: "3px dashed rgba(255,255,255,0.35)" }} />
         <div key={`${especie.id}-${paso}`} className={paso === 0 ? `fae-msc-entra-${direccion}` : undefined} style={{ position: "relative" }}>
@@ -190,7 +215,7 @@ export default function MascotaStep() {
             onClick={() => mover(d)}
             aria-label={d < 0 ? "Animal anterior" : "Animal siguiente"}
             style={{
-              position: "absolute", top: "50%", transform: "translateY(-50%)", [d < 0 ? "left" : "right"]: "-4px",
+              position: "absolute", top: "50%", transform: "translateY(-50%)", [d < 0 ? "left" : "right"]: "0",
               width: "44px", height: "44px", borderRadius: "999px", border: "none", cursor: "pointer",
               background: "#fff", color: tono.oscuro, fontFamily: "Sora, sans-serif", fontWeight: 800, fontSize: "26px", lineHeight: 1,
               boxShadow: `0 4px 0 rgba(0,0,0,0.25)`, display: "grid", placeItems: "center", paddingBottom: "3px",
@@ -202,7 +227,7 @@ export default function MascotaStep() {
       </div>
 
       {/* Zona de alto fijo bajo la mascota: así la tarjeta no salta al pasar de un paso a otro. */}
-      <div style={{ minHeight: baja ? "92px" : "100px", display: "flex", flexDirection: "column", justifyContent: "center", gap: "8px" }}>
+      <div style={{ flex: "1 0 auto", minHeight: baja ? "92px" : "100px", display: "flex", flexDirection: "column", justifyContent: "center", gap: "8px" }}>
       {paso === 0 && (
         <>
           <div style={{ textAlign: "center" }} aria-live="polite">
