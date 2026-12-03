@@ -14,10 +14,11 @@ import * as ult from "./piezas/empanada-ultra/Video.jsx";
 import * as falt from "./piezas/faltar-clase/Video.jsx";
 import * as r72 from "./piezas/regla-72/Video.jsx";
 import * as ban from "./piezas/inventa-banco/Video.jsx";
+import * as seg from "./piezas/inventa-seguro/Video.jsx";
 import { EXPLICA } from "./piezas/explica.js";
 import { CARRUSELES } from "./carruseles/index.js";
 const FPS = 30;
-const V = [["prueba-01", p01.Prueba01, p01.DURACION], ["corrientazo", corr.Corrientazo, corr.DURACION], ["capacitar", capa.Capacitar, capa.DURACION], ["subrayar", subr.Subrayar, subr.DURACION], ["repartir", repa.Repartir, repa.DURACION], ["musica", musi.Musica, musi.DURACION], ["celular", celu.Celular, celu.DURACION], ["cuotas-toby", cuot.CuotasToby, cuot.DURACION], ["crispeta-senuelo", cris.CrispetaSenuelo, cris.DURACION], ["repaso-espaciado", rep6.RepasoEspaciado, rep6.DURACION], ["empanada-saiyajin", emp.EmpanadaSaiyajin, emp.DURACION], ["empanada-ultra", ult.EmpanadaUltra, ult.DURACION], ["faltar-clase", falt.FaltarClase, falt.DURACION], ["regla-72", r72.Regla72, r72.DURACION], ["inventa-banco", ban.InventaBanco, ban.DURACION], ...EXPLICA];
+const V = [["prueba-01", p01.Prueba01, p01.DURACION], ["corrientazo", corr.Corrientazo, corr.DURACION], ["capacitar", capa.Capacitar, capa.DURACION], ["subrayar", subr.Subrayar, subr.DURACION], ["repartir", repa.Repartir, repa.DURACION], ["musica", musi.Musica, musi.DURACION], ["celular", celu.Celular, celu.DURACION], ["cuotas-toby", cuot.CuotasToby, cuot.DURACION], ["crispeta-senuelo", cris.CrispetaSenuelo, cris.DURACION], ["repaso-espaciado", rep6.RepasoEspaciado, rep6.DURACION], ["empanada-saiyajin", emp.EmpanadaSaiyajin, emp.DURACION], ["empanada-ultra", ult.EmpanadaUltra, ult.DURACION], ["faltar-clase", falt.FaltarClase, falt.DURACION], ["regla-72", r72.Regla72, r72.DURACION], ["inventa-banco", ban.InventaBanco, ban.DURACION], ["inventa-seguro", seg.InventaSeguro, seg.DURACION], ...EXPLICA];
 const Root = () => (<>{V.map(([id, C, d]) => (
   <Composition key={id} id={id} component={C} durationInFrames={Math.round(d * FPS)} fps={FPS} width={1080} height={1920} defaultProps={{ sinSonido: false, zonas: false }} />
 ))}
