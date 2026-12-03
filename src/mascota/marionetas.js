@@ -373,36 +373,47 @@ const hexDe = (c) => "#" + c.map((x) => Math.round(Math.min(1, Math.max(0, x)) *
 const n1 = (v) => +v.toFixed(2);
 export function ojoVector(id, cx, cy, w, h, iris, forma = "abierto", lado = "i") {
   const rx = w * 0.42, ry = Math.max(h * 0.45, rx * 1.04);
-  const t = w * 0.062;
-  const c = hex(iris);
-  const hondo = hexDe(mezcla(c, [0.05, 0.03, 0.02], 0.45));
-  const luz = hexDe(mezcla(c, [1, 1, 1], 0.28));
-  let clip = "", parpado = "";
-  if (forma !== "abierto") {
-    const dentro = lado === "i" ? 1 : -1;
-    const [yFuera, yDentro] = forma === "triste" ? [cy - ry * 0.05, cy - ry * 0.6] : [cy - ry * 0.62, cy - ry * 0.2];
-    const xF = cx - dentro * rx * 1.25, xD = cx + dentro * rx * 1.25;
-    const abajo = cy + ry + t * 2;
-    clip = `<clipPath id="${id}"><path d="M${n1(xF)} ${n1(yFuera)} L${n1(xD)} ${n1(yDentro)} L${n1(xD)} ${n1(abajo)} L${n1(xF)} ${n1(abajo)}Z"/></clipPath>`;
-    /* La línea del párpado, del ancho del ojo, con el mismo trazo. */
-    const k = 0.98;
-    const x0 = cx - dentro * rx * k, x1 = cx + dentro * rx * k;
-    const y0 = yFuera + (yDentro - yFuera) * ((1 - k) / 2.5) / 1, y1 = yDentro - (yDentro - yFuera) * ((1 - k) / 2.5);
-    parpado = `<path d="M${n1(x0)} ${n1(y0)} L${n1(x1)} ${n1(y1)}" stroke="${TRAZO_OJO}" stroke-width="${n1(t * 1.35)}" stroke-linecap="round"/>`;
-  }
-  const dentroDe = clip ? ` clip-path="url(#${id})"` : "";
-  /* El iris llena casi todo el ojo, como en los animales; la luz va abajo. */
+  const t = w * 0.06;
+  /*
+   * 3-dic, 2.º ajuste (Mateo: «se ven demasiado intensos… falta como
+   * párpados, más suaves, con pestañas, pero no de bichota»): el color va un
+   * poco apagado (menos saturado), el brillo más chico y TODOS los ojos llevan
+   * párpado de arriba que tapa la parte alta, con una pestañita en la punta
+   * de fuera. Quieta = párpado relajado; triste y racha = el suyo.
+   */
+  const c0 = hex(iris);
+  const gris = (c0[0] * 0.3 + c0[1] * 0.59 + c0[2] * 0.11);
+  const c = mezcla(mezcla(c0, [gris, gris, gris], 0.2), [0, 0, 0], 0.06);
+  const base = hexDe(c);
+  const hondo = hexDe(mezcla(c, [0.05, 0.03, 0.02], 0.5));
+  const luz = hexDe(mezcla(c, [1, 1, 1], 0.22));
+  /* El párpado: curva de fuera (F) a dentro (D) con su control arriba (yC). */
+  const dentro = lado === "i" ? 1 : -1;
+  const [yF, yD, yC] =
+    forma === "triste" ? [cy - ry * 0.02, cy - ry * 0.58, cy - ry * 0.42]
+    : forma === "racha" ? [cy - ry * 0.64, cy - ry * 0.22, cy - ry * 0.56]
+    : [cy - ry * 0.56, cy - ry * 0.66, cy - ry * 1.26];
+  const xF = cx - dentro * rx * 0.99, xD = cx + dentro * rx * 0.97;
+  const lejos = rx * 1.2, abajo = cy + ry + t * 2;
+  const curva = `M${n1(xF)} ${n1(yF)} Q${n1(cx)} ${n1(yC)} ${n1(xD)} ${n1(yD)}`;
+  const clip = `<clipPath id="${id}"><path d="M${n1(xF - dentro * lejos)} ${n1(yF)} L${n1(xF)} ${n1(yF)} Q${n1(cx)} ${n1(yC)} ${n1(xD)} ${n1(yD)} L${n1(xD + dentro * lejos)} ${n1(yD)} L${n1(xD + dentro * lejos)} ${n1(abajo)} L${n1(xF - dentro * lejos)} ${n1(abajo)}Z"/></clipPath>`;
+  /* La línea del párpado, un poco más gruesa que el contorno, y la pestañita. */
+  const fuera = -dentro;
+  /* Dos pestañitas cortas en la punta de fuera, abiertas en abanico. */
+  const pestana = [[0.36, -0.2, 1], [0.2, -0.36, 0.8]].map(([dx, dy, g]) =>
+    `<path d="M${n1(xF + dentro * rx * 0.04)} ${n1(yF)} Q${n1(xF + fuera * rx * dx * 0.5)} ${n1(yF + ry * dy * 0.2)} ${n1(xF + fuera * rx * dx)} ${n1(yF + ry * dy)}" fill="none" stroke="${TRAZO_OJO}" stroke-width="${n1(t * g)}" stroke-linecap="round"/>`).join("");
+  const parpado = `<path d="${curva}" fill="none" stroke="${TRAZO_OJO}" stroke-width="${n1(t * 1.35)}" stroke-linecap="round"/>` + pestana;
   const cuerpo =
     `<ellipse cx="${n1(cx)}" cy="${n1(cy)}" rx="${n1(rx)}" ry="${n1(ry)}" fill="${hondo}"/>` +
-    `<ellipse cx="${n1(cx)}" cy="${n1(cy + ry * 0.04)}" rx="${n1(rx * 0.86)}" ry="${n1(ry * 0.86)}" fill="${iris}"/>` +
-    /* La sombra del párpado de arriba sobre el iris: le quita lo de canica. */
-    `<path d="M${n1(cx - rx * 0.86)} ${n1(cy)} A${n1(rx * 0.86)} ${n1(ry * 0.86)} 0 0 1 ${n1(cx + rx * 0.86)} ${n1(cy)} Q${n1(cx)} ${n1(cy - ry * 0.42)} ${n1(cx - rx * 0.86)} ${n1(cy)}Z" fill="${hondo}" opacity=".55"/>` +
-    `<path d="M${n1(cx - rx * 0.62)} ${n1(cy + ry * 0.32)} Q${n1(cx)} ${n1(cy + ry * 0.98)} ${n1(cx + rx * 0.62)} ${n1(cy + ry * 0.32)} Q${n1(cx)} ${n1(cy + ry * 0.62)} ${n1(cx - rx * 0.62)} ${n1(cy + ry * 0.32)}Z" fill="${luz}"/>` +
-    `<ellipse cx="${n1(cx)}" cy="${n1(cy + ry * 0.02)}" rx="${n1(rx * 0.4)}" ry="${n1(ry * 0.46)}" fill="#120B07"/>` +
-    `<ellipse cx="${n1(cx - rx * 0.3)}" cy="${n1(cy - ry * 0.34)}" rx="${n1(rx * 0.22)}" ry="${n1(ry * 0.2)}" fill="#fff"/>` +
-    `<circle cx="${n1(cx + rx * 0.32)}" cy="${n1(cy + ry * 0.3)}" r="${n1(rx * 0.11)}" fill="#fff" opacity=".9"/>` +
+    `<ellipse cx="${n1(cx)}" cy="${n1(cy + ry * 0.06)}" rx="${n1(rx * 0.86)}" ry="${n1(ry * 0.84)}" fill="${base}"/>` +
+    /* La sombra que deja el párpado sobre el iris. */
+    `<path d="M${n1(cx - rx)} ${n1(cy - ry)} L${n1(cx + rx)} ${n1(cy - ry)} L${n1(cx + rx)} ${n1(cy + ry * 0.05)} Q${n1(cx)} ${n1(cy - ry * 0.3)} ${n1(cx - rx)} ${n1(cy + ry * 0.05)}Z" fill="${hondo}" opacity=".5"/>` +
+    `<path d="M${n1(cx - rx * 0.6)} ${n1(cy + ry * 0.36)} Q${n1(cx)} ${n1(cy + ry * 0.96)} ${n1(cx + rx * 0.6)} ${n1(cy + ry * 0.36)} Q${n1(cx)} ${n1(cy + ry * 0.64)} ${n1(cx - rx * 0.6)} ${n1(cy + ry * 0.36)}Z" fill="${luz}" opacity=".85"/>` +
+    `<ellipse cx="${n1(cx)}" cy="${n1(cy + ry * 0.06)}" rx="${n1(rx * 0.38)}" ry="${n1(ry * 0.44)}" fill="#120B07"/>` +
+    `<ellipse cx="${n1(cx - rx * 0.28)}" cy="${n1(cy - ry * 0.1)}" rx="${n1(rx * 0.17)}" ry="${n1(ry * 0.16)}" fill="#fff" opacity=".95"/>` +
+    `<circle cx="${n1(cx + rx * 0.3)}" cy="${n1(cy + ry * 0.36)}" r="${n1(rx * 0.08)}" fill="#fff" opacity=".8"/>` +
     `<ellipse cx="${n1(cx)}" cy="${n1(cy)}" rx="${n1(rx)}" ry="${n1(ry)}" fill="none" stroke="${TRAZO_OJO}" stroke-width="${n1(t)}"/>`;
-  return `<g data-ojo="${forma}">${clip}<g${dentroDe}>${cuerpo}</g>${parpado}</g>`;
+  return `<g data-ojo="${forma}">${clip}<g clip-path="url(#${id})">${cuerpo}</g>${parpado}</g>`;
 }
 /* El ojo feliz: un arquito ^ con el trazo de la mascota. */
 export function arcoVector(cx, cy, w, h, color = TRAZO_OJO) {
