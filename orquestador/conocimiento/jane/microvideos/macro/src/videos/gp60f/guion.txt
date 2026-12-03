@@ -1,0 +1,12 @@
+Faltan diez días para la feria, y los toldos no llegan. ¿Todavía alcanzamos?
+Pía no adivina: mide.
+Primero compara lo real con lo planificado: los toldos van tres días tarde.
+Luego mira la ruta crítica. Los toldos están en ella: si se atrasan, se atrasa la feria.
+En cambio, el letrero también va tarde, pero tiene holgura. Puede esperar.
+Para recuperar tiempo, Pía intensifica: suma otra costurera a los toldos.
+O hace ejecución rápida: monta el carrito en paralelo, sin esperar los toldos. Más rápido, pero con riesgo de retrabajo.
+Ahora, una trampa. ¿Pía paga horas extra para el letrero?
+No. Intensificar sirve en la ruta crítica; fuera de ella, es gastar sin ganar tiempo.
+Felicidades: has controlado el cronograma.
+¿Para qué te sirve? Sabes dónde actuar ya, y qué retraso puede esperar.
+Ahora te toca: busca la tarea más crítica de tu proyecto y pronostica cuándo terminará.
