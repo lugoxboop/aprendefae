@@ -109,8 +109,8 @@ const POSES = [
 function MuestraOjo({ id }) {
   const bicolor = id === "bicolor";
   const iris = id === "natural" ? IRIS_NATURAL : irisDe(id);
-  const svg = ojoVector(`mu-${id}-i`, 17, 17, 28, 28, iris) + ojoVector(`mu-${id}-d`, 51, 17, 28, 28, bicolor ? IRIS_BICOLOR_OTRO : iris);
-  return <svg className="fae-ed-ojos" viewBox="0 0 68 34" width="68" height="34" aria-hidden="true" dangerouslySetInnerHTML={{ __html: svg }} />;
+  const svg = ojoVector(`mu-${id}-i`, 19, 19, 34, 34, iris) + ojoVector(`mu-${id}-d`, 57, 19, 34, 34, bicolor ? IRIS_BICOLOR_OTRO : iris);
+  return <svg className="fae-ed-ojos" viewBox="0 0 76 38" width="80" height="40" aria-hidden="true" dangerouslySetInnerHTML={{ __html: svg }} />;
 }
 
 /* La silueta de la complexión o la cabeza, para el paso de la regla. */
