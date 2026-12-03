@@ -9,7 +9,7 @@
  * Regla R-26: si una palabra se dice más de una vez y no dices CUÁL, el motor LANZA un
  * error (antes una tarjeta salió en la primera «vitrina» cuando tocaba la segunda).
  */
-const limpia = (s) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9ñ]/g, "");
+const limpia = (s) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9ñ]/g, "");
 
 export class PalabraAmbigua extends Error {
   constructor(p, n) {
