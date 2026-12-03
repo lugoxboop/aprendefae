@@ -51,6 +51,26 @@ const SECTIONS = [
     ],
   },
   {
+    heading: "Tu autorización",
+    paragraphs: [
+      "Para crear tu cuenta te pedimos que marques, de forma expresa, que aceptas esta política y autorizas el tratamiento de tus datos personales, conforme a la Ley 1581 de 2012. La casilla nunca viene marcada.",
+      "Guardamos una constancia de tu aceptación: qué versión de la política aceptaste y la fecha y hora en que lo hiciste. Si no aceptas, puedes seguir explorando la plataforma sin cuenta.",
+    ],
+  },
+  {
+    heading: "Cookies y almacenamiento en tu navegador",
+    paragraphs: [
+      "AprendeFAE no usa cookies publicitarias ni herramientas de analítica o seguimiento. No vendemos ni compartimos tu navegación con anunciantes.",
+      "Para funcionar, la plataforma guarda en tu navegador (almacenamiento local) algunos datos pequeños que no salen de tu dispositivo:",
+    ],
+    bullets: [
+      "Necesarios: tu sesión iniciada, para que no tengas que entrar cada vez, y un control técnico que evita pantallas en blanco después de una actualización.",
+      "De preferencia: si el sonido está encendido o apagado y qué avisos ya viste, para no repetirlos.",
+      "De avance en este dispositivo: qué episodios ya viste y dónde ibas en algunas actividades, para que retomes donde quedaste.",
+      "De terceros, solo cuando tú lo decides: al pulsar «Continuar con Google» se carga el botón de Google, que usa sus propias cookies para iniciar sesión; y al dar play a un video, YouTube puede escribir las suyas (ver «Videos de YouTube dentro de la plataforma»).",
+    ],
+  },
+  {
     heading: "Acceso del profesor de tu curso",
     paragraphs: [
       "El profesor de un curso puede acceder a un panel donde ve el avance de sus estudiantes identificado por nombre real. Este acceso existe para el acompañamiento académico: detectar a tiempo a quien se está quedando atrás y saber qué temas conviene reforzar en clase.",
@@ -129,7 +149,7 @@ export default function PrivacidadView() {
           Política de privacidad de aprendeFAE
         </h1>
         <p style={{ fontSize: "14px", color: "rgba(248,249,250,0.5)", margin: "0 0 40px" }}>
-          Última actualización: 3 de septiembre de 2026
+          Última actualización: 3 de diciembre de 2026
         </p>
 
         {SECTIONS.map((section) => (
