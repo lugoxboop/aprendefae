@@ -144,6 +144,7 @@ export default function HojaOpinion({ abierta, onCerrar, origen = "inicio" }) {
       role="dialog"
       aria-modal="true"
       aria-label="Dinos qué te parece aprendeFAE"
+      data-mv-velo
       onClick={onCerrar}
       style={{
         position: "fixed", inset: 0, zIndex: 120,
@@ -157,6 +158,7 @@ export default function HojaOpinion({ abierta, onCerrar, origen = "inicio" }) {
       <div
         onClick={(e) => e.stopPropagation()}
         data-hoja-opinion
+        data-mv-ventana
         style={{
           position: "relative", width: "100%", maxWidth: `${MAX_ANCHO}px`,
           maxHeight: "calc(100vh - 32px)", overflowY: "auto",

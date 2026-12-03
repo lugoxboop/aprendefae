@@ -139,6 +139,60 @@
    * que la cara de atrás no se vea al inclinarse.
    */
   :where(.fae-card, [data-accesorio], [data-medalla], [data-mv-relieve]) { transform-style: preserve-3d; }
+
+  /* ═══════════ 8. VENTANAS: entrar, elegir apodo, opinar (anticipación · staging) ═══════════
+   *
+   * Una ventana que se abre es un cambio grande, así que se anuncia: el velo
+   * oscurece primero (200 ms) y la tarjeta se encoge un pelo antes de abrirse
+   * (anticipación), se pasa de largo y asienta (follow through). Lo de adentro
+   * llega en orden de lectura, 40 ms uno detrás de otro: título, texto,
+   * botón. Todo listo antes de 320 ms (Doherty).
+   *   data-mv-velo ...... el fondo oscuro
+   *   data-mv-ventana ... la tarjeta; sus hijos directos entran en fila
+   */
+  :where([data-mv-velo]) { animation: mv-velo 200ms var(--mv-curva) backwards; }
+  :where([data-mv-ventana]) { animation: mv-ventana 300ms var(--mv-curva) backwards; }
+  :where([data-mv-ventana]) > * { animation: mv-sube-arco 240ms var(--mv-curva) 70ms backwards; }
+  :where([data-mv-ventana]) > :nth-child(2) { animation-delay: 110ms; }
+  :where([data-mv-ventana]) > :nth-child(3) { animation-delay: 150ms; }
+  :where([data-mv-ventana]) > :nth-child(4) { animation-delay: 190ms; }
+  :where([data-mv-ventana]) > :nth-child(n+5) { animation-delay: 220ms; }
+
+  /* ═══════════ 9. EL PODIO (squash & stretch · staging · arcos · exageración) ═══════════
+   *
+   * Es un momento de logro, de los raros, así que es de los pocos que pasan
+   * de 300 ms. Se arma como una premiación: primero el 3.º, luego el 2.º y
+   * al final el 1.º (el ojo termina en el campeón). Cada pedestal crece desde
+   * el piso, se estira de más y asienta; la mascota cae en arco desde su lado,
+   * se aplasta al tocar el pedestal y rebota; luego aparecen nombre y FP. El
+   * campeón suelta un aro dorado (acción secundaria) y un brillo cruza su
+   * pedestal.
+   *   data-mv-podio ...... la rejilla (solo la primera vez por visita: frecuencia de uso)
+   *   data-mv-puesto ..... cada columna, con --mv-d (retraso) y --mv-x (de qué lado cae)
+   *   data-mv-pedestal · data-mv-cae · data-mv-datos · data-mv-campeon
+   */
+  :where([data-mv-podio] [data-mv-pedestal]) {
+    transform-origin: 50% 100%;
+    animation: mv-pedestal 380ms var(--mv-curva) var(--mv-d, 0ms) backwards;
+  }
+  :where([data-mv-podio] [data-mv-cae]) {
+    animation: mv-cae 440ms var(--mv-curva) calc(var(--mv-d, 0ms) + 170ms) backwards;
+  }
+  :where([data-mv-podio] [data-mv-datos]) {
+    animation: mv-sube-arco 260ms var(--mv-curva) calc(var(--mv-d, 0ms) + 330ms) backwards;
+  }
+  :where([data-mv-podio] [data-mv-campeon] [data-mv-cae])::after {
+    content: ""; position: absolute; inset: -6px; border-radius: 999px; pointer-events: none;
+    border: 3px solid #E9C46A; opacity: 0;
+    animation: mv-aro 520ms var(--mv-curva) calc(var(--mv-d, 0ms) + 430ms) both;
+  }
+  :where([data-mv-podio] [data-mv-campeon] [data-mv-pedestal]) { overflow: hidden; position: relative; }
+  :where([data-mv-podio] [data-mv-campeon] [data-mv-pedestal])::after {
+    content: ""; position: absolute; inset: 0; pointer-events: none;
+    background: linear-gradient(100deg, transparent 30%, rgba(255,255,255,.35) 50%, transparent 70%);
+    translate: -120% 0;
+    animation: mv-brillo 560ms var(--mv-curva) calc(var(--mv-d, 0ms) + 460ms) both;
+  }
 }
 
 /* ═══════════ 7. ÁREAS DE TOQUE MÁS GRANDES QUE EL DIBUJO (Fitts) ═══════════
@@ -187,6 +241,30 @@
 @keyframes mv-vt-abre-entra { 0% { opacity: 0; scale: .94; translate: 0 14px; } 60% { opacity: 1; scale: 1.008; translate: 0 0; } 100% { opacity: 1; scale: 1; } }
 @keyframes mv-vt-cierra-sale  { to { opacity: 0; scale: .95; translate: 0 10px; } }
 @keyframes mv-vt-cierra-entra { 0% { opacity: 0; scale: 1.03; } 100% { opacity: 1; scale: 1; } }
+
+@keyframes mv-velo    { from { opacity: 0; } to { opacity: 1; } }
+@keyframes mv-ventana {
+  0%   { opacity: 0; scale: .95; translate: 0 10px; }
+  18%  { opacity: .5; scale: .93; translate: 0 8px; }
+  65%  { opacity: 1; scale: 1.015; translate: 0 -1px; }
+  100% { opacity: 1; scale: 1; translate: 0 0; }
+}
+@keyframes mv-pedestal {
+  0%   { opacity: 0; scale: 1 0; }
+  15%  { opacity: 1; }
+  60%  { scale: 1 1.08; }
+  82%  { scale: 1 .97; }
+  100% { opacity: 1; scale: 1 1; }
+}
+@keyframes mv-cae {
+  0%   { opacity: 0; translate: var(--mv-x, 0px) -46px; scale: .9 1.12; }
+  30%  { opacity: 1; translate: calc(var(--mv-x, 0px) * .7) -30px; scale: .94 1.08; }
+  58%  { translate: 0 0; scale: 1.14 .84; }
+  78%  { translate: 0 -4px; scale: .96 1.05; }
+  100% { opacity: 1; translate: 0 0; scale: 1; }
+}
+@keyframes mv-aro    { 0% { opacity: .9; scale: .9; } 100% { opacity: 0; scale: 1.45; } }
+@keyframes mv-brillo { 0% { translate: -120% 0; } 100% { translate: 120% 0; } }
 
 /* Con movimiento reducido, ninguna transición de pantalla: el cambio es inmediato. */
 @media (prefers-reduced-motion: reduce) {
