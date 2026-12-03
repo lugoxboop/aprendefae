@@ -1,0 +1,340 @@
+{
+ "texto": "Pía tiene que montar un carrito de comidas. ¿Por dónde lo agarra? Lo partes en pedazos: estructura, toldo y vitrina. ¿La vitrina sigue muy grande? La vuelves a partir. ¿Hasta cuándo partes? ¿Hasta que no se pueda más o hasta saber cuánto cuesta y cuánto tarda? Hasta saber cuánto cuesta y cuánto tarda. Felicidades, has creado un paquete de trabajo y ahora Pía sabe por dónde empezar.",
+ "palabras": [
+  {
+   "w": "Pía",
+   "ini": 0.1,
+   "fin": 0.32
+  },
+  {
+   "w": "tiene",
+   "ini": 0.38,
+   "fin": 0.58
+  },
+  {
+   "w": "que",
+   "ini": 0.6,
+   "fin": 0.7
+  },
+  {
+   "w": "montar",
+   "ini": 0.74,
+   "fin": 1.08
+  },
+  {
+   "w": "un",
+   "ini": 1.14,
+   "fin": 1.22
+  },
+  {
+   "w": "carrito",
+   "ini": 1.28,
+   "fin": 1.72
+  },
+  {
+   "w": "de",
+   "ini": 1.76,
+   "fin": 1.84
+  },
+  {
+   "w": "comidas.",
+   "ini": 1.9,
+   "fin": 2.38
+  },
+  {
+   "w": "¿Por",
+   "ini": 3.08,
+   "fin": 3.24
+  },
+  {
+   "w": "dónde",
+   "ini": 3.32,
+   "fin": 3.56
+  },
+  {
+   "w": "lo",
+   "ini": 3.6,
+   "fin": 3.66
+  },
+  {
+   "w": "agarra?",
+   "ini": 3.72,
+   "fin": 4.1
+  },
+  {
+   "w": "Lo",
+   "ini": 5.16,
+   "fin": 5.28
+  },
+  {
+   "w": "partes",
+   "ini": 5.34,
+   "fin": 5.72
+  },
+  {
+   "w": "en",
+   "ini": 5.78,
+   "fin": 5.88
+  },
+  {
+   "w": "pedazos:",
+   "ini": 5.94,
+   "fin": 6.42
+  },
+  {
+   "w": "estructura,",
+   "ini": 6.88,
+   "fin": 7.52
+  },
+  {
+   "w": "toldo",
+   "ini": 7.92,
+   "fin": 8.44
+  },
+  {
+   "w": "y",
+   "ini": 8.5,
+   "fin": 8.56
+  },
+  {
+   "w": "vitrina.",
+   "ini": 8.6,
+   "fin": 9.06
+  },
+  {
+   "w": "¿La",
+   "ini": 9.92,
+   "fin": 10.04
+  },
+  {
+   "w": "vitrina",
+   "ini": 10.08,
+   "fin": 10.48
+  },
+  {
+   "w": "sigue",
+   "ini": 10.6,
+   "fin": 10.88
+  },
+  {
+   "w": "muy",
+   "ini": 10.98,
+   "fin": 11.16
+  },
+  {
+   "w": "grande?",
+   "ini": 11.2,
+   "fin": 11.54
+  },
+  {
+   "w": "La",
+   "ini": 12.38,
+   "fin": 12.48
+  },
+  {
+   "w": "vuelves",
+   "ini": 12.52,
+   "fin": 12.9
+  },
+  {
+   "w": "a",
+   "ini": 12.94,
+   "fin": 12.96
+  },
+  {
+   "w": "partir.",
+   "ini": 13.04,
+   "fin": 13.46
+  },
+  {
+   "w": "¿Hasta",
+   "ini": 14.2,
+   "fin": 14.46
+  },
+  {
+   "w": "cuándo",
+   "ini": 14.54,
+   "fin": 14.8
+  },
+  {
+   "w": "partes?",
+   "ini": 14.9,
+   "fin": 15.3
+  },
+  {
+   "w": "¿Hasta",
+   "ini": 15.96,
+   "fin": 16.28
+  },
+  {
+   "w": "que",
+   "ini": 16.36,
+   "fin": 16.48
+  },
+  {
+   "w": "no",
+   "ini": 16.52,
+   "fin": 16.66
+  },
+  {
+   "w": "se",
+   "ini": 16.7,
+   "fin": 16.8
+  },
+  {
+   "w": "pueda",
+   "ini": 16.88,
+   "fin": 17.12
+  },
+  {
+   "w": "más",
+   "ini": 17.16,
+   "fin": 17.42
+  },
+  {
+   "w": "o",
+   "ini": 18.12,
+   "fin": 18.18
+  },
+  {
+   "w": "hasta",
+   "ini": 18.22,
+   "fin": 18.5
+  },
+  {
+   "w": "saber",
+   "ini": 18.56,
+   "fin": 18.84
+  },
+  {
+   "w": "cuánto",
+   "ini": 18.96,
+   "fin": 19.3
+  },
+  {
+   "w": "cuesta",
+   "ini": 19.4,
+   "fin": 19.98
+  },
+  {
+   "w": "y",
+   "ini": 20.04,
+   "fin": 20.1
+  },
+  {
+   "w": "cuánto",
+   "ini": 20.22,
+   "fin": 20.56
+  },
+  {
+   "w": "tarda?",
+   "ini": 20.66,
+   "fin": 20.96
+  },
+  {
+   "w": "Hasta",
+   "ini": 22,
+   "fin": 22.34
+  },
+  {
+   "w": "saber",
+   "ini": 22.42,
+   "fin": 22.72
+  },
+  {
+   "w": "cuánto",
+   "ini": 22.84,
+   "fin": 23.16
+  },
+  {
+   "w": "cuesta",
+   "ini": 23.28,
+   "fin": 23.92
+  },
+  {
+   "w": "y",
+   "ini": 23.98,
+   "fin": 24.04
+  },
+  {
+   "w": "cuánto",
+   "ini": 24.16,
+   "fin": 24.54
+  },
+  {
+   "w": "tarda.",
+   "ini": 24.64,
+   "fin": 25
+  },
+  {
+   "w": "Felicidades,",
+   "ini": 25.8,
+   "fin": 26.6
+  },
+  {
+   "w": "has",
+   "ini": 26.88,
+   "fin": 27.06
+  },
+  {
+   "w": "creado",
+   "ini": 27.1,
+   "fin": 27.5
+  },
+  {
+   "w": "un",
+   "ini": 27.56,
+   "fin": 27.72
+  },
+  {
+   "w": "paquete",
+   "ini": 27.76,
+   "fin": 28.2
+  },
+  {
+   "w": "de",
+   "ini": 28.24,
+   "fin": 28.3
+  },
+  {
+   "w": "trabajo",
+   "ini": 28.36,
+   "fin": 28.8
+  },
+  {
+   "w": "y",
+   "ini": 29.3,
+   "fin": 29.34
+  },
+  {
+   "w": "ahora",
+   "ini": 29.42,
+   "fin": 29.66
+  },
+  {
+   "w": "Pía",
+   "ini": 29.76,
+   "fin": 30.02
+  },
+  {
+   "w": "sabe",
+   "ini": 30.1,
+   "fin": 30.42
+  },
+  {
+   "w": "por",
+   "ini": 30.46,
+   "fin": 30.6
+  },
+  {
+   "w": "dónde",
+   "ini": 30.68,
+   "fin": 30.94
+  },
+  {
+   "w": "empezar.",
+   "ini": 30.98,
+   "fin": 31.42
+  }
+ ]
+}
