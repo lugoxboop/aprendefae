@@ -108,14 +108,14 @@ function Pila({ t }) {
   return (
     <EscenaV3 cam={cam} mundo="taller" t={t} dx={g.dx} dy={g.dy}>
       {RECURSOS.map((r, k) => <Tablon key={r.txt} x={330} y={PISO - (k + 1) * BH} w={480} h={BH - 8} txt={`${r.ic} ${r.txt}`} sub={`$ ${r.v} mil`} tam={44} p={rampa(t, r.t0 - 0.35, 0.45)} alto={900} color={r.c} giro={[-1, 1, -0.5, 0.8][k]} />)}
-      <Tablon x={330} y={PISO - 5 * BH - 20} w={480} h={BH - 8} txt="🛡️ reserva + $ 200 mil" sub="para contingencias" tam={44} p={res} alto={900} color="#DDE3FF" giro={-1} />
+      <Tablon x={330} y={PISO - 5 * BH - 20} w={480} h={BH - 8} txt="🛡️ reserva" sub="contingencias: $ 200 mil" tam={44} p={res} alto={900} color="#DDE3FF" giro={-1} />
       {res > 0 && <div style={{ position: "absolute", left: 82, top: PISO - 5 * BH - 30, width: 496, height: BH + 4, border: `7px dashed ${AZUL3}`, borderRadius: 20, opacity: res }} />}
       <Polvo x={330} y={PISO} w={480} t={t} t0={M.madera} />
       <Cifra x={770} y={500} txt={`$ ${String(suma).replace(/\B(?=(\d{3})+(?!\d))/g, ".")} mil`} p={rampa(t, M.madera - 0.2, 0.3) * (1 - total)} tam={66} color="#FFFDF6" />
       <Cifra x={770} y={480} txt="$ 2 M" p={total} tam={150} color={MANGO} />
-      <Rotulo x={770} y={630} txt="+ reserva $ 0,2 M" p={rampa(t, M.reserva - 0.2, 0.3)} tam={44} fondo="#DDE3FF" giro={-2} />
+      <Rotulo x={810} y={640} txt="+ reserva $ 0,2 M" p={rampa(t, M.reserva - 0.2, 0.3)} tam={44} fondo="#DDE3FF" giro={-2} />
       <Rotulo x={770} y={330} txt="🧮 suma" p={total} tam={48} fondo="#FFF0C8" giro={2} />
-      <Chip x={700} y={760} ic="📈" txt="¿y si sube la tela?" p={rampa(t, M.sube - 0.4, 0.3)} tam={40} fondo="#FFE1D8" giro={-2} />
+      <Chip x={800} y={790} ic="📈" txt="¿y si sube la tela?" p={rampa(t, M.sube - 0.4, 0.3)} tam={40} fondo="#FFE1D8" giro={-2} />
       <Actor esp={PIA.esp} x={880} y={1600} t={t} alto={420} semilla={PIA.semilla} cara="feliz" bd={-80 * pulso(t, M.recurso - 0.2, 1)} salto={40 * pulso(t, M.millones - 0.2, 0.4)} />
     </EscenaV3>
   );
