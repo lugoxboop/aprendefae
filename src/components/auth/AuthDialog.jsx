@@ -1,9 +1,9 @@
 import { useEffect } from "react";
 import { X } from "lucide-react";
-import { FAE } from "../../theme.js";
 import { useAuth } from "../../auth/AuthProvider.jsx";
 import { useAccesoDocente } from "../../docente/useAccesoDocente.js";
-import GoogleSignInButton from "./GoogleSignInButton.jsx";
+import IngresoPaso from "./IngresoPaso.jsx";
+import AutorizacionPaso from "./AutorizacionPaso.jsx";
 import NicknameStep from "./NicknameStep.jsx";
 import MascotaStep from "./MascotaStep.jsx";
 
@@ -16,7 +16,7 @@ import MascotaStep from "./MascotaStep.jsx";
  * cuenta está a medio crear.
  */
 export default function AuthDialog() {
-  const { motivoLogin, necesitaApodo, necesitaMascota, cerrarDialogo } = useAuth();
+  const { motivoLogin, necesitaAutorizacion, necesitaApodo, necesitaMascota, cerrarDialogo } = useAuth();
   const acceso = useAccesoDocente();
 
   /*
@@ -25,10 +25,12 @@ export default function AuthDialog() {
    * defecto seguro que usa el atajo del panel: ante la duda, nada—.
    */
   const pedirMascota = necesitaMascota && !acceso.esDocente && !acceso.pendiente;
+  /* La autorización de datos (Ley 1581) va antes que todo, docentes incluidos. */
+  const pedirAutorizacion = Boolean(necesitaAutorizacion);
 
-  const abierto = necesitaApodo || pedirMascota || motivoLogin !== null;
+  const abierto = pedirAutorizacion || necesitaApodo || pedirMascota || motivoLogin !== null;
   /* Ni el apodo ni la mascota se pueden cerrar: la cuenta está a medio crear. */
-  const puedeCerrar = !necesitaApodo && !pedirMascota;
+  const puedeCerrar = !pedirAutorizacion && !necesitaApodo && !pedirMascota;
 
   useEffect(() => {
     if (!abierto) return;
@@ -49,7 +51,7 @@ export default function AuthDialog() {
       role="dialog"
       aria-modal="true"
       data-mv-velo
-      aria-label={necesitaApodo ? "Elige tu apodo" : pedirMascota ? "Elige tu mascota" : "Iniciar sesión"}
+      aria-label={pedirAutorizacion ? "Política de privacidad" : necesitaApodo ? "Elige tu apodo" : pedirMascota ? "Elige tu mascota" : "Iniciar sesión"}
       onClick={() => puedeCerrar && cerrarDialogo()}
       style={{
         position: "fixed",
@@ -113,50 +115,14 @@ export default function AuthDialog() {
           </button>
         )}
 
-        {necesitaApodo ? (
+        {pedirAutorizacion ? (
+          <AutorizacionPaso />
+        ) : necesitaApodo ? (
           <NicknameStep />
         ) : pedirMascota ? (
           <MascotaStep />
         ) : (
-          <>
-            <h2
-              style={{
-                fontFamily: "Sora, sans-serif",
-                fontWeight: 700,
-                fontSize: "22px",
-                letterSpacing: "-0.025em",
-                margin: "0 0 8px",
-                color: FAE.text,
-                /*
-                 * EL HUECO DE LA X, RESERVADO.
-                 *
-                 * El botón de cerrar flota en `absolute` sobre la esquina, así
-                 * que no empuja al título: lo tapa. Medido a 320 px, el
-                 * diálogo deja 276 px útiles y «Entra para guardar tus FP»
-                 * ocupa 256 — se metía 24 px por debajo de la X. Con el hueco
-                 * reservado, el título parte antes de llegar.
-                 *
-                 * Solo cuando hay X: sin ella, reservar el hueco dejaría el
-                 * título descolgado sin razón.
-                 */
-                paddingRight: puedeCerrar ? "44px" : undefined,
-              }}
-            >
-              Entra para {motivoLogin}
-            </h2>
-            <p style={{ fontSize: "14.5px", lineHeight: 1.55, color: "rgba(248,249,250,0.65)", margin: "0 0 22px" }}>
-              Puedes seguir explorando sin cuenta. La necesitas solo para que tu progreso quede guardado.
-            </p>
-
-            <div style={{ display: "flex", justifyContent: "center" }}>
-              <GoogleSignInButton />
-            </div>
-
-            <p style={{ fontSize: "12px", lineHeight: 1.5, color: "rgba(248,249,250,0.4)", margin: "20px 0 0", textAlign: "center" }}>
-              Al entrar aceptas nuestra{" "}
-              <a href="/privacidad" style={{ color: "rgba(248,249,250,0.6)" }}>política de privacidad</a>.
-            </p>
-          </>
+          <IngresoPaso motivo={motivoLogin} puedeCerrar={puedeCerrar} />
         )}
       </div>
     </div>

@@ -1,6 +1,7 @@
 import { createContext, useContext, useEffect, useMemo, useState, useCallback } from "react";
 import { supabase, supabaseConfigurado } from "../lib/supabase.js";
 import { COLUMNAS_PERFIL, cambioPermitido, mensajeDeErrorPerfil } from "./perfilEditable.js";
+import { VERSION_POLITICA, hayAceptacionPrevia, marcarAceptacionPrevia, necesitaAutorizacion as calcularNecesitaAutorizacion } from "./autorizacion.js";
 
 /*
  * Estado de sesión y perfil.
@@ -80,6 +81,12 @@ export function AuthProvider({ children }) {
    * false. Esto la cierra por los dos lados.
    */
   const [leyendoPerfil, setLeyendoPerfil] = useState(false);
+  /*
+   * ¿Aceptó la versión vigente de la política? (0179, Ley 1581)
+   * true | false | null. null = no se sabe (sin sesión, o la consulta falló):
+   * con null no se pide nada, para no dejar a nadie afuera por un error de red.
+   */
+  const [autorizacion, setAutorizacion] = useState(null);
 
   /*
    * Lee la fila propia. RLS garantiza que solo puede devolver la del usuario.
@@ -102,6 +109,29 @@ export function AuthProvider({ children }) {
     return { perfil: data ?? null, error: null };
   }, []);
 
+  /*
+   * Lee si ya aceptó la política vigente. Si no, pero acaba de marcar la
+   * casilla antes de ir a Google, la registra aquí mismo (origen «ingreso»)
+   * y no hace falta enseñarle nada más.
+   */
+  const cargarAutorizacion = useCallback(async () => {
+    if (!supabase) return null;
+    const { data, error } = await supabase.rpc("autorizacion_vigente", { p_version: VERSION_POLITICA });
+    if (error) {
+      console.error("[aprendeFAE] No se pudo leer la autorización de datos:", error.message);
+      return null;
+    }
+    if (data === true) { marcarAceptacionPrevia(false); return true; }
+    if (!hayAceptacionPrevia()) return false;
+    const r = await supabase.rpc("autorizacion_registrar", { p_version: VERSION_POLITICA, p_origen: "ingreso" });
+    if (r.error) {
+      console.error("[aprendeFAE] No se pudo registrar la autorización:", r.error.message);
+      return false;
+    }
+    marcarAceptacionPrevia(false);
+    return true;
+  }, []);
+
   useEffect(() => {
     if (!supabase) return;
     let vigente = true;
@@ -111,6 +141,7 @@ export function AuthProvider({ children }) {
       if (!s) {
         setPerfil(null);
         setErrorPerfil(null);
+        setAutorizacion(null);
         setLeyendoPerfil(false);
         return;
       }
@@ -118,9 +149,12 @@ export function AuthProvider({ children }) {
          si se marcara después, el repintado de en medio ya habría enseñado
          el diálogo, que es el parpadeo que esto viene a quitar. */
       setLeyendoPerfil(true);
-      const { perfil: p, error } = await cargarPerfil(s.user.id);
+      /* Las dos lecturas juntas: así el paso de la política no aparece
+         después del apodo como un parpadeo, sino antes, en el orden debido. */
+      const [{ perfil: p, error }, aut] = await Promise.all([cargarPerfil(s.user.id), cargarAutorizacion()]);
       setPerfil(p);
       setErrorPerfil(error);
+      setAutorizacion(aut);
       setLeyendoPerfil(false);
     };
 
@@ -143,7 +177,23 @@ export function AuthProvider({ children }) {
       vigente = false;
       sub.subscription.unsubscribe();
     };
-  }, [cargarPerfil]);
+  }, [cargarPerfil, cargarAutorizacion]);
+
+  /* Va PRIMERO: antes de pedir apodo y nombre real, la autorización. */
+  const necesitaAutorizacion = calcularNecesitaAutorizacion({ session, cargando, leyendoPerfil, autorizacion });
+
+  /* Aceptar desde el paso «Política de privacidad» (quien no pasó por la casilla). */
+  const aceptarAutorizacion = useCallback(async () => {
+    if (!supabase || !session) return { error: "Sin sesión activa." };
+    const { error } = await supabase.rpc("autorizacion_registrar", {
+      p_version: VERSION_POLITICA,
+      p_origen: perfil ? "actualizacion" : "ingreso",
+    });
+    if (error) return { error: "No pudimos guardar tu respuesta. Revisa tu conexión e inténtalo de nuevo." };
+    marcarAceptacionPrevia(false);
+    setAutorizacion(true);
+    return { data: true };
+  }, [session, perfil]);
 
   const necesitaApodo = esPrimerIngreso({ session, perfil, errorPerfil, cargando, leyendoPerfil });
 
@@ -369,6 +419,8 @@ export function AuthProvider({ children }) {
       usuario: session?.user ?? null,
       perfil,
       errorPerfil,
+      necesitaAutorizacion,
+      aceptarAutorizacion,
       necesitaApodo,
       necesitaMascota,
       motivoLogin,
@@ -387,7 +439,7 @@ export function AuthProvider({ children }) {
       apodoDisponible,
       cerrarSesion,
     }),
-    [cargando, leyendoPerfil, session, perfil, errorPerfil, necesitaApodo, necesitaMascota, motivoLogin, pedirCuenta, cerrarDialogo, crearPerfil, elegirMascota, personalizarMascota, cambiarOjos, ajustarMascota, comprarAccesorio, equiparAccesorio, guardarPerfil, aplicarPerfil, refrescarPerfil, apodoDisponible, cerrarSesion]
+    [cargando, leyendoPerfil, session, perfil, errorPerfil, necesitaAutorizacion, aceptarAutorizacion, necesitaApodo, necesitaMascota, motivoLogin, pedirCuenta, cerrarDialogo, crearPerfil, elegirMascota, personalizarMascota, cambiarOjos, ajustarMascota, comprarAccesorio, equiparAccesorio, guardarPerfil, aplicarPerfil, refrescarPerfil, apodoDisponible, cerrarSesion]
   );
 
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;
