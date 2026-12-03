@@ -332,8 +332,102 @@ const CSS_CUENTA = `
   }
 }
 
+/*
+ * ═══════════ SE APARTA AL BAJAR Y VUELVE AL SUBIR (3-dic, orden de Mateo) ═══════════
+ *
+ * Medido con scripts/entreno/sonda-pastilla.mjs a 320 y 375: al bajar, «0 FP»
+ * tapaba «Juega con tus amigos» y el párrafo de Salas, el saludo de la
+ * portada, «Arma una partida…» en Amigos; y sin sesión «Entrar» se quedaba
+ * encima de la primera tarjeta de materia («Formulación y Desarrollo de
+ * Proyectos»). Mateo lo pidió arreglado.
+ *
+ * Lo de octubre (#349) se deshizo por tres razones, y las tres quedan
+ * cubiertas: (1) la cuenta y el «Entrar» están a un gesto —basta subir un
+ * poco—; (2) al ganar FP la pastilla vuelve sola a enseñar la suma
+ * (MS_VISIBLE_AL_GANAR); (3) lo tapado con el scroll DETENIDO era justo lo
+ * que pasaba al bajar leyendo, y bajando ya no está.
+ *
+ * Es el patrón de la guía Modern Web Guidance (content-first-noise-reduction):
+ * transform, que no mueve el contenido; nunca se esconde con el foco dentro
+ * ni con el menú abierto; arriba del todo siempre se ve. La versión en CSS
+ * puro (scroll-state) aún no es «Widely available», así que va con un
+ * escuchador pasivo, que es el respaldo que la misma guía da.
+ *
+ * Solo por debajo de 1100 px: más ancho, la pastilla vive en el margen y no
+ * pisa nada.
+ */
+.fae-cuenta-flotante { transition: transform 220ms ease, opacity 180ms ease; }
+@media (max-width: 1099px) {
+  .fae-cuenta-flotante.fae-cuenta-oculta:not(:focus-within) {
+    transform: translateY(calc(-100% - 28px));
+    opacity: 0;
+    pointer-events: none;
+  }
+}
+/*
+ * Y AL VOLVER A MITAD DE PÁGINA, VUELVE CON SU FRANJA. Medido en el primer
+ * video: al subir un poco, «Entrar» reaparecía encima de «6 temas» de la
+ * primera tarjeta y se quedaba ahí con el scroll quieto. Suelta sobre el
+ * texto es una pastilla encimada; con una franja opaca de lado a lado es la
+ * barra de arriba de cualquier aplicación, y lo de debajo pasa por debajo de
+ * ella en vez de leerse revuelto con ella. Arriba del todo no hay franja: ahí
+ * la pastilla ya tiene su hueco reservado en cada cabecera.
+ */
+.fae-cuenta-flotante::before {
+  content: ""; position: absolute; z-index: -1; pointer-events: none;
+  left: calc(-1 * clamp(14px, 2.4vw, 24px)); width: 100vw;
+  top: calc(-1 * clamp(14px, 2.4vh, 24px)); height: calc(100% + 2 * clamp(14px, 2.4vh, 24px) - 4px);
+  background: #0B1626; /* opaca del todo: con 0.96 se adivinaba el título detrás (verificador, 3-dic) */
+  border-bottom: 1px solid rgba(248,249,250,0.08);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.28);
+  opacity: 0; transition: opacity 180ms ease;
+}
+@media (max-width: 1099px) {
+  .fae-cuenta-flotante.fae-cuenta-cinta::before { opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fae-cuenta-flotante { transition: opacity 120ms linear; }
+}
 `;
 const EstiloCuenta = () => <style>{CSS_CUENTA}</style>;
+
+/* Cuánto se queda a la vista la pastilla cuando llegan FP con ella apartada. */
+const MS_VISIBLE_AL_GANAR = 2600;
+
+/*
+ * Dónde está la pastilla: "arriba" (en su hueco, sin franja), "apartada"
+ * (bajando, pasada su propia altura) o "cinta" (de vuelta a mitad de página,
+ * con la franja detrás). Ganar FP la trae de vuelta un rato aunque se baje.
+ */
+function usePosicionPastilla() {
+  const [pos, setPos] = useState("arriba");
+  useEffect(() => {
+    if (typeof window === "undefined") return undefined;
+    const tope = () => Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+    let ultimo = Math.min(window.scrollY, tope());
+    let fijadaHasta = 0;
+    const alDesplazar = () => {
+      /* Acotado: el rebote elástico arriba o abajo no cuenta como cambiar de sentido. */
+      const y = Math.max(0, Math.min(window.scrollY, tope()));
+      if (y <= 64) { ultimo = y; setPos("arriba"); return; }
+      const d = y - ultimo;
+      if (Math.abs(d) < 4) return;
+      ultimo = y;
+      if (d < 0 || Date.now() < fijadaHasta) setPos("cinta");
+      else setPos("apartada");
+    };
+    window.addEventListener("scroll", alDesplazar, { passive: true });
+    const dejar = escucharFP(() => {
+      fijadaHasta = Date.now() + MS_VISIBLE_AL_GANAR;
+      setPos(window.scrollY <= 64 ? "arriba" : "cinta");
+    });
+    return () => { window.removeEventListener("scroll", alDesplazar); dejar(); };
+  }, []);
+  return pos;
+}
+/* La clase del envoltorio según la posición; con el menú abierto nunca se aparta. */
+const clasePastilla = (pos, abierta = false) =>
+  `fae-cuenta-flotante${pos === "apartada" && !abierta ? " fae-cuenta-oculta" : ""}${pos !== "arriba" ? " fae-cuenta-cinta" : ""}`;
 
 /*
  * ═══════════════════════════════════════════════════════════════════════════
@@ -655,6 +749,8 @@ function MarcaFP() {
  * trozo de línea mientras pasa es lo que hace cualquier botón fijo; leer dos
  * textos encimados no lo hace ninguno.
  *
+ * [Revisado el 3-dic: AHORA SÍ se aparta al bajar, con franja al volver; ver
+ * «SE APARTA AL BAJAR Y VUELVE AL SUBIR» arriba. Lo que sigue es la historia.]
  * NO SE ESCONDE AL BAJAR (Xeno, 24 oct., #349). El 18 de octubre se probó a
  * ocultarla al desplazar y se deshizo: escondía la entrada a la cuenta y el
  * «Entrar», podía esconder la confirmación de FP justo al ganarla, y no
@@ -682,6 +778,7 @@ const ENVOLTORIO = {
 
 export default function AccountControl({ conTitulo = false }) {
   const { disponible, cargando, perfil, session, cerrarSesion } = useAuth();
+  const posicion = usePosicionPastilla();
 
   /* Sin credenciales configuradas no se anuncia un login que no existe. */
   if (!disponible) return null;
@@ -698,7 +795,7 @@ export default function AccountControl({ conTitulo = false }) {
 
   if (!session) {
     return (
-      <div style={ENVOLTORIO}>
+      <div style={ENVOLTORIO} className={clasePastilla(posicion)}>
         <EstiloCuenta />
         <GoogleSignInButton size="medium" adaptable fondo={FONDO_FLOTANTE} />
       </div>
@@ -706,10 +803,10 @@ export default function AccountControl({ conTitulo = false }) {
   }
 
   /* Una por cuenta: si se entra con otra, el atajo vuelve a decidir desde cero. */
-  return <ConSesion key={session.user.id} usuarioId={session.user.id} perfil={perfil} cerrarSesion={cerrarSesion} conTitulo={conTitulo} />;
+  return <ConSesion key={session.user.id} usuarioId={session.user.id} perfil={perfil} cerrarSesion={cerrarSesion} conTitulo={conTitulo} posicion={posicion} />;
 }
 
-function ConSesion({ usuarioId, perfil, cerrarSesion, conTitulo = false }) {
+function ConSesion({ usuarioId, perfil, cerrarSesion, conTitulo = false, posicion = "arriba" }) {
   const nav = useContext(NavigationContext);
   const [abierto, setAbierto] = useState(false);
   const caja = useRef(null);
@@ -798,7 +895,8 @@ function ConSesion({ usuarioId, perfil, cerrarSesion, conTitulo = false }) {
 
   return (
     /* Abierto, el control sube por encima de todo lo flotante (Bruno, avisos). */
-    <div style={{ ...ENVOLTORIO, zIndex: montado ? 80 : ENVOLTORIO.zIndex }} ref={caja}>
+    <div style={{ ...ENVOLTORIO, zIndex: montado ? 80 : ENVOLTORIO.zIndex }} ref={caja}
+      className={clasePastilla(posicion, montado)}>
       <EstiloCuenta />
       <button
         type="button"
