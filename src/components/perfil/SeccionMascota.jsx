@@ -109,7 +109,9 @@ const POSES = [
 function MuestraOjo({ id }) {
   const bicolor = id === "bicolor";
   const iris = id === "natural" ? IRIS_NATURAL : irisDe(id);
-  const svg = ojoVector(`mu-${id}-i`, 19, 19, 34, 34, iris) + ojoVector(`mu-${id}-d`, 57, 19, 34, 34, bicolor ? IRIS_BICOLOR_OTRO : iris);
+  /* Un disco de piel detrás, para que el párpado no quede flotando sobre el fondo oscuro. */
+  const piel = (x) => `<circle cx="${x}" cy="19" r="18" fill="#E8C69A"/>`;
+  const svg = piel(19) + piel(57) + ojoVector(`mu-${id}-i`, 19, 19, 34, 34, iris, "abierto", "i") + ojoVector(`mu-${id}-d`, 57, 19, 34, 34, bicolor ? IRIS_BICOLOR_OTRO : iris, "abierto", "d");
   return <svg className="fae-ed-ojos" viewBox="0 0 76 38" width="80" height="40" aria-hidden="true" dangerouslySetInnerHTML={{ __html: svg }} />;
 }
 
