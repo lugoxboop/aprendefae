@@ -1,0 +1,735 @@
+{
+ "texto": "Ramón quiere cambiar el horno por uno más grande, hoy mismo. Si cada quien cambia lo que quiere, el plan se desarma. Primero, el cambio se pide por escrito, aunque se haya dicho de palabra. Es una solicitud de cambio. Luego, mides su impacto en el tiempo, el costo, los recursos y los riesgos. Si hace falta, lo revisa un comité de control de cambios. Ahora, una trampa. ¿El comité solo puede aprobar o rechazar? No, también puede aplazar. Revisa, evalúa y decide. Lo aprobado se implementa, lo aplazado o rechazado se comunica a quien lo pidió y cada decisión queda en el registro de cambios. Felicidades. Has creado un control integrado de cambios. ¿Para qué te sirve? Cualquier cambio puede entrar, pero ninguno desarma el plan sin que nadie lo vea. Ahora te toca. Decide si apruebas, aplazas o rechazas un cambio de tu proyecto.",
+ "palabras": [
+  {
+   "w": "Ramón",
+   "ini": 0.12,
+   "fin": 0.42
+  },
+  {
+   "w": "quiere",
+   "ini": 0.48,
+   "fin": 0.72
+  },
+  {
+   "w": "cambiar",
+   "ini": 0.76,
+   "fin": 1.1
+  },
+  {
+   "w": "el",
+   "ini": 1.14,
+   "fin": 1.22
+  },
+  {
+   "w": "horno",
+   "ini": 1.26,
+   "fin": 1.54
+  },
+  {
+   "w": "por",
+   "ini": 1.72,
+   "fin": 1.86
+  },
+  {
+   "w": "uno",
+   "ini": 1.92,
+   "fin": 2.1
+  },
+  {
+   "w": "más",
+   "ini": 2.16,
+   "fin": 2.32
+  },
+  {
+   "w": "grande,",
+   "ini": 2.36,
+   "fin": 2.72
+  },
+  {
+   "w": "hoy",
+   "ini": 3.28,
+   "fin": 3.5
+  },
+  {
+   "w": "mismo.",
+   "ini": 3.56,
+   "fin": 3.9
+  },
+  {
+   "w": "Si",
+   "ini": 4.86,
+   "fin": 4.98
+  },
+  {
+   "w": "cada",
+   "ini": 5.04,
+   "fin": 5.26
+  },
+  {
+   "w": "quien",
+   "ini": 5.32,
+   "fin": 5.6
+  },
+  {
+   "w": "cambia",
+   "ini": 5.66,
+   "fin": 5.96
+  },
+  {
+   "w": "lo",
+   "ini": 6,
+   "fin": 6.08
+  },
+  {
+   "w": "que",
+   "ini": 6.12,
+   "fin": 6.24
+  },
+  {
+   "w": "quiere,",
+   "ini": 6.3,
+   "fin": 6.56
+  },
+  {
+   "w": "el",
+   "ini": 6.98,
+   "fin": 7.12
+  },
+  {
+   "w": "plan",
+   "ini": 7.18,
+   "fin": 7.58
+  },
+  {
+   "w": "se",
+   "ini": 7.66,
+   "fin": 7.76
+  },
+  {
+   "w": "desarma.",
+   "ini": 7.8,
+   "fin": 8.28
+  },
+  {
+   "w": "Primero,",
+   "ini": 9.1,
+   "fin": 9.46
+  },
+  {
+   "w": "el",
+   "ini": 9.7,
+   "fin": 9.78
+  },
+  {
+   "w": "cambio",
+   "ini": 9.9,
+   "fin": 10.34
+  },
+  {
+   "w": "se",
+   "ini": 10.44,
+   "fin": 10.58
+  },
+  {
+   "w": "pide",
+   "ini": 10.62,
+   "fin": 10.88
+  },
+  {
+   "w": "por",
+   "ini": 10.94,
+   "fin": 11.06
+  },
+  {
+   "w": "escrito,",
+   "ini": 11.1,
+   "fin": 11.58
+  },
+  {
+   "w": "aunque",
+   "ini": 12.04,
+   "fin": 12.32
+  },
+  {
+   "w": "se",
+   "ini": 12.38,
+   "fin": 12.48
+  },
+  {
+   "w": "haya",
+   "ini": 12.52,
+   "fin": 12.74
+  },
+  {
+   "w": "dicho",
+   "ini": 12.78,
+   "fin": 13.04
+  },
+  {
+   "w": "de",
+   "ini": 13.08,
+   "fin": 13.16
+  },
+  {
+   "w": "palabra.",
+   "ini": 13.2,
+   "fin": 13.56
+  },
+  {
+   "w": "Es",
+   "ini": 14.1,
+   "fin": 14.3
+  },
+  {
+   "w": "una",
+   "ini": 14.42,
+   "fin": 14.62
+  },
+  {
+   "w": "solicitud",
+   "ini": 14.68,
+   "fin": 15.38
+  },
+  {
+   "w": "de",
+   "ini": 15.44,
+   "fin": 15.54
+  },
+  {
+   "w": "cambio.",
+   "ini": 15.6,
+   "fin": 15.96
+  },
+  {
+   "w": "Luego,",
+   "ini": 16.86,
+   "fin": 17.12
+  },
+  {
+   "w": "mides",
+   "ini": 17.44,
+   "fin": 17.76
+  },
+  {
+   "w": "su",
+   "ini": 17.86,
+   "fin": 17.94
+  },
+  {
+   "w": "impacto",
+   "ini": 18,
+   "fin": 18.46
+  },
+  {
+   "w": "en",
+   "ini": 19,
+   "fin": 19.08
+  },
+  {
+   "w": "el",
+   "ini": 19.12,
+   "fin": 19.24
+  },
+  {
+   "w": "tiempo,",
+   "ini": 19.3,
+   "fin": 19.68
+  },
+  {
+   "w": "el",
+   "ini": 20.1,
+   "fin": 20.24
+  },
+  {
+   "w": "costo,",
+   "ini": 20.3,
+   "fin": 20.7
+  },
+  {
+   "w": "los",
+   "ini": 21.14,
+   "fin": 21.28
+  },
+  {
+   "w": "recursos",
+   "ini": 21.4,
+   "fin": 22.06
+  },
+  {
+   "w": "y",
+   "ini": 22.12,
+   "fin": 22.16
+  },
+  {
+   "w": "los",
+   "ini": 22.2,
+   "fin": 22.32
+  },
+  {
+   "w": "riesgos.",
+   "ini": 22.44,
+   "fin": 22.92
+  },
+  {
+   "w": "Si",
+   "ini": 23.92,
+   "fin": 24.02
+  },
+  {
+   "w": "hace",
+   "ini": 24.06,
+   "fin": 24.28
+  },
+  {
+   "w": "falta,",
+   "ini": 24.36,
+   "fin": 24.66
+  },
+  {
+   "w": "lo",
+   "ini": 24.98,
+   "fin": 25.06
+  },
+  {
+   "w": "revisa",
+   "ini": 25.12,
+   "fin": 25.5
+  },
+  {
+   "w": "un",
+   "ini": 25.54,
+   "fin": 25.62
+  },
+  {
+   "w": "comité",
+   "ini": 25.66,
+   "fin": 26.08
+  },
+  {
+   "w": "de",
+   "ini": 26.12,
+   "fin": 26.2
+  },
+  {
+   "w": "control",
+   "ini": 26.26,
+   "fin": 26.66
+  },
+  {
+   "w": "de",
+   "ini": 26.7,
+   "fin": 26.8
+  },
+  {
+   "w": "cambios.",
+   "ini": 26.86,
+   "fin": 27.32
+  },
+  {
+   "w": "Ahora,",
+   "ini": 28.44,
+   "fin": 28.74
+  },
+  {
+   "w": "una",
+   "ini": 28.98,
+   "fin": 29.16
+  },
+  {
+   "w": "trampa.",
+   "ini": 29.2,
+   "fin": 29.56
+  },
+  {
+   "w": "¿El",
+   "ini": 30.22,
+   "fin": 30.34
+  },
+  {
+   "w": "comité",
+   "ini": 30.38,
+   "fin": 30.82
+  },
+  {
+   "w": "solo",
+   "ini": 30.92,
+   "fin": 31.18
+  },
+  {
+   "w": "puede",
+   "ini": 31.24,
+   "fin": 31.46
+  },
+  {
+   "w": "aprobar",
+   "ini": 31.54,
+   "fin": 32.2
+  },
+  {
+   "w": "o",
+   "ini": 32.259,
+   "fin": 32.32
+  },
+  {
+   "w": "rechazar?",
+   "ini": 32.38,
+   "fin": 32.94
+  },
+  {
+   "w": "No,",
+   "ini": 33.88,
+   "fin": 34.06
+  },
+  {
+   "w": "también",
+   "ini": 34.54,
+   "fin": 35.08
+  },
+  {
+   "w": "puede",
+   "ini": 35.14,
+   "fin": 35.36
+  },
+  {
+   "w": "aplazar.",
+   "ini": 35.4,
+   "fin": 35.88
+  },
+  {
+   "w": "Revisa,",
+   "ini": 36.74,
+   "fin": 37.2
+  },
+  {
+   "w": "evalúa",
+   "ini": 37.6,
+   "fin": 38.26
+  },
+  {
+   "w": "y",
+   "ini": 38.34,
+   "fin": 38.4
+  },
+  {
+   "w": "decide.",
+   "ini": 38.44,
+   "fin": 38.92
+  },
+  {
+   "w": "Lo",
+   "ini": 39.56,
+   "fin": 39.62
+  },
+  {
+   "w": "aprobado",
+   "ini": 39.68,
+   "fin": 40.14
+  },
+  {
+   "w": "se",
+   "ini": 40.22,
+   "fin": 40.3
+  },
+  {
+   "w": "implementa,",
+   "ini": 40.34,
+   "fin": 40.9
+  },
+  {
+   "w": "lo",
+   "ini": 41.42,
+   "fin": 41.5
+  },
+  {
+   "w": "aplazado",
+   "ini": 41.56,
+   "fin": 42.16
+  },
+  {
+   "w": "o",
+   "ini": 42.22,
+   "fin": 42.28
+  },
+  {
+   "w": "rechazado",
+   "ini": 42.34,
+   "fin": 42.9
+  },
+  {
+   "w": "se",
+   "ini": 43.3,
+   "fin": 43.4
+  },
+  {
+   "w": "comunica",
+   "ini": 43.44,
+   "fin": 44.06
+  },
+  {
+   "w": "a",
+   "ini": 44.12,
+   "fin": 44.2
+  },
+  {
+   "w": "quien",
+   "ini": 44.24,
+   "fin": 44.42
+  },
+  {
+   "w": "lo",
+   "ini": 44.46,
+   "fin": 44.56
+  },
+  {
+   "w": "pidió",
+   "ini": 44.6,
+   "fin": 44.9
+  },
+  {
+   "w": "y",
+   "ini": 45.68,
+   "fin": 45.76
+  },
+  {
+   "w": "cada",
+   "ini": 45.82,
+   "fin": 46.02
+  },
+  {
+   "w": "decisión",
+   "ini": 46.06,
+   "fin": 46.84
+  },
+  {
+   "w": "queda",
+   "ini": 46.9,
+   "fin": 47.14
+  },
+  {
+   "w": "en",
+   "ini": 47.2,
+   "fin": 47.26
+  },
+  {
+   "w": "el",
+   "ini": 47.32,
+   "fin": 47.4
+  },
+  {
+   "w": "registro",
+   "ini": 47.46,
+   "fin": 47.96
+  },
+  {
+   "w": "de",
+   "ini": 47.98,
+   "fin": 48.08
+  },
+  {
+   "w": "cambios.",
+   "ini": 48.14,
+   "fin": 48.62
+  },
+  {
+   "w": "Felicidades.",
+   "ini": 49.56,
+   "fin": 50.3
+  },
+  {
+   "w": "Has",
+   "ini": 50.72,
+   "fin": 50.9
+  },
+  {
+   "w": "creado",
+   "ini": 50.96,
+   "fin": 51.54
+  },
+  {
+   "w": "un",
+   "ini": 51.64,
+   "fin": 51.76
+  },
+  {
+   "w": "control",
+   "ini": 51.82,
+   "fin": 52.22
+  },
+  {
+   "w": "integrado",
+   "ini": 52.28,
+   "fin": 52.78
+  },
+  {
+   "w": "de",
+   "ini": 52.82,
+   "fin": 52.92
+  },
+  {
+   "w": "cambios.",
+   "ini": 52.98,
+   "fin": 53.42
+  },
+  {
+   "w": "¿Para",
+   "ini": 54.3,
+   "fin": 54.5
+  },
+  {
+   "w": "qué",
+   "ini": 54.52,
+   "fin": 54.62
+  },
+  {
+   "w": "te",
+   "ini": 54.66,
+   "fin": 54.76
+  },
+  {
+   "w": "sirve?",
+   "ini": 54.82,
+   "fin": 55.1
+  },
+  {
+   "w": "Cualquier",
+   "ini": 55.92,
+   "fin": 56.3
+  },
+  {
+   "w": "cambio",
+   "ini": 56.36,
+   "fin": 56.68
+  },
+  {
+   "w": "puede",
+   "ini": 56.72,
+   "fin": 56.88
+  },
+  {
+   "w": "entrar,",
+   "ini": 56.92,
+   "fin": 57.24
+  },
+  {
+   "w": "pero",
+   "ini": 57.7,
+   "fin": 57.88
+  },
+  {
+   "w": "ninguno",
+   "ini": 57.92,
+   "fin": 58.36
+  },
+  {
+   "w": "desarma",
+   "ini": 58.4,
+   "fin": 58.78
+  },
+  {
+   "w": "el",
+   "ini": 58.82,
+   "fin": 58.9
+  },
+  {
+   "w": "plan",
+   "ini": 58.96,
+   "fin": 59.34
+  },
+  {
+   "w": "sin",
+   "ini": 59.42,
+   "fin": 59.62
+  },
+  {
+   "w": "que",
+   "ini": 59.66,
+   "fin": 59.76
+  },
+  {
+   "w": "nadie",
+   "ini": 59.82,
+   "fin": 60.08
+  },
+  {
+   "w": "lo",
+   "ini": 60.12,
+   "fin": 60.2
+  },
+  {
+   "w": "vea.",
+   "ini": 60.26,
+   "fin": 60.48
+  },
+  {
+   "w": "Ahora",
+   "ini": 61.4,
+   "fin": 61.66
+  },
+  {
+   "w": "te",
+   "ini": 61.72,
+   "fin": 61.82
+  },
+  {
+   "w": "toca.",
+   "ini": 61.88,
+   "fin": 62.18
+  },
+  {
+   "w": "Decide",
+   "ini": 62.7,
+   "fin": 63.14
+  },
+  {
+   "w": "si",
+   "ini": 63.2,
+   "fin": 63.28
+  },
+  {
+   "w": "apruebas,",
+   "ini": 63.34,
+   "fin": 63.84
+  },
+  {
+   "w": "aplazas",
+   "ini": 64.2,
+   "fin": 64.76
+  },
+  {
+   "w": "o",
+   "ini": 64.959,
+   "fin": 65.019
+  },
+  {
+   "w": "rechazas",
+   "ini": 65.08,
+   "fin": 65.86
+  },
+  {
+   "w": "un",
+   "ini": 65.96,
+   "fin": 66.08
+  },
+  {
+   "w": "cambio",
+   "ini": 66.14,
+   "fin": 66.46
+  },
+  {
+   "w": "de",
+   "ini": 66.5,
+   "fin": 66.58
+  },
+  {
+   "w": "tu",
+   "ini": 66.62,
+   "fin": 66.72
+  },
+  {
+   "w": "proyecto.",
+   "ini": 66.78,
+   "fin": 67.26
+  }
+ ]
+}

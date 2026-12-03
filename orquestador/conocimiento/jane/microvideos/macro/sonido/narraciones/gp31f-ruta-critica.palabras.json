@@ -1,0 +1,700 @@
+{
+ "texto": "El carrito debe estar listo el sábado. ¿Qué tarea no puede atrasarse ni un día? Tomas la red de Pía y a cada tarea le pones su duración. Primer camino: comprar la tela, 2 días. Coser el toldo, 5. Suma 7. Segundo camino: pintar el carrito, 4 días. Ahora, una trampa. ¿Cuál camino manda la fecha final? ¿El de 7 o el de 4? El de 7. El camino más largo determina la menor duración posible del proyecto. Si coser se atrasa un día, todo el proyecto se atrasa un día. La pintura, en cambio, tiene 3 días de holgura. Puede demorarse sin mover la entrega. Felicidades. Has encontrado la ruta crítica. ¿Para qué te sirve? Su holgura total suele ser cero, así que ahí pones el ojo primero. Ahora te toca. Encuentra la ruta crítica de tu proyecto.",
+ "palabras": [
+  {
+   "w": "El",
+   "ini": 0.14,
+   "fin": 0.22
+  },
+  {
+   "w": "carrito",
+   "ini": 0.3,
+   "fin": 0.76
+  },
+  {
+   "w": "debe",
+   "ini": 0.84,
+   "fin": 1.1
+  },
+  {
+   "w": "estar",
+   "ini": 1.14,
+   "fin": 1.44
+  },
+  {
+   "w": "listo",
+   "ini": 1.5,
+   "fin": 1.78
+  },
+  {
+   "w": "el",
+   "ini": 1.8,
+   "fin": 1.88
+  },
+  {
+   "w": "sábado.",
+   "ini": 1.96,
+   "fin": 2.34
+  },
+  {
+   "w": "¿Qué",
+   "ini": 3.1,
+   "fin": 3.24
+  },
+  {
+   "w": "tarea",
+   "ini": 3.28,
+   "fin": 3.6
+  },
+  {
+   "w": "no",
+   "ini": 3.74,
+   "fin": 3.92
+  },
+  {
+   "w": "puede",
+   "ini": 3.96,
+   "fin": 4.2
+  },
+  {
+   "w": "atrasarse",
+   "ini": 4.26,
+   "fin": 4.88
+  },
+  {
+   "w": "ni",
+   "ini": 5.06,
+   "fin": 5.2
+  },
+  {
+   "w": "un",
+   "ini": 5.26,
+   "fin": 5.36
+  },
+  {
+   "w": "día?",
+   "ini": 5.42,
+   "fin": 5.64
+  },
+  {
+   "w": "Tomas",
+   "ini": 6.38,
+   "fin": 6.68
+  },
+  {
+   "w": "la",
+   "ini": 6.72,
+   "fin": 6.8
+  },
+  {
+   "w": "red",
+   "ini": 6.86,
+   "fin": 7.02
+  },
+  {
+   "w": "de",
+   "ini": 7.06,
+   "fin": 7.12
+  },
+  {
+   "w": "Pía",
+   "ini": 7.24,
+   "fin": 7.48
+  },
+  {
+   "w": "y",
+   "ini": 7.76,
+   "fin": 7.82
+  },
+  {
+   "w": "a",
+   "ini": 7.88,
+   "fin": 7.92
+  },
+  {
+   "w": "cada",
+   "ini": 8,
+   "fin": 8.22
+  },
+  {
+   "w": "tarea",
+   "ini": 8.26,
+   "fin": 8.56
+  },
+  {
+   "w": "le",
+   "ini": 8.6,
+   "fin": 8.74
+  },
+  {
+   "w": "pones",
+   "ini": 8.78,
+   "fin": 9.2
+  },
+  {
+   "w": "su",
+   "ini": 9.28,
+   "fin": 9.4
+  },
+  {
+   "w": "duración.",
+   "ini": 9.44,
+   "fin": 10
+  },
+  {
+   "w": "Primer",
+   "ini": 10.94,
+   "fin": 11.2
+  },
+  {
+   "w": "camino:",
+   "ini": 11.28,
+   "fin": 11.64
+  },
+  {
+   "w": "comprar",
+   "ini": 12.32,
+   "fin": 12.72
+  },
+  {
+   "w": "la",
+   "ini": 12.76,
+   "fin": 12.82
+  },
+  {
+   "w": "tela,",
+   "ini": 12.92,
+   "fin": 13.18
+  },
+  {
+   "w": "2",
+   "ini": 13.78,
+   "fin": 13.94
+  },
+  {
+   "w": "días.",
+   "ini": 14,
+   "fin": 14.36
+  },
+  {
+   "w": "Coser",
+   "ini": 15.08,
+   "fin": 15.36
+  },
+  {
+   "w": "el",
+   "ini": 15.42,
+   "fin": 15.48
+  },
+  {
+   "w": "toldo,",
+   "ini": 15.58,
+   "fin": 15.9
+  },
+  {
+   "w": "5.",
+   "ini": 16.6,
+   "fin": 16.96
+  },
+  {
+   "w": "Suma",
+   "ini": 17.66,
+   "fin": 17.98
+  },
+  {
+   "w": "7.",
+   "ini": 18.3,
+   "fin": 18.68
+  },
+  {
+   "w": "Segundo",
+   "ini": 19.76,
+   "fin": 20.12
+  },
+  {
+   "w": "camino:",
+   "ini": 20.16,
+   "fin": 20.52
+  },
+  {
+   "w": "pintar",
+   "ini": 21.12,
+   "fin": 21.42
+  },
+  {
+   "w": "el",
+   "ini": 21.46,
+   "fin": 21.54
+  },
+  {
+   "w": "carrito,",
+   "ini": 21.6,
+   "fin": 22
+  },
+  {
+   "w": "4",
+   "ini": 22.7,
+   "fin": 23.04
+  },
+  {
+   "w": "días.",
+   "ini": 23.1,
+   "fin": 23.46
+  },
+  {
+   "w": "Ahora,",
+   "ini": 24.28,
+   "fin": 24.62
+  },
+  {
+   "w": "una",
+   "ini": 24.9,
+   "fin": 25.06
+  },
+  {
+   "w": "trampa.",
+   "ini": 25.1,
+   "fin": 25.5
+  },
+  {
+   "w": "¿Cuál",
+   "ini": 26.38,
+   "fin": 26.6
+  },
+  {
+   "w": "camino",
+   "ini": 26.7,
+   "fin": 27.16
+  },
+  {
+   "w": "manda",
+   "ini": 27.38,
+   "fin": 27.66
+  },
+  {
+   "w": "la",
+   "ini": 27.7,
+   "fin": 27.76
+  },
+  {
+   "w": "fecha",
+   "ini": 27.84,
+   "fin": 28.08
+  },
+  {
+   "w": "final?",
+   "ini": 28.18,
+   "fin": 28.5
+  },
+  {
+   "w": "¿El",
+   "ini": 29.16,
+   "fin": 29.28
+  },
+  {
+   "w": "de",
+   "ini": 29.34,
+   "fin": 29.4
+  },
+  {
+   "w": "7",
+   "ini": 29.52,
+   "fin": 29.88
+  },
+  {
+   "w": "o",
+   "ini": 30.06,
+   "fin": 30.12
+  },
+  {
+   "w": "el",
+   "ini": 30.18,
+   "fin": 30.24
+  },
+  {
+   "w": "de",
+   "ini": 30.3,
+   "fin": 30.36
+  },
+  {
+   "w": "4?",
+   "ini": 30.46,
+   "fin": 30.8
+  },
+  {
+   "w": "El",
+   "ini": 31.74,
+   "fin": 31.84
+  },
+  {
+   "w": "de",
+   "ini": 31.88,
+   "fin": 31.94
+  },
+  {
+   "w": "7.",
+   "ini": 32.06,
+   "fin": 32.42
+  },
+  {
+   "w": "El",
+   "ini": 32.98,
+   "fin": 33.04
+  },
+  {
+   "w": "camino",
+   "ini": 33.1,
+   "fin": 33.46
+  },
+  {
+   "w": "más",
+   "ini": 33.56,
+   "fin": 33.76
+  },
+  {
+   "w": "largo",
+   "ini": 33.82,
+   "fin": 34.14
+  },
+  {
+   "w": "determina",
+   "ini": 34.28,
+   "fin": 34.78
+  },
+  {
+   "w": "la",
+   "ini": 34.84,
+   "fin": 34.9
+  },
+  {
+   "w": "menor",
+   "ini": 34.98,
+   "fin": 35.3
+  },
+  {
+   "w": "duración",
+   "ini": 35.36,
+   "fin": 35.78
+  },
+  {
+   "w": "posible",
+   "ini": 35.82,
+   "fin": 36.22
+  },
+  {
+   "w": "del",
+   "ini": 36.26,
+   "fin": 36.38
+  },
+  {
+   "w": "proyecto.",
+   "ini": 36.44,
+   "fin": 36.92
+  },
+  {
+   "w": "Si",
+   "ini": 37.72,
+   "fin": 37.8
+  },
+  {
+   "w": "coser",
+   "ini": 37.9,
+   "fin": 38.22
+  },
+  {
+   "w": "se",
+   "ini": 38.26,
+   "fin": 38.32
+  },
+  {
+   "w": "atrasa",
+   "ini": 38.38,
+   "fin": 38.7
+  },
+  {
+   "w": "un",
+   "ini": 38.74,
+   "fin": 38.84
+  },
+  {
+   "w": "día,",
+   "ini": 38.88,
+   "fin": 39.1
+  },
+  {
+   "w": "todo",
+   "ini": 39.62,
+   "fin": 39.82
+  },
+  {
+   "w": "el",
+   "ini": 39.86,
+   "fin": 39.94
+  },
+  {
+   "w": "proyecto",
+   "ini": 39.96,
+   "fin": 40.42
+  },
+  {
+   "w": "se",
+   "ini": 40.48,
+   "fin": 40.54
+  },
+  {
+   "w": "atrasa",
+   "ini": 40.6,
+   "fin": 40.92
+  },
+  {
+   "w": "un",
+   "ini": 40.94,
+   "fin": 41.02
+  },
+  {
+   "w": "día.",
+   "ini": 41.06,
+   "fin": 41.28
+  },
+  {
+   "w": "La",
+   "ini": 42.08,
+   "fin": 42.16
+  },
+  {
+   "w": "pintura,",
+   "ini": 42.22,
+   "fin": 42.6
+  },
+  {
+   "w": "en",
+   "ini": 42.66,
+   "fin": 42.74
+  },
+  {
+   "w": "cambio,",
+   "ini": 42.8,
+   "fin": 43.16
+  },
+  {
+   "w": "tiene",
+   "ini": 43.32,
+   "fin": 43.56
+  },
+  {
+   "w": "3",
+   "ini": 43.7,
+   "fin": 43.94
+  },
+  {
+   "w": "días",
+   "ini": 44,
+   "fin": 44.24
+  },
+  {
+   "w": "de",
+   "ini": 44.28,
+   "fin": 44.32
+  },
+  {
+   "w": "holgura.",
+   "ini": 44.34,
+   "fin": 44.72
+  },
+  {
+   "w": "Puede",
+   "ini": 45.16,
+   "fin": 45.38
+  },
+  {
+   "w": "demorarse",
+   "ini": 45.42,
+   "fin": 45.94
+  },
+  {
+   "w": "sin",
+   "ini": 46.04,
+   "fin": 46.2
+  },
+  {
+   "w": "mover",
+   "ini": 46.24,
+   "fin": 46.54
+  },
+  {
+   "w": "la",
+   "ini": 46.58,
+   "fin": 46.62
+  },
+  {
+   "w": "entrega.",
+   "ini": 46.66,
+   "fin": 47.06
+  },
+  {
+   "w": "Felicidades.",
+   "ini": 47.8,
+   "fin": 48.56
+  },
+  {
+   "w": "Has",
+   "ini": 48.94,
+   "fin": 49.08
+  },
+  {
+   "w": "encontrado",
+   "ini": 49.14,
+   "fin": 49.72
+  },
+  {
+   "w": "la",
+   "ini": 49.78,
+   "fin": 49.86
+  },
+  {
+   "w": "ruta",
+   "ini": 49.96,
+   "fin": 50.24
+  },
+  {
+   "w": "crítica.",
+   "ini": 50.34,
+   "fin": 50.82
+  },
+  {
+   "w": "¿Para",
+   "ini": 51.48,
+   "fin": 51.66
+  },
+  {
+   "w": "qué",
+   "ini": 51.7,
+   "fin": 51.8
+  },
+  {
+   "w": "te",
+   "ini": 51.84,
+   "fin": 51.92
+  },
+  {
+   "w": "sirve?",
+   "ini": 51.98,
+   "fin": 52.28
+  },
+  {
+   "w": "Su",
+   "ini": 53.08,
+   "fin": 53.16
+  },
+  {
+   "w": "holgura",
+   "ini": 53.18,
+   "fin": 53.54
+  },
+  {
+   "w": "total",
+   "ini": 53.62,
+   "fin": 53.98
+  },
+  {
+   "w": "suele",
+   "ini": 54.1,
+   "fin": 54.36
+  },
+  {
+   "w": "ser",
+   "ini": 54.4,
+   "fin": 54.54
+  },
+  {
+   "w": "cero,",
+   "ini": 54.64,
+   "fin": 54.88
+  },
+  {
+   "w": "así",
+   "ini": 55.3,
+   "fin": 55.56
+  },
+  {
+   "w": "que",
+   "ini": 55.6,
+   "fin": 55.8
+  },
+  {
+   "w": "ahí",
+   "ini": 55.92,
+   "fin": 56.16
+  },
+  {
+   "w": "pones",
+   "ini": 56.22,
+   "fin": 56.54
+  },
+  {
+   "w": "el",
+   "ini": 56.62,
+   "fin": 56.68
+  },
+  {
+   "w": "ojo",
+   "ini": 56.74,
+   "fin": 56.92
+  },
+  {
+   "w": "primero.",
+   "ini": 57.02,
+   "fin": 57.42
+  },
+  {
+   "w": "Ahora",
+   "ini": 58.26,
+   "fin": 58.52
+  },
+  {
+   "w": "te",
+   "ini": 58.58,
+   "fin": 58.7
+  },
+  {
+   "w": "toca.",
+   "ini": 58.74,
+   "fin": 59.06
+  },
+  {
+   "w": "Encuentra",
+   "ini": 59.62,
+   "fin": 60.18
+  },
+  {
+   "w": "la",
+   "ini": 60.24,
+   "fin": 60.34
+  },
+  {
+   "w": "ruta",
+   "ini": 60.44,
+   "fin": 60.72
+  },
+  {
+   "w": "crítica",
+   "ini": 60.82,
+   "fin": 61.3
+  },
+  {
+   "w": "de",
+   "ini": 61.34,
+   "fin": 61.42
+  },
+  {
+   "w": "tu",
+   "ini": 61.46,
+   "fin": 61.54
+  },
+  {
+   "w": "proyecto.",
+   "ini": 61.62,
+   "fin": 62.12
+  }
+ ]
+}

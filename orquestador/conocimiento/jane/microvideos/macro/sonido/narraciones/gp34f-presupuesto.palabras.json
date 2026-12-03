@@ -1,0 +1,740 @@
+{
+ "texto": "Carmen Perfume: ¿cuánta plata necesito tener y cuándo? Pía no puede darle solo un número. Empiezas por lo pequeño, el costo estimado de cada actividad. Los sumas en paquetes de trabajo: el toldo, la vitrina, y los paquetes en cuentas de control. En cada nivel, agregas una reserva para contingencias, plata para los riesgos que ya identificaste. Aprobado y repartido en el tiempo, eso es la línea base de costos. Dibujada, sube como una curva en S. Ahora, una trampa. ¿Ya tienes todo el presupuesto? Todavía no. Falta la reserva de gestión para trabajo no previsto dentro del alcance, lo que nadie vio venir. Línea base de costos más reserva de gestión. Felicidades, has creado el presupuesto del proyecto. ¿Para qué te sirve? Carmen ya sabe cuánto dinero tener y cuándo, los requisitos de financiamiento. Ahora te toca. Arma la línea base de costos de tu proyecto.",
+ "palabras": [
+  {
+   "w": "Carmen",
+   "ini": 0.08,
+   "fin": 0.42
+  },
+  {
+   "w": "Perfume:",
+   "ini": 0.5,
+   "fin": 1
+  },
+  {
+   "w": "¿cuánta",
+   "ini": 1.78,
+   "fin": 2.1
+  },
+  {
+   "w": "plata",
+   "ini": 2.2,
+   "fin": 2.48
+  },
+  {
+   "w": "necesito",
+   "ini": 2.54,
+   "fin": 3.04
+  },
+  {
+   "w": "tener",
+   "ini": 3.12,
+   "fin": 3.46
+  },
+  {
+   "w": "y",
+   "ini": 3.7,
+   "fin": 3.76
+  },
+  {
+   "w": "cuándo?",
+   "ini": 3.88,
+   "fin": 4.24
+  },
+  {
+   "w": "Pía",
+   "ini": 5.22,
+   "fin": 5.44
+  },
+  {
+   "w": "no",
+   "ini": 5.48,
+   "fin": 5.6
+  },
+  {
+   "w": "puede",
+   "ini": 5.62,
+   "fin": 5.86
+  },
+  {
+   "w": "darle",
+   "ini": 5.9,
+   "fin": 6.18
+  },
+  {
+   "w": "solo",
+   "ini": 6.28,
+   "fin": 6.48
+  },
+  {
+   "w": "un",
+   "ini": 6.5,
+   "fin": 6.6
+  },
+  {
+   "w": "número.",
+   "ini": 6.64,
+   "fin": 6.94
+  },
+  {
+   "w": "Empiezas",
+   "ini": 7.44,
+   "fin": 8
+  },
+  {
+   "w": "por",
+   "ini": 8.08,
+   "fin": 8.2
+  },
+  {
+   "w": "lo",
+   "ini": 8.24,
+   "fin": 8.3
+  },
+  {
+   "w": "pequeño,",
+   "ini": 8.38,
+   "fin": 8.8
+  },
+  {
+   "w": "el",
+   "ini": 9.22,
+   "fin": 9.28
+  },
+  {
+   "w": "costo",
+   "ini": 9.34,
+   "fin": 9.6
+  },
+  {
+   "w": "estimado",
+   "ini": 9.64,
+   "fin": 10.16
+  },
+  {
+   "w": "de",
+   "ini": 10.2,
+   "fin": 10.28
+  },
+  {
+   "w": "cada",
+   "ini": 10.36,
+   "fin": 10.58
+  },
+  {
+   "w": "actividad.",
+   "ini": 10.62,
+   "fin": 11.22
+  },
+  {
+   "w": "Los",
+   "ini": 11.8,
+   "fin": 11.96
+  },
+  {
+   "w": "sumas",
+   "ini": 12.1,
+   "fin": 12.4
+  },
+  {
+   "w": "en",
+   "ini": 12.44,
+   "fin": 12.54
+  },
+  {
+   "w": "paquetes",
+   "ini": 12.58,
+   "fin": 13
+  },
+  {
+   "w": "de",
+   "ini": 13.04,
+   "fin": 13.1
+  },
+  {
+   "w": "trabajo:",
+   "ini": 13.16,
+   "fin": 13.56
+  },
+  {
+   "w": "el",
+   "ini": 13.88,
+   "fin": 13.96
+  },
+  {
+   "w": "toldo,",
+   "ini": 14.04,
+   "fin": 14.38
+  },
+  {
+   "w": "la",
+   "ini": 14.6,
+   "fin": 14.66
+  },
+  {
+   "w": "vitrina,",
+   "ini": 14.7,
+   "fin": 15.18
+  },
+  {
+   "w": "y",
+   "ini": 15.72,
+   "fin": 15.76
+  },
+  {
+   "w": "los",
+   "ini": 15.82,
+   "fin": 15.92
+  },
+  {
+   "w": "paquetes",
+   "ini": 15.98,
+   "fin": 16.62
+  },
+  {
+   "w": "en",
+   "ini": 16.68,
+   "fin": 16.78
+  },
+  {
+   "w": "cuentas",
+   "ini": 16.86,
+   "fin": 17.28
+  },
+  {
+   "w": "de",
+   "ini": 17.32,
+   "fin": 17.38
+  },
+  {
+   "w": "control.",
+   "ini": 17.44,
+   "fin": 17.88
+  },
+  {
+   "w": "En",
+   "ini": 18.5,
+   "fin": 18.58
+  },
+  {
+   "w": "cada",
+   "ini": 18.64,
+   "fin": 18.82
+  },
+  {
+   "w": "nivel,",
+   "ini": 18.88,
+   "fin": 19.16
+  },
+  {
+   "w": "agregas",
+   "ini": 19.52,
+   "fin": 19.88
+  },
+  {
+   "w": "una",
+   "ini": 19.96,
+   "fin": 20.08
+  },
+  {
+   "w": "reserva",
+   "ini": 20.12,
+   "fin": 20.5
+  },
+  {
+   "w": "para",
+   "ini": 20.58,
+   "fin": 20.72
+  },
+  {
+   "w": "contingencias,",
+   "ini": 20.78,
+   "fin": 21.58
+  },
+  {
+   "w": "plata",
+   "ini": 22.02,
+   "fin": 22.34
+  },
+  {
+   "w": "para",
+   "ini": 22.42,
+   "fin": 22.58
+  },
+  {
+   "w": "los",
+   "ini": 22.6,
+   "fin": 22.72
+  },
+  {
+   "w": "riesgos",
+   "ini": 22.82,
+   "fin": 23.28
+  },
+  {
+   "w": "que",
+   "ini": 23.4,
+   "fin": 23.52
+  },
+  {
+   "w": "ya",
+   "ini": 23.58,
+   "fin": 23.72
+  },
+  {
+   "w": "identificaste.",
+   "ini": 23.76,
+   "fin": 24.62
+  },
+  {
+   "w": "Aprobado",
+   "ini": 25.34,
+   "fin": 25.92
+  },
+  {
+   "w": "y",
+   "ini": 25.98,
+   "fin": 26.02
+  },
+  {
+   "w": "repartido",
+   "ini": 26.1,
+   "fin": 26.56
+  },
+  {
+   "w": "en",
+   "ini": 26.58,
+   "fin": 26.62
+  },
+  {
+   "w": "el",
+   "ini": 26.66,
+   "fin": 26.74
+  },
+  {
+   "w": "tiempo,",
+   "ini": 26.8,
+   "fin": 27.14
+  },
+  {
+   "w": "eso",
+   "ini": 27.64,
+   "fin": 27.88
+  },
+  {
+   "w": "es",
+   "ini": 27.94,
+   "fin": 28.08
+  },
+  {
+   "w": "la",
+   "ini": 28.14,
+   "fin": 28.2
+  },
+  {
+   "w": "línea",
+   "ini": 28.26,
+   "fin": 28.6
+  },
+  {
+   "w": "base",
+   "ini": 28.68,
+   "fin": 29
+  },
+  {
+   "w": "de",
+   "ini": 29.04,
+   "fin": 29.12
+  },
+  {
+   "w": "costos.",
+   "ini": 29.2,
+   "fin": 29.66
+  },
+  {
+   "w": "Dibujada,",
+   "ini": 30.2,
+   "fin": 30.72
+  },
+  {
+   "w": "sube",
+   "ini": 31.18,
+   "fin": 31.42
+  },
+  {
+   "w": "como",
+   "ini": 31.5,
+   "fin": 31.72
+  },
+  {
+   "w": "una",
+   "ini": 31.78,
+   "fin": 31.92
+  },
+  {
+   "w": "curva",
+   "ini": 32.02,
+   "fin": 32.479
+  },
+  {
+   "w": "en",
+   "ini": 32.54,
+   "fin": 32.659
+  },
+  {
+   "w": "S.",
+   "ini": 32.84,
+   "fin": 32.88
+  },
+  {
+   "w": "Ahora,",
+   "ini": 33.78,
+   "fin": 34.06
+  },
+  {
+   "w": "una",
+   "ini": 34.36,
+   "fin": 34.48
+  },
+  {
+   "w": "trampa.",
+   "ini": 34.54,
+   "fin": 34.92
+  },
+  {
+   "w": "¿Ya",
+   "ini": 35.5,
+   "fin": 35.62
+  },
+  {
+   "w": "tienes",
+   "ini": 35.7,
+   "fin": 36.02
+  },
+  {
+   "w": "todo",
+   "ini": 36.14,
+   "fin": 36.38
+  },
+  {
+   "w": "el",
+   "ini": 36.42,
+   "fin": 36.48
+  },
+  {
+   "w": "presupuesto?",
+   "ini": 36.52,
+   "fin": 37.16
+  },
+  {
+   "w": "Todavía",
+   "ini": 37.88,
+   "fin": 38.3
+  },
+  {
+   "w": "no.",
+   "ini": 38.36,
+   "fin": 38.5
+  },
+  {
+   "w": "Falta",
+   "ini": 39.04,
+   "fin": 39.3
+  },
+  {
+   "w": "la",
+   "ini": 39.36,
+   "fin": 39.44
+  },
+  {
+   "w": "reserva",
+   "ini": 39.5,
+   "fin": 39.84
+  },
+  {
+   "w": "de",
+   "ini": 39.88,
+   "fin": 39.94
+  },
+  {
+   "w": "gestión",
+   "ini": 40,
+   "fin": 40.44
+  },
+  {
+   "w": "para",
+   "ini": 40.82,
+   "fin": 40.96
+  },
+  {
+   "w": "trabajo",
+   "ini": 41,
+   "fin": 41.4
+  },
+  {
+   "w": "no",
+   "ini": 41.52,
+   "fin": 41.66
+  },
+  {
+   "w": "previsto",
+   "ini": 41.68,
+   "fin": 42.18
+  },
+  {
+   "w": "dentro",
+   "ini": 42.3,
+   "fin": 42.6
+  },
+  {
+   "w": "del",
+   "ini": 42.64,
+   "fin": 42.74
+  },
+  {
+   "w": "alcance,",
+   "ini": 42.78,
+   "fin": 43.28
+  },
+  {
+   "w": "lo",
+   "ini": 43.56,
+   "fin": 43.62
+  },
+  {
+   "w": "que",
+   "ini": 43.7,
+   "fin": 43.82
+  },
+  {
+   "w": "nadie",
+   "ini": 43.9,
+   "fin": 44.24
+  },
+  {
+   "w": "vio",
+   "ini": 44.28,
+   "fin": 44.44
+  },
+  {
+   "w": "venir.",
+   "ini": 44.5,
+   "fin": 44.84
+  },
+  {
+   "w": "Línea",
+   "ini": 45.6,
+   "fin": 45.96
+  },
+  {
+   "w": "base",
+   "ini": 46,
+   "fin": 46.28
+  },
+  {
+   "w": "de",
+   "ini": 46.32,
+   "fin": 46.38
+  },
+  {
+   "w": "costos",
+   "ini": 46.46,
+   "fin": 46.92
+  },
+  {
+   "w": "más",
+   "ini": 47.14,
+   "fin": 47.34
+  },
+  {
+   "w": "reserva",
+   "ini": 47.4,
+   "fin": 47.8
+  },
+  {
+   "w": "de",
+   "ini": 47.84,
+   "fin": 47.9
+  },
+  {
+   "w": "gestión.",
+   "ini": 47.96,
+   "fin": 48.46
+  },
+  {
+   "w": "Felicidades,",
+   "ini": 49.14,
+   "fin": 49.84
+  },
+  {
+   "w": "has",
+   "ini": 50.14,
+   "fin": 50.3
+  },
+  {
+   "w": "creado",
+   "ini": 50.32,
+   "fin": 50.68
+  },
+  {
+   "w": "el",
+   "ini": 50.72,
+   "fin": 50.78
+  },
+  {
+   "w": "presupuesto",
+   "ini": 50.84,
+   "fin": 51.44
+  },
+  {
+   "w": "del",
+   "ini": 51.5,
+   "fin": 51.6
+  },
+  {
+   "w": "proyecto.",
+   "ini": 51.66,
+   "fin": 52.12
+  },
+  {
+   "w": "¿Para",
+   "ini": 52.72,
+   "fin": 52.9
+  },
+  {
+   "w": "qué",
+   "ini": 52.96,
+   "fin": 53.06
+  },
+  {
+   "w": "te",
+   "ini": 53.1,
+   "fin": 53.18
+  },
+  {
+   "w": "sirve?",
+   "ini": 53.26,
+   "fin": 53.56
+  },
+  {
+   "w": "Carmen",
+   "ini": 54.12,
+   "fin": 54.52
+  },
+  {
+   "w": "ya",
+   "ini": 54.58,
+   "fin": 54.66
+  },
+  {
+   "w": "sabe",
+   "ini": 54.74,
+   "fin": 54.98
+  },
+  {
+   "w": "cuánto",
+   "ini": 55.1,
+   "fin": 55.42
+  },
+  {
+   "w": "dinero",
+   "ini": 55.5,
+   "fin": 55.82
+  },
+  {
+   "w": "tener",
+   "ini": 55.9,
+   "fin": 56.32
+  },
+  {
+   "w": "y",
+   "ini": 56.36,
+   "fin": 56.42
+  },
+  {
+   "w": "cuándo,",
+   "ini": 56.52,
+   "fin": 56.86
+  },
+  {
+   "w": "los",
+   "ini": 57.16,
+   "fin": 57.28
+  },
+  {
+   "w": "requisitos",
+   "ini": 57.38,
+   "fin": 58.02
+  },
+  {
+   "w": "de",
+   "ini": 58.08,
+   "fin": 58.16
+  },
+  {
+   "w": "financiamiento.",
+   "ini": 58.22,
+   "fin": 59
+  },
+  {
+   "w": "Ahora",
+   "ini": 59.62,
+   "fin": 59.9
+  },
+  {
+   "w": "te",
+   "ini": 59.96,
+   "fin": 60.04
+  },
+  {
+   "w": "toca.",
+   "ini": 60.12,
+   "fin": 60.42
+  },
+  {
+   "w": "Arma",
+   "ini": 61,
+   "fin": 61.22
+  },
+  {
+   "w": "la",
+   "ini": 61.3,
+   "fin": 61.36
+  },
+  {
+   "w": "línea",
+   "ini": 61.42,
+   "fin": 61.68
+  },
+  {
+   "w": "base",
+   "ini": 61.7,
+   "fin": 61.94
+  },
+  {
+   "w": "de",
+   "ini": 61.98,
+   "fin": 62.04
+  },
+  {
+   "w": "costos",
+   "ini": 62.12,
+   "fin": 62.54
+  },
+  {
+   "w": "de",
+   "ini": 62.6,
+   "fin": 62.66
+  },
+  {
+   "w": "tu",
+   "ini": 62.72,
+   "fin": 62.8
+  },
+  {
+   "w": "proyecto.",
+   "ini": 62.86,
+   "fin": 63.32
+  }
+ ]
+}

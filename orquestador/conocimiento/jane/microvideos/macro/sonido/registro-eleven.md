@@ -491,3 +491,56 @@
 - Efecto papel: listo (0.8 s).
 - Efecto pop-carta: no se pudo (POST https://api.elevenlabs.io/v1/sound-generation → 400: {"detail":{"status":"invalid_generation_settings","message":"Invalid setting for duration_seconds rece).
 - Efecto esfuerzo-crujido: listo (1.2 s).
+
+## 2026-12-03T03:45:07.014Z
+- Cupo: plan creator, 76149 de 122261 créditos usados.
+- Narración lg01-mismo-techo: ya existe.
+- Narración lg02-ocho-palancas: ya existe.
+- Narración lg03-perseguir-nivelar: ya existe.
+- Narración lg04-cincuenta-al-dia: ya existe.
+- Narración lg05-plan1-bodega: ya existe.
+- Narración lg06-plan2-subcontratar: ya existe.
+- Narración lg07-plan3-perseguir: ya existe.
+- Narración lg08-promedio-movil: ya existe.
+- Narración lg09-ponderado: ya existe.
+- Narración lg10-suavizacion: ya existe.
+- Narración lg11-medir-error: ya existe.
+- Narración lg12-plan4-tiempo-extra: ya existe.
+- Narración lg13-colchon-caj: ya existe.
+- Narración lg14-tipos-componentes: ya existe.
+- Narración lg15-tendencia: ya existe.
+- Narración lg16-regresion-estaciones: ya existe.
+- Narración lg17-cualitativas: ya existe.
+- Narración lg18-tipos-inventario: ya existe.
+- Narración lg19-abc-conteo: ya existe.
+- Narración lg20-eoq: ya existe.
+- Narración lg21-punto-reorden: ya existe.
+- Narración lg22-producir-descuentos: ya existe.
+- Narración lg23-inventario-seguridad: ya existe.
+- Narración lg24-sistemas-q-p: ya existe.
+- Narración lg14-cuatro-anios: ya existe.
+- Narración gp26f-edt: ya existe.
+- Narración gp13f-acta: lista con eleven_v3 (932 caracteres).
+- Transcripción gp13f-acta: 166 palabras.
+- Narración gp29f-red: lista con eleven_v3 (830 caracteres).
+- Transcripción gp29f-red: 150 palabras.
+- Narración gp31f-ruta-critica: lista con eleven_v3 (776 caracteres).
+- Transcripción gp31f-ruta-critica: 139 palabras.
+- Narración gp34f-presupuesto: lista con eleven_v3 (881 caracteres).
+- Transcripción gp34f-presupuesto: 147 palabras.
+- Narración gp57f-control-cambios: lista con eleven_v3 (844 caracteres).
+- Transcripción gp57f-control-cambios: 146 palabras.
+- Efecto firma: listo (1 s).
+- Efecto maquina-coser: listo (1.5 s).
+- Efecto brocha: listo (1 s).
+- Efecto marcador: listo (0.7 s).
+- Efecto monedas: listo (1 s).
+- Efecto caja-registradora: listo (1.2 s).
+- Efecto sube: listo (1 s).
+- Efecto campana-mesa: listo (0.8 s).
+- Efecto papeles-caen: listo (1.4 s).
+- Efecto reloj-alarma: listo (1.2 s).
+- Efecto horno: listo (1 s).
+- Efecto mazo: listo (0.6 s).
+- Efecto ruedas: listo (1.4 s).
+- Efecto tela: listo (0.8 s).
