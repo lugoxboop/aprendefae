@@ -5,8 +5,13 @@ import * as gp29f from "./videos/gp29f/Video.jsx";
 import * as gp31f from "./videos/gp31f/Video.jsx";
 import * as gp34f from "./videos/gp34f/Video.jsx";
 import * as gp57f from "./videos/gp57f/Video.jsx";
+import * as gp21f from "./videos/gp21f/Video.jsx";
+import * as gp24f from "./videos/gp24f/Video.jsx";
+import * as gp41f from "./videos/gp41f/Video.jsx";
+import * as gp43f from "./videos/gp43f/Video.jsx";
+import * as gp61f from "./videos/gp61f/Video.jsx";
 const FPS = 30;
-export const V = [["GP26F", gp26f], ["GP13F", gp13f], ["GP29F", gp29f], ["GP31F", gp31f], ["GP34F", gp34f], ["GP57F", gp57f]];
+export const V = [["GP26F", gp26f], ["GP13F", gp13f], ["GP29F", gp29f], ["GP31F", gp31f], ["GP34F", gp34f], ["GP57F", gp57f], ["GP21F", gp21f], ["GP24F", gp24f], ["GP41F", gp41f], ["GP43F", gp43f], ["GP61F", gp61f]];
 const Root = () => (<>
   {V.map(([id, m]) => <Composition key={id} id={id} component={m[id]} durationInFrames={Math.round(m.DURACION * FPS)} fps={FPS} width={1080} height={1920} defaultProps={{ sinSonido: false, retoSilencio: m.RETO_SILENCIO }} />)}
 </>);
