@@ -2,8 +2,8 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { existsSync } from "node:fs";
 import { fileURLToPath } from "node:url";
-import { ESPECIES, PALETAS_MASCOTA, tinteDe } from "../mascotas.js";
-import { MARIONETAS, ANIMOS, svgMarioneta, tieneMarioneta, tablasPelaje } from "../marionetas.js";
+import { ESPECIES, PALETAS_MASCOTA, tinteDe, IRIS_BICOLOR_OTRO } from "../mascotas.js";
+import { MARIONETAS, ANIMOS, svgMarioneta, tieneMarioneta, tablasPelaje, IRIS_NATURAL } from "../marionetas.js";
 import { PIEZAS } from "../marionetas-piezas.js";
 
 /*
@@ -128,15 +128,21 @@ test("★ dos sombreros no se llevan a la vez; un sombrero y unas gafas, sí", (
 });
 
 /* 0174: los ojos de otro color y el cuerpo a medida. */
-test("★ los ojos elegidos pasan por el filtro del iris (menos el hurón, que los lleva en la cara)", () => {
+test("★ los ojos van dibujados en vector, del color elegido, en todas las caras y especies (3-dic)", () => {
   for (const { id } of ESPECIES) {
     const t = svgMarioneta(id, { uid: "o", iris: "#3E7CC2", bicolor: true }).inner;
-    if (id === "huron") { assert.doesNotMatch(t, /mta-iris-o/, "el hurón no se tiñe"); continue; }
-    assert.match(t, /<filter id="mta-iris-o"/, `${id}: sin filtro de iris`);
-    assert.match(t, /<filter id="mta-iris-o-2"/, `${id}: bicolor sin segundo filtro`);
-    assert.match(t, /filter="url\(#mta-iris-o-2\)"/, `${id}: ningún ojo usa el segundo color`);
+    assert.doesNotMatch(t, /mta-iris/, `${id}: ya no hay filtro de iris (la canica)`);
+    assert.doesNotMatch(t, /\/(ojo_[id]|feliz(_[id])?|triste_[id]|racha(_[id])?)\.webp/, `${id}: queda un ojo de mapa de bits`);
+    /* Abiertos, tristes y de racha: dos de cada uno, con el iris elegido y el segundo color. */
+    for (const forma of ["abierto", "triste", "racha"]) {
+      assert.ok((t.match(new RegExp(`data-ojo="${forma}"`, "g")) || []).length >= 2, `${id}: ojos «${forma}»`);
+    }
+    assert.ok(t.includes('fill="#3E7CC2"'), `${id}: sin el iris elegido`);
+    assert.ok(t.includes(`fill="${IRIS_BICOLOR_OTRO}"`), `${id}: la heterocromía no pinta el segundo color`);
+    assert.ok((t.match(/data-ojo="feliz"/g) || []).length >= 2, `${id}: sin ojos felices`);
   }
-  assert.doesNotMatch(svgMarioneta("gato", { uid: "o" }).inner, /mta-iris/, "sin ojos elegidos, sin filtro");
+  const natural = svgMarioneta("gato", { uid: "o" }).inner;
+  assert.ok(natural.includes(`fill="${IRIS_NATURAL}"`), "sin ojos elegidos, el café natural");
 });
 
 test("★ el cuerpo a medida ensancha el torso y crece la cabeza sin despegarla del cuello", async () => {

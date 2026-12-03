@@ -6,11 +6,12 @@ import { useAuthOpcional } from "../../auth/AuthProvider.jsx";
 import Mascota from "../Mascota.jsx";
 import {
   ESPECIES, OJOS_MASCOTA, ZONAS_MI_AVATAR, TODOS_LOS_COSMETICOS, COMPLEXIONES, CABEZAS,
-  mascotaDe, razasDe, nombreRaza, ajustesDe, irisDe,
+  mascotaDe, razasDe, nombreRaza, ajustesDe, irisDe, IRIS_BICOLOR_OTRO,
 } from "../../mascota/mascotas.js";
 import { IconoCosmetico } from "../tienda/CajasSorpresa.jsx";
 import { accesoriosDe, puestosDe } from "../../cristales/cristales.js";
 import { chocaCon } from "../../mascota/accesorios-marioneta.js";
+import { ojoVector, IRIS_NATURAL } from "../../mascota/marionetas.js";
 
 /*
  * ═══════════════════════════════════════════════════════════════════════════
@@ -104,21 +105,12 @@ const POSES = [
   { id: "baila", nombre: "Baila" },
 ];
 
-/* El ojo dibujado de la muestra: iris del color, pupila y brillo. */
+/* La muestra: los mismos ojos dibujados que lleva la mascota (ojoVector). */
 function MuestraOjo({ id }) {
   const bicolor = id === "bicolor";
-  const iris = id === "natural" ? "#6a4020" : irisDe(id);
-  const ojo = (c) => (
-    <span className="fae-ed-ojo" style={{ background: `radial-gradient(circle at 50% 55%, #120c08 0 27%, ${c} 29% 66%, #1b130e 70%)` }}>
-      <i />
-    </span>
-  );
-  return (
-    <span className="fae-ed-ojos" aria-hidden="true">
-      {ojo(bicolor ? irisDe("azul") : iris)}
-      {ojo(bicolor ? "#8A5A2B" : iris)}
-    </span>
-  );
+  const iris = id === "natural" ? IRIS_NATURAL : irisDe(id);
+  const svg = ojoVector(`mu-${id}-i`, 17, 17, 28, 28, iris) + ojoVector(`mu-${id}-d`, 51, 17, 28, 28, bicolor ? IRIS_BICOLOR_OTRO : iris);
+  return <svg className="fae-ed-ojos" viewBox="0 0 68 34" width="68" height="34" aria-hidden="true" dangerouslySetInnerHTML={{ __html: svg }} />;
 }
 
 /* La silueta de la complexión o la cabeza, para el paso de la regla. */
@@ -176,9 +168,7 @@ const CSS = `
 .fae-ed-carta b{font:700 12.5px Sora,sans-serif;text-align:center;line-height:1.25}
 .fae-ed-carta small{font-size:11px;color:#93A3B8;text-align:center;line-height:1.3}
 .fae-ed-marca{position:absolute;top:6px;right:6px;width:20px;height:20px;border-radius:999px;background:${FAE.teal};color:#06202A;font:800 12px/20px Sora,sans-serif;text-align:center}
-.fae-ed-ojos{display:flex;gap:6px;padding:12px 0 8px}
-.fae-ed-ojo{position:relative;width:30px;height:30px;border-radius:50%;box-shadow:0 2px 6px rgba(0,0,0,.4)}
-.fae-ed-ojo i{position:absolute;top:6px;left:8px;width:8px;height:8px;border-radius:50%;background:#fff}
+.fae-ed-ojos{display:block;margin:12px auto 8px;filter:drop-shadow(0 2px 4px rgba(0,0,0,.35))}
 .fae-ed-regla{margin-bottom:20px}
 .fae-ed-regla-cab{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px}
 .fae-ed-regla-cab strong{font:700 14px Sora,sans-serif;color:${FAE.text}}
@@ -449,9 +439,7 @@ export default function SeccionMascota({ perfil: perfilProp = null, completo = f
             <>
               <p className="fae-ed-titulo">Color de ojos</p>
               <p className="fae-ed-ayuda">
-                {especie === "huron"
-                  ? "El hurón lleva los ojos dentro de su antifaz: por ahora se quedan como vienen."
-                  : "Colores reales de animales. «Uno de cada color» es la heterocromía de los huskies y algunos gatos."}
+                Colores reales de animales. «Uno de cada color» es la heterocromía de los huskies y algunos gatos.
               </p>
               <div className="fae-ed-rejilla" role="radiogroup" aria-label="Color de ojos">
                 {OJOS_MASCOTA.map((o) => (
@@ -463,8 +451,6 @@ export default function SeccionMascota({ perfil: perfilProp = null, completo = f
                     className="fae-ed-carta"
                     data-ojos={o.id}
                     aria-label={o.nombre}
-                    disabled={especie === "huron"}
-                    style={especie === "huron" ? { opacity: 0.45, cursor: "default" } : undefined}
                     onClick={() => elegirOjos(o.id)}
                   >
                     {ojos === o.id && <span className="fae-ed-marca" aria-hidden="true">✓</span>}

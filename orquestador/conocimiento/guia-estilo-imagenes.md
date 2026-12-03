@@ -52,6 +52,12 @@ devuelve cambia la cabeza o el trazo, las piezas se recortan del arte original
 con `scripts/mascotas/separar-caras.py` (así se hizo el 23-nov; la hoja de
 Gemini del hámster quedó en `public/mascotas/origen-gemini/hamster-piezas-cara.webp`).
 
+### Ojos en vector (3-dic)
+Los ojos de las mascotas ya NO son piezas de imagen: se dibujan en código
+(`ojoVector` y `arcoVector` en `src/mascota/marionetas.js`) para que tomen
+cualquier color sin filtro. No pedir ojos a Gemini ni teñir un ojo de mapa de
+bits: así salió la «canica» borrosa con halo que Mateo rechazó.
+
 ### Las 7 especies
 Panda · conejo · hurón · zorro · gato · perro · hámster.
 
