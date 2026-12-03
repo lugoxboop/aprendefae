@@ -72,6 +72,7 @@ export const VISTAS = new Set([
   "repaso-diario-macro",
   /* El de Gestión de Proyectos (29-nov-2026): solo pregunta lo ya respondido. */
   "repaso-diario-gestion-proyectos",
+  "repaso-diario-logistica",
   /*
    * Aquí estaban las seis vistas de DA-Learn —dashboard, consumo, inversion,
    * gasto, xn y final—. El simulador se retiró entero, así que sus hashes
@@ -118,6 +119,7 @@ export const VISTAS = new Set([
   "log-planeacion",
   "log-pronosticos",
   "log-inventarios",
+  "log-repaso",
   /*
    * Macroeconomía 2026, lo PUBLICADO (src/macro2026/TemaMacro2026.jsx): las
    * piezas de PUBLICADAS_T1 a PUBLICADAS_T5. #/<tema>/aprender[/<id>] y

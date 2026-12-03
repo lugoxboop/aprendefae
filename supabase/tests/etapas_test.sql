@@ -259,19 +259,21 @@ insert into res select 24, 'las 7 Hacer por etapas del cap. 13 de Gestión de Pr
        or (activity_id in ('gp26-pla-c13-h07-matriz-evaluacion') and etapas = 2 and fp_base = 50)
        or (activity_id in ('gp26-moc-c13-h11-taller') and etapas = 3 and fp_base = 50));
 
--- ── 25. Logística: las 10 Hacer por etapas de los tres temas ───────────────
+-- ── 25. Logística: las 12 Hacer por etapas (los tres temas y el repaso, 0285 y 0286) ───────────────
 -- Materia nueva (2-dic-2026), migración 0285. Se excluyen de la cuenta del
 -- chequeo 2 por prefijo (log26-) y se miran aquí, una por una, igual que las
 -- de Gestión de Proyectos. Y ninguna otra log26- tiene etapas > 1.
-insert into res select 25, 'las 10 Hacer por etapas de Logística declaran sus etapas y su base', '10 filas',
+insert into res select 25, 'las 12 Hacer por etapas de Logística declaran sus etapas y su base', '12 filas',
   (select count(*)::text || ' filas'
      from public.actividad_catalogo
-    where (activity_id in ('log26-pla-h05-plan-nivelar', 'log26-pla-h10-requerimiento', 'log26-pro-h03-pms3', 'log26-pro-h06-suavizamiento', 'log26-inv-h02-abc') and etapas = 2 and fp_base = 25)
-       or (activity_id in ('log26-pla-h07-plan-perseguir', 'log26-pla-h08-plan-extra', 'log26-pro-h08-senal', 'log26-pro-h10-regresion', 'log26-inv-h08-descuentos') and etapas = 2 and fp_base = 50)),
-  (select count(*) = 10 from public.actividad_catalogo
-    where (activity_id in ('log26-pla-h05-plan-nivelar', 'log26-pla-h10-requerimiento', 'log26-pro-h03-pms3', 'log26-pro-h06-suavizamiento', 'log26-inv-h02-abc') and etapas = 2 and fp_base = 25)
-       or (activity_id in ('log26-pla-h07-plan-perseguir', 'log26-pla-h08-plan-extra', 'log26-pro-h08-senal', 'log26-pro-h10-regresion', 'log26-inv-h08-descuentos') and etapas = 2 and fp_base = 50))
-     and (select count(*) = 10 from public.actividad_catalogo where activity_id like 'log26-%' and etapas > 1);
+    where (activity_id in ('log26-pla-h05-plan-nivelar', 'log26-pla-h10-requerimiento', 'log26-pro-h03-pms3', 'log26-pro-h06-suavizamiento', 'log26-inv-h02-abc', 'log26-rep-h02-herramientas') and etapas = 2 and fp_base = 25)
+       or (activity_id in ('log26-pla-h07-plan-perseguir', 'log26-pla-h08-plan-extra', 'log26-pro-h08-senal', 'log26-pro-h10-regresion', 'log26-inv-h08-descuentos') and etapas = 2 and fp_base = 50)
+       or (activity_id in ('log26-rep-h01-caso-completo') and etapas = 3 and fp_base = 50)),
+  (select count(*) = 12 from public.actividad_catalogo
+    where (activity_id in ('log26-pla-h05-plan-nivelar', 'log26-pla-h10-requerimiento', 'log26-pro-h03-pms3', 'log26-pro-h06-suavizamiento', 'log26-inv-h02-abc', 'log26-rep-h02-herramientas') and etapas = 2 and fp_base = 25)
+       or (activity_id in ('log26-pla-h07-plan-perseguir', 'log26-pla-h08-plan-extra', 'log26-pro-h08-senal', 'log26-pro-h10-regresion', 'log26-inv-h08-descuentos') and etapas = 2 and fp_base = 50)
+       or (activity_id in ('log26-rep-h01-caso-completo') and etapas = 3 and fp_base = 50))
+     and (select count(*) = 12 from public.actividad_catalogo where activity_id like 'log26-%' and etapas > 1);
 
 -- ── 3. Lo de siempre sigue pagando lo de siempre ───────────────────────────
 -- EL CHEQUEO MÁS IMPORTANTE DEL ARCHIVO. registrar_fp se reemplazó entera; si

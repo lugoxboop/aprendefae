@@ -79,6 +79,8 @@ export const POR_RETO = Object.freeze({
   "log26-inv-h11-un-periodo": "lg24",
   "log26-inv-h12-q-p": "lg24",
   "log26-inv-h13-memorando": "lg19",
+  "log26-rep-h01-caso-completo": "lg10", // arranca pronosticando con suavización
+  "log26-rep-h02-herramientas": "lg11", // elegir el método por su error
 });
 
 /* Los videos publicados de un Aprender (los que ya tienen archivo). */

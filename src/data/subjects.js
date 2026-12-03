@@ -556,6 +556,20 @@ export const ACTIVIDADES_TRANSVERSALES = [
     indice: "gestion-proyectos",
     clasificacion: { tipo: HACER, modalidad: "evaluativa", dificultad: "medio", fpBase: 60, renovableDiario: true },
   },
+  /*
+   * El Repaso Diario de Logística (orden de Mateo del 3-dic-2026). El mismo
+   * motor y la misma regla que el de GP: solo pregunta los pasos «decidir»
+   * que el estudiante ya respondió en sus Hacer (src/logistica/repaso/pool.js).
+   * Misma clasificación que los otros. Su fila del servidor es la 0286.
+   */
+  {
+    id: "repaso-diario-logistica",
+    nombre: "El Repaso Diario",
+    materiaId: "logistica",
+    temaId: "repaso-diario-logistica",
+    indice: "logistica",
+    clasificacion: { tipo: HACER, modalidad: "evaluativa", dificultad: "medio", fpBase: 60, renovableDiario: true },
+  },
 ];
 
 for (const a of ACTIVIDADES_TRANSVERSALES) {

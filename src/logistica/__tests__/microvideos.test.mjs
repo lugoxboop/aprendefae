@@ -30,7 +30,7 @@ test("cada microvideo publicado tiene archivo, póster, transcripción y fuente"
 
 test("cada Hacer de Logística tiene su video de repaso", () => {
   const hacer = piezas.filter((pz) => pz.tipo === "hacer");
-  assert.equal(hacer.length, 36);
+  assert.equal(hacer.length, 38);
   for (const pz of hacer) assert.match(POR_RETO[pz.id] ?? "", /^lg\d\d$/, `${pz.id} no tiene video de repaso`);
   for (const pz of hacer) if (VIDEOS_LOG[POR_RETO[pz.id]]) assert.ok(videoDeRepaso(pz.id)?.src);
   for (const id of Object.keys(POR_RETO)) assert.ok(hacer.some((pz) => pz.id === id), `repaso de un reto que no existe: ${id}`);

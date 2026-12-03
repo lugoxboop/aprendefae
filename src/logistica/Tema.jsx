@@ -27,8 +27,8 @@ import { PALETA_TEMA } from "./escenas.js";
 import Leccion from "./aprender/Leccion.jsx";
 import VideosLeccion from "./aprender/VideosLeccion.jsx";
 
-export const ACENTO_LOG = { "log-planeacion": "#F8C595", "log-pronosticos": "#8FD3F2", "log-inventarios": "#86E0C3" };
-const FONDO_TEMA = { "log-planeacion": "/macro2026/fondos/plaza.webp", "log-pronosticos": "/macro2026/fondos/despacho.webp", "log-inventarios": "/macro2026/fondos/puerto.webp" };
+export const ACENTO_LOG = { "log-planeacion": "#F8C595", "log-pronosticos": "#8FD3F2", "log-inventarios": "#86E0C3", "log-repaso": "#C7A6FF" };
+const FONDO_TEMA = { "log-planeacion": "/macro2026/fondos/plaza.webp", "log-pronosticos": "/macro2026/fondos/despacho.webp", "log-inventarios": "/macro2026/fondos/puerto.webp", "log-repaso": "/macro2026/fondos/plaza.webp" };
 const CLAVE_VISTAS = "fae-log-aprender-vistas";
 
 const CSS = `
@@ -85,11 +85,13 @@ function Hacer({ tema, onAbrirReto }) {
 
 export default function TemaLogistica({ temaId, modo = null, extra = null, onBack, onIr, onAbrirReto }) {
   const tema = temaDe(temaId);
-  const mitad = modo === "hacer" ? "hacer" : "aprender";
   const id = extra ? String(extra).split("?")[0] : null;
   if (!tema) return null;
   const retos = hacerVisibles(temaId).length;
   const lecciones = aprenderDe(temaId);
+  /* El tema de repaso (log-repaso) solo tiene Hacer: va directo al camino y sin selector. */
+  const soloHacer = lecciones.length === 0;
+  const mitad = modo === "hacer" || soloHacer ? "hacer" : "aprender";
   const abierta = mitad === "aprender" && id ? lecciones.find((pz) => pz.id === id) : null;
   const mitades = (
     <div className="lgt-mitades" role="group" aria-label="Mitad del tema">
@@ -133,10 +135,10 @@ export default function TemaLogistica({ temaId, modo = null, extra = null, onBac
                   <header className="lgt-cabeza">
                     <p className="lgt-ceja">LOGÍSTICA · HACER</p>
                     <h1 className="lgt-titulo">{tema.titulo}</h1>
-                    <p className="lgt-resumen" data-resumen>{retos} retos · {tema.libro}. Reproduce en la hoja los números del libro, celda por celda.</p>
+                    <p className="lgt-resumen" data-resumen>{retos} retos · {tema.libro}. {soloHacer ? tema.resumen : "Reproduce en la hoja los números del libro, celda por celda."}</p>
                   </header>
                 )}
-                {mitad === "hacer" && mitades}
+                {mitad === "hacer" && !soloHacer && mitades}
                 {mitad === "aprender"
                   ? <Aprender tema={tema} retos={retos} mitades={mitades} onAbrir={(pid) => onIr(temaId, "aprender", pid)} onRetos={() => onIr(temaId, "hacer")} />
                   : <Hacer tema={tema} onAbrirReto={onAbrirReto} />}
