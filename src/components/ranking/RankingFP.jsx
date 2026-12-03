@@ -264,7 +264,8 @@ function PuestoPodio({ entrada, escalon, animo, retardo, premiacion }) {
             data-apodo
             style={{
               display: "block",
-              fontSize: primero ? "14.5px" : "13.5px",
+              /* A 320 las columnas de los lados miden ~70 px: un apodo corto como «Santiago22» se partía en «Santiago2 / 2». Baja a 12 px solo en pantallas angostas. */
+              fontSize: primero ? "clamp(13px, 4.1vw, 14.5px)" : "clamp(12px, 3.75vw, 13.5px)",
               lineHeight: 1.25,
               fontWeight: 600,
               color: FAE.text,
