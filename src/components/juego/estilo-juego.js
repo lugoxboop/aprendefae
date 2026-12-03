@@ -114,7 +114,15 @@ export const CSS_JUEGO = `
 .jg-pos { width: 30px; flex-shrink: 0; text-align: center; font-family: Sora, sans-serif; font-weight: 800; font-size: 15px; color: rgba(248,249,250,.6); font-variant-numeric: tabular-nums; }
 .jg-fila-nombre { flex: 1 1 auto; min-width: 0; }
 .jg-fila-nombre b { display: block; font-family: Sora, sans-serif; font-size: 14.5px; color: ${FAE.text}; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.jg-fila-nombre span { font-size: 12.5px; color: rgba(248,249,250,.62); }
+.jg-fila-nombre > span { display: block; font-size: 12.5px; color: rgba(248,249,250,.62); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.jg-fila-cara { flex-shrink: 0; display: inline-flex; }
+@media (max-width: 400px) {
+  .jg-fila { gap: 8px; padding: 9px 10px; }
+  .jg-pos { width: 18px; font-size: 14px; }
+  .jg-fila-cara { transform: scale(.85); margin: 0 -3px; }
+  .jg-fila .jg-pastilla { padding-left: 9px; padding-right: 9px; font-size: 12px; }
+}
+@media (max-width: 360px) { .jg-fila-cara { display: none; } }
 .jg-yo { display: inline-block; margin-left: 6px; padding: 1px 7px; border-radius: 999px; font-size: 10.5px; font-weight: 800; letter-spacing: .06em;
   color: #06202A; background: #5BD3C3; vertical-align: 2px; }
 

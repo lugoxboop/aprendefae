@@ -78,7 +78,7 @@ export function Fila({ fila, detalle = null, unidad = "pts", corona = false }) {
   return (
     <li className={`jg-fila${fila.soy_yo ? " jg-fila--yo" : ""}`} data-jg-fila={fila.soy_yo ? "yo" : undefined}>
       <span className="jg-pos">{fila.puesto}</span>
-      <Carita perfil={perfilDe(fila, { corona })} tamano={40} titulo={`Mascota de ${fila.apodo}`} />
+      <span className="jg-fila-cara"><Carita perfil={perfilDe(fila, { corona })} tamano={40} titulo={`Mascota de ${fila.apodo}`} /></span>
       <span className="jg-fila-nombre">
         <b>{fila.apodo}{fila.soy_yo && <span className="jg-yo">TÚ</span>}{corona && <Crown size={14} color="#E9B949" fill="#E9B949" aria-label="Campeón de la temporada pasada" style={{ marginLeft: 6, verticalAlign: -1 }} />}</b>
         {detalle && <span>{detalle}</span>}

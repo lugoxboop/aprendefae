@@ -142,12 +142,11 @@ function Jugando({ materia, estado, onEstado }) {
           })}
         </div>
       </div>
-      {!resultado && (
-        <div>
-          <p className="jg-nota" style={{ fontSize: 12.5, marginBottom: 4 }}>Bono de rapidez</p>
-          <Reloj restante={restante} duracion={BONO_S} />
-        </div>
-      )}
+      {/* El reloj se queda quieto al responder (quitarlo hacía saltar la pantalla). */}
+      <div style={{ opacity: resultado ? 0.45 : 1, transition: "opacity .2s ease" }}>
+        <p className="jg-nota" style={{ fontSize: 12.5, marginBottom: 4 }}>Bono de rapidez</p>
+        <Reloj restante={restante} duracion={BONO_S} />
+      </div>
       <CasoPregunta pregunta={pregunta} compacta={indice > 0} />
       <Opciones pregunta={pregunta} alElegir={resultado ? null : elegir} elegida={resultado?.elegida ?? null} correcta={resultado?.correcta ?? null} bloqueadas={Boolean(resultado) || enviando} />
       {aviso && <p role="alert" className="jg-nota" style={{ color: "#FFB4A2" }}>{aviso}</p>}
@@ -172,7 +171,7 @@ function Final({ materia, estado, yo }) {
   const [copiado, setCopiado] = useState(false);
   const i = estado.intento;
   useEffect(() => { rankingCaso(materia).then(({ data }) => setRanking(Array.isArray(data) ? data : [])); }, [materia]);
-  const franja = i.aciertos === 3 ? "alta" : i.aciertos === 0 ? "baja" : null;
+  const franja = i.aciertos === 3 ? "alta" : i.aciertos === 2 ? "media" : "baja";
   const texto = textoCompartir({ materia, fecha: estado.fecha, respuestas: i.respuestas, puntos: i.puntos, puesto: i.puesto });
   const compartir = async () => {
     try {

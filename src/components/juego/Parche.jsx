@@ -77,7 +77,7 @@ export default function Parche({ id, onSalir }) {
             <span className="jg-pastilla"><Users size={14} aria-hidden="true" /> {m.length}</span>
           </div>
           <ol className="jg-filas">
-            {m.map((f) => <Fila key={`${f.puesto}-${f.apodo}`} fila={f} corona={esCampeon(f)} detalle={`${f.casos} ${f.casos === 1 ? "caso" : "casos"}${f.hoy ? " · ya jugó hoy" : ""}`} />)}
+            {m.map((f) => <Fila key={`${f.puesto}-${f.apodo}`} fila={f} corona={esCampeon(f)} detalle={`${f.casos} ${f.casos === 1 ? "caso" : "casos"}${f.hoy ? " · jugó hoy" : ""}`} />)}
           </ol>
           <p className="jg-nota" style={{ fontSize: 12.5 }}>Suman los puntos del Caso del Día de cualquier materia. Al cerrar la temporada, el 1.º se lleva la corona.</p>
         </section>
