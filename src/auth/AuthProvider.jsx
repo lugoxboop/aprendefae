@@ -2,6 +2,7 @@ import { createContext, useContext, useEffect, useMemo, useState, useCallback } 
 import { supabase, supabaseConfigurado } from "../lib/supabase.js";
 import { COLUMNAS_PERFIL, cambioPermitido, mensajeDeErrorPerfil } from "./perfilEditable.js";
 import { VERSION_POLITICA, hayAceptacionPrevia, marcarAceptacionPrevia, necesitaAutorizacion as calcularNecesitaAutorizacion } from "./autorizacion.js";
+import { limpiarFallos } from "./limiteEntrada.js";
 
 /*
  * Estado de sesión y perfil.
@@ -165,8 +166,10 @@ export function AuthProvider({ children }) {
       if (vigente) setCargando(false);
     });
 
-    const { data: sub } = supabase.auth.onAuthStateChange(async (_evento, s) => {
+    const { data: sub } = supabase.auth.onAuthStateChange(async (evento, s) => {
       if (!vigente) return;
+      /* Entró bien (también por redirección): se borra la cuenta de fallos. */
+      if (evento === "SIGNED_IN") limpiarFallos();
       await aplicar(s ?? null);
       setCargando(false);
       /* Al entrar, el diálogo ya cumplió su función. */
