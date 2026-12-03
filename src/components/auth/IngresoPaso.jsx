@@ -35,11 +35,23 @@ const ESTILO = `
     linear-gradient(180deg, #1D3557 0%, #18304F 100%);
   border: 1px solid rgba(248,249,250,0.10);
 }
+.fae-ing-escena[data-con-x] { margin-top: 26px; }
 .fae-ing-escena::after {
   content: ""; position: absolute; left: 12%; right: 12%; bottom: 10px; height: 14px; border-radius: 50%;
   background: rgba(6,18,32,0.45); filter: blur(4px);
 }
 .fae-ing-fila { position: absolute; inset: auto 0 6px 0; display: flex; justify-content: center; align-items: flex-end; gap: 2px; z-index: 1; }
+@media (max-width: 360px), (max-height: 620px) {
+  .fae-ing-escena { height: 90px; margin-bottom: 12px; }
+  .fae-ing-escena[data-con-x] { margin-top: 22px; }
+  .fae-ing-fila { transform: scale(.82); transform-origin: 50% 100%; }
+  .fae-ing-ventajas { margin-bottom: 14px; gap: 6px; }
+  .fae-ing-ventajas li { padding: 8px 2px; gap: 4px; }
+  .fae-ing-acepto { padding: 12px; margin-bottom: 10px; }
+  .fae-ing-titulo { font-size: 20px !important; }
+  .fae-ing-sub { margin-bottom: 12px !important; font-size: 14px !important; }
+}
+.fae-ing-titulo { text-wrap: balance; }
 .fae-ing-chispa { position: absolute; width: 6px; height: 6px; border-radius: 50%; background: ${FAE.ambar}; opacity: .7; }
 .fae-ing-ventajas { list-style: none; padding: 0; margin: 0 0 18px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
 .fae-ing-ventajas li {
@@ -48,7 +60,7 @@ const ESTILO = `
   font-size: 12.5px; line-height: 1.25; font-weight: 600; color: rgba(248,249,250,0.85);
 }
 .fae-ing-acepto {
-  display: flex; gap: 12px; align-items: flex-start; padding: 14px; border-radius: 14px; margin: 0 0 14px;
+  display: flex; gap: 12px; align-items: flex-start; padding: 14px; border-radius: 14px; margin: 0 0 12px;
   background: rgba(248,249,250,0.04); border: 1.5px solid rgba(248,249,250,0.16);
   transition: border-color .2s ease, background-color .2s ease;
 }
@@ -112,7 +124,7 @@ export default function IngresoPaso({ motivo, puedeCerrar = true }) {
       <style>{ESTILO}</style>
 
       {/* Con X, la escena baja lo justo para no quedar debajo del botón de cerrar. */}
-      <div className="fae-ing-escena" aria-hidden="true" style={puedeCerrar ? { marginTop: "26px" } : undefined}>
+      <div className="fae-ing-escena" aria-hidden="true" data-con-x={puedeCerrar || undefined}>
         <span className="fae-ing-chispa" style={{ left: "16%", top: "22%" }} />
         <span className="fae-ing-chispa" style={{ right: "18%", top: "16%", background: FAE.coral, width: 5, height: 5 }} />
         <span className="fae-ing-chispa" style={{ left: "44%", top: "10%", background: "#7FD6CB", width: 4, height: 4 }} />
@@ -124,6 +136,7 @@ export default function IngresoPaso({ motivo, puedeCerrar = true }) {
       </div>
 
       <h2
+        className="fae-ing-titulo"
         style={{
           fontFamily: "Sora, sans-serif", fontWeight: 700, fontSize: "22px", lineHeight: 1.25,
           letterSpacing: "-0.025em", margin: "0 0 6px", color: FAE.text, textAlign: "center",
@@ -133,7 +146,7 @@ export default function IngresoPaso({ motivo, puedeCerrar = true }) {
       >
         Entra para {motivo}
       </h2>
-      <p style={{ fontSize: "14.5px", lineHeight: 1.5, color: "rgba(248,249,250,0.68)", margin: "0 0 16px", textAlign: "center" }}>
+      <p className="fae-ing-sub" style={{ fontSize: "14.5px", lineHeight: 1.5, color: "rgba(248,249,250,0.68)", margin: "0 0 16px", textAlign: "center" }}>
         Todo queda guardado en tu cuenta, en cualquier dispositivo.
       </p>
 
@@ -143,6 +156,13 @@ export default function IngresoPaso({ motivo, puedeCerrar = true }) {
         <li><Users size={20} color={FAE.ambar} aria-hidden="true" />Tus amigos</li>
       </ul>
 
+      {/*
+        Envoltorio a propósito: los hijos directos de la ventana llevan la
+        entrada en fila de movimiento.css. Si el sacudón cambiara la animación
+        de un hijo directo, al terminar volvería la de entrada y la tarjeta
+        desaparecería un instante (lo cazó el verificador, 3-dic).
+      */}
+      <div>
       <div className="fae-ing-acepto" data-marcado={acepta} data-aviso={aviso} onAnimationEnd={() => setAviso(false)}>
         <input
           ref={casilla}
@@ -161,7 +181,25 @@ export default function IngresoPaso({ motivo, puedeCerrar = true }) {
           y autorizo el tratamiento de mis datos personales.
         </label>
       </div>
+      </div>
 
+      <p
+        id={`${id}-ayuda`}
+        role="status"
+        style={{
+          fontSize: "12.5px", lineHeight: 1.45, margin: "0 0 12px", minHeight: "18px", textAlign: "center",
+          color: pidio ? FAE.ambar : "rgba(248,249,250,0.5)",
+          display: "flex", alignItems: "center", justifyContent: "center", gap: 6,
+        }}
+      >
+        {acepta ? (
+          <><ShieldCheck size={14} aria-hidden="true" color="#7FD6CB" style={{ flex: "0 0 auto" }} />Listo, ya puedes entrar.</>
+        ) : pidio ? (
+          "Marca la casilla para poder entrar."
+        ) : (
+          "Puedes seguir explorando sin cuenta."
+        )}
+      </p>
       <div style={{ display: "flex", justifyContent: "center", minHeight: "44px" }}>
         {acepta ? (
           <GoogleSignInButton />
@@ -173,23 +211,6 @@ export default function IngresoPaso({ motivo, puedeCerrar = true }) {
         )}
       </div>
 
-      <p
-        id={`${id}-ayuda`}
-        role="status"
-        style={{
-          fontSize: "12.5px", lineHeight: 1.45, margin: "12px 0 0", textAlign: "center",
-          color: pidio ? FAE.ambar : "rgba(248,249,250,0.5)",
-          display: "flex", alignItems: "center", justifyContent: "center", gap: 6,
-        }}
-      >
-        {acepta ? (
-          <><ShieldCheck size={14} aria-hidden="true" color="#7FD6CB" style={{ flex: "0 0 auto" }} />Listo, ya puedes entrar.</>
-        ) : pidio ? (
-          "Primero marca la casilla para poder entrar."
-        ) : (
-          "Puedes seguir explorando sin cuenta."
-        )}
-      </p>
     </>
   );
 }

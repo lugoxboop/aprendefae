@@ -38,7 +38,9 @@ const medir = (pg) => pg.evaluate(() => {
     tarjeta: { arriba: Math.round(t.top), abajo: Math.round(t.bottom), ancho: Math.round(t.width) },
     alto: innerHeight,
     scrollHorizontal: document.documentElement.scrollWidth > innerWidth,
-    textoDesborda: [...document.querySelectorAll("[data-mv-ventana] *")].some((el) => el.scrollWidth > el.clientWidth + 1 && getComputedStyle(el).overflow !== "visible"),
+    textoDesborda: [...document.querySelectorAll("[data-mv-ventana] *")].filter((el) => !el.closest("[aria-hidden=true]")).some((el) => el.scrollWidth > el.clientWidth + 1 && getComputedStyle(el).overflow !== "visible"),
+    botonAbajo: Math.round(Math.max(...[...document.querySelectorAll("[data-mv-ventana] button")].map((b) => b.getBoundingClientRect().bottom))),
+    toquesChicos: [...document.querySelectorAll("[data-mv-ventana] button, [data-mv-ventana] input")].filter((b) => { const r = b.getBoundingClientRect(); return r.height > 0 && Math.max(r.height, r.width) < 44 && !b.matches("input[type=checkbox]"); }).map((b) => b.textContent.trim() || b.getAttribute("aria-label")),
   };
 });
 
