@@ -47,7 +47,12 @@ export default function MascotaStep() {
         Te acompaña en cada tema. Escógela y ponle nombre.
       </p>
 
-      <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "10px", marginBottom: "18px" }}>
+      {/*
+        * Tres por fila (antes dos): con el panda son siete y en dos columnas
+        * la lista sola medía unos 560 px. Así el paso entero cabe en un
+        * computador sin bajar, y en el celular el botón queda a un deslizón.
+        */}
+      <div style={{ display: "grid", gridTemplateColumns: "repeat(3, minmax(0, 1fr))", gap: "8px", marginBottom: "16px" }}>
         {ESPECIES.map((e) => {
           const sel = especie === e.id;
           return (
@@ -59,15 +64,15 @@ export default function MascotaStep() {
               aria-label={e.nombre}
               style={{
                 display: "flex", flexDirection: "column", alignItems: "center", gap: "2px",
-                padding: "12px 8px 10px", borderRadius: "14px", cursor: "pointer",
+                padding: "8px 4px 8px", borderRadius: "14px", cursor: "pointer", minWidth: 0,
                 background: sel ? "rgba(111,134,255,0.14)" : "rgba(248,249,250,0.04)",
                 border: `1.5px solid ${sel ? "#6F86FF" : "rgba(248,249,250,0.12)"}`,
                 transition: "border-color .15s, background .15s",
               }}
             >
-              <Mascota especie={e.id} paleta={color} tamano={62} />
-              <span style={{ fontFamily: "Sora, sans-serif", fontWeight: 600, fontSize: "13.5px", color: FAE.text }}>{e.nombre}</span>
-              <span style={{ fontSize: "12px", color: "rgba(248,249,250,0.45)" }}>{e.rasgo}</span>
+              <Mascota especie={e.id} paleta={color} tamano={48} />
+              <span style={{ fontFamily: "Sora, sans-serif", fontWeight: 600, fontSize: "13px", color: FAE.text }}>{e.nombre}</span>
+              <span style={{ fontSize: "11.5px", color: "rgba(248,249,250,0.45)" }}>{e.rasgo}</span>
             </button>
           );
         })}

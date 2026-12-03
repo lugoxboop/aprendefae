@@ -180,6 +180,15 @@ un defecto del sitio: es que sin claves de verdad no hay sesión que empezar.
 paso del apodo, la pastilla de FP con un número de verdad, el menú de la cuenta
 y el panel docente. Nada de eso se pinta sin sesión.
 
+**El agujero salió caro (3-dic):** el paso «Elige tu mascotica» medía más de
+1.000 px dentro de un velo fijo sin desplazamiento, y nadie podía tocar «Crear
+mi mascota» a 320, 375 ni 1280x720. Ninguna sonda lo vio porque ninguna pinta
+el diálogo. Desde entonces hay banco: `node scripts/ingreso/capturas/grabar.mjs
+<carpeta>` monta el `AuthDialog` real (paso mascota, apodo o login, sin
+Supabase), baja con el dedo, elige, escribe y toca el botón, y dice si el toque
+llegó (`creo: true`). Todo cambio del diálogo de entrada, de sus pasos o de la
+lista de mascotas pasa por ahí.
+
 Se notó porque tres informes de lo compartido del mismo día caían justo en el
 borde de ese agujero:
 
