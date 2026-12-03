@@ -452,7 +452,8 @@ const POSICION_LECTOR = {
  *   · EL PUNTO ÁMBAR DE LA TIENDA sigue igual, con su texto para lectores.
  * ═══════════════════════════════════════════════════════════════════════════
  */
-const MS_SALIDA = 260;
+/* Frecuencia de uso (3-dic): el menú se abre a cada rato, así que se mueve poco y rápido; salir es más rápido que entrar. */
+const MS_SALIDA = 200;
 
 const CSS_PANEL = `
 @keyframes fae-panel-entra { from { transform: translateX(-104%); } to { transform: none; } }
@@ -460,11 +461,11 @@ const CSS_PANEL = `
 @keyframes fae-velo-entra { from { opacity: 0; } to { opacity: 1; } }
 @keyframes fae-velo-sale { from { opacity: 1; } to { opacity: 0; } }
 @keyframes fae-opcion-entra { from { opacity: 0; transform: translateX(-14px); } to { opacity: 1; transform: none; } }
-.fae-panel-cuenta { animation: fae-panel-entra 360ms cubic-bezier(.22,1,.36,1) both; }
+.fae-panel-cuenta { animation: fae-panel-entra 280ms cubic-bezier(.22,1,.36,1) both; }
 .fae-panel-cuenta.fae-saliendo { animation: fae-panel-sale ${MS_SALIDA}ms cubic-bezier(.55,0,.75,.2) both; }
-.fae-velo-cuenta { animation: fae-velo-entra 280ms ease-out both; }
+.fae-velo-cuenta { animation: fae-velo-entra 200ms ease-out both; }
 .fae-velo-cuenta.fae-saliendo { animation: fae-velo-sale ${MS_SALIDA}ms ease-in both; }
-.fae-panel-cuenta [data-entra] { animation: fae-opcion-entra 320ms cubic-bezier(.22,1,.36,1) both; animation-delay: calc(90ms + var(--i, 0) * 30ms); }
+.fae-panel-cuenta [data-entra] { animation: fae-opcion-entra 240ms cubic-bezier(.22,1,.36,1) both; animation-delay: calc(60ms + min(var(--i, 0), 6) * 25ms); }
 .fae-panel-cuenta.fae-saliendo [data-entra] { animation: none; }
 .fae-opcion-cuenta { transition: background-color 160ms ease, color 160ms ease; }
 .fae-opcion-cuenta .fae-opcion-icono { transition: background-color 160ms ease, color 160ms ease, transform 200ms cubic-bezier(.22,1,.36,1); }
