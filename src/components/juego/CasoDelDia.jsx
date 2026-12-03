@@ -148,7 +148,7 @@ function Jugando({ materia, estado, onEstado }) {
         <Reloj restante={restante} duracion={BONO_S} />
       </div>
       <CasoPregunta pregunta={pregunta} compacta={indice > 0} />
-      <Opciones pregunta={pregunta} alElegir={resultado ? null : elegir} elegida={resultado?.elegida ?? null} correcta={resultado?.correcta ?? null} bloqueadas={Boolean(resultado) || enviando} />
+      <Opciones pregunta={pregunta} alElegir={elegir} elegida={resultado?.elegida ?? null} correcta={resultado?.correcta ?? null} bloqueadas={Boolean(resultado) || enviando} />
       {aviso && <p role="alert" className="jg-nota" style={{ color: "#FFB4A2" }}>{aviso}</p>}
       {resultado && (
         <div className="jg-tarjeta jg-entra" style={{ display: "flex", alignItems: "center", gap: "14px", flexWrap: "wrap", padding: "14px 16px",
