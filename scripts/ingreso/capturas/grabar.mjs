@@ -18,6 +18,13 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE ?? "playwright");
 const arg = (n, d) => process.argv.find((a) => a.startsWith(`--${n}=`))?.slice(n.length + 3) ?? d;
 const SALIDA = resolve(process.argv[2] ?? "video-ingreso");
 const ETIQ = arg("etiqueta", "ingreso");
+/*
+ * Una captura de pantalla DURANTE la grabación ensucia el video (cuadros grises
+ * o encogidos: lo vio el verificador el 3-dic). Por eso hay dos modos:
+ *   --modo=video  graba sin tomar ninguna foto (lo que se le da al verificador);
+ *   --modo=fotos  sin video: fotos por paso y ráfagas de los cambios.
+ */
+const MODO = arg("modo", "video");
 const TAMANOS = arg("tamanos", "320x568,375x667,1280x720").split(",").map((t) => t.split("x").map(Number));
 mkdirSync(join(SALIDA, "cuadros"), { recursive: true });
 
@@ -35,14 +42,14 @@ const informe = [];
 for (const [ancho, alto] of TAMANOS) {
   const movil = ancho < 600;
   const tmp = join(SALIDA, `tmp-${ancho}`);
-  const ctx = await nav.newContext({ viewport: { width: ancho, height: alto }, hasTouch: movil, isMobile: movil, recordVideo: { dir: tmp, size: { width: ancho, height: alto } } });
+  const ctx = await nav.newContext({ viewport: { width: ancho, height: alto }, hasTouch: movil, isMobile: movil, ...(MODO === "video" ? { recordVideo: { dir: tmp, size: { width: ancho, height: alto } } } : {}) });
   const pg = await ctx.newPage();
   const tVideo = Date.now();
   await pg.goto(base); await pg.waitForLoadState("networkidle");
   await pg.reload(); await pg.waitForSelector("#paso-mascota-nombre, [data-paso-mascota]");
   const t0 = Date.now();
   let n = 0;
-  const foto = async (q) => pg.screenshot({ path: join(SALIDA, "cuadros", `${ETIQ}-${ancho}-${String(n++).padStart(2, "0")}-${q}.png`) });
+  const foto = async (q) => MODO === "video" ? null : pg.screenshot({ path: join(SALIDA, "cuadros", `${ETIQ}-${ancho}-${String(n++).padStart(2, "0")}-${q}.png`) });
   await pg.waitForTimeout(700); await foto("abre");
   const caja = () => pg.evaluate(() => {
     const t = document.querySelector("[data-mv-ventana]").getBoundingClientRect();
@@ -83,11 +90,13 @@ for (const [ancho, alto] of TAMANOS) {
     await foto("panda");
     /* El salto a un animal nuevo, en ráfaga: un cuadro con el círculo vacío es un fallo (3-dic). */
     await pg.getByRole("button", { name: "Hurón" }).click();
-    for (let k = 0; k < 10; k++) await pg.locator("[data-paso-mascota]").screenshot({ path: join(SALIDA, "cuadros", `${ETIQ}-${ancho}-rafaga-${k}.png`) });
+    for (let k = 0; MODO !== "video" && k < 10; k++) await pg.screenshot({ clip: await pg.locator("[data-paso-mascota]").boundingBox(), path: join(SALIDA, "cuadros", `${ETIQ}-${ancho}-rafaga-${k}.png`) });
     await pg.getByRole("button", { name: "Panda" }).click(); await pg.waitForTimeout(400);
     pasos.push(await tocar(pg.getByRole("button", { name: /Elegir panda/ }), "elegir")); await foto("color");
     const colores = pg.getByRole("radio");
-    pasos.push(await tocar(colores.nth(1), "color")); await foto("color-elegido");
+    pasos.push(await tocar(colores.nth(1), "color"));
+    for (let k = 0; MODO !== "video" && k < 10; k++) await pg.screenshot({ clip: await pg.locator("[data-paso-mascota]").boundingBox(), path: join(SALIDA, "cuadros", `${ETIQ}-${ancho}-rafagacolor-${k}.png`) });
+    await foto("color-elegido");
     pasos.push(await tocar(pg.getByRole("button", { name: "Seguir" }), "seguir")); await foto("nombre");
     await pg.keyboard.type("Kiko", { delay: 90 }); await foto("escrito");
     pasos.push(await tocar(pg.getByRole("button", { name: /Crear a Kiko/ }), "crear"));
@@ -99,11 +108,13 @@ for (const [ancho, alto] of TAMANOS) {
   informe.push({ tamano: `${ancho}x${alto}`, ...medida, pasos, tuvoQueBajarPara: bajadas, creo, ms: Date.now() - t0 });
   await pg.waitForTimeout(600);
   await ctx.close();
+  if (MODO === "video") {
   const v = readdirSync(tmp).find((f) => f.endsWith(".webm"));
   const recorte = Math.max(0, (t0 - tVideo) / 1000 - 0.05);
   execFileSync("ffmpeg", ["-loglevel", "error", "-y", "-ss", recorte.toFixed(2), "-i", join(tmp, v), "-c:v", "libx264", "-pix_fmt", "yuv420p", "-vf", "pad=ceil(iw/2)*2:ceil(ih/2)*2", join(SALIDA, `${ETIQ}-${ancho}.mp4`)]);
   rmSync(tmp, { recursive: true });
+  }
 }
 await nav.close(); await s.close();
-writeFileSync(join(SALIDA, `${ETIQ}-medidas.json`), JSON.stringify(informe, null, 2));
+writeFileSync(join(SALIDA, `${ETIQ}-medidas-${MODO}.json`), JSON.stringify(informe, null, 2));
 console.log(JSON.stringify(informe, null, 2));

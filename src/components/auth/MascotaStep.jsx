@@ -35,7 +35,6 @@ const TONO = {
 };
 const TRAMOS = ["Autorización", "Apodo", "Mascota"];
 const TITULOS = ["¿Quién te va a acompañar?", "Elige su color", "¿Cómo se va a llamar?"];
-const ANIMO = ["saluda", "tranquila", "feliz"];
 
 /* El mismo relleno que el diálogo (AuthDialog): el paso pinta la tarjeta entera. */
 const RELLENO = "clamp(22px, 4vw, 30px)";
@@ -43,14 +42,11 @@ const RELLENO = "clamp(22px, 4vw, 30px)";
 const ESTILO = `
 .fae-msc{transition:background-color .35s ease}
 .fae-msc-flota{animation:fae-msc-flota 2.6s ease-in-out infinite}
-.fae-msc-entra-d{animation:fae-msc-entra-d .28s cubic-bezier(.3,.9,.4,1)}
-.fae-msc-entra-i{animation:fae-msc-entra-i .28s cubic-bezier(.3,.9,.4,1)}
 @keyframes fae-msc-flota{50%{transform:translateY(-6px)}}
-@keyframes fae-msc-entra-d{from{opacity:0;transform:translateX(28px)}}
-@keyframes fae-msc-entra-i{from{opacity:0;transform:translateX(-28px)}}
 .fae-msc-flecha:focus-visible,.fae-msc-punto:focus-visible,.fae-msc-sw:focus-visible,.fae-msc-boton:focus-visible{outline:3px solid #fff;outline-offset:2px}
 @media (prefers-reduced-motion: reduce){
-  .fae-msc,.fae-msc-flota,.fae-msc-entra-d,.fae-msc-entra-i{animation:none;transition:none}
+  .fae-msc,.fae-msc-flota{animation:none;transition:none}
+  .fae-msc-flota > div{transition:none !important}
 }
 `;
 
@@ -72,7 +68,6 @@ export default function MascotaStep() {
   const { elegirMascota, cerrarSesion } = useAuth();
   const [paso, setPaso] = useState(0);
   const [indice, setIndice] = useState(0);
-  const [direccion, setDireccion] = useState("d");
   const [color, setColor] = useState("natural");
   const [nombre, setNombre] = useState("");
   const [error, setError] = useState(null);
@@ -97,20 +92,22 @@ export default function MascotaStep() {
   const listo = limpio.length >= 1 && limpio.length <= NOMBRE_MAX;
   const razas = razasDe(especie.id, color);
   const raza = razas.find((r) => r.id === color);
+  const capas = [
+    ...ESPECIES.map((e) => [e.id, "natural"]),
+    ...razas.filter((r) => r.id !== "natural").map((r) => [especie.id, r.id]),
+  ];
 
   useEffect(() => {
     if (paso === 2) campo.current?.focus({ preventScroll: true });
   }, [paso]);
 
   const mover = (delta) => {
-    setDireccion(delta > 0 ? "d" : "i");
     setIndice((i) => (i + delta + ESPECIES.length) % ESPECIES.length);
     setColor("natural");
     setError(null);
   };
   const ir = (i) => {
     if (i === indice) return;
-    setDireccion(i > indice ? "d" : "i");
     setIndice(i);
     setColor("natural");
   };
@@ -160,17 +157,6 @@ export default function MascotaStep() {
     >
       <style>{ESTILO}</style>
 
-      {/*
-        * PRECARGA. Cada animal se pinta con piezas de imagen que el navegador
-        * baja la primera vez que se ven: al saltar a un animal nuevo quedaba un
-        * cuadro con el círculo vacío. En el primer paso se pintan todos,
-        * quietos e invisibles, para que ya estén listos al cambiar.
-        */}
-      {paso === 0 && (
-        <div aria-hidden="true" style={{ position: "absolute", width: 1, height: 1, overflow: "hidden", opacity: 0, pointerEvents: "none" }}>
-          {ESPECIES.map((e) => <Mascota key={e.id} especie={e.id} tamano={tamano} encuadre="cuerpo" />)}
-        </div>
-      )}
 
       {/* La barra de toda la cadena del primer ingreso; el último tramo avanza con los sub-pasos. */}
       <div aria-label={`Paso 3 de 3: Mascota (${paso + 1} de 3)`} role="img" style={{ display: "flex", gap: "6px" }}>
@@ -198,14 +184,31 @@ export default function MascotaStep() {
         onPointerDown={alBajar}
         onPointerUp={alSubir}
         onPointerCancel={() => { toque.current = null; }}
-        /* overflow: los corazones del saludo suben y tapaban el título: se quedan dentro del escenario. */
-        style={{ position: "relative", overflow: "hidden", display: "grid", placeItems: "center", height: `${tamano + 22}px`, touchAction: paso === 0 ? "pan-y" : "auto", userSelect: "none" }}
+        style={{ position: "relative", display: "grid", placeItems: "center", height: `${tamano + 22}px`, touchAction: paso === 0 ? "pan-y" : "auto", userSelect: "none" }}
       >
         <div aria-hidden="true" style={{ position: "absolute", width: `${tamano + 34}px`, height: `${tamano + 34}px`, borderRadius: "50%", background: "rgba(255,255,255,0.16)", border: "3px dashed rgba(255,255,255,0.35)" }} />
-        <div key={`${especie.id}-${paso}`} className={paso === 0 ? `fae-msc-entra-${direccion}` : undefined} style={{ position: "relative" }}>
-          <div className="fae-msc-flota">
-            <Mascota especie={especie.id} paleta={color} tamano={tamano} animo={ANIMO[paso]} encuadre="cuerpo" titulo={especie.nombre} />
-          </div>
+        {/*
+          * CAPAS, NO REEMPLAZO (3.ª técnica, tras dos rondas NO PASA). Cada
+          * mascota es un SVG con piezas de imagen: si se cambia en el sitio,
+          * el navegador vuelve a decodificar las piezas y queda 1-2 cuadros
+          * con el círculo vacío, aun con caché. Aquí todas las que se pueden
+          * elegir (los 7 animales y los colores del elegido) quedan montadas
+          * una encima de otra y solo cambia la opacidad: la nueva aparece
+          * mientras la vieja se va, nunca hay hueco. Las ocultas van quietas.
+          */}
+        <div className="fae-msc-flota" style={{ position: "relative", width: `${tamano}px`, height: `${Math.round((tamano * 150) / 140)}px` }}>
+          {capas.map(([esp, pal]) => {
+            const sel = esp === especie.id && pal === color;
+            return (
+              <div
+                key={`${esp}-${pal}`}
+                aria-hidden={!sel}
+                style={{ position: "absolute", inset: 0, opacity: sel ? 1 : 0, transform: sel ? "none" : "scale(0.94)", transition: "opacity .22s ease, transform .22s ease", pointerEvents: "none" }}
+              >
+                <Mascota especie={esp} paleta={pal} tamano={tamano} animo={sel ? "feliz" : "quieta"} encuadre="cuerpo" titulo={sel ? especie.nombre : undefined} />
+              </div>
+            );
+          })}
         </div>
         {paso === 0 && [-1, 1].map((d) => (
           <button
