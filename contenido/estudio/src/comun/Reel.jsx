@@ -41,13 +41,19 @@ export function trozosSub(T, max = 4) {
   const L = [];
   T.ESC.forEach((e, idx) => {
     const tr = T.TRAMOS[idx];
+    const inicio = L.length;
     let cur = [];
     const cierra = () => { if (cur.length) L.push(cur); cur = []; };
     e.palabras.forEach((p) => {
       cur.push({ w: p.w, ini: tr.v + (p.ini - tr.a0) / T.RITMO, fin: tr.v + (p.fin - tr.a0) / T.RITMO });
-      if (cur.length >= max || /[.,:;?!…]$/.test(p.w)) cierra();
+      /* corte por grupos de sentido: nunca termina en artículo, preposición o pronombre átono */
+      const suelta = /^[«"¿¡]*(a|al|el|la|los|las|un|una|del|de|te|me|se|le|lo|y|o|que|en|por|para|con|no|mi|tu|su)$/i.test(p.w);
+      if ((/[.,:;?!…»]$/.test(p.w) && cur.length >= 2) || (cur.length >= max && !suelta) || cur.length >= max + 2) cierra();
     });
     cierra();
+    /* sin huérfanos: un trozo final de una o dos palabras se junta con el anterior de la misma frase */
+    const n = L.length;
+    if (n - 1 > inicio && L[n - 1].length <= 2 && L[n - 2].length + L[n - 1].length <= max + 4) L.splice(n - 2, 2, [...L[n - 2], ...L[n - 1]]);
   });
   return L.map((ws, i) => ({ ws, ini: ws[0].ini, hasta: L[i + 1] && L[i + 1][0].ini - ws.at(-1).fin < 0.7 ? L[i + 1][0].ini : ws.at(-1).fin + 0.45 }));
 }

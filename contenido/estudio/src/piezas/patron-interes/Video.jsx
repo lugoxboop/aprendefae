@@ -11,7 +11,7 @@
  * pose del motor (puente-motor.js) con anticipación, slow in/out y follow-through; squash al
  * celebrar; la cola y las orejas siguen (follow-through). Cierre: solo el logo planck (R01).
  */
-import { AbsoluteFill, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Img, staticFile, useCurrentFrame } from "remotion";
 import { camara } from "../../comun/base.jsx";
 import {
   ReelCuaderno, volumenPiano, Plano, Escritorio, Hoja, Lapiz, SelloTinta, FirmaPlanck, circuloMano, flechaMano,
@@ -19,21 +19,22 @@ import {
 } from "../../comun/cuaderno.jsx";
 import {
   FiltrosVivos, FormaViva, TuboViva, Trazo, Letra, Toby, POSES, PIEL_AMIGO, bocaDe, aclara, GRAFITO,
-  crearTiempo, poseEn, vida, vigente, aDos, rampa, clamp01, lerp, sale, suave, pulso, estira, sigue, arco, entraSale, FPS,
+  crearTiempo, poseEn, vida, vigente, aDos, rampa, clamp01, lerp, sale, suave, pulso, estira, sigue, arco, entraSale, rebote, FPS,
 } from "../../pieles/cuaderno-vivo/index.js";
 import DATOS from "./tiempos.js";
 
-export const T = crearTiempo(DATOS, { extra: [0, 0.15, 0.15, 0.2, 0.4, 0.2, 0.15, 0.25], cola: 2.3, recorta: true, ritmo: 1.1 });
+export const T = crearTiempo(DATOS, { extra: [0, 0.1, 0.1, 0.15, 0.35, 0.15, 0.1, 0.2], cola: 2.1, recorta: true, ritmo: 1.14 });
 export const DURACION = T.DURACION_S;
 const { S, E, W } = T;
 
 /* las palabras en segundos de video (para la boca de Toby cuando él habla) */
+const W1te = (f) => W(1, "te", f, 2);
 const PALABRAS = T.ESC.flatMap((e, i) => e.palabras.map((p) => ({ w: p.w, ini: T.TRAMOS[i].v + (p.ini - T.TRAMOS[i].a0) / T.RITMO, fin: T.TRAMOS[i].v + (p.fin - T.TRAMOS[i].a0) / T.RITMO })));
 const HABLA_TOBY = PALABRAS.filter((p) => p.ini >= W(4, "Listo", 0.4) - 0.05 && p.fin <= E(4) + 0.05);
 /* el amigo dice sus dos frases: «Te los pago el viernes» y, al final, «el viernes te pago» */
-const HABLA_AMIGO = PALABRAS.filter((p) => (p.ini >= W(1, "Te", 0.1) - 0.05 && p.fin <= E(1) + 0.05) || (p.ini >= W(8, "el", 0.1, 0) - 0.05 && p.ini > S(8) + 0.8));
+const HABLA_AMIGO = PALABRAS.filter((p) => (p.ini >= W1te(0.1) - 0.05 && p.fin <= E(1) + 0.05) || (p.ini >= W(8, "el", 0.1, 0) - 0.05 && p.ini > S(8) + 0.8));
 
-const CELDA_AZUL = [16, 4];
+const CELDA_AZUL = [9, 3];
 const BILLETE = "#E58A74";
 /* la hoja empieza en (40, 40): el SVG de la hoja se corre para dibujar en coordenadas de pantalla */
 const HX = 40, HY = 40;
@@ -42,7 +43,7 @@ const PLANOS = [
   { id: "deuda", desde: 0, entra: "corte" },
   { id: "interes", desde: S(5) - 0.42, entra: "hoja" },
   { id: "cierre", desde: S(8) - 0.4, entra: "hoja" },
-  { id: "logo", desde: E(8) + 0.25, entra: "hoja" },
+  { id: "logo", desde: E(8) + 0.15, entra: "hoja" },
 ];
 
 /* ───────── utilidades de la escena ───────── */
@@ -157,14 +158,14 @@ const Riesgo = ({ t, x, y, p }) => (
 
 /* ───────── las poses de Toby a lo largo del video (pose a pose del motor) ───────── */
 const CLAVES_A = [
-  [0, "muestra"],
+  [0, "cruzado"],
   [W(1, "viernes", 0.5), "piensa", { d: 0.34 }],
   [S(2) + 0.25, "hombros", { d: 0.3 }],
   [W(3, "adiós", 0.3), "sorpresa", { d: 0.22, anticipa: 0.2, pasa: 0.12 }],
   [S(4) + 0.1, "cruzado", { d: 0.3 }],
   [W(4, "Pero", 0.3), "senala", { d: 0.26, anticipa: 0.18 }],
 ];
-const CARAS_A = [[0, "picaro"], [W(1, "viernes", 0.4), "piensa"], [S(2) + 0.2, "preocupado"], [W(3, "adiós", 0.2), "sorpresa"], [S(4), "molesto"], [W(4, "Pero", 0.2), "picaro"]];
+const CARAS_A = [[0, "molesto"], [0.4, "sorpresa"], [0.8, "molesto"], [1.2, "picaro"], [W(1, "viernes", 0.4), "piensa"], [S(2) + 0.2, "preocupado"], [W(3, "adiós", 0.2), "sorpresa"], [S(4), "molesto"], [W(4, "Pero", 0.2), "picaro"]];
 const CLAVES_B = [
   [S(5) - 0.4, "agacha", { d: 0.01 }],
   [W(5, "Felicidades", 0.35) - 0.1, "salta", { d: 0.2, anticipa: 0.2 }],
@@ -180,13 +181,23 @@ const CLAVES_C = [
 ];
 
 const CLAVES_AM = [
-  [0, "muestra"],
-  [W(1, "Te", 0.2), "saluda", { d: 0.26 }],
+  [0, "senala"],
+  [W1te(0.2), "saluda", { d: 0.26 }],
   [S(2) + 0.3, "parado", { d: 0.3 }],
   [W(3, "olvida", 0.3), "hombros", { d: 0.26 }],
   [W(4, "once", 0.4), "sorpresa", { d: 0.22, anticipa: 0.2 }],
 ];
-const CARAS_AM = [[0, "picaro"], [W(1, "Te", 0.1), "feliz"], [S(2) + 0.2, "neutral"], [W(3, "olvida", 0.2), "picaro"], [W(4, "once", 0.3), "sorpresa"]];
+const CARAS_AM = [[0, "feliz"], [0.6, "picaro"], [1.0, "feliz"], [W1te(0.1), "feliz"], [S(2) + 0.2, "neutral"], [W(3, "olvida", 0.2), "picaro"], [W(4, "once", 0.3), "sorpresa"]];
+const CLAVES_AM_B = [
+  [0, "parado"],
+  [W(5, "Felicidades", 0.3), "sorpresa", { d: 0.22, anticipa: 0.2 }],
+  [W(6, "espera", 0.1), "hombros", { d: 0.3 }],
+  [S(7) - 0.2, "parado", { d: 0.3 }],
+  [W(7, "diez", 0.5), "sorpresa", { d: 0.22, anticipa: 0.2 }],
+  [W(7, "cinco", 0.3), "hombros", { d: 0.26 }],
+  [W(7, "tasa", 0.2), "piensa", { d: 0.3 }],
+];
+const CARAS_AM_B = [[0, "sorpresa"], [W(6, "espera", 0), "preocupado"], [S(7), "neutral"], [W(7, "diez", 0.4), "sorpresa"], [W(7, "cinco", 0.2), "preocupado"], [W(7, "tasa", 0.1), "molesto"]];
 const CLAVES_AM_C = [[0, "parado"], [W(8, "amigo", 0.2), "hombros", { d: 0.3 }], [W(8, "viernes", 0.2), "saluda", { d: 0.26 }]];
 
 /* Toby con la vida del motor: 12 dibujos por segundo, respira, parpadea, la cola sigue */
@@ -209,8 +220,9 @@ function TobyVivo({ t, claves, caras, x, y, esc, dibuja = 1, habla = [], id, ext
 
 /* ═════════════ plano 1 · la deuda ═════════════ */
 function Deuda({ t }) {
-  const cam = camara(t, [[0, 1.08, 560, 860], [S(2), 1.02, 540, 900], [W(3, "adiós", 0.3), 1.12, 600, 800, "corte"], [S(4), 1.05, 540, 880], [E(4), 1.0, 540, 930]]);
-  const bil = 0.72 + 0.28 * rampa(t, 0, 0.45); // ya se está dibujando en el cuadro 0 (gancho, R16)
+  const cam = camara(t, [[0, 1.14, 540, 800], [0.8, 1.09, 560, 830, "corte"], [1.6, 1.06, 540, 860], [S(2), 0.99, 540, 900], [W(3, "adiós", 0.3), 1.12, 600, 800, "corte"], [S(4), 1.02, 540, 880], [E(4), 0.95, 540, 940]]);
+  const bil = 0.72 + 0.28 * rampa(t, 0, 0.45);
+  const tiron = 1 - rampa(t, W1te(0) - 0.35, 0.3); // ya se está dibujando en el cuadro 0 (gancho, R16)
   const borra = rampa(t, W(3, "olvida", 0.2), (W(3, "billete", 0.9) - W(3, "olvida", 0.2)));
   const once = rampa(t, W(4, "devuelves", 0.1), 0.75);
   const lapizX = once > 0 && once < 1 ? 300 + 440 * once : null;
@@ -233,7 +245,13 @@ function Deuda({ t }) {
                 </g>
               );
             })}
-            <Billete t={t} x={350} y={540} esc={1.12} dibuja={bil} borra={borra} />
+            {/* gancho (R16): en 0–1,5 s el billete tiembla de un lado a otro, como si lo jalaran los dos */}
+            <g transform={`translate(${tiron * 95 * Math.sin(aDos(t) * 8)} ${-140 * (1 - sale(rampa(t, 0, 0.5)))}) rotate(${tiron * 10 * Math.sin(aDos(t) * 8 + 1)} 535 634)`}>
+              <Billete t={t} x={350} y={540} esc={1.12} dibuja={bil} borra={borra} />
+            </g>
+            {tiron > 0.05 && [-1, 1].map((l) => (
+              <Trazo key={l} t={t} d={`M${540 + l * 250} ${600} l${l * 60} -14 M${540 + l * 255} ${650} l${l * 74} 0 M${540 + l * 250} ${700} l${l * 60} 14`} p={1} op={tiron * (0.6 + 0.4 * Math.abs(Math.sin(aDos(t) * 9)))} ancho={7} />
+            ))}
             <Goma t={t} x={560} y={640} p={borra} />
             <Migas t={t} x={560} y={690} p={rampa(t, W(3, "olvida", 0.4), 1.4)} />
             <Candado t={t} x={740} y={590} p={rampa(t, W(2, "plata", 0.2), 0.5) * (1 - rampa(t, W(3, "olvida", 0), 0.2))} />
@@ -243,8 +261,8 @@ function Deuda({ t }) {
             <Letra t={t} x={250} y={680} tam={180} p={once} color={BOLI} giro={-3}>$11.000</Letra>
             <Trazo t={t} d={circuloMano(510, 625, 290, 105)} p={rampa(t, W(4, "mil", 0.6), 0.4)} color={ROJO} ancho={8} />
             {/* el gancho: en el cuadro 0 el amigo ya está pidiendo (R16) */}
-            <Globo t={t} x={470} y={300} w={440} h={128} p={(0.9 + 0.1 * rampa(t, 0, 0.15)) * (1 - rampa(t, W(1, "Te", 0.1) - 0.12, 0.1))} texto="¿me prestas 10.000?" tam={54} cola={[800, 700]} />
-            <Globo t={t} x={470} y={300} w={440} h={128} p={rampa(t, W(1, "Te", 0.1) - 0.05, 0.4) * (1 - rampa(t, S(2) - 0.2, 0.1))} texto="te los pago el viernes" tam={50} cola={[800, 700]} />
+            <Globo t={t} x={330} y={290} w={470} h={140} p={(0.9 + 0.1 * rampa(t, 0, 0.15)) * (1 - rampa(t, W1te(0.1) - 0.12, 0.1))} texto="¿me prestas 10.000?" tam={62} cola={[800, 700]} />
+            <Globo t={t} x={330} y={290} w={470} h={140} p={rampa(t, W1te(0.1) - 0.05, 0.4) * (1 - rampa(t, S(2) - 0.2, 0.1))} texto="te los pago el viernes" tam={58} cola={[800, 700]} />
             <TobyVivo t={t} id="am" piel={PIEL_AMIGO} espejo semilla={2.1} claves={CLAVES_AM} caras={CARAS_AM} x={790} y={1210} esc={0.92} dibuja={0.9 + rampa(t, 0, 0.3) * 0.1} habla={HABLA_AMIGO.filter((p) => p.ini < S(2))} />
             <TobyVivo t={t} id="ta" claves={CLAVES_A} caras={CARAS_A} x={270} y={1210} esc={0.98} dibuja={0.9 + rampa(t, 0, 0.3) * 0.1} habla={HABLA_TOBY} />
           </Svg>
@@ -258,82 +276,102 @@ function Deuda({ t }) {
 /* ═════════════ plano 2 · ¡Felicidades! el interés ═════════════ */
 function Interes({ t }) {
   const tF = W(5, "Felicidades", 0.35);
-  const cam = camara(t, [[S(5) - 0.4, 1.0, 540, 880], [tF - 0.05, 1.0, 540, 880], [tF + 0.12, 1.12, 560, 800, "corte"], [S(6), 1.05, 540, 860], [S(7), 1.03, 520, 880], [E(7), 1.05, 500, 900]]);
+  const cam = camara(t, [[S(5) - 0.4, 1.0, 540, 880], [tF - 0.05, 1.0, 540, 880], [tF + 0.12, 1.12, 560, 800, "corte"], [S(6), 1.05, 540, 860], [S(7), 1.03, 520, 880], [E(7), 0.96, 500, 920]]);
   const golpe = pulso(t, tF, 0.25);
   const mas = rampa(t, S(5) - 0.15, 0.55);
   /* Toby grande al centro en el «¡Felicidades!» y luego se aparta en arco a la derecha (arcos, R08) */
   const salto = rampa(t, tF - 0.3, 0.42), va = rampa(t, S(6) - 0.15, 0.55);
-  const [x1, y1] = arco(salto, [270, 1210], [540, 1190], 260);
-  const [tbX, tbY] = va > 0 ? arco(va, [540, 1190], [200, 1240], 120) : [x1, y1];
-  const tbE = lerp(0.98, 0.7, entraSale(va));
+  const [x1, y1] = arco(salto, [270, 1210], [430, 1200], 140);
+  const [tbX, tbY] = va > 0 ? arco(va, [430, 1200], [250, 1300], 100) : [x1, y1];
+  /* el amigo se queda: en la tasa da un saltito a la esquina y reacciona a cada cifra */
+  const amVa = rampa(t, S(7) - 0.5, 0.45);
+  const [amX, amY] = arco(amVa, [830, 1230], [830, 1300], 90);
+  const amE = lerp(0.86, 0.76, entraSale(amVa));
+  const tbE = lerp(0.98, 0.78, entraSale(va));
   const pop = sale(rampa(t, tF - 0.08, 0.28));
+  /* una idea por pantalla (Miller): cuando llega la tasa, se borra lo de antes */
+  const limpia = 1 - rampa(t, W(7, "diez", 0.1) - 0.45, 0.3);
   return (
     <Plano t={t} cam={{ ...cam, x: cam.x + golpe * 10 * Math.sin(t * 90), y: cam.y + golpe * 8 }} mesa={<Escritorio t={t} />}
       hoja={
         <Hoja x={HX} y={HY} w={1100} h={1880} giro={0.5} celdaAzul={CELDA_AZUL} brillo={0.3 + golpe}>
           <Svg>
-            <g transform={`translate(560 470) scale(${lerp(1.7, 1, pop)}) translate(-560 -470)`} opacity={clamp01(pop * 3)}><Letra t={t} x={560} y={520} tam={210} p={1} ancla="middle" color={GRAFITO} giro={-4}>+1.000</Letra></g>
-            <path d={`M310 470 Q560 440 830 468 L834 545 Q560 560 312 548 Z`} fill={AMARILLO} opacity={0.7 * rampa(t, tF, 0.3)} style={{ mixBlendMode: "multiply" }} />
+            <path d={`M310 470 Q560 440 830 468 L834 545 Q560 560 312 548 Z`} fill={AMARILLO} opacity={0.7 * rampa(t, tF, 0.3) * limpia} style={{ mixBlendMode: "multiply" }} />
             {/* las dos partes */}
+            <g opacity={limpia}>
             <Trazo t={t} d={flechaMano(460, 580, 290, 610, 50)} p={rampa(t, W(6, "espera", 0.1) - 0.15, 0.35)} ancho={8} />
             <Trazo t={t} d={flechaMano(660, 580, 790, 610, -50)} p={rampa(t, W(6, "riesgo", 0.1) - 0.15, 0.35)} ancho={8} />
             <Reloj t={t} x={250} y={680} p={rampa(t, W(6, "espera", 0.2), 0.45)} />
-            <Letra t={t} x={250} y={800} tam={64} p={rampa(t, W(6, "espera", 0.3), 0.4)} ancla="middle">la espera</Letra>
+            <Letra t={t} x={250} y={805} tam={80} p={rampa(t, W(6, "espera", 0.3), 0.4)} ancla="middle">la espera</Letra>
             <Riesgo t={t} x={780} y={670} p={rampa(t, W(6, "riesgo", 0.2), 0.45)} />
-            <Letra t={t} x={780} y={800} tam={64} p={rampa(t, W(6, "riesgo", 0.3), 0.4)} ancla="middle">el riesgo</Letra>
+            <Letra t={t} x={780} y={805} tam={80} p={rampa(t, W(6, "riesgo", 0.3), 0.4)} ancla="middle">el riesgo</Letra>
+            </g>
             {/* la tasa */}
-            <Letra t={t} x={390} y={990} tam={54} p={rampa(t, W(7, "diez", 0.1) - 0.1, 0.7)} color={BOLI} giro={-2}>1.000 ÷ 10.000 = 10 %</Letra>
-            <path d={`M380 1032 Q600 1020 880 1034 L882 1090 Q600 1102 382 1092 Z`} fill={AMARILLO} opacity={0.75 * rampa(t, W(7, "tasa", 0.1), 0.3)} style={{ mixBlendMode: "multiply" }} />
-            <Letra t={t} x={390} y={1078} tam={58} p={rampa(t, W(7, "tasa", 0.1), 0.6)} giro={-2}>tasa de interés semanal</Letra>
+            <Letra t={t} x={600} y={470} tam={92} p={rampa(t, W(7, "diez", 0.1) - 0.1, 0.45)} color={BOLI} giro={-2} ancla="middle">1.000 ÷ 10.000 =</Letra>
+            <Letra t={t} x={600} y={690} tam={230} p={rampa(t, W(7, "diez", 0.4), 0.4)} color={BOLI} giro={-3} ancla="middle">10 %</Letra>
+            <Letra t={t} x={600} y={790} tam={86} p={rampa(t, W(7, "cinco", 0.1) - 0.1, 0.5)} color={BOLI} giro={-2} ancla="middle">en 5 días</Letra>
+            <path d={`M360 848 Q620 836 880 850 L882 922 Q620 934 362 924 Z`} fill={AMARILLO} opacity={0.75 * rampa(t, W(7, "tasa", 0.1), 0.3)} style={{ mixBlendMode: "multiply" }} />
+            <Letra t={t} x={620} y={908} tam={92} p={rampa(t, W(7, "tasa", 0.1), 0.5)} giro={-2} ancla="middle">tasa de interés</Letra>
+            <TobyVivo t={t} id="amb" piel={PIEL_AMIGO} espejo semilla={2.1} claves={CLAVES_AM_B} caras={CARAS_AM_B} x={amX} y={amY} esc={amE} />
             <TobyVivo t={t} id="tb" claves={CLAVES_B} caras={CARAS_B} x={tbX} y={tbY} esc={tbE} dibuja={1} extra={{ impacto: tF + 0.12 }} />
+            {/* el +1.000 va encima de todo: nada lo tapa */}
+            <g transform={`translate(560 470) scale(${lerp(1.7, 1, pop)}) translate(-560 -470)`} opacity={clamp01(pop * 3) * limpia}><Letra t={t} x={560} y={520} tam={210} p={1} ancla="middle" color={GRAFITO} giro={-4}>+1.000</Letra></g>
           </Svg>
           {/* el sello estampa la palabra (exageración en el momento clave, R08) */}
-          <SelloTinta p={rampa(t, tF, 0.4)} x={760} y={300} texto="INTERÉS" color={ROJO} giro={-9} tam={70} />
+          {limpia > 0.01 && <SelloTinta p={rampa(t, tF, 0.4)} x={690} y={300} texto="INTERÉS" color={ROJO} giro={-9} tam={70} />}
         </Hoja>
       }
-      luz={{ foco: [400, 460], fuerza: 1 + golpe * 0.8 }} />
+      frente={<Frente t={t} />} luz={{ foco: [400, 460], fuerza: 1 + golpe * 0.8 }} />
   );
 }
 
 /* ═════════════ plano 3 · mándaselo: los dos otra vez, como al principio ═════════════ */
 function Cierre({ t }) {
-  const cam = camara(t, [[S(8) - 0.4, 1.05, 540, 900], [E(8), 1.0, 540, 920]]);
+  const cam = camara(t, [[S(8) - 0.4, 1.07, 540, 900], [E(8), 0.94, 540, 930]]);
   return (
     <Plano t={t} cam={cam} mesa={<Escritorio t={t} />}
       hoja={
         <Hoja x={HX} y={HY} w={1100} h={1880} giro={-0.4} celdaAzul={CELDA_AZUL} brillo={0.4}>
           <Svg>
-            <Letra t={t} x={540} y={470} tam={86} p={rampa(t, W(8, "dice", 0.2), 0.6)} ancla="middle" giro={-3}>«el viernes te pago»</Letra>
+            <Letra t={t} x={540} y={470} tam={86} p={rampa(t, W(8, "del", 0.2), 0.6)} ancla="middle" giro={-3}>«el viernes te pago»</Letra>
             <Trazo t={t} d={flechaMano(700, 520, 800, 690, -40)} p={rampa(t, W(8, "amigo", 0.2), 0.35)} ancho={8} color={ROJO} />
             <TobyVivo t={t} id="amc" piel={PIEL_AMIGO} espejo semilla={2.1} claves={CLAVES_AM_C} caras={[[0, "neutral"], [W(8, "amigo", 0.2), "preocupado"], [W(8, "viernes", 0.1), "feliz"]]} x={790} y={1210} esc={0.92} habla={HABLA_AMIGO.filter((p) => p.ini > S(8))} />
             <TobyVivo t={t} id="tc" claves={CLAVES_C} caras={[[0, "picaro"]]} x={270} y={1210} esc={0.98} extra={{ saluda: S(8) + 0.4 }} />
           </Svg>
         </Hoja>
       }
-      luz={{ foco: [520, 600] }} />
+      frente={<Frente t={t} />} luz={{ foco: [520, 600] }} />
   );
 }
 
-/* ═════════════ plano 4 · el logo, y nada más (R01) ═════════════ */
+/* ═════════════ plano 4 · el logo, y nada más (R01): «p» blanca + cuadrito azul sobre grafito ═════════════ */
+const GRAFITO_LOGO = "#121418";
 function Logo({ t }) {
-  const tC = E(8) + 0.22;
-  const celda = [HX + CELDA_AZUL[0] * CELDA + CELDA / 2, HY + CELDA_AZUL[1] * CELDA + CELDA / 2];
+  const t0 = E(8) + 0.2;
+  const pp = rampa(t, t0 + 0.1, 0.35);
+  const vuela = sale(rampa(t, t0 + 0.25, 0.55));
+  /* el cuadrito sale de su celda de la hoja (arriba al centro) y cae en su lugar del logo, en arco */
+  const [qx, qy] = arco(vuela, [HX + CELDA_AZUL[0] * CELDA + CELDA / 2, HY + CELDA_AZUL[1] * CELDA + CELDA / 2], [726, 748], 180);
+  const lado = lerp(CELDA - 4, 108, vuela);
+  const [sx, sy] = estira(t, t0 + 0.8, 0.25);
   return (
-    <Plano t={t} cam={{ s: 1.0 + 0.02 * rampa(t, tC, 2), x: 540, y: 900 }} mesa={<Escritorio t={t} />}
-      hoja={
-        <Hoja x={HX} y={HY} w={1100} h={1880} giro={0.3} celdaAzul={t < tC ? CELDA_AZUL : null} brillo={0.5}>
-          <div style={{ position: "absolute", left: -HX, top: -HY, width: 1080, height: 1920 }}>
-            <FirmaPlanck p={rampa(t, tC, 1.5)} desde={celda} x={540} y={820} ancho={640} />
-          </div>
-        </Hoja>
-      }
-      luz={{ foco: [540, 820] }} />
+    <AbsoluteFill style={{ background: GRAFITO_LOGO }}>
+      <AbsoluteFill style={{ transform: `scale(${lerp(0.9, 1, rebote(pp))})`, opacity: clamp01(pp * 2.5) }}>
+        <Img src={staticFile("planck/planck-p-perfil-grafito-1080.png")} style={{ position: "absolute", left: 0, top: 420, width: 1080, height: 1080 }} />
+        {vuela < 1 && <div style={{ position: "absolute", left: 655, top: 676, width: 145, height: 145, background: GRAFITO_LOGO }} />}
+      </AbsoluteFill>
+      {vuela < 1 && <div style={{ position: "absolute", left: qx - lado / 2, top: qy - lado / 2, width: lado, height: lado, background: "#6F86FF", transform: `rotate(${(1 - vuela) * 180}deg) scale(${sx}, ${sy})` }} />}
+      <AbsoluteFill style={{ background: "radial-gradient(70% 45% at 50% 50%, rgba(111,134,255,.10), transparent 70%)", opacity: clamp01(vuela) }} />
+    </AbsoluteFill>
   );
 }
 
 const Frente = ({ t }) => (
-  <div style={{ position: "absolute", inset: 0, filter: "blur(7px)", opacity: 0.95 }}>
-    <Lapiz x={1040} y={1780} giro={-150} esc={1.5} />
+  <div style={{ position: "absolute", inset: 0, filter: "blur(9px)" }}>
+    <Lapiz x={150} y={1760} giro={-118} esc={1.7} />
+    <svg width="1080" height="1920" style={{ position: "absolute", inset: 0 }}>
+      <g transform="translate(1010 150) rotate(-28)"><rect x="-120" y="-55" width="240" height="110" rx="16" fill="#F2A7B6" /><rect x="-120" y="-55" width="90" height="110" rx="14" fill="#3F65C9" /></g>
+    </svg>
   </div>
 );
 const pinta = (pl, t) => (pl.id === "deuda" ? <Deuda t={t} /> : pl.id === "interes" ? <Interes t={t} /> : pl.id === "cierre" ? <Cierre t={t} /> : <Logo t={t} />);
@@ -342,7 +380,7 @@ const pinta = (pl, t) => (pl.id === "deuda" ? <Deuda t={t} /> : pl.id === "inter
 const SFX = [
   { t: 0.02, f: "c-lapiz", vol: 0.5 },
   { t: W(1, "pide", 0.1) - 0.15, f: "p-whoosh-corto", vol: 0.35 },
-  { t: W(1, "Te", 0.2), f: "p-pop", vol: 0.35 },
+  { t: W1te(0.2), f: "p-pop", vol: 0.35 },
   { t: S(2) - 0.1, f: "c-lapiz", vol: 0.4 },
   { t: W(2, "viernes", 0.2), f: "c-tacha", vol: 0.4 },
   { t: W(2, "plata", 0.2), f: "p-caja", vol: 0.35 },
@@ -358,8 +396,8 @@ const SFX = [
   { t: W(7, "diez", 0.1) - 0.1, f: "c-lapiz", vol: 0.45 },
   { t: W(7, "tasa", 0.1), f: "c-resalta", vol: 0.45 },
   { t: S(8) - 0.4, f: "c-hoja", vol: 0.22 },
-  { t: E(8) + 0.25, f: "c-hoja", vol: 0.22 },
-  { t: E(8) + 0.9, f: "c-firma", vol: 0.17 },
+  { t: E(8) + 0.15, f: "c-hoja", vol: 0.22 },
+  { t: E(8) + 0.95, f: "c-firma", vol: 0.17 },
 ];
 
 export function PatronInteres({ sinSonido = false, zonas = false }) {

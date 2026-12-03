@@ -32,7 +32,8 @@ anota("encargo", "duración 20–30 s", dur >= 20 && dur <= 30.05, `${dur.toFixe
 /* R01 · cierre solo «planck» */
 const prohib = /aprendefae|link en la bio|aprende\s*fae/i;
 anota("R01", "sin «AprendeFAE» ni «link en la bio» en guion, pie ni código", !prohib.test(guion) && !prohib.test(pie) && !prohib.test(codigo.replace(/\/\*[\s\S]*?\*\//g, "")), prohib.test(guion + pie) ? "aparece" : "no aparece");
-anota("R01", "el cierre usa FirmaPlanck (logo, sin texto)", /<FirmaPlanck/.test(codigo), /<FirmaPlanck/.test(codigo) ? "sí" : "no");
+const logoOk = /planck-p-perfil-grafito/.test(codigo);
+anota("R01", "el cierre es el logo de perfil («p» + cuadrito sobre grafito)", logoOk, logoOk ? "sí" : "no");
 
 /* R02 · ningún tramo de voz se solapa con el siguiente */
 let solapes = 0;
