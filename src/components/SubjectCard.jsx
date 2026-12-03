@@ -28,8 +28,8 @@ export const CARD_SHELL = {
  * `icon` es el bloque gráfico propio de cada materia; `accent` tiñe la flecha y
  * el estado hover, que vive en home.css y lee las variables --fae-card-hover-*.
  */
-export default function SubjectCard({ icon, title, accent, hoverBg, hoverBorder, onClick, label, badges, tema = null, materia = null, resumen = null }) {
-  if (materia) return <TarjetaMateria materia={materia} title={title} label={label} onClick={onClick} resumen={resumen} />;
+export default function SubjectCard({ icon, title, accent, hoverBg, hoverBorder, onClick, label, badges, tema = null, materia = null, resumen = null, nueva = false }) {
+  if (materia) return <TarjetaMateria materia={materia} title={title} label={label} onClick={onClick} resumen={resumen} nueva={nueva} />;
   /*
    * Con `tema` (el índice de temas lo pasa), la tarjeta lleva la identidad de
    * su tema: pastilla, tono, luces y flecha en círculo (shared/TarjetaTema).
@@ -146,7 +146,24 @@ export function resumenDeMateria(id) {
   return { rotulo, conteo: partes.join(" · ") || null };
 }
 
-function TarjetaMateria({ materia, title, label, onClick, resumen = null }) {
+/*
+ * LA CARA ES LA MISMA EN TODAS (Erwin, 2-dic-2026; Mateo: «la estética de la
+ * página principal se arruinó»). Con Logística llegó la tercera tarjeta y se
+ * vio lo que estaba suelto: cada tarjeta repartía su espacio según su título
+ * (el de Formulación, en tres líneas, empujaba todo), el rótulo de una decía
+ * «Nueva» donde las otras decían cuántos temas, y la tercera quedaba sola.
+ *
+ * Ahora el esqueleto es fijo: pastilla y, si toca, la cinta «Nueva» arriba;
+ * debajo, a la misma altura en todas, el rótulo de temas y un título con
+ * espacio para DOS líneas (los largos bajan un punto para caber ahí); y la
+ * base pegada abajo. Así los títulos, los conteos y las flechas quedan en la
+ * misma línea de tarjeta a tarjeta, tenga el nombre una palabra o seis. La
+ * cuadrícula (.fae-materias, home.css) pone las tres en fila y centra la que
+ * quede sola cuando no caben.
+ */
+const TITULO_LARGO = 22;
+
+function TarjetaMateria({ materia, title, label, onClick, resumen = null, nueva = false }) {
   const id = MATERIAS[materia] ? materia : "macroeconomia";
   const { tono, Glifo, Icono } = MATERIAS[id];
   const { rotulo, conteo } = resumen ?? resumenDeMateria(materia);
@@ -160,10 +177,10 @@ function TarjetaMateria({ materia, title, label, onClick, resumen = null }) {
       style={{
         ...CARD_SHELL,
         ...variablesDeTono(TONOS[tono]),
+        minHeight: 0,
+        height: "100%",
         display: "flex",
         flexDirection: "column",
-        justifyContent: "space-between",
-        gap: "clamp(22px, 3.6vh, 40px)",
         cursor: "pointer",
       }}
     >
@@ -173,10 +190,11 @@ function TarjetaMateria({ materia, title, label, onClick, resumen = null }) {
           <span className="fae-tema__pastilla-anillo" />
           <Icono />
         </span>
+        {nueva && <span className="fae-materia__nueva">Nueva</span>}
       </div>
       <div className="fae-tema__pie">
         <p className="fae-tema__rotulo">{rotulo}</p>
-        <h2 className="fae-tema__titulo">{title}</h2>
+        <h2 className="fae-tema__titulo" data-largo={title.length > TITULO_LARGO ? "" : undefined}>{title}</h2>
         <div className="fae-tema__base">
           <p className="fae-tema__conteo">{conteo ?? "\u00a0"}</p>
           <span className="fae-tema__flecha" aria-hidden="true">
