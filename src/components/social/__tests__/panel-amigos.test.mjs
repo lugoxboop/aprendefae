@@ -40,6 +40,7 @@ test("perfilDeTarjeta pasa especie, pelaje y ojos, y usa user_id como id", () =>
     mascota_especie: "gato",
     mascota_paleta: "negro",
     mascota_ojos: "azul",
+    mascota_sexo: null,
     mascota_puestos: ["gafas"],
   });
 });

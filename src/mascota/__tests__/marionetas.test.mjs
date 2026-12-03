@@ -145,6 +145,11 @@ test("★ los ojos van dibujados en vector, del color elegido, en todas las cara
     assert.ok((t.match(/data-ojo="feliz"/g) || []).length >= 2, `${id}: sin ojos felices`);
   }
   assert.equal(svgMarioneta("gato", { uid: "o" }).inner, svgMarioneta("gato", { uid: "o", iris: IRIS_NATURAL }).inner, "sin ojos elegidos, el café natural");
+  /* 0180: las pestañas solo con hembra. */
+  for (const { id } of ESPECIES) {
+    const macho = svgMarioneta(id, { uid: "o" }).inner, hembra = svgMarioneta(id, { uid: "o", pestanas: true }).inner;
+    assert.ok(hembra.length > macho.length, `${id}: la hembra no lleva pestañas`);
+  }
 });
 
 test("★ el cuerpo a medida ensancha el torso y crece la cabeza sin despegarla del cuello", async () => {
