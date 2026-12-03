@@ -8,7 +8,7 @@ import { SUBJECTS } from "../data/subjects.js";
  * ═══════════════════════════════════════════════════════════════════════════
  * LA BANDA DE LA FICHA DE FP (Xeno, 24 oct., #349).
  *
- *   ·  la ficha se queda fija: no hay oyente de scroll que la esconda
+ *   ·  (hasta el 3-dic) la ficha se quedaba fija; ahora se aparta al bajar (ver abajo)
  *   ·  en Contabilidad todo destino de un desplazamiento automático lleva
  *      scroll-margin-top de 84 px, por CSS, con el mismo número que theme.js
  *   ·  todas las vistas de Contabilidad llevan esa reserva, y Macro no
@@ -17,9 +17,19 @@ import { SUBJECTS } from "../data/subjects.js";
 
 const leer = (ruta) => readFileSync(new URL(ruta, import.meta.url), "utf8");
 
-test("★★★ la ficha de FP no se esconde al bajar: AccountControl no escucha el scroll", () => {
+/*
+ * 3-dic-2026, orden de Mateo: la ficha tapaba títulos al bajar (Salas, Amigos,
+ * portada) y «Entrar» la primera tarjeta. Desde entonces SÍ se aparta al
+ * bajar, pero con las tres garantías por las que se deshizo en octubre: vuelve
+ * al subir, vuelve sola al ganar FP, y con el menú abierto nunca se aparta.
+ */
+test("★★★ la ficha se aparta al bajar, pero vuelve al subir, al ganar FP y nunca con el menú abierto", () => {
   const fuente = leer("../components/auth/AccountControl.jsx");
-  assert.doesNotMatch(fuente, /addEventListener\(\s*["']scroll["']/);
+  assert.match(fuente, /addEventListener\("scroll", alDesplazar, \{ passive: true \}\)/, "oyente pasivo");
+  assert.match(fuente, /if \(d < 0 \|\| Date\.now\(\) < fijadaHasta\) setPos\("cinta"\)/, "al subir o al ganar FP vuelve");
+  assert.match(fuente, /escucharFP\(\(\) => \{\s*fijadaHasta/, "ganar FP la trae de vuelta");
+  assert.match(fuente, /pos === "apartada" && !abierta/, "con el menú abierto no se aparta");
+  assert.match(fuente, /\.fae-cuenta-flotante\.fae-cuenta-oculta:not\(:focus-within\)/, "con el foco dentro no se aparta");
   assert.doesNotMatch(fuente, /UMBRAL_FICHA/);
 });
 
