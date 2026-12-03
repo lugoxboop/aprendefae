@@ -38,11 +38,11 @@ const PERFIL = {
 };
 const t = (n, apodo, especie, paleta, puestos, extra = {}) => ({
   amistad_id: `a${n}`, user_id: `u${n}`, apodo, mascota_especie: especie, mascota_nombre: extra.nombre ?? null,
-  mascota_paleta: paleta, mascota_ojos: "natural", mascota_puestos: puestos, racha: extra.racha ?? 0, estudio_hoy: Boolean(extra.hoy),
+  mascota_paleta: paleta, mascota_ojos: "natural", mascota_sexo: extra.sexo ?? null, mascota_puestos: puestos, racha: extra.racha ?? 0, estudio_hoy: Boolean(extra.hoy),
 });
 const AMIGOS = {
   amigos: [
-    t(1, "Valentina Florez", "gato", "gris", ["corona", "capa"], { nombre: "Misu", racha: 12, hoy: true }),
+    t(1, "Valentina Florez", "gato", "gris", ["corona", "capa"], { nombre: "Misu", racha: 12, hoy: true, sexo: "hembra" }),
     t(2, "Alexxx", "perro", "natural", ["gorra", "gafas_sol"], { nombre: "Toby", racha: 3 }),
     t(3, "Sofi_23", "conejo", "arena", ["mago", "medalla"], { nombre: "Copito", hoy: true, racha: 5 }),
     t(4, "Juanpa", "hamster", "canela", ["audifonos"], { nombre: "Nacho" }),
