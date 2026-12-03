@@ -1,8 +1,8 @@
 -- ═══════════════════════════════════════════════════════════════════════════
 -- 0180 — MACHO O HEMBRA (la mascota)
 --
--- GUARDIAN: cambio de esquema a proposito (añade una columna y una función;
--- no toca filas existentes)
+-- GUARDIAN: cambio de esquema a proposito (añade una columna y una función,
+-- y amigos_estado() trae el dato; no toca filas existentes)
 --
 -- Mateo, 3-dic-2026: «permite que haya una diferenciación entre el masculino
 -- y el femenino… si dicen que es femenina le pones las pestañas, y si no,
@@ -62,3 +62,47 @@ $$;
 
 revoke all on function public.mascota_sexo_elegir(text) from public, anon;
 grant execute on function public.mascota_sexo_elegir(text) to authenticated;
+
+-- ── La pantalla de Amigos: cada tarjeta trae si la mascota es hembra ───────
+-- Copia exacta de amigos_estado() de 0170_amigos_estado_vestidos.sql con UNA
+-- clave más (mascota_sexo), para que las amigas salgan con pestañas. Misma
+-- firma: los permisos de 0164 se conservan. Para deshacer, correr esa 0170.
+create or replace function public.amigos_estado()
+returns jsonb
+language sql
+security definer
+set search_path = public
+stable
+as $$
+  with mias as (
+    select a.*,
+           case when a.solicitante = auth.uid() then a.receptor else a.solicitante end as otro
+      from public.amistades a
+     where auth.uid() in (a.solicitante, a.receptor)
+  ),
+  enriquecida as (
+    select m.*,
+           jsonb_build_object(
+             'amistad_id', m.id,
+             'apodo', p.nickname,
+             'mascota_especie', p.mascota_especie,
+             'mascota_nombre', p.mascota_nombre,
+             'mascota_paleta', p.mascota_paleta,
+             'mascota_ojos', p.mascota_ojos,
+             'mascota_sexo', p.mascota_sexo,
+             'mascota_puestos', p.mascota_puestos,
+             'racha', case
+                        when p.last_activity_day >= (now() at time zone 'America/Bogota')::date - 1
+                        then coalesce(p.streak, 0) else 0 end,
+             'estudio_hoy', coalesce(p.last_activity_day = (now() at time zone 'America/Bogota')::date, false),
+             'user_id', p.user_id
+           ) as tarjeta
+      from mias m
+      join public.profiles p on p.user_id = m.otro
+  )
+  select jsonb_build_object(
+    'amigos',    coalesce((select jsonb_agg(tarjeta order by tarjeta->>'apodo') from enriquecida where estado = 'aceptada'), '[]'::jsonb),
+    'recibidas', coalesce((select jsonb_agg(tarjeta order by creada desc)       from enriquecida where estado = 'pendiente' and receptor = auth.uid()), '[]'::jsonb),
+    'enviadas',  coalesce((select jsonb_agg(tarjeta order by creada desc)       from enriquecida where estado = 'pendiente' and solicitante = auth.uid()), '[]'::jsonb)
+  );
+$$;
