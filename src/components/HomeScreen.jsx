@@ -9,6 +9,7 @@ import Entrada, { EstiloEntrada } from "./shared/Entrada.jsx";
 import BotonOpinion from "./opinion/BotonOpinion.jsx";
 import PorQueFunciona from "./PorQueFunciona.jsx";
 import FilaAmigos from "./social/FilaAmigos.jsx";
+import BannerCasoDia from "./juego/BannerCasoDia.jsx";
 import RespaldoPlanck from "./RespaldoPlanck.jsx";
 
 /*
@@ -95,6 +96,9 @@ export default function HomeScreen({ onSelectSubject, onQueEs }) {
             * muestra sugerencias; con el primero, los amigos. Ver FilaAmigos.
             */}
           <FilaAmigos orden={2} />
+
+          {/* El Caso del Día (3-dic): una franja, «HOY», con una sola acción. Sin sesión no sale. */}
+          <BannerCasoDia orden={2} />
 
           {/*
             * La cuadrícula de materias: el número de columnas sale de cuántas
