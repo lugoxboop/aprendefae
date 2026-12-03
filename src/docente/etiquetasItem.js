@@ -476,12 +476,14 @@ REGLAS["repaso-diario"] = (id) => {
   const corte = texto.indexOf(":");
   if (corte <= 0) return null;
   const origen = texto.slice(0, corte);
-  if (origen === "repaso-diario" || origen === "repaso-diario-gestion-proyectos" || !REGLAS[origen]) return null;
+  if (origen === "repaso-diario" || origen === "repaso-diario-gestion-proyectos" || origen === "repaso-diario-logistica" || !REGLAS[origen]) return null;
   return REGLAS[origen](texto.slice(corte + 1));
 };
 
 /* El de Gestión de Proyectos (0283) también: `<hacer>:<ítem>`, la regla de esa Hacer. */
 REGLAS["repaso-diario-gestion-proyectos"] = REGLAS["repaso-diario"];
+/* El de Logística (0286), igual: `<hacer>:<ítem>`, la regla de esa Hacer. */
+REGLAS["repaso-diario-logistica"] = REGLAS["repaso-diario"];
 
 /*
  * El de Macro 2026 (0275) es distinto: cada ítem es una plantilla cuyas cifras

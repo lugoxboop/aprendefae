@@ -72,6 +72,8 @@ export const VISTAS = new Set([
   "repaso-diario-macro",
   /* El de Gestión de Proyectos (29-nov-2026): solo pregunta lo ya respondido. */
   "repaso-diario-gestion-proyectos",
+  /* El de Logística (3-dic-2026). */
+  "repaso-diario-logistica",
   /*
    * Aquí estaban las seis vistas de DA-Learn —dashboard, consumo, inversion,
    * gasto, xn y final—. El simulador se retiró entero, así que sus hashes

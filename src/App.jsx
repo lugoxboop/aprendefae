@@ -54,6 +54,8 @@ const TemaGestionProyectos = lazy(() => import("./gestion-proyectos/TemaGP.jsx")
 const IndiceLogistica = lazy(() => import("./logistica/IndiceLogistica.jsx"));
 const TemaLogistica = lazy(() => import("./logistica/Tema.jsx"));
 const HacerLogistica = lazy(() => import("./logistica/Hacer.jsx"));
+/* Su Repaso Diario (3-dic-2026): el mismo de GP, con el pool de Logística. */
+const RepasoLogistica = lazy(() => import("./logistica/repaso/RepasoLog.jsx"));
 const TEMAS_LOG = new Set(["log-planeacion", "log-pronosticos", "log-inventarios"]);
 const TEMAS_GP = new Set(["gp-fundamentos", "gp-inicio", "gp-planificacion", "gp-ejecucion", "gp-monitoreo-control", "gp-cierre"]);
 /* Macroeconomía 2026, lo publicado de cada tema: solo las piezas de PUBLICADAS_T1 / PUBLICADAS_T2. */
@@ -75,12 +77,19 @@ const RepasoMacroView = lazy(() => import("./macro2026/repaso/RepasoMacroView.js
  * pie de la letra, los incluiría.
  */
 /* Bruno no sale en el inicio, los índices de materia ni las páginas de cuenta: ahí no hay actividad que orientar. */
-const VISTAS_SIN_BRUNO = new Set(["home", "macroeconomia", "pensamiento-estrategico", "docente", "que-es", "perfil", "tienda", "vivo", "vivo-profesor", "salas", "macro-2026", "gestion-proyectos", "gp-fundamentos", "gp-inicio", "gp-planificacion", "gp-ejecucion", "gp-monitoreo-control", "gp-cierre", "repaso-diario-gestion-proyectos", "logistica", "log-planeacion", "log-pronosticos", "log-inventarios"]);
+const VISTAS_SIN_BRUNO = new Set(["home", "macroeconomia", "pensamiento-estrategico", "docente", "que-es", "perfil", "tienda", "vivo", "vivo-profesor", "salas", "macro-2026", "gestion-proyectos", "gp-fundamentos", "gp-inicio", "gp-planificacion", "gp-ejecucion", "gp-monitoreo-control", "gp-cierre", "repaso-diario-gestion-proyectos", "logistica", "repaso-diario-logistica", "log-planeacion", "log-pronosticos", "log-inventarios"]);
 const VISTAS_PE = new Set(["pensamiento-sistemico", "modelo-iceberg", "fuerzas-porter"]);
 const materiaDeVista = (v) => (VISTAS_PE.has(v) ? "Pensamiento Estratégico" : "Macroeconomía");
 
 const VISTAS_CON_TITULO = new Set([
   "macroeconomia", "pensamiento-estrategico",
+  /*
+   * Los índices de Proyectos y Logística (3-dic-2026): les faltaba estar
+   * aquí, así que la pastilla de FP salía completa y tapaba el «‹ Inicio»
+   * (captura de Mateo en Logística). Con título, la pastilla va compacta y
+   * la cabecera le reserva su hueco, igual que en Macroeconomía.
+   */
+  "gestion-proyectos", "logistica",
   "demanda-agregada",
   "politica-economica",
   "politica-fiscal",
@@ -89,6 +98,7 @@ const VISTAS_CON_TITULO = new Set([
   "pensamiento-sistemico", "modelo-iceberg", "fuerzas-porter",
   "repaso-diario-macro",
   "repaso-diario-gestion-proyectos",
+  "repaso-diario-logistica",
 ]);
 
 export default function App() {
@@ -322,6 +332,15 @@ export default function App() {
     return wrap(
       <Suspense fallback={siteFallback}>
         <RepasoGestionProyectos onBack={() => navegar("gestion-proyectos")} />
+      </Suspense>
+    );
+  }
+
+  /* El Repaso Diario de Logística: el mismo motor, solo con lo que el estudiante ya respondió. */
+  if (view === "repaso-diario-logistica") {
+    return wrap(
+      <Suspense fallback={siteFallback}>
+        <RepasoLogistica onBack={() => navegar("logistica")} />
       </Suspense>
     );
   }

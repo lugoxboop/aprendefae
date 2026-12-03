@@ -556,6 +556,20 @@ export const ACTIVIDADES_TRANSVERSALES = [
     indice: "gestion-proyectos",
     clasificacion: { tipo: HACER, modalidad: "evaluativa", dificultad: "medio", fpBase: 60, renovableDiario: true },
   },
+  /*
+   * El Repaso Diario de Logística (pedido de Mateo del 3-dic-2026: «igual al
+   * que ya tienen las otras materias»). El mismo de Gestión de Proyectos:
+   * pasos «decidir» de las Hacer (src/logistica/repaso/pool.js), solo los que
+   * el estudiante ya respondió. Misma clasificación. Su fila: migración 0286.
+   */
+  {
+    id: "repaso-diario-logistica",
+    nombre: "El Repaso Diario",
+    materiaId: "logistica",
+    temaId: "repaso-diario-logistica",
+    indice: "logistica",
+    clasificacion: { tipo: HACER, modalidad: "evaluativa", dificultad: "medio", fpBase: 60, renovableDiario: true },
+  },
 ];
 
 for (const a of ACTIVIDADES_TRANSVERSALES) {

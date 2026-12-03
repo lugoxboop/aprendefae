@@ -14,6 +14,16 @@ import Entrada, { EstiloEntrada, entrada } from "./shared/Entrada.jsx";
  * un segundo: eso deja de ser jerarquía y pasa a ser lentitud.
  */
 const TOPE_ESCALON = 7;
+
+/*
+ * CUÁNTAS COLUMNAS, SEGÚN CUÁNTOS TEMAS (Magno, 3-dic-2026; Mateo: «la
+ * estética del inicio me gusta mucho, llévala adentro de las materias»).
+ * La misma cuadrícula de la portada (.fae-materias): tres en fila en
+ * escritorio cuando los temas son 3, 5, 6 o más; de a dos cuando son 2 o 4
+ * (cuatro en 3+1 dejarían una huérfana). La fila incompleta va centrada
+ * (.fae-temas en home.css), nunca con un hueco al lado.
+ */
+export const columnasDeTemas = (n) => (n <= 2 || n === 4 ? 2 : 3);
 import ActivityBadge from "./shared/ActivityBadge.jsx";
 import BackgroundVeil from "./shared/BackgroundVeil.jsx";
 import Logo from "./Logo.jsx";
@@ -84,6 +94,7 @@ export default function TopicIndexView({
       <EstiloEntrada />
 
       <div
+        className="fae-indice-hoja"
         style={{
           position: "relative",
           zIndex: 2,
@@ -162,7 +173,7 @@ export default function TopicIndexView({
         */}
         {/* `publicado: false` la deja fuera mientras se construye; el Repaso de Macro no lo lleva y se ve como siempre. */}
         {ACTIVIDADES_TRANSVERSALES.filter((a) => a.indice === subjectId && a.publicado !== false).map((a) => (
-          <div key={a.id} {...entrada(1)} data-encabezado-materia style={{ ...entrada(1).style, width: "100%", maxWidth: "760px", margin: "clamp(18px, 3vh, 28px) auto 0" }}>
+          <div key={a.id} {...entrada(1)} data-encabezado-materia className="fae-temas-ancho" data-columnas={columnasDeTemas(topics.length)} style={{ ...entrada(1).style, margin: "clamp(18px, 3vh, 28px) auto 0" }}>
             {/* La expansión vive dentro del banner; el botón de empezar navega a la partida. */}
             <BannerRepaso actividad={a} onEmpezar={() => onOpenTopic(a.temaId)} />
           </div>
@@ -173,28 +184,29 @@ export default function TopicIndexView({
             flex: 1,
             display: "flex",
             flexDirection: "column",
-            justifyContent: "center",
+            /*
+             * Arriba, como la portada, y no centrado en el alto: centrado, una
+             * materia de tres temas dejaba una franja vacía entre el Repaso y
+             * las tarjetas que se leía como «aquí falta algo».
+             */
+            justifyContent: "flex-start",
             alignItems: "center",
             gap: "clamp(24px, 4vh, 44px)",
-            padding: "clamp(20px, 5vh, 56px) 0 clamp(16px, 4vh, 40px)",
+            padding: "clamp(22px, 4vh, 40px) 0 clamp(16px, 4vh, 40px)",
           }}
         >
           {topics.length > 0 ? (
             /*
-             * El tope de 370px mantiene cada tarjeta del mismo ancho que las del
-             * home, así que un tema solo no se estira; justifyContent centra el
-             * grupo mientras la materia tenga pocos temas.
+             * La cuadrícula de la portada (ver columnasDeTemas): todas las
+             * tarjetas del mismo ancho y de la misma altura, con el título y
+             * la flecha en la misma línea de tarjeta a tarjeta. Encima, el
+             * rótulo «Temas (N)», como «Amigos (11)» en la portada.
              */
-            <div
-              style={{
-                display: "grid",
-                gridTemplateColumns: "repeat(auto-fit, minmax(280px, 370px))",
-                justifyContent: "center",
-                gap: "20px",
-                width: "100%",
-                maxWidth: "760px",
-              }}
-            >
+            <section className="fae-temas-ancho" data-columnas={columnasDeTemas(topics.length)} aria-labelledby="fae-temas-titulo">
+            <Entrada orden={1} modo="baja">
+              <h2 id="fae-temas-titulo" className="fae-temas__titulo">Temas <span>({topics.length})</span></h2>
+            </Entrada>
+            <div className="fae-temas" data-columnas={columnasDeTemas(topics.length)}>
               {topics.map((topic, i) => {
                 /*
                  * Un tema con actividades de los dos tipos muestra las dos
@@ -271,6 +283,7 @@ export default function TopicIndexView({
                 );
               })}
             </div>
+            </section>
           ) : (
             <p
               style={{
