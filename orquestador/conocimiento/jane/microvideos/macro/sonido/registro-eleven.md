@@ -685,3 +685,49 @@
 - Transcripción gp60f-controlar-cronograma: 148 palabras.
 - Narración gp68f-cierre: lista con eleven_v3 (858 caracteres).
 - Transcripción gp68f-cierre: 140 palabras.
+
+## 2026-12-03T21:24:58.592Z
+- Cupo: plan creator, 84269 de 122261 créditos usados.
+- Narración lg01-mismo-techo: ya existe.
+- Narración lg02-ocho-palancas: ya existe.
+- Narración lg03-perseguir-nivelar: ya existe.
+- Narración lg04-cincuenta-al-dia: ya existe.
+- Narración lg05-plan1-bodega: ya existe.
+- Narración lg06-plan2-subcontratar: ya existe.
+- Narración lg07-plan3-perseguir: ya existe.
+- Narración lg08-promedio-movil: ya existe.
+- Narración lg09-ponderado: ya existe.
+- Narración lg10-suavizacion: ya existe.
+- Narración lg11-medir-error: ya existe.
+- Narración lg12-plan4-tiempo-extra: ya existe.
+- Narración lg13-colchon-caj: ya existe.
+- Narración lg14-tipos-componentes: ya existe.
+- Narración lg15-tendencia: ya existe.
+- Narración lg16-regresion-estaciones: ya existe.
+- Narración lg17-cualitativas: ya existe.
+- Narración lg18-tipos-inventario: ya existe.
+- Narración lg19-abc-conteo: ya existe.
+- Narración lg20-eoq: ya existe.
+- Narración lg21-punto-reorden: ya existe.
+- Narración lg22-producir-descuentos: ya existe.
+- Narración lg23-inventario-seguridad: ya existe.
+- Narración lg24-sistemas-q-p: ya existe.
+- Narración lg14-cuatro-anios: ya existe.
+- Narración gp26f-edt: ya existe.
+- Narración gp13f-acta: ya existe.
+- Narración gp29f-red: ya existe.
+- Narración gp31f-ruta-critica: ya existe.
+- Narración gp34f-presupuesto: ya existe.
+- Narración gp57f-control-cambios: ya existe.
+- Narración gp21f-interesados: ya existe.
+- Narración gp24f-trazabilidad: ya existe.
+- Narración gp41f-probabilidad-impacto: ya existe.
+- Narración gp43f-respuestas: ya existe.
+- Narración gp61f-valor-ganado: ya existe.
+- Narración gp25f-enunciado: ya existe.
+- Narración gp30f-duracion: ya existe.
+- Narración gp33f-costos: ya existe.
+- Narración gp60f-controlar-cronograma: ya existe.
+- Narración gp68f-cierre: ya existe.
+- Narración gp30f-duracion-v2: lista con eleven_v3 (940 caracteres).
+- Transcripción gp30f-duracion-v2: 163 palabras.
