@@ -97,7 +97,7 @@ function Pregunta({ t }) {
 }
 
 /* la matriz: 3 columnas (requisito, origen, entregable) y una fila de encabezado */
-const MX = 60, MY = 190, MW = 960, MH = 780;
+const MX = 85, MY = 190, MW = 910, MH = 780;
 const CW = MW / 3, RH = MH / 3;
 const Celda = ({ c, f, txt, p, tam = 34, color = TINTA, bold = 800 }) => p <= 0 ? null : (
   <div style={{ position: "absolute", left: c * CW + 14, top: f * RH + 10, width: CW - 28, height: RH - 20, display: "flex", alignItems: "center", justifyContent: "center", textAlign: "center",
@@ -118,11 +118,11 @@ function Matriz({ t }) {
     <EscenaV3 cam={cam} mundo="taller" t={t} dx={g.dx} dy={g.dy}>
       {/* escena 6: el requisito con dos flechas, hacia su origen y hacia su entregable */}
       {t < M.cuadricula + 0.2 && <>
-        <Tablon x={540} y={420} w={620} h={160} txt="⏰ pan caliente antes de las 7" tam={40} p={rampa(t, S(6) - 0.1, 0.4)} alto={600} color="#DDF5E6" op={1 - rampa(t, M.cuadricula - 0.2, 0.3)} />
+        <Tablon x={540} y={420} w={760} h={160} txt="⏰ pan caliente antes de las 7" tam={40} p={rampa(t, S(6) - 0.1, 0.4)} alto={600} color="#DDF5E6" op={1 - rampa(t, M.cuadricula - 0.2, 0.3)} />
         <Flecha x1={300} y1={600} x2={170} y2={800} p={rampa(t, M.salio - 0.3, 0.4) * (1 - rampa(t, M.cuadricula - 0.2, 0.3))} color={AZUL3} curva={-30} />
         <Flecha x1={780} y1={600} x2={910} y2={800} p={rampa(t, M.cumple - 0.4, 0.4) * (1 - rampa(t, M.cuadricula - 0.2, 0.3))} color={VERDE3} curva={-30} />
         <Chip x={190} y={880} ic="❓" txt="¿de dónde?" p={rampa(t, M.salio - 0.1, 0.3) * (1 - rampa(t, M.cuadricula - 0.2, 0.3))} tam={40} fondo="#DDE3FF" />
-        <Chip x={890} y={880} ic="❓" txt="¿qué lo cumple?" p={rampa(t, M.cumple - 0.2, 0.3) * (1 - rampa(t, M.cuadricula - 0.2, 0.3))} tam={40} fondo="#DDF5E6" />
+        <Chip x={830} y={880} ic="❓" txt="¿qué lo cumple?" p={rampa(t, M.cumple - 0.2, 0.3) * (1 - rampa(t, M.cuadricula - 0.2, 0.3))} tam={40} fondo="#DDF5E6" />
       </>}
       <Cuadricula x={MX} y={MY} w={MW} h={MH} filas={3} cols={3} p={pM} t={t} brillo={ok * 0.6}
         color={(f, c) => (f === 0 ? ["#FFF0C8", "#DDE3FF", "#DDF5E6"][c] : "#FFFDF6")}>
@@ -132,9 +132,6 @@ function Matriz({ t }) {
         <Celda c={0} f={1} txt="⏰ pan caliente antes de las 7" p={rampa(t, S(8) - 0.1, 0.3)} />
         <Celda c={1} f={1} txt="👥 clientes, en la encuesta" p={rampa(t, M.pidieron - 0.3, 0.3)} color="#2B3A8C" />
         <Celda c={2} f={1} txt="🔥 turno de horneado de las 5" p={rampa(t, M.turno - 0.3, 0.3)} color="#1F6B45" />
-        <Celda c={0} f={2} txt="💲 precio fijo de 2.000" p={rampa(t, M.cinco + 0.3, 0.3)} color="rgba(42,30,23,.55)" />
-        <Celda c={1} f={2} txt="🐱 Carmen, entrevista" p={rampa(t, M.cinco + 0.55, 0.3)} color="rgba(43,58,140,.55)" />
-        <Celda c={2} f={2} txt="📋 tablero de precios" p={rampa(t, M.cinco + 0.8, 0.3)} color="rgba(31,107,69,.55)" />
       </Cuadricula>
       {/* el hilo que sigue al requisito hasta el final */}
       {hilo > 0 && <svg width="1080" height="1935" style={{ position: "absolute", left: 0, top: 0, overflow: "visible" }}>
@@ -163,9 +160,6 @@ function LogroPlano({ t }) {
         <Celda c={0} f={1} txt="⏰ pan caliente antes de las 7" p={1} />
         <Celda c={1} f={1} txt="👥 clientes, en la encuesta" p={1} color="#2B3A8C" />
         <Celda c={2} f={1} txt="🔥 turno de horneado de las 5" p={1} color="#1F6B45" />
-        <Celda c={0} f={2} txt="💲 precio fijo de 2.000" p={1} color="rgba(42,30,23,.55)" />
-        <Celda c={1} f={2} txt="🐱 Carmen, entrevista" p={1} color="rgba(43,58,140,.55)" />
-        <Celda c={2} f={2} txt="📋 tablero de precios" p={1} color="rgba(31,107,69,.55)" />
       </Cuadricula>
       <Logro t={t} t0={M.feli + 0.1} hasta={fin} termino="TRAZABILIDAD" nombre="matriz de trazabilidad de requisitos" x={540} y={1000} tam={104} ancho={34} />
       <Chip x={300} y={1000} ic="🧵" txt="nada se pierde" p={rampa(t, M.pierde - 0.3, 0.3)} tam={42} fondo="#FFE1D8" giro={-3} />

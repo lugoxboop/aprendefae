@@ -80,7 +80,7 @@ function Inicio({ t }) {
 }
 
 /* tres barras: VP, VG, CR. 1 peso = 0,85 px */
-const BASE = 1120, K = 0.85;
+const BASE = 1050, K = 0.8;
 const BARRAS = [
   { id: "VP", nombre: "valor planificado", v: 600, x: 220, color: AZUL3, t0: M.seiscientos - 0.6 },
   { id: "VG", nombre: "valor ganado", v: 500, x: 470, color: VERDE3, t0: M.quinientos - 0.6 },
@@ -89,15 +89,15 @@ const BARRAS = [
 const tope = (b) => BASE - b.v * K;
 
 /* corchete entre dos alturas con la diferencia */
-function Corchete({ x, y1, y2, p, txt, color, lado = 1, tx, ty }) {
+function Corchete({ x, y1, y2, p, txt, color, lado = 1, tx, ty, x0 }) {
   if (p <= 0) return null;
   const e = sale(p);
   return (
     <>
       <svg width="1080" height="1935" style={{ position: "absolute", left: 0, top: 0, overflow: "visible" }}>
         <path d={`M ${x} ${y1} h ${24 * lado} V ${lerp(y1, y2, e)} h ${-24 * lado}`} fill="none" stroke={color} strokeWidth={10} strokeLinecap="round" strokeLinejoin="round" />
-        <line x1={x - 150 * lado} y1={y1} x2={x} y2={y1} stroke={color} strokeWidth={5} strokeDasharray="12 10" opacity={e} />
-        <line x1={x - 150 * lado} y1={y2} x2={x} y2={y2} stroke={color} strokeWidth={5} strokeDasharray="12 10" opacity={e} />
+        <line x1={x0 ?? x - 150 * lado} y1={y1} x2={x} y2={y1} stroke={color} strokeWidth={5} strokeDasharray="12 10" opacity={e} />
+        <line x1={x0 ?? x - 150 * lado} y1={y2} x2={x} y2={y2} stroke={color} strokeWidth={5} strokeDasharray="12 10" opacity={e} />
       </svg>
       <Cifra x={tx ?? x + 90 * lado} y={ty ?? (y1 + y2) / 2} txt={txt} p={clamp01(p * 1.5 - 0.3)} tam={58} color={color} />
     </>
@@ -130,21 +130,21 @@ function Valores({ t }) {
         return (
           <div key={b.id} style={{ opacity: op }}>
             <div style={{ position: "absolute", left: b.x - 95, top: BASE - hgt, width: 190, height: hgt, background: b.color, border: `8px solid ${TINTA}`, borderRadius: "16px 16px 4px 4px", boxShadow: "14px 0 0 rgba(30,18,10,.2)" }} />
-            <Cifra x={b.x} y={BASE - hgt - 50} txt={`${Math.round(b.v * sale(p))}`} p={1} tam={60} color={TINTA} />
-            <div style={{ position: "absolute", left: b.x - 130, width: 260, top: BASE + 16, textAlign: "center", fontFamily: "Sora", fontWeight: 800, fontSize: 30, lineHeight: 1.05, color: TINTA }}><div style={{ fontSize: 48, color: b.color }}>{b.id}</div>{b.nombre}</div>
+            <div style={{ position: "absolute", left: b.x - 110, width: 220, top: BASE - hgt - 84, textAlign: "center", fontFamily: "Sora", fontWeight: 800, fontSize: 58, color: TINTA }}>{Math.round(b.v * sale(p))}</div>
+            <div style={{ position: "absolute", left: b.x - 125, width: 250, top: BASE + 18, textAlign: "center", fontFamily: "Sora", fontWeight: 800, fontSize: 30, lineHeight: 1.05, color: TINTA, background: "rgba(255,253,246,.92)", border: `5px solid ${TINTA}`, borderRadius: 14, padding: "2px 0 8px" }}><div style={{ fontSize: 48, color: b.color }}>{b.id}</div>{b.nombre}</div>
           </div>
         );
       })}
       <div style={{ position: "absolute", left: 100, right: 220, top: BASE, height: 10, background: TINTA, borderRadius: 6, opacity: rampa(t, S(3) - 0.2, 0.3) }} />
       {/* CV = VG − CR */}
-      <Corchete x={840} y1={tope(BARRAS[1])} y2={tope(BARRAS[2])} p={cv} txt="−150" color={ROJO3} lado={1} />
-      <Rotulo x={700} y={410} txt="💸 sobre presupuesto" p={rampa(t, M.paso - 0.3, 0.3) * (1 - rampa(t, RETO.t0 - 0.4, 0.3))} tam={40} fondo="#FFE1D8" giro={2} />
+      <Corchete x={840} x0={470} y1={tope(BARRAS[1])} y2={tope(BARRAS[2])} p={cv} txt="−150" color={ROJO3} lado={1} />
+      <Rotulo x={700} y={410} txt="💸 variación del costo" p={rampa(t, M.paso - 0.3, 0.3) * (1 - rampa(t, RETO.t0 - 0.4, 0.3))} tam={40} fondo="#FFE1D8" giro={2} />
       {/* SV = VG − VP */}
-      <Corchete x={130} y1={tope(BARRAS[1])} y2={tope(BARRAS[0])} p={sv} txt="−100" color={AZUL3} lado={-1} tx={110} ty={tope(BARRAS[0]) - 120} />
-      <Rotulo x={420} y={410} txt="🐢 atrasada" p={rampa(t, M.atrasada - 0.2, 0.3) * (1 - rampa(t, S(9) - 0.2, 0.3))} tam={44} fondo="#DDE3FF" giro={-2} />
+      <Corchete x={345} x0={220} y1={tope(BARRAS[1])} y2={tope(BARRAS[0])} p={sv} txt="−100" color={AZUL3} lado={1} tx={345} ty={tope(BARRAS[0]) - 130} />
+      <Rotulo x={420} y={410} txt="🐢 variación del cronograma" p={rampa(t, M.atrasada - 0.2, 0.3) * (1 - rampa(t, S(9) - 0.2, 0.3))} tam={44} fondo="#DDE3FF" giro={-2} />
       {/* CPI = VG ÷ CR */}
       {cpi > 0 && <div style={{ position: "absolute", left: 470 - 300, top: 350, width: 600, padding: "14px 0 18px", textAlign: "center", fontFamily: "Sora", fontWeight: 800, fontSize: 56, color: TINTA, background: "#FFFDF6", border: `8px solid ${TINTA}`, borderRadius: 22, transform: `scale(${rebote(cpi)}) rotate(-2deg)`, boxShadow: "12px 14px 0 rgba(30,18,10,.22)" }}>
-        500 ÷ 650 = <span style={{ color: ROJO3 }}>0,77</span><div style={{ fontSize: 36 }}>menos de 1</div></div>}
+        500 ÷ 650 = <span style={{ color: ROJO3 }}>0,77</span><div style={{ fontSize: 30 }}>índice de desempeño del costo &lt; 1</div></div>}
       {moneda > 0 && <div style={{ position: "absolute", left: 430, top: 660, fontSize: 140, transform: `scale(${lerp(1.2, 0.77, sale(moneda))})`, filter: "drop-shadow(8px 12px 0 rgba(30,18,10,.25))" }}>🪙</div>}
       <Actor esp={PIA.esp} x={enReto ? 990 : 950} y={1580} t={t} alto={400} semilla={PIA.semilla} cara={t > M.menos6 && t < E(9) + 0.3 ? "triste" : "tranquila"}
         bi={-60 * pulso(t, M.planificado - 0.2, 1)} bd={-60 * pulso(t, M.ganado - 0.2, 1) - 60 * pulso(t, M.real - 0.2, 1)} />

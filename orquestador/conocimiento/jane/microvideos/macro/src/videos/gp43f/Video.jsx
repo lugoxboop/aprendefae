@@ -33,7 +33,7 @@ const M = {
   sirve: W(11, "sirve?", 0.1), accion: W(11, "acción", 0.6), dueno11: W(11, "dueño", 0.8),
   ahora: W(12, "Ahora", 0.05), elige12: W(12, "elige", 0.3), amenaza12: W(12, "amenaza", 0.75),
 };
-const RETO = { t0: E(7) + 0.2, a: "Sí, ya no falla", b: "No", gana: "b", y: 1000, pregunta: "¿Con seguro, el horno ya no falla?" };
+const RETO = { t0: E(7) + 0.2, a: "Sí, ya no falla", b: "No", gana: "b", y: 1170, pregunta: "¿Con seguro, el horno ya no falla?" };
 const GOLPES = [{ t: M.falla, f: 0.6 }, { t: M.desaparece - 0.3, f: 0.5 }, { t: M.golpe - 0.2, f: 0.6 }, { t: RETO.t0 + RETO_S, f: 0.6 }, { t: M.igual, f: 0.6 }, { t: M.registro, f: 0.4 }, { t: M.feli, f: 0.75 }, { t: M.ahora + 0.35, f: 0.6 }];
 const im = golpe(GOLPES);
 
@@ -126,6 +126,7 @@ function Menu({ t }) {
       </div>}
       {/* escalar: la amenaza sube a quien sí le toca */}
       <Chip x={540} y={600} ic="🏢" txt="fuera del proyecto" p={rampa(t, M.toca6 - 0.3, 0.3) * (1 - rampa(t, S(7) - 0.3, 0.3))} tam={38} fondo="#EEE6FF" />
+      <Rotulo x={540} y={600} txt="✋ sin medidas por adelantado" p={rampa(t, M.adelantado - 0.6, 0.3) * (1 - rampa(t, M.toca6 - 0.4, 0.3))} tam={42} fondo="#FFF0C8" giro={-2 + 3 * Math.sin(t * 3)} />
       <Rotulo x={540} y={1210} txt="solo cambia quién paga" p={rampa(t, M.paga - 0.3, 0.3) * (1 - rampa(t, E(8) + 0.3, 0.3))} tam={44} fondo="#FFE1D8" giro={-2} />
       <Actor esp={PIA.esp} x={enReto ? 990 : t > S(6) && t < S(7) ? 760 : 930} y={1580} t={t} alto={400} semilla={PIA.semilla}
         cara={t > M.aceptar - 0.2 && t < S(7) ? "tranquila" : t > M.no && t < E(8) ? "triste" : "feliz"}

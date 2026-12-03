@@ -32,7 +32,7 @@ const M = {
   sirve: W(11, "sirve?", 0.1), rojos: W(11, "rojos.", 0.95),
   ahora: W(12, "Ahora", 0.05), ubica: W(12, "ubica", 0.35),
 };
-const RETO = { t0: E(7) + 0.2, a: "Sí, en rojo", b: "No", gana: "b", y: 1010, pregunta: "¿Muy probable y leve va en rojo?" };
+const RETO = { t0: E(7) + 0.2, a: "Sí, en rojo", b: "No", gana: "b", y: 1120, pregunta: "¿Muy probable y leve va en rojo?" };
 const GOLPES = [{ t: 0.3, f: 0.4 }, { t: M.grave, f: 0.5 }, { t: M.cuadricula + 0.3, f: 0.5 }, { t: M.rojo, f: 0.7 }, { t: RETO.t0 + RETO_S, f: 0.6 }, { t: M.registro, f: 0.4 }, { t: M.feli, f: 0.75 }, { t: M.ahora + 0.35, f: 0.6 }];
 const im = golpe(GOLPES);
 
@@ -66,7 +66,7 @@ function Inicio({ t }) {
       <Rotulo x={540} y={230} txt="20 riesgos" p={rampa(t, M.veinte - 0.2, 0.3) * (1 - rampa(t, M.orden - 0.5, 0.3))} tam={56} fondo="#FFE1D8" giro={-3} />
       <Chip x={540} y={1050} ic="⏳" txt="tiempo para 3" p={rampa(t, M.tres - 0.3, 0.3) * (1 - rampa(t, M.orden - 0.5, 0.3))} tam={48} fondo="#FFF0C8" giro={2} />
       <Rotulo x={170} y={540} txt="1.º en llegar" p={rampa(t, M.orden, 0.3)} tam={34} fondo="#FFFDF6" giro={-4} />
-      <Rotulo x={890} y={1000} txt="el más grave: último" p={rampa(t, M.grave + 0.2, 0.3)} tam={36} fondo="#FFE1D8" giro={3} />
+      <Rotulo x={830} y={1000} txt="el más grave: último" p={rampa(t, M.grave + 0.2, 0.3)} tam={36} fondo="#FFE1D8" giro={3} />
       <Actor esp={PIA.esp} x={900} y={1560} t={t} alto={440} semilla={PIA.semilla} cara={t > M.veinte ? "triste" : "tranquila"} ladeo={-8 * pulso(t, M.cual, 1.4)} salto={20 * Math.abs(Math.sin(t * 9)) * pulso(t, M.veinte + 0.4, 1.2)} />
     </EscenaV3>
   );
@@ -145,7 +145,7 @@ function Matriz({ t }) {
       {[["1", "🔥 horno", M.delante - 0.2], ["2", "🐜 hormigas", M.leve], ["3", "🌦️ llovizna", M.grave8]].map(([n, txt, t0], k) => (
         <Chip key={n} x={[250, 540, 830][k]} y={GY + GH + 140} ic={n} txt={txt} p={rampa(t, t0 - 0.2, 0.3) * (1 - rampa(t, S(9) - 0.3, 0.3))} tam={34} fondo={["#FFE1D8", "#FFF0C8", "#DDF5E6"][k]} giro={[-3, 1, 3][k]} />
       ))}
-      <Hoja x={300} y={1000} w={460} h={280} titulo="📕 Registro" t={t} p={sale9} filas={[{ ic: "1", txt: "horno · alta", t0: M.prioridad + 0.4, y: 140, tam: 56, color: "#8A2B2B" }]} giro={-2} />
+      <Hoja x={300} y={1000} w={460} h={280} titulo="📕 Registro" t={t} p={sale9} filas={[{ ic: "1", txt: "horno · alta", t0: M.prioridad + 0.4, y: 120, tam: 50, color: "#8A2B2B" }, { ic: "2", txt: "hormigas · media", t0: M.prioridad + 0.9, y: 195, tam: 50 }]} giro={-2} />
       <Hoja x={780} y={1000} w={460} h={280} titulo="👀 Observación" t={t} p={rampa(t, M.baja - 0.4, 0.6)} filas={[{ ic: "·", txt: "llovizna · baja", t0: M.observacion - 0.3, y: 140, tam: 56 }]} giro={2} />
       <Actor esp={PIA.esp} x={enReto ? 970 : 940} y={1580} t={t} alto={380} semilla={PIA.semilla} cara={t > M.no && t < E(8) ? "estrellas" : "feliz"} op={sale9 > 0.5 ? 0 : 1}
         bi={-70 * pulso(t, M.arriba - 0.3, 1)} bd={-70 * pulso(t, M.derecha - 0.3, 1) - 80 * pulso(t, M.rojo - 0.2, 0.9)} salto={40 * pulso(t, M.rojo, 0.4)} />

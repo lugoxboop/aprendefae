@@ -33,7 +33,7 @@ const M = {
   sirve: W(11, "sirve?", 0.1), hablar: W(11, "hablar", 0.4), sorprende: W(11, "sorprende", 0.75),
   ahora: W(12, "Ahora", 0.05), arma: W(12, "arma", 0.4),
 };
-const RETO = { t0: E(6) + 0.2, a: "Sí: poco poder", b: "No", gana: "b", y: 1000, pregunta: "¿Puedes ignorar a don Tito?" };
+const RETO = { t0: E(6) + 0.2, a: "Sí: poco poder", b: "No", gana: "b", y: 1090, pregunta: "¿Puedes ignorar a don Tito?" };
 const GOLPES = [{ t: 0.15, f: 0.4 }, { t: M.alcaldia, f: 0.6 }, { t: S(3) + 0.1, f: 0.4 }, { t: M.ubicas + 0.6, f: 0.5 }, { t: RETO.t0 + RETO_S, f: 0.6 }, { t: M.contar + 0.4, f: 0.5 }, { t: M.feli, f: 0.75 }, { t: M.ahora + 0.35, f: 0.6 }];
 const im = golpe(GOLPES);
 
@@ -93,10 +93,10 @@ function Inicio({ t }) {
 /* los interesados: de la lista a su casilla de la matriz */
 const GX = 230, GY = 300, GW = 700, GH = 600;
 const QUIEN = [
-  { ic: "🐱", txt: "Carmen", t0: M.carmen, lx: 300, ly: 620, mx: GX + 525, my: GY + 120 },
-  { ic: "👥", txt: "clientes", t0: M.clientes, lx: 760, ly: 620, mx: GX + 525, my: GY + 380 },
-  { ic: "🏛️", txt: "alcaldía", t0: M.alcaldia3, lx: 300, ly: 760, mx: GX + 175, my: GY + 150 },
-  { ic: "🐼", txt: "don Tito", t0: M.tito3, lx: 760, ly: 760, mx: GX + 525, my: GY + 500 },
+  { ic: "🐱", txt: "Carmen", t0: M.carmen, lx: 300, ly: 1010, mx: GX + 525, my: GY + 120 },
+  { ic: "👥", txt: "clientes", t0: M.clientes, lx: 760, ly: 1010, mx: GX + 525, my: GY + 380 },
+  { ic: "🏛️", txt: "alcaldía", t0: M.alcaldia3, lx: 300, ly: 1100, mx: GX + 175, my: GY + 150 },
+  { ic: "🐼", txt: "don Tito", t0: M.tito3, lx: 760, ly: 1100, mx: GX + 525, my: GY + 500 },
 ];
 const VERBOS = [["afectar", M.afectar], ["verse afectado", M.verse], ["sentirse afectado", M.sentirse]];
 
@@ -138,10 +138,10 @@ function Mapa({ t }) {
 
 const CAMPOS = [["🙋", "quién", M.quien], ["🎭", "rol", M.rol], ["🙏", "qué espera", M.espera], ["💪", "cuánto influye", M.influye], ["🏠", "interno / externo", M.interno]];
 const FILAS_REG = (t0, d = 0.6) => [
-  { ic: "🐱", txt: "Carmen · patrocinadora · ganancia · alta · interna", t0: t0, y: 150, tam: 44, d: 0.6 },
-  { ic: "👥", txt: "Clientes · compran · pan caliente · media · externos", t0: t0 + d, y: 250, tam: 44, d: 0.6 },
-  { ic: "🏛️", txt: "Alcaldía · da permisos · orden · alta · externa", t0: t0 + 2 * d, y: 350, tam: 44, d: 0.6 },
-  { ic: "🐼", txt: "Don Tito · vecino · garaje libre · baja · externo", t0: t0 + 3 * d, y: 450, tam: 44, d: 0.6, color: "#8A2B2B" },
+  { ic: "🐱", txt: "Carmen · patrocinadora · ganancia · alta · interna", t0: t0, y: 150, tam: 47, d: 0.6 },
+  { ic: "👥", txt: "Clientes · compran · pan caliente · media · externos", t0: t0 + d, y: 250, tam: 47, d: 0.6 },
+  { ic: "🏛️", txt: "Alcaldía · da permisos · orden · alta · externa", t0: t0 + 2 * d, y: 350, tam: 47, d: 0.6 },
+  { ic: "🐼", txt: "Don Tito · vecino · garaje libre · baja · externo", t0: t0 + 3 * d, y: 450, tam: 47, d: 0.6, color: "#8A2B2B" },
 ];
 
 function Registro({ t }) {
