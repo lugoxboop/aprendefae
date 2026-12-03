@@ -76,3 +76,28 @@ export function MusicaPro({ T, silencio = [], archivo = "sfx/p-musica.wav", base
   };
   return <Audio src={staticFile(archivo)} volume={vol} />;
 }
+
+/* ── Principios de animación (lista de Mateo, 2-dic; ver contenido/animaciones.md) ── */
+/* squash & stretch: escala [sx, sy] al caer/impactar en t0 (aplasta y rebota, volumen constante) */
+export function estira(t, t0, fuerza = 0.22, d = 0.45) {
+  const g = t - t0;
+  if (g < 0 || g > d) return [1, 1];
+  const k = fuerza * Math.exp(-g * 9) * Math.cos(g * 26);
+  return [1 + k, 1 / (1 + k)];
+}
+/* anticipación: un pequeño retroceso antes del gesto grande que empieza en t0 (devuelve -1..0..1) */
+export function anticipa(t, t0, pre = 0.18, d = 0.35) {
+  if (t < t0 - pre) return 0;
+  if (t < t0) return -0.25 * Math.sin(((t - (t0 - pre)) / pre) * Math.PI / 2);
+  const p = Math.min(1, (t - t0) / d);
+  return -0.25 + 1.25 * (1 - Math.pow(1 - p, 3));
+}
+/* follow-through: algo que sigue moviéndose y se asienta después de que el cuerpo para en t0 */
+export const sigue = (t, t0, amp = 1, frec = 14, amort = 6) => (t < t0 ? 0 : amp * Math.exp(-(t - t0) * amort) * Math.sin((t - t0) * frec));
+/* slow in & slow out */
+export const entraSale = (p) => (p <= 0 ? 0 : p >= 1 ? 1 : p < 0.5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2);
+/* moverse en arco: punto entre a y b sobre una curva con `alto` de flecha */
+export function arco(p, [x0, y0], [x1, y1], alto = 160) {
+  const q = entraSale(p);
+  return [x0 + (x1 - x0) * q, y0 + (y1 - y0) * q - alto * Math.sin(Math.PI * q)];
+}
