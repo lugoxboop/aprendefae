@@ -30,7 +30,7 @@ const USER = { id: "00000000-0000-0000-0000-000000000002", aud: "authenticated",
 const hoy = new Date().toISOString().slice(0, 10);
 const PERFIL = {
   user_id: USER.id, id: USER.id, nickname: "Mateo", full_name: "Mateo de prueba",
-  points: 988, cristales_balance: 400, streak: 6, last_activity_day: hoy,
+  points: Number(process.env.PUNTOS ?? 988), cristales_balance: 400, streak: 6, last_activity_day: hoy,
   mascota_especie: "zorro", mascota_nombre: "Chispa", mascota_paleta: "natural", mascota_ojos: "natural",
   mascota_accesorios: ["gafas"], mascota_puestos: [],
 };
@@ -117,6 +117,14 @@ for (const escena of ESCENAS) for (const ancho of ANCHOS) {
         return { quietoEnMs: quieto, xs: xs.slice(0, 20).join(","), fueraDePantalla: p.getBoundingClientRect().right > innerWidth + 1 };
       }));
       await page.waitForTimeout(700);
+      /* Las cifras del panel: ninguna se parte (a 320, «988» salía «98 / 8»). */
+      if (v === 0) {
+        medidas.cifras = await page.evaluate(() => [...document.querySelectorAll(".fae-panel-cuenta [data-entra] > span:first-child")].slice(0, 3).map((c) => {
+          const n = c.lastElementChild; const r = n.getBoundingClientRect();
+          return { texto: n.textContent, renglones: Math.round(r.height / parseFloat(getComputedStyle(n).lineHeight)), sale: r.right > c.parentElement.getBoundingClientRect().right + 0.5 };
+        }));
+        await page.screenshot({ path: join(SALIDA, `cuenta-${ancho}-${process.env.PUNTOS ?? 988}.png`) });
+      }
       await page.locator('button[aria-label="Cerrar el panel de la cuenta"]').click();
       await page.waitForTimeout(800);
     }

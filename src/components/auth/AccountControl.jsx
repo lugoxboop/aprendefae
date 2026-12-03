@@ -602,13 +602,19 @@ function Cifra({ valor, etiqueta, icono, indice }) {
     >
       <span
         style={{
-          display: "inline-flex", alignItems: "center", gap: "5px",
+          /*
+           * A 320 la ficha mide ~75 px: «988» se partía en «98 / 8» y la
+           * pastilla FP se aplastaba (3-dic). Ahora la cifra no se parte
+           * nunca; si no cabe junto al icono, el icono queda encima.
+           */
+          display: "inline-flex", alignItems: "center", flexWrap: "wrap", gap: "3px 5px",
           fontFamily: "Sora, sans-serif", fontSize: "16px", fontWeight: 700, color: FAE.text,
-          fontVariantNumeric: "tabular-nums", lineHeight: 1.1, maxWidth: "100%", overflowWrap: "anywhere",
+          fontVariantNumeric: "tabular-nums", lineHeight: 1.1, maxWidth: "100%",
         }}
       >
-        {icono}
-        {valor}
+        {icono && <span style={{ display: "inline-flex", flexShrink: 0 }}>{icono}</span>}
+        {/* Una cifra de 6 dígitos o más («123.456») baja a 14 px para caber en la ficha a 320. */}
+        <span style={{ whiteSpace: "nowrap", fontSize: String(valor).length > 6 ? "14px" : undefined }}>{valor}</span>
       </span>
       <span style={{ fontSize: "11.5px", color: "rgba(248,249,250,0.6)", lineHeight: 1.2 }}>{etiqueta}</span>
     </div>
