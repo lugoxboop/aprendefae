@@ -1,0 +1,593 @@
+{
+  "audio": "voz/inventa-banco-david.mp3",
+  "duracion": 35.033,
+  "hash": "5011305f69bcd0c5",
+  "voz": "David - Deep, Attractive, Mysterious",
+  "voice_id": "K3TeN3ZVK8WnOeJ0NYqZ",
+  "genero": "male",
+  "modelo": "eleven_v4",
+  "caracteres": 564,
+  "escenas": [
+    {
+      "ini": 0,
+      "fin": 2.4,
+      "texto": "¿Y si inventas un banco en treinta segundos?",
+      "palabras": [
+        {
+          "w": "¿Y",
+          "ini": 0,
+          "fin": 0.08
+        },
+        {
+          "w": "si",
+          "ini": 0.16,
+          "fin": 0.24
+        },
+        {
+          "w": "inventas",
+          "ini": 0.32,
+          "fin": 0.72
+        },
+        {
+          "w": "un",
+          "ini": 0.8,
+          "fin": 0.88
+        },
+        {
+          "w": "banco",
+          "ini": 0.96,
+          "fin": 1.2
+        },
+        {
+          "w": "en",
+          "ini": 1.28,
+          "fin": 1.36
+        },
+        {
+          "w": "treinta",
+          "ini": 1.44,
+          "fin": 1.68
+        },
+        {
+          "w": "segundos?",
+          "ini": 1.76,
+          "fin": 2.4
+        }
+      ]
+    },
+    {
+      "ini": 2.88,
+      "fin": 8,
+      "texto": "Tú tienes plata guardada que no usas. Tu vecino necesita plata para montar su negocio.",
+      "palabras": [
+        {
+          "w": "Tú",
+          "ini": 2.88,
+          "fin": 2.96
+        },
+        {
+          "w": "tienes",
+          "ini": 3.04,
+          "fin": 3.28
+        },
+        {
+          "w": "plata",
+          "ini": 3.32,
+          "fin": 3.52
+        },
+        {
+          "w": "guardada",
+          "ini": 3.6,
+          "fin": 4
+        },
+        {
+          "w": "que",
+          "ini": 4.08,
+          "fin": 4.16
+        },
+        {
+          "w": "no",
+          "ini": 4.24,
+          "fin": 4.32
+        },
+        {
+          "w": "usas.",
+          "ini": 4.4,
+          "fin": 5
+        },
+        {
+          "w": "Tu",
+          "ini": 5.2,
+          "fin": 5.28
+        },
+        {
+          "w": "vecino",
+          "ini": 5.4,
+          "fin": 5.76
+        },
+        {
+          "w": "necesita",
+          "ini": 5.8,
+          "fin": 6.24
+        },
+        {
+          "w": "plata",
+          "ini": 6.32,
+          "fin": 6.64
+        },
+        {
+          "w": "para",
+          "ini": 6.72,
+          "fin": 6.8
+        },
+        {
+          "w": "montar",
+          "ini": 6.92,
+          "fin": 7.12
+        },
+        {
+          "w": "su",
+          "ini": 7.16,
+          "fin": 7.2
+        },
+        {
+          "w": "negocio.",
+          "ini": 7.28,
+          "fin": 8
+        }
+      ]
+    },
+    {
+      "ini": 8.24,
+      "fin": 11.68,
+      "texto": "Juntas la plata de cien personas como tú en una caja fuerte.",
+      "palabras": [
+        {
+          "w": "Juntas",
+          "ini": 8.24,
+          "fin": 8.56
+        },
+        {
+          "w": "la",
+          "ini": 8.6,
+          "fin": 8.64
+        },
+        {
+          "w": "plata",
+          "ini": 8.72,
+          "fin": 8.96
+        },
+        {
+          "w": "de",
+          "ini": 9.04,
+          "fin": 9.12
+        },
+        {
+          "w": "cien",
+          "ini": 9.2,
+          "fin": 9.36
+        },
+        {
+          "w": "personas",
+          "ini": 9.44,
+          "fin": 9.84
+        },
+        {
+          "w": "como",
+          "ini": 9.92,
+          "fin": 10.08
+        },
+        {
+          "w": "tú",
+          "ini": 10.24,
+          "fin": 10.32
+        },
+        {
+          "w": "en",
+          "ini": 10.48,
+          "fin": 10.64
+        },
+        {
+          "w": "una",
+          "ini": 10.72,
+          "fin": 10.88
+        },
+        {
+          "w": "caja",
+          "ini": 10.96,
+          "fin": 11.12
+        },
+        {
+          "w": "fuerte.",
+          "ini": 11.2,
+          "fin": 11.68
+        }
+      ]
+    },
+    {
+      "ini": 12.08,
+      "fin": 15.52,
+      "texto": "Le prestas al vecino, y le cobras un poquito por el favor.",
+      "palabras": [
+        {
+          "w": "Le",
+          "ini": 12.08,
+          "fin": 12.16
+        },
+        {
+          "w": "prestas",
+          "ini": 12.24,
+          "fin": 12.56
+        },
+        {
+          "w": "al",
+          "ini": 12.6,
+          "fin": 12.64
+        },
+        {
+          "w": "vecino,",
+          "ini": 12.72,
+          "fin": 13.2
+        },
+        {
+          "w": "y",
+          "ini": 13.28,
+          "fin": 13.36
+        },
+        {
+          "w": "le",
+          "ini": 13.44,
+          "fin": 13.52
+        },
+        {
+          "w": "cobras",
+          "ini": 13.6,
+          "fin": 13.92
+        },
+        {
+          "w": "un",
+          "ini": 14,
+          "fin": 14.08
+        },
+        {
+          "w": "poquito",
+          "ini": 14.16,
+          "fin": 14.56
+        },
+        {
+          "w": "por",
+          "ini": 14.64,
+          "fin": 14.72
+        },
+        {
+          "w": "el",
+          "ini": 14.76,
+          "fin": 14.8
+        },
+        {
+          "w": "favor.",
+          "ini": 14.88,
+          "fin": 15.52
+        }
+      ]
+    },
+    {
+      "ini": 15.76,
+      "fin": 18.32,
+      "texto": "A los que guardaron les pagas menos de lo que cobras.",
+      "palabras": [
+        {
+          "w": "A",
+          "ini": 15.76,
+          "fin": 15.84
+        },
+        {
+          "w": "los",
+          "ini": 15.92,
+          "fin": 16
+        },
+        {
+          "w": "que",
+          "ini": 16.04,
+          "fin": 16.08
+        },
+        {
+          "w": "guardaron",
+          "ini": 16.16,
+          "fin": 16.64
+        },
+        {
+          "w": "les",
+          "ini": 16.72,
+          "fin": 16.8
+        },
+        {
+          "w": "pagas",
+          "ini": 16.88,
+          "fin": 17.2
+        },
+        {
+          "w": "menos",
+          "ini": 17.28,
+          "fin": 17.52
+        },
+        {
+          "w": "de",
+          "ini": 17.56,
+          "fin": 17.6
+        },
+        {
+          "w": "lo",
+          "ini": 17.64,
+          "fin": 17.68
+        },
+        {
+          "w": "que",
+          "ini": 17.72,
+          "fin": 17.76
+        },
+        {
+          "w": "cobras.",
+          "ini": 17.84,
+          "fin": 18.32
+        }
+      ]
+    },
+    {
+      "ini": 18.64,
+      "fin": 21.6,
+      "texto": "¡Felicidades! Acabas de crear un banco.",
+      "palabras": [
+        {
+          "w": "¡Felicidades!",
+          "ini": 18.64,
+          "fin": 19.52
+        },
+        {
+          "w": "Acabas",
+          "ini": 19.76,
+          "fin": 20.32
+        },
+        {
+          "w": "de",
+          "ini": 20.36,
+          "fin": 20.4
+        },
+        {
+          "w": "crear",
+          "ini": 20.48,
+          "fin": 20.72
+        },
+        {
+          "w": "un",
+          "ini": 20.8,
+          "fin": 20.88
+        },
+        {
+          "w": "banco.",
+          "ini": 20.96,
+          "fin": 21.6
+        }
+      ]
+    },
+    {
+      "ini": 21.84,
+      "fin": 31.52,
+      "texto": "La plata que te confían se llama depósito. La que prestas, crédito. Y la diferencia entre lo que cobras y lo que pagas es tu ganancia: el margen.",
+      "palabras": [
+        {
+          "w": "La",
+          "ini": 21.84,
+          "fin": 21.92
+        },
+        {
+          "w": "plata",
+          "ini": 21.96,
+          "fin": 22.16
+        },
+        {
+          "w": "que",
+          "ini": 22.2,
+          "fin": 22.24
+        },
+        {
+          "w": "te",
+          "ini": 22.32,
+          "fin": 22.4
+        },
+        {
+          "w": "confían",
+          "ini": 22.56,
+          "fin": 22.96
+        },
+        {
+          "w": "se",
+          "ini": 23.04,
+          "fin": 23.12
+        },
+        {
+          "w": "llama",
+          "ini": 23.16,
+          "fin": 23.44
+        },
+        {
+          "w": "depósito.",
+          "ini": 23.6,
+          "fin": 24.52
+        },
+        {
+          "w": "La",
+          "ini": 24.72,
+          "fin": 24.8
+        },
+        {
+          "w": "que",
+          "ini": 24.84,
+          "fin": 24.88
+        },
+        {
+          "w": "prestas,",
+          "ini": 24.96,
+          "fin": 25.68
+        },
+        {
+          "w": "crédito.",
+          "ini": 25.76,
+          "fin": 26.24
+        },
+        {
+          "w": "Y",
+          "ini": 26.56,
+          "fin": 26.64
+        },
+        {
+          "w": "la",
+          "ini": 26.68,
+          "fin": 26.72
+        },
+        {
+          "w": "diferencia",
+          "ini": 26.8,
+          "fin": 27.2
+        },
+        {
+          "w": "entre",
+          "ini": 27.28,
+          "fin": 27.44
+        },
+        {
+          "w": "lo",
+          "ini": 27.48,
+          "fin": 27.52
+        },
+        {
+          "w": "que",
+          "ini": 27.6,
+          "fin": 27.68
+        },
+        {
+          "w": "cobras",
+          "ini": 27.76,
+          "fin": 28.24
+        },
+        {
+          "w": "y",
+          "ini": 28.28,
+          "fin": 28.32
+        },
+        {
+          "w": "lo",
+          "ini": 28.4,
+          "fin": 28.44
+        },
+        {
+          "w": "que",
+          "ini": 28.48,
+          "fin": 28.56
+        },
+        {
+          "w": "pagas",
+          "ini": 28.64,
+          "fin": 29.04
+        },
+        {
+          "w": "es",
+          "ini": 29.2,
+          "fin": 29.36
+        },
+        {
+          "w": "tu",
+          "ini": 29.44,
+          "fin": 29.52
+        },
+        {
+          "w": "ganancia:",
+          "ini": 29.64,
+          "fin": 30.48
+        },
+        {
+          "w": "el",
+          "ini": 30.56,
+          "fin": 30.64
+        },
+        {
+          "w": "margen.",
+          "ini": 30.8,
+          "fin": 31.52
+        }
+      ]
+    },
+    {
+      "ini": 31.76,
+      "fin": 35.04,
+      "texto": "Mándaselo al que cree que el banco guarda su plata en una bóveda.",
+      "palabras": [
+        {
+          "w": "Mándaselo",
+          "ini": 31.76,
+          "fin": 32.16
+        },
+        {
+          "w": "al",
+          "ini": 32.24,
+          "fin": 32.32
+        },
+        {
+          "w": "que",
+          "ini": 32.36,
+          "fin": 32.4
+        },
+        {
+          "w": "cree",
+          "ini": 32.48,
+          "fin": 32.64
+        },
+        {
+          "w": "que",
+          "ini": 32.72,
+          "fin": 32.8
+        },
+        {
+          "w": "el",
+          "ini": 32.84,
+          "fin": 32.88
+        },
+        {
+          "w": "banco",
+          "ini": 32.96,
+          "fin": 33.2
+        },
+        {
+          "w": "guarda",
+          "ini": 33.28,
+          "fin": 33.52
+        },
+        {
+          "w": "su",
+          "ini": 33.6,
+          "fin": 33.68
+        },
+        {
+          "w": "plata",
+          "ini": 33.76,
+          "fin": 34
+        },
+        {
+          "w": "en",
+          "ini": 34.04,
+          "fin": 34.08
+        },
+        {
+          "w": "una",
+          "ini": 34.16,
+          "fin": 34.24
+        },
+        {
+          "w": "bóveda.",
+          "ini": 34.32,
+          "fin": 35.04
+        }
+      ]
+    }
+  ]
+}
