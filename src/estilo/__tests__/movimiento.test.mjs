@@ -132,3 +132,21 @@ test("una pieza grande puede pedir menos giro con data-mv-grados", async () => {
   const caja = { left: 0, top: 0, width: 200, height: 100 };
   assert.ok(giroHacia(9999, 9999, caja, 2.5)[2] <= 2.5);
 });
+
+test("★ ventanas: el velo y la tarjeta terminan antes de 320 ms (Doherty) y la entrada y la opinión las usan", () => {
+  const ms = (sel) => Number(CSS.match(new RegExp(`:where\\(\\[${sel}\\]\\) \\{ animation: [\\w-]+ (\\d+)ms`))[1]);
+  assert.ok(ms("data-mv-velo") <= 320 && ms("data-mv-ventana") <= 320);
+  for (const f of ["components/auth/AuthDialog.jsx", "components/opinion/HojaOpinion.jsx"]) {
+    const src = readFileSync(new URL(`../../${f}`, import.meta.url), "utf8");
+    assert.match(src, /data-mv-velo/, f);
+    assert.match(src, /data-mv-ventana/, f);
+  }
+});
+
+test("★ podio: la premiación va 3.º → 2.º → 1.º y se ve una sola vez por visita (frecuencia de uso)", () => {
+  const src = readFileSync(new URL("../../components/ranking/RankingFP.jsx", import.meta.url), "utf8");
+  const [uno, dos, tres] = [...src.matchAll(/\{ d: (\d+), x: -?\d+ \}/g)].map((m) => Number(m[1]));
+  assert.ok(tres < dos && dos < uno, "el campeón sube al final");
+  assert.match(src, /premiacionVista = true/);
+  assert.match(CSS, /\[data-mv-podio\] \[data-mv-pedestal\]/);
+});

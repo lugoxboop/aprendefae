@@ -172,7 +172,8 @@ export default function LigaBoard({ subjectId, cargarTablero = tableroDe, cargar
               Esta semana todavía nadie se ha separado del grupo.
             </p>
           )}
-          <ol style={{ listStyle: "none", margin: 0, padding: 0, display: "flex", flexDirection: "column", gap: "8px" }}>
+          {/* Los puestos entran en fila, el 1.º primero (movimiento.css, «Filas que entran»). */}
+          <ol data-mv-fila style={{ listStyle: "none", margin: 0, padding: 0, display: "flex", flexDirection: "column", gap: "8px" }}>
             {podio.map((f) => (
               <li
                 key={`${f.posicion}-${f.nickname}`}
