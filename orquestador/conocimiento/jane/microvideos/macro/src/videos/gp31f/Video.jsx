@@ -68,7 +68,7 @@ function Linea({ t }) {
   const g = im(t);
   const cam = mover(t, { s: 1.15, x: 540, y: 820 }, [
     { a: S(2) - 0.3, b: S(2) + 0.5, s: 1.0, x: 540, y: 900 },
-    { a: M.atrasa - 0.3, b: M.atrasa + 0.3, s: 1.1, x: 700, y: 700 },
+    { a: M.atrasa - 0.3, b: M.atrasa + 0.3, s: 1.05, x: 600, y: 760 },
     { a: S(8) - 0.2, b: S(8) + 0.4, s: 1.06, x: 540, y: 820 },
   ]);
   const pReg = rampa(t, M.red - 0.3, 0.5);
@@ -95,9 +95,12 @@ function Linea({ t }) {
       <Cifra x={dx(7) - 70} y={Y1 + BH + 55} txt="= 7" p={rampa(t, M.siete - 0.3, 0.35) * (1 - rampa(t, S(6), 0.3))} tam={90} color={MANGO} />
       <Cifra x={dx(4) + 70} y={Y2 + BH / 2} txt="= 4" p={rampa(t, M.cuatro - 0.2, 0.35) * (1 - rampa(t, S(6), 0.3))} tam={90} color={MANGO} />
       <Rotulo x={540} y={1050} txt="menor duración posible: 7 días" p={rampa(t, M.menor - 0.3, 0.3) * (1 - rampa(t, S(7) - 0.2, 0.3))} tam={42} fondo="#FFF0C8" />
-      <Rotulo x={760} y={1050} txt="+1 día al final ⚠️" p={rampa(t, M.todo - 0.3, 0.3) * (1 - rampa(t, S(8) - 0.2, 0.3))} tam={42} fondo="#FFE1D8" giro={2} />
+      <Rotulo x={700} y={985} txt="+1 día al final ⚠️" p={rampa(t, M.todo - 0.3, 0.3) * (1 - rampa(t, S(8) - 0.2, 0.3))} tam={42} fondo="#FFE1D8" giro={2} />
       <Rotulo x={dx(5.5)} y={Y2 + BH + 70} txt="holgura: 3 días" p={rampa(t, M.holgura - 0.2, 0.3) * (1 - rampa(t, E(8) + 0.4, 0.3))} tam={42} fondo="#DDF5E6" giro={-2} />
-      <Actor esp="hamster-gorra" x={enReto ? 950 : 900} y={1540} t={t} alto={450} semilla={7}
+      {/* escena 2: la red y su duración, antes de que lleguen las barras */}
+      <Chip x={330} y={1010} ic="🕸️" txt="tu red" p={rampa(t, M.red - 0.2, 0.3) * (1 - rampa(t, M.tela - 0.3, 0.3))} tam={46} fondo="#DDE3FF" giro={-3} />
+      <Chip x={660} y={1010} ic="⏱️" txt="+ duración" p={rampa(t, M.red + 0.9, 0.3) * (1 - rampa(t, M.tela - 0.3, 0.3))} tam={46} fondo="#FFF0C8" giro={3 + 3 * Math.sin(t * 5)} />
+      <Actor esp="hamster-gorra" x={enReto ? 950 : t < S(3) ? 840 : 900} y={1540} t={t} alto={450} semilla={7}
         cara={t < S(2) || (t > M.todo - 0.3 && t < S(8)) ? "triste" : t > M.holgura ? "feliz" : "tranquila"}
         ladeo={-10 * alarma} bi={-70 * pulso(t, M.duracion - 0.4, 1.2)} bd={-70 * pulso(t, M.siete - 0.3, 1)} salto={14 * Math.abs(Math.sin(t * 12)) * alarma} />
     </EscenaV3>

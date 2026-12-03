@@ -59,7 +59,7 @@ const HX = 470, HY = 190, HW = 760, HH = 960;
 
 function Inicio({ t }) {
   const g = im(t);
-  const cam = mover(t, { s: 1.12, x: 640, y: 1100 }, [{ a: M.carmen - 0.3, b: M.carmen + 0.4, s: 1.0, x: 540, y: 980 }, { a: S(2) - 0.2, b: S(2) + 0.6, s: 1.06, x: 540, y: 900 }]);
+  const cam = mover(t, { s: 1.12, x: 560, y: 1100 }, [{ a: M.carmen - 0.3, b: M.carmen + 0.4, s: 1.0, x: 540, y: 980 }, { a: S(2) - 0.2, b: S(2) + 0.6, s: 1.06, x: 540, y: 900 }]);
   const entra = sale(rampa(t, 0, 1.1));
   const px = lerp(1180, 820, entra);
   const fantasma = rampa(t, M.papel - 0.3, 0.4);
@@ -106,12 +106,12 @@ function HojaPlano({ t }) {
       <Chispas x={HX} y={HY + 720 + 30} t={t} t0={M.pia6 - 0.1} color="#8A2B2B" />
       {/* la firma de Carmen, a mano */}
       {pFirma > 0 && <div style={{ position: "absolute", left: HX - 330, top: HY + HH - 140, fontFamily: "Caveat", fontWeight: 700, fontSize: 92, color: TINTA, transform: "rotate(-6deg)", clipPath: `inset(-30px ${100 - 100 * pFirma}% -30px -30px)` }}>Carmen ✍</div>}
-      <Rotulo x={220} y={1150} txt="patrocinadora" p={rampa(t, M.patrocinador - 0.3, 0.3) * (1 - rampa(t, E(9), 0.3))} tam={40} fondo="#FFF0C8" giro={-3} />
+      <Rotulo x={470} y={1205} txt="patrocinadora" p={rampa(t, M.patrocinador - 0.3, 0.3) * (1 - rampa(t, E(9), 0.3))} tam={40} fondo="#FFF0C8" giro={-3} />
       {/* autoridad: los recursos vuelan a Pía */}
       {recursos.map(([ic, t0], k) => {
         const p = rampa(t, t0 - 0.3, 0.6);
         if (p <= 0) return null;
-        const a = arco(p, HX + (k - 1) * 150, HY + 500, 820 + (k - 1) * 70, 1020, 240);
+        const a = arco(p, HX + (k - 1) * 150, HY + 500, 930 + (k - 1) * 75, 960, 240);
         return <div key={k} style={{ position: "absolute", left: a.x - 50, top: a.y - 50, fontSize: 96, transform: `rotate(${a.giro}deg) scale(${1 - 0.3 * sale(p)})`, filter: "drop-shadow(8px 12px 0 rgba(30,18,10,.25))" }}>{ic}</div>;
       })}
       <Rotulo x={870} y={900} txt="autoridad" p={rampa(t, M.autoridad - 0.25, 0.3) * (1 - rampa(t, E(9) + 0.2, 0.3))} tam={42} fondo="#DDF5E6" giro={3} />
@@ -135,7 +135,7 @@ function LogroPlano({ t }) {
       <Hoja x={HX} y={HY} w={HW} h={HH} titulo="Acta de constitución" t={t} p={1} filas={FILAS.map((f) => ({ ...f, t0: -9 }))} sello={1} selloTxt="FIRMADA" brillo={luz * (0.6 + 0.4 * Math.sin(t * 3) ** 2)} giro={-1} />
       {CHIPS.map((c, k) => <Chip key={k} x={c.x} y={c.y} ic={c.ic} txt={c.txt} p={1} tam={40} />)}
       <Logro t={t} t0={M.feli + 0.1} hasta={fin} termino="ACTA" nombre="de constitución del proyecto" x={410} y={1260} tam={210} />
-      {usos.map(([ic, txt, t0], k) => <Chip key={txt} x={300} y={1230 + k * 95} ic={ic} txt={txt + " ✓"} p={rampa(t, t0 - 0.25, 0.3)} tam={38} fondo={["#FFF0C8", "#DDE3FF", "#DDF5E6"][k]} giro={[-3, 2, -2][k]} />)}
+      {usos.map(([ic, txt, t0], k) => <Chip key={txt} x={300} y={1170 + k * 88} ic={ic} txt={txt + " ✓"} p={rampa(t, t0 - 0.25, 0.3)} tam={38} fondo={["#FFF0C8", "#DDE3FF", "#DDF5E6"][k]} giro={[-3, 2, -2][k]} />)}
       <Rotulo x={HX} y={1470} txt="alto nivel · no es el plan" p={rampa(t, M.plan - 0.3, 0.3)} tam={42} fondo="#FFE1D8" giro={-2} />
       <Actor esp="hamster-gorra" x={920} y={1540} t={t} alto={470} semilla={7} cara={t < fin ? "estrellas" : "feliz"}
         salto={120 * pulso(t, M.feli, 0.6) + 50 * pulso(t, M.feli + 0.6, 0.45)} aplasta={0.14 * pulso(t, M.feli - 0.25, 0.25) + 0.12 * pulso(t, M.feli + 0.55, 0.15)} bi={-90 * luz * (t < fin ? 1 : 0)} bd={-90 * luz * (t < fin ? 1 : 0)} />

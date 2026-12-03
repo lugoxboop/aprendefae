@@ -48,12 +48,10 @@ const PAQ = [{ txt: "Toldo", x: 310 }, { txt: "Vitrina", x: 775 }];
 const YA = 980, YP = 700, YC = 430;
 const MADERA = "#D9A86C", RESERVA = "#F2A65A", GESTION = "#B9A6E8";
 
-/* ladrillo naranja de reserva para contingencias que se pega a un nivel */
-const Reserva = ({ x, y, p }) => <Chip x={x} y={y} ic="🛟" txt="+ reserva" p={p} tam={36} fondo={RESERVA} giro={-4} />;
 
 function Suma({ t }) {
   const g = im(t);
-  const cam = mover(t, { s: 1.12, x: 380, y: 1080 }, [
+  const cam = mover(t, { s: 1.1, x: 480, y: 1060 }, [
     { a: S(2) - 0.3, b: S(2) + 0.5, s: 1.0, x: 540, y: 960 },
     { a: S(4) - 0.2, b: S(4) + 0.4, s: 1.04, x: 540, y: 860 },
     { a: S(5) - 0.2, b: S(5) + 0.4, s: 1.0, x: 540, y: 900 },
@@ -77,10 +75,9 @@ function Suma({ t }) {
       <Tablon x={540} y={YC} w={600} h={150} txt="🗂️ Cuenta de control" sub="carrito" tam={44} p={rampa(t, M.cuentas - 0.3, 0.5)} alto={500} color="#C98F55" />
       <Chispas x={540} y={YC + 75} t={t} t0={M.cuentas + 0.3} r={160} />
       {/* reservas en cada nivel */}
-      <Reserva x={ACT[3].x} y={YA - 30} p={rampa(t, M.nivel - 0.2, 0.3) * (1 - sube1(3))} />
-      <Reserva x={PAQ[1].x + 170} y={YP + 150} p={rampa(t, M.nivel, 0.3) * (1 - sube2(1)) * (t > M.vitrina ? 1 : 0)} />
-      <Reserva x={540 + 250} y={YC + 180} p={rampa(t, M.reserva - 0.1, 0.3)} />
-      <Rotulo x={540} y={YC + 290} txt="para riesgos ya identificados" p={rampa(t, M.riesgos - 0.4, 0.3)} tam={38} fondo="#FFE9D0" giro={-2} />
+      {["actividades", "paquetes", "cuenta"].map((nv, k) => <Chip key={nv} x={540 + (k - 1) * 290} y={YC + 170} ic="🛟" txt={nv} p={rampa(t, M.nivel - 0.25 + k * 0.22, 0.3)} tam={34} fondo={RESERVA} giro={[-4, 2, -2][k]} />)}
+      <Rotulo x={540} y={YC + 260} txt="+ reserva en cada nivel" p={rampa(t, M.reserva - 0.1, 0.3)} tam={40} fondo="#FFF0C8" giro={1} />
+      <Rotulo x={540} y={YC + 360} txt="para riesgos ya identificados" p={rampa(t, M.riesgos - 0.4, 0.3)} tam={38} fondo="#FFE9D0" giro={-2} />
       <Actor esp="gato-gafas" x={150} y={1540} t={t} alto={420} semilla={6} cara="tranquila" bd={-80 * pulso(t, M.cuanta - 0.2, 1.5)} op={1 - rampa(t, S(2) + 0.5, 0.4)} />
       <Globo x={390} y={560} w={560} txt="«¿Cuánta plata necesito, y cuándo?»" p={rampa(t, M.cuanta - 0.25, 0.3) * (1 - rampa(t, S(2) + 0.4, 0.3))} cx={210} tam={42} />
       <Actor esp="hamster-gorra" x={920} y={1540} t={t} alto={440} semilla={7} cara={t < S(2) ? "triste" : "feliz"}
@@ -145,7 +142,7 @@ function LogroPlano({ t }) {
       <Logro t={t} t0={M.feli + 0.1} hasta={fin} termino="PRESUPUESTO" nombre="del proyecto" x={540} y={1020} tam={118} />
       {/* requisitos de financiamiento: la plata llega por tramos */}
       {tramos.map((t0, k) => (
-        <Tablon key={k} x={320 + k * 195} y={1170 - k * 80} w={200} h={130 + k * 80} txt={"💰".repeat(k + 1)} sub={`tramo ${k + 1}`} tam={40} p={rampa(t, t0 - 0.3, 0.5)} alto={500} color="#CDE8C9" piso={1300} />
+        <Tablon key={k} x={320 + k * 195} y={1170 - k * 80} w={200} h={130 + k * 80} txt={"💰".repeat(k + 1)} sub={`tramo ${k + 1}`} tam={40} p={rampa(t, t0 - 0.3, 0.5)} alto={220} color="#CDE8C9" piso={1300} />
       ))}
       <Actor esp="gato-gafas" x={110} y={1560} t={t} alto={340} semilla={6} cara="feliz" op={rampa(t, fin, 0.4)} />
       <Actor esp="hamster-gorra" x={940} y={1540} t={t} alto={410} semilla={7} cara={t < fin ? "estrellas" : "feliz"}

@@ -99,7 +99,7 @@ function Inicio({ t }) {
         return <div key={k} style={{ position: "absolute", left: lerp(540, [180, 380, 700, 900][k], sale(p)) - 60, top: lerp(500, 1250, p * p) - 75, width: 120, height: 150, background: "#FFFDF6", border: `6px solid ${TINTA}`, borderRadius: 10, transform: `rotate(${(k % 2 ? 1 : -1) * 260 * p}deg)`, opacity: 1 - clamp01((p - 0.8) * 5) }} />;
       })}
       <Polvo x={540} y={1300} w={700} t={t} t0={M.desarma + 0.6} />
-      <Globo x={420} y={820} w={560} txt="«¡Un horno más grande! ¡Hoy!»" p={rampa(t, M.horno - 0.2, 0.3) * (1 - rampa(t, S(2) + 0.2, 0.3))} cx={170} tam={42} />
+      <Globo x={500} y={660} w={600} txt="«¡Un horno más grande! ¡Hoy!»" p={rampa(t, M.horno - 0.2, 0.3) * (1 - rampa(t, S(2) + 0.2, 0.3))} cx={170} tam={42} />
       <Actor esp={RAMON.esp} x={rx} y={1540} t={t} alto={440} semilla={RAMON.semilla} cara={t > M.desarma ? "triste" : "feliz"} salto={16 * Math.abs(Math.sin(t * 9)) * (1 - entra) + 40 * pulso(t, M.hoy, 0.4)} bi={-110} bd={-110} />
       <HornoXL x={rx} y={1030 - 40 * pulso(t, M.hoy, 0.4) - 16 * Math.abs(Math.sin(t * 9)) * (1 - entra)} giro={-6 + 6 * Math.sin(t * 3)} esc={1 + 0.15 * pulso(t, M.grande, 0.4)} />
       <Actor esp={PIA.esp} x={900} y={1540} t={t} alto={440} semilla={PIA.semilla} cara={t > M.cada ? "triste" : "tranquila"} bi={-60 * pulso(t, M.desarma + 0.2, 1)} aplasta={0.1 * pulso(t, M.desarma, 0.25)} />
@@ -113,7 +113,7 @@ const IMPACTOS = [
   { ic: "🧰", txt: "recursos", t0: M.recursos, x: 280, y: 1030 },
   { ic: "⚠️", txt: "riesgos", t0: M.riesgos, x: 790, y: 1030 },
 ];
-const SX = 540, SY = 170, SW = 720, SH = 560;
+const SX = 540, SY = 150, SW = 720, SH = 660;
 
 function SolicitudPlano({ t }) {
   const g = im(t);
@@ -154,7 +154,7 @@ const YC = 360, YS = 640, YD = 960;
 
 function ComitePlano({ t }) {
   const g = im(t);
-  const cam = mover(t, { s: 1.05, x: 540, y: 700 }, [
+  const cam = mover(t, { s: 1.0, x: 540, y: 860 }, [
     { a: S(6) - 0.3, b: S(6) + 0.4, s: 1.0, x: 540, y: 900 },
     { a: S(8) - 0.3, b: S(8) + 0.4, s: 1.0, x: 540, y: 880 },
   ]);
@@ -173,7 +173,7 @@ function ComitePlano({ t }) {
       <Chispas x={700} y={YC - 60} t={t} t0={M.comite + 0.1} r={150} />
       {/* la solicitud de Ramón cae sobre la mesa del comité */}
       <Tablon x={420} y={YC - 150} w={300} h={100} txt="📄 horno XL" tam={34} p={rampa(t, S(5) + 0.4, 0.5)} alto={500} color="#FFFDF6" giro={-4} op={enReto ? 0.3 : 1} />
-      <Rotulo x={540} y={YS - 120} txt="⚠️ ¡trampa!" p={rampa(t, M.trampa - 0.35, 0.3) * (1 - rampa(t, RETO.t0 - 0.3, 0.2))} tam={48} fondo="#FFE1D8" giro={-4 + 4 * Math.sin(t * 18) * pulso(t, M.trampa, 0.8)} />
+      <Rotulo x={830} y={190} txt="⚠️ ¡trampa!" p={rampa(t, M.trampa - 0.35, 0.3) * (1 - rampa(t, RETO.t0 - 0.3, 0.2))} tam={48} fondo="#FFE1D8" giro={-4 + 4 * Math.sin(t * 18) * pulso(t, M.trampa, 0.8)} />
       {SALIDAS.map((s, k) => {
         const p = rampa(t, s.t0 - 0.3, 0.4);
         const neon = k === 1 ? rampa(t, M.aplazar - 0.2, 0.3) : 0;
@@ -227,7 +227,8 @@ function LogroPlano({ t }) {
       <Hoja x={540} y={200} w={560} h={470} titulo="Plan del proyecto" t={t} p={1} filas={PLAN_FILAS} brillo={luz * (0.6 + 0.4 * Math.sin(t * 3) ** 2)} sello={rampa(t, M.vea - 0.3, 0.3)} selloTxt="EN PIE" giro={-1} />
       {/* el circuito: los cuatro pasos alrededor de la puerta del plan */}
       {PASOS.map(([ic, txt], k) => <Chip key={txt} x={[290, 790, 290, 790][k]} y={[760, 760, 870, 870][k]} ic={ic} txt={`${k + 1} · ${txt}`} p={rampa(t, M.feli + 0.3 + k * 0.15, 0.3)} tam={40} giro={[-3, 2, -2, 3][k]} />)}
-      <Logro t={t} t0={M.feli + 0.1} hasta={fin} termino="CONTROL DE CAMBIOS" nombre="integrado" x={540} y={1020} tam={60} />
+      <Logro t={t} t0={M.feli + 0.1} hasta={fin} termino="CONTROL DE CAMBIOS" x={540} y={1000} tam={60} />
+      <Rotulo x={540} y={1110} txt="integrado" p={rampa(t, M.feli + 0.35, 0.3) * (1 - rampa(t, fin - 0.3, 0.3))} tam={40} fondo="#FFF0C8" />
       {/* cualquier cambio puede entrar: pasa por el control y el plan sigue en pie */}
       {[0, 1, 2].map((k) => {
         const p = entra(k);

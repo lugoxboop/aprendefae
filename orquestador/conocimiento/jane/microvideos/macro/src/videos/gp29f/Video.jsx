@@ -67,7 +67,7 @@ function Circulo({ x, y, txt, p }) {
 
 function Red({ t }) {
   const g = im(t);
-  const cam = mover(t, { s: 1.12, x: 360, y: 1050 }, [
+  const cam = mover(t, { s: 1.12, x: 270, y: 1050 }, [
     { a: S(2) - 0.3, b: S(2) + 0.5, s: 1.0, x: 540, y: 900 },
     { a: M.flecha - 0.3, b: M.flecha + 0.4, s: 1.06, x: 540, y: 860 },
     { a: S(6) - 0.3, b: S(6) + 0.4, s: 1.0, x: 540, y: 900 },
@@ -110,7 +110,7 @@ function Red({ t }) {
 
 function LogroPlano({ t }) {
   const g = im(t);
-  const cam = mover(t, { s: 1.1, x: 540, y: 760 }, [{ a: M.feli - 0.1, b: M.feli + 0.9, s: 0.98, x: 540, y: 900 }]);
+  const cam = mover(t, { s: 1.03, x: 540, y: 800 }, [{ a: M.feli - 0.1, b: M.feli + 0.9, s: 0.98, x: 540, y: 900 }]);
   const luz = rampa(t, M.feli - 0.15, 0.5);
   const pA = (k) => rampa(t, M.feli - 0.2 + k * 0.18, 0.5);
   const fin = S(10) - 0.2;
