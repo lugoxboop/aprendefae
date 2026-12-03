@@ -47,7 +47,7 @@ function arma(pieza) {
   const base = { id: "ej-" + pieza, variante: "hamster-gorra", semilla: 5, escala: 0.62, camino: [{ t: 0, x: 540, y: 940 }] };
   switch (pieza) {
     case "lineal-vs-arco":
-      return crearPersonaje({ ...base, escala: 0.4, camino: [{ t: 0, x: 620, y: 900 }, { t: 0.4, x: 620, y: 900 }, { t: 1.4, x: 980, y: 900 }, { t: 2.1, x: 980, y: 900 }, { t: 2.9, x: 620, y: 900 }],
+      return crearPersonaje({ ...base, escala: 0.4, camino: [{ t: 0, x: 640, y: 900 }, { t: 0.4, x: 640, y: 900 }, { t: 1.4, x: 900, y: 900 }, { t: 2.1, x: 900, y: 900 }, { t: 2.9, x: 640, y: 900 }],
         poses: [{ t: 0, pose: "parado" }, { t: 0.3, pose: "correr", trans: 0.12 }, { t: 1.4, pose: "parado" }, { t: 2.0, pose: "correr" }, { t: 2.9, pose: "parado" }], mira: [{ t: 0, lado: 1 }, { t: 2.0, lado: -1 }] });
     case "aplastar":
       return crearPersonaje({ ...base, poses: [{ t: 0, pose: "parado" }, { t: 0.3, pose: "saltar", trans: 0.05 }, { t: 1.6, pose: "saltar", trans: 0.05 }] });
@@ -86,7 +86,7 @@ export function Ejemplo({ pieza = "superposicion" }) {
   const [titulo, sub] = TITULOS[pieza];
   const nombreActual = pieza === "expresiones" ? NOMBRES_EXPRESIONES[Math.min(7, Math.floor(t / 0.37))] : pieza === "bocas" ? (t > 2.15 ? "habla" : NOMBRES_BOCAS[Math.min(5, Math.floor(t / 0.36))]) : null;
   // el fantasma lineal (solo para mostrar lo que el motor NO deja hacer con un personaje)
-  const fantasmaX = 100 + 360 * Math.min(1, Math.max(0, (t - 0.4) / 1.0)) - 360 * Math.min(1, Math.max(0, (t - 2.1) / 0.8));
+  const fantasmaX = 140 + 260 * Math.min(1, Math.max(0, (t - 0.4) / 1.0)) - 260 * Math.min(1, Math.max(0, (t - 2.1) / 0.8));
   return (
     <Piel.Provider value={{ nombre: piel, cuadro: frame }}>
       <AbsoluteFill style={{ background: piel === "cuaderno" ? "#FBF8EF" : "#FFF3DE" }}>
@@ -111,7 +111,7 @@ export function Ejemplo({ pieza = "superposicion" }) {
               <line x1={540} y1={180} x2={540} y2={1000} stroke={TINTA} strokeWidth={4} strokeDasharray="14 12" opacity={0.4} />
               <g opacity={0.55}><Personaje estado={{ ...e, x: fantasmaX, y: 900, cuerpo: { x: 0, y: 0, giro: 0, escX: 1, escY: 1 }, cabeza: { giro: 0, x: 0, y: 0, vuelta: 0 }, brazoI: 10, brazoD: 10, pieI: 0, pieD: 0, piernaI: 0, piernaD: 0, orejaI: 0, orejaD: 0, cola: 0, cara: { ...e.cara, parpadeo: 0, extras: [] } }} /></g>
               {Array.from({ length: 24 }, (_, i) => { const tt = (i / 24) * 3; const p = pj.trayecto(tt); return <circle key={i} cx={p.x} cy={p.y - 300} r={7} fill="#2EAD6B" opacity={tt < t ? 0.9 : 0.15} />; })}
-              {Array.from({ length: 12 }, (_, i) => <circle key={"l" + i} cx={100 + i * 30} cy={600} r={7} fill="#E5533D" opacity={0.5} />)}
+              {Array.from({ length: 12 }, (_, i) => <circle key={"l" + i} cx={140 + i * 22} cy={600} r={7} fill="#E5533D" opacity={0.5} />)}
             </g>
           )}
           {pieza !== "capas" && <Personaje estado={e} dibuja={pieza === "cuaderno" ? Math.min(1, t / 0.9) : 1} />}

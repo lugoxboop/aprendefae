@@ -107,7 +107,7 @@ export function crearEscena(palabras) {
       { t: T.oHasta + 0.05, pose: "parado" },
       { t: T.cuesta - 0.1, pose: "senalar" },
       { t: T.retoIni, pose: "pensar" },
-      { t: T.respuesta + 0.02, pose: "celebrar", trans: 0.12 },
+      { t: T.respuesta + 0.02, pose: "senalar", trans: 0.12 }, // señala la tarjeta B (sin saltar: deja ver el subtítulo)
       { t: T.cuesta2 - 0.1, pose: "senalar" },
       { t: T.felicidades, pose: "celebrar", trans: 0.12 },
       { t: T.ahora - 0.05, pose: "caminar", trans: 0.15 },
@@ -143,6 +143,8 @@ export function crearEscena(palabras) {
       { t: T.retoIni + 0.25, x: -0.8, y: -0.6 }, // actuación: mira A…
       { t: T.retoIni + 0.85, x: 0.8, y: -0.6 }, // …mira B…
       { t: T.retoIni + 1.45, x: -0.5, y: -0.7 }, // …duda otra vez
+      { t: T.respuesta + 0.02, x: 0.8, y: -0.9 }, // mira la respuesta
+      { t: T.cuesta2 - 0.1, x: 0.3, y: -0.2 },
       { t: T.empezar + 0.3, x: 0.2, y: -0.9 }, // mira arriba: la próxima caja (bucle)
     ],
     impactos: [{ t: T.pedazos + 0.35, f: 1 }, { t: T.mas + 0.25, f: 0.8 }],
@@ -172,8 +174,8 @@ export function crearEscena(palabras) {
     { t: T.partir + 0.5, x: 700, y: 1160, zoom: 1.2 },
     { t: T.hastaCuando + 0.3, x: 560, y: 1140, zoom: 1.0 },
     { t: T.oHasta, x: 660, y: 1180, zoom: 1.3, curva: "corte" },
-    { t: T.retoIni, x: 640, y: 1100, zoom: 1.12 },
-    { t: T.respuesta + 0.4, x: 560, y: 1230, zoom: 1.0 },
+    { t: T.retoIni, x: 640, y: 1200, zoom: 1.12 },
+    { t: T.respuesta + 0.4, x: 560, y: 1260, zoom: 1.0 },
     { t: T.felicidades, x: 640, y: 1250, zoom: 1.22 },
     { t: T.paquete + 0.6, x: 600, y: 1240, zoom: 1.1 },
     { t: T.empezar - 0.6, x: 520, y: 1050, zoom: 1.12 },
@@ -203,7 +205,7 @@ export function crearEscena(palabras) {
   // al final Pía lanza el paquete por encima del hombro (sale del cuadro: el bucle empalma limpio)
   const lanzado = trayecto([{ t: T.empezar + 0.05, x: 330, y: PISO - 260 }, { t: T.empezar + 0.75, x: -260, y: PISO - 500, arco: 380, curva: "sale" }], { personaje: false, nombre: "lanzado" });
   // subtítulos arriba (el cielo da contraste y no tapan a Pía); bajan si hay reto o título
-  const posSubtitulo = (t) => (t > T.retoIni - 0.3 && t < T.respuesta + 2.2 ? 640 : 190);
+  const posSubtitulo = (t) => (t > T.retoIni - 0.3 && t < T.respuesta + 2.2 ? 615 : 190);
   return {
     lanzado, posSubtitulo, zonaSegura: { x0: 64, x1: 940, y0: 150, y1: 1500 },
     V, T, pia, caja, caja2, piezas, subpiezas, cam, sfx, frases,
