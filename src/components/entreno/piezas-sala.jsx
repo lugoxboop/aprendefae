@@ -1,18 +1,20 @@
 import { useEffect, useMemo, useState } from "react";
-import { Check, Sparkles } from "lucide-react";
-import { FAE } from "../../theme.js";
-import { temasEnVivo, MATERIAS_EN_VIVO, CANTIDADES, DURACIONES, armarPreguntas } from "../../vivo/banco.js";
+import { Check, Sparkles, Shuffle, Layers } from "lucide-react";
+import {
+  MATERIAS_SALAS, NOMBRE_MATERIA, materiaSala, temasDeSala, itemsDeMateria, muestraDeTema, armarPreguntasSala, aPreguntaSala,
+  CANTIDADES, DURACIONES, TODA,
+} from "../../entreno/banco-salas.js";
 import { Carita, perfilDeTarjeta } from "../social/amigos-comun.jsx";
 import { MAX_JUGADORES } from "../../entreno/datos.js";
+import CasoPregunta from "./CasoPregunta.jsx";
 
 /*
- * Piezas que comparten «crear sala» y «cambiar actividad» en el lobby:
- * elegir la actividad (materia, tema, cuántas preguntas, cuánto tiempo) y
- * elegir a quién invitar.
+ * Piezas que comparten «crear sala» (paso a paso) y «cambiar actividad» en el
+ * lobby: la materia, el tema, el ritmo, una muestra del caso, y a quién invitar.
+ * Las preguntas salen de las actividades (src/entreno/banco-salas.js).
  */
 
-export const NOMBRE_MATERIA = { macroeconomia: "Macroeconomía", "gestion-proyectos": "Formulación y Desarrollo de Proyectos" };
-const ICONO_MATERIA = { macroeconomia: "📈", "gestion-proyectos": "🗂️" };
+export { NOMBRE_MATERIA };
 
 export function Seccion({ titulo, children, extra = null }) {
   return (
@@ -26,69 +28,147 @@ export function Seccion({ titulo, children, extra = null }) {
   );
 }
 
-/** La actividad que se va a jugar. `valor` = { materia, tema, cantidad, duracion }. */
-export function ElegirActividad({ valor, onCambio, materiaInicial = MATERIAS_EN_VIVO[0] }) {
-  const materia = valor.materia ?? materiaInicial;
-  const temas = useMemo(() => temasEnVivo(materia), [materia]);
+const miles = (n) => Number(n).toLocaleString("es-CO");
+
+/** Paso 1: las materias, en tarjetas grandes con su color. */
+export function PasoMateria({ materia, onElegir }) {
+  return (
+    <div className="sal-materias-g" role="group" aria-label="Materias">
+      {MATERIAS_SALAS.map((m, k) => {
+        const items = itemsDeMateria(m.id);
+        const temas = temasDeSala(m.id).filter((t) => !t.mezcla).length;
+        return (
+          <button key={m.id} type="button" className="sal-materia vivo-entra" aria-pressed={materia === m.id} onClick={() => onElegir(m.id)}
+            style={{ "--m": m.color, animationDelay: `${k * 70}ms` }} data-sal-materia={m.id}>
+            <span className="sal-materia-icono" aria-hidden="true">{m.icono}</span>
+            <span className="sal-materia-cuerpo">
+              <b>{m.nombre}</b>
+              <small>{temas} {temas === 1 ? "tema" : "temas"} · {miles(items.length)} casos</small>
+            </span>
+            <span className="sal-materia-check" aria-hidden="true"><Check size={16} strokeWidth={3} /></span>
+          </button>
+        );
+      })}
+    </div>
+  );
+}
+
+/** Paso 2: el tema (o toda la materia). */
+export function PasoTema({ materia, tema, onElegir }) {
+  const temas = useMemo(() => temasDeSala(materia), [materia]);
+  const m = materiaSala(materia);
+  return (
+    <div className="sal-temas" role="group" aria-label="Temas" style={{ "--m": m?.color ?? "63,193,176" }}>
+      {temas.map((t, k) => (
+        <button key={t.id} type="button" className={`sal-tema vivo-entra${t.mezcla ? " sal-tema--mezcla" : ""}`} aria-pressed={tema === t.id}
+          onClick={() => onElegir(t.id)} data-sal-tema={t.id} style={{ animationDelay: `${k * 45}ms` }}>
+          <span className="sal-tema-icono" aria-hidden="true">{t.mezcla ? <Layers size={18} /> : temas[0]?.mezcla ? k : k + 1}</span>
+          <span style={{ minWidth: 0 }}>
+            <b>{t.titulo}</b>
+            <small>{t.mezcla ? "Un poco de cada tema" : `${t.actividades} ${t.actividades === 1 ? "actividad" : "actividades"}`} · {miles(t.disponibles)} casos</small>
+          </span>
+        </button>
+      ))}
+    </div>
+  );
+}
+
+const RITMO_CANTIDAD = { 5: "Rápida", 8: "Normal", 10: "Maratón" };
+const RITMO_TIEMPO = { 30: "Ágil", 45: "Normal", 60: "Con calma" };
+
+/** El ritmo: cuántos casos y cuánto tiempo por caso. */
+export function PasoRitmo({ cantidad, duracion, onCambio }) {
+  return (
+    <div className="sal-ritmo">
+      <Seccion titulo="¿Cuántos casos?">
+        <div className="sal-segmento" role="group" aria-label="Cuántos casos">
+          {CANTIDADES.map((n) => (
+            <button key={n} type="button" aria-pressed={cantidad === n} onClick={() => onCambio({ cantidad: n })} data-sal-cantidad={n}>
+              <b>{n}</b><small>{RITMO_CANTIDAD[n]}</small>
+            </button>
+          ))}
+        </div>
+      </Seccion>
+      <Seccion titulo="Tiempo por caso">
+        <div className="sal-segmento" role="group" aria-label="Tiempo por caso">
+          {DURACIONES.map((n) => (
+            <button key={n} type="button" aria-pressed={duracion === n} onClick={() => onCambio({ duracion: n })} data-sal-duracion={n}>
+              <b>{n} s</b><small>{RITMO_TIEMPO[n]}</small>
+            </button>
+          ))}
+        </div>
+      </Seccion>
+    </div>
+  );
+}
+
+/** «Así se ve una pregunta»: un caso de verdad del tema elegido, con sus opciones. */
+export function MuestraCaso({ materia, tema }) {
+  const [semilla, setSemilla] = useState(0);
+  const item = useMemo(() => (tema ? muestraDeTema(materia, tema) : null), [materia, tema, semilla]); // eslint-disable-line react-hooks/exhaustive-deps
+  if (!item) return null;
+  const p = aPreguntaSala(item);
+  return (
+    <div className="sal-muestra" data-sal-muestra>
+      <div className="sal-muestra-cabeza">
+        <span className="sal-cejilla"><Sparkles size={13} aria-hidden="true" style={{ verticalAlign: "-2px" }} /> Así se verá un caso</span>
+        <button type="button" className="sal-enlace" onClick={() => setSemilla((s) => s + 1)} data-sal-otra-muestra>
+          <Shuffle size={14} aria-hidden="true" /> Ver otro
+        </button>
+      </div>
+      <div key={item.clave} className="vivo-entra">
+        <CasoPregunta pregunta={p} />
+        <div className="sal-muestra-opciones" aria-label="Opciones de ejemplo">
+          {p.opciones.map((o, k) => <span key={o.id}><i aria-hidden="true">{"ABCDEF"[k]}</i>{o.texto}</span>)}
+        </div>
+      </div>
+    </div>
+  );
+}
+
+/** La actividad de una sala ya abierta (hoja «Cambiar» del lobby): todo en una vista. */
+export function ElegirActividad({ valor, onCambio }) {
+  const temas = useMemo(() => temasDeSala(valor.materia), [valor.materia]);
   useEffect(() => {
-    if (!temas.some((t) => t.id === valor.tema)) onCambio({ ...valor, materia, tema: temas[0]?.id ?? null });
+    if (!temas.some((t) => t.id === valor.tema)) onCambio({ ...valor, tema: temas[0]?.id ?? null });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [temas]);
-  const set = (k, v) => onCambio({ ...valor, materia, [k]: v });
   return (
     <div style={{ display: "flex", flexDirection: "column", gap: "18px" }}>
       <Seccion titulo="Materia">
-        <div className="sal-materias">
-          {MATERIAS_EN_VIVO.map((m) => (
-            <button key={m} type="button" className="sal-opcion-tg" aria-pressed={materia === m} onClick={() => onCambio({ ...valor, materia: m, tema: null })} data-sal-materia={m}>
-              <span aria-hidden="true" style={{ fontSize: "20px" }}>{ICONO_MATERIA[m]}</span> {NOMBRE_MATERIA[m]}
+        <div className="sal-segmento sal-segmento--materias" role="group" aria-label="Materia">
+          {MATERIAS_SALAS.map((m) => (
+            <button key={m.id} type="button" aria-pressed={valor.materia === m.id} onClick={() => onCambio({ ...valor, materia: m.id, tema: null })} data-sal-materia={m.id}>
+              <span aria-hidden="true" style={{ fontSize: "20px" }}>{m.icono}</span><small>{m.corto}</small>
             </button>
           ))}
         </div>
       </Seccion>
-      <Seccion titulo="Tema del reto">
-        <div className="sal-temas">
-          {temas.map((t) => (
-            <button key={t.id} type="button" className="sal-opcion-tg" aria-pressed={valor.tema === t.id} onClick={() => set("tema", t.id)} data-sal-tema={t.id}>
-              <span>{t.titulo}</span>
-              <small>{t.disponibles} preguntas en el banco</small>
-            </button>
-          ))}
-        </div>
+      <Seccion titulo="Tema">
+        <PasoTema materia={valor.materia} tema={valor.tema} onElegir={(t) => onCambio({ ...valor, tema: t })} />
       </Seccion>
-      <div style={{ display: "flex", gap: "18px 28px", flexWrap: "wrap" }}>
-        <Seccion titulo="Preguntas">
-          <div className="sal-chips">
-            {CANTIDADES.map((n) => (
-              <button key={n} type="button" className="sal-opcion-tg" aria-pressed={valor.cantidad === n} onClick={() => set("cantidad", n)}>{n}</button>
-            ))}
-          </div>
-        </Seccion>
-        <Seccion titulo="Tiempo por pregunta">
-          <div className="sal-chips">
-            {DURACIONES.map((n) => (
-              <button key={n} type="button" className="sal-opcion-tg" aria-pressed={valor.duracion === n} onClick={() => set("duracion", n)}>{n} s</button>
-            ))}
-          </div>
-        </Seccion>
-      </div>
+      <PasoRitmo cantidad={valor.cantidad} duracion={valor.duracion} onCambio={(x) => onCambio({ ...valor, ...x })} />
     </div>
   );
 }
 
 /** De la actividad elegida a lo que pide la base. */
 export function paqueteDeActividad(valor) {
-  const temas = temasEnVivo(valor.materia);
-  const t = temas.find((x) => x.id === valor.tema);
+  const t = temasDeSala(valor.materia).find((x) => x.id === valor.tema);
   if (!t) return null;
+  const preguntas = armarPreguntasSala(valor.materia, t.id, valor.cantidad);
+  if (!preguntas.length) return null;
   return {
     materia: valor.materia,
-    tema: t.id,
-    temaTitulo: t.titulo,
+    tema: t.id === TODA ? "toda" : t.id,
+    temaTitulo: t.id === TODA ? `${materiaSala(valor.materia)?.corto ?? ""}: toda la materia` : t.titulo,
     duracion: valor.duracion,
-    preguntas: armarPreguntas(valor.materia, t.id, valor.cantidad),
+    preguntas,
   };
 }
+
+/** El tema guardado en la sala, de vuelta al id del selector. */
+export const temaDeSala = (tema) => (tema === "toda" ? TODA : tema);
 
 /** Clave estable de un amigo: el de verdad por su cuenta, el de muestra por su id. */
 export const claveAmigo = (a) => (a.user_id ? `u:${a.user_id}` : `d:${a.demo_id}`);
@@ -136,26 +216,25 @@ export function separarElegidos(elegidos) {
   return { invitar, demos };
 }
 
-/** Una tarjeta de «cómo funciona» de tres pasos, para la portada de las salas. */
-export function Pasos() {
+/** «Cómo se juega», en tres pasos: para la portada de las salas y el lobby. */
+export function Pasos({ compacto = false }) {
   const pasos = [
-    ["1", "Arma tu sala", "Elige un tema de Formulación y Desarrollo de Proyectos y cuántas preguntas."],
-    ["2", "Llama a tu equipo", "Invita a tus amigos o pásales el código. Entran con su mascota."],
-    ["3", "¡A jugar!", "Todos responden a la vez contra el reloj. Gana quien más sabe."],
+    ["🎯", "Elige el reto", "Materia y tema. Las preguntas son los casos de tus actividades."],
+    ["🐾", "Llama a tu equipo", "Invita a tus amigos o pásales el código. Entran con su mascota."],
+    ["⚡", "Lee el caso y decide", "Tu papel, la situación y una pregunta. Acierta rápido y suma más."],
   ];
   return (
-    <div style={{ display: "grid", gap: "10px", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 220px), 1fr))" }}>
-      {pasos.map(([n, t, d]) => (
-        <div key={n} className="sal-panel" style={{ display: "flex", gap: "12px", alignItems: "flex-start", padding: "14px 16px" }}>
-          <span aria-hidden="true" style={{ flex: "none", width: "34px", height: "34px", borderRadius: "12px", display: "flex", alignItems: "center", justifyContent: "center",
-            background: "linear-gradient(180deg, #8EA0FF, #6F86FF)", color: "#0B1626", fontFamily: "Sora, sans-serif", fontWeight: 800 }}>{n}</span>
+    <ol className={`sal-pasos${compacto ? " sal-pasos--compacto" : ""}`} aria-label="Cómo se juega">
+      {pasos.map(([icono, t, d], k) => (
+        <li key={t} className="sal-panel" style={{ animationDelay: `${k * 80}ms` }}>
+          <span className="sal-pasos-icono" aria-hidden="true">{icono}</span>
           <div style={{ minWidth: 0 }}>
-            <p style={{ margin: "0 0 2px", fontFamily: "Sora, sans-serif", fontWeight: 800, fontSize: "14.5px", color: FAE.text }}>{t}</p>
-            <p className="sal-nota" style={{ fontSize: "13px" }}>{d}</p>
+            <p className="sal-pasos-t"><span className="sal-pasos-n">{k + 1}</span> {t}</p>
+            {!compacto && <p className="sal-nota" style={{ fontSize: "13px" }}>{d}</p>}
           </div>
-        </div>
+        </li>
       ))}
-    </div>
+    </ol>
   );
 }
 
@@ -181,3 +260,4 @@ export function Destello({ children }) {
     </span>
   );
 }
+

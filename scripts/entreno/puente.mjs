@@ -51,10 +51,11 @@ const b64 = (o) => Buffer.from(JSON.stringify(o)).toString("base64url");
 const USER = { id: MATEO, aud: "authenticated", role: "authenticated", email: "e@s.test", app_metadata: {}, user_metadata: {}, created_at: "2026-10-01T00:00:00Z" };
 const perfil = () => JSON.parse(psql(`select to_jsonb(p) from public.profiles p where user_id = ${q(MATEO)}`).out);
 
-async function abrir(nav, w, h, hash) {
+async function abrir(nav, w, h, hash, { video = null } = {}) {
   const exp = Math.floor(Date.now() / 1000) + 3600;
   const ses = { access_token: `${b64({ alg: "HS256", typ: "JWT" })}.${b64({ sub: MATEO, exp, role: "authenticated", aud: "authenticated" })}.f`, token_type: "bearer", expires_in: 3600, expires_at: exp, refresh_token: "r", user: USER };
-  const ctx = await nav.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: w < 500 ? 3 : 2 });
+  const ctx = await nav.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: video ? 1 : w < 500 ? 3 : 2,
+    ...(video ? { recordVideo: { dir: video, size: { width: w, height: h } } } : {}) });
   const page = await ctx.newPage(); page.errores = []; page.on("pageerror", (e) => page.errores.push(e.message));
   await page.route("**/*", async (route) => {
     const req = route.request(), u = req.url();

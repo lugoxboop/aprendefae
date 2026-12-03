@@ -1,5 +1,5 @@
-import { useContext, useEffect, useMemo, useRef, useState } from "react";
-import { ChevronLeft, Play, LogIn, Swords, Users, Gamepad2, ArrowRight, X as Equis } from "lucide-react";
+import { useContext, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
+import { ChevronLeft, Play, LogIn, Swords, Users, Gamepad2, ArrowRight, Check, X as Equis } from "lucide-react";
 import { FAE } from "../../theme.js";
 import Logo from "../Logo.jsx";
 import MeshGradientBackground from "../backgrounds/MeshGradientBackground.jsx";
@@ -9,8 +9,8 @@ import { CSS_VIVO } from "../../vivo/estilo.js";
 import { ESTILO_AMIGOS, Escenario, Carita, Boton, perfilDeTarjeta } from "../social/amigos-comun.jsx";
 import { crearSala, unirse, entrar, rechazar, limpiarCodigo, mensajeSala, amigosParaInvitar, useMisSalas, leerEstado } from "../../entreno/datos.js";
 import { CSS_SALAS } from "./estilo-salas.js";
-import { ElegirActividad, ElegirAmigos, paqueteDeActividad, separarElegidos, Seccion, Pasos, NOMBRE_MATERIA } from "./piezas-sala.jsx";
-import { MATERIAS_EN_VIVO } from "../../vivo/banco.js";
+import { ElegirAmigos, paqueteDeActividad, separarElegidos, Seccion, Pasos, PasoMateria, PasoTema, PasoRitmo, MuestraCaso } from "./piezas-sala.jsx";
+import { materiaSala, temasDeSala, MATERIAS_SALAS } from "../../entreno/banco-salas.js";
 import Sala, { Arena } from "./Sala.jsx";
 
 /*
@@ -44,6 +44,8 @@ export default function SalasView({ extra = null, onBack }) {
   const [sala, setSala] = useState(() => (pedido.tipo === "sala" ? { id: pedido.valor, inicial: null } : null));
   const [aviso, setAviso] = useState(null);
   const intentado = useRef(false);
+  /* Cambiar de pantalla (portada, crear, sala) es cambiar de vista: arranca arriba. */
+  useLayoutEffect(() => { window.scrollTo(0, 0); }, [pantalla, sala?.id]);
 
   /* Al estar en una sala, la dirección la recuerda (sin empujar historial). */
   const abrirSala = (estado) => {
@@ -181,8 +183,11 @@ function Inicio({ yo, aviso, setAviso, onCrear, onAbrir }) {
             <span className="sal-cejilla">Juega con tus amigos</span>
             <h2 className="sal-h1" style={{ fontSize: "clamp(26px, 5vw, 36px)" }}>Arma tu sala y reta a tu equipo</h2>
             <p className="sal-nota" style={{ color: "rgba(248,249,250,.78)" }}>
-              Entran con su mascota al lobby, tú eliges el tema y arrancas la partida. Todos responden a la vez, como en un juego.
+              Cada pregunta es un caso de tus actividades: tu papel, la situación y una decisión. Todos responden a la vez y gana quien acierta más rápido.
             </p>
+            <div className="sal-materias-mini" aria-label="Materias para jugar">
+              {MATERIAS_SALAS.map((m) => <span key={m.id} style={{ "--m": m.color }}><i aria-hidden="true">{m.icono}</i> {m.corto}</span>)}
+            </div>
             <div style={{ display: "flex", gap: "8px", flexWrap: "wrap" }}>
               <Boton tono="oro" grande className="sal-brilla" onClick={onCrear} etiqueta="Crear una sala" data-sal-crear>
                 <Gamepad2 size={18} /> Crear sala
@@ -210,22 +215,69 @@ function Inicio({ yo, aviso, setAviso, onCrear, onAbrir }) {
   );
 }
 
-/* ═══════════ CREAR UNA SALA (O UN DUELO) ═══════════ */
+/* ═══════════ CREAR UNA SALA (O UN DUELO), PASO A PASO ═══════════ */
+
+/*
+ * Tres pasos, uno por pantalla (rediseño del 2-dic): 1 la materia (tocarla ya
+ * avanza), 2 el tema con una muestra del caso que se va a jugar, 3 el equipo
+ * y el ritmo. La mascota del estudiante va guiando con una pregunta corta.
+ */
+const PASOS_CREAR = [
+  { id: "materia", corto: "Materia", guia: "¿De qué materia es el reto?" },
+  { id: "tema", corto: "Tema", guia: "¿Qué tema van a entrenar?" },
+  { id: "equipo", corto: "Equipo", guia: "¿Con quién juegas y a qué ritmo?" },
+];
+
+function Guia({ yo, texto, paso }) {
+  return (
+    <div className="sal-guia" data-sal-guia>
+      {yo && <div className="sal-guia-mascota"><Escenario perfil={yo} tamano={66} animo={paso === 2 ? "feliz" : "saluda"} titulo="Tu mascota" /></div>}
+      <p key={texto} className="sal-guia-globo vivo-pop">{texto}</p>
+    </div>
+  );
+}
+
+function Pasador({ paso, onIr, listo }) {
+  return (
+    <ol className="sal-pasador" aria-label="Pasos para armar la sala">
+      {PASOS_CREAR.map((p, k) => {
+        const hecho = k < paso;
+        const puede = k <= paso || listo[k - 1];
+        return (
+          <li key={p.id} data-estado={k === paso ? "actual" : hecho ? "hecho" : "falta"}>
+            <button type="button" disabled={!puede} onClick={() => onIr(k)} aria-current={k === paso ? "step" : undefined}>
+              <span className="sal-pasador-n" aria-hidden="true">{hecho ? <Check size={14} strokeWidth={3} /> : k + 1}</span>
+              <span className="sal-pasador-t">{p.corto}</span>
+            </button>
+          </li>
+        );
+      })}
+    </ol>
+  );
+}
 
 function Crear({ yo, duelo = null, onCreada, onCancelar }) {
-  const [valor, setValor] = useState({ materia: MATERIAS_EN_VIVO[0], tema: null, cantidad: duelo ? 5 : 8, duracion: 30 });
+  const [paso, setPaso] = useState(0);
+  const [valor, setValor] = useState({ materia: null, tema: null, cantidad: duelo ? 5 : 8, duracion: 45 });
   const [amigos, setAmigos] = useState([]);
   const [cargando, setCargando] = useState(true);
   const [elegidos, setElegidos] = useState(() => new Set(duelo ? [duelo] : []));
   const [nombre, setNombre] = useState("");
   const [creando, setCreando] = useState(false);
   const [error, setError] = useState(null);
+  const arriba = useRef(null);
 
   useEffect(() => {
     amigosParaInvitar().then(({ data }) => { setAmigos(Array.isArray(data?.amigos) ? data.amigos : []); setCargando(false); });
   }, []);
   const rival = duelo ? amigos.find((a) => (a.user_id ? `u:${a.user_id}` : `d:${a.demo_id}`) === duelo) : null;
   const apodo = yo?.nickname ?? "";
+  const listo = [Boolean(valor.materia), Boolean(valor.tema), true];
+
+  const ir = (k) => setPaso(k);
+  /* Cada paso arranca arriba, de una vez (el desplazamiento suave dejaba la barra flotando a media pantalla). */
+  useLayoutEffect(() => { window.scrollTo(0, 0); }, [paso]);
+  const elegirMateria = (m) => { setValor((v) => ({ ...v, materia: m, tema: v.materia === m ? v.tema : null })); ir(1); };
 
   const crear = async () => {
     const p = paqueteDeActividad(valor);
@@ -239,62 +291,96 @@ function Crear({ yo, duelo = null, onCreada, onCancelar }) {
     onCreada(data);
   };
 
+  const m = materiaSala(valor.materia);
+  const temaElegido = valor.tema ? temasDeSala(valor.materia).find((t) => t.id === valor.tema) : null;
+
   return (
-    <section style={{ display: "flex", flexDirection: "column", gap: "16px" }} data-sal-crear-form>
-      <header>
-        <span className="sal-cejilla">{duelo ? "Duelo 1 vs 1" : "Nueva sala"}</span>
-        <h2 className="sal-h1" style={{ fontSize: "clamp(24px, 5vw, 34px)", marginTop: "4px" }}>
-          {duelo ? (rival ? `Reta a ${rival.apodo} a un duelo` : "Reta a tu amigo a un duelo") : "Arma tu sala de entrenamiento"}
-        </h2>
+    <section ref={arriba} style={{ display: "flex", flexDirection: "column", gap: "16px", scrollMarginTop: "12px" }} data-sal-crear-form data-sal-paso={PASOS_CREAR[paso].id}>
+      <header style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
+        <div>
+          <span className="sal-cejilla">{duelo ? "Duelo 1 vs 1" : "Nueva sala"}</span>
+          <h2 className="sal-h1" style={{ fontSize: "clamp(24px, 5vw, 34px)", marginTop: "4px" }}>
+            {duelo ? (rival ? `Reta a ${rival.apodo} a un duelo` : "Reta a tu amigo a un duelo") : "Arma tu sala de entrenamiento"}
+          </h2>
+        </div>
+        <Pasador paso={paso} onIr={ir} listo={listo} />
       </header>
 
-      {duelo && rival && (
-        <Arena style={{ minHeight: 0, padding: "18px 12px 22px" }}>
-          <div className="amg-duelo" style={{ position: "relative" }}>
-            <div style={{ textAlign: "center" }}>
-              {yo && <Escenario perfil={yo} tamano={104} animo="feliz" titulo="Tu mascota" />}
-              <span className="sal-placa"><span>{apodo || "Tú"}</span></span>
-            </div>
-            <div style={{ alignSelf: "center", textAlign: "center", paddingBottom: "18px" }}>
-              <span style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", width: "64px", height: "64px", borderRadius: "50%",
-                background: "radial-gradient(circle, rgba(233,185,73,.5), rgba(233,185,73,.1))", border: "2px solid rgba(233,185,73,.7)", fontFamily: "Sora, sans-serif", fontWeight: 800, fontSize: "22px", color: "#FFE3A1" }}>
-                VS
-              </span>
-            </div>
-            <div className="amg-espejo" style={{ textAlign: "center" }}>
-              <Escenario perfil={perfilDeTarjeta(rival)} tamano={104} animo="feliz" titulo={`Mascota de ${rival.apodo}`} />
-              <span className="sal-placa"><span>{rival.apodo}</span></span>
-            </div>
-          </div>
-        </Arena>
-      )}
-
-      <div className="sal-panel" style={{ display: "flex", flexDirection: "column", gap: "18px" }}>
-        <ElegirActividad valor={valor} onCambio={setValor} />
-      </div>
-
-      {!duelo && (
-        <div className="sal-panel" style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
-          <Seccion titulo="Nombre de la sala" extra={<span className="sal-nota" style={{ fontSize: "12px" }}>opcional</span>}>
-            <input className="amg-input" value={nombre} onChange={(e) => setNombre(e.target.value.slice(0, 60))} placeholder={`Sala de ${apodo || "entrenamiento"}`}
-              style={{ minHeight: "48px", borderRadius: "14px", border: "1px solid rgba(248,249,250,.2)", background: "rgba(6,12,22,.4)", color: FAE.text, padding: "0 14px", fontSize: "15px", fontFamily: "inherit" }} />
-          </Seccion>
-          <Seccion titulo="Invita a tus amigos" extra={<span className="sal-nota" style={{ fontSize: "12px" }}>{elegidos.size ? `${elegidos.size} elegidos` : "o comparte el código después"}</span>}>
-            <ElegirAmigos amigos={amigos} cargando={cargando} elegidos={elegidos} onCambio={setElegidos} />
-          </Seccion>
+      {(valor.materia && paso > 0) && (
+        <div className="sal-resumen" style={{ "--m": m?.color }} data-sal-resumen>
+          <button type="button" onClick={() => ir(0)}><span aria-hidden="true">{m?.icono}</span> {m?.corto}</button>
+          {temaElegido && paso > 1 && <button type="button" onClick={() => ir(1)}>{temaElegido.titulo}</button>}
         </div>
       )}
 
+      <Guia yo={yo} texto={PASOS_CREAR[paso].guia} paso={paso} />
+
+      <div key={paso} className="sal-paso-entra">
+        {paso === 0 && <PasoMateria materia={valor.materia} onElegir={elegirMateria} />}
+        {paso === 1 && valor.materia && (
+          <div className="sal-paso-tema">
+            <PasoTema materia={valor.materia} tema={valor.tema} onElegir={(t) => setValor((v) => ({ ...v, tema: t }))} />
+            {valor.tema ? <MuestraCaso materia={valor.materia} tema={valor.tema} />
+              : <p className="sal-nota sal-muestra-vacia">Toca un tema y aquí verás un caso de ejemplo, como saldrá en la partida.</p>}
+          </div>
+        )}
+        {paso === 2 && (
+          <div style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
+            {duelo && rival && (
+              <Arena style={{ minHeight: 0, padding: "18px 12px 22px" }}>
+                <div className="amg-duelo" style={{ position: "relative" }}>
+                  <div style={{ textAlign: "center" }}>
+                    {yo && <Escenario perfil={yo} tamano={104} animo="feliz" titulo="Tu mascota" />}
+                    <span className="sal-placa"><span>{apodo || "Tú"}</span></span>
+                  </div>
+                  <div style={{ alignSelf: "center", textAlign: "center", paddingBottom: "18px" }}>
+                    <span className="sal-vs">VS</span>
+                  </div>
+                  <div className="amg-espejo" style={{ textAlign: "center" }}>
+                    <Escenario perfil={perfilDeTarjeta(rival)} tamano={104} animo="feliz" titulo={`Mascota de ${rival.apodo}`} />
+                    <span className="sal-placa"><span>{rival.apodo}</span></span>
+                  </div>
+                </div>
+              </Arena>
+            )}
+            {!duelo && (
+              <div className="sal-panel" style={{ display: "flex", flexDirection: "column", gap: "16px" }}>
+                <Seccion titulo="Invita a tus amigos" extra={<span className="sal-nota" style={{ fontSize: "12px" }}>{elegidos.size ? `${elegidos.size} ${elegidos.size === 1 ? "elegido" : "elegidos"}` : "o comparte el código después"}</span>}>
+                  <ElegirAmigos amigos={amigos} cargando={cargando} elegidos={elegidos} onCambio={setElegidos} />
+                </Seccion>
+              </div>
+            )}
+            <div className="sal-panel">
+              <PasoRitmo cantidad={valor.cantidad} duracion={valor.duracion} onCambio={(x) => setValor((v) => ({ ...v, ...x }))} />
+            </div>
+            {!duelo && (
+              <div className="sal-panel">
+                <Seccion titulo="Nombre de la sala" extra={<span className="sal-nota" style={{ fontSize: "12px" }}>opcional</span>}>
+                  <input className="amg-input sal-campo" value={nombre} onChange={(e) => setNombre(e.target.value.slice(0, 60))} placeholder={`Sala de ${apodo || "entrenamiento"}`} />
+                </Seccion>
+              </div>
+            )}
+          </div>
+        )}
+      </div>
+
       {error && <p role="alert" className="sal-nota" style={{ color: "#FFB4A2" }}>{error}</p>}
       <div className="sal-barra">
-        <Boton tono="oro" grande className="sal-principal" disabled={!valor.tema || creando} onClick={crear} etiqueta={duelo ? "Enviar el duelo" : "Crear la sala"} data-sal-confirmar>
-          {duelo ? <Swords size={18} /> : <Play size={18} fill="currentColor" />} {creando ? "Abriendo el lobby…" : duelo ? "Enviar el reto y abrir el lobby" : "Crear sala y abrir el lobby"}
-        </Boton>
-        <Boton tono="suave" grande onClick={onCancelar} etiqueta="Cancelar"><Equis size={17} /> <span className="sal-txt">Cancelar</span></Boton>
+        {paso === 0 ? (
+          <Boton tono="suave" grande onClick={onCancelar} etiqueta="Cancelar"><Equis size={17} /> <span className="sal-txt">Cancelar</span></Boton>
+        ) : (
+          <Boton tono="suave" grande onClick={() => ir(paso - 1)} etiqueta="Paso anterior"><ChevronLeft size={18} /> <span className="sal-txt">Atrás</span></Boton>
+        )}
+        {paso < 2 ? (
+          <Boton tono="si" grande className="sal-principal" disabled={!listo[paso]} onClick={() => ir(paso + 1)} etiqueta="Siguiente paso" data-sal-siguiente>
+            {listo[paso] ? <>Siguiente <ArrowRight size={18} /></> : paso === 0 ? "Elige una materia" : "Elige un tema"}
+          </Boton>
+        ) : (
+          <Boton tono="oro" grande className="sal-principal sal-brilla" disabled={!valor.tema || creando} onClick={crear} etiqueta={duelo ? "Enviar el duelo" : "Crear la sala"} data-sal-confirmar>
+            {duelo ? <Swords size={18} /> : <Play size={18} fill="currentColor" />} {creando ? "Abriendo la sala…" : duelo ? "Enviar el reto" : "¡Crear la sala!"}
+          </Boton>
+        )}
       </div>
-      <p className="sal-nota" style={{ fontSize: "12px", textAlign: "center", marginTop: "-6px" }}>
-        {NOMBRE_MATERIA[valor.materia]} · las preguntas salen del Repaso de cada tema.
-      </p>
     </section>
   );
 }
