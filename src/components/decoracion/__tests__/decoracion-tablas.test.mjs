@@ -41,7 +41,7 @@ const { createRoot } = await import("react-dom/client");
 const act = React.act;
 const h = React.createElement;
 const { AuthContext } = await import("../../../auth/AuthProvider.jsx");
-const { default: RankingFP } = await import("../../ranking/RankingFP.jsx");
+const { default: RankingFP, reiniciarPremiacion } = await import("../../ranking/RankingFP.jsx");
 const { default: LigaBoard } = await import("../../ligas/LigaBoard.jsx");
 const { default: BandaDecoracion, CSS_BANDA } = await import("../BandaDecoracion.jsx");
 const { PIEZAS, FAE_POSES } = await import("../piezas.jsx");
@@ -59,6 +59,8 @@ const cargarTablero = async () => ({ filas: FILAS_LIGA, error: null });
 const cargarContexto = async () => ({ contexto: { totalNiveles: 1, ligaAnterior: null, nivelesAnterior: null, transicion: null, activosReparto: null }, error: null });
 
 async function montar(arbol, session = { user: { id: "u" } }) {
+  /* La premiación del podio se ve una vez por visita: cada montaje de prueba es una visita nueva. */
+  reiniciarPremiacion();
   const caja = document.createElement("div");
   document.body.appendChild(caja);
   const raiz = createRoot(caja);

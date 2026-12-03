@@ -211,6 +211,8 @@ const PREMIACION = [
  * de siempre: lo que se repite se mueve menos.
  */
 let premiacionVista = false;
+/** Solo para las pruebas: que la siguiente carga vuelva a ser la primera de la visita. */
+export function reiniciarPremiacion() { premiacionVista = false; }
 
 function PuestoPodio({ entrada, escalon, animo, retardo, premiacion }) {
   const acento = ACENTO_PODIO[escalon];
