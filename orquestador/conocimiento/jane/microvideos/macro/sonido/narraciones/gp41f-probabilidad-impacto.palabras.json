@@ -1,0 +1,865 @@
+{
+ "texto": "Pía tiene 20 riesgos anotados y tiempo para atender solo tres. ¿Por cuál empieza? Si los atiende en orden de llegada, el más grave puede quedar de último. Primero, a cada riesgo le preguntas: ¿qué tan probable es que pase? Luego, si pasa, ¿cuánto golpea el cronograma, el costo o la calidad? Eso es su impacto. Cruzas las dos respuestas en una cuadrícula. Probabilidad hacia arriba, impacto hacia la derecha. El horno viejo: probable y grave. Arriba a la derecha, en rojo. Una llovizna: poco grave, queda en verde. Ahora una trampa. ¿Un riesgo muy probable, pero de impacto mínimo, va en rojo? No. Cuenta la combinación de las dos. Muy probable, pero leve, no pasa delante de uno probable y grave. La prioridad va al registro de riesgos y los de baja prioridad a una lista de observación. Felicidades. Has creado una matriz de probabilidad e impacto. ¿Para qué te sirve? Pones tu tiempo primero en los riesgos rojos. Ahora te toca. Ubica tres riesgos de tu proyecto en la matriz.",
+ "palabras": [
+  {
+   "w": "Pía",
+   "ini": 0.08,
+   "fin": 0.28
+  },
+  {
+   "w": "tiene",
+   "ini": 0.38,
+   "fin": 0.62
+  },
+  {
+   "w": "20",
+   "ini": 0.74,
+   "fin": 1.06
+  },
+  {
+   "w": "riesgos",
+   "ini": 1.12,
+   "fin": 1.52
+  },
+  {
+   "w": "anotados",
+   "ini": 1.56,
+   "fin": 2.1
+  },
+  {
+   "w": "y",
+   "ini": 2.38,
+   "fin": 2.44
+  },
+  {
+   "w": "tiempo",
+   "ini": 2.58,
+   "fin": 2.9
+  },
+  {
+   "w": "para",
+   "ini": 2.98,
+   "fin": 3.12
+  },
+  {
+   "w": "atender",
+   "ini": 3.16,
+   "fin": 3.6
+  },
+  {
+   "w": "solo",
+   "ini": 3.76,
+   "fin": 4
+  },
+  {
+   "w": "tres.",
+   "ini": 4.04,
+   "fin": 4.32
+  },
+  {
+   "w": "¿Por",
+   "ini": 4.9,
+   "fin": 5.02
+  },
+  {
+   "w": "cuál",
+   "ini": 5.1,
+   "fin": 5.24
+  },
+  {
+   "w": "empieza?",
+   "ini": 5.3,
+   "fin": 5.76
+  },
+  {
+   "w": "Si",
+   "ini": 6.84,
+   "fin": 6.9
+  },
+  {
+   "w": "los",
+   "ini": 6.96,
+   "fin": 7.08
+  },
+  {
+   "w": "atiende",
+   "ini": 7.14,
+   "fin": 7.5
+  },
+  {
+   "w": "en",
+   "ini": 7.56,
+   "fin": 7.66
+  },
+  {
+   "w": "orden",
+   "ini": 7.76,
+   "fin": 8
+  },
+  {
+   "w": "de",
+   "ini": 8.039,
+   "fin": 8.1
+  },
+  {
+   "w": "llegada,",
+   "ini": 8.14,
+   "fin": 8.54
+  },
+  {
+   "w": "el",
+   "ini": 8.94,
+   "fin": 9.02
+  },
+  {
+   "w": "más",
+   "ini": 9.1,
+   "fin": 9.26
+  },
+  {
+   "w": "grave",
+   "ini": 9.32,
+   "fin": 9.6
+  },
+  {
+   "w": "puede",
+   "ini": 9.8,
+   "fin": 10.04
+  },
+  {
+   "w": "quedar",
+   "ini": 10.06,
+   "fin": 10.34
+  },
+  {
+   "w": "de",
+   "ini": 10.38,
+   "fin": 10.46
+  },
+  {
+   "w": "último.",
+   "ini": 10.54,
+   "fin": 10.9
+  },
+  {
+   "w": "Primero,",
+   "ini": 12.06,
+   "fin": 12.44
+  },
+  {
+   "w": "a",
+   "ini": 12.86,
+   "fin": 12.88
+  },
+  {
+   "w": "cada",
+   "ini": 12.96,
+   "fin": 13.18
+  },
+  {
+   "w": "riesgo",
+   "ini": 13.24,
+   "fin": 13.54
+  },
+  {
+   "w": "le",
+   "ini": 13.58,
+   "fin": 13.66
+  },
+  {
+   "w": "preguntas:",
+   "ini": 13.7,
+   "fin": 14.24
+  },
+  {
+   "w": "¿qué",
+   "ini": 14.8,
+   "fin": 14.92
+  },
+  {
+   "w": "tan",
+   "ini": 14.98,
+   "fin": 15.1
+  },
+  {
+   "w": "probable",
+   "ini": 15.16,
+   "fin": 15.6
+  },
+  {
+   "w": "es",
+   "ini": 15.64,
+   "fin": 15.74
+  },
+  {
+   "w": "que",
+   "ini": 15.78,
+   "fin": 15.9
+  },
+  {
+   "w": "pase?",
+   "ini": 15.94,
+   "fin": 16.239
+  },
+  {
+   "w": "Luego,",
+   "ini": 17.48,
+   "fin": 17.76
+  },
+  {
+   "w": "si",
+   "ini": 18.3,
+   "fin": 18.4
+  },
+  {
+   "w": "pasa,",
+   "ini": 18.5,
+   "fin": 18.82
+  },
+  {
+   "w": "¿cuánto",
+   "ini": 19.3,
+   "fin": 19.72
+  },
+  {
+   "w": "golpea",
+   "ini": 19.76,
+   "fin": 20.1
+  },
+  {
+   "w": "el",
+   "ini": 20.14,
+   "fin": 20.2
+  },
+  {
+   "w": "cronograma,",
+   "ini": 20.26,
+   "fin": 20.84
+  },
+  {
+   "w": "el",
+   "ini": 21.08,
+   "fin": 21.16
+  },
+  {
+   "w": "costo",
+   "ini": 21.26,
+   "fin": 21.72
+  },
+  {
+   "w": "o",
+   "ini": 21.78,
+   "fin": 21.84
+  },
+  {
+   "w": "la",
+   "ini": 21.88,
+   "fin": 21.94
+  },
+  {
+   "w": "calidad?",
+   "ini": 22.02,
+   "fin": 22.46
+  },
+  {
+   "w": "Eso",
+   "ini": 23.36,
+   "fin": 23.62
+  },
+  {
+   "w": "es",
+   "ini": 23.72,
+   "fin": 23.98
+  },
+  {
+   "w": "su",
+   "ini": 24.06,
+   "fin": 24.16
+  },
+  {
+   "w": "impacto.",
+   "ini": 24.24,
+   "fin": 24.76
+  },
+  {
+   "w": "Cruzas",
+   "ini": 25.86,
+   "fin": 26.22
+  },
+  {
+   "w": "las",
+   "ini": 26.26,
+   "fin": 26.4
+  },
+  {
+   "w": "dos",
+   "ini": 26.44,
+   "fin": 26.58
+  },
+  {
+   "w": "respuestas",
+   "ini": 26.68,
+   "fin": 27.24
+  },
+  {
+   "w": "en",
+   "ini": 27.3,
+   "fin": 27.38
+  },
+  {
+   "w": "una",
+   "ini": 27.42,
+   "fin": 27.58
+  },
+  {
+   "w": "cuadrícula.",
+   "ini": 27.62,
+   "fin": 28.16
+  },
+  {
+   "w": "Probabilidad",
+   "ini": 28.66,
+   "fin": 29.36
+  },
+  {
+   "w": "hacia",
+   "ini": 29.42,
+   "fin": 29.62
+  },
+  {
+   "w": "arriba,",
+   "ini": 29.66,
+   "fin": 30
+  },
+  {
+   "w": "impacto",
+   "ini": 30.4,
+   "fin": 31.08
+  },
+  {
+   "w": "hacia",
+   "ini": 31.14,
+   "fin": 31.38
+  },
+  {
+   "w": "la",
+   "ini": 31.42,
+   "fin": 31.5
+  },
+  {
+   "w": "derecha.",
+   "ini": 31.54,
+   "fin": 32.02
+  },
+  {
+   "w": "El",
+   "ini": 32.94,
+   "fin": 33.06
+  },
+  {
+   "w": "horno",
+   "ini": 33.1,
+   "fin": 33.42
+  },
+  {
+   "w": "viejo:",
+   "ini": 33.48,
+   "fin": 33.82
+  },
+  {
+   "w": "probable",
+   "ini": 34.54,
+   "fin": 35.28
+  },
+  {
+   "w": "y",
+   "ini": 35.34,
+   "fin": 35.44
+  },
+  {
+   "w": "grave.",
+   "ini": 35.52,
+   "fin": 35.92
+  },
+  {
+   "w": "Arriba",
+   "ini": 36.54,
+   "fin": 36.88
+  },
+  {
+   "w": "a",
+   "ini": 36.9,
+   "fin": 36.94
+  },
+  {
+   "w": "la",
+   "ini": 36.98,
+   "fin": 37.04
+  },
+  {
+   "w": "derecha,",
+   "ini": 37.08,
+   "fin": 37.48
+  },
+  {
+   "w": "en",
+   "ini": 37.68,
+   "fin": 37.78
+  },
+  {
+   "w": "rojo.",
+   "ini": 37.88,
+   "fin": 38.24
+  },
+  {
+   "w": "Una",
+   "ini": 39.24,
+   "fin": 39.38
+  },
+  {
+   "w": "llovizna:",
+   "ini": 39.42,
+   "fin": 39.92
+  },
+  {
+   "w": "poco",
+   "ini": 40.34,
+   "fin": 40.58
+  },
+  {
+   "w": "grave,",
+   "ini": 40.64,
+   "fin": 40.9
+  },
+  {
+   "w": "queda",
+   "ini": 41.26,
+   "fin": 41.62
+  },
+  {
+   "w": "en",
+   "ini": 41.7,
+   "fin": 41.82
+  },
+  {
+   "w": "verde.",
+   "ini": 41.88,
+   "fin": 42.28
+  },
+  {
+   "w": "Ahora",
+   "ini": 43.34,
+   "fin": 43.7
+  },
+  {
+   "w": "una",
+   "ini": 43.8,
+   "fin": 43.96
+  },
+  {
+   "w": "trampa.",
+   "ini": 44,
+   "fin": 44.46
+  },
+  {
+   "w": "¿Un",
+   "ini": 45.12,
+   "fin": 45.24
+  },
+  {
+   "w": "riesgo",
+   "ini": 45.32,
+   "fin": 45.7
+  },
+  {
+   "w": "muy",
+   "ini": 45.84,
+   "fin": 46
+  },
+  {
+   "w": "probable,",
+   "ini": 46.06,
+   "fin": 46.5
+  },
+  {
+   "w": "pero",
+   "ini": 46.66,
+   "fin": 46.84
+  },
+  {
+   "w": "de",
+   "ini": 46.88,
+   "fin": 46.92
+  },
+  {
+   "w": "impacto",
+   "ini": 46.98,
+   "fin": 47.4
+  },
+  {
+   "w": "mínimo,",
+   "ini": 47.46,
+   "fin": 47.84
+  },
+  {
+   "w": "va",
+   "ini": 48.16,
+   "fin": 48.28
+  },
+  {
+   "w": "en",
+   "ini": 48.32,
+   "fin": 48.42
+  },
+  {
+   "w": "rojo?",
+   "ini": 48.52,
+   "fin": 48.78
+  },
+  {
+   "w": "No.",
+   "ini": 49.84,
+   "fin": 50.02
+  },
+  {
+   "w": "Cuenta",
+   "ini": 50.78,
+   "fin": 51.1
+  },
+  {
+   "w": "la",
+   "ini": 51.14,
+   "fin": 51.24
+  },
+  {
+   "w": "combinación",
+   "ini": 51.28,
+   "fin": 51.88
+  },
+  {
+   "w": "de",
+   "ini": 51.92,
+   "fin": 51.98
+  },
+  {
+   "w": "las",
+   "ini": 52.02,
+   "fin": 52.18
+  },
+  {
+   "w": "dos.",
+   "ini": 52.24,
+   "fin": 52.48
+  },
+  {
+   "w": "Muy",
+   "ini": 53.24,
+   "fin": 53.4
+  },
+  {
+   "w": "probable,",
+   "ini": 53.46,
+   "fin": 53.88
+  },
+  {
+   "w": "pero",
+   "ini": 53.98,
+   "fin": 54.18
+  },
+  {
+   "w": "leve,",
+   "ini": 54.22,
+   "fin": 54.44
+  },
+  {
+   "w": "no",
+   "ini": 54.86,
+   "fin": 55.02
+  },
+  {
+   "w": "pasa",
+   "ini": 55.08,
+   "fin": 55.38
+  },
+  {
+   "w": "delante",
+   "ini": 55.4,
+   "fin": 55.78
+  },
+  {
+   "w": "de",
+   "ini": 55.82,
+   "fin": 55.92
+  },
+  {
+   "w": "uno",
+   "ini": 56.02,
+   "fin": 56.3
+  },
+  {
+   "w": "probable",
+   "ini": 56.36,
+   "fin": 56.82
+  },
+  {
+   "w": "y",
+   "ini": 56.86,
+   "fin": 56.92
+  },
+  {
+   "w": "grave.",
+   "ini": 56.98,
+   "fin": 57.34
+  },
+  {
+   "w": "La",
+   "ini": 58.16,
+   "fin": 58.26
+  },
+  {
+   "w": "prioridad",
+   "ini": 58.3,
+   "fin": 58.8
+  },
+  {
+   "w": "va",
+   "ini": 58.86,
+   "fin": 58.92
+  },
+  {
+   "w": "al",
+   "ini": 58.96,
+   "fin": 59.04
+  },
+  {
+   "w": "registro",
+   "ini": 59.1,
+   "fin": 59.58
+  },
+  {
+   "w": "de",
+   "ini": 59.6,
+   "fin": 59.68
+  },
+  {
+   "w": "riesgos",
+   "ini": 59.76,
+   "fin": 60.52
+  },
+  {
+   "w": "y",
+   "ini": 60.6,
+   "fin": 60.66
+  },
+  {
+   "w": "los",
+   "ini": 60.7,
+   "fin": 60.86
+  },
+  {
+   "w": "de",
+   "ini": 60.9,
+   "fin": 60.98
+  },
+  {
+   "w": "baja",
+   "ini": 61.02,
+   "fin": 61.28
+  },
+  {
+   "w": "prioridad",
+   "ini": 61.32,
+   "fin": 62
+  },
+  {
+   "w": "a",
+   "ini": 62.08,
+   "fin": 62.14
+  },
+  {
+   "w": "una",
+   "ini": 62.2,
+   "fin": 62.34
+  },
+  {
+   "w": "lista",
+   "ini": 62.4,
+   "fin": 62.72
+  },
+  {
+   "w": "de",
+   "ini": 62.76,
+   "fin": 62.82
+  },
+  {
+   "w": "observación.",
+   "ini": 62.86,
+   "fin": 63.58
+  },
+  {
+   "w": "Felicidades.",
+   "ini": 64.599,
+   "fin": 65.36
+  },
+  {
+   "w": "Has",
+   "ini": 65.72,
+   "fin": 65.86
+  },
+  {
+   "w": "creado",
+   "ini": 65.9,
+   "fin": 66.22
+  },
+  {
+   "w": "una",
+   "ini": 66.3,
+   "fin": 66.44
+  },
+  {
+   "w": "matriz",
+   "ini": 66.48,
+   "fin": 66.9
+  },
+  {
+   "w": "de",
+   "ini": 66.94,
+   "fin": 67.04
+  },
+  {
+   "w": "probabilidad",
+   "ini": 67.08,
+   "fin": 67.76
+  },
+  {
+   "w": "e",
+   "ini": 67.8,
+   "fin": 67.86
+  },
+  {
+   "w": "impacto.",
+   "ini": 67.92,
+   "fin": 68.42
+  },
+  {
+   "w": "¿Para",
+   "ini": 69.26,
+   "fin": 69.48
+  },
+  {
+   "w": "qué",
+   "ini": 69.52,
+   "fin": 69.64
+  },
+  {
+   "w": "te",
+   "ini": 69.68,
+   "fin": 69.78
+  },
+  {
+   "w": "sirve?",
+   "ini": 69.84,
+   "fin": 70.12
+  },
+  {
+   "w": "Pones",
+   "ini": 71.06,
+   "fin": 71.32
+  },
+  {
+   "w": "tu",
+   "ini": 71.36,
+   "fin": 71.46
+  },
+  {
+   "w": "tiempo",
+   "ini": 71.52,
+   "fin": 71.8
+  },
+  {
+   "w": "primero",
+   "ini": 71.84,
+   "fin": 72.34
+  },
+  {
+   "w": "en",
+   "ini": 72.4,
+   "fin": 72.48
+  },
+  {
+   "w": "los",
+   "ini": 72.52,
+   "fin": 72.68
+  },
+  {
+   "w": "riesgos",
+   "ini": 72.78,
+   "fin": 73.22
+  },
+  {
+   "w": "rojos.",
+   "ini": 73.32,
+   "fin": 73.74
+  },
+  {
+   "w": "Ahora",
+   "ini": 74.4,
+   "fin": 74.64
+  },
+  {
+   "w": "te",
+   "ini": 74.68,
+   "fin": 74.8
+  },
+  {
+   "w": "toca.",
+   "ini": 74.84,
+   "fin": 75.12
+  },
+  {
+   "w": "Ubica",
+   "ini": 75.74,
+   "fin": 76.12
+  },
+  {
+   "w": "tres",
+   "ini": 76.18,
+   "fin": 76.46
+  },
+  {
+   "w": "riesgos",
+   "ini": 76.56,
+   "fin": 76.96
+  },
+  {
+   "w": "de",
+   "ini": 76.98,
+   "fin": 77.06
+  },
+  {
+   "w": "tu",
+   "ini": 77.1,
+   "fin": 77.2
+  },
+  {
+   "w": "proyecto",
+   "ini": 77.24,
+   "fin": 77.68
+  },
+  {
+   "w": "en",
+   "ini": 77.72,
+   "fin": 77.78
+  },
+  {
+   "w": "la",
+   "ini": 77.8,
+   "fin": 77.86
+  },
+  {
+   "w": "matriz.",
+   "ini": 77.9,
+   "fin": 78.34
+  }
+ ]
+}
