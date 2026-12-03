@@ -1,6 +1,6 @@
 import { createPortal } from "react-dom";
 import { useContext, useEffect, useRef, useState, useCallback } from "react";
-import { ArrowRight, ChevronLeft, ChevronRight, Flame, Plus, UserPlus, Check, X, Swords, Gamepad2 } from "lucide-react";
+import { ArrowRight, ChevronLeft, ChevronRight, Flame, Plus, UserPlus, Check, X, Swords, Gamepad2, Target } from "lucide-react";
 import { FAE } from "../../theme.js";
 import { NavigationContext } from "../../navigation.js";
 import { AuthContext } from "../../auth/AuthProvider.jsx";
@@ -61,6 +61,10 @@ function EstiloFila() {
 .fae-amigos-pista[data-borde-i="si"] .fae-amigos-fila { -webkit-mask-image: linear-gradient(270deg, #000 calc(100% - 56px), transparent); mask-image: linear-gradient(270deg, #000 calc(100% - 56px), transparent); }
 .fae-amigos-pista[data-borde-i="si"][data-borde-d="si"] .fae-amigos-fila { -webkit-mask-image: linear-gradient(90deg, transparent, #000 56px, #000 calc(100% - 56px), transparent); mask-image: linear-gradient(90deg, transparent, #000 56px, #000 calc(100% - 56px), transparent); }
 
+.fae-amigo-caso .fae-amigo-circulo { background: radial-gradient(120% 120% at 30% 20%, #FFE9A8, #E9C46A 55%, #D9A441); box-shadow: 0 0 0 3px #0E1B2E, 0 0 0 5px rgba(233,196,106,.85), 0 8px 22px -8px rgba(233,196,106,.7); }
+.fae-amigo-caso:hover .fae-amigo-circulo { box-shadow: 0 0 0 3px #0E1B2E, 0 0 0 5px #F1D894, 0 12px 26px -8px rgba(233,196,106,.9); }
+.fae-amigo-caso .fae-amigo-nombre { margin-top: 7px; color: #F1D894; }
+.fae-caso-b-hoy { position: absolute; left: 50%; bottom: -8px; transform: translateX(-50%); padding: 2px 8px; border-radius: 999px; background: #0E1B2E; box-shadow: 0 0 0 2px rgba(233,196,106,.85); font-family: Sora, sans-serif; font-weight: 800; font-size: 10.5px; letter-spacing: .12em; color: #F1D894; line-height: 1.2; }
 .fae-amigo { flex: 0 0 auto; width: 88px; display: flex; flex-direction: column; align-items: center; gap: 7px; scroll-snap-align: start; padding: 4px 2px; border: 0; background: transparent; color: inherit; cursor: pointer; border-radius: 16px; font: inherit; -webkit-tap-highlight-color: transparent; }
 .fae-amigo:focus-visible { outline: 2px solid ${FAE.teal}; outline-offset: 2px; }
 .fae-amigo-circulo { position: relative; width: 74px; height: 74px; border-radius: 999px; display: grid; place-items: center; background: radial-gradient(120% 120% at 30% 20%, rgba(248,249,250,0.16), rgba(248,249,250,0.04) 60%), rgba(29,53,87,0.55); box-shadow: inset 0 0 0 2px rgba(248,249,250,0.12), 0 6px 18px -8px rgba(0,0,0,0.6); transition: transform .2s cubic-bezier(.2,.9,.3,1.3), box-shadow .2s ease; }
@@ -337,6 +341,15 @@ export default function FilaAmigos({ orden = 2 }) {
             ))
           ) : (
             <>
+              {new URLSearchParams(location.search).get("caso") === "B" && (
+                <button type="button" className="fae-amigo fae-amigo-caso" onClick={() => nav?.irA?.("jugar")} aria-label="Caso del Día: 3 decisiones, 1 intento" data-banner-caso-dia>
+                  <span className="fae-amigo-circulo">
+                    <Target size={32} strokeWidth={2.1} color="#2A1A00" aria-hidden="true" />
+                    <span className="fae-caso-b-hoy">HOY</span>
+                  </span>
+                  <span className="fae-amigo-nombre">Caso del Día</span>
+                </button>
+              )}
               {modo === "amigos" && (
                 <button type="button" className="fae-amigo fae-amigo-anadir" onClick={verTodo} aria-label="Añadir amigos">
                   <span className="fae-amigo-circulo">
