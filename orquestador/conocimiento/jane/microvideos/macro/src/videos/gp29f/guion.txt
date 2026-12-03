@@ -1,0 +1,11 @@
+Ramón quiere coser el toldo hoy. Hay un problema: todavía no hay tela.
+Pones cada actividad en una tarjeta: comprar la tela, coser el toldo, pintar el carrito.
+Unes con una flecha lo que debe ir antes: sin tela, no hay costura.
+Esa es la relación de final a inicio, la más usada: una termina y la otra puede empezar.
+La de antes se llama predecesora; la de después, sucesora.
+Ahora, una trampa. ¿Pintar el carrito tiene que esperar la tela?
+No. Pintar va por su propio camino: puede hacerse al mismo tiempo.
+Hay otras relaciones: de inicio a inicio, de final a final y, muy pocas veces, de inicio a final.
+Felicidades: has creado un diagrama de red del cronograma.
+¿Para qué te sirve? Ves de un vistazo qué espera a qué, antes de ponerle fechas.
+Ahora te toca: ordena las actividades de tu proyecto y dibuja sus flechas.

@@ -133,6 +133,53 @@ const CAPAS = {
       </svg>
     ),
   },
+  /* taller de carpintería: pared de tablas, tablero de herramientas, ventana con luz, lámpara colgante */
+  taller: {
+    lejos: (t) => (
+      <svg width="1300" height="2100" viewBox="0 0 1300 2100">
+        <rect width="1300" height="2100" fill="#E9CFA4" />
+        {Array.from({ length: 11 }, (_, k) => <rect key={k} x={k * 120} y={0} width={116} height={2100} fill={k % 2 ? "#E3C595" : "#EBD3AA"} stroke="#CDAA78" strokeWidth={4} />)}
+        <rect x="0" y="1460" width="1300" height="60" fill="#B98A57" stroke={TINTA} strokeWidth={6} />
+        <g transform="translate(860 260)">
+          <rect x="0" y="0" width="340" height="420" rx="12" fill="#BFE3F2" stroke={TINTA} strokeWidth={10} />
+          <line x1="170" y1="0" x2="170" y2="420" stroke={TINTA} strokeWidth={8} />
+          <line x1="0" y1="210" x2="340" y2="210" stroke={TINTA} strokeWidth={8} />
+          <rect x="16" y="16" width="70" height="150" fill="#fff" opacity={0.45} />
+          <polygon points="0,420 340,420 520,1240 -260,1240" fill="#FFF1C9" opacity={0.18 + 0.03 * Math.sin(t * 0.9)} />
+        </g>
+      </svg>
+    ),
+    medio: (t) => (
+      <svg width="1300" height="2100" viewBox="0 0 1300 2100">
+        <g transform={`translate(650 0) rotate(${2.5 * Math.sin(t * 1.1)} 0 0)`}>
+          <line x1="0" y1="0" x2="0" y2="260" stroke={TINTA} strokeWidth={6} />
+          <path d="M -90 330 Q 0 230 90 330 Z" fill="#3E4A52" stroke={TINTA} strokeWidth={7} />
+          <circle cx="0" cy="330" r="22" fill="#FFF3C4" />
+        </g>
+        <g transform="translate(40 1330)">
+          <rect x="0" y="0" width="420" height="40" rx="8" fill="#A8774A" stroke={TINTA} strokeWidth={7} />
+          <rect x="30" y="40" width="28" height="270" fill="#8A5F3A" stroke={TINTA} strokeWidth={6} />
+          <rect x="362" y="40" width="28" height="270" fill="#8A5F3A" stroke={TINTA} strokeWidth={6} />
+          <rect x="60" y="-70" width="120" height="70" rx="6" fill="#D9A86C" stroke={TINTA} strokeWidth={6} />
+          <rect x="200" y="-40" width="150" height="40" rx="6" fill="#CF9A5C" stroke={TINTA} strokeWidth={6} />
+        </g>
+      </svg>
+    ),
+    piso: () => (
+      <svg width="1300" height="700" viewBox="0 0 1300 700">
+        <rect width="1300" height="700" fill="#C79A66" />
+        {Array.from({ length: 12 }, (_, k) => <line key={k} x1={0} y1={30 + k * k * 6} x2={1300} y2={30 + k * k * 6} stroke="#A97E4E" strokeWidth={4} />)}
+        {Array.from({ length: 9 }, (_, k) => <line key={"v" + k} x1={650 + (k - 4) * 150} y1={0} x2={650 + (k - 4) * 420} y2={700} stroke="#B38755" strokeWidth={3} />)}
+        <rect x="0" y="0" width="1300" height="14" fill="#8A5F3A" />
+      </svg>
+    ),
+    cerca: () => (
+      <svg width="1300" height="2100" viewBox="0 0 1300 2100">
+        <g transform="translate(-40 1830)"><rect x="0" y="0" width="300" height="46" rx="8" fill="#A8774A" stroke={TINTA} strokeWidth={8} /><rect x="30" y="46" width="34" height="240" fill="#8A5F3A" stroke={TINTA} strokeWidth={7} /><rect x="230" y="46" width="34" height="240" fill="#8A5F3A" stroke={TINTA} strokeWidth={7} /></g>
+        <g transform="translate(1140 1870)"><rect x="0" y="0" width="240" height="150" rx="12" fill={TEJA} stroke={TINTA} strokeWidth={8} /><rect x="70" y="-36" width="100" height="40" rx="14" fill="none" stroke={TINTA} strokeWidth={10} /></g>
+      </svg>
+    ),
+  },
   bodega: {
     lejos: (t, letrero = "ATL") => (
       <svg width="1300" height="2100" viewBox="0 0 1300 2100">

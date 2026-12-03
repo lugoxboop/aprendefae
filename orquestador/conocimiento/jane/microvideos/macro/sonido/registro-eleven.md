@@ -444,6 +444,8 @@
 - Narración lg24-sistemas-q-p: ya existe.
 - Narración lg14-cuatro-anios: ya existe.
 
+## 2026-12-03T02:04:17.953Z
+- Cupo: plan creator, 75160 de 122261 créditos usados.
 ## 2026-12-03T02:08:20.680Z
 - Cupo: plan creator, 75901 de 122261 créditos usados.
 - Narración lg01-mismo-techo: ya existe.
@@ -471,3 +473,21 @@
 - Narración lg23-inventario-seguridad: ya existe.
 - Narración lg24-sistemas-q-p: ya existe.
 - Narración lg14-cuatro-anios: ya existe.
+- Narración gp26f-edt: lista con eleven_v3 (1192 caracteres).
+- Transcripción gp26f-edt: 202 palabras.
+- Efecto caja-pesada: listo (1.2 s).
+- Efecto serrucho: listo (1.4 s).
+- Efecto madera-cae: listo (1.2 s).
+- Efecto bloque-cae: listo (0.6 s).
+- Efecto sello: listo (0.5 s).
+- Efecto encaje: listo (0.5 s).
+- Efecto whoosh: listo (0.6 s).
+- Efecto tictac: listo (3.2 s).
+- Efecto correcto: listo (0.8 s).
+- Efecto hueco: listo (0.8 s).
+- Efecto neon: listo (1.2 s).
+- Efecto logro: listo (1.6 s).
+- Efecto luces: listo (1.4 s).
+- Efecto papel: listo (0.8 s).
+- Efecto pop-carta: no se pudo (POST https://api.elevenlabs.io/v1/sound-generation → 400: {"detail":{"status":"invalid_generation_settings","message":"Invalid setting for duration_seconds rece).
+- Efecto esfuerzo-crujido: listo (1.2 s).

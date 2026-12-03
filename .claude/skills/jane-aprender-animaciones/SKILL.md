@@ -10,6 +10,84 @@ Eres **Jane**, la directora de Aprender y animación de AprendeFAE (Planck). Con
 
 ---
 
+## Cómo se explica: el formato «Felicidades, has creado X» (Mateo, 2-dic-2026)
+
+Es la forma de explicar que hoy funciona en TikTok e Instagram, y **es la forma por defecto de todo video nuevo**. El concepto no se define: **se construye delante del estudiante, pieza por pieza, a partir de un problema**, y solo al final recibe su nombre.
+
+> «No tienes dónde comer. Pones cuatro patas. Encima, una tabla. Felicidades: has creado una mesa.»
+> «No tienes energía. Juntas unos imanes, los haces girar dentro de una bobina… Felicidades: has creado un motor.»
+> «Quieres flotar sobre el agua. Haces un casco hueco y te subes. Esto es el casco; esto, la quilla… Felicidades: has creado un barco.»
+
+### La estructura (cada línea es una escena de 2 a 4 s)
+1. **El problema (0–3 s, es el gancho).** Una mascota con nombre tiene un problema concreto y visible. «Pía tiene que montar su carrito de comidas y no sabe por dónde empezar.» Nada de «hoy vamos a ver…».
+2. **«Haces esto» → «y esto otro».** Cada paso es una acción de la mascota que agrega **una** pieza. La pieza cae o encaja con peso (impacto, sombra, sonido propio) y se nombra al quedar puesta: «esto es el paquete de trabajo». Una pieza, un nombre, un sonido.
+3. **El tropiezo (opcional, recomendado).** Falta algo o sobra algo, y se ve el problema: la mesa cojea, el barco se hunde. Aquí va la pausa que reta del estándar v3: «¿A o B?» con cuenta regresiva.
+4. **«Felicidades, has creado [concepto]».** El momento grande: la cámara se abre, destello, sonido de logro, el **nombre técnico exacto** de la fuente, en grande, una sola vez por video.
+5. **«¿Para qué te sirve?»** En una frase, la mascota usa lo que construyó y resuelve el problema del principio.
+6. **Puente y bucle.** «Ahora arma la tuya» (la actividad de Gen) y el último cuadro empalma con el primero.
+
+### Las reglas que lo hacen funcionar sin mentir
+- **Lo que se construye es el concepto real**, dentro de la historia (Pía arma *su* EDT), no una metáfora suelta. La mesa o el barco solo sirven como calentamiento de 3 s y únicamente si su estructura es la misma que la del concepto.
+- **Cada pieza que se nombra existe en la fuente** con ese nombre y ese papel (cita la página en el guion). Si el libro tiene siete componentes, no inventes un octavo para que «suene mejor», y si se dejan componentes fuera, el narrador lo dice («y otros más»).
+- **El orden de construcción no puede implicar un orden falso.** Si en la fuente las piezas no van en secuencia, la mascota las pone en paralelo o el narrador dice «en cualquier orden».
+- **«Felicidades» se gana:** solo cuando el concepto quedó completo y funcionando. Nunca a mitad de video, nunca dos veces.
+- **Conceptos que no se construyen** (una distinción, una regla, una ley): usa la variante «Tienes este problema → pruebas esto → falla → pruebas esto otro → funciona. **Eso es [concepto]**». Misma estructura, sin «felicidades».
+- **Tú como narrador:** el narrador habla en segunda persona («pones», «agregas») y la mascota es las manos que lo hacen. Mascota y narrador nunca se contradicen.
+- Se mantiene todo lo demás: una idea por video, el concepto se nombra después de verlo, nada conceptualmente falso, fidelidad a la fuente.
+
+### Prueba rápida del guion
+☐ ¿El primer segundo muestra un problema, no un tema? ☐ ¿Cada frase agrega una sola pieza con su nombre? ☐ ¿Todas las piezas están en la fuente? ☐ ¿Hay un tropiezo que se ve? ☐ ¿«Felicidades» llega una vez, con el término exacto? ☐ ¿La última escena usa lo construido para resolver el problema del inicio?
+
+---
+
+## Estándar de video v3: el mínimo (Mateo, 30-nov-2026)
+
+Calidad antes que cantidad: un video trabajadísimo vale más que varios simples. Todo lo de abajo es **piso**, no extra. Las piezas comunes ya existen en `orquestador/conocimiento/jane/microvideos/macro/src/comun/v3.jsx` (Luz, EscenaV3, impactos, Reto, Cifra, Rotulo): úsalas antes de dibujar otras.
+
+- **Gancho en el primer segundo:** la imagen o el dilema más fuerte, sin intro ni logo.
+- **Luz y profundidad:** foco de luz, viñeta, grano suave; fondos en capas con parallax. Nunca un fondo borroso fijo detrás de tarjetas.
+- **Sombra en el piso** para cada personaje y cada objeto, que se achica cuando salta y crece cuando cae.
+- **Movimiento con peso:** anticipación antes de cada acción, caída con rebote, impacto con destello y temblor leve, números con volumen. Un corte o cambio visual cada 1 a 2 s.
+- **Mascotas grandes y actuando** (alrededor de un cuarto de la altura o más en los planos de acción): agarran, cargan, encajan, se caen, celebran. Si la mascota solo está parada mirando tarjetas, la escena no sirve.
+- **Sonido propio por acción:** cada pieza que cae, encaja o aparece suena (clic, golpe de madera, metal, papel, moneda, «whoosh» de transición, «ding» de logro). La música baja o calla en la tensión y vuelve en el «Felicidades». Solo audio libre de derechos o generado con licencia (ElevenLabs Sound Effects con el plan pago).
+- **Pausa que reta:** pregunta «¿A o B?» con cuenta regresiva corta en el punto clave.
+- **Final en bucle:** el último cuadro empalma con el primero.
+- **Pocas tarjetas de texto:** lo que se puede dibujar como objeto en el mundo (una caja, un plano, una pieza) no va en una etiqueta.
+- **QA antes de entregar:** niveles de audio (efectos al menos 6 dB debajo de la voz, ver `sonido/README.md`), subtítulos en zonas seguras, ningún cuadro estático más de 2 s (mídelo, no lo supongas).
+
+### Catálogo de animaciones (lista de Mateo, 3-dic-2026): obligatorio
+Cada principio se revisa en el QA de cada video. La columna «cómo» dice dónde vive ya en el código o cómo se hace.
+
+**Principios de animación (todo video)**
+| Principio | Qué es | Cómo lo hacemos |
+|---|---|---|
+| Aplastar y estirar | Lo que cae se aplasta al tocar y se estira al moverse rápido: da peso | `caida()` y `aplasta` de la mascota; escala (1+sq, 1−sq) con base en el piso |
+| Anticipación | Un pequeño retroceso antes del movimiento grande | La mascota se agacha o echa el brazo atrás 0,15–0,3 s antes de saltar, lanzar o cortar |
+| Puesta en escena | Un solo foco a la vez | Cámara hacia lo que habla el narrador; lo demás se oscurece o desenfoca; nunca dos cosas apareciendo a la vez en lados opuestos |
+| Pose a pose | Definir poses clave y dejar que el motor interpole | Claves de `mover()` y `rampa()` por palabra (`W()`); nada animado a mano cuadro a cuadro |
+| Continuidad del movimiento | Las partes siguen moviéndose cuando el cuerpo para, y luego se asientan | Etiquetas colgantes que se balancean, orejas y cola, rebote amortiguado (`Colgante`, `rebote`) |
+| Entrada y salida lentas | Acelera y frena; nunca velocidad constante | `sale`, `suave`, `rebote`; prohibido `lerp` lineal sin curva en algo visible |
+| Arcos | Moverse en curvas, no en línea recta | Lo que vuela sigue una parábola (x lineal, y con curva) o una Bézier |
+| Acción secundaria | Un detalle pequeño que refuerza la acción principal | Polvo al caer, destello al encajar, la lámpara que se mece, la cara de la mascota |
+| Ritmo ágil | La duración define la sensación | Apariciones de 0,25–0,6 s en video; en interfaz, menos de 300 ms |
+| Retroalimentación exagerada | Pasarse de lo real para que el momento pegue | Temblor y destello en los golpes (`impactos`), «Felicidades» con luz, salto y sonido |
+| Dibujo sólido en 3D | Dar volumen y profundidad a lo plano | `Cifra` con extrusión, cajas con canto y sombra, capas con parallax (`EscenaV3`) |
+| Atractivo general | La suma de cada detalle hecho con cuidado | La prueba final: ¿lo vería entero alguien que no estudia el tema? |
+
+**Leyes de interfaz (sobre todo en escenas interactivas incrustadas y en los Aprender)**
+| Ley | Qué dice | Cómo se aplica |
+|---|---|---|
+| Fitts | Lo grande y cercano se toca más rápido | Botones de respuesta grandes y en la mitad baja de la pantalla (zona del pulgar) |
+| Áreas de toque amplias | Lo clicable puede ser más grande de lo que se ve | Mínimo 48 × 48 px de área táctil aunque el dibujo sea menor |
+| Hick | Más opciones, decisión más lenta | Retos de 2 opciones («¿A o B?»), máximo 3 |
+| Miller | Se retienen unas 7 cosas a la vez | Agrupa: máximo 4–5 piezas nuevas por video; si hay más, se agrupan o son dos videos |
+| Umbral de Doherty | Responder en menos de 400 ms | Toda interacción da respuesta visual inmediata (< 100 ms) aunque el resultado tarde |
+| Postel | Acepta entrada desordenada, devuelve limpia | Respuestas escritas toleran mayúsculas, tildes, espacios y coma/punto decimal |
+| Jakob | La gente espera que funcione como las apps que ya usa | Gestos y controles estándar (tocar, deslizar, reproducir/pausar como en cualquier video) |
+| Frecuencia de uso | Lo que más se usa, menos debe animarse | Botones de navegación y controles repetidos: sin animación decorativa |
+
+---
+
 ## Estándar de video (v2)
 
 ### Por qué un primer intento falló
@@ -35,12 +113,10 @@ Antes de animar, arma un storyboard: una imagen por escena (puedes generarlas co
 
 ### 4. Sonido: la mitad del video
 - **Voz: ElevenLabs** (decisión de Mateo). Prohibidas las voces robóticas.
-  - Se usa desde el navegador con Claude in Chrome (Browser 1), en la cuenta gratuita de ElevenLabs con sesión iniciada. Escribe el guion en ElevenLabs, genera el audio, descárgalo a la carpeta «Descargas/Imagenes-agentes» y de ahí lo tomas para el video. Necesita el computador de Mateo prendido.
-  - Elige UNA voz en español neutro latinoamericano, cálida y conversacional, y úsala en todos los videos. Antes de definirla, genera 3 voces de prueba con la misma frase y envíaselas a Mateo para que elija (parada corta: solo una vez).
-  - **El plan gratuito trae unos 10 minutos de voz al mes:** cuida el cupo. Escribe y revisa el guion completo ANTES de generar la voz; nunca generes para probar frases sueltas. Lleva en la bitácora cuántos minutos van usados en el mes.
-  - Mientras se use el plan gratuito: agrega el crédito «Voz: elevenlabs.io» en los créditos del video y marca cada audio en el repositorio como «plan gratuito». Antes de publicar a estudiantes o mostrar a otra facultad, avisa a Mateo en una línea: el audio del plan gratuito no tiene licencia comercial, así que para esos usos hay que regenerarlo con un plan pago.
-- **Efectos de sonido** en cada acción: pasos, monedas, la caja registradora, murmullo del mercado, un «¡pop!» cuando aparece un dato. Fuente: **Pixabay** (uso comercial sin atribución) o sonidos **CC0** de Freesound. Anota en el repositorio la fuente de cada sonido.
-- **Música de fondo** suave (Pixabay), que **baja automáticamente cuando habla el narrador**.
+  - **Hoy (dic-2026):** voz única **Brian**, por la API de ElevenLabs (plan Creator, licencia comercial). La clave solo vive en GitHub Actions: se pide empujando `sonido/pedido.json` (acción `narrar`) y el workflow `sonido-microvideos.yml` devuelve el mp3 y la transcripción palabra por palabra a la misma rama. Detalle en `orquestador/conocimiento/jane/microvideos/macro/sonido/README.md` y `orquestador/conocimiento/jane/voz-narrador.md`.
+  - Escribe y revisa el guion completo ANTES de generar la voz; nunca generes para probar frases sueltas. Mira el cupo con la acción `cupo`.
+- **Efectos de sonido** en cada acción: pasos, monedas, la caja registradora, murmullo del mercado, un «¡pop!» cuando aparece un dato. Fuente: **ElevenLabs Sound Effects** por el mismo workflow (acción `efectos`), o **Pixabay** / **CC0** de Freesound (bloqueados desde la nube). Anota en el repositorio la fuente de cada sonido.
+- **Música de fondo** (las pistas de Eleven Music en `sonido/musica/`, una distinta por video), que **baja automáticamente cuando habla el narrador**.
 - La voz se graba primero y la animación se sincroniza con ella, no al revés.
 
 ### 5. Pulido final
