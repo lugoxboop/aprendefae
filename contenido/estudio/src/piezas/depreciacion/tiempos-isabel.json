@@ -1,0 +1,488 @@
+{
+  "audio": "voz/depreciacion-isabel.mp3",
+  "duracion": 35.999,
+  "hash": "6df37c3301291fd9",
+  "voz": "Isabel - Soft, Calm and Meditative",
+  "voice_id": "ChvF2eSRaJsHDVJhdmbG",
+  "genero": "female",
+  "modelo": "eleven_v4",
+  "caracteres": 492,
+  "escenas": [
+    {
+      "ini": 0,
+      "fin": 4.88,
+      "texto": "Compraste un portátil de tres millones. ¿Gastaste tres millones este año?",
+      "palabras": [
+        {
+          "w": "Compraste",
+          "ini": 0,
+          "fin": 0.48
+        },
+        {
+          "w": "un",
+          "ini": 0.52,
+          "fin": 0.56
+        },
+        {
+          "w": "portátil",
+          "ini": 0.64,
+          "fin": 1.12
+        },
+        {
+          "w": "de",
+          "ini": 1.2,
+          "fin": 1.36
+        },
+        {
+          "w": "tres",
+          "ini": 1.44,
+          "fin": 1.6
+        },
+        {
+          "w": "millones.",
+          "ini": 1.68,
+          "fin": 2.6
+        },
+        {
+          "w": "¿Gastaste",
+          "ini": 2.8,
+          "fin": 3.28
+        },
+        {
+          "w": "tres",
+          "ini": 3.36,
+          "fin": 3.6
+        },
+        {
+          "w": "millones",
+          "ini": 3.68,
+          "fin": 4.08
+        },
+        {
+          "w": "este",
+          "ini": 4.16,
+          "fin": 4.4
+        },
+        {
+          "w": "año?",
+          "ini": 4.48,
+          "fin": 4.88
+        }
+      ]
+    },
+    {
+      "ini": 5.76,
+      "fin": 8.88,
+      "texto": "Ese portátil te va a durar tres años de clases.",
+      "palabras": [
+        {
+          "w": "Ese",
+          "ini": 5.76,
+          "fin": 6
+        },
+        {
+          "w": "portátil",
+          "ini": 6.12,
+          "fin": 6.64
+        },
+        {
+          "w": "te",
+          "ini": 6.72,
+          "fin": 6.8
+        },
+        {
+          "w": "va",
+          "ini": 6.84,
+          "fin": 6.88
+        },
+        {
+          "w": "a",
+          "ini": 6.907,
+          "fin": 6.933
+        },
+        {
+          "w": "durar",
+          "ini": 6.96,
+          "fin": 7.36
+        },
+        {
+          "w": "tres",
+          "ini": 7.48,
+          "fin": 7.6
+        },
+        {
+          "w": "años",
+          "ini": 7.68,
+          "fin": 7.92
+        },
+        {
+          "w": "de",
+          "ini": 7.96,
+          "fin": 8
+        },
+        {
+          "w": "clases.",
+          "ini": 8.08,
+          "fin": 8.88
+        }
+      ]
+    },
+    {
+      "ini": 9.12,
+      "fin": 14.32,
+      "texto": "Cargarle todo al primer año sería raro: el segundo año parecería gratis.",
+      "palabras": [
+        {
+          "w": "Cargarle",
+          "ini": 9.12,
+          "fin": 9.6
+        },
+        {
+          "w": "todo",
+          "ini": 9.68,
+          "fin": 9.92
+        },
+        {
+          "w": "al",
+          "ini": 10,
+          "fin": 10.08
+        },
+        {
+          "w": "primer",
+          "ini": 10.2,
+          "fin": 10.32
+        },
+        {
+          "w": "año",
+          "ini": 10.4,
+          "fin": 10.72
+        },
+        {
+          "w": "sería",
+          "ini": 10.8,
+          "fin": 11.12
+        },
+        {
+          "w": "raro:",
+          "ini": 11.2,
+          "fin": 11.92
+        },
+        {
+          "w": "el",
+          "ini": 12,
+          "fin": 12.08
+        },
+        {
+          "w": "segundo",
+          "ini": 12.16,
+          "fin": 12.48
+        },
+        {
+          "w": "año",
+          "ini": 12.56,
+          "fin": 12.88
+        },
+        {
+          "w": "parecería",
+          "ini": 12.96,
+          "fin": 13.44
+        },
+        {
+          "w": "gratis.",
+          "ini": 13.52,
+          "fin": 14.32
+        }
+      ]
+    },
+    {
+      "ini": 14.56,
+      "fin": 18.4,
+      "texto": "Así que lo repartes: un millón por cada año que lo usas.",
+      "palabras": [
+        {
+          "w": "Así",
+          "ini": 14.56,
+          "fin": 14.76
+        },
+        {
+          "w": "que",
+          "ini": 14.8,
+          "fin": 14.88
+        },
+        {
+          "w": "lo",
+          "ini": 14.92,
+          "fin": 14.96
+        },
+        {
+          "w": "repartes:",
+          "ini": 15.04,
+          "fin": 16.08
+        },
+        {
+          "w": "un",
+          "ini": 16.16,
+          "fin": 16.24
+        },
+        {
+          "w": "millón",
+          "ini": 16.32,
+          "fin": 16.72
+        },
+        {
+          "w": "por",
+          "ini": 16.8,
+          "fin": 16.88
+        },
+        {
+          "w": "cada",
+          "ini": 17.04,
+          "fin": 17.28
+        },
+        {
+          "w": "año",
+          "ini": 17.36,
+          "fin": 17.6
+        },
+        {
+          "w": "que",
+          "ini": 17.64,
+          "fin": 17.68
+        },
+        {
+          "w": "lo",
+          "ini": 17.76,
+          "fin": 17.84
+        },
+        {
+          "w": "usas.",
+          "ini": 17.92,
+          "fin": 18.4
+        }
+      ]
+    },
+    {
+      "ini": 18.88,
+      "fin": 22.4,
+      "texto": "¡Felicidades! Has creado la depreciación.",
+      "palabras": [
+        {
+          "w": "¡Felicidades!",
+          "ini": 18.88,
+          "fin": 20
+        },
+        {
+          "w": "Has",
+          "ini": 20.16,
+          "fin": 20.4
+        },
+        {
+          "w": "creado",
+          "ini": 20.52,
+          "fin": 20.88
+        },
+        {
+          "w": "la",
+          "ini": 21.04,
+          "fin": 21.12
+        },
+        {
+          "w": "depreciación.",
+          "ini": 21.2,
+          "fin": 22.4
+        }
+      ]
+    },
+    {
+      "ini": 22.64,
+      "fin": 26.44,
+      "texto": "Es el desgaste de lo que compras, repartido en su vida útil.",
+      "palabras": [
+        {
+          "w": "Es",
+          "ini": 22.64,
+          "fin": 22.72
+        },
+        {
+          "w": "el",
+          "ini": 22.8,
+          "fin": 22.88
+        },
+        {
+          "w": "desgaste",
+          "ini": 23,
+          "fin": 23.44
+        },
+        {
+          "w": "de",
+          "ini": 23.48,
+          "fin": 23.52
+        },
+        {
+          "w": "lo",
+          "ini": 23.6,
+          "fin": 23.64
+        },
+        {
+          "w": "que",
+          "ini": 23.68,
+          "fin": 23.76
+        },
+        {
+          "w": "compras,",
+          "ini": 23.84,
+          "fin": 24.48
+        },
+        {
+          "w": "repartido",
+          "ini": 24.56,
+          "fin": 25.12
+        },
+        {
+          "w": "en",
+          "ini": 25.2,
+          "fin": 25.28
+        },
+        {
+          "w": "su",
+          "ini": 25.32,
+          "fin": 25.36
+        },
+        {
+          "w": "vida",
+          "ini": 25.44,
+          "fin": 25.68
+        },
+        {
+          "w": "útil.",
+          "ini": 25.76,
+          "fin": 26.44
+        }
+      ]
+    },
+    {
+      "ini": 26.72,
+      "fin": 32.2,
+      "texto": "Tres millones entre tres años, parejito: eso se llama línea recta.",
+      "palabras": [
+        {
+          "w": "Tres",
+          "ini": 26.72,
+          "fin": 26.88
+        },
+        {
+          "w": "millones",
+          "ini": 26.96,
+          "fin": 27.52
+        },
+        {
+          "w": "entre",
+          "ini": 27.6,
+          "fin": 27.84
+        },
+        {
+          "w": "tres",
+          "ini": 27.92,
+          "fin": 28.16
+        },
+        {
+          "w": "años,",
+          "ini": 28.24,
+          "fin": 28.88
+        },
+        {
+          "w": "parejito:",
+          "ini": 29,
+          "fin": 29.92
+        },
+        {
+          "w": "eso",
+          "ini": 30,
+          "fin": 30.24
+        },
+        {
+          "w": "se",
+          "ini": 30.4,
+          "fin": 30.48
+        },
+        {
+          "w": "llama",
+          "ini": 30.56,
+          "fin": 30.8
+        },
+        {
+          "w": "línea",
+          "ini": 31.04,
+          "fin": 31.36
+        },
+        {
+          "w": "recta.",
+          "ini": 31.52,
+          "fin": 32.2
+        }
+      ]
+    },
+    {
+      "ini": 32.48,
+      "fin": 36,
+      "texto": "Mándaselo a quien cree que su portátil sigue valiendo lo mismo.",
+      "palabras": [
+        {
+          "w": "Mándaselo",
+          "ini": 32.48,
+          "fin": 32.96
+        },
+        {
+          "w": "a",
+          "ini": 33,
+          "fin": 33.04
+        },
+        {
+          "w": "quien",
+          "ini": 33.12,
+          "fin": 33.28
+        },
+        {
+          "w": "cree",
+          "ini": 33.36,
+          "fin": 33.52
+        },
+        {
+          "w": "que",
+          "ini": 33.6,
+          "fin": 33.68
+        },
+        {
+          "w": "su",
+          "ini": 33.76,
+          "fin": 33.84
+        },
+        {
+          "w": "portátil",
+          "ini": 33.96,
+          "fin": 34.4
+        },
+        {
+          "w": "sigue",
+          "ini": 34.48,
+          "fin": 34.64
+        },
+        {
+          "w": "valiendo",
+          "ini": 34.72,
+          "fin": 35.12
+        },
+        {
+          "w": "lo",
+          "ini": 35.16,
+          "fin": 35.2
+        },
+        {
+          "w": "mismo.",
+          "ini": 35.28,
+          "fin": 36
+        }
+      ]
+    }
+  ]
+}

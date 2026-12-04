@@ -1,0 +1,478 @@
+{
+  "audio": "voz/partida-doble-juan.mp3",
+  "duracion": 33.596,
+  "hash": "f4524e24ec3f47e5",
+  "voz": "Juan - Clear & Expressive",
+  "voice_id": "FA1FBP9TKxnBiw45fHmS",
+  "genero": "male",
+  "modelo": "eleven_v4",
+  "caracteres": 467,
+  "escenas": [
+    {
+      "ini": 0,
+      "fin": 3.68,
+      "texto": "¿Cómo sabes en qué se te fue la plata? Tienes cincuenta mil.",
+      "palabras": [
+        {
+          "w": "¿Cómo",
+          "ini": 0,
+          "fin": 0.24
+        },
+        {
+          "w": "sabes",
+          "ini": 0.32,
+          "fin": 0.64
+        },
+        {
+          "w": "en",
+          "ini": 0.72,
+          "fin": 0.8
+        },
+        {
+          "w": "qué",
+          "ini": 0.88,
+          "fin": 0.96
+        },
+        {
+          "w": "se",
+          "ini": 1.04,
+          "fin": 1.12
+        },
+        {
+          "w": "te",
+          "ini": 1.2,
+          "fin": 1.24
+        },
+        {
+          "w": "fue",
+          "ini": 1.28,
+          "fin": 1.44
+        },
+        {
+          "w": "la",
+          "ini": 1.48,
+          "fin": 1.52
+        },
+        {
+          "w": "plata?",
+          "ini": 1.6,
+          "fin": 2.2
+        },
+        {
+          "w": "Tienes",
+          "ini": 2.4,
+          "fin": 2.64
+        },
+        {
+          "w": "cincuenta",
+          "ini": 2.68,
+          "fin": 3.04
+        },
+        {
+          "w": "mil.",
+          "ini": 3.2,
+          "fin": 3.68
+        }
+      ]
+    },
+    {
+      "ini": 3.92,
+      "fin": 7.76,
+      "texto": "Compras un libro de treinta mil y anotas: «menos treinta».",
+      "palabras": [
+        {
+          "w": "Compras",
+          "ini": 3.92,
+          "fin": 4.32
+        },
+        {
+          "w": "un",
+          "ini": 4.36,
+          "fin": 4.4
+        },
+        {
+          "w": "libro",
+          "ini": 4.48,
+          "fin": 4.72
+        },
+        {
+          "w": "de",
+          "ini": 4.8,
+          "fin": 4.88
+        },
+        {
+          "w": "treinta",
+          "ini": 4.96,
+          "fin": 5.2
+        },
+        {
+          "w": "mil",
+          "ini": 5.36,
+          "fin": 5.6
+        },
+        {
+          "w": "y",
+          "ini": 5.76,
+          "fin": 5.8
+        },
+        {
+          "w": "anotas:",
+          "ini": 5.84,
+          "fin": 6.6
+        },
+        {
+          "w": "«menos",
+          "ini": 6.8,
+          "fin": 7.12
+        },
+        {
+          "w": "treinta».",
+          "ini": 7.28,
+          "fin": 7.76
+        }
+      ]
+    },
+    {
+      "ini": 8.24,
+      "fin": 11.84,
+      "texto": "Pero esa plata no desapareció: ahora tienes un libro.",
+      "palabras": [
+        {
+          "w": "Pero",
+          "ini": 8.24,
+          "fin": 8.4
+        },
+        {
+          "w": "esa",
+          "ini": 8.48,
+          "fin": 8.56
+        },
+        {
+          "w": "plata",
+          "ini": 8.64,
+          "fin": 8.96
+        },
+        {
+          "w": "no",
+          "ini": 9.12,
+          "fin": 9.2
+        },
+        {
+          "w": "desapareció:",
+          "ini": 9.28,
+          "fin": 10.4
+        },
+        {
+          "w": "ahora",
+          "ini": 10.48,
+          "fin": 10.8
+        },
+        {
+          "w": "tienes",
+          "ini": 10.88,
+          "fin": 11.12
+        },
+        {
+          "w": "un",
+          "ini": 11.16,
+          "fin": 11.2
+        },
+        {
+          "w": "libro.",
+          "ini": 11.28,
+          "fin": 11.84
+        }
+      ]
+    },
+    {
+      "ini": 12.08,
+      "fin": 16.4,
+      "texto": "Así que lo anotas dos veces: sale efectivo, entra libro.",
+      "palabras": [
+        {
+          "w": "Así",
+          "ini": 12.08,
+          "fin": 12.28
+        },
+        {
+          "w": "que",
+          "ini": 12.32,
+          "fin": 12.4
+        },
+        {
+          "w": "lo",
+          "ini": 12.48,
+          "fin": 12.56
+        },
+        {
+          "w": "anotas",
+          "ini": 12.6,
+          "fin": 13.04
+        },
+        {
+          "w": "dos",
+          "ini": 13.16,
+          "fin": 13.28
+        },
+        {
+          "w": "veces:",
+          "ini": 13.36,
+          "fin": 14.16
+        },
+        {
+          "w": "sale",
+          "ini": 14.24,
+          "fin": 14.48
+        },
+        {
+          "w": "efectivo,",
+          "ini": 14.56,
+          "fin": 15.32
+        },
+        {
+          "w": "entra",
+          "ini": 15.52,
+          "fin": 15.84
+        },
+        {
+          "w": "libro.",
+          "ini": 15.96,
+          "fin": 16.4
+        }
+      ]
+    },
+    {
+      "ini": 16.56,
+      "fin": 19.76,
+      "texto": "¡Felicidades! Has creado la partida doble.",
+      "palabras": [
+        {
+          "w": "¡Felicidades!",
+          "ini": 16.56,
+          "fin": 17.6
+        },
+        {
+          "w": "Has",
+          "ini": 17.76,
+          "fin": 18
+        },
+        {
+          "w": "creado",
+          "ini": 18.08,
+          "fin": 18.4
+        },
+        {
+          "w": "la",
+          "ini": 18.44,
+          "fin": 18.48
+        },
+        {
+          "w": "partida",
+          "ini": 18.64,
+          "fin": 19.12
+        },
+        {
+          "w": "doble.",
+          "ini": 19.16,
+          "fin": 19.76
+        }
+      ]
+    },
+    {
+      "ini": 20,
+      "fin": 24,
+      "texto": "El libro que entra va al debe; la plata que sale, al haber.",
+      "palabras": [
+        {
+          "w": "El",
+          "ini": 20,
+          "fin": 20.16
+        },
+        {
+          "w": "libro",
+          "ini": 20.24,
+          "fin": 20.4
+        },
+        {
+          "w": "que",
+          "ini": 20.48,
+          "fin": 20.64
+        },
+        {
+          "w": "entra",
+          "ini": 20.76,
+          "fin": 21.04
+        },
+        {
+          "w": "va",
+          "ini": 21.2,
+          "fin": 21.36
+        },
+        {
+          "w": "al",
+          "ini": 21.44,
+          "fin": 21.52
+        },
+        {
+          "w": "debe;",
+          "ini": 21.6,
+          "fin": 22.24
+        },
+        {
+          "w": "la",
+          "ini": 22.28,
+          "fin": 22.32
+        },
+        {
+          "w": "plata",
+          "ini": 22.4,
+          "fin": 22.64
+        },
+        {
+          "w": "que",
+          "ini": 22.72,
+          "fin": 22.8
+        },
+        {
+          "w": "sale,",
+          "ini": 22.88,
+          "fin": 23.32
+        },
+        {
+          "w": "al",
+          "ini": 23.44,
+          "fin": 23.6
+        },
+        {
+          "w": "haber.",
+          "ini": 23.68,
+          "fin": 24
+        }
+      ]
+    },
+    {
+      "ini": 24.56,
+      "fin": 30.48,
+      "texto": "Luca Pacioli la explicó en un libro de 1494, y las empresas la siguen usando.",
+      "palabras": [
+        {
+          "w": "Luca",
+          "ini": 24.56,
+          "fin": 24.8
+        },
+        {
+          "w": "Pacioli",
+          "ini": 24.84,
+          "fin": 25.28
+        },
+        {
+          "w": "la",
+          "ini": 25.32,
+          "fin": 25.36
+        },
+        {
+          "w": "explicó",
+          "ini": 25.44,
+          "fin": 25.8
+        },
+        {
+          "w": "en",
+          "ini": 25.84,
+          "fin": 25.92
+        },
+        {
+          "w": "un",
+          "ini": 25.96,
+          "fin": 26
+        },
+        {
+          "w": "libro",
+          "ini": 26.12,
+          "fin": 26.32
+        },
+        {
+          "w": "de",
+          "ini": 26.36,
+          "fin": 26.4
+        },
+        {
+          "w": "1494,",
+          "ini": 26.56,
+          "fin": 28.44
+        },
+        {
+          "w": "y",
+          "ini": 28.64,
+          "fin": 28.68
+        },
+        {
+          "w": "las",
+          "ini": 28.72,
+          "fin": 28.8
+        },
+        {
+          "w": "empresas",
+          "ini": 28.88,
+          "fin": 29.44
+        },
+        {
+          "w": "la",
+          "ini": 29.52,
+          "fin": 29.6
+        },
+        {
+          "w": "siguen",
+          "ini": 29.68,
+          "fin": 30
+        },
+        {
+          "w": "usando.",
+          "ini": 30.08,
+          "fin": 30.48
+        }
+      ]
+    },
+    {
+      "ini": 30.96,
+      "fin": 33.6,
+      "texto": "Guárdalo para tu primer parcial de contabilidad.",
+      "palabras": [
+        {
+          "w": "Guárdalo",
+          "ini": 30.96,
+          "fin": 31.36
+        },
+        {
+          "w": "para",
+          "ini": 31.44,
+          "fin": 31.52
+        },
+        {
+          "w": "tu",
+          "ini": 31.6,
+          "fin": 31.68
+        },
+        {
+          "w": "primer",
+          "ini": 31.88,
+          "fin": 32.08
+        },
+        {
+          "w": "parcial",
+          "ini": 32.16,
+          "fin": 32.48
+        },
+        {
+          "w": "de",
+          "ini": 32.52,
+          "fin": 32.56
+        },
+        {
+          "w": "contabilidad.",
+          "ini": 32.64,
+          "fin": 33.6
+        }
+      ]
+    }
+  ]
+}

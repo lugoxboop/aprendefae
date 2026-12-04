@@ -1,0 +1,443 @@
+{
+  "audio": "voz/costo-oportunidad-gaby.mp3",
+  "duracion": 25.341,
+  "hash": "065b81a628914b39",
+  "voz": "Gaby - Natura & Casual",
+  "voice_id": "p5EUznrYaWnafKvUkNiR",
+  "genero": "female",
+  "modelo": "eleven_v4",
+  "caracteres": 422,
+  "escenas": [
+    {
+      "ini": 0,
+      "fin": 3.28,
+      "texto": "¿Cuánto te costó ir a esa fiesta? Entraste gratis.",
+      "palabras": [
+        {
+          "w": "¿Cuánto",
+          "ini": 0,
+          "fin": 0.28
+        },
+        {
+          "w": "te",
+          "ini": 0.32,
+          "fin": 0.36
+        },
+        {
+          "w": "costó",
+          "ini": 0.4,
+          "fin": 0.72
+        },
+        {
+          "w": "ir",
+          "ini": 0.76,
+          "fin": 0.8
+        },
+        {
+          "w": "a",
+          "ini": 0.88,
+          "fin": 0.933
+        },
+        {
+          "w": "esa",
+          "ini": 0.987,
+          "fin": 1.04
+        },
+        {
+          "w": "fiesta?",
+          "ini": 1.12,
+          "fin": 1.92
+        },
+        {
+          "w": "Entraste",
+          "ini": 2.04,
+          "fin": 2.4
+        },
+        {
+          "w": "gratis.",
+          "ini": 2.68,
+          "fin": 3.28
+        }
+      ]
+    },
+    {
+      "ini": 3.333,
+      "fin": 6.4,
+      "texto": "Pero ese sábado te ofrecieron un turno de ochenta mil.",
+      "palabras": [
+        {
+          "w": "Pero",
+          "ini": 3.333,
+          "fin": 3.44
+        },
+        {
+          "w": "ese",
+          "ini": 3.56,
+          "fin": 3.68
+        },
+        {
+          "w": "sábado",
+          "ini": 3.72,
+          "fin": 4.16
+        },
+        {
+          "w": "te",
+          "ini": 4.2,
+          "fin": 4.24
+        },
+        {
+          "w": "ofrecieron",
+          "ini": 4.32,
+          "fin": 4.72
+        },
+        {
+          "w": "un",
+          "ini": 4.8,
+          "fin": 4.88
+        },
+        {
+          "w": "turno",
+          "ini": 4.96,
+          "fin": 5.2
+        },
+        {
+          "w": "de",
+          "ini": 5.24,
+          "fin": 5.28
+        },
+        {
+          "w": "ochenta",
+          "ini": 5.36,
+          "fin": 5.68
+        },
+        {
+          "w": "mil.",
+          "ini": 5.84,
+          "fin": 6.4
+        }
+      ]
+    },
+    {
+      "ini": 6.44,
+      "fin": 9.52,
+      "texto": "Elegiste la fiesta, y el turno se lo dieron a otro.",
+      "palabras": [
+        {
+          "w": "Elegiste",
+          "ini": 6.44,
+          "fin": 6.8
+        },
+        {
+          "w": "la",
+          "ini": 6.88,
+          "fin": 6.96
+        },
+        {
+          "w": "fiesta,",
+          "ini": 7.04,
+          "fin": 7.6
+        },
+        {
+          "w": "y",
+          "ini": 7.68,
+          "fin": 7.72
+        },
+        {
+          "w": "el",
+          "ini": 7.76,
+          "fin": 7.84
+        },
+        {
+          "w": "turno",
+          "ini": 7.92,
+          "fin": 8.24
+        },
+        {
+          "w": "se",
+          "ini": 8.28,
+          "fin": 8.32
+        },
+        {
+          "w": "lo",
+          "ini": 8.4,
+          "fin": 8.48
+        },
+        {
+          "w": "dieron",
+          "ini": 8.56,
+          "fin": 8.72
+        },
+        {
+          "w": "a",
+          "ini": 8.76,
+          "fin": 8.8
+        },
+        {
+          "w": "otro.",
+          "ini": 8.88,
+          "fin": 9.52
+        }
+      ]
+    },
+    {
+      "ini": 9.68,
+      "fin": 13.2,
+      "texto": "Nadie te cobró nada, pero dejaste de ganar ochenta mil.",
+      "palabras": [
+        {
+          "w": "Nadie",
+          "ini": 9.68,
+          "fin": 10
+        },
+        {
+          "w": "te",
+          "ini": 10.08,
+          "fin": 10.16
+        },
+        {
+          "w": "cobró",
+          "ini": 10.24,
+          "fin": 10.48
+        },
+        {
+          "w": "nada,",
+          "ini": 10.64,
+          "fin": 11.2
+        },
+        {
+          "w": "pero",
+          "ini": 11.28,
+          "fin": 11.4
+        },
+        {
+          "w": "dejaste",
+          "ini": 11.44,
+          "fin": 11.84
+        },
+        {
+          "w": "de",
+          "ini": 11.88,
+          "fin": 11.92
+        },
+        {
+          "w": "ganar",
+          "ini": 12,
+          "fin": 12.24
+        },
+        {
+          "w": "ochenta",
+          "ini": 12.32,
+          "fin": 12.56
+        },
+        {
+          "w": "mil.",
+          "ini": 12.72,
+          "fin": 13.2
+        }
+      ]
+    },
+    {
+      "ini": 13.227,
+      "fin": 16.8,
+      "texto": "¡Felicidades! Has creado el costo de oportunidad.",
+      "palabras": [
+        {
+          "w": "¡Felicidades!",
+          "ini": 13.227,
+          "fin": 14.4
+        },
+        {
+          "w": "Has",
+          "ini": 14.52,
+          "fin": 14.64
+        },
+        {
+          "w": "creado",
+          "ini": 14.72,
+          "fin": 15.04
+        },
+        {
+          "w": "el",
+          "ini": 15.12,
+          "fin": 15.36
+        },
+        {
+          "w": "costo",
+          "ini": 15.48,
+          "fin": 15.68
+        },
+        {
+          "w": "de",
+          "ini": 15.72,
+          "fin": 15.76
+        },
+        {
+          "w": "oportunidad.",
+          "ini": 15.8,
+          "fin": 16.8
+        }
+      ]
+    },
+    {
+      "ini": 16.88,
+      "fin": 19.68,
+      "texto": "Es lo mejor que sueltas cuando eliges otra cosa.",
+      "palabras": [
+        {
+          "w": "Es",
+          "ini": 16.88,
+          "fin": 16.96
+        },
+        {
+          "w": "lo",
+          "ini": 17,
+          "fin": 17.04
+        },
+        {
+          "w": "mejor",
+          "ini": 17.12,
+          "fin": 17.44
+        },
+        {
+          "w": "que",
+          "ini": 17.48,
+          "fin": 17.52
+        },
+        {
+          "w": "sueltas",
+          "ini": 17.6,
+          "fin": 18
+        },
+        {
+          "w": "cuando",
+          "ini": 18.04,
+          "fin": 18.24
+        },
+        {
+          "w": "eliges",
+          "ini": 18.36,
+          "fin": 18.72
+        },
+        {
+          "w": "otra",
+          "ini": 18.8,
+          "fin": 18.96
+        },
+        {
+          "w": "cosa.",
+          "ini": 19.04,
+          "fin": 19.68
+        }
+      ]
+    },
+    {
+      "ini": 19.76,
+      "fin": 22.64,
+      "texto": "No sale en ninguna factura, pero lo pagas igual.",
+      "palabras": [
+        {
+          "w": "No",
+          "ini": 19.76,
+          "fin": 19.84
+        },
+        {
+          "w": "sale",
+          "ini": 19.96,
+          "fin": 20.08
+        },
+        {
+          "w": "en",
+          "ini": 20.12,
+          "fin": 20.16
+        },
+        {
+          "w": "ninguna",
+          "ini": 20.28,
+          "fin": 20.56
+        },
+        {
+          "w": "factura,",
+          "ini": 20.64,
+          "fin": 21.28
+        },
+        {
+          "w": "pero",
+          "ini": 21.32,
+          "fin": 21.44
+        },
+        {
+          "w": "lo",
+          "ini": 21.52,
+          "fin": 21.6
+        },
+        {
+          "w": "pagas",
+          "ini": 21.68,
+          "fin": 21.92
+        },
+        {
+          "w": "igual.",
+          "ini": 21.96,
+          "fin": 22.64
+        }
+      ]
+    },
+    {
+      "ini": 22.68,
+      "fin": 25.36,
+      "texto": "Mándaselo a quien dice que la fiesta le salió gratis.",
+      "palabras": [
+        {
+          "w": "Mándaselo",
+          "ini": 22.68,
+          "fin": 23.12
+        },
+        {
+          "w": "a",
+          "ini": 23.16,
+          "fin": 23.2
+        },
+        {
+          "w": "quien",
+          "ini": 23.253,
+          "fin": 23.36
+        },
+        {
+          "w": "dice",
+          "ini": 23.48,
+          "fin": 23.6
+        },
+        {
+          "w": "que",
+          "ini": 23.64,
+          "fin": 23.68
+        },
+        {
+          "w": "la",
+          "ini": 23.76,
+          "fin": 23.84
+        },
+        {
+          "w": "fiesta",
+          "ini": 23.92,
+          "fin": 24.16
+        },
+        {
+          "w": "le",
+          "ini": 24.24,
+          "fin": 24.32
+        },
+        {
+          "w": "salió",
+          "ini": 24.4,
+          "fin": 24.64
+        },
+        {
+          "w": "gratis.",
+          "ini": 24.88,
+          "fin": 25.36
+        }
+      ]
+    }
+  ]
+}

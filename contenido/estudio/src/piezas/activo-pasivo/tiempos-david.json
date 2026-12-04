@@ -1,0 +1,465 @@
+{
+  "audio": "voz/activo-pasivo-david.mp3",
+  "duracion": 31.036,
+  "hash": "cf717b3459947e87",
+  "voz": "David - Deep, Attractive, Mysterious",
+  "voice_id": "K3TeN3ZVK8WnOeJ0NYqZ",
+  "genero": "male",
+  "modelo": "eleven_v4",
+  "caracteres": 410,
+  "escenas": [
+    {
+      "ini": 0,
+      "fin": 4.88,
+      "texto": "¿Activo o pasivo? Tres cosas. Tienes tres segundos para cada una.",
+      "palabras": [
+        {
+          "w": "¿Activo",
+          "ini": 0,
+          "fin": 0.56
+        },
+        {
+          "w": "o",
+          "ini": 0.8,
+          "fin": 0.88
+        },
+        {
+          "w": "pasivo?",
+          "ini": 0.96,
+          "fin": 1.64
+        },
+        {
+          "w": "Tres",
+          "ini": 1.84,
+          "fin": 2.08
+        },
+        {
+          "w": "cosas.",
+          "ini": 2.16,
+          "fin": 2.72
+        },
+        {
+          "w": "Tienes",
+          "ini": 2.88,
+          "fin": 3.2
+        },
+        {
+          "w": "tres",
+          "ini": 3.28,
+          "fin": 3.44
+        },
+        {
+          "w": "segundos",
+          "ini": 3.56,
+          "fin": 3.92
+        },
+        {
+          "w": "para",
+          "ini": 4,
+          "fin": 4.16
+        },
+        {
+          "w": "cada",
+          "ini": 4.24,
+          "fin": 4.48
+        },
+        {
+          "w": "una.",
+          "ini": 4.56,
+          "fin": 4.88
+        }
+      ]
+    },
+    {
+      "ini": 5.28,
+      "fin": 8.28,
+      "texto": "Uno: el celular que ya terminaste de pagar.",
+      "palabras": [
+        {
+          "w": "Uno:",
+          "ini": 5.28,
+          "fin": 6
+        },
+        {
+          "w": "el",
+          "ini": 6.04,
+          "fin": 6.08
+        },
+        {
+          "w": "celular",
+          "ini": 6.16,
+          "fin": 6.56
+        },
+        {
+          "w": "que",
+          "ini": 6.64,
+          "fin": 6.72
+        },
+        {
+          "w": "ya",
+          "ini": 6.8,
+          "fin": 6.96
+        },
+        {
+          "w": "terminaste",
+          "ini": 7.04,
+          "fin": 7.52
+        },
+        {
+          "w": "de",
+          "ini": 7.6,
+          "fin": 7.64
+        },
+        {
+          "w": "pagar.",
+          "ini": 7.68,
+          "fin": 8.28
+        }
+      ]
+    },
+    {
+      "ini": 8.48,
+      "fin": 10.72,
+      "texto": "Activo: es tuyo y te sirve.",
+      "palabras": [
+        {
+          "w": "Activo:",
+          "ini": 8.48,
+          "fin": 9.28
+        },
+        {
+          "w": "es",
+          "ini": 9.4,
+          "fin": 9.52
+        },
+        {
+          "w": "tuyo",
+          "ini": 9.56,
+          "fin": 9.92
+        },
+        {
+          "w": "y",
+          "ini": 10,
+          "fin": 10.08
+        },
+        {
+          "w": "te",
+          "ini": 10.12,
+          "fin": 10.16
+        },
+        {
+          "w": "sirve.",
+          "ini": 10.32,
+          "fin": 10.72
+        }
+      ]
+    },
+    {
+      "ini": 11.2,
+      "fin": 13.84,
+      "texto": "Dos: lo que debes en la tarjeta de crédito.",
+      "palabras": [
+        {
+          "w": "Dos:",
+          "ini": 11.2,
+          "fin": 11.92
+        },
+        {
+          "w": "lo",
+          "ini": 12,
+          "fin": 12.08
+        },
+        {
+          "w": "que",
+          "ini": 12.12,
+          "fin": 12.16
+        },
+        {
+          "w": "debes",
+          "ini": 12.24,
+          "fin": 12.48
+        },
+        {
+          "w": "en",
+          "ini": 12.56,
+          "fin": 12.6
+        },
+        {
+          "w": "la",
+          "ini": 12.64,
+          "fin": 12.68
+        },
+        {
+          "w": "tarjeta",
+          "ini": 12.72,
+          "fin": 13.12
+        },
+        {
+          "w": "de",
+          "ini": 13.2,
+          "fin": 13.24
+        },
+        {
+          "w": "crédito.",
+          "ini": 13.28,
+          "fin": 13.84
+        }
+      ]
+    },
+    {
+      "ini": 14.16,
+      "fin": 16.8,
+      "texto": "Pasivo: es plata que le debes al banco.",
+      "palabras": [
+        {
+          "w": "Pasivo:",
+          "ini": 14.16,
+          "fin": 15.04
+        },
+        {
+          "w": "es",
+          "ini": 15.12,
+          "fin": 15.2
+        },
+        {
+          "w": "plata",
+          "ini": 15.28,
+          "fin": 15.6
+        },
+        {
+          "w": "que",
+          "ini": 15.64,
+          "fin": 15.68
+        },
+        {
+          "w": "le",
+          "ini": 15.76,
+          "fin": 15.84
+        },
+        {
+          "w": "debes",
+          "ini": 15.92,
+          "fin": 16.16
+        },
+        {
+          "w": "al",
+          "ini": 16.24,
+          "fin": 16.32
+        },
+        {
+          "w": "banco.",
+          "ini": 16.4,
+          "fin": 16.8
+        }
+      ]
+    },
+    {
+      "ini": 17.2,
+      "fin": 20.12,
+      "texto": "Tres: los diez mil que le prestaste a tu amigo.",
+      "palabras": [
+        {
+          "w": "Tres:",
+          "ini": 17.2,
+          "fin": 17.92
+        },
+        {
+          "w": "los",
+          "ini": 18,
+          "fin": 18.08
+        },
+        {
+          "w": "diez",
+          "ini": 18.16,
+          "fin": 18.4
+        },
+        {
+          "w": "mil",
+          "ini": 18.48,
+          "fin": 18.56
+        },
+        {
+          "w": "que",
+          "ini": 18.64,
+          "fin": 18.72
+        },
+        {
+          "w": "le",
+          "ini": 18.8,
+          "fin": 18.84
+        },
+        {
+          "w": "prestaste",
+          "ini": 18.88,
+          "fin": 19.36
+        },
+        {
+          "w": "a",
+          "ini": 19.387,
+          "fin": 19.413
+        },
+        {
+          "w": "tu",
+          "ini": 19.44,
+          "fin": 19.52
+        },
+        {
+          "w": "amigo.",
+          "ini": 19.6,
+          "fin": 20.12
+        }
+      ]
+    },
+    {
+      "ini": 20.32,
+      "fin": 24.56,
+      "texto": "¿Pasivo? No. Es activo: es plata que te deben a ti.",
+      "palabras": [
+        {
+          "w": "¿Pasivo?",
+          "ini": 20.32,
+          "fin": 21.04
+        },
+        {
+          "w": "No.",
+          "ini": 21.28,
+          "fin": 21.68
+        },
+        {
+          "w": "Es",
+          "ini": 21.84,
+          "fin": 22
+        },
+        {
+          "w": "activo:",
+          "ini": 22.08,
+          "fin": 22.88
+        },
+        {
+          "w": "es",
+          "ini": 22.96,
+          "fin": 23.04
+        },
+        {
+          "w": "plata",
+          "ini": 23.12,
+          "fin": 23.44
+        },
+        {
+          "w": "que",
+          "ini": 23.52,
+          "fin": 23.6
+        },
+        {
+          "w": "te",
+          "ini": 23.68,
+          "fin": 23.76
+        },
+        {
+          "w": "deben",
+          "ini": 23.84,
+          "fin": 24.08
+        },
+        {
+          "w": "a",
+          "ini": 24.16,
+          "fin": 24.24
+        },
+        {
+          "w": "ti.",
+          "ini": 24.32,
+          "fin": 24.56
+        }
+      ]
+    },
+    {
+      "ini": 24.96,
+      "fin": 29.36,
+      "texto": "Activo es lo que tienes o te deben. Pasivo, lo que tú debes.",
+      "palabras": [
+        {
+          "w": "Activo",
+          "ini": 24.96,
+          "fin": 25.44
+        },
+        {
+          "w": "es",
+          "ini": 25.6,
+          "fin": 25.76
+        },
+        {
+          "w": "lo",
+          "ini": 25.8,
+          "fin": 25.84
+        },
+        {
+          "w": "que",
+          "ini": 25.92,
+          "fin": 26
+        },
+        {
+          "w": "tienes",
+          "ini": 26.08,
+          "fin": 26.48
+        },
+        {
+          "w": "o",
+          "ini": 26.56,
+          "fin": 26.64
+        },
+        {
+          "w": "te",
+          "ini": 26.72,
+          "fin": 26.8
+        },
+        {
+          "w": "deben.",
+          "ini": 26.88,
+          "fin": 27.52
+        },
+        {
+          "w": "Pasivo,",
+          "ini": 27.64,
+          "fin": 28.24
+        },
+        {
+          "w": "lo",
+          "ini": 28.32,
+          "fin": 28.4
+        },
+        {
+          "w": "que",
+          "ini": 28.48,
+          "fin": 28.56
+        },
+        {
+          "w": "tú",
+          "ini": 28.72,
+          "fin": 28.8
+        },
+        {
+          "w": "debes.",
+          "ini": 28.88,
+          "fin": 29.36
+        }
+      ]
+    },
+    {
+      "ini": 29.76,
+      "fin": 31.04,
+      "texto": "¿Cuántas acertaste?",
+      "palabras": [
+        {
+          "w": "¿Cuántas",
+          "ini": 29.76,
+          "fin": 30.08
+        },
+        {
+          "w": "acertaste?",
+          "ini": 30.16,
+          "fin": 31.04
+        }
+      ]
+    }
+  ]
+}

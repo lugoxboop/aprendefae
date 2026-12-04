@@ -1,0 +1,523 @@
+{
+  "audio": "voz/ventaja-comparativa-brian.mp3",
+  "duracion": 36.783,
+  "hash": "796c0736b6072d3c",
+  "voz": "Brian - Warm, Smooth, Confident",
+  "voice_id": "jBlmi27XRORxjPquUeCh",
+  "genero": "male",
+  "modelo": "eleven_v4",
+  "caracteres": 517,
+  "escenas": [
+    {
+      "ini": 0,
+      "fin": 5.2,
+      "texto": "Cocinas mejor y lavas más rápido que tu roomie. ¿Entonces haces todo tú?",
+      "palabras": [
+        {
+          "w": "Cocinas",
+          "ini": 0,
+          "fin": 0.48
+        },
+        {
+          "w": "mejor",
+          "ini": 0.56,
+          "fin": 0.88
+        },
+        {
+          "w": "y",
+          "ini": 1.04,
+          "fin": 1.08
+        },
+        {
+          "w": "lavas",
+          "ini": 1.12,
+          "fin": 1.44
+        },
+        {
+          "w": "más",
+          "ini": 1.6,
+          "fin": 1.84
+        },
+        {
+          "w": "rápido",
+          "ini": 1.92,
+          "fin": 2.24
+        },
+        {
+          "w": "que",
+          "ini": 2.32,
+          "fin": 2.4
+        },
+        {
+          "w": "tu",
+          "ini": 2.48,
+          "fin": 2.56
+        },
+        {
+          "w": "roomie.",
+          "ini": 2.64,
+          "fin": 3.16
+        },
+        {
+          "w": "¿Entonces",
+          "ini": 3.36,
+          "fin": 4
+        },
+        {
+          "w": "haces",
+          "ini": 4.16,
+          "fin": 4.48
+        },
+        {
+          "w": "todo",
+          "ini": 4.64,
+          "fin": 4.8
+        },
+        {
+          "w": "tú?",
+          "ini": 4.96,
+          "fin": 5.2
+        }
+      ]
+    },
+    {
+      "ini": 5.68,
+      "fin": 9.68,
+      "texto": "Mira lo que cuesta: mientras cocinas, dejas de lavar una carga.",
+      "palabras": [
+        {
+          "w": "Mira",
+          "ini": 5.68,
+          "fin": 5.92
+        },
+        {
+          "w": "lo",
+          "ini": 5.96,
+          "fin": 6
+        },
+        {
+          "w": "que",
+          "ini": 6.08,
+          "fin": 6.16
+        },
+        {
+          "w": "cuesta:",
+          "ini": 6.24,
+          "fin": 6.96
+        },
+        {
+          "w": "mientras",
+          "ini": 7.067,
+          "fin": 7.28
+        },
+        {
+          "w": "cocinas,",
+          "ini": 7.36,
+          "fin": 8.08
+        },
+        {
+          "w": "dejas",
+          "ini": 8.16,
+          "fin": 8.4
+        },
+        {
+          "w": "de",
+          "ini": 8.48,
+          "fin": 8.52
+        },
+        {
+          "w": "lavar",
+          "ini": 8.56,
+          "fin": 8.8
+        },
+        {
+          "w": "una",
+          "ini": 8.88,
+          "fin": 8.96
+        },
+        {
+          "w": "carga.",
+          "ini": 9.04,
+          "fin": 9.68
+        }
+      ]
+    },
+    {
+      "ini": 9.92,
+      "fin": 14.88,
+      "texto": "Tu roomie es lento en la cocina: por cada comida, deja de lavar dos cargas.",
+      "palabras": [
+        {
+          "w": "Tu",
+          "ini": 9.92,
+          "fin": 10
+        },
+        {
+          "w": "roomie",
+          "ini": 10.08,
+          "fin": 10.4
+        },
+        {
+          "w": "es",
+          "ini": 10.48,
+          "fin": 10.56
+        },
+        {
+          "w": "lento",
+          "ini": 10.72,
+          "fin": 10.96
+        },
+        {
+          "w": "en",
+          "ini": 11.04,
+          "fin": 11.08
+        },
+        {
+          "w": "la",
+          "ini": 11.12,
+          "fin": 11.16
+        },
+        {
+          "w": "cocina:",
+          "ini": 11.2,
+          "fin": 12
+        },
+        {
+          "w": "por",
+          "ini": 12.08,
+          "fin": 12.16
+        },
+        {
+          "w": "cada",
+          "ini": 12.32,
+          "fin": 12.48
+        },
+        {
+          "w": "comida,",
+          "ini": 12.56,
+          "fin": 13.2
+        },
+        {
+          "w": "deja",
+          "ini": 13.28,
+          "fin": 13.44
+        },
+        {
+          "w": "de",
+          "ini": 13.52,
+          "fin": 13.56
+        },
+        {
+          "w": "lavar",
+          "ini": 13.6,
+          "fin": 13.84
+        },
+        {
+          "w": "dos",
+          "ini": 14.08,
+          "fin": 14.24
+        },
+        {
+          "w": "cargas.",
+          "ini": 14.32,
+          "fin": 14.88
+        }
+      ]
+    },
+    {
+      "ini": 15.2,
+      "fin": 19.92,
+      "texto": "Entonces tú cocinas, tu roomie lava, y entre los dos sale más hecho.",
+      "palabras": [
+        {
+          "w": "Entonces",
+          "ini": 15.2,
+          "fin": 15.76
+        },
+        {
+          "w": "tú",
+          "ini": 15.92,
+          "fin": 16
+        },
+        {
+          "w": "cocinas,",
+          "ini": 16.08,
+          "fin": 16.88
+        },
+        {
+          "w": "tu",
+          "ini": 16.96,
+          "fin": 17.04
+        },
+        {
+          "w": "roomie",
+          "ini": 17.16,
+          "fin": 17.32
+        },
+        {
+          "w": "lava,",
+          "ini": 17.36,
+          "fin": 17.92
+        },
+        {
+          "w": "y",
+          "ini": 17.96,
+          "fin": 18
+        },
+        {
+          "w": "entre",
+          "ini": 18.12,
+          "fin": 18.24
+        },
+        {
+          "w": "los",
+          "ini": 18.32,
+          "fin": 18.4
+        },
+        {
+          "w": "dos",
+          "ini": 18.48,
+          "fin": 18.72
+        },
+        {
+          "w": "sale",
+          "ini": 18.88,
+          "fin": 19.12
+        },
+        {
+          "w": "más",
+          "ini": 19.28,
+          "fin": 19.52
+        },
+        {
+          "w": "hecho.",
+          "ini": 19.6,
+          "fin": 19.92
+        }
+      ]
+    },
+    {
+      "ini": 20.16,
+      "fin": 23.6,
+      "texto": "¡Felicidades! Has creado la ventaja comparativa.",
+      "palabras": [
+        {
+          "w": "¡Felicidades!",
+          "ini": 20.16,
+          "fin": 21.12
+        },
+        {
+          "w": "Has",
+          "ini": 21.36,
+          "fin": 21.6
+        },
+        {
+          "w": "creado",
+          "ini": 21.68,
+          "fin": 22.08
+        },
+        {
+          "w": "la",
+          "ini": 22.12,
+          "fin": 22.16
+        },
+        {
+          "w": "ventaja",
+          "ini": 22.24,
+          "fin": 22.72
+        },
+        {
+          "w": "comparativa.",
+          "ini": 22.88,
+          "fin": 23.6
+        }
+      ]
+    },
+    {
+      "ini": 24.08,
+      "fin": 28.04,
+      "texto": "No gana el que hace todo mejor, sino el que sacrifica menos.",
+      "palabras": [
+        {
+          "w": "No",
+          "ini": 24.08,
+          "fin": 24.16
+        },
+        {
+          "w": "gana",
+          "ini": 24.24,
+          "fin": 24.48
+        },
+        {
+          "w": "el",
+          "ini": 24.56,
+          "fin": 24.64
+        },
+        {
+          "w": "que",
+          "ini": 24.68,
+          "fin": 24.72
+        },
+        {
+          "w": "hace",
+          "ini": 24.8,
+          "fin": 24.96
+        },
+        {
+          "w": "todo",
+          "ini": 25.12,
+          "fin": 25.36
+        },
+        {
+          "w": "mejor,",
+          "ini": 25.44,
+          "fin": 26.08
+        },
+        {
+          "w": "sino",
+          "ini": 26.12,
+          "fin": 26.32
+        },
+        {
+          "w": "el",
+          "ini": 26.36,
+          "fin": 26.4
+        },
+        {
+          "w": "que",
+          "ini": 26.48,
+          "fin": 26.56
+        },
+        {
+          "w": "sacrifica",
+          "ini": 26.6,
+          "fin": 27.28
+        },
+        {
+          "w": "menos.",
+          "ini": 27.36,
+          "fin": 28.04
+        }
+      ]
+    },
+    {
+      "ini": 28.24,
+      "fin": 33.68,
+      "texto": "David Ricardo lo explicó en 1817, y por eso los países comercian.",
+      "palabras": [
+        {
+          "w": "David",
+          "ini": 28.24,
+          "fin": 28.48
+        },
+        {
+          "w": "Ricardo",
+          "ini": 28.56,
+          "fin": 28.96
+        },
+        {
+          "w": "lo",
+          "ini": 29,
+          "fin": 29.04
+        },
+        {
+          "w": "explicó",
+          "ini": 29.12,
+          "fin": 29.52
+        },
+        {
+          "w": "en",
+          "ini": 29.6,
+          "fin": 29.68
+        },
+        {
+          "w": "1817,",
+          "ini": 29.76,
+          "fin": 31.52
+        },
+        {
+          "w": "y",
+          "ini": 31.56,
+          "fin": 31.6
+        },
+        {
+          "w": "por",
+          "ini": 31.68,
+          "fin": 31.76
+        },
+        {
+          "w": "eso",
+          "ini": 31.84,
+          "fin": 32.08
+        },
+        {
+          "w": "los",
+          "ini": 32.16,
+          "fin": 32.32
+        },
+        {
+          "w": "países",
+          "ini": 32.4,
+          "fin": 32.72
+        },
+        {
+          "w": "comercian.",
+          "ini": 32.8,
+          "fin": 33.68
+        }
+      ]
+    },
+    {
+      "ini": 33.72,
+      "fin": 36.8,
+      "texto": "Mándaselo a tu roomie antes de repartir los oficios.",
+      "palabras": [
+        {
+          "w": "Mándaselo",
+          "ini": 33.72,
+          "fin": 34.16
+        },
+        {
+          "w": "a",
+          "ini": 34.2,
+          "fin": 34.24
+        },
+        {
+          "w": "tu",
+          "ini": 34.32,
+          "fin": 34.4
+        },
+        {
+          "w": "roomie",
+          "ini": 34.52,
+          "fin": 34.8
+        },
+        {
+          "w": "antes",
+          "ini": 34.88,
+          "fin": 35.2
+        },
+        {
+          "w": "de",
+          "ini": 35.28,
+          "fin": 35.32
+        },
+        {
+          "w": "repartir",
+          "ini": 35.36,
+          "fin": 35.76
+        },
+        {
+          "w": "los",
+          "ini": 35.84,
+          "fin": 35.92
+        },
+        {
+          "w": "oficios.",
+          "ini": 36,
+          "fin": 36.8
+        }
+      ]
+    }
+  ]
+}
