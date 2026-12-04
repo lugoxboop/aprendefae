@@ -26,11 +26,11 @@ const PLANOS = [
 ];
 
 /* boleta de la fiesta: rectángulo con muesca, «FIESTA» y el sello GRATIS */
-function Boleta({ t, x, y, p, gratis, id = "bol" }) {
+function Boleta({ t, x, y, p, gratis, id = "bol", esc = 1 }) {
   if (p <= 0) return null;
   const w = 380, h = 190;
   return (
-    <g>
+    <g transform={`translate(${x} ${y}) scale(${esc}) translate(${-x} ${-y})`}>
       <FormaViva t={t} id={id} d={`${rect(x, y, w, h, 16)}`} caja={[x, y, w, h]} color="#F3B8D2" dibuja={p} />
       <Trazo t={t} d={`M${x + 270} ${y + 14} L${x + 270} ${y + h - 14}`} p={clamp01(p * 2 - 0.6)} ancho={5} op={0.7} />
       <Letra t={t} x={x + 136} y={y + 92} tam={62} p={clamp01(p * 2 - 0.8)} ancla="middle" giro={-2}>FIESTA</Letra>
@@ -60,12 +60,12 @@ function Turno({ t, x, y, p, fantasma = 0, id = "tur", esc = 1 }) {
 }
 
 /* la factura de la noche: todo en $0 */
-function Factura({ t, x, y, p, id = "fac", total = "$0" }) {
+function Factura({ t, x, y, p, id = "fac", total = "$0", esc = 1 }) {
   if (p <= 0) return null;
   const w = 380, h = 420;
   const zig = Array.from({ length: 9 }, (_, k) => `L${x + w - (k + 1) * (w / 9)} ${y + h + (k % 2 ? 0 : 22)}`).join(" ");
   return (
-    <g>
+    <g transform={`translate(${x} ${y}) scale(${esc}) translate(${-x} ${-y})`}>
       <FormaViva t={t} id={id} d={`M${x} ${y} L${x + w} ${y} L${x + w} ${y + h} ${zig} Z`} caja={[x, y, w, h + 22]} color="#FFFFFF" dibuja={p} rayado={false} />
       <Letra t={t} x={x + w / 2} y={y + 70} tam={50} p={clamp01(p * 2 - 0.5)} ancla="middle" giro={0}>FACTURA</Letra>
       {["entrada", "turno perdido"].map((s, k) => (
@@ -113,8 +113,8 @@ function Dilema({ t }) {
   const tur = rampa(t, W(2, "turno", 0) - 0.1, 0.5);
   /* el turno vuela en arco hacia el amigo cuando «se lo dieron a otro» */
   const vuela = rampa(t, W(3, "dieron", 0) - 0.1, 0.45);
-  const [tx, ty] = arco(sale(vuela), [600, 640], [700, 300], 160);
-  const turEsc = lerp(1, 0.62, entraSale(vuela));
+  const [tx, ty] = arco(sale(vuela), [590, 470], [700, 860], 160);
+  const turEsc = lerp(1.2, 0.6, entraSale(vuela));
   const fact = rampa(t, S(4) - 0.05, 0.55);
   const ghost = rampa(t, W(4, "dejaste", 0.1), 0.35);
   const menos = rampa(t, W(4, "ochenta", 0.1), 0.4);
@@ -125,23 +125,23 @@ function Dilema({ t }) {
         <Hoja x={HX} y={HY} w={1100} h={1880} giro={-0.6} celdaAzul={CELDA_AZUL} brillo={0.3 + 0.2 * Math.sin(t * 3)}>
           <Svg>
             {/* gancho: la boleta ya está y la pregunta «¿$?» encima */}
-            <g transform={`translate(0 ${-120 * (1 - sale(rampa(t, 0, 0.45)))}) rotate(${-4 + 3 * Math.sin(aDos(t) * 5) * (1 - fact)} 320 400)`} opacity={1 - rampa(t, S(4) - 0.2, 0.25)}>
-              <Boleta t={t} x={130} y={310} p={bol} gratis={gratis} />
+            <g transform={`translate(0 ${-120 * (1 - sale(rampa(t, 0, 0.45)))}) rotate(${-4 + 3 * Math.sin(aDos(t) * 5) * (1 - fact)} 320 560)`} opacity={1 - rampa(t, S(4) - 0.2, 0.25)}>
+              <Boleta t={t} x={70} y={450} p={bol} gratis={gratis} esc={1.25} />
             </g>
-            <Letra t={t} x={330} y={270} tam={84} p={rampa(t, 0, 0.3) * (1 - gratis)} ancla="middle" color={ROJO} giro={-6}>¿cuánto?</Letra>
+            <Letra t={t} x={330} y={400} tam={96} p={rampa(t, 0, 0.3) * (1 - gratis)} ancla="middle" color={ROJO} giro={-6}>¿cuánto?</Letra>
             {/* el turno: aparece a la derecha, luego vuela al amigo */}
-            {vuela < 1 && <Turno t={t} x={vuela > 0 ? tx : 600} y={vuela > 0 ? ty : 640} esc={turEsc} p={tur} />}
-            <Trazo t={t} d={circuloMano(780, 810, 210, 90)} p={rampa(t, W(2, "mil", 0.4), 0.35) * (1 - vuela)} color={ROJO} ancho={8} />
-            <Letra t={t} x={790} y={300} tam={70} p={rampa(t, W(3, "otro", 0.0), 0.35) * (1 - rampa(t, S(4) - 0.2, 0.2))} ancla="middle" giro={6}>¡mío!</Letra>
+            <g opacity={1 - rampa(t, S(4) - 0.2, 0.2)}><Turno t={t} x={vuela > 0 ? tx : 590} y={vuela > 0 ? ty : 470} esc={vuela > 0 ? turEsc : 1.2} p={tur} /></g>
+            <Trazo t={t} d={circuloMano(806, 680, 250, 100)} p={rampa(t, W(2, "mil", 0.4), 0.35) * (1 - vuela)} color={ROJO} ancho={8} />
+            <Letra t={t} x={830} y={820} tam={80} p={rampa(t, W(3, "otro", 0.0), 0.35) * (1 - rampa(t, S(4) - 0.2, 0.2))} ancla="middle" giro={6}>¡mío!</Letra>
             {/* elegiste la fiesta: chulo sobre la boleta */}
-            <Chulo t={t} x={420} y={340} p={rampa(t, tElige, 0.3) * (1 - rampa(t, S(4) - 0.2, 0.2))} />
+            <Chulo t={t} x={460} y={470} tam={1.3} p={rampa(t, tElige, 0.3) * (1 - rampa(t, S(4) - 0.2, 0.2))} />
             {/* la factura en $0 … y el fantasma de los 80.000 */}
             <g opacity={fact > 0 ? 1 : 0}>
-              <Factura t={t} x={110} y={300} p={fact} />
-              <Trazo t={t} d={circuloMano(410, 670, 170, 70)} p={rampa(t, W(4, "nada", 0.2), 0.3)} color={VERDE} ancho={8} />
-              <Turno t={t} x={560} y={330} p={ghost} fantasma={ghost} id="fant" esc={0.95} />
-              <Letra t={t} x={740} y={680} tam={120} p={menos} ancla="middle" color={ROJO} giro={-4}>−$80.000</Letra>
-              <Equis t={t} x={740} y={430} p={rampa(t, W(4, "ganar", 0.2), 0.3)} tam={1.6} />
+              <Factura t={t} x={80} y={330} p={fact} esc={1.2} />
+              <Trazo t={t} d={circuloMano(450, 770, 190, 80)} p={rampa(t, W(4, "nada", 0.2), 0.3)} color={VERDE} ancho={8} />
+              <Turno t={t} x={580} y={360} p={ghost} fantasma={ghost} id="fant" esc={1.0} />
+              <Letra t={t} x={760} y={720} tam={104} p={menos} ancla="middle" color={ROJO} giro={-4}>−$80.000</Letra>
+              <Equis t={t} x={760} y={470} p={rampa(t, W(4, "ganar", 0.2), 0.3)} tam={1.6} />
             </g>
             <TobyVivo t={t} id="am" piel={PIEL_AMIGO} espejo semilla={2.1} claves={CLAVES_AM} caras={CARAS_AM} x={830} y={1230} esc={0.82} dibuja={rampa(t, W(3, "turno", 0) - 0.3, 0.4)} />
             <TobyVivo t={t} id="ta" claves={CLAVES_A} caras={CARAS_A} x={290} y={1210} esc={0.98} dibuja={0.9 + rampa(t, 0, 0.3) * 0.1} />
@@ -161,6 +161,7 @@ function Felicidades({ t }) {
   const [tbX, tbY] = va > 0 ? arco(va, [440, 1200], [250, 1290], 100) : [x1, y1];
   const tbE = lerp(0.98, 0.8, entraSale(va));
   const limpia = 1 - rampa(t, S(7) - 0.35, 0.3);
+  const palabra = rampa(t, tF + 0.05, 0.5) * (1 - rampa(t, S(6) - 0.2, 0.25));
   /* el camino que se bifurca: lo que eliges / lo mejor que sueltas */
   const rama1 = rampa(t, W(6, "mejor", 0) - 0.2, 0.4), rama2 = rampa(t, W(6, "sueltas", 0) - 0.1, 0.4);
   const fac = rampa(t, S(7) - 0.1, 0.55);
@@ -169,24 +170,29 @@ function Felicidades({ t }) {
       hoja={
         <Hoja x={HX} y={HY} w={1100} h={1880} giro={0.5} celdaAzul={CELDA_AZUL} brillo={0.3 + golpe}>
           <Svg>
+            <g opacity={palabra > 0 ? 1 : 0}>
+              <Letra t={t} x={540} y={480} tam={115} p={clamp01(palabra * 1.6)} ancla="middle" color={BOLI} giro={-3}>costo de</Letra>
+              <Letra t={t} x={540} y={615} tam={130} p={clamp01(palabra * 1.6 - 0.4)} ancla="middle" color={BOLI} giro={-2}>oportunidad</Letra>
+              <path d={`M150 552 Q540 536 930 552 L932 642 Q540 656 152 644 Z`} fill={AMARILLO} opacity={0.7 * clamp01(palabra * 2 - 0.8)} style={{ mixBlendMode: "multiply" }} />
+            </g>
             <g opacity={limpia}>
-              <Trazo t={t} d={`M540 940 L540 820`} p={rama1} ancho={9} />
-              <Trazo t={t} d={flechaMano(540, 820, 300, 560, 40)} p={rama1} ancho={9} />
-              <Trazo t={t} d={flechaMano(540, 820, 790, 560, -40)} p={rama2} ancho={9} />
-              <Boleta t={t} x={120} y={340} p={rama1} gratis={0} id="bol2" />
-              <Letra t={t} x={300} y={300} tam={60} p={rampa(t, W(6, "eliges", 0), 0.4)} ancla="middle" giro={-3}>lo que eliges</Letra>
-              <Turno t={t} x={600} y={340} p={rama2} fantasma={0.7} id="tur2" />
-              <Letra t={t} x={790} y={300} tam={60} p={rampa(t, W(6, "sueltas", 0.2), 0.4)} ancla="middle" color={ROJO} giro={3}>lo que sueltas</Letra>
+              <Trazo t={t} d={`M540 1000 L540 880`} p={rama1} ancho={9} />
+              <Trazo t={t} d={flechaMano(540, 880, 300, 690, 40)} p={rama1} ancho={9} />
+              <Trazo t={t} d={flechaMano(540, 880, 790, 690, -40)} p={rama2} ancho={9} />
+              <Boleta t={t} x={80} y={440} p={rama1} gratis={0} id="bol2" esc={1.1} />
+              <Letra t={t} x={300} y={400} tam={66} p={rampa(t, W(6, "eliges", 0), 0.4)} ancla="middle" giro={-3}>lo que eliges</Letra>
+              <Turno t={t} x={590} y={440} p={rama2} fantasma={0.7} id="tur2" esc={1.05} />
+              <Letra t={t} x={790} y={400} tam={66} p={rampa(t, W(6, "sueltas", 0.2), 0.4)} ancla="middle" color={ROJO} giro={3}>lo que sueltas</Letra>
             </g>
             {/* no sale en la factura… pero lo pagas */}
             <g opacity={fac > 0 ? 1 : 0}>
-              <Factura t={t} x={340} y={300} p={fac} id="fac2" />
-              <Letra t={t} x={530} y={860} tam={74} p={rampa(t, W(7, "pagas", 0), 0.35)} ancla="middle" color={ROJO} giro={-5}>pero lo pagas</Letra>
-              <path d={`M330 800 Q540 788 760 802 L762 876 Q540 888 332 878 Z`} fill={AMARILLO} opacity={0.7 * rampa(t, W(7, "pagas", 0.2), 0.3)} style={{ mixBlendMode: "multiply" }} />
+              <Factura t={t} x={300} y={300} p={fac} id="fac2" esc={1.3} />
+              <Letra t={t} x={540} y={940} tam={96} p={rampa(t, W(7, "pagas", 0), 0.35)} ancla="middle" color={ROJO} giro={-5}>pero lo pagas</Letra>
+              <path d={`M290 880 Q540 866 790 882 L792 966 Q540 978 292 968 Z`} fill={AMARILLO} opacity={0.7 * rampa(t, W(7, "pagas", 0.2), 0.3)} style={{ mixBlendMode: "multiply" }} />
             </g>
             <TobyVivo t={t} id="tb" claves={CLAVES_B} caras={CARAS_B} x={tbX} y={tbY} esc={tbE} extra={{ impacto: tF + 0.12 }} />
           </Svg>
-          {limpia > 0.01 && <SelloTinta p={rampa(t, tF, 0.4)} x={520} y={180} texto="COSTO DE OPORTUNIDAD" color={ROJO} giro={-6} tam={48} />}
+          {palabra > 0.01 && <SelloTinta p={rampa(t, tF, 0.4)} x={480} y={318} texto="¡FELICIDADES!" color={ROJO} giro={-7} tam={60} />}
         </Hoja>
       }
       frente={<Frente />} luz={{ foco: [420, 460], fuerza: 1 + golpe * 0.8 }} />
@@ -201,8 +207,8 @@ function Cierre({ t }) {
       hoja={
         <Hoja x={HX} y={HY} w={1100} h={1880} giro={-0.4} celdaAzul={CELDA_AZUL} brillo={0.4}>
           <Svg>
-            <Globo t={t} x={500} y={330} w={500} h={150} p={rampa(t, W(8, "dice", 0), 0.45)} texto="me salió gratis" tam={62} cola={[800, 760]} />
-            <Letra t={t} x={300} y={700} tam={110} p={rampa(t, W(8, "gratis", 0), 0.4)} ancla="middle" color={ROJO} giro={-8}>¿seguro?</Letra>
+            <Globo t={t} x={460} y={420} w={520} h={160} p={rampa(t, W(8, "dice", 0), 0.45)} texto="me salió gratis" tam={70} cola={[800, 820]} />
+            <Letra t={t} x={300} y={700} tam={110} p={rampa(t, W(8, "fiesta", 0), 0.4)} ancla="middle" color={ROJO} giro={-8}>¿seguro?</Letra>
             <TobyVivo t={t} id="amc" piel={PIEL_AMIGO} espejo semilla={2.1} claves={[[0, "celebra"], [W(8, "gratis", 0.2), "hombros", { d: 0.3 }]]} caras={[[0, "feliz"], [W(8, "gratis", 0.2), "preocupado"]]} x={800} y={1210} esc={0.92} />
             <TobyVivo t={t} id="tc" claves={[[S(8) - 0.4, "cruzado", { d: 0.01 }], [S(8) + 0.3, "saluda", { d: 0.3 }]]} caras={[[0, "picaro"]]} x={280} y={1210} esc={0.98} extra={{ saluda: S(8) + 0.3 }} />
           </Svg>
