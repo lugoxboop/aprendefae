@@ -41,3 +41,6 @@ Lectura: el problema común es la **retención** (3-6 s de media en Reels de 25-
 
 ## 2026-12-01 · Contra el promedio del mercado (investigación de mercado)
 Terceros: en cuentas pequeñas se va 60-65 % en 3 s y el tiempo medio de un Reel es ~8,5 s; nosotros, 33-43 % y 10-12 s. **El gancho no es lo peor; lo peor son los 0 compartidos.** Duración: en 140 mil Reels (ene-jun 2026) 30-60 s da más alcance y 45-60 s más interacción; los nuestros duran 21-28 s y esa franja está sin probar. Desde el 28-oct no se pueden enlazar Reels en serie: la «Parte N» va en portada y texto. Detalle: `tendencias/2026-12-01-mercado.md`.
+
+## 2026-12-04 · Primeros compartidos (investigación de mercado)
+Los 9 Reels con «Coméntalo 👇 y síguenos» tuvieron 0 compartidos; 3 de los 5 del 1-dic con «Mándaselo al que [persona]» compartieron (2-4 cada uno, 0,2-0,4 % del alcance) y subieron el tiempo medio a 15-26 s. Pocos videos: se mide, no se concluye. Mosseri: envíos ÷ alcance es la métrica clave de un creador nuevo; carrusel **con música** entra al visor de Reels. Nunca pedir envíos con número (cebo). Detalle: `tendencias/2026-12-04-mercado.md`.
