@@ -1,0 +1,558 @@
+{
+  "audio": "voz/fotocopias-nash-javier.mp3",
+  "duracion": 37.279,
+  "hash": "628a9e4af2b1f585",
+  "voz": "Javier Rojas - Learning & Storytelling",
+  "voice_id": "eHAEFkimnYz57pupUMcq",
+  "genero": "male",
+  "modelo": "eleven_v4",
+  "caracteres": 556,
+  "escenas": [
+    {
+      "ini": 0,
+      "fin": 7.04,
+      "texto": "Dos fotocopiadoras frente a la U cobran doscientos por hoja. ¿Por qué terminan las dos cobrando ciento cincuenta?",
+      "palabras": [
+        {
+          "w": "Dos",
+          "ini": 0,
+          "fin": 0.24
+        },
+        {
+          "w": "fotocopiadoras",
+          "ini": 0.32,
+          "fin": 1.12
+        },
+        {
+          "w": "frente",
+          "ini": 1.16,
+          "fin": 1.44
+        },
+        {
+          "w": "a",
+          "ini": 1.467,
+          "fin": 1.493
+        },
+        {
+          "w": "la",
+          "ini": 1.52,
+          "fin": 1.6
+        },
+        {
+          "w": "U",
+          "ini": 1.68,
+          "fin": 1.84
+        },
+        {
+          "w": "cobran",
+          "ini": 1.92,
+          "fin": 2.24
+        },
+        {
+          "w": "doscientos",
+          "ini": 2.32,
+          "fin": 2.88
+        },
+        {
+          "w": "por",
+          "ini": 2.96,
+          "fin": 3.12
+        },
+        {
+          "w": "hoja.",
+          "ini": 3.2,
+          "fin": 3.68
+        },
+        {
+          "w": "¿Por",
+          "ini": 3.92,
+          "fin": 4.08
+        },
+        {
+          "w": "qué",
+          "ini": 4.12,
+          "fin": 4.16
+        },
+        {
+          "w": "terminan",
+          "ini": 4.24,
+          "fin": 4.64
+        },
+        {
+          "w": "las",
+          "ini": 4.72,
+          "fin": 4.88
+        },
+        {
+          "w": "dos",
+          "ini": 4.96,
+          "fin": 5.12
+        },
+        {
+          "w": "cobrando",
+          "ini": 5.2,
+          "fin": 5.6
+        },
+        {
+          "w": "ciento",
+          "ini": 5.68,
+          "fin": 5.92
+        },
+        {
+          "w": "cincuenta?",
+          "ini": 6,
+          "fin": 7.04
+        }
+      ]
+    },
+    {
+      "ini": 7.12,
+      "fin": 11.04,
+      "texto": "Si una baja a ciento cincuenta, se lleva a casi todos los clientes.",
+      "palabras": [
+        {
+          "w": "Si",
+          "ini": 7.12,
+          "fin": 7.2
+        },
+        {
+          "w": "una",
+          "ini": 7.28,
+          "fin": 7.44
+        },
+        {
+          "w": "baja",
+          "ini": 7.48,
+          "fin": 7.76
+        },
+        {
+          "w": "a",
+          "ini": 7.8,
+          "fin": 7.84
+        },
+        {
+          "w": "ciento",
+          "ini": 7.92,
+          "fin": 8.16
+        },
+        {
+          "w": "cincuenta,",
+          "ini": 8.24,
+          "fin": 8.88
+        },
+        {
+          "w": "se",
+          "ini": 8.96,
+          "fin": 9.04
+        },
+        {
+          "w": "lleva",
+          "ini": 9.12,
+          "fin": 9.36
+        },
+        {
+          "w": "a",
+          "ini": 9.4,
+          "fin": 9.44
+        },
+        {
+          "w": "casi",
+          "ini": 9.52,
+          "fin": 9.76
+        },
+        {
+          "w": "todos",
+          "ini": 9.92,
+          "fin": 10.24
+        },
+        {
+          "w": "los",
+          "ini": 10.32,
+          "fin": 10.4
+        },
+        {
+          "w": "clientes.",
+          "ini": 10.48,
+          "fin": 11.04
+        }
+      ]
+    },
+    {
+      "ini": 11.44,
+      "fin": 15.4,
+      "texto": "La otra lo sabe, así que también baja, para no quedarse sola.",
+      "palabras": [
+        {
+          "w": "La",
+          "ini": 11.44,
+          "fin": 11.52
+        },
+        {
+          "w": "otra",
+          "ini": 11.6,
+          "fin": 11.76
+        },
+        {
+          "w": "lo",
+          "ini": 11.84,
+          "fin": 11.92
+        },
+        {
+          "w": "sabe,",
+          "ini": 12,
+          "fin": 12.56
+        },
+        {
+          "w": "así",
+          "ini": 12.64,
+          "fin": 12.84
+        },
+        {
+          "w": "que",
+          "ini": 12.88,
+          "fin": 13.04
+        },
+        {
+          "w": "también",
+          "ini": 13.12,
+          "fin": 13.36
+        },
+        {
+          "w": "baja,",
+          "ini": 13.44,
+          "fin": 14
+        },
+        {
+          "w": "para",
+          "ini": 14.12,
+          "fin": 14.24
+        },
+        {
+          "w": "no",
+          "ini": 14.32,
+          "fin": 14.4
+        },
+        {
+          "w": "quedarse",
+          "ini": 14.48,
+          "fin": 14.8
+        },
+        {
+          "w": "sola.",
+          "ini": 14.88,
+          "fin": 15.4
+        }
+      ]
+    },
+    {
+      "ini": 15.6,
+      "fin": 20.52,
+      "texto": "Al final las dos cobran ciento cincuenta, y las dos ganan menos que antes.",
+      "palabras": [
+        {
+          "w": "Al",
+          "ini": 15.6,
+          "fin": 15.68
+        },
+        {
+          "w": "final",
+          "ini": 15.76,
+          "fin": 16.08
+        },
+        {
+          "w": "las",
+          "ini": 16.24,
+          "fin": 16.4
+        },
+        {
+          "w": "dos",
+          "ini": 16.48,
+          "fin": 16.64
+        },
+        {
+          "w": "cobran",
+          "ini": 16.72,
+          "fin": 17.04
+        },
+        {
+          "w": "ciento",
+          "ini": 17.12,
+          "fin": 17.36
+        },
+        {
+          "w": "cincuenta,",
+          "ini": 17.52,
+          "fin": 18.32
+        },
+        {
+          "w": "y",
+          "ini": 18.36,
+          "fin": 18.4
+        },
+        {
+          "w": "las",
+          "ini": 18.48,
+          "fin": 18.64
+        },
+        {
+          "w": "dos",
+          "ini": 18.72,
+          "fin": 18.96
+        },
+        {
+          "w": "ganan",
+          "ini": 19.12,
+          "fin": 19.36
+        },
+        {
+          "w": "menos",
+          "ini": 19.44,
+          "fin": 19.68
+        },
+        {
+          "w": "que",
+          "ini": 19.76,
+          "fin": 19.84
+        },
+        {
+          "w": "antes.",
+          "ini": 20.08,
+          "fin": 20.52
+        }
+      ]
+    },
+    {
+      "ini": 20.72,
+      "fin": 24.32,
+      "texto": "¡Felicidades! Has creado el dilema del prisionero.",
+      "palabras": [
+        {
+          "w": "¡Felicidades!",
+          "ini": 20.72,
+          "fin": 21.76
+        },
+        {
+          "w": "Has",
+          "ini": 21.92,
+          "fin": 22.08
+        },
+        {
+          "w": "creado",
+          "ini": 22.16,
+          "fin": 22.48
+        },
+        {
+          "w": "el",
+          "ini": 22.52,
+          "fin": 22.56
+        },
+        {
+          "w": "dilema",
+          "ini": 22.72,
+          "fin": 23.12
+        },
+        {
+          "w": "del",
+          "ini": 23.2,
+          "fin": 23.28
+        },
+        {
+          "w": "prisionero.",
+          "ini": 23.36,
+          "fin": 24.32
+        }
+      ]
+    },
+    {
+      "ini": 24.36,
+      "fin": 27.96,
+      "texto": "A cada una le conviene bajar, pero juntas quedan peor.",
+      "palabras": [
+        {
+          "w": "A",
+          "ini": 24.36,
+          "fin": 24.4
+        },
+        {
+          "w": "cada",
+          "ini": 24.48,
+          "fin": 24.64
+        },
+        {
+          "w": "una",
+          "ini": 24.72,
+          "fin": 24.88
+        },
+        {
+          "w": "le",
+          "ini": 24.96,
+          "fin": 25.04
+        },
+        {
+          "w": "conviene",
+          "ini": 25.12,
+          "fin": 25.44
+        },
+        {
+          "w": "bajar,",
+          "ini": 25.573,
+          "fin": 26.08
+        },
+        {
+          "w": "pero",
+          "ini": 26.16,
+          "fin": 26.28
+        },
+        {
+          "w": "juntas",
+          "ini": 26.32,
+          "fin": 26.8
+        },
+        {
+          "w": "quedan",
+          "ini": 26.96,
+          "fin": 27.28
+        },
+        {
+          "w": "peor.",
+          "ini": 27.36,
+          "fin": 27.96
+        }
+      ]
+    },
+    {
+      "ini": 28.24,
+      "fin": 34.72,
+      "texto": "John Nash estudió este tipo de equilibrio, y en 1994 ganó el Nobel de Economía.",
+      "palabras": [
+        {
+          "w": "John",
+          "ini": 28.24,
+          "fin": 28.4
+        },
+        {
+          "w": "Nash",
+          "ini": 28.48,
+          "fin": 28.8
+        },
+        {
+          "w": "estudió",
+          "ini": 28.88,
+          "fin": 29.28
+        },
+        {
+          "w": "este",
+          "ini": 29.4,
+          "fin": 29.52
+        },
+        {
+          "w": "tipo",
+          "ini": 29.6,
+          "fin": 29.76
+        },
+        {
+          "w": "de",
+          "ini": 29.84,
+          "fin": 29.92
+        },
+        {
+          "w": "equilibrio,",
+          "ini": 30,
+          "fin": 30.64
+        },
+        {
+          "w": "y",
+          "ini": 30.72,
+          "fin": 30.76
+        },
+        {
+          "w": "en",
+          "ini": 30.8,
+          "fin": 30.96
+        },
+        {
+          "w": "1994",
+          "ini": 31,
+          "fin": 32.4
+        },
+        {
+          "w": "ganó",
+          "ini": 32.64,
+          "fin": 32.96
+        },
+        {
+          "w": "el",
+          "ini": 33.04,
+          "fin": 33.12
+        },
+        {
+          "w": "Nobel",
+          "ini": 33.2,
+          "fin": 33.52
+        },
+        {
+          "w": "de",
+          "ini": 33.6,
+          "fin": 33.64
+        },
+        {
+          "w": "Economía.",
+          "ini": 33.68,
+          "fin": 34.72
+        }
+      ]
+    },
+    {
+      "ini": 34.76,
+      "fin": 37.28,
+      "texto": "Mándaselo a quien saca copias frente a la U.",
+      "palabras": [
+        {
+          "w": "Mándaselo",
+          "ini": 34.76,
+          "fin": 35.28
+        },
+        {
+          "w": "a",
+          "ini": 35.32,
+          "fin": 35.36
+        },
+        {
+          "w": "quien",
+          "ini": 35.4,
+          "fin": 35.6
+        },
+        {
+          "w": "saca",
+          "ini": 35.64,
+          "fin": 35.92
+        },
+        {
+          "w": "copias",
+          "ini": 36.04,
+          "fin": 36.32
+        },
+        {
+          "w": "frente",
+          "ini": 36.36,
+          "fin": 36.64
+        },
+        {
+          "w": "a",
+          "ini": 36.68,
+          "fin": 36.72
+        },
+        {
+          "w": "la",
+          "ini": 36.76,
+          "fin": 36.8
+        },
+        {
+          "w": "U.",
+          "ini": 36.88,
+          "fin": 37.28
+        }
+      ]
+    }
+  ]
+}

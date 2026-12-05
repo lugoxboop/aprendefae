@@ -1,0 +1,593 @@
+{
+  "audio": "voz/punto-equilibrio-alma.mp3",
+  "duracion": 37.514,
+  "hash": "a515a1ef92960be4",
+  "voz": "Alma - Soothing & Warm",
+  "voice_id": "8gK5gnQBZnJWm1ta8R8X",
+  "genero": "female",
+  "modelo": "eleven_v4",
+  "caracteres": 604,
+  "escenas": [
+    {
+      "ini": 0,
+      "fin": 4.64,
+      "texto": "Vas a vender empanadas en la U. ¿Cuántas tienes que vender para no perder plata?",
+      "palabras": [
+        {
+          "w": "Vas",
+          "ini": 0,
+          "fin": 0.16
+        },
+        {
+          "w": "a",
+          "ini": 0.24,
+          "fin": 0.267
+        },
+        {
+          "w": "vender",
+          "ini": 0.293,
+          "fin": 0.536
+        },
+        {
+          "w": "empanadas",
+          "ini": 0.56,
+          "fin": 1.12
+        },
+        {
+          "w": "en",
+          "ini": 1.2,
+          "fin": 1.26
+        },
+        {
+          "w": "la",
+          "ini": 1.28,
+          "fin": 1.4
+        },
+        {
+          "w": "U.",
+          "ini": 1.44,
+          "fin": 1.6
+        },
+        {
+          "w": "¿Cuántas",
+          "ini": 1.68,
+          "fin": 2.4
+        },
+        {
+          "w": "tienes",
+          "ini": 2.48,
+          "fin": 2.72
+        },
+        {
+          "w": "que",
+          "ini": 2.76,
+          "fin": 2.8
+        },
+        {
+          "w": "vender",
+          "ini": 2.88,
+          "fin": 3.2
+        },
+        {
+          "w": "para",
+          "ini": 3.28,
+          "fin": 3.44
+        },
+        {
+          "w": "no",
+          "ini": 3.52,
+          "fin": 3.6
+        },
+        {
+          "w": "perder",
+          "ini": 3.68,
+          "fin": 3.92
+        },
+        {
+          "w": "plata?",
+          "ini": 4,
+          "fin": 4.64
+        }
+      ]
+    },
+    {
+      "ini": 4.88,
+      "fin": 8.96,
+      "texto": "El carrito y el permiso te cuestan cien mil al mes, vendas o no.",
+      "palabras": [
+        {
+          "w": "El",
+          "ini": 4.88,
+          "fin": 4.96
+        },
+        {
+          "w": "carrito",
+          "ini": 5.04,
+          "fin": 5.36
+        },
+        {
+          "w": "y",
+          "ini": 5.4,
+          "fin": 5.44
+        },
+        {
+          "w": "el",
+          "ini": 5.48,
+          "fin": 5.52
+        },
+        {
+          "w": "permiso",
+          "ini": 5.6,
+          "fin": 6
+        },
+        {
+          "w": "te",
+          "ini": 6.08,
+          "fin": 6.16
+        },
+        {
+          "w": "cuestan",
+          "ini": 6.24,
+          "fin": 6.56
+        },
+        {
+          "w": "cien",
+          "ini": 6.72,
+          "fin": 6.88
+        },
+        {
+          "w": "mil",
+          "ini": 7.04,
+          "fin": 7.2
+        },
+        {
+          "w": "al",
+          "ini": 7.24,
+          "fin": 7.28
+        },
+        {
+          "w": "mes,",
+          "ini": 7.36,
+          "fin": 7.92
+        },
+        {
+          "w": "vendas",
+          "ini": 8,
+          "fin": 8.48
+        },
+        {
+          "w": "o",
+          "ini": 8.64,
+          "fin": 8.68
+        },
+        {
+          "w": "no.",
+          "ini": 8.72,
+          "fin": 8.96
+        }
+      ]
+    },
+    {
+      "ini": 9.36,
+      "fin": 14.96,
+      "texto": "Cada empanada te cuesta mil quinientos en masa y relleno, y la vendes a tres mil quinientos.",
+      "palabras": [
+        {
+          "w": "Cada",
+          "ini": 9.36,
+          "fin": 9.52
+        },
+        {
+          "w": "empanada",
+          "ini": 9.6,
+          "fin": 10
+        },
+        {
+          "w": "te",
+          "ini": 10.08,
+          "fin": 10.16
+        },
+        {
+          "w": "cuesta",
+          "ini": 10.24,
+          "fin": 10.56
+        },
+        {
+          "w": "mil",
+          "ini": 10.64,
+          "fin": 10.8
+        },
+        {
+          "w": "quinientos",
+          "ini": 10.88,
+          "fin": 11.36
+        },
+        {
+          "w": "en",
+          "ini": 11.44,
+          "fin": 11.52
+        },
+        {
+          "w": "masa",
+          "ini": 11.6,
+          "fin": 11.84
+        },
+        {
+          "w": "y",
+          "ini": 11.88,
+          "fin": 11.92
+        },
+        {
+          "w": "relleno,",
+          "ini": 12,
+          "fin": 12.64
+        },
+        {
+          "w": "y",
+          "ini": 12.72,
+          "fin": 12.76
+        },
+        {
+          "w": "la",
+          "ini": 12.8,
+          "fin": 12.88
+        },
+        {
+          "w": "vendes",
+          "ini": 12.92,
+          "fin": 13.28
+        },
+        {
+          "w": "a",
+          "ini": 13.36,
+          "fin": 13.44
+        },
+        {
+          "w": "tres",
+          "ini": 13.52,
+          "fin": 13.68
+        },
+        {
+          "w": "mil",
+          "ini": 13.76,
+          "fin": 13.84
+        },
+        {
+          "w": "quinientos.",
+          "ini": 14,
+          "fin": 14.96
+        }
+      ]
+    },
+    {
+      "ini": 15.08,
+      "fin": 21.36,
+      "texto": "Entonces cada una te deja dos mil para el carrito: cien mil entre dos mil, cincuenta empanadas.",
+      "palabras": [
+        {
+          "w": "Entonces",
+          "ini": 15.08,
+          "fin": 15.6
+        },
+        {
+          "w": "cada",
+          "ini": 15.68,
+          "fin": 15.84
+        },
+        {
+          "w": "una",
+          "ini": 15.92,
+          "fin": 16.08
+        },
+        {
+          "w": "te",
+          "ini": 16.16,
+          "fin": 16.24
+        },
+        {
+          "w": "deja",
+          "ini": 16.32,
+          "fin": 16.56
+        },
+        {
+          "w": "dos",
+          "ini": 16.64,
+          "fin": 16.8
+        },
+        {
+          "w": "mil",
+          "ini": 16.88,
+          "fin": 17.04
+        },
+        {
+          "w": "para",
+          "ini": 17.12,
+          "fin": 17.28
+        },
+        {
+          "w": "el",
+          "ini": 17.32,
+          "fin": 17.36
+        },
+        {
+          "w": "carrito:",
+          "ini": 17.44,
+          "fin": 18.24
+        },
+        {
+          "w": "cien",
+          "ini": 18.28,
+          "fin": 18.4
+        },
+        {
+          "w": "mil",
+          "ini": 18.56,
+          "fin": 18.72
+        },
+        {
+          "w": "entre",
+          "ini": 18.88,
+          "fin": 19.12
+        },
+        {
+          "w": "dos",
+          "ini": 19.2,
+          "fin": 19.28
+        },
+        {
+          "w": "mil,",
+          "ini": 19.36,
+          "fin": 19.92
+        },
+        {
+          "w": "cincuenta",
+          "ini": 20,
+          "fin": 20.48
+        },
+        {
+          "w": "empanadas.",
+          "ini": 20.56,
+          "fin": 21.36
+        }
+      ]
+    },
+    {
+      "ini": 21.52,
+      "fin": 24.6,
+      "texto": "¡Felicidades! Has creado el punto de equilibrio.",
+      "palabras": [
+        {
+          "w": "¡Felicidades!",
+          "ini": 21.52,
+          "fin": 22.48
+        },
+        {
+          "w": "Has",
+          "ini": 22.64,
+          "fin": 22.8
+        },
+        {
+          "w": "creado",
+          "ini": 22.88,
+          "fin": 23.2
+        },
+        {
+          "w": "el",
+          "ini": 23.24,
+          "fin": 23.28
+        },
+        {
+          "w": "punto",
+          "ini": 23.44,
+          "fin": 23.68
+        },
+        {
+          "w": "de",
+          "ini": 23.76,
+          "fin": 23.8
+        },
+        {
+          "w": "equilibrio.",
+          "ini": 23.84,
+          "fin": 24.6
+        }
+      ]
+    },
+    {
+      "ini": 24.8,
+      "fin": 30.32,
+      "texto": "Los cien mil del carrito son costos fijos; los mil quinientos de cada empanada, costos variables.",
+      "palabras": [
+        {
+          "w": "Los",
+          "ini": 24.8,
+          "fin": 24.96
+        },
+        {
+          "w": "cien",
+          "ini": 25,
+          "fin": 25.12
+        },
+        {
+          "w": "mil",
+          "ini": 25.2,
+          "fin": 25.28
+        },
+        {
+          "w": "del",
+          "ini": 25.36,
+          "fin": 25.44
+        },
+        {
+          "w": "carrito",
+          "ini": 25.52,
+          "fin": 25.92
+        },
+        {
+          "w": "son",
+          "ini": 26,
+          "fin": 26.16
+        },
+        {
+          "w": "costos",
+          "ini": 26.24,
+          "fin": 26.56
+        },
+        {
+          "w": "fijos;",
+          "ini": 26.64,
+          "fin": 27.36
+        },
+        {
+          "w": "los",
+          "ini": 27.44,
+          "fin": 27.6
+        },
+        {
+          "w": "mil",
+          "ini": 27.68,
+          "fin": 27.76
+        },
+        {
+          "w": "quinientos",
+          "ini": 27.84,
+          "fin": 28.24
+        },
+        {
+          "w": "de",
+          "ini": 28.32,
+          "fin": 28.36
+        },
+        {
+          "w": "cada",
+          "ini": 28.4,
+          "fin": 28.56
+        },
+        {
+          "w": "empanada,",
+          "ini": 28.64,
+          "fin": 29.16
+        },
+        {
+          "w": "costos",
+          "ini": 29.28,
+          "fin": 29.68
+        },
+        {
+          "w": "variables.",
+          "ini": 29.96,
+          "fin": 30.32
+        }
+      ]
+    },
+    {
+      "ini": 30.72,
+      "fin": 35.24,
+      "texto": "Antes de la empanada cincuenta pierdes; desde la cincuenta y uno, ganas.",
+      "palabras": [
+        {
+          "w": "Antes",
+          "ini": 30.72,
+          "fin": 30.96
+        },
+        {
+          "w": "de",
+          "ini": 31,
+          "fin": 31.04
+        },
+        {
+          "w": "la",
+          "ini": 31.08,
+          "fin": 31.12
+        },
+        {
+          "w": "empanada",
+          "ini": 31.2,
+          "fin": 31.6
+        },
+        {
+          "w": "cincuenta",
+          "ini": 31.84,
+          "fin": 32.24
+        },
+        {
+          "w": "pierdes;",
+          "ini": 32.4,
+          "fin": 33.2
+        },
+        {
+          "w": "desde",
+          "ini": 33.28,
+          "fin": 33.44
+        },
+        {
+          "w": "la",
+          "ini": 33.48,
+          "fin": 33.52
+        },
+        {
+          "w": "cincuenta",
+          "ini": 33.6,
+          "fin": 33.92
+        },
+        {
+          "w": "y",
+          "ini": 34,
+          "fin": 34.08
+        },
+        {
+          "w": "uno,",
+          "ini": 34.16,
+          "fin": 34.56
+        },
+        {
+          "w": "ganas.",
+          "ini": 34.64,
+          "fin": 35.24
+        }
+      ]
+    },
+    {
+      "ini": 35.44,
+      "fin": 37.52,
+      "texto": "Mándaselo a tu amigo que quiere emprender.",
+      "palabras": [
+        {
+          "w": "Mándaselo",
+          "ini": 35.44,
+          "fin": 35.84
+        },
+        {
+          "w": "a",
+          "ini": 35.88,
+          "fin": 35.92
+        },
+        {
+          "w": "tu",
+          "ini": 35.96,
+          "fin": 36
+        },
+        {
+          "w": "amigo",
+          "ini": 36.08,
+          "fin": 36.32
+        },
+        {
+          "w": "que",
+          "ini": 36.4,
+          "fin": 36.48
+        },
+        {
+          "w": "quiere",
+          "ini": 36.56,
+          "fin": 36.72
+        },
+        {
+          "w": "emprender.",
+          "ini": 36.84,
+          "fin": 37.52
+        }
+      ]
+    }
+  ]
+}

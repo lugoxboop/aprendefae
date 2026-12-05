@@ -1,0 +1,503 @@
+{
+  "audio": "voz/pomodoro-isabel.mp3",
+  "duracion": 36.705,
+  "hash": "8b9fbffe36df7d1e",
+  "voz": "Isabel - Soft, Calm and Meditative",
+  "voice_id": "ChvF2eSRaJsHDVJhdmbG",
+  "genero": "female",
+  "modelo": "eleven_v4",
+  "caracteres": 540,
+  "escenas": [
+    {
+      "ini": 0,
+      "fin": 4.24,
+      "texto": "¿Llevas tres horas estudiando y solo leíste dos páginas?",
+      "palabras": [
+        {
+          "w": "¿Llevas",
+          "ini": 0,
+          "fin": 0.4
+        },
+        {
+          "w": "tres",
+          "ini": 0.48,
+          "fin": 0.72
+        },
+        {
+          "w": "horas",
+          "ini": 0.8,
+          "fin": 1.04
+        },
+        {
+          "w": "estudiando",
+          "ini": 1.16,
+          "fin": 1.76
+        },
+        {
+          "w": "y",
+          "ini": 1.92,
+          "fin": 2
+        },
+        {
+          "w": "solo",
+          "ini": 2.16,
+          "fin": 2.4
+        },
+        {
+          "w": "leíste",
+          "ini": 2.48,
+          "fin": 2.88
+        },
+        {
+          "w": "dos",
+          "ini": 3.04,
+          "fin": 3.2
+        },
+        {
+          "w": "páginas?",
+          "ini": 3.36,
+          "fin": 4.24
+        }
+      ]
+    },
+    {
+      "ini": 4.48,
+      "fin": 8.8,
+      "texto": "Sin pausas, la cabeza se cansa y se escapa al celular a cada rato.",
+      "palabras": [
+        {
+          "w": "Sin",
+          "ini": 4.48,
+          "fin": 4.64
+        },
+        {
+          "w": "pausas,",
+          "ini": 4.72,
+          "fin": 5.4
+        },
+        {
+          "w": "la",
+          "ini": 5.44,
+          "fin": 5.52
+        },
+        {
+          "w": "cabeza",
+          "ini": 5.6,
+          "fin": 5.92
+        },
+        {
+          "w": "se",
+          "ini": 6.04,
+          "fin": 6.16
+        },
+        {
+          "w": "cansa",
+          "ini": 6.2,
+          "fin": 6.72
+        },
+        {
+          "w": "y",
+          "ini": 6.8,
+          "fin": 6.88
+        },
+        {
+          "w": "se",
+          "ini": 6.92,
+          "fin": 6.96
+        },
+        {
+          "w": "escapa",
+          "ini": 7.04,
+          "fin": 7.36
+        },
+        {
+          "w": "al",
+          "ini": 7.4,
+          "fin": 7.44
+        },
+        {
+          "w": "celular",
+          "ini": 7.52,
+          "fin": 7.84
+        },
+        {
+          "w": "a",
+          "ini": 7.88,
+          "fin": 7.92
+        },
+        {
+          "w": "cada",
+          "ini": 8.08,
+          "fin": 8.32
+        },
+        {
+          "w": "rato.",
+          "ini": 8.4,
+          "fin": 8.8
+        }
+      ]
+    },
+    {
+      "ini": 9.2,
+      "fin": 14.56,
+      "texto": "Así que pones un temporizador de veinticinco minutos, y en ese rato solo estudias.",
+      "palabras": [
+        {
+          "w": "Así",
+          "ini": 9.2,
+          "fin": 9.4
+        },
+        {
+          "w": "que",
+          "ini": 9.44,
+          "fin": 9.52
+        },
+        {
+          "w": "pones",
+          "ini": 9.6,
+          "fin": 9.84
+        },
+        {
+          "w": "un",
+          "ini": 9.88,
+          "fin": 9.92
+        },
+        {
+          "w": "temporizador",
+          "ini": 10,
+          "fin": 10.72
+        },
+        {
+          "w": "de",
+          "ini": 10.76,
+          "fin": 10.8
+        },
+        {
+          "w": "veinticinco",
+          "ini": 10.88,
+          "fin": 11.44
+        },
+        {
+          "w": "minutos,",
+          "ini": 11.52,
+          "fin": 12.32
+        },
+        {
+          "w": "y",
+          "ini": 12.36,
+          "fin": 12.4
+        },
+        {
+          "w": "en",
+          "ini": 12.44,
+          "fin": 12.48
+        },
+        {
+          "w": "ese",
+          "ini": 12.6,
+          "fin": 12.72
+        },
+        {
+          "w": "rato",
+          "ini": 12.76,
+          "fin": 13.12
+        },
+        {
+          "w": "solo",
+          "ini": 13.36,
+          "fin": 13.6
+        },
+        {
+          "w": "estudias.",
+          "ini": 13.72,
+          "fin": 14.56
+        }
+      ]
+    },
+    {
+      "ini": 14.8,
+      "fin": 20.96,
+      "texto": "Suena, descansas cinco minutos, y repites. Cada cuatro rondas, un descanso largo.",
+      "palabras": [
+        {
+          "w": "Suena,",
+          "ini": 14.8,
+          "fin": 15.44
+        },
+        {
+          "w": "descansas",
+          "ini": 15.6,
+          "fin": 16.08
+        },
+        {
+          "w": "cinco",
+          "ini": 16.16,
+          "fin": 16.4
+        },
+        {
+          "w": "minutos,",
+          "ini": 16.48,
+          "fin": 17.16
+        },
+        {
+          "w": "y",
+          "ini": 17.28,
+          "fin": 17.36
+        },
+        {
+          "w": "repites.",
+          "ini": 17.44,
+          "fin": 18.08
+        },
+        {
+          "w": "Cada",
+          "ini": 18.48,
+          "fin": 18.64
+        },
+        {
+          "w": "cuatro",
+          "ini": 18.8,
+          "fin": 19.04
+        },
+        {
+          "w": "rondas,",
+          "ini": 19.2,
+          "fin": 19.76
+        },
+        {
+          "w": "un",
+          "ini": 19.84,
+          "fin": 19.92
+        },
+        {
+          "w": "descanso",
+          "ini": 20.04,
+          "fin": 20.4
+        },
+        {
+          "w": "largo.",
+          "ini": 20.48,
+          "fin": 20.96
+        }
+      ]
+    },
+    {
+      "ini": 21.44,
+      "fin": 24.76,
+      "texto": "¡Felicidades! Has creado la técnica Pomodoro.",
+      "palabras": [
+        {
+          "w": "¡Felicidades!",
+          "ini": 21.44,
+          "fin": 22.44
+        },
+        {
+          "w": "Has",
+          "ini": 22.56,
+          "fin": 22.8
+        },
+        {
+          "w": "creado",
+          "ini": 22.88,
+          "fin": 23.2
+        },
+        {
+          "w": "la",
+          "ini": 23.24,
+          "fin": 23.28
+        },
+        {
+          "w": "técnica",
+          "ini": 23.44,
+          "fin": 23.84
+        },
+        {
+          "w": "Pomodoro.",
+          "ini": 23.92,
+          "fin": 24.76
+        }
+      ]
+    },
+    {
+      "ini": 24.96,
+      "fin": 28.32,
+      "texto": "Cada bloque de veinticinco minutos se llama un pomodoro.",
+      "palabras": [
+        {
+          "w": "Cada",
+          "ini": 24.96,
+          "fin": 25.12
+        },
+        {
+          "w": "bloque",
+          "ini": 25.2,
+          "fin": 25.52
+        },
+        {
+          "w": "de",
+          "ini": 25.56,
+          "fin": 25.6
+        },
+        {
+          "w": "veinticinco",
+          "ini": 25.64,
+          "fin": 26.16
+        },
+        {
+          "w": "minutos",
+          "ini": 26.24,
+          "fin": 26.72
+        },
+        {
+          "w": "se",
+          "ini": 26.88,
+          "fin": 26.96
+        },
+        {
+          "w": "llama",
+          "ini": 27.04,
+          "fin": 27.36
+        },
+        {
+          "w": "un",
+          "ini": 27.52,
+          "fin": 27.6
+        },
+        {
+          "w": "pomodoro.",
+          "ini": 27.68,
+          "fin": 28.32
+        }
+      ]
+    },
+    {
+      "ini": 28.64,
+      "fin": 33.96,
+      "texto": "Francesco Cirillo la inventó en la universidad, con un temporizador de cocina en forma de tomate.",
+      "palabras": [
+        {
+          "w": "Francesco",
+          "ini": 28.64,
+          "fin": 29.12
+        },
+        {
+          "w": "Cirillo",
+          "ini": 29.2,
+          "fin": 29.6
+        },
+        {
+          "w": "la",
+          "ini": 29.64,
+          "fin": 29.68
+        },
+        {
+          "w": "inventó",
+          "ini": 29.76,
+          "fin": 30.08
+        },
+        {
+          "w": "en",
+          "ini": 30.12,
+          "fin": 30.16
+        },
+        {
+          "w": "la",
+          "ini": 30.187,
+          "fin": 30.213
+        },
+        {
+          "w": "universidad,",
+          "ini": 30.24,
+          "fin": 31.2
+        },
+        {
+          "w": "con",
+          "ini": 31.28,
+          "fin": 31.36
+        },
+        {
+          "w": "un",
+          "ini": 31.4,
+          "fin": 31.44
+        },
+        {
+          "w": "temporizador",
+          "ini": 31.52,
+          "fin": 32.16
+        },
+        {
+          "w": "de",
+          "ini": 32.2,
+          "fin": 32.24
+        },
+        {
+          "w": "cocina",
+          "ini": 32.32,
+          "fin": 32.72
+        },
+        {
+          "w": "en",
+          "ini": 32.8,
+          "fin": 32.88
+        },
+        {
+          "w": "forma",
+          "ini": 33,
+          "fin": 33.12
+        },
+        {
+          "w": "de",
+          "ini": 33.2,
+          "fin": 33.24
+        },
+        {
+          "w": "tomate.",
+          "ini": 33.28,
+          "fin": 33.96
+        }
+      ]
+    },
+    {
+      "ini": 34.16,
+      "fin": 36.72,
+      "texto": "Guárdalo para tu próxima sesión de estudio.",
+      "palabras": [
+        {
+          "w": "Guárdalo",
+          "ini": 34.16,
+          "fin": 34.64
+        },
+        {
+          "w": "para",
+          "ini": 34.72,
+          "fin": 34.8
+        },
+        {
+          "w": "tu",
+          "ini": 34.88,
+          "fin": 34.96
+        },
+        {
+          "w": "próxima",
+          "ini": 35.04,
+          "fin": 35.44
+        },
+        {
+          "w": "sesión",
+          "ini": 35.56,
+          "fin": 35.76
+        },
+        {
+          "w": "de",
+          "ini": 35.84,
+          "fin": 35.88
+        },
+        {
+          "w": "estudio.",
+          "ini": 35.92,
+          "fin": 36.72
+        }
+      ]
+    }
+  ]
+}

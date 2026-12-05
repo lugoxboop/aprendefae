@@ -1,0 +1,538 @@
+{
+  "audio": "voz/ranking-liquidez-juan.mp3",
+  "duracion": 35.503,
+  "hash": "a22454c31ae51aab",
+  "voz": "Juan - Clear & Expressive",
+  "voice_id": "FA1FBP9TKxnBiw45fHmS",
+  "genero": "male",
+  "modelo": "eleven_v4",
+  "caracteres": 510,
+  "escenas": [
+    {
+      "ini": 0,
+      "fin": 3.28,
+      "texto": "Necesitas un millón para mañana. ¿Qué vendes primero?",
+      "palabras": [
+        {
+          "w": "Necesitas",
+          "ini": 0,
+          "fin": 0.64
+        },
+        {
+          "w": "un",
+          "ini": 0.8,
+          "fin": 0.88
+        },
+        {
+          "w": "millón",
+          "ini": 0.96,
+          "fin": 1.36
+        },
+        {
+          "w": "para",
+          "ini": 1.44,
+          "fin": 1.52
+        },
+        {
+          "w": "mañana.",
+          "ini": 1.6,
+          "fin": 2.08
+        },
+        {
+          "w": "¿Qué",
+          "ini": 2.4,
+          "fin": 2.48
+        },
+        {
+          "w": "vendes",
+          "ini": 2.56,
+          "fin": 2.8
+        },
+        {
+          "w": "primero?",
+          "ini": 2.88,
+          "fin": 3.28
+        }
+      ]
+    },
+    {
+      "ini": 3.84,
+      "fin": 8.08,
+      "texto": "Tienes la plata de tu cuenta de ahorros, un CDT y tu moto.",
+      "palabras": [
+        {
+          "w": "Tienes",
+          "ini": 3.84,
+          "fin": 4.08
+        },
+        {
+          "w": "la",
+          "ini": 4.12,
+          "fin": 4.16
+        },
+        {
+          "w": "plata",
+          "ini": 4.24,
+          "fin": 4.48
+        },
+        {
+          "w": "de",
+          "ini": 4.56,
+          "fin": 4.6
+        },
+        {
+          "w": "tu",
+          "ini": 4.64,
+          "fin": 4.72
+        },
+        {
+          "w": "cuenta",
+          "ini": 4.8,
+          "fin": 5.04
+        },
+        {
+          "w": "de",
+          "ini": 5.12,
+          "fin": 5.2
+        },
+        {
+          "w": "ahorros,",
+          "ini": 5.28,
+          "fin": 6.08
+        },
+        {
+          "w": "un",
+          "ini": 6.16,
+          "fin": 6.24
+        },
+        {
+          "w": "CDT",
+          "ini": 6.32,
+          "fin": 6.88
+        },
+        {
+          "w": "y",
+          "ini": 7.12,
+          "fin": 7.2
+        },
+        {
+          "w": "tu",
+          "ini": 7.36,
+          "fin": 7.44
+        },
+        {
+          "w": "moto.",
+          "ini": 7.52,
+          "fin": 8.08
+        }
+      ]
+    },
+    {
+      "ini": 8.32,
+      "fin": 11.96,
+      "texto": "La de la cuenta la usas ya mismo, sin perder un peso.",
+      "palabras": [
+        {
+          "w": "La",
+          "ini": 8.32,
+          "fin": 8.4
+        },
+        {
+          "w": "de",
+          "ini": 8.44,
+          "fin": 8.48
+        },
+        {
+          "w": "la",
+          "ini": 8.52,
+          "fin": 8.56
+        },
+        {
+          "w": "cuenta",
+          "ini": 8.64,
+          "fin": 8.96
+        },
+        {
+          "w": "la",
+          "ini": 9.04,
+          "fin": 9.12
+        },
+        {
+          "w": "usas",
+          "ini": 9.2,
+          "fin": 9.52
+        },
+        {
+          "w": "ya",
+          "ini": 9.6,
+          "fin": 9.76
+        },
+        {
+          "w": "mismo,",
+          "ini": 9.84,
+          "fin": 10.32
+        },
+        {
+          "w": "sin",
+          "ini": 10.4,
+          "fin": 10.48
+        },
+        {
+          "w": "perder",
+          "ini": 10.64,
+          "fin": 10.96
+        },
+        {
+          "w": "un",
+          "ini": 11.2,
+          "fin": 11.28
+        },
+        {
+          "w": "peso.",
+          "ini": 11.44,
+          "fin": 11.96
+        }
+      ]
+    },
+    {
+      "ini": 12.16,
+      "fin": 18.4,
+      "texto": "El CDT no te lo devuelven antes del plazo, y la moto, para venderla rápido, toca rebajarla.",
+      "palabras": [
+        {
+          "w": "El",
+          "ini": 12.16,
+          "fin": 12.32
+        },
+        {
+          "w": "CDT",
+          "ini": 12.4,
+          "fin": 12.88
+        },
+        {
+          "w": "no",
+          "ini": 13.12,
+          "fin": 13.2
+        },
+        {
+          "w": "te",
+          "ini": 13.28,
+          "fin": 13.36
+        },
+        {
+          "w": "lo",
+          "ini": 13.44,
+          "fin": 13.48
+        },
+        {
+          "w": "devuelven",
+          "ini": 13.52,
+          "fin": 14
+        },
+        {
+          "w": "antes",
+          "ini": 14.08,
+          "fin": 14.4
+        },
+        {
+          "w": "del",
+          "ini": 14.48,
+          "fin": 14.56
+        },
+        {
+          "w": "plazo,",
+          "ini": 14.64,
+          "fin": 15.36
+        },
+        {
+          "w": "y",
+          "ini": 15.4,
+          "fin": 15.44
+        },
+        {
+          "w": "la",
+          "ini": 15.52,
+          "fin": 15.6
+        },
+        {
+          "w": "moto,",
+          "ini": 15.64,
+          "fin": 16.16
+        },
+        {
+          "w": "para",
+          "ini": 16.24,
+          "fin": 16.32
+        },
+        {
+          "w": "venderla",
+          "ini": 16.36,
+          "fin": 16.8
+        },
+        {
+          "w": "rápido,",
+          "ini": 16.92,
+          "fin": 17.44
+        },
+        {
+          "w": "toca",
+          "ini": 17.48,
+          "fin": 17.76
+        },
+        {
+          "w": "rebajarla.",
+          "ini": 17.84,
+          "fin": 18.4
+        }
+      ]
+    },
+    {
+      "ini": 18.88,
+      "fin": 22.52,
+      "texto": "¡Felicidades! Has creado un ranking de liquidez.",
+      "palabras": [
+        {
+          "w": "¡Felicidades!",
+          "ini": 18.88,
+          "fin": 19.84
+        },
+        {
+          "w": "Has",
+          "ini": 20.08,
+          "fin": 20.24
+        },
+        {
+          "w": "creado",
+          "ini": 20.32,
+          "fin": 20.72
+        },
+        {
+          "w": "un",
+          "ini": 20.8,
+          "fin": 20.96
+        },
+        {
+          "w": "ranking",
+          "ini": 21.12,
+          "fin": 21.52
+        },
+        {
+          "w": "de",
+          "ini": 21.56,
+          "fin": 21.6
+        },
+        {
+          "w": "liquidez.",
+          "ini": 21.72,
+          "fin": 22.52
+        }
+      ]
+    },
+    {
+      "ini": 22.8,
+      "fin": 27.44,
+      "texto": "Liquidez es qué tan rápido algo se vuelve plata sin perder valor.",
+      "palabras": [
+        {
+          "w": "Liquidez",
+          "ini": 22.8,
+          "fin": 23.36
+        },
+        {
+          "w": "es",
+          "ini": 23.52,
+          "fin": 23.68
+        },
+        {
+          "w": "qué",
+          "ini": 23.84,
+          "fin": 24
+        },
+        {
+          "w": "tan",
+          "ini": 24.12,
+          "fin": 24.24
+        },
+        {
+          "w": "rápido",
+          "ini": 24.32,
+          "fin": 24.8
+        },
+        {
+          "w": "algo",
+          "ini": 24.88,
+          "fin": 25.12
+        },
+        {
+          "w": "se",
+          "ini": 25.2,
+          "fin": 25.28
+        },
+        {
+          "w": "vuelve",
+          "ini": 25.36,
+          "fin": 25.6
+        },
+        {
+          "w": "plata",
+          "ini": 25.68,
+          "fin": 26.08
+        },
+        {
+          "w": "sin",
+          "ini": 26.24,
+          "fin": 26.4
+        },
+        {
+          "w": "perder",
+          "ini": 26.48,
+          "fin": 26.8
+        },
+        {
+          "w": "valor.",
+          "ini": 26.88,
+          "fin": 27.44
+        }
+      ]
+    },
+    {
+      "ini": 27.68,
+      "fin": 32.56,
+      "texto": "Por eso, en el balance de una empresa, el efectivo casi siempre va de primero.",
+      "palabras": [
+        {
+          "w": "Por",
+          "ini": 27.68,
+          "fin": 27.84
+        },
+        {
+          "w": "eso,",
+          "ini": 28,
+          "fin": 28.24
+        },
+        {
+          "w": "en",
+          "ini": 28.28,
+          "fin": 28.32
+        },
+        {
+          "w": "el",
+          "ini": 28.4,
+          "fin": 28.48
+        },
+        {
+          "w": "balance",
+          "ini": 28.68,
+          "fin": 28.88
+        },
+        {
+          "w": "de",
+          "ini": 28.92,
+          "fin": 28.96
+        },
+        {
+          "w": "una",
+          "ini": 29.04,
+          "fin": 29.12
+        },
+        {
+          "w": "empresa,",
+          "ini": 29.2,
+          "fin": 29.84
+        },
+        {
+          "w": "el",
+          "ini": 29.88,
+          "fin": 29.92
+        },
+        {
+          "w": "efectivo",
+          "ini": 30,
+          "fin": 30.64
+        },
+        {
+          "w": "casi",
+          "ini": 30.72,
+          "fin": 31.04
+        },
+        {
+          "w": "siempre",
+          "ini": 31.2,
+          "fin": 31.6
+        },
+        {
+          "w": "va",
+          "ini": 31.68,
+          "fin": 31.76
+        },
+        {
+          "w": "de",
+          "ini": 31.84,
+          "fin": 31.92
+        },
+        {
+          "w": "primero.",
+          "ini": 32.04,
+          "fin": 32.56
+        }
+      ]
+    },
+    {
+      "ini": 32.8,
+      "fin": 35.52,
+      "texto": "Mándaselo a quien tiene todo su ahorro en la moto.",
+      "palabras": [
+        {
+          "w": "Mándaselo",
+          "ini": 32.8,
+          "fin": 33.28
+        },
+        {
+          "w": "a",
+          "ini": 33.32,
+          "fin": 33.36
+        },
+        {
+          "w": "quien",
+          "ini": 33.4,
+          "fin": 33.52
+        },
+        {
+          "w": "tiene",
+          "ini": 33.6,
+          "fin": 33.92
+        },
+        {
+          "w": "todo",
+          "ini": 34,
+          "fin": 34.24
+        },
+        {
+          "w": "su",
+          "ini": 34.32,
+          "fin": 34.4
+        },
+        {
+          "w": "ahorro",
+          "ini": 34.48,
+          "fin": 34.72
+        },
+        {
+          "w": "en",
+          "ini": 34.76,
+          "fin": 34.8
+        },
+        {
+          "w": "la",
+          "ini": 34.84,
+          "fin": 34.88
+        },
+        {
+          "w": "moto.",
+          "ini": 34.96,
+          "fin": 35.52
+        }
+      ]
+    }
+  ]
+}

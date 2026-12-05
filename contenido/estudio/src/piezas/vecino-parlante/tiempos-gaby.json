@@ -1,0 +1,493 @@
+{
+  "audio": "voz/vecino-parlante-gaby.mp3",
+  "duracion": 29.025,
+  "hash": "20ee315552e33f13",
+  "voz": "Gaby - Natura & Casual",
+  "voice_id": "p5EUznrYaWnafKvUkNiR",
+  "genero": "female",
+  "modelo": "eleven_v4",
+  "caracteres": 451,
+  "escenas": [
+    {
+      "ini": 0,
+      "fin": 5.68,
+      "texto": "Tu vecino pone música a todo volumen a la una de la mañana. ¿Quién paga esa fiesta?",
+      "palabras": [
+        {
+          "w": "Tu",
+          "ini": 0,
+          "fin": 0.16
+        },
+        {
+          "w": "vecino",
+          "ini": 0.28,
+          "fin": 0.56
+        },
+        {
+          "w": "pone",
+          "ini": 0.68,
+          "fin": 0.8
+        },
+        {
+          "w": "música",
+          "ini": 0.84,
+          "fin": 1.28
+        },
+        {
+          "w": "a",
+          "ini": 1.32,
+          "fin": 1.36
+        },
+        {
+          "w": "todo",
+          "ini": 1.6,
+          "fin": 1.92
+        },
+        {
+          "w": "volumen",
+          "ini": 1.96,
+          "fin": 2.48
+        },
+        {
+          "w": "a",
+          "ini": 2.52,
+          "fin": 2.56
+        },
+        {
+          "w": "la",
+          "ini": 2.64,
+          "fin": 2.72
+        },
+        {
+          "w": "una",
+          "ini": 2.8,
+          "fin": 2.96
+        },
+        {
+          "w": "de",
+          "ini": 3.04,
+          "fin": 3.12
+        },
+        {
+          "w": "la",
+          "ini": 3.16,
+          "fin": 3.2
+        },
+        {
+          "w": "mañana.",
+          "ini": 3.28,
+          "fin": 3.88
+        },
+        {
+          "w": "¿Quién",
+          "ini": 4.08,
+          "fin": 4.32
+        },
+        {
+          "w": "paga",
+          "ini": 4.373,
+          "fin": 4.48
+        },
+        {
+          "w": "esa",
+          "ini": 4.6,
+          "fin": 4.72
+        },
+        {
+          "w": "fiesta?",
+          "ini": 4.8,
+          "fin": 5.68
+        }
+      ]
+    },
+    {
+      "ini": 5.72,
+      "fin": 7.68,
+      "texto": "Él paga el parlante y la luz.",
+      "palabras": [
+        {
+          "w": "Él",
+          "ini": 5.72,
+          "fin": 5.84
+        },
+        {
+          "w": "paga",
+          "ini": 5.893,
+          "fin": 6
+        },
+        {
+          "w": "el",
+          "ini": 6.04,
+          "fin": 6.08
+        },
+        {
+          "w": "parlante",
+          "ini": 6.16,
+          "fin": 6.72
+        },
+        {
+          "w": "y",
+          "ini": 6.76,
+          "fin": 6.8
+        },
+        {
+          "w": "la",
+          "ini": 6.88,
+          "fin": 6.96
+        },
+        {
+          "w": "luz.",
+          "ini": 7.04,
+          "fin": 7.68
+        }
+      ]
+    },
+    {
+      "ini": 7.733,
+      "fin": 11.28,
+      "texto": "Pero tú pagas con tu sueño, y al otro día, con tu parcial.",
+      "palabras": [
+        {
+          "w": "Pero",
+          "ini": 7.733,
+          "fin": 7.84
+        },
+        {
+          "w": "tú",
+          "ini": 8,
+          "fin": 8.16
+        },
+        {
+          "w": "pagas",
+          "ini": 8.32,
+          "fin": 8.56
+        },
+        {
+          "w": "con",
+          "ini": 8.64,
+          "fin": 8.72
+        },
+        {
+          "w": "tu",
+          "ini": 8.76,
+          "fin": 8.8
+        },
+        {
+          "w": "sueño,",
+          "ini": 8.88,
+          "fin": 9.6
+        },
+        {
+          "w": "y",
+          "ini": 9.64,
+          "fin": 9.68
+        },
+        {
+          "w": "al",
+          "ini": 9.72,
+          "fin": 9.76
+        },
+        {
+          "w": "otro",
+          "ini": 9.84,
+          "fin": 10
+        },
+        {
+          "w": "día,",
+          "ini": 10.08,
+          "fin": 10.48
+        },
+        {
+          "w": "con",
+          "ini": 10.56,
+          "fin": 10.64
+        },
+        {
+          "w": "tu",
+          "ini": 10.68,
+          "fin": 10.72
+        },
+        {
+          "w": "parcial.",
+          "ini": 10.8,
+          "fin": 11.28
+        }
+      ]
+    },
+    {
+      "ini": 11.6,
+      "fin": 14.68,
+      "texto": "Ese costo cae sobre ti, y él ni lo cuenta.",
+      "palabras": [
+        {
+          "w": "Ese",
+          "ini": 11.6,
+          "fin": 11.76
+        },
+        {
+          "w": "costo",
+          "ini": 11.84,
+          "fin": 12.16
+        },
+        {
+          "w": "cae",
+          "ini": 12.28,
+          "fin": 12.4
+        },
+        {
+          "w": "sobre",
+          "ini": 12.44,
+          "fin": 12.64
+        },
+        {
+          "w": "ti,",
+          "ini": 12.8,
+          "fin": 13.28
+        },
+        {
+          "w": "y",
+          "ini": 13.32,
+          "fin": 13.36
+        },
+        {
+          "w": "él",
+          "ini": 13.44,
+          "fin": 13.6
+        },
+        {
+          "w": "ni",
+          "ini": 13.76,
+          "fin": 13.84
+        },
+        {
+          "w": "lo",
+          "ini": 13.92,
+          "fin": 14
+        },
+        {
+          "w": "cuenta.",
+          "ini": 14.08,
+          "fin": 14.68
+        }
+      ]
+    },
+    {
+      "ini": 14.88,
+      "fin": 18.16,
+      "texto": "¡Felicidades! Has creado la externalidad negativa.",
+      "palabras": [
+        {
+          "w": "¡Felicidades!",
+          "ini": 14.88,
+          "fin": 15.84
+        },
+        {
+          "w": "Has",
+          "ini": 15.92,
+          "fin": 16.08
+        },
+        {
+          "w": "creado",
+          "ini": 16.16,
+          "fin": 16.48
+        },
+        {
+          "w": "la",
+          "ini": 16.52,
+          "fin": 16.56
+        },
+        {
+          "w": "externalidad",
+          "ini": 16.64,
+          "fin": 17.28
+        },
+        {
+          "w": "negativa.",
+          "ini": 17.36,
+          "fin": 18.16
+        }
+      ]
+    },
+    {
+      "ini": 18.24,
+      "fin": 21.6,
+      "texto": "Es un costo que alguien le pasa a otro sin pagarlo.",
+      "palabras": [
+        {
+          "w": "Es",
+          "ini": 18.24,
+          "fin": 18.32
+        },
+        {
+          "w": "un",
+          "ini": 18.4,
+          "fin": 18.48
+        },
+        {
+          "w": "costo",
+          "ini": 18.6,
+          "fin": 18.76
+        },
+        {
+          "w": "que",
+          "ini": 18.8,
+          "fin": 19.04
+        },
+        {
+          "w": "alguien",
+          "ini": 19.16,
+          "fin": 19.44
+        },
+        {
+          "w": "le",
+          "ini": 19.52,
+          "fin": 19.6
+        },
+        {
+          "w": "pasa",
+          "ini": 19.68,
+          "fin": 19.92
+        },
+        {
+          "w": "a",
+          "ini": 19.96,
+          "fin": 20
+        },
+        {
+          "w": "otro",
+          "ini": 20.08,
+          "fin": 20.32
+        },
+        {
+          "w": "sin",
+          "ini": 20.48,
+          "fin": 20.64
+        },
+        {
+          "w": "pagarlo.",
+          "ini": 20.72,
+          "fin": 21.6
+        }
+      ]
+    },
+    {
+      "ini": 21.653,
+      "fin": 27.2,
+      "texto": "También hay positivas: el vecino que siembra un jardín le alegra la cuadra a todos, gratis.",
+      "palabras": [
+        {
+          "w": "También",
+          "ini": 21.653,
+          "fin": 21.84
+        },
+        {
+          "w": "hay",
+          "ini": 21.92,
+          "fin": 22
+        },
+        {
+          "w": "positivas:",
+          "ini": 22.12,
+          "fin": 22.96
+        },
+        {
+          "w": "el",
+          "ini": 23,
+          "fin": 23.04
+        },
+        {
+          "w": "vecino",
+          "ini": 23.12,
+          "fin": 23.44
+        },
+        {
+          "w": "que",
+          "ini": 23.48,
+          "fin": 23.52
+        },
+        {
+          "w": "siembra",
+          "ini": 23.6,
+          "fin": 23.84
+        },
+        {
+          "w": "un",
+          "ini": 23.88,
+          "fin": 23.92
+        },
+        {
+          "w": "jardín",
+          "ini": 24,
+          "fin": 24.4
+        },
+        {
+          "w": "le",
+          "ini": 24.44,
+          "fin": 24.48
+        },
+        {
+          "w": "alegra",
+          "ini": 24.56,
+          "fin": 24.8
+        },
+        {
+          "w": "la",
+          "ini": 24.84,
+          "fin": 24.88
+        },
+        {
+          "w": "cuadra",
+          "ini": 24.96,
+          "fin": 25.36
+        },
+        {
+          "w": "a",
+          "ini": 25.4,
+          "fin": 25.44
+        },
+        {
+          "w": "todos,",
+          "ini": 25.6,
+          "fin": 26.32
+        },
+        {
+          "w": "gratis.",
+          "ini": 26.4,
+          "fin": 27.2
+        }
+      ]
+    },
+    {
+      "ini": 27.24,
+      "fin": 29.04,
+      "texto": "Mándaselo al vecino del parlante.",
+      "palabras": [
+        {
+          "w": "Mándaselo",
+          "ini": 27.24,
+          "fin": 27.68
+        },
+        {
+          "w": "al",
+          "ini": 27.72,
+          "fin": 27.76
+        },
+        {
+          "w": "vecino",
+          "ini": 27.84,
+          "fin": 28.08
+        },
+        {
+          "w": "del",
+          "ini": 28.16,
+          "fin": 28.24
+        },
+        {
+          "w": "parlante.",
+          "ini": 28.32,
+          "fin": 29.04
+        }
+      ]
+    }
+  ]
+}
