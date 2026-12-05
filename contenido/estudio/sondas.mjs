@@ -12,7 +12,13 @@ const [pieza, video] = process.argv.slice(2);
 if (!pieza || !video) throw new Error("Uso: node sondas.mjs <pieza> <video.mp4>");
 const dir = path.resolve("src/piezas", pieza);
 const guion = fs.readFileSync(path.join(dir, "guion.txt"), "utf8");
-const codigo = fs.readFileSync(path.join(dir, "Video.jsx"), "utf8");
+const codigoPieza = fs.readFileSync(path.join(dir, "Video.jsx"), "utf8");
+// El cierre puede vivir en una piel compartida (p. ej. pieles/cuaderno-vivo/escena.jsx): se suma
+// el código de los .jsx relativos que importa la pieza.
+const importados = [...codigoPieza.matchAll(/from\s+"(\.[^"]+\.jsx)"/g)]
+  .map((m) => path.resolve(dir, m[1])).filter((f) => fs.existsSync(f))
+  .map((f) => fs.readFileSync(f, "utf8"));
+const codigo = [codigoPieza, ...importados].join("\n");
 const pie = fs.existsSync(path.join(dir, "pie.txt")) ? fs.readFileSync(path.join(dir, "pie.txt"), "utf8") : "";
 const voz = (fs.readFileSync(path.join(dir, "tiempos.js"), "utf8").match(/tiempos-([\w-]+)\.json/) || [])[1];
 const DATOS = JSON.parse(fs.readFileSync(path.join(dir, `tiempos-${voz}.json`), "utf8"));
