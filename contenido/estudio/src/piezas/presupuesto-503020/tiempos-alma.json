@@ -1,0 +1,438 @@
+{
+  "audio": "voz/presupuesto-503020-alma.mp3",
+  "duracion": 27.745,
+  "hash": "f10de2b77c02c031",
+  "voz": "Alma - Soothing & Warm",
+  "voice_id": "8gK5gnQBZnJWm1ta8R8X",
+  "genero": "female",
+  "modelo": "eleven_v4",
+  "caracteres": 431,
+  "escenas": [
+    {
+      "ini": 0,
+      "fin": 3.12,
+      "texto": "Te llega la mesada y a mitad de mes ya no hay nada.",
+      "palabras": [
+        {
+          "w": "Te",
+          "ini": 0,
+          "fin": 0.16
+        },
+        {
+          "w": "llega",
+          "ini": 0.2,
+          "fin": 0.4
+        },
+        {
+          "w": "la",
+          "ini": 0.44,
+          "fin": 0.48
+        },
+        {
+          "w": "mesada",
+          "ini": 0.56,
+          "fin": 1.04
+        },
+        {
+          "w": "y",
+          "ini": 1.12,
+          "fin": 1.2
+        },
+        {
+          "w": "a",
+          "ini": 1.24,
+          "fin": 1.28
+        },
+        {
+          "w": "mitad",
+          "ini": 1.36,
+          "fin": 1.6
+        },
+        {
+          "w": "de",
+          "ini": 1.64,
+          "fin": 1.68
+        },
+        {
+          "w": "mes",
+          "ini": 1.76,
+          "fin": 2.08
+        },
+        {
+          "w": "ya",
+          "ini": 2.24,
+          "fin": 2.32
+        },
+        {
+          "w": "no",
+          "ini": 2.4,
+          "fin": 2.48
+        },
+        {
+          "w": "hay",
+          "ini": 2.52,
+          "fin": 2.56
+        },
+        {
+          "w": "nada.",
+          "ini": 2.64,
+          "fin": 3.12
+        }
+      ]
+    },
+    {
+      "ini": 3.36,
+      "fin": 5.84,
+      "texto": "Divide en tres antes de gastar un peso.",
+      "palabras": [
+        {
+          "w": "Divide",
+          "ini": 3.36,
+          "fin": 3.68
+        },
+        {
+          "w": "en",
+          "ini": 3.76,
+          "fin": 3.92
+        },
+        {
+          "w": "tres",
+          "ini": 4.08,
+          "fin": 4.24
+        },
+        {
+          "w": "antes",
+          "ini": 4.32,
+          "fin": 4.64
+        },
+        {
+          "w": "de",
+          "ini": 4.68,
+          "fin": 4.72
+        },
+        {
+          "w": "gastar",
+          "ini": 4.8,
+          "fin": 5.04
+        },
+        {
+          "w": "un",
+          "ini": 5.12,
+          "fin": 5.2
+        },
+        {
+          "w": "peso.",
+          "ini": 5.28,
+          "fin": 5.84
+        }
+      ]
+    },
+    {
+      "ini": 6.08,
+      "fin": 10.16,
+      "texto": "La mitad para lo que necesitas: arriendo, transporte, comida.",
+      "palabras": [
+        {
+          "w": "La",
+          "ini": 6.08,
+          "fin": 6.16
+        },
+        {
+          "w": "mitad",
+          "ini": 6.24,
+          "fin": 6.56
+        },
+        {
+          "w": "para",
+          "ini": 6.64,
+          "fin": 6.72
+        },
+        {
+          "w": "lo",
+          "ini": 6.8,
+          "fin": 6.88
+        },
+        {
+          "w": "que",
+          "ini": 6.92,
+          "fin": 6.96
+        },
+        {
+          "w": "necesitas:",
+          "ini": 7.04,
+          "fin": 8
+        },
+        {
+          "w": "arriendo,",
+          "ini": 8.08,
+          "fin": 8.72
+        },
+        {
+          "w": "transporte,",
+          "ini": 9.04,
+          "fin": 9.6
+        },
+        {
+          "w": "comida.",
+          "ini": 9.72,
+          "fin": 10.16
+        }
+      ]
+    },
+    {
+      "ini": 10.56,
+      "fin": 13.44,
+      "texto": "Treinta para lo que quieres y veinte para ahorrar.",
+      "palabras": [
+        {
+          "w": "Treinta",
+          "ini": 10.56,
+          "fin": 10.88
+        },
+        {
+          "w": "para",
+          "ini": 11.04,
+          "fin": 11.2
+        },
+        {
+          "w": "lo",
+          "ini": 11.24,
+          "fin": 11.28
+        },
+        {
+          "w": "que",
+          "ini": 11.36,
+          "fin": 11.44
+        },
+        {
+          "w": "quieres",
+          "ini": 11.52,
+          "fin": 11.92
+        },
+        {
+          "w": "y",
+          "ini": 12.16,
+          "fin": 12.24
+        },
+        {
+          "w": "veinte",
+          "ini": 12.32,
+          "fin": 12.64
+        },
+        {
+          "w": "para",
+          "ini": 12.8,
+          "fin": 12.96
+        },
+        {
+          "w": "ahorrar.",
+          "ini": 13,
+          "fin": 13.44
+        }
+      ]
+    },
+    {
+      "ini": 13.76,
+      "fin": 18.64,
+      "texto": "¡Felicidades! Has creado un presupuesto cincuenta, treinta, veinte.",
+      "palabras": [
+        {
+          "w": "¡Felicidades!",
+          "ini": 13.76,
+          "fin": 14.68
+        },
+        {
+          "w": "Has",
+          "ini": 14.8,
+          "fin": 14.96
+        },
+        {
+          "w": "creado",
+          "ini": 15.04,
+          "fin": 15.36
+        },
+        {
+          "w": "un",
+          "ini": 15.4,
+          "fin": 15.44
+        },
+        {
+          "w": "presupuesto",
+          "ini": 15.52,
+          "fin": 16.16
+        },
+        {
+          "w": "cincuenta,",
+          "ini": 16.32,
+          "fin": 17.2
+        },
+        {
+          "w": "treinta,",
+          "ini": 17.28,
+          "fin": 17.84
+        },
+        {
+          "w": "veinte.",
+          "ini": 17.88,
+          "fin": 18.64
+        }
+      ]
+    },
+    {
+      "ini": 18.72,
+      "fin": 21.76,
+      "texto": "Lo popularizó Elizabeth Warren en dos mil cinco.",
+      "palabras": [
+        {
+          "w": "Lo",
+          "ini": 18.72,
+          "fin": 18.8
+        },
+        {
+          "w": "popularizó",
+          "ini": 18.88,
+          "fin": 19.44
+        },
+        {
+          "w": "Elizabeth",
+          "ini": 19.52,
+          "fin": 20
+        },
+        {
+          "w": "Warren",
+          "ini": 20.08,
+          "fin": 20.4
+        },
+        {
+          "w": "en",
+          "ini": 20.44,
+          "fin": 20.48
+        },
+        {
+          "w": "dos",
+          "ini": 20.56,
+          "fin": 20.64
+        },
+        {
+          "w": "mil",
+          "ini": 20.72,
+          "fin": 20.8
+        },
+        {
+          "w": "cinco.",
+          "ini": 20.96,
+          "fin": 21.76
+        }
+      ]
+    },
+    {
+      "ini": 21.8,
+      "fin": 25.52,
+      "texto": "Si el cincuenta no te alcanza, el problema es el gasto fijo.",
+      "palabras": [
+        {
+          "w": "Si",
+          "ini": 21.8,
+          "fin": 21.84
+        },
+        {
+          "w": "el",
+          "ini": 21.92,
+          "fin": 22
+        },
+        {
+          "w": "cincuenta",
+          "ini": 22.04,
+          "fin": 22.4
+        },
+        {
+          "w": "no",
+          "ini": 22.56,
+          "fin": 22.64
+        },
+        {
+          "w": "te",
+          "ini": 22.68,
+          "fin": 22.72
+        },
+        {
+          "w": "alcanza,",
+          "ini": 22.8,
+          "fin": 23.44
+        },
+        {
+          "w": "el",
+          "ini": 23.52,
+          "fin": 23.6
+        },
+        {
+          "w": "problema",
+          "ini": 23.68,
+          "fin": 24.08
+        },
+        {
+          "w": "es",
+          "ini": 24.16,
+          "fin": 24.32
+        },
+        {
+          "w": "el",
+          "ini": 24.36,
+          "fin": 24.4
+        },
+        {
+          "w": "gasto",
+          "ini": 24.48,
+          "fin": 24.72
+        },
+        {
+          "w": "fijo.",
+          "ini": 24.8,
+          "fin": 25.52
+        }
+      ]
+    },
+    {
+      "ini": 25.56,
+      "fin": 27.76,
+      "texto": "Mándaselo al que vive en quiebra técnica.",
+      "palabras": [
+        {
+          "w": "Mándaselo",
+          "ini": 25.56,
+          "fin": 26.08
+        },
+        {
+          "w": "al",
+          "ini": 26.16,
+          "fin": 26.24
+        },
+        {
+          "w": "que",
+          "ini": 26.28,
+          "fin": 26.32
+        },
+        {
+          "w": "vive",
+          "ini": 26.4,
+          "fin": 26.56
+        },
+        {
+          "w": "en",
+          "ini": 26.6,
+          "fin": 26.64
+        },
+        {
+          "w": "quiebra",
+          "ini": 26.72,
+          "fin": 26.96
+        },
+        {
+          "w": "técnica.",
+          "ini": 27.04,
+          "fin": 27.76
+        }
+      ]
+    }
+  ]
+}

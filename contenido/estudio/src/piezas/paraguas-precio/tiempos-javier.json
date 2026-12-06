@@ -1,0 +1,453 @@
+{
+  "audio": "voz/paraguas-precio-javier.mp3",
+  "duracion": 30.148,
+  "hash": "ff550eef381a264f",
+  "voz": "Javier Rojas - Learning & Storytelling",
+  "voice_id": "eHAEFkimnYz57pupUMcq",
+  "genero": "male",
+  "modelo": "eleven_v4",
+  "caracteres": 456,
+  "escenas": [
+    {
+      "ini": 0,
+      "fin": 4.44,
+      "texto": "Llueve y el paraguas de diez mil ahora cuesta veinte. ¿Abuso?",
+      "palabras": [
+        {
+          "w": "Llueve",
+          "ini": 0,
+          "fin": 0.48
+        },
+        {
+          "w": "y",
+          "ini": 0.64,
+          "fin": 0.72
+        },
+        {
+          "w": "el",
+          "ini": 0.76,
+          "fin": 0.8
+        },
+        {
+          "w": "paraguas",
+          "ini": 0.88,
+          "fin": 1.28
+        },
+        {
+          "w": "de",
+          "ini": 1.36,
+          "fin": 1.44
+        },
+        {
+          "w": "diez",
+          "ini": 1.52,
+          "fin": 1.68
+        },
+        {
+          "w": "mil",
+          "ini": 1.76,
+          "fin": 1.92
+        },
+        {
+          "w": "ahora",
+          "ini": 2.16,
+          "fin": 2.4
+        },
+        {
+          "w": "cuesta",
+          "ini": 2.48,
+          "fin": 2.8
+        },
+        {
+          "w": "veinte.",
+          "ini": 2.88,
+          "fin": 3.48
+        },
+        {
+          "w": "¿Abuso?",
+          "ini": 3.68,
+          "fin": 4.44
+        }
+      ]
+    },
+    {
+      "ini": 4.72,
+      "fin": 6.92,
+      "texto": "De repente, todo el mundo quiere uno.",
+      "palabras": [
+        {
+          "w": "De",
+          "ini": 4.72,
+          "fin": 4.8
+        },
+        {
+          "w": "repente,",
+          "ini": 4.88,
+          "fin": 5.44
+        },
+        {
+          "w": "todo",
+          "ini": 5.56,
+          "fin": 5.68
+        },
+        {
+          "w": "el",
+          "ini": 5.76,
+          "fin": 5.8
+        },
+        {
+          "w": "mundo",
+          "ini": 5.84,
+          "fin": 6.08
+        },
+        {
+          "w": "quiere",
+          "ini": 6.16,
+          "fin": 6.4
+        },
+        {
+          "w": "uno.",
+          "ini": 6.48,
+          "fin": 6.92
+        }
+      ]
+    },
+    {
+      "ini": 7.12,
+      "fin": 9.8,
+      "texto": "Pero el vendedor solo trae veinte paraguas.",
+      "palabras": [
+        {
+          "w": "Pero",
+          "ini": 7.12,
+          "fin": 7.28
+        },
+        {
+          "w": "el",
+          "ini": 7.32,
+          "fin": 7.36
+        },
+        {
+          "w": "vendedor",
+          "ini": 7.44,
+          "fin": 7.84
+        },
+        {
+          "w": "solo",
+          "ini": 8,
+          "fin": 8.16
+        },
+        {
+          "w": "trae",
+          "ini": 8.24,
+          "fin": 8.48
+        },
+        {
+          "w": "veinte",
+          "ini": 8.64,
+          "fin": 8.88
+        },
+        {
+          "w": "paraguas.",
+          "ini": 8.96,
+          "fin": 9.8
+        }
+      ]
+    },
+    {
+      "ini": 10.08,
+      "fin": 15.92,
+      "texto": "Muchos compradores, pocos paraguas: el precio sube hasta que alguien dice «no, gracias».",
+      "palabras": [
+        {
+          "w": "Muchos",
+          "ini": 10.08,
+          "fin": 10.4
+        },
+        {
+          "w": "compradores,",
+          "ini": 10.48,
+          "fin": 11.28
+        },
+        {
+          "w": "pocos",
+          "ini": 11.32,
+          "fin": 11.6
+        },
+        {
+          "w": "paraguas:",
+          "ini": 11.68,
+          "fin": 12.56
+        },
+        {
+          "w": "el",
+          "ini": 12.64,
+          "fin": 12.72
+        },
+        {
+          "w": "precio",
+          "ini": 12.8,
+          "fin": 13.12
+        },
+        {
+          "w": "sube",
+          "ini": 13.24,
+          "fin": 13.4
+        },
+        {
+          "w": "hasta",
+          "ini": 13.44,
+          "fin": 13.68
+        },
+        {
+          "w": "que",
+          "ini": 13.76,
+          "fin": 13.84
+        },
+        {
+          "w": "alguien",
+          "ini": 13.92,
+          "fin": 14.16
+        },
+        {
+          "w": "dice",
+          "ini": 14.36,
+          "fin": 14.56
+        },
+        {
+          "w": "«no,",
+          "ini": 14.96,
+          "fin": 15.36
+        },
+        {
+          "w": "gracias».",
+          "ini": 15.4,
+          "fin": 15.92
+        }
+      ]
+    },
+    {
+      "ini": 16.32,
+      "fin": 19.36,
+      "texto": "¡Felicidades! Has creado el precio de equilibrio.",
+      "palabras": [
+        {
+          "w": "¡Felicidades!",
+          "ini": 16.32,
+          "fin": 17.28
+        },
+        {
+          "w": "Has",
+          "ini": 17.44,
+          "fin": 17.6
+        },
+        {
+          "w": "creado",
+          "ini": 17.68,
+          "fin": 18
+        },
+        {
+          "w": "el",
+          "ini": 18.04,
+          "fin": 18.08
+        },
+        {
+          "w": "precio",
+          "ini": 18.24,
+          "fin": 18.56
+        },
+        {
+          "w": "de",
+          "ini": 18.64,
+          "fin": 18.68
+        },
+        {
+          "w": "equilibrio.",
+          "ini": 18.72,
+          "fin": 19.36
+        }
+      ]
+    },
+    {
+      "ini": 19.76,
+      "fin": 24.52,
+      "texto": "La gente que quiere comprar es la demanda; los paraguas que hay son la oferta.",
+      "palabras": [
+        {
+          "w": "La",
+          "ini": 19.76,
+          "fin": 19.84
+        },
+        {
+          "w": "gente",
+          "ini": 19.88,
+          "fin": 20.08
+        },
+        {
+          "w": "que",
+          "ini": 20.16,
+          "fin": 20.24
+        },
+        {
+          "w": "quiere",
+          "ini": 20.32,
+          "fin": 20.48
+        },
+        {
+          "w": "comprar",
+          "ini": 20.56,
+          "fin": 20.96
+        },
+        {
+          "w": "es",
+          "ini": 21.12,
+          "fin": 21.28
+        },
+        {
+          "w": "la",
+          "ini": 21.36,
+          "fin": 21.44
+        },
+        {
+          "w": "demanda;",
+          "ini": 21.52,
+          "fin": 22.24
+        },
+        {
+          "w": "los",
+          "ini": 22.32,
+          "fin": 22.4
+        },
+        {
+          "w": "paraguas",
+          "ini": 22.48,
+          "fin": 22.88
+        },
+        {
+          "w": "que",
+          "ini": 22.96,
+          "fin": 23.04
+        },
+        {
+          "w": "hay",
+          "ini": 23.16,
+          "fin": 23.28
+        },
+        {
+          "w": "son",
+          "ini": 23.44,
+          "fin": 23.6
+        },
+        {
+          "w": "la",
+          "ini": 23.68,
+          "fin": 23.76
+        },
+        {
+          "w": "oferta.",
+          "ini": 23.84,
+          "fin": 24.52
+        }
+      ]
+    },
+    {
+      "ini": 24.8,
+      "fin": 27.68,
+      "texto": "Cuando deja de llover, el precio vuelve a bajar.",
+      "palabras": [
+        {
+          "w": "Cuando",
+          "ini": 24.8,
+          "fin": 25.04
+        },
+        {
+          "w": "deja",
+          "ini": 25.12,
+          "fin": 25.28
+        },
+        {
+          "w": "de",
+          "ini": 25.36,
+          "fin": 25.44
+        },
+        {
+          "w": "llover,",
+          "ini": 25.547,
+          "fin": 26
+        },
+        {
+          "w": "el",
+          "ini": 26.04,
+          "fin": 26.08
+        },
+        {
+          "w": "precio",
+          "ini": 26.24,
+          "fin": 26.56
+        },
+        {
+          "w": "vuelve",
+          "ini": 26.72,
+          "fin": 26.96
+        },
+        {
+          "w": "a",
+          "ini": 27,
+          "fin": 27.04
+        },
+        {
+          "w": "bajar.",
+          "ini": 27.08,
+          "fin": 27.68
+        }
+      ]
+    },
+    {
+      "ini": 27.92,
+      "fin": 30.16,
+      "texto": "Mándaselo al que se mojó por no pagar.",
+      "palabras": [
+        {
+          "w": "Mándaselo",
+          "ini": 27.92,
+          "fin": 28.48
+        },
+        {
+          "w": "al",
+          "ini": 28.56,
+          "fin": 28.64
+        },
+        {
+          "w": "que",
+          "ini": 28.68,
+          "fin": 28.72
+        },
+        {
+          "w": "se",
+          "ini": 28.8,
+          "fin": 28.88
+        },
+        {
+          "w": "mojó",
+          "ini": 28.96,
+          "fin": 29.12
+        },
+        {
+          "w": "por",
+          "ini": 29.2,
+          "fin": 29.36
+        },
+        {
+          "w": "no",
+          "ini": 29.4,
+          "fin": 29.44
+        },
+        {
+          "w": "pagar.",
+          "ini": 29.52,
+          "fin": 30.16
+        }
+      ]
+    }
+  ]
+}

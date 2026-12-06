@@ -1,0 +1,468 @@
+{
+  "audio": "voz/efecto-red-brian.mp3",
+  "duracion": 32.865,
+  "hash": "6f31b01520fa4080",
+  "voz": "Brian - Warm, Smooth, Confident",
+  "voice_id": "jBlmi27XRORxjPquUeCh",
+  "genero": "male",
+  "modelo": "eleven_v4",
+  "caracteres": 448,
+  "escenas": [
+    {
+      "ini": 0,
+      "fin": 5.84,
+      "texto": "WhatsApp es gratis. ¿Por qué Facebook pagó diecinueve mil millones de dólares por él?",
+      "palabras": [
+        {
+          "w": "WhatsApp",
+          "ini": 0,
+          "fin": 0.56
+        },
+        {
+          "w": "es",
+          "ini": 0.64,
+          "fin": 0.72
+        },
+        {
+          "w": "gratis.",
+          "ini": 0.8,
+          "fin": 1.52
+        },
+        {
+          "w": "¿Por",
+          "ini": 1.68,
+          "fin": 1.84
+        },
+        {
+          "w": "qué",
+          "ini": 1.92,
+          "fin": 2
+        },
+        {
+          "w": "Facebook",
+          "ini": 2.08,
+          "fin": 2.48
+        },
+        {
+          "w": "pagó",
+          "ini": 2.56,
+          "fin": 2.8
+        },
+        {
+          "w": "diecinueve",
+          "ini": 2.88,
+          "fin": 3.44
+        },
+        {
+          "w": "mil",
+          "ini": 3.68,
+          "fin": 3.84
+        },
+        {
+          "w": "millones",
+          "ini": 3.92,
+          "fin": 4.4
+        },
+        {
+          "w": "de",
+          "ini": 4.44,
+          "fin": 4.48
+        },
+        {
+          "w": "dólares",
+          "ini": 4.56,
+          "fin": 4.88
+        },
+        {
+          "w": "por",
+          "ini": 4.96,
+          "fin": 5.12
+        },
+        {
+          "w": "él?",
+          "ini": 5.24,
+          "fin": 5.84
+        }
+      ]
+    },
+    {
+      "ini": 6.32,
+      "fin": 8.76,
+      "texto": "Un teléfono solo no sirve para nada.",
+      "palabras": [
+        {
+          "w": "Un",
+          "ini": 6.32,
+          "fin": 6.4
+        },
+        {
+          "w": "teléfono",
+          "ini": 6.48,
+          "fin": 6.88
+        },
+        {
+          "w": "solo",
+          "ini": 6.96,
+          "fin": 7.28
+        },
+        {
+          "w": "no",
+          "ini": 7.44,
+          "fin": 7.52
+        },
+        {
+          "w": "sirve",
+          "ini": 7.68,
+          "fin": 7.92
+        },
+        {
+          "w": "para",
+          "ini": 8,
+          "fin": 8.16
+        },
+        {
+          "w": "nada.",
+          "ini": 8.24,
+          "fin": 8.76
+        }
+      ]
+    },
+    {
+      "ini": 8.96,
+      "fin": 13.52,
+      "texto": "Con dos, ya hay una conversación; con cinco, hay diez.",
+      "palabras": [
+        {
+          "w": "Con",
+          "ini": 8.96,
+          "fin": 9.12
+        },
+        {
+          "w": "dos,",
+          "ini": 9.2,
+          "fin": 9.68
+        },
+        {
+          "w": "ya",
+          "ini": 9.84,
+          "fin": 10
+        },
+        {
+          "w": "hay",
+          "ini": 10.08,
+          "fin": 10.16
+        },
+        {
+          "w": "una",
+          "ini": 10.24,
+          "fin": 10.32
+        },
+        {
+          "w": "conversación;",
+          "ini": 10.4,
+          "fin": 11.52
+        },
+        {
+          "w": "con",
+          "ini": 11.6,
+          "fin": 11.68
+        },
+        {
+          "w": "cinco,",
+          "ini": 11.84,
+          "fin": 12.48
+        },
+        {
+          "w": "hay",
+          "ini": 12.6,
+          "fin": 12.72
+        },
+        {
+          "w": "diez.",
+          "ini": 12.8,
+          "fin": 13.52
+        }
+      ]
+    },
+    {
+      "ini": 13.76,
+      "fin": 17.92,
+      "texto": "Cada persona nueva vuelve la red más valiosa para todos los demás.",
+      "palabras": [
+        {
+          "w": "Cada",
+          "ini": 13.76,
+          "fin": 13.92
+        },
+        {
+          "w": "persona",
+          "ini": 14,
+          "fin": 14.32
+        },
+        {
+          "w": "nueva",
+          "ini": 14.48,
+          "fin": 14.8
+        },
+        {
+          "w": "vuelve",
+          "ini": 14.88,
+          "fin": 15.12
+        },
+        {
+          "w": "la",
+          "ini": 15.2,
+          "fin": 15.28
+        },
+        {
+          "w": "red",
+          "ini": 15.36,
+          "fin": 15.6
+        },
+        {
+          "w": "más",
+          "ini": 15.76,
+          "fin": 15.92
+        },
+        {
+          "w": "valiosa",
+          "ini": 16,
+          "fin": 16.48
+        },
+        {
+          "w": "para",
+          "ini": 16.56,
+          "fin": 16.72
+        },
+        {
+          "w": "todos",
+          "ini": 16.88,
+          "fin": 17.2
+        },
+        {
+          "w": "los",
+          "ini": 17.28,
+          "fin": 17.36
+        },
+        {
+          "w": "demás.",
+          "ini": 17.44,
+          "fin": 17.92
+        }
+      ]
+    },
+    {
+      "ini": 18.24,
+      "fin": 21.52,
+      "texto": "¡Felicidades! Has creado el efecto de red.",
+      "palabras": [
+        {
+          "w": "¡Felicidades!",
+          "ini": 18.24,
+          "fin": 19.2
+        },
+        {
+          "w": "Has",
+          "ini": 19.44,
+          "fin": 19.68
+        },
+        {
+          "w": "creado",
+          "ini": 19.76,
+          "fin": 20.16
+        },
+        {
+          "w": "el",
+          "ini": 20.24,
+          "fin": 20.4
+        },
+        {
+          "w": "efecto",
+          "ini": 20.48,
+          "fin": 20.96
+        },
+        {
+          "w": "de",
+          "ini": 21,
+          "fin": 21.04
+        },
+        {
+          "w": "red.",
+          "ini": 21.12,
+          "fin": 21.52
+        }
+      ]
+    },
+    {
+      "ini": 22.16,
+      "fin": 26.2,
+      "texto": "Por eso nadie se cambia de app: tus amigos no se van contigo.",
+      "palabras": [
+        {
+          "w": "Por",
+          "ini": 22.16,
+          "fin": 22.24
+        },
+        {
+          "w": "eso",
+          "ini": 22.32,
+          "fin": 22.48
+        },
+        {
+          "w": "nadie",
+          "ini": 22.64,
+          "fin": 22.88
+        },
+        {
+          "w": "se",
+          "ini": 22.96,
+          "fin": 23.12
+        },
+        {
+          "w": "cambia",
+          "ini": 23.2,
+          "fin": 23.36
+        },
+        {
+          "w": "de",
+          "ini": 23.44,
+          "fin": 23.52
+        },
+        {
+          "w": "app:",
+          "ini": 23.6,
+          "fin": 24.16
+        },
+        {
+          "w": "tus",
+          "ini": 24.2,
+          "fin": 24.32
+        },
+        {
+          "w": "amigos",
+          "ini": 24.4,
+          "fin": 24.88
+        },
+        {
+          "w": "no",
+          "ini": 25.04,
+          "fin": 25.12
+        },
+        {
+          "w": "se",
+          "ini": 25.2,
+          "fin": 25.28
+        },
+        {
+          "w": "van",
+          "ini": 25.36,
+          "fin": 25.44
+        },
+        {
+          "w": "contigo.",
+          "ini": 25.52,
+          "fin": 26.2
+        }
+      ]
+    },
+    {
+      "ini": 26.4,
+      "fin": 29.12,
+      "texto": "Pagaron por la gente, no por el código.",
+      "palabras": [
+        {
+          "w": "Pagaron",
+          "ini": 26.4,
+          "fin": 26.8
+        },
+        {
+          "w": "por",
+          "ini": 26.88,
+          "fin": 26.96
+        },
+        {
+          "w": "la",
+          "ini": 27.04,
+          "fin": 27.12
+        },
+        {
+          "w": "gente,",
+          "ini": 27.28,
+          "fin": 28
+        },
+        {
+          "w": "no",
+          "ini": 28.16,
+          "fin": 28.24
+        },
+        {
+          "w": "por",
+          "ini": 28.32,
+          "fin": 28.48
+        },
+        {
+          "w": "el",
+          "ini": 28.52,
+          "fin": 28.56
+        },
+        {
+          "w": "código.",
+          "ini": 28.64,
+          "fin": 29.12
+        }
+      ]
+    },
+    {
+      "ini": 29.76,
+      "fin": 32.88,
+      "texto": "Mándaselo al único del grupo que no tiene WhatsApp.",
+      "palabras": [
+        {
+          "w": "Mándaselo",
+          "ini": 29.76,
+          "fin": 30.24
+        },
+        {
+          "w": "al",
+          "ini": 30.36,
+          "fin": 30.48
+        },
+        {
+          "w": "único",
+          "ini": 30.56,
+          "fin": 30.8
+        },
+        {
+          "w": "del",
+          "ini": 30.88,
+          "fin": 30.96
+        },
+        {
+          "w": "grupo",
+          "ini": 31.04,
+          "fin": 31.36
+        },
+        {
+          "w": "que",
+          "ini": 31.44,
+          "fin": 31.52
+        },
+        {
+          "w": "no",
+          "ini": 31.68,
+          "fin": 31.76
+        },
+        {
+          "w": "tiene",
+          "ini": 31.84,
+          "fin": 32.08
+        },
+        {
+          "w": "WhatsApp.",
+          "ini": 32.36,
+          "fin": 32.88
+        }
+      ]
+    }
+  ]
+}

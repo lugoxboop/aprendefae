@@ -1,0 +1,448 @@
+{
+  "audio": "voz/inventa-dinero-isabel.mp3",
+  "duracion": 33.596,
+  "hash": "41c1dc827b0700ae",
+  "voz": "Isabel - Soft, Calm and Meditative",
+  "voice_id": "ChvF2eSRaJsHDVJhdmbG",
+  "genero": "female",
+  "modelo": "eleven_v4",
+  "caracteres": 463,
+  "escenas": [
+    {
+      "ini": 0,
+      "fin": 5,
+      "texto": "Tienes papas y quieres unos zapatos. Pero el zapatero no quiere papas.",
+      "palabras": [
+        {
+          "w": "Tienes",
+          "ini": 0,
+          "fin": 0.32
+        },
+        {
+          "w": "papas",
+          "ini": 0.4,
+          "fin": 0.96
+        },
+        {
+          "w": "y",
+          "ini": 1,
+          "fin": 1.04
+        },
+        {
+          "w": "quieres",
+          "ini": 1.12,
+          "fin": 1.44
+        },
+        {
+          "w": "unos",
+          "ini": 1.56,
+          "fin": 1.68
+        },
+        {
+          "w": "zapatos.",
+          "ini": 1.8,
+          "fin": 2.56
+        },
+        {
+          "w": "Pero",
+          "ini": 2.8,
+          "fin": 2.88
+        },
+        {
+          "w": "el",
+          "ini": 2.96,
+          "fin": 3
+        },
+        {
+          "w": "zapatero",
+          "ini": 3.04,
+          "fin": 3.6
+        },
+        {
+          "w": "no",
+          "ini": 3.76,
+          "fin": 3.84
+        },
+        {
+          "w": "quiere",
+          "ini": 4,
+          "fin": 4.24
+        },
+        {
+          "w": "papas.",
+          "ini": 4.32,
+          "fin": 5
+        }
+      ]
+    },
+    {
+      "ini": 5.2,
+      "fin": 8.84,
+      "texto": "Quiere pan, y el panadero tampoco quiere papas.",
+      "palabras": [
+        {
+          "w": "Quiere",
+          "ini": 5.2,
+          "fin": 5.44
+        },
+        {
+          "w": "pan,",
+          "ini": 5.6,
+          "fin": 6.32
+        },
+        {
+          "w": "y",
+          "ini": 6.4,
+          "fin": 6.44
+        },
+        {
+          "w": "el",
+          "ini": 6.48,
+          "fin": 6.52
+        },
+        {
+          "w": "panadero",
+          "ini": 6.56,
+          "fin": 7.04
+        },
+        {
+          "w": "tampoco",
+          "ini": 7.2,
+          "fin": 7.68
+        },
+        {
+          "w": "quiere",
+          "ini": 7.76,
+          "fin": 8
+        },
+        {
+          "w": "papas.",
+          "ini": 8.08,
+          "fin": 8.84
+        }
+      ]
+    },
+    {
+      "ini": 9.12,
+      "fin": 13.76,
+      "texto": "Propones algo que todos acepten: conchas, sal, metal.",
+      "palabras": [
+        {
+          "w": "Propones",
+          "ini": 9.12,
+          "fin": 9.6
+        },
+        {
+          "w": "algo",
+          "ini": 9.72,
+          "fin": 9.84
+        },
+        {
+          "w": "que",
+          "ini": 9.92,
+          "fin": 10
+        },
+        {
+          "w": "todos",
+          "ini": 10.24,
+          "fin": 10.56
+        },
+        {
+          "w": "acepten:",
+          "ini": 10.68,
+          "fin": 11.6
+        },
+        {
+          "w": "conchas,",
+          "ini": 11.76,
+          "fin": 12.56
+        },
+        {
+          "w": "sal,",
+          "ini": 12.76,
+          "fin": 13.2
+        },
+        {
+          "w": "metal.",
+          "ini": 13.44,
+          "fin": 13.76
+        }
+      ]
+    },
+    {
+      "ini": 14.4,
+      "fin": 18.56,
+      "texto": "Ahora vendes papas por conchas y con conchas compras zapatos.",
+      "palabras": [
+        {
+          "w": "Ahora",
+          "ini": 14.4,
+          "fin": 14.72
+        },
+        {
+          "w": "vendes",
+          "ini": 14.773,
+          "fin": 15.04
+        },
+        {
+          "w": "papas",
+          "ini": 15.12,
+          "fin": 15.44
+        },
+        {
+          "w": "por",
+          "ini": 15.52,
+          "fin": 15.6
+        },
+        {
+          "w": "conchas",
+          "ini": 15.68,
+          "fin": 16.32
+        },
+        {
+          "w": "y",
+          "ini": 16.48,
+          "fin": 16.52
+        },
+        {
+          "w": "con",
+          "ini": 16.56,
+          "fin": 16.8
+        },
+        {
+          "w": "conchas",
+          "ini": 16.88,
+          "fin": 17.36
+        },
+        {
+          "w": "compras",
+          "ini": 17.44,
+          "fin": 17.76
+        },
+        {
+          "w": "zapatos.",
+          "ini": 17.88,
+          "fin": 18.56
+        }
+      ]
+    },
+    {
+      "ini": 18.72,
+      "fin": 21.36,
+      "texto": "¡Felicidades! Has creado el dinero.",
+      "palabras": [
+        {
+          "w": "¡Felicidades!",
+          "ini": 18.72,
+          "fin": 19.8
+        },
+        {
+          "w": "Has",
+          "ini": 19.92,
+          "fin": 20.16
+        },
+        {
+          "w": "creado",
+          "ini": 20.24,
+          "fin": 20.64
+        },
+        {
+          "w": "el",
+          "ini": 20.68,
+          "fin": 20.72
+        },
+        {
+          "w": "dinero.",
+          "ini": 20.8,
+          "fin": 21.36
+        }
+      ]
+    },
+    {
+      "ini": 21.84,
+      "fin": 25.88,
+      "texto": "Sirve para cambiar, para poner precio y para guardar valor.",
+      "palabras": [
+        {
+          "w": "Sirve",
+          "ini": 21.84,
+          "fin": 22.08
+        },
+        {
+          "w": "para",
+          "ini": 22.16,
+          "fin": 22.32
+        },
+        {
+          "w": "cambiar,",
+          "ini": 22.4,
+          "fin": 23.12
+        },
+        {
+          "w": "para",
+          "ini": 23.2,
+          "fin": 23.28
+        },
+        {
+          "w": "poner",
+          "ini": 23.36,
+          "fin": 23.6
+        },
+        {
+          "w": "precio",
+          "ini": 23.68,
+          "fin": 24.24
+        },
+        {
+          "w": "y",
+          "ini": 24.4,
+          "fin": 24.48
+        },
+        {
+          "w": "para",
+          "ini": 24.56,
+          "fin": 24.64
+        },
+        {
+          "w": "guardar",
+          "ini": 24.72,
+          "fin": 25.04
+        },
+        {
+          "w": "valor.",
+          "ini": 25.12,
+          "fin": 25.88
+        }
+      ]
+    },
+    {
+      "ini": 26.16,
+      "fin": 30.16,
+      "texto": "Sin él, tendrías que encontrar al zapatero que quiera justo tus papas.",
+      "palabras": [
+        {
+          "w": "Sin",
+          "ini": 26.16,
+          "fin": 26.4
+        },
+        {
+          "w": "él,",
+          "ini": 26.52,
+          "fin": 26.8
+        },
+        {
+          "w": "tendrías",
+          "ini": 26.853,
+          "fin": 27.2
+        },
+        {
+          "w": "que",
+          "ini": 27.24,
+          "fin": 27.28
+        },
+        {
+          "w": "encontrar",
+          "ini": 27.36,
+          "fin": 27.76
+        },
+        {
+          "w": "al",
+          "ini": 27.8,
+          "fin": 27.84
+        },
+        {
+          "w": "zapatero",
+          "ini": 27.92,
+          "fin": 28.4
+        },
+        {
+          "w": "que",
+          "ini": 28.44,
+          "fin": 28.48
+        },
+        {
+          "w": "quiera",
+          "ini": 28.64,
+          "fin": 28.88
+        },
+        {
+          "w": "justo",
+          "ini": 28.96,
+          "fin": 29.36
+        },
+        {
+          "w": "tus",
+          "ini": 29.44,
+          "fin": 29.52
+        },
+        {
+          "w": "papas.",
+          "ini": 29.68,
+          "fin": 30.16
+        }
+      ]
+    },
+    {
+      "ini": 30.64,
+      "fin": 33.6,
+      "texto": "Mándaselo al que dice que la plata no sirve para nada.",
+      "palabras": [
+        {
+          "w": "Mándaselo",
+          "ini": 30.64,
+          "fin": 31.12
+        },
+        {
+          "w": "al",
+          "ini": 31.16,
+          "fin": 31.2
+        },
+        {
+          "w": "que",
+          "ini": 31.28,
+          "fin": 31.36
+        },
+        {
+          "w": "dice",
+          "ini": 31.48,
+          "fin": 31.6
+        },
+        {
+          "w": "que",
+          "ini": 31.64,
+          "fin": 31.68
+        },
+        {
+          "w": "la",
+          "ini": 31.76,
+          "fin": 31.84
+        },
+        {
+          "w": "plata",
+          "ini": 31.92,
+          "fin": 32.16
+        },
+        {
+          "w": "no",
+          "ini": 32.24,
+          "fin": 32.32
+        },
+        {
+          "w": "sirve",
+          "ini": 32.36,
+          "fin": 32.56
+        },
+        {
+          "w": "para",
+          "ini": 32.64,
+          "fin": 32.88
+        },
+        {
+          "w": "nada.",
+          "ini": 32.92,
+          "fin": 33.6
+        }
+      ]
+    }
+  ]
+}
