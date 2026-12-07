@@ -80,6 +80,11 @@ jobs:
           for h in https://api.elevenlabs.io https://graph.facebook.com https://api.supabase.com; do
             echo "$h → $(curl -s -o /dev/null -w '%{http_code}' -m 15 $h)"
           done
+          # ¿El token de Instagram sirve? Solo el código HTTP y el nombre de la cuenta, nunca el token.
+          for h in graph.facebook.com graph.instagram.com; do
+            r=$(curl -s -m 15 "https://$h/v23.0/$IG_USER_ID?fields=username&access_token=$IG_ACCESS_TOKEN")
+            echo "instagram $h → $(echo "$r" | jq -c '{username, error: .error.message}' 2>/dev/null || echo sin-respuesta)"
+          done
 
       - name: voces
         if: contains(steps.pedido.outputs.acciones, 'voces')
@@ -151,6 +156,22 @@ jobs:
             node contenido/scripts/subir.mjs "contenido/estudio/salida/$p.mp4" "reels/$fecha-$p.mp4"
             node contenido/scripts/subir.mjs "contenido/estudio/salida/$p-portada.jpg" "reels/$fecha-$p-portada.jpg"
           done
+
+      # Publica Reels directo por la API de Instagram (sin Metricool): "publicar": [{pieza, fecha, portada}]
+      # en el pedido; el video sale del bucket (reels/<fecha>-<pieza>.mp4) y el pie de piezas/<pieza>/pie.txt.
+      - name: publicar
+        if: contains(steps.pedido.outputs.acciones, 'publicar')
+        run: |
+          base="$VITE_SUPABASE_URL/storage/v1/object/public/instagram-publico/reels"
+          falla=0
+          for row in $(jq -c '.publicar[]?' contenido/pedido.json); do
+            p=$(echo "$row" | jq -r .pieza); fe=$(echo "$row" | jq -r '.fecha // empty'); po=$(echo "$row" | jq -r '.portada // 1')
+            [ -n "$fe" ] || fe=$(TZ=America/Bogota date +%Y-%m-%d)
+            echo "== $p ($fe)"
+            IG_GRAPH_HOST=$(jq -r '.ig_host // "graph.facebook.com"' contenido/pedido.json) \
+              node contenido/scripts/publicar.mjs "$base/$fe-$p.mp4" "contenido/estudio/src/piezas/$p/pie.txt" "$po" || falla=1
+          done
+          exit $falla
 
       # Carruseles «Salva tu final»: "carruseles": ["id", ...] en el pedido → láminas JPG 1080×1350
       # al bucket, en carruseles/<fecha>-<id>-01.jpg, -02.jpg… (src/carruseles/<id>.json).
