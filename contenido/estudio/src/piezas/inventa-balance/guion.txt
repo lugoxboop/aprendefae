@@ -1,0 +1,8 @@
+Tienes un negocio de empanadas. ¿Cuánto es tuyo de verdad?
+A la izquierda, lo que tienes: el horno y la plata en caja.
+A la derecha, lo que debes: el préstamo de tu tía.
+Lo que tienes menos lo que debes es lo que de verdad es tuyo.
+¡Felicidades! Has creado el balance general.
+Lo que tienes es el activo; lo que debes, el pasivo; lo tuyo, el patrimonio.
+Siempre cuadra: activo igual a pasivo más patrimonio.
+Mándaselo al que tiene parcial de contabilidad esta semana.
