@@ -1,0 +1,498 @@
+{
+  "audio": "voz/inventa-balance-alma.mp3",
+  "duracion": 31.428,
+  "hash": "8378ebeef53a8baf",
+  "voz": "Alma - Soothing & Warm",
+  "voice_id": "8gK5gnQBZnJWm1ta8R8X",
+  "genero": "female",
+  "modelo": "eleven_v4",
+  "caracteres": 474,
+  "escenas": [
+    {
+      "ini": 0,
+      "fin": 4,
+      "texto": "Tienes un negocio de empanadas. ¿Cuánto es tuyo de verdad?",
+      "palabras": [
+        {
+          "w": "Tienes",
+          "ini": 0,
+          "fin": 0.32
+        },
+        {
+          "w": "un",
+          "ini": 0.4,
+          "fin": 0.48
+        },
+        {
+          "w": "negocio",
+          "ini": 0.56,
+          "fin": 0.88
+        },
+        {
+          "w": "de",
+          "ini": 0.92,
+          "fin": 0.96
+        },
+        {
+          "w": "empanadas.",
+          "ini": 1.04,
+          "fin": 1.88
+        },
+        {
+          "w": "¿Cuánto",
+          "ini": 2.08,
+          "fin": 2.4
+        },
+        {
+          "w": "es",
+          "ini": 2.48,
+          "fin": 2.56
+        },
+        {
+          "w": "tuyo",
+          "ini": 2.64,
+          "fin": 2.88
+        },
+        {
+          "w": "de",
+          "ini": 2.92,
+          "fin": 2.96
+        },
+        {
+          "w": "verdad?",
+          "ini": 3.04,
+          "fin": 4
+        }
+      ]
+    },
+    {
+      "ini": 4.04,
+      "fin": 7.76,
+      "texto": "A la izquierda, lo que tienes: el horno y la plata en caja.",
+      "palabras": [
+        {
+          "w": "A",
+          "ini": 4.04,
+          "fin": 4.08
+        },
+        {
+          "w": "la",
+          "ini": 4.16,
+          "fin": 4.2
+        },
+        {
+          "w": "izquierda,",
+          "ini": 4.24,
+          "fin": 4.88
+        },
+        {
+          "w": "lo",
+          "ini": 4.92,
+          "fin": 4.96
+        },
+        {
+          "w": "que",
+          "ini": 5.04,
+          "fin": 5.12
+        },
+        {
+          "w": "tienes:",
+          "ini": 5.2,
+          "fin": 5.92
+        },
+        {
+          "w": "el",
+          "ini": 6,
+          "fin": 6.08
+        },
+        {
+          "w": "horno",
+          "ini": 6.12,
+          "fin": 6.48
+        },
+        {
+          "w": "y",
+          "ini": 6.56,
+          "fin": 6.6
+        },
+        {
+          "w": "la",
+          "ini": 6.64,
+          "fin": 6.72
+        },
+        {
+          "w": "plata",
+          "ini": 6.8,
+          "fin": 7.04
+        },
+        {
+          "w": "en",
+          "ini": 7.08,
+          "fin": 7.12
+        },
+        {
+          "w": "caja.",
+          "ini": 7.2,
+          "fin": 7.76
+        }
+      ]
+    },
+    {
+      "ini": 8,
+      "fin": 11.48,
+      "texto": "A la derecha, lo que debes: el préstamo de tu tía.",
+      "palabras": [
+        {
+          "w": "A",
+          "ini": 8,
+          "fin": 8.04
+        },
+        {
+          "w": "la",
+          "ini": 8.08,
+          "fin": 8.16
+        },
+        {
+          "w": "derecha,",
+          "ini": 8.24,
+          "fin": 8.88
+        },
+        {
+          "w": "lo",
+          "ini": 8.96,
+          "fin": 9.04
+        },
+        {
+          "w": "que",
+          "ini": 9.12,
+          "fin": 9.2
+        },
+        {
+          "w": "debes:",
+          "ini": 9.28,
+          "fin": 9.92
+        },
+        {
+          "w": "el",
+          "ini": 10,
+          "fin": 10.08
+        },
+        {
+          "w": "préstamo",
+          "ini": 10.16,
+          "fin": 10.64
+        },
+        {
+          "w": "de",
+          "ini": 10.68,
+          "fin": 10.72
+        },
+        {
+          "w": "tu",
+          "ini": 10.8,
+          "fin": 10.88
+        },
+        {
+          "w": "tía.",
+          "ini": 10.92,
+          "fin": 11.48
+        }
+      ]
+    },
+    {
+      "ini": 11.76,
+      "fin": 15.4,
+      "texto": "Lo que tienes menos lo que debes es lo que de verdad es tuyo.",
+      "palabras": [
+        {
+          "w": "Lo",
+          "ini": 11.76,
+          "fin": 11.84
+        },
+        {
+          "w": "que",
+          "ini": 11.92,
+          "fin": 12
+        },
+        {
+          "w": "tienes",
+          "ini": 12.08,
+          "fin": 12.4
+        },
+        {
+          "w": "menos",
+          "ini": 12.48,
+          "fin": 12.8
+        },
+        {
+          "w": "lo",
+          "ini": 12.84,
+          "fin": 12.88
+        },
+        {
+          "w": "que",
+          "ini": 12.96,
+          "fin": 13.04
+        },
+        {
+          "w": "debes",
+          "ini": 13.12,
+          "fin": 13.52
+        },
+        {
+          "w": "es",
+          "ini": 13.6,
+          "fin": 13.76
+        },
+        {
+          "w": "lo",
+          "ini": 13.84,
+          "fin": 13.92
+        },
+        {
+          "w": "que",
+          "ini": 14,
+          "fin": 14.08
+        },
+        {
+          "w": "de",
+          "ini": 14.12,
+          "fin": 14.16
+        },
+        {
+          "w": "verdad",
+          "ini": 14.24,
+          "fin": 14.64
+        },
+        {
+          "w": "es",
+          "ini": 14.72,
+          "fin": 14.8
+        },
+        {
+          "w": "tuyo.",
+          "ini": 14.88,
+          "fin": 15.4
+        }
+      ]
+    },
+    {
+      "ini": 15.6,
+      "fin": 18.6,
+      "texto": "¡Felicidades! Has creado el balance general.",
+      "palabras": [
+        {
+          "w": "¡Felicidades!",
+          "ini": 15.6,
+          "fin": 16.6
+        },
+        {
+          "w": "Has",
+          "ini": 16.72,
+          "fin": 16.96
+        },
+        {
+          "w": "creado",
+          "ini": 17.04,
+          "fin": 17.36
+        },
+        {
+          "w": "el",
+          "ini": 17.4,
+          "fin": 17.44
+        },
+        {
+          "w": "balance",
+          "ini": 17.52,
+          "fin": 17.92
+        },
+        {
+          "w": "general.",
+          "ini": 18,
+          "fin": 18.6
+        }
+      ]
+    },
+    {
+      "ini": 18.8,
+      "fin": 24.24,
+      "texto": "Lo que tienes es el activo; lo que debes, el pasivo; lo tuyo, el patrimonio.",
+      "palabras": [
+        {
+          "w": "Lo",
+          "ini": 18.8,
+          "fin": 18.88
+        },
+        {
+          "w": "que",
+          "ini": 18.96,
+          "fin": 19.04
+        },
+        {
+          "w": "tienes",
+          "ini": 19.12,
+          "fin": 19.52
+        },
+        {
+          "w": "es",
+          "ini": 19.6,
+          "fin": 19.68
+        },
+        {
+          "w": "el",
+          "ini": 19.72,
+          "fin": 19.76
+        },
+        {
+          "w": "activo;",
+          "ini": 19.84,
+          "fin": 20.56
+        },
+        {
+          "w": "lo",
+          "ini": 20.6,
+          "fin": 20.64
+        },
+        {
+          "w": "que",
+          "ini": 20.72,
+          "fin": 20.8
+        },
+        {
+          "w": "debes,",
+          "ini": 20.88,
+          "fin": 21.36
+        },
+        {
+          "w": "el",
+          "ini": 21.4,
+          "fin": 21.44
+        },
+        {
+          "w": "pasivo;",
+          "ini": 21.52,
+          "fin": 22.32
+        },
+        {
+          "w": "lo",
+          "ini": 22.36,
+          "fin": 22.4
+        },
+        {
+          "w": "tuyo,",
+          "ini": 22.56,
+          "fin": 23.04
+        },
+        {
+          "w": "el",
+          "ini": 23.12,
+          "fin": 23.2
+        },
+        {
+          "w": "patrimonio.",
+          "ini": 23.28,
+          "fin": 24.24
+        }
+      ]
+    },
+    {
+      "ini": 24.32,
+      "fin": 28.48,
+      "texto": "Siempre cuadra: activo igual a pasivo más patrimonio.",
+      "palabras": [
+        {
+          "w": "Siempre",
+          "ini": 24.32,
+          "fin": 24.72
+        },
+        {
+          "w": "cuadra:",
+          "ini": 24.8,
+          "fin": 25.44
+        },
+        {
+          "w": "activo",
+          "ini": 25.52,
+          "fin": 26
+        },
+        {
+          "w": "igual",
+          "ini": 26.16,
+          "fin": 26.48
+        },
+        {
+          "w": "a",
+          "ini": 26.52,
+          "fin": 26.56
+        },
+        {
+          "w": "pasivo",
+          "ini": 26.64,
+          "fin": 27.12
+        },
+        {
+          "w": "más",
+          "ini": 27.28,
+          "fin": 27.44
+        },
+        {
+          "w": "patrimonio.",
+          "ini": 27.52,
+          "fin": 28.48
+        }
+      ]
+    },
+    {
+      "ini": 28.52,
+      "fin": 31.44,
+      "texto": "Mándaselo al que tiene parcial de contabilidad esta semana.",
+      "palabras": [
+        {
+          "w": "Mándaselo",
+          "ini": 28.52,
+          "fin": 28.96
+        },
+        {
+          "w": "al",
+          "ini": 29,
+          "fin": 29.04
+        },
+        {
+          "w": "que",
+          "ini": 29.08,
+          "fin": 29.12
+        },
+        {
+          "w": "tiene",
+          "ini": 29.2,
+          "fin": 29.36
+        },
+        {
+          "w": "parcial",
+          "ini": 29.44,
+          "fin": 29.76
+        },
+        {
+          "w": "de",
+          "ini": 29.8,
+          "fin": 29.84
+        },
+        {
+          "w": "contabilidad",
+          "ini": 29.92,
+          "fin": 30.48
+        },
+        {
+          "w": "esta",
+          "ini": 30.6,
+          "fin": 30.72
+        },
+        {
+          "w": "semana.",
+          "ini": 30.8,
+          "fin": 31.44
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,463 @@
+{
+  "audio": "voz/inventa-impuesto-juan.mp3",
+  "duracion": 30.697,
+  "hash": "9aa067186b56a49d",
+  "voz": "Juan - Clear & Expressive",
+  "voice_id": "FA1FBP9TKxnBiw45fHmS",
+  "genero": "male",
+  "modelo": "eleven_v4",
+  "caracteres": 456,
+  "escenas": [
+    {
+      "ini": 0,
+      "fin": 4.76,
+      "texto": "El ascensor de tu edificio se dañó y arreglarlo cuesta diez millones.",
+      "palabras": [
+        {
+          "w": "El",
+          "ini": 0,
+          "fin": 0.16
+        },
+        {
+          "w": "ascensor",
+          "ini": 0.24,
+          "fin": 0.64
+        },
+        {
+          "w": "de",
+          "ini": 0.68,
+          "fin": 0.72
+        },
+        {
+          "w": "tu",
+          "ini": 0.8,
+          "fin": 0.88
+        },
+        {
+          "w": "edificio",
+          "ini": 0.92,
+          "fin": 1.44
+        },
+        {
+          "w": "se",
+          "ini": 1.52,
+          "fin": 1.6
+        },
+        {
+          "w": "dañó",
+          "ini": 1.68,
+          "fin": 2
+        },
+        {
+          "w": "y",
+          "ini": 2.24,
+          "fin": 2.32
+        },
+        {
+          "w": "arreglarlo",
+          "ini": 2.36,
+          "fin": 2.96
+        },
+        {
+          "w": "cuesta",
+          "ini": 3.093,
+          "fin": 3.36
+        },
+        {
+          "w": "diez",
+          "ini": 3.52,
+          "fin": 3.84
+        },
+        {
+          "w": "millones.",
+          "ini": 3.92,
+          "fin": 4.76
+        }
+      ]
+    },
+    {
+      "ini": 5.04,
+      "fin": 8.16,
+      "texto": "Nadie lo va a pagar solo, pero todos lo usan.",
+      "palabras": [
+        {
+          "w": "Nadie",
+          "ini": 5.04,
+          "fin": 5.36
+        },
+        {
+          "w": "lo",
+          "ini": 5.44,
+          "fin": 5.52
+        },
+        {
+          "w": "va",
+          "ini": 5.56,
+          "fin": 5.6
+        },
+        {
+          "w": "a",
+          "ini": 5.627,
+          "fin": 5.653
+        },
+        {
+          "w": "pagar",
+          "ini": 5.68,
+          "fin": 6
+        },
+        {
+          "w": "solo,",
+          "ini": 6.08,
+          "fin": 6.64
+        },
+        {
+          "w": "pero",
+          "ini": 6.72,
+          "fin": 6.92
+        },
+        {
+          "w": "todos",
+          "ini": 7.04,
+          "fin": 7.36
+        },
+        {
+          "w": "lo",
+          "ini": 7.44,
+          "fin": 7.52
+        },
+        {
+          "w": "usan.",
+          "ini": 7.6,
+          "fin": 8.16
+        }
+      ]
+    },
+    {
+      "ini": 8.4,
+      "fin": 11.32,
+      "texto": "Cada apartamento pone una parte según su tamaño.",
+      "palabras": [
+        {
+          "w": "Cada",
+          "ini": 8.4,
+          "fin": 8.56
+        },
+        {
+          "w": "apartamento",
+          "ini": 8.64,
+          "fin": 9.36
+        },
+        {
+          "w": "pone",
+          "ini": 9.48,
+          "fin": 9.6
+        },
+        {
+          "w": "una",
+          "ini": 9.68,
+          "fin": 9.76
+        },
+        {
+          "w": "parte",
+          "ini": 9.84,
+          "fin": 10.16
+        },
+        {
+          "w": "según",
+          "ini": 10.24,
+          "fin": 10.48
+        },
+        {
+          "w": "su",
+          "ini": 10.56,
+          "fin": 10.64
+        },
+        {
+          "w": "tamaño.",
+          "ini": 10.68,
+          "fin": 11.32
+        }
+      ]
+    },
+    {
+      "ini": 11.52,
+      "fin": 14.72,
+      "texto": "Juntan la plata y el administrador contrata el arreglo.",
+      "palabras": [
+        {
+          "w": "Juntan",
+          "ini": 11.52,
+          "fin": 11.84
+        },
+        {
+          "w": "la",
+          "ini": 11.92,
+          "fin": 12
+        },
+        {
+          "w": "plata",
+          "ini": 12.08,
+          "fin": 12.4
+        },
+        {
+          "w": "y",
+          "ini": 12.56,
+          "fin": 12.64
+        },
+        {
+          "w": "el",
+          "ini": 12.68,
+          "fin": 12.72
+        },
+        {
+          "w": "administrador",
+          "ini": 12.96,
+          "fin": 13.44
+        },
+        {
+          "w": "contrata",
+          "ini": 13.52,
+          "fin": 14
+        },
+        {
+          "w": "el",
+          "ini": 14.04,
+          "fin": 14.08
+        },
+        {
+          "w": "arreglo.",
+          "ini": 14.16,
+          "fin": 14.72
+        }
+      ]
+    },
+    {
+      "ini": 14.88,
+      "fin": 17.44,
+      "texto": "¡Felicidades! Has creado un impuesto.",
+      "palabras": [
+        {
+          "w": "¡Felicidades!",
+          "ini": 14.88,
+          "fin": 15.84
+        },
+        {
+          "w": "Has",
+          "ini": 16.08,
+          "fin": 16.24
+        },
+        {
+          "w": "creado",
+          "ini": 16.32,
+          "fin": 16.64
+        },
+        {
+          "w": "un",
+          "ini": 16.68,
+          "fin": 16.72
+        },
+        {
+          "w": "impuesto.",
+          "ini": 16.8,
+          "fin": 17.44
+        }
+      ]
+    },
+    {
+      "ini": 17.84,
+      "fin": 22.08,
+      "texto": "El tamaño del apartamento es la base; el porcentaje, la tarifa.",
+      "palabras": [
+        {
+          "w": "El",
+          "ini": 17.84,
+          "fin": 17.92
+        },
+        {
+          "w": "tamaño",
+          "ini": 18,
+          "fin": 18.32
+        },
+        {
+          "w": "del",
+          "ini": 18.4,
+          "fin": 18.48
+        },
+        {
+          "w": "apartamento",
+          "ini": 18.56,
+          "fin": 19.28
+        },
+        {
+          "w": "es",
+          "ini": 19.36,
+          "fin": 19.52
+        },
+        {
+          "w": "la",
+          "ini": 19.56,
+          "fin": 19.6
+        },
+        {
+          "w": "base;",
+          "ini": 19.68,
+          "fin": 20.32
+        },
+        {
+          "w": "el",
+          "ini": 20.36,
+          "fin": 20.4
+        },
+        {
+          "w": "porcentaje,",
+          "ini": 20.48,
+          "fin": 21.44
+        },
+        {
+          "w": "la",
+          "ini": 21.48,
+          "fin": 21.52
+        },
+        {
+          "w": "tarifa.",
+          "ini": 21.6,
+          "fin": 22.08
+        }
+      ]
+    },
+    {
+      "ini": 22.48,
+      "fin": 26.96,
+      "texto": "Lo que se arregla con esa plata, para todos, es el gasto público.",
+      "palabras": [
+        {
+          "w": "Lo",
+          "ini": 22.48,
+          "fin": 22.56
+        },
+        {
+          "w": "que",
+          "ini": 22.6,
+          "fin": 22.64
+        },
+        {
+          "w": "se",
+          "ini": 22.72,
+          "fin": 22.8
+        },
+        {
+          "w": "arregla",
+          "ini": 22.88,
+          "fin": 23.2
+        },
+        {
+          "w": "con",
+          "ini": 23.28,
+          "fin": 23.36
+        },
+        {
+          "w": "esa",
+          "ini": 23.44,
+          "fin": 23.6
+        },
+        {
+          "w": "plata,",
+          "ini": 23.68,
+          "fin": 24.32
+        },
+        {
+          "w": "para",
+          "ini": 24.44,
+          "fin": 24.56
+        },
+        {
+          "w": "todos,",
+          "ini": 24.72,
+          "fin": 25.44
+        },
+        {
+          "w": "es",
+          "ini": 25.56,
+          "fin": 25.68
+        },
+        {
+          "w": "el",
+          "ini": 25.84,
+          "fin": 26
+        },
+        {
+          "w": "gasto",
+          "ini": 26.08,
+          "fin": 26.4
+        },
+        {
+          "w": "público.",
+          "ini": 26.48,
+          "fin": 26.96
+        }
+      ]
+    },
+    {
+      "ini": 27.36,
+      "fin": 30.72,
+      "texto": "Mándaselo al que dice que los impuestos no sirven para nada.",
+      "palabras": [
+        {
+          "w": "Mándaselo",
+          "ini": 27.36,
+          "fin": 27.84
+        },
+        {
+          "w": "al",
+          "ini": 27.88,
+          "fin": 27.92
+        },
+        {
+          "w": "que",
+          "ini": 28,
+          "fin": 28.08
+        },
+        {
+          "w": "dice",
+          "ini": 28.2,
+          "fin": 28.32
+        },
+        {
+          "w": "que",
+          "ini": 28.4,
+          "fin": 28.48
+        },
+        {
+          "w": "los",
+          "ini": 28.52,
+          "fin": 28.56
+        },
+        {
+          "w": "impuestos",
+          "ini": 28.64,
+          "fin": 29.2
+        },
+        {
+          "w": "no",
+          "ini": 29.36,
+          "fin": 29.44
+        },
+        {
+          "w": "sirven",
+          "ini": 29.52,
+          "fin": 29.84
+        },
+        {
+          "w": "para",
+          "ini": 29.92,
+          "fin": 30.08
+        },
+        {
+          "w": "nada.",
+          "ini": 30.16,
+          "fin": 30.72
+        }
+      ]
+    }
+  ]
+}

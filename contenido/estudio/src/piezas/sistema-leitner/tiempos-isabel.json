@@ -1,0 +1,453 @@
+{
+  "audio": "voz/sistema-leitner-isabel.mp3",
+  "duracion": 31.898,
+  "hash": "fd965907d914fce6",
+  "voz": "Isabel - Soft, Calm and Meditative",
+  "voice_id": "ChvF2eSRaJsHDVJhdmbG",
+  "genero": "female",
+  "modelo": "eleven_v4",
+  "caracteres": 470,
+  "escenas": [
+    {
+      "ini": 0,
+      "fin": 3.96,
+      "texto": "Tienes que memorizar cincuenta conceptos para el parcial del viernes.",
+      "palabras": [
+        {
+          "w": "Tienes",
+          "ini": 0,
+          "fin": 0.24
+        },
+        {
+          "w": "que",
+          "ini": 0.32,
+          "fin": 0.36
+        },
+        {
+          "w": "memorizar",
+          "ini": 0.4,
+          "fin": 0.96
+        },
+        {
+          "w": "cincuenta",
+          "ini": 1.12,
+          "fin": 1.68
+        },
+        {
+          "w": "conceptos",
+          "ini": 1.76,
+          "fin": 2.32
+        },
+        {
+          "w": "para",
+          "ini": 2.4,
+          "fin": 2.48
+        },
+        {
+          "w": "el",
+          "ini": 2.56,
+          "fin": 2.6
+        },
+        {
+          "w": "parcial",
+          "ini": 2.64,
+          "fin": 2.96
+        },
+        {
+          "w": "del",
+          "ini": 3.04,
+          "fin": 3.12
+        },
+        {
+          "w": "viernes.",
+          "ini": 3.2,
+          "fin": 3.96
+        }
+      ]
+    },
+    {
+      "ini": 4.16,
+      "fin": 8.88,
+      "texto": "Escribe cada uno en una tarjeta: pregunta adelante, respuesta atrás.",
+      "palabras": [
+        {
+          "w": "Escribe",
+          "ini": 4.16,
+          "fin": 4.56
+        },
+        {
+          "w": "cada",
+          "ini": 4.72,
+          "fin": 4.96
+        },
+        {
+          "w": "uno",
+          "ini": 5.04,
+          "fin": 5.2
+        },
+        {
+          "w": "en",
+          "ini": 5.24,
+          "fin": 5.28
+        },
+        {
+          "w": "una",
+          "ini": 5.36,
+          "fin": 5.52
+        },
+        {
+          "w": "tarjeta:",
+          "ini": 5.6,
+          "fin": 6.48
+        },
+        {
+          "w": "pregunta",
+          "ini": 6.6,
+          "fin": 6.88
+        },
+        {
+          "w": "adelante,",
+          "ini": 6.96,
+          "fin": 7.76
+        },
+        {
+          "w": "respuesta",
+          "ini": 7.84,
+          "fin": 8.32
+        },
+        {
+          "w": "atrás.",
+          "ini": 8.44,
+          "fin": 8.88
+        }
+      ]
+    },
+    {
+      "ini": 9.28,
+      "fin": 13.96,
+      "texto": "Haz tres cajas. Si aciertas, la tarjeta pasa a la siguiente.",
+      "palabras": [
+        {
+          "w": "Haz",
+          "ini": 9.28,
+          "fin": 9.52
+        },
+        {
+          "w": "tres",
+          "ini": 9.68,
+          "fin": 9.92
+        },
+        {
+          "w": "cajas.",
+          "ini": 10,
+          "fin": 10.72
+        },
+        {
+          "w": "Si",
+          "ini": 10.96,
+          "fin": 11.04
+        },
+        {
+          "w": "aciertas,",
+          "ini": 11.16,
+          "fin": 11.92
+        },
+        {
+          "w": "la",
+          "ini": 11.96,
+          "fin": 12
+        },
+        {
+          "w": "tarjeta",
+          "ini": 12.08,
+          "fin": 12.48
+        },
+        {
+          "w": "pasa",
+          "ini": 12.64,
+          "fin": 12.88
+        },
+        {
+          "w": "a",
+          "ini": 12.96,
+          "fin": 13
+        },
+        {
+          "w": "la",
+          "ini": 13.04,
+          "fin": 13.12
+        },
+        {
+          "w": "siguiente.",
+          "ini": 13.2,
+          "fin": 13.96
+        }
+      ]
+    },
+    {
+      "ini": 14.16,
+      "fin": 18.12,
+      "texto": "Si fallas, vuelve a la primera, que repasas todos los días.",
+      "palabras": [
+        {
+          "w": "Si",
+          "ini": 14.16,
+          "fin": 14.24
+        },
+        {
+          "w": "fallas,",
+          "ini": 14.4,
+          "fin": 15.12
+        },
+        {
+          "w": "vuelve",
+          "ini": 15.2,
+          "fin": 15.44
+        },
+        {
+          "w": "a",
+          "ini": 15.48,
+          "fin": 15.52
+        },
+        {
+          "w": "la",
+          "ini": 15.56,
+          "fin": 15.6
+        },
+        {
+          "w": "primera,",
+          "ini": 15.68,
+          "fin": 16.16
+        },
+        {
+          "w": "que",
+          "ini": 16.2,
+          "fin": 16.24
+        },
+        {
+          "w": "repasas",
+          "ini": 16.32,
+          "fin": 16.88
+        },
+        {
+          "w": "todos",
+          "ini": 16.96,
+          "fin": 17.2
+        },
+        {
+          "w": "los",
+          "ini": 17.28,
+          "fin": 17.36
+        },
+        {
+          "w": "días.",
+          "ini": 17.44,
+          "fin": 18.12
+        }
+      ]
+    },
+    {
+      "ini": 18.4,
+      "fin": 21.56,
+      "texto": "¡Felicidades! Has creado el sistema Leitner.",
+      "palabras": [
+        {
+          "w": "¡Felicidades!",
+          "ini": 18.4,
+          "fin": 19.48
+        },
+        {
+          "w": "Has",
+          "ini": 19.6,
+          "fin": 19.84
+        },
+        {
+          "w": "creado",
+          "ini": 19.92,
+          "fin": 20.16
+        },
+        {
+          "w": "el",
+          "ini": 20.2,
+          "fin": 20.24
+        },
+        {
+          "w": "sistema",
+          "ini": 20.32,
+          "fin": 20.72
+        },
+        {
+          "w": "Leitner.",
+          "ini": 20.8,
+          "fin": 21.56
+        }
+      ]
+    },
+    {
+      "ini": 21.76,
+      "fin": 25.28,
+      "texto": "Repasas más lo que no sabes y menos lo que ya dominas.",
+      "palabras": [
+        {
+          "w": "Repasas",
+          "ini": 21.76,
+          "fin": 22.32
+        },
+        {
+          "w": "más",
+          "ini": 22.4,
+          "fin": 22.56
+        },
+        {
+          "w": "lo",
+          "ini": 22.64,
+          "fin": 22.72
+        },
+        {
+          "w": "que",
+          "ini": 22.76,
+          "fin": 22.8
+        },
+        {
+          "w": "no",
+          "ini": 22.88,
+          "fin": 22.96
+        },
+        {
+          "w": "sabes",
+          "ini": 23.04,
+          "fin": 23.44
+        },
+        {
+          "w": "y",
+          "ini": 23.68,
+          "fin": 23.76
+        },
+        {
+          "w": "menos",
+          "ini": 23.84,
+          "fin": 24.16
+        },
+        {
+          "w": "lo",
+          "ini": 24.24,
+          "fin": 24.32
+        },
+        {
+          "w": "que",
+          "ini": 24.36,
+          "fin": 24.4
+        },
+        {
+          "w": "ya",
+          "ini": 24.48,
+          "fin": 24.64
+        },
+        {
+          "w": "dominas.",
+          "ini": 24.76,
+          "fin": 25.28
+        }
+      ]
+    },
+    {
+      "ini": 25.68,
+      "fin": 29.52,
+      "texto": "Lo inventó Sebastian Leitner en mil novecientos setenta y dos.",
+      "palabras": [
+        {
+          "w": "Lo",
+          "ini": 25.68,
+          "fin": 25.76
+        },
+        {
+          "w": "inventó",
+          "ini": 25.8,
+          "fin": 26.16
+        },
+        {
+          "w": "Sebastian",
+          "ini": 26.24,
+          "fin": 26.72
+        },
+        {
+          "w": "Leitner",
+          "ini": 26.8,
+          "fin": 27.28
+        },
+        {
+          "w": "en",
+          "ini": 27.4,
+          "fin": 27.52
+        },
+        {
+          "w": "mil",
+          "ini": 27.6,
+          "fin": 27.68
+        },
+        {
+          "w": "novecientos",
+          "ini": 27.76,
+          "fin": 28.24
+        },
+        {
+          "w": "setenta",
+          "ini": 28.32,
+          "fin": 28.64
+        },
+        {
+          "w": "y",
+          "ini": 28.72,
+          "fin": 28.8
+        },
+        {
+          "w": "dos.",
+          "ini": 28.92,
+          "fin": 29.52
+        }
+      ]
+    },
+    {
+      "ini": 29.6,
+      "fin": 31.92,
+      "texto": "Mándaselo al que relee todo el cuaderno.",
+      "palabras": [
+        {
+          "w": "Mándaselo",
+          "ini": 29.6,
+          "fin": 30.08
+        },
+        {
+          "w": "al",
+          "ini": 30.12,
+          "fin": 30.16
+        },
+        {
+          "w": "que",
+          "ini": 30.24,
+          "fin": 30.32
+        },
+        {
+          "w": "relee",
+          "ini": 30.4,
+          "fin": 30.72
+        },
+        {
+          "w": "todo",
+          "ini": 30.8,
+          "fin": 30.96
+        },
+        {
+          "w": "el",
+          "ini": 31,
+          "fin": 31.04
+        },
+        {
+          "w": "cuaderno.",
+          "ini": 31.12,
+          "fin": 31.92
+        }
+      ]
+    }
+  ]
+}
