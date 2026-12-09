@@ -16,7 +16,7 @@ import { marcoLG, golpe } from "../lg/marco.jsx";
 import { Chip, Tablon, Chispas, Logro, Hoja, Globo, Flecha, rampa, sale, pulso, lerp, rebote, VERDE3, ROJO3, AZUL3, MANGO } from "../gpf/piezas.jsx";
 import DATOS from "./tiempos.json";
 
-const T = crearTiempo(DATOS, { extra: [0.3, 0.25, 0.3, 0.3, 0.3, 0.3, RETO_S + 0.4, 0.25, 0.3, 0.3, 0.3, 0.25] });
+const T = crearTiempo(DATOS, { extra: [0.3, 0.25, 0.3, 0.3, 0.3, 0.3, 0.3, RETO_S + 0.4, 0.25, 0.3, 0.3, 0.25] });
 const { S, E, W } = T;
 const M = {
   sabe: W(1, "sabe", 0.15), mirarlo: W(1, "mirarlo", 0.45), escrito: W(1, "escrito", 0.75),
