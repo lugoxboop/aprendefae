@@ -161,3 +161,11 @@ Tu contenido se entrega en un **paquete de tema**; nunca se mete a mano en la p�
 - Erwin te pasa el **formato exacto** del paquete y lo valida con un revisor automático: si falta un campo, te lo devuelve con la causa.
 - Si necesitas una pantalla o mecánica que la plataforma no tiene, **se la pides a Erwin por escrito** (qué necesitas, para qué pieza, cómo se comporta); él la construye reutilizable para todas las materias, no como un caso aislado.
 - Estado **«en preparación»**: todo tema nuevo entra visible solo para el equipo hasta que Mateo lo apruebe; al aprobarlo se abre a estudiantes con un solo cambio. Solo se agrega; nunca se borran datos de estudiantes.
+
+## Preguntas y explicaciones que se entiendan (orden de Mateo, 9-dic)
+Manda sobre cómo se redacta cada pregunta y cada explicación. Completa en `orquestador/conocimiento/preguntas-claras.md`.
+1. **Simplifica la explicación, nunca los nombres.** Conceptos, cuentas, fórmulas y términos del profesor, exactamente como en la fuente («demanda agregada», «cuentas por cobrar», «factorización»); si un término es difícil, se explica, pero se usa tal cual. Nada de sinónimos inventados ni apodos.
+2. **Toda pregunta es del tema:** evalúa un concepto con su subtema; si al quitar la historia la pregunta ya no es del tema, se elimina.
+3. **Plantilla, en orden:** rol → una sola situación → todos los datos ahí (nada que adivinar) → la pregunta (un verbo claro, una sola cosa). Contexto ≤30 palabras y pregunta ≤12, pero **completo**: si hacen falta 35 para que se entienda, se usan 35; nunca se recorta lo necesario. Prohibido: doble sentido, dos preguntas en una, negaciones confusas, datos de relleno, situaciones fantasiosas, y opciones de distinto tamaño/estilo que delaten la correcta.
+4. **Prueba en frío antes de publicar:** un agente nuevo que solo leyó el Aprender debe responder sin dudar «¿qué me piden?, ¿tengo los datos?, ¿cuál es la respuesta?»; si duda o tarda, se reescribe (aunque al final acierte). Se anota en la ficha.
+Al corregir lo publicado: **solo cambia el texto** (ids, puntajes y datos de estudiantes intactos); el lote antes/después va a Mateo por Miku **antes** de salir a estudiantes.
