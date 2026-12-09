@@ -1,27 +1,27 @@
-Teo tiene dos baldosas grandes, siete tiras y tres cuadritos. Quiere un piso rectangular sin que le sobre ninguna.
+Teo tiene dos baldosas grandes, siete tiras y tres cuadritos, y quiere un piso rectangular sin que sobre ninguna.
 
-En símbolos: dos equis al cuadrado, más siete equis, más tres. ¿Cuánto mide cada lado?
+En símbolos: dos equis al cuadrado, más siete equis, más tres. ¿Qué lados tiene?
 
-Factorizar es eso: tienes el área y buscas los lados.
+Factorizar es eso: del área, a los lados.
 
-Con un dos delante, el truco de siempre no basta. Primero multiplicas a por c, el dos por el tres: seis.
+Con un dos delante, primero multiplicas a por c: dos por tres, seis.
 
-Ahora, dos números que multipliquen seis y sumen siete. ¿Tres y cuatro, o uno y seis?
+Dos números que multipliquen seis y sumen siete. ¿Tres y cuatro, o uno y seis?
 
-Uno y seis. Tres y cuatro suman siete, pero multiplican doce.
+Uno y seis: tres por cuatro da doce.
 
-Con ellos partes las siete equis: una equis más seis equis. Vale lo mismo, pero ahora hay cuatro términos.
+Con ellos partes siete equis en equis más seis equis. Vale lo mismo, pero ahora son cuatro términos.
 
-Agrupas de a dos y sacas el factor común. De los primeros sale equis: equis por, dos equis más uno.
+De los dos primeros sacas el factor común equis: equis por, dos equis más uno.
 
-De los otros sale tres: tres por, dos equis más uno. ¡El mismo paréntesis!
+De los otros, el tres: tres por, dos equis más uno. ¡El mismo paréntesis!
 
-Ese paréntesis repetido sale al frente: dos equis más uno, por, equis más tres.
+Sale al frente: dos equis más uno, por, equis más tres.
 
-Compruébalo en el piso: dos equis más uno de alto, equis más tres de ancho. No sobra ninguna baldosa.
+En el piso: dos equis más uno de alto, equis más tres de ancho. No sobra nada.
 
-El error de siempre: hallar el uno y el seis, y escribir equis más uno, por, equis más seis.
+El error de siempre: escribir equis más uno, por, equis más seis.
 
-Multiplica de vuelta: da equis al cuadrado más siete equis más seis. Se perdió el dos.
+Multiplica de vuelta: equis al cuadrado más siete equis más seis. Se perdió el dos.
 
-Por eso, primero a por c, y al final, comprueba. Ahora te toca con otros números.
+Primero a por c; al final, comprueba. Ahora te toca.
