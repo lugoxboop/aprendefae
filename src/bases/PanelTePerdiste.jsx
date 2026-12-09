@@ -27,6 +27,7 @@ import VideoYouTube from "../components/shared/VideoYouTube.jsx";
 import { MATERIAS_BASE } from "./mapa.js";
 import { concepto as buscar, cadena, basePendiente } from "./grafo.js";
 import { estaRepasada, marcarRepasada, registrarAyuda } from "./registro.js";
+import { aprenderDeConcepto, videoDeConcepto } from "../materias/registro.js";
 
 const AMBAR = "#E9C46A";
 const TEAL = "#2A9D8F";
@@ -125,7 +126,7 @@ function cierreFueraSinClosedby(dialog, cerrar) {
 
 function hrefDe(aprender) {
   if (!aprender?.vista) return null;
-  return `#/${[aprender.vista, aprender.modo, aprender.extra].filter(Boolean).map(encodeURIComponent).join("/")}`;
+  return `#/${[aprender.vista, aprender.modo, aprender.extra].filter(Boolean).map((x) => encodeURIComponent(x).replace(/%2E/g, ".")).join("/")}`;
 }
 
 function Opcion({ icono: Icono, color, titulo, detalle, onClick, suave = false }) {
@@ -195,6 +196,9 @@ export default function PanelTePerdiste({ conceptoId, pieza = null, onCerrar, in
   const atras = () => setPila((s) => (s.length > 1 ? s.slice(0, -1) : s));
   const cerrar = () => cerrarAnimado();
 
+  /* El video: el del mapa, o el primer video de la plantilla con ese concepto. */
+  const pzVideo = videoDeConcepto(conceptoId);
+  const video = nodo.video ?? (pzVideo?.formato === "youtube" ? { youtube: pzVideo.youtube } : pzVideo ? { url: pzVideo.url } : null);
   const bases = cadena(conceptoId);
   const falta = basePendiente(conceptoId, (id) => estaRepasada(id));
   const nodoFalta = falta ? buscar(falta) : null;
@@ -219,7 +223,7 @@ export default function PanelTePerdiste({ conceptoId, pieza = null, onCerrar, in
         <ul className="fae-pp-ops">
           <Opcion icono={BookOpen} color={TEAL_CLARO} titulo="Ver el Aprender" detalle={`Repaso de ${nodo.ficha?.minutos ?? 2} min con un ejemplo`}
             onClick={() => { reg("aprender", { detalle: nodo.id }); ir({ tipo: "ficha", id: nodo.id }); }} />
-          {nodo.video && (
+          {video && (
             <Opcion icono={PlayCircle} color="#F4A261" titulo="Ver el video" detalle="El video corto de este concepto"
               onClick={() => { reg("video"); ir({ tipo: "video" }); }} />
           )}
@@ -232,7 +236,9 @@ export default function PanelTePerdiste({ conceptoId, pieza = null, onCerrar, in
     );
   } else if (pantalla.tipo === "ficha") {
     const f = buscar(pantalla.id) ?? nodo;
-    const href = hrefDe(f.aprender);
+    /* El Aprender completo: el del mapa, o la primera pieza Aprender de la plantilla con ese concepto (si no es la que está abierta). */
+    const destino = f.aprender ?? aprenderDeConcepto(f.id);
+    const href = destino && !(pieza?.pieza && String(destino.extra ?? "").endsWith(`.${pieza.pieza}`)) ? hrefDe(destino) : null;
     const yaRepasada = estaRepasada(f.id);
     titulo = pantalla.sugerida ? "Un repaso rápido" : f.id === nodo.id ? "Aprender" : "Base";
     contenido = (
@@ -307,7 +313,11 @@ export default function PanelTePerdiste({ conceptoId, pieza = null, onCerrar, in
     contenido = (
       <>
         <h1 id="fae-pp-titulo" className="fae-pp-titulo">{nodo.nombre}</h1>
-        <div style={{ marginTop: 14 }}><VideoYouTube videoId={nodo.video?.youtube} titulo={nodo.nombre} /></div>
+        <div style={{ marginTop: 14 }}>
+          {video?.youtube
+            ? <VideoYouTube videoId={video.youtube} titulo={nodo.nombre} />
+            : <video src={video?.url} controls playsInline preload="metadata" style={{ width: "100%", borderRadius: 14, background: "#000" }} />}
+        </div>
       </>
     );
   }

@@ -48,6 +48,7 @@ import {
 import { REGLAS_MACRO2026 } from "../macro2026/etiquetas.js";
 import { REGLAS_GP } from "../gestion-proyectos/etiquetas.js";
 import { REGLAS_LOG } from "../logistica/etiquetas.js";
+import { REGLAS_PLANTILLA } from "../materias/registro.js";
 import { ETIQUETA_PLANTILLA } from "../macro2026/repaso/pool.js";
 
 /*
@@ -408,6 +409,9 @@ Object.assign(REGLAS, REGLAS_GP);
 
 /* Logística (2-dic-2026): las reglas salen de los textos de cada pieza (src/logistica/etiquetas.js). */
 Object.assign(REGLAS, REGLAS_LOG);
+
+/* La plantilla de materias (9-dic-2026): las reglas salen de cada paquete (src/materias/registro.js). */
+Object.assign(REGLAS, REGLAS_PLANTILLA);
 
 /* ── Política Monetaria (0031) ── */
 Object.assign(REGLAS, {

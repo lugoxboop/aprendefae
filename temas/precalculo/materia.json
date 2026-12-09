@@ -1,0 +1,14 @@
+{
+  "id": "precalculo",
+  "nombre": "Precálculo",
+  "descripcion": "El álgebra que necesitas para cálculo, empezando por factorizar.",
+  "tono": "violeta",
+  "icono": "Sigma",
+  "profesor": "Por confirmar",
+  "prefijo": "pc-",
+  "estado": "preparacion",
+  "transversal": false,
+  "temas": [
+    { "id": "factorizacion", "nombre": "Factorización", "resumen": "Escribir una expresión como una multiplicación, y para qué sirve." }
+  ]
+}
