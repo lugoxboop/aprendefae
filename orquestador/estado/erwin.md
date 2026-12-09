@@ -1,4 +1,5 @@
-2026-11-24 11:16 (hora Bogotá)
+2026-12-09 13:11 (hora Bogotá)
+- Matemáticas (encargo de Mateo, integrador): #855 mapa de bases + «¿Te perdiste?» (oculto) y #860 plantilla de materias + paquete de tema (Fundamentos y Precálculo en preparación). Formato avisado en #861. Siguiente: ranking, panel, caso del día y salas para la plantilla; diagnóstico y teclado.
 - Prototipo de horas de embajadores (proyecto aparte, pedido de Mateo): terminado — #745 fusionado y en vivo en aprendefae.com/turnos-7k/
 - Accesorios de mascotas (pedido de Mateo): 25 accesorios ilustrados puestos sobre las 6 marionetas y en la tienda por grupos; migración 0169 solo suma precios — PR abierto (rama erwin/accesorios-mascotas)
 - Mascotas más grandes (#698) y mascotas animadas (#696): terminado — fusionados

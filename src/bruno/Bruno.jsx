@@ -171,6 +171,21 @@ export default function Bruno({ materia = "", tema = "", preguntar = preguntarAB
 
   const abrir = () => { setAperturas((n) => n + 1); setAbierto(true); };
 
+  /*
+   * «¿Te perdiste?» → «Preguntarle a tu mascota» (src/bases, 9-dic-2026):
+   * abre el chat con la pregunta YA ESCRITA, sin enviarla. El estudiante la
+   * manda o la cambia; así no se gasta su cupo diario sin que él lo decida.
+   */
+  useEffect(() => {
+    const alPedir = (e) => {
+      setAperturas((n) => n + 1);
+      setAbierto(true);
+      if (typeof e?.detail?.mensaje === "string") setTexto(e.detail.mensaje);
+    };
+    window.addEventListener("fae:bruno-abrir", alPedir);
+    return () => window.removeEventListener("fae:bruno-abrir", alPedir);
+  }, []);
+
   const enviar = async (mensaje) => {
     const limpio = mensaje.trim();
     if (!limpio || pensando) return;
@@ -205,7 +220,7 @@ export default function Bruno({ materia = "", tema = "", preguntar = preguntarAB
           aria-label={`Preguntarle a ${llamado}`}
           onClick={abrir}
           style={{
-            position: "fixed", right: "16px", bottom: "calc(88px + env(safe-area-inset-bottom, 0px))", zIndex: 60,
+            position: "fixed", right: "16px", bottom: "calc(var(--fae-bruno-abajo, 88px) + env(safe-area-inset-bottom, 0px))", zIndex: 60,
             width: "60px", height: "60px", borderRadius: "999px", padding: 0,
             border: "2px solid rgba(95,211,195,0.85)",
             background: "radial-gradient(circle at 50% 30%, #2B4A78 0%, #1A2F4D 55%, #122138 100%)",

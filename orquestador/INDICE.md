@@ -9,7 +9,7 @@ buscador (`node scripts/canon.mjs "<término>"`) → y solo al final abrir el
 archivo, y solo si vas a editarlo.** Quien cree, mueva o renombre un documento
 **actualiza su línea aquí en el mismo cambio**.
 
-Última actualización: 2026-12-09 (Miku).
+Última actualización: 2026-12-09 (Erwin).
 
 ---
 
@@ -33,6 +33,7 @@ archivo, y solo si vas a editarlo.** Quien cree, mueva o renombre un documento
 | `orquestador/conocimiento/kit-de-calidad.md` | Kit de Estándar de Calidad, texto literal (D1–D9) | El auditor, al dar nivel |
 | `orquestador/conocimiento/kit.md` · `kit.md` (raíz) | Kit resumido | Consulta rápida de una dimensión |
 | `orquestador/conocimiento/enganche.md` | La barra de enganche (E1–E12): qué hace que una pieza enganche | Diseño y pedagógico, al crear una pieza |
+| `orquestador/conocimiento/preguntas-claras.md` | Cómo se redacta una pregunta/explicación que se entienda (nombres nunca se cambian, toda pregunta es del tema, plantilla rol→situación→datos→pregunta, prueba en frío) | Gen, Jane y Noether, al escribir o corregir preguntas |
 | `orquestador/conocimiento/calidad/` | Notas de calidad puntuales (b5, c7) | Solo si se nombran |
 
 ## Marca y diseño
@@ -63,6 +64,13 @@ archivo, y solo si vas a editarlo.** Quien cree, mueva o renombre un documento
 | Archivo | Qué contiene | Cuándo leerlo |
 |---|---|---|
 | `orquestador/conocimiento/privacidad/cookies-sic.md` | Inventario de cookies/almacenamiento, brechas ante la SIC (Ley 1581) y plan | Antes de tocar cookies, autorización de datos, política o analítica |
+
+## Matemáticas: lo compartido (Célula A, desde el 9-dic-2026)
+| Archivo | Qué contiene | Cuándo leerlo |
+|---|---|---|
+| `orquestador/conocimiento/bases/mapa-de-bases.md` | Mapa de bases (prerrequisitos en datos), Fundamentos, botón «¿Te perdiste?», forma de un nodo y cómo se etiqueta una pieza | Noether, Gen o Jane antes de etiquetar una pieza de matemáticas o tocar el mapa |
+| `orquestador/conocimiento/paquete-de-tema.md` | El paquete de tema (`temas/<materia>/<tema>/`: plan.md, piezas.json, piezas/) y la materia por plantilla (materia.json): campos, reglas del revisor, contrato de una pieza con código, «en preparación» | Jane, Gen o Noether antes de entregar un tema; quien integre |
+| `orquestador/conocimiento/nueva-materia.md` | Checklist de integración de una materia o tema nuevo (revisor, inicio, camino, FP, panel, caso del día, sala, «¿Te perdiste?», video a 320/375) | Erwin, en cada integración |
 
 ## Material pesado (buscar, casi nunca abrir entero)
 | Carpeta | Qué contiene | Cuándo leerlo |

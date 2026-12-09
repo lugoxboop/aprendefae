@@ -767,7 +767,9 @@ function Lienzo({ nodos, onAbrir, especial, resaltado, marcas, tema = null, tono
         orden de pintado del navegador lo posicionado gana a lo que está en
         flujo, por tenue que sea.
       */}
-      <DecoracionCamino tema={tema} ladoFae={ladoLibreAlFinal(p, ANCHO)} />
+      {/* Con un solo nodo el lienzo es tan bajo que la figura de Fae caía
+          sobre el nombre del reto (revisión del 9-dic): solo sale desde dos. */}
+      <DecoracionCamino tema={tema} fae={n > 1} ladoFae={ladoLibreAlFinal(p, ANCHO)} />
       <svg viewBox={`0 0 ${anchoTotal} ${m.alto}`} width="100%" style={{ display: "block", overflow: "visible", position: "relative", zIndex: 1 }}>
         {/* La línea del recorrido, por debajo de todo. */}
         {d && <LineaPendiente d={d} grosor={m.grosor} tono={tono} />}
