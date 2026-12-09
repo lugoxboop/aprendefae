@@ -32,6 +32,7 @@ const M = {
   ahora: W(11, "Ahora"),
 };
 const RETO = { t0: E(6) + 0.15, a: "Sí cambia", b: "No cambia", gana: "b", y: 1000, pregunta: "Viejo menos nuevo…" };
+const tapa = (t) => 1 - rampa(t, RETO.t0 - 0.9, 0.3) * (1 - rampa(t, RETO.t0 + RETO_S + 2.6, 0.3));
 const FIN = T.DURACION_S;
 
 const A = (x) => 50 + 5 * (x - 2020), Bp = (x) => 35 + 5 * (x - 2020);
@@ -87,7 +88,7 @@ function Uno({ t }) {
       curvas={[{ f: A, de: 2019.6, a: 2024.8, p: lineaA, color: "#F28B6A", grosor: 11 }, { f: Bp, de: 2019.6, a: 2024.8, p: Math.min(1, lineaB), color: "#7FB3FF", grosor: 11 }]}
       puntos={[{ x: 2020, y: 50, p: rampa(t, M.cincuenta - 0.2, 0.3) * finSale, color: MANGO, r: 18, pulso: reves ? pulso(t, M.no7, 1) : 0 }, { x: 2024, y: 70, p: rampa(t, M.setenta - 0.2, 0.3) * finSale, color: MANGO, r: 18 }]}
       marcas={[
-        { x: 2022.4, y: 42, tex: "\\text{paralelas}", p: rampa(t, M.paralelas - 0.3, 0.3) * (1 - enPerp), tam: 56, color: COL.tinta },
+        { x: 2022.4, y: 42, tex: "\\text{paralelas}", p: rampa(t, M.paralelas - 0.3, 0.3) * (1 - rampa(t, M.pendientes10 - 0.4, 0.3)), tam: 56, color: COL.tinta },
       ]}
     />
   );
@@ -102,7 +103,7 @@ function Uno({ t }) {
   /* la división */
   const divP = rampa(t, M.divides - 0.2, 0.35) * (1 - rampa(t, M.felic - 0.35, 0.3));
   const division = (
-    <Panel x={60} y={910} w={760} h={230} p={divP}>
+    <Panel x={60} y={910} w={760} h={230} p={divP * tapa(t)}>
       <Tex x={380} y={115} tex={reves ? `\\dfrac{${col("y", "50-70")}}{${col("x", "2020-2024")}} = \\dfrac{${col("y", "-20")}}{${col("x", "-4")}} = 5` : `\\dfrac{${col("y", "20")}}{${col("x", "4")}} = 5`} tam={reves ? 50 : 72} />
     </Panel>
   );

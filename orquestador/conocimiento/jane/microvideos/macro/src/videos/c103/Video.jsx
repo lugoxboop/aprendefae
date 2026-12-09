@@ -129,7 +129,7 @@ function Uno({ t }) {
       {flechas}{fichas}{salidas}{prohibido}
       <Sello x={540} y={1040} bien txt="dos entradas, una salida: vale" p={rampa(t, M.compartir - 0.2, 0.3) * (1 - rampa(t, M.prohibido - 0.3, 0.3))} tam={40} />
       {rep}
-      <Rotulo x={540} y={1120} txt="2022: 124 mil → 124 mil pupitres por llenar" p={rampa(t, M.pupitres - 0.4, 0.3) * (1 - rampa(t, M.ahora - 0.1, 0.3))} tam={38} fondo="#FFF0C8" giro={1} />
+      <Rotulo x={540} y={1120} txt="2022 → 124 mil habitantes: con eso se planean los pupitres" p={rampa(t, M.pupitres - 0.4, 0.3) * (1 - rampa(t, M.ahora - 0.1, 0.3))} tam={38} fondo="#FFF0C8" giro={1} />
       <Actor esp="panda-traje" x={910} y={1580} t={t} alto={440} semilla={3} cara={cara}
         bd={-80 * pulso(t, M.ramiro - 0.2, 1.2) - 70 * (pulso(t, M.lado3 - 0.3, 0.9) + pulso(t, M.otro - 0.3, 0.9) + pulso(t, M.une - 0.2, 1.2))}
         bi={-60 * pulso(t, M.felic, 1.3)} ladeo={-7 * pulso(t, M.nadie - 0.4, 1.2) + 7 * pulso(t, M.rompe - 0.3, 1.4)}

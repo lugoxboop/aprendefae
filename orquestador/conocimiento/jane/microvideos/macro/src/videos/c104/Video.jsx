@@ -33,7 +33,7 @@ const M = {
   error: W(10, "error"), izquierda: W(10, "izquierda."), compruebalo: W(10, "Compruébalo:"), cuatro10: W(10, "cuatro."),
   ahora: W(11, "Ahora"),
 };
-const RETO = { t0: E(6) + 0.15, a: "A la derecha", b: "Hacia arriba", gana: "b", y: 1000, pregunta: "f(x − 3) + 2" };
+const RETO = { t0: E(6) + 0.15, a: "A la derecha", b: "Hacia arriba", gana: "b", y: 1000, pregunta: "el +2 en f(x − 3) + 2" };
 const FIN = T.DURACION_S;
 
 const f = (x) => (x < -0.02 ? NaN : 3 * x * Math.exp(1 - x));

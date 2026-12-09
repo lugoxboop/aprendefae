@@ -99,7 +99,7 @@ function Uno({ t }) {
         <Tex x={385} y={170} tex={`\\text{= } ${col("y", "200\\text{ mil}")} \\;\\;\\to\\;\\; \\text{te quedan } 10{,}8`} tam={46} p={rampa(t, M.doscientos - 0.1, 0.3)} />
       </Panel>
       <Panel x={50} y={880} w={800} h={260} p={formulaP}>
-        <Tex x={400} y={130} tex={`${col("y", "T")}(${col("x", "x")}) = \\begin{cases} ${col("f", "0")} & \\text{si } ${col("x", "x")}\\le 10 \\\\ ${col("x", "0{,}2\\,(x-10)")} & \\text{si } ${col("x", "x")}>10 \\end{cases}`} tam={50} />
+        <Tex x={400} y={130} tex={`${col("y", "T")}(${col("x", "x")}) = \\begin{cases} ${col("f", "0")} & \\text{si } ${col("x", "x")}\\le 10 \\\\ ${col("x", "0{,}2\\,(x-10)")} & \\text{si } ${col("x", "x")}>10 \\end{cases}`} tam={44} />
       </Panel>
       <Rotulo x={480} y={960} txt="Renta en Colombia: más tramos, otras tarifas" p={rampa(t, M.colombia - 0.2, 0.3) * (1 - rampa(t, M.ahora + 0.4, 0.3))} tam={36} fondo="#FFF0C8" giro={-1} />
       <Actor esp="panda-traje" x={925} y={1580} t={t} alto={440} semilla={3} cara={cara}

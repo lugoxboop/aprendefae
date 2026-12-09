@@ -79,7 +79,7 @@ function Uno({ t }) {
     <Panel x={40} y={860} w={790} h={290} p={forP}>
       <Tex x={395} y={105} tex={`C(${col("x", "x")}) = ${col("y", "2")} + \\dfrac{\\textcolor{${num ? COL.error : COL.tinta}}{100}}{\\textcolor{${den > 0.1 ? COL.error : COL.cuad}}{x}}`} tam={84} />
       <Tex x={395} y={250} tex="\text{miles de pesos; } x \text{ en miles de vacunados}" tam={32} color={COL.tinta2} p={rampa(t, M.equis2 - 0.3, 0.3) * (1 - rampa(t, M.horizontal3 - 0.4, 0.3))} />
-      <Tex x={395} y={250} tex={col("mal", "\\text{denominador} = 0 \\;\\Rightarrow\\; x = 0")} tam={40} p={rampa(t, M.cero7 - 0.2, 0.3) * (1 - rampa(t, M.cerca - 0.4, 0.3))} />
+      <Tex x={395} y={250} tex={col("mal", "\\text{denominador} = 0,\\ \\text{numerador} \\neq 0 \\;\\Rightarrow\\; x = 0")} tam={34} p={rampa(t, M.cero7 - 0.2, 0.3) * (1 - rampa(t, M.cerca - 0.4, 0.3))} />
       <Tex x={395} y={250} tex={col("mal", "100 = 0 \\text{ nunca pasa}")} tam={40} p={rampa(t, M.numerador - 0.3, 0.3)} />
     </Panel>
   );
@@ -108,8 +108,9 @@ function Uno({ t }) {
       <Papel x={60} y={880} w={740} h={130} p={rampa(t, M.horizontal10 - 0.3, 0.4) * finSale} giro={-1.5} color="#FFF0C8">
         <div style={{ position: "absolute", left: 28, top: 0, height: 120, display: "flex", alignItems: "center", fontFamily: "Sora", fontWeight: 800, fontSize: 44, color: TINTA }}>Horizontal:&nbsp;<span style={{ color: "#5B45C2" }}>x → ∞</span></div>
       </Papel>
-      <Papel x={80} y={1040} w={740} h={130} p={rampa(t, M.vertical10 - 0.3, 0.4) * finSale} giro={1.5} color="#FFE3D6">
-        <div style={{ position: "absolute", left: 28, top: 0, height: 120, display: "flex", alignItems: "center", fontFamily: "Sora", fontWeight: 800, fontSize: 44, color: TINTA }}>Vertical:&nbsp;<span style={{ color: "#C2452F" }}>denominador = 0</span></div>
+      <Papel x={80} y={1040} w={740} h={170} p={rampa(t, M.vertical10 - 0.3, 0.4) * finSale} giro={1.5} color="#FFE3D6">
+        <div style={{ position: "absolute", left: 28, top: 8, height: 100, display: "flex", alignItems: "center", fontFamily: "Sora", fontWeight: 800, fontSize: 44, color: TINTA }}>Vertical:&nbsp;<span style={{ color: "#C2452F" }}>denominador = 0</span></div>
+        <div style={{ position: "absolute", left: 28, top: 100, fontFamily: "Sora", fontWeight: 700, fontSize: 32, color: TINTA }}>y el numerador ≠ 0 (si no, puede ser un hueco)</div>
       </Papel>
       <Actor esp="gato-gafas" x={950} y={1580} t={t} alto={420} semilla={4} cara={cara}
         bd={-70 * (pulso(t, M.costo2 - 0.3, 0.9) + pulso(t, M.horizontal3 - 0.3, 0.9) + pulso(t, M.vertical7 - 0.3, 0.9))}

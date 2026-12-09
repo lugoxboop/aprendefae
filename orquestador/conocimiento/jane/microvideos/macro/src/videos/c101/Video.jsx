@@ -35,6 +35,7 @@ const M = {
   todo12: W(12, "Todo"), ahora: W(12, "Ahora"),
 };
 const RETO = { t0: E(4) + 0.15, a: "> 0", b: "< 0", gana: "b", y: 960, pregunta: "x² − 10x + 21  ¿ ? 0" };
+const tapa = (t) => 1 - rampa(t, RETO.t0 - 0.9, 0.3) * (1 - rampa(t, RETO.t0 + RETO_S + 2.6, 0.3));
 const FIN = T.DURACION_S;
 
 const R = (x) => x * (10 - x);
@@ -106,7 +107,7 @@ function Uno({ t }) {
   return (
     <EscenaV3 cam={cam} mundo="despacho" t={t} dx={g.dx} dy={g.dy}>
       {graf}
-      <Panel x={40} y={740} w={1000} h={300} p={rampa(t, M.veintiun - 0.4, 0.3) * (1 - rampa(t, M.respuesta - 0.4, 0.3))}>
+      <Panel x={40} y={740} w={1000} h={300} p={tapa(t) * (rampa(t, M.veintiun - 0.4, 0.3) * (1 - rampa(t, M.respuesta - 0.4, 0.3)))}>
         <Pasos t={t} pasos={pasos} x={0} y={20} w={1000} alto={130} tam={60} maxVis={2} brillo={brillo} />
       </Panel>
       <Panel x={40} y={1060} w={800} h={260} p={pRecta}>

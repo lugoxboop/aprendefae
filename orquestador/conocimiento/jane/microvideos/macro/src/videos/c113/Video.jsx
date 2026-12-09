@@ -5,7 +5,7 @@
  * Ejemplo ilustrativo: u = dólar (pesos), t = semanas, y = recaudo por aranceles (millones).
  *   du/dt = 40 pesos/semana; dy/du = 3 millones por peso → dy/dt = 3 · 40 = 120 millones por semana (no 43 = 40 + 3).
  * Engranajes: cada eslabón multiplica la rapidez (metáfora fiel: las tasas se multiplican, no se suman). Las
- *   velocidades de giro dibujadas son proporcionales a los radios; las cifras reales van en los rótulos.
+ *   velocidades de giro dibujadas son inversamente proporcionales a los radios; las cifras reales van en los rótulos.
  */
 import { MANGO, TINTA } from "../../comun/base.jsx";
 import { crearTiempo } from "../../comun/tiempo.js";
