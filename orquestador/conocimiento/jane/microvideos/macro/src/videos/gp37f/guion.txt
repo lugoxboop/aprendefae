@@ -1,0 +1,12 @@
+Pía aceptó un pedido de mil panes. ¿Cuántas manos, cuánta harina, cuántos hornos?
+Si se queda corta, no llega; si pide de más, desperdicia.
+Primero, toma cada actividad: amasar, hornear y empacar.
+Para cada una anota el tipo y la cantidad: dos personas, sesenta kilos de harina, horas de horno.
+Luego suma de abajo hacia arriba. Eso es la estimación ascendente.
+Ahora, una trampa. El horno da cien panes por hora, y hay cinco horas. ¿Basta con uno?
+No. Mil panes en cinco horas son doscientos por hora: hacen falta dos hornos.
+Felicidades: has creado los requisitos de recursos.
+Y aparte, la base de las estimaciones: cómo se calculó y qué se supuso.
+Si los ordenas por categoría, mano de obra, materiales y equipos, tienes la estructura de desglose de recursos.
+¿Para qué te sirve? Pides lo justo: ni te falta, ni te sobra.
+Ahora te toca: arma la estructura de desglose de recursos de tu proyecto.

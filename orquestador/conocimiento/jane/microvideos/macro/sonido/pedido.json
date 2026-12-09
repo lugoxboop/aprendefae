@@ -411,6 +411,36 @@
       "voz": "jBlmi27XRORxjPquUeCh",
       "modelo": "eleven_v3",
       "texto": "Don Tito, el dueño del local, no sabe nada de la feria. Y su permiso es clave.\n\n¿Cómo lo suma Pía al proyecto?\n\nPrimero, dibuja una tabla con cinco niveles: desconocedor, reticente, neutral, de apoyo y líder.\n\nLuego marca con una C dónde está hoy cada interesado: Don Tito, desconocedor.\n\nY con una D, dónde debería estar: Don Tito, de apoyo.\n\nRamón ya es líder: la C y la D caen en la misma casilla.\n\nAhora, una trampa. ¿Hay que llevar a todos los interesados a «líder»?\n\nNo. Solo hasta donde el proyecto lo necesita.\n\nFelicidades: has creado la matriz de evaluación del involucramiento.\n\nLa distancia entre la C y la D dice dónde poner el esfuerzo, y alimenta el plan de involucramiento de los interesados.\n\n¿Para qué te sirve? Sabes a quién buscar primero, y hasta dónde llevarlo.\n\nAhora te toca: ubica a tres interesados de tu proyecto en la matriz, con su nivel actual y el deseado."
+    },
+    {
+      "id": "gp23f-alcance",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "«Ponle una sombrilla al carrito.» Después, una nevera. ¿Quién decide qué entra?\n\nNadie acordó cómo se iba a manejar el alcance.\n\nPrimero, Pía escribe cómo se redactará el enunciado del alcance: qué entra y qué no.\n\nLuego, cómo se partirá ese trabajo en una estructura de desglose.\n\nY cómo se aprueba y se conserva la línea base. Al final, cómo se aceptan los entregables terminados.\n\nAhora, una trampa. ¿Este plan ya dice si la nevera entra?\n\nNo. El plan dice cómo se decide. Qué entra lo dice después el enunciado del alcance.\n\nFelicidades: has creado el plan de gestión del alcance.\n\nY aparte, su compañero: el plan de gestión de los requisitos.\n\n¿Para qué te sirve? Cuando alguien pida «una cosita más», ya sabes cómo se decide.\n\nAhora te toca: escribe cómo se aceptarán los entregables de tu proyecto."
+    },
+    {
+      "id": "gp27f-cronograma",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Ramón cuenta en horas, Pía en días y Carmen en semanas. Nadie se entiende.\n\nAntes de armar el cronograma, faltan las reglas.\n\nPrimero, Pía elige una sola unidad de medida: días.\n\nLuego, la exactitud: cada duración puede variar dos días, más o menos.\n\nY la herramienta: un programa de cronogramas, que Ramón actualiza cada viernes.\n\nPor último, el umbral: si el atraso pasa del diez por ciento, se actúa.\n\nAhora, una trampa. La feria va un cinco por ciento atrasada. ¿Pía da la alarma?\n\nNo. Cinco está dentro del umbral: se vigila, pero aún no se actúa.\n\nFelicidades: has creado el plan de gestión del cronograma.\n\nTambién dice cómo se mide el avance y en qué formato se informa.\n\n¿Para qué te sirve? Todo el equipo habla el mismo idioma del tiempo.\n\nAhora te toca: elige la unidad de medida y el umbral de control de tu proyecto."
+    },
+    {
+      "id": "gp32f-costos",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Ramón calcula que la tela cuesta novecientos noventa y cinco con cincuenta y nueve; Carmen, que cuesta mil. ¿Quién tiene razón?\n\nLos dos, casi. Pero nadie acordó las reglas de los costos.\n\nPrimero, Pía fija las unidades: la tela, en metros; el trabajo, en horas.\n\nLuego, la precisión: todo se redondea a la decena. Novecientos noventa y cinco con cincuenta y nueve queda en mil.\n\nY la exactitud: cada estimación puede variar un diez por ciento, más o menos.\n\nPor último, el umbral: si el gasto se pasa más del quince por ciento, se actúa.\n\nAhora, una trampa. ¿Precisión y exactitud son lo mismo?\n\nNo. Precisión es cuánto se redondea. Exactitud, cuánto puede alejarse del costo real.\n\nFelicidades: has creado el plan de gestión de los costos.\n\nTambién dice cómo se mide el desempeño y en qué formato se informan los costos.\n\n¿Para qué te sirve? Todos estiman y reportan con las mismas reglas.\n\nAhora te toca: decide qué unidades y qué redondeo usarás en tu proyecto."
+    },
+    {
+      "id": "gp37f-recursos",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Pía aceptó un pedido de mil panes. ¿Cuántas manos, cuánta harina, cuántos hornos?\n\nSi se queda corta, no llega; si pide de más, desperdicia.\n\nPrimero, toma cada actividad: amasar, hornear y empacar.\n\nPara cada una anota el tipo y la cantidad: dos personas, sesenta kilos de harina, horas de horno.\n\nLuego suma de abajo hacia arriba. Eso es la estimación ascendente.\n\nAhora, una trampa. El horno da cien panes por hora, y hay cinco horas. ¿Basta con uno?\n\nNo. Mil panes en cinco horas son doscientos por hora: hacen falta dos hornos.\n\nFelicidades: has creado los requisitos de recursos.\n\nY aparte, la base de las estimaciones: cómo se calculó y qué se supuso.\n\nSi los ordenas por categoría, mano de obra, materiales y equipos, tienes la estructura de desglose de recursos.\n\n¿Para qué te sirve? Pides lo justo: ni te falta, ni te sobra.\n\nAhora te toca: arma la estructura de desglose de recursos de tu proyecto."
+    },
+    {
+      "id": "gp42f-cuantitativo",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Ramón pregunta: ¿qué tan probable es terminar a tiempo? Una matriz de colores no da ese número.\n\nHace falta medirlo con números.\n\nPrimero, Pía le da a cada tarea un rango: el toldo tarda entre dos y cinco días.\n\nLuego, el computador elige un valor al azar en cada rango y calcula la fecha final.\n\nY lo repite mil veces. Cada resultado cae como un punto.\n\nAl acumularlos, dibujan una curva en S: la probabilidad de terminar antes de cada fecha.\n\nAhora, una trampa. La meta es el día veinte, y la curva marca treinta por ciento. ¿Vamos bien?\n\nNo. Solo tres de cada diez simulaciones llegan a tiempo. Hace falta una reserva o un cambio.\n\nFelicidades: has hecho una simulación de Monte Carlo, el corazón del análisis cuantitativo de riesgos.\n\nSu resultado va al informe de riesgos. Y el diagrama de tornado muestra qué riesgo mueve más la fecha.\n\n¿Para qué te sirve? Cambias «creo que llegamos» por «hay un treinta por ciento».\n\nAhora te toca: piensa qué riesgo movería más la fecha de tu proyecto."
     }
   ],
   "efectos": [

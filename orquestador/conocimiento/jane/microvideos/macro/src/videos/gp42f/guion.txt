@@ -1,0 +1,12 @@
+Ramón pregunta: ¿qué tan probable es terminar a tiempo? Una matriz de colores no da ese número.
+Hace falta medirlo con números.
+Primero, Pía le da a cada tarea un rango: el toldo tarda entre dos y cinco días.
+Luego, el computador elige un valor al azar en cada rango y calcula la fecha final.
+Y lo repite mil veces. Cada resultado cae como un punto.
+Al acumularlos, dibujan una curva en S: la probabilidad de terminar antes de cada fecha.
+Ahora, una trampa. La meta es el día veinte, y la curva marca treinta por ciento. ¿Vamos bien?
+No. Solo tres de cada diez simulaciones llegan a tiempo. Hace falta una reserva o un cambio.
+Felicidades: has hecho una simulación de Monte Carlo, el corazón del análisis cuantitativo de riesgos.
+Su resultado va al informe de riesgos. Y el diagrama de tornado muestra qué riesgo mueve más la fecha.
+¿Para qué te sirve? Cambias «creo que llegamos» por «hay un treinta por ciento».
+Ahora te toca: piensa qué riesgo movería más la fecha de tu proyecto.
