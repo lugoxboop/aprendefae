@@ -1,0 +1,800 @@
+{
+ "texto": "Pía aceptó un pedido de 1 000 panes. ¿Cuántas manos? ¿Cuánta harina? ¿Cuántos hornos? Si se queda corta, no llega. Si pide de más, desperdicia. Primero toma cada actividad: amasar, hornear y empacar. Para cada una, anota el tipo y la cantidad. Dos personas, 60 kg de harina, horas de horno. Luego, suma de abajo hacia arriba. Eso es la estimación ascendente. Ahora, una trampa. El horno da 100 panes por hora y hay 5 horas. ¿Basta con uno? No. 1 000 panes en 5 horas son 200 por hora. Hacen falta dos hornos. Felicidades. Has creado los requisitos de recursos y, aparte, la base de las estimaciones, cómo se calculó y qué se supuso. Si los ordenas por categoría, mano de obra, materiales y equipos, tienes la estructura de desglose de recursos. ¿Para qué te sirve? Pides lo justo, ni te falta ni te sobra. Ahora te toca. Arma la estructura de desglose de recursos de tu proyecto.",
+ "palabras": [
+  {
+   "w": "Pía",
+   "ini": 0.1,
+   "fin": 0.34
+  },
+  {
+   "w": "aceptó",
+   "ini": 0.38,
+   "fin": 0.78
+  },
+  {
+   "w": "un",
+   "ini": 0.82,
+   "fin": 0.9
+  },
+  {
+   "w": "pedido",
+   "ini": 0.94,
+   "fin": 1.32
+  },
+  {
+   "w": "de",
+   "ini": 1.38,
+   "fin": 1.48
+  },
+  {
+   "w": "1",
+   "ini": 1.54,
+   "fin": 1.54
+  },
+  {
+   "w": "000",
+   "ini": 1.58,
+   "fin": 1.74
+  },
+  {
+   "w": "panes.",
+   "ini": 1.86,
+   "fin": 2.24
+  },
+  {
+   "w": "¿Cuántas",
+   "ini": 2.86,
+   "fin": 3.18
+  },
+  {
+   "w": "manos?",
+   "ini": 3.26,
+   "fin": 3.56
+  },
+  {
+   "w": "¿Cuánta",
+   "ini": 3.94,
+   "fin": 4.26
+  },
+  {
+   "w": "harina?",
+   "ini": 4.3,
+   "fin": 4.64
+  },
+  {
+   "w": "¿Cuántos",
+   "ini": 4.96,
+   "fin": 5.32
+  },
+  {
+   "w": "hornos?",
+   "ini": 5.36,
+   "fin": 5.72
+  },
+  {
+   "w": "Si",
+   "ini": 6.46,
+   "fin": 6.52
+  },
+  {
+   "w": "se",
+   "ini": 6.6,
+   "fin": 6.68
+  },
+  {
+   "w": "queda",
+   "ini": 6.74,
+   "fin": 6.94
+  },
+  {
+   "w": "corta,",
+   "ini": 7.04,
+   "fin": 7.38
+  },
+  {
+   "w": "no",
+   "ini": 7.62,
+   "fin": 7.7
+  },
+  {
+   "w": "llega.",
+   "ini": 7.76,
+   "fin": 8.039
+  },
+  {
+   "w": "Si",
+   "ini": 8.6,
+   "fin": 8.66
+  },
+  {
+   "w": "pide",
+   "ini": 8.76,
+   "fin": 8.96
+  },
+  {
+   "w": "de",
+   "ini": 9,
+   "fin": 9.08
+  },
+  {
+   "w": "más,",
+   "ini": 9.14,
+   "fin": 9.34
+  },
+  {
+   "w": "desperdicia.",
+   "ini": 9.66,
+   "fin": 10.3
+  },
+  {
+   "w": "Primero",
+   "ini": 10.92,
+   "fin": 11.3
+  },
+  {
+   "w": "toma",
+   "ini": 11.42,
+   "fin": 11.64
+  },
+  {
+   "w": "cada",
+   "ini": 11.78,
+   "fin": 11.98
+  },
+  {
+   "w": "actividad:",
+   "ini": 12.02,
+   "fin": 12.56
+  },
+  {
+   "w": "amasar,",
+   "ini": 13,
+   "fin": 13.5
+  },
+  {
+   "w": "hornear",
+   "ini": 13.76,
+   "fin": 14.24
+  },
+  {
+   "w": "y",
+   "ini": 14.46,
+   "fin": 14.5
+  },
+  {
+   "w": "empacar.",
+   "ini": 14.58,
+   "fin": 15.06
+  },
+  {
+   "w": "Para",
+   "ini": 15.66,
+   "fin": 15.82
+  },
+  {
+   "w": "cada",
+   "ini": 15.9,
+   "fin": 16.12
+  },
+  {
+   "w": "una,",
+   "ini": 16.219,
+   "fin": 16.4
+  },
+  {
+   "w": "anota",
+   "ini": 16.58,
+   "fin": 16.86
+  },
+  {
+   "w": "el",
+   "ini": 16.9,
+   "fin": 16.98
+  },
+  {
+   "w": "tipo",
+   "ini": 17.08,
+   "fin": 17.34
+  },
+  {
+   "w": "y",
+   "ini": 17.38,
+   "fin": 17.42
+  },
+  {
+   "w": "la",
+   "ini": 17.46,
+   "fin": 17.52
+  },
+  {
+   "w": "cantidad.",
+   "ini": 17.58,
+   "fin": 18.06
+  },
+  {
+   "w": "Dos",
+   "ini": 18.6,
+   "fin": 18.74
+  },
+  {
+   "w": "personas,",
+   "ini": 18.82,
+   "fin": 19.32
+  },
+  {
+   "w": "60",
+   "ini": 19.92,
+   "fin": 20.12
+  },
+  {
+   "w": "kg",
+   "ini": 20.2,
+   "fin": 20.5
+  },
+  {
+   "w": "de",
+   "ini": 20.54,
+   "fin": 20.58
+  },
+  {
+   "w": "harina,",
+   "ini": 20.6,
+   "fin": 20.9
+  },
+  {
+   "w": "horas",
+   "ini": 21.38,
+   "fin": 21.7
+  },
+  {
+   "w": "de",
+   "ini": 21.74,
+   "fin": 21.8
+  },
+  {
+   "w": "horno.",
+   "ini": 21.86,
+   "fin": 22.16
+  },
+  {
+   "w": "Luego,",
+   "ini": 22.8,
+   "fin": 23.1
+  },
+  {
+   "w": "suma",
+   "ini": 23.28,
+   "fin": 23.52
+  },
+  {
+   "w": "de",
+   "ini": 23.56,
+   "fin": 23.62
+  },
+  {
+   "w": "abajo",
+   "ini": 23.66,
+   "fin": 24
+  },
+  {
+   "w": "hacia",
+   "ini": 24.04,
+   "fin": 24.22
+  },
+  {
+   "w": "arriba.",
+   "ini": 24.24,
+   "fin": 24.56
+  },
+  {
+   "w": "Eso",
+   "ini": 25,
+   "fin": 25.24
+  },
+  {
+   "w": "es",
+   "ini": 25.28,
+   "fin": 25.44
+  },
+  {
+   "w": "la",
+   "ini": 25.48,
+   "fin": 25.54
+  },
+  {
+   "w": "estimación",
+   "ini": 25.56,
+   "fin": 26.16
+  },
+  {
+   "w": "ascendente.",
+   "ini": 26.2,
+   "fin": 26.8
+  },
+  {
+   "w": "Ahora,",
+   "ini": 27.48,
+   "fin": 27.78
+  },
+  {
+   "w": "una",
+   "ini": 28,
+   "fin": 28.16
+  },
+  {
+   "w": "trampa.",
+   "ini": 28.24,
+   "fin": 28.58
+  },
+  {
+   "w": "El",
+   "ini": 29.18,
+   "fin": 29.26
+  },
+  {
+   "w": "horno",
+   "ini": 29.3,
+   "fin": 29.58
+  },
+  {
+   "w": "da",
+   "ini": 29.64,
+   "fin": 29.78
+  },
+  {
+   "w": "100",
+   "ini": 29.86,
+   "fin": 30.12
+  },
+  {
+   "w": "panes",
+   "ini": 30.2,
+   "fin": 30.5
+  },
+  {
+   "w": "por",
+   "ini": 30.6,
+   "fin": 30.7
+  },
+  {
+   "w": "hora",
+   "ini": 30.74,
+   "fin": 30.92
+  },
+  {
+   "w": "y",
+   "ini": 31.18,
+   "fin": 31.22
+  },
+  {
+   "w": "hay",
+   "ini": 31.26,
+   "fin": 31.44
+  },
+  {
+   "w": "5",
+   "ini": 31.5,
+   "fin": 31.8
+  },
+  {
+   "w": "horas.",
+   "ini": 31.84,
+   "fin": 32.159
+  },
+  {
+   "w": "¿Basta",
+   "ini": 32.619,
+   "fin": 32.9
+  },
+  {
+   "w": "con",
+   "ini": 32.98,
+   "fin": 33.1
+  },
+  {
+   "w": "uno?",
+   "ini": 33.16,
+   "fin": 33.32
+  },
+  {
+   "w": "No.",
+   "ini": 33.94,
+   "fin": 34.08
+  },
+  {
+   "w": "1",
+   "ini": 34.72,
+   "fin": 34.72
+  },
+  {
+   "w": "000",
+   "ini": 34.74,
+   "fin": 34.9
+  },
+  {
+   "w": "panes",
+   "ini": 35,
+   "fin": 35.32
+  },
+  {
+   "w": "en",
+   "ini": 35.36,
+   "fin": 35.46
+  },
+  {
+   "w": "5",
+   "ini": 35.54,
+   "fin": 35.82
+  },
+  {
+   "w": "horas",
+   "ini": 35.86,
+   "fin": 36.12
+  },
+  {
+   "w": "son",
+   "ini": 36.38,
+   "fin": 36.52
+  },
+  {
+   "w": "200",
+   "ini": 36.7,
+   "fin": 37.12
+  },
+  {
+   "w": "por",
+   "ini": 37.2,
+   "fin": 37.3
+  },
+  {
+   "w": "hora.",
+   "ini": 37.34,
+   "fin": 37.52
+  },
+  {
+   "w": "Hacen",
+   "ini": 37.86,
+   "fin": 38.1
+  },
+  {
+   "w": "falta",
+   "ini": 38.18,
+   "fin": 38.48
+  },
+  {
+   "w": "dos",
+   "ini": 38.64,
+   "fin": 38.86
+  },
+  {
+   "w": "hornos.",
+   "ini": 38.9,
+   "fin": 39.32
+  },
+  {
+   "w": "Felicidades.",
+   "ini": 40.02,
+   "fin": 40.72
+  },
+  {
+   "w": "Has",
+   "ini": 41.04,
+   "fin": 41.16
+  },
+  {
+   "w": "creado",
+   "ini": 41.22,
+   "fin": 41.54
+  },
+  {
+   "w": "los",
+   "ini": 41.58,
+   "fin": 41.7
+  },
+  {
+   "w": "requisitos",
+   "ini": 41.8,
+   "fin": 42.38
+  },
+  {
+   "w": "de",
+   "ini": 42.4,
+   "fin": 42.46
+  },
+  {
+   "w": "recursos",
+   "ini": 42.52,
+   "fin": 43.04
+  },
+  {
+   "w": "y,",
+   "ini": 43.68,
+   "fin": 43.72
+  },
+  {
+   "w": "aparte,",
+   "ini": 43.78,
+   "fin": 44.2
+  },
+  {
+   "w": "la",
+   "ini": 44.4,
+   "fin": 44.48
+  },
+  {
+   "w": "base",
+   "ini": 44.56,
+   "fin": 44.86
+  },
+  {
+   "w": "de",
+   "ini": 44.9,
+   "fin": 44.96
+  },
+  {
+   "w": "las",
+   "ini": 45,
+   "fin": 45.12
+  },
+  {
+   "w": "estimaciones,",
+   "ini": 45.16,
+   "fin": 45.9
+  },
+  {
+   "w": "cómo",
+   "ini": 46.32,
+   "fin": 46.5
+  },
+  {
+   "w": "se",
+   "ini": 46.58,
+   "fin": 46.66
+  },
+  {
+   "w": "calculó",
+   "ini": 46.72,
+   "fin": 47.14
+  },
+  {
+   "w": "y",
+   "ini": 47.38,
+   "fin": 47.44
+  },
+  {
+   "w": "qué",
+   "ini": 47.56,
+   "fin": 47.7
+  },
+  {
+   "w": "se",
+   "ini": 47.74,
+   "fin": 47.82
+  },
+  {
+   "w": "supuso.",
+   "ini": 47.9,
+   "fin": 48.38
+  },
+  {
+   "w": "Si",
+   "ini": 49.06,
+   "fin": 49.12
+  },
+  {
+   "w": "los",
+   "ini": 49.18,
+   "fin": 49.3
+  },
+  {
+   "w": "ordenas",
+   "ini": 49.34,
+   "fin": 49.7
+  },
+  {
+   "w": "por",
+   "ini": 49.76,
+   "fin": 49.86
+  },
+  {
+   "w": "categoría,",
+   "ini": 49.92,
+   "fin": 50.48
+  },
+  {
+   "w": "mano",
+   "ini": 50.92,
+   "fin": 51.12
+  },
+  {
+   "w": "de",
+   "ini": 51.16,
+   "fin": 51.24
+  },
+  {
+   "w": "obra,",
+   "ini": 51.32,
+   "fin": 51.52
+  },
+  {
+   "w": "materiales",
+   "ini": 51.82,
+   "fin": 52.4
+  },
+  {
+   "w": "y",
+   "ini": 52.44,
+   "fin": 52.48
+  },
+  {
+   "w": "equipos,",
+   "ini": 52.52,
+   "fin": 52.94
+  },
+  {
+   "w": "tienes",
+   "ini": 53.38,
+   "fin": 53.66
+  },
+  {
+   "w": "la",
+   "ini": 53.7,
+   "fin": 53.76
+  },
+  {
+   "w": "estructura",
+   "ini": 53.8,
+   "fin": 54.34
+  },
+  {
+   "w": "de",
+   "ini": 54.38,
+   "fin": 54.44
+  },
+  {
+   "w": "desglose",
+   "ini": 54.5,
+   "fin": 55.02
+  },
+  {
+   "w": "de",
+   "ini": 55.06,
+   "fin": 55.12
+  },
+  {
+   "w": "recursos.",
+   "ini": 55.16,
+   "fin": 55.72
+  },
+  {
+   "w": "¿Para",
+   "ini": 56.26,
+   "fin": 56.42
+  },
+  {
+   "w": "qué",
+   "ini": 56.5,
+   "fin": 56.58
+  },
+  {
+   "w": "te",
+   "ini": 56.64,
+   "fin": 56.72
+  },
+  {
+   "w": "sirve?",
+   "ini": 56.8,
+   "fin": 57.12
+  },
+  {
+   "w": "Pides",
+   "ini": 57.7,
+   "fin": 58.02
+  },
+  {
+   "w": "lo",
+   "ini": 58.08,
+   "fin": 58.14
+  },
+  {
+   "w": "justo,",
+   "ini": 58.22,
+   "fin": 58.58
+  },
+  {
+   "w": "ni",
+   "ini": 58.9,
+   "fin": 58.96
+  },
+  {
+   "w": "te",
+   "ini": 59.04,
+   "fin": 59.12
+  },
+  {
+   "w": "falta",
+   "ini": 59.22,
+   "fin": 59.58
+  },
+  {
+   "w": "ni",
+   "ini": 59.82,
+   "fin": 59.92
+  },
+  {
+   "w": "te",
+   "ini": 59.98,
+   "fin": 60.06
+  },
+  {
+   "w": "sobra.",
+   "ini": 60.16,
+   "fin": 60.46
+  },
+  {
+   "w": "Ahora",
+   "ini": 61.08,
+   "fin": 61.36
+  },
+  {
+   "w": "te",
+   "ini": 61.42,
+   "fin": 61.52
+  },
+  {
+   "w": "toca.",
+   "ini": 61.58,
+   "fin": 61.88
+  },
+  {
+   "w": "Arma",
+   "ini": 62.4,
+   "fin": 62.6
+  },
+  {
+   "w": "la",
+   "ini": 62.66,
+   "fin": 62.7
+  },
+  {
+   "w": "estructura",
+   "ini": 62.74,
+   "fin": 63.26
+  },
+  {
+   "w": "de",
+   "ini": 63.3,
+   "fin": 63.36
+  },
+  {
+   "w": "desglose",
+   "ini": 63.4,
+   "fin": 63.9
+  },
+  {
+   "w": "de",
+   "ini": 63.94,
+   "fin": 64
+  },
+  {
+   "w": "recursos",
+   "ini": 64.06,
+   "fin": 64.54
+  },
+  {
+   "w": "de",
+   "ini": 64.58,
+   "fin": 64.66
+  },
+  {
+   "w": "tu",
+   "ini": 64.7,
+   "fin": 64.78
+  },
+  {
+   "w": "proyecto.",
+   "ini": 64.84,
+   "fin": 65.3
+  }
+ ]
+}

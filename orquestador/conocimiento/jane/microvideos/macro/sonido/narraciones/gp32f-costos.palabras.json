@@ -1,0 +1,760 @@
+{
+ "texto": "Ramón calcula que la tela cuesta 995,59. Carmen, que cuesta 1 000. ¿Quién tiene razón? Los dos, casi, pero nadie acordó las reglas de los costos. Primero, Pía fija las unidades: la tela en metros, el trabajo en horas. Luego, la precisión: todo se redondea a la decena. 995,59 queda en 1 000. Y la exactitud: cada estimación puede variar un 10%, más o menos. Por último, el umbral: si el gasto se pasa más del 15%, se actúa. Ahora, una trampa. ¿Precisión y exactitud son lo mismo? No. Precisión es cuánto se redondea. Exactitud, cuánto puede alejarse del costo real. Felicidades, has creado el plan de gestión de los costos. También dice cómo se mide el desempeño y en qué formato se informan los costos. ¿Para qué te sirve? Todos estiman y reportan con las mismas reglas. Ahora te toca. Decide qué unidades y qué redondeo usarás en tu proyecto.",
+ "palabras": [
+  {
+   "w": "Ramón",
+   "ini": 0.08,
+   "fin": 0.36
+  },
+  {
+   "w": "calcula",
+   "ini": 0.4,
+   "fin": 0.8
+  },
+  {
+   "w": "que",
+   "ini": 0.88,
+   "fin": 0.96
+  },
+  {
+   "w": "la",
+   "ini": 1,
+   "fin": 1.06
+  },
+  {
+   "w": "tela",
+   "ini": 1.14,
+   "fin": 1.34
+  },
+  {
+   "w": "cuesta",
+   "ini": 1.42,
+   "fin": 1.78
+  },
+  {
+   "w": "995,59.",
+   "ini": 2.96,
+   "fin": 4.8
+  },
+  {
+   "w": "Carmen,",
+   "ini": 5.48,
+   "fin": 5.84
+  },
+  {
+   "w": "que",
+   "ini": 6.22,
+   "fin": 6.34
+  },
+  {
+   "w": "cuesta",
+   "ini": 6.38,
+   "fin": 6.68
+  },
+  {
+   "w": "1",
+   "ini": 6.74,
+   "fin": 6.74
+  },
+  {
+   "w": "000.",
+   "ini": 6.78,
+   "fin": 7
+  },
+  {
+   "w": "¿Quién",
+   "ini": 7.68,
+   "fin": 7.9
+  },
+  {
+   "w": "tiene",
+   "ini": 7.98,
+   "fin": 8.22
+  },
+  {
+   "w": "razón?",
+   "ini": 8.28,
+   "fin": 8.68
+  },
+  {
+   "w": "Los",
+   "ini": 10.4,
+   "fin": 10.56
+  },
+  {
+   "w": "dos,",
+   "ini": 10.62,
+   "fin": 10.88
+  },
+  {
+   "w": "casi,",
+   "ini": 11.12,
+   "fin": 11.46
+  },
+  {
+   "w": "pero",
+   "ini": 11.92,
+   "fin": 12.12
+  },
+  {
+   "w": "nadie",
+   "ini": 12.16,
+   "fin": 12.44
+  },
+  {
+   "w": "acordó",
+   "ini": 12.48,
+   "fin": 12.84
+  },
+  {
+   "w": "las",
+   "ini": 12.9,
+   "fin": 13.02
+  },
+  {
+   "w": "reglas",
+   "ini": 13.12,
+   "fin": 13.42
+  },
+  {
+   "w": "de",
+   "ini": 13.46,
+   "fin": 13.52
+  },
+  {
+   "w": "los",
+   "ini": 13.56,
+   "fin": 13.68
+  },
+  {
+   "w": "costos.",
+   "ini": 13.74,
+   "fin": 14.2
+  },
+  {
+   "w": "Primero,",
+   "ini": 14.8,
+   "fin": 15.14
+  },
+  {
+   "w": "Pía",
+   "ini": 15.68,
+   "fin": 15.88
+  },
+  {
+   "w": "fija",
+   "ini": 16,
+   "fin": 16.219
+  },
+  {
+   "w": "las",
+   "ini": 16.28,
+   "fin": 16.42
+  },
+  {
+   "w": "unidades:",
+   "ini": 16.48,
+   "fin": 16.98
+  },
+  {
+   "w": "la",
+   "ini": 17.48,
+   "fin": 17.56
+  },
+  {
+   "w": "tela",
+   "ini": 17.68,
+   "fin": 18.14
+  },
+  {
+   "w": "en",
+   "ini": 18.22,
+   "fin": 18.32
+  },
+  {
+   "w": "metros,",
+   "ini": 18.38,
+   "fin": 18.78
+  },
+  {
+   "w": "el",
+   "ini": 19.12,
+   "fin": 19.2
+  },
+  {
+   "w": "trabajo",
+   "ini": 19.26,
+   "fin": 19.7
+  },
+  {
+   "w": "en",
+   "ini": 20,
+   "fin": 20.1
+  },
+  {
+   "w": "horas.",
+   "ini": 20.14,
+   "fin": 20.46
+  },
+  {
+   "w": "Luego,",
+   "ini": 21.26,
+   "fin": 21.54
+  },
+  {
+   "w": "la",
+   "ini": 21.84,
+   "fin": 21.9
+  },
+  {
+   "w": "precisión:",
+   "ini": 21.98,
+   "fin": 22.62
+  },
+  {
+   "w": "todo",
+   "ini": 23.14,
+   "fin": 23.36
+  },
+  {
+   "w": "se",
+   "ini": 23.46,
+   "fin": 23.54
+  },
+  {
+   "w": "redondea",
+   "ini": 23.6,
+   "fin": 24.1
+  },
+  {
+   "w": "a",
+   "ini": 24.12,
+   "fin": 24.16
+  },
+  {
+   "w": "la",
+   "ini": 24.2,
+   "fin": 24.28
+  },
+  {
+   "w": "decena.",
+   "ini": 24.32,
+   "fin": 24.78
+  },
+  {
+   "w": "995,59",
+   "ini": 26.08,
+   "fin": 27.9
+  },
+  {
+   "w": "queda",
+   "ini": 28.2,
+   "fin": 28.48
+  },
+  {
+   "w": "en",
+   "ini": 28.52,
+   "fin": 28.7
+  },
+  {
+   "w": "1",
+   "ini": 28.74,
+   "fin": 28.76
+  },
+  {
+   "w": "000.",
+   "ini": 28.78,
+   "fin": 29.06
+  },
+  {
+   "w": "Y",
+   "ini": 29.8,
+   "fin": 29.84
+  },
+  {
+   "w": "la",
+   "ini": 29.88,
+   "fin": 29.94
+  },
+  {
+   "w": "exactitud:",
+   "ini": 29.98,
+   "fin": 30.64
+  },
+  {
+   "w": "cada",
+   "ini": 31.2,
+   "fin": 31.38
+  },
+  {
+   "w": "estimación",
+   "ini": 31.42,
+   "fin": 32.02
+  },
+  {
+   "w": "puede",
+   "ini": 32.119,
+   "fin": 32.32
+  },
+  {
+   "w": "variar",
+   "ini": 32.36,
+   "fin": 32.659
+  },
+  {
+   "w": "un",
+   "ini": 32.72,
+   "fin": 32.8
+  },
+  {
+   "w": "10%,",
+   "ini": 32.84,
+   "fin": 33.7
+  },
+  {
+   "w": "más",
+   "ini": 34.06,
+   "fin": 34.24
+  },
+  {
+   "w": "o",
+   "ini": 34.28,
+   "fin": 34.34
+  },
+  {
+   "w": "menos.",
+   "ini": 34.42,
+   "fin": 34.76
+  },
+  {
+   "w": "Por",
+   "ini": 35.4,
+   "fin": 35.5
+  },
+  {
+   "w": "último,",
+   "ini": 35.58,
+   "fin": 35.92
+  },
+  {
+   "w": "el",
+   "ini": 36.22,
+   "fin": 36.28
+  },
+  {
+   "w": "umbral:",
+   "ini": 36.32,
+   "fin": 36.7
+  },
+  {
+   "w": "si",
+   "ini": 37.36,
+   "fin": 37.42
+  },
+  {
+   "w": "el",
+   "ini": 37.46,
+   "fin": 37.54
+  },
+  {
+   "w": "gasto",
+   "ini": 37.58,
+   "fin": 37.86
+  },
+  {
+   "w": "se",
+   "ini": 37.94,
+   "fin": 38.02
+  },
+  {
+   "w": "pasa",
+   "ini": 38.08,
+   "fin": 38.36
+  },
+  {
+   "w": "más",
+   "ini": 38.42,
+   "fin": 38.62
+  },
+  {
+   "w": "del",
+   "ini": 38.66,
+   "fin": 38.8
+  },
+  {
+   "w": "15%,",
+   "ini": 38.86,
+   "fin": 39.78
+  },
+  {
+   "w": "se",
+   "ini": 40.06,
+   "fin": 40.12
+  },
+  {
+   "w": "actúa.",
+   "ini": 40.18,
+   "fin": 40.58
+  },
+  {
+   "w": "Ahora,",
+   "ini": 41.56,
+   "fin": 41.84
+  },
+  {
+   "w": "una",
+   "ini": 42.12,
+   "fin": 42.26
+  },
+  {
+   "w": "trampa.",
+   "ini": 42.32,
+   "fin": 42.72
+  },
+  {
+   "w": "¿Precisión",
+   "ini": 43.32,
+   "fin": 43.9
+  },
+  {
+   "w": "y",
+   "ini": 43.92,
+   "fin": 43.96
+  },
+  {
+   "w": "exactitud",
+   "ini": 44.02,
+   "fin": 44.74
+  },
+  {
+   "w": "son",
+   "ini": 44.94,
+   "fin": 45.08
+  },
+  {
+   "w": "lo",
+   "ini": 45.12,
+   "fin": 45.18
+  },
+  {
+   "w": "mismo?",
+   "ini": 45.26,
+   "fin": 45.56
+  },
+  {
+   "w": "No.",
+   "ini": 46.5,
+   "fin": 46.62
+  },
+  {
+   "w": "Precisión",
+   "ini": 47.32,
+   "fin": 47.9
+  },
+  {
+   "w": "es",
+   "ini": 48.08,
+   "fin": 48.24
+  },
+  {
+   "w": "cuánto",
+   "ini": 48.3,
+   "fin": 48.62
+  },
+  {
+   "w": "se",
+   "ini": 48.72,
+   "fin": 48.8
+  },
+  {
+   "w": "redondea.",
+   "ini": 48.84,
+   "fin": 49.36
+  },
+  {
+   "w": "Exactitud,",
+   "ini": 50.02,
+   "fin": 50.72
+  },
+  {
+   "w": "cuánto",
+   "ini": 51.14,
+   "fin": 51.44
+  },
+  {
+   "w": "puede",
+   "ini": 51.56,
+   "fin": 51.74
+  },
+  {
+   "w": "alejarse",
+   "ini": 51.78,
+   "fin": 52.28
+  },
+  {
+   "w": "del",
+   "ini": 52.32,
+   "fin": 52.42
+  },
+  {
+   "w": "costo",
+   "ini": 52.5,
+   "fin": 52.8
+  },
+  {
+   "w": "real.",
+   "ini": 52.86,
+   "fin": 53.2
+  },
+  {
+   "w": "Felicidades,",
+   "ini": 54.04,
+   "fin": 54.78
+  },
+  {
+   "w": "has",
+   "ini": 55.1,
+   "fin": 55.26
+  },
+  {
+   "w": "creado",
+   "ini": 55.3,
+   "fin": 55.66
+  },
+  {
+   "w": "el",
+   "ini": 55.68,
+   "fin": 55.8
+  },
+  {
+   "w": "plan",
+   "ini": 55.82,
+   "fin": 56
+  },
+  {
+   "w": "de",
+   "ini": 56.04,
+   "fin": 56.1
+  },
+  {
+   "w": "gestión",
+   "ini": 56.16,
+   "fin": 56.54
+  },
+  {
+   "w": "de",
+   "ini": 56.58,
+   "fin": 56.62
+  },
+  {
+   "w": "los",
+   "ini": 56.66,
+   "fin": 56.78
+  },
+  {
+   "w": "costos.",
+   "ini": 56.84,
+   "fin": 57.3
+  },
+  {
+   "w": "También",
+   "ini": 57.84,
+   "fin": 58.18
+  },
+  {
+   "w": "dice",
+   "ini": 58.22,
+   "fin": 58.5
+  },
+  {
+   "w": "cómo",
+   "ini": 58.7,
+   "fin": 58.9
+  },
+  {
+   "w": "se",
+   "ini": 58.98,
+   "fin": 59.06
+  },
+  {
+   "w": "mide",
+   "ini": 59.12,
+   "fin": 59.3
+  },
+  {
+   "w": "el",
+   "ini": 59.32,
+   "fin": 59.38
+  },
+  {
+   "w": "desempeño",
+   "ini": 59.42,
+   "fin": 60.06
+  },
+  {
+   "w": "y",
+   "ini": 60.4,
+   "fin": 60.42
+  },
+  {
+   "w": "en",
+   "ini": 60.48,
+   "fin": 60.56
+  },
+  {
+   "w": "qué",
+   "ini": 60.62,
+   "fin": 60.74
+  },
+  {
+   "w": "formato",
+   "ini": 60.78,
+   "fin": 61.24
+  },
+  {
+   "w": "se",
+   "ini": 61.32,
+   "fin": 61.4
+  },
+  {
+   "w": "informan",
+   "ini": 61.44,
+   "fin": 61.84
+  },
+  {
+   "w": "los",
+   "ini": 61.88,
+   "fin": 62.02
+  },
+  {
+   "w": "costos.",
+   "ini": 62.08,
+   "fin": 62.54
+  },
+  {
+   "w": "¿Para",
+   "ini": 62.54,
+   "fin": 63.54
+  },
+  {
+   "w": "qué",
+   "ini": 63.58,
+   "fin": 63.68
+  },
+  {
+   "w": "te",
+   "ini": 63.72,
+   "fin": 63.8
+  },
+  {
+   "w": "sirve?",
+   "ini": 63.88,
+   "fin": 64.2
+  },
+  {
+   "w": "Todos",
+   "ini": 65.14,
+   "fin": 65.42
+  },
+  {
+   "w": "estiman",
+   "ini": 65.48,
+   "fin": 65.88
+  },
+  {
+   "w": "y",
+   "ini": 65.92,
+   "fin": 65.96
+  },
+  {
+   "w": "reportan",
+   "ini": 66.04,
+   "fin": 66.54
+  },
+  {
+   "w": "con",
+   "ini": 66.58,
+   "fin": 66.72
+  },
+  {
+   "w": "las",
+   "ini": 66.76,
+   "fin": 66.88
+  },
+  {
+   "w": "mismas",
+   "ini": 66.96,
+   "fin": 67.3
+  },
+  {
+   "w": "reglas.",
+   "ini": 67.42,
+   "fin": 67.82
+  },
+  {
+   "w": "Ahora",
+   "ini": 68.46,
+   "fin": 68.7
+  },
+  {
+   "w": "te",
+   "ini": 68.76,
+   "fin": 68.84
+  },
+  {
+   "w": "toca.",
+   "ini": 68.92,
+   "fin": 69.2
+  },
+  {
+   "w": "Decide",
+   "ini": 69.7,
+   "fin": 70.06
+  },
+  {
+   "w": "qué",
+   "ini": 70.16,
+   "fin": 70.28
+  },
+  {
+   "w": "unidades",
+   "ini": 70.32,
+   "fin": 70.92
+  },
+  {
+   "w": "y",
+   "ini": 70.98,
+   "fin": 71.04
+  },
+  {
+   "w": "qué",
+   "ini": 71.16,
+   "fin": 71.26
+  },
+  {
+   "w": "redondeo",
+   "ini": 71.32,
+   "fin": 71.84
+  },
+  {
+   "w": "usarás",
+   "ini": 72.08,
+   "fin": 72.48
+  },
+  {
+   "w": "en",
+   "ini": 72.52,
+   "fin": 72.6
+  },
+  {
+   "w": "tu",
+   "ini": 72.64,
+   "fin": 72.7
+  },
+  {
+   "w": "proyecto.",
+   "ini": 72.76,
+   "fin": 73.24
+  }
+ ]
+}

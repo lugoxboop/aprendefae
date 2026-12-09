@@ -1,0 +1,870 @@
+{
+ "texto": "Ramón pregunta: ¿qué tan probable es terminar a tiempo? Una matriz de colores no da ese número. Hace falta medirlo con números. Primero, Pía le da a cada tarea un rango. El toldo tarda entre 2 y 5 días. Luego, el computador elige un valor al azar en cada rango y calcula la fecha final, y lo repite 1 000 veces. Cada resultado cae como un punto. Al acumularlos, dibujan una curva en S, la probabilidad de terminar antes de cada fecha. Ahora, una trampa. La meta es el día 20 y la curva marca 30%. ¿Vamos bien? No. Solo 3 de cada 10 simulaciones llegan a tiempo. Hace falta una reserva o un cambio. ¡Felicidades! Has hecho una simulación de Montecarlo, el corazón del análisis cuantitativo de riesgos. Su resultado va al informe de riesgos y el diagrama de tornado muestra qué riesgo mueve más la fecha. ¿Para qué te sirve? Cambias \"creo que llegamos\" por \"hay un 30%\". Ahora te toca. Piensa qué riesgo movería más la fecha de tu proyecto.",
+ "palabras": [
+  {
+   "w": "Ramón",
+   "ini": 0.1,
+   "fin": 0.5
+  },
+  {
+   "w": "pregunta:",
+   "ini": 0.62,
+   "fin": 1.1
+  },
+  {
+   "w": "¿qué",
+   "ini": 1.74,
+   "fin": 1.86
+  },
+  {
+   "w": "tan",
+   "ini": 1.92,
+   "fin": 2.04
+  },
+  {
+   "w": "probable",
+   "ini": 2.08,
+   "fin": 2.56
+  },
+  {
+   "w": "es",
+   "ini": 2.62,
+   "fin": 2.74
+  },
+  {
+   "w": "terminar",
+   "ini": 2.78,
+   "fin": 3.14
+  },
+  {
+   "w": "a",
+   "ini": 3.16,
+   "fin": 3.2
+  },
+  {
+   "w": "tiempo?",
+   "ini": 3.28,
+   "fin": 3.64
+  },
+  {
+   "w": "Una",
+   "ini": 4.52,
+   "fin": 4.64
+  },
+  {
+   "w": "matriz",
+   "ini": 4.7,
+   "fin": 5.04
+  },
+  {
+   "w": "de",
+   "ini": 5.08,
+   "fin": 5.14
+  },
+  {
+   "w": "colores",
+   "ini": 5.2,
+   "fin": 5.64
+  },
+  {
+   "w": "no",
+   "ini": 5.94,
+   "fin": 6.06
+  },
+  {
+   "w": "da",
+   "ini": 6.12,
+   "fin": 6.24
+  },
+  {
+   "w": "ese",
+   "ini": 6.3,
+   "fin": 6.5
+  },
+  {
+   "w": "número.",
+   "ini": 6.56,
+   "fin": 6.88
+  },
+  {
+   "w": "Hace",
+   "ini": 7.44,
+   "fin": 7.72
+  },
+  {
+   "w": "falta",
+   "ini": 7.78,
+   "fin": 8.039
+  },
+  {
+   "w": "medirlo",
+   "ini": 8.14,
+   "fin": 8.64
+  },
+  {
+   "w": "con",
+   "ini": 8.8,
+   "fin": 8.98
+  },
+  {
+   "w": "números.",
+   "ini": 9.04,
+   "fin": 9.52
+  },
+  {
+   "w": "Primero,",
+   "ini": 10.44,
+   "fin": 10.82
+  },
+  {
+   "w": "Pía",
+   "ini": 11.3,
+   "fin": 11.6
+  },
+  {
+   "w": "le",
+   "ini": 11.66,
+   "fin": 11.76
+  },
+  {
+   "w": "da",
+   "ini": 11.8,
+   "fin": 11.92
+  },
+  {
+   "w": "a",
+   "ini": 11.94,
+   "fin": 12.02
+  },
+  {
+   "w": "cada",
+   "ini": 12.14,
+   "fin": 12.36
+  },
+  {
+   "w": "tarea",
+   "ini": 12.44,
+   "fin": 12.78
+  },
+  {
+   "w": "un",
+   "ini": 12.84,
+   "fin": 12.96
+  },
+  {
+   "w": "rango.",
+   "ini": 13.04,
+   "fin": 13.34
+  },
+  {
+   "w": "El",
+   "ini": 13.9,
+   "fin": 14
+  },
+  {
+   "w": "toldo",
+   "ini": 14.12,
+   "fin": 14.46
+  },
+  {
+   "w": "tarda",
+   "ini": 14.62,
+   "fin": 14.92
+  },
+  {
+   "w": "entre",
+   "ini": 14.96,
+   "fin": 15.24
+  },
+  {
+   "w": "2",
+   "ini": 15.28,
+   "fin": 15.56
+  },
+  {
+   "w": "y",
+   "ini": 15.8,
+   "fin": 15.84
+  },
+  {
+   "w": "5",
+   "ini": 15.98,
+   "fin": 16.3
+  },
+  {
+   "w": "días.",
+   "ini": 16.34,
+   "fin": 16.72
+  },
+  {
+   "w": "Luego,",
+   "ini": 17.4,
+   "fin": 17.7
+  },
+  {
+   "w": "el",
+   "ini": 17.94,
+   "fin": 18
+  },
+  {
+   "w": "computador",
+   "ini": 18.06,
+   "fin": 18.58
+  },
+  {
+   "w": "elige",
+   "ini": 18.64,
+   "fin": 18.94
+  },
+  {
+   "w": "un",
+   "ini": 18.98,
+   "fin": 19.06
+  },
+  {
+   "w": "valor",
+   "ini": 19.1,
+   "fin": 19.36
+  },
+  {
+   "w": "al",
+   "ini": 19.38,
+   "fin": 19.46
+  },
+  {
+   "w": "azar",
+   "ini": 19.52,
+   "fin": 19.78
+  },
+  {
+   "w": "en",
+   "ini": 19.82,
+   "fin": 19.94
+  },
+  {
+   "w": "cada",
+   "ini": 19.98,
+   "fin": 20.2
+  },
+  {
+   "w": "rango",
+   "ini": 20.28,
+   "fin": 20.56
+  },
+  {
+   "w": "y",
+   "ini": 20.82,
+   "fin": 20.86
+  },
+  {
+   "w": "calcula",
+   "ini": 20.96,
+   "fin": 21.42
+  },
+  {
+   "w": "la",
+   "ini": 21.48,
+   "fin": 21.56
+  },
+  {
+   "w": "fecha",
+   "ini": 21.64,
+   "fin": 21.88
+  },
+  {
+   "w": "final,",
+   "ini": 21.98,
+   "fin": 22.32
+  },
+  {
+   "w": "y",
+   "ini": 22.96,
+   "fin": 23
+  },
+  {
+   "w": "lo",
+   "ini": 23.08,
+   "fin": 23.16
+  },
+  {
+   "w": "repite",
+   "ini": 23.26,
+   "fin": 23.76
+  },
+  {
+   "w": "1",
+   "ini": 24.18,
+   "fin": 24.18
+  },
+  {
+   "w": "000",
+   "ini": 24.2,
+   "fin": 24.42
+  },
+  {
+   "w": "veces.",
+   "ini": 24.48,
+   "fin": 24.9
+  },
+  {
+   "w": "Cada",
+   "ini": 25.72,
+   "fin": 25.9
+  },
+  {
+   "w": "resultado",
+   "ini": 25.96,
+   "fin": 26.54
+  },
+  {
+   "w": "cae",
+   "ini": 26.7,
+   "fin": 26.9
+  },
+  {
+   "w": "como",
+   "ini": 26.98,
+   "fin": 27.18
+  },
+  {
+   "w": "un",
+   "ini": 27.24,
+   "fin": 27.32
+  },
+  {
+   "w": "punto.",
+   "ini": 27.4,
+   "fin": 27.76
+  },
+  {
+   "w": "Al",
+   "ini": 28.32,
+   "fin": 28.38
+  },
+  {
+   "w": "acumularlos,",
+   "ini": 28.42,
+   "fin": 29.12
+  },
+  {
+   "w": "dibujan",
+   "ini": 29.46,
+   "fin": 29.94
+  },
+  {
+   "w": "una",
+   "ini": 30.02,
+   "fin": 30.16
+  },
+  {
+   "w": "curva",
+   "ini": 30.24,
+   "fin": 30.66
+  },
+  {
+   "w": "en",
+   "ini": 30.72,
+   "fin": 30.98
+  },
+  {
+   "w": "S,",
+   "ini": 31.22,
+   "fin": 31.28
+  },
+  {
+   "w": "la",
+   "ini": 32.08,
+   "fin": 32.159
+  },
+  {
+   "w": "probabilidad",
+   "ini": 32.259,
+   "fin": 33
+  },
+  {
+   "w": "de",
+   "ini": 33.04,
+   "fin": 33.12
+  },
+  {
+   "w": "terminar",
+   "ini": 33.18,
+   "fin": 33.56
+  },
+  {
+   "w": "antes",
+   "ini": 33.64,
+   "fin": 33.96
+  },
+  {
+   "w": "de",
+   "ini": 34.04,
+   "fin": 34.12
+  },
+  {
+   "w": "cada",
+   "ini": 34.2,
+   "fin": 34.38
+  },
+  {
+   "w": "fecha.",
+   "ini": 34.48,
+   "fin": 34.8
+  },
+  {
+   "w": "Ahora,",
+   "ini": 35.76,
+   "fin": 36.06
+  },
+  {
+   "w": "una",
+   "ini": 36.48,
+   "fin": 36.62
+  },
+  {
+   "w": "trampa.",
+   "ini": 36.7,
+   "fin": 37.06
+  },
+  {
+   "w": "La",
+   "ini": 37.76,
+   "fin": 37.84
+  },
+  {
+   "w": "meta",
+   "ini": 37.92,
+   "fin": 38.3
+  },
+  {
+   "w": "es",
+   "ini": 38.36,
+   "fin": 38.48
+  },
+  {
+   "w": "el",
+   "ini": 38.52,
+   "fin": 38.64
+  },
+  {
+   "w": "día",
+   "ini": 38.7,
+   "fin": 38.92
+  },
+  {
+   "w": "20",
+   "ini": 38.98,
+   "fin": 39.34
+  },
+  {
+   "w": "y",
+   "ini": 39.64,
+   "fin": 39.68
+  },
+  {
+   "w": "la",
+   "ini": 39.74,
+   "fin": 39.8
+  },
+  {
+   "w": "curva",
+   "ini": 39.88,
+   "fin": 40.18
+  },
+  {
+   "w": "marca",
+   "ini": 40.3,
+   "fin": 40.6
+  },
+  {
+   "w": "30%.",
+   "ini": 40.78,
+   "fin": 41.72
+  },
+  {
+   "w": "¿Vamos",
+   "ini": 42.16,
+   "fin": 42.46
+  },
+  {
+   "w": "bien?",
+   "ini": 42.54,
+   "fin": 42.76
+  },
+  {
+   "w": "No.",
+   "ini": 43.72,
+   "fin": 43.84
+  },
+  {
+   "w": "Solo",
+   "ini": 44.52,
+   "fin": 44.72
+  },
+  {
+   "w": "3",
+   "ini": 44.86,
+   "fin": 45.14
+  },
+  {
+   "w": "de",
+   "ini": 45.22,
+   "fin": 45.28
+  },
+  {
+   "w": "cada",
+   "ini": 45.36,
+   "fin": 45.56
+  },
+  {
+   "w": "10",
+   "ini": 45.6,
+   "fin": 45.78
+  },
+  {
+   "w": "simulaciones",
+   "ini": 45.84,
+   "fin": 46.56
+  },
+  {
+   "w": "llegan",
+   "ini": 46.68,
+   "fin": 46.96
+  },
+  {
+   "w": "a",
+   "ini": 46.98,
+   "fin": 47.02
+  },
+  {
+   "w": "tiempo.",
+   "ini": 47.1,
+   "fin": 47.46
+  },
+  {
+   "w": "Hace",
+   "ini": 47.92,
+   "fin": 48.16
+  },
+  {
+   "w": "falta",
+   "ini": 48.2,
+   "fin": 48.5
+  },
+  {
+   "w": "una",
+   "ini": 48.56,
+   "fin": 48.7
+  },
+  {
+   "w": "reserva",
+   "ini": 48.76,
+   "fin": 49.38
+  },
+  {
+   "w": "o",
+   "ini": 49.44,
+   "fin": 49.5
+  },
+  {
+   "w": "un",
+   "ini": 49.58,
+   "fin": 49.66
+  },
+  {
+   "w": "cambio.",
+   "ini": 49.76,
+   "fin": 50.14
+  },
+  {
+   "w": "¡Felicidades!",
+   "ini": 50.92,
+   "fin": 51.74
+  },
+  {
+   "w": "Has",
+   "ini": 52.06,
+   "fin": 52.22
+  },
+  {
+   "w": "hecho",
+   "ini": 52.24,
+   "fin": 52.48
+  },
+  {
+   "w": "una",
+   "ini": 52.58,
+   "fin": 52.7
+  },
+  {
+   "w": "simulación",
+   "ini": 52.76,
+   "fin": 53.4
+  },
+  {
+   "w": "de",
+   "ini": 53.46,
+   "fin": 53.54
+  },
+  {
+   "w": "Montecarlo,",
+   "ini": 53.64,
+   "fin": 54.36
+  },
+  {
+   "w": "el",
+   "ini": 54.7,
+   "fin": 54.76
+  },
+  {
+   "w": "corazón",
+   "ini": 54.82,
+   "fin": 55.24
+  },
+  {
+   "w": "del",
+   "ini": 55.28,
+   "fin": 55.38
+  },
+  {
+   "w": "análisis",
+   "ini": 55.42,
+   "fin": 55.92
+  },
+  {
+   "w": "cuantitativo",
+   "ini": 56,
+   "fin": 56.76
+  },
+  {
+   "w": "de",
+   "ini": 56.8,
+   "fin": 56.86
+  },
+  {
+   "w": "riesgos.",
+   "ini": 56.94,
+   "fin": 57.42
+  },
+  {
+   "w": "Su",
+   "ini": 58.06,
+   "fin": 58.14
+  },
+  {
+   "w": "resultado",
+   "ini": 58.2,
+   "fin": 58.84
+  },
+  {
+   "w": "va",
+   "ini": 58.92,
+   "fin": 59.02
+  },
+  {
+   "w": "al",
+   "ini": 59.08,
+   "fin": 59.16
+  },
+  {
+   "w": "informe",
+   "ini": 59.22,
+   "fin": 59.58
+  },
+  {
+   "w": "de",
+   "ini": 59.6,
+   "fin": 59.68
+  },
+  {
+   "w": "riesgos",
+   "ini": 59.76,
+   "fin": 60.22
+  },
+  {
+   "w": "y",
+   "ini": 60.74,
+   "fin": 60.78
+  },
+  {
+   "w": "el",
+   "ini": 60.82,
+   "fin": 60.9
+  },
+  {
+   "w": "diagrama",
+   "ini": 60.94,
+   "fin": 61.34
+  },
+  {
+   "w": "de",
+   "ini": 61.38,
+   "fin": 61.44
+  },
+  {
+   "w": "tornado",
+   "ini": 61.5,
+   "fin": 61.94
+  },
+  {
+   "w": "muestra",
+   "ini": 62.34,
+   "fin": 62.72
+  },
+  {
+   "w": "qué",
+   "ini": 62.92,
+   "fin": 63.06
+  },
+  {
+   "w": "riesgo",
+   "ini": 63.14,
+   "fin": 63.58
+  },
+  {
+   "w": "mueve",
+   "ini": 63.82,
+   "fin": 64.06
+  },
+  {
+   "w": "más",
+   "ini": 64.2,
+   "fin": 64.4
+  },
+  {
+   "w": "la",
+   "ini": 64.459,
+   "fin": 64.54
+  },
+  {
+   "w": "fecha.",
+   "ini": 64.62,
+   "fin": 64.959
+  },
+  {
+   "w": "¿Para",
+   "ini": 65.6,
+   "fin": 65.76
+  },
+  {
+   "w": "qué",
+   "ini": 65.84,
+   "fin": 65.94
+  },
+  {
+   "w": "te",
+   "ini": 65.98,
+   "fin": 66.06
+  },
+  {
+   "w": "sirve?",
+   "ini": 66.14,
+   "fin": 66.46
+  },
+  {
+   "w": "Cambias",
+   "ini": 67.12,
+   "fin": 67.62
+  },
+  {
+   "w": "\"creo",
+   "ini": 67.8,
+   "fin": 68.04
+  },
+  {
+   "w": "que",
+   "ini": 68.1,
+   "fin": 68.2
+  },
+  {
+   "w": "llegamos\"",
+   "ini": 68.24,
+   "fin": 68.78
+  },
+  {
+   "w": "por",
+   "ini": 69.1,
+   "fin": 69.36
+  },
+  {
+   "w": "\"hay",
+   "ini": 69.7,
+   "fin": 69.9
+  },
+  {
+   "w": "un",
+   "ini": 69.94,
+   "fin": 70.08
+  },
+  {
+   "w": "30%\".",
+   "ini": 70.12,
+   "fin": 71.04
+  },
+  {
+   "w": "Ahora",
+   "ini": 71.9,
+   "fin": 72.2
+  },
+  {
+   "w": "te",
+   "ini": 72.28,
+   "fin": 72.36
+  },
+  {
+   "w": "toca.",
+   "ini": 72.44,
+   "fin": 72.74
+  },
+  {
+   "w": "Piensa",
+   "ini": 73.34,
+   "fin": 73.7
+  },
+  {
+   "w": "qué",
+   "ini": 73.88,
+   "fin": 74.02
+  },
+  {
+   "w": "riesgo",
+   "ini": 74.1,
+   "fin": 74.46
+  },
+  {
+   "w": "movería",
+   "ini": 74.54,
+   "fin": 74.94
+  },
+  {
+   "w": "más",
+   "ini": 75.06,
+   "fin": 75.26
+  },
+  {
+   "w": "la",
+   "ini": 75.34,
+   "fin": 75.42
+  },
+  {
+   "w": "fecha",
+   "ini": 75.5,
+   "fin": 75.78
+  },
+  {
+   "w": "de",
+   "ini": 75.82,
+   "fin": 75.9
+  },
+  {
+   "w": "tu",
+   "ini": 75.94,
+   "fin": 76.02
+  },
+  {
+   "w": "proyecto.",
+   "ini": 76.08,
+   "fin": 76.54
+  }
+ ]
+}
