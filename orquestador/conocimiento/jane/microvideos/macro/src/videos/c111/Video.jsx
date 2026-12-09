@@ -18,7 +18,7 @@ import { Chispas, Logro } from "../gpf/piezas.jsx";
 import { Grafica, Tex, Panel, ROL, col, COL, rampa, sale, pulso, lerp, clamp01, suave } from "../c1/kit.jsx";
 import DATOS from "./tiempos.json";
 
-const T = crearTiempo(DATOS, { extra: [0.2, 0.3, 0.3, 0.3, 0.3, 0.3, RETO_S + 0.5, 0.35, 0.35, 0.3, 0.3], cola: 1.7 });
+const T = crearTiempo(DATOS, { extra: [0.2, 0.3, 0.3, 0.3, 0.3, 0.3, 0.35, RETO_S + 0.5, 0.35, 0.3, 0.3], cola: 1.7 });
 const { S, E, W } = T;
 const M = {
   bajo: W(1, "bajó"), seis: W(1, "seis"), hoy: W(1, "hoy,"), rapido: W(1, "rápido"),
@@ -59,9 +59,9 @@ function Uno({ t }) {
   const g = im(t);
   /* cámara: abre general, se acerca a «hoy» mientras la secante gira, vuelve para el Felicidades */
   const cam = mover(t, { s: 1.0, x: 540, y: 900 }, [
-    { a: M.acerca - 0.4, b: M.semana, s: 1.06, x: 600, y: 820 },
-    { a: M.gira, b: M.asentarse + 0.4, s: 1.14, x: 660, y: 780 },
-    { a: M.numero8 + 0.2, b: M.tangente + 0.3, s: 1.08, x: 600, y: 820 },
+    { a: M.acerca - 0.4, b: M.semana, s: 1.05, x: 560, y: 820 },
+    { a: M.gira, b: M.asentarse + 0.4, s: 1.1, x: 590, y: 790 },
+    { a: M.numero8 + 0.2, b: M.tangente + 0.3, s: 1.05, x: 560, y: 840 },
     { a: M.felic - 0.4, b: M.felic + 0.3, s: 1.0, x: 540, y: 880 },
     { a: FIN - 2.2, b: FIN - 1.2, s: 1.0, x: 540, y: 900 },
   ]);
@@ -109,15 +109,15 @@ function Uno({ t }) {
   const valor = t < M.limite + 0.2 ? m : -0.5;
   const txtM = valor.toFixed(2).replace(".", "{,}");
   const lectura = lecturaP > 0 && (
-    <Panel x={110} y={1030} w={560} h={150} p={lecturaP}>
+    <Panel x={200} y={1040} w={560} h={150} p={lecturaP}>
       <Tex x={280} y={75} tex={`${col("d", "\\text{pendiente}")} = ${col("y", txtM)}`} tam={60} />
     </Panel>
   );
   /* la definición, que llega con el Felicidades */
   const defP = rampa(t, M.instant - 0.6, 0.5) * (1 - rampa(t, FIN - 1.6, 0.5));
   const def = (
-    <Panel x={70} y={1030} w={940} h={190} p={defP}>
-      <Tex x={470} y={95} tex={`${col("d", "f'(a)")} = \\lim_{h\\to 0}\\dfrac{${col("y", "f(a+h)-f(a)")}}{${col("x", "h")}}`} tam={58} />
+    <Panel x={40} y={1040} w={760} h={190} p={defP}>
+      <Tex x={380} y={95} tex={`${col("d", "f'(a)")} = \\lim_{h\\to 0}\\dfrac{${col("y", "f(a+h)-f(a)")}}{${col("x", "h")}}`} tam={58} />
     </Panel>
   );
   const cara = t < M.ramiro ? "triste" : enReto ? "tranquila" : t > M.felic - 0.2 && t < M.felic + 2.4 ? "estrellas" : t > M.medio - 0.2 ? "feliz" : "tranquila";
@@ -128,13 +128,13 @@ function Uno({ t }) {
       {def}
       <Rotulo x={GR.x + 640} y={GR.y + 120} txt="−6 puntos en un mes" p={rampa(t, M.seis - 0.15, 0.3) * (1 - rampa(t, M.rapido - 0.6, 0.25))} tam={48} fondo="#FFE3D6" giro={-3} />
       <Rotulo x={GR.x + 640} y={GR.y + 120} txt="¿y hoy?" p={rampa(t, M.rapido - 0.3, 0.3) * (1 - rampa(t, M.ramiro + 0.6, 0.3))} tam={60} fondo="#FFF0C8" giro={3} />
-      <Logro t={t} t0={M.felic - 0.05} hasta={M.hoy10 - 0.1} termino="la derivada" nombre="tasa de cambio instantánea" y={760} tam={150} ancho={44} />
-      <Chispas x={540} y={760} t={t} t0={M.felic} color={MANGO} r={360} />
-      <Cifra x={760} y={1260} txt="−0,5 por día" p={rampa(t, M.medio - 0.15, 0.35) * (1 - rampa(t, M.ahora + 0.2, 0.4))} tam={92} color={COL.fac} />
+      <Cifra x={420} y={1330} txt="−0,5 por día" p={rampa(t, M.medio - 0.15, 0.35) * (1 - rampa(t, M.ahora + 0.2, 0.4))} tam={92} color={COL.fac} />
       <Actor esp="panda-traje" x={890} y={1570} t={t} alto={460} semilla={3} cara={cara}
         bd={-70 * pulso(t, M.ramiro - 0.3, 1.2) - 90 * pulso(t, M.traza - 0.4, 1.1) - 80 * (pulso(t, M.acerca - 0.3, 0.9) + pulso(t, M.semana - 0.3, 0.7) + pulso(t, M.undia - 0.3, 0.7))}
         bi={-60 * pulso(t, M.felic - 0.1, 1.4)} ladeo={-7 * pulso(t, M.rapido - 0.4, 1.3) + 6 * pulso(t, M.juntan - 0.3, 1.4)}
         salto={110 * pulso(t, M.felic, 0.55) + 40 * pulso(t, M.medio, 0.45)} aplasta={0.12 * pulso(t, M.felic - 0.2, 0.2)} espejo />
+      <Logro t={t} t0={M.felic - 0.05} hasta={M.hoy10 - 0.1} termino="la derivada" nombre="tasa de cambio instantánea" y={1130} tam={150} ancho={44} />
+      <Chispas x={540} y={1130} t={t} t0={M.felic} color={MANGO} r={360} />
     </EscenaV3>
   );
 }

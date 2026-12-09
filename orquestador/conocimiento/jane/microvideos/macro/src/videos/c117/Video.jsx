@@ -17,7 +17,7 @@ import { Chispas, Logro } from "../gpf/piezas.jsx";
 import { Grafica, Tex, Panel, Pasos, ROL, col, COL, rampa, sale, pulso, lerp, suave, rebote } from "../c1/kit.jsx";
 import DATOS from "./tiempos.json";
 
-const T = crearTiempo(DATOS, { extra: [0.2, 0.3, 0.3, 0.35, RETO_S + 0.5, 0.35, 0.35, 0.35, 0.35, 0.3, 0.3], cola: 1.7 });
+const T = crearTiempo(DATOS, { extra: [0.2, 0.3, 0.3, 0.35, 0.35, RETO_S + 0.5, 0.35, 0.35, 0.35, 0.3, 0.3], cola: 1.7 });
 const { S, E, W } = T;
 const M = {
   subir: W(1, "Subir"), bajar: W(1, "bajar"), asi: W(1, "así?"),
@@ -39,7 +39,7 @@ const B = (x) => 100 * (1 - x);
 const R = (x) => x * B(x);
 /* la tarifa que mueve Ramiro (0..1), sincronizada con la voz */
 function tarifa(t) {
-  const L = [[0, 0], [0.3, 0], [M.bajar - 0.3, 0.55], [M.asi + 0.2, 0.92], [M.cero2 - 0.4, 0], [M.sube3 - 0.1, 0], [M.crece + 0.2, 0.25], [M.menos3 + 0.3, 0.4],
+  const L = [[0, 0], [0.25, 0], [M.subir + 1.0, 0.5], [M.asi, 0.85], [M.cero2 - 0.4, 0], [M.sube3 - 0.1, 0], [M.crece + 0.2, 0.25], [M.menos3 + 0.3, 0.4],
     [RETO.t0 + RETO_S - 0.1, 0.4], [M.nada6 + 0.1, 0.62], [M.llega + 0.4, 1], [M.camino + 0.2, 1], [M.techo6 + 0.3, 0.5], [FIN - 1.6, 0.5], [FIN - 0.6, 0]];
   for (let k = 1; k < L.length; k++) if (t < L[k][0]) return lerp(L[k - 1][1], L[k][1], suave((t - L[k - 1][0]) / Math.max(0.01, L[k][0] - L[k - 1][0])));
   return 0;
@@ -52,7 +52,7 @@ const PLANOS = [{ tipo: "uno", desde: 0 }];
 function Rectangulo({ t, x0, y0, esc = 1, op = 1 }) {
   if (op <= 0) return null;
   const ta = tarifa(t);
-  const w = 840 * ta * esc, h = 6.6 * B(ta) * esc;
+  const w = 980 * ta * esc, h = 6.4 * B(ta) * esc;
   const r = R(ta);
   const brillo = pulso(t, M.techo6, 1.2) + pulso(t, M.veinticinco - 0.2, 1);
   return (
@@ -84,7 +84,7 @@ function Uno({ t }) {
   const finSale = 1 - rampa(t, FIN - 1.5, 0.9);
   /* fase A (gancho → reto): el rectángulo grande arriba. Fase B: se achica abajo a la izquierda y llega la gráfica */
   const aB = sale(rampa(t, M.nada6 + 0.2, 0.7)) * (1 - sale(rampa(t, FIN - 1.6, 0.8)));
-  const x0 = lerp(170, 600, aB), y0 = lerp(820, 700, aB), esc = lerp(1, 0.3, aB);
+  const x0 = lerp(150, 600, aB), y0 = lerp(800, 700, aB), esc = lerp(1, 0.3, aB);
   const ta = tarifa(t);
   const gP = aB;
   const graf = (
@@ -117,23 +117,23 @@ function Uno({ t }) {
     <EscenaV3 cam={cam} mundo="despacho" t={t} dx={g.dx} dy={g.dy}>
       {graf}
       {/* panel del rectángulo (fase A) */}
-      <Panel x={70} y={130} w={940} h={860} p={(1 - aB) * rampa(t, 0, 0.3)}>{null}</Panel>
+      <Panel x={60} y={110} w={960} h={800} p={(1 - aB)}>{null}</Panel>
       <Rectangulo t={t} x0={x0} y0={y0} esc={esc} op={1 - rampa(aB, 0.35, 0.4)} />
       <Rotulo x={760} y={210} txt="recaudo = área" p={rampa(t, M.recauda2 - 0.2, 0.3) * (1 - aB)} tam={46} fondo="#FFF0C8" giro={-2} />
       <Rotulo x={700} y={560} txt="la base se encoge" p={rampa(t, M.encoge - 0.2, 0.3) * (1 - rampa(t, M.modelo - 0.3, 0.3))} tam={46} fondo="#D9F2F7" giro={2} />
-      <Panel x={70} y={880} w={940} h={300} p={rampa(t, M.base4 - 0.35, 0.3) * (1 - rampa(t, RETO.t0 - 1.1, 0.3))}>
-        <Pasos t={t} pasos={pasos1} x={0} y={20} w={940} alto={130} tam={58} maxVis={2} />
+      <Panel x={60} y={940} w={960} h={290} p={rampa(t, M.base4 - 0.35, 0.3) * (1 - rampa(t, RETO.t0 - 1.1, 0.3))}>
+        <Pasos t={t} pasos={pasos1} x={0} y={15} w={960} alto={130} tam={58} maxVis={2} />
       </Panel>
-      <Panel x={50} y={900} w={720} h={460} p={rampa(t, M.derivas - 0.3, 0.3) * (1 - rampa(t, M.felic - 0.35, 0.3))}>
-        <Pasos t={t} pasos={pasos2} x={0} y={14} w={720} alto={108} tam={50} maxVis={4} />
+      <Panel x={30} y={900} w={800} h={460} p={rampa(t, M.derivas - 0.3, 0.3) * (1 - rampa(t, M.felic - 0.35, 0.3))}>
+        <Pasos t={t} pasos={pasos2} x={0} y={14} w={800} alto={108} tam={46} maxVis={4} />
       </Panel>
-      <Logro t={t} t0={M.felic - 0.05} hasta={M.laffer - 0.6} termino="optimización" nombre="modela · deriva · iguala a 0 · comprueba" y={1020} tam={130} ancho={38} />
-      <Chispas x={540} y={1020} t={t} t0={M.felic} color={MANGO} r={360} />
       <Rotulo x={700} y={1060} txt="un modelo: el techo real se discute" p={rampa(t, M.discute - 0.5, 0.3) * finSale} tam={40} fondo="#FFF0C8" giro={-1} />
-      <Actor esp="panda-traje" x={890} y={1580} t={t} alto={440} semilla={3} cara={cara}
+      <Actor esp="panda-traje" x={935} y={1580} t={t} alto={440} semilla={3} cara={cara}
         bd={-90 * Math.min(1, pulso(t, M.bajar - 0.8, 1.5) + pulso(t, M.sube3 - 0.3, 1.4) + pulso(t, M.nada6 - 0.1, 1.2))}
         bi={-60 * pulso(t, M.felic - 0.1, 1.4)} ladeo={-7 * pulso(t, M.asi - 0.4, 1.2) + 6 * pulso(t, M.todo - 0.3, 1.4)}
         salto={110 * pulso(t, M.felic, 0.55) + 40 * pulso(t, M.maximo, 0.45)} aplasta={0.12 * pulso(t, M.felic - 0.2, 0.2)} espejo />
+      <Logro t={t} t0={M.felic - 0.05} hasta={M.laffer - 0.6} termino="optimización" nombre="modela · deriva · iguala a 0 · comprueba" y={1020} tam={130} ancho={38} />
+      <Chispas x={540} y={1020} t={t} t0={M.felic} color={MANGO} r={360} />
     </EscenaV3>
   );
 }
