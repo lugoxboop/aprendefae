@@ -270,11 +270,11 @@ function Tablero({ inicial, onBack }) {
           <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: "clamp(20px, 5vw, 56px)", flexWrap: "wrap" }}>
             <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: "14px" }}>
               <p className="vivo-nota vivo-entra" style={{ fontSize: "clamp(16px, 2vw, 22px)", color: V.apoyo }}>
-                Escanea el código o entra a <b style={{ color: V.texto }}>plank.com.co/#/vivo</b>
+                Escanea el código o entra a <b style={{ color: V.texto }}>planck.com.co/#/vivo</b>
               </p>
           <div className="vivo-codigo vivo-pop" data-vivo-codigo style={{ fontSize: "clamp(46px, 13vw, 150px)", color: V.texto }}>{codigo}</div>
             </div>
-            <CodigoQR texto={`https://plank.com.co/#/vivo/${estado.codigo}`} />
+            <CodigoQR texto={`https://planck.com.co/#/vivo/${estado.codigo}`} />
           </div>
           <p className="vivo-nota vivo-entra-2" style={{ fontSize: "18px" }}>
             {estado.participantes === 0 ? "Esperando a que entre el primero…" : `${estado.participantes} ${estado.participantes === 1 ? "estudiante adentro" : "estudiantes adentro"}`}

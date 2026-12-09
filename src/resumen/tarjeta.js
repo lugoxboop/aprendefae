@@ -352,7 +352,7 @@ export function dibujarResumen(resumen, apodo) {
   ctx.fillStyle = "rgba(248,249,250,0.35)";
   ctx.font = "400 24px Inter, sans-serif";
   ctx.fillText(
-    resumen.cerrado ? "plank.com.co" : "Avance en curso · plank.com.co",
+    resumen.cerrado ? "planck.com.co" : "Avance en curso · planck.com.co",
     M,
     H - 70
   );

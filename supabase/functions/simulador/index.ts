@@ -16,7 +16,7 @@ import Anthropic from "npm:@anthropic-ai/sdk@0.71.0";
 import { createClient } from "jsr:@supabase/supabase-js@2.112.4";
 import { manejar } from "./manejador.js";
 
-const ORIGENES = ["https://plank.com.co", "https://www.plank.com.co", "https://aprendefae.com", "https://www.aprendefae.com", "http://localhost:5173"];
+const ORIGENES = ["https://planck.com.co", "https://www.planck.com.co", "https://aprendefae.com", "https://www.aprendefae.com", "http://localhost:5173"];
 const CABECERAS_BASE = "authorization, x-client-info, apikey, content-type";
 
 function cabecerasCors(origen: string | null, pedidas: string | null) {

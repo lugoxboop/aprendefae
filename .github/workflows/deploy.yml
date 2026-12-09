@@ -372,7 +372,7 @@ jobs:
       - name: Sonda — el index.html llega con Cache-Control
         run: |
           fallo=0
-          sitio="https://plank.com.co"
+          sitio="https://planck.com.co"
 
           # La CDN de Hostinger puede tardar en soltar la copia anterior.
           for intento in 1 2 3; do
