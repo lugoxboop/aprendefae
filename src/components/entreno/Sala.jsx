@@ -5,7 +5,9 @@ import { FAE } from "../../theme.js";
 import { Escenario, Carita, Boton, perfilDeTarjeta, tonoDe, PANEL } from "../social/amigos-comun.jsx";
 import { Opciones, Reloj, miles } from "../vivo/piezas.jsx";
 import CasoPregunta from "./CasoPregunta.jsx";
-import { materiaSala, MATERIAS_SALAS, DURACIONES } from "../../entreno/banco-salas.js";
+import { materiaSala, MATERIAS_SALAS as TODAS_LAS_MATERIAS_SALAS, DURACIONES } from "../../entreno/banco-salas.js";
+import { useMateriasSala, useFacultad } from "../../facultades/useFacultad.js";
+import { materiaEnFacultad } from "../../facultades/estructura.js";
 import {
   useSalaEntreno, useReloj, avanzar, responder, marcarListo, salir, invitar, entrar, cambiarActividad, amigosParaInvitar,
   faltaParaAbrir, restanteMs, faltaSiguiente, tabla, esDuelo, mensajeSala, MAX_JUGADORES, PAUSA_RESULTADOS_MS,
@@ -28,6 +30,7 @@ import { ORO, VERDE } from "./estilo-salas.js";
 export default function Sala({ salaId, inicial = null, onSalir }) {
   const { estado, hacer, refrescar, desfase, error } = useSalaEntreno(salaId, { inicial });
   const fase = estado?.estado;
+  const facultad = useFacultad();
 
   /* Cada pantalla nueva (lobby, caso, resultado, podio) arranca arriba: sin esto se abría donde quedó la anterior. */
   const pantalla = `${fase}-${estado?.ronda}-${estado?.indice}`;
@@ -37,6 +40,10 @@ export default function Sala({ salaId, inicial = null, onSalir }) {
     return error
       ? <Cerrada titulo="No encontramos esa sala" texto={mensajeSala(error)} onSalir={onSalir} />
       : <p className="sal-nota">Entrando a la sala…</p>;
+  }
+  /* Amigos de facultades distintas pueden jugar juntos, pero solo con materias que todos tengan. */
+  if (estado.materia && !materiaEnFacultad(estado.materia, facultad)) {
+    return <Cerrada titulo="Esta sala no es de tus materias" texto="Es de una materia que tu facultad no tiene. Pídele a quien la armó una de las que compartan." onSalir={onSalir} />;
   }
   if (fase === "cerrada") return <Cerrada titulo="La sala se cerró" texto="Gracias por entrenar. Arma otra cuando quieras." onSalir={onSalir} />;
   if (fase === "lobby") return <Lobby estado={estado} hacer={hacer} refrescar={refrescar} onSalir={onSalir} />;
@@ -322,6 +329,7 @@ function HojaInvitar({ estado, hacer, onCerrar }) {
 }
 
 function HojaActividad({ estado, hacer, onCerrar, titulo = "Cambiar el reto", alListo = null }) {
+  const MATERIAS_SALAS = useMateriasSala(TODAS_LAS_MATERIAS_SALAS);
   const [valor, setValor] = useState(() => ({
     materia: MATERIAS_SALAS.some((m) => m.id === estado.materia) ? estado.materia : MATERIAS_SALAS[0].id,
     tema: temaDeSala(estado.tema),

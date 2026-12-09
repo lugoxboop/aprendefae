@@ -28,6 +28,7 @@ Una materia nueva es **un archivo**, no código:
   "prefijo": "pc-",              // comienzo de TODOS los ids de pieza de la materia
   "estado": "preparacion",       // preparacion | publicado
   "transversal": false,          // true solo para las que usan todas (Fundamentos)
+  "facultades": ["fae"],         // a qué facultades sirve (temas/_facultades); compartir = agregar otra. Una transversal no lo lleva
   "temas": [ { "id": "factorizacion", "nombre": "Factorización", "resumen": "Una frase." } ]
 }
 ```

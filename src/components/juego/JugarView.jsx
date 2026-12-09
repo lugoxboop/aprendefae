@@ -8,7 +8,9 @@ import { NavigationContext } from "../../navigation.js";
 import { CSS_VIVO } from "../../vivo/estilo.js";
 import { CSS_SALAS } from "../entreno/estilo-salas.js";
 import { ESTILO_AMIGOS, Escenario } from "../social/amigos-comun.jsx";
-import { MATERIAS_JUEGO, materiaJuego, estadoCaso, misParches, crearParche, unirseParche, mensajeJuego } from "../../juego/datos.js";
+import { materiasDelCaso } from "../../facultades/estructura.js";
+import { useFacultad } from "../../facultades/useFacultad.js";
+import { MATERIAS_JUEGO as TODAS_LAS_MATERIAS_JUEGO, materiaJuego, estadoCaso, misParches, crearParche, unirseParche, mensajeJuego } from "../../juego/datos.js";
 import { CSS_JUEGO } from "./estilo-juego.js";
 import { Pila, miles, useFalta } from "./piezas-juego.jsx";
 import CasoDelDia from "./CasoDelDia.jsx";
@@ -92,8 +94,18 @@ export default function JugarView({ extra = null, onBack }) {
 
 /* ═══════════ LA PORTADA ═══════════ */
 
+/*
+ * El caso del día sale de las materias de la facultad del estudiante. Se
+ * enciende solo cuando una segunda facultad abre su primera materia
+ * (src/facultades/estructura.js); hasta entonces es la lista de siempre.
+ */
+function useMateriasDelCaso() {
+  return materiasDelCaso(TODAS_LAS_MATERIAS_JUEGO, useFacultad());
+}
+
 function Inicio({ yo, ir, irSalas }) {
-  const [materia, setMateria] = useState(() => leerMateria() ?? MATERIAS_JUEGO[0].id);
+  const MATERIAS_JUEGO = useMateriasDelCaso();
+  const [materia, setMateria] = useState(() => { const v = leerMateria(); return v && MATERIAS_JUEGO.some((m) => m.id === v) ? v : MATERIAS_JUEGO[0]?.id; });
   const [hoy, setHoy] = useState({});
   const [parches, setParches] = useState(null);
 
@@ -160,6 +172,7 @@ function Inicio({ yo, ir, irSalas }) {
 }
 
 function TarjetaHoy({ materia, estado, hoy, yo, onElegir, onJugar }) {
+  const MATERIAS_JUEGO = useMateriasDelCaso();
   const m = materiaJuego(materia);
   const falta = useFalta(estado?.cierra);
   const i = estado?.intento;

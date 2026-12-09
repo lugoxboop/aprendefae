@@ -16,7 +16,7 @@
 import { readFileSync, readdirSync, statSync, existsSync, writeFileSync } from "node:fs";
 import { join, relative } from "node:path";
 import { pathToFileURL, fileURLToPath } from "node:url";
-import { revisarMateria, revisarPaquete } from "../../src/materias/esquema.js";
+import { revisarFacultad, revisarMateria, revisarPaquete } from "../../src/materias/esquema.js";
 import { CONCEPTOS } from "../../src/bases/mapa.js";
 
 const RAIZ = fileURLToPath(new URL("../../", import.meta.url));
@@ -48,17 +48,30 @@ export function generar() {
   const errores = [];
   const materias = [];
   const paquetes = {};
-  if (!existsSync(TEMAS)) return { errores, materias, paquetes, texto: texto([], {}) };
+  if (!existsSync(TEMAS)) return { errores, materias, paquetes, facultades: [], texto: texto([], {}, []) };
   const conceptos = new Set(CONCEPTOS.map((c) => c.id));
   const catalogo = idsDelCatalogo();
   const propios = new Set();
+  /* Las facultades primero: las materias dicen a cuáles sirven. */
+  const facultades = [];
+  const DIR_FAC = join(TEMAS, "_facultades");
+  if (existsSync(DIR_FAC)) {
+    for (const a of readdirSync(DIR_FAC).filter((n) => n.endsWith(".json")).sort()) {
+      const f = leerJSON(join(DIR_FAC, a), errores);
+      if (!f) continue;
+      const ef = revisarFacultad(f, { archivo: a });
+      errores.push(...ef);
+      if (!ef.length) facultades.push(f);
+    }
+  }
+  const idsFac = new Set(facultades.map((f) => f.id));
   const carpetas = readdirSync(TEMAS).filter((n) => existsSync(join(TEMAS, n, "materia.json"))).sort();
   /* Primero todos los ids propios, para no confundirlos con ids ajenos del catálogo. */
   const leidos = [];
   for (const c of carpetas) {
     const m = leerJSON(join(TEMAS, c, "materia.json"), errores);
     if (!m) continue;
-    const em = revisarMateria(m, { carpeta: c });
+    const em = revisarMateria(m, { carpeta: c, facultades: idsFac });
     errores.push(...em);
     if (em.length) continue;
     for (const t of m.temas) {
@@ -79,10 +92,10 @@ export function generar() {
     for (const pz of p.piezas ?? []) vistosGlobal.add(pz?.id);
     if (!ep.length) paquetes[carpeta] = p;
   }
-  return { errores, materias, paquetes, texto: texto(materias, paquetes) };
+  return { errores, materias, paquetes, facultades, texto: texto(materias, paquetes, facultades) };
 }
 
-function texto(materias, paquetes) {
+function texto(materias, paquetes, facultades) {
   const comps = [];
   for (const [carpeta, p] of Object.entries(paquetes)) {
     for (const pz of p.piezas) if (pz.formato === "componente") comps.push(`  ${JSON.stringify(pz.id)}: () => import(${JSON.stringify(`../../temas/${carpeta}/${pz.archivo}`)}),`);
@@ -93,6 +106,8 @@ function texto(materias, paquetes) {
  * src/materias/__tests__/plantilla.test.mjs falla si este archivo y temas/ no
  * dicen lo mismo.
  */
+export const FACULTADES_PLANTILLA = ${JSON.stringify(facultades, null, 2)};
+
 export const MATERIAS_PLANTILLA = ${JSON.stringify(materias, null, 2)};
 
 export const PAQUETES = ${JSON.stringify(paquetes, null, 2)};
@@ -105,11 +120,11 @@ ${comps.join("\n")}
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
-  const { errores, texto: t, materias, paquetes } = generar();
+  const { errores, texto: t, materias, paquetes, facultades } = generar();
   if (errores.length) {
     console.error(`El revisor devuelve ${errores.length} problema(s):\n` + errores.map((x) => `  ✗ ${x}`).join("\n"));
     process.exit(1);
   }
   if (!process.argv.includes("--revisar")) writeFileSync(SALIDA, t);
-  console.log(`Revisor: en regla. ${materias.length} materia(s), ${Object.keys(paquetes).length} paquete(s)${process.argv.includes("--revisar") ? "" : `; escrito ${relative(RAIZ, SALIDA)}`}.`);
+  console.log(`Revisor: en regla. ${facultades.length} facultad(es), ${materias.length} materia(s), ${Object.keys(paquetes).length} paquete(s)${process.argv.includes("--revisar") ? "" : `; escrito ${relative(RAIZ, SALIDA)}`}.`);
 }

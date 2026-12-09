@@ -5,7 +5,8 @@ import "@fontsource/geist/600.css";
 import "@fontsource/geist/700.css";
 import "@fontsource/geist-mono/500.css";
 import { useAuth } from "../../auth/AuthProvider.jsx";
-import { FACULTADES } from "../../facultades/facultades.js";
+import { facultadesDelRegistro } from "../../facultades/facultades.js";
+import { equipoVe } from "../../materias/registro.js";
 
 /*
  * «¿DE QUÉ FACULTAD ERES?» (9-dic-2026, pedido de Mateo: el «diferenciador de
@@ -109,14 +110,14 @@ export default function FacultadPaso() {
       </p>
 
       <div role="radiogroup" aria-label="Tu facultad" style={{ display: "grid", gap: 10 }}>
-        {FACULTADES.map((f) => {
+        {facultadesDelRegistro(equipoVe()).map((f) => {
           const Icono = ICONO[f.id] ?? Briefcase;
           const sel = elegida === f.id;
           return (
             <label key={f.id} className="pl-fac-op" data-sel={sel} data-facultad={f.id} style={{ "--c": f.tono }}>
               <input type="radio" name={nombreGrupo} value={f.id} checked={sel} onChange={() => { setElegida(f.id); setError(null); }} />
               <span className="pl-fac-ico" style={{ flex: "0 0 auto", width: 44, height: 44, borderRadius: 11, background: `${f.tono}24`, display: "flex", alignItems: "center", justifyContent: "center" }}>
-                <Icono size={21} color={f.tono} aria-hidden="true" />
+                {f.logo ? <img src={f.logo} alt="" width="26" height="26" style={{ width: 26, height: 26, objectFit: "contain" }} /> : <Icono size={21} color={f.tono} aria-hidden="true" />}
               </span>
               <span style={{ flex: 1, minWidth: 0 }}>
                 <strong style={{ display: "block", fontSize: 15.5, fontWeight: 600, letterSpacing: "-0.01em", lineHeight: 1.25 }}>{f.nombre}</strong>

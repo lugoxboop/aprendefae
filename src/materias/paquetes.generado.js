@@ -4,7 +4,71 @@
  * src/materias/__tests__/plantilla.test.mjs falla si este archivo y temas/ no
  * dicen lo mismo.
  */
+export const FACULTADES_PLANTILLA = [
+  {
+    "id": "fae",
+    "sigla": "FAE",
+    "nombre": "Administración de Empresas",
+    "resumen": "Macro, Proyectos, Logística…",
+    "tono": "#2A9D8F",
+    "logo": null,
+    "estado": "publicado",
+    "nueva": false
+  },
+  {
+    "id": "gri",
+    "sigla": "GRI",
+    "nombre": "Gobierno y Relaciones Internacionales",
+    "resumen": "Contenido en camino",
+    "tono": "#C4475E",
+    "logo": null,
+    "estado": "publicado",
+    "nueva": true
+  }
+];
+
 export const MATERIAS_PLANTILLA = [
+  {
+    "id": "calculo-1",
+    "nombre": "Cálculo 1",
+    "descripcion": "Funciones, límites y derivadas de una variable, aplicadas a tasas de cambio, interés compuesto y optimización.",
+    "tono": "cielo",
+    "icono": "LineChart",
+    "profesor": "Daniel Arbeláez Alvarado",
+    "prefijo": "c1-",
+    "estado": "preparacion",
+    "transversal": false,
+    "facultades": [
+      "gri"
+    ],
+    "temas": [
+      {
+        "id": "desigualdades",
+        "nombre": "Ecuaciones y desigualdades",
+        "resumen": "Desigualdades lineales y no lineales, y la ecuación de la recta."
+      },
+      {
+        "id": "funciones",
+        "nombre": "Funciones",
+        "resumen": "Qué es una función, cómo se representa y el catálogo de funciones esenciales."
+      },
+      {
+        "id": "limites",
+        "nombre": "Límites",
+        "resumen": "Calcular límites y entender qué dicen sobre una función."
+      },
+      {
+        "id": "derivadas",
+        "nombre": "Derivadas",
+        "resumen": "Qué significa la derivada y sus reglas de cálculo."
+      },
+      {
+        "id": "aplicaciones",
+        "nombre": "Aplicaciones",
+        "resumen": "Interés compuesto, razones de cambio y optimización."
+      }
+    ]
+  },
   {
     "id": "fundamentos",
     "nombre": "Fundamentos",
@@ -33,6 +97,9 @@ export const MATERIAS_PLANTILLA = [
     "prefijo": "pc-",
     "estado": "preparacion",
     "transversal": false,
+    "facultades": [
+      "fae"
+    ],
     "temas": [
       {
         "id": "factorizacion",
