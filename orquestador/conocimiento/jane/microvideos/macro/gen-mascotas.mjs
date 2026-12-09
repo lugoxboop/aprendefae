@@ -6,7 +6,7 @@ const cast = {
   "hamster-gorra": ["hamster", ["gorra"]], "gato-gafas": ["gato", ["gafas"]], "huron": ["huron", []],
   "perro": ["perro", []], "perro-corbatin": ["perro", ["corbatin"]], "huron-corbata": ["huron", ["corbata"]],
   "conejo-casco": ["conejo", ["casco"]], "perro-mochila": ["perro", ["mochila"]], "zorro-corbatin": ["zorro", ["corbatin"]],
-  "gato": ["gato", []], "panda": ["panda", []], "hamster": ["hamster", []], "zorro": ["zorro", []],
+  "gato": ["gato", []], "panda": ["panda", []], "hamster": ["hamster", []], "zorro": ["zorro", []], "zorro-gorra": ["zorro", ["gorra"]],
 };
 const out = {};
 for (const [k, [esp, puestos]] of Object.entries(cast)) {
