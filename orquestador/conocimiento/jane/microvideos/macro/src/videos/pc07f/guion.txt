@@ -1,0 +1,27 @@
+Teo tiene dos baldosas grandes, siete tiras y tres cuadritos, y quiere un piso rectangular sin que sobre ninguna.
+
+En símbolos: dos equis al cuadrado, más siete equis, más tres. ¿Qué lados tiene?
+
+Factorizar es eso: del área, a los lados.
+
+Con un dos delante, primero multiplicas a por c: dos por tres, seis.
+
+Dos números que multipliquen seis y sumen siete. ¿Tres y cuatro, o uno y seis?
+
+Uno y seis: tres por cuatro da doce.
+
+Con ellos partes siete equis en equis más seis equis. Vale lo mismo, pero ahora son cuatro términos.
+
+De los dos primeros sacas el factor común equis: equis por, dos equis más uno.
+
+De los otros, el tres: tres por, dos equis más uno. ¡El mismo paréntesis!
+
+Sale al frente: dos equis más uno, por, equis más tres.
+
+En el piso: dos equis más uno de alto, equis más tres de ancho. No sobra nada.
+
+El error de siempre: escribir equis más uno, por, equis más seis.
+
+Multiplica de vuelta: equis al cuadrado más siete equis más seis. Se perdió el dos.
+
+Primero a por c; al final, comprueba. Ahora te toca.
