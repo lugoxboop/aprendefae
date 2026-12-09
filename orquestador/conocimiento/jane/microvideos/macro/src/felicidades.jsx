@@ -40,8 +40,13 @@ import * as gp52f from "./videos/gp52f/Video.jsx";
 import * as gp53f from "./videos/gp53f/Video.jsx";
 import * as gp54f from "./videos/gp54f/Video.jsx";
 import * as gp55f from "./videos/gp55f/Video.jsx";
+import * as gp56f from "./videos/gp56f/Video.jsx";
+import * as gp59f from "./videos/gp59f/Video.jsx";
+import * as gp62f from "./videos/gp62f/Video.jsx";
+import * as gp63f from "./videos/gp63f/Video.jsx";
+import * as gp64f from "./videos/gp64f/Video.jsx";
 const FPS = 30;
-export const V = [["GP26F", gp26f], ["GP13F", gp13f], ["GP29F", gp29f], ["GP31F", gp31f], ["GP34F", gp34f], ["GP57F", gp57f], ["GP21F", gp21f], ["GP24F", gp24f], ["GP41F", gp41f], ["GP43F", gp43f], ["GP61F", gp61f], ["GP25F", gp25f], ["GP30F", gp30f], ["GP33F", gp33f], ["GP60F", gp60f], ["GP68F", gp68f], ["GP22F", gp22f], ["GP28F", gp28f], ["GP36F", gp36f], ["GP40F", gp40f], ["GP58F", gp58f], ["GP35F", gp35f], ["GP38F", gp38f], ["GP39F", gp39f], ["GP44F", gp44f], ["GP45F", gp45f], ["GP23F", gp23f], ["GP27F", gp27f], ["GP32F", gp32f], ["GP37F", gp37f], ["GP42F", gp42f], ["GP46F", gp46f], ["GP47F", gp47f], ["GP48F", gp48f], ["GP49F", gp49f], ["GP50F", gp50f], ["GP51F", gp51f], ["GP52F", gp52f], ["GP53F", gp53f], ["GP54F", gp54f], ["GP55F", gp55f]];
+export const V = [["GP26F", gp26f], ["GP13F", gp13f], ["GP29F", gp29f], ["GP31F", gp31f], ["GP34F", gp34f], ["GP57F", gp57f], ["GP21F", gp21f], ["GP24F", gp24f], ["GP41F", gp41f], ["GP43F", gp43f], ["GP61F", gp61f], ["GP25F", gp25f], ["GP30F", gp30f], ["GP33F", gp33f], ["GP60F", gp60f], ["GP68F", gp68f], ["GP22F", gp22f], ["GP28F", gp28f], ["GP36F", gp36f], ["GP40F", gp40f], ["GP58F", gp58f], ["GP35F", gp35f], ["GP38F", gp38f], ["GP39F", gp39f], ["GP44F", gp44f], ["GP45F", gp45f], ["GP23F", gp23f], ["GP27F", gp27f], ["GP32F", gp32f], ["GP37F", gp37f], ["GP42F", gp42f], ["GP46F", gp46f], ["GP47F", gp47f], ["GP48F", gp48f], ["GP49F", gp49f], ["GP50F", gp50f], ["GP51F", gp51f], ["GP52F", gp52f], ["GP53F", gp53f], ["GP54F", gp54f], ["GP55F", gp55f], ["GP56F", gp56f], ["GP59F", gp59f], ["GP62F", gp62f], ["GP63F", gp63f], ["GP64F", gp64f]];
 const Root = () => (<>
   {V.map(([id, m]) => <Composition key={id} id={id} component={m[id]} durationInFrames={Math.round(m.DURACION * FPS)} fps={FPS} width={1080} height={1920} defaultProps={{ sinSonido: false, retoSilencio: m.RETO_SILENCIO }} />)}
 </>);
