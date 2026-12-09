@@ -57,3 +57,10 @@ L1 → H → L2 → L3 → H «Deshaz la máquina» → L4 → H «Traduce» →
 **Noether.** Idea: multiplicar por lo mismo / contar pasos. Confunde: f⁻¹ vs 1/f, leyes de logaritmos inventadas.
 Formatos: PyR para las leyes falsas (refutar con números), FI para las definiciones, ER para las ecuaciones.
 **Jane.** _(pendiente)_ · **Gen.** _(pendiente)_
+
+## 7. Estado de los Aprender de Noether (2026-12-09)
+
+Construidos los 9 (L1–L9) en `piezas/`, con `piezas.json` (ids `c1-exp-a01…a09`). Las respuestas con
+decimales usan `tolerancia` (nueva en `Respuesta`): se acepta el redondeo pedido. Contextos: noticia falsa
+que se duplica, población, deuda municipal; cifras de ejemplo y dichas. Recorridos a 320 y 375 px: 9/9
+terminan, 0 errores, 0 desborde. Video: `/mnt/project-files/calculo-1/lote3-aprender-{320,375}px.mp4`.

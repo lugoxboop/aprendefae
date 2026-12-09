@@ -125,8 +125,9 @@ const TECLAS = {
  * tipo: "numero" | "intervalo" | "recta".
  * correcta: número | texto del conjunto | { m, b } o { vertical } | expresión. otras: más respuestas válidas.
  * tipicos: [{ resp, mensaje }] para nombrar el error típico (se compara igual que la correcta).
+ * tolerancia: para respuestas redondeadas (p. ej. 0,05 acepta 11,55 y 11,6 si la exacta es 11,552).
  */
-export function Respuesta({ tipo = "numero", correcta, otras = [], tipicos = [], alAcertar, etiqueta = "Tu respuesta", placeholder, onBien, onFallo }) {
+export function Respuesta({ tipo = "numero", correcta, otras = [], tipicos = [], alAcertar, etiqueta = "Tu respuesta", placeholder, tolerancia = 1e-6, onBien, onFallo }) {
   const [texto, setTexto] = useState("");
   const [res, setRes] = useState(null);
   const ref = useRef(null);
@@ -135,7 +136,7 @@ export function Respuesta({ tipo = "numero", correcta, otras = [], tipicos = [],
   const borrar = () => { setTexto((s) => s.trimEnd().slice(0, -1)); setRes(null); };
 
   const igual = (escrito, objetivo) => {
-    if (tipo === "numero") { const n = leerNumero(escrito); return Number.isFinite(n) && Math.abs(n - objetivo) < 1e-6; }
+    if (tipo === "numero") { const n = leerNumero(escrito); return Number.isFinite(n) && Math.abs(n - objetivo) <= tolerancia; }
     if (tipo === "intervalo") { const a = leerConjunto(escrito); const b = leerConjunto(objetivo); return a && b && mismoConjunto(a.partes, b.partes); }
     if (tipo === "expresion") return mismaExpresion(escrito, objetivo);
     return mismaRecta(escrito, objetivo).ok;

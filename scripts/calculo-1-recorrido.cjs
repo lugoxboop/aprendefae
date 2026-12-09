@@ -193,6 +193,80 @@ const R = {
     await paso(p); await paso(p); await opN(p, 1); await s('p3-autoexp-error'); await opN(p, 0); await s('p3-fin'); await sig(p);
     await esc(p, 'x^2+1'); await s('p4-error'); await esc(p, '(x+1)^2'); await s('p4-bien'); await sig(p);
   },
+  // ── Lote 3: T5 Exponenciales y logaritmos ──
+  'c1-exp-a01-exponencial': async (p, s) => {
+    await opN(p, 0); await p.waitForTimeout(300); await s('p1-revelado'); await sig(p);
+    await rango(p, 0.5); await s('p2-decae'); await rango(p, 2.5); await s('p2-crece'); await sig(p);
+    await esc(p, '1000'); await s('p3-error'); await esc(p, '3200'); await s('p3-bien'); await sig(p);
+  },
+  'c1-exp-a02-numero-e': async (p, s) => {
+    await rango(p, 3); await s('p1-mensual'); await rango(p, 6); await s('p1-hora'); await sig(p);
+    await opN(p, 0); await s('p2-error'); await sig(p);
+  },
+  'c1-exp-a03-inversa': async (p, s) => {
+    await opN(p, 0); await p.waitForTimeout(300); await s('p1-revelado'); await sig(p);
+    await rango(p, 1); await s('p2-espejo'); await sig(p);
+    await opN(p, 1); await s('p3-error'); await sig(p);
+    await esc(p, '25'); await s('p4-error'); await esc(p, '4'); await s('p4-bien'); await sig(p);
+  },
+  'c1-exp-a04-logaritmo': async (p, s) => {
+    for (const m of ['× 2', '× 8', '× 32']) await boton(p, m); await s('p1'); await sig(p);
+    await paso(p); await opN(p, 1); await s('p2-autoexp-error'); await opN(p, 0); await paso(p); await paso(p);
+    await esc(p, '100'); await s('p2-error'); await esc(p, '3'); await s('p2-bien'); await sig(p);
+    await s('p3'); await boton(p, 'Entendido'); await sig(p);
+    await esc(p, '625'); await s('p4-error'); await esc(p, '3'); await s('p4-bien'); await sig(p);
+  },
+  'c1-exp-a05-leyes': async (p, s) => {
+    await opN(p, 0); await s('p1-error'); await sig(p);
+    await paso(p); await paso(p); await opN(p, 1); await s('p2-autoexp-error'); await opN(p, 0); await paso(p); await paso(p); await s('p2-fin'); await sig(p);
+    await s('p3'); await boton(p, 'Entendido'); await sig(p);
+    await esc(p, '0,144'); await s('p4-error'); await esc(p, '0,778'); await s('p4-bien'); await sig(p);
+  },
+  'c1-exp-a06-ln': async (p, s) => {
+    await opN(p, 0); await s('p1-error'); await sig(p);
+    await paso(p); await opN(p, 1); await s('p2-autoexp-error'); await opN(p, 0); await paso(p); await paso(p); await s('p2-fin'); await sig(p);
+    await esc(p, '1,897'); await s('p3-error'); await esc(p, '2,73'); await s('p3-bien'); await sig(p);
+  },
+  'c1-exp-a07-ecuacion-exponencial': async (p, s) => {
+    await paso(p); await opN(p, 1); await s('p1-autoexp-error'); await opN(p, 0); await paso(p); await paso(p); await s('p1-fin'); await sig(p);
+    await paso(p); await paso(p); await esc(p, '1,839'); await s('p2-error'); await esc(p, '1,61'); await s('p2-bien'); await sig(p);
+    await esc(p, '40'); await s('p3-error'); await esc(p, '13,9'); await s('p3-bien'); await sig(p);
+  },
+  'c1-exp-a08-ecuacion-logaritmica': async (p, s) => {
+    for (let k = 0; k < 5; k++) await paso(p); await opN(p, 1); await s('p1-autoexp-error'); await opN(p, 0); await s('p1-fin'); await sig(p);
+    await opN(p, 1); await s('p2-error'); await opN(p, 0); await s('p2-bien'); await sig(p);
+    await esc(p, '0,693'); await s('p3-error'); await esc(p, '7,39'); await s('p3-bien'); await sig(p);
+  },
+  'c1-exp-a09-crecimiento': async (p, s) => {
+    await rango(p, 0.08); await s('p1-crece'); await rango(p, -0.05); await s('p1-decae'); await sig(p);
+    await esc(p, '0,198'); await s('p2-error'); await esc(p, '19,8'); await s('p2-bien'); await sig(p);
+  },
+  // ── Lote 3: T6 Interés compuesto ──
+  'c1-int-a01-simple-compuesto': async (p, s) => {
+    await opN(p, 0); await p.waitForTimeout(300); await s('p1-revelado'); await sig(p);
+    await rango(p, 4); await s('p2'); await sig(p);
+    await esc(p, '60'); await s('p3-error'); await esc(p, '60,5'); await s('p3-bien'); await sig(p);
+  },
+  'c1-int-a02-formula': async (p, s) => {
+    await opN(p, 1); await s('p1-autoexp-error'); await opN(p, 0); await paso(p); await paso(p); await paso(p); await s('p1-fin'); await sig(p);
+    await paso(p); await paso(p); await paso(p); await esc(p, '1157,63'); await s('p2-error'); await esc(p, '1160,75'); await s('p2-bien'); await sig(p);
+    await esc(p, '95,05'); await s('p3-error'); await esc(p, '95,68'); await s('p3-bien'); await sig(p);
+  },
+  'c1-int-a03-continua': async (p, s) => {
+    await rango(p, 3); await s('p1-mensual'); await rango(p, 5); await s('p1-diaria'); await sig(p);
+    await opN(p, 0); await s('p2-error'); await sig(p);
+    await esc(p, '325,78'); await s('p3-error'); await esc(p, '329,74'); await s('p3-bien'); await sig(p);
+  },
+  'c1-int-a04-despejar': async (p, s) => {
+    await paso(p); await opN(p, 1); await s('p1-autoexp-error'); await opN(p, 0); await paso(p); await paso(p); await s('p1-fin'); await sig(p);
+    await esc(p, '50'); await s('p2-error'); await esc(p, '17,3'); await s('p2-bien'); await sig(p);
+    await esc(p, '10'); await s('p3-error'); await esc(p, '8,4'); await s('p3-bien'); await sig(p);
+  },
+  'c1-int-a05-tasa-efectiva': async (p, s) => {
+    await opN(p, 0); await s('p1-error'); await sig(p);
+    await paso(p); await opN(p, 1); await s('p2-autoexp-error'); await opN(p, 0); await paso(p); await s('p2-fin'); await sig(p);
+    await esc(p, '10'); await s('p3-error'); await esc(p, '10,38'); await s('p3-bien'); await sig(p);
+  },
 };
 
 (async () => {

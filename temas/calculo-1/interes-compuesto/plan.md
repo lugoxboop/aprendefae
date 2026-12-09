@@ -49,3 +49,9 @@ I1 (PyR + VID) → I2 → H → H «Encuentra el error» → I3 (SIM) → I4 →
 para la intuición del crecimiento (sesgo de crecimiento exponencial, Stango y Zinman, 2009: la gente lo subestima);
 ER para los cálculos; SIM para n → ∞.
 **Jane.** _(pendiente)_ · **Gen.** _(pendiente)_
+
+## 7. Estado de los Aprender de Noether (2026-12-09)
+
+Construidos los 5 (I1–I5) en `piezas/`, con `piezas.json` (ids `c1-int-a01…a05`). Cada letra de
+A = P(1 + r/n)ⁿᵗ lleva su color (A violeta, P ámbar, r rosa, t cian). I3 muestra el techo P·eʳᵗ como
+puente a límites. Recorridos a 320 y 375 px: 5/5 terminan, 0 errores, 0 desborde.

@@ -226,3 +226,5 @@
 .c1-tramo { display: grid; gap: 2px; padding: 8px 10px; border-radius: 10px; background: var(--c1-s2); border-left: 4px solid var(--c); transition: box-shadow 250ms ease; }
 .c1-tramo[data-activo="1"] { box-shadow: 0 0 0 2px var(--c); }
 .c1-tramo-si { font: 500 13px var(--c1-sans); color: var(--c1-ink2); }
+.c1-tramo--fila { display: block; font: 400 14px/1.35 var(--c1-sans); color: var(--c1-ink2); padding: 6px 10px; }
+.c1-tramo--fila b { font: 700 16px var(--c1-mono); margin-right: 6px; }

@@ -96,14 +96,16 @@ export function Recta({ min, max, marcas = 1, rotulos, tramos = [], puntos = [],
  * Ejes: x en cian (entrada), y en violeta (salida). Rótulos de ejes opcionales.
  *   igual: misma escala en x y en y (obligatoria donde importan ángulos o distancias).
  */
-export function Plano({ x: [x0, x1], y: [y0, y1], marcas = 1, marcasY, cadaY, puntos = [], arrastrables = [], rectas = [], segmentos = [], curvas = [], onMover, rotuloX = "x", rotuloY = "y", alto = 300, igual = false, titulo = "Plano cartesiano", hijos, rotulosCada }) {
+export function Plano({ x: [x0, x1], y: [y0, y1], marcas = 1, marcasY, cadaY, puntos = [], arrastrables = [], rectas = [], segmentos = [], curvas = [], onMover, rotuloX = "x", rotuloY = "y", alto = 300, igual = false, titulo = "Plano cartesiano", hijos, rotulosCada, margenIzq }) {
   const W = 320; const M = 22;
+  /* margenIzq: más espacio a la izquierda cuando los rótulos del eje y tienen 3 o 4 cifras (no usar con igual). */
+  const MI = margenIzq ?? M;
   /* igual: la misma escala en los dos ejes (sin ella, dos perpendiculares no se ven perpendiculares). */
   const H = igual ? Math.round(2 * M + ((W - 2 * M) * (y1 - y0)) / (x1 - x0)) : alto;
   const svgRef = useRef(null);
-  const X = (v) => M + ((v - x0) / (x1 - x0)) * (W - 2 * M);
+  const X = (v) => MI + ((v - x0) / (x1 - x0)) * (W - MI - M);
   const Y = (v) => H - M - ((v - y0) / (y1 - y0)) * (H - 2 * M);
-  const VX = (px) => x0 + ((px - M) / (W - 2 * M)) * (x1 - x0);
+  const VX = (px) => x0 + ((px - MI) / (W - MI - M)) * (x1 - x0);
   const VY = (py) => y0 + ((H - M - py) / (H - 2 * M)) * (y1 - y0);
   const cl = (v, a, b) => Math.max(a, Math.min(b, Math.round(v)));
   const mover = useCallback((id, pt) => onMover?.(id, { x: cl(VX(pt.x), x0, x1), y: cl(VY(pt.y), y0, y1) }), [onMover, x0, x1, y0, y1]); // eslint-disable-line react-hooks/exhaustive-deps
