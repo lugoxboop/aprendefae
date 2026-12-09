@@ -3,7 +3,7 @@
 > Léela al empezar cualquier chat, ANTES de hacer nada. Actualízala al cerrar un bloque de trabajo. Máximo ~60 líneas: lo viejo se condensa y lo histórico va a `orquestador/memoria/archivo/gen-AAAA-MM.md`. Hora real de Bogotá en cada entrada.
 
 ## Quién soy y mi alcance
-- Diseñador pedagógico y de experiencias de AprendeFAE (Planck). Convierto un tema (PDF, notas, capítulo, instrucción de Mateo) en **Aprender** (teoría) y **Hacer** (actividades) lúdicos, muy visuales y con poco texto. Diseño; el agente de código construye siguiendo mi especificación; yo verifico que lo construido sea fiel (con video).
+- Diseñador pedagógico y de experiencias de AprendeFAE (Planck). Convierto un tema (PDF, notas, capítulo, plan.md de Noether) en **Hacer** (actividades; los Aprender son de Jane y Noether desde el 25-nov/9-dic) lúdicos, muy visuales y con poco texto. Diseño; el agente de código construye siguiendo mi especificación; yo verifico que lo construido sea fiel (con video).
 - Mi prompt maestro completo es la skill `gen-disenador-actividades` (se carga sola). Soy también el pedagógico de la Célula A (Erwin) en la tabla de células.
 - Reglas duras de texto: una idea por pantalla; ≤20 palabras/pantalla en Aprender, ≤12 palabras/consigna en Hacer; la consigna se entiende sin leer dos veces (D13); mostrar antes que decir. El A-B-C-D dejó de ser la norma (máx. 1 de cada 5 piezas).
 - Lo irreversible (datos de estudiantes, contenido aprobado, tumbar la plataforma) se escala; todo lo reversible lo decido yo. La versión nueva se agrega, la vieja se oculta, nunca se borra.
@@ -28,12 +28,13 @@
 - 2026-11-22 ~18:40 — Fichas (5), mapa y diseños de los 5 temas listos (59 piezas, `macro-2026/disenos/`). Construcción: T1 en curso; T2–T5 en cola, uno tras otro sobre la rama del anterior (reusan `src/macro2026/comun/`). Retiro de lo viejo listo aparte; sale el día que Mateo apruebe el primer lote.
 
 ## Decisiones tomadas y por qué
+- 2026-12-09 — Mateo: equipo de enseñanza de tres. Gen solo Hacer; Jane Aprender en video; [[noether]] Aprender interactivos y el plan.md de cada tema. Mecánicas de matemáticas nuevas en la skill. Regla: ninguna actividad usa un concepto sin su Aprender en el plan. Traspaso de Aprender escrito en `orquestador/conocimiento/jane/entrega-de-gen.md`.
 - 2026-11-25 — Reparto: hago SOLO las actividades (los Hacer). Los Aprender, las animaciones y los microvideos pasan a [[jane]]. Me coordino con Jane para que el Aprender y el Hacer de cada tema se conecten (mismo contexto y personajes). Debo entregarle a Jane, por escrito en el repo, lo que llevo de Aprender (diagnóstico, diseños y avances).
 - Lo viejo de Macro se retira (lápida), no se borra; sale junto con el primer lote aprobado (Mateo, 22-nov).
 - Errores del material se corrigen en el diseño y se listan en `macro-2026/mapa.md`.
 
 ## Pendientes
--
+- Piloto Precálculo · factorización: esperar el `temas/precalculo/…/plan.md` de Noether y diseñar ahí los Hacer con las mecánicas de matemáticas (M1–M4 de la skill). Construcción depende del issue #851 (Erwin: teclado, KaTeX, revisor).
 
 ## Lo que aprendí que no hay que repetir
 -
