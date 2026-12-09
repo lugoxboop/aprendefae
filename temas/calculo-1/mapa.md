@@ -86,7 +86,7 @@ aterriza (sin trucos: el modelo tiene que ser fiel), y lo que propongo en video.
 | **T7** Interés compuesto | El interés que gana interés | Bonos del Estado (TES), deuda externa, ahorro de un país | C «…el interés compuesto» (n → ∞ deja la puerta abierta a e) |
 | **T8** Límite | A dónde **se acerca** la salida, aunque nunca llegue | Costo promedio de una campaña de vacunación al acercarse a toda la población | C «…el límite» · T leyes y factorizar para quitar el 0/0 |
 | **T9** Límites infinitos y asíntotas | La línea que la gráfica persigue y no toca | Costo por vacunado cuando faltan los últimos; aranceles que tienden a un tope | T «Encontrar asíntotas verticales y horizontales» |
-| **T10** Derivada | La **pendiente en un instante**: la secante que se encoge hasta tangente | Aprobación de un gobierno: no cuánto bajó en el mes, sino **qué tan rápido baja hoy** | C «Felicidades, has creado la derivada» (**piloto propuesto**) |
+| **T10** Derivada | La **pendiente en un instante**: la secante que se encoge hasta tangente | Aprobación de un gobierno: no cuánto bajó en el mes, sino **qué tan rápido baja hoy** | C «Felicidades, has creado la derivada» |
 | **T11** Reglas básicas | Atajos que dan lo mismo que el límite, sin hacerlo cada vez | Ingreso = precio × cantidad: por qué la derivada de un producto **no** es el producto de derivadas | T regla de la potencia · T regla del producto y del cociente |
 | **T12** Cadena, implícita, logarítmica | Cuando una cosa depende de otra que depende de otra | Tasa de cambio del dólar → precio de importación → recaudo arancelario: la cadena multiplica los eslabones | C «…la regla de la cadena» · T derivación implícita · T derivación logarítmica |
 | **T13** Razones de cambio y marginalidad | La derivada **dicha en palabras y con unidades** | Costo marginal: cuánto cuesta vacunar a **una persona más** | C «…el costo marginal» |
@@ -121,7 +121,7 @@ como un hecho con cifra.
 - [x] Jane: los 17 videos escritos (`macro/src/videos/c101`…`c117`, entrada `src/calculo1.jsx`)
 - [ ] Jane: render final con música, QA v3 (audio, cuadros estáticos, subtítulos) y verificación por otro agente
 - [ ] **Mateo aprueba los 17 videos exactos** (PARADA: nada visible antes)
-- [ ] Noether: `plan.md` por tema (no llegó a tiempo; los videos siguen este mapa y se ajustan si el plan pide cambios)
+- [x] `plan.md` de cada tema (T1-T16), armados por Jane porque Noether no está disponible (orden de Mateo, 9-dic 22:54): `temas/calculo-1/tNN-*/plan.md`
 - [ ] Gen: Hacer de cada tema
 - [ ] Erwin: crear la materia (`ca1-`) e integrar; citas en `fuentes.js`: programa, sesión y sección
 
