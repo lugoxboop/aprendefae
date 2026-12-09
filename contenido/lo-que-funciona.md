@@ -44,3 +44,7 @@ Terceros: en cuentas pequeñas se va 60-65 % en 3 s y el tiempo medio de un Reel
 
 ## 2026-12-04 · Primeros compartidos (investigación de mercado)
 Los 9 Reels con «Coméntalo 👇 y síguenos» tuvieron 0 compartidos; 3 de los 5 del 1-dic con «Mándaselo al que [persona]» compartieron (2-4 cada uno, 0,2-0,4 % del alcance) y subieron el tiempo medio a 15-26 s. Pocos videos: se mide, no se concluye. Mosseri: envíos ÷ alcance es la métrica clave de un creador nuevo; carrusel **con música** entra al visor de Reels. Nunca pedir envíos con número (cebo). Detalle: `tendencias/2026-12-04-mercado.md`.
+
+## 2026-12-08 · Alcance sin seguidores (investigación de mercado)
+29 Reels, 18.035 de alcance, 22 compartidos (todos con «Mándaselo al que…») y 0 seguidores orgánicos netos (2 → 3). El alcance cae en dos pisos (~1.000 o ~100-350), nunca por encima de 1.300. El quiz se guarda; la situación con nombre de concepto se envía. Falta la razón para seguir: series con nombre en pantalla y «Sigue para el episodio N». Detalle: `tendencias/2026-12-08-mercado.md`.
+**Decisión de Mateo (9-dic):** mezcla de series y exploración. De 5 Reels diarios, 2 de serie (rotan «Toby en modo anime», «¿Activo o pasivo?», «Lo que nadie te explicó de la U»; nombre y número en portada y primer segundo; cierre «Sigue para el episodio N+1») y 3 exploratorios. Comparar seguidores por mil de alcance a 7 y 14 días.
