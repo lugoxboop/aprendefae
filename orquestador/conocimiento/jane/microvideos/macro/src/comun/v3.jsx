@@ -9,6 +9,7 @@
  * Los escenarios están dibujados aquí mismo (SVG), así cada capa se mueve por su cuenta.
  */
 import { AbsoluteFill, random } from "remotion";
+import { MUNDOS_GOB } from "./mundos-gobierno.jsx";
 import { TINTA, CREMA, MANGO } from "./base.jsx";
 import { clamp01, lerp, sale, rampa, rebote, pulso } from "./tiempo.js";
 
@@ -220,6 +221,7 @@ const CAPAS = {
       </svg>
     ),
   },
+  ...MUNDOS_GOB,
 };
 
 /*
