@@ -1,0 +1,12 @@
+Un día el pan sale perfecto; al otro, quemado. ¿Qué es «buen pan»?
+Si nadie lo define, nadie lo puede comprobar.
+Primero, Pía escribe el estándar: dorado, esponjoso y de cien gramos.
+Luego, lo vuelve métrica: cuántos panes salen quemados de cada cien. La meta: menos de dos.
+Y dice cómo se medirá: Ramón pesa diez panes cada mañana y lo anota.
+Por último, quién responde y qué se hace si algo falla.
+Ahora, una trampa. ¿«Que el pan quede rico» es una métrica?
+No. Una métrica dice qué se mide y cómo. «Rico» no se puede medir así.
+Felicidades: has creado el plan de gestión de la calidad.
+Con sus métricas de calidad, que luego usa Controlar la Calidad.
+¿Para qué te sirve? Todos saben qué es «bien hecho» antes de empezar.
+Ahora te toca: define una métrica de calidad para tu proyecto.

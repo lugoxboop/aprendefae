@@ -837,6 +837,8 @@
 - Narración gp40f-riesgos: ya existe.
 - Narración gp58f-validar: ya existe.
 
+## 2026-12-09T18:18:46.783Z
+- Cupo: plan creator, 90841 de 122261 créditos usados.
 ## 2026-12-09T18:28:58.704Z
 - Cupo: plan creator, 92887 de 122261 créditos usados.
 - Narración lg01-mismo-techo: ya existe.
@@ -936,3 +938,13 @@
 - Narración gp36f-raci: ya existe.
 - Narración gp40f-riesgos: ya existe.
 - Narración gp58f-validar: ya existe.
+- Narración gp35f-calidad: lista con eleven_v3 (797 caracteres).
+- Transcripción gp35f-calidad: 144 palabras.
+- Narración gp38f-comunicaciones: lista con eleven_v3 (860 caracteres).
+- Transcripción gp38f-comunicaciones: 155 palabras.
+- Narración gp39f-plan-riesgos: lista con eleven_v3 (885 caracteres).
+- Transcripción gp39f-plan-riesgos: 159 palabras.
+- Narración gp44f-adquisiciones: lista con eleven_v3 (979 caracteres).
+- Transcripción gp44f-adquisiciones: 161 palabras.
+- Narración gp45f-involucramiento: lista con eleven_v3 (887 caracteres).
+- Transcripción gp45f-involucramiento: 159 palabras.
