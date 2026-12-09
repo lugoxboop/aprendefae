@@ -501,6 +501,36 @@
       "voz": "jBlmi27XRORxjPquUeCh",
       "modelo": "eleven_v3",
       "texto": "Don Tito ya apoya la feria. Pero hoy llega furioso: la música está muy alta.\n\nSi Pía lo ignora, pierde a su mejor aliado.\n\nPrimero, Pía escucha: le pregunta qué le molesta y a qué hora.\n\nLuego negocia con él: música más baja después de las ocho.\n\nY aplica las reglas básicas del equipo: cómo se espera que todos traten a los interesados.\n\nAhora, una trampa. ¿Basta con calmar a Don Tito esta vez?\n\nNo. Hay que seguir hablando con él y pedirle su opinión durante todo el proyecto.\n\nFelicidades: has gestionado el involucramiento de los interesados.\n\nAsí aumenta el apoyo y baja la resistencia.\n\n¿Para qué te sirve? Tus interesados siguen de tu lado.\n\nAhora te toca: piensa en un interesado que se queja, y en cómo lo escucharías."
+    },
+    {
+      "id": "gp56f-informe",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "A mitad de la feria, Pía se pregunta: ¿vamos bien o vamos mal?\n\nTiene un montón de números sueltos, y no le dicen nada.\n\nPrimero, junta los datos: se han gastado seiscientos mil pesos y se han vendido cuatrocientos panes.\n\nLuego los compara con el plan: debían gastar quinientos mil pesos y vender quinientos panes. Esa diferencia es la variación.\n\nY mira la tendencia: si todo sigue así, ¿llegará a la meta?\n\nPone todo en un semáforo: costo en rojo, ventas en amarillo.\n\nAhora, una trampa. «Gastamos seiscientos mil.» ¿Eso ya es un informe?\n\nNo. Es un dato suelto. Comparado con el plan, se vuelve información; puesto en un documento, es un informe.\n\nFelicidades: has creado un informe de desempeño del trabajo.\n\nSi hay desviaciones, de ahí salen solicitudes de cambio.\n\n¿Para qué te sirve? De un vistazo sabes si vas bien o mal.\n\nAhora te toca: arma un semáforo con tres indicadores de tu proyecto."
+    },
+    {
+      "id": "gp59f-alcance",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Le piden a Pía un puesto más en la feria. Luego otro. Luego música en vivo.\n\nTodo con el mismo tiempo y el mismo presupuesto.\n\nPrimero, Pía compara lo pedido con la línea base del alcance: nada de eso estaba.\n\nLuego mide cuánto se desvía: tres cosas nuevas, sin más tiempo ni dinero.\n\nY busca la causa: cualquiera le pide cosas directamente al equipo.\n\nAhora, una trampa. ¿Pía debe decir que no a todo?\n\nNo. Los cambios pasan. Lo que hace es registrar una solicitud de cambio, que se decide en el control integrado de cambios.\n\nFelicidades: has controlado el alcance.\n\nAsí evitas la corrupción del alcance: que crezca sin control, sin ajustar tiempo, costo ni recursos.\n\n¿Para qué te sirve? Tu proyecto crece solo cuando se decide.\n\nAhora te toca: recuerda algo que creció sin control en un proyecto tuyo, y cómo lo habrías frenado."
+    },
+    {
+      "id": "gp62f-mediciones",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Salió el primer lote de panes. Ramón quiere empacarlos ya.\n\nPía lo detiene: ¿y si vienen quemados?\n\nPrimero, toma una muestra: veinte panes al azar.\n\nLuego, en una hoja, anota cada defecto que aparece: quemado, crudo o chico.\n\nResultado: tres quemados, uno crudo, ninguno chico.\n\nY buscan la causa raíz de los quemados: el horno calienta de más.\n\nAhora, una trampa. ¿Hay que revisar todos los panes, uno por uno?\n\nNo siempre. Con un muestreo bien elegido, revisas una parte y sabes cómo va el lote.\n\nFelicidades: has creado las mediciones de control de calidad, con una hoja de verificación.\n\nLo que cumple se vuelve entregable verificado, listo para validar el alcance.\n\n¿Para qué te sirve? Los defectos se cuentan y se corrigen antes de entregar.\n\nAhora te toca: arma una hoja de verificación con tres defectos posibles de tu entregable."
+    },
+    {
+      "id": "gp63f-recursos",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "La feria empieza mañana, y faltan cinco mesas.\n\nEstaban asignadas, pero no llegaron.\n\nPrimero, Pía compara lo planificado con lo real: diez mesas planeadas, cinco disponibles.\n\nLuego busca la causa: otro grupo no las liberó a tiempo.\n\nY compara alternativas: pedirlas de nuevo, alquilar cinco, o usar cajas.\n\nAhora, una trampa. ¿Lo más barato es siempre lo mejor?\n\nNo. Se comparan costo y beneficio: las cajas son gratis, pero se caen. Alquilar cuesta, pero resuelve.\n\nFelicidades: has creado una solicitud de cambio con una acción correctiva.\n\nY cuando la feria termine, las mesas se liberan para quien las necesite.\n\n¿Para qué te sirve? Los recursos físicos están donde se necesitan, cuando se necesitan.\n\nAhora te toca: piensa qué recurso físico de tu proyecto podría faltar, y qué harías."
+    },
+    {
+      "id": "gp64f-monitorear",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Pía mandó el horario de la feria por correo. Aun así, la mitad llegó tarde.\n\nEnviar no es lo mismo que comunicar.\n\nPrimero, Pía revisa: ¿llegó el mensaje adecuado, a la persona adecuada, por el canal adecuado y a tiempo?\n\nLuego pregunta con una encuesta: casi nadie leyó el correo.\n\nPero todos leen el grupo de mensajes.\n\nY compara lo que hizo con lo que decía el plan de gestión de las comunicaciones.\n\nAhora, una trampa. Si el correo salió, ¿la comunicación funcionó?\n\nNo. Funcionó si la gente lo recibió, lo entendió y actuó a tiempo.\n\nFelicidades: has monitoreado las comunicaciones.\n\nComo algo falló, sale una solicitud de cambio: los avisos irán por el grupo.\n\n¿Para qué te sirve? Corriges cómo comunicas antes de que cueste caro.\n\nAhora te toca: piensa en un mensaje de tu proyecto que no llegó, y qué canal usarías."
     }
   ],
   "efectos": [
