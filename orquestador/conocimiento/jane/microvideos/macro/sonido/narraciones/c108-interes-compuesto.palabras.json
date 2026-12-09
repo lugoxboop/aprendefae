@@ -1,0 +1,595 @@
+{
+ "texto": "Mismo dinero, misma tasa. Uno recibe más solo porque le pagan más seguido. Un fondo del Estado tiene 1 000 millones al 12% anual, con un pago al año, 1 120. Con 6% cada 6 meses, el segundo pago gana sobre el primero: 1 123,6. Es el interés que gana interés. 1% cada mes, 1 126,8. Si le pagaran cada segundo, ¿crecería sin límite? No, se acerca a 1 127,5. Ese tope lleva el número \"e\". Felicidades, has creado el interés compuesto. Capital por uno más la tasa entre los periodos, elevado a los periodos por los años. En un crédito o un bono, pregunta cada cuánto se capitaliza. Ahora te toca. Compara pago anual, mensual y diario.",
+ "palabras": [
+  {
+   "w": "Mismo",
+   "ini": 0.1,
+   "fin": 0.38
+  },
+  {
+   "w": "dinero,",
+   "ini": 0.42,
+   "fin": 0.8
+  },
+  {
+   "w": "misma",
+   "ini": 1.16,
+   "fin": 1.46
+  },
+  {
+   "w": "tasa.",
+   "ini": 1.54,
+   "fin": 1.86
+  },
+  {
+   "w": "Uno",
+   "ini": 2.54,
+   "fin": 2.7
+  },
+  {
+   "w": "recibe",
+   "ini": 2.74,
+   "fin": 3.1
+  },
+  {
+   "w": "más",
+   "ini": 3.16,
+   "fin": 3.38
+  },
+  {
+   "w": "solo",
+   "ini": 3.6,
+   "fin": 3.8
+  },
+  {
+   "w": "porque",
+   "ini": 3.88,
+   "fin": 4.16
+  },
+  {
+   "w": "le",
+   "ini": 4.2,
+   "fin": 4.28
+  },
+  {
+   "w": "pagan",
+   "ini": 4.36,
+   "fin": 4.68
+  },
+  {
+   "w": "más",
+   "ini": 4.72,
+   "fin": 4.9
+  },
+  {
+   "w": "seguido.",
+   "ini": 4.92,
+   "fin": 5.32
+  },
+  {
+   "w": "Un",
+   "ini": 6.18,
+   "fin": 6.32
+  },
+  {
+   "w": "fondo",
+   "ini": 6.4,
+   "fin": 6.64
+  },
+  {
+   "w": "del",
+   "ini": 6.7,
+   "fin": 6.8
+  },
+  {
+   "w": "Estado",
+   "ini": 6.84,
+   "fin": 7.26
+  },
+  {
+   "w": "tiene",
+   "ini": 7.56,
+   "fin": 7.8
+  },
+  {
+   "w": "1",
+   "ini": 7.86,
+   "fin": 7.86
+  },
+  {
+   "w": "000",
+   "ini": 7.9,
+   "fin": 8.039
+  },
+  {
+   "w": "millones",
+   "ini": 8.1,
+   "fin": 8.56
+  },
+  {
+   "w": "al",
+   "ini": 8.7,
+   "fin": 8.82
+  },
+  {
+   "w": "12%",
+   "ini": 8.86,
+   "fin": 9.66
+  },
+  {
+   "w": "anual,",
+   "ini": 9.7,
+   "fin": 10.02
+  },
+  {
+   "w": "con",
+   "ini": 10.72,
+   "fin": 10.84
+  },
+  {
+   "w": "un",
+   "ini": 10.9,
+   "fin": 11
+  },
+  {
+   "w": "pago",
+   "ini": 11.04,
+   "fin": 11.22
+  },
+  {
+   "w": "al",
+   "ini": 11.26,
+   "fin": 11.34
+  },
+  {
+   "w": "año,",
+   "ini": 11.42,
+   "fin": 11.64
+  },
+  {
+   "w": "1",
+   "ini": 12.16,
+   "fin": 12.16
+  },
+  {
+   "w": "120.",
+   "ini": 12.46,
+   "fin": 13.26
+  },
+  {
+   "w": "Con",
+   "ini": 14,
+   "fin": 14.16
+  },
+  {
+   "w": "6%",
+   "ini": 14.42,
+   "fin": 15.02
+  },
+  {
+   "w": "cada",
+   "ini": 15.14,
+   "fin": 15.32
+  },
+  {
+   "w": "6",
+   "ini": 15.4,
+   "fin": 15.62
+  },
+  {
+   "w": "meses,",
+   "ini": 15.66,
+   "fin": 16.02
+  },
+  {
+   "w": "el",
+   "ini": 16.36,
+   "fin": 16.44
+  },
+  {
+   "w": "segundo",
+   "ini": 16.52,
+   "fin": 16.86
+  },
+  {
+   "w": "pago",
+   "ini": 16.98,
+   "fin": 17.24
+  },
+  {
+   "w": "gana",
+   "ini": 17.54,
+   "fin": 17.78
+  },
+  {
+   "w": "sobre",
+   "ini": 17.86,
+   "fin": 18.04
+  },
+  {
+   "w": "el",
+   "ini": 18.08,
+   "fin": 18.14
+  },
+  {
+   "w": "primero:",
+   "ini": 18.2,
+   "fin": 18.56
+  },
+  {
+   "w": "1",
+   "ini": 19.36,
+   "fin": 19.56
+  },
+  {
+   "w": "123,6.",
+   "ini": 19.64,
+   "fin": 21.4
+  },
+  {
+   "w": "Es",
+   "ini": 22.04,
+   "fin": 22.14
+  },
+  {
+   "w": "el",
+   "ini": 22.2,
+   "fin": 22.28
+  },
+  {
+   "w": "interés",
+   "ini": 22.32,
+   "fin": 22.78
+  },
+  {
+   "w": "que",
+   "ini": 22.96,
+   "fin": 23.08
+  },
+  {
+   "w": "gana",
+   "ini": 23.16,
+   "fin": 23.44
+  },
+  {
+   "w": "interés.",
+   "ini": 23.48,
+   "fin": 24
+  },
+  {
+   "w": "1%",
+   "ini": 25.08,
+   "fin": 25.7
+  },
+  {
+   "w": "cada",
+   "ini": 25.8,
+   "fin": 25.98
+  },
+  {
+   "w": "mes,",
+   "ini": 26.06,
+   "fin": 26.3
+  },
+  {
+   "w": "1",
+   "ini": 26.86,
+   "fin": 27.1
+  },
+  {
+   "w": "126,8.",
+   "ini": 27.28,
+   "fin": 28.96
+  },
+  {
+   "w": "Si",
+   "ini": 29.78,
+   "fin": 29.84
+  },
+  {
+   "w": "le",
+   "ini": 29.88,
+   "fin": 29.96
+  },
+  {
+   "w": "pagaran",
+   "ini": 30.02,
+   "fin": 30.38
+  },
+  {
+   "w": "cada",
+   "ini": 30.46,
+   "fin": 30.64
+  },
+  {
+   "w": "segundo,",
+   "ini": 30.74,
+   "fin": 31.14
+  },
+  {
+   "w": "¿crecería",
+   "ini": 31.44,
+   "fin": 32
+  },
+  {
+   "w": "sin",
+   "ini": 32.08,
+   "fin": 32.2
+  },
+  {
+   "w": "límite?",
+   "ini": 32.259,
+   "fin": 32.64
+  },
+  {
+   "w": "No,",
+   "ini": 33.5,
+   "fin": 33.66
+  },
+  {
+   "w": "se",
+   "ini": 34.16,
+   "fin": 34.24
+  },
+  {
+   "w": "acerca",
+   "ini": 34.28,
+   "fin": 34.68
+  },
+  {
+   "w": "a",
+   "ini": 34.72,
+   "fin": 34.76
+  },
+  {
+   "w": "1",
+   "ini": 34.88,
+   "fin": 34.88
+  },
+  {
+   "w": "127,5.",
+   "ini": 35.18,
+   "fin": 36.96
+  },
+  {
+   "w": "Ese",
+   "ini": 37.68,
+   "fin": 37.86
+  },
+  {
+   "w": "tope",
+   "ini": 37.94,
+   "fin": 38.2
+  },
+  {
+   "w": "lleva",
+   "ini": 38.28,
+   "fin": 38.56
+  },
+  {
+   "w": "el",
+   "ini": 38.7,
+   "fin": 38.8
+  },
+  {
+   "w": "número",
+   "ini": 38.88,
+   "fin": 39.22
+  },
+  {
+   "w": "\"e\".",
+   "ini": 39.48,
+   "fin": 39.62
+  },
+  {
+   "w": "Felicidades,",
+   "ini": 40.5,
+   "fin": 41.28
+  },
+  {
+   "w": "has",
+   "ini": 41.62,
+   "fin": 41.8
+  },
+  {
+   "w": "creado",
+   "ini": 41.86,
+   "fin": 42.24
+  },
+  {
+   "w": "el",
+   "ini": 42.28,
+   "fin": 42.34
+  },
+  {
+   "w": "interés",
+   "ini": 42.4,
+   "fin": 42.82
+  },
+  {
+   "w": "compuesto.",
+   "ini": 42.88,
+   "fin": 43.46
+  },
+  {
+   "w": "Capital",
+   "ini": 44.18,
+   "fin": 44.72
+  },
+  {
+   "w": "por",
+   "ini": 45.06,
+   "fin": 45.18
+  },
+  {
+   "w": "uno",
+   "ini": 45.24,
+   "fin": 45.38
+  },
+  {
+   "w": "más",
+   "ini": 45.44,
+   "fin": 45.62
+  },
+  {
+   "w": "la",
+   "ini": 45.68,
+   "fin": 45.74
+  },
+  {
+   "w": "tasa",
+   "ini": 45.84,
+   "fin": 46.16
+  },
+  {
+   "w": "entre",
+   "ini": 46.2,
+   "fin": 46.44
+  },
+  {
+   "w": "los",
+   "ini": 46.46,
+   "fin": 46.6
+  },
+  {
+   "w": "periodos,",
+   "ini": 46.66,
+   "fin": 47.14
+  },
+  {
+   "w": "elevado",
+   "ini": 47.54,
+   "fin": 48
+  },
+  {
+   "w": "a",
+   "ini": 48.04,
+   "fin": 48.08
+  },
+  {
+   "w": "los",
+   "ini": 48.12,
+   "fin": 48.24
+  },
+  {
+   "w": "periodos",
+   "ini": 48.3,
+   "fin": 48.74
+  },
+  {
+   "w": "por",
+   "ini": 48.82,
+   "fin": 48.96
+  },
+  {
+   "w": "los",
+   "ini": 49,
+   "fin": 49.14
+  },
+  {
+   "w": "años.",
+   "ini": 49.24,
+   "fin": 49.56
+  },
+  {
+   "w": "En",
+   "ini": 50.48,
+   "fin": 50.56
+  },
+  {
+   "w": "un",
+   "ini": 50.6,
+   "fin": 50.7
+  },
+  {
+   "w": "crédito",
+   "ini": 50.74,
+   "fin": 51.26
+  },
+  {
+   "w": "o",
+   "ini": 51.3,
+   "fin": 51.36
+  },
+  {
+   "w": "un",
+   "ini": 51.44,
+   "fin": 51.54
+  },
+  {
+   "w": "bono,",
+   "ini": 51.58,
+   "fin": 51.86
+  },
+  {
+   "w": "pregunta",
+   "ini": 52.18,
+   "fin": 52.62
+  },
+  {
+   "w": "cada",
+   "ini": 52.74,
+   "fin": 52.94
+  },
+  {
+   "w": "cuánto",
+   "ini": 53.04,
+   "fin": 53.36
+  },
+  {
+   "w": "se",
+   "ini": 53.44,
+   "fin": 53.52
+  },
+  {
+   "w": "capitaliza.",
+   "ini": 53.58,
+   "fin": 54.3
+  },
+  {
+   "w": "Ahora",
+   "ini": 55.26,
+   "fin": 55.5
+  },
+  {
+   "w": "te",
+   "ini": 55.54,
+   "fin": 55.64
+  },
+  {
+   "w": "toca.",
+   "ini": 55.7,
+   "fin": 56
+  },
+  {
+   "w": "Compara",
+   "ini": 56.46,
+   "fin": 56.86
+  },
+  {
+   "w": "pago",
+   "ini": 56.98,
+   "fin": 57.2
+  },
+  {
+   "w": "anual,",
+   "ini": 57.24,
+   "fin": 57.58
+  },
+  {
+   "w": "mensual",
+   "ini": 57.9,
+   "fin": 58.4
+  },
+  {
+   "w": "y",
+   "ini": 58.66,
+   "fin": 58.7
+  },
+  {
+   "w": "diario.",
+   "ini": 58.78,
+   "fin": 59.18
+  }
+ ]
+}
