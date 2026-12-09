@@ -167,8 +167,8 @@ export default function PrivacidadView() {
             {section.contact && (
               <p style={bodyText}>
                 Para cualquier pregunta sobre esta política o sobre tus datos, escríbenos a{" "}
-                <a href="mailto:aprendefae@gmail.com" style={{ color: FAE.coral, textDecoration: "underline" }}>
-                  aprendefae@gmail.com
+                <a href="mailto:administrador.planck@gmail.com" style={{ color: FAE.coral, textDecoration: "underline" }}>
+                  administrador.planck@gmail.com
                 </a>
                 .
               </p>
