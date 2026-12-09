@@ -1,4 +1,4 @@
-import { FAE } from "../../theme.js";
+import { useEffect } from "react";
 
 /*
  * Fondo de la portada: degradado en malla.
@@ -71,38 +71,16 @@ const CSS = `
 }
 `;
 
-/* Las de la portada. Tamaño en vmax para que escale igual en cualquier pantalla. */
+/*
+ * Las de la portada, con la paleta de Planck desde el 9-dic-2026 (antes coral,
+ * teal y navy): fondo grafito, el azul de acción y su versión clara como
+ * brillo, y un grafito más claro que da el volumen. Mismos recorridos.
+ */
+export const GRAFITO = "#121418";
 export const MANCHAS_PORTADA = [
-  {
-    color: FAE.coral,
-    tamano: "62vmax",
-    izquierda: "-14%",
-    arriba: "-18%",
-    desenfoque: "88px",
-    opacidad: 0.5,
-    keyframes: "fae-mesh-a",
-    duracion: "34s",
-  },
-  {
-    color: FAE.teal,
-    tamano: "56vmax",
-    izquierda: "42%",
-    arriba: "30%",
-    desenfoque: "84px",
-    opacidad: 0.46,
-    keyframes: "fae-mesh-b",
-    duracion: "27s",
-  },
-  {
-    color: NAVY_CLARO,
-    tamano: "68vmax",
-    izquierda: "8%",
-    arriba: "-6%",
-    desenfoque: "96px",
-    opacidad: 0.62,
-    keyframes: "fae-mesh-c",
-    duracion: "31s",
-  },
+  { color: "#2747F5", tamano: "62vmax", izquierda: "-14%", arriba: "-18%", desenfoque: "88px", opacidad: 0.34, keyframes: "fae-mesh-a", duracion: "34s" },
+  { color: "#6F86FF", tamano: "56vmax", izquierda: "42%", arriba: "30%", desenfoque: "84px", opacidad: 0.22, keyframes: "fae-mesh-b", duracion: "27s" },
+  { color: "#262A32", tamano: "68vmax", izquierda: "8%", arriba: "-6%", desenfoque: "96px", opacidad: 0.7, keyframes: "fae-mesh-c", duracion: "31s" },
 ];
 
 /*
@@ -112,7 +90,7 @@ export const MANCHAS_PORTADA = [
  * animaciones y la regla de solo animar `transform` son las mismas: no hay
  * una segunda copia de este fondo en ningún sitio.
  */
-export function MallaAnimada({ manchas = MANCHAS_PORTADA, fija = true, fondo = FAE.bg }) {
+export function MallaAnimada({ manchas = MANCHAS_PORTADA, fija = true, fondo = GRAFITO }) {
   return (
     <div
       aria-hidden="true"
@@ -158,6 +136,20 @@ export function MallaAnimada({ manchas = MANCHAS_PORTADA, fija = true, fondo = F
   );
 }
 
+/*
+ * El fondo a pantalla completa marca la pantalla como «general»: mientras está
+ * montado, <html> lleva .planck-general (letra Geist y fondo grafito, ver
+ * global.css). Un contador, por si dos se montan a la vez al cambiar de vista.
+ */
+let montadas = 0;
 export default function MeshGradientBackground() {
+  useEffect(() => {
+    montadas += 1;
+    document.documentElement.classList.add("planck-general");
+    return () => {
+      montadas -= 1;
+      if (montadas === 0) document.documentElement.classList.remove("planck-general");
+    };
+  }, []);
   return <MallaAnimada />;
 }
