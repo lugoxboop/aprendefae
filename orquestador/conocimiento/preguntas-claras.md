@@ -54,3 +54,4 @@ Una línea al final: cuántas preguntas se revisaron, cuántas se reescribieron 
 
 ## La causa (se llena al corregir)
 - _(cada agente anota aquí, en una línea, por qué una pregunta salió confusa, para no repetirlo)_
+- 2026-12-09, Gen: la competencia y el caso del día reusaban la consigna y el caso de cada Hacer, escritos para su visual («pon la baldosa», «la gráfica en pantalla»); sin el visual, los verbos apuntaban a objetos que no existían y faltaban los datos que mostraba el dibujo. Arreglo: capa de texto propia de la sala (`src/entreno/textos-sala.js`); resultados de la prueba en frío en `orquestador/conocimiento/preguntas-claras/prueba-en-frio.md`.
