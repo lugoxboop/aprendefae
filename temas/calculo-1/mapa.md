@@ -17,16 +17,16 @@
   - **[C]** Stewart, *Cálculo de una variable. Trascendentes tempranas*, 7.ª ed. (2012).
   - **[P]** Stewart, Redlin y Watson, *Precálculo. Matemáticas para el cálculo*, 6.ª ed. (2012).
   - Complementarios: Arya y Lardner (2009); Haeussler, Paul y Wood (2015).
-- **Falta:** el texto de esos libros. Sin él, cada pieza se rastrea a la sección
-  que cita el programa (como hizo el piloto de Precálculo), y la cita de página
-  se completa cuando llegue el libro. **Pregunta abierta a Mateo (§5).**
+- **No hay libros** (Mateo, 9-dic): cada pieza se cita al **programa del
+  profesor**, con la sesión y la sección que este nombra, sin página. El
+  contenido sigue la presentación estándar de esas secciones.
 
 ### Lo que el profesor dice que el estudiante debe lograr (resultados de aprendizaje)
 
 1. Calcula límites y derivadas con sus propiedades para resolver **razones de
    cambio, marginalidad y optimización**.
-2. **Clasifica los tipos de aversión al riesgo usando la derivada.** (Está en
-   los resultados pero **no tiene sesión** en el cronograma; ver §5.)
+2. Clasifica los tipos de aversión al riesgo usando la derivada. **Fuera del
+   alcance de Planck** (decisión de Mateo, 9-dic): no tiene sesión en el cronograma.
 3. Explica representaciones matemáticas haciendo énfasis en la **dependencia
    entre variables**, e interpreta correctamente el valor de un límite o una derivada.
 
@@ -93,7 +93,6 @@ aterriza (sin trucos: el modelo tiene que ser fiel), y lo que propongo en video.
 | **T14** Máximos, mínimos, forma de la gráfica | Donde la pendiente es 0 la gráfica gira; la segunda derivada dice hacia dónde se curva | El punto donde un indicador deja de subir; concavidad = rendimientos decrecientes | T «Encontrar y clasificar puntos críticos» · C concavidad |
 | **T15** L'Hôpital | Cuando 0/0, compara **qué tan rápido** van a 0 arriba y abajo | Carrera de dos cantidades que se apagan a la vez | T «Regla de L'Hôpital» (y cuándo **no** se puede usar) |
 | **T16** Optimización | Elegir la mejor cantidad: derivar, igualar a 0, comprobar | **Curva de Laffer**: subir la tarifa no siempre sube el recaudo. Recaudo = tarifa × base que se encoge | C «…el punto óptimo» con Laffer (el gancho del curso) |
-| **T17** Aversión al riesgo (si se confirma) | Utilidad cóncava (u'' < 0) = prefieres lo seguro | Un país que prefiere un acuerdo seguro a una apuesta con el mismo valor esperado | C «…la aversión al riesgo» |
 
 Fidelidad de los contextos: los números del DANE, la UVT o los TES se toman de la
 fuente oficial con fecha, o se dice en pantalla que son **ilustrativos**. Laffer se
@@ -102,7 +101,7 @@ como un hecho con cifra.
 
 ## 3. Reparto (para que nadie haga dos veces lo mismo)
 
-- **Noether:** un `plan.md` por tema (T1 a T17), con «qué confunde», mejor formato
+- **Noether:** un `plan.md` por tema (T1 a T16), con «qué confunde», mejor formato
   por idea y la cadena de bases. Las gráficas que se manipulan (secante que se
   encoge, sliders de transformaciones, tabla de signos) son suyas.
 - **Jane:** solo lo que **pasa en el tiempo** y cuenta una historia: los videos de
@@ -115,28 +114,20 @@ como un hecho con cifra.
 ## 4. Plan con casillas (retomar en la primera sin marcar)
 
 - [x] Inventario del programa (sesiones, lecturas, evaluación, resultados)
-- [x] Mapa de temas T1-T17 con contexto de Gobierno y RI
-- [ ] Mateo responde las preguntas de §5 (libros, aversión al riesgo, secciones)
+- [x] Mapa de temas T1-T16 con contexto de Gobierno y RI
+- [x] Mateo responde §5: sin libros (cita al programa) y aversión al riesgo fuera
 - [ ] Noether: `plan.md` de T10 (derivada), el piloto
 - [ ] Jane: guion + storyboard de «Felicidades, has creado la derivada» sobre el plan.md
 - [ ] Jane: voz, animación, QA v3, verificación por otro agente
 - [ ] **Mateo aprueba el video piloto** (PARADA)
 - [ ] Noether: plan.md de T1-T9 (lo que entra al Parcial 1 y 2), en orden del curso
 - [ ] Jane: videos de T1-T9 según esos planes, uno por uno y con aprobación
-- [ ] Noether: plan.md de T11-T17
-- [ ] Jane: videos de T11-T17
-- [ ] Citas en `fuentes.js` de la materia con página exacta (cuando llegue el libro)
+- [ ] Noether: plan.md de T11-T16
+- [ ] Jane: videos de T11-T16
+- [ ] Citas en `fuentes.js` de la materia: programa, sesión y sección
 
-## 5. Preguntas abiertas a Mateo
+## 5. Decisiones de Mateo (9-dic)
 
-1. **¿Tienes los libros en PDF** (Stewart *Cálculo* 7.ª y *Precálculo* 6.ª)? Sin
-   ellos rastreo a la sección; con ellos, a la página, y los ejemplos se parecen
-   más a los del profesor.
-2. **Aversión al riesgo:** el programa la pone como resultado de aprendizaje pero
-   ninguna sesión la cubre. ¿Va (T17) o no?
-3. **Numeración de secciones:** hasta donde recuerdo el libro (sin tenerlo aquí,
-   por eso pregunto), la simetría y el crecimiento están en la 1.1, y las 1.5-1.6
-   tratan exponenciales, inversas y logaritmos; el programa pone simetría en la
-   «1.5». Y la sesión 31 junta producto/cociente (3.2) con trigonométricas (3.3).
-   Asumo que manda el **tema** escrito en el programa, no el número. Se confirma
-   con el libro.
+1. **No hay libros del profesor.** Se cita el programa (sesión y sección), sin página.
+2. **Aversión al riesgo queda fuera.**
+3. Numeración de secciones: manda el **tema** que escribe el programa, no el número.
