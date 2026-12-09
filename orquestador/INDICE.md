@@ -33,6 +33,7 @@ archivo, y solo si vas a editarlo.** Quien cree, mueva o renombre un documento
 | `orquestador/conocimiento/kit-de-calidad.md` | Kit de Estándar de Calidad, texto literal (D1–D9) | El auditor, al dar nivel |
 | `orquestador/conocimiento/kit.md` · `kit.md` (raíz) | Kit resumido | Consulta rápida de una dimensión |
 | `orquestador/conocimiento/enganche.md` | La barra de enganche (E1–E12): qué hace que una pieza enganche | Diseño y pedagógico, al crear una pieza |
+| `orquestador/conocimiento/preguntas-claras.md` | Cómo se redacta una pregunta/explicación que se entienda (nombres nunca se cambian, toda pregunta es del tema, plantilla rol→situación→datos→pregunta, prueba en frío) | Gen, Jane y Noether, al escribir o corregir preguntas |
 | `orquestador/conocimiento/calidad/` | Notas de calidad puntuales (b5, c7) | Solo si se nombran |
 
 ## Marca y diseño
