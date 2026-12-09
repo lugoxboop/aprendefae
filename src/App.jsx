@@ -23,6 +23,8 @@ import MomentoRacha from "./components/racha/MomentoRacha.jsx";
  * Cada índice de materia trae su propio fondo animado, así que se cargan aparte:
  * la escena 3D de ajedrez solo se descarga si el estudiante abre esa materia.
  */
+/* Fundamentos y el mapa de bases, vista previa interna (#/fundamentos): solo por dirección. */
+const FundamentosView = lazy(() => import("./bases/FundamentosView.jsx"));
 const MacroTopicIndex = lazy(() => import("./components/MacroTopicIndex.jsx"));
 const EstrategiaTopicIndex = lazy(() => import("./components/EstrategiaTopicIndex.jsx"));
 const PensamientoSistemicoView = lazy(() => import("./components/PensamientoSistemicoView.jsx"));
@@ -79,7 +81,7 @@ const RepasoMacroView = lazy(() => import("./macro2026/repaso/RepasoMacroView.js
 /* Bruno no sale en el inicio, los índices de materia ni las páginas de cuenta: ahí no hay actividad que orientar. */
 const VISTAS_SIN_BRUNO = new Set(["home", "macroeconomia", "pensamiento-estrategico", "docente", "que-es", "perfil", "tienda", "vivo", "vivo-profesor", "salas", "jugar", "macro-2026", "gestion-proyectos", "gp-fundamentos", "gp-inicio", "gp-planificacion", "gp-ejecucion", "gp-monitoreo-control", "gp-cierre", "repaso-diario-gestion-proyectos", "logistica", "log-planeacion", "log-pronosticos", "log-inventarios", "log-repaso", "repaso-diario-logistica"]);
 const VISTAS_PE = new Set(["pensamiento-sistemico", "modelo-iceberg", "fuerzas-porter"]);
-const materiaDeVista = (v) => (VISTAS_PE.has(v) ? "Pensamiento Estratégico" : "Macroeconomía");
+const materiaDeVista = (v) => (v === "fundamentos" ? "Matemáticas (Fundamentos)" : VISTAS_PE.has(v) ? "Pensamiento Estratégico" : "Macroeconomía");
 
 const VISTAS_CON_TITULO = new Set([
   "macroeconomia", "pensamiento-estrategico",
@@ -274,6 +276,14 @@ export default function App() {
           onAbrirReto={(id) => navegar("gestion-proyectos", "hacer", { extra: id })}
           onSimulador={() => navegar("gestion-proyectos", null, { extra: "acta" })}
         />
+      </Suspense>
+    );
+  }
+
+  if (view === "fundamentos") {
+    return wrap(
+      <Suspense fallback={siteFallback}>
+        <FundamentosView onBack={goHome} />
       </Suspense>
     );
   }
