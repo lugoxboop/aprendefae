@@ -172,7 +172,7 @@ export default function VideoYouTube({ videoId, titulo, canal, nota }) {
         }}
       >
         {nota ? nota + " " : ""}
-        Este video no es material de AprendeFAE: se reproduce desde YouTube en modo de privacidad
+        Este video no es material de Planck: se reproduce desde YouTube en modo de privacidad
         mejorada. Al darle play, YouTube recibe datos técnicos de tu conexión.{" "}
         <a
           href="/privacidad"

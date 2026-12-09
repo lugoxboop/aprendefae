@@ -16,6 +16,12 @@ import QueEsView from "./components/QueEsView.jsx";
  */
 import AccountControl from "./components/auth/AccountControl.jsx";
 import AuthDialog from "./components/auth/AuthDialog.jsx";
+import { useAuthOpcional } from "./auth/AuthProvider.jsx";
+import { supabaseConfigurado } from "./lib/supabase.js";
+import { useAccesoDocente } from "./docente/useAccesoDocente.js";
+import { facultadDe, VISTAS_GRI } from "./facultades/facultades.js";
+import EntradaPlanck from "./components/entrada/EntradaPlanck.jsx";
+import HubGobierno from "./components/entrada/HubGobierno.jsx";
 import AvisoFP from "./components/shared/AvisoFP.jsx";
 import MomentoRacha from "./components/racha/MomentoRacha.jsx";
 
@@ -23,6 +29,10 @@ import MomentoRacha from "./components/racha/MomentoRacha.jsx";
  * Cada índice de materia trae su propio fondo animado, así que se cargan aparte:
  * la escena 3D de ajedrez solo se descarga si el estudiante abre esa materia.
  */
+/* Fundamentos y el mapa de bases, vista previa interna (#/fundamentos): solo por dirección. */
+const FundamentosView = lazy(() => import("./bases/FundamentosView.jsx"));
+/* La plantilla de materias (9-dic-2026): toda materia de temas/<materia>/materia.json, en una sola vista. */
+const VistaMateria = lazy(() => import("./materias/VistaMateria.jsx"));
 const MacroTopicIndex = lazy(() => import("./components/MacroTopicIndex.jsx"));
 const EstrategiaTopicIndex = lazy(() => import("./components/EstrategiaTopicIndex.jsx"));
 const PensamientoSistemicoView = lazy(() => import("./components/PensamientoSistemicoView.jsx"));
@@ -79,7 +89,7 @@ const RepasoMacroView = lazy(() => import("./macro2026/repaso/RepasoMacroView.js
 /* Bruno no sale en el inicio, los índices de materia ni las páginas de cuenta: ahí no hay actividad que orientar. */
 const VISTAS_SIN_BRUNO = new Set(["home", "macroeconomia", "pensamiento-estrategico", "docente", "que-es", "perfil", "tienda", "vivo", "vivo-profesor", "salas", "jugar", "macro-2026", "gestion-proyectos", "gp-fundamentos", "gp-inicio", "gp-planificacion", "gp-ejecucion", "gp-monitoreo-control", "gp-cierre", "repaso-diario-gestion-proyectos", "logistica", "log-planeacion", "log-pronosticos", "log-inventarios", "log-repaso", "repaso-diario-logistica"]);
 const VISTAS_PE = new Set(["pensamiento-sistemico", "modelo-iceberg", "fuerzas-porter"]);
-const materiaDeVista = (v) => (VISTAS_PE.has(v) ? "Pensamiento Estratégico" : "Macroeconomía");
+const materiaDeVista = (v) => (v === "fundamentos" ? "Matemáticas (Fundamentos)" : VISTAS_PE.has(v) ? "Pensamiento Estratégico" : "Macroeconomía");
 
 const VISTAS_CON_TITULO = new Set([
   "macroeconomia", "pensamiento-estrategico",
@@ -185,7 +195,9 @@ export default function App() {
       </div>
       <AccountControl conTitulo={VISTAS_CON_TITULO.has(view)} />
       {/* Bruno, el tutor: solo dentro de un tema, donde hay actividades. */}
-      {!VISTAS_SIN_BRUNO.has(view) && <Bruno materia={materiaDeVista(view)} tema={view} />}
+      {!VISTAS_SIN_BRUNO.has(view) && facultad !== "gri" && !(view === "materia" && String(ruta.extra ?? "").split(".").length < 3) && (
+        <Bruno materia={view === "materia" ? String(ruta.extra ?? "").split(".")[0] : materiaDeVista(view)} tema={view === "materia" ? String(ruta.extra ?? "").split(".")[1] ?? view : view} />
+      )}
       <AuthDialog />
       {/* Escucha al motor de FP y confirma en pantalla. Se monta una sola vez. */}
       <AvisoFP />
@@ -193,6 +205,55 @@ export default function App() {
       <MomentoRacha />
     </NavigationContext.Provider>
   );
+
+  /*
+   * ═══════════ EL DIFERENCIADOR DE CAMINOS (9-dic-2026, Mateo) ═══════════
+   *
+   * 1. Quien no ha entrado y abre la portada ve la ENTRADA DE PLANCK (Crear
+   *    cuenta / Ingresar), no el hub de la FAE. Los enlaces directos a una
+   *    materia siguen abriéndose sin cuenta, como siempre: un profesor puede
+   *    seguir mandando el enlace de una actividad.
+   * 2. Cada estudiante va a SU facultad. Uno de Gobierno no ve contenido de la
+   *    FAE: desde cualquier vista de la FAE se le muestra su hub. Su perfil y
+   *    la tienda son de la cuenta y siguen abiertos.
+   * 3. Mientras se sabe si hay sesión (y, con sesión, de qué facultad es),
+   *    la portada no pinta nada: así no se ve un instante la FAE ni la
+   *    entrada a quien no le toca (el mismo cuidado que el apodo, ver
+   *    esPrimerIngreso).
+   *
+   * Sin Supabase (desarrollo local) no hay cuentas: todo sigue como antes.
+   */
+  const auth = useAuthOpcional();
+  /* Comparte la respuesta en memoria con AuthDialog y la cabecera: no pregunta dos veces. */
+  const acceso = useAccesoDocente();
+  const conCuentas = supabaseConfigurado && Boolean(auth);
+  const sinSaber = conCuentas && (auth.cargando || (auth.session && !auth.perfil && auth.leyendoPerfil));
+  const facultad = conCuentas && auth.perfil ? facultadDe(auth.perfil) : "fae";
+
+  if (conCuentas && view === "home" && sinSaber) {
+    return <div style={{ minHeight: "100vh", backgroundColor: "#121418" }} />;
+  }
+  /*
+   * Detrás del registro (apodo y facultad) de una cuenta NUEVA va la portada
+   * de Planck, no el hub de la FAE: quien todavía no eligió facultad no tiene
+   * por qué ver la página de una (lo vio el verificador el 9-dic).
+   */
+  const registrando = conCuentas && Boolean(auth.session) && !auth.errorPerfil && (
+    !auth.perfil ||
+    /* A un docente no se le pide facultad: nunca se le tapa su inicio. */
+    (!auth.perfil.facultad && !auth.perfil.mascota_especie && !acceso.esDocente && !acceso.pendiente)
+  );
+  if (conCuentas && view === "home" && (!auth.session || registrando)) {
+    return (
+      <NavigationContext.Provider value={navigation}>
+        <EntradaPlanck />
+        <AuthDialog />
+      </NavigationContext.Provider>
+    );
+  }
+  if (facultad === "gri" && !VISTAS_GRI.has(view)) {
+    return wrap(<HubGobierno />);
+  }
 
   if (view === "macroeconomia") {
     return wrap(
@@ -274,6 +335,22 @@ export default function App() {
           onAbrirReto={(id) => navegar("gestion-proyectos", "hacer", { extra: id })}
           onSimulador={() => navegar("gestion-proyectos", null, { extra: "acta" })}
         />
+      </Suspense>
+    );
+  }
+
+  if (view === "materia") {
+    return wrap(
+      <Suspense fallback={siteFallback}>
+        <VistaMateria modo={ruta.modo} extra={ruta.extra} onIr={(v, m, ex) => navegar(v, m, { extra: ex })} onBack={goHome} />
+      </Suspense>
+    );
+  }
+
+  if (view === "fundamentos") {
+    return wrap(
+      <Suspense fallback={siteFallback}>
+        <FundamentosView onBack={goHome} />
       </Suspense>
     );
   }
@@ -449,5 +526,5 @@ export default function App() {
    * no son vistas conocidas, así que llegar aquí con otra cosa no debería
    * pasar; si pasa, se ve la portada y no una pantalla en blanco.
    */
-  return wrap(<HomeScreen onSelectSubject={(subject) => setView(subject)} onQueEs={() => setView("que-es")} />);
+  return wrap(<HomeScreen onSelectSubject={(subject) => setView(subject)} onQueEs={() => setView("que-es")} onAbrirMateria={(id) => navegar("materia", null, { extra: id })} />);
 }
