@@ -31,8 +31,8 @@ const ESTILO = `
 .fae-ing-escena {
   position: relative; height: 112px; margin: 0 0 18px; border-radius: 16px; overflow: hidden;
   background:
-    radial-gradient(120% 90% at 50% 120%, rgba(42,157,143,0.55), rgba(42,157,143,0) 60%),
-    linear-gradient(180deg, #1D3557 0%, #18304F 100%);
+    radial-gradient(120% 90% at 50% 120%, rgba(111,134,255,0.55), rgba(111,134,255,0) 60%),
+    linear-gradient(180deg, #262A32 0%, #1B1E24 100%);
   border: 1px solid rgba(248,249,250,0.10);
 }
 .fae-ing-escena[data-con-x] { margin-top: 26px; }
@@ -52,7 +52,7 @@ const ESTILO = `
   .fae-ing-sub { margin-bottom: 12px !important; font-size: 14px !important; }
 }
 .fae-ing-titulo { text-wrap: balance; }
-.fae-ing-chispa { position: absolute; width: 6px; height: 6px; border-radius: 50%; background: ${FAE.ambar}; opacity: .7; }
+.fae-ing-chispa { position: absolute; width: 6px; height: 6px; border-radius: 50%; background: #6F86FF; opacity: .8; }
 .fae-ing-ventajas { list-style: none; padding: 0; margin: 0 0 18px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
 .fae-ing-ventajas li {
   display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center;
@@ -64,23 +64,23 @@ const ESTILO = `
   background: rgba(248,249,250,0.04); border: 1.5px solid rgba(248,249,250,0.16);
   transition: border-color .2s ease, background-color .2s ease;
 }
-.fae-ing-acepto[data-marcado="true"] { border-color: rgba(42,157,143,0.85); background: rgba(42,157,143,0.10); }
+.fae-ing-acepto[data-marcado="true"] { border-color: rgba(111,134,255,0.85); background: rgba(111,134,255,0.10); }
 .fae-ing-acepto[data-aviso="true"] { border-color: ${FAE.ambar}; animation: fae-ing-llamar .5s ease 1; }
 @keyframes fae-ing-llamar { 0%,100% { transform: translateX(0); } 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
 @media (prefers-reduced-motion: reduce) { .fae-ing-acepto[data-aviso="true"] { animation: none; } }
 .fae-ing-casilla {
-  flex: 0 0 auto; width: 22px; height: 22px; margin: 1px 0 0; accent-color: ${FAE.teal}; cursor: pointer;
+  flex: 0 0 auto; width: 22px; height: 22px; margin: 1px 0 0; accent-color: #6F86FF; cursor: pointer;
 }
-.fae-ing-casilla:focus-visible { outline: 2px solid ${FAE.ambar}; outline-offset: 3px; }
+.fae-ing-casilla:focus-visible { outline: 2px solid #6F86FF; outline-offset: 3px; }
 .fae-ing-acepto label { font-size: 14px; line-height: 1.45; color: rgba(248,249,250,0.9); cursor: pointer; }
-.fae-ing-acepto a { color: #7FD6CB; font-weight: 600; text-underline-offset: 2px; white-space: nowrap; }
+.fae-ing-acepto a { color: #8A9CFF; font-weight: 600; text-underline-offset: 2px; white-space: nowrap; }
 .fae-ing-oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .fae-ing-boton {
   display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 44px; padding: 0 20px;
   border-radius: 999px; border: 1px solid rgba(248,249,250,0.22); background: rgba(248,249,250,0.06);
-  color: rgba(248,249,250,0.62); font-family: Sora, sans-serif; font-size: 14px; font-weight: 600; cursor: pointer;
+  color: rgba(248,249,250,0.62); font-family: Geist, Inter, sans-serif; font-size: 14px; font-weight: 600; cursor: pointer;
 }
-.fae-ing-boton:focus-visible { outline: 2px solid ${FAE.ambar}; outline-offset: 3px; }
+.fae-ing-boton:focus-visible { outline: 2px solid #6F86FF; outline-offset: 3px; }
 .fae-ing-g { width: 20px; height: 20px; border-radius: 50%; background: rgba(248,249,250,0.9); display: inline-flex; align-items: center; justify-content: center; }
 `;
 
@@ -126,8 +126,8 @@ export default function IngresoPaso({ motivo, puedeCerrar = true }) {
       {/* Con X, la escena baja lo justo para no quedar debajo del botón de cerrar. */}
       <div className="fae-ing-escena" aria-hidden="true" data-con-x={puedeCerrar || undefined}>
         <span className="fae-ing-chispa" style={{ left: "16%", top: "22%" }} />
-        <span className="fae-ing-chispa" style={{ right: "18%", top: "16%", background: FAE.coral, width: 5, height: 5 }} />
-        <span className="fae-ing-chispa" style={{ left: "44%", top: "10%", background: "#7FD6CB", width: 4, height: 4 }} />
+        <span className="fae-ing-chispa" style={{ right: "18%", top: "16%", background: "#F4F5F7", width: 5, height: 5 }} />
+        <span className="fae-ing-chispa" style={{ left: "44%", top: "10%", background: "#8A9CFF", width: 4, height: 4 }} />
         <div className="fae-ing-fila">
           <Mascota especie="perro" tamano={78} animo="feliz" />
           <Mascota especie="gato" tamano={96} animo="saluda" />
@@ -138,8 +138,8 @@ export default function IngresoPaso({ motivo, puedeCerrar = true }) {
       <h2
         className="fae-ing-titulo"
         style={{
-          fontFamily: "Sora, sans-serif", fontWeight: 700, fontSize: "22px", lineHeight: 1.25,
-          letterSpacing: "-0.025em", margin: "0 0 6px", color: FAE.text, textAlign: "center",
+          fontFamily: "Geist, Inter, sans-serif", fontWeight: 700, fontSize: "23px", lineHeight: 1.15,
+          letterSpacing: "-0.035em", margin: "0 0 6px", color: FAE.text, textAlign: "center",
           /* Hueco de la X (medido a 320 px): sin él el título pasa por debajo. */
           paddingInline: puedeCerrar ? "36px" : undefined,
         }}
@@ -151,9 +151,9 @@ export default function IngresoPaso({ motivo, puedeCerrar = true }) {
       </p>
 
       <ul className="fae-ing-ventajas">
-        <li><BookmarkCheck size={20} color="#7FD6CB" aria-hidden="true" />Tu avance</li>
-        <li><Flame size={20} color={FAE.coral} aria-hidden="true" />Tu racha</li>
-        <li><Users size={20} color={FAE.ambar} aria-hidden="true" />Tus amigos</li>
+        <li><BookmarkCheck size={20} color="#8A9CFF" aria-hidden="true" />Tu avance</li>
+        <li><Flame size={20} color="#F4A261" aria-hidden="true" />Tu racha</li>
+        <li><Users size={20} color="#B6BBC5" aria-hidden="true" />Tus amigos</li>
       </ul>
 
       {/*
@@ -193,7 +193,7 @@ export default function IngresoPaso({ motivo, puedeCerrar = true }) {
         }}
       >
         {acepta ? (
-          <><ShieldCheck size={14} aria-hidden="true" color="#7FD6CB" style={{ flex: "0 0 auto" }} />Listo, ya puedes entrar.</>
+          <><ShieldCheck size={14} aria-hidden="true" color="#8A9CFF" style={{ flex: "0 0 auto" }} />Listo, ya puedes entrar.</>
         ) : pidio ? (
           "Marca la casilla para poder entrar."
         ) : (
