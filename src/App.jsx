@@ -16,6 +16,12 @@ import QueEsView from "./components/QueEsView.jsx";
  */
 import AccountControl from "./components/auth/AccountControl.jsx";
 import AuthDialog from "./components/auth/AuthDialog.jsx";
+import { useAuthOpcional } from "./auth/AuthProvider.jsx";
+import { supabaseConfigurado } from "./lib/supabase.js";
+import { useAccesoDocente } from "./docente/useAccesoDocente.js";
+import { facultadDe, VISTAS_GRI } from "./facultades/facultades.js";
+import EntradaPlanck from "./components/entrada/EntradaPlanck.jsx";
+import HubGobierno from "./components/entrada/HubGobierno.jsx";
 import AvisoFP from "./components/shared/AvisoFP.jsx";
 import MomentoRacha from "./components/racha/MomentoRacha.jsx";
 
@@ -189,7 +195,7 @@ export default function App() {
       </div>
       <AccountControl conTitulo={VISTAS_CON_TITULO.has(view)} />
       {/* Bruno, el tutor: solo dentro de un tema, donde hay actividades. */}
-      {!VISTAS_SIN_BRUNO.has(view) && !(view === "materia" && String(ruta.extra ?? "").split(".").length < 3) && (
+      {!VISTAS_SIN_BRUNO.has(view) && facultad !== "gri" && !(view === "materia" && String(ruta.extra ?? "").split(".").length < 3) && (
         <Bruno materia={view === "materia" ? String(ruta.extra ?? "").split(".")[0] : materiaDeVista(view)} tema={view === "materia" ? String(ruta.extra ?? "").split(".")[1] ?? view : view} />
       )}
       <AuthDialog />
@@ -199,6 +205,55 @@ export default function App() {
       <MomentoRacha />
     </NavigationContext.Provider>
   );
+
+  /*
+   * ═══════════ EL DIFERENCIADOR DE CAMINOS (9-dic-2026, Mateo) ═══════════
+   *
+   * 1. Quien no ha entrado y abre la portada ve la ENTRADA DE PLANCK (Crear
+   *    cuenta / Ingresar), no el hub de la FAE. Los enlaces directos a una
+   *    materia siguen abriéndose sin cuenta, como siempre: un profesor puede
+   *    seguir mandando el enlace de una actividad.
+   * 2. Cada estudiante va a SU facultad. Uno de Gobierno no ve contenido de la
+   *    FAE: desde cualquier vista de la FAE se le muestra su hub. Su perfil y
+   *    la tienda son de la cuenta y siguen abiertos.
+   * 3. Mientras se sabe si hay sesión (y, con sesión, de qué facultad es),
+   *    la portada no pinta nada: así no se ve un instante la FAE ni la
+   *    entrada a quien no le toca (el mismo cuidado que el apodo, ver
+   *    esPrimerIngreso).
+   *
+   * Sin Supabase (desarrollo local) no hay cuentas: todo sigue como antes.
+   */
+  const auth = useAuthOpcional();
+  /* Comparte la respuesta en memoria con AuthDialog y la cabecera: no pregunta dos veces. */
+  const acceso = useAccesoDocente();
+  const conCuentas = supabaseConfigurado && Boolean(auth);
+  const sinSaber = conCuentas && (auth.cargando || (auth.session && !auth.perfil && auth.leyendoPerfil));
+  const facultad = conCuentas && auth.perfil ? facultadDe(auth.perfil) : "fae";
+
+  if (conCuentas && view === "home" && sinSaber) {
+    return <div style={{ minHeight: "100vh", backgroundColor: "#121418" }} />;
+  }
+  /*
+   * Detrás del registro (apodo y facultad) de una cuenta NUEVA va la portada
+   * de Planck, no el hub de la FAE: quien todavía no eligió facultad no tiene
+   * por qué ver la página de una (lo vio el verificador el 9-dic).
+   */
+  const registrando = conCuentas && Boolean(auth.session) && !auth.errorPerfil && (
+    !auth.perfil ||
+    /* A un docente no se le pide facultad: nunca se le tapa su inicio. */
+    (!auth.perfil.facultad && !auth.perfil.mascota_especie && !acceso.esDocente && !acceso.pendiente)
+  );
+  if (conCuentas && view === "home" && (!auth.session || registrando)) {
+    return (
+      <NavigationContext.Provider value={navigation}>
+        <EntradaPlanck />
+        <AuthDialog />
+      </NavigationContext.Provider>
+    );
+  }
+  if (facultad === "gri" && !VISTAS_GRI.has(view)) {
+    return wrap(<HubGobierno />);
+  }
 
   if (view === "macroeconomia") {
     return wrap(

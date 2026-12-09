@@ -33,7 +33,9 @@ const TONO = {
   conejo: { claro: "#7ED8C3", oscuro: "#164F45" },
   panda: { claro: "#9BE07A", oscuro: "#24491A" },
 };
-const TRAMOS = ["Autorización", "Apodo", "Mascota"];
+/* La cadena entera (9-dic: entró «Facultad» antes de la mascota). */
+/* «Política» y no «Autorización»: con cuatro tramos, a 320 la palabra larga se cortaba en «AUTORIZA…». */
+const TRAMOS = ["Política", "Apodo", "Facultad", "Mascota"];
 const TITULOS = ["¿Quién te va a acompañar?", "Elige su color", "¿Cómo se va a llamar?"];
 
 /* El mismo relleno que el diálogo (AuthDialog): el paso pinta la tarjeta entera. */
@@ -159,15 +161,15 @@ export default function MascotaStep() {
 
 
       {/* La barra de toda la cadena del primer ingreso; el último tramo avanza con los sub-pasos. */}
-      <div aria-label={`Paso 3 de 3: Mascota (${paso + 1} de 3)`} role="img" style={{ display: "flex", gap: "6px" }}>
+      <div aria-label={`Paso 4 de 4: Mascota (${paso + 1} de 3)`} role="img" style={{ display: "flex", gap: "6px" }}>
         {TRAMOS.map((t, k) => {
-          const lleno = k < 2 ? 1 : (paso + 1) / 3;
+          const lleno = k < 3 ? 1 : (paso + 1) / 3;
           return (
-            <div key={t} style={{ flex: k === 0 ? 1.45 : 1, minWidth: 0 }}>
+            <div key={t} style={{ flex: 1, minWidth: 0 }}>
               <div style={{ height: "6px", borderRadius: "9px", background: "rgba(255,255,255,0.25)", overflow: "hidden" }}>
                 <div style={{ height: "100%", width: `${lleno * 100}%`, background: "#fff", borderRadius: "9px", transition: "width .3s ease" }} />
               </div>
-              <div style={{ fontFamily: "Sora, sans-serif", fontWeight: 700, fontSize: "10.5px", letterSpacing: ".05em", textTransform: "uppercase", marginTop: "6px", color: k === 2 ? "#fff" : "rgba(255,255,255,0.7)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
+              <div style={{ fontFamily: "Sora, sans-serif", fontWeight: 700, fontSize: "clamp(9.5px, 2.9vw, 10.5px)", letterSpacing: ".03em", textTransform: "uppercase", marginTop: "6px", color: k === 3 ? "#fff" : "rgba(255,255,255,0.7)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
                 {t}
               </div>
             </div>

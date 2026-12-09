@@ -16,6 +16,7 @@ const SECTIONS = [
     paragraphs: [
       "Cuando inicias sesión con tu cuenta de Google, recopilamos tu nombre y correo electrónico para identificar tu perfil. Además, guardamos la información de tu actividad dentro de la plataforma: tu progreso en los temas, tus puntos, tu racha diaria y tu posición en los rankings.",
       "En tu primer ingreso te pedimos dos datos: un apodo, que es el único que ven los demás estudiantes, y tu nombre real. El nombre real se usa exclusivamente para que el profesor autorizado de tu curso pueda identificar tu avance en su panel, tal como se explica más abajo.",
+      "Al crear tu cuenta también te preguntamos de qué facultad eres. La usamos solo para mostrarte las materias de tu facultad cada vez que entras. Si te equivocaste al elegirla, escríbenos y la corregimos.",
     ],
   },
   {
@@ -48,6 +49,26 @@ const SECTIONS = [
       "Algunos temas incluyen videos alojados en YouTube que se reproducen dentro de Planck. Ese material no es nuestro: lo produce el canal que se indica junto a cada video, y lo señalamos siempre para que sepas cuándo estás viendo contenido externo.",
       "Usamos el reproductor de YouTube en modo de privacidad mejorada (dominio youtube-nocookie.com), que evita que Google escriba cookies publicitarias en tu navegador mientras no reproduzcas nada. El video tampoco se carga al abrir la página: solo cuando bajas hasta él.",
       "Cuando el video se carga y cuando le das play, Google recibe datos técnicos de tu conexión, como tu dirección IP, el tipo de dispositivo y el navegador que usas. Ese intercambio ocurre entre tu navegador y Google, y se rige por la política de privacidad de Google, no por esta. Planck no recibe ni guarda información sobre qué videos ves ni cuánto los ves.",
+    ],
+  },
+  {
+    heading: "Tu autorización",
+    paragraphs: [
+      "Para crear tu cuenta te pedimos que marques, de forma expresa, que aceptas esta política y autorizas el tratamiento de tus datos personales, conforme a la Ley 1581 de 2012. La casilla nunca viene marcada.",
+      "Guardamos una constancia de tu aceptación: qué versión de la política aceptaste y la fecha y hora en que lo hiciste. Si no aceptas, puedes seguir explorando la plataforma sin cuenta.",
+    ],
+  },
+  {
+    heading: "Cookies y almacenamiento en tu navegador",
+    paragraphs: [
+      "AprendeFAE no usa cookies publicitarias ni herramientas de analítica o seguimiento. No vendemos ni compartimos tu navegación con anunciantes.",
+      "Para funcionar, la plataforma guarda en tu navegador (almacenamiento local) algunos datos pequeños que no salen de tu dispositivo:",
+    ],
+    bullets: [
+      "Necesarios: tu sesión iniciada, para que no tengas que entrar cada vez, y un control técnico que evita pantallas en blanco después de una actualización.",
+      "De preferencia: si el sonido está encendido o apagado y qué avisos ya viste, para no repetirlos.",
+      "De avance en este dispositivo: qué episodios ya viste y dónde ibas en algunas actividades, para que retomes donde quedaste.",
+      "De terceros, solo cuando tú lo decides: al pulsar «Continuar con Google» se carga el botón de Google, que usa sus propias cookies para iniciar sesión; y al dar play a un video, YouTube puede escribir las suyas (ver «Videos de YouTube dentro de la plataforma»).",
     ],
   },
   {
@@ -129,7 +150,7 @@ export default function PrivacidadView() {
           Política de privacidad de Planck
         </h1>
         <p style={{ fontSize: "14px", color: "rgba(248,249,250,0.5)", margin: "0 0 40px" }}>
-          Última actualización: 3 de septiembre de 2026
+          Última actualización: 3 de diciembre de 2026
         </p>
 
         {SECTIONS.map((section) => (
