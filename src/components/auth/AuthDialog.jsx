@@ -6,6 +6,7 @@ import IngresoPaso from "./IngresoPaso.jsx";
 import AutorizacionPaso from "./AutorizacionPaso.jsx";
 import NicknameStep from "./NicknameStep.jsx";
 import MascotaStep from "./MascotaStep.jsx";
+import FacultadPaso from "./FacultadPaso.jsx";
 
 /*
  * Diálogo de cuenta. Aparece solo cuando algo necesita guardarse o mirar datos
@@ -16,7 +17,7 @@ import MascotaStep from "./MascotaStep.jsx";
  * cuenta está a medio crear.
  */
 export default function AuthDialog() {
-  const { motivoLogin, necesitaAutorizacion, necesitaApodo, necesitaMascota, cerrarDialogo } = useAuth();
+  const { motivoLogin, necesitaAutorizacion, necesitaApodo, necesitaFacultad, necesitaMascota, cerrarDialogo } = useAuth();
   const acceso = useAccesoDocente();
 
   /*
@@ -24,13 +25,18 @@ export default function AuthDialog() {
    * Mientras no se sabe si lo es (`pendiente`) tampoco se muestra —el mismo
    * defecto seguro que usa el atajo del panel: ante la duda, nada—.
    */
-  const pedirMascota = necesitaMascota && !acceso.esDocente && !acceso.pendiente;
+  /*
+   * La facultad (0287) va antes que la mascota, con el mismo resguardo: un
+   * docente no es de una facultad de estudiantes y no se le pregunta.
+   */
+  const pedirFacultad = Boolean(necesitaFacultad) && !acceso.esDocente && !acceso.pendiente;
+  const pedirMascota = necesitaMascota && !pedirFacultad && !acceso.esDocente && !acceso.pendiente;
   /* La autorización de datos (Ley 1581) va antes que todo, docentes incluidos. */
   const pedirAutorizacion = Boolean(necesitaAutorizacion);
 
-  const abierto = pedirAutorizacion || necesitaApodo || pedirMascota || motivoLogin !== null;
+  const abierto = pedirAutorizacion || necesitaApodo || pedirFacultad || pedirMascota || motivoLogin !== null;
   /* Ni el apodo ni la mascota se pueden cerrar: la cuenta está a medio crear. */
-  const puedeCerrar = !pedirAutorizacion && !necesitaApodo && !pedirMascota;
+  const puedeCerrar = !pedirAutorizacion && !necesitaApodo && !pedirFacultad && !pedirMascota;
 
   useEffect(() => {
     if (!abierto) return;
@@ -51,7 +57,7 @@ export default function AuthDialog() {
       role="dialog"
       aria-modal="true"
       data-mv-velo
-      aria-label={pedirAutorizacion ? "Política de privacidad" : necesitaApodo ? "Elige tu apodo" : pedirMascota ? "Elige tu mascota" : "Iniciar sesión"}
+      aria-label={pedirAutorizacion ? "Política de privacidad" : necesitaApodo ? "Elige tu apodo" : pedirFacultad ? "Elige tu facultad" : pedirMascota ? "Elige tu mascota" : "Iniciar sesión"}
       onClick={() => puedeCerrar && cerrarDialogo()}
       style={{
         position: "fixed",
@@ -119,6 +125,8 @@ export default function AuthDialog() {
           <AutorizacionPaso />
         ) : necesitaApodo ? (
           <NicknameStep />
+        ) : pedirFacultad ? (
+          <FacultadPaso />
         ) : pedirMascota ? (
           <MascotaStep />
         ) : (

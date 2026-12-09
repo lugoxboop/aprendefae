@@ -212,6 +212,16 @@ export function AuthProvider({ children }) {
   );
 
   /*
+   * ¿Hay que pedirle la facultad? (0287, 9-dic: el «diferenciador de caminos»).
+   * Va después del apodo y ANTES de la mascota. Los que ya tenían cuenta
+   * nacieron con 'fae' en la migración, así que esto solo lo ven las cuentas
+   * nuevas. Mismos resguardos de parpadeo que el apodo y la mascota.
+   */
+  const necesitaFacultad = Boolean(
+    !cargando && !leyendoPerfil && session && perfil && !perfil.facultad,
+  );
+
+  /*
    * Punto de entrada desde el resto de la app. Devuelve true si ya hay cuenta
    * utilizable; si no, abre el diálogo y devuelve false, sin bloquear nada.
    */
@@ -332,6 +342,18 @@ export function AuthProvider({ children }) {
     [session, aplicarPerfil],
   );
 
+  /* La facultad, una sola vez (0287): la base no la deja cambiar después. */
+  const elegirFacultad = useCallback(
+    async (facultad) => {
+      if (!supabase || !session) return { error: "Sin sesión activa." };
+      const { data, error } = await supabase.rpc("facultad_elegir", { p_facultad: facultad });
+      if (error) return { error: "No pudimos guardar tu facultad. Revisa tu conexión e inténtalo de nuevo." };
+      aplicarPerfil(data);
+      return { data };
+    },
+    [session, aplicarPerfil],
+  );
+
   /* Cambiar el color de la mascota ya creada (0161). Para el selector del perfil. */
   const personalizarMascota = useCallback(
     async (paleta) => {
@@ -438,6 +460,8 @@ export function AuthProvider({ children }) {
       aceptarAutorizacion,
       necesitaApodo,
       necesitaMascota,
+      necesitaFacultad,
+      elegirFacultad,
       motivoLogin,
       pedirCuenta,
       cerrarDialogo,
@@ -455,7 +479,7 @@ export function AuthProvider({ children }) {
       apodoDisponible,
       cerrarSesion,
     }),
-    [cargando, leyendoPerfil, session, perfil, errorPerfil, necesitaAutorizacion, aceptarAutorizacion, necesitaApodo, necesitaMascota, motivoLogin, pedirCuenta, cerrarDialogo, crearPerfil, elegirMascota, personalizarMascota, cambiarOjos, cambiarSexo, ajustarMascota, comprarAccesorio, equiparAccesorio, guardarPerfil, aplicarPerfil, refrescarPerfil, apodoDisponible, cerrarSesion]
+    [cargando, leyendoPerfil, session, perfil, errorPerfil, necesitaAutorizacion, aceptarAutorizacion, necesitaApodo, necesitaMascota, necesitaFacultad, elegirFacultad, motivoLogin, pedirCuenta, cerrarDialogo, crearPerfil, elegirMascota, personalizarMascota, cambiarOjos, cambiarSexo, ajustarMascota, comprarAccesorio, equiparAccesorio, guardarPerfil, aplicarPerfil, refrescarPerfil, apodoDisponible, cerrarSesion]
   );
 
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;

@@ -16,6 +16,7 @@ const SECTIONS = [
     paragraphs: [
       "Cuando inicias sesión con tu cuenta de Google, recopilamos tu nombre y correo electrónico para identificar tu perfil. Además, guardamos la información de tu actividad dentro de la plataforma: tu progreso en los temas, tus puntos, tu racha diaria y tu posición en los rankings.",
       "En tu primer ingreso te pedimos dos datos: un apodo, que es el único que ven los demás estudiantes, y tu nombre real. El nombre real se usa exclusivamente para que el profesor autorizado de tu curso pueda identificar tu avance en su panel, tal como se explica más abajo.",
+      "Al crear tu cuenta también te preguntamos de qué facultad eres. La usamos solo para mostrarte las materias de tu facultad cada vez que entras. Si te equivocaste al elegirla, escríbenos y la corregimos.",
     ],
   },
   {
