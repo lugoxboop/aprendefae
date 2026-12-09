@@ -5,7 +5,7 @@ import { useAuth } from "../../auth/AuthProvider.jsx";
 
 /*
  * «POLÍTICA DE PRIVACIDAD» — el paso para quien ya tiene sesión y aún no
- * dejó constancia de la versión vigente (Ley 1581, migración 0181).
+ * dejó constancia de la versión vigente (Ley 1581, migración 0183).
  *
  * Lo ven, una sola vez:
  *   · los estudiantes que ya tenían cuenta antes del 3-dic-2026;

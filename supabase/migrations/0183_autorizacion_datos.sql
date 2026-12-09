@@ -1,7 +1,7 @@
 -- GUARDIAN: cambio de esquema a proposito
 /*
  * ═══════════════════════════════════════════════════════════════════════════
- * 0181 — AUTORIZACIÓN DE DATOS PERSONALES (Ley 1581 de 2012)
+ * 0183 — AUTORIZACIÓN DE DATOS PERSONALES (Ley 1581 de 2012)
  *
  * Pedido de Mateo (3-dic-2026, Magno): al ingresar, el estudiante acepta la
  * política de privacidad de forma expresa, y queda constancia. Hasta hoy
@@ -37,7 +37,7 @@ alter table public.autorizaciones_datos enable row level security;
 revoke all on public.autorizaciones_datos from anon, authenticated;
 
 comment on table public.autorizaciones_datos is
-'Constancia de autorización de tratamiento de datos (0181, Ley 1581): quién aceptó qué versión de la política y cuándo (hora del servidor). Solo se agrega.';
+'Constancia de autorización de tratamiento de datos (0183, Ley 1581): quién aceptó qué versión de la política y cuándo (hora del servidor). Solo se agrega.';
 
 create or replace function public.autorizacion_registrar(p_version text, p_origen text)
 returns timestamptz

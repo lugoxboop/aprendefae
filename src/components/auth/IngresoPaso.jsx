@@ -18,7 +18,7 @@ import { hayAceptacionPrevia, marcarAceptacionPrevia } from "../../auth/autoriza
  *      autorización expresa, y una casilla premarcada o un «al entrar
  *      aceptas» es aceptación pasiva. La marca viaja a sessionStorage y el
  *      AuthProvider la registra en el servidor al volver de Google
- *      (src/auth/autorizacion.js, migración 0181).
+ *      (src/auth/autorizacion.js, migración 0183).
  *
  *   3. GOOGLE NO SE CARGA HASTA QUE SE ACEPTA. El botón oficial de Google
  *      descarga un script de accounts.google.com, y con él Google ve la
