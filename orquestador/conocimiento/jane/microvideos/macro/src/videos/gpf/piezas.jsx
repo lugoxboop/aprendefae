@@ -173,3 +173,25 @@ export function Cuadricula({ x, y, w, h, filas, cols, p, t = 0, color = () => "#
 }
 
 export { ROJO3, VERDE3, AZUL3, TINTA, CREMA, MANGO };
+
+/* huecos entre líneas para crearTiempo: n líneas, reto después de la línea r (1-based) → índice r */
+export const huecos = (n, r, retoS) => Array.from({ length: n }, (_, i) => (i === r ? retoS + 0.4 : i === r + 1 || i === 1 || i === n - 1 ? 0.25 : 0.3));
+
+/* semáforo con filas {txt, color, t0}: cada luz se enciende en su t0 */
+export function Semaforo({ x, y, t, filas, p = 1, esc = 1 }) {
+  if (p <= 0) return null;
+  return (
+    <div style={{ position: "absolute", left: x - 300 * esc, top: y, width: 600 * esc, transform: `scale(${rebote(Math.min(1, p))})`, transformOrigin: "50% 0%", background: "#3A3550", border: `9px solid ${TINTA}`, borderRadius: 34, padding: `${20 * esc}px ${24 * esc}px` }}>
+      {filas.map((f, k) => {
+        const on = rampa(t, f.t0, 0.3);
+        return (
+          <div key={k} style={{ display: "flex", alignItems: "center", gap: 24 * esc, margin: `${12 * esc}px 0` }}>
+            <div style={{ width: 110 * esc, height: 110 * esc, borderRadius: "50%", border: `7px solid ${TINTA}`, background: on > 0 ? f.color : "#5A5370",
+              boxShadow: on > 0 ? `0 0 ${50 * on}px ${14 * on}px ${f.color}` : "none", transform: `scale(${on > 0 ? rebote(Math.min(1, on)) : 1})` }} />
+            <div style={{ fontFamily: "Sora", fontWeight: 800, fontSize: 50 * esc, color: "#FFFDF6" }}>{f.txt}</div>
+          </div>
+        );
+      })}
+    </div>
+  );
+}

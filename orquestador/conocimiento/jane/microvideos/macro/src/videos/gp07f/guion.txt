@@ -1,0 +1,12 @@
+Pía quiere una app para pedir pan. Pero, ¿alguien la usaría?
+Si la construye de una vez, puede gastar todo en algo que nadie use.
+Primero, divide el trabajo en fases. La primera es un estudio, y termina en un entregable: el informe.
+Al final de la fase, Pía y Carmen revisan: comparan lo logrado con el caso de negocio.
+El estudio dice que sus clientes prefieren llamar por teléfono.
+Carmen decide: terminamos aquí.
+Ahora, una trampa. Si cancelan el proyecto, ¿perdieron todo?
+No. Gastaron en un estudio, no en una app que nadie iba a usar. Cancelar a tiempo también es acertar.
+Felicidades: has hecho un punto de revisión de fase: seguir, seguir con cambios, quedarse, repetir la fase o terminar.
+Y todas las fases juntas, del inicio al final, forman el ciclo de vida del proyecto.
+¿Para qué te sirve? Decides con datos antes de gastar de más.
+Ahora te toca: estás en un punto de revisión. ¿Qué decides?

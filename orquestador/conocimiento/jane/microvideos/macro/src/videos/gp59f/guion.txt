@@ -1,0 +1,11 @@
+Le piden a Pía un puesto más en la feria. Luego otro. Luego música en vivo.
+Todo con el mismo tiempo y el mismo presupuesto.
+Primero, Pía compara lo pedido con la línea base del alcance: nada de eso estaba.
+Luego mide cuánto se desvía: tres cosas nuevas, sin más tiempo ni dinero.
+Y busca la causa: cualquiera le pide cosas directamente al equipo.
+Ahora, una trampa. ¿Pía debe decir que no a todo?
+No. Los cambios pasan. Lo que hace es registrar una solicitud de cambio, que se decide en el control integrado de cambios.
+Felicidades: has controlado el alcance.
+Así evitas la corrupción del alcance: que crezca sin control, sin ajustar tiempo, costo ni recursos.
+¿Para qué te sirve? Tu proyecto crece solo cuando se decide.
+Ahora te toca: recuerda algo que creció sin control en un proyecto tuyo, y cómo lo habrías frenado.

@@ -1,0 +1,12 @@
+Ramón calcula que la tela cuesta novecientos noventa y cinco con cincuenta y nueve; Carmen, que cuesta mil. ¿Quién tiene razón?
+Los dos, casi. Pero nadie acordó las reglas de los costos.
+Primero, Pía fija las unidades: la tela, en metros; el trabajo, en horas.
+Luego, la precisión: todo se redondea a la decena. Novecientos noventa y cinco con cincuenta y nueve queda en mil.
+Y la exactitud: cada estimación puede variar un diez por ciento, más o menos.
+Por último, el umbral: si el gasto se pasa más del quince por ciento, se actúa.
+Ahora, una trampa. ¿Precisión y exactitud son lo mismo?
+No. Precisión es cuánto se redondea. Exactitud, cuánto puede alejarse del costo real.
+Felicidades: has creado el plan de gestión de los costos.
+También dice cómo se mide el desempeño y en qué formato se informan los costos.
+¿Para qué te sirve? Todos estiman y reportan con las mismas reglas.
+Ahora te toca: decide qué unidades y qué redondeo usarás en tu proyecto.

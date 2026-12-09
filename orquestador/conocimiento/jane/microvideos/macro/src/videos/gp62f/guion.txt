@@ -1,0 +1,12 @@
+Salió el primer lote de panes. Ramón quiere empacarlos ya.
+Pía lo detiene: ¿y si vienen quemados?
+Primero, toma una muestra: veinte panes al azar.
+Luego, en una hoja, anota cada defecto que aparece: quemado, crudo o chico.
+Resultado: tres quemados, uno crudo, ninguno chico.
+Y buscan la causa raíz de los quemados: el horno calienta de más.
+Ahora, una trampa. ¿Hay que revisar todos los panes, uno por uno?
+No siempre. Con un muestreo bien elegido, revisas una parte y sabes cómo va el lote.
+Felicidades: has creado las mediciones de control de calidad, con una hoja de verificación.
+Lo que cumple se vuelve entregable verificado, listo para validar el alcance.
+¿Para qué te sirve? Los defectos se cuentan y se corrigen antes de entregar.
+Ahora te toca: arma una hoja de verificación con tres defectos posibles de tu entregable.

@@ -1,0 +1,12 @@
+Ramón cuenta en horas, Pía en días y Carmen en semanas. Nadie se entiende.
+Antes de armar el cronograma, faltan las reglas.
+Primero, Pía elige una sola unidad de medida: días.
+Luego, la exactitud: cada duración puede variar dos días, más o menos.
+Y la herramienta: un programa de cronogramas, que Ramón actualiza cada viernes.
+Por último, el umbral: si el atraso pasa del diez por ciento, se actúa.
+Ahora, una trampa. La feria va un cinco por ciento atrasada. ¿Pía da la alarma?
+No. Cinco está dentro del umbral: se vigila, pero aún no se actúa.
+Felicidades: has creado el plan de gestión del cronograma.
+También dice cómo se mide el avance y en qué formato se informa.
+¿Para qué te sirve? Todo el equipo habla el mismo idioma del tiempo.
+Ahora te toca: elige la unidad de medida y el umbral de control de tu proyecto.

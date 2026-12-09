@@ -1,0 +1,12 @@
+Para el horno viejo, Pía planeó un mantenimiento cada mes. Pasaron dos meses, y nadie lo hizo.
+Un plan que no se ejecuta no protege a nadie.
+Primero, Pía busca al dueño del riesgo: Ramón.
+Le recuerda la respuesta acordada: revisar el horno cada mes.
+Ramón tiene muchas tareas. Pía lo ayuda a hacer espacio: el mantenimiento será el viernes.
+El viernes, Ramón cambia una pieza gastada. El horno sigue andando.
+Ahora, una trampa. ¿Basta con haber escrito la respuesta en el registro de riesgos?
+No. Si nadie la ejecuta, es como no tenerla.
+Felicidades: has implementado la respuesta a los riesgos.
+Y si hace falta, salen solicitudes de cambio, por ejemplo al cronograma o a los costos.
+¿Para qué te sirve? Los planes contra los riesgos se cumplen de verdad.
+Ahora te toca: elige un riesgo de tu proyecto, su dueño y qué hará.

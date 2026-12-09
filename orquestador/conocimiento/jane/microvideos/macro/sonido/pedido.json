@@ -411,6 +411,216 @@
       "voz": "jBlmi27XRORxjPquUeCh",
       "modelo": "eleven_v3",
       "texto": "Don Tito, el dueño del local, no sabe nada de la feria. Y su permiso es clave.\n\n¿Cómo lo suma Pía al proyecto?\n\nPrimero, dibuja una tabla con cinco niveles: desconocedor, reticente, neutral, de apoyo y líder.\n\nLuego marca con una C dónde está hoy cada interesado: Don Tito, desconocedor.\n\nY con una D, dónde debería estar: Don Tito, de apoyo.\n\nRamón ya es líder: la C y la D caen en la misma casilla.\n\nAhora, una trampa. ¿Hay que llevar a todos los interesados a «líder»?\n\nNo. Solo hasta donde el proyecto lo necesita.\n\nFelicidades: has creado la matriz de evaluación del involucramiento.\n\nLa distancia entre la C y la D dice dónde poner el esfuerzo, y alimenta el plan de involucramiento de los interesados.\n\n¿Para qué te sirve? Sabes a quién buscar primero, y hasta dónde llevarlo.\n\nAhora te toca: ubica a tres interesados de tu proyecto en la matriz, con su nivel actual y el deseado."
+    },
+    {
+      "id": "gp23f-alcance",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "«Ponle una sombrilla al carrito.» Después, una nevera. ¿Quién decide qué entra?\n\nNadie acordó cómo se iba a manejar el alcance.\n\nPrimero, Pía escribe cómo se redactará el enunciado del alcance: qué entra y qué no.\n\nLuego, cómo se partirá ese trabajo en una estructura de desglose.\n\nY cómo se aprueba y se conserva la línea base. Al final, cómo se aceptan los entregables terminados.\n\nAhora, una trampa. ¿Este plan ya dice si la nevera entra?\n\nNo. El plan dice cómo se decide. Qué entra lo dice después el enunciado del alcance.\n\nFelicidades: has creado el plan de gestión del alcance.\n\nY aparte, su compañero: el plan de gestión de los requisitos.\n\n¿Para qué te sirve? Cuando alguien pida «una cosita más», ya sabes cómo se decide.\n\nAhora te toca: escribe cómo se aceptarán los entregables de tu proyecto."
+    },
+    {
+      "id": "gp27f-cronograma",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Ramón cuenta en horas, Pía en días y Carmen en semanas. Nadie se entiende.\n\nAntes de armar el cronograma, faltan las reglas.\n\nPrimero, Pía elige una sola unidad de medida: días.\n\nLuego, la exactitud: cada duración puede variar dos días, más o menos.\n\nY la herramienta: un programa de cronogramas, que Ramón actualiza cada viernes.\n\nPor último, el umbral: si el atraso pasa del diez por ciento, se actúa.\n\nAhora, una trampa. La feria va un cinco por ciento atrasada. ¿Pía da la alarma?\n\nNo. Cinco está dentro del umbral: se vigila, pero aún no se actúa.\n\nFelicidades: has creado el plan de gestión del cronograma.\n\nTambién dice cómo se mide el avance y en qué formato se informa.\n\n¿Para qué te sirve? Todo el equipo habla el mismo idioma del tiempo.\n\nAhora te toca: elige la unidad de medida y el umbral de control de tu proyecto."
+    },
+    {
+      "id": "gp32f-costos",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Ramón calcula que la tela cuesta novecientos noventa y cinco con cincuenta y nueve; Carmen, que cuesta mil. ¿Quién tiene razón?\n\nLos dos, casi. Pero nadie acordó las reglas de los costos.\n\nPrimero, Pía fija las unidades: la tela, en metros; el trabajo, en horas.\n\nLuego, la precisión: todo se redondea a la decena. Novecientos noventa y cinco con cincuenta y nueve queda en mil.\n\nY la exactitud: cada estimación puede variar un diez por ciento, más o menos.\n\nPor último, el umbral: si el gasto se pasa más del quince por ciento, se actúa.\n\nAhora, una trampa. ¿Precisión y exactitud son lo mismo?\n\nNo. Precisión es cuánto se redondea. Exactitud, cuánto puede alejarse del costo real.\n\nFelicidades: has creado el plan de gestión de los costos.\n\nTambién dice cómo se mide el desempeño y en qué formato se informan los costos.\n\n¿Para qué te sirve? Todos estiman y reportan con las mismas reglas.\n\nAhora te toca: decide qué unidades y qué redondeo usarás en tu proyecto."
+    },
+    {
+      "id": "gp37f-recursos",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Pía aceptó un pedido de mil panes. ¿Cuántas manos, cuánta harina, cuántos hornos?\n\nSi se queda corta, no llega; si pide de más, desperdicia.\n\nPrimero, toma cada actividad: amasar, hornear y empacar.\n\nPara cada una anota el tipo y la cantidad: dos personas, sesenta kilos de harina, horas de horno.\n\nLuego suma de abajo hacia arriba. Eso es la estimación ascendente.\n\nAhora, una trampa. El horno da cien panes por hora, y hay cinco horas. ¿Basta con uno?\n\nNo. Mil panes en cinco horas son doscientos por hora: hacen falta dos hornos.\n\nFelicidades: has creado los requisitos de recursos.\n\nY aparte, la base de las estimaciones: cómo se calculó y qué se supuso.\n\nSi los ordenas por categoría, mano de obra, materiales y equipos, tienes la estructura de desglose de recursos.\n\n¿Para qué te sirve? Pides lo justo: ni te falta, ni te sobra.\n\nAhora te toca: arma la estructura de desglose de recursos de tu proyecto."
+    },
+    {
+      "id": "gp42f-cuantitativo",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Ramón pregunta: ¿qué tan probable es terminar a tiempo? Una matriz de colores no da ese número.\n\nHace falta medirlo con números.\n\nPrimero, Pía le da a cada tarea un rango: el toldo tarda entre dos y cinco días.\n\nLuego, el computador elige un valor al azar en cada rango y calcula la fecha final.\n\nY lo repite mil veces. Cada resultado cae como un punto.\n\nAl acumularlos, dibujan una curva en S: la probabilidad de terminar antes de cada fecha.\n\nAhora, una trampa. La meta es el día veinte, y la curva marca treinta por ciento. ¿Vamos bien?\n\nNo. Solo tres de cada diez simulaciones llegan a tiempo. Hace falta una reserva o un cambio.\n\nFelicidades: has hecho una simulación de Monte Carlo, el corazón del análisis cuantitativo de riesgos.\n\nSu resultado va al informe de riesgos. Y el diagrama de tornado muestra qué riesgo mueve más la fecha.\n\n¿Para qué te sirve? Cambias «creo que llegamos» por «hay un treinta por ciento».\n\nAhora te toca: piensa qué riesgo movería más la fecha de tu proyecto."
+    },
+    {
+      "id": "gp46f-incidentes",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "La feria empezó y, a media mañana, se daña la batidora. ¿Quién la arregla, y para cuándo?\n\nSi nadie lo anota, se olvida.\n\nPrimero, Pía escribe el incidente: la batidora no gira.\n\nLuego, le pone prioridad: alta, porque sin masa no hay pan.\n\nY anota quién lo resuelve y para cuándo: Ramón, antes de las once.\n\nAhora, una trampa. ¿Ramón puede comprar una batidora nueva, más cara, sin preguntar?\n\nNo. Si eso cambia el presupuesto, primero va una solicitud de cambio.\n\nFelicidades: has creado el registro de incidentes.\n\nSale de dirigir y gestionar el trabajo, junto con los entregables y los datos de desempeño.\n\n¿Para qué te sirve? Ningún problema se queda sin dueño.\n\nAhora te toca: escribe un incidente de tu proyecto, con su prioridad y su responsable."
+    },
+    {
+      "id": "gp47f-lecciones",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Carmen sabe cuándo el pan está listo con solo mirarlo. Pero eso no está escrito en ningún lado.\n\nSi Carmen falta, nadie sabe hacerlo.\n\nPrimero, Pía escribe lo que sí se puede escribir: la receta. Eso es conocimiento explícito.\n\nEl ojo de Carmen es tácito: difícil de poner en palabras. Se aprende mirando y haciendo juntos.\n\nLuego, Pía anota qué pasó: un día el pan salió crudo, y se perdieron veinte panes.\n\nY qué recomiendan: medir el tiempo del horno y revisar el color.\n\nAhora, una trampa. ¿Esto se escribe solo al final del proyecto?\n\nNo. Se empieza temprano y se actualiza durante todo el proyecto.\n\nFelicidades: has creado el registro de lecciones aprendidas.\n\nAl cierre, pasa al repositorio de lecciones aprendidas de la organización.\n\n¿Para qué te sirve? Lo que aprendió uno, lo sabe todo el equipo.\n\nAhora te toca: escribe una lección aprendida de un proyecto que ya hayas hecho."
+    },
+    {
+      "id": "gp48f-auditoria",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "El plan dice cómo debe salir el pan. Pero, ¿el equipo lo está siguiendo?\n\nRevisar pan por pan no basta: hay que revisar cómo se trabaja.\n\nPrimero, llega alguien de fuera del equipo: Don Tito.\n\nRevisa el proceso: ¿pesan la masa? ¿Anotan el tiempo del horno?\n\nEncuentra una buena práctica: Ramón pesa cada pan. Y una brecha: nadie anota el tiempo.\n\nAhora, una trampa. ¿La auditoría la debe hacer alguien del mismo equipo?\n\nPor lo general, no. Suele hacerla alguien externo al proyecto, para mirar con otros ojos.\n\nFelicidades: has hecho una auditoría de calidad.\n\nSus hallazgos van al informe de calidad, con las mejoras recomendadas.\n\n¿Para qué te sirve? Corriges cómo se trabaja antes de que salgan panes malos.\n\nAhora te toca: piensa quién podría auditar tu proyecto, y qué revisaría."
+    },
+    {
+      "id": "gp49f-asignaciones",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "La feria crece. Pía necesita un ayudante más, y hay tres candidatos.\n\n¿A quién elige? Escoger a ojo puede salir caro.\n\nPrimero, elige criterios: disponibilidad, costo y experiencia.\n\nLuego les da peso: la disponibilidad vale el doble.\n\nY califica a cada uno del uno al cinco. Ramón suma diecisiete puntos; Carmen, doce.\n\nAhora, una trampa. Carmen es la que cobra menos. ¿Gana ella?\n\nNo. Gana quien suma más con todos los criterios y sus pesos: Ramón.\n\nFelicidades: has creado las asignaciones del equipo del proyecto.\n\nCada persona, con su rol y sus responsabilidades.\n\nY aparte, el calendario de recursos: Ramón trabaja de jueves a domingo, y el horno extra llega el viernes.\n\n¿Para qué te sirve? Cada puesto tiene a la persona correcta, cuando hace falta.\n\nAhora te toca: elige tres criterios para escoger a una persona de tu equipo."
+    },
+    {
+      "id": "gp50f-tuckman",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "El equipo de Pía es nuevo. Cada uno trabaja por su lado y casi no hablan.\n\n¿Cómo se vuelve un equipo de verdad?\n\nPrimero, se conocen. Esa es la formación.\n\nLuego chocan: Ramón quiere hornear temprano; Carmen, tarde. Eso es la turbulencia.\n\nY acuerdan reglas: aprenden a confiar. Es la normalización.\n\nDespués funcionan como una sola unidad: el desempeño. Y al final, la disolución: terminan y se despiden.\n\nAhora, una trampa. ¿Un equipo siempre sube, y nunca baja?\n\nNo. Puede estancarse en una etapa, o volver a una anterior.\n\nFelicidades: has recorrido la escalera de Tuckman.\n\n¿Para qué te sirve? Sabes en qué etapa está tu equipo, y cómo ayudarlo a avanzar.\n\nAhora te toca: ¿en qué etapa de Tuckman está hoy tu equipo?"
+    },
+    {
+      "id": "gp51f-conflictos",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Ramón y Carmen discuten: los dos quieren el horno a las seis de la mañana.\n\nSi Pía no hace nada, el conflicto crece.\n\nPrimero, Pía deja que lo resuelvan ellos. Como no pueden, los reúne pronto y en privado.\n\nPodría forzar: «Ramón primero, y punto». Uno gana y el otro pierde.\n\nO consensuar: media hora cada uno. Los dos ceden algo, y a veces los dos pierden.\n\nPero Pía escucha a los dos: Ramón hornea pan; Carmen, tortas que necesitan menos calor.\n\nAhora, una trampa. ¿La mejor salida es siempre partir la diferencia?\n\nNo. Si suman sus ideas, pueden ganar los dos: Ramón hornea primero, y Carmen usa el horno mientras se enfría.\n\nFelicidades: has usado la técnica de colaborar, o resolver el problema.\n\nTambién existen retirarse, que pospone el conflicto, y suavizar, que cede para mantener la paz.\n\n¿Para qué te sirve? Un conflicto bien manejado deja al equipo más unido.\n\nAhora te toca: piensa en un conflicto de tu equipo, y qué técnica usarías."
+    },
+    {
+      "id": "gp52f-comunicar",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "El carrito cambia de horario. Pía manda el mismo mensaje largo a todos, y nadie lo lee entero.\n\nUn mensaje para todos no le sirve a ninguno.\n\nPrimero, Pía mira a quién le habla: Don Tito quiere lo corto; el equipo, los detalles.\n\nPara Don Tito, una línea: «Desde el lunes abrimos a las siete».\n\nPara el equipo, el turno de cada uno, qué cambia y desde cuándo.\n\nY lo envía por el medio que dice el plan: a Don Tito, una llamada; al equipo, el chat del grupo.\n\nAhora, una trampa. ¿Mandar más mensajes es comunicar mejor?\n\nNo. Importa que cada quien reciba lo que necesita, con el formato y el detalle adecuados.\n\nFelicidades: has creado las comunicaciones del proyecto.\n\nPueden ser informes de desempeño, avance del cronograma o costos, adaptados a cada interesado.\n\n¿Para qué te sirve? Cada quien entiende rápido lo que le toca.\n\nAhora te toca: escribe el mismo aviso de dos formas, para tu jefe y para tu equipo."
+    },
+    {
+      "id": "gp53f-implementar",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Para el horno viejo, Pía planeó un mantenimiento cada mes. Pasaron dos meses, y nadie lo hizo.\n\nUn plan que no se ejecuta no protege a nadie.\n\nPrimero, Pía busca al dueño del riesgo: Ramón.\n\nLe recuerda la respuesta acordada: revisar el horno cada mes.\n\nRamón tiene muchas tareas. Pía lo ayuda a hacer espacio: el mantenimiento será el viernes.\n\nEl viernes, Ramón cambia una pieza gastada. El horno sigue andando.\n\nAhora, una trampa. ¿Basta con haber escrito la respuesta en el registro de riesgos?\n\nNo. Si nadie la ejecuta, es como no tenerla.\n\nFelicidades: has implementado la respuesta a los riesgos.\n\nY si hace falta, salen solicitudes de cambio, por ejemplo al cronograma o a los costos.\n\n¿Para qué te sirve? Los planes contra los riesgos se cumplen de verdad.\n\nAhora te toca: elige un riesgo de tu proyecto, su dueño y qué hará."
+    },
+    {
+      "id": "gp54f-acuerdo",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Pía decidió comprar el toldo. Hay tres vendedores. ¿A quién le compra?\n\nElegir al primero que aparece puede salir caro.\n\nPrimero, antes de que envíen sus propuestas, los reúne en una conferencia de oferentes: todos oyen lo mismo.\n\nLuego evalúa las propuestas con los criterios: precio, plazo y garantía.\n\nGana Lonas del Sur. Pía negocia con ellos: entrega el viernes, y garantía de un año.\n\nAhora, una trampa. ¿Basta con un apretón de manos?\n\nNo. El acuerdo es una relación legal: obliga al vendedor a entregar, y al carrito de Pía a pagar.\n\nFelicidades: has creado el acuerdo, el contrato con Lonas del Sur.\n\nIncluye el trabajo, el cronograma, el precio, la garantía y cómo se manejan los cambios.\n\n¿Para qué te sirve? Si algo falla, ya está escrito qué hacer.\n\nAhora te toca: escribe cinco cosas que pondrías en el contrato de algo que vas a comprar."
+    },
+    {
+      "id": "gp55f-involucrar",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Don Tito ya apoya la feria. Pero hoy llega furioso: la música está muy alta.\n\nSi Pía lo ignora, pierde a su mejor aliado.\n\nPrimero, Pía escucha: le pregunta qué le molesta y a qué hora.\n\nLuego negocia con él: música más baja después de las ocho.\n\nY aplica las reglas básicas del equipo: cómo se espera que todos traten a los interesados.\n\nAhora, una trampa. ¿Basta con calmar a Don Tito esta vez?\n\nNo. Hay que seguir hablando con él y pedirle su opinión durante todo el proyecto.\n\nFelicidades: has gestionado el involucramiento de los interesados.\n\nAsí aumenta el apoyo y baja la resistencia.\n\n¿Para qué te sirve? Tus interesados siguen de tu lado.\n\nAhora te toca: piensa en un interesado que se queja, y en cómo lo escucharías."
+    },
+    {
+      "id": "gp56f-informe",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "A mitad de la feria, Pía se pregunta: ¿vamos bien o vamos mal?\n\nTiene un montón de números sueltos, y no le dicen nada.\n\nPrimero, junta los datos: se han gastado seiscientos mil pesos y se han vendido cuatrocientos panes.\n\nLuego los compara con el plan: debían gastar quinientos mil pesos y vender quinientos panes. Esa diferencia es la variación.\n\nY mira la tendencia: si todo sigue así, ¿llegará a la meta?\n\nPone todo en un semáforo: costo en rojo, ventas en amarillo.\n\nAhora, una trampa. «Gastamos seiscientos mil.» ¿Eso ya es un informe?\n\nNo. Es un dato suelto. Comparado con el plan, se vuelve información; puesto en un documento, es un informe.\n\nFelicidades: has creado un informe de desempeño del trabajo.\n\nSi hay desviaciones, de ahí salen solicitudes de cambio.\n\n¿Para qué te sirve? De un vistazo sabes si vas bien o mal.\n\nAhora te toca: arma un semáforo con tres indicadores de tu proyecto."
+    },
+    {
+      "id": "gp59f-alcance",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Le piden a Pía un puesto más en la feria. Luego otro. Luego música en vivo.\n\nTodo con el mismo tiempo y el mismo presupuesto.\n\nPrimero, Pía compara lo pedido con la línea base del alcance: nada de eso estaba.\n\nLuego mide cuánto se desvía: tres cosas nuevas, sin más tiempo ni dinero.\n\nY busca la causa: cualquiera le pide cosas directamente al equipo.\n\nAhora, una trampa. ¿Pía debe decir que no a todo?\n\nNo. Los cambios pasan. Lo que hace es registrar una solicitud de cambio, que se decide en el control integrado de cambios.\n\nFelicidades: has controlado el alcance.\n\nAsí evitas la corrupción del alcance: que crezca sin control, sin ajustar tiempo, costo ni recursos.\n\n¿Para qué te sirve? Tu proyecto crece solo cuando se decide.\n\nAhora te toca: recuerda algo que creció sin control en un proyecto tuyo, y cómo lo habrías frenado."
+    },
+    {
+      "id": "gp62f-mediciones",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Salió el primer lote de panes. Ramón quiere empacarlos ya.\n\nPía lo detiene: ¿y si vienen quemados?\n\nPrimero, toma una muestra: veinte panes al azar.\n\nLuego, en una hoja, anota cada defecto que aparece: quemado, crudo o chico.\n\nResultado: tres quemados, uno crudo, ninguno chico.\n\nY buscan la causa raíz de los quemados: el horno calienta de más.\n\nAhora, una trampa. ¿Hay que revisar todos los panes, uno por uno?\n\nNo siempre. Con un muestreo bien elegido, revisas una parte y sabes cómo va el lote.\n\nFelicidades: has creado las mediciones de control de calidad, con una hoja de verificación.\n\nLo que cumple se vuelve entregable verificado, listo para validar el alcance.\n\n¿Para qué te sirve? Los defectos se cuentan y se corrigen antes de entregar.\n\nAhora te toca: arma una hoja de verificación con tres defectos posibles de tu entregable."
+    },
+    {
+      "id": "gp63f-recursos",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "La feria empieza mañana, y faltan cinco mesas.\n\nEstaban asignadas, pero no llegaron.\n\nPrimero, Pía compara lo planificado con lo real: diez mesas planeadas, cinco disponibles.\n\nLuego busca la causa: otro grupo no las liberó a tiempo.\n\nY compara alternativas: pedirlas de nuevo, alquilar cinco, o usar cajas.\n\nAhora, una trampa. ¿Lo más barato es siempre lo mejor?\n\nNo. Se comparan costo y beneficio: las cajas son gratis, pero se caen. Alquilar cuesta, pero resuelve.\n\nFelicidades: has creado una solicitud de cambio con una acción correctiva.\n\nY cuando la feria termine, las mesas se liberan para quien las necesite.\n\n¿Para qué te sirve? Los recursos físicos están donde se necesitan, cuando se necesitan.\n\nAhora te toca: piensa qué recurso físico de tu proyecto podría faltar, y qué harías."
+    },
+    {
+      "id": "gp64f-monitorear",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Pía mandó el horario de la feria por correo. Aun así, la mitad llegó tarde.\n\nEnviar no es lo mismo que comunicar.\n\nPrimero, Pía revisa: ¿llegó el mensaje adecuado, a la persona adecuada, por el canal adecuado y a tiempo?\n\nLuego pregunta con una encuesta: casi nadie leyó el correo.\n\nPero todos leen el grupo de mensajes.\n\nY compara lo que hizo con lo que decía el plan de gestión de las comunicaciones.\n\nAhora, una trampa. Si el correo salió, ¿la comunicación funcionó?\n\nNo. Funcionó si la gente lo recibió, lo entendió y actuó a tiempo.\n\nFelicidades: has monitoreado las comunicaciones.\n\nComo algo falló, sale una solicitud de cambio: los avisos irán por el grupo.\n\n¿Para qué te sirve? Corriges cómo comunicas antes de que cueste caro.\n\nAhora te toca: piensa en un mensaje de tu proyecto que no llegó, y qué canal usarías."
+    },
+    {
+      "id": "gp65f-riesgos",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "El horno ya se arregló. Pero ahora el pronóstico anuncia lluvia para el día de la feria.\n\nLos riesgos no se quedan quietos.\n\nPrimero, Pía revisa si las respuestas funcionaron: el mantenimiento del horno sí sirvió.\n\nLuego busca riesgos nuevos: la lluvia. La agrega al registro, con su respuesta: un toldo extra.\n\nY cierra el riesgo del horno, porque ya no aplica.\n\nMira la reserva para contingencias: quedan cien mil pesos, y el toldo extra cuesta ochenta mil. Alcanza.\n\nAhora, una trampa. Si ya identificaste los riesgos al inicio, ¿hace falta revisarlos otra vez?\n\nSí. Los riesgos cambian durante todo el proyecto: unos se cierran y aparecen otros nuevos.\n\nFelicidades: has monitoreado los riesgos.\n\nY si hace falta, salen solicitudes de cambio, con acciones correctivas o preventivas.\n\n¿Para qué te sirve? Tus respuestas siguen al día con lo que pasa de verdad.\n\nAhora te toca: revisa un riesgo de tu proyecto. ¿Sigue igual, cambió o ya se puede cerrar?"
+    },
+    {
+      "id": "gp66f-adquisiciones",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Por fin llegaron los toldos de Lonas del Sur. Pero uno viene roto.\n\nEl contrato ya está firmado. ¿Y ahora qué?\n\nPrimero, Pía inspecciona: revisa cada toldo contra lo que dice el contrato.\n\nLuego revisa el desempeño del vendedor: llegó a tiempo y al precio acordado, pero falló en la calidad.\n\nPía presenta la reclamación, y negocian: Lonas del Sur cambia el toldo roto sin costo.\n\nAhora, una trampa. Si hay un desacuerdo con el vendedor, ¿lo primero es ir a juicio?\n\nNo. El método preferido para resolver una reclamación es la negociación.\n\nFelicidades: has controlado las adquisiciones.\n\nAl final, la adquisición se cierra con un aviso formal por escrito, sin reclamaciones ni pagos pendientes.\n\n¿Para qué te sirve? El vendedor y tú cumplen lo acordado.\n\nAhora te toca: piensa en algo que compraste y salió mal. ¿Cómo lo habrías reclamado?"
+    },
+    {
+      "id": "gp67f-involucramiento",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Al principio, Don Tito apoyaba la feria. Ahora casi no contesta.\n\nSi nadie lo nota, la feria pierde a su aliado sin darse cuenta.\n\nPrimero, Pía mira la matriz de evaluación del involucramiento: Don Tito pasó de apoyo a neutral.\n\nLuego busca la causa raíz: nadie le contó los nuevos horarios.\n\nPía lo visita, lo escucha y le explica el plan. Don Tito vuelve a apoyar.\n\nAhora, una trampa. Si un interesado apoyó al inicio, ¿siempre seguirá apoyando?\n\nNo. Su nivel de involucramiento cambia, por eso se sigue durante todo el proyecto.\n\nFelicidades: has monitoreado el involucramiento de los interesados.\n\nY si hace falta, sale una solicitud de cambio, con acciones correctivas o preventivas.\n\n¿Para qué te sirve? Notas a tiempo cuando un aliado se aleja.\n\nAhora te toca: elige un interesado de tu proyecto y anota su nivel actual y el deseado."
+    },
+    {
+      "id": "gp01f-proyecto",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Pía hornea quinientos panes cada mañana. ¿Eso es un proyecto?\n\nMismo horno, misma receta, todos los días y sin fecha de fin. No, eso no es un proyecto.\n\nPero un día, Pía quiere abrir una segunda panadería al otro lado del barrio.\n\nPrimero, tiene un inicio y un final: empieza hoy y termina el día que abra.\n\nLuego, crea algo único: otro local, otro horno, otros vecinos. Todavía no existe.\n\nY pide un esfuerzo: trabajo, dinero y gente para lograrlo.\n\nAhora, una trampa. Si la nueva panadería usa los mismos ladrillos que la primera, ¿ya no es única?\n\nNo. Sigue siendo única: puede repetir materiales, pero el resultado es otro.\n\nFelicidades: has reconocido un proyecto, un esfuerzo temporal para crear un producto, servicio o resultado único.\n\nY lo que se repite todos los días, como hornear el pan, se llama operación.\n\n¿Para qué te sirve? Sabes cuándo tu idea necesita gestionarse como proyecto.\n\nAhora te toca: piensa en tu idea. ¿Es un proyecto o una operación?"
+    },
+    {
+      "id": "gp02f-temporal",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "¿Cuánto dura un proyecto? Esta obra de un puente tardó cuatro años, y el puente va a durar cien.\n\n¿Entonces el proyecto dura cien años? No: el proyecto y lo que entrega no viven lo mismo.\n\nPrimero, la obra tiene un inicio y un final. El puente, en cambio, se queda.\n\nLuego mira a Pía: arranca su segunda sede con todo listo.\n\nPero a mitad de obra, el dueño vende el local. Ya no hay dónde abrir.\n\nPía decide terminar el proyecto.\n\nAhora, una trampa. ¿Un proyecto solo termina cuando logra sus objetivos?\n\nNo. También termina si ya no se pueden lograr, se acaba el dinero, ya no hace falta, faltan recursos o hay una causa legal.\n\nFelicidades: has descubierto que un proyecto es temporal: tiene un principio y un final definidos.\n\nY temporal no quiere decir corto: puede durar semanas o años.\n\n¿Para qué te sirve? Sabes cuándo cerrar un proyecto, aunque no llegue a la meta.\n\nAhora te toca: piensa en un proyecto que terminó. ¿Por qué terminó?"
+    },
+    {
+      "id": "gp03f-valor",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Los domingos, la fila de la panadería da la vuelta a la cuadra, y muchos se van sin pan.\n\nHoy, Pía solo vende a quien entra por la puerta.\n\nPrimero, Pía mira su estado actual: solo mostrador.\n\nLuego imagina el estado futuro: pedidos por el celular y domicilios.\n\nY entre los dos traza el camino: tomar fotos, armar el menú, contratar un domiciliario. Ese camino es el proyecto.\n\nAl final, Pía vende más: eso se cuenta en pesos.\n\nAhora, una trampa. Si algo no se puede contar en pesos, ¿no tiene valor?\n\nSí lo tiene. Que la recomienden más también vale, aunque no quepa en la caja.\n\nFelicidades: has creado valor del negocio, el beneficio neto que deja el proyecto: tangible, intangible o ambos.\n\nUn proyecto existe para llevarte de un estado actual a un estado futuro.\n\n¿Para qué te sirve? Sabes qué cambio buscas antes de empezar.\n\nAhora te toca: escribe el estado actual de tu idea, y el estado futuro."
+    },
+    {
+      "id": "gp04f-factores",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Un día, a Pía le llegan cuatro empujones a la vez.\n\nY cada uno puede hacer nacer un proyecto distinto.\n\nPrimero, una norma nueva exige etiquetar todo lo que se vende: un requisito legal.\n\nLuego, los vecinos piden pan sin gluten: una necesidad de los interesados.\n\nY la panadería de enfrente baja sus precios: Pía cambia su estrategia para bajar costos.\n\nEncima, el horno viejo falla cada semana: hay que reparar un producto o un proceso.\n\nAhora, una trampa. ¿Los proyectos solo nacen cuando el gerente tiene una idea?\n\nNo. Nacen de fuerzas de afuera y de adentro: leyes, clientes, competencia o algo que se daña.\n\nFelicidades: has encontrado los factores que conducen a la creación de un proyecto.\n\nSon cuatro categorías: requisitos regulatorios, legales o sociales; interesados; estrategia o tecnología; y crear, mejorar o reparar.\n\n¿Para qué te sirve? Sabes por qué existe tu proyecto, y eso guía cada decisión.\n\nAhora te toca: ¿qué empujón hizo nacer tu proyecto?"
+    },
+    {
+      "id": "gp05f-direccion",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "La fiesta de quince de la hija de Ramón iba a costar cinco millones. Terminó en doce.\n\nCada semana alguien agregaba algo, y nadie preguntaba cuánto costaba.\n\nUn año después, Pía organiza la fiesta de su sobrina. Primero, aclara qué incluye y cuántos invitados.\n\nLuego fija la fecha y el presupuesto, y los anota.\n\nY cuando piden un mariachi, pregunta: ¿ponemos más plata, o quitamos otra cosa?\n\nAsí equilibra alcance, tiempo y costo, sin que nada se desborde.\n\nAhora, una trampa. ¿Dirigir un proyecto es solo hacer un cronograma?\n\nNo. Es aplicar conocimientos, habilidades, herramientas y técnicas a las actividades del proyecto.\n\nFelicidades: has hecho dirección de proyectos, y la fiesta cumple sus requisitos.\n\nSin ella llegan plazos incumplidos, sobrecostos, mala calidad y retrabajo.\n\n¿Para qué te sirve? Tu proyecto llega a la meta sin desbordarse.\n\nAhora te toca: ¿qué falló en la fiesta de Ramón?"
+    },
+    {
+      "id": "gp06f-portafolio",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Pía sueña con abrir tres sedes nuevas. ¿Eso es un proyecto gigante?\n\nSi maneja cada sede por su lado, compra tres hornos a precio normal y capacita tres veces.\n\nPrimero, cada sede es un proyecto: su obra, su permiso, su apertura.\n\nLuego las coordina juntas: compra los hornos al por mayor y capacita a todos a la vez. Eso es un programa.\n\nY encima mira todo el negocio: las sedes, la tienda en línea y el pan de cada día.\n\nDecide qué va primero y a qué le pone plata, según su estrategia.\n\nAhora, una trampa. ¿Un programa es solo un proyecto muy grande?\n\nNo. Un proyecto enorme sigue siendo un proyecto. Un programa son proyectos relacionados, gestionados de forma coordinada.\n\nFelicidades: has creado un portafolio: proyectos, programas y operaciones gestionados como grupo para lograr objetivos estratégicos.\n\nProyecto, programa y portafolio: tres maneras de mirar el trabajo, no tres tamaños.\n\n¿Para qué te sirve? Pones tu plata y tu esfuerzo donde más ayudan a tu estrategia.\n\nAhora te toca: ¿cada caso es un proyecto, un programa o un portafolio?"
+    },
+    {
+      "id": "gp07f-revision",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Pía quiere una app para pedir pan. Pero, ¿alguien la usaría?\n\nSi la construye de una vez, puede gastar todo en algo que nadie use.\n\nPrimero, divide el trabajo en fases. La primera es un estudio, y termina en un entregable: el informe.\n\nAl final de la fase, Pía y Carmen revisan: comparan lo logrado con el caso de negocio.\n\nEl estudio dice que sus clientes prefieren llamar por teléfono.\n\nCarmen decide: terminamos aquí.\n\nAhora, una trampa. Si cancelan el proyecto, ¿perdieron todo?\n\nNo. Gastaron en un estudio, no en una app que nadie iba a usar. Cancelar a tiempo también es acertar.\n\nFelicidades: has hecho un punto de revisión de fase: seguir, seguir con cambios, quedarse, repetir la fase o terminar.\n\nY todas las fases juntas, del inicio al final, forman el ciclo de vida del proyecto.\n\n¿Para qué te sirve? Decides con datos antes de gastar de más.\n\nAhora te toca: estás en un punto de revisión. ¿Qué decides?"
+    },
+    {
+      "id": "gp08f-grupos",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Pía remodela la panadería en dos fases: primero la cocina, después el salón.\n\n¿Cómo no perderse entre tantas tareas?\n\nPrimero, Carmen autoriza arrancar: inicio. Luego Pía arma el plan: planificación.\n\nLlegan los obreros y el horno nuevo: ejecución.\n\nMientras tanto vigila y corrige el tiempo y el gasto: monitoreo y control. Al final recibe la cocina y firma: cierre.\n\nY en la fase del salón, todo vuelve a pasar: otro inicio, otro plan, otro cierre.\n\nAhora, una trampa. ¿Inicio, planificación y los demás son las fases del proyecto?\n\nNo. Se repiten dentro de cada fase, y a veces se superponen.\n\nFelicidades: has recorrido los cinco grupos de procesos.\n\nY lo que sale de un proceso, como el plan, entra a otro.\n\n¿Para qué te sirve? En cada fase sabes qué toca hacer.\n\nAhora te toca: ¿a qué grupo pertenece cada tarea de Pía?"
+    },
+    {
+      "id": "gp09f-areas",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Carmen se casa, y Pía organiza la boda. Hay mil cosas por pensar.\n\nSi mezcla todo, algo se le olvida.\n\nPrimero separa: qué entra y qué no, alcance; la fecha, cronograma; el presupuesto, costos.\n\nLuego: que el pastel salga como Carmen lo pidió, calidad; meseros y sillas, recursos; avisar a todos, comunicaciones.\n\nY además: ¿y si llueve?, riesgos; el salón y la música de afuera, adquisiciones; las familias, interesados.\n\nY alguien hace que todo encaje: integración.\n\nAhora, una trampa. ¿Estas áreas son pasos que se hacen uno tras otro?\n\nNo. Se trabajan a la vez, y cada una tiene sus propios procesos.\n\nFelicidades: has armado las diez áreas de conocimiento.\n\nCruzadas con los cinco grupos de procesos, la guía describe cuarenta y nueve procesos.\n\n¿Para qué te sirve? No se te escapa ningún frente del proyecto.\n\nAhora te toca: ¿a qué área pertenece cada problema de la boda?"
+    },
+    {
+      "id": "gp10f-datos",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Pía remodela la cocina, y cada día el maestro de obra anota: hoy se gastó medio millón.\n\nPero «gastamos tres millones», así suelto, no dice si vamos bien o mal.\n\nPrimero, eso son datos de desempeño del trabajo: observaciones y mediciones en bruto.\n\nLuego Pía los compara con el plan: tres millones gastados de dos previstos, y la obra va por la mitad.\n\nEso ya es información de desempeño del trabajo: datos analizados en contexto.\n\nY le arma a Carmen una hoja con semáforo: costo en rojo, plazo en verde.\n\nAhora, una trampa. «Vamos por la mitad y gastamos más de lo previsto.» ¿Es un dato o información?\n\nInformación: ya está comparado con el plan.\n\nFelicidades: has creado un informe de desempeño del trabajo, hecho para tomar decisiones.\n\nCarmen lo lee y decide: paremos el gasto en adornos.\n\n¿Para qué te sirve? Pasas de números sueltos a decisiones.\n\nAhora te toca: ¿esto es un dato, información o un informe?"
+    },
+    {
+      "id": "gp11f-adaptacion",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Ramón quiere pintar su cuarto el sábado. Pía le trae la guía completa: acta, plan de riesgos, informes.\n\nRamón la mira: «Pía, es un cuarto».\n\nPrimero, Pía mira el trabajo: para el cuarto basta una lista: color, pintura, brochas y el sábado.\n\nLuego mira la remodelación de la panadería: ahí sí hace falta mucho más.\n\nEscoge qué procesos, entradas, herramientas, técnicas, salidas y fases usar en cada caso.\n\nY no lo decide sola: lo acuerda con el equipo y con quien patrocina.\n\nAhora, una trampa. ¿Buenas prácticas quiere decir aplicarlas todas, siempre igual?\n\nNo. La guía no es una receta ni una metodología: es una base que se ajusta, porque cada proyecto es único.\n\nFelicidades: has hecho adaptación: elegir lo que cada proyecto necesita.\n\nNi tan poco que se pierda el control, ni tanto que el papeleo ahogue el trabajo.\n\n¿Para qué te sirve? Gastas esfuerzo solo en lo que suma.\n\nAhora te toca: ¿qué usarías para tu proyecto, y qué dejarías por fuera?"
+    },
+    {
+      "id": "gp12f-caso",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "En el barrio norte la gente hace fila y se va sin pan. Pía quiere abrir otra sede.\n\nPero Carmen, la socia que pone la plata, pregunta: ¿por qué y para qué?\n\nPrimero escriben la necesidad: el problema de la fila, y qué lo causa.\n\nLuego ponen las opciones: no hacer nada; lo mínimo, un carrito; o más, una sede con cafetería.\n\nY comparan cada una con sus riesgos y con los criterios para decidir.\n\nAl final recomiendan una: el carrito, con la forma de medir su éxito.\n\nAhora, una trampa. ¿«No hacer nada» es una opción seria?\n\nSí. Si la eligen, no hay proyecto, y a veces es lo mejor.\n\nFelicidades: has creado el caso de negocio, un estudio de viabilidad económica que sirve de base para decidir si se autoriza el proyecto.\n\nY con él va el plan de gestión de beneficios: qué beneficio llega, cuándo y cómo se mide.\n\n¿Para qué te sirve? Decides con razones antes de gastar.\n\nAhora te toca: arma las tres opciones de tu propio proyecto."
     }
   ],
   "efectos": [

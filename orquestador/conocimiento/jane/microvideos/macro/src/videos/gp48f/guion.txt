@@ -1,0 +1,11 @@
+El plan dice cómo debe salir el pan. Pero, ¿el equipo lo está siguiendo?
+Revisar pan por pan no basta: hay que revisar cómo se trabaja.
+Primero, llega alguien de fuera del equipo: Don Tito.
+Revisa el proceso: ¿pesan la masa? ¿Anotan el tiempo del horno?
+Encuentra una buena práctica: Ramón pesa cada pan. Y una brecha: nadie anota el tiempo.
+Ahora, una trampa. ¿La auditoría la debe hacer alguien del mismo equipo?
+Por lo general, no. Suele hacerla alguien externo al proyecto, para mirar con otros ojos.
+Felicidades: has hecho una auditoría de calidad.
+Sus hallazgos van al informe de calidad, con las mejoras recomendadas.
+¿Para qué te sirve? Corriges cómo se trabaja antes de que salgan panes malos.
+Ahora te toca: piensa quién podría auditar tu proyecto, y qué revisaría.

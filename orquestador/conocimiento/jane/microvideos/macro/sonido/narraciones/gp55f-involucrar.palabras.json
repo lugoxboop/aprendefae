@@ -1,0 +1,660 @@
+{
+ "texto": "Don Tito ya apoya la feria, pero hoy llega furioso. La música está muy alta. Si Pía lo ignora, pierde a su mejor aliado. Primero, Pía escucha. Le pregunta qué le molesta y a qué hora. Luego, negocia con él. Música más baja después de las 8:00 p.m. Y aplica las reglas básicas del equipo. Cómo se espera que todos traten a los interesados. Ahora, una trampa. ¿Basta con calmar a don Tito esta vez? No. Hay que seguir hablando con él y pedirle su opinión durante todo el proyecto. Felicidades. Has gestionado el involucramiento de los interesados. Así aumenta el apoyo y baja la resistencia. ¿Para qué te sirve? Tus interesados siguen de tu lado. Ahora te toca. Piensa en un interesado que se queja y en cómo lo escucharías.",
+ "palabras": [
+  {
+   "w": "Don",
+   "ini": 0.1,
+   "fin": 0.2
+  },
+  {
+   "w": "Tito",
+   "ini": 0.28,
+   "fin": 0.58
+  },
+  {
+   "w": "ya",
+   "ini": 0.82,
+   "fin": 0.96
+  },
+  {
+   "w": "apoya",
+   "ini": 1.02,
+   "fin": 1.42
+  },
+  {
+   "w": "la",
+   "ini": 1.46,
+   "fin": 1.56
+  },
+  {
+   "w": "feria,",
+   "ini": 1.62,
+   "fin": 1.9
+  },
+  {
+   "w": "pero",
+   "ini": 2.56,
+   "fin": 2.72
+  },
+  {
+   "w": "hoy",
+   "ini": 2.76,
+   "fin": 2.96
+  },
+  {
+   "w": "llega",
+   "ini": 3.02,
+   "fin": 3.34
+  },
+  {
+   "w": "furioso.",
+   "ini": 3.44,
+   "fin": 4.04
+  },
+  {
+   "w": "La",
+   "ini": 4.52,
+   "fin": 4.6
+  },
+  {
+   "w": "música",
+   "ini": 4.7,
+   "fin": 5.26
+  },
+  {
+   "w": "está",
+   "ini": 5.34,
+   "fin": 5.62
+  },
+  {
+   "w": "muy",
+   "ini": 5.78,
+   "fin": 6.08
+  },
+  {
+   "w": "alta.",
+   "ini": 6.2,
+   "fin": 6.48
+  },
+  {
+   "w": "Si",
+   "ini": 7.4,
+   "fin": 7.54
+  },
+  {
+   "w": "Pía",
+   "ini": 7.58,
+   "fin": 7.76
+  },
+  {
+   "w": "lo",
+   "ini": 7.8,
+   "fin": 7.86
+  },
+  {
+   "w": "ignora,",
+   "ini": 7.9,
+   "fin": 8.28
+  },
+  {
+   "w": "pierde",
+   "ini": 8.72,
+   "fin": 9.08
+  },
+  {
+   "w": "a",
+   "ini": 9.12,
+   "fin": 9.16
+  },
+  {
+   "w": "su",
+   "ini": 9.2,
+   "fin": 9.3
+  },
+  {
+   "w": "mejor",
+   "ini": 9.34,
+   "fin": 9.64
+  },
+  {
+   "w": "aliado.",
+   "ini": 9.7,
+   "fin": 10.12
+  },
+  {
+   "w": "Primero,",
+   "ini": 11.18,
+   "fin": 11.54
+  },
+  {
+   "w": "Pía",
+   "ini": 12.08,
+   "fin": 12.24
+  },
+  {
+   "w": "escucha.",
+   "ini": 12.28,
+   "fin": 12.74
+  },
+  {
+   "w": "Le",
+   "ini": 13.5,
+   "fin": 13.58
+  },
+  {
+   "w": "pregunta",
+   "ini": 13.62,
+   "fin": 14.14
+  },
+  {
+   "w": "qué",
+   "ini": 14.2,
+   "fin": 14.28
+  },
+  {
+   "w": "le",
+   "ini": 14.32,
+   "fin": 14.4
+  },
+  {
+   "w": "molesta",
+   "ini": 14.44,
+   "fin": 15.02
+  },
+  {
+   "w": "y",
+   "ini": 15.08,
+   "fin": 15.14
+  },
+  {
+   "w": "a",
+   "ini": 15.2,
+   "fin": 15.24
+  },
+  {
+   "w": "qué",
+   "ini": 15.28,
+   "fin": 15.4
+  },
+  {
+   "w": "hora.",
+   "ini": 15.44,
+   "fin": 15.68
+  },
+  {
+   "w": "Luego,",
+   "ini": 16.6,
+   "fin": 16.92
+  },
+  {
+   "w": "negocia",
+   "ini": 17.12,
+   "fin": 17.58
+  },
+  {
+   "w": "con",
+   "ini": 17.62,
+   "fin": 17.76
+  },
+  {
+   "w": "él.",
+   "ini": 17.84,
+   "fin": 18.02
+  },
+  {
+   "w": "Música",
+   "ini": 18.8,
+   "fin": 19.16
+  },
+  {
+   "w": "más",
+   "ini": 19.22,
+   "fin": 19.36
+  },
+  {
+   "w": "baja",
+   "ini": 19.4,
+   "fin": 19.66
+  },
+  {
+   "w": "después",
+   "ini": 19.7,
+   "fin": 20.08
+  },
+  {
+   "w": "de",
+   "ini": 20.12,
+   "fin": 20.18
+  },
+  {
+   "w": "las",
+   "ini": 20.22,
+   "fin": 20.32
+  },
+  {
+   "w": "8:00",
+   "ini": 20.64,
+   "fin": 20.66
+  },
+  {
+   "w": "p.m.",
+   "ini": 20.66,
+   "fin": 21.52
+  },
+  {
+   "w": "Y",
+   "ini": 21.54,
+   "fin": 21.6
+  },
+  {
+   "w": "aplica",
+   "ini": 21.66,
+   "fin": 22.04
+  },
+  {
+   "w": "las",
+   "ini": 22.08,
+   "fin": 22.24
+  },
+  {
+   "w": "reglas",
+   "ini": 22.32,
+   "fin": 22.6
+  },
+  {
+   "w": "básicas",
+   "ini": 22.66,
+   "fin": 23.12
+  },
+  {
+   "w": "del",
+   "ini": 23.16,
+   "fin": 23.26
+  },
+  {
+   "w": "equipo.",
+   "ini": 23.32,
+   "fin": 23.7
+  },
+  {
+   "w": "Cómo",
+   "ini": 24.42,
+   "fin": 24.64
+  },
+  {
+   "w": "se",
+   "ini": 24.68,
+   "fin": 24.74
+  },
+  {
+   "w": "espera",
+   "ini": 24.78,
+   "fin": 25.14
+  },
+  {
+   "w": "que",
+   "ini": 25.18,
+   "fin": 25.3
+  },
+  {
+   "w": "todos",
+   "ini": 25.36,
+   "fin": 25.66
+  },
+  {
+   "w": "traten",
+   "ini": 25.72,
+   "fin": 26.2
+  },
+  {
+   "w": "a",
+   "ini": 26.26,
+   "fin": 26.3
+  },
+  {
+   "w": "los",
+   "ini": 26.36,
+   "fin": 26.48
+  },
+  {
+   "w": "interesados.",
+   "ini": 26.54,
+   "fin": 27.28
+  },
+  {
+   "w": "Ahora,",
+   "ini": 28.36,
+   "fin": 28.62
+  },
+  {
+   "w": "una",
+   "ini": 29,
+   "fin": 29.18
+  },
+  {
+   "w": "trampa.",
+   "ini": 29.24,
+   "fin": 29.64
+  },
+  {
+   "w": "¿Basta",
+   "ini": 30.4,
+   "fin": 30.78
+  },
+  {
+   "w": "con",
+   "ini": 30.82,
+   "fin": 30.98
+  },
+  {
+   "w": "calmar",
+   "ini": 31.04,
+   "fin": 31.36
+  },
+  {
+   "w": "a",
+   "ini": 31.4,
+   "fin": 31.44
+  },
+  {
+   "w": "don",
+   "ini": 31.48,
+   "fin": 31.64
+  },
+  {
+   "w": "Tito",
+   "ini": 31.7,
+   "fin": 31.96
+  },
+  {
+   "w": "esta",
+   "ini": 32.02,
+   "fin": 32.2
+  },
+  {
+   "w": "vez?",
+   "ini": 32.259,
+   "fin": 32.5
+  },
+  {
+   "w": "No.",
+   "ini": 33.5,
+   "fin": 33.68
+  },
+  {
+   "w": "Hay",
+   "ini": 34.24,
+   "fin": 34.36
+  },
+  {
+   "w": "que",
+   "ini": 34.38,
+   "fin": 34.5
+  },
+  {
+   "w": "seguir",
+   "ini": 34.56,
+   "fin": 34.82
+  },
+  {
+   "w": "hablando",
+   "ini": 34.84,
+   "fin": 35.2
+  },
+  {
+   "w": "con",
+   "ini": 35.26,
+   "fin": 35.4
+  },
+  {
+   "w": "él",
+   "ini": 35.48,
+   "fin": 35.66
+  },
+  {
+   "w": "y",
+   "ini": 35.72,
+   "fin": 35.76
+  },
+  {
+   "w": "pedirle",
+   "ini": 35.86,
+   "fin": 36.3
+  },
+  {
+   "w": "su",
+   "ini": 36.36,
+   "fin": 36.44
+  },
+  {
+   "w": "opinión",
+   "ini": 36.5,
+   "fin": 36.9
+  },
+  {
+   "w": "durante",
+   "ini": 36.94,
+   "fin": 37.32
+  },
+  {
+   "w": "todo",
+   "ini": 37.44,
+   "fin": 37.68
+  },
+  {
+   "w": "el",
+   "ini": 37.7,
+   "fin": 37.78
+  },
+  {
+   "w": "proyecto.",
+   "ini": 37.82,
+   "fin": 38.32
+  },
+  {
+   "w": "Felicidades.",
+   "ini": 39.38,
+   "fin": 40.16
+  },
+  {
+   "w": "Has",
+   "ini": 40.52,
+   "fin": 40.66
+  },
+  {
+   "w": "gestionado",
+   "ini": 40.72,
+   "fin": 41.3
+  },
+  {
+   "w": "el",
+   "ini": 41.34,
+   "fin": 41.4
+  },
+  {
+   "w": "involucramiento",
+   "ini": 41.46,
+   "fin": 42.28
+  },
+  {
+   "w": "de",
+   "ini": 42.32,
+   "fin": 42.38
+  },
+  {
+   "w": "los",
+   "ini": 42.42,
+   "fin": 42.52
+  },
+  {
+   "w": "interesados.",
+   "ini": 42.58,
+   "fin": 43.32
+  },
+  {
+   "w": "Así",
+   "ini": 43.82,
+   "fin": 44.04
+  },
+  {
+   "w": "aumenta",
+   "ini": 44.1,
+   "fin": 44.5
+  },
+  {
+   "w": "el",
+   "ini": 44.52,
+   "fin": 44.58
+  },
+  {
+   "w": "apoyo",
+   "ini": 44.64,
+   "fin": 45.22
+  },
+  {
+   "w": "y",
+   "ini": 45.3,
+   "fin": 45.36
+  },
+  {
+   "w": "baja",
+   "ini": 45.48,
+   "fin": 45.76
+  },
+  {
+   "w": "la",
+   "ini": 45.84,
+   "fin": 45.9
+  },
+  {
+   "w": "resistencia.",
+   "ini": 45.96,
+   "fin": 46.68
+  },
+  {
+   "w": "¿Para",
+   "ini": 47.58,
+   "fin": 47.76
+  },
+  {
+   "w": "qué",
+   "ini": 47.78,
+   "fin": 47.88
+  },
+  {
+   "w": "te",
+   "ini": 47.92,
+   "fin": 48.02
+  },
+  {
+   "w": "sirve?",
+   "ini": 48.08,
+   "fin": 48.36
+  },
+  {
+   "w": "Tus",
+   "ini": 49.18,
+   "fin": 49.32
+  },
+  {
+   "w": "interesados",
+   "ini": 49.36,
+   "fin": 50.02
+  },
+  {
+   "w": "siguen",
+   "ini": 50.24,
+   "fin": 50.52
+  },
+  {
+   "w": "de",
+   "ini": 50.56,
+   "fin": 50.62
+  },
+  {
+   "w": "tu",
+   "ini": 50.68,
+   "fin": 50.76
+  },
+  {
+   "w": "lado.",
+   "ini": 50.82,
+   "fin": 51.08
+  },
+  {
+   "w": "Ahora",
+   "ini": 51.86,
+   "fin": 52.14
+  },
+  {
+   "w": "te",
+   "ini": 52.2,
+   "fin": 52.28
+  },
+  {
+   "w": "toca.",
+   "ini": 52.34,
+   "fin": 52.64
+  },
+  {
+   "w": "Piensa",
+   "ini": 53.34,
+   "fin": 53.74
+  },
+  {
+   "w": "en",
+   "ini": 53.78,
+   "fin": 53.86
+  },
+  {
+   "w": "un",
+   "ini": 53.92,
+   "fin": 53.98
+  },
+  {
+   "w": "interesado",
+   "ini": 54.02,
+   "fin": 54.62
+  },
+  {
+   "w": "que",
+   "ini": 54.68,
+   "fin": 54.78
+  },
+  {
+   "w": "se",
+   "ini": 54.82,
+   "fin": 54.94
+  },
+  {
+   "w": "queja",
+   "ini": 54.98,
+   "fin": 55.3
+  },
+  {
+   "w": "y",
+   "ini": 55.86,
+   "fin": 55.92
+  },
+  {
+   "w": "en",
+   "ini": 55.98,
+   "fin": 56.16
+  },
+  {
+   "w": "cómo",
+   "ini": 56.22,
+   "fin": 56.48
+  },
+  {
+   "w": "lo",
+   "ini": 56.52,
+   "fin": 56.58
+  },
+  {
+   "w": "escucharías.",
+   "ini": 56.6,
+   "fin": 57.4
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+«Ponle una sombrilla al carrito.» Después, una nevera. ¿Quién decide qué entra?
+Nadie acordó cómo se iba a manejar el alcance.
+Primero, Pía escribe cómo se redactará el enunciado del alcance: qué entra y qué no.
+Luego, cómo se partirá ese trabajo en una estructura de desglose.
+Y cómo se aprueba y se conserva la línea base. Al final, cómo se aceptan los entregables terminados.
+Ahora, una trampa. ¿Este plan ya dice si la nevera entra?
+No. El plan dice cómo se decide. Qué entra lo dice después el enunciado del alcance.
+Felicidades: has creado el plan de gestión del alcance.
+Y aparte, su compañero: el plan de gestión de los requisitos.
+¿Para qué te sirve? Cuando alguien pida «una cosita más», ya sabes cómo se decide.
+Ahora te toca: escribe cómo se aceptarán los entregables de tu proyecto.

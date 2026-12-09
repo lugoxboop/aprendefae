@@ -1,0 +1,730 @@
+{
+ "texto": "Para el horno viejo, Pía planeó un mantenimiento cada mes. Pasaron 2 meses y nadie lo hizo. Un plan que no se ejecuta no protege a nadie. Primero, Pía busca al dueño del riesgo, Ramón. Le recuerda la respuesta acordada: revisar el horno cada mes. Ramón tiene muchas tareas. Pía lo ayuda a hacer espacio. El mantenimiento será el viernes. El viernes, Ramón cambia una pieza gastada. El horno sigue andando. Ahora, una trampa. ¿Basta con haber escrito la respuesta en el registro de riesgos? No. Si nadie la ejecuta, es como no tenerla. Felicidades. Has implementado la respuesta a los riesgos. Y si hace falta, salen solicitudes de cambio, por ejemplo, al cronograma o a los costos. ¿Para qué te sirve? Los planes contra los riesgos se cumplen de verdad. Ahora te toca. Elige un riesgo de tu proyecto, su dueño y qué hará.",
+ "palabras": [
+  {
+   "w": "Para",
+   "ini": 0.14,
+   "fin": 0.28
+  },
+  {
+   "w": "el",
+   "ini": 0.3,
+   "fin": 0.38
+  },
+  {
+   "w": "horno",
+   "ini": 0.4,
+   "fin": 0.64
+  },
+  {
+   "w": "viejo,",
+   "ini": 0.68,
+   "fin": 0.98
+  },
+  {
+   "w": "Pía",
+   "ini": 1.44,
+   "fin": 1.64
+  },
+  {
+   "w": "planeó",
+   "ini": 1.74,
+   "fin": 2.08
+  },
+  {
+   "w": "un",
+   "ini": 2.1,
+   "fin": 2.2
+  },
+  {
+   "w": "mantenimiento",
+   "ini": 2.24,
+   "fin": 2.98
+  },
+  {
+   "w": "cada",
+   "ini": 3.18,
+   "fin": 3.42
+  },
+  {
+   "w": "mes.",
+   "ini": 3.48,
+   "fin": 3.76
+  },
+  {
+   "w": "Pasaron",
+   "ini": 4.58,
+   "fin": 4.96
+  },
+  {
+   "w": "2",
+   "ini": 5,
+   "fin": 5.16
+  },
+  {
+   "w": "meses",
+   "ini": 5.22,
+   "fin": 5.56
+  },
+  {
+   "w": "y",
+   "ini": 5.96,
+   "fin": 6
+  },
+  {
+   "w": "nadie",
+   "ini": 6.14,
+   "fin": 6.5
+  },
+  {
+   "w": "lo",
+   "ini": 6.54,
+   "fin": 6.64
+  },
+  {
+   "w": "hizo.",
+   "ini": 6.66,
+   "fin": 6.96
+  },
+  {
+   "w": "Un",
+   "ini": 7.88,
+   "fin": 7.98
+  },
+  {
+   "w": "plan",
+   "ini": 8.039,
+   "fin": 8.28
+  },
+  {
+   "w": "que",
+   "ini": 8.32,
+   "fin": 8.42
+  },
+  {
+   "w": "no",
+   "ini": 8.48,
+   "fin": 8.6
+  },
+  {
+   "w": "se",
+   "ini": 8.66,
+   "fin": 8.74
+  },
+  {
+   "w": "ejecuta",
+   "ini": 8.84,
+   "fin": 9.36
+  },
+  {
+   "w": "no",
+   "ini": 9.78,
+   "fin": 9.88
+  },
+  {
+   "w": "protege",
+   "ini": 9.94,
+   "fin": 10.36
+  },
+  {
+   "w": "a",
+   "ini": 10.38,
+   "fin": 10.42
+  },
+  {
+   "w": "nadie.",
+   "ini": 10.48,
+   "fin": 10.8
+  },
+  {
+   "w": "Primero,",
+   "ini": 11.78,
+   "fin": 12.14
+  },
+  {
+   "w": "Pía",
+   "ini": 12.62,
+   "fin": 12.82
+  },
+  {
+   "w": "busca",
+   "ini": 12.86,
+   "fin": 13.14
+  },
+  {
+   "w": "al",
+   "ini": 13.16,
+   "fin": 13.26
+  },
+  {
+   "w": "dueño",
+   "ini": 13.3,
+   "fin": 13.6
+  },
+  {
+   "w": "del",
+   "ini": 13.64,
+   "fin": 13.76
+  },
+  {
+   "w": "riesgo,",
+   "ini": 13.84,
+   "fin": 14.18
+  },
+  {
+   "w": "Ramón.",
+   "ini": 14.64,
+   "fin": 15.08
+  },
+  {
+   "w": "Le",
+   "ini": 15.84,
+   "fin": 15.92
+  },
+  {
+   "w": "recuerda",
+   "ini": 16,
+   "fin": 16.379
+  },
+  {
+   "w": "la",
+   "ini": 16.42,
+   "fin": 16.48
+  },
+  {
+   "w": "respuesta",
+   "ini": 16.54,
+   "fin": 17
+  },
+  {
+   "w": "acordada:",
+   "ini": 17.06,
+   "fin": 17.58
+  },
+  {
+   "w": "revisar",
+   "ini": 18.06,
+   "fin": 18.54
+  },
+  {
+   "w": "el",
+   "ini": 18.58,
+   "fin": 18.66
+  },
+  {
+   "w": "horno",
+   "ini": 18.72,
+   "fin": 19
+  },
+  {
+   "w": "cada",
+   "ini": 19.3,
+   "fin": 19.54
+  },
+  {
+   "w": "mes.",
+   "ini": 19.6,
+   "fin": 19.86
+  },
+  {
+   "w": "Ramón",
+   "ini": 20.9,
+   "fin": 21.14
+  },
+  {
+   "w": "tiene",
+   "ini": 21.18,
+   "fin": 21.38
+  },
+  {
+   "w": "muchas",
+   "ini": 21.44,
+   "fin": 21.78
+  },
+  {
+   "w": "tareas.",
+   "ini": 21.84,
+   "fin": 22.24
+  },
+  {
+   "w": "Pía",
+   "ini": 22.76,
+   "fin": 22.98
+  },
+  {
+   "w": "lo",
+   "ini": 23.02,
+   "fin": 23.08
+  },
+  {
+   "w": "ayuda",
+   "ini": 23.14,
+   "fin": 23.48
+  },
+  {
+   "w": "a",
+   "ini": 23.5,
+   "fin": 23.5
+  },
+  {
+   "w": "hacer",
+   "ini": 23.52,
+   "fin": 23.76
+  },
+  {
+   "w": "espacio.",
+   "ini": 23.8,
+   "fin": 24.28
+  },
+  {
+   "w": "El",
+   "ini": 24.88,
+   "fin": 24.96
+  },
+  {
+   "w": "mantenimiento",
+   "ini": 25,
+   "fin": 25.72
+  },
+  {
+   "w": "será",
+   "ini": 25.8,
+   "fin": 26.16
+  },
+  {
+   "w": "el",
+   "ini": 26.24,
+   "fin": 26.36
+  },
+  {
+   "w": "viernes.",
+   "ini": 26.42,
+   "fin": 26.9
+  },
+  {
+   "w": "El",
+   "ini": 27.94,
+   "fin": 28.02
+  },
+  {
+   "w": "viernes,",
+   "ini": 28.08,
+   "fin": 28.46
+  },
+  {
+   "w": "Ramón",
+   "ini": 28.88,
+   "fin": 29.16
+  },
+  {
+   "w": "cambia",
+   "ini": 29.22,
+   "fin": 29.52
+  },
+  {
+   "w": "una",
+   "ini": 29.56,
+   "fin": 29.7
+  },
+  {
+   "w": "pieza",
+   "ini": 29.76,
+   "fin": 30.04
+  },
+  {
+   "w": "gastada.",
+   "ini": 30.08,
+   "fin": 30.56
+  },
+  {
+   "w": "El",
+   "ini": 31.12,
+   "fin": 31.2
+  },
+  {
+   "w": "horno",
+   "ini": 31.26,
+   "fin": 31.56
+  },
+  {
+   "w": "sigue",
+   "ini": 31.92,
+   "fin": 32.18
+  },
+  {
+   "w": "andando.",
+   "ini": 32.24,
+   "fin": 32.7
+  },
+  {
+   "w": "Ahora,",
+   "ini": 33.88,
+   "fin": 34.14
+  },
+  {
+   "w": "una",
+   "ini": 34.38,
+   "fin": 34.54
+  },
+  {
+   "w": "trampa.",
+   "ini": 34.6,
+   "fin": 34.96
+  },
+  {
+   "w": "¿Basta",
+   "ini": 35.64,
+   "fin": 36.02
+  },
+  {
+   "w": "con",
+   "ini": 36.06,
+   "fin": 36.18
+  },
+  {
+   "w": "haber",
+   "ini": 36.2,
+   "fin": 36.38
+  },
+  {
+   "w": "escrito",
+   "ini": 36.42,
+   "fin": 36.84
+  },
+  {
+   "w": "la",
+   "ini": 36.88,
+   "fin": 36.96
+  },
+  {
+   "w": "respuesta",
+   "ini": 37.02,
+   "fin": 37.52
+  },
+  {
+   "w": "en",
+   "ini": 37.54,
+   "fin": 37.6
+  },
+  {
+   "w": "el",
+   "ini": 37.64,
+   "fin": 37.72
+  },
+  {
+   "w": "registro",
+   "ini": 37.78,
+   "fin": 38.28
+  },
+  {
+   "w": "de",
+   "ini": 38.32,
+   "fin": 38.4
+  },
+  {
+   "w": "riesgos?",
+   "ini": 38.48,
+   "fin": 38.92
+  },
+  {
+   "w": "No.",
+   "ini": 39.68,
+   "fin": 39.84
+  },
+  {
+   "w": "Si",
+   "ini": 40.54,
+   "fin": 40.66
+  },
+  {
+   "w": "nadie",
+   "ini": 40.74,
+   "fin": 41.02
+  },
+  {
+   "w": "la",
+   "ini": 41.06,
+   "fin": 41.14
+  },
+  {
+   "w": "ejecuta,",
+   "ini": 41.2,
+   "fin": 41.7
+  },
+  {
+   "w": "es",
+   "ini": 42.12,
+   "fin": 42.32
+  },
+  {
+   "w": "como",
+   "ini": 42.38,
+   "fin": 42.58
+  },
+  {
+   "w": "no",
+   "ini": 42.66,
+   "fin": 42.78
+  },
+  {
+   "w": "tenerla.",
+   "ini": 42.86,
+   "fin": 43.32
+  },
+  {
+   "w": "Felicidades.",
+   "ini": 44.32,
+   "fin": 45.06
+  },
+  {
+   "w": "Has",
+   "ini": 45.4,
+   "fin": 45.52
+  },
+  {
+   "w": "implementado",
+   "ini": 45.56,
+   "fin": 46.16
+  },
+  {
+   "w": "la",
+   "ini": 46.2,
+   "fin": 46.28
+  },
+  {
+   "w": "respuesta",
+   "ini": 46.34,
+   "fin": 46.88
+  },
+  {
+   "w": "a",
+   "ini": 46.9,
+   "fin": 46.94
+  },
+  {
+   "w": "los",
+   "ini": 46.98,
+   "fin": 47.14
+  },
+  {
+   "w": "riesgos.",
+   "ini": 47.22,
+   "fin": 47.64
+  },
+  {
+   "w": "Y",
+   "ini": 48.22,
+   "fin": 48.3
+  },
+  {
+   "w": "si",
+   "ini": 48.36,
+   "fin": 48.46
+  },
+  {
+   "w": "hace",
+   "ini": 48.5,
+   "fin": 48.72
+  },
+  {
+   "w": "falta,",
+   "ini": 48.78,
+   "fin": 49.06
+  },
+  {
+   "w": "salen",
+   "ini": 49.46,
+   "fin": 49.7
+  },
+  {
+   "w": "solicitudes",
+   "ini": 49.74,
+   "fin": 50.34
+  },
+  {
+   "w": "de",
+   "ini": 50.38,
+   "fin": 50.44
+  },
+  {
+   "w": "cambio,",
+   "ini": 50.5,
+   "fin": 50.82
+  },
+  {
+   "w": "por",
+   "ini": 51.14,
+   "fin": 51.22
+  },
+  {
+   "w": "ejemplo,",
+   "ini": 51.28,
+   "fin": 51.6
+  },
+  {
+   "w": "al",
+   "ini": 51.66,
+   "fin": 51.76
+  },
+  {
+   "w": "cronograma",
+   "ini": 51.8,
+   "fin": 52.4
+  },
+  {
+   "w": "o",
+   "ini": 52.66,
+   "fin": 52.72
+  },
+  {
+   "w": "a",
+   "ini": 52.74,
+   "fin": 52.78
+  },
+  {
+   "w": "los",
+   "ini": 52.82,
+   "fin": 52.96
+  },
+  {
+   "w": "costos.",
+   "ini": 53.04,
+   "fin": 53.5
+  },
+  {
+   "w": "¿Para",
+   "ini": 54.24,
+   "fin": 54.42
+  },
+  {
+   "w": "qué",
+   "ini": 54.48,
+   "fin": 54.58
+  },
+  {
+   "w": "te",
+   "ini": 54.62,
+   "fin": 54.72
+  },
+  {
+   "w": "sirve?",
+   "ini": 54.78,
+   "fin": 55.08
+  },
+  {
+   "w": "Los",
+   "ini": 55.94,
+   "fin": 56.08
+  },
+  {
+   "w": "planes",
+   "ini": 56.14,
+   "fin": 56.44
+  },
+  {
+   "w": "contra",
+   "ini": 56.48,
+   "fin": 56.74
+  },
+  {
+   "w": "los",
+   "ini": 56.76,
+   "fin": 56.9
+  },
+  {
+   "w": "riesgos",
+   "ini": 56.98,
+   "fin": 57.4
+  },
+  {
+   "w": "se",
+   "ini": 57.62,
+   "fin": 57.7
+  },
+  {
+   "w": "cumplen",
+   "ini": 57.82,
+   "fin": 58.28
+  },
+  {
+   "w": "de",
+   "ini": 58.44,
+   "fin": 58.52
+  },
+  {
+   "w": "verdad.",
+   "ini": 58.56,
+   "fin": 59.02
+  },
+  {
+   "w": "Ahora",
+   "ini": 60.06,
+   "fin": 60.36
+  },
+  {
+   "w": "te",
+   "ini": 60.42,
+   "fin": 60.5
+  },
+  {
+   "w": "toca.",
+   "ini": 60.56,
+   "fin": 60.84
+  },
+  {
+   "w": "Elige",
+   "ini": 61.42,
+   "fin": 61.72
+  },
+  {
+   "w": "un",
+   "ini": 61.76,
+   "fin": 61.84
+  },
+  {
+   "w": "riesgo",
+   "ini": 61.9,
+   "fin": 62.24
+  },
+  {
+   "w": "de",
+   "ini": 62.28,
+   "fin": 62.34
+  },
+  {
+   "w": "tu",
+   "ini": 62.38,
+   "fin": 62.46
+  },
+  {
+   "w": "proyecto,",
+   "ini": 62.52,
+   "fin": 63
+  },
+  {
+   "w": "su",
+   "ini": 63.5,
+   "fin": 63.6
+  },
+  {
+   "w": "dueño",
+   "ini": 63.66,
+   "fin": 64
+  },
+  {
+   "w": "y",
+   "ini": 64.44,
+   "fin": 64.5
+  },
+  {
+   "w": "qué",
+   "ini": 64.62,
+   "fin": 64.739
+  },
+  {
+   "w": "hará.",
+   "ini": 64.78,
+   "fin": 64.98
+  }
+ ]
+}
