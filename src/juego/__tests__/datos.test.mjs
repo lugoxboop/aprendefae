@@ -34,7 +34,7 @@ test("la fecha es la de Bogotá", () => {
 
 test("compartir no revela respuestas", () => {
   const t = textoCompartir({ materia: "logistica", fecha: "2026-12-03", respuestas: [{ acerto: true }, { acerto: false }, { acerto: true }], puntos: 260, puesto: 4 });
-  assert.equal(t, "AprendeFAE · Caso del Día Logística 3/12\n🟩🟥🟩 260 pts · puesto 4");
+  assert.equal(t, "Planck · Caso del Día Logística 3/12\n🟩🟥🟩 260 pts · puesto 4");
 });
 
 test("lo que falta para el cierre", () => {
