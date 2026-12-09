@@ -116,15 +116,14 @@ como un hecho con cifra.
 - [x] Inventario del programa (sesiones, lecturas, evaluación, resultados)
 - [x] Mapa de temas T1-T16 con contexto de Gobierno y RI
 - [x] Mateo responde §5: sin libros (cita al programa) y aversión al riesgo fuera
-- [ ] Noether: `plan.md` de T10 (derivada), el piloto
-- [ ] Jane: guion + storyboard de «Felicidades, has creado la derivada» sobre el plan.md
-- [ ] Jane: voz, animación, QA v3, verificación por otro agente
-- [ ] **Mateo aprueba el video piloto** (PARADA)
-- [ ] Noether: plan.md de T1-T9 (lo que entra al Parcial 1 y 2), en orden del curso
-- [ ] Jane: videos de T1-T9 según esos planes, uno por uno y con aprobación
-- [ ] Noether: plan.md de T11-T16
-- [ ] Jane: videos de T11-T16
-- [ ] Citas en `fuentes.js` de la materia: programa, sesión y sección
+- [x] Regla nueva de Mateo (9-dic, 21:58): **una sola aprobación al final**, con todo terminado
+- [x] Jane: 17 guiones (técnica = ejemplo resuelto; concepto = «Felicidades») y voz de Brian
+- [x] Jane: los 17 videos escritos (`macro/src/videos/c101`…`c117`, entrada `src/calculo1.jsx`)
+- [ ] Jane: render final con música, QA v3 (audio, cuadros estáticos, subtítulos) y verificación por otro agente
+- [ ] **Mateo aprueba los 17 videos exactos** (PARADA: nada visible antes)
+- [ ] Noether: `plan.md` por tema (no llegó a tiempo; los videos siguen este mapa y se ajustan si el plan pide cambios)
+- [ ] Gen: Hacer de cada tema
+- [ ] Erwin: crear la materia (`ca1-`) e integrar; citas en `fuentes.js`: programa, sesión y sección
 
 ## 5. Decisiones de Mateo (9-dic)
 
