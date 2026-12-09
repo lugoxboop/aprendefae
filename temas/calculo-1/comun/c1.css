@@ -214,3 +214,6 @@
 .c1-signos.c1-signos--5 th { width: 58px; white-space: nowrap; font-size: 14px; }
 .c1-signos.c1-signos--5 td { font-size: 16px; height: 36px; }
 .c1-signos.c1-signos--5 thead td { font-size: 11px; height: 22px; white-space: nowrap; }
+.c1-boton-2[aria-pressed="true"] { border-color: var(--c1-accent); background: var(--c1-accent-soft); }
+.c1-rejilla-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+.c1-rejilla-3 .c1-boton { min-height: 44px; padding: 0 6px; font-size: 14px; }

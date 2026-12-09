@@ -75,6 +75,35 @@ const R = {
     for (let k = 0; k < 4; k++) { await p.locator('.c1-opcion', { hasText: resp[k] }).click(); await p.waitForTimeout(250); if (k === 0) await s('p2-bien'); await p.locator('.c1-pantalla .c1-boton-2').click(); await p.waitForTimeout(250); }
     await s('p2-fin'); await sig(p);
   },
+  'c1-rec-a01-plano-distancia': async (p, s) => {
+    await s('p1'); await flechas(p, '[role=group][aria-label^=colegio]', 'ArrowUp', 2); await s('p1-movido'); await sig(p);
+    await esc(p, '7'); await s('p2-error'); await esc(p, '5'); await s('p2-bien'); await sig(p);
+  },
+  'c1-rec-a02-pendiente': async (p, s) => {
+    await s('p1'); await flechas(p, '[role=group][aria-label^="punto B"]', 'ArrowDown', 4); await s('p1-baja'); await flechas(p, '[role=group][aria-label^="punto B"]', 'ArrowUp', 6); await s('p1-sube'); await sig(p);
+    await opN(p, 1); await s('p2-error'); await sig(p);
+    await esc(p, '1/3'); await s('p3-error'); await esc(p, '3'); await s('p3-bien'); await sig(p);
+  },
+  'c1-rec-a03-punto-pendiente': async (p, s) => {
+    await paso(p); await opN(p, 1); await s('p1-autoexp-error'); await opN(p, 0); await paso(p); await s('p1-fin'); await sig(p);
+    await paso(p); await esc(p, 'y-3=2(x+1)'); await s('p2-error'); await esc(p, 'y − 3 = 2(x − 1)'); await s('p2-bien'); await sig(p);
+    await esc(p, 'y-25=4(x+3)'); await s('p3-error'); await esc(p, 'y = 4x + 13'); await s('p3-bien'); await sig(p);
+  },
+  'c1-rec-a04-pendiente-interseccion': async (p, s) => {
+    await rango(p, -1.5); await p.locator('input[type=range]').nth(1).fill('3'); await p.waitForTimeout(400); await s('p1'); await sig(p);
+    await opN(p, 0); await s('p2-error'); await sig(p);
+    await esc(p, 'y=12x+2'); await s('p3-error'); await esc(p, 'y=2x+12'); await s('p3-bien'); await sig(p);
+  },
+  'c1-rec-a05-paralelas-perpendiculares': async (p, s) => {
+    await opN(p, 0); await s('p1-prediccion'); await p.getByRole('button', { name: /Girar/ }).click(); await p.waitForTimeout(500); await s('p1-revelado'); await sig(p);
+    await p.getByRole('button', { name: 'Perpendicular' }).click(); await p.waitForTimeout(300); await p.getByRole('button', { name: 'm₁ = 3' }).click(); await p.waitForTimeout(300); await s('p2'); await sig(p);
+    await esc(p, '-3/4'); await s('p3-error'); await esc(p, '−4/3'); await s('p3-bien'); await sig(p);
+  },
+  'c1-rec-a06-modelo-lineal': async (p, s) => {
+    await opN(p, 1); await s('p1-error'); await opN(p, 0); await p.waitForTimeout(300); await p.locator('.c1-pantalla .c1-opcion').nth(3).click(); await p.waitForTimeout(300); await s('p1-bien'); await sig(p);
+    await esc(p, '15'); await s('p2-error'); await esc(p, '55'); await s('p2-bien'); await sig(p);
+    await s('p3'); await p.getByRole('button', { name: 'Entendido' }).click(); await sig(p);
+  },
 };
 
 (async () => {

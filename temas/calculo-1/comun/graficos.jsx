@@ -93,9 +93,12 @@ export function Recta({ min, max, marcas = 1, rotulos, tramos = [], puntos = [],
  *   rectas:    [{ m, b, color, ancho, vertical }]  (y = m x + b, o x = vertical)
  *   segmentos: [{ x1, y1, x2, y2, color, guion, rotulo }]
  * Ejes: x en cian (entrada), y en violeta (salida). Rótulos de ejes opcionales.
+ *   igual: misma escala en x y en y (obligatoria donde importan ángulos o distancias).
  */
-export function Plano({ x: [x0, x1], y: [y0, y1], marcas = 1, puntos = [], arrastrables = [], rectas = [], segmentos = [], onMover, rotuloX = "x", rotuloY = "y", alto = 300, titulo = "Plano cartesiano", hijos, rotulosCada }) {
-  const W = 320; const H = alto; const M = 22;
+export function Plano({ x: [x0, x1], y: [y0, y1], marcas = 1, marcasY, cadaY, puntos = [], arrastrables = [], rectas = [], segmentos = [], onMover, rotuloX = "x", rotuloY = "y", alto = 300, igual = false, titulo = "Plano cartesiano", hijos, rotulosCada }) {
+  const W = 320; const M = 22;
+  /* igual: la misma escala en los dos ejes (sin ella, dos perpendiculares no se ven perpendiculares). */
+  const H = igual ? Math.round(2 * M + ((W - 2 * M) * (y1 - y0)) / (x1 - x0)) : alto;
   const svgRef = useRef(null);
   const X = (v) => M + ((v - x0) / (x1 - x0)) * (W - 2 * M);
   const Y = (v) => H - M - ((v - y0) / (y1 - y0)) * (H - 2 * M);
@@ -105,7 +108,7 @@ export function Plano({ x: [x0, x1], y: [y0, y1], marcas = 1, puntos = [], arras
   const mover = useCallback((id, pt) => onMover?.(id, { x: cl(VX(pt.x), x0, x1), y: cl(VY(pt.y), y0, y1) }), [onMover, x0, x1, y0, y1]); // eslint-disable-line react-hooks/exhaustive-deps
   const asas = useArrastre(svgRef, mover);
   const rx = []; for (let v = Math.ceil(x0); v <= x1; v += marcas) rx.push(v);
-  const ry = []; for (let v = Math.ceil(y0); v <= y1; v += marcas) ry.push(v);
+  const my = marcasY ?? marcas; const ry = []; for (let v = Math.ceil(y0 / my) * my; v <= y1; v += my) ry.push(v);
   const cada = rotulosCada ?? Math.max(1, Math.ceil(rx.length / 8));
   const ejeX = Math.min(Math.max(0, y0), y1); const ejeY = Math.min(Math.max(0, x0), x1);
   const recta = (r) => {
@@ -122,7 +125,7 @@ export function Plano({ x: [x0, x1], y: [y0, y1], marcas = 1, puntos = [], arras
       <text x={W - M + 4} y={Y(ejeX) - 8} textAnchor="end" fontSize="15" fontStyle="italic" style={{ fill: "var(--t-lin)" }}>{rotuloX}</text>
       <text x={X(ejeY) + 8} y={M + 6} fontSize="15" fontStyle="italic" style={{ fill: "var(--t-cuad)" }}>{rotuloY}</text>
       {rx.filter((v, k) => v !== ejeY && k % cada === 0).map((v) => <text key={"lx" + v} x={X(v)} y={Y(ejeX) + 16} textAnchor="middle" fontSize="11">{fmt(v)}</text>)}
-      {ry.filter((v, k) => v !== ejeX && k % cada === 0).map((v) => <text key={"ly" + v} x={X(ejeY) - 5} y={Y(v) + 4} textAnchor="end" fontSize="11">{fmt(v)}</text>)}
+      {ry.filter((v, k) => v !== ejeX && k % (cadaY ?? Math.max(1, Math.ceil(ry.length / 8))) === 0).map((v) => <text key={"ly" + v} x={X(ejeY) - 5} y={Y(v) + 4} textAnchor="end" fontSize="11">{fmt(v)}</text>)}
       <g clipPath="url(#c1-marco)">
         {rectas.map((r, k) => { const [a, b, c, d] = recta(r); return <line key={"r" + k} x1={a} y1={b} x2={c} y2={d} stroke={colorDe(r.color ?? "s")} strokeWidth={r.ancho ?? 3} strokeDasharray={r.guion ? "6 6" : undefined} strokeLinecap="round" style={{ transition: "all 300ms var(--c1-ease)" }} />; })}
         {segmentos.map((s, k) => (

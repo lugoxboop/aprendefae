@@ -50,3 +50,9 @@ R1 → R2 (SIM) → H «Mide la pendiente» → R3 → R4 → H «Escribe la rec
 **Noether.** Idea: pendiente = tasa constante. Confunde: −m vs −1/m, y Δx/Δy. Formatos: SIM para m (relación),
 PyR para perpendiculares (intuición falsa), ER para las formas de la recta. Bases: plano y fracciones.
 **Jane.** _(pendiente)_ · **Gen.** _(pendiente)_
+
+## 7. Estado de los Aprender de Noether (2026-12-09)
+
+Construidos los 6 (R1–R6) en `piezas/`, con `piezas.json` (ids `c1-rec-a01…a06`). Los planos van con
+la misma escala en los dos ejes (si no, una perpendicular no se ve perpendicular). Recorridos a 320 y
+375 px: 6/6 terminan, 0 errores, 0 desborde. Pendiente: lo mismo que T1.

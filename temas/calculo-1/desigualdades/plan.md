@@ -70,3 +70,11 @@ negativo (D3) y tratar x² < 9 como lineal (D5). Formatos: PyR para D3 y D6 porq
 fallan (error predicho y refutado se recuerda, hipercorrección: Butterfield y Metcalfe, 2001); SIM para
 D5 (signo ↔ posición es una relación); ER que se retira para los procedimientos (Renkl y Atkinson).
 **Jane.** _(pendiente)_ · **Gen.** _(pendiente)_
+
+## 7. Estado de los Aprender de Noether (2026-12-09)
+
+Construidos los 9 (D1–D9) en `piezas/`, con `piezas.json` (ids `c1-des-a01…a09`). Vista previa solo en
+desarrollo: `/piloto-calculo/`. Recorridos como estudiante, con un error típico cada uno
+(`scripts/calculo-1-recorrido.cjs`), a 320 y 375 px: 9/9 terminan, 0 errores de consola, 0 desborde.
+Pendiente: aprobación de Mateo, revisión de Jane y Gen, nodos `calculo-1/*` en el mapa de bases (Erwin)
+y la prueba en frío de los enunciados de práctica.
