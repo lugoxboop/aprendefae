@@ -1,0 +1,100 @@
+{
+ "texto": "Ninguna palanca es gratis, cada una tiene su costo. En los próximos videos, Tomás compara esos costos con números.",
+ "palabras": [
+  {
+   "w": "Ninguna",
+   "ini": 0.1,
+   "fin": 0.48
+  },
+  {
+   "w": "palanca",
+   "ini": 0.56,
+   "fin": 0.98
+  },
+  {
+   "w": "es",
+   "ini": 1.02,
+   "fin": 1.14
+  },
+  {
+   "w": "gratis,",
+   "ini": 1.18,
+   "fin": 1.66
+  },
+  {
+   "w": "cada",
+   "ini": 2.08,
+   "fin": 2.32
+  },
+  {
+   "w": "una",
+   "ini": 2.4,
+   "fin": 2.58
+  },
+  {
+   "w": "tiene",
+   "ini": 2.84,
+   "fin": 3.08
+  },
+  {
+   "w": "su",
+   "ini": 3.14,
+   "fin": 3.2
+  },
+  {
+   "w": "costo.",
+   "ini": 3.28,
+   "fin": 3.68
+  },
+  {
+   "w": "En",
+   "ini": 4.4,
+   "fin": 4.46
+  },
+  {
+   "w": "los",
+   "ini": 4.5,
+   "fin": 4.62
+  },
+  {
+   "w": "próximos",
+   "ini": 4.7,
+   "fin": 5.16
+  },
+  {
+   "w": "videos,",
+   "ini": 5.24,
+   "fin": 5.68
+  },
+  {
+   "w": "Tomás",
+   "ini": 5.98,
+   "fin": 6.34
+  },
+  {
+   "w": "compara",
+   "ini": 6.4,
+   "fin": 6.84
+  },
+  {
+   "w": "esos",
+   "ini": 6.9,
+   "fin": 7.16
+  },
+  {
+   "w": "costos",
+   "ini": 7.26,
+   "fin": 7.68
+  },
+  {
+   "w": "con",
+   "ini": 7.76,
+   "fin": 7.9
+  },
+  {
+   "w": "números.",
+   "ini": 7.98,
+   "fin": 8.38
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "texto": "Ahora te toca. En la actividad, lee cada caso y ponle el sello de su categoría.",
+ "palabras": [
+  {
+   "w": "Ahora",
+   "ini": 0.14,
+   "fin": 0.44
+  },
+  {
+   "w": "te",
+   "ini": 0.5,
+   "fin": 0.58
+  },
+  {
+   "w": "toca.",
+   "ini": 0.66,
+   "fin": 0.96
+  },
+  {
+   "w": "En",
+   "ini": 1.48,
+   "fin": 1.56
+  },
+  {
+   "w": "la",
+   "ini": 1.58,
+   "fin": 1.62
+  },
+  {
+   "w": "actividad,",
+   "ini": 1.66,
+   "fin": 2.2
+  },
+  {
+   "w": "lee",
+   "ini": 2.64,
+   "fin": 2.86
+  },
+  {
+   "w": "cada",
+   "ini": 3,
+   "fin": 3.22
+  },
+  {
+   "w": "caso",
+   "ini": 3.32,
+   "fin": 3.64
+  },
+  {
+   "w": "y",
+   "ini": 3.98,
+   "fin": 4.019
+  },
+  {
+   "w": "ponle",
+   "ini": 4.16,
+   "fin": 4.4
+  },
+  {
+   "w": "el",
+   "ini": 4.44,
+   "fin": 4.52
+  },
+  {
+   "w": "sello",
+   "ini": 4.62,
+   "fin": 4.94
+  },
+  {
+   "w": "de",
+   "ini": 5,
+   "fin": 5.08
+  },
+  {
+   "w": "su",
+   "ini": 5.18,
+   "fin": 5.28
+  },
+  {
+   "w": "categoría.",
+   "ini": 5.34,
+   "fin": 5.9
+  }
+ ]
+}

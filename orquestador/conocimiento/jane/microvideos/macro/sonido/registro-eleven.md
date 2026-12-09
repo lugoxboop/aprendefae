@@ -836,3 +836,24 @@
 - Narración gp36f-raci: ya existe.
 - Narración gp40f-riesgos: ya existe.
 - Narración gp58f-validar: ya existe.
+
+## 2026-12-09T21:18:14.352Z
+- Cupo: plan creator, 93950 de 122261 créditos usados.
+- Narración gp04-cierre-v3: lista con eleven_v3 (79 caracteres).
+- Transcripción gp04-cierre-v3: 16 palabras.
+- Narración gp06-cierre-v3: lista con eleven_v3 (100 caracteres).
+- Transcripción gp06-cierre-v3: 17 palabras.
+- Narración gp07-cierre-v3: lista con eleven_v3 (92 caracteres).
+- Transcripción gp07-cierre-v3: 18 palabras.
+- Narración gp09-cierre-v3: lista con eleven_v3 (82 caracteres).
+- Transcripción gp09-cierre-v3: 14 palabras.
+- Narración gp10-cierre-v3: lista con eleven_v3 (90 caracteres).
+- Transcripción gp10-cierre-v3: 17 palabras.
+- Narración gp15-cierre-v3: lista con eleven_v3 (136 caracteres).
+- Transcripción gp15-cierre-v3: 26 palabras.
+- Narración gp16-cierre-v3: lista con eleven_v3 (109 caracteres).
+- Transcripción gp16-cierre-v3: 20 palabras.
+- Narración gp18-cierre-v3: lista con eleven_v3 (94 caracteres).
+- Transcripción gp18-cierre-v3: 16 palabras.
+- Narración lg02-cierre-v3: lista con eleven_v3 (114 caracteres).
+- Transcripción lg02-cierre-v3: 19 palabras.

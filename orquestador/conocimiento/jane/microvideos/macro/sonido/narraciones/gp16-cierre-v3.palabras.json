@@ -1,0 +1,105 @@
+{
+ "texto": "Ahora te toca. En la actividad, gira el dial y mira cuánto manda el director del proyecto en cada estructura.",
+ "palabras": [
+  {
+   "w": "Ahora",
+   "ini": 0.16,
+   "fin": 0.42
+  },
+  {
+   "w": "te",
+   "ini": 0.48,
+   "fin": 0.58
+  },
+  {
+   "w": "toca.",
+   "ini": 0.66,
+   "fin": 0.96
+  },
+  {
+   "w": "En",
+   "ini": 1.6,
+   "fin": 1.68
+  },
+  {
+   "w": "la",
+   "ini": 1.72,
+   "fin": 1.78
+  },
+  {
+   "w": "actividad,",
+   "ini": 1.8,
+   "fin": 2.32
+  },
+  {
+   "w": "gira",
+   "ini": 2.68,
+   "fin": 2.88
+  },
+  {
+   "w": "el",
+   "ini": 2.92,
+   "fin": 3
+  },
+  {
+   "w": "dial",
+   "ini": 3.04,
+   "fin": 3.3
+  },
+  {
+   "w": "y",
+   "ini": 3.6,
+   "fin": 3.64
+  },
+  {
+   "w": "mira",
+   "ini": 3.74,
+   "fin": 3.96
+  },
+  {
+   "w": "cuánto",
+   "ini": 4.14,
+   "fin": 4.5
+  },
+  {
+   "w": "manda",
+   "ini": 4.6,
+   "fin": 4.82
+  },
+  {
+   "w": "el",
+   "ini": 4.86,
+   "fin": 4.92
+  },
+  {
+   "w": "director",
+   "ini": 4.96,
+   "fin": 5.34
+  },
+  {
+   "w": "del",
+   "ini": 5.38,
+   "fin": 5.5
+  },
+  {
+   "w": "proyecto",
+   "ini": 5.56,
+   "fin": 6.04
+  },
+  {
+   "w": "en",
+   "ini": 6.28,
+   "fin": 6.48
+  },
+  {
+   "w": "cada",
+   "ini": 6.52,
+   "fin": 6.74
+  },
+  {
+   "w": "estructura.",
+   "ini": 6.78,
+   "fin": 7.26
+  }
+ ]
+}

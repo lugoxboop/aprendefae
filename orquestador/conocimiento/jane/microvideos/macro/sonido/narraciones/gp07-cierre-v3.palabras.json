@@ -1,0 +1,95 @@
+{
+ "texto": "Ahora te toca. En la actividad, llegas a cada punto de revisión de fase y decides qué hacer.",
+ "palabras": [
+  {
+   "w": "Ahora",
+   "ini": 0.1,
+   "fin": 0.34
+  },
+  {
+   "w": "te",
+   "ini": 0.4,
+   "fin": 0.48
+  },
+  {
+   "w": "toca.",
+   "ini": 0.56,
+   "fin": 0.88
+  },
+  {
+   "w": "En",
+   "ini": 1.48,
+   "fin": 1.56
+  },
+  {
+   "w": "la",
+   "ini": 1.58,
+   "fin": 1.62
+  },
+  {
+   "w": "actividad,",
+   "ini": 1.66,
+   "fin": 2.18
+  },
+  {
+   "w": "llegas",
+   "ini": 2.54,
+   "fin": 2.86
+  },
+  {
+   "w": "a",
+   "ini": 2.9,
+   "fin": 2.96
+  },
+  {
+   "w": "cada",
+   "ini": 3.04,
+   "fin": 3.28
+  },
+  {
+   "w": "punto",
+   "ini": 3.4,
+   "fin": 3.68
+  },
+  {
+   "w": "de",
+   "ini": 3.72,
+   "fin": 3.8
+  },
+  {
+   "w": "revisión",
+   "ini": 3.84,
+   "fin": 4.32
+  },
+  {
+   "w": "de",
+   "ini": 4.34,
+   "fin": 4.42
+  },
+  {
+   "w": "fase",
+   "ini": 4.52,
+   "fin": 4.84
+  },
+  {
+   "w": "y",
+   "ini": 5.14,
+   "fin": 5.18
+  },
+  {
+   "w": "decides",
+   "ini": 5.24,
+   "fin": 5.72
+  },
+  {
+   "w": "qué",
+   "ini": 5.96,
+   "fin": 6.06
+  },
+  {
+   "w": "hacer.",
+   "ini": 6.1,
+   "fin": 6.44
+  }
+ ]
+}
