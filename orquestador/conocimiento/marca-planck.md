@@ -6,6 +6,16 @@ procedencia: decisión (Mateo y Sebas, noviembre de 2026)
 
 # Marca Planck
 
+> **Cambio del 9-dic-2026 (Mateo):** la página entera es **Planck**; ya no hay
+> «AprendeFAE es de planck». El sitio vive en planck.com.co y cada facultad
+> tiene su hub (la portada actual es la de Administración de Empresas). Logo
+> planck arriba a la derecha (`Logo.jsx`), tesela grafito con cuanto azul en
+> los encabezados, favicon de Planck. Las pantallas generales (las que montan
+> `MeshGradientBackground`) van en grafito con brillo azul y **Geist** entera
+> (`html.planck-general` en `global.css`); las actividades siguen en
+> Sora/Inter con sus colores de aprendizaje. Lo de abajo sobre «solo en la
+> capa de empresa» queda como historia. PR #862.
+
 **Planck** es la empresa; **AprendeFAE** es su producto para la FAE del
 Externado. Cada facultad recibe su producto con su nombre (Aprende[X]); todos
 son "de planck". La razón social no se muestra en ningún producto.

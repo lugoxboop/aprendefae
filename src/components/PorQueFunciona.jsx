@@ -113,7 +113,7 @@ export default function PorQueFunciona() {
   }, []);
 
   return (
-    <section ref={ref} className="pqf" aria-label="Por qué funciona AprendeFAE">
+    <section ref={ref} className="pqf" aria-label="Por qué funciona Planck">
       <style>{CSS}</style>
 
       <p className="pqf-sello"><i></i> POR QUÉ FUNCIONA</p>
