@@ -1,0 +1,162 @@
+{
+  "materia": "calculo-1",
+  "tema": "reglas-derivacion",
+  "estado": "preparacion",
+  "subtemas": [
+    {
+      "id": "basicas",
+      "nombre": "Reglas básicas"
+    },
+    {
+      "id": "combinar",
+      "nombre": "Producto, cociente y cadena"
+    },
+    {
+      "id": "especiales",
+      "nombre": "Implícita, logaritmos y estrategia"
+    }
+  ],
+  "piezas": [
+    {
+      "id": "c1-reg-a01-potencia",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/g1-potencia.jsx",
+      "nombre": "Regla de la potencia",
+      "concepto": "calculo-1/regla-potencia",
+      "subtema": "basicas",
+      "orden": 1,
+      "bases": [
+        "calculo-1/definicion-derivada"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-reg-a02-exponencial",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/g2-exponencial.jsx",
+      "nombre": "Derivada de la exponencial",
+      "concepto": "calculo-1/derivada-exponencial",
+      "subtema": "basicas",
+      "orden": 2,
+      "bases": [
+        "calculo-1/regla-potencia",
+        "calculo-1/numero-e"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-reg-a03-producto",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/g3-producto.jsx",
+      "nombre": "Regla del producto",
+      "concepto": "calculo-1/regla-producto",
+      "subtema": "combinar",
+      "orden": 3,
+      "bases": [
+        "calculo-1/regla-potencia"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-reg-a04-cociente",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/g4-cociente.jsx",
+      "nombre": "Regla del cociente",
+      "concepto": "calculo-1/regla-cociente",
+      "subtema": "combinar",
+      "orden": 4,
+      "bases": [
+        "calculo-1/regla-producto"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-reg-a05-trigonometricas",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/g5-trigonometricas.jsx",
+      "nombre": "Derivadas de seno y coseno",
+      "concepto": "calculo-1/derivada-trigonometrica",
+      "subtema": "basicas",
+      "orden": 5,
+      "bases": [
+        "calculo-1/derivada-funcion"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-reg-a06-cadena",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/g6-cadena.jsx",
+      "nombre": "Regla de la cadena",
+      "concepto": "calculo-1/regla-cadena",
+      "subtema": "combinar",
+      "orden": 6,
+      "bases": [
+        "calculo-1/regla-potencia",
+        "calculo-1/composicion"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-reg-a07-implicita",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/g7-implicita.jsx",
+      "nombre": "Derivación implícita",
+      "concepto": "calculo-1/derivacion-implicita",
+      "subtema": "especiales",
+      "orden": 7,
+      "bases": [
+        "calculo-1/regla-cadena"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-reg-a08-logaritmo",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/g8-logaritmo.jsx",
+      "nombre": "Derivada del logaritmo",
+      "concepto": "calculo-1/derivada-logaritmo",
+      "subtema": "especiales",
+      "orden": 8,
+      "bases": [
+        "calculo-1/regla-cadena",
+        "calculo-1/leyes-logaritmos"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-reg-a09-estrategia",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/g9-estrategia.jsx",
+      "nombre": "¿Qué regla uso?",
+      "concepto": "calculo-1/reglas-derivacion",
+      "subtema": "especiales",
+      "orden": 9,
+      "bases": [
+        "calculo-1/regla-producto",
+        "calculo-1/regla-cociente",
+        "calculo-1/regla-cadena",
+        "calculo-1/derivada-logaritmo"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    }
+  ]
+}

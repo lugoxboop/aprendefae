@@ -1,0 +1,96 @@
+{
+  "materia": "calculo-1",
+  "tema": "interes-compuesto",
+  "estado": "preparacion",
+  "subtemas": [
+    {
+      "id": "compuesto",
+      "nombre": "Interés compuesto"
+    },
+    {
+      "id": "decidir",
+      "nombre": "Despejar y comparar"
+    }
+  ],
+  "piezas": [
+    {
+      "id": "c1-int-a01-simple-compuesto",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/i1-simple-compuesto.jsx",
+      "nombre": "Interés simple contra compuesto",
+      "concepto": "calculo-1/interes-simple-compuesto",
+      "subtema": "compuesto",
+      "orden": 1,
+      "bases": [
+        "calculo-1/modelo-lineal",
+        "calculo-1/funcion-exponencial"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-int-a02-formula",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/i2-formula.jsx",
+      "nombre": "La fórmula del interés compuesto",
+      "concepto": "calculo-1/interes-compuesto",
+      "subtema": "compuesto",
+      "orden": 2,
+      "bases": [
+        "calculo-1/interes-simple-compuesto",
+        "fundamentos/porcentajes"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-int-a03-continua",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/i3-continua.jsx",
+      "nombre": "Capitalización continua",
+      "concepto": "calculo-1/capitalizacion-continua",
+      "subtema": "compuesto",
+      "orden": 3,
+      "bases": [
+        "calculo-1/interes-compuesto",
+        "calculo-1/numero-e"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-int-a04-despejar",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/i4-despejar.jsx",
+      "nombre": "Despejar el tiempo o la tasa",
+      "concepto": "calculo-1/despejar-interes",
+      "subtema": "decidir",
+      "orden": 4,
+      "bases": [
+        "calculo-1/interes-compuesto",
+        "calculo-1/ecuacion-exponencial"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-int-a05-tasa-efectiva",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/i5-tasa-efectiva.jsx",
+      "nombre": "Comparar opciones: la tasa efectiva",
+      "concepto": "calculo-1/tasa-efectiva",
+      "subtema": "decidir",
+      "orden": 5,
+      "bases": [
+        "calculo-1/capitalizacion-continua"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    }
+  ]
+}

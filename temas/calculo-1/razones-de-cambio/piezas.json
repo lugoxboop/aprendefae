@@ -1,0 +1,93 @@
+{
+  "materia": "calculo-1",
+  "tema": "razones-de-cambio",
+  "estado": "preparacion",
+  "subtemas": [
+    {
+      "id": "contexto",
+      "nombre": "Razones de cambio en contexto"
+    },
+    {
+      "id": "marginal",
+      "nombre": "Análisis marginal"
+    }
+  ],
+  "piezas": [
+    {
+      "id": "c1-raz-a01-razon",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/z1-razon.jsx",
+      "nombre": "Razón de cambio en contexto",
+      "concepto": "calculo-1/razon-de-cambio",
+      "subtema": "contexto",
+      "orden": 1,
+      "bases": [
+        "calculo-1/razon-instantanea"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-raz-a02-costo-marginal",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/z2-costo-marginal.jsx",
+      "nombre": "Costo marginal",
+      "concepto": "calculo-1/costo-marginal",
+      "subtema": "marginal",
+      "orden": 2,
+      "bases": [
+        "calculo-1/razon-de-cambio"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-raz-a03-utilidad-marginal",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/z3-utilidad-marginal.jsx",
+      "nombre": "Ingreso y utilidad marginal",
+      "concepto": "calculo-1/ingreso-utilidad-marginal",
+      "subtema": "marginal",
+      "orden": 3,
+      "bases": [
+        "calculo-1/costo-marginal"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-raz-a04-promedio",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/z4-promedio.jsx",
+      "nombre": "Costo promedio y marginal",
+      "concepto": "calculo-1/costo-promedio",
+      "subtema": "marginal",
+      "orden": 4,
+      "bases": [
+        "calculo-1/costo-marginal"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-raz-a05-leer-tasa",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/z5-leer-tasa.jsx",
+      "nombre": "Leer la tasa en una frase",
+      "concepto": "calculo-1/interpretar-derivada",
+      "subtema": "contexto",
+      "orden": 5,
+      "bases": [
+        "calculo-1/razon-de-cambio",
+        "calculo-1/costo-marginal"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    }
+  ]
+}
