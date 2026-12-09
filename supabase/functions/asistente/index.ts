@@ -40,7 +40,7 @@ import { manejar } from "./manejador.js";
 import { opcionesDelModelo } from "./bruno.js";
 
 /* El sitio es una sola página en aprendefae.com; en local, el dev server. */
-const ORIGENES = ["https://aprendefae.com", "https://www.aprendefae.com", "http://localhost:5173"];
+const ORIGENES = ["https://planck.com.co", "https://www.planck.com.co", "https://aprendefae.com", "https://www.aprendefae.com", "http://localhost:5173"];
 
 /*
  * supabase-js manda además x-client-info (y otras según la versión). Si el
