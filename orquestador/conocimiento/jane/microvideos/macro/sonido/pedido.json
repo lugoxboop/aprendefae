@@ -381,6 +381,36 @@
       "voz": "jBlmi27XRORxjPquUeCh",
       "modelo": "eleven_v3",
       "texto": "Pía terminó el pastel de bodas que encargó Carmen. ¿Ya está listo?\n\nNo del todo: falta que Carmen lo acepte.\n\nPrimero, Pía saca los criterios de aceptación: tres pisos, sin nueces, flores blancas.\n\nLuego, Carmen inspecciona: mide, examina y compara contra cada criterio.\n\nTres pisos: sí. Sin nueces: sí. Flores blancas… son rosadas.\n\nAhora, una trampa. Calidad ya revisó el pastel. ¿Entonces ya está aceptado?\n\nNo. Controlar la calidad revisa que esté correcto. Validar el alcance es que el cliente lo acepte.\n\nLo que cumple, se firma: son los entregables aceptados.\n\nLo que no, se documenta con sus razones, y puede pedir un cambio para reparar el defecto.\n\nFelicidades: has validado el alcance.\n\n¿Para qué te sirve? Cada entrega queda aceptada por escrito, y nadie discute después.\n\nAhora te toca: escribe tres criterios de aceptación para algo que vas a entregar."
+    },
+    {
+      "id": "gp35f-calidad",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Un día el pan sale perfecto; al otro, quemado. ¿Qué es «buen pan»?\n\nSi nadie lo define, nadie lo puede comprobar.\n\nPrimero, Pía escribe el estándar: dorado, esponjoso y de cien gramos.\n\nLuego, lo vuelve métrica: cuántos panes salen quemados de cada cien. La meta: menos de dos.\n\nY dice cómo se medirá: Ramón pesa diez panes cada mañana y lo anota.\n\nPor último, quién responde y qué se hace si algo falla.\n\nAhora, una trampa. ¿«Que el pan quede rico» es una métrica?\n\nNo. Una métrica dice qué se mide y cómo. «Rico» no se puede medir así.\n\nFelicidades: has creado el plan de gestión de la calidad.\n\nCon sus métricas de calidad, que luego usa Controlar la Calidad.\n\n¿Para qué te sirve? Todos saben qué es «bien hecho» antes de empezar.\n\nAhora te toca: define una métrica de calidad para tu proyecto."
+    },
+    {
+      "id": "gp38f-comunicaciones",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "El carrito cambió de horario. Don Tito se enteró por un vecino; Carmen, nunca.\n\nNadie decidió quién avisa, a quién, ni cómo.\n\nPrimero, Pía anota qué necesita saber cada quien: Don Tito, el horario; Carmen, los pedidos.\n\nLuego elige el método. Interactivo: una llamada, en tiempo real.\n\nPush: un correo que se envía. Pull: un tablero que cada quien consulta.\n\nY arma la tabla: qué, a quién, cada cuánto, quién lo envía y por qué medio.\n\nAhora, una trampa. Pía envió el correo. ¿Ya sabe que Carmen lo entendió?\n\nNo. Push asegura que sale, no que llegue ni que se entienda.\n\nFelicidades: has creado el plan de gestión de las comunicaciones.\n\nTambién dice cómo escalar un asunto cuando se traba.\n\n¿Para qué te sirve? Cada quien se entera de lo suyo, a tiempo y por su medio.\n\nAhora te toca: haz una tabla con qué, a quién, cuándo y cómo se comunica en tu proyecto."
+    },
+    {
+      "id": "gp39f-plan-riesgos",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Pía planea la feria del domingo. ¿Y si llueve? ¿Y si llega un pedido enorme?\n\nSi cada quien juzga a su manera, nadie se pone de acuerdo.\n\nPrimero, Pía decide cómo se gestionarán los riesgos: quién lo hace, con qué dinero y cada cuánto.\n\nLuego, las categorías: técnicos, del clima, de dinero y de personas.\n\nDespués, qué es probabilidad alta: pasa más de la mitad de las veces. Baja: casi nunca.\n\nY qué es impacto alto: más de un día de atraso, o más de quinientos mil pesos.\n\nCon eso arma la matriz de probabilidad e impacto.\n\nAhora, una trampa. ¿Este plan ya dice qué riesgos tiene el proyecto?\n\nNo. Dice cómo se van a gestionar. Encontrarlos es Identificar los Riesgos.\n\nFelicidades: has creado el plan de gestión de los riesgos.\n\n¿Para qué te sirve? Todos miden los riesgos con la misma regla.\n\nAhora te toca: escribe qué es impacto alto en tu proyecto, y tres categorías de riesgo."
+    },
+    {
+      "id": "gp44f-adquisiciones",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Pía necesita un toldo nuevo. ¿Lo cose el equipo o lo compra hecho?\n\nDecidir a ojo puede salir caro.\n\nPrimero, el análisis de hacer o comprar: hacerlo cuesta trescientos mil y tres semanas; comprarlo, cuatrocientos mil y una semana.\n\nAdemás, el equipo no tiene máquina para coser lona. Pía decide comprar.\n\nLuego escribe el enunciado del trabajo: lona roja, cuatro metros, entrega el viernes.\n\nDespués, los criterios para elegir proveedor: costo, plazo y experiencia.\n\nAhora, una trampa. ¿El enunciado del trabajo lleva todo el alcance del proyecto?\n\nNo. Solo la parte que se compra, la que irá en el contrato.\n\nFelicidades: has planificado las adquisiciones.\n\nQuedan el plan de gestión de las adquisiciones, la decisión de hacer o comprar, el enunciado del trabajo y los criterios de selección.\n\n¿Para qué te sirve? Compras lo que de verdad conviene, y el proveedor sabe exactamente qué entregar.\n\nAhora te toca: decide si harías o comprarías una pieza de tu proyecto, y por qué."
+    },
+    {
+      "id": "gp45f-involucramiento",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Don Tito, el dueño del local, no sabe nada de la feria. Y su permiso es clave.\n\n¿Cómo lo suma Pía al proyecto?\n\nPrimero, dibuja una tabla con cinco niveles: desconocedor, reticente, neutral, de apoyo y líder.\n\nLuego marca con una C dónde está hoy cada interesado: Don Tito, desconocedor.\n\nY con una D, dónde debería estar: Don Tito, de apoyo.\n\nRamón ya es líder: la C y la D caen en la misma casilla.\n\nAhora, una trampa. ¿Hay que llevar a todos los interesados a «líder»?\n\nNo. Solo hasta donde el proyecto lo necesita.\n\nFelicidades: has creado la matriz de evaluación del involucramiento.\n\nLa distancia entre la C y la D dice dónde poner el esfuerzo, y alimenta el plan de involucramiento de los interesados.\n\n¿Para qué te sirve? Sabes a quién buscar primero, y hasta dónde llevarlo.\n\nAhora te toca: ubica a tres interesados de tu proyecto en la matriz, con su nivel actual y el deseado."
     }
   ],
   "efectos": [
