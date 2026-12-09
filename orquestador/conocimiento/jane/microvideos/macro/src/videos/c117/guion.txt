@@ -1,0 +1,21 @@
+Subir un impuesto puede bajar lo que recauda el Estado. ¿Cómo así?
+
+Con tarifa cero, Ramiro recauda cero.
+
+Sube la tarifa y el recaudo crece. Pero cada punto más encoge la base: se produce o se declara menos.
+
+En este modelo simple, la base es cien, por uno menos te. Recaudo: cien te menos cien te al cuadrado.
+
+Con tarifa del cien por ciento, ¿recauda todo, o nada?
+
+Nada: la base llega a cero. En el camino, el recaudo tocó techo.
+
+Derivas: cien menos doscientos te. Igual a cero: te igual a cero coma cinco.
+
+Segunda derivada negativa: es un máximo. Recaudo: veinticinco.
+
+Felicidades: has creado tu primer modelo de optimización. Modelas, derivas, igualas a cero y compruebas.
+
+Es la idea de la curva de Laffer. Que hay un techo se acepta; dónde queda, se discute.
+
+Ahora te toca: encuentra la tarifa óptima con otra base.

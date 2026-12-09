@@ -1,0 +1,21 @@
+Una deuda de cien que sube diez por año se duplica en diez años. Una que sube el diez por ciento, en poco más de siete.
+
+Inés sigue una deuda de cien mil millones de dólares, al diez por ciento anual.
+
+Primer año: cien por uno coma uno. Ciento diez.
+
+Segundo año: ¿ciento veinte, o ciento veintiuno?
+
+Ciento veintiuno: el diez por ciento ahora es de ciento diez. Crece sobre lo que ya creció.
+
+Cada año multiplicas otra vez por uno coma uno.
+
+Para no repetirlo, usas un exponente: cien, por uno coma uno a la te.
+
+Felicidades: has creado una función exponencial. La variable va en el exponente.
+
+Al principio parece lenta. Después, se dispara.
+
+La lineal suma lo mismo cada año. La exponencial multiplica por lo mismo.
+
+Ahora te toca: ¿qué tabla suma y cuál multiplica?

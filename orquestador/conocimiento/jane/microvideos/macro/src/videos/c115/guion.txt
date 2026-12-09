@@ -1,0 +1,21 @@
+La tensión entre dos países subió, bajó y volvió a subir. ¿Cuándo tocó techo?
+
+El índice de Inés: te al cubo, menos seis te al cuadrado, más nueve te, más diez.
+
+En un techo o en un piso, la pendiente es cero.
+
+Derivas: tres te al cuadrado, menos doce te, más nueve. Igual a cero.
+
+Factorizas: tres, por te menos uno, por te menos tres. Puntos críticos: uno y tres.
+
+¿Techo o piso? Lo dice la segunda derivada: seis te menos doce.
+
+En uno da menos seis. ¿Techo, o piso?
+
+Techo: la curva se dobla hacia abajo. Máximo local: catorce.
+
+En tres da más seis: se dobla hacia arriba. Mínimo local: diez.
+
+El error de siempre: creer que todo punto crítico es techo o piso. Te al cubo, en cero, no es ninguno.
+
+Deriva, iguala a cero y clasifica. Ahora te toca.

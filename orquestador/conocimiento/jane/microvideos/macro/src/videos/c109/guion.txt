@@ -1,0 +1,21 @@
+La hoja de cálculo dice: división entre cero. Pero la respuesta existe.
+
+La fórmula de Sofía: equis al cuadrado menos nueve, entre equis menos tres. En tres da cero entre cero.
+
+Así que se acerca. Dos coma nueve da cinco coma nueve.
+
+Dos coma noventa y nueve: cinco coma noventa y nueve.
+
+Por el otro lado, tres coma cero uno da seis coma cero uno.
+
+¿A qué valor se acerca: a cero, o a seis?
+
+A seis. Aunque en tres no haya valor.
+
+Felicidades: has creado el límite. Cuando equis tiende a tres, el límite es seis.
+
+En la gráfica, una recta con un hueco. El límite mira hacia dónde va, no lo que pasa en el punto.
+
+Si cada lado se acercara a un número distinto, el límite no existiría.
+
+Ahora te toca: completa la tabla.

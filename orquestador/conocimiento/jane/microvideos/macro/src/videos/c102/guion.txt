@@ -1,0 +1,21 @@
+Dos países se endeudan. ¿Cuál se endeuda más rápido?
+
+Inés, de la Cancillería, mira el país A: en dos mil veinte debía el cincuenta por ciento de su PIB. En dos mil veinticuatro, el setenta.
+
+Cuánto subió: veinte puntos. Es el cambio en ye.
+
+En cuánto tiempo: cuatro años. Es el cambio en equis.
+
+Divides: cinco puntos por año.
+
+¿Y si restas al revés, el viejo menos el nuevo? ¿Cambia?
+
+No: menos veinte entre menos cuatro sigue dando cinco.
+
+Felicidades: has creado la pendiente. Cambio en ye, sobre cambio en equis.
+
+El país B empezó más abajo, pero también sube cinco por año. Misma pendiente: rectas paralelas.
+
+Y si las pendientes multiplicadas dan menos uno, las rectas se cortan en ángulo recto: son perpendiculares.
+
+Ahora te toca: di qué país se endeuda más rápido.
