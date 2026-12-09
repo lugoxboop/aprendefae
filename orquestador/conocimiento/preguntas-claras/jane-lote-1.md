@@ -12,10 +12,10 @@ Orden de Mateo del 9-dic (`orquestador/conocimiento/preguntas-claras.md`). Para 
 
 | Pieza de Jane | Revisadas | Reescritas (solo texto) | Prueba en frío |
 |---|---|---|---|
-| Preguntas dentro de los 101 microvideos (GP 68, Macro 9, Logística 24) | 157 | 0 por ahora (9 fallan: van con voz nueva, ver abajo) | 148 pasan, 9 fallan |
+| Preguntas dentro de los 101 microvideos (GP 68, Macro 9, Logística 24) | 157 | 9 (voz nueva, ver punto 3) | 148 pasan; las 9 que fallaban, regrabadas: 8 de 8 pasan |
 | Simulador «Arma tu acta» (GP): saludo + 12 consignas + mensaje de reintento | 14 | 14 | 12 de 12 pasan tras la 2.ª vuelta |
 | Títulos de los 68 Aprender de GP (lo que ve el estudiante en el camino) | 68 | 12 | — (no son preguntas) |
-| **Total** | **239** | **26** | **160 de 169 preguntas pasan** |
+| **Total** | **239** | **35** | **todas las preguntas pasan** |
 
 Fuera de este lote, porque no son mías: las lecciones de Logística (`lecciones-*.js`), los títulos y textos de las pantallas de Macro (spec de Gen) y todos los Hacer. «El mango de Toby» ya estaba retirado.
 
@@ -67,25 +67,29 @@ La tarjeta parte el título en «concepto: historia», así que el término de l
 
 Los títulos de los capítulos 4 a 13 ya empiezan con el nombre exacto del proceso: no se tocan.
 
-## 3. Las 9 preguntas de video que fallan (necesitan voz nueva)
+## 3. Las 9 líneas de voz que fallaban: regrabadas (Mateo eligió «Sí, renarrar las 9», 9-dic)
 
-En los videos, el texto es la voz: la transcripción debe decir exactamente lo que se oye. Cambiar solo el texto la descuadraría. Por eso estas 9 **no se cambian en este lote**: se proponen para renarrar la última línea (o dos) y volver a renderizar, con aprobación de Mateo. Casi todas son el cierre «Ahora te toca», que apunta a la actividad de Gen sin decir qué hay que hacer.
+Solo se regrabó la última frase de cada video, con la misma voz (Brian, ElevenLabs), y se empalmó a la narración original con el volumen igualado. Cada cierre ahora nombra la tarea de la actividad que sigue. Los videos se volvieron a renderizar completos, con la mezcla a −16 LUFS como los publicados.
 
-| Video | Antes | Por qué falla | Propuesta |
+| Video | Antes | Después | Actividad a la que apunta |
 |---|---|---|---|
-| GP-04 La grieta | (l. 4) Pía tiene que bajar costos, o pierde clientes. / (l. 12) Ahora clasifica: ¿en qué categoría cae cada empujón? | «bajar costos» cabe en dos categorías | (l. 4) Pía tiene que cambiar su estrategia para competir, o pierde clientes. / (l. 12) Ahora te toca: en la actividad, pon cada empujón en su categoría. |
-| GP-06 Tres sedes | Ahora te toca: ¿cada caso es un proyecto, un programa o un portafolio? | «cada caso» sin casos | Ahora te toca: en la actividad verás varios casos. Decide si cada uno es proyecto, programa o portafolio. |
-| GP-07 Cancelar a tiempo | Ahora te toca: estás en el punto de revisión. ¿Qué decides? | no dice de qué proyecto ni qué opciones | Ahora te toca: en la actividad, tú decides en cada punto de revisión de fase: seguir, cambiar o terminar. |
-| GP-09 La boda | Ahora te toca: ¿a qué área pertenece cada problema de la boda? | el video muestra tareas, no problemas | Ahora te toca: en la actividad, une cada tarea de la boda con su área de conocimiento. |
-| GP-10 Tres millones | Ahora te toca: ¿esto es un dato, información o un informe? | «esto» sin referente | Ahora te toca: en la actividad, clasifica cada frase como dato, información o informe. |
-| GP-15 La lluvia | Ahora te toca: ¿esto es un factor interno, un factor externo o un activo de la organización? | «esto» sin referente | Ahora te toca: en la actividad, clasifica cada elemento: factor ambiental interno, externo o activo de los procesos de la organización. |
-| GP-16 Director sin poder | Ahora te toca: en tu organización, ¿cuánto manda el director del proyecto? | el estudiante puede no tener organización | Ahora te toca: en la actividad, mira cada organización y di cuánta autoridad tiene su director del proyecto. |
-| GP-18 Triángulo | Ahora te toca: ¿qué habilidad le falta a cada director? | solo se vio a Ramón, y le faltan dos | Ahora te toca: en la actividad conocerás a otros directores. Di qué habilidad del Triángulo de Talentos le falta a cada uno. |
-| LG-02 Ocho palancas | Ninguna palanca es gratis: cada una tiene su costo. ¿Cuál moverías primero? | pide elegir por costo sin dar costos | Ninguna palanca es gratis: cada una tiene su costo. En los próximos videos, Tomás los compara con números. |
+| GP-04 | Ahora clasifica: ¿en qué categoría cae cada empujón? | Ahora te toca: en la actividad, lee cada caso y ponle el sello de su categoría. | H03 El sello del porqué |
+| GP-06 | Ahora te toca: ¿cada caso es un proyecto, un programa o un portafolio? | Ahora te toca: en la actividad, ubica cada iniciativa. ¿Es un proyecto, un programa o un portafolio? | H05 Arma el mapa de Altamira |
+| GP-07 | Ahora te toca: estás en el punto de revisión. ¿Qué decides? | Ahora te toca: en la actividad, llegas a cada punto de revisión de fase y decides qué hacer. | H07 La puerta de fase |
+| GP-09 | Ahora te toca: ¿a qué área pertenece cada problema de la boda? | Ahora te toca: en la actividad, conecta cada problema con su área de conocimiento. | H09 La central de la obra |
+| GP-10 | Ahora te toca: ¿esto es un dato, información o un informe? | Ahora te toca: en la actividad, decide si cada pieza es un dato, información o un informe. | H10 Del grano a la taza |
+| GP-15 | Ahora te toca: ¿esto es un factor interno, un factor externo o un activo de la organización? | Ahora te toca: en la actividad, decide si cada caso es un factor ambiental de la empresa o un activo de los procesos de la organización. | H15 ¿Lo controlas o te controla? |
+| GP-16 | Ahora te toca: en tu organización, ¿cuánto manda el director del proyecto? | Ahora te toca: en la actividad, gira el dial y mira cuánto manda el director del proyecto en cada estructura. | H17 El dial de la autoridad |
+| GP-18 | Ahora te toca: ¿qué habilidad le falta a cada director? | Ahora te toca: en la actividad, pon cada conducta en la habilidad del triángulo que fortalece. | C03-H03 El taburete de tres patas |
+| LG-02 | Ninguna palanca es gratis: cada una tiene su costo. ¿Cuál moverías primero? | Ninguna palanca es gratis: cada una tiene su costo. En los próximos videos, Tomás compara esos costos con números. | (los videos LG-05 a LG-07 y LG-12 comparan los costos) |
 
-Gen: si alguna propuesta no calza con lo que pide el Hacer de ese tema, corrígela antes de que se renarre.
+En GP-18 el cartel del cierre pasa de «¿qué le falta?» a «¿qué fortalece?», para que diga lo mismo que la voz. LG-02 ya no pregunta: la pregunta pedía elegir por costo sin dar costos.
 
-Nota del verificador sobre LG-15 (suavización con tendencia, «10 + 0,3 × 1 = 10,3»): usa la forma de Jacobs (T = T anterior + δ × error), y sus cifras se verificaron contra el PDF el 2-dic. No se cambia.
+**Prueba en frío de los cierres nuevos:** 8 de 8 preguntas pasan. LG-02 ya no es una pregunta: el verificador lo marcó porque no pide nada, que es justo lo que se buscaba.
+
+**Revisión cuadro por cuadro:** hojas de contactos del cierre de los 9 videos. Los subtítulos dicen lo mismo que la voz, y los carteles y el «?» entran con sus palabras. El final de cada video se alarga entre 2 y 4 s.
+
+Los videos finales están en la carpeta del proyecto `jane/microvideos/preguntas-claras/`. En el PR quedan las copias 720×1280 y las transcripciones nuevas, que solo llegan a estudiantes cuando se fusione.
 
 ## La causa (para `preguntas-claras.md`)
 - Jane: los cierres «Ahora te toca» se escribieron pensando en la actividad que venía después, y por eso dicen «esto» o «cada caso» sin mostrarlos; el video tiene que cerrar con la tarea dicha completa. En el simulador, cada consigna juntaba dos o tres preguntas en vez de nombrar el componente y pedir una tarea.

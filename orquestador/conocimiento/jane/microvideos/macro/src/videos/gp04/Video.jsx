@@ -29,7 +29,7 @@ const M = {
   legales: W(9, "legales", 0.25), satisfacer: W(9, "Satisfacer", 0.55), interesados: W(9, "interesados.", 0.95),
   estrategia: W(10, "estrategia", 0.25), tecnologia: W(10, "tecnología.", 0.4), crear: W(10, "Crear,", 0.5), productos: W(10, "productos", 0.85),
   detras: W(11, "Detrás", 0.1), varios: W(11, "varios.", 0.95),
-  clasifica: W(12, "clasifica:", 0.2), nacer12: W(12, "categoría", 0.6), proyecto12: W(12, "empujón?", 0.95),
+  clasifica: W(12, "toca:", 0.2), nacer12: W(12, "sello", 0.6), proyecto12: W(12, "categoría.", 0.95),
 };
 
 const PLANOS = [
@@ -246,5 +246,5 @@ const CLAVE = /^(grieta|grieta\.|categorías|categoría|factores|factores\.|lega
 
 export const DURACION = T.DURACION_S;
 export const GP04 = ({ sinSonido = false }) => (
-  <VideoMicro T={T} planos={PLANOS} pinta={pinta} sfx={SFX} clave={CLAVE} arte={ARTE} audio="audio/gp04-grieta-que-manda-v2.mp3" sinSonido={sinSonido} />
+  <VideoMicro T={T} planos={PLANOS} pinta={pinta} sfx={SFX} clave={CLAVE} arte={ARTE} audio="audio/gp04-grieta-que-manda-v3.mp3" sinSonido={sinSonido} />
 );

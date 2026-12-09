@@ -27,7 +27,7 @@ const M = {
   febrero: W(8, "Febrero", 0.05), descuentos: W(8, "descuentos.", 0.45),
   influir: W(9, "influir", 0.4), precios: W(9, "precios,", 0.6), publicidad: W(9, "publicidad", 0.8),
   ordenes: W(10, "órdenes", 0.25), despues: W(10, "después,", 0.5), mezclar: W(10, "mezclar", 0.7), opuesta: W(10, "opuesta.", 0.95),
-  gratis: W(11, "gratis:", 0.2), costo: W(11, "costo.", 0.5), primero: W(11, "primero?", 0.95),
+  gratis: W(11, "gratis:", 0.2), costo: W(11, "costo.", 0.5), primero: W(11, "números.", 0.95),
 };
 const RETO = { t0: E(8) + 0.2, a: "Capacidad", b: "Demanda", gana: "b", y: 470 };
 const GOLPES = [{ t: 0.1, f: 1 }, { t: M.tres - 0.1, f: 0.5 }, { t: M.subcontratar, f: 0.5 }, { t: RETO.t0 + RETO_S, f: 0.6 }, { t: M.gratis, f: 0.7 }];
@@ -172,4 +172,4 @@ fx(S(11) - 0.3, "whoosh", 0.35); fx(M.gratis - 0.2, "golpe", 0.35); fx(M.costo -
 const CLAVE = /^(capacidad:?|demanda:?|inventario|contratar|despedir|extra|ocioso|subcontratar|parcial|influir|pendientes|opuesta)[.,:;?…!¡»]*$/i;
 export const DURACION = T.DURACION_S;
 export const RETO_SILENCIO = [RETO.t0 - 0.2, RETO.t0 + RETO_S];
-export const LG02 = marcoLG({ T, planos: PLANOS, pinta, sfx: SFX, clave: CLAVE, audio: "audio/lg02-ocho-palancas.mp3", golpes: GOLPES, reto: RETO });
+export const LG02 = marcoLG({ T, planos: PLANOS, pinta, sfx: SFX, clave: CLAVE, audio: "audio/lg02-ocho-palancas-v3.mp3", golpes: GOLPES, reto: RETO });

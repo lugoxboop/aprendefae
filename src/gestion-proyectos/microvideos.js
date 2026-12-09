@@ -75,7 +75,7 @@ export const MICROVIDEOS = {
   "gp26-fun-a04-grieta-que-manda": {
     src: "/gestion-proyectos/videos/gp04-grieta-que-manda.mp4",
     poster: "/gestion-proyectos/videos/gp04-grieta-que-manda-poster.webp",
-    segundos: 60,
+    segundos: 62,
     titulo: "La grieta que manda",
     transcripcion: [
       "A veces la idea de un proyecto no sale del gerente. Sale de una grieta.",
@@ -89,7 +89,7 @@ export const MICROVIDEOS = {
       "Cumplir requisitos regulatorios, legales o sociales. Satisfacer a los interesados.",
       "Cambiar la estrategia o la tecnología. Crear, mejorar o reparar productos, procesos o servicios.",
       "Detrás de cada proyecto hay uno de estos empujones, o varios.",
-      "Ahora clasifica: ¿en qué categoría cae cada empujón?",
+      "Ahora te toca: en la actividad, lee cada caso y ponle el sello de su categoría.",
     ],
   },
   "gp26-fun-a05-fiesta-desbordada": {
@@ -115,7 +115,7 @@ export const MICROVIDEOS = {
   "gp26-fun-a06-tres-sedes": {
     src: "/gestion-proyectos/videos/gp06-tres-sedes.mp4",
     poster: "/gestion-proyectos/videos/gp06-tres-sedes-poster.webp",
-    segundos: 76,
+    segundos: 79,
     titulo: "Tres sedes no son un proyecto gigante",
     transcripcion: [
       "Un programa no es un proyecto grande. Mira por qué.",
@@ -129,13 +129,13 @@ export const MICROVIDEOS = {
       "Decide qué va primero y a qué le pone plata, según hacia dónde quiere llevar el negocio.",
       "Ese conjunto, gestionado como grupo para alcanzar objetivos estratégicos, es un portafolio.",
       "Proyecto, programa y portafolio: tres maneras de mirar el trabajo, no tres tamaños de obra.",
-      "Ahora te toca: ¿cada caso es un proyecto, un programa o un portafolio?",
+      "Ahora te toca: en la actividad, ubica cada iniciativa. ¿Es un proyecto, un programa o un portafolio?",
     ],
   },
   "gp26-fun-a07-cancelar-a-tiempo": {
     src: "/gestion-proyectos/videos/gp07-cancelar-a-tiempo.mp4",
     poster: "/gestion-proyectos/videos/gp07-cancelar-a-tiempo-poster.webp",
-    segundos: 71,
+    segundos: 74,
     titulo: "Cancelar a tiempo",
     transcripcion: [
       "Cancelar un proyecto a tiempo también puede ser un acierto.",
@@ -149,7 +149,7 @@ export const MICROVIDEOS = {
       "Gastaron en un estudio, no en una app que nadie iba a usar.",
       "Todas las fases juntas, del inicio a la conclusión, forman el ciclo de vida del proyecto.",
       "Si el alcance se define al principio, el ciclo es predictivo; si se define iteración por iteración, es adaptativo.",
-      "Ahora te toca: estás en el punto de revisión. ¿Qué decides?",
+      "Ahora te toca: en la actividad, llegas a cada punto de revisión de fase y decides qué hacer.",
     ],
   },
   "gp26-fun-a08-cinco-grupos": {
@@ -175,7 +175,7 @@ export const MICROVIDEOS = {
   "gp26-fun-a09-diez-areas": {
     src: "/gestion-proyectos/videos/gp09-diez-areas.mp4",
     poster: "/gestion-proyectos/videos/gp09-diez-areas-poster.webp",
-    segundos: 69,
+    segundos: 71,
     titulo: "La boda de Carmen",
     transcripcion: [
       "Una boda tiene las diez áreas de la dirección de proyectos. Mira.",
@@ -189,13 +189,13 @@ export const MICROVIDEOS = {
       "Y las familias, que pueden afectar la boda o verse afectadas por ella: interesados.",
       "Son las diez áreas de conocimiento, y cada una tiene sus propios procesos.",
       "Cruzadas con los cinco grupos de procesos, la guía describe cuarenta y nueve procesos.",
-      "Ahora te toca: ¿a qué área pertenece cada problema de la boda?",
+      "Ahora te toca: en la actividad, conecta cada problema con su área de conocimiento.",
     ],
   },
   "gp26-fun-a10-datos-informes": {
     src: "/gestion-proyectos/videos/gp10-datos-informes.mp4",
     poster: "/gestion-proyectos/videos/gp10-datos-informes-poster.webp",
-    segundos: 69,
+    segundos: 71,
     titulo: "Gastamos tres millones",
     transcripcion: [
       "«Gastamos tres millones» no dice nada.",
@@ -209,7 +209,7 @@ export const MICROVIDEOS = {
       "Ese es el informe de desempeño del trabajo: está hecho para tomar decisiones.",
       "Carmen lo lee y decide: paremos el gasto en adornos.",
       "Datos en bruto, información en contexto, informes para decidir.",
-      "Ahora te toca: ¿esto es un dato, información o un informe?",
+      "Ahora te toca: en la actividad, decide si cada pieza es un dato, información o un informe.",
     ],
   },
   "gp26-fun-a11-adaptar": {
@@ -296,7 +296,7 @@ export const MICROVIDEOS = {
   "gp26-fun-a15-eef-opa": {
     src: "/gestion-proyectos/videos/gp15-eef-opa.mp4",
     poster: "/gestion-proyectos/videos/gp15-eef-opa-poster.webp",
-    segundos: 74,
+    segundos: 76,
     titulo: "La lluvia no está en tu plan",
     transcripcion: [
       "La lluvia no está en tu plan, pero manda en tu obra.",
@@ -310,13 +310,13 @@ export const MICROVIDEOS = {
       "Esos son los activos de los procesos de la organización.",
       "Sus planes, procesos, políticas, procedimientos y lo que la organización ya sabe.",
       "Los factores te condicionan; los activos los usas, y lo aprendido se suma a lo que la organización sabe.",
-      "Ahora te toca: ¿esto es un factor interno, un factor externo o un activo de la organización?",
+      "Ahora te toca: en la actividad, decide si cada caso es un factor ambiental de la empresa o un activo de los procesos de la organización.",
     ],
   },
   "gp26-fun-a16-estructuras": {
     src: "/gestion-proyectos/videos/gp16-estructuras.mp4",
     poster: "/gestion-proyectos/videos/gp16-estructuras-poster.webp",
-    segundos: 76,
+    segundos: 79,
     titulo: "Director sin poder",
     transcripcion: [
       "Puedes ser director del proyecto y no poder decidir casi nada.",
@@ -330,7 +330,7 @@ export const MICROVIDEOS = {
       "Una PMO de apoyo aconseja y presta plantillas: ejerce un control reducido.",
       "Una de control exige que se usen sus métodos y plantillas: control moderado.",
       "Y una directiva dirige ella misma los proyectos: control elevado.",
-      "Ahora te toca: en tu organización, ¿cuánto manda el director del proyecto?",
+      "Ahora te toca: en la actividad, gira el dial y mira cuánto manda el director del proyecto en cada estructura.",
     ],
   },
   "gp26-fun-a17-esfera": {
@@ -355,7 +355,7 @@ export const MICROVIDEOS = {
   "gp26-fun-a18-triangulo": {
     src: "/gestion-proyectos/videos/gp18-triangulo.mp4",
     poster: "/gestion-proyectos/videos/gp18-triangulo-poster.webp",
-    segundos: 73,
+    segundos: 75,
     titulo: "Cronograma perfecto, proyecto hundido",
     transcripcion: [
       "Ramón tiene un cronograma perfecto. Y su proyecto igual se está hundiendo.",
@@ -368,7 +368,7 @@ export const MICROVIDEOS = {
       "La tercera es el liderazgo: guiar, motivar y dirigir al equipo.",
       "Las investigaciones dicen que lo técnico es esencial, pero no basta.",
       "Para ser más eficaz, el director necesita un equilibrio de las tres.",
-      "Ahora te toca: ¿qué habilidad le falta a cada director?",
+      "Ahora te toca: en la actividad, pon cada conducta en la habilidad del triángulo que fortalece.",
     ],
   },
   "gp26-fun-a19-liderar": {

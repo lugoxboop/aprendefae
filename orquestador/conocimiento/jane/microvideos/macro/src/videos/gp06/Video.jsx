@@ -236,5 +236,5 @@ const CLAVE = /^(programa|programa:|proyecto|proyecto:|proyectos|portafolio|port
 
 export const DURACION = T.DURACION_S;
 export const GP06 = ({ sinSonido = false }) => (
-  <VideoMicro T={T} planos={PLANOS} pinta={pinta} sfx={SFX} clave={CLAVE} arte={ARTE} audio="audio/gp06-tres-sedes-v2.mp3" sinSonido={sinSonido} />
+  <VideoMicro T={T} planos={PLANOS} pinta={pinta} sfx={SFX} clave={CLAVE} arte={ARTE} audio="audio/gp06-tres-sedes-v3.mp3" sinSonido={sinSonido} />
 );

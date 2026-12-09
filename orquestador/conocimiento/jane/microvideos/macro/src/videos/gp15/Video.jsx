@@ -29,7 +29,7 @@ const M = {
   activos: W(9, "activos", 0.3), organizacion9: W(9, "organización.", 0.95),
   planes: W(10, "planes,", 0.1), procesos: W(10, "procesos,", 0.25), politicas: W(10, "políticas,", 0.4), procedimientos: W(10, "procedimientos", 0.55), sabe10: W(10, "sabe.", 0.95),
   condicionan: W(11, "condicionan;", 0.2), usas: W(11, "usas,", 0.45), aprendido: W(11, "aprendido", 0.65), sabe11: W(11, "sabe.", 0.95),
-  toca: W(12, "toca:", 0.1), interno: W(12, "interno,", 0.45), externo: W(12, "externo", 0.65), activo: W(12, "activo", 0.85),
+  toca: W(12, "toca:", 0.1), interno: W(12, "ambiental", 0.45), externo: W(12, "empresa", 0.65), activo: W(12, "activo", 0.85),
 };
 
 const PLANOS = [
@@ -199,5 +199,5 @@ const CLAVE = /^(factores|ambientales|empresa|externos|internos|activos|procesos
 
 export const DURACION = T.DURACION_S;
 export const GP15 = ({ sinSonido = false }) => (
-  <VideoMicro T={T} planos={PLANOS} pinta={pinta} sfx={SFX} clave={CLAVE} arte={ARTE} audio="audio/gp15-eef-opa.mp3" sinSonido={sinSonido} />
+  <VideoMicro T={T} planos={PLANOS} pinta={pinta} sfx={SFX} clave={CLAVE} arte={ARTE} audio="audio/gp15-eef-opa-v3.mp3" sinSonido={sinSonido} />
 );

@@ -26,7 +26,7 @@ const M = {
   informe9: W(9, "informe", 0.3), decisiones: W(9, "decisiones.", 0.95),
   lee: W(10, "lee", 0.2), decide: W(10, "decide:", 0.4), adornos: W(10, "adornos.", 0.95),
   datos11: W(11, "Datos", 0.05), informacion11: W(11, "información", 0.35), informes11: W(11, "informes", 0.7), decidir: W(11, "decidir.", 0.95),
-  toca: W(12, "toca:", 0.15), dato12: W(12, "dato,", 0.5), informe12: W(12, "informe?", 0.95),
+  toca: W(12, "toca:", 0.15), dato12: W(12, "dato,", 0.5), informe12: W(12, "informe.", 0.95),
 };
 
 const PLANOS = [
@@ -210,5 +210,5 @@ const CLAVE = /^(datos|desempeño|bruto|información|contexto|informe|informes|d
 
 export const DURACION = T.DURACION_S;
 export const GP10 = ({ sinSonido = false }) => (
-  <VideoMicro T={T} planos={PLANOS} pinta={pinta} sfx={SFX} clave={CLAVE} arte={ARTE} audio="audio/gp10-datos-informes.mp3" sinSonido={sinSonido} />
+  <VideoMicro T={T} planos={PLANOS} pinta={pinta} sfx={SFX} clave={CLAVE} arte={ARTE} audio="audio/gp10-datos-informes-v3.mp3" sinSonido={sinSonido} />
 );

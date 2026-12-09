@@ -28,7 +28,7 @@ const M = {
   tercera: W(8, "tercera", 0.1), liderazgo: W(8, "liderazgo:", 0.35), guiar: W(8, "guiar,", 0.5), motivar: W(8, "motivar", 0.65), dirigir: W(8, "dirigir", 0.8),
   esencial: W(9, "esencial,", 0.6), basta: W(9, "basta.", 0.95),
   eficaz: W(10, "eficaz,", 0.25), equilibrio: W(10, "equilibrio", 0.75), tres10: W(10, "tres.", 0.95),
-  toca: W(11, "toca:", 0.15), habilidad: W(11, "habilidad", 0.4), director11: W(11, "director?", 0.95),
+  toca: W(11, "toca:", 0.15), habilidad: W(11, "habilidad", 0.4), director11: W(11, "fortalece.", 0.95),
 };
 
 const PLANOS = [
@@ -146,7 +146,7 @@ function Cierre({ t }) {
   const cam = mover(t, { s: 1.08, x: 540, y: 1000 }, [{ a: S(11), b: T.DURACION_S, s: 1.0, x: 540, y: 968 }]);
   return (
     <Escena cam={cam} fondo="art/oficina.jpg" filtro="blur(6px)" velo={0.25}>
-      <Cartel x={540} y={400} txt="⚡ ¿qué le falta?" p={rampa(t, M.toca - 0.2, 0.35)} tam={70} fondo={MANGO} />
+      <Cartel x={540} y={400} txt="⚡ ¿qué fortalece?" p={rampa(t, M.toca - 0.2, 0.35)} tam={70} fondo={MANGO} />
       {V.map((v, k) => (
         <div key={k} style={{ position: "absolute", left: 200 + k * 340 - 80, top: 640, width: 160, height: 160, borderRadius: "50%", background: v.col, border: `8px solid ${TINTA}`, display: "flex", alignItems: "center", justifyContent: "center", fontSize: 78, transform: `scale(${rebote(rampa(t, M.habilidad - 0.4 + k * 0.15, 0.35)) * (1 + 0.1 * Math.sin(t * 5 + k * 2))})` }}>{v.ic}</div>
       ))}
@@ -180,5 +180,5 @@ const CLAVE = /^(Triángulo|Talentos|técnica|estratégica|negocios|liderazgo|eq
 
 export const DURACION = T.DURACION_S;
 export const GP18 = ({ sinSonido = false }) => (
-  <VideoMicro T={T} planos={PLANOS} pinta={pinta} sfx={SFX} clave={CLAVE} arte={ARTE} audio="audio/gp18-triangulo.mp3" sinSonido={sinSonido} />
+  <VideoMicro T={T} planos={PLANOS} pinta={pinta} sfx={SFX} clave={CLAVE} arte={ARTE} audio="audio/gp18-triangulo-v3.mp3" sinSonido={sinSonido} />
 );

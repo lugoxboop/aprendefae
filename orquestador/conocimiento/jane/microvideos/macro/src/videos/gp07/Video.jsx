@@ -28,7 +28,7 @@ const M = {
   gastaron: W(9, "Gastaron", 0.1), estudio9: W(9, "estudio,", 0.35), app9: W(9, "app", 0.6), usar: W(9, "usar.", 0.95),
   fases10: W(10, "fases", 0.1), inicio: W(10, "inicio", 0.35), conclusion: W(10, "conclusión,", 0.55), ciclo: W(10, "ciclo", 0.75),
   principio: W(11, "principio,", 0.3), predictivo: W(11, "predictivo;", 0.45), iteracion: W(11, "iteración", 0.7), adaptativo: W(11, "adaptativo.", 0.95),
-  toca: W(12, "toca:", 0.15), revision12: W(12, "revisión.", 0.55), decides: W(12, "decides?", 0.95),
+  toca: W(12, "toca:", 0.15), revision12: W(12, "revisión", 0.55), decides: W(12, "hacer.", 0.95),
 };
 
 const PLANOS = [
@@ -251,5 +251,5 @@ const CLAVE = /^(fase|fase:|fase\.|entregable\.|revisión|punto|ciclo|vida|predi
 
 export const DURACION = T.DURACION_S;
 export const GP07 = ({ sinSonido = false }) => (
-  <VideoMicro T={T} planos={PLANOS} pinta={pinta} sfx={SFX} clave={CLAVE} arte={ARTE} audio="audio/gp07-cancelar-a-tiempo-v2.mp3" sinSonido={sinSonido} />
+  <VideoMicro T={T} planos={PLANOS} pinta={pinta} sfx={SFX} clave={CLAVE} arte={ARTE} audio="audio/gp07-cancelar-a-tiempo-v3.mp3" sinSonido={sinSonido} />
 );

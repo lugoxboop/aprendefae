@@ -31,7 +31,7 @@ export const VIDEOS_LOG = {
   "lg02": {
     "src": "/logistica/videos/lg02-ocho-palancas.mp4",
     "poster": "/logistica/videos/lg02-ocho-palancas-poster.webp",
-    "segundos": 65,
+    "segundos": 68,
     "titulo": "Ocho palancas",
     "transcripcion": [
       "Hay ocho formas de cubrir una demanda que sube y baja. Tres ni siquiera tocan la fábrica.",
@@ -44,7 +44,7 @@ export const VIDEOS_LOG = {
       "Febrero está flojo y Tomás lanza descuentos. ¿Eso mueve la capacidad o la demanda?",
       "La demanda: es influir en ella con precios, publicidad o promociones.",
       "Las otras dos: aceptar órdenes pendientes para entregar después, y mezclar productos de temporada opuesta.",
-      "Ninguna palanca es gratis: cada una tiene su costo. ¿Cuál moverías primero?"
+      "Ninguna palanca es gratis: cada una tiene su costo. En los próximos videos, Tomás compara esos costos con números."
     ],
     "fuente": {
       "obra": "render2014",

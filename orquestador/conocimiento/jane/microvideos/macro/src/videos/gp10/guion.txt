@@ -9,4 +9,4 @@ Luego le arma a Carmen una hoja con semáforo: costo en rojo, plazo en verde.
 Ese es el informe de desempeño del trabajo: está hecho para tomar decisiones.
 Carmen lo lee y decide: paremos el gasto en adornos.
 Datos en bruto, información en contexto, informes para decidir.
-Ahora te toca: ¿esto es un dato, información o un informe?
+Ahora te toca: en la actividad, decide si cada pieza es un dato, información o un informe.

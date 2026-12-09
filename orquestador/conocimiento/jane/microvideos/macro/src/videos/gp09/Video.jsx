@@ -27,7 +27,7 @@ const M = {
   familias: W(9, "familias,", 0.15), afectar: W(9, "afectar", 0.35), interesados: W(9, "interesados.", 0.95),
   areas: W(10, "áreas", 0.25), conocimiento: W(10, "conocimiento,", 0.4), procesos10: W(10, "procesos.", 0.95),
   cruzadas: W(11, "Cruzadas", 0.1), cinco: W(11, "cinco", 0.3), describe: W(11, "describe", 0.6), cuarenta: W(11, "cuarenta", 0.8), nueve: W(11, "nueve", 0.95),
-  toca: W(12, "toca:", 0.15), area12: W(12, "área", 0.4), problema: W(12, "problema", 0.65), boda12: W(12, "boda?", 0.95),
+  toca: W(12, "toca:", 0.15), area12: W(12, "área", 0.4), problema: W(12, "problema", 0.65), boda12: W(12, "conocimiento.", 0.95),
 };
 
 const PLANOS = [
@@ -221,5 +221,5 @@ const CLAVE = /^(integración|alcance|cronograma|presupuesto|costos|calidad|recu
 
 export const DURACION = T.DURACION_S;
 export const GP09 = ({ sinSonido = false }) => (
-  <VideoMicro T={T} planos={PLANOS} pinta={pinta} sfx={SFX} clave={CLAVE} arte={ARTE} audio="audio/gp09-diez-areas.mp3" sinSonido={sinSonido} />
+  <VideoMicro T={T} planos={PLANOS} pinta={pinta} sfx={SFX} clave={CLAVE} arte={ARTE} audio="audio/gp09-diez-areas-v3.mp3" sinSonido={sinSonido} />
 );

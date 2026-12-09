@@ -28,7 +28,7 @@ const M = {
   apoyo: W(9, "apoyo", 0.2), plantillas: W(9, "plantillas:", 0.5), reducido: W(9, "reducido.", 0.95),
   control10: W(10, "control", 0.1), metodos: W(10, "métodos", 0.5), moderado: W(10, "moderado.", 0.95),
   directiva: W(11, "directiva", 0.2), dirige: W(11, "dirige", 0.35), elevado: W(11, "elevado.", 0.95),
-  toca: W(12, "toca:", 0.15), manda: W(12, "manda", 0.75), proyecto12: W(12, "proyecto?", 0.95),
+  toca: W(12, "toca:", 0.15), manda: W(12, "manda", 0.75), proyecto12: W(12, "estructura.", 0.95),
 };
 
 const PLANOS = [
@@ -210,5 +210,5 @@ const CLAVE = /^(funcional|matricial|débil|balanceada|fuerte|orientada|autorida
 
 export const DURACION = T.DURACION_S;
 export const GP16 = ({ sinSonido = false }) => (
-  <VideoMicro T={T} planos={PLANOS} pinta={pinta} sfx={SFX} clave={CLAVE} arte={ARTE} audio="audio/gp16-estructuras.mp3" sinSonido={sinSonido} />
+  <VideoMicro T={T} planos={PLANOS} pinta={pinta} sfx={SFX} clave={CLAVE} arte={ARTE} audio="audio/gp16-estructuras-v3.mp3" sinSonido={sinSonido} />
 );

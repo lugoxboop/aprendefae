@@ -47,6 +47,7 @@ video; para los siguientes se le vuelve a preguntar.
 | 2026-11 | Última frase de «El mango de Toby», regrabada (87 caracteres) | 87 |
 | 2026-11 | Microvideos Macro 2026: T1 A1–A6 y T2 A1–A3 (9 narraciones, unos 7.400 caracteres, más un sobrante pegado en A1) | ≈7.400 |
 | 2026-11 | Saldo al cierre del 26-nov | 1.261 restantes de 10.000 |
+| 2026-12 | Cierres regrabados de GP-04, 06, 07, 09, 10, 15, 16, 18 y LG-02 (preguntas claras, 9-dic; 9 frases) | 896 |
 
 ## Voz anterior (retirada)
 
