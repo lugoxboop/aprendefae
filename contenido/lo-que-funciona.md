@@ -47,3 +47,4 @@ Los 9 Reels con «Coméntalo 👇 y síguenos» tuvieron 0 compartidos; 3 de los
 
 ## 2026-12-08 · Alcance sin seguidores (investigación de mercado)
 29 Reels, 18.035 de alcance, 22 compartidos (todos con «Mándaselo al que…») y 0 seguidores orgánicos netos (2 → 3). El alcance cae en dos pisos (~1.000 o ~100-350), nunca por encima de 1.300. El quiz se guarda; la situación con nombre de concepto se envía. Falta la razón para seguir: series con nombre en pantalla y «Sigue para el episodio N». Detalle: `tendencias/2026-12-08-mercado.md`.
+**Decisión de Mateo (9-dic):** mezcla de series y exploración. De 5 Reels diarios, 2 de serie (rotan «Toby en modo anime», «¿Activo o pasivo?», «Lo que nadie te explicó de la U»; nombre y número en portada y primer segundo; cierre «Sigue para el episodio N+1») y 3 exploratorios. Comparar seguidores por mil de alcance a 7 y 14 días.
