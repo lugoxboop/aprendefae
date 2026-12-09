@@ -2,6 +2,7 @@ import { useState } from "react";
 import { FAE } from "../../theme.js";
 import { useAuth } from "../../auth/AuthProvider.jsx";
 import { CAMPO, ETIQUETA, AYUDA } from "./estilosCampo.js";
+import { BarraCadena } from "./FacultadPaso.jsx";
 
 /*
  * Paso del primer ingreso. Es parte del login, no una pantalla que se pueda
@@ -55,12 +56,17 @@ export default function NicknameStep() {
 
   return (
     <div>
+      <BarraCadena actual={1} />
+      <p style={{ font: "500 11px 'Geist Mono', ui-monospace, monospace", letterSpacing: ".08em", textTransform: "uppercase", color: "#6F86FF", margin: "18px 0 8px" }}>
+        Paso 2 de 4
+      </p>
       <h2
         style={{
-          fontFamily: "Sora, sans-serif",
+          fontFamily: "Geist, Inter, sans-serif",
           fontWeight: 700,
-          fontSize: "22px",
-          letterSpacing: "-0.025em",
+          fontSize: "clamp(24px, 6.4vw, 28px)",
+          letterSpacing: "-0.035em",
+          lineHeight: 1.1,
           margin: "0 0 8px",
           color: FAE.text,
         }}
@@ -118,15 +124,16 @@ export default function NicknameStep() {
         disabled={!listo || enviando}
         style={{
           width: "100%",
-          fontFamily: "Sora, sans-serif",
-          fontSize: "14.5px",
+          fontFamily: "Geist, Inter, sans-serif",
+          fontSize: "16px",
           fontWeight: 600,
-          padding: "13px",
-          borderRadius: "999px",
+          minHeight: "52px",
+          padding: "0 16px",
+          borderRadius: "12px",
           border: "none",
           cursor: listo && !enviando ? "pointer" : "default",
-          backgroundColor: listo && !enviando ? FAE.teal : "rgba(248,249,250,0.08)",
-          color: listo && !enviando ? FAE.bg : "rgba(248,249,250,0.4)",
+          backgroundColor: listo && !enviando ? "#6F86FF" : "#262A32",
+          color: listo && !enviando ? "#121418" : "#8E94A0",
         }}
       >
         {enviando ? "Guardando…" : "Continuar"}
@@ -138,7 +145,7 @@ export default function NicknameStep() {
         style={{
           display: "block",
           margin: "14px auto 0",
-          fontFamily: "Inter, sans-serif",
+          fontFamily: "Geist, Inter, sans-serif",
           fontSize: "12.5px",
           color: "rgba(248,249,250,0.45)",
           background: "transparent",
