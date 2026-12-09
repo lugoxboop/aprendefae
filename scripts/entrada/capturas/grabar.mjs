@@ -5,7 +5,7 @@ import { mkdirSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 /*
  * VIDEO DE LA ENTRADA PLANCK (regla p, evidencia visual).
- *   node scripts/entrada/capturas/grabar.mjs <carpeta> [--recorrido=gri|fae|cuenta-gri] [--modo=video|fotos] [--tamanos=320x568,375x667]
+ *   node scripts/entrada/capturas/grabar.mjs <carpeta> [--recorrido=gri|fae|cuenta-gri|admin] [--modo=video|fotos] [--tamanos=320x568,375x667]
  *
  * Monta la App real con una cuenta de mentira (main.jsx) y hace con el DEDO
  * lo que haría un estudiante nuevo: portada → «Crear cuenta» → casilla de la
@@ -74,7 +74,22 @@ for (const [ancho, alto] of TAMANOS) {
   const pasos = {};
   let t0;
 
-  if (REC === "cuenta-gri") {
+  if (REC === "admin") {
+    /* El administrador pasa de la FAE a Gobierno y vuelve, con el dedo. */
+    await pg.evaluate(() => localStorage.removeItem("planck-facultad-vista"));
+    await pg.goto(url("admin")); await pg.waitForSelector("[data-selector-facultad]");
+    t0 = Date.now();
+    await pg.waitForTimeout(1500); await foto("admin-fae");
+    pasos.empiezaEnFae = await pg.locator("[data-hub-facultad]").count() === 0;
+    pasos.aGobierno = await tocar(pg.locator("[data-ver-facultad=gri]"), "a-gobierno");
+    await pg.waitForTimeout(1200); await foto("admin-gri");
+    pasos.veGobierno = await pg.locator("[data-hub-facultad=gri]").count() === 1;
+    pasos.aFae = await tocar(pg.locator("[data-ver-facultad=fae]"), "a-fae");
+    await pg.waitForTimeout(1200); await foto("admin-fae-otra-vez");
+    pasos.vuelveAFae = await pg.locator("[data-hub-facultad]").count() === 0;
+    await pg.goto(url("gri")); await pg.waitForTimeout(1200);
+    pasos.estudianteSinSelector = await pg.locator("[data-selector-facultad]").count() === 0;
+  } else if (REC === "cuenta-gri") {
     t0 = Date.now();
     await pg.goto(url("gri", "#/macroeconomia")); await pg.waitForSelector("[data-hub-facultad]");
     await pg.waitForTimeout(1500); await foto("macro-por-enlace");

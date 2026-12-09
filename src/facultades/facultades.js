@@ -48,3 +48,23 @@ export function facultadDe(perfil) {
 export const VISTAS_DE_CUENTA = new Set(["perfil", "tienda"]);
 /* Compatibilidad con #863: lo que ya abría un estudiante de Gobierno. */
 export const VISTAS_GRI = new Set(["gri", ...VISTAS_DE_CUENTA]);
+
+/*
+ * LOS ADMINISTRADORES PASAN DE UNA FACULTAD A OTRA (9-dic-2026, Mateo: «como
+ * administrador, que pueda switchear fácilmente entre hubs»). Solo estas dos
+ * cuentas, las que él nombró. Es solo una VISTA del navegador: no cambia
+ * profiles.facultad (que para un estudiante sigue fija en la base) ni da
+ * acceso a datos; el hub de Gobierno y el de la FAE no guardan nada que un
+ * visitante no pudiera ver.
+ */
+export const CORREOS_ADMIN = ["lugox173@gmail.com", "administrador.planck@gmail.com"];
+export const esAdministrador = (session) =>
+  CORREOS_ADMIN.includes(String(session?.user?.email ?? "").trim().toLowerCase());
+
+const CLAVE_VISTA = "planck-facultad-vista";
+export function leerVistaAdmin() {
+  try { const v = localStorage.getItem(CLAVE_VISTA); return FACULTAD[v] ? v : null; } catch { return null; }
+}
+export function guardarVistaAdmin(id) {
+  try { localStorage.setItem(CLAVE_VISTA, id); } catch { /* sin almacenamiento: dura lo que la pestaña */ }
+}
