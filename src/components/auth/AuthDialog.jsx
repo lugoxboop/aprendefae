@@ -1,4 +1,9 @@
 import { useEffect } from "react";
+import "@fontsource/geist/400.css";
+import "@fontsource/geist/500.css";
+import "@fontsource/geist/600.css";
+import "@fontsource/geist/700.css";
+import "@fontsource/geist-mono/500.css";
 import { X } from "lucide-react";
 import { useAuth } from "../../auth/AuthProvider.jsx";
 import { useAccesoDocente } from "../../docente/useAccesoDocente.js";
@@ -79,7 +84,8 @@ export default function AuthDialog() {
         overscrollBehavior: "contain",
         WebkitOverflowScrolling: "touch",
         padding: "clamp(12px, 4vw, 24px)",
-        background: "rgba(10,20,34,0.78)",
+        /* Planck (9-dic, Mateo: «toda la entrada con la estética nueva»): grafito, no marino. */
+        background: "rgba(10,12,16,0.8)",
         backdropFilter: "blur(6px)",
         WebkitBackdropFilter: "blur(6px)",
       }}
@@ -96,10 +102,11 @@ export default function AuthDialog() {
           flexShrink: 0,
           boxSizing: "border-box",
           borderRadius: "20px",
-          background: "#16233A",
-          border: "1px solid rgba(248,249,250,0.14)",
+          background: "#1B1E24",
+          border: "1px solid #3A3F49",
           padding: "clamp(22px, 4vw, 30px)",
-          fontFamily: "Inter, sans-serif",
+          fontFamily: "Geist, Inter, system-ui, sans-serif",
+          WebkitFontSmoothing: "antialiased",
           boxShadow: "0 24px 60px rgba(0,0,0,0.45)",
         }}
       >

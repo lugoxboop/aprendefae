@@ -1,0 +1,12 @@
+El carrito cambió de horario. Don Tito se enteró por un vecino; Carmen, nunca.
+Nadie decidió quién avisa, a quién, ni cómo.
+Primero, Pía anota qué necesita saber cada quien: Don Tito, el horario; Carmen, los pedidos.
+Luego elige el método. Interactivo: una llamada, en tiempo real.
+Push: un correo que se envía. Pull: un tablero que cada quien consulta.
+Y arma la tabla: qué, a quién, cada cuánto, quién lo envía y por qué medio.
+Ahora, una trampa. Pía envió el correo. ¿Ya sabe que Carmen lo entendió?
+No. Push asegura que sale, no que llegue ni que se entienda.
+Felicidades: has creado el plan de gestión de las comunicaciones.
+También dice cómo escalar un asunto cuando se traba.
+¿Para qué te sirve? Cada quien se entera de lo suyo, a tiempo y por su medio.
+Ahora te toca: haz una tabla con qué, a quién, cuándo y cómo se comunica en tu proyecto.

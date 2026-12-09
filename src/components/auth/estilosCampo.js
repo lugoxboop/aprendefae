@@ -13,8 +13,9 @@ export const CAMPO = {
   width: "100%",
   boxSizing: "border-box",
   padding: "13px 16px",
-  borderRadius: "14px",
-  fontFamily: "Inter, sans-serif",
+  borderRadius: "12px",
+  /* Hereda la letra de la pantalla (Geist en el ingreso Planck y en el perfil). */
+  fontFamily: "inherit",
   fontSize: "15px",
   color: FAE.text,
   background: "rgba(248,249,250,0.05)",
