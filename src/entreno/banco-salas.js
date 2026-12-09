@@ -43,6 +43,7 @@ import * as PE from "../macro2026/politica-economica/textos.js";
 import * as PF from "../macro2026/politica-fiscal/textos.js";
 import * as PM from "../macro2026/politica-monetaria/textos.js";
 import * as PC from "../macro2026/politica-cambiaria/textos.js";
+import { aclarar } from "./textos-sala.js";
 
 /* ─── Las materias que se pueden jugar, en el orden de la portada ─── */
 export const MATERIAS_SALAS = [
@@ -96,6 +97,7 @@ function itemsDePiezas(materia, piezas) {
         tema: ub.temaId,
         actividad,
         caso,
+        casoPaso: paso.texto && paso.contexto ? limpio(paso.contexto) : null,
         papel: limpio(pieza.rol),
         pregunta: limpio(paso.consigna ?? pieza.consigna),
         enunciado: limpio(tarjeta),
@@ -196,10 +198,12 @@ function itemsMacro() {
 let CACHE = null;
 function banco() {
   if (CACHE) return CACHE;
+  /* Cada pregunta pasa por su texto de sala (textos-sala.js, Gen 9-dic): sin el visual de la Hacer, se lee sola. */
+  const claras = (items) => items.map(aclarar).filter(Boolean);
   CACHE = {
-    "gestion-proyectos": itemsDePiezas("gestion-proyectos", PIEZAS_TEXTO_GP),
-    logistica: itemsDePiezas("logistica", PIEZAS_TEXTO_LOG),
-    macroeconomia: itemsMacro().filter((x) => x.enunciado && x.opciones.some((o) => o.id === x.correcta)),
+    "gestion-proyectos": claras(itemsDePiezas("gestion-proyectos", PIEZAS_TEXTO_GP)),
+    logistica: claras(itemsDePiezas("logistica", PIEZAS_TEXTO_LOG)),
+    macroeconomia: claras(itemsMacro().filter((x) => x.enunciado && x.opciones.some((o) => o.id === x.correcta))),
   };
   return CACHE;
 }
