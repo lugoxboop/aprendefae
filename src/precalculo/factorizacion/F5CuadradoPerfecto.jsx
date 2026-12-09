@@ -4,7 +4,7 @@ import PasoAPaso from "../comun/PasoAPaso.jsx";
 import Mascota from "../../components/Mascota.jsx";
 import Expresion, { e } from "../comun/Expresion.jsx";
 import { Baldosas, LeyendaBaldosas } from "../comun/escenas.jsx";
-import { Banda, EntradaMate, Ficha, M } from "../comun/piezas.jsx";
+import { Banda, EntradaMate, Enunciado, Ficha, M, Q } from "../comun/piezas.jsx";
 
 /*
  * F5 · Trinomio cuadrado perfecto          etiqueta: pc-fac-tcp   id: pc26-fac-a05-tcp
@@ -21,10 +21,10 @@ function P1Predice({ listo }) {
     <>
       <div className="pc-fila-mascota">
         <Mascota especie="zorro" puestos={["gorra"]} tamano={120} animo="tranquila" titulo="El zorro, que arma pisos" />
-        <p className="pc-globo">Un piso cuadrado de lado <M t="x+3" />. ¿Cuánto mide su área?</p>
+        <div className="pc-globo"><Enunciado q={Q("f5-q1")} datos={false} /></div>
       </div>
       <div className="pc-pizarra"><div className="pc-expr"><M t={"(\\htmlClass{t-lin}{x}+\\htmlClass{t-cte}{3})^2 = \\;?"} /></div></div>
-      <EntradaMate etiqueta="Escríbela desarrollada (sin paréntesis)" placeholder="x²+…"
+      <EntradaMate placeholder="x²+…"
         ejercicio={{
           respuesta: "x^2+6x+9", pideFactorizada: false,
           alAcertar: "Bien. Ahora mira por qué en el dibujo: casi todo el mundo responde otra cosa.",
@@ -66,11 +66,7 @@ const AL_REVES = [
     lectura: "equis al cuadrado más diez equis más cinco al cuadrado", porque: "Los extremos son cuadrados: x² es x·x y 25 es 5·5. Candidato: (x+5)²." },
   { partes: [{ k: "a", tex: "x^2", rol: "cuad" }, { k: "o1", op: "+" }, { k: "b", tex: "2\\cdot x\\cdot 5", rol: "lin", marca: 1 }, { k: "o2", op: "+" }, { k: "c", tex: "5^2", rol: "cte" }],
     lectura: "equis al cuadrado más dos por equis por cinco más cinco al cuadrado", porque: "El del medio debe ser las dos franjas: 2·x·5 = 10x. Coincide.",
-    pregunta: { texto: "¿Por qué hay que revisar el término del medio?", opciones: [
-      { texto: "Porque un cuadrado perfecto tiene exactamente dos franjas iguales: 2·x·5.", bien: true, devolucion: "Eso es. Si el del medio no es 2·x·5, el piso no cierra como cuadrado." },
-      { texto: "No hace falta: basta con que los extremos sean cuadrados.", bien: false, devolucion: "Falla con x² + 9x + 25: extremos cuadrados, pero 9x ≠ 2·x·5, y no es (x+5)²." },
-      { texto: "Porque el del medio siempre es 10x.", bien: false, devolucion: "Depende del lado: en (x+3)² era 6x. Siempre es 2 por los dos lados." },
-    ] } },
+    pregunta: Q("f5-q2") },
   { partes: [{ k: "pa", op: "(" }, { k: "xx", tex: "x", rol: "lin", desde: "a" }, { k: "o1", op: "+" }, { k: "c", tex: "5", rol: "cte" }, { k: "pc", tex: ")^2" }],
     lectura: "equis más cinco, al cuadrado", porque: "Forma factorizada: (x + 5)². Es un producto: (x+5)(x+5)." },
 ];
@@ -82,9 +78,10 @@ function P3AlReves({ listo }) {
 function P4Tu({ listo }) {
   return (
     <>
-      <p className="pc-texto">Tu turno, con un menos en el medio:</p>
-      <div className="pc-pizarra"><div className="pc-expr"><M t={"\\htmlClass{t-cuad}{x^2} - \\htmlClass{t-lin}{6x} + \\htmlClass{t-cte}{9}"} /></div></div>
-      <EntradaMate etiqueta="Forma factorizada"
+      <Enunciado q={Q("f5-q3")}>
+        <div className="pc-pizarra"><div className="pc-expr"><M t={"\\htmlClass{t-cuad}{x^2} - \\htmlClass{t-lin}{6x} + \\htmlClass{t-cte}{9}"} /></div></div>
+      </Enunciado>
+      <EntradaMate
         ejercicio={{
           respuesta: "(x-3)^2",
           alAcertar: "Bien: (x − 3)². Con el medio negativo, el lado lleva menos: 2·x·(−3) = −6x.",

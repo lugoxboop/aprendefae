@@ -3,7 +3,7 @@ import Aprender from "../comun/Aprender.jsx";
 import Mascota from "../../components/Mascota.jsx";
 import Expresion, { e } from "../comun/Expresion.jsx";
 import { Baldosas, LeyendaBaldosas } from "../comun/escenas.jsx";
-import { Banda, EntradaMate, Ficha, M, Stepper } from "../comun/piezas.jsx";
+import { Banda, EntradaMate, Enunciado, Ficha, M, Q, Stepper } from "../comun/piezas.jsx";
 
 /*
  * F1 · Factorizar: del área a los lados     etiqueta: pc-fac-que-es   id: pc26-fac-a01-que-es
@@ -30,7 +30,7 @@ function P1Problema({ listo }) {
     <>
       <div className="pc-fila-mascota">
         <Mascota especie="zorro" puestos={["gorra"]} tamano={120} animo={ok ? "celebra" : "tranquila"} titulo="El zorro, que arma pisos" />
-        <p className="pc-globo">Me llegaron 1 baldosa grande, 3 tiras y 2 cuadritos. Quiero un piso <strong>rectangular</strong> con todas.</p>
+        <div className="pc-globo"><Enunciado q={Q("f1-q1")} /></div>
       </div>
       <div className="pc-pizarra">
         <Baldosas filas={fila(b)} cols={fila(a)} rotuloArriba={`x + ${a}`} rotuloIzq={`x + ${b}`} titulo={`Rectángulo de lados x más ${a} y x más ${b}`} />
@@ -83,7 +83,7 @@ function P3Equivalentes({ listo }) {
     <>
       <div className="pc-fila-mascota">
         <Mascota especie="gato" puestos={["gafas"]} tamano={120} animo="tranquila" titulo="El gato, que comprueba con números" />
-        <p className="pc-globo">¿Factorizar cambió el valor? Pruébalo con varios x.</p>
+        <div className="pc-globo"><Enunciado q={Q("f1-q2")} datos={false} /></div>
       </div>
       <div className="pc-pizarra" style={{ display: "grid", gap: 8 }}>
         <div className="pc-expr pc-dato" style={{ fontSize: 20 }}><M t={`(\\htmlClass{t-lin}{${x}}+\\htmlClass{t-cte}{1})(\\htmlClass{t-lin}{${x}}+\\htmlClass{t-cte}{2}) = ${f}`} /></div>
@@ -111,11 +111,13 @@ function P4TuTurno({ listo }) {
   const [ver, setVer] = useState(false);
   return (
     <>
-      <p className="pc-texto">Ahora tú: arma en tu cabeza el piso de <M t={"\\htmlClass{t-cuad}{x^2}+\\htmlClass{t-lin}{5x}+\\htmlClass{t-cte}{6}"} /> y escribe sus lados como producto.</p>
-      <div className="pc-pizarra">
-        <Baldosas conMonton filas={fila(3)} cols={fila(2)} armado={bien || ver} rotuloArriba="x + 2" rotuloIzq="x + 3" titulo={bien || ver ? "Piso armado: lados x más 2 y x más 3" : "Baldosas en un montón: una grande, cinco tiras y seis cuadritos"} />
-      </div>
-      <EntradaMate etiqueta="Forma factorizada" placeholder="(x+…)(x+…)"
+      <Enunciado q={Q("f1-q3")}>
+        <div className="pc-pizarra" style={{ display: "grid", gap: 8 }}>
+          <div className="pc-expr"><M t={"\\htmlClass{t-cuad}{x^2}+\\htmlClass{t-lin}{5x}+\\htmlClass{t-cte}{6}"} /></div>
+          <Baldosas conMonton filas={fila(3)} cols={fila(2)} armado={bien || ver} rotuloArriba="x + 2" rotuloIzq="x + 3" titulo={bien || ver ? "Piso armado: lados x más 2 y x más 3" : "Baldosas en un montón: una grande, cinco tiras y seis cuadritos"} />
+        </div>
+      </Enunciado>
+      <EntradaMate placeholder="(x+…)(x+…)"
         ejercicio={{
           respuesta: "(x+2)(x+3)",
           alAcertar: "Bien: (x+2)(x+3). Los números multiplican 6 (los cuadritos) y suman 5 (las tiras).",

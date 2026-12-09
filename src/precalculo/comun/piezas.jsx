@@ -1,6 +1,14 @@
 import { useEffect, useId, useRef, useState } from "react";
 import { texAHtml } from "./Formula.jsx";
 import { normalizar, revisar } from "./algebra.js";
+import { PREGUNTAS } from "../preguntas.js";
+
+/* Busca un enunciado por id; si no existe, falla en desarrollo (una pregunta sin registro no se mide). */
+export const Q = (id) => {
+  const q = PREGUNTAS[id];
+  if (!q) throw new Error(`Pregunta sin registro: ${id}`);
+  return { ...q, id };
+};
 
 /* ── Íconos de la banda (no solo color: forma + texto) ─────────────── */
 const IconoBien = () => (<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="var(--pc-ok)" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" /></svg>);
@@ -21,18 +29,40 @@ export function M({ t }) {
   return <span dangerouslySetInnerHTML={{ __html: texAHtml(t) }} />;
 }
 
+/* ── Enunciado: rol → situación → datos → pregunta ─────────────────── */
+/*
+ * La plantilla de preguntas-claras.md, siempre en el mismo orden y con la
+ * misma forma: el contexto en gris, los datos en la pizarra, la pregunta en
+ * negrilla (un verbo, una sola cosa). Si la pieza tiene su propia escena
+ * (baldosas, balanza, expresión con colores), va como `children` en el lugar
+ * de los datos; `datos={false}` cuando ya está en pantalla.
+ */
+/* Una expresión no se parte al final de la línea: espacios duros alrededor de − + · =. */
+const pegar = (t) => t.replace(/ ([−+·=]) /g, "\u00A0$1\u00A0");
+
+export function Enunciado({ q, datos = true, children }) {
+  const contexto = pegar([q.rol, q.situacion].filter(Boolean).join(" "));
+  return (
+    <div className="pc-enunciado" data-pregunta={q.id}>
+      {contexto && <p className="pc-contexto">{contexto}</p>}
+      {children ?? (datos && q.datos && <div className="pc-pizarra pc-datos"><div className="pc-expr"><M t={q.datos} /></div></div>)}
+      <p className="pc-pregunta">{pegar(q.pregunta)}</p>
+    </div>
+  );
+}
+
 /* ── Opciones (autoexplicación «¿por qué se hizo esto?») ───────────── */
 /*
  * Autoexplicación con menú de razones (Aleven y Koedinger, 2002): en el
  * celular, elegir el porqué correcto entre tres rinde parecido a escribirlo y
  * cuesta mucho menos. Cada opción trae su devolución.
  */
-export function Autoexplicacion({ pregunta, opciones, onBien }) {
+export function Autoexplicacion({ q, pregunta = q?.pregunta, opciones = q?.opciones, onBien, datos = true }) {
   const [elegida, setElegida] = useState(null);
   const op = elegida != null ? opciones[elegida] : null;
   return (
     <div className="pc-opciones" role="group" aria-label={pregunta}>
-      <p className="pc-pregunta">{pregunta}</p>
+      {q ? <Enunciado q={q} datos={datos} /> : <p className="pc-pregunta">{pregunta}</p>}
       {opciones.map((o, i) => (
         <button key={i} type="button" className="pc-opcion" aria-pressed={elegida === i} data-bien={o.bien ? "1" : "0"}
           onClick={() => { setElegida(i); if (o.bien) onBien?.(); }}>
@@ -72,7 +102,7 @@ const MENSAJES = {
   error: "No es equivalente: multiplica tu respuesta y compárala con la original.",
 };
 
-export function EntradaMate({ ejercicio, etiqueta = "Tu respuesta", onBien, onIntento, placeholder = "Escribe aquí", bloqueada = false, teclas = true }) {
+export function EntradaMate({ q, datos = true, ejercicio, etiqueta = "Tu respuesta", onBien, onIntento, placeholder = "Escribe aquí", bloqueada = false, teclas = true }) {
   const [texto, setTexto] = useState("");
   const [res, setRes] = useState(null);
   const ref = useRef(null);
@@ -96,6 +126,7 @@ export function EntradaMate({ ejercicio, etiqueta = "Tu respuesta", onBien, onIn
   const mensaje = res ? (res.mensaje || (res.estado === "bien" && ejercicio.alAcertar) || (ejercicio.mensajes && ejercicio.mensajes[res.estado]) || MENSAJES[res.estado]) : null;
   return (
     <div className="pc-entrada">
+      {q && <Enunciado q={q} datos={datos} />}
       <label htmlFor={id} className="pc-rotulo">{etiqueta}</label>
       <div className="pc-campo-fila">
         <input id={id} ref={ref} readOnly={fin} className="pc-campo" value={texto} placeholder={placeholder} autoComplete="off" autoCorrect="off" autoCapitalize="off" spellCheck={false} inputMode={teclas ? "text" : "decimal"}

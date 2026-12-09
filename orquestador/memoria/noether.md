@@ -38,3 +38,8 @@
 - Video de Playwright: grabar a deviceScaleFactor 1 y tamaño = viewport, y escalar con ffmpeg; con 2× el video sale recortado a un cuarto.
 - Navegador: siempre Browser 1 (deviceId f2862de3-a1c8-4831-a270-560ca59e8c86), nunca el de Mateo.
 - Colores de término: azul = acción, teal = correcto, coral = error; por eso los términos van en violeta/cian/ámbar/rosa (medidos ≥ 4,5:1).
+
+## 2026-12-09 15:45 · Preguntas claras
+- Las 55 preguntas del piloto viven en `src/precalculo/preguntas.js` y se pintan con `Enunciado` (rol → situación → datos → pregunta). Una prueba mide los límites.
+- Prueba en frío con agentes nuevos: 3 rondas (55 → 20 → 9). Lección: las preguntas de «¿por qué?» dentro de un ejemplo resuelto necesitan el ejemplo en la situación; y una opción falsa que suena verdadera delata a la correcta menos que una absurda… pero tampoco puede ser defendible.
+- Antes/después: temas/precalculo/factorizacion/preguntas-antes-despues.md.

@@ -2,7 +2,7 @@ import { useState } from "react";
 import Aprender from "../comun/Aprender.jsx";
 import Mascota from "../../components/Mascota.jsx";
 import { Balanza } from "../comun/escenas.jsx";
-import { Banda, EntradaMate, Ficha, M, Stepper } from "../comun/piezas.jsx";
+import { Banda, EntradaMate, Enunciado, Ficha, M, Q, Stepper } from "../comun/piezas.jsx";
 
 /*
  * B0 · ¿Qué es una igualdad?            etiqueta: fu-igualdad   id: fu26-b0-igualdad
@@ -15,9 +15,7 @@ import { Banda, EntradaMate, Ficha, M, Stepper } from "../comun/piezas.jsx";
 function P1Predice({ listo }) {
   return (
     <>
-      <p className="pc-texto">Completa la igualdad. Sin pensarlo mucho: lo primero que te salga.</p>
-      <div className="pc-pizarra"><div className="pc-expr"><M t={"2 + 3 = \\square + 1"} /></div></div>
-      <EntradaMate etiqueta="¿Qué número va en el cuadro?" placeholder="Un número" teclas={false}
+      <EntradaMate q={Q("b0-q1")} placeholder="Un número" teclas={false}
         ejercicio={{
           respuesta: "4", pideFactorizada: false,
           alAcertar: "Exacto: 4 + 1 vale 5, igual que 2 + 3. En la siguiente pantalla lo ves en una balanza.",
@@ -37,10 +35,12 @@ function P2Balanza({ listo }) {
   const nivelada = c + 1 === 5;
   return (
     <>
-      <p className="pc-texto">El «=» es una balanza: dice que los dos lados <strong>pesan lo mismo</strong>. Cambia el número del cuadro hasta nivelarla.</p>
-      <div className="pc-pizarra">
-        <Balanza izq={5} der={c + 1} bloquesIzq={5} bloquesDer={c + 1} etqIzq="2 + 3" etqDer={`${c} + 1`} />
-      </div>
+      <p className="pc-texto-2">El «=» es una balanza: dice que los dos lados <strong>pesan lo mismo</strong>.</p>
+      <Enunciado q={Q("b0-q2")}>
+        <div className="pc-pizarra">
+          <Balanza izq={5} der={c + 1} bloquesIzq={5} bloquesDer={c + 1} etqIzq="2 + 3" etqDer={`${c} + 1`} />
+        </div>
+      </Enunciado>
       <Stepper etiqueta="El cuadro vale" valor={c} min={0} max={9} onCambio={(v) => { setC(v); if (v + 1 === 5) listo(); }} />
       {nivelada
         ? <Banda tipo="bien">Nivelada: <M t="2+3 = 4+1" />. Los dos lados valen 5.</Banda>
@@ -84,7 +84,7 @@ function P4Identidad({ listo }) {
     <>
       <div className="pc-fila-mascota">
         <Mascota especie="gato" puestos={["gafas"]} tamano={120} animo="tranquila" titulo="El gato, que comprueba con números" />
-        <p className="pc-globo">Con letras, prueba varios valores de x. ¿La balanza se queda nivelada?</p>
+        <div className="pc-globo"><Enunciado q={Q("b0-q3")} datos={false} /></div>
       </div>
       <div style={{ display: "flex", gap: 8 }} role="group" aria-label="Qué igualdad probar">
         <button type="button" className="pc-boton pc-boton-2 pc-boton-chico" aria-pressed={par === "A"} style={par === "A" ? { borderColor: "var(--pc-accent)" } : undefined} onClick={() => setPar("A")}><M t="2(x+3) = 2x+6" /></button>

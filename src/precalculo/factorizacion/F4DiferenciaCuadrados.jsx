@@ -2,7 +2,7 @@ import { useState } from "react";
 import Aprender from "../comun/Aprender.jsx";
 import Expresion, { e } from "../comun/Expresion.jsx";
 import { CuadradoMenos } from "../comun/escenas.jsx";
-import { Autoexplicacion, EntradaMate, Ficha, M } from "../comun/piezas.jsx";
+import { Autoexplicacion, EntradaMate, Enunciado, Ficha, M, Q } from "../comun/piezas.jsx";
 
 /*
  * F4 · Diferencia de cuadrados            etiqueta: pc-fac-dif-cuadrados   id: pc26-fac-a04-dif-cuadrados
@@ -16,9 +16,10 @@ import { Autoexplicacion, EntradaMate, Ficha, M } from "../comun/piezas.jsx";
 function P1Intenta({ listo }) {
   return (
     <>
-      <p className="pc-texto">Antes del método, inténtalo: ¿puedes escribir esto como un producto?</p>
-      <div className="pc-pizarra"><div className="pc-expr"><M t={"\\htmlClass{t-cuad}{x^2} - \\htmlClass{t-cte}{9}"} /></div></div>
-      <EntradaMate etiqueta="Tu intento" placeholder="(…)(…)"
+      <Enunciado q={Q("f4-q1")}>
+        <div className="pc-pizarra"><div className="pc-expr"><M t={"\\htmlClass{t-cuad}{x^2} - \\htmlClass{t-cte}{9}"} /></div></div>
+      </Enunciado>
+      <EntradaMate placeholder="(…)(…)"
         ejercicio={{
           respuesta: "(x+3)(x-3)",
           alAcertar: "¡Lo tienes! En la siguiente pantalla ves por qué funciona.",
@@ -69,12 +70,7 @@ function P3PorQue({ listo }) {
         <div className="pc-expr"><M t={"(x+3)(x-3) = x^2 \\htmlClass{t-lin}{- 3x + 3x} - 9 = x^2 - 9"} /></div>
       </div>
       <p className="pc-porque">Al multiplicar, los términos del medio se cancelan: <M t="-3x + 3x = 0" />. Por eso no queda término del medio.</p>
-      <Autoexplicacion pregunta="Entonces, ¿se puede factorizar x² + 9 de la misma forma?"
-        opciones={[
-          { texto: "No: (x + 3)(x − 3) da x² − 9, con menos. Con más no se cancela nada así.", bien: true, devolucion: "Exacto. x² + 9 no se factoriza con números reales: la suma de cuadrados no se parte." },
-          { texto: "Sí: (x + 3)(x + 3).", bien: false, devolucion: "(x + 3)² da x² + 6x + 9: sobra el término del medio." },
-          { texto: "Sí: (x + 3)(x − 3).", bien: false, devolucion: "Multiplícalo: da x² − 9, no x² + 9. Ese es el error E-d del tema." },
-        ]} onBien={listo} />
+      <Autoexplicacion q={Q("f4-q2")} onBien={listo} />
       <Ficha titulo="Diferencia de cuadrados"
         definicion={<><M t="a^2 - b^2 = (a+b)(a-b)" />. Dos cuadrados restados se factorizan como «suma por diferencia» de sus lados. La suma <M t="a^2+b^2" /> no se factoriza con reales.</>}
         ejemplos={[{ tex: "x^2-9 = (x+3)(x-3)", nota: "9 = 3²." }, { tex: "4x^2-25 = (2x+5)(2x-5)", nota: "4x² = (2x)²." }]}
@@ -86,9 +82,10 @@ function P3PorQue({ listo }) {
 function P4Tu({ listo }) {
   return (
     <>
-      <p className="pc-texto">Tu turno. Primero: ¿de qué es cuadrado cada término?</p>
-      <div className="pc-pizarra"><div className="pc-expr"><M t={"\\htmlClass{t-cuad}{4x^2} - \\htmlClass{t-cte}{25}"} /></div></div>
-      <EntradaMate etiqueta="Forma factorizada"
+      <Enunciado q={Q("f4-q3")}>
+        <div className="pc-pizarra"><div className="pc-expr"><M t={"\\htmlClass{t-cuad}{4x^2} - \\htmlClass{t-cte}{25}"} /></div></div>
+      </Enunciado>
+      <EntradaMate
         ejercicio={{
           respuesta: "(2x+5)(2x-5)",
           alAcertar: "Bien: 4x² = (2x)² y 25 = 5². Suma por diferencia de los lados.",

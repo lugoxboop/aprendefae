@@ -4,7 +4,7 @@ import PasoAPaso from "../comun/PasoAPaso.jsx";
 import Mascota from "../../components/Mascota.jsx";
 import Expresion, { e } from "../comun/Expresion.jsx";
 import { Baldosas, LeyendaBaldosas } from "../comun/escenas.jsx";
-import { Autoexplicacion, Banda, EntradaMate, Ficha, M, Stepper } from "../comun/piezas.jsx";
+import { Autoexplicacion, Banda, EntradaMate, Enunciado, Ficha, M, Q, Stepper } from "../comun/piezas.jsx";
 
 /*
  * Bases B1–B7 de la cadena hasta «qué es una igualdad» (plan §3).
@@ -28,10 +28,12 @@ function B1P1({ listo }) {
   return (
     <>
       <p className="pc-texto">La letra es <strong>un número</strong> que todavía no sabemos, o que puede ser cualquiera. <M t="3x" /> significa 3 por ese número.</p>
-      <div className="pc-pizarra" style={{ display: "grid", gap: 8 }}>
-        <div className="pc-expr pc-dato" style={{ fontSize: 20 }}><M t={`2x = 2\\cdot ${x} = ${2 * x}`} /></div>
-        <div className="pc-expr pc-dato" style={{ fontSize: 20 }}><M t={`x^2 = ${x}\\cdot ${x} = ${x * x}`} /></div>
-      </div>
+      <Enunciado q={Q("b1-q1")}>
+        <div className="pc-pizarra" style={{ display: "grid", gap: 8 }}>
+          <div className="pc-expr pc-dato" style={{ fontSize: 20 }}><M t={`2x = 2\\cdot ${x} = ${2 * x}`} /></div>
+          <div className="pc-expr pc-dato" style={{ fontSize: 20 }}><M t={`x^2 = ${x}\\cdot ${x} = ${x * x}`} /></div>
+        </div>
+      </Enunciado>
       <Stepper nombre="x" etiqueta={<>Valor de <M t="x" /></>} valor={x} min={0} max={6} onCambio={(v) => { setX(v); const k = n + 1; setN(k); if (k >= 2) listo(); }} />
       <p className="pc-texto-2">{2 * x === x * x ? "Aquí coinciden… pero cambia x: no son lo mismo." : "2x suma la x dos veces; x² la multiplica por sí misma."}</p>
     </>
@@ -72,11 +74,8 @@ function B2P1({ listo }) {
   const a = (x + 1) ** 2, b = x * x + 1;
   return (
     <>
-      <Gato texto={<>¿<M t="(x+1)^2" /> y <M t="x^2+1" /> son la misma expresión? Predice y luego prueba.</>} />
-      <Autoexplicacion pregunta="Predice" opciones={[
-        { texto: "Sí, son equivalentes.", bien: false, devolucion: "Pruébalo abajo con varios valores." },
-        { texto: "No.", bien: true, devolucion: "Compruébalo abajo: basta un valor donde no coincidan." },
-      ]} onBien={() => setPred(true)} />
+      <Gato texto="Predice primero; después lo pruebas con números." />
+      <Autoexplicacion q={Q("b2-q1")} onBien={() => setPred(true)} />
       <div className="pc-pizarra" style={{ display: "grid", gap: 6 }}>
         <div className="pc-expr pc-dato" style={{ fontSize: 20 }}><M t={`(${x}+1)^2 = ${a}`} /></div>
         <div className="pc-expr pc-dato" style={{ fontSize: 20 }}><M t={`${x}^2+1 = ${b}`} /></div>
@@ -131,9 +130,10 @@ function B3P1({ listo }) {
 function B3P2({ listo }) {
   return (
     <>
-      <p className="pc-texto">Tu turno: desarrolla (quita el paréntesis).</p>
-      <div className="pc-pizarra"><div className="pc-expr"><M t={"\\htmlClass{t-fac}{4}(\\htmlClass{t-lin}{x}+\\htmlClass{t-cte}{5})"} /></div></div>
-      <EntradaMate etiqueta="Forma desarrollada" ejercicio={{ respuesta: "4x+20", pideFactorizada: false,
+      <Enunciado q={Q("b3-q1")}>
+        <div className="pc-pizarra"><div className="pc-expr"><M t={"\\htmlClass{t-fac}{4}(\\htmlClass{t-lin}{x}+\\htmlClass{t-cte}{5})"} /></div></div>
+      </Enunciado>
+      <EntradaMate ejercicio={{ respuesta: "4x+20", pideFactorizada: false,
         alAcertar: "Bien: el 4 multiplica a la x y al 5. Factorizar es hacer este camino al revés.",
         errores: [{ codigo: "B3", expresion: "4x+5", mensaje: "El 4 solo multiplicó a la x. También multiplica al 5: es todo el ancho del rectángulo." }] }}
         onIntento={(r) => { if (r.estado === "bien") listo(); }} />
@@ -151,22 +151,20 @@ const B4PASOS = [
   { partes: [{ k: "p1", op: "(" }, ...e("x:cuad#a1|·#d1|x:cuad#a2"), { k: "p2", op: ")" }, { k: "d", op: "·" }, { k: "p3", op: "(" }, ...e("x:lin#b1|·#d2|x:lin#b2|·#d3|x:lin#b3"), { k: "p4", op: ")" }].map((p) => ((p.k || "").startsWith("a") ? { ...p, desde: "a" } : (p.k || "").startsWith("b") ? { ...p, desde: "b" } : p)),
     lectura: "equis por equis, por, equis por equis por equis", porque: "x² son 2 equis multiplicadas; x³ son 3." },
   { partes: [{ k: "r", tex: "x^5", rol: "fac", desde: "a1" }], lectura: "equis a la quinta", porque: "En total, 2 + 3 = 5 equis multiplicadas: x⁵.",
-    pregunta: { texto: "¿Por qué se suman los exponentes y no se multiplican?", opciones: [
-      { texto: "Porque se cuentan las x que se multiplican: 2 + 3 = 5.", bien: true, devolucion: "Eso. x²·x³ = x⁵, no x⁶ (error E-j)." },
-      { texto: "Porque es la regla y ya.", bien: false, devolucion: "La regla sale de contar: cuéntalas en el paso anterior." },
-      { texto: "Se multiplican: x⁶.", bien: false, devolucion: "x⁶ serían 6 equis; arriba hay 5. Ese es el error E-j." },
-    ] } },
+    pregunta: Q("b4-q1") },
 ];
 function B4P1({ listo }) { return <PasoAPaso pasos={B4PASOS} onFin={listo} />; }
 function B4P2({ listo }) {
   const [x, setX] = useState(3);
   return (
     <>
-      <Gato texto={<>¿<M t="2x^2" /> y <M t="(2x)^2" /> son lo mismo?</>} />
-      <div className="pc-pizarra" style={{ display: "grid", gap: 6 }}>
-        <div className="pc-expr pc-dato" style={{ fontSize: 20 }}><M t={`2\\cdot ${x}^2 = ${2 * x * x}`} /></div>
-        <div className="pc-expr pc-dato" style={{ fontSize: 20 }}><M t={`(2\\cdot ${x})^2 = ${(2 * x) ** 2}`} /></div>
-      </div>
+      <Gato texto="Prueba con números antes de decidir." />
+      <Enunciado q={Q("b4-q2")}>
+        <div className="pc-pizarra" style={{ display: "grid", gap: 6 }}>
+          <div className="pc-expr pc-dato" style={{ fontSize: 20 }}><M t={`2\\cdot ${x}^2 = ${2 * x * x}`} /></div>
+          <div className="pc-expr pc-dato" style={{ fontSize: 20 }}><M t={`(2\\cdot ${x})^2 = ${(2 * x) ** 2}`} /></div>
+        </div>
+      </Enunciado>
       <Stepper nombre="x" etiqueta={<>Valor de <M t="x" /></>} valor={x} min={1} max={5} onCambio={(v) => { setX(v); listo(); }} />
       <p className="pc-porque">El exponente solo afecta a lo que tiene justo al lado. En <M t="2x^2" /> se eleva la x; en <M t="(2x)^2" />, todo el paréntesis: <M t="4x^2" />.</p>
       <Ficha titulo="Potencias" definicion={<><M t="x^n" /> es x multiplicada n veces. <M t="x^m\cdot x^n = x^{m+n}" /> y <M t="(ax)^n = a^n x^n" />.</>}
@@ -191,9 +189,10 @@ function B5P1({ listo }) { return <><p className="pc-texto-2">¿Por qué menos p
 function B5P2({ listo }) {
   return (
     <>
-      <p className="pc-texto">Tu turno: quita el paréntesis. El menos de adelante multiplica a todo.</p>
-      <div className="pc-pizarra"><div className="pc-expr"><M t={"-(\\htmlClass{t-lin}{x}-\\htmlClass{t-cte}{3})"} /></div></div>
-      <EntradaMate etiqueta="Sin paréntesis" ejercicio={{ respuesta: "-x+3", pideFactorizada: false,
+      <Enunciado q={Q("b5-q1")}>
+        <div className="pc-pizarra"><div className="pc-expr"><M t={"-(\\htmlClass{t-lin}{x}-\\htmlClass{t-cte}{3})"} /></div></div>
+      </Enunciado>
+      <EntradaMate ejercicio={{ respuesta: "-x+3", pideFactorizada: false,
         alAcertar: "Bien: −1·x = −x y −1·(−3) = +3.",
         errores: [{ codigo: "B5", expresion: "-x-3", mensaje: "El menos también llega al −3: menos por menos da más, +3." }] }}
         onIntento={(r) => { if (r.estado === "bien") listo(); }} />
@@ -226,9 +225,10 @@ function B6P1({ listo }) {
 function B6P2({ listo }) {
   return (
     <>
-      <p className="pc-texto">Tu turno: desarrolla.</p>
-      <div className="pc-pizarra"><div className="pc-expr"><M t={"(\\htmlClass{t-lin}{x}+\\htmlClass{t-cte}{4})(\\htmlClass{t-lin}{x}+\\htmlClass{t-cte}{1})"} /></div></div>
-      <EntradaMate etiqueta="Forma desarrollada" ejercicio={{ respuesta: "x^2+5x+4", pideFactorizada: false,
+      <Enunciado q={Q("b6-q1")}>
+        <div className="pc-pizarra"><div className="pc-expr"><M t={"(\\htmlClass{t-lin}{x}+\\htmlClass{t-cte}{4})(\\htmlClass{t-lin}{x}+\\htmlClass{t-cte}{1})"} /></div></div>
+      </Enunciado>
+      <EntradaMate ejercicio={{ respuesta: "x^2+5x+4", pideFactorizada: false,
         alAcertar: "Bien: 4 + 1 = 5 tiras y 4·1 = 4 cuadritos.",
         errores: [{ codigo: "E-a", expresion: "x^2+4", mensaje: "Faltan las tiras: x·1 y 4·x. En el dibujo son las franjas de los lados." }] }}
         onIntento={(r) => { if (r.estado === "bien") listo(); }} />
@@ -249,10 +249,11 @@ function B7P1({ listo }) {
   const cambiar = (v) => { setW(v); if (12 % v === 0) { const s = new Set(hallados); s.add(v); setHallados(s); if (s.size >= 3) listo(); } };
   return (
     <>
-      <p className="pc-texto">12 cuadritos. ¿De qué anchos se puede armar un rectángulo <strong>sin que sobre ni falte</strong>?</p>
-      <div className="pc-pizarra">
-        <Baldosas filas={unos(h)} cols={unos(w)} ocultar={exacto ? [] : Array.from({ length: w * h - 12 }, (_, i) => `${h - 1}-${w - 1 - i}`)} ancho={220} titulo={`Rectángulo de ancho ${w}`} />
-      </div>
+      <Enunciado q={Q("b7-q1")}>
+        <div className="pc-pizarra">
+          <Baldosas filas={unos(h)} cols={unos(w)} ocultar={exacto ? [] : Array.from({ length: w * h - 12 }, (_, i) => `${h - 1}-${w - 1 - i}`)} ancho={220} titulo={`Rectángulo de ancho ${w}`} />
+        </div>
+      </Enunciado>
       <Stepper nombre="ancho" etiqueta="Ancho" valor={w} min={1} max={12} onCambio={cambiar} />
       {exacto ? <Banda tipo="bien"><M t={`12 = ${w}\\cdot ${12 / w}`} />: {w} es un factor de 12.</Banda> : <Banda tipo="casi">Con ancho {w} la última fila queda incompleta: {w} no divide a 12.</Banda>}
       <p className="pc-texto-2 pc-dato">Factores hallados: {[...hallados].sort((p, q) => p - q).join(", ") || "—"}</p>
@@ -262,8 +263,8 @@ function B7P1({ listo }) {
 function B7P2({ listo }) {
   return (
     <>
-      <p className="pc-texto">El <strong>mayor factor común</strong> de dos números es el más grande que divide a los dos. Es el número que sale en el factor común (F2).</p>
-      <EntradaMate etiqueta="Mayor factor común de 12 y 18" placeholder="Un número" teclas={false} ejercicio={{ respuesta: "6", pideFactorizada: false,
+      <Enunciado q={Q("b7-q2")} />
+      <EntradaMate placeholder="Un número" teclas={false} ejercicio={{ respuesta: "6", pideFactorizada: false,
         alAcertar: "Bien: 12 = 6·2 y 18 = 6·3. Por eso 12x + 18 = 6(2x + 3).",
         errores: [
           { codigo: "B7", expresion: "36", mensaje: "36 es el mínimo común múltiplo: el que contiene a los dos. Aquí se busca el mayor que divide a los dos." },

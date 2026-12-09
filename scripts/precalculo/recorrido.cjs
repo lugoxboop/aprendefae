@@ -33,8 +33,8 @@ const R = {
     await s('p1-paso1');
     await paso(p); await p.waitForTimeout(250); await s('p1-paso2-viaje'); await p.waitForTimeout(800); await s('p1-paso2');
     await paso(p); await p.waitForTimeout(800); await s('p1-paso3');
-    await p.getByRole('button', { name: /siempre se saca la x/ }).click(); await s('p1-autoexp-error');
-    await p.getByRole('button', { name: /lo más grande/ }).click();
+    await opcion(p, 0); await s('p1-autoexp-error');
+    await opcion(p, 1);
     await paso(p); await p.waitForTimeout(800); await s('p1-paso4');
     await p.getByRole('button', { name: 'Listo' }).click(); await sig(p);
     await paso(p); await paso(p); await s('p2-hueco');
@@ -55,7 +55,7 @@ const R = {
     await p.getByRole('button', { name: 'Llenar los huecos' }).click(); await p.waitForTimeout(900); await s('p2-tiras');
     await p.getByRole('button', { name: 'Juntar las franjas' }).click(); await p.waitForTimeout(250); await s('p2-juntando'); await p.waitForTimeout(800); await s('p2-juntas');
     await sig(p); await paso(p); await p.waitForTimeout(700); await paso(p); await p.waitForTimeout(700); await s('p3-medio');
-    await p.getByRole('button', { name: /dos franjas iguales/ }).click(); await paso(p); await p.waitForTimeout(800); await s('p3-final');
+    await opcion(p, 1); await paso(p); await p.waitForTimeout(800); await s('p3-final');
     await p.getByRole('button', { name: 'Listo' }).click(); await sig(p);
     await escribir(p, '(x+3)^2'); await s('p4-error');
     await escribir(p, '(x-3)^2'); await s('p4-bien');
@@ -63,7 +63,7 @@ const R = {
   'pc26-fac-a03-agrupacion': async (p, s) => {
     await paso(p); await p.waitForTimeout(700); await s('p1-grupos');
     await paso(p); await p.waitForTimeout(250); await s('p1-viaje'); await p.waitForTimeout(700); await s('p1-comun');
-    await p.getByRole('button', { name: /todavía es una suma/ }).click();
+    await opcion(p, 1);
     await paso(p); await p.waitForTimeout(250); await s('p1-final-viaje'); await p.waitForTimeout(800); await s('p1-final');
     await p.getByRole('button', { name: 'Listo' }).click(); await sig(p);
     await paso(p); await paso(p); await escribir(p, 'x^2(x-3)+4(x-3)'); await s('p2-intermedio');
@@ -78,8 +78,8 @@ const R = {
     await sig(p); await s('p2-cuadrado');
     await p.getByRole('button', { name: 'Quitar la esquina' }).click(); await p.waitForTimeout(800); await s('p2-sin-esquina');
     await p.getByRole('button', { name: 'Cortar y girar' }).click(); await p.waitForTimeout(350); await s('p2-girando'); await p.waitForTimeout(900); await s('p2-rectangulo');
-    await sig(p); await p.getByRole('button', { name: /Sí: \(x \+ 3\)\(x − 3\)/ }).click(); await s('p3-error');
-    await p.getByRole('button', { name: /No: \(x/ }).click(); await sig(p);
+    await sig(p); await opcion(p, 0); await s('p3-error');
+    await opcion(p, 1); await sig(p);
     await escribir(p, '(4x+5)(4x-5)'); await s('p4-error');
     await escribir(p, '(2x+5)(2x-5)'); await s('p4-bien');
   },
@@ -90,14 +90,14 @@ const R = {
     await p.getByRole('button', { name: 'Subir segundo número' }).click(); await p.waitForTimeout(200);
     await p.getByRole('button', { name: 'Subir segundo número' }).click(); await p.waitForTimeout(800); await s('p1-cierra');
     await sig(p); await paso(p); await s('p2-pares');
-    await p.getByRole('button', { name: /^3 y −5/ }).click(); await paso(p); await p.waitForTimeout(800);
+    await opcion(p, 1); await paso(p); await p.waitForTimeout(800);
     await p.getByRole('button', { name: 'Listo' }).click(); await p.waitForTimeout(400); await s('p2-tabla');
     await sig(p); await escribir(p, '(x-4)(x+3)'); await s('p3-error');
     await escribir(p, '(x+4)(x-3)'); await s('p3-bien');
   },
   'pc26-fac-a07-trinomio-ac': async (p, s) => {
     await paso(p); await p.waitForTimeout(700); await paso(p); await p.waitForTimeout(250); await s('p1-partiendo'); await p.waitForTimeout(700); await s('p1-partido');
-    await p.getByRole('button', { name: /multiplican a·c/ }).click();
+    await opcion(p, 1);
     await paso(p); await p.waitForTimeout(800); await s('p1-grupos'); await paso(p); await p.waitForTimeout(800); await s('p1-final');
     await p.getByRole('button', { name: 'Listo' }).click(); await sig(p);
     await paso(p); await paso(p); await paso(p); await escribir(p, '(3x+2)(x+4)'); await s('p2-error');
@@ -107,20 +107,20 @@ const R = {
     await escribir(p, '(2x+1)(3x-2)'); await s('p3-bien');
   },
   'pc26-fac-a08-cubos': async (p, s) => {
-    await p.getByRole('button', { name: /Sí: es como/ }).click(); await s('p1-error');
-    await p.getByRole('button', { name: /No: con x = 1/ }).click(); await p.getByRole('button', { name: 'Subir x' }).click(); await s('p1-prueba');
+    await opcion(p, 0); await s('p1-error');
+    await opcion(p, 1); await p.getByRole('button', { name: 'Subir x' }).click(); await s('p1-prueba');
     await sig(p); await paso(p); await p.waitForTimeout(700); await paso(p); await p.waitForTimeout(800); await s('p2-formula');
-    await p.getByRole('button', { name: /ningún par/ }).click(); await p.getByRole('button', { name: 'Listo' }).click(); await sig(p);
+    await opcion(p, 1); await p.getByRole('button', { name: 'Listo' }).click(); await sig(p);
     await escribir(p, '(x-3)^3'); await s('p3-error'); await escribir(p, '(x-3)(x^2+3x+9)'); await s('p3-bien');
   },
   'pc26-fac-a09-estrategia': async (p, s) => {
-    await p.getByRole('button', { name: 'Sí: 2.' }).click(); await s('p1-q1');
-    await paso(p); await p.waitForTimeout(700); await p.getByRole('button', { name: /Diferencia de cuadrados: x/ }).click();
-    await paso(p); await p.waitForTimeout(800); await p.getByRole('button', { name: 'Sí: x + 2.' }).click(); await s('p1-q3-error');
-    await p.getByRole('button', { name: /No: quedan/ }).click(); await p.getByRole('button', { name: 'Listo' }).click(); await s('p1-fin');
-    await sig(p); await p.getByRole('button', { name: 'Sí: x.' }).click(); await paso(p); await p.waitForTimeout(700);
-    await p.getByRole('button', { name: /Dos números/ }).click(); await paso(p); await p.waitForTimeout(800);
-    await p.getByRole('button', { name: /No: todos/ }).click(); await s('p2-fin'); await p.getByRole('button', { name: 'Listo' }).click(); await sig(p);
+    await opcion(p, 1); await s('p1-q1');
+    await paso(p); await p.waitForTimeout(700); await opcion(p, 1);
+    await paso(p); await p.waitForTimeout(800); await opcion(p, 0); await s('p1-q3-error');
+    await opcion(p, 1); await p.getByRole('button', { name: 'Listo' }).click(); await s('p1-fin');
+    await sig(p); await opcion(p, 1); await paso(p); await p.waitForTimeout(700);
+    await opcion(p, 1); await paso(p); await p.waitForTimeout(800);
+    await opcion(p, 1); await s('p2-fin'); await p.getByRole('button', { name: 'Listo' }).click(); await sig(p);
     await p.locator('input.pc-campo').nth(0).fill('3(x^2-9)'); await p.getByRole('button', { name: 'Comprobar' }).nth(0).click(); await p.waitForTimeout(300); await s('p3-amedias');
     await p.locator('input.pc-campo').nth(0).fill('3(x+3)(x-3)'); await p.getByRole('button', { name: 'Comprobar' }).nth(0).click();
     await p.locator('input.pc-campo').nth(1).fill('x^2+25'); await p.getByRole('button', { name: 'Comprobar' }).nth(1).click(); await p.waitForTimeout(300); await s('p3-bien');
@@ -132,16 +132,16 @@ const R = {
     await p.waitForTimeout(500); await s('p2-cinco');
     for (let i = 0; i < 5; i++) await p.getByRole('button', { name: 'Bajar x' }).click(), await p.waitForTimeout(150);
     await p.waitForTimeout(500); await s('p2-cero');
-    await sig(p); await p.getByRole('button', { name: /x puede ser 0/ }).click(); await paso(p); await p.waitForTimeout(250); await s('p3-cruza'); await p.waitForTimeout(700); await s('p3-cero');
+    await sig(p); await opcion(p, 1); await paso(p); await p.waitForTimeout(250); await s('p3-cruza'); await p.waitForTimeout(700); await s('p3-cero');
     await paso(p); await p.waitForTimeout(700); await paso(p); await p.waitForTimeout(800); await s('p3-soluciones');
     await p.getByRole('button', { name: 'Listo' }).click(); await sig(p);
     await escribir(p, '(x-2)(x-3)'); await p.locator('input.pc-campo').nth(1).fill('3'); await p.getByRole('button', { name: 'Comprobar' }).nth(1).click(); await p.waitForTimeout(300); await s('p4-bien');
   },
   'pc26-fac-a11-fracciones': async (p, s) => {
-    await p.getByRole('button', { name: /Sí: se tacha/ }).click(); await p.getByRole('button', { name: 'Subir x' }).click(); await p.waitForTimeout(300); await s('p1-prueba');
+    await opcion(p, 0); await p.getByRole('button', { name: 'Subir x' }).click(); await p.waitForTimeout(300); await s('p1-prueba');
     await sig(p); await s('p2'); await sig(p);
     await p.getByRole('button', { name: 'Siguiente paso' }).click(); await p.waitForTimeout(250); await s('p3-viaje'); await p.waitForTimeout(700); await s('p3-factor');
-    await p.getByRole('button', { name: 'Siguiente paso' }).click(); await p.waitForTimeout(800); await p.getByRole('button', { name: /haría 0/ }).click(); await s('p3-final');
+    await p.getByRole('button', { name: 'Siguiente paso' }).click(); await p.waitForTimeout(800); await opcion(p, 1); await s('p3-final');
     await sig(p); await escribir(p, 'x^2+5x+3'); await s('p4-error'); await escribir(p, 'x+3'); await s('p4-bien');
   },
   'fu26-b1-variable': async (p, s) => {
@@ -160,8 +160,8 @@ const R = {
   },
   'fu26-b4-potencias': async (p, s) => {
     await paso(p); await p.waitForTimeout(250); await s('p1-viaje'); await p.waitForTimeout(700); await s('p1-cuenta');
-    await paso(p); await p.waitForTimeout(800); await p.getByRole('button', { name: /Se multiplican/ }).click(); await s('p1-error');
-    await p.getByRole('button', { name: /se cuentan/ }).click(); await p.getByRole('button', { name: 'Listo' }).click(); await sig(p);
+    await paso(p); await p.waitForTimeout(800); await opcion(p, 0); await s('p1-error');
+    await opcion(p, 1); await p.getByRole('button', { name: 'Listo' }).click(); await sig(p);
     await p.getByRole('button', { name: 'Subir x' }).click(); await s('p2');
   },
   'fu26-b5-signos': async (p, s) => {
@@ -178,6 +178,7 @@ const R = {
     await sig(p); await escribir(p, '36'); await s('p2-error'); await escribir(p, '6'); await s('p2-bien');
   },
 };
+async function opcion(p, b) { await p.locator(`.pc-opciones:visible .pc-opcion[data-bien="${b}"]`).last().click(); await p.waitForTimeout(200); }
 async function escribir(p, t) { const c = p.locator('input.pc-campo'); await c.fill(t); await p.getByRole('button', { name: 'Comprobar' }).click(); await p.waitForTimeout(300); }
 async function sig(p) { await p.getByRole('button', { name: 'Siguiente', exact: true }).click(); await p.waitForTimeout(500); }
 async function paso(p) { await p.getByRole('button', { name: 'Siguiente paso' }).click(); await p.waitForTimeout(150); }

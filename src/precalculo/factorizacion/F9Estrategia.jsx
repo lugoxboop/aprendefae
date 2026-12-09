@@ -2,7 +2,7 @@ import { useState } from "react";
 import Aprender from "../comun/Aprender.jsx";
 import PasoAPaso from "../comun/PasoAPaso.jsx";
 import { e } from "../comun/Expresion.jsx";
-import { EntradaMate, Ficha, M } from "../comun/piezas.jsx";
+import { EntradaMate, Ficha, M, Q } from "../comun/piezas.jsx";
 
 /*
  * F9 · Estrategia: factorizar por completo   etiqueta: pc-fac-estrategia   id: pc26-fac-a09-estrategia
@@ -29,19 +29,19 @@ function Diagrama({ actual }) {
 const op = (texto, bien, devolucion) => ({ texto, bien, devolucion });
 const EJ_A = [
   { fase: 0, partes: e("2x^2:cuad#a|-#o|8:cte#b"), lectura: "dos equis al cuadrado menos ocho",
-    pregunta: { texto: "¿Tiene factor común?", opciones: [op("Sí: 2.", true, "Bien: siempre se mira primero. Simplifica todo lo que sigue."), op("No.", false, "2 divide a 2x² y a 8.")] } },
+    pregunta: Q("f9-q1") },
   { fase: 2, partes: e("2:fac#F|(#p1|x^2:cuad#a|-#o|4:cte#b|)#p2"), lectura: "dos por, equis al cuadrado menos cuatro",
-    pregunta: { texto: "Adentro quedan dos términos. ¿Qué patrón es?", opciones: [op("Diferencia de cuadrados: x² − 2².", true, "Eso: dos términos restados, los dos cuadrados."), op("Trinomio cuadrado perfecto.", false, "Un trinomio tiene tres términos; aquí hay dos.")] } },
+    pregunta: Q("f9-q2") },
   { fase: 3, partes: e("2:fac#F|(#p1|x:lin#x1|+#o1|2:cte#c1|)#p2|(#p3|x:lin#x2|-#o|2:cte#c2|)#p4"), lectura: "dos por, equis más dos, por, equis menos dos",
-    pregunta: { texto: "¿Algún factor se puede seguir factorizando?", opciones: [op("No: quedan factores de grado 1 y un número.", true, "Ahora sí está completa. Quien para en 2(x² − 4) comete el error E-e."), op("Sí: x + 2.", false, "x + 2 no tiene factor común ni patrón: es de grado 1.")] } },
+    pregunta: Q("f9-q3") },
 ];
 const EJ_B = [
   { fase: 0, partes: e("x^3:cuad#a|-#o1|2x^2:cuad#b|-#o2|3x:lin#c"), lectura: "equis al cubo menos dos equis al cuadrado menos tres equis",
-    pregunta: { texto: "¿Tiene factor común?", opciones: [op("Sí: x.", true, "Los tres términos tienen x."), op("No: son tres términos distintos.", false, "Distintos, pero los tres tienen x.")] } },
+    pregunta: Q("f9-q4") },
   { fase: 2, partes: e("x:fac#F|(#p1|x^2:cuad#a|-#o1|2x:lin#b|-#o2|3:cte#c|)#p2"), lectura: "equis por, equis al cuadrado menos dos equis menos tres",
-    pregunta: { texto: "Quedan tres términos con x² sola. ¿Qué método?", opciones: [op("Dos números: multiplican −3 y suman −2.", true, "Eso (F6): 1 y −3."), op("Diferencia de cuadrados.", false, "Esa es para dos términos restados.")] } },
+    pregunta: Q("f9-q5") },
   { fase: 3, partes: e("x:fac#F|(#p1|x:lin#x1|+#o1|1:cte#c1|)#p2|(#p3|x:lin#x2|-#o2|3:cte#c2|)#p4"), lectura: "equis por, equis más uno, por, equis menos tres",
-    pregunta: { texto: "¿Se puede seguir?", opciones: [op("No: todos los factores son de grado 1.", true, "Completa: x(x + 1)(x − 3)."), op("Sí: sacar otra x.", false, "La x ya salió; adentro no queda x común.")] } },
+    pregunta: Q("f9-q6") },
 ];
 
 function Recorrido({ pasos, listo }) {
@@ -60,16 +60,14 @@ function P2({ listo }) { return <><p className="pc-texto-2">Ejemplo 2, otro mét
 function P3Mezcla({ listo }) {
   const [hechos, setHechos] = useState(0);
   const items = [
-    { tex: "3x^2 - 27", ej: { respuesta: "3(x+3)(x-3)", errores: [{ codigo: "E-e", expresion: "3(x^2-9)", mensaje: "Equivalente, pero x² − 9 todavía se parte: llega hasta el final." }] } },
-    { tex: "x^2 + 25", ej: { respuesta: "x^2+25", pideFactorizada: false, alAcertar: "Bien: es una suma de cuadrados; no se factoriza con reales. Se deja igual." } },
+    { q: Q("f9-q7"), ej: { respuesta: "3(x+3)(x-3)", errores: [{ codigo: "E-e", expresion: "3(x^2-9)", mensaje: "Equivalente, pero x² − 9 todavía se parte: llega hasta el final." }] } },
+    { q: Q("f9-q8"), ej: { respuesta: "x^2+25", pideFactorizada: false, alAcertar: "Bien: es una suma de cuadrados; no se factoriza con reales. Se deja igual." } },
   ];
   return (
     <>
-      <p className="pc-texto">Mezclados, como en un examen. Factoriza por completo; si no se puede, escríbela igual.</p>
       {items.map((it, k) => (
         <div key={k} style={{ display: "grid", gap: 8, gridTemplateColumns: "minmax(0, 1fr)" }}>
-          <div className="pc-pizarra"><div className="pc-expr"><M t={it.tex} /></div></div>
-          <EntradaMate etiqueta={`Expresión ${k + 1}`} ejercicio={it.ej} onIntento={(r) => { if (r.estado === "bien") { const h = hechos + 1; setHechos(h); if (h >= items.length) listo(); } }} />
+          <EntradaMate q={it.q} ejercicio={it.ej} onIntento={(r) => { if (r.estado === "bien") { const h = hechos + 1; setHechos(h); if (h >= items.length) listo(); } }} />
         </div>
       ))}
       <Ficha titulo="Factorizar por completo"

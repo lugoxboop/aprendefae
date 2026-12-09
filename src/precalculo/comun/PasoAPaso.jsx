@@ -40,13 +40,13 @@ export default function PasoAPaso({ pasos, onFin, onPaso }) {
       </div>
       {hueco ? (
         <>
-          <p className="pc-porque"><strong>Te toca:</strong> {paso.hueco.pide}</p>
-          <EntradaMate ejercicio={paso.hueco.ejercicio} etiqueta={paso.hueco.etiqueta || "Escribe el paso"} onBien={() => setTimeout(marcar, 700)} />
+          {!paso.hueco.q && <p className="pc-porque"><strong>Te toca:</strong> {paso.hueco.pide}</p>}
+          <EntradaMate q={paso.hueco.q} datos={false} ejercicio={paso.hueco.ejercicio} etiqueta={paso.hueco.q ? "Tu respuesta" : (paso.hueco.etiqueta || "Escribe el paso")} onBien={() => setTimeout(marcar, 700)} />
         </>
       ) : (
         <>
           {paso.porque && <p className="pc-porque">{paso.porque}</p>}
-          {paso.pregunta && <Autoexplicacion key={i} pregunta={paso.pregunta.texto} opciones={paso.pregunta.opciones} onBien={marcar} />}
+          {paso.pregunta && <Autoexplicacion key={i} q={paso.pregunta.pregunta ? paso.pregunta : undefined} pregunta={paso.pregunta.texto ?? paso.pregunta.pregunta} opciones={paso.pregunta.opciones} onBien={marcar} />}
         </>
       )}
       <button type="button" className="pc-boton" style={{ flex: "0 0 auto" }} disabled={!resuelto[i] || (ultimo && false)}

@@ -1,7 +1,7 @@
 import Aprender from "../comun/Aprender.jsx";
 import PasoAPaso from "../comun/PasoAPaso.jsx";
 import { e } from "../comun/Expresion.jsx";
-import { EntradaMate, Ficha, M } from "../comun/piezas.jsx";
+import { EntradaMate, Enunciado, Ficha, M, Q } from "../comun/piezas.jsx";
 
 /*
  * F7 · Trinomio ax² + bx + c (método ac)    etiqueta: pc-fac-trinomio-ac   id: pc26-fac-a07-trinomio-ac
@@ -20,11 +20,7 @@ const EJ1 = [
   { partes: [{ k: "a", tex: "2x^2", rol: "cuad" }, { k: "o1", op: "+" }, { k: "b1", tex: "x", rol: "lin", desde: "b" }, { k: "o3", op: "+" }, { k: "b2", tex: "6x", rol: "lin", desde: "b" }, { k: "o2", op: "+" }, { k: "c", tex: "3", rol: "cte" }],
     lectura: "dos equis al cuadrado más equis más seis equis más tres",
     porque: "Partimos 7x en x + 6x: vale lo mismo, pero ahora hay cuatro términos.",
-    pregunta: { texto: "¿Por qué partir 7x en x + 6x y no en 3x + 4x?", opciones: [
-      { texto: "Porque 1 y 6 multiplican a·c = 6; así cada pareja tendrá factor común.", bien: true, devolucion: "Eso. Con 3x + 4x las parejas 2x² + 3x y 4x + 3 no comparten paréntesis." },
-      { texto: "Cualquier partición que sume 7 sirve.", bien: false, devolucion: "Suma 7, pero prueba 3x + 4x: 2x² + 3x y 4x + 3 no dan el mismo paréntesis." },
-      { texto: "Porque 6 es el más grande.", bien: false, devolucion: "No es por tamaño: es porque 1·6 = a·c." },
-    ] } },
+    pregunta: Q("f7-q1") },
   { partes: e("x:fac#F1|(#p1|2x:lin#q1|+#o1|1:cte#r1|)#p2|BR|+#o2|3:fac#F2|(#p3|2x:lin#q2|+#o3|1:cte#r2|)#p4"),
     lectura: "equis por dos equis más uno, más tres por dos equis más uno",
     porque: "Agrupación (F3): factor común en cada pareja. Sale el mismo paréntesis, (2x + 1)." },
@@ -45,7 +41,7 @@ const EJ2 = [
   { partes: e("x:fac#F1|(#p1|3x:lin#q1|+#o1|4:cte#r1|)#p2|BR|+#o2|2:fac#F2|(#p3|3x:lin#q2|+#o3|4:cte#r2|)#p4"),
     lectura: "equis por tres equis más cuatro, más dos por tres equis más cuatro", porque: "Factor común en cada pareja: sale (3x + 4) dos veces." },
   { partes: e("(#p1|3x:lin#q1|+#o1|4:cte#r1|)#p2|(#p5|x:fac#F1|+#o2|2:fac#F2|)#p6"), lectura: "tres equis más cuatro, por, equis más dos",
-    hueco: { pide: "escribe la forma factorizada.", etiqueta: "Forma factorizada", ejercicio: {
+    hueco: { q: Q("f7-q2"), ejercicio: {
       respuesta: "(3x+4)(x+2)",
       errores: [
         { codigo: "F7", expresion: "(3x+2)(x+4)", mensaje: "Da 3x² + 14x + 8: el medio no coincide. El 4 va con el 3x, como en el paréntesis repetido." },
@@ -62,9 +58,10 @@ function P2({ listo }) {
 function P3({ listo }) {
   return (
     <>
-      <p className="pc-texto">Solo, con signos. Pista: <M t="a\cdot c = -12" />; busca dos números que multipliquen −12 y sumen −1.</p>
-      <div className="pc-pizarra"><div className="pc-expr"><M t={"\\htmlClass{t-cuad}{6x^2} - \\htmlClass{t-lin}{x} - \\htmlClass{t-cte}{2}"} /></div></div>
-      <EntradaMate etiqueta="Forma factorizada"
+      <Enunciado q={Q("f7-q3")}>
+        <div className="pc-pizarra"><div className="pc-expr"><M t={"\\htmlClass{t-cuad}{6x^2} - \\htmlClass{t-lin}{x} - \\htmlClass{t-cte}{2}"} /></div></div>
+      </Enunciado>
+      <EntradaMate
         ejercicio={{
           respuesta: "(2x+1)(3x-2)",
           alAcertar: "Bien: 3 y −4 parten −x en 3x − 4x, y salen (2x + 1)(3x − 2).",

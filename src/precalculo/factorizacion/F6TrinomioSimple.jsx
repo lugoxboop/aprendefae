@@ -4,7 +4,7 @@ import PasoAPaso from "../comun/PasoAPaso.jsx";
 import Mascota from "../../components/Mascota.jsx";
 import { e } from "../comun/Expresion.jsx";
 import { Baldosas, TablaProductos } from "../comun/escenas.jsx";
-import { Banda, EntradaMate, Ficha, M, Stepper } from "../comun/piezas.jsx";
+import { Banda, EntradaMate, Enunciado, Ficha, M, Q, Stepper } from "../comun/piezas.jsx";
 
 /*
  * F6 · Trinomio x² + bx + c                etiqueta: pc-fac-trinomio-simple   id: pc26-fac-a06-trinomio-simple
@@ -32,7 +32,7 @@ function P1Caja({ listo }) {
     <>
       <div className="pc-fila-mascota">
         <Mascota especie="zorro" puestos={["gorra"]} tamano={120} animo={ok ? "celebra" : "tranquila"} titulo="El zorro, que arma pisos" />
-        <p className="pc-globo">Piso de <M t={"\\htmlClass{t-cuad}{x^2}+\\htmlClass{t-lin}{7x}+\\htmlClass{t-cte}{12}"} />. Busca los dos números de los lados.</p>
+        <div className="pc-globo"><Enunciado q={Q("f6-q1")} datos={false} /></div>
       </div>
       <div className="pc-pizarra">
         <Baldosas filas={lado(n)} cols={lado(m)} rotuloArriba={`x + ${m}`} rotuloIzq={`x + ${n}`} ancho={260} titulo={`Piso de lados x más ${m} y x más ${n}`} />
@@ -53,12 +53,8 @@ const SIGNOS = [
   { partes: e("x^2:cuad#a|-#o1|2x:lin#b|-#o2|15:cte#c"), lectura: "equis al cuadrado menos dos equis menos quince",
     porque: "Hay negativos: ya no hay piso (no existe un área negativa). Usamos la misma cuadrícula sin baldosas: la tabla de productos." },
   { partes: e("x^2:cuad#a|-#o1|2x:lin#b|-#o2|15:cte#c"), lectura: "equis al cuadrado menos dos equis menos quince",
-    porque: "Pares que multiplican −15: 1 y −15 · −1 y 15 · 3 y −5 · −3 y 5. ¿Cuál suma −2?",
-    pregunta: { texto: "¿Cuál par sirve, y por qué?", opciones: [
-      { texto: "3 y −5, porque suman −2.", bien: true, devolucion: "Eso: 3·(−5) = −15 y 3 + (−5) = −2." },
-      { texto: "−3 y 5, porque multiplican −15.", bien: false, devolucion: "Multiplican −15, sí, pero suman +2. El del medio es −2x." },
-      { texto: "1 y −15, porque es el primero de la lista.", bien: false, devolucion: "Suman −14. Hay que revisar la suma, no el orden." },
-    ] } },
+    porque: "Pares que multiplican −15: 1 y −15 · −1 y 15 · 3 y −5 · −3 y 5.",
+    pregunta: Q("f6-q2") },
   { partes: [{ k: "p1", op: "(" }, { k: "x1", tex: "x", rol: "lin", desde: "a" }, { k: "o1", op: "+" }, { k: "n1", tex: "3", rol: "cte", desde: "c" }, { k: "p2", op: ")" },
       { k: "p3", op: "(" }, { k: "x2", tex: "x", rol: "lin", desde: "a" }, { k: "o2", op: "-" }, { k: "n2", tex: "5", rol: "cte", desde: "c" }, { k: "p4", op: ")" }],
     lectura: "equis más tres, por, equis menos cinco",
@@ -84,9 +80,10 @@ function P2Signos({ listo }) {
 function P3Tu({ listo }) {
   return (
     <>
-      <p className="pc-texto">Tu turno: dos números que <strong>multipliquen −12</strong> y <strong>sumen +1</strong>.</p>
-      <div className="pc-pizarra"><div className="pc-expr"><M t={"\\htmlClass{t-cuad}{x^2} + \\htmlClass{t-lin}{x} - \\htmlClass{t-cte}{12}"} /></div></div>
-      <EntradaMate etiqueta="Forma factorizada"
+      <Enunciado q={Q("f6-q3")}>
+        <div className="pc-pizarra"><div className="pc-expr"><M t={"\\htmlClass{t-cuad}{x^2} + \\htmlClass{t-lin}{x} - \\htmlClass{t-cte}{12}"} /></div></div>
+      </Enunciado>
+      <EntradaMate
         ejercicio={{
           respuesta: "(x+4)(x-3)",
           alAcertar: "Bien: 4·(−3) = −12 y 4 + (−3) = +1.",

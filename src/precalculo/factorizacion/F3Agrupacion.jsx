@@ -1,7 +1,7 @@
 import Aprender from "../comun/Aprender.jsx";
 import PasoAPaso from "../comun/PasoAPaso.jsx";
 import { e } from "../comun/Expresion.jsx";
-import { Ficha } from "../comun/piezas.jsx";
+import { Ficha, Q } from "../comun/piezas.jsx";
 
 /*
  * F3 · Agrupación                         etiqueta: pc-fac-agrupacion   id: pc26-fac-a03-agrupacion
@@ -23,11 +23,7 @@ const EJ1 = [
   { partes: [{ k: "F1", tex: "x^2", rol: "fac", desde: "a" }, ...P("p1", "b"), { k: "br", br: true }, { k: "o2", op: "+" }, { k: "F2", tex: "3", rol: "fac", desde: "c" }, ...P("p2", "d")],
     lectura: "equis al cuadrado por, equis más dos, más tres por, equis más dos",
     porque: "Factor común en cada pareja (rosa). Aparece el mismo paréntesis dos veces: (x + 2).",
-    pregunta: { texto: "¿Por qué no paramos aquí?", opciones: [
-      { texto: "Porque la última operación todavía es una suma: no es un producto.", bien: true, devolucion: "Eso es. Hay dos términos unidos por un «+». Falta un factor común más: el paréntesis repetido." },
-      { texto: "Porque está mal agrupado.", bien: false, devolucion: "La agrupación está bien: lo prueba que salió el mismo paréntesis en las dos parejas." },
-      { texto: "Porque falta sacar la x.", bien: false, devolucion: "La x no está en el 3 de la segunda pareja. Lo común a las dos es (x + 2)." },
-    ] } },
+    pregunta: Q("f3-q1") },
   { partes: [...P("p1"), { k: "q1", op: "(" }, { k: "F1", tex: "x^2", rol: "fac" }, { k: "o2", op: "+" }, { k: "F2", tex: "3", rol: "fac" }, { k: "q2", op: ")" }].map((p) => (p.marca ? { ...p, marca: 0 } : p)),
     lectura: "equis más dos, por, equis al cuadrado más tres",
     porque: "El paréntesis repetido es ahora el factor común: sale al frente. Adentro queda lo que sobró: x² y 3." },
@@ -45,7 +41,7 @@ const EJ2 = [
   { partes: e("x^2:fac#F1|(#pa|x:lin#x1|-#m1|3:cte#c1|)#pc|BR|+#o2|4:fac#F2|(#pa2|x:lin#x2|-#m2|3:cte#c2|)#pc2"), lectura: "equis al cuadrado por equis menos tres, más cuatro por equis menos tres",
     porque: "Factor común en cada pareja. Sale el mismo paréntesis: (x − 3)." },
   { partes: e("(#pa|x:lin#x1|-#m1|3:cte#c1|)#pc|(#q1|x^2:fac#F1|+#o2|4:fac#F2|)#q2"), lectura: "equis menos tres, por, equis al cuadrado más cuatro",
-    hueco: { pide: "saca el paréntesis repetido y escribe la forma factorizada.", etiqueta: "Forma factorizada", ejercicio: {
+    hueco: { q: Q("f3-q2"), ejercicio: {
       respuesta: "(x-3)(x^2+4)",
       mensajes: { desarrollada: "Vas bien: ese es el paso intermedio, pero sigue siendo una suma. Ahora el paréntesis repetido sale como factor común." },
     } } },
@@ -59,12 +55,12 @@ const EJ3 = [
   { partes: e("x^3:cuad#a|+#o1|x^2:cuad#b|-#o2|5x:lin#c|-#o3|5:cte#d"), lectura: "equis al cubo más equis al cuadrado menos cinco equis menos cinco",
     porque: "Parejas: (x³ + x²) y (−5x − 5). La segunda empieza con menos: sacaremos −5." },
   { partes: e("x^2:fac#F1|(#pa|x:lin#x1|+#m1|1:cte#c1|)#pc|BR|-#o2|5:fac#F2|(#pa2|x:lin#x2|+#m2|1:cte#c2|)#pc2"), lectura: "equis al cuadrado por equis más uno, menos cinco por equis más uno",
-    hueco: { pide: "saca el factor común de la segunda pareja, −5x − 5 (con su signo).", etiqueta: "Segunda pareja factorizada", ejercicio: {
+    hueco: { q: Q("f3-q3"), ejercicio: {
       respuesta: "-5(x+1)",
       errores: [{ codigo: "E-i", expresion: "-5(x-1)", mensaje: "Revisa el signo: −5·(−1) = +5, y la pareja tiene −5. Al sacar −5, adentro queda +1." }],
     } } },
   { partes: e("(#pa|x:lin#x1|+#m1|1:cte#c1|)#pc|(#q1|x^2:fac#F1|-#o2|5:fac#F2|)#q2"), lectura: "equis más uno, por, equis al cuadrado menos cinco",
-    hueco: { pide: "escribe la forma factorizada completa.", etiqueta: "Forma factorizada", ejercicio: {
+    hueco: { q: Q("f3-q4"), ejercicio: {
       respuesta: "(x+1)(x^2-5)",
       errores: [{ codigo: "E-i", expresion: "(x+1)(x^2+5)", mensaje: "El 5 de adentro lleva el signo que sacaste: −5. Multiplica y verás que +5 no da la original." }],
       mensajes: { desarrollada: "Ese es el paso intermedio: todavía es una suma. Saca el paréntesis repetido." },

@@ -3,7 +3,7 @@ import Aprender from "../comun/Aprender.jsx";
 import PasoAPaso from "../comun/PasoAPaso.jsx";
 import Mascota from "../../components/Mascota.jsx";
 import { e } from "../comun/Expresion.jsx";
-import { Autoexplicacion, EntradaMate, Ficha, M, Stepper } from "../comun/piezas.jsx";
+import { Autoexplicacion, EntradaMate, Enunciado, Ficha, M, Q, Stepper } from "../comun/piezas.jsx";
 
 /*
  * F8 · Suma y diferencia de cubos          etiqueta: pc-fac-cubos   id: pc26-fac-a08-cubos
@@ -26,13 +26,9 @@ function P1Predice({ listo }) {
     <>
       <div className="pc-fila-mascota">
         <Mascota especie="gato" puestos={["gafas"]} tamano={120} animo="tranquila" titulo="El gato, que comprueba con números" />
-        <p className="pc-globo">Muchos escriben <M t="x^3+8 = (x+2)^3" />. ¿Será?</p>
+        <p className="pc-globo">Muchos lo escriben así. Antes de responder, pruébalo con un número.</p>
       </div>
-      <Autoexplicacion pregunta="Pruébalo antes de responder: ¿es cierta esa igualdad?"
-        opciones={[
-          { texto: "No: con x = 1 da 9 a la izquierda y 27 a la derecha.", bien: true, devolucion: "Eso. Un solo contraejemplo basta para tumbar una identidad." },
-          { texto: "Sí: es como con los cuadrados.", bien: false, devolucion: "Con los cuadrados tampoco funciona: (x+3)² ≠ x² + 9. Prueba con x = 1." },
-        ]} onBien={() => { setEligio(true); listo(); }} />
+      <Autoexplicacion q={Q("f8-q1")} onBien={() => { setEligio(true); listo(); }} />
       {eligio && (
         <div className="pc-pizarra" style={{ display: "grid", gap: 6 }}>
           <div className="pc-expr pc-dato" style={{ fontSize: 20 }}><M t={`${x}^3 + 8 = ${x ** 3 + 8}`} /></div>
@@ -51,11 +47,7 @@ const EJ = [
       { k: "p3", op: "(" }, { k: "q", tex: "x^2", rol: "cuad", desde: "a" }, { k: "o2", op: "-" }, { k: "m", tex: "2x", rol: "lin" }, { k: "o3", op: "+" }, { k: "c", tex: "4", rol: "cte", desde: "b" }, { k: "p4", op: ")" }],
     lectura: "equis más dos, por, equis al cuadrado menos dos equis más cuatro",
     porque: "Primer factor: x + 2. Segundo: x², menos x·2, más 2².",
-    pregunta: { texto: "¿Por qué el segundo factor no se sigue factorizando?", opciones: [
-      { texto: "Porque ningún par de enteros multiplica 4 y suma −2.", bien: true, devolucion: "Exacto (F6): sin ese par, x² − 2x + 4 no se parte con enteros." },
-      { texto: "Porque tiene tres términos.", bien: false, devolucion: "x² + 5x + 6 también tiene tres y sí se factoriza. Lo que decide es el par de números." },
-      { texto: "Porque la fórmula lo prohíbe.", bien: false, devolucion: "La fórmula no prohíbe nada: compruébalo con la caja de pares (F6)." },
-    ] } },
+    pregunta: Q("f8-q2") },
 ];
 
 function P2({ listo }) {
@@ -65,9 +57,10 @@ function P2({ listo }) {
 function P3Tu({ listo }) {
   return (
     <>
-      <p className="pc-texto">Tu turno, con resta. Primero: ¿de qué es cubo 27?</p>
-      <div className="pc-pizarra"><div className="pc-expr"><M t={"\\htmlClass{t-cuad}{x^3} - \\htmlClass{t-cte}{27}"} /></div></div>
-      <EntradaMate etiqueta="Forma factorizada"
+      <Enunciado q={Q("f8-q3")}>
+        <div className="pc-pizarra"><div className="pc-expr"><M t={"\\htmlClass{t-cuad}{x^3} - \\htmlClass{t-cte}{27}"} /></div></div>
+      </Enunciado>
+      <EntradaMate
         ejercicio={{
           respuesta: "(x-3)(x^2+3x+9)",
           alAcertar: "Bien: con resta, el primer factor lleva menos y el del medio del segundo, más.",

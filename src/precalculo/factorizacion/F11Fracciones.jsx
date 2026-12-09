@@ -2,7 +2,7 @@ import { useState } from "react";
 import Aprender from "../comun/Aprender.jsx";
 import Mascota from "../../components/Mascota.jsx";
 import Expresion, { e } from "../comun/Expresion.jsx";
-import { Autoexplicacion, Banda, EntradaMate, Ficha, M, Stepper } from "../comun/piezas.jsx";
+import { Autoexplicacion, Banda, EntradaMate, Enunciado, Ficha, M, Q, Stepper } from "../comun/piezas.jsx";
 
 /*
  * F11 · Simplificar fracciones algebraicas   etiqueta: pc-fac-fracciones   id: pc26-fac-a11-fracciones
@@ -31,13 +31,9 @@ function P1Predice({ listo }) {
     <>
       <div className="pc-fila-mascota">
         <Mascota especie="gato" puestos={["gafas"]} tamano={120} animo="tranquila" titulo="El gato, que comprueba con números" />
-        <p className="pc-globo">Arriba hay una x y abajo otra. ¿Se tachan?</p>
+        <p className="pc-globo">Arriba hay una x y abajo otra. Mira bien qué hace cada una.</p>
       </div>
-      <div className="pc-pizarra"><div className="pc-expr"><M t={"\\dfrac{\\htmlClass{t-lin}{x}+\\htmlClass{t-cte}{2}}{\\htmlClass{t-lin}{x}} \\overset{?}{=} 2"} /></div></div>
-      <Autoexplicacion pregunta="Predice: ¿es cierto?" opciones={[
-        { texto: "Sí: se tacha la x de arriba con la de abajo.", bien: false, devolucion: "Es el error más común (E-f). Pruébalo con el gato abajo." },
-        { texto: "No: la x de arriba está sumando, no multiplicando.", bien: true, devolucion: "Eso. Compruébalo con números abajo." },
-      ]} onBien={() => setOk(true)} />
+      <Autoexplicacion q={Q("f11-q1")} onBien={() => setOk(true)} />
       <div className="pc-pizarra" style={{ display: "grid", gap: 6 }}>
         <div className="pc-expr pc-dato" style={{ fontSize: 20 }}><M t={`\\dfrac{${x}+2}{${x}} = ${Number(((x + 2) / x).toFixed(2))}`} /></div>
         <Stepper nombre="x" etiqueta={<>Valor de <M t="x" /></>} valor={x} min={1} max={6} onCambio={(v) => { setX(v); if (ok || v !== 1) listo(); }} />
@@ -69,10 +65,7 @@ const PASOS = [
   { num: [{ k: "p1", op: "(" }, { k: "x1", tex: "x", rol: "lin" }, { k: "o1", op: "+" }, { k: "c1", tex: "3", rol: "cte" }, { k: "p2", op: ")" }], den: [{ k: "uno", tex: "1", rol: "cte" }],
     ln: "equis más tres", ld: "uno", resto: { partes: [{ k: "eq", op: "=" }, { k: "r", tex: "x+3" }, { k: "cond", tex: "\\quad (x\\neq 3)" }], lectura: "igual a equis más tres, con equis distinto de tres" },
     porque: "(x − 3) sobre (x − 3) es 1: se cancela. Queda x + 3, pero x no puede ser 3.",
-    pregunta: { texto: "¿Por qué aparece «x ≠ 3»?", opciones: [
-      { texto: "Porque en la original x = 3 haría 0 el denominador.", bien: true, devolucion: "Exacto: la fracción original no existe en x = 3, y simplificar no lo arregla." },
-      { texto: "Porque x + 3 no puede valer 6.", bien: false, devolucion: "x + 3 sí puede valer 6. El problema es la división entre 0 de la original." },
-    ] } },
+    pregunta: Q("f11-q2") },
 ];
 
 function P3({ listo }) {
@@ -83,7 +76,7 @@ function P3({ listo }) {
     <>
       <div className="pc-pizarra"><Fraccion num={p.num} den={p.den} lecturaNum={p.ln} lecturaDen={p.ld} resto={p.resto} /></div>
       <p className="pc-porque">{p.porque}</p>
-      {p.pregunta && <Autoexplicacion pregunta={p.pregunta.texto} opciones={p.pregunta.opciones} onBien={listo} />}
+      {p.pregunta && <Autoexplicacion key={i} q={p.pregunta} onBien={listo} />}
       {!ultimo && <button type="button" className="pc-boton" style={{ flex: "0 0 auto" }} onClick={() => setI(i + 1)}>Siguiente paso</button>}
     </>
   );
@@ -92,9 +85,10 @@ function P3({ listo }) {
 function P4Tu({ listo }) {
   return (
     <>
-      <p className="pc-texto">Tu turno: simplifica. Factoriza primero el numerador.</p>
-      <div className="pc-pizarra"><div className="pc-expr"><M t={"\\dfrac{\\htmlClass{t-cuad}{x^2}+\\htmlClass{t-lin}{5x}+\\htmlClass{t-cte}{6}}{\\htmlClass{t-lin}{x}+\\htmlClass{t-cte}{2}}"} /></div></div>
-      <EntradaMate etiqueta="Simplificada" ejercicio={{
+      <Enunciado q={Q("f11-q3")}>
+        <div className="pc-pizarra"><div className="pc-expr"><M t={"\\dfrac{\\htmlClass{t-cuad}{x^2}+\\htmlClass{t-lin}{5x}+\\htmlClass{t-cte}{6}}{\\htmlClass{t-lin}{x}+\\htmlClass{t-cte}{2}}"} /></div></div>
+      </Enunciado>
+      <EntradaMate ejercicio={{
         respuesta: "x+3", pideFactorizada: false,
         alAcertar: "Bien: (x + 2)(x + 3) / (x + 2) = x + 3, con x ≠ −2.",
         errores: [
