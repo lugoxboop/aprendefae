@@ -61,3 +61,12 @@ procedimientos largos (trazado y optimización, efecto del ejemplo resuelto y re
 
 ## 7. Decisión de Mateo (2026-12-09)
 O9 (aversión al riesgo) **entra**, al final del tema, aunque no tenga sesión propia en el programa.
+
+## 8. Estado de los Aprender de Noether (2026-12-09)
+
+Construidos los 9 (O1–O9) en `piezas/`, con `piezas.json` (ids `c1-opt-a01…a09`). La cúbica de trabajo
+x³ − 3x (`comun-cubica.js`) atraviesa O1, O3, O4 y O5: los mismos críticos (±1) e inflexión (0) vistos
+desde cada prueba. O7 arma x²/(x² − 1) capa por capa con la lista de Stewart. O8 usa un recaudo de
+ejemplo R(t) = 100t(1 − t) (se dice que es modelo) y el costo g + 400/g. O9 (aversión al riesgo, decisión
+de Mateo) compara la cuerda con la curva para utilidad cóncava, lineal y convexa. Recorridos a 320 y
+375 px: 9/9 terminan, 0 errores, 0 desborde. Video: `lote6-aprender-*`.

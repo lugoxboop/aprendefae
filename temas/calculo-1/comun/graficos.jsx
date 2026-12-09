@@ -132,7 +132,7 @@ export function Plano({ x: [x0, x1], y: [y0, y1], marcas = 1, marcasY, cadaY, pu
   };
   return (
     <svg ref={svgRef} className="c1-svg" viewBox={`0 0 ${W} ${H}`} role="img" aria-label={titulo}>
-      <defs><clipPath id="c1-marco"><rect x={M} y={M} width={W - 2 * M} height={H - 2 * M} /></clipPath></defs>
+      <defs><clipPath id="c1-marco"><rect x={MI} y={M} width={W - MI - M} height={H - 2 * M} /></clipPath></defs>
       {rx.map((v) => <line key={"gx" + v} className="rejilla" x1={X(v)} x2={X(v)} y1={M} y2={H - M} />)}
       {ry.map((v) => <line key={"gy" + v} className="rejilla" y1={Y(v)} y2={Y(v)} x1={M} x2={W - M} />)}
       <line className="eje-x" x1={M} x2={W - M + 6} y1={Y(ejeX)} y2={Y(ejeX)} />

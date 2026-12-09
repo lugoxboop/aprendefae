@@ -228,3 +228,12 @@
 .c1-tramo-si { font: 500 13px var(--c1-sans); color: var(--c1-ink2); }
 .c1-tramo--fila { display: block; font: 400 14px/1.35 var(--c1-sans); color: var(--c1-ink2); padding: 6px 10px; }
 .c1-tramo--fila b { font: 700 16px var(--c1-mono); margin-right: 6px; }
+
+/* Barras de comparación (lote 6): dos cantidades lado a lado, con su valor. */
+.c1-barras { display: grid; gap: 8px; margin-top: 10px; }
+.c1-barra { display: grid; grid-template-columns: 1fr 52px; align-items: center; gap: 2px 8px; font: 500 13px var(--c1-sans); color: var(--c1-ink2); }
+.c1-barra span { grid-column: 1 / -1; }
+.c1-barra i { display: block; height: 14px; border-radius: 7px; background: var(--c); width: var(--w); transition: width 250ms var(--c1-ease); }
+.c1-barra b { font: 700 15px var(--c1-mono); color: var(--c); text-align: right; }
+.c1-frase { font: 400 17px/1.6 var(--c1-sans); color: var(--c1-ink); }
+.c1-frase span { padding: 1px 5px; border-radius: 6px; background: color-mix(in srgb, var(--c) 16%, transparent); color: var(--c); font-weight: 600; }

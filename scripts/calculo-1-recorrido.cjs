@@ -397,6 +397,77 @@ const R = {
     await t('Producto'); await boton(p, 'Siguiente caso'); await t('Cociente'); await boton(p, 'Siguiente caso');
     await t('Cadena'); await boton(p, 'Siguiente caso'); await t('logarítmica'); await s('p2-ultimo'); await boton(p, 'Terminar'); await sig(p);
   },
+  // ── Lote 6: T10 Razones de cambio y T11 Optimización ──
+  'c1-raz-a01-razon': async (p, s) => {
+    await paso(p); await paso(p); await opN(p, 1); await s('p1-autoexp-error'); await opN(p, 0); await s('p1-fin'); await sig(p);
+    await paso(p); await esc(p, '150'); await s('p2-error'); await esc(p, '20'); await s('p2-bien'); await sig(p);
+    await esc(p, '50'); await s('p3-error'); await esc(p, '0,5'); await s('p3-bien'); await sig(p);
+  },
+  'c1-raz-a02-costo-marginal': async (p, s) => {
+    await s('p1-inicio'); await rango(p, 10); await rango(p, 16); await s('p1-fin'); await sig(p);
+    await opN(p, 1); await s('p2-error'); await sig(p);
+    await esc(p, '420'); await s('p3-error'); await esc(p, '28'); await s('p3-bien'); await sig(p);
+  },
+  'c1-raz-a03-utilidad-marginal': async (p, s) => {
+    await paso(p); await opN(p, 1); await s('p1-autoexp-error'); await opN(p, 0); await paso(p); await paso(p); await s('p1-u'); await paso(p); await esc(p, '38'); await s('p1-error'); await esc(p, '20'); await s('p1-bien'); await sig(p);
+    await opN(p, 1); await s('p2-error'); await sig(p);
+    await esc(p, '30'); await s('p3-error'); await esc(p, '8'); await s('p3-bien'); await sig(p);
+  },
+  'c1-raz-a04-promedio': async (p, s) => {
+    await opN(p, 1); await s('p1-error'); await sig(p);
+    await rango(p, 10); await s('p2-baja'); await rango(p, 18); await s('p2-sube'); await sig(p);
+    await esc(p, '22'); await s('p3-error'); await esc(p, '27'); await s('p3-bien'); await sig(p);
+  },
+  'c1-raz-a05-leer-tasa': async (p, s) => {
+    await s('p1-inicio'); for (let k = 0; k < 4; k++) await boton(p, 'Siguiente pieza'); await s('p1-fin'); await sig(p);
+    await opN(p, 1); await s('p2-error'); await opN(p, 0); await s('p2-bien'); await sig(p);
+    await esc(p, '-2'); await s('p3-error'); await esc(p, '2'); await s('p3-bien'); await sig(p);
+  },
+  'c1-opt-a01-extremos': async (p, s) => {
+    await opN(p, 0); await p.waitForTimeout(300); await s('p1-revelado'); await sig(p);
+    await boton(p, 'Locales'); await s('p2-locales'); await boton(p, 'Absolutos'); await s('p2-absolutos'); await sig(p);
+    await esc(p, '-8'); await s('p3-error'); await esc(p, '3'); await s('p3-bien'); await sig(p);
+  },
+  'c1-opt-a02-intervalo-cerrado': async (p, s) => {
+    await opN(p, 0); await p.waitForTimeout(300); await s('p1-revelado'); await sig(p);
+    await paso(p); await opN(p, 1); await s('p2-autoexp-error'); await opN(p, 0); await paso(p); await paso(p); await esc(p, '0'); await s('p2-error'); await esc(p, '18'); await s('p2-bien'); await sig(p);
+    await esc(p, '1'); await s('p3-error'); await esc(p, '2'); await s('p3-bien'); await sig(p);
+  },
+  'c1-opt-a03-crece-decrece': async (p, s) => {
+    await s('p1-inicio'); await rango(p, 0); await s('p1-baja'); await rango(p, 2); await s('p1-fin'); await sig(p);
+    await opN(p, 0); await s('p2-error'); await sig(p);
+    await esc(p, '(3, ∞)'); await s('p3-error'); await esc(p, '(-∞, 3)'); await s('p3-bien'); await sig(p);
+  },
+  'c1-opt-a04-concavidad': async (p, s) => {
+    await s('p1-inicio'); await rango(p, 1); await s('p1-arriba'); await rango(p, 0); await s('p1-inflexion'); await sig(p);
+    await opN(p, 0); await p.waitForTimeout(300); await s('p2-revelado'); await sig(p);
+    await esc(p, '4'); await s('p3-error'); await esc(p, '2'); await s('p3-bien'); await sig(p);
+  },
+  'c1-opt-a05-segunda-derivada': async (p, s) => {
+    await paso(p); await paso(p); await opN(p, 1); await s('p1-autoexp-error'); await opN(p, 0); await paso(p); await esc(p, '6'); await s('p1-error'); await esc(p, '-6'); await s('p1-bien'); await sig(p);
+    await opN(p, 0); await p.waitForTimeout(300); await s('p2-revelado'); await sig(p);
+    await esc(p, '4'); await s('p3-error'); await esc(p, '16'); await s('p3-bien'); await sig(p);
+  },
+  'c1-opt-a06-lhospital': async (p, s) => {
+    await opN(p, 0); await s('p1-error'); await sig(p);
+    await paso(p); await opN(p, 1); await s('p2-autoexp-error'); await opN(p, 0); await paso(p); await esc(p, '0'); await s('p2-error'); await esc(p, '1'); await s('p2-bien'); await sig(p);
+    await esc(p, '0'); await s('p3-error'); await esc(p, '1'); await s('p3-bien'); await sig(p);
+  },
+  'c1-opt-a07-trazado': async (p, s) => {
+    await s('p1-dominio'); for (let k = 0; k < 3; k++) await boton(p, 'Siguiente capa'); await s('p1-asintotas'); await boton(p, 'Siguiente capa'); await boton(p, 'Siguiente capa'); await s('p1-fin'); await sig(p);
+    await opN(p, 1); await s('p2-error'); await opN(p, 0); await s('p2-bien'); await sig(p);
+    await esc(p, '0,75'); await s('p3-error'); await esc(p, '3'); await s('p3-bien'); await sig(p);
+  },
+  'c1-opt-a08-optimizacion': async (p, s) => {
+    await s('p1-inicio'); await rango(p, 50); await s('p1-maximo'); await rango(p, 80); await s('p1-fin'); await sig(p);
+    await paso(p); await paso(p); await opN(p, 1); await s('p2-autoexp-error'); await opN(p, 0); await paso(p); await esc(p, '50'); await s('p2-error'); await esc(p, '25'); await s('p2-bien'); await sig(p);
+    await esc(p, '40'); await s('p3-error'); await esc(p, '20'); await s('p3-bien'); await sig(p);
+  },
+  'c1-opt-a09-aversion-riesgo': async (p, s) => {
+    await s('p1-concava'); await boton(p, 'Lineal'); await s('p1-lineal'); await boton(p, 'Convexa'); await s('p1-convexa'); await sig(p);
+    await opN(p, 0); await s('p2-error'); await sig(p);
+    await opN(p, 2); await s('p3-error'); await opN(p, 0); await s('p3-bien'); await sig(p);
+  },
 };
 
 (async () => {

@@ -48,3 +48,12 @@ Z1 → H → Z2 → H «Un beneficiario más» → Z3 → Z4 (PyR) → H «Encue
 **Noether.** Idea: marginal = derivada = «una unidad más». Confunde: marginal vs promedio vs total. Formatos: SIM para ver
 la aproximación, PyR para promedio vs marginal (analogía de la nota: fiel), FI para la frase de interpretación.
 **Jane.** _(pendiente)_ · **Gen.** _(pendiente)_
+
+## 7. Estado de los Aprender de Noether (2026-12-09)
+
+Construidos los 5 (Z1–Z5) en `piezas/`, con `piezas.json` (ids `c1-raz-a01…a05`). Todos usan el mismo
+programa de talleres de ejemplo (`comun-costo.js`: C = 100 + 12q + 0,5q², I = 50q − q²), así Z2, Z3 y Z4
+son una sola historia. Z2 compara con dos barras el costo exacto del taller q + 1 y C′(q) (difieren en 0,5
+siempre, y se dice por qué). Z4 parte de la nota de un curso para predecir si el promedio sube o baja.
+Z5 arma la frase de la derivada en cinco piezas de color. Recorridos a 320 y 375 px: 5/5 terminan,
+0 errores, 0 desborde. Video: `lote6-aprender-*`.
