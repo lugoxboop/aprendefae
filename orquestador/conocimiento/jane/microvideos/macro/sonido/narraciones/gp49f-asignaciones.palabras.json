@@ -1,0 +1,705 @@
+{
+ "texto": "La feria crece. Pía necesita un ayudante más y hay tres candidatos. ¿A quién elige? Escoger a ojo puede salir caro. Primero elige criterios: disponibilidad, costo y experiencia. Luego les da peso. La disponibilidad vale el doble y califica a cada uno del uno al cinco. Ramón suma 17 puntos. Carmen, 12. Ahora una trampa. Carmen es la que cobra menos. ¿Gana ella? No. Gana quien suma más con todos los criterios y sus pesos. Ramón. Felicidades. Has creado las asignaciones del equipo del proyecto. Cada persona con su rol y sus responsabilidades. Y aparte, el calendario de recursos. Ramón trabaja de jueves a domingo y el horno extra llega el viernes. ¿Para qué te sirve? Cada puesto tiene a la persona correcta cuando hace falta. Ahora te toca. Elige tres criterios para escoger a una persona de tu equipo.",
+ "palabras": [
+  {
+   "w": "La",
+   "ini": 0.14,
+   "fin": 0.22
+  },
+  {
+   "w": "feria",
+   "ini": 0.32,
+   "fin": 0.58
+  },
+  {
+   "w": "crece.",
+   "ini": 0.66,
+   "fin": 1.02
+  },
+  {
+   "w": "Pía",
+   "ini": 1.58,
+   "fin": 1.8
+  },
+  {
+   "w": "necesita",
+   "ini": 1.88,
+   "fin": 2.46
+  },
+  {
+   "w": "un",
+   "ini": 2.52,
+   "fin": 2.6
+  },
+  {
+   "w": "ayudante",
+   "ini": 2.64,
+   "fin": 3.08
+  },
+  {
+   "w": "más",
+   "ini": 3.14,
+   "fin": 3.36
+  },
+  {
+   "w": "y",
+   "ini": 3.82,
+   "fin": 3.88
+  },
+  {
+   "w": "hay",
+   "ini": 3.92,
+   "fin": 4.1
+  },
+  {
+   "w": "tres",
+   "ini": 4.16,
+   "fin": 4.34
+  },
+  {
+   "w": "candidatos.",
+   "ini": 4.4,
+   "fin": 5
+  },
+  {
+   "w": "¿A",
+   "ini": 5.5,
+   "fin": 5.58
+  },
+  {
+   "w": "quién",
+   "ini": 5.64,
+   "fin": 5.8
+  },
+  {
+   "w": "elige?",
+   "ini": 5.86,
+   "fin": 6.16
+  },
+  {
+   "w": "Escoger",
+   "ini": 6.9,
+   "fin": 7.3
+  },
+  {
+   "w": "a",
+   "ini": 7.32,
+   "fin": 7.38
+  },
+  {
+   "w": "ojo",
+   "ini": 7.44,
+   "fin": 7.66
+  },
+  {
+   "w": "puede",
+   "ini": 7.9,
+   "fin": 8.2
+  },
+  {
+   "w": "salir",
+   "ini": 8.28,
+   "fin": 8.52
+  },
+  {
+   "w": "caro.",
+   "ini": 8.6,
+   "fin": 8.84
+  },
+  {
+   "w": "Primero",
+   "ini": 9.44,
+   "fin": 9.78
+  },
+  {
+   "w": "elige",
+   "ini": 10,
+   "fin": 10.32
+  },
+  {
+   "w": "criterios:",
+   "ini": 10.36,
+   "fin": 10.94
+  },
+  {
+   "w": "disponibilidad,",
+   "ini": 11.4,
+   "fin": 12.3
+  },
+  {
+   "w": "costo",
+   "ini": 12.66,
+   "fin": 13.2
+  },
+  {
+   "w": "y",
+   "ini": 13.26,
+   "fin": 13.32
+  },
+  {
+   "w": "experiencia.",
+   "ini": 13.38,
+   "fin": 14.14
+  },
+  {
+   "w": "Luego",
+   "ini": 15,
+   "fin": 15.28
+  },
+  {
+   "w": "les",
+   "ini": 15.32,
+   "fin": 15.46
+  },
+  {
+   "w": "da",
+   "ini": 15.5,
+   "fin": 15.58
+  },
+  {
+   "w": "peso.",
+   "ini": 15.66,
+   "fin": 15.98
+  },
+  {
+   "w": "La",
+   "ini": 16.48,
+   "fin": 16.54
+  },
+  {
+   "w": "disponibilidad",
+   "ini": 16.58,
+   "fin": 17.42
+  },
+  {
+   "w": "vale",
+   "ini": 17.68,
+   "fin": 17.94
+  },
+  {
+   "w": "el",
+   "ini": 18,
+   "fin": 18.1
+  },
+  {
+   "w": "doble",
+   "ini": 18.16,
+   "fin": 18.48
+  },
+  {
+   "w": "y",
+   "ini": 19.1,
+   "fin": 19.14
+  },
+  {
+   "w": "califica",
+   "ini": 19.2,
+   "fin": 19.64
+  },
+  {
+   "w": "a",
+   "ini": 19.66,
+   "fin": 19.7
+  },
+  {
+   "w": "cada",
+   "ini": 19.76,
+   "fin": 19.98
+  },
+  {
+   "w": "uno",
+   "ini": 20.06,
+   "fin": 20.28
+  },
+  {
+   "w": "del",
+   "ini": 20.34,
+   "fin": 20.5
+  },
+  {
+   "w": "uno",
+   "ini": 20.58,
+   "fin": 20.74
+  },
+  {
+   "w": "al",
+   "ini": 20.78,
+   "fin": 20.86
+  },
+  {
+   "w": "cinco.",
+   "ini": 20.96,
+   "fin": 21.28
+  },
+  {
+   "w": "Ramón",
+   "ini": 22.04,
+   "fin": 22.42
+  },
+  {
+   "w": "suma",
+   "ini": 22.52,
+   "fin": 22.76
+  },
+  {
+   "w": "17",
+   "ini": 22.8,
+   "fin": 23.48
+  },
+  {
+   "w": "puntos.",
+   "ini": 23.52,
+   "fin": 23.96
+  },
+  {
+   "w": "Carmen,",
+   "ini": 24.46,
+   "fin": 24.86
+  },
+  {
+   "w": "12.",
+   "ini": 25.22,
+   "fin": 25.58
+  },
+  {
+   "w": "Ahora",
+   "ini": 26.38,
+   "fin": 26.64
+  },
+  {
+   "w": "una",
+   "ini": 26.84,
+   "fin": 26.98
+  },
+  {
+   "w": "trampa.",
+   "ini": 27.06,
+   "fin": 27.42
+  },
+  {
+   "w": "Carmen",
+   "ini": 27.98,
+   "fin": 28.5
+  },
+  {
+   "w": "es",
+   "ini": 28.56,
+   "fin": 28.7
+  },
+  {
+   "w": "la",
+   "ini": 28.74,
+   "fin": 28.82
+  },
+  {
+   "w": "que",
+   "ini": 28.88,
+   "fin": 29
+  },
+  {
+   "w": "cobra",
+   "ini": 29.06,
+   "fin": 29.3
+  },
+  {
+   "w": "menos.",
+   "ini": 29.36,
+   "fin": 29.72
+  },
+  {
+   "w": "¿Gana",
+   "ini": 30.28,
+   "fin": 30.56
+  },
+  {
+   "w": "ella?",
+   "ini": 30.6,
+   "fin": 30.86
+  },
+  {
+   "w": "No.",
+   "ini": 31.66,
+   "fin": 31.78
+  },
+  {
+   "w": "Gana",
+   "ini": 32.58,
+   "fin": 32.84
+  },
+  {
+   "w": "quien",
+   "ini": 32.92,
+   "fin": 33.1
+  },
+  {
+   "w": "suma",
+   "ini": 33.18,
+   "fin": 33.4
+  },
+  {
+   "w": "más",
+   "ini": 33.46,
+   "fin": 33.68
+  },
+  {
+   "w": "con",
+   "ini": 33.82,
+   "fin": 34
+  },
+  {
+   "w": "todos",
+   "ini": 34.14,
+   "fin": 34.48
+  },
+  {
+   "w": "los",
+   "ini": 34.54,
+   "fin": 34.66
+  },
+  {
+   "w": "criterios",
+   "ini": 34.72,
+   "fin": 35.34
+  },
+  {
+   "w": "y",
+   "ini": 35.5,
+   "fin": 35.54
+  },
+  {
+   "w": "sus",
+   "ini": 35.62,
+   "fin": 35.78
+  },
+  {
+   "w": "pesos.",
+   "ini": 35.86,
+   "fin": 36.26
+  },
+  {
+   "w": "Ramón.",
+   "ini": 36.82,
+   "fin": 37.3
+  },
+  {
+   "w": "Felicidades.",
+   "ini": 38.12,
+   "fin": 38.86
+  },
+  {
+   "w": "Has",
+   "ini": 39.2,
+   "fin": 39.34
+  },
+  {
+   "w": "creado",
+   "ini": 39.42,
+   "fin": 39.74
+  },
+  {
+   "w": "las",
+   "ini": 39.8,
+   "fin": 39.92
+  },
+  {
+   "w": "asignaciones",
+   "ini": 39.98,
+   "fin": 40.66
+  },
+  {
+   "w": "del",
+   "ini": 40.72,
+   "fin": 40.82
+  },
+  {
+   "w": "equipo",
+   "ini": 40.86,
+   "fin": 41.2
+  },
+  {
+   "w": "del",
+   "ini": 41.24,
+   "fin": 41.34
+  },
+  {
+   "w": "proyecto.",
+   "ini": 41.4,
+   "fin": 41.88
+  },
+  {
+   "w": "Cada",
+   "ini": 42.46,
+   "fin": 42.62
+  },
+  {
+   "w": "persona",
+   "ini": 42.68,
+   "fin": 43.08
+  },
+  {
+   "w": "con",
+   "ini": 43.16,
+   "fin": 43.28
+  },
+  {
+   "w": "su",
+   "ini": 43.32,
+   "fin": 43.42
+  },
+  {
+   "w": "rol",
+   "ini": 43.52,
+   "fin": 43.82
+  },
+  {
+   "w": "y",
+   "ini": 43.88,
+   "fin": 43.92
+  },
+  {
+   "w": "sus",
+   "ini": 43.98,
+   "fin": 44.2
+  },
+  {
+   "w": "responsabilidades.",
+   "ini": 44.28,
+   "fin": 45.32
+  },
+  {
+   "w": "Y",
+   "ini": 45.78,
+   "fin": 45.84
+  },
+  {
+   "w": "aparte,",
+   "ini": 45.88,
+   "fin": 46.32
+  },
+  {
+   "w": "el",
+   "ini": 46.74,
+   "fin": 46.8
+  },
+  {
+   "w": "calendario",
+   "ini": 46.86,
+   "fin": 47.38
+  },
+  {
+   "w": "de",
+   "ini": 47.42,
+   "fin": 47.48
+  },
+  {
+   "w": "recursos.",
+   "ini": 47.54,
+   "fin": 48.1
+  },
+  {
+   "w": "Ramón",
+   "ini": 48.62,
+   "fin": 48.92
+  },
+  {
+   "w": "trabaja",
+   "ini": 48.98,
+   "fin": 49.34
+  },
+  {
+   "w": "de",
+   "ini": 49.38,
+   "fin": 49.46
+  },
+  {
+   "w": "jueves",
+   "ini": 49.52,
+   "fin": 49.86
+  },
+  {
+   "w": "a",
+   "ini": 49.9,
+   "fin": 49.94
+  },
+  {
+   "w": "domingo",
+   "ini": 49.98,
+   "fin": 50.4
+  },
+  {
+   "w": "y",
+   "ini": 50.8,
+   "fin": 50.82
+  },
+  {
+   "w": "el",
+   "ini": 50.86,
+   "fin": 50.94
+  },
+  {
+   "w": "horno",
+   "ini": 50.98,
+   "fin": 51.24
+  },
+  {
+   "w": "extra",
+   "ini": 51.3,
+   "fin": 51.68
+  },
+  {
+   "w": "llega",
+   "ini": 51.88,
+   "fin": 52.1
+  },
+  {
+   "w": "el",
+   "ini": 52.14,
+   "fin": 52.2
+  },
+  {
+   "w": "viernes.",
+   "ini": 52.24,
+   "fin": 52.72
+  },
+  {
+   "w": "¿Para",
+   "ini": 53.4,
+   "fin": 53.58
+  },
+  {
+   "w": "qué",
+   "ini": 53.64,
+   "fin": 53.74
+  },
+  {
+   "w": "te",
+   "ini": 53.78,
+   "fin": 53.86
+  },
+  {
+   "w": "sirve?",
+   "ini": 53.94,
+   "fin": 54.22
+  },
+  {
+   "w": "Cada",
+   "ini": 54.82,
+   "fin": 55
+  },
+  {
+   "w": "puesto",
+   "ini": 55.08,
+   "fin": 55.44
+  },
+  {
+   "w": "tiene",
+   "ini": 55.54,
+   "fin": 55.76
+  },
+  {
+   "w": "a",
+   "ini": 55.78,
+   "fin": 55.8
+  },
+  {
+   "w": "la",
+   "ini": 55.84,
+   "fin": 55.88
+  },
+  {
+   "w": "persona",
+   "ini": 55.96,
+   "fin": 56.32
+  },
+  {
+   "w": "correcta",
+   "ini": 56.38,
+   "fin": 56.84
+  },
+  {
+   "w": "cuando",
+   "ini": 57.06,
+   "fin": 57.3
+  },
+  {
+   "w": "hace",
+   "ini": 57.32,
+   "fin": 57.56
+  },
+  {
+   "w": "falta.",
+   "ini": 57.6,
+   "fin": 57.92
+  },
+  {
+   "w": "Ahora",
+   "ini": 58.68,
+   "fin": 58.98
+  },
+  {
+   "w": "te",
+   "ini": 59.04,
+   "fin": 59.12
+  },
+  {
+   "w": "toca.",
+   "ini": 59.18,
+   "fin": 59.46
+  },
+  {
+   "w": "Elige",
+   "ini": 60.02,
+   "fin": 60.34
+  },
+  {
+   "w": "tres",
+   "ini": 60.46,
+   "fin": 60.64
+  },
+  {
+   "w": "criterios",
+   "ini": 60.72,
+   "fin": 61.24
+  },
+  {
+   "w": "para",
+   "ini": 61.32,
+   "fin": 61.44
+  },
+  {
+   "w": "escoger",
+   "ini": 61.46,
+   "fin": 62
+  },
+  {
+   "w": "a",
+   "ini": 62.08,
+   "fin": 62.14
+  },
+  {
+   "w": "una",
+   "ini": 62.2,
+   "fin": 62.34
+  },
+  {
+   "w": "persona",
+   "ini": 62.42,
+   "fin": 62.86
+  },
+  {
+   "w": "de",
+   "ini": 62.9,
+   "fin": 62.98
+  },
+  {
+   "w": "tu",
+   "ini": 63.02,
+   "fin": 63.1
+  },
+  {
+   "w": "equipo.",
+   "ini": 63.14,
+   "fin": 63.48
+  }
+ ]
+}
