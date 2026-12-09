@@ -108,8 +108,8 @@ Reglas:
 
 | Mascota | Papel en Precálculo | Dónde sí | Dónde no |
 |---|---|---|---|
-| Zorro con casco | Arma pisos con baldosas (modelo de área) | F1, F4, F5, F6, B3, B6, B7 | Con términos negativos (no hay área negativa) |
-| Gato con gafas | Comprueba con números («probemos x = 2») | B2, F8, F11, comprobaciones | Como fuente de la regla: comprueba, no demuestra |
+| Zorro con gorra (`puestos={["gorra"]}`) | Arma pisos con baldosas (modelo de área) | F1, F4, F5, F6, B3, B6, B7 | Con términos negativos (no hay área negativa) |
+| Gato con gafas (`["gafas"]`) | Comprueba con números («probemos x = 2») | B2, F8, F11, comprobaciones | Como fuente de la regla: comprueba, no demuestra |
 | Panda | Sostiene la balanza de la igualdad | B0, F10 | Fuera de igualdades |
 
 - Tamaño: ≥ 120 px; si protagoniza, ≥ 180 px (checklist de actividad). En un

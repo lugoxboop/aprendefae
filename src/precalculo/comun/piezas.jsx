@@ -1,0 +1,169 @@
+import { useEffect, useId, useRef, useState } from "react";
+import { texAHtml } from "./Formula.jsx";
+import { normalizar, revisar } from "./algebra.js";
+
+/* ── Íconos de la banda (no solo color: forma + texto) ─────────────── */
+const IconoBien = () => (<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="var(--pc-ok)" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" /></svg>);
+const IconoCasi = () => (<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="var(--pc-warn)" strokeWidth="2.4" /><path d="M12 7v6M12 16.5v.5" stroke="var(--pc-warn)" strokeWidth="2.4" strokeLinecap="round" /></svg>);
+const IconoError = () => (<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="var(--pc-err)" strokeWidth="2.6" strokeLinecap="round" /></svg>);
+
+export function Banda({ tipo, children }) {
+  return (
+    <p className="pc-banda" data-tipo={tipo} role="status">
+      {tipo === "bien" ? <IconoBien /> : tipo === "casi" ? <IconoCasi /> : <IconoError />}
+      <span>{children}</span>
+    </p>
+  );
+}
+
+/* ── Fórmula en línea dentro de un texto ───────────────────────────── */
+export function M({ t }) {
+  return <span dangerouslySetInnerHTML={{ __html: texAHtml(t) }} />;
+}
+
+/* ── Opciones (autoexplicación «¿por qué se hizo esto?») ───────────── */
+/*
+ * Autoexplicación con menú de razones (Aleven y Koedinger, 2002): en el
+ * celular, elegir el porqué correcto entre tres rinde parecido a escribirlo y
+ * cuesta mucho menos. Cada opción trae su devolución.
+ */
+export function Autoexplicacion({ pregunta, opciones, onBien }) {
+  const [elegida, setElegida] = useState(null);
+  const op = elegida != null ? opciones[elegida] : null;
+  return (
+    <div className="pc-opciones" role="group" aria-label={pregunta}>
+      <p className="pc-pregunta">{pregunta}</p>
+      {opciones.map((o, i) => (
+        <button key={i} type="button" className="pc-opcion" aria-pressed={elegida === i} data-bien={o.bien ? "1" : "0"}
+          onClick={() => { setElegida(i); if (o.bien) onBien?.(); }}>
+          {o.texto}
+        </button>
+      ))}
+      {op && <Banda tipo={op.bien ? "bien" : "error"}>{op.devolucion}</Banda>}
+    </div>
+  );
+}
+
+/* ── Entrada matemática (respuesta abierta) ────────────────────────── */
+/*
+ * Campo + fila de teclas que faltan en el teclado del celular (x, ², ^, paréntesis,
+ * menos). Debajo, lo escrito en notación (KaTeX), para que el estudiante vea lo
+ * que el revisor va a leer. El revisor acepta equivalentes y nombra el error típico.
+ * Versión mínima: la Célula A entrega el teclado matemático común.
+ */
+const TECLAS = [
+  { v: "x", l: "x" }, { v: "²", l: "x²", t: "x²" }, { v: "^", l: "^" }, { v: "(", l: "(" },
+  { v: ")", l: ")" }, { v: "+", l: "+" }, { v: "−", l: "−" }, { v: "⌫", l: "⌫", a: "Borrar" },
+];
+
+function aTex(s) {
+  try {
+    return normalizar(s).replace(/\^(\d+)/g, "^{$1}").replace(/\*/g, "\\cdot ");
+  } catch {
+    return s;
+  }
+}
+
+const MENSAJES = {
+  bien: "Bien: es equivalente y está factorizada por completo.",
+  "a-medias": "Vas bien y es equivalente, pero uno de los factores todavía se puede factorizar.",
+  desarrollada: "Es equivalente, pero no es un producto: está desarrollada. Escríbela como factores multiplicados.",
+  ilegible: "No alcanzo a leerla. Revisa que cada paréntesis abra y cierre.",
+  error: "No es equivalente: multiplica tu respuesta y compárala con la original.",
+};
+
+export function EntradaMate({ ejercicio, etiqueta = "Tu respuesta", onBien, onIntento, placeholder = "Escribe aquí", bloqueada = false, teclas = true }) {
+  const [texto, setTexto] = useState("");
+  const [res, setRes] = useState(null);
+  const ref = useRef(null);
+  const id = useId();
+  const poner = (t) => {
+    const el = ref.current;
+    if (t.v === "⌫") { setTexto((s) => s.slice(0, -1)); }
+    else if (t.t) setTexto((s) => s + t.t);
+    else setTexto((s) => s + t.v);
+    setRes(null);
+    el?.focus({ preventScroll: true });
+  };
+  const comprobar = () => {
+    const r = revisar(texto, ejercicio);
+    setRes(r);
+    onIntento?.(r, texto);
+    if (r.estado === "bien") onBien?.(texto);
+  };
+  const tipo = !res ? null : res.estado === "bien" ? "bien" : res.estado === "a-medias" || res.estado === "desarrollada" ? "casi" : "error";
+  const fin = bloqueada || res?.estado === "bien";
+  const mensaje = res ? (res.mensaje || (res.estado === "bien" && ejercicio.alAcertar) || (ejercicio.mensajes && ejercicio.mensajes[res.estado]) || MENSAJES[res.estado]) : null;
+  return (
+    <div className="pc-entrada">
+      <label htmlFor={id} className="pc-rotulo">{etiqueta}</label>
+      <div className="pc-campo-fila">
+        <input id={id} ref={ref} readOnly={fin} className="pc-campo" value={texto} placeholder={placeholder} autoComplete="off" autoCorrect="off" autoCapitalize="off" spellCheck={false} inputMode={teclas ? "text" : "decimal"}
+          onChange={(ev) => { setTexto(ev.target.value); setRes(null); }} onKeyDown={(ev) => { if (ev.key === "Enter" && texto) comprobar(); }} />
+        <button type="button" className="pc-boton pc-boton-chico" onClick={comprobar} disabled={!texto || fin}>Comprobar</button>
+      </div>
+      {teclas && <div className="pc-teclas" role="group" aria-label="Símbolos">
+        {TECLAS.map((t) => (
+          <button key={t.l} type="button" className="pc-tecla" aria-label={t.a || t.l} onClick={() => poner(t)} disabled={fin}>{t.l}</button>
+        ))}
+      </div>}
+      {teclas && <div className="pc-vista" aria-hidden="true">
+        {texto ? <span dangerouslySetInnerHTML={{ __html: texAHtml(aTex(texto)) }} /> : <span className="pc-vista-vacia">Aquí ves lo que escribes</span>}
+      </div>}
+      {res && <Banda tipo={tipo}>{mensaje}</Banda>}
+    </div>
+  );
+}
+
+/* ── Ficha: la definición formal, aparte (hoja inferior con <dialog>) ─ */
+export function Ficha({ titulo, definicion, ejemplos = [], contraejemplos = [], boton = "Ver la definición" }) {
+  const ref = useRef(null);
+  const tituloId = useId();
+  useEffect(() => {
+    const d = ref.current;
+    if (!d) return;
+    const fuera = (ev) => { if (ev.target === d) d.close(); };
+    d.addEventListener("click", fuera);
+    return () => d.removeEventListener("click", fuera);
+  }, []);
+  return (
+    <>
+      <button type="button" className="pc-enlace" onClick={() => ref.current?.showModal()}>{boton}</button>
+      <dialog ref={ref} className="pc-ficha" aria-labelledby={tituloId}>
+        <div className="pc-ficha-cuerpo">
+          <span className="pc-rotulo">Ficha</span>
+          <h2 id={tituloId}>{titulo}</h2>
+          <p className="pc-ficha-def">{definicion}</p>
+          {ejemplos.length > 0 && <div className="pc-ficha-lista" aria-label="Ejemplos">
+            {ejemplos.map((x, i) => (
+              <div className="pc-ficha-item" key={"e" + i}><svg width="20" height="20" viewBox="0 0 24 24" aria-label="Sí"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="var(--pc-ok)" strokeWidth="2.6" strokeLinecap="round" /></svg>
+                <div><M t={x.tex} /><small>{x.nota}</small></div></div>
+            ))}
+          </div>}
+          {contraejemplos.length > 0 && <div className="pc-ficha-lista" aria-label="Contraejemplos">
+            {contraejemplos.map((x, i) => (
+              <div className="pc-ficha-item" key={"c" + i}><svg width="20" height="20" viewBox="0 0 24 24" aria-label="No"><path d="M6 6l12 12M18 6L6 18" stroke="var(--pc-err)" strokeWidth="2.6" strokeLinecap="round" /></svg>
+                <div><M t={x.tex} /><small>{x.nota}</small></div></div>
+            ))}
+          </div>}
+          <form method="dialog"><button className="pc-boton" style={{ width: "100%" }}>Cerrar</button></form>
+        </div>
+      </dialog>
+    </>
+  );
+}
+
+/* ── Stepper (− valor +) para simuladores ───────────────────────────── */
+export function Stepper({ etiqueta, nombre, valor, min, max, onCambio, formato = (v) => v }) {
+  const n = nombre ?? (typeof etiqueta === "string" ? etiqueta : "valor");
+  return (
+    <div className="pc-control">
+      <span>{etiqueta}</span>
+      <div className="pc-stepper">
+        <button type="button" className="pc-paso-btn" aria-label={`Bajar ${n}`} disabled={valor <= min} onClick={() => onCambio(valor - 1)}>−</button>
+        <output aria-live="polite">{formato(valor)}</output>
+        <button type="button" className="pc-paso-btn" aria-label={`Subir ${n}`} disabled={valor >= max} onClick={() => onCambio(valor + 1)}>+</button>
+      </div>
+    </div>
+  );
+}
