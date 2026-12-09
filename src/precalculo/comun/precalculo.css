@@ -1,0 +1,156 @@
+/*
+ * Piloto de Precálculo (Noether) — estilos de las piezas.
+ * Fuente: temas/sistema-visual.md. Colores por papel del término (§4),
+ * medidos ≥ 4,5:1 en los dos temas (scripts/temas/contraste-terminos.mjs).
+ * Todo bajo .pc para no tocar nada del resto del sitio.
+ */
+.pc {
+  --pc-bg: #121418; --pc-s1: #1b1e24; --pc-s2: #262a32; --pc-borde: #3a3f49;
+  --pc-ink: #f4f5f7; --pc-ink2: #b6bbc5; --pc-ink3: #8e94a0;
+  --pc-accent: #6f86ff; --pc-accent-soft: #1e2550; --pc-on-accent: #121418;
+  --pc-ok: #4fc2b2; --pc-ok-soft: #163b36; --pc-err: #f28b6a; --pc-err-soft: #45231a;
+  --pc-warn: #f2c14e; --pc-warn-soft: #3b2f0e;
+  --t-cuad: #b9a4ff; --t-lin: #4fc9e0; --t-cte: #f2c14e; --t-fac: #f592cf;
+  --pc-ease: cubic-bezier(.3,.9,.4,1);
+  --pc-sans: "Geist", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --pc-mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  background: var(--pc-bg); color: var(--pc-ink);
+  font-family: var(--pc-sans); font-size: 16px; line-height: 1.45;
+  min-height: 100dvh;
+}
+@supports not (min-height: 100dvh) { .pc { min-height: 100vh; } }
+.pc.pc-claro {
+  --pc-bg: #ffffff; --pc-s1: #f1f2f4; --pc-s2: #e4e6ea; --pc-borde: #d3d7de;
+  --pc-ink: #121418; --pc-ink2: #565c66; --pc-ink3: #636973;
+  --pc-accent: #2747f5; --pc-accent-soft: #e6eaff; --pc-on-accent: #ffffff;
+  --pc-ok: #1f7a6e; --pc-ok-soft: #e3f6f2; --pc-err: #b8471f; --pc-err-soft: #fceae3;
+  --pc-warn: #8a5a00; --pc-warn-soft: #fbefd0;
+  --t-cuad: #5b3fc4; --t-lin: #0b6e80; --t-cte: #8a5a00; --t-fac: #a3236f;
+}
+.pc *, .pc *::before, .pc *::after { box-sizing: border-box; }
+.t-cuad { color: var(--t-cuad); } .t-lin { color: var(--t-lin); }
+.t-cte { color: var(--t-cte); } .t-fac { color: var(--t-fac); }
+
+/* ── Marco de un Aprender ───────────────────────────────────────── */
+.pc-aprender { max-width: 560px; margin: 0 auto; padding: 12px 16px 24px; display: flex; flex-direction: column; min-height: 100dvh; }
+.pc-cabeza { display: flex; align-items: center; gap: 8px; min-height: 44px; }
+.pc-rotulo { font-family: var(--pc-mono); font-size: 12px; line-height: 16px; letter-spacing: .06em; text-transform: uppercase; color: var(--pc-ink2); }
+.pc-progreso { display: flex; gap: 4px; flex: 1; justify-content: flex-end; }
+.pc-progreso span { width: 18px; height: 4px; border-radius: 2px; background: var(--pc-s2); }
+.pc-progreso span[data-hecho="1"] { background: var(--pc-ink2); }
+.pc-progreso span[data-actual="1"] { background: var(--pc-accent); }
+.pc-titulo { font-weight: 700; letter-spacing: -0.035em; font-size: 24px; line-height: 1.15; margin: 8px 0 12px; }
+.pc-pantalla { flex: 1; display: flex; flex-direction: column; gap: 14px; }
+.pc-texto { margin: 0; color: var(--pc-ink); }
+.pc-texto-2 { margin: 0; color: var(--pc-ink2); font-size: 15px; }
+.pc-pie { padding: 12px 0 calc(8px + env(safe-area-inset-bottom)); display: flex; gap: 8px; margin-top: 16px; }
+
+.pc-boton { min-height: 48px; min-width: 44px; padding: 0 18px; border-radius: 12px; border: 0; font: 600 16px/1 var(--pc-sans); cursor: pointer; background: var(--pc-accent); color: var(--pc-on-accent); flex: 1; }
+.pc-boton:disabled { background: var(--pc-s2); color: var(--pc-ink3); cursor: not-allowed; }
+.pc-boton-2 { background: transparent; color: var(--pc-ink); border: 1px solid var(--pc-borde); flex: 0 0 auto; }
+.pc-boton-chico { min-height: 44px; padding: 0 14px; font-size: 15px; flex: 0 0 auto; }
+.pc-boton:focus-visible, .pc-tecla:focus-visible, .pc-opcion:focus-visible, .pc-campo:focus-visible, .pc-enlace:focus-visible, .pc-paso-btn:focus-visible { outline: 2px solid var(--pc-accent); outline-offset: 2px; }
+@media (hover: hover) { .pc-boton:not(:disabled):hover { filter: brightness(1.08); } }
+.pc-enlace { background: none; border: 0; color: var(--pc-accent); font: 600 15px var(--pc-sans); min-height: 44px; padding: 0 4px; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; align-self: flex-start; }
+
+/* ── Pizarra (escena + fórmula) ─────────────────────────────────── */
+.pc-pizarra { background: var(--pc-s1); border: 1px solid var(--pc-borde); border-radius: 12px; padding: 14px 12px; position: relative;
+  background-image: linear-gradient(color-mix(in srgb, var(--pc-ink) 6%, transparent) 1px, transparent 1px), linear-gradient(90deg, color-mix(in srgb, var(--pc-ink) 6%, transparent) 1px, transparent 1px);
+  background-size: 24px 24px; }
+@supports not (background: color-mix(in srgb, red 50%, blue)) { .pc-pizarra { background-image: none; } }
+.pc-escena { display: flex; justify-content: center; align-items: flex-end; gap: 8px; }
+.pc-escena svg { max-width: 100%; height: auto; }
+
+/* ── Expresión animada (tokens) ─────────────────────────────────── */
+.pc-expr { position: relative; display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; row-gap: 4px; font-size: 22px; min-height: 40px; }
+.pc-expr.pc-chica { font-size: 18px; color: var(--pc-ink2); }
+.pc-tok { display: inline-block; padding: 0 1px; will-change: transform; border-radius: 6px; }
+.pc-tok.pc-br { flex-basis: 100%; height: 0; padding: 0; }
+.pc-tok.pc-op { padding: 0 .28em; }
+.pc-tok .katex { font-size: 1em; }
+.pc-fantasma { position: absolute; pointer-events: none; margin: 0; }
+.pc-tok[data-marca="1"] { background: color-mix(in srgb, currentColor 16%, transparent); box-shadow: 0 0 0 2px color-mix(in srgb, currentColor 45%, transparent); }
+.pc-tachado { position: relative; }
+.pc-tachado::after { content: ""; position: absolute; left: -2px; right: -2px; top: 52%; border-top: 2px solid var(--pc-err); transform: rotate(-12deg); }
+@keyframes pc-halo { from { box-shadow: 0 0 0 6px color-mix(in srgb, currentColor 40%, transparent); } to { box-shadow: 0 0 0 0 transparent; } }
+.pc-halo { animation: pc-halo 600ms ease-out; }
+
+/* ── Pasos (ejemplo resuelto) ───────────────────────────────────── */
+.pc-pasos { display: flex; flex-direction: column; gap: 6px; }
+.pc-paso-prev { display: flex; align-items: baseline; gap: 8px; }
+.pc-paso-num { font-family: var(--pc-mono); font-size: 12px; color: var(--pc-ink3); min-width: 1.6em; }
+.pc-porque { background: var(--pc-s1); border-left: 3px solid var(--pc-ink3); border-radius: 0 8px 8px 0; padding: 10px 12px; margin: 0; font-size: 15px; }
+.pc-porque strong { font-weight: 600; }
+.pc-hueco { border: 2px dashed var(--pc-borde); border-radius: 10px; min-height: 44px; display: flex; align-items: center; justify-content: center; color: var(--pc-ink3); font-family: var(--pc-mono); font-size: 13px; }
+
+/* ── Opciones (autoexplicación) ─────────────────────────────────── */
+.pc-pregunta { font-weight: 600; margin: 0; }
+.pc-opciones { display: flex; flex-direction: column; gap: 8px; }
+.pc-opcion { min-height: 48px; text-align: left; padding: 10px 14px; border-radius: 10px; border: 1px solid var(--pc-borde); background: var(--pc-s1); color: var(--pc-ink); font: 400 15px/1.35 var(--pc-sans); cursor: pointer; }
+.pc-opcion[aria-pressed="true"][data-bien="1"] { border-color: var(--pc-ok); background: var(--pc-ok-soft); }
+.pc-opcion[aria-pressed="true"][data-bien="0"] { border-color: var(--pc-err); background: var(--pc-err-soft); }
+
+/* ── Banda de devolución ────────────────────────────────────────── */
+.pc-banda { border-radius: 10px; padding: 10px 12px; font-size: 15px; display: flex; gap: 8px; align-items: flex-start; margin: 0; }
+.pc-banda[data-tipo="bien"] { background: var(--pc-ok-soft); color: var(--pc-ink); border: 1px solid var(--pc-ok); }
+.pc-banda[data-tipo="casi"] { background: var(--pc-warn-soft); color: var(--pc-ink); border: 1px solid var(--pc-warn); }
+.pc-banda[data-tipo="error"] { background: var(--pc-err-soft); color: var(--pc-ink); border: 1px solid var(--pc-err); }
+.pc-banda svg { flex: 0 0 auto; margin-top: 2px; }
+
+/* ── Entrada matemática ─────────────────────────────────────────── */
+.pc-entrada { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.pc-campo-fila { display: flex; gap: 8px; }
+.pc-campo { flex: 1; min-width: 0; min-height: 48px; border-radius: 10px; border: 1px solid var(--pc-borde-fuerte, #6b7280); background: var(--pc-s2); color: var(--pc-ink); font: 500 18px var(--pc-mono); padding: 0 12px; }
+.pc-teclas { display: grid; grid-template-columns: repeat(8, 1fr); gap: 4px; }
+.pc-tecla { min-height: 44px; border-radius: 8px; border: 1px solid var(--pc-borde); background: var(--pc-s1); color: var(--pc-ink); font: 500 17px var(--pc-mono); cursor: pointer; padding: 0; }
+.pc-vista { min-height: 36px; font-size: 20px; display: flex; align-items: center; justify-content: center; color: var(--pc-ink); }
+.pc-vista-vacia { color: var(--pc-ink3); font-size: 14px; }
+
+/* ── Ficha (definición en hoja inferior) ────────────────────────── */
+.pc-ficha { border: 0; padding: 0; margin: auto auto 0; width: 100%; max-width: 560px; max-height: 85dvh; border-radius: 22px 22px 0 0; background: var(--pc-s1); color: var(--pc-ink); }
+.pc-ficha::backdrop { background: rgba(0,0,0,.55); }
+.pc-ficha-cuerpo { padding: 16px 16px calc(16px + env(safe-area-inset-bottom)); display: flex; flex-direction: column; gap: 12px; font-family: var(--pc-sans); }
+.pc-ficha h2 { margin: 0; font-size: 20px; letter-spacing: -0.03em; }
+.pc-ficha-def { margin: 0; padding: 10px 12px; background: var(--pc-s2); border-radius: 8px; }
+.pc-ficha-lista { display: grid; gap: 8px; }
+.pc-ficha-item { display: grid; grid-template-columns: 28px 1fr; gap: 6px; align-items: center; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--pc-borde); }
+.pc-ficha-item small { display: block; color: var(--pc-ink2); font-size: 13px; }
+@media (prefers-reduced-motion: no-preference) {
+  .pc-ficha[open] { animation: pc-sube 280ms var(--pc-ease); }
+  @keyframes pc-sube { from { transform: translateY(40px); opacity: 0; } }
+}
+
+/* ── Controles de simulador ─────────────────────────────────────── */
+.pc-control { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 8px; }
+.pc-paso-btn { width: 44px; height: 44px; border-radius: 10px; border: 1px solid var(--pc-borde); background: var(--pc-s1); color: var(--pc-ink); font: 600 20px var(--pc-mono); cursor: pointer; }
+.pc-paso-btn:disabled { opacity: .4; cursor: not-allowed; }
+.pc-stepper { display: flex; align-items: center; gap: 6px; }
+.pc-stepper output { min-width: 2.2em; text-align: center; font: 600 20px var(--pc-mono); }
+.pc-deslizador { width: 100%; min-height: 44px; accent-color: var(--pc-accent); }
+.pc-dato { font-family: var(--pc-mono); font-variant-numeric: tabular-nums; }
+.pc-fila-mascota { display: flex; align-items: flex-end; gap: 10px; }
+.pc-globo { background: var(--pc-s1); border: 1px solid var(--pc-borde); border-radius: 12px 12px 12px 2px; padding: 8px 12px; font-size: 15px; margin: 0 0 18px; }
+
+/* SVG de baldosas */
+.pc-bald rect { stroke: var(--pc-bg); stroke-width: 1.5; }
+.pc-bald .b-cuad { fill: var(--t-cuad); } .pc-bald .b-lin { fill: var(--t-lin); } .pc-bald .b-cte { fill: var(--t-cte); }
+.pc-bald .b-hueco { fill: none; stroke: var(--pc-ink3); stroke-dasharray: 4 4; }
+.pc-bald text { font-family: KaTeX_Math, "Times New Roman", serif; font-style: italic; font-size: 18px; }
+.pc-bald .lado { stroke-width: 3; stroke-linecap: round; }
+.pc-pieza { transition: transform 600ms var(--pc-ease), opacity 400ms ease; }
+@media (prefers-reduced-motion: reduce) { .pc-pieza { transition: opacity 150ms ease; } }
+
+/* Tabla de productos (signos negativos: sin baldosas) */
+.pc-tabla { border-collapse: separate; border-spacing: 4px; margin: 0 auto; font-size: 20px; }
+.pc-tabla th, .pc-tabla td { min-width: 64px; height: 48px; text-align: center; border-radius: 8px; }
+.pc-tabla thead th, .pc-tabla tbody th { font-weight: 400; }
+.pc-tabla thead th:first-child { color: var(--pc-ink3); font-size: 16px; }
+.pc-tabla td { background: color-mix(in srgb, currentColor 14%, var(--pc-s2)); border: 1px solid color-mix(in srgb, currentColor 45%, transparent); transition: opacity 400ms ease; }
+.pc-tabla td[data-oculta="1"] { opacity: 0; }
+
+/* Diagrama de decisión (F9) */
+.pc-diagrama { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; }
+.pc-diagrama li { display: flex; gap: 6px; align-items: center; min-height: 40px; padding: 6px 8px; border-radius: 8px; border: 1px solid var(--pc-borde); font-size: 13px; color: var(--pc-ink3); }
+.pc-diagrama li[data-estado="actual"] { border-color: var(--pc-accent); color: var(--pc-ink); background: var(--pc-accent-soft); }
+.pc-diagrama li[data-estado="hecho"] { color: var(--pc-ink2); }
+.pc-diagrama-num { font-family: var(--pc-mono); font-size: 12px; width: 20px; height: 20px; border-radius: 10px; display: inline-grid; place-items: center; background: var(--pc-s2); flex: 0 0 auto; }
