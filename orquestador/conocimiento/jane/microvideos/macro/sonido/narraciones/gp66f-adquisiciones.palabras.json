@@ -1,0 +1,710 @@
+{
+ "texto": "Por fin llegaron los toldos de Lonas del Sur, pero uno viene roto. El contrato ya está firmado. ¿Y ahora qué? Primero, Pía inspecciona. Revisa cada toldo contra lo que dice el contrato. Luego, revisa el desempeño del vendedor. Llegó a tiempo y al precio acordado, pero falló en la calidad. Pía presenta la reclamación y negocian. Lonas del Sur cambia el toldo roto sin costo. Ahora, una trampa. Si hay un desacuerdo con el vendedor, ¿lo primero es ir a juicio? No. El método preferido para resolver una reclamación es la negociación. Felicidades, has controlado las adquisiciones. Al final, la adquisición se cierra con un aviso formal por escrito, sin reclamaciones ni pagos pendientes. ¿Para qué te sirve? El vendedor y tú cumplen lo acordado. Ahora te toca. Piensa en algo que compraste y salió mal. ¿Cómo lo habrías reclamado?",
+ "palabras": [
+  {
+   "w": "Por",
+   "ini": 0.06,
+   "fin": 0.18
+  },
+  {
+   "w": "fin",
+   "ini": 0.28,
+   "fin": 0.46
+  },
+  {
+   "w": "llegaron",
+   "ini": 0.48,
+   "fin": 0.86
+  },
+  {
+   "w": "los",
+   "ini": 0.9,
+   "fin": 1.06
+  },
+  {
+   "w": "toldos",
+   "ini": 1.18,
+   "fin": 1.6
+  },
+  {
+   "w": "de",
+   "ini": 1.66,
+   "fin": 1.76
+  },
+  {
+   "w": "Lonas",
+   "ini": 1.8,
+   "fin": 2.08
+  },
+  {
+   "w": "del",
+   "ini": 2.12,
+   "fin": 2.22
+  },
+  {
+   "w": "Sur,",
+   "ini": 2.3,
+   "fin": 2.5
+  },
+  {
+   "w": "pero",
+   "ini": 3.26,
+   "fin": 3.46
+  },
+  {
+   "w": "uno",
+   "ini": 3.54,
+   "fin": 3.72
+  },
+  {
+   "w": "viene",
+   "ini": 3.76,
+   "fin": 4
+  },
+  {
+   "w": "roto.",
+   "ini": 4.14,
+   "fin": 4.5
+  },
+  {
+   "w": "El",
+   "ini": 5.2,
+   "fin": 5.3
+  },
+  {
+   "w": "contrato",
+   "ini": 5.36,
+   "fin": 5.86
+  },
+  {
+   "w": "ya",
+   "ini": 5.9,
+   "fin": 5.98
+  },
+  {
+   "w": "está",
+   "ini": 6.04,
+   "fin": 6.26
+  },
+  {
+   "w": "firmado.",
+   "ini": 6.3,
+   "fin": 6.74
+  },
+  {
+   "w": "¿Y",
+   "ini": 7.34,
+   "fin": 7.44
+  },
+  {
+   "w": "ahora",
+   "ini": 7.52,
+   "fin": 7.8
+  },
+  {
+   "w": "qué?",
+   "ini": 7.86,
+   "fin": 8.02
+  },
+  {
+   "w": "Primero,",
+   "ini": 9.32,
+   "fin": 9.64
+  },
+  {
+   "w": "Pía",
+   "ini": 9.9,
+   "fin": 10.16
+  },
+  {
+   "w": "inspecciona.",
+   "ini": 10.24,
+   "fin": 10.96
+  },
+  {
+   "w": "Revisa",
+   "ini": 11.78,
+   "fin": 12.32
+  },
+  {
+   "w": "cada",
+   "ini": 12.4,
+   "fin": 12.72
+  },
+  {
+   "w": "toldo",
+   "ini": 12.8,
+   "fin": 13.16
+  },
+  {
+   "w": "contra",
+   "ini": 13.22,
+   "fin": 13.48
+  },
+  {
+   "w": "lo",
+   "ini": 13.52,
+   "fin": 13.62
+  },
+  {
+   "w": "que",
+   "ini": 13.64,
+   "fin": 13.74
+  },
+  {
+   "w": "dice",
+   "ini": 13.8,
+   "fin": 14
+  },
+  {
+   "w": "el",
+   "ini": 14.06,
+   "fin": 14.12
+  },
+  {
+   "w": "contrato.",
+   "ini": 14.16,
+   "fin": 14.64
+  },
+  {
+   "w": "Luego,",
+   "ini": 15.4,
+   "fin": 15.68
+  },
+  {
+   "w": "revisa",
+   "ini": 16,
+   "fin": 16.34
+  },
+  {
+   "w": "el",
+   "ini": 16.379,
+   "fin": 16.44
+  },
+  {
+   "w": "desempeño",
+   "ini": 16.48,
+   "fin": 17.04
+  },
+  {
+   "w": "del",
+   "ini": 17.08,
+   "fin": 17.2
+  },
+  {
+   "w": "vendedor.",
+   "ini": 17.24,
+   "fin": 17.68
+  },
+  {
+   "w": "Llegó",
+   "ini": 18.24,
+   "fin": 18.46
+  },
+  {
+   "w": "a",
+   "ini": 18.5,
+   "fin": 18.56
+  },
+  {
+   "w": "tiempo",
+   "ini": 18.62,
+   "fin": 19
+  },
+  {
+   "w": "y",
+   "ini": 19.04,
+   "fin": 19.06
+  },
+  {
+   "w": "al",
+   "ini": 19.12,
+   "fin": 19.22
+  },
+  {
+   "w": "precio",
+   "ini": 19.26,
+   "fin": 19.5
+  },
+  {
+   "w": "acordado,",
+   "ini": 19.56,
+   "fin": 20.02
+  },
+  {
+   "w": "pero",
+   "ini": 20.42,
+   "fin": 20.6
+  },
+  {
+   "w": "falló",
+   "ini": 20.68,
+   "fin": 21
+  },
+  {
+   "w": "en",
+   "ini": 21.06,
+   "fin": 21.14
+  },
+  {
+   "w": "la",
+   "ini": 21.18,
+   "fin": 21.28
+  },
+  {
+   "w": "calidad.",
+   "ini": 21.34,
+   "fin": 21.84
+  },
+  {
+   "w": "Pía",
+   "ini": 22.76,
+   "fin": 23.02
+  },
+  {
+   "w": "presenta",
+   "ini": 23.08,
+   "fin": 23.52
+  },
+  {
+   "w": "la",
+   "ini": 23.56,
+   "fin": 23.62
+  },
+  {
+   "w": "reclamación",
+   "ini": 23.66,
+   "fin": 24.68
+  },
+  {
+   "w": "y",
+   "ini": 24.74,
+   "fin": 24.78
+  },
+  {
+   "w": "negocian.",
+   "ini": 24.84,
+   "fin": 25.42
+  },
+  {
+   "w": "Lonas",
+   "ini": 26.36,
+   "fin": 26.62
+  },
+  {
+   "w": "del",
+   "ini": 26.64,
+   "fin": 26.76
+  },
+  {
+   "w": "Sur",
+   "ini": 26.84,
+   "fin": 27.16
+  },
+  {
+   "w": "cambia",
+   "ini": 27.24,
+   "fin": 27.56
+  },
+  {
+   "w": "el",
+   "ini": 27.6,
+   "fin": 27.66
+  },
+  {
+   "w": "toldo",
+   "ini": 27.76,
+   "fin": 28.02
+  },
+  {
+   "w": "roto",
+   "ini": 28.1,
+   "fin": 28.42
+  },
+  {
+   "w": "sin",
+   "ini": 28.68,
+   "fin": 28.88
+  },
+  {
+   "w": "costo.",
+   "ini": 28.94,
+   "fin": 29.32
+  },
+  {
+   "w": "Ahora,",
+   "ini": 30.44,
+   "fin": 30.72
+  },
+  {
+   "w": "una",
+   "ini": 31.12,
+   "fin": 31.28
+  },
+  {
+   "w": "trampa.",
+   "ini": 31.34,
+   "fin": 31.68
+  },
+  {
+   "w": "Si",
+   "ini": 32.58,
+   "fin": 32.659
+  },
+  {
+   "w": "hay",
+   "ini": 32.7,
+   "fin": 32.82
+  },
+  {
+   "w": "un",
+   "ini": 32.86,
+   "fin": 32.92
+  },
+  {
+   "w": "desacuerdo",
+   "ini": 32.94,
+   "fin": 33.5
+  },
+  {
+   "w": "con",
+   "ini": 33.56,
+   "fin": 33.68
+  },
+  {
+   "w": "el",
+   "ini": 33.72,
+   "fin": 33.8
+  },
+  {
+   "w": "vendedor,",
+   "ini": 33.84,
+   "fin": 34.3
+  },
+  {
+   "w": "¿lo",
+   "ini": 34.72,
+   "fin": 34.84
+  },
+  {
+   "w": "primero",
+   "ini": 34.92,
+   "fin": 35.3
+  },
+  {
+   "w": "es",
+   "ini": 35.38,
+   "fin": 35.58
+  },
+  {
+   "w": "ir",
+   "ini": 35.66,
+   "fin": 35.74
+  },
+  {
+   "w": "a",
+   "ini": 35.76,
+   "fin": 35.82
+  },
+  {
+   "w": "juicio?",
+   "ini": 35.86,
+   "fin": 36.24
+  },
+  {
+   "w": "No.",
+   "ini": 37.16,
+   "fin": 37.32
+  },
+  {
+   "w": "El",
+   "ini": 38.02,
+   "fin": 38.1
+  },
+  {
+   "w": "método",
+   "ini": 38.14,
+   "fin": 38.5
+  },
+  {
+   "w": "preferido",
+   "ini": 38.52,
+   "fin": 39.06
+  },
+  {
+   "w": "para",
+   "ini": 39.1,
+   "fin": 39.26
+  },
+  {
+   "w": "resolver",
+   "ini": 39.32,
+   "fin": 39.76
+  },
+  {
+   "w": "una",
+   "ini": 39.8,
+   "fin": 39.94
+  },
+  {
+   "w": "reclamación",
+   "ini": 40,
+   "fin": 40.66
+  },
+  {
+   "w": "es",
+   "ini": 40.96,
+   "fin": 41.12
+  },
+  {
+   "w": "la",
+   "ini": 41.2,
+   "fin": 41.3
+  },
+  {
+   "w": "negociación.",
+   "ini": 41.44,
+   "fin": 42.3
+  },
+  {
+   "w": "Felicidades,",
+   "ini": 43.54,
+   "fin": 44.24
+  },
+  {
+   "w": "has",
+   "ini": 44.6,
+   "fin": 44.76
+  },
+  {
+   "w": "controlado",
+   "ini": 44.8,
+   "fin": 45.4
+  },
+  {
+   "w": "las",
+   "ini": 45.46,
+   "fin": 45.62
+  },
+  {
+   "w": "adquisiciones.",
+   "ini": 45.68,
+   "fin": 46.52
+  },
+  {
+   "w": "Al",
+   "ini": 47.3,
+   "fin": 47.38
+  },
+  {
+   "w": "final,",
+   "ini": 47.44,
+   "fin": 47.76
+  },
+  {
+   "w": "la",
+   "ini": 48.1,
+   "fin": 48.16
+  },
+  {
+   "w": "adquisición",
+   "ini": 48.2,
+   "fin": 48.76
+  },
+  {
+   "w": "se",
+   "ini": 48.82,
+   "fin": 48.9
+  },
+  {
+   "w": "cierra",
+   "ini": 48.96,
+   "fin": 49.26
+  },
+  {
+   "w": "con",
+   "ini": 49.34,
+   "fin": 49.46
+  },
+  {
+   "w": "un",
+   "ini": 49.52,
+   "fin": 49.6
+  },
+  {
+   "w": "aviso",
+   "ini": 49.64,
+   "fin": 49.96
+  },
+  {
+   "w": "formal",
+   "ini": 50.06,
+   "fin": 50.4
+  },
+  {
+   "w": "por",
+   "ini": 50.48,
+   "fin": 50.56
+  },
+  {
+   "w": "escrito,",
+   "ini": 50.62,
+   "fin": 51.04
+  },
+  {
+   "w": "sin",
+   "ini": 51.38,
+   "fin": 51.5
+  },
+  {
+   "w": "reclamaciones",
+   "ini": 51.58,
+   "fin": 52.38
+  },
+  {
+   "w": "ni",
+   "ini": 52.58,
+   "fin": 52.68
+  },
+  {
+   "w": "pagos",
+   "ini": 52.78,
+   "fin": 53.06
+  },
+  {
+   "w": "pendientes.",
+   "ini": 53.12,
+   "fin": 53.74
+  },
+  {
+   "w": "¿Para",
+   "ini": 53.74,
+   "fin": 54.86
+  },
+  {
+   "w": "qué",
+   "ini": 54.92,
+   "fin": 55.02
+  },
+  {
+   "w": "te",
+   "ini": 55.06,
+   "fin": 55.14
+  },
+  {
+   "w": "sirve?",
+   "ini": 55.22,
+   "fin": 55.54
+  },
+  {
+   "w": "El",
+   "ini": 56.38,
+   "fin": 56.46
+  },
+  {
+   "w": "vendedor",
+   "ini": 56.5,
+   "fin": 56.88
+  },
+  {
+   "w": "y",
+   "ini": 56.92,
+   "fin": 56.96
+  },
+  {
+   "w": "tú",
+   "ini": 57.04,
+   "fin": 57.18
+  },
+  {
+   "w": "cumplen",
+   "ini": 57.4,
+   "fin": 57.78
+  },
+  {
+   "w": "lo",
+   "ini": 57.82,
+   "fin": 57.88
+  },
+  {
+   "w": "acordado.",
+   "ini": 57.92,
+   "fin": 58.44
+  },
+  {
+   "w": "Ahora",
+   "ini": 59.04,
+   "fin": 59.34
+  },
+  {
+   "w": "te",
+   "ini": 59.4,
+   "fin": 59.48
+  },
+  {
+   "w": "toca.",
+   "ini": 59.56,
+   "fin": 59.84
+  },
+  {
+   "w": "Piensa",
+   "ini": 60.46,
+   "fin": 60.74
+  },
+  {
+   "w": "en",
+   "ini": 60.78,
+   "fin": 60.86
+  },
+  {
+   "w": "algo",
+   "ini": 60.92,
+   "fin": 61.12
+  },
+  {
+   "w": "que",
+   "ini": 61.18,
+   "fin": 61.28
+  },
+  {
+   "w": "compraste",
+   "ini": 61.32,
+   "fin": 62.04
+  },
+  {
+   "w": "y",
+   "ini": 62.08,
+   "fin": 62.14
+  },
+  {
+   "w": "salió",
+   "ini": 62.24,
+   "fin": 62.58
+  },
+  {
+   "w": "mal.",
+   "ini": 62.64,
+   "fin": 62.88
+  },
+  {
+   "w": "¿Cómo",
+   "ini": 63.66,
+   "fin": 63.86
+  },
+  {
+   "w": "lo",
+   "ini": 63.92,
+   "fin": 63.98
+  },
+  {
+   "w": "habrías",
+   "ini": 64.019,
+   "fin": 64.4
+  },
+  {
+   "w": "reclamado?",
+   "ini": 64.5,
+   "fin": 65.019
+  }
+ ]
+}
