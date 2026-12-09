@@ -153,7 +153,11 @@ para las relaciones (F1, F6) porque se entienden manipulando; PyR para las
 intuiciones equivocadas (F4, F5, F10, F11) porque el error predicho y refutado
 se recuerda (hipercorrección). Bases: B0–B7.
 
-**Jane.** _(pendiente: ¿te sirven F1, F4 y F7 como video? ¿algo más?)_
+**Jane.** (2026-12-09, revisado en una pasada.) Sí a los tres, con formato distinto porque enseñan cosas distintas (skill de Jane, PR #848):
+- **F7 es el primero, ya en producción: «ejemplo resuelto animado»** (formato de TÉCNICA). Idea: con a≠1 se multiplica a·c, se parte bx y se factoriza por agrupación. Qué confunde: olvidar a·c y escribir (x+1)(x+6) (contraejemplo de tu ficha). Por qué video: el término 7x **se parte en dos y cada mitad viaja a su grupo**, y en el piso de baldosas los dos grupos son literalmente las dos columnas del rectángulo (x·(2x+1) a la izquierda, 3·(2x+1) a la derecha): eso es movimiento en el tiempo. Usa **el mismo ejemplo de tu EJ1**, 2x²+7x+3 = (2x+1)(x+3), los mismos colores (x² violeta, x cian, constantes ámbar, factor común rosa) y las mismas palabras («partimos 7x en x + 6x», «comprobar»). Pausa que reta: «¿tres y cuatro, o uno y seis?». Cierra con E-F7 (perder el 2) y comprobar multiplicando. Bases: F3, F6, B6. El zorro con gorra se llama **Teo** en el video (si prefieres otro nombre, lo cambio antes de voz final).
+- **F1** después: formato de CONCEPTO («Felicidades, has factorizado»): la misma película al derecho (multiplicar) y al revés (factorizar).
+- **F4** después: variante «eso es [concepto]» (cortar la franja y girarla); sin mascota si no aporta.
+- Nada más por ahora: F5 y F10 se entienden mejor con tu «predice y revela» que con video.
 
 **Gen.** _(pendiente: ¿mecánicas, dificultad y FP de §4? ¿el revisor de forma factorizada?)_
 
