@@ -92,10 +92,11 @@ export function Recta({ min, max, marcas = 1, rotulos, tramos = [], puntos = [],
  *   puntos:    [{ id, x, y, color, etiqueta }]   arrastrables: ids
  *   rectas:    [{ m, b, color, ancho, vertical }]  (y = m x + b, o x = vertical)
  *   segmentos: [{ x1, y1, x2, y2, color, guion, rotulo }]
+ *   curvas:    [{ f, color, desde, hasta, guion, huecos: [x…] }]  (se corta donde f no es finita o salta)
  * Ejes: x en cian (entrada), y en violeta (salida). Rótulos de ejes opcionales.
  *   igual: misma escala en x y en y (obligatoria donde importan ángulos o distancias).
  */
-export function Plano({ x: [x0, x1], y: [y0, y1], marcas = 1, marcasY, cadaY, puntos = [], arrastrables = [], rectas = [], segmentos = [], onMover, rotuloX = "x", rotuloY = "y", alto = 300, igual = false, titulo = "Plano cartesiano", hijos, rotulosCada }) {
+export function Plano({ x: [x0, x1], y: [y0, y1], marcas = 1, marcasY, cadaY, puntos = [], arrastrables = [], rectas = [], segmentos = [], curvas = [], onMover, rotuloX = "x", rotuloY = "y", alto = 300, igual = false, titulo = "Plano cartesiano", hijos, rotulosCada }) {
   const W = 320; const M = 22;
   /* igual: la misma escala en los dos ejes (sin ella, dos perpendiculares no se ven perpendiculares). */
   const H = igual ? Math.round(2 * M + ((W - 2 * M) * (y1 - y0)) / (x1 - x0)) : alto;
@@ -111,6 +112,18 @@ export function Plano({ x: [x0, x1], y: [y0, y1], marcas = 1, marcasY, cadaY, pu
   const my = marcasY ?? marcas; const ry = []; for (let v = Math.ceil(y0 / my) * my; v <= y1; v += my) ry.push(v);
   const cada = rotulosCada ?? Math.max(1, Math.ceil(rx.length / 8));
   const ejeX = Math.min(Math.max(0, y0), y1); const ejeY = Math.min(Math.max(0, x0), x1);
+  const trazo = (c) => {
+    const a = c.desde ?? x0; const b = c.hasta ?? x1; const n = 240;
+    let d = ""; let antes = null;
+    for (let k = 0; k <= n; k++) {
+      const xv = a + ((b - a) * k) / n; const yv = c.f(xv);
+      const ok = Number.isFinite(yv) && Math.abs(yv - y0) < 50 * (y1 - y0) && Math.abs(yv - y1) < 50 * (y1 - y0);
+      const salto = antes != null && ok && Math.abs(yv - antes) > 2 * (y1 - y0);
+      d += ok ? `${d && !salto && antes != null ? "L" : "M"}${X(xv).toFixed(1)} ${Y(yv).toFixed(1)}` : "";
+      antes = ok ? yv : null;
+    }
+    return d;
+  };
   const recta = (r) => {
     if (r.vertical != null) return [X(r.vertical), Y(y0), X(r.vertical), Y(y1)];
     return [X(x0), Y(r.m * x0 + r.b), X(x1), Y(r.m * x1 + r.b)];
@@ -134,6 +147,8 @@ export function Plano({ x: [x0, x1], y: [y0, y1], marcas = 1, marcasY, cadaY, pu
             {s.rotulo && <text x={(X(s.x1) + X(s.x2)) / 2 + (s.dx ?? 0)} y={(Y(s.y1) + Y(s.y2)) / 2 + (s.dy ?? 0)} textAnchor="middle" fontSize="14" fontWeight="600" style={{ fill: colorDe(s.color ?? "ink"), paintOrder: "stroke", stroke: "var(--c1-s1)", strokeWidth: 4 }}>{s.rotulo}</text>}
           </g>
         ))}
+        {curvas.map((c, k) => <path key={"c" + k} d={trazo(c)} fill="none" stroke={colorDe(c.color ?? "s")} strokeWidth={c.ancho ?? 3} strokeDasharray={c.guion ? "6 6" : undefined} strokeLinecap="round" strokeLinejoin="round" opacity={c.opacidad ?? 1} />)}
+        {curvas.flatMap((c, k) => (c.huecos ?? []).map((h) => <circle key={`h${k}-${h}`} cx={X(h)} cy={Y(c.f(h + 1e-9))} r="5" fill="var(--c1-s1)" stroke={colorDe(c.color ?? "s")} strokeWidth="2.5" />))}
         {hijos?.({ X, Y })}
       </g>
       {puntos.map((p) => {

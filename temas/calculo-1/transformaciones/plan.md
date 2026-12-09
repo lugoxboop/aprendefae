@@ -54,3 +54,10 @@ X1 → X2 (PyR + SIM + VID) → H «Mueve la curva» + «Encuentra el error» �
 composición. Formatos: SIM porque cada transformación es una relación parámetro → curva (manipular un parámetro y ver
 el efecto: simulaciones interactivas, de Jong y van Joolingen, 1998); PyR para X2, X5 y X7, que contradicen la intuición.
 **Jane.** _(pendiente)_ · **Gen.** _(pendiente)_
+
+## 7. Estado de los Aprender de Noether (2026-12-09)
+
+Construidos los 7 (X1–X7) en `piezas/`, con `piezas.json` (ids `c1-tra-a01…a07`). La función vieja de
+todo el tema es √x (asimétrica: deja ver hacia dónde se mueve). En X3 el eje que se ilumina lleva el
+color de lo que se cambió: salida violeta → eje x; entrada cian → eje y. Recorridos a 320 y 375 px:
+7/7 terminan, 0 errores, 0 desborde. Video en `/mnt/project-files/calculo-1/lote2-aprender-*`.

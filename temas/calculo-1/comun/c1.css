@@ -217,3 +217,12 @@
 .c1-boton-2[aria-pressed="true"] { border-color: var(--c1-accent); background: var(--c1-accent-soft); }
 .c1-rejilla-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
 .c1-rejilla-3 .c1-boton { min-height: 44px; padding: 0 6px; font-size: 14px; }
+/* Tablas de 6 columnas de datos (U2) y botones que se reparten el ancho (U10). */
+.c1-signos.c1-signos--7 th { width: 26px; }
+.c1-signos.c1-signos--7 td { font-size: 15px; }
+.c1-nav--parejo .c1-boton { flex: 1 1 0; min-width: 0; white-space: normal; line-height: 1.2; padding-inline: 8px; }
+/* Función por tramos como lista (U6): la condición arriba, la regla abajo; el tramo activo se marca. */
+.c1-tramos { display: grid; gap: 6px; margin-bottom: 10px; }
+.c1-tramo { display: grid; gap: 2px; padding: 8px 10px; border-radius: 10px; background: var(--c1-s2); border-left: 4px solid var(--c); transition: box-shadow 250ms ease; }
+.c1-tramo[data-activo="1"] { box-shadow: 0 0 0 2px var(--c); }
+.c1-tramo-si { font: 500 13px var(--c1-sans); color: var(--c1-ink2); }

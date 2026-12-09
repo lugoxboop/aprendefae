@@ -1,7 +1,7 @@
 // node --test temas/calculo-1/comun/revisar.test.mjs
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { leerNumero, leerConjunto, mismoConjunto, mismaRecta, evaluar } from "./revisar.js";
+import { leerNumero, leerConjunto, mismoConjunto, mismaRecta, evaluar, mismaExpresion } from "./revisar.js";
 
 const igual = (a, b) => mismoConjunto(leerConjunto(a)?.partes, leerConjunto(b)?.partes);
 
@@ -35,4 +35,11 @@ test("rectas en cualquier forma equivalente", () => {
 test("evaluador sin eval", () => {
   assert.equal(evaluar("2(x-1)+3", { x: 4 }), 9);
   assert.ok(Number.isNaN(evaluar("alert(1)", {})));
+});
+
+test("expresiones equivalentes", () => {
+  assert.ok(mismaExpresion("(a+h)^2", "a^2+2ah+h^2"));
+  assert.ok(mismaExpresion("2(a+h)+5", "2a+2h+5"));
+  assert.ok(!mismaExpresion("(x+1)^2", "x^2+1"));
+  assert.ok(!mismaExpresion("x+", "x"));
 });

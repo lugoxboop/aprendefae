@@ -4,7 +4,7 @@ import "katex/dist/katex.min.css";
 import "./c1.css";
 import BarraAccion from "../../../src/materias/BarraAccion.jsx";
 import Mascota from "../../../src/components/Mascota.jsx";
-import { leerNumero, leerConjunto, mismoConjunto, mismaRecta, conjuntoATex } from "./revisar.js";
+import { leerNumero, leerConjunto, mismoConjunto, mismaRecta, conjuntoATex, mismaExpresion } from "./revisar.js";
 
 /*
  * Piezas comunes de los Aprender de Cálculo 1 (Noether).
@@ -118,34 +118,36 @@ const TECLAS = {
   numero: ["−", ",", "/"],
   intervalo: ["(", ")", "[", "]", "∞", "−", ",", "∪", "<", "≤", ">", "≥"],
   recta: ["x", "y", "=", "(", ")", "−", "+", "/"],
+  expresion: ["x", "a", "h", "(", ")", "^", "²", "+", "−", "/"],
 };
 
 /*
  * tipo: "numero" | "intervalo" | "recta".
- * correcta: número | texto del conjunto | { m, b } o { vertical }.
+ * correcta: número | texto del conjunto | { m, b } o { vertical } | expresión. otras: más respuestas válidas.
  * tipicos: [{ resp, mensaje }] para nombrar el error típico (se compara igual que la correcta).
  */
-export function Respuesta({ tipo = "numero", correcta, tipicos = [], alAcertar, etiqueta = "Tu respuesta", placeholder, onBien, onFallo }) {
+export function Respuesta({ tipo = "numero", correcta, otras = [], tipicos = [], alAcertar, etiqueta = "Tu respuesta", placeholder, onBien, onFallo }) {
   const [texto, setTexto] = useState("");
   const [res, setRes] = useState(null);
   const ref = useRef(null);
   const id = useId();
-  const poner = (t) => { setTexto((s) => s + (t === "∪" ? " ∪ " : t)); setRes(null); ref.current?.focus({ preventScroll: true }); };
+  const poner = (t) => { setTexto((s) => s + (t === "∪" ? " ∪ " : t === "²" ? "^2" : t)); setRes(null); ref.current?.focus({ preventScroll: true }); };
   const borrar = () => { setTexto((s) => s.trimEnd().slice(0, -1)); setRes(null); };
 
   const igual = (escrito, objetivo) => {
     if (tipo === "numero") { const n = leerNumero(escrito); return Number.isFinite(n) && Math.abs(n - objetivo) < 1e-6; }
     if (tipo === "intervalo") { const a = leerConjunto(escrito); const b = leerConjunto(objetivo); return a && b && mismoConjunto(a.partes, b.partes); }
+    if (tipo === "expresion") return mismaExpresion(escrito, objetivo);
     return mismaRecta(escrito, objetivo).ok;
   };
   const comprobar = () => {
     let r;
-    if (igual(texto, correcta)) {
+    if ([correcta, ...otras].some((c) => igual(texto, c))) {
       const aviso = tipo === "intervalo" && leerConjunto(texto)?.aviso;
       r = { tipo: aviso ? "casi" : "bien", msg: aviso ? "El conjunto es ese, pero ∞ no es un número: nunca se alcanza, así que siempre lleva paréntesis." : (alAcertar ?? "Bien.") };
     } else {
       const t = tipicos.find((x) => igual(texto, x.resp));
-      const leible = tipo === "numero" ? Number.isFinite(leerNumero(texto)) : tipo === "intervalo" ? Boolean(leerConjunto(texto)) : mismaRecta(texto, { m: 0, b: 0 }).leida;
+      const leible = tipo === "numero" ? Number.isFinite(leerNumero(texto)) : tipo === "intervalo" ? Boolean(leerConjunto(texto)) : tipo === "expresion" ? mismaExpresion(texto, texto) : mismaRecta(texto, { m: 0, b: 0 }).leida;
       r = { tipo: "error", msg: t ? t.mensaje : leible ? "Todavía no. Revisa el paso anterior y prueba con un número." : LEER[tipo] };
       onFallo?.();
     }
@@ -175,11 +177,12 @@ export function Respuesta({ tipo = "numero", correcta, tipicos = [], alAcertar, 
     </div>
   );
 }
-const PISTA = { numero: "Un número", intervalo: "Ej.: (−∞, 4]", recta: "Ej.: y = 2x + 1" };
+const PISTA = { numero: "Un número", intervalo: "Ej.: (−∞, 4]", recta: "Ej.: y = 2x + 1", expresion: "Ej.: 2(a + h) + 1" };
 const LEER = {
   numero: "No alcanzo a leer un número. Escríbelo solo, sin unidades.",
   intervalo: "No alcanzo a leerlo. Usa paréntesis o corchetes y una coma: (2, 5].",
   recta: "No alcanzo a leerla. Escríbela con un solo «=», por ejemplo y = 2x + 1.",
+  expresion: "No alcanzo a leerla. Revisa que cada paréntesis abra y cierre.",
 };
 
 /* ── Ficha: la definición formal, aparte (hoja inferior con <dialog>) ─ */

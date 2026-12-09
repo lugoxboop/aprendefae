@@ -213,3 +213,20 @@ export function mismaRecta(texto, { m, b, vertical = null }) {
   const mm = -A / B; const bb = -C / B;
   return { ok: Math.abs(mm - m) < 1e-7 && Math.abs(bb - b) < 1e-7, leida: true, lineal: true, pendiente: mm, corte: bb };
 }
+
+/**
+ * ¿Dos expresiones son equivalentes? Se comparan en varios valores de sus
+ * variables (una letra cada una). mismaExpresion("(a+h)^2", "a^2+2ah+h^2") → true.
+ */
+export function mismaExpresion(a, b) {
+  let fa; let fb;
+  try { fa = compilar(a); fb = compilar(b); } catch { return false; }
+  const muestras = [[0.7, 1.3, -0.4], [2.1, -0.6, 1.9], [-1.7, 0.45, 3.2], [3.3, 2.2, -2.5], [0.15, -1.1, 0.8]];
+  for (const [u, v, w] of muestras) {
+    const env = { x: u, a: v, h: w, t: u + w, q: v - u, y: w - v, b: u * 0.5 + 1, m: v + 2, k: w - 1 };
+    let ya; let yb;
+    try { ya = fa(env); yb = fb(env); } catch { return false; }
+    if (!Number.isFinite(ya) || !Number.isFinite(yb) || Math.abs(ya - yb) > 1e-7 * (1 + Math.abs(ya))) return false;
+  }
+  return true;
+}

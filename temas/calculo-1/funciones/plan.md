@@ -60,3 +60,11 @@ U1 → H «¿Es función?» → U2 → H → U3 → H → U4 → H «Encuentra e
 (representaciones, simetría, crecimiento), PyR en f(a+h) (intuición falsa y base de la derivada), ER en dominio y
 por secciones, FI en catálogo. Representaciones múltiples conectadas: Ainsworth (2006), Mayer (señalización por color).
 **Jane.** _(pendiente)_ · **Gen.** _(pendiente)_
+
+## 7. Estado de los Aprender de Noether (2026-12-09)
+
+Construidos los 10 (U1–U10) en `piezas/`, con `piezas.json` (ids `c1-fun-a01…a10`). El impuesto de U6 es
+inventado y se dice. La regla por tramos se muestra como lista de tres tarjetas (condición + regla): una
+llave `cases` no cabe a 320 px. Recorridos a 320 y 375 px: 10/10 terminan, 0 errores, 0 desborde.
+Video: `/mnt/project-files/calculo-1/lote2-aprender-{320,375}px.mp4`. Mateo aprobó el lote 1 y pide una
+sola aprobación al final de los 84.
