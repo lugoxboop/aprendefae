@@ -1,0 +1,800 @@
+{
+ "texto": "\"Queremos pan rico\". Suena bien, pero ¿cómo compruebas que lo cumpliste? Así nadie sabe cuándo terminaste. Primero, preguntas. Entrevistas a los clientes, haces una encuesta y reúnes un grupo focal. Luego lo vuelves medible. No \"pan rico\", sino \"pan caliente antes de las 7:00\". Ahora, una trampa. ¿Basta con escribirlo en la lista? No. Cada requisito debe poder seguirse, de dónde salió y qué entregable lo cumple. Trazas una cuadrícula. En las filas, los requisitos. En las columnas, su origen y su entregable. \"Pan caliente antes de las 7:00\". Lo pidieron los clientes en la encuesta y lo cumple el turno de horneado de las 5:00. Y lo sigues hasta el final para comprobar que se entregó lo aprobado. Felicidades. Has creado una matriz de trazabilidad de requisitos. ¿Para qué te sirve? Ningún requisito se pierde en el camino y cada entregable sabe por qué existe. Ahora te toca. Convierte \"pan rico\" en un requisito medible y trá zalo.",
+ "palabras": [
+  {
+   "w": "\"Queremos",
+   "ini": 0.12,
+   "fin": 0.6
+  },
+  {
+   "w": "pan",
+   "ini": 0.72,
+   "fin": 0.92
+  },
+  {
+   "w": "rico\".",
+   "ini": 1,
+   "fin": 1.28
+  },
+  {
+   "w": "Suena",
+   "ini": 2.02,
+   "fin": 2.28
+  },
+  {
+   "w": "bien,",
+   "ini": 2.32,
+   "fin": 2.56
+  },
+  {
+   "w": "pero",
+   "ini": 3.16,
+   "fin": 3.44
+  },
+  {
+   "w": "¿cómo",
+   "ini": 3.74,
+   "fin": 4
+  },
+  {
+   "w": "compruebas",
+   "ini": 4.059,
+   "fin": 4.62
+  },
+  {
+   "w": "que",
+   "ini": 4.66,
+   "fin": 4.72
+  },
+  {
+   "w": "lo",
+   "ini": 4.76,
+   "fin": 4.84
+  },
+  {
+   "w": "cumpliste?",
+   "ini": 4.88,
+   "fin": 5.42
+  },
+  {
+   "w": "Así",
+   "ini": 6.26,
+   "fin": 6.56
+  },
+  {
+   "w": "nadie",
+   "ini": 6.66,
+   "fin": 7.04
+  },
+  {
+   "w": "sabe",
+   "ini": 7.12,
+   "fin": 7.4
+  },
+  {
+   "w": "cuándo",
+   "ini": 7.48,
+   "fin": 7.84
+  },
+  {
+   "w": "terminaste.",
+   "ini": 7.9,
+   "fin": 8.56
+  },
+  {
+   "w": "Primero,",
+   "ini": 9.66,
+   "fin": 10
+  },
+  {
+   "w": "preguntas.",
+   "ini": 10.12,
+   "fin": 10.74
+  },
+  {
+   "w": "Entrevistas",
+   "ini": 11.3,
+   "fin": 11.9
+  },
+  {
+   "w": "a",
+   "ini": 11.94,
+   "fin": 11.98
+  },
+  {
+   "w": "los",
+   "ini": 12.02,
+   "fin": 12.14
+  },
+  {
+   "w": "clientes,",
+   "ini": 12.2,
+   "fin": 12.68
+  },
+  {
+   "w": "haces",
+   "ini": 13.06,
+   "fin": 13.3
+  },
+  {
+   "w": "una",
+   "ini": 13.36,
+   "fin": 13.44
+  },
+  {
+   "w": "encuesta",
+   "ini": 13.48,
+   "fin": 14.08
+  },
+  {
+   "w": "y",
+   "ini": 14.14,
+   "fin": 14.2
+  },
+  {
+   "w": "reúnes",
+   "ini": 14.28,
+   "fin": 14.68
+  },
+  {
+   "w": "un",
+   "ini": 14.74,
+   "fin": 14.82
+  },
+  {
+   "w": "grupo",
+   "ini": 14.86,
+   "fin": 15.12
+  },
+  {
+   "w": "focal.",
+   "ini": 15.2,
+   "fin": 15.64
+  },
+  {
+   "w": "Luego",
+   "ini": 16.44,
+   "fin": 16.76
+  },
+  {
+   "w": "lo",
+   "ini": 16.8,
+   "fin": 16.9
+  },
+  {
+   "w": "vuelves",
+   "ini": 16.96,
+   "fin": 17.3
+  },
+  {
+   "w": "medible.",
+   "ini": 17.36,
+   "fin": 17.8
+  },
+  {
+   "w": "No",
+   "ini": 18.5,
+   "fin": 18.7
+  },
+  {
+   "w": "\"pan",
+   "ini": 18.84,
+   "fin": 19.06
+  },
+  {
+   "w": "rico\",",
+   "ini": 19.16,
+   "fin": 19.46
+  },
+  {
+   "w": "sino",
+   "ini": 19.86,
+   "fin": 20.22
+  },
+  {
+   "w": "\"pan",
+   "ini": 20.74,
+   "fin": 20.94
+  },
+  {
+   "w": "caliente",
+   "ini": 21.02,
+   "fin": 21.58
+  },
+  {
+   "w": "antes",
+   "ini": 21.8,
+   "fin": 22.06
+  },
+  {
+   "w": "de",
+   "ini": 22.1,
+   "fin": 22.16
+  },
+  {
+   "w": "las",
+   "ini": 22.2,
+   "fin": 22.3
+  },
+  {
+   "w": "7:00\".",
+   "ini": 22.48,
+   "fin": 22.68
+  },
+  {
+   "w": "Ahora,",
+   "ini": 23.74,
+   "fin": 24
+  },
+  {
+   "w": "una",
+   "ini": 24.2,
+   "fin": 24.32
+  },
+  {
+   "w": "trampa.",
+   "ini": 24.4,
+   "fin": 24.78
+  },
+  {
+   "w": "¿Basta",
+   "ini": 25.38,
+   "fin": 25.72
+  },
+  {
+   "w": "con",
+   "ini": 25.78,
+   "fin": 25.9
+  },
+  {
+   "w": "escribirlo",
+   "ini": 25.94,
+   "fin": 26.44
+  },
+  {
+   "w": "en",
+   "ini": 26.46,
+   "fin": 26.52
+  },
+  {
+   "w": "la",
+   "ini": 26.56,
+   "fin": 26.6
+  },
+  {
+   "w": "lista?",
+   "ini": 26.66,
+   "fin": 27
+  },
+  {
+   "w": "No.",
+   "ini": 27.92,
+   "fin": 28.22
+  },
+  {
+   "w": "Cada",
+   "ini": 28.9,
+   "fin": 29.16
+  },
+  {
+   "w": "requisito",
+   "ini": 29.22,
+   "fin": 29.84
+  },
+  {
+   "w": "debe",
+   "ini": 29.94,
+   "fin": 30.16
+  },
+  {
+   "w": "poder",
+   "ini": 30.22,
+   "fin": 30.46
+  },
+  {
+   "w": "seguirse,",
+   "ini": 30.54,
+   "fin": 31.02
+  },
+  {
+   "w": "de",
+   "ini": 31.44,
+   "fin": 31.52
+  },
+  {
+   "w": "dónde",
+   "ini": 31.56,
+   "fin": 31.78
+  },
+  {
+   "w": "salió",
+   "ini": 31.86,
+   "fin": 32.22
+  },
+  {
+   "w": "y",
+   "ini": 32.6,
+   "fin": 32.64
+  },
+  {
+   "w": "qué",
+   "ini": 32.74,
+   "fin": 32.86
+  },
+  {
+   "w": "entregable",
+   "ini": 32.9,
+   "fin": 33.48
+  },
+  {
+   "w": "lo",
+   "ini": 33.52,
+   "fin": 33.64
+  },
+  {
+   "w": "cumple.",
+   "ini": 33.68,
+   "fin": 34.06
+  },
+  {
+   "w": "Trazas",
+   "ini": 34.94,
+   "fin": 35.28
+  },
+  {
+   "w": "una",
+   "ini": 35.36,
+   "fin": 35.5
+  },
+  {
+   "w": "cuadrícula.",
+   "ini": 35.56,
+   "fin": 36.16
+  },
+  {
+   "w": "En",
+   "ini": 36.68,
+   "fin": 36.74
+  },
+  {
+   "w": "las",
+   "ini": 36.78,
+   "fin": 36.92
+  },
+  {
+   "w": "filas,",
+   "ini": 37,
+   "fin": 37.32
+  },
+  {
+   "w": "los",
+   "ini": 37.56,
+   "fin": 37.68
+  },
+  {
+   "w": "requisitos.",
+   "ini": 37.78,
+   "fin": 38.48
+  },
+  {
+   "w": "En",
+   "ini": 38.9,
+   "fin": 38.96
+  },
+  {
+   "w": "las",
+   "ini": 38.98,
+   "fin": 39.1
+  },
+  {
+   "w": "columnas,",
+   "ini": 39.16,
+   "fin": 39.66
+  },
+  {
+   "w": "su",
+   "ini": 39.96,
+   "fin": 40.04
+  },
+  {
+   "w": "origen",
+   "ini": 40.1,
+   "fin": 40.64
+  },
+  {
+   "w": "y",
+   "ini": 40.68,
+   "fin": 40.74
+  },
+  {
+   "w": "su",
+   "ini": 40.8,
+   "fin": 40.88
+  },
+  {
+   "w": "entregable.",
+   "ini": 40.92,
+   "fin": 41.56
+  },
+  {
+   "w": "\"Pan",
+   "ini": 42.54,
+   "fin": 42.72
+  },
+  {
+   "w": "caliente",
+   "ini": 42.78,
+   "fin": 43.32
+  },
+  {
+   "w": "antes",
+   "ini": 43.52,
+   "fin": 43.82
+  },
+  {
+   "w": "de",
+   "ini": 43.86,
+   "fin": 43.92
+  },
+  {
+   "w": "las",
+   "ini": 43.96,
+   "fin": 44.08
+  },
+  {
+   "w": "7:00\".",
+   "ini": 44.14,
+   "fin": 44.46
+  },
+  {
+   "w": "Lo",
+   "ini": 45.16,
+   "fin": 45.24
+  },
+  {
+   "w": "pidieron",
+   "ini": 45.32,
+   "fin": 45.7
+  },
+  {
+   "w": "los",
+   "ini": 45.72,
+   "fin": 45.84
+  },
+  {
+   "w": "clientes",
+   "ini": 45.9,
+   "fin": 46.26
+  },
+  {
+   "w": "en",
+   "ini": 46.3,
+   "fin": 46.38
+  },
+  {
+   "w": "la",
+   "ini": 46.4,
+   "fin": 46.44
+  },
+  {
+   "w": "encuesta",
+   "ini": 46.46,
+   "fin": 46.96
+  },
+  {
+   "w": "y",
+   "ini": 47.32,
+   "fin": 47.36
+  },
+  {
+   "w": "lo",
+   "ini": 47.42,
+   "fin": 47.5
+  },
+  {
+   "w": "cumple",
+   "ini": 47.6,
+   "fin": 47.92
+  },
+  {
+   "w": "el",
+   "ini": 47.98,
+   "fin": 48.04
+  },
+  {
+   "w": "turno",
+   "ini": 48.12,
+   "fin": 48.4
+  },
+  {
+   "w": "de",
+   "ini": 48.44,
+   "fin": 48.5
+  },
+  {
+   "w": "horneado",
+   "ini": 48.54,
+   "fin": 49
+  },
+  {
+   "w": "de",
+   "ini": 49.04,
+   "fin": 49.1
+  },
+  {
+   "w": "las",
+   "ini": 49.14,
+   "fin": 49.24
+  },
+  {
+   "w": "5:00.",
+   "ini": 49.62,
+   "fin": 49.66
+  },
+  {
+   "w": "Y",
+   "ini": 50.36,
+   "fin": 50.4
+  },
+  {
+   "w": "lo",
+   "ini": 50.46,
+   "fin": 50.52
+  },
+  {
+   "w": "sigues",
+   "ini": 50.62,
+   "fin": 50.9
+  },
+  {
+   "w": "hasta",
+   "ini": 50.94,
+   "fin": 51.12
+  },
+  {
+   "w": "el",
+   "ini": 51.14,
+   "fin": 51.2
+  },
+  {
+   "w": "final",
+   "ini": 51.26,
+   "fin": 51.6
+  },
+  {
+   "w": "para",
+   "ini": 51.92,
+   "fin": 52.08
+  },
+  {
+   "w": "comprobar",
+   "ini": 52.14,
+   "fin": 52.6
+  },
+  {
+   "w": "que",
+   "ini": 52.7,
+   "fin": 52.82
+  },
+  {
+   "w": "se",
+   "ini": 52.88,
+   "fin": 52.96
+  },
+  {
+   "w": "entregó",
+   "ini": 53,
+   "fin": 53.44
+  },
+  {
+   "w": "lo",
+   "ini": 53.5,
+   "fin": 53.56
+  },
+  {
+   "w": "aprobado.",
+   "ini": 53.6,
+   "fin": 54.12
+  },
+  {
+   "w": "Felicidades.",
+   "ini": 55.06,
+   "fin": 55.84
+  },
+  {
+   "w": "Has",
+   "ini": 56.24,
+   "fin": 56.38
+  },
+  {
+   "w": "creado",
+   "ini": 56.44,
+   "fin": 56.82
+  },
+  {
+   "w": "una",
+   "ini": 56.88,
+   "fin": 57
+  },
+  {
+   "w": "matriz",
+   "ini": 57.06,
+   "fin": 57.42
+  },
+  {
+   "w": "de",
+   "ini": 57.46,
+   "fin": 57.54
+  },
+  {
+   "w": "trazabilidad",
+   "ini": 57.6,
+   "fin": 58.32
+  },
+  {
+   "w": "de",
+   "ini": 58.36,
+   "fin": 58.42
+  },
+  {
+   "w": "requisitos.",
+   "ini": 58.5,
+   "fin": 59.2
+  },
+  {
+   "w": "¿Para",
+   "ini": 59.8,
+   "fin": 59.96
+  },
+  {
+   "w": "qué",
+   "ini": 60.02,
+   "fin": 60.12
+  },
+  {
+   "w": "te",
+   "ini": 60.16,
+   "fin": 60.24
+  },
+  {
+   "w": "sirve?",
+   "ini": 60.32,
+   "fin": 60.62
+  },
+  {
+   "w": "Ningún",
+   "ini": 61.66,
+   "fin": 62.02
+  },
+  {
+   "w": "requisito",
+   "ini": 62.1,
+   "fin": 62.66
+  },
+  {
+   "w": "se",
+   "ini": 62.74,
+   "fin": 62.82
+  },
+  {
+   "w": "pierde",
+   "ini": 62.94,
+   "fin": 63.2
+  },
+  {
+   "w": "en",
+   "ini": 63.22,
+   "fin": 63.28
+  },
+  {
+   "w": "el",
+   "ini": 63.3,
+   "fin": 63.38
+  },
+  {
+   "w": "camino",
+   "ini": 63.42,
+   "fin": 63.82
+  },
+  {
+   "w": "y",
+   "ini": 64.239,
+   "fin": 64.28
+  },
+  {
+   "w": "cada",
+   "ini": 64.379,
+   "fin": 64.54
+  },
+  {
+   "w": "entregable",
+   "ini": 64.58,
+   "fin": 65.12
+  },
+  {
+   "w": "sabe",
+   "ini": 65.239,
+   "fin": 65.48
+  },
+  {
+   "w": "por",
+   "ini": 65.6,
+   "fin": 65.78
+  },
+  {
+   "w": "qué",
+   "ini": 65.82,
+   "fin": 65.9
+  },
+  {
+   "w": "existe.",
+   "ini": 65.94,
+   "fin": 66.42
+  },
+  {
+   "w": "Ahora",
+   "ini": 67.3,
+   "fin": 67.6
+  },
+  {
+   "w": "te",
+   "ini": 67.66,
+   "fin": 67.76
+  },
+  {
+   "w": "toca.",
+   "ini": 67.84,
+   "fin": 68.14
+  },
+  {
+   "w": "Convierte",
+   "ini": 68.66,
+   "fin": 69.14
+  },
+  {
+   "w": "\"pan",
+   "ini": 69.26,
+   "fin": 69.44
+  },
+  {
+   "w": "rico\"",
+   "ini": 69.54,
+   "fin": 69.82
+  },
+  {
+   "w": "en",
+   "ini": 69.98,
+   "fin": 70.08
+  },
+  {
+   "w": "un",
+   "ini": 70.12,
+   "fin": 70.2
+  },
+  {
+   "w": "requisito",
+   "ini": 70.26,
+   "fin": 70.78
+  },
+  {
+   "w": "medible",
+   "ini": 70.86,
+   "fin": 71.44
+  },
+  {
+   "w": "y",
+   "ini": 71.5,
+   "fin": 71.56
+  },
+  {
+   "w": "trá",
+   "ini": 71.66,
+   "fin": 71.8
+  },
+  {
+   "w": "zalo.",
+   "ini": 71.88,
+   "fin": 72.12
+  }
+ ]
+}

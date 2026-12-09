@@ -21,13 +21,14 @@ const SALIDA = process.argv[2] ?? "rejilla-ojos";
 const arg = (n) => process.argv.find((a) => a.startsWith(`--${n}=`))?.split("=")[1];
 const PREFIJO = arg("prefijo") ?? "ojos";
 const VIDEO = process.argv.includes("--video");
+const HEMBRA = process.argv.includes("--hembra");
 mkdirSync(SALIDA, { recursive: true });
 const ESPECIES = ["perro", "gato", "conejo", "hamster", "huron", "panda", "zorro"];
 const COLORES = ["natural", "avellana", "miel", "verde", "azul", "hielo", "gris", "rubi", "bicolor"];
 
 let n = 0;
 const fig = (esp, ojos, animo, t, busto = true, pie = "") => {
-  const r = svgMarioneta(esp, { uid: `u${n++}`, busto, iris: ojos === "natural" ? null : irisDe(ojos), bicolor: ojos === "bicolor" });
+  const r = svgMarioneta(esp, { uid: `u${n++}`, busto, iris: ojos === "natural" ? null : irisDe(ojos), bicolor: ojos === "bicolor", pestanas: HEMBRA });
   return `<figure><svg class="mta mta-${animo}" viewBox="${r.viewBox}" width="${t}" height="${t}">${r.inner}</svg><figcaption>${pie}</figcaption></figure>`;
 };
 const css = `${ESTILO_MARIONETA}

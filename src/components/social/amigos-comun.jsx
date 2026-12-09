@@ -24,6 +24,7 @@ export function perfilDeTarjeta(t) {
     mascota_especie: t?.mascota_especie,
     mascota_paleta: t?.mascota_paleta,
     mascota_ojos: t?.mascota_ojos,
+    mascota_sexo: t?.mascota_sexo ?? null,
     mascota_puestos: t?.mascota_puestos,
   };
 }
