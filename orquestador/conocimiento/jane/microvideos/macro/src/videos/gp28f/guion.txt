@@ -1,0 +1,12 @@
+«Toldo» está en la estructura. Pero un toldo no se hace solo.
+Si nadie dice qué hay que hacer, nadie empieza.
+Pía toma el paquete de trabajo «toldo» y lo parte en acciones: medir, comprar la tela, coser e instalar.
+A cada acción le pone un código y una descripción clara. Esa es la lista de actividades.
+Luego anota sus atributos: el nombre, el código y el paquete del que sale.
+Y aparte, marca los hitos: momentos clave, como «carrito aprobado por el parque».
+Ahora, una trampa. ¿Cuánto dura un hito?
+Cero. Un hito es un punto en el tiempo, no un trabajo.
+Felicidades: has definido las actividades del proyecto.
+Y se sigue haciendo a lo largo de todo el proyecto.
+¿Para qué te sirve? Con las actividades claras, ya puedes ordenarlas, estimarlas y asignarlas.
+Ahora te toca: convierte un paquete de trabajo de tu proyecto en actividades.

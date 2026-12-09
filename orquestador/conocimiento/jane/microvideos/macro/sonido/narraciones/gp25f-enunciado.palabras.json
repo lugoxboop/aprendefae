@@ -1,0 +1,790 @@
+{
+ "texto": "\"Yo pensé que el carrito traía café\", dice Carmen. Pero eso nunca se escribió. El acta solo decía: \"Un carrito para vender pan\". Muy poco para trabajar. Primero, Pía describe el producto: un carrito con vitrina, toldo y caja. Luego, los entregables: el carrito listo, el permiso del parque y el menú impreso. Después, los criterios de aceptación, lo que debe cumplirse para recibir cada uno: la vitrina cierra y el toldo aguanta la lluvia. Y las exclusiones, lo que queda fuera: café, no incluido. Ahora, una trampa. Carmen vuelve a pedir café. ¿Está dentro o fuera? Fuera. Está en las exclusiones. Si lo quiere, tiene que pedir un cambio. Felicidades. Has creado el enunciado del alcance del proyecto. Es más detallado que el acta y guía al equipo mientras trabaja. ¿Para qué te sirve? Todos entienden lo mismo y sabes si algo nuevo está dentro o fuera. Ahora te toca. Escribe tres exclusiones de tu proyecto.",
+ "palabras": [
+  {
+   "w": "\"Yo",
+   "ini": 0.06,
+   "fin": 0.16
+  },
+  {
+   "w": "pensé",
+   "ini": 0.24,
+   "fin": 0.56
+  },
+  {
+   "w": "que",
+   "ini": 0.6,
+   "fin": 0.66
+  },
+  {
+   "w": "el",
+   "ini": 0.68,
+   "fin": 0.76
+  },
+  {
+   "w": "carrito",
+   "ini": 0.82,
+   "fin": 1.22
+  },
+  {
+   "w": "traía",
+   "ini": 1.28,
+   "fin": 1.62
+  },
+  {
+   "w": "café\",",
+   "ini": 1.66,
+   "fin": 1.94
+  },
+  {
+   "w": "dice",
+   "ini": 2.42,
+   "fin": 2.66
+  },
+  {
+   "w": "Carmen.",
+   "ini": 2.72,
+   "fin": 3.08
+  },
+  {
+   "w": "Pero",
+   "ini": 3.78,
+   "fin": 3.94
+  },
+  {
+   "w": "eso",
+   "ini": 4.019,
+   "fin": 4.28
+  },
+  {
+   "w": "nunca",
+   "ini": 4.62,
+   "fin": 4.94
+  },
+  {
+   "w": "se",
+   "ini": 4.98,
+   "fin": 5.06
+  },
+  {
+   "w": "escribió.",
+   "ini": 5.12,
+   "fin": 5.6
+  },
+  {
+   "w": "El",
+   "ini": 6.42,
+   "fin": 6.5
+  },
+  {
+   "w": "acta",
+   "ini": 6.58,
+   "fin": 6.82
+  },
+  {
+   "w": "solo",
+   "ini": 6.9,
+   "fin": 7.1
+  },
+  {
+   "w": "decía:",
+   "ini": 7.14,
+   "fin": 7.54
+  },
+  {
+   "w": "\"Un",
+   "ini": 8.2,
+   "fin": 8.38
+  },
+  {
+   "w": "carrito",
+   "ini": 8.44,
+   "fin": 8.96
+  },
+  {
+   "w": "para",
+   "ini": 9.02,
+   "fin": 9.18
+  },
+  {
+   "w": "vender",
+   "ini": 9.24,
+   "fin": 9.62
+  },
+  {
+   "w": "pan\".",
+   "ini": 9.68,
+   "fin": 9.94
+  },
+  {
+   "w": "Muy",
+   "ini": 10.9,
+   "fin": 11.08
+  },
+  {
+   "w": "poco",
+   "ini": 11.24,
+   "fin": 11.58
+  },
+  {
+   "w": "para",
+   "ini": 11.64,
+   "fin": 11.82
+  },
+  {
+   "w": "trabajar.",
+   "ini": 11.88,
+   "fin": 12.38
+  },
+  {
+   "w": "Primero,",
+   "ini": 13.82,
+   "fin": 14.18
+  },
+  {
+   "w": "Pía",
+   "ini": 14.44,
+   "fin": 14.64
+  },
+  {
+   "w": "describe",
+   "ini": 14.68,
+   "fin": 15.14
+  },
+  {
+   "w": "el",
+   "ini": 15.18,
+   "fin": 15.26
+  },
+  {
+   "w": "producto:",
+   "ini": 15.3,
+   "fin": 15.8
+  },
+  {
+   "w": "un",
+   "ini": 16.5,
+   "fin": 16.58
+  },
+  {
+   "w": "carrito",
+   "ini": 16.64,
+   "fin": 17.08
+  },
+  {
+   "w": "con",
+   "ini": 17.14,
+   "fin": 17.3
+  },
+  {
+   "w": "vitrina,",
+   "ini": 17.34,
+   "fin": 17.86
+  },
+  {
+   "w": "toldo",
+   "ini": 18.22,
+   "fin": 18.7
+  },
+  {
+   "w": "y",
+   "ini": 18.76,
+   "fin": 18.86
+  },
+  {
+   "w": "caja.",
+   "ini": 18.94,
+   "fin": 19.34
+  },
+  {
+   "w": "Luego,",
+   "ini": 20.2,
+   "fin": 20.5
+  },
+  {
+   "w": "los",
+   "ini": 20.74,
+   "fin": 20.88
+  },
+  {
+   "w": "entregables:",
+   "ini": 20.94,
+   "fin": 21.66
+  },
+  {
+   "w": "el",
+   "ini": 22.32,
+   "fin": 22.4
+  },
+  {
+   "w": "carrito",
+   "ini": 22.46,
+   "fin": 22.82
+  },
+  {
+   "w": "listo,",
+   "ini": 22.86,
+   "fin": 23.2
+  },
+  {
+   "w": "el",
+   "ini": 23.7,
+   "fin": 23.8
+  },
+  {
+   "w": "permiso",
+   "ini": 23.84,
+   "fin": 24.22
+  },
+  {
+   "w": "del",
+   "ini": 24.26,
+   "fin": 24.4
+  },
+  {
+   "w": "parque",
+   "ini": 24.44,
+   "fin": 25
+  },
+  {
+   "w": "y",
+   "ini": 25.06,
+   "fin": 25.12
+  },
+  {
+   "w": "el",
+   "ini": 25.18,
+   "fin": 25.26
+  },
+  {
+   "w": "menú",
+   "ini": 25.3,
+   "fin": 25.56
+  },
+  {
+   "w": "impreso.",
+   "ini": 25.62,
+   "fin": 26.1
+  },
+  {
+   "w": "Después,",
+   "ini": 27.16,
+   "fin": 27.68
+  },
+  {
+   "w": "los",
+   "ini": 27.92,
+   "fin": 28.06
+  },
+  {
+   "w": "criterios",
+   "ini": 28.1,
+   "fin": 28.64
+  },
+  {
+   "w": "de",
+   "ini": 28.66,
+   "fin": 28.72
+  },
+  {
+   "w": "aceptación,",
+   "ini": 28.76,
+   "fin": 29.44
+  },
+  {
+   "w": "lo",
+   "ini": 30.02,
+   "fin": 30.12
+  },
+  {
+   "w": "que",
+   "ini": 30.16,
+   "fin": 30.26
+  },
+  {
+   "w": "debe",
+   "ini": 30.3,
+   "fin": 30.48
+  },
+  {
+   "w": "cumplirse",
+   "ini": 30.54,
+   "fin": 31.14
+  },
+  {
+   "w": "para",
+   "ini": 31.2,
+   "fin": 31.36
+  },
+  {
+   "w": "recibir",
+   "ini": 31.4,
+   "fin": 31.82
+  },
+  {
+   "w": "cada",
+   "ini": 31.88,
+   "fin": 32.08
+  },
+  {
+   "w": "uno:",
+   "ini": 32.18,
+   "fin": 32.36
+  },
+  {
+   "w": "la",
+   "ini": 33.2,
+   "fin": 33.28
+  },
+  {
+   "w": "vitrina",
+   "ini": 33.32,
+   "fin": 33.82
+  },
+  {
+   "w": "cierra",
+   "ini": 33.92,
+   "fin": 34.56
+  },
+  {
+   "w": "y",
+   "ini": 34.64,
+   "fin": 34.68
+  },
+  {
+   "w": "el",
+   "ini": 34.74,
+   "fin": 34.86
+  },
+  {
+   "w": "toldo",
+   "ini": 34.92,
+   "fin": 35.32
+  },
+  {
+   "w": "aguanta",
+   "ini": 35.42,
+   "fin": 35.78
+  },
+  {
+   "w": "la",
+   "ini": 35.82,
+   "fin": 35.9
+  },
+  {
+   "w": "lluvia.",
+   "ini": 35.92,
+   "fin": 36.34
+  },
+  {
+   "w": "Y",
+   "ini": 37.12,
+   "fin": 37.16
+  },
+  {
+   "w": "las",
+   "ini": 37.22,
+   "fin": 37.36
+  },
+  {
+   "w": "exclusiones,",
+   "ini": 37.42,
+   "fin": 38.18
+  },
+  {
+   "w": "lo",
+   "ini": 38.72,
+   "fin": 38.82
+  },
+  {
+   "w": "que",
+   "ini": 38.86,
+   "fin": 39
+  },
+  {
+   "w": "queda",
+   "ini": 39.06,
+   "fin": 39.36
+  },
+  {
+   "w": "fuera:",
+   "ini": 39.42,
+   "fin": 39.7
+  },
+  {
+   "w": "café,",
+   "ini": 40.38,
+   "fin": 40.68
+  },
+  {
+   "w": "no",
+   "ini": 41.4,
+   "fin": 41.56
+  },
+  {
+   "w": "incluido.",
+   "ini": 41.62,
+   "fin": 42.26
+  },
+  {
+   "w": "Ahora,",
+   "ini": 43.5,
+   "fin": 43.78
+  },
+  {
+   "w": "una",
+   "ini": 44.04,
+   "fin": 44.22
+  },
+  {
+   "w": "trampa.",
+   "ini": 44.28,
+   "fin": 44.66
+  },
+  {
+   "w": "Carmen",
+   "ini": 45.42,
+   "fin": 45.86
+  },
+  {
+   "w": "vuelve",
+   "ini": 45.94,
+   "fin": 46.24
+  },
+  {
+   "w": "a",
+   "ini": 46.28,
+   "fin": 46.32
+  },
+  {
+   "w": "pedir",
+   "ini": 46.36,
+   "fin": 46.62
+  },
+  {
+   "w": "café.",
+   "ini": 46.68,
+   "fin": 47.08
+  },
+  {
+   "w": "¿Está",
+   "ini": 47.1,
+   "fin": 48.02
+  },
+  {
+   "w": "dentro",
+   "ini": 48.08,
+   "fin": 48.54
+  },
+  {
+   "w": "o",
+   "ini": 48.6,
+   "fin": 48.7
+  },
+  {
+   "w": "fuera?",
+   "ini": 48.76,
+   "fin": 49.04
+  },
+  {
+   "w": "Fuera.",
+   "ini": 50.08,
+   "fin": 50.5
+  },
+  {
+   "w": "Está",
+   "ini": 51.02,
+   "fin": 51.3
+  },
+  {
+   "w": "en",
+   "ini": 51.34,
+   "fin": 51.38
+  },
+  {
+   "w": "las",
+   "ini": 51.42,
+   "fin": 51.54
+  },
+  {
+   "w": "exclusiones.",
+   "ini": 51.62,
+   "fin": 52.4
+  },
+  {
+   "w": "Si",
+   "ini": 53.08,
+   "fin": 53.16
+  },
+  {
+   "w": "lo",
+   "ini": 53.2,
+   "fin": 53.3
+  },
+  {
+   "w": "quiere,",
+   "ini": 53.36,
+   "fin": 53.62
+  },
+  {
+   "w": "tiene",
+   "ini": 53.94,
+   "fin": 54.2
+  },
+  {
+   "w": "que",
+   "ini": 54.24,
+   "fin": 54.34
+  },
+  {
+   "w": "pedir",
+   "ini": 54.4,
+   "fin": 54.62
+  },
+  {
+   "w": "un",
+   "ini": 54.66,
+   "fin": 54.74
+  },
+  {
+   "w": "cambio.",
+   "ini": 54.8,
+   "fin": 55.16
+  },
+  {
+   "w": "Felicidades.",
+   "ini": 56.2,
+   "fin": 56.96
+  },
+  {
+   "w": "Has",
+   "ini": 57.38,
+   "fin": 57.56
+  },
+  {
+   "w": "creado",
+   "ini": 57.62,
+   "fin": 57.98
+  },
+  {
+   "w": "el",
+   "ini": 58.02,
+   "fin": 58.08
+  },
+  {
+   "w": "enunciado",
+   "ini": 58.12,
+   "fin": 58.68
+  },
+  {
+   "w": "del",
+   "ini": 58.72,
+   "fin": 58.84
+  },
+  {
+   "w": "alcance",
+   "ini": 58.88,
+   "fin": 59.36
+  },
+  {
+   "w": "del",
+   "ini": 59.4,
+   "fin": 59.5
+  },
+  {
+   "w": "proyecto.",
+   "ini": 59.56,
+   "fin": 60.04
+  },
+  {
+   "w": "Es",
+   "ini": 60.76,
+   "fin": 60.88
+  },
+  {
+   "w": "más",
+   "ini": 60.94,
+   "fin": 61.1
+  },
+  {
+   "w": "detallado",
+   "ini": 61.16,
+   "fin": 61.7
+  },
+  {
+   "w": "que",
+   "ini": 61.76,
+   "fin": 61.84
+  },
+  {
+   "w": "el",
+   "ini": 61.88,
+   "fin": 61.96
+  },
+  {
+   "w": "acta",
+   "ini": 62.04,
+   "fin": 62.54
+  },
+  {
+   "w": "y",
+   "ini": 62.62,
+   "fin": 62.7
+  },
+  {
+   "w": "guía",
+   "ini": 62.76,
+   "fin": 62.96
+  },
+  {
+   "w": "al",
+   "ini": 63,
+   "fin": 63.08
+  },
+  {
+   "w": "equipo",
+   "ini": 63.14,
+   "fin": 63.56
+  },
+  {
+   "w": "mientras",
+   "ini": 63.62,
+   "fin": 64.04
+  },
+  {
+   "w": "trabaja.",
+   "ini": 64.08,
+   "fin": 64.54
+  },
+  {
+   "w": "¿Para",
+   "ini": 64.66,
+   "fin": 65.62
+  },
+  {
+   "w": "qué",
+   "ini": 65.66,
+   "fin": 65.76
+  },
+  {
+   "w": "te",
+   "ini": 65.8,
+   "fin": 65.9
+  },
+  {
+   "w": "sirve?",
+   "ini": 65.96,
+   "fin": 66.26
+  },
+  {
+   "w": "Todos",
+   "ini": 67.16,
+   "fin": 67.46
+  },
+  {
+   "w": "entienden",
+   "ini": 67.52,
+   "fin": 67.98
+  },
+  {
+   "w": "lo",
+   "ini": 68,
+   "fin": 68.1
+  },
+  {
+   "w": "mismo",
+   "ini": 68.14,
+   "fin": 68.48
+  },
+  {
+   "w": "y",
+   "ini": 68.86,
+   "fin": 68.9
+  },
+  {
+   "w": "sabes",
+   "ini": 69,
+   "fin": 69.42
+  },
+  {
+   "w": "si",
+   "ini": 69.5,
+   "fin": 69.6
+  },
+  {
+   "w": "algo",
+   "ini": 69.66,
+   "fin": 69.86
+  },
+  {
+   "w": "nuevo",
+   "ini": 69.92,
+   "fin": 70.2
+  },
+  {
+   "w": "está",
+   "ini": 70.26,
+   "fin": 70.52
+  },
+  {
+   "w": "dentro",
+   "ini": 70.58,
+   "fin": 71.1
+  },
+  {
+   "w": "o",
+   "ini": 71.16,
+   "fin": 71.2
+  },
+  {
+   "w": "fuera.",
+   "ini": 71.32,
+   "fin": 71.62
+  },
+  {
+   "w": "Ahora",
+   "ini": 72.78,
+   "fin": 73.06
+  },
+  {
+   "w": "te",
+   "ini": 73.1,
+   "fin": 73.2
+  },
+  {
+   "w": "toca.",
+   "ini": 73.26,
+   "fin": 73.56
+  },
+  {
+   "w": "Escribe",
+   "ini": 74.1,
+   "fin": 74.5
+  },
+  {
+   "w": "tres",
+   "ini": 74.66,
+   "fin": 74.9
+  },
+  {
+   "w": "exclusiones",
+   "ini": 74.98,
+   "fin": 75.7
+  },
+  {
+   "w": "de",
+   "ini": 75.74,
+   "fin": 75.8
+  },
+  {
+   "w": "tu",
+   "ini": 75.86,
+   "fin": 75.94
+  },
+  {
+   "w": "proyecto.",
+   "ini": 76,
+   "fin": 76.44
+  }
+ ]
+}
