@@ -13,7 +13,7 @@ import { FACULTADES } from "../../facultades/facultades.js";
  *
  * Tercer tramo de la cadena del primer ingreso: autorización → apodo →
  * FACULTAD → mascota. La elección queda fija (la base no deja cambiarla,
- * migración 0287), así que:
+ * migración 0182), así que:
  *   - no viene nada marcado: es una decisión, no un valor por defecto;
  *   - el botón se apaga hasta elegir;
  *   - se dice en una línea que queda fija y qué hacer si se equivocó.

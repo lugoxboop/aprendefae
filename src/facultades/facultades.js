@@ -2,7 +2,7 @@
  * LAS FACULTADES DE PLANCK (9-dic-2026, el «diferenciador de caminos»).
  *
  * Cada estudiante es de UNA facultad, la elige al crear la cuenta y queda
- * fija (profiles.facultad, migración 0287: solo se escribe con
+ * fija (profiles.facultad, migración 0182: solo se escribe con
  * facultad_elegir() y solo si estaba vacía). Siempre entra a su hub.
  *
  * Una facultad nueva = una entrada aquí + ampliar el check y la lista de
@@ -28,7 +28,7 @@ export const FACULTAD = Object.fromEntries(FACULTADES.map((f) => [f.id, f]));
 
 /*
  * La facultad con la que se trata a un perfil. Sin perfil o sin facultad
- * (docentes, cuentas viejas leídas antes de la 0287, una lectura que falló)
+ * (docentes, cuentas viejas leídas antes de la 0182, una lectura que falló)
  * se trata como FAE: era la única que existía y es la que no deja a nadie
  * por fuera de su contenido.
  */

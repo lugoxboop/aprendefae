@@ -26,7 +26,7 @@ export default function AuthDialog() {
    * defecto seguro que usa el atajo del panel: ante la duda, nada—.
    */
   /*
-   * La facultad (0287) va antes que la mascota, con el mismo resguardo: un
+   * La facultad (0182) va antes que la mascota, con el mismo resguardo: un
    * docente no es de una facultad de estudiantes y no se le pregunta.
    */
   const pedirFacultad = Boolean(necesitaFacultad) && !acceso.esDocente && !acceso.pendiente;

@@ -1,7 +1,9 @@
 -- ═══════════════════════════════════════════════════════════════════════════
--- 0287 — LA FACULTAD DE CADA ESTUDIANTE (el «diferenciador de caminos»)
+-- 0182 — LA FACULTAD DE CADA ESTUDIANTE (el «diferenciador de caminos»)
 --
 -- GUARDIAN: cambio de esquema a proposito (agrega una columna y una función; no borra ni cambia datos)
+--
+-- Rango del coordinador (0150-0199). Aditivo e idempotente.
 --
 -- Mateo, 9-dic: planck.com.co ya no es solo de la FAE. Al crear la cuenta el
 -- estudiante elige facultad (Administración de Empresas o Gobierno y

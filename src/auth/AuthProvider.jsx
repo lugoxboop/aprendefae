@@ -212,7 +212,7 @@ export function AuthProvider({ children }) {
   );
 
   /*
-   * ¿Hay que pedirle la facultad? (0287, 9-dic: el «diferenciador de caminos»).
+   * ¿Hay que pedirle la facultad? (0182, 9-dic: el «diferenciador de caminos»).
    * Va después del apodo y ANTES de la mascota. Los que ya tenían cuenta
    * nacieron con 'fae' en la migración, así que esto solo lo ven las cuentas
    * nuevas. Mismos resguardos de parpadeo que el apodo y la mascota.
@@ -342,7 +342,7 @@ export function AuthProvider({ children }) {
     [session, aplicarPerfil],
   );
 
-  /* La facultad, una sola vez (0287): la base no la deja cambiar después. */
+  /* La facultad, una sola vez (0182): la base no la deja cambiar después. */
   const elegirFacultad = useCallback(
     async (facultad) => {
       if (!supabase || !session) return { error: "Sin sesión activa." };

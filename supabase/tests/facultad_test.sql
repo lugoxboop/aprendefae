@@ -1,5 +1,5 @@
 -- ---------------------------------------------------------------------------
--- Prueba de la migración 0287 (la facultad de cada estudiante).
+-- Prueba de la migración 0182 (la facultad de cada estudiante).
 --
 -- 1. Una cuenta nueva nace sin facultad (el primer ingreso se la pregunta).
 -- 2. facultad_elegir la pone.

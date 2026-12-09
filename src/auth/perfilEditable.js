@@ -61,7 +61,7 @@ export const COLUMNAS_PERFIL =
   "mascota_especie, mascota_nombre, mascota_paleta, mascota_ojos, " +
   /* 0174: el cuerpo a medida (complexión y cabeza, de -2 a 2). */
   "mascota_complexion, mascota_cabeza, " +
-  /* 0287: la facultad (fae | gri). NULL solo en cuentas nuevas que aún no la
+  /* 0182: la facultad (fae | gri). NULL solo en cuentas nuevas que aún no la
      eligen; se escribe solo por facultad_elegir() y queda fija. */
   "facultad, " +
   /* 0181: macho o hembra (hembra = pestañas). */
