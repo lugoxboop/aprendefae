@@ -53,3 +53,10 @@ Formatos: SIM para el paso secante → tangente y para f → f′ (son relacione
 PyR para la interpretación y la derivabilidad. Respaldo: el enfoque de razón de cambio con representaciones
 dinámicas mejora la comprensión de la derivada (Zandieh, 2000, marco de la derivada en cuatro capas).
 **Jane.** _(pendiente)_ · **Gen.** _(pendiente)_
+
+## 7. Estado de los Aprender de Noether (2026-12-09)
+
+Construidos los 6 (V1–V6) en `piezas/`, con `piezas.json` (ids `c1-der-a01…a06`). Todo el tema usa la
+misma aprobación de ejemplo de T3 U8, A(t) = 40 + 8t − t² (`piezas/comun-aprobacion.js`), para que la
+cima de U8 sea aquí A′ = 0. V2 (secante → tangente) y V5 (dibujar A′ bajo A) son los simuladores clave.
+Recorridos a 320 y 375 px: 6/6 terminan, 0 errores, 0 desborde.

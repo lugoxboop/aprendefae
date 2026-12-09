@@ -267,6 +267,87 @@ const R = {
     await paso(p); await opN(p, 1); await s('p2-autoexp-error'); await opN(p, 0); await paso(p); await s('p2-fin'); await sig(p);
     await esc(p, '10'); await s('p3-error'); await esc(p, '10,38'); await s('p3-bien'); await sig(p);
   },
+  // ── Lote 4: T7 Límites ──
+  'c1-lim-a01-limite': async (p, s) => {
+    await rango(p, 2); await s('p1-medio'); await rango(p, 4); await s('p1-cerca'); await sig(p);
+    await opN(p, 0); await s('p2-error'); await sig(p);
+    await esc(p, '1'); await s('p3-error'); await esc(p, '2'); await s('p3-bien'); await sig(p);
+  },
+  'c1-lim-a02-laterales': async (p, s) => {
+    await boton(p, 'Por la izquierda'); await s('p1-izq'); await boton(p, 'Por la derecha'); await s('p1-der'); await sig(p);
+    await opN(p, 0); await s('p2-error'); await sig(p);
+    await esc(p, '2000'); await s('p3-error'); await esc(p, '3500'); await s('p3-bien'); await sig(p);
+  },
+  'c1-lim-a03-infinito': async (p, s) => {
+    await rango(p, 3); await s('p1-der'); await boton(p, 'Izquierda'); await s('p1-izq'); await sig(p);
+    await opN(p, 0); await s('p2-error'); await sig(p);
+    await esc(p, '4'); await s('p3-error'); await esc(p, '-4'); await s('p3-bien'); await sig(p);
+  },
+  'c1-lim-a04-leyes': async (p, s) => {
+    await s('p1'); await boton(p, 'Entendido'); await sig(p);
+    await paso(p); await opN(p, 1); await s('p2-autoexp-error'); await opN(p, 0); await paso(p); await s('p2-fin'); await sig(p);
+    await esc(p, '9'); await s('p3-error'); await esc(p, '5'); await s('p3-bien'); await sig(p);
+  },
+  'c1-lim-a05-factorizar': async (p, s) => {
+    await opN(p, 0); await p.waitForTimeout(300); await s('p1-revelado'); await sig(p);
+    await paso(p); await paso(p); await opN(p, 1); await s('p2-autoexp-error'); await opN(p, 0); await paso(p); await s('p2-fin'); await sig(p);
+    await esc(p, '0'); await s('p3-error'); await esc(p, '1'); await s('p3-bien'); await sig(p);
+  },
+  'c1-lim-a06-racionalizar': async (p, s) => {
+    await opN(p, 1); await s('p1-autoexp-error'); await opN(p, 0); await paso(p); await paso(p); await paso(p); await s('p1-fin'); await sig(p);
+    await paso(p); await paso(p); await esc(p, '0'); await s('p2-error'); await esc(p, '1/4'); await s('p2-bien'); await sig(p);
+    await opN(p, 0); await s('p3-error'); await sig(p);
+  },
+  'c1-lim-a07-al-infinito': async (p, s) => {
+    await s('p1-cerca'); await rango(p, 2); await s('p1-lejos'); await rango(p, 3); await sig(p);
+    await paso(p); await paso(p); await opN(p, 1); await s('p2-autoexp-error'); await opN(p, 0); await s('p2-fin'); await sig(p);
+    await opN(p, 0); await s('p3-error'); await sig(p);
+    await esc(p, '1'); await s('p4-error'); await esc(p, '0,5'); await s('p4-bien'); await sig(p);
+  },
+  'c1-lim-a08-grados': async (p, s) => {
+    for (const n of ['Arriba menor', 'Iguales', 'Arriba mayor']) await boton(p, n); await s('p1'); await sig(p);
+    await opN(p, 0); await s('p2-error'); await sig(p);
+    await esc(p, '0'); await s('p3-error'); await esc(p, '2'); await s('p3-bien'); await sig(p);
+  },
+  'c1-lim-a09-estrategia': async (p, s) => {
+    for (let k = 0; k < 4; k++) { await p.locator('.c1-arbol button').nth(k).click(); await p.waitForTimeout(250); }
+    await s('p1'); await sig(p);
+    const t = async (n) => { await p.locator('[aria-label="Método"] button', { hasText: n }).click(); await p.waitForTimeout(300); };
+    await t('Sustituir'); await s('p2-error'); await t('Factorizar'); await s('p2-bien'); await boton(p, 'Siguiente caso');
+    await t('Dividir'); await boton(p, 'Siguiente caso'); await t('Sustituir'); await boton(p, 'Siguiente caso');
+    await t('Conjugado'); await boton(p, 'Siguiente caso'); await t('Mirar signos'); await s('p2-ultimo'); await boton(p, 'Terminar'); await sig(p);
+  },
+  // ── Lote 4: T8 La derivada ──
+  'c1-der-a01-tasa-promedio': async (p, s) => {
+    await rango(p, 5); await s('p1'); await sig(p);
+    await paso(p); await opN(p, 1); await s('p2-autoexp-error'); await opN(p, 0); await paso(p); await s('p2-fin'); await sig(p);
+    await esc(p, '120'); await s('p3-error'); await esc(p, '30'); await s('p3-bien'); await sig(p);
+  },
+  'c1-der-a02-tangente': async (p, s) => {
+    await rango(p, 2); await s('p1-medio'); await rango(p, 3); await rango(p, 4); await s('p1-tangente'); await sig(p);
+    await opN(p, 0); await p.waitForTimeout(400); await s('p2-revelado'); await sig(p);
+    await esc(p, '4,001'); await s('p3-error'); await esc(p, '4'); await s('p3-bien'); await sig(p);
+  },
+  'c1-der-a03-definicion': async (p, s) => {
+    await paso(p); await opN(p, 1); await s('p1-autoexp-error'); await opN(p, 0); await paso(p); await paso(p); await s('p1-fin'); await sig(p);
+    await paso(p); await paso(p); await esc(p, '0'); await s('p2-error'); await esc(p, '3'); await s('p2-bien'); await sig(p);
+    await esc(p, '25'); await s('p3-error'); await esc(p, '10'); await s('p3-bien'); await sig(p);
+  },
+  'c1-der-a04-interpretacion': async (p, s) => {
+    await opN(p, 0); await s('p1-error'); await sig(p);
+    await opN(p, 1); await s('p2-error'); await opN(p, 0); await s('p2-bien'); await sig(p);
+    await esc(p, '3,5'); await s('p3-error'); await esc(p, '51,5'); await s('p3-bien'); await sig(p);
+  },
+  'c1-der-a05-derivada-funcion': async (p, s) => {
+    await rango(p, 2); await s('p1-sube'); await rango(p, 4); await s('p1-cima'); await rango(p, 6); await s('p1-baja'); await sig(p);
+    await opN(p, 0); await s('p2-error'); await sig(p);
+    await esc(p, '8'); await s('p3-error'); await esc(p, '4'); await s('p3-bien'); await sig(p);
+  },
+  'c1-der-a06-derivabilidad': async (p, s) => {
+    await opN(p, 0); await p.waitForTimeout(300); await s('p1-revelado'); await sig(p);
+    await boton(p, 'Salto'); await s('p2-salto'); await boton(p, 'Tangente vertical'); await s('p2-vertical'); await sig(p);
+    await opN(p, 0); await s('p3-error'); await sig(p);
+  },
 };
 
 (async () => {

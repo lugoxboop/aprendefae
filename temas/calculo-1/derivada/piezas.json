@@ -1,0 +1,112 @@
+{
+  "materia": "calculo-1",
+  "tema": "derivada",
+  "estado": "preparacion",
+  "subtemas": [
+    {
+      "id": "tangente",
+      "nombre": "De la secante a la tangente"
+    },
+    {
+      "id": "derivada",
+      "nombre": "La derivada"
+    }
+  ],
+  "piezas": [
+    {
+      "id": "c1-der-a01-tasa-promedio",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/v1-tasa-promedio.jsx",
+      "nombre": "Tasa de cambio promedio",
+      "concepto": "calculo-1/tasa-promedio",
+      "subtema": "tangente",
+      "orden": 1,
+      "bases": [
+        "calculo-1/pendiente",
+        "calculo-1/notacion-funcional"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-der-a02-tangente",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/v2-tangente.jsx",
+      "nombre": "De la secante a la tangente",
+      "concepto": "calculo-1/recta-tangente",
+      "subtema": "tangente",
+      "orden": 2,
+      "bases": [
+        "calculo-1/tasa-promedio",
+        "calculo-1/limite"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-der-a03-definicion",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/v3-definicion.jsx",
+      "nombre": "Definición de derivada",
+      "concepto": "calculo-1/definicion-derivada",
+      "subtema": "derivada",
+      "orden": 3,
+      "bases": [
+        "calculo-1/recta-tangente",
+        "calculo-1/limite-factorizar"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-der-a04-interpretacion",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/v4-interpretacion.jsx",
+      "nombre": "La derivada como razón de cambio",
+      "concepto": "calculo-1/razon-instantanea",
+      "subtema": "derivada",
+      "orden": 4,
+      "bases": [
+        "calculo-1/definicion-derivada"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-der-a05-derivada-funcion",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/v5-derivada-funcion.jsx",
+      "nombre": "La derivada como función",
+      "concepto": "calculo-1/derivada-funcion",
+      "subtema": "derivada",
+      "orden": 5,
+      "bases": [
+        "calculo-1/razon-instantanea",
+        "calculo-1/creciente-decreciente"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-der-a06-derivabilidad",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/v6-derivabilidad.jsx",
+      "nombre": "Dónde no hay derivada",
+      "concepto": "calculo-1/derivabilidad",
+      "subtema": "derivada",
+      "orden": 6,
+      "bases": [
+        "calculo-1/derivada-funcion",
+        "calculo-1/limites-laterales"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    }
+  ]
+}

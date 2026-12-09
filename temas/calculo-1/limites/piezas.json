@@ -1,0 +1,160 @@
+{
+  "materia": "calculo-1",
+  "tema": "limites",
+  "estado": "preparacion",
+  "subtemas": [
+    {
+      "id": "idea",
+      "nombre": "Qué es un límite"
+    },
+    {
+      "id": "calcular",
+      "nombre": "Calcular límites"
+    },
+    {
+      "id": "infinito",
+      "nombre": "Infinito y estrategia"
+    }
+  ],
+  "piezas": [
+    {
+      "id": "c1-lim-a01-limite",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/m1-limite.jsx",
+      "nombre": "El límite de una función",
+      "concepto": "calculo-1/limite",
+      "subtema": "idea",
+      "orden": 1,
+      "bases": [
+        "calculo-1/funcion"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-lim-a02-laterales",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/m2-laterales.jsx",
+      "nombre": "Límites laterales",
+      "concepto": "calculo-1/limites-laterales",
+      "subtema": "idea",
+      "orden": 2,
+      "bases": [
+        "calculo-1/limite"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-lim-a03-infinito",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/m3-infinito.jsx",
+      "nombre": "Límites infinitos y asíntotas verticales",
+      "concepto": "calculo-1/limite-infinito",
+      "subtema": "infinito",
+      "orden": 3,
+      "bases": [
+        "calculo-1/limites-laterales",
+        "calculo-1/desigualdad-racional"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-lim-a04-leyes",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/m4-leyes.jsx",
+      "nombre": "Leyes de los límites",
+      "concepto": "calculo-1/leyes-limites",
+      "subtema": "calcular",
+      "orden": 4,
+      "bases": [
+        "calculo-1/limite"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-lim-a05-factorizar",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/m5-factorizar.jsx",
+      "nombre": "Forma 0/0: factorizar",
+      "concepto": "calculo-1/limite-factorizar",
+      "subtema": "calcular",
+      "orden": 5,
+      "bases": [
+        "calculo-1/leyes-limites"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-lim-a06-racionalizar",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/m6-racionalizar.jsx",
+      "nombre": "Forma 0/0 con raíces: racionalizar",
+      "concepto": "calculo-1/limite-racionalizar",
+      "subtema": "calcular",
+      "orden": 6,
+      "bases": [
+        "calculo-1/limite-factorizar"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-lim-a07-al-infinito",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/m7-al-infinito.jsx",
+      "nombre": "Límites al infinito",
+      "concepto": "calculo-1/limite-al-infinito",
+      "subtema": "infinito",
+      "orden": 7,
+      "bases": [
+        "calculo-1/leyes-limites"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-lim-a08-grados",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/m8-grados.jsx",
+      "nombre": "Comparar grados",
+      "concepto": "calculo-1/limite-grados",
+      "subtema": "infinito",
+      "orden": 8,
+      "bases": [
+        "calculo-1/limite-al-infinito"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-lim-a09-estrategia",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/m9-estrategia.jsx",
+      "nombre": "¿Qué hago con este límite?",
+      "concepto": "calculo-1/limites",
+      "subtema": "infinito",
+      "orden": 9,
+      "bases": [
+        "calculo-1/limite-infinito",
+        "calculo-1/limite-factorizar",
+        "calculo-1/limite-racionalizar",
+        "calculo-1/limite-al-infinito"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    }
+  ]
+}

@@ -61,3 +61,10 @@ M1 (SIM + PyR + VID) → H «Lee el límite» + «Encuentra el error» → M2 �
 acercamiento (es una relación x → f(x) que se entiende manipulando), PyR para la confusión lím vs f(a) (concepción
 errónea muy documentada: Tall y Vinner, 1981), ER para las técnicas algebraicas, diagrama para decidir.
 **Jane.** _(pendiente)_ · **Gen.** _(pendiente)_
+
+## 7. Estado de los Aprender de Noether (2026-12-09)
+
+Construidos los 9 (M1–M9) en `piezas/`, con `piezas.json` (ids `c1-lim-a01…a09`). Los acercamientos
+(M1, M3) usan un deslizador de distancias 1 → 0,001 y una tabla que muestra las tres más cercanas. El salto
+de M2 es «el día del escándalo». M9 mezcla cinco límites para elegir método (práctica mezclada).
+Recorridos a 320 y 375 px: 9/9 terminan, 0 errores, 0 desborde. Video: `lote4-aprender-*`.
