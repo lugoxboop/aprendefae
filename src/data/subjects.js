@@ -24,6 +24,7 @@
 
 import { materiaParaRegistro } from "../gestion-proyectos/catalogo.js";
 import { materiaParaRegistro as materiaLogistica } from "../logistica/catalogo.js";
+import { materiasPlantilla, materiaParaRegistro as materiaDePlantilla } from "../materias/registro.js";
 
 export const APRENDER = "aprender";
 export const HACER = "hacer";
@@ -393,6 +394,12 @@ export const SUBJECTS = {
    * las filas de sus Hacer están en la 0285.
    */
   logistica: materiaLogistica(),
+  /*
+   * LAS MATERIAS DE LA PLANTILLA (9-dic-2026, Erwin): cada una entra por su
+   * temas/<materia>/materia.json y sus paquetes de tema, sin tocar este
+   * archivo. Sus Hacer tienen fila en el catálogo del rango 0300-0499.
+   */
+  ...Object.fromEntries(materiasPlantilla().map((m) => [m.id, materiaDePlantilla(m)])),
 };
 
 /*

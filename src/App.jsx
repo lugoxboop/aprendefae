@@ -25,6 +25,8 @@ import MomentoRacha from "./components/racha/MomentoRacha.jsx";
  */
 /* Fundamentos y el mapa de bases, vista previa interna (#/fundamentos): solo por dirección. */
 const FundamentosView = lazy(() => import("./bases/FundamentosView.jsx"));
+/* La plantilla de materias (9-dic-2026): toda materia de temas/<materia>/materia.json, en una sola vista. */
+const VistaMateria = lazy(() => import("./materias/VistaMateria.jsx"));
 const MacroTopicIndex = lazy(() => import("./components/MacroTopicIndex.jsx"));
 const EstrategiaTopicIndex = lazy(() => import("./components/EstrategiaTopicIndex.jsx"));
 const PensamientoSistemicoView = lazy(() => import("./components/PensamientoSistemicoView.jsx"));
@@ -187,7 +189,9 @@ export default function App() {
       </div>
       <AccountControl conTitulo={VISTAS_CON_TITULO.has(view)} />
       {/* Bruno, el tutor: solo dentro de un tema, donde hay actividades. */}
-      {!VISTAS_SIN_BRUNO.has(view) && <Bruno materia={materiaDeVista(view)} tema={view} />}
+      {!VISTAS_SIN_BRUNO.has(view) && !(view === "materia" && String(ruta.extra ?? "").split(".").length < 3) && (
+        <Bruno materia={view === "materia" ? String(ruta.extra ?? "").split(".")[0] : materiaDeVista(view)} tema={view === "materia" ? String(ruta.extra ?? "").split(".")[1] ?? view : view} />
+      )}
       <AuthDialog />
       {/* Escucha al motor de FP y confirma en pantalla. Se monta una sola vez. */}
       <AvisoFP />
@@ -276,6 +280,14 @@ export default function App() {
           onAbrirReto={(id) => navegar("gestion-proyectos", "hacer", { extra: id })}
           onSimulador={() => navegar("gestion-proyectos", null, { extra: "acta" })}
         />
+      </Suspense>
+    );
+  }
+
+  if (view === "materia") {
+    return wrap(
+      <Suspense fallback={siteFallback}>
+        <VistaMateria modo={ruta.modo} extra={ruta.extra} onIr={(v, m, ex) => navegar(v, m, { extra: ex })} onBack={goHome} />
       </Suspense>
     );
   }
@@ -459,5 +471,5 @@ export default function App() {
    * no son vistas conocidas, así que llegar aquí con otra cosa no debería
    * pasar; si pasa, se ve la portada y no una pantalla en blanco.
    */
-  return wrap(<HomeScreen onSelectSubject={(subject) => setView(subject)} onQueEs={() => setView("que-es")} />);
+  return wrap(<HomeScreen onSelectSubject={(subject) => setView(subject)} onQueEs={() => setView("que-es")} onAbrirMateria={(id) => navegar("materia", null, { extra: id })} />);
 }

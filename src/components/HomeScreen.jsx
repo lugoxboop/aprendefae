@@ -10,6 +10,7 @@ import BotonOpinion from "./opinion/BotonOpinion.jsx";
 import PorQueFunciona from "./PorQueFunciona.jsx";
 import FilaAmigos from "./social/FilaAmigos.jsx";
 import BannerCasoDia from "./juego/BannerCasoDia.jsx";
+import { materiasPlantilla, materiaVisible } from "../materias/registro.js";
 
 /*
  * ⚑ La tarjeta de Pensamiento Estratégico en la portada. false = no se enseña
@@ -22,7 +23,7 @@ export const PORTADA_ESTRATEGICO = false;
 const MATERIAS_EN_PORTADA = 3 + (PORTADA_ESTRATEGICO ? 1 : 0);
 
 /* Pantalla de entrada: degradado en malla + titular rotativo + las materias en curso. */
-export default function HomeScreen({ onSelectSubject, onQueEs }) {
+export default function HomeScreen({ onSelectSubject, onQueEs, onAbrirMateria }) {
   return (
     <div
       style={{
@@ -154,6 +155,22 @@ export default function HomeScreen({ onSelectSubject, onQueEs }) {
               onClick={() => onSelectSubject("logistica")}
             />
             </Entrada>
+            {/*
+              * LAS MATERIAS DE LA PLANTILLA (9-dic-2026): salen solas de
+              * temas/<materia>/materia.json. Mientras estén «en preparación»
+              * solo las ve el equipo (?equipo=1); al publicarlas, todos.
+              */}
+            {materiasPlantilla().filter((m) => materiaVisible(m)).map((m) => (
+              <Entrada key={m.id} orden={4} modo="crece" estira>
+              <SubjectCard
+                materia={m.id}
+                title={m.nombre}
+                label={`Card ${m.nombre}`}
+                nueva={m.estado === "publicado" ? true : "En preparación"}
+                onClick={() => onAbrirMateria?.(m.id)}
+              />
+              </Entrada>
+            ))}
           </div>
         </div>
 

@@ -1,3 +1,4 @@
+import { materiasPlantilla } from "../materias/registro.js";
 import { FAE } from "../theme.js";
 import {
   crearEscena, avanzarEscena, posicionDe, faseDelArco, formatearMonto,
@@ -205,12 +206,39 @@ function fondoContabilidad(ctx) {
  * POR_DEFECTO es para `materiaPrincipal: null` —quien todavía no ha hecho
  * nada—, que es un caso legítimo y no una materia sin declarar.
  */
+/*
+ * La plantilla de materias (9-dic-2026): cada una recibe SU fondo, una
+ * cuadrícula de papel milimetrado con signos en el tono de su materia.json.
+ * Es una función nueva por materia (no una compartida), así la prueba de
+ * «fondo distinto» la sigue exigiendo.
+ */
+const TONO_HEX = { violeta: "155,140,255", cielo: "120,190,240", ambar: "233,196,106", menta: "120,220,190", rosa: "240,140,190", indigo: "130,140,240", lima: "190,225,110", durazno: "244,162,97" };
+function fondoDePlantilla(m) {
+  const rgb = TONO_HEX[m.tono] ?? TONO_HEX.violeta;
+  const signos = ["+", "=", "×", "x²", "÷", "%"];
+  const fondo = (ctx) => {
+    const { width: W, height: H } = ctx.canvas;
+    ctx.save();
+    ctx.strokeStyle = `rgba(${rgb},0.10)`;
+    ctx.lineWidth = 2;
+    for (let x = 0; x <= W; x += 64) { ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, H); ctx.stroke(); }
+    for (let y = 0; y <= H; y += 64) { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y); ctx.stroke(); }
+    ctx.fillStyle = `rgba(${rgb},0.16)`;
+    ctx.font = "700 64px Sora, sans-serif";
+    signos.forEach((s, i) => ctx.fillText(s, W * (0.08 + 0.15 * i), H * (0.18 + 0.12 * (i % 3))));
+    ctx.restore();
+  };
+  Object.defineProperty(fondo, "name", { value: `fondoPlantilla_${m.id}` });
+  return fondo;
+}
+
 const FONDOS_DE_MATERIA = {
   macroeconomia: fondoOfertaDemanda,
   "pensamiento-estrategico": fondoAjedrez,
   contabilidad: fondoContabilidad,
   "gestion-proyectos": fondoProyectos,
   logistica: fondoLogistica,
+  ...Object.fromEntries(materiasPlantilla().map((m) => [m.id, fondoDePlantilla(m)])),
 };
 
 const POR_DEFECTO = fondoOfertaDemanda;

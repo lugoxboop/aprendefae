@@ -1,0 +1,14 @@
+{
+  "id": "fundamentos",
+  "nombre": "Fundamentos",
+  "descripcion": "Lo que todas las materias dan por sabido: igualdad, operaciones, fracciones, potencias, porcentajes y gráficas.",
+  "tono": "lima",
+  "icono": "Blocks",
+  "profesor": "Equipo AprendeFAE",
+  "prefijo": "fun-",
+  "estado": "preparacion",
+  "transversal": true,
+  "temas": [
+    { "id": "bases", "nombre": "Las bases", "resumen": "Siete ideas que sostienen todo lo demás, en repasos de 2 minutos." }
+  ]
+}

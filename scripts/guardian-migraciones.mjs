@@ -142,6 +142,8 @@ export const RANGOS = [
   { desde: 150, hasta: 199, duenio: "coordinador" },
   { desde: 200, hasta: 249, duenio: "Célula D" },
   { desde: 250, hasta: 299, duenio: "Célula E" },
+  /* La plantilla de materias (9-dic-2026): filas del catálogo que genera scripts/temas/migracion.mjs. */
+  { desde: 300, hasta: 499, duenio: "plantilla de materias (Erwin)" },
 ];
 
 const DESTRUCTIVOS = /\b(alter|drop|truncate|delete|update|grant|revoke)\b/i;
