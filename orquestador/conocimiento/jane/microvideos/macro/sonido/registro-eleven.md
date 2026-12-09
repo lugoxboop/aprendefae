@@ -1083,3 +1083,78 @@
 - Transcripción gp49f-asignaciones: 140 palabras.
 - Narración gp50f-tuckman: lista con eleven_v3 (721 caracteres).
 - Transcripción gp50f-tuckman: 124 palabras.
+
+## 2026-12-09T22:12:27.973Z
+- Cupo: plan creator, 104350 de 122261 créditos usados.
+- Narración lg01-mismo-techo: ya existe.
+- Narración lg02-ocho-palancas: ya existe.
+- Narración lg03-perseguir-nivelar: ya existe.
+- Narración lg04-cincuenta-al-dia: ya existe.
+- Narración lg05-plan1-bodega: ya existe.
+- Narración lg06-plan2-subcontratar: ya existe.
+- Narración lg07-plan3-perseguir: ya existe.
+- Narración lg08-promedio-movil: ya existe.
+- Narración lg09-ponderado: ya existe.
+- Narración lg10-suavizacion: ya existe.
+- Narración lg11-medir-error: ya existe.
+- Narración lg12-plan4-tiempo-extra: ya existe.
+- Narración lg13-colchon-caj: ya existe.
+- Narración lg14-tipos-componentes: ya existe.
+- Narración lg15-tendencia: ya existe.
+- Narración lg16-regresion-estaciones: ya existe.
+- Narración lg17-cualitativas: ya existe.
+- Narración lg18-tipos-inventario: ya existe.
+- Narración lg19-abc-conteo: ya existe.
+- Narración lg20-eoq: ya existe.
+- Narración lg21-punto-reorden: ya existe.
+- Narración lg22-producir-descuentos: ya existe.
+- Narración lg23-inventario-seguridad: ya existe.
+- Narración lg24-sistemas-q-p: ya existe.
+- Narración lg14-cuatro-anios: ya existe.
+- Narración gp26f-edt: ya existe.
+- Narración gp13f-acta: ya existe.
+- Narración gp29f-red: ya existe.
+- Narración gp31f-ruta-critica: ya existe.
+- Narración gp34f-presupuesto: ya existe.
+- Narración gp57f-control-cambios: ya existe.
+- Narración gp21f-interesados: ya existe.
+- Narración gp24f-trazabilidad: ya existe.
+- Narración gp41f-probabilidad-impacto: ya existe.
+- Narración gp43f-respuestas: ya existe.
+- Narración gp61f-valor-ganado: ya existe.
+- Narración gp25f-enunciado: ya existe.
+- Narración gp30f-duracion: ya existe.
+- Narración gp33f-costos: ya existe.
+- Narración gp60f-controlar-cronograma: ya existe.
+- Narración gp68f-cierre: ya existe.
+- Narración gp30f-duracion-v2: ya existe.
+- Narración gp22f-plan: ya existe.
+- Narración gp28f-actividades: ya existe.
+- Narración gp36f-raci: ya existe.
+- Narración gp40f-riesgos: ya existe.
+- Narración gp58f-validar: ya existe.
+- Narración gp35f-calidad: ya existe.
+- Narración gp38f-comunicaciones: ya existe.
+- Narración gp39f-plan-riesgos: ya existe.
+- Narración gp44f-adquisiciones: ya existe.
+- Narración gp45f-involucramiento: ya existe.
+- Narración gp23f-alcance: ya existe.
+- Narración gp27f-cronograma: ya existe.
+- Narración gp32f-costos: ya existe.
+- Narración gp37f-recursos: ya existe.
+- Narración gp42f-cuantitativo: ya existe.
+- Narración gp46f-incidentes: ya existe.
+- Narración gp47f-lecciones: ya existe.
+- Narración gp48f-auditoria: ya existe.
+- Narración gp49f-asignaciones: ya existe.
+- Narración gp50f-tuckman: ya existe.
+- Narración gp51f-conflictos: lista con eleven_v3 (948 caracteres).
+- Transcripción gp51f-conflictos: 164 palabras.
+- Narración gp52f-comunicar: lista con eleven_v3 (912 caracteres).
+- Transcripción gp52f-comunicar: 164 palabras.
+- Narración gp53f-implementar: lista con eleven_v3 (834 caracteres).
+- Transcripción gp53f-implementar: 145 palabras.
+- Narración gp54f-acuerdo: lista con eleven_v3 (852 caracteres).
+- Transcripción gp54f-acuerdo: 148 palabras.
+- Narración gp55f-involucrar: lista con eleven_v3 (728 caracteres).
+- Transcripción gp55f-involucrar: 131 palabras.
