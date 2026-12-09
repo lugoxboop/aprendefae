@@ -63,6 +63,8 @@ archivo, y solo si vas a editarlo.** Quien cree, mueva o renombre un documento
 | Archivo | Qué contiene | Cuándo leerlo |
 |---|---|---|
 | `orquestador/conocimiento/bases/mapa-de-bases.md` | Mapa de bases (prerrequisitos en datos), Fundamentos, botón «¿Te perdiste?», forma de un nodo y cómo se etiqueta una pieza | Noether, Gen o Jane antes de etiquetar una pieza de matemáticas o tocar el mapa |
+| `orquestador/conocimiento/paquete-de-tema.md` | El paquete de tema (`temas/<materia>/<tema>/`: plan.md, piezas.json, piezas/) y la materia por plantilla (materia.json): campos, reglas del revisor, contrato de una pieza con código, «en preparación» | Jane, Gen o Noether antes de entregar un tema; quien integre |
+| `orquestador/conocimiento/nueva-materia.md` | Checklist de integración de una materia o tema nuevo (revisor, inicio, camino, FP, panel, caso del día, sala, «¿Te perdiste?», video a 320/375) | Erwin, en cada integración |
 
 ## Material pesado (buscar, casi nunca abrir entero)
 | Carpeta | Qué contiene | Cuándo leerlo |

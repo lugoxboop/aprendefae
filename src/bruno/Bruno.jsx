@@ -220,7 +220,7 @@ export default function Bruno({ materia = "", tema = "", preguntar = preguntarAB
           aria-label={`Preguntarle a ${llamado}`}
           onClick={abrir}
           style={{
-            position: "fixed", right: "16px", bottom: "calc(88px + env(safe-area-inset-bottom, 0px))", zIndex: 60,
+            position: "fixed", right: "16px", bottom: "calc(var(--fae-bruno-abajo, 88px) + env(safe-area-inset-bottom, 0px))", zIndex: 60,
             width: "60px", height: "60px", borderRadius: "999px", padding: 0,
             border: "2px solid rgba(95,211,195,0.85)",
             background: "radial-gradient(circle at 50% 30%, #2B4A78 0%, #1A2F4D 55%, #122138 100%)",
