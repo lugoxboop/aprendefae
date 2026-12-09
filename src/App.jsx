@@ -19,7 +19,8 @@ import AuthDialog from "./components/auth/AuthDialog.jsx";
 import { useAuthOpcional } from "./auth/AuthProvider.jsx";
 import { supabaseConfigurado } from "./lib/supabase.js";
 import { useAccesoDocente } from "./docente/useAccesoDocente.js";
-import { facultadDe, VISTAS_GRI, esAdministrador, leerVistaAdmin, guardarVistaAdmin } from "./facultades/facultades.js";
+import { facultadDe, esAdministrador, leerVistaAdmin, guardarVistaAdmin } from "./facultades/facultades.js";
+import { vistaPermitida, facultadPrevia, FACULTAD_HISTORICA } from "./facultades/estructura.js";
 import SelectorFacultad from "./components/entrada/SelectorFacultad.jsx";
 import EntradaPlanck from "./components/entrada/EntradaPlanck.jsx";
 import HubGobierno from "./components/entrada/HubGobierno.jsx";
@@ -197,7 +198,7 @@ export default function App() {
       <AccountControl conTitulo={VISTAS_CON_TITULO.has(view)} />
       {admin && <SelectorFacultad actual={facultad} onCambiar={cambiarVistaAdmin} />}
       {/* Bruno, el tutor: solo dentro de un tema, donde hay actividades. */}
-      {!VISTAS_SIN_BRUNO.has(view) && facultad !== "gri" && !(view === "materia" && String(ruta.extra ?? "").split(".").length < 3) && (
+      {!VISTAS_SIN_BRUNO.has(view) && (facultad === FACULTAD_HISTORICA || view === "materia") && !(view === "materia" && String(ruta.extra ?? "").split(".").length < 3) && (
         <Bruno materia={view === "materia" ? String(ruta.extra ?? "").split(".")[0] : materiaDeVista(view)} tema={view === "materia" ? String(ruta.extra ?? "").split(".")[1] ?? view : view} />
       )}
       <AuthDialog />
@@ -237,8 +238,9 @@ export default function App() {
    * este navegador; la facultad guardada no se toca.
    */
   const admin = conCuentas && esAdministrador(auth.session);
-  const facultadPropia = conCuentas && auth.perfil ? facultadDe(auth.perfil) : "fae";
-  const facultad = admin ? (vistaAdmin ?? facultadPropia) : facultadPropia;
+  const facultadPropia = conCuentas && auth.perfil ? facultadDe(auth.perfil) : FACULTAD_HISTORICA;
+  /* El equipo también puede probar como otra facultad (?equipo=1&facultad=gri); un estudiante, nunca. */
+  const facultad = facultadPrevia() ?? (admin ? (vistaAdmin ?? facultadPropia) : facultadPropia);
   const cambiarVistaAdmin = (id) => { guardarVistaAdmin(id); setVistaAdmin(id); setView("home"); };
 
   if (conCuentas && view === "home" && sinSaber) {
@@ -254,7 +256,8 @@ export default function App() {
     /* A un docente no se le pide facultad: nunca se le tapa su inicio. */
     (!auth.perfil.facultad && !auth.perfil.mascota_especie && !acceso.esDocente && !acceso.pendiente)
   );
-  if (conCuentas && view === "home" && (!auth.session || registrando)) {
+  /* El equipo que prueba como una facultad (?equipo=1&facultad=…) ve su hub aunque no haya entrado. */
+  if (conCuentas && view === "home" && ((!auth.session && !facultadPrevia()) || registrando)) {
     return (
       <NavigationContext.Provider value={navigation}>
         <EntradaPlanck />
@@ -262,8 +265,17 @@ export default function App() {
       </NavigationContext.Provider>
     );
   }
-  if (facultad === "gri" && !VISTAS_GRI.has(view)) {
-    return wrap(<HubGobierno />);
+  /*
+   * Cada estudiante en SU facultad (Erwin, 9-dic): lo que no es de su
+   * facultad —ni de la cuenta, ni transversal como Fundamentos— lo devuelve a
+   * su hub. Una materia de la plantilla se abre desde todas las facultades a
+   * las que sirve; «¿Te perdiste?» puede llevar a Fundamentos desde cualquiera.
+   */
+  if (facultad !== FACULTAD_HISTORICA && (view === "home" || !vistaPermitida(view, ruta.extra, facultad))) {
+    return wrap(<HubGobierno facultad={facultad} onAbrirMateria={(id) => navegar("materia", null, { extra: id })} />);
+  }
+  if (facultad === FACULTAD_HISTORICA && !vistaPermitida(view, ruta.extra, facultad)) {
+    return wrap(<HomeScreen onSelectSubject={(subject) => setView(subject)} onQueEs={() => setView("que-es")} onAbrirMateria={(id) => navegar("materia", null, { extra: id })} />);
   }
 
   if (view === "macroeconomia") {

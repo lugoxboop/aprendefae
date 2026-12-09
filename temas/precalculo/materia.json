@@ -8,7 +8,14 @@
   "prefijo": "pc-",
   "estado": "preparacion",
   "transversal": false,
+  "facultades": [
+    "fae"
+  ],
   "temas": [
-    { "id": "factorizacion", "nombre": "Factorización", "resumen": "Escribir una expresión como una multiplicación, y para qué sirve." }
+    {
+      "id": "factorizacion",
+      "nombre": "Factorización",
+      "resumen": "Escribir una expresión como una multiplicación, y para qué sirve."
+    }
   ]
 }

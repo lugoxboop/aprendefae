@@ -36,8 +36,31 @@ const YOUTUBE = /^[A-Za-z0-9_-]{11}$/;
 const MEDIOS = /\.(mp4|webm|mov|m4v|avi|mkv|mp3|wav|m4a)$/i;
 const texto = (v, max = 120) => typeof v === "string" && v.trim().length > 0 && v.length <= max;
 
+/*
+ * temas/_facultades/<id>.json — una facultad nueva es UNA ficha (9-dic-2026,
+ * Mateo: «crea la facultad [nombre]»). Con ella sale en el registro, tiene
+ * su hub y queda lista para materias. La base la acepta tras la migración que
+ * escribe `node scripts/temas/migracion.mjs` (tabla public.facultades).
+ */
+const HEX = /^#[0-9A-Fa-f]{6}$/;
+export function revisarFacultad(f, { archivo = "?" } = {}) {
+  const e = [];
+  const dice = (campo, causa) => e.push(`temas/_facultades/${archivo} · ${campo}: ${causa}`);
+  if (!f || typeof f !== "object") { dice("(archivo)", "no es un objeto JSON"); return e; }
+  if (!/^[a-z]{2,12}$/.test(f.id ?? "")) dice("id", "falta: de 2 a 12 letras minúsculas, sin tildes (p. ej. «gri»)");
+  else if (`${f.id}.json` !== archivo) dice("id", `el archivo debe llamarse ${f.id}.json`);
+  if (!/^[A-ZÁÉÍÓÚÑ]{2,8}$/.test(f.sigla ?? "")) dice("sigla", "falta: de 2 a 8 mayúsculas (p. ej. «GRI»)");
+  if (!texto(f.nombre, 60)) dice("nombre", "falta (máximo 60 caracteres)");
+  if (!texto(f.resumen, 60)) dice("resumen", "falta (una línea, máximo 60 caracteres)");
+  if (!HEX.test(f.tono ?? "")) dice("tono", "falta: el color de la facultad en hexadecimal, p. ej. «#C4475E»");
+  if (f.logo !== null && !/^\/[a-z0-9/_-]+\.(svg|png|webp)$/.test(f.logo ?? "")) dice("logo", "null o la ruta pública del logo, p. ej. «/facultades/gri.svg»");
+  if (!ESTADOS.includes(f.estado)) dice("estado", `debe ser ${ESTADOS.join(" o ")} (en preparación solo la ve el equipo en el registro)`);
+  if (typeof f.nueva !== "boolean") dice("nueva", "falta: true pone la cinta «Nueva» en el registro");
+  return e;
+}
+
 /* materia.json */
-export function revisarMateria(m, { carpeta = "?" } = {}) {
+export function revisarMateria(m, { carpeta = "?", facultades = null } = {}) {
   const e = [];
   const dice = (campo, causa) => e.push(`temas/${carpeta}/materia.json · ${campo}: ${causa}`);
   if (!m || typeof m !== "object") { dice("(archivo)", "no es un objeto JSON"); return e; }
@@ -51,6 +74,15 @@ export function revisarMateria(m, { carpeta = "?" } = {}) {
   if (!/^[a-z0-9]+-$/.test(m.prefijo ?? "")) dice("prefijo", "falta: el comienzo de todos los ids de pieza, p. ej. «pc-»");
   if (!ESTADOS.includes(m.estado)) dice("estado", `debe ser ${ESTADOS.join(" o ")}`);
   if (typeof m.transversal !== "boolean") dice("transversal", "falta: true si es como Fundamentos (la usan todas), false si no");
+  /* Una materia sirve a una o varias facultades SIN duplicarse (Precálculo en FAE y GRI = un solo materia.json). */
+  if (m.transversal === true) {
+    if (m.facultades !== undefined) dice("facultades", "una transversal la ven todas las facultades: quita el campo");
+  } else if (!Array.isArray(m.facultades) || m.facultades.length === 0) {
+    dice("facultades", "falta: la lista de facultades que la tienen, p. ej. [\"gri\"]");
+  } else {
+    if (new Set(m.facultades).size !== m.facultades.length) dice("facultades", "hay una facultad repetida");
+    for (const f of m.facultades) if (facultades && !facultades.has(f)) dice("facultades", `«${f}» no existe: créala primero en temas/_facultades/`);
+  }
   if (!Array.isArray(m.temas) || m.temas.length === 0) dice("temas", "falta la lista de temas, en orden");
   else {
     m.temas.forEach((t, i) => {
