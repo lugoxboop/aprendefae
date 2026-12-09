@@ -1,0 +1,785 @@
+{
+ "texto": "A mitad de la feria, Pía se pregunta: \"¿Vamos bien o vamos mal?\" Tiene un montón de números sueltos y no le dicen nada. Primero, junta los datos. Se han gastado 600 000 pesos y se han vendido 400 panes. Luego, los compara con el plan. Debían gastar 500 000 pesos y vender 500 panes. Esa diferencia es la variación. Y mira la tendencia. Si todo sigue así, ¿llegará a la meta? Pone todo en un semáforo. Costo en rojo, ventas en amarillo. Ahora, una trampa. Gastamos 600 000. ¿Eso ya es un informe? No, es un dato suelto. Comparado con el plan, se vuelve información. Puesto en un documento, es un informe. Felicidades. Has creado un informe de desempeño del trabajo. Si hay desviaciones, de ahí salen solicitudes de cambio. ¿Para qué te sirve? De un vistazo sabes si vas bien o mal. Ahora te toca. Arma un semáforo con tres indicadores de tu proyecto.",
+ "palabras": [
+  {
+   "w": "A",
+   "ini": 0.1,
+   "fin": 0.14
+  },
+  {
+   "w": "mitad",
+   "ini": 0.18,
+   "fin": 0.46
+  },
+  {
+   "w": "de",
+   "ini": 0.5,
+   "fin": 0.56
+  },
+  {
+   "w": "la",
+   "ini": 0.62,
+   "fin": 0.68
+  },
+  {
+   "w": "feria,",
+   "ini": 0.76,
+   "fin": 1.08
+  },
+  {
+   "w": "Pía",
+   "ini": 1.3,
+   "fin": 1.5
+  },
+  {
+   "w": "se",
+   "ini": 1.56,
+   "fin": 1.64
+  },
+  {
+   "w": "pregunta:",
+   "ini": 1.72,
+   "fin": 2.22
+  },
+  {
+   "w": "\"¿Vamos",
+   "ini": 2.22,
+   "fin": 3.32
+  },
+  {
+   "w": "bien",
+   "ini": 3.42,
+   "fin": 3.7
+  },
+  {
+   "w": "o",
+   "ini": 4.059,
+   "fin": 4.12
+  },
+  {
+   "w": "vamos",
+   "ini": 4.18,
+   "fin": 4.46
+  },
+  {
+   "w": "mal?\"",
+   "ini": 4.54,
+   "fin": 4.76
+  },
+  {
+   "w": "Tiene",
+   "ini": 5.72,
+   "fin": 5.9
+  },
+  {
+   "w": "un",
+   "ini": 5.94,
+   "fin": 6
+  },
+  {
+   "w": "montón",
+   "ini": 6.04,
+   "fin": 6.44
+  },
+  {
+   "w": "de",
+   "ini": 6.5,
+   "fin": 6.56
+  },
+  {
+   "w": "números",
+   "ini": 6.6,
+   "fin": 6.9
+  },
+  {
+   "w": "sueltos",
+   "ini": 6.98,
+   "fin": 7.46
+  },
+  {
+   "w": "y",
+   "ini": 7.66,
+   "fin": 7.72
+  },
+  {
+   "w": "no",
+   "ini": 7.84,
+   "fin": 7.98
+  },
+  {
+   "w": "le",
+   "ini": 8.02,
+   "fin": 8.119
+  },
+  {
+   "w": "dicen",
+   "ini": 8.16,
+   "fin": 8.46
+  },
+  {
+   "w": "nada.",
+   "ini": 8.5,
+   "fin": 8.78
+  },
+  {
+   "w": "Primero,",
+   "ini": 9.64,
+   "fin": 10
+  },
+  {
+   "w": "junta",
+   "ini": 10.38,
+   "fin": 10.7
+  },
+  {
+   "w": "los",
+   "ini": 10.74,
+   "fin": 10.86
+  },
+  {
+   "w": "datos.",
+   "ini": 10.92,
+   "fin": 11.3
+  },
+  {
+   "w": "Se",
+   "ini": 11.84,
+   "fin": 11.92
+  },
+  {
+   "w": "han",
+   "ini": 11.94,
+   "fin": 12.04
+  },
+  {
+   "w": "gastado",
+   "ini": 12.08,
+   "fin": 12.58
+  },
+  {
+   "w": "600",
+   "ini": 12.62,
+   "fin": 13.28
+  },
+  {
+   "w": "000",
+   "ini": 13.32,
+   "fin": 13.48
+  },
+  {
+   "w": "pesos",
+   "ini": 13.58,
+   "fin": 13.94
+  },
+  {
+   "w": "y",
+   "ini": 14.28,
+   "fin": 14.32
+  },
+  {
+   "w": "se",
+   "ini": 14.4,
+   "fin": 14.48
+  },
+  {
+   "w": "han",
+   "ini": 14.52,
+   "fin": 14.62
+  },
+  {
+   "w": "vendido",
+   "ini": 14.68,
+   "fin": 15.12
+  },
+  {
+   "w": "400",
+   "ini": 15.48,
+   "fin": 15.96
+  },
+  {
+   "w": "panes.",
+   "ini": 16.059,
+   "fin": 16.42
+  },
+  {
+   "w": "Luego,",
+   "ini": 17.32,
+   "fin": 17.64
+  },
+  {
+   "w": "los",
+   "ini": 17.86,
+   "fin": 17.98
+  },
+  {
+   "w": "compara",
+   "ini": 18.04,
+   "fin": 18.4
+  },
+  {
+   "w": "con",
+   "ini": 18.44,
+   "fin": 18.54
+  },
+  {
+   "w": "el",
+   "ini": 18.58,
+   "fin": 18.66
+  },
+  {
+   "w": "plan.",
+   "ini": 18.74,
+   "fin": 19.06
+  },
+  {
+   "w": "Debían",
+   "ini": 19.76,
+   "fin": 20.08
+  },
+  {
+   "w": "gastar",
+   "ini": 20.12,
+   "fin": 20.44
+  },
+  {
+   "w": "500",
+   "ini": 20.78,
+   "fin": 21.08
+  },
+  {
+   "w": "000",
+   "ini": 21.1,
+   "fin": 21.26
+  },
+  {
+   "w": "pesos",
+   "ini": 21.32,
+   "fin": 21.66
+  },
+  {
+   "w": "y",
+   "ini": 21.84,
+   "fin": 21.88
+  },
+  {
+   "w": "vender",
+   "ini": 21.94,
+   "fin": 22.26
+  },
+  {
+   "w": "500",
+   "ini": 22.56,
+   "fin": 23.04
+  },
+  {
+   "w": "panes.",
+   "ini": 23.12,
+   "fin": 23.52
+  },
+  {
+   "w": "Esa",
+   "ini": 24.18,
+   "fin": 24.36
+  },
+  {
+   "w": "diferencia",
+   "ini": 24.4,
+   "fin": 25.02
+  },
+  {
+   "w": "es",
+   "ini": 25.28,
+   "fin": 25.58
+  },
+  {
+   "w": "la",
+   "ini": 25.66,
+   "fin": 25.72
+  },
+  {
+   "w": "variación.",
+   "ini": 25.78,
+   "fin": 26.44
+  },
+  {
+   "w": "Y",
+   "ini": 27.26,
+   "fin": 27.34
+  },
+  {
+   "w": "mira",
+   "ini": 27.4,
+   "fin": 27.62
+  },
+  {
+   "w": "la",
+   "ini": 27.66,
+   "fin": 27.72
+  },
+  {
+   "w": "tendencia.",
+   "ini": 27.78,
+   "fin": 28.38
+  },
+  {
+   "w": "Si",
+   "ini": 28.9,
+   "fin": 29
+  },
+  {
+   "w": "todo",
+   "ini": 29.14,
+   "fin": 29.42
+  },
+  {
+   "w": "sigue",
+   "ini": 29.48,
+   "fin": 29.72
+  },
+  {
+   "w": "así,",
+   "ini": 29.78,
+   "fin": 30.06
+  },
+  {
+   "w": "¿llegará",
+   "ini": 30.52,
+   "fin": 30.9
+  },
+  {
+   "w": "a",
+   "ini": 30.94,
+   "fin": 30.98
+  },
+  {
+   "w": "la",
+   "ini": 31.02,
+   "fin": 31.08
+  },
+  {
+   "w": "meta?",
+   "ini": 31.16,
+   "fin": 31.44
+  },
+  {
+   "w": "Pone",
+   "ini": 32.46,
+   "fin": 32.659
+  },
+  {
+   "w": "todo",
+   "ini": 32.82,
+   "fin": 33.14
+  },
+  {
+   "w": "en",
+   "ini": 33.22,
+   "fin": 33.3
+  },
+  {
+   "w": "un",
+   "ini": 33.36,
+   "fin": 33.46
+  },
+  {
+   "w": "semáforo.",
+   "ini": 33.54,
+   "fin": 34.08
+  },
+  {
+   "w": "Costo",
+   "ini": 34.6,
+   "fin": 35.1
+  },
+  {
+   "w": "en",
+   "ini": 35.18,
+   "fin": 35.3
+  },
+  {
+   "w": "rojo,",
+   "ini": 35.38,
+   "fin": 35.7
+  },
+  {
+   "w": "ventas",
+   "ini": 36.16,
+   "fin": 36.76
+  },
+  {
+   "w": "en",
+   "ini": 36.84,
+   "fin": 36.92
+  },
+  {
+   "w": "amarillo.",
+   "ini": 36.98,
+   "fin": 37.46
+  },
+  {
+   "w": "Ahora,",
+   "ini": 38.44,
+   "fin": 38.72
+  },
+  {
+   "w": "una",
+   "ini": 39.12,
+   "fin": 39.3
+  },
+  {
+   "w": "trampa.",
+   "ini": 39.34,
+   "fin": 39.72
+  },
+  {
+   "w": "Gastamos",
+   "ini": 40.72,
+   "fin": 41.34
+  },
+  {
+   "w": "600",
+   "ini": 41.6,
+   "fin": 42.06
+  },
+  {
+   "w": "000.",
+   "ini": 42.12,
+   "fin": 42.4
+  },
+  {
+   "w": "¿Eso",
+   "ini": 43.08,
+   "fin": 43.32
+  },
+  {
+   "w": "ya",
+   "ini": 43.38,
+   "fin": 43.46
+  },
+  {
+   "w": "es",
+   "ini": 43.52,
+   "fin": 43.6
+  },
+  {
+   "w": "un",
+   "ini": 43.66,
+   "fin": 43.74
+  },
+  {
+   "w": "informe?",
+   "ini": 43.8,
+   "fin": 44.26
+  },
+  {
+   "w": "No,",
+   "ini": 45.1,
+   "fin": 45.26
+  },
+  {
+   "w": "es",
+   "ini": 45.74,
+   "fin": 45.88
+  },
+  {
+   "w": "un",
+   "ini": 45.96,
+   "fin": 46.08
+  },
+  {
+   "w": "dato",
+   "ini": 46.16,
+   "fin": 46.52
+  },
+  {
+   "w": "suelto.",
+   "ini": 46.6,
+   "fin": 47.02
+  },
+  {
+   "w": "Comparado",
+   "ini": 47.86,
+   "fin": 48.32
+  },
+  {
+   "w": "con",
+   "ini": 48.36,
+   "fin": 48.48
+  },
+  {
+   "w": "el",
+   "ini": 48.52,
+   "fin": 48.62
+  },
+  {
+   "w": "plan,",
+   "ini": 48.66,
+   "fin": 48.92
+  },
+  {
+   "w": "se",
+   "ini": 49.04,
+   "fin": 49.12
+  },
+  {
+   "w": "vuelve",
+   "ini": 49.18,
+   "fin": 49.4
+  },
+  {
+   "w": "información.",
+   "ini": 49.44,
+   "fin": 50.18
+  },
+  {
+   "w": "Puesto",
+   "ini": 50.8,
+   "fin": 51.12
+  },
+  {
+   "w": "en",
+   "ini": 51.14,
+   "fin": 51.22
+  },
+  {
+   "w": "un",
+   "ini": 51.28,
+   "fin": 51.34
+  },
+  {
+   "w": "documento,",
+   "ini": 51.38,
+   "fin": 52
+  },
+  {
+   "w": "es",
+   "ini": 52.32,
+   "fin": 52.46
+  },
+  {
+   "w": "un",
+   "ini": 52.52,
+   "fin": 52.58
+  },
+  {
+   "w": "informe.",
+   "ini": 52.64,
+   "fin": 53.12
+  },
+  {
+   "w": "Felicidades.",
+   "ini": 54,
+   "fin": 54.78
+  },
+  {
+   "w": "Has",
+   "ini": 55.18,
+   "fin": 55.4
+  },
+  {
+   "w": "creado",
+   "ini": 55.46,
+   "fin": 55.82
+  },
+  {
+   "w": "un",
+   "ini": 55.88,
+   "fin": 55.96
+  },
+  {
+   "w": "informe",
+   "ini": 56.02,
+   "fin": 56.46
+  },
+  {
+   "w": "de",
+   "ini": 56.5,
+   "fin": 56.58
+  },
+  {
+   "w": "desempeño",
+   "ini": 56.62,
+   "fin": 57.26
+  },
+  {
+   "w": "del",
+   "ini": 57.3,
+   "fin": 57.44
+  },
+  {
+   "w": "trabajo.",
+   "ini": 57.48,
+   "fin": 57.92
+  },
+  {
+   "w": "Si",
+   "ini": 58.76,
+   "fin": 58.86
+  },
+  {
+   "w": "hay",
+   "ini": 58.9,
+   "fin": 59.04
+  },
+  {
+   "w": "desviaciones,",
+   "ini": 59.1,
+   "fin": 59.92
+  },
+  {
+   "w": "de",
+   "ini": 60.3,
+   "fin": 60.38
+  },
+  {
+   "w": "ahí",
+   "ini": 60.44,
+   "fin": 60.62
+  },
+  {
+   "w": "salen",
+   "ini": 60.7,
+   "fin": 61
+  },
+  {
+   "w": "solicitudes",
+   "ini": 61.04,
+   "fin": 61.76
+  },
+  {
+   "w": "de",
+   "ini": 61.8,
+   "fin": 61.9
+  },
+  {
+   "w": "cambio.",
+   "ini": 61.96,
+   "fin": 62.34
+  },
+  {
+   "w": "¿Para",
+   "ini": 63.2,
+   "fin": 63.4
+  },
+  {
+   "w": "qué",
+   "ini": 63.42,
+   "fin": 63.54
+  },
+  {
+   "w": "te",
+   "ini": 63.58,
+   "fin": 63.68
+  },
+  {
+   "w": "sirve?",
+   "ini": 63.76,
+   "fin": 64.06
+  },
+  {
+   "w": "De",
+   "ini": 64.92,
+   "fin": 65
+  },
+  {
+   "w": "un",
+   "ini": 65.04,
+   "fin": 65.12
+  },
+  {
+   "w": "vistazo",
+   "ini": 65.14,
+   "fin": 65.68
+  },
+  {
+   "w": "sabes",
+   "ini": 65.76,
+   "fin": 66.16
+  },
+  {
+   "w": "si",
+   "ini": 66.24,
+   "fin": 66.34
+  },
+  {
+   "w": "vas",
+   "ini": 66.38,
+   "fin": 66.56
+  },
+  {
+   "w": "bien",
+   "ini": 66.62,
+   "fin": 67.1
+  },
+  {
+   "w": "o",
+   "ini": 67.16,
+   "fin": 67.22
+  },
+  {
+   "w": "mal.",
+   "ini": 67.3,
+   "fin": 67.58
+  },
+  {
+   "w": "Ahora",
+   "ini": 68.46,
+   "fin": 68.72
+  },
+  {
+   "w": "te",
+   "ini": 68.78,
+   "fin": 68.88
+  },
+  {
+   "w": "toca.",
+   "ini": 68.94,
+   "fin": 69.24
+  },
+  {
+   "w": "Arma",
+   "ini": 69.86,
+   "fin": 70.06
+  },
+  {
+   "w": "un",
+   "ini": 70.12,
+   "fin": 70.18
+  },
+  {
+   "w": "semáforo",
+   "ini": 70.26,
+   "fin": 70.88
+  },
+  {
+   "w": "con",
+   "ini": 70.94,
+   "fin": 71.12
+  },
+  {
+   "w": "tres",
+   "ini": 71.18,
+   "fin": 71.36
+  },
+  {
+   "w": "indicadores",
+   "ini": 71.44,
+   "fin": 72.18
+  },
+  {
+   "w": "de",
+   "ini": 72.24,
+   "fin": 72.36
+  },
+  {
+   "w": "tu",
+   "ini": 72.4,
+   "fin": 72.54
+  },
+  {
+   "w": "proyecto.",
+   "ini": 72.58,
+   "fin": 73.1
+  }
+ ]
+}
