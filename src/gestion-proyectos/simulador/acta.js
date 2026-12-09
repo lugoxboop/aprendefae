@@ -5,18 +5,18 @@
  * (supabase/functions/simulador/escenarios/gestion-proyectos.js).
  */
 export const CAMPOS = [
-  { id: "proposito", t: "Propósito del proyecto", a: "Por qué existe: el problema o la oportunidad.", q: "¿Para qué existe tu proyecto? Cuéntame el problema o la oportunidad que atiende y para quién.", pista: "Los domingos la fila daba la vuelta a la cuadra y la gente se iba sin pan.", ok: "dice por qué existe el proyecto (problema u oportunidad) y a quién beneficia" },
-  { id: "objetivos", t: "Objetivos medibles y criterios de éxito", a: "Con número y plazo: cómo sabrás que funcionó.", q: "¿Cómo vas a saber que funcionó? Dame al menos un objetivo con número y fecha.", pista: "Vender 300 panes diarios en la sede nueva antes de seis meses.", ok: "al menos un objetivo con una cifra y un plazo", num: true },
-  { id: "requisitos", t: "Requisitos de alto nivel", a: "Lo que tiene que cumplir sí o sí.", q: "¿Qué tiene que cumplir tu proyecto sí o sí? Nombra dos o tres condiciones.", pista: "Permiso sanitario aprobado y horno a gas instalado.", ok: "al menos dos condiciones obligatorias" },
-  { id: "descripcion", t: "Descripción, límites y entregables clave", a: "Qué entregas y qué queda por fuera.", q: "¿Qué vas a entregar al final, y qué queda por fuera del proyecto?", pista: "Entrego el local adecuado y abierto; no incluye domicilios.", ok: "los entregables clave y al menos un límite (qué no incluye)" },
-  { id: "riesgo", t: "Riesgo general del proyecto", a: "Lo que podría tumbarlo.", q: "¿Qué podría tumbar tu proyecto? Piensa en lo más grave.", pista: "Que el permiso sanitario se demore más de dos meses.", ok: "al menos un riesgo concreto" },
-  { id: "hitos", t: "Resumen del cronograma de hitos", a: "Inicio, momentos clave y fin, con fechas.", q: "¿Cuándo empieza, qué pasa en el medio y cuándo termina? Ponle fechas o semanas.", pista: "Firma del arriendo: 1 de febrero. Obra lista: 15 de marzo. Apertura: 1 de abril.", ok: "inicio, un hito intermedio y fin, con fechas o semanas", num: true },
-  { id: "presupuesto", t: "Recursos financieros preaprobados", a: "La plata ya aprobada, con cifra.", q: "¿Cuánta plata tienes aprobada para el proyecto?", pista: "$40.000.000 de ahorros de la panadería.", ok: "una cifra con moneda, o decir que no hay recursos financieros", num: true },
-  { id: "interesados", t: "Lista de interesados clave", a: "Quién lo afecta o se ve afectado.", q: "¿A quién afecta tu proyecto, o quién puede frenarlo? Nombra al menos tres.", pista: "Ramón (panadero), el dueño del local, los vecinos, la secretaría de salud.", ok: "al menos tres personas o grupos" },
-  { id: "aprobacion", t: "Requisitos de aprobación", a: "En qué consiste el éxito, quién decide y quién firma.", q: "¿Quién decide si el proyecto salió bien, y quién firma la aprobación?", pista: "Lo aprueba mi socia Carmen cuando la sede abra con permiso al día.", ok: "quién decide si tuvo éxito y quién firma la aprobación" },
-  { id: "salida", t: "Criterios de salida", a: "Qué tiene que pasar para cerrarlo o cancelarlo.", q: "¿Qué tiene que pasar para dar por cerrado el proyecto? ¿Y en qué caso lo cancelarías?", pista: "Se cierra al abrir la sede; se cancela si no hay permiso antes de mayo.", ok: "una condición de cierre y una de cancelación" },
-  { id: "director", t: "Director del proyecto: responsabilidad y autoridad", a: "Quién dirige y qué puede decidir solo.", q: "¿Quién dirige el proyecto, de qué responde y qué puede decidir sin pedir permiso?", pista: "Yo dirijo; respondo por la apertura; puedo gastar hasta $2.000.000 sin consultar.", ok: "nombre, de qué responde y qué puede decidir solo" },
-  { id: "patrocinador", t: "Patrocinador y nivel de autoridad", a: "Quién autoriza el acta y por qué puede.", q: "Por último: ¿quién autoriza el proyecto y pone los recursos? ¿Por qué tiene esa autoridad?", pista: "Carmen, socia mayoritaria: decide sobre el dinero de la panadería.", ok: "quién autoriza y por qué tiene esa autoridad" },
+  { id: "proposito", t: "Propósito del proyecto", a: "Por qué existe: el problema o la oportunidad.", q: "Propósito del proyecto: escribe en una frase qué problema resuelve y a quién beneficia.", pista: "Los domingos la fila daba la vuelta a la cuadra y la gente se iba sin pan.", ok: "qué problema resuelve y a quién beneficia" },
+  { id: "objetivos", t: "Objetivos medibles y criterios de éxito", a: "Con número y plazo: cómo sabrás que funcionó.", q: "Objetivos medibles: escribe un objetivo con una cifra y una fecha límite.", pista: "Vender 300 panes diarios en la sede nueva antes de seis meses.", ok: "al menos un objetivo con una cifra y un plazo", num: true },
+  { id: "requisitos", t: "Requisitos de alto nivel", a: "Lo que tiene que cumplir sí o sí.", q: "Requisitos de alto nivel: escribe dos condiciones que tu proyecto debe cumplir sí o sí.", pista: "Permiso sanitario aprobado y horno a gas instalado.", ok: "al menos dos condiciones obligatorias" },
+  { id: "descripcion", t: "Descripción, límites y entregables clave", a: "Qué entregas y qué queda por fuera.", q: "Entregables clave: escribe qué entregas al final y una cosa que el proyecto no incluye.", pista: "Entrego el local adecuado y abierto; no incluye domicilios.", ok: "los entregables clave y al menos un límite (qué no incluye)" },
+  { id: "riesgo", t: "Riesgo general del proyecto", a: "Lo que podría tumbarlo.", q: "Riesgo general del proyecto: escribe lo más grave que podría tumbarlo.", pista: "Que el permiso sanitario se demore más de dos meses.", ok: "al menos un riesgo concreto" },
+  { id: "hitos", t: "Resumen del cronograma de hitos", a: "Inicio, momentos clave y fin, con fechas.", q: "Cronograma de hitos: escribe el inicio, un momento clave y el final, cada uno con su fecha o semana.", pista: "Firma del arriendo: 1 de febrero. Obra lista: 15 de marzo. Apertura: 1 de abril.", ok: "inicio, un hito intermedio y fin, con fechas o semanas", num: true },
+  { id: "presupuesto", t: "Recursos financieros preaprobados", a: "La plata ya aprobada, con cifra.", q: "Recursos financieros preaprobados: ¿cuánta plata ya tienes aprobada para el proyecto?", pista: "$40.000.000 de ahorros de la panadería.", ok: "una cifra con moneda, o decir que no hay recursos financieros", num: true },
+  { id: "interesados", t: "Lista de interesados clave", a: "Quién lo afecta o se ve afectado.", q: "Interesados clave: nombra tres personas o grupos que tu proyecto afecta o que pueden afectarlo.", pista: "Ramón (panadero), el dueño del local, los vecinos, la secretaría de salud.", ok: "al menos tres personas o grupos" },
+  { id: "aprobacion", t: "Requisitos de aprobación", a: "En qué consiste el éxito, quién decide y quién firma.", q: "Requisitos de aprobación: escribe qué cuenta como éxito y quién lo aprueba con su firma.", pista: "Lo aprueba mi socia Carmen cuando la sede abra con permiso al día.", ok: "qué cuenta como éxito y quién lo aprueba con su firma" },
+  { id: "salida", t: "Criterios de salida", a: "Qué tiene que pasar para cerrarlo o cancelarlo.", q: "Criterios de salida: escribe cuándo se cierra el proyecto y en qué caso se cancela.", pista: "Se cierra al abrir la sede; se cancela si no hay permiso antes de mayo.", ok: "una condición de cierre y una de cancelación" },
+  { id: "director", t: "Director del proyecto: responsabilidad y autoridad", a: "Quién dirige y qué puede decidir solo.", q: "Director del proyecto: escribe quién es, de qué responde y qué puede decidir sin consultar.", pista: "Yo dirijo; respondo por la apertura; puedo gastar hasta $2.000.000 sin consultar.", ok: "nombre, de qué responde y qué puede decidir solo" },
+  { id: "patrocinador", t: "Patrocinador y nivel de autoridad", a: "Quién autoriza el acta y por qué puede.", q: "Por último, el patrocinador: escribe quién autoriza el proyecto y por qué tiene esa autoridad.", pista: "Carmen, socia mayoritaria: decide sobre el dinero de la panadería.", ok: "quién autoriza y por qué tiene esa autoridad" },
 ];
 
 export const EJEMPLO = {
@@ -34,7 +34,7 @@ export const EJEMPLO = {
   patrocinador: "Carmen, socia mayoritaria: decide sobre el dinero de la panadería.",
 };
 
-export const SALUDO = "Hola, soy Pía. Antes de abrir mi segunda panadería tuve que firmar un acta de constitución: sin ella, el proyecto no existía. Ahora armamos la de tu proyecto, componente por componente.\n\nEmpecemos: ¿cómo se llama tu proyecto y para qué existe?";
+export const SALUDO = "Hola, soy Pía. Antes de abrir mi segunda panadería tuve que firmar un acta de constitución: sin ella, el proyecto no existía. Ahora armamos la de tu proyecto, componente por componente. Si aún no tienes uno, inventa uno pequeño: una venta, una fiesta, un viaje.\n\nEmpecemos por el propósito del proyecto. Escribe su nombre, un punto, y en una frase qué problema resuelve y a quién beneficia. Ejemplo: «Segunda sede. La fila de los domingos deja a los vecinos sin pan.»";
 
 export const estadoVacio = () => ({
   nombre: "",
@@ -68,7 +68,7 @@ export function pasoGuiado(E0, texto) {
   let dice, pista;
   if (!ok && E.intentos < 1) {
     E.intentos += 1;
-    dice = `Te falta precisar: ${c.ok}. ¿Me lo completas?`;
+    dice = `A «${c.t}» le falta esto: ${c.ok}. Agrégalo, por favor.`;
   } else {
     E.intentos = 0;
     const j = siguienteVacio(E);
