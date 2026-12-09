@@ -1,0 +1,12 @@
+Pía tiene papeles por todas partes: el del horario, el de la plata, el de los riesgos. ¿Cuál manda?
+Cuando todo está suelto, nadie sabe qué seguir.
+Primero, Pía junta los planes de gestión: del alcance, del cronograma, de los costos, de los riesgos y más.
+Luego, agrega las líneas base: la del alcance, la del cronograma y la de los costos.
+Una línea base es la versión aprobada, para comparar lo planeado con lo real.
+Y lo amarra todo: cómo se ejecuta, se controla y se cierra el proyecto.
+Ahora, una trampa. ¿El registro de supuestos va dentro de este plan?
+No. Es un documento del proyecto, no parte del plan.
+Felicidades: has creado el plan para la dirección del proyecto.
+Integra todos los planes y las líneas base en uno solo.
+¿Para qué te sirve? Hay un solo documento que manda, y todos saben dónde buscar.
+Ahora te toca: arma el índice del plan de tu proyecto.

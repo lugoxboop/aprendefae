@@ -57,6 +57,7 @@ async function abrir(nav, PERFIL, ancho, alto = 900, video = null) {
         const p = JSON.parse(req.postData() || "{}");
         if (rpc === "mascota_personalizar") PERFIL.mascota_paleta = p.p_paleta === "natural" ? null : p.p_paleta;
         if (rpc === "mascota_ojos_elegir") PERFIL.mascota_ojos = p.p_ojos === "natural" ? null : p.p_ojos;
+        if (rpc === "mascota_sexo_elegir") PERFIL.mascota_sexo = p.p_sexo || null;
         if (rpc === "mascota_ajustar") PERFIL.mascota_ajustes = { complexion: p.p_complexion, cabeza: p.p_cabeza };
         if (rpc === "mascota_elegir") PERFIL.mascota_especie = p.p_especie;
         if (rpc === "mascota_accesorio_equipar") {
@@ -106,8 +107,16 @@ if (process.argv.includes("--video")) {
       await toca('[data-pestana="ojos"]');
       await page.waitForTimeout(400);
       for (const o of ["natural", "verde", "azul", "hielo", "rubi", "bicolor"]) {
+        if (o === "natural" && process.argv.includes("--sexo")) await toca('[data-sexo="macho"]');
         await toca(`[data-ojos="${o}"]`);
         await page.waitForTimeout(1000);
+      }
+      /* Macho y hembra (0180): la hembra lleva pestañas. */
+      if (process.argv.includes("--sexo")) {
+        for (const sx of ["hembra", "macho", "hembra"]) {
+          await toca(`[data-sexo="${sx}"]`);
+          await page.waitForTimeout(1200);
+        }
       }
       for (const pose of ["feliz", "saluda", "baila", "tranquila"]) {
         await toca(`[data-pose="${pose}"]`);

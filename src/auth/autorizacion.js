@@ -3,7 +3,7 @@
  *
  * Hasta hoy el diálogo decía «Al entrar aceptas…»: aceptación pasiva, sin
  * constancia. Ahora la aceptación es expresa (una casilla sin marcar) y queda
- * registrada en el servidor con la versión y la hora (migración 0180).
+ * registrada en el servidor con la versión y la hora (migración 0181).
  *
  * Cómo viaja la casilla hasta el servidor: antes de entrar todavía no hay
  * cuenta a la que atarla, así que la marca se deja en sessionStorage con la

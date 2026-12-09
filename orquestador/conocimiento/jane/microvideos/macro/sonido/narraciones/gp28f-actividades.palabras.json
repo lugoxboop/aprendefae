@@ -1,0 +1,745 @@
+{
+ "texto": "Toldo está en la estructura, pero un toldo no se hace solo. Si nadie dice qué hay que hacer, nadie empieza. Pía toma el paquete de trabajo \"Toldo\" y lo parte en acciones: medir, comprar la tela, coser e instalar. A cada acción le pone un código y una descripción clara. Esa es la lista de actividades. Luego, anota sus atributos: el nombre, el código y el paquete del que sale. Y aparte, marca los hitos, momentos clave, como \"carrito aprobado por el parque\". Ahora una trampa. ¿Cuánto dura un hito? Cero. Un hito es un punto en el tiempo, no un trabajo. Felicidades, has definido las actividades del proyecto. Y se sigue haciendo a lo largo de todo el proyecto. ¿Para qué te sirve? Con las actividades claras, ya puedes ordenarlas, estimarlas y asignarlas. Ahora te toca. Convierte un paquete de trabajo de tu proyecto en actividades.",
+ "palabras": [
+  {
+   "w": "Toldo",
+   "ini": 0.14,
+   "fin": 0.5
+  },
+  {
+   "w": "está",
+   "ini": 0.8,
+   "fin": 1.08
+  },
+  {
+   "w": "en",
+   "ini": 1.1,
+   "fin": 1.16
+  },
+  {
+   "w": "la",
+   "ini": 1.2,
+   "fin": 1.24
+  },
+  {
+   "w": "estructura,",
+   "ini": 1.28,
+   "fin": 1.82
+  },
+  {
+   "w": "pero",
+   "ini": 2.36,
+   "fin": 2.5
+  },
+  {
+   "w": "un",
+   "ini": 2.56,
+   "fin": 2.64
+  },
+  {
+   "w": "toldo",
+   "ini": 2.74,
+   "fin": 3.06
+  },
+  {
+   "w": "no",
+   "ini": 3.16,
+   "fin": 3.28
+  },
+  {
+   "w": "se",
+   "ini": 3.38,
+   "fin": 3.48
+  },
+  {
+   "w": "hace",
+   "ini": 3.54,
+   "fin": 3.78
+  },
+  {
+   "w": "solo.",
+   "ini": 3.84,
+   "fin": 4.12
+  },
+  {
+   "w": "Si",
+   "ini": 4.8,
+   "fin": 4.9
+  },
+  {
+   "w": "nadie",
+   "ini": 4.96,
+   "fin": 5.24
+  },
+  {
+   "w": "dice",
+   "ini": 5.28,
+   "fin": 5.62
+  },
+  {
+   "w": "qué",
+   "ini": 5.8,
+   "fin": 5.92
+  },
+  {
+   "w": "hay",
+   "ini": 5.94,
+   "fin": 6.12
+  },
+  {
+   "w": "que",
+   "ini": 6.14,
+   "fin": 6.22
+  },
+  {
+   "w": "hacer,",
+   "ini": 6.24,
+   "fin": 6.52
+  },
+  {
+   "w": "nadie",
+   "ini": 7.06,
+   "fin": 7.34
+  },
+  {
+   "w": "empieza.",
+   "ini": 7.38,
+   "fin": 7.84
+  },
+  {
+   "w": "Pía",
+   "ini": 8.7,
+   "fin": 8.92
+  },
+  {
+   "w": "toma",
+   "ini": 9.04,
+   "fin": 9.26
+  },
+  {
+   "w": "el",
+   "ini": 9.28,
+   "fin": 9.38
+  },
+  {
+   "w": "paquete",
+   "ini": 9.42,
+   "fin": 9.8
+  },
+  {
+   "w": "de",
+   "ini": 9.84,
+   "fin": 9.9
+  },
+  {
+   "w": "trabajo",
+   "ini": 9.96,
+   "fin": 10.42
+  },
+  {
+   "w": "\"Toldo\"",
+   "ini": 10.6,
+   "fin": 10.98
+  },
+  {
+   "w": "y",
+   "ini": 11.22,
+   "fin": 11.26
+  },
+  {
+   "w": "lo",
+   "ini": 11.32,
+   "fin": 11.38
+  },
+  {
+   "w": "parte",
+   "ini": 11.48,
+   "fin": 11.76
+  },
+  {
+   "w": "en",
+   "ini": 11.8,
+   "fin": 11.88
+  },
+  {
+   "w": "acciones:",
+   "ini": 11.92,
+   "fin": 12.46
+  },
+  {
+   "w": "medir,",
+   "ini": 12.92,
+   "fin": 13.22
+  },
+  {
+   "w": "comprar",
+   "ini": 13.62,
+   "fin": 14.02
+  },
+  {
+   "w": "la",
+   "ini": 14.06,
+   "fin": 14.14
+  },
+  {
+   "w": "tela,",
+   "ini": 14.22,
+   "fin": 14.48
+  },
+  {
+   "w": "coser",
+   "ini": 14.94,
+   "fin": 15.34
+  },
+  {
+   "w": "e",
+   "ini": 15.58,
+   "fin": 15.64
+  },
+  {
+   "w": "instalar.",
+   "ini": 15.72,
+   "fin": 16.219
+  },
+  {
+   "w": "A",
+   "ini": 16.92,
+   "fin": 16.96
+  },
+  {
+   "w": "cada",
+   "ini": 17.04,
+   "fin": 17.26
+  },
+  {
+   "w": "acción",
+   "ini": 17.3,
+   "fin": 17.8
+  },
+  {
+   "w": "le",
+   "ini": 17.86,
+   "fin": 17.94
+  },
+  {
+   "w": "pone",
+   "ini": 18.02,
+   "fin": 18.24
+  },
+  {
+   "w": "un",
+   "ini": 18.26,
+   "fin": 18.4
+  },
+  {
+   "w": "código",
+   "ini": 18.44,
+   "fin": 18.88
+  },
+  {
+   "w": "y",
+   "ini": 19.02,
+   "fin": 19.06
+  },
+  {
+   "w": "una",
+   "ini": 19.14,
+   "fin": 19.28
+  },
+  {
+   "w": "descripción",
+   "ini": 19.32,
+   "fin": 19.9
+  },
+  {
+   "w": "clara.",
+   "ini": 20,
+   "fin": 20.28
+  },
+  {
+   "w": "Esa",
+   "ini": 21.06,
+   "fin": 21.3
+  },
+  {
+   "w": "es",
+   "ini": 21.34,
+   "fin": 21.5
+  },
+  {
+   "w": "la",
+   "ini": 21.54,
+   "fin": 21.6
+  },
+  {
+   "w": "lista",
+   "ini": 21.66,
+   "fin": 21.98
+  },
+  {
+   "w": "de",
+   "ini": 22.02,
+   "fin": 22.06
+  },
+  {
+   "w": "actividades.",
+   "ini": 22.1,
+   "fin": 22.84
+  },
+  {
+   "w": "Luego,",
+   "ini": 23.76,
+   "fin": 24.06
+  },
+  {
+   "w": "anota",
+   "ini": 24.3,
+   "fin": 24.66
+  },
+  {
+   "w": "sus",
+   "ini": 24.74,
+   "fin": 24.88
+  },
+  {
+   "w": "atributos:",
+   "ini": 24.94,
+   "fin": 25.56
+  },
+  {
+   "w": "el",
+   "ini": 25.96,
+   "fin": 26.04
+  },
+  {
+   "w": "nombre,",
+   "ini": 26.12,
+   "fin": 26.48
+  },
+  {
+   "w": "el",
+   "ini": 26.78,
+   "fin": 26.86
+  },
+  {
+   "w": "código",
+   "ini": 27,
+   "fin": 27.4
+  },
+  {
+   "w": "y",
+   "ini": 27.74,
+   "fin": 27.78
+  },
+  {
+   "w": "el",
+   "ini": 27.84,
+   "fin": 27.92
+  },
+  {
+   "w": "paquete",
+   "ini": 28,
+   "fin": 28.42
+  },
+  {
+   "w": "del",
+   "ini": 28.46,
+   "fin": 28.56
+  },
+  {
+   "w": "que",
+   "ini": 28.62,
+   "fin": 28.7
+  },
+  {
+   "w": "sale.",
+   "ini": 28.8,
+   "fin": 29.12
+  },
+  {
+   "w": "Y",
+   "ini": 29.88,
+   "fin": 29.94
+  },
+  {
+   "w": "aparte,",
+   "ini": 29.98,
+   "fin": 30.42
+  },
+  {
+   "w": "marca",
+   "ini": 30.78,
+   "fin": 31.06
+  },
+  {
+   "w": "los",
+   "ini": 31.12,
+   "fin": 31.26
+  },
+  {
+   "w": "hitos,",
+   "ini": 31.38,
+   "fin": 31.8
+  },
+  {
+   "w": "momentos",
+   "ini": 32.1,
+   "fin": 32.56
+  },
+  {
+   "w": "clave,",
+   "ini": 32.64,
+   "fin": 32.98
+  },
+  {
+   "w": "como",
+   "ini": 33.34,
+   "fin": 33.76
+  },
+  {
+   "w": "\"carrito",
+   "ini": 34.2,
+   "fin": 34.7
+  },
+  {
+   "w": "aprobado",
+   "ini": 34.74,
+   "fin": 35.24
+  },
+  {
+   "w": "por",
+   "ini": 35.32,
+   "fin": 35.44
+  },
+  {
+   "w": "el",
+   "ini": 35.46,
+   "fin": 35.54
+  },
+  {
+   "w": "parque\".",
+   "ini": 35.62,
+   "fin": 35.98
+  },
+  {
+   "w": "Ahora",
+   "ini": 37.04,
+   "fin": 37.36
+  },
+  {
+   "w": "una",
+   "ini": 37.52,
+   "fin": 37.66
+  },
+  {
+   "w": "trampa.",
+   "ini": 37.72,
+   "fin": 38.1
+  },
+  {
+   "w": "¿Cuánto",
+   "ini": 38.72,
+   "fin": 39
+  },
+  {
+   "w": "dura",
+   "ini": 39.08,
+   "fin": 39.28
+  },
+  {
+   "w": "un",
+   "ini": 39.34,
+   "fin": 39.42
+  },
+  {
+   "w": "hito?",
+   "ini": 39.46,
+   "fin": 39.68
+  },
+  {
+   "w": "Cero.",
+   "ini": 40.66,
+   "fin": 40.96
+  },
+  {
+   "w": "Un",
+   "ini": 41.6,
+   "fin": 41.7
+  },
+  {
+   "w": "hito",
+   "ini": 41.74,
+   "fin": 42
+  },
+  {
+   "w": "es",
+   "ini": 42.04,
+   "fin": 42.18
+  },
+  {
+   "w": "un",
+   "ini": 42.22,
+   "fin": 42.32
+  },
+  {
+   "w": "punto",
+   "ini": 42.42,
+   "fin": 42.7
+  },
+  {
+   "w": "en",
+   "ini": 42.74,
+   "fin": 42.82
+  },
+  {
+   "w": "el",
+   "ini": 42.86,
+   "fin": 42.96
+  },
+  {
+   "w": "tiempo,",
+   "ini": 43.02,
+   "fin": 43.4
+  },
+  {
+   "w": "no",
+   "ini": 43.78,
+   "fin": 43.92
+  },
+  {
+   "w": "un",
+   "ini": 43.96,
+   "fin": 44.08
+  },
+  {
+   "w": "trabajo.",
+   "ini": 44.12,
+   "fin": 44.58
+  },
+  {
+   "w": "Felicidades,",
+   "ini": 45.44,
+   "fin": 46.22
+  },
+  {
+   "w": "has",
+   "ini": 46.48,
+   "fin": 46.62
+  },
+  {
+   "w": "definido",
+   "ini": 46.66,
+   "fin": 47.14
+  },
+  {
+   "w": "las",
+   "ini": 47.18,
+   "fin": 47.3
+  },
+  {
+   "w": "actividades",
+   "ini": 47.36,
+   "fin": 48.04
+  },
+  {
+   "w": "del",
+   "ini": 48.1,
+   "fin": 48.2
+  },
+  {
+   "w": "proyecto.",
+   "ini": 48.28,
+   "fin": 48.76
+  },
+  {
+   "w": "Y",
+   "ini": 49.46,
+   "fin": 49.52
+  },
+  {
+   "w": "se",
+   "ini": 49.58,
+   "fin": 49.66
+  },
+  {
+   "w": "sigue",
+   "ini": 49.76,
+   "fin": 49.98
+  },
+  {
+   "w": "haciendo",
+   "ini": 50,
+   "fin": 50.48
+  },
+  {
+   "w": "a",
+   "ini": 50.52,
+   "fin": 50.56
+  },
+  {
+   "w": "lo",
+   "ini": 50.6,
+   "fin": 50.66
+  },
+  {
+   "w": "largo",
+   "ini": 50.72,
+   "fin": 51
+  },
+  {
+   "w": "de",
+   "ini": 51.04,
+   "fin": 51.12
+  },
+  {
+   "w": "todo",
+   "ini": 51.28,
+   "fin": 51.5
+  },
+  {
+   "w": "el",
+   "ini": 51.54,
+   "fin": 51.6
+  },
+  {
+   "w": "proyecto.",
+   "ini": 51.68,
+   "fin": 52.14
+  },
+  {
+   "w": "¿Para",
+   "ini": 52.78,
+   "fin": 52.94
+  },
+  {
+   "w": "qué",
+   "ini": 53,
+   "fin": 53.08
+  },
+  {
+   "w": "te",
+   "ini": 53.12,
+   "fin": 53.2
+  },
+  {
+   "w": "sirve?",
+   "ini": 53.3,
+   "fin": 53.58
+  },
+  {
+   "w": "Con",
+   "ini": 54.4,
+   "fin": 54.52
+  },
+  {
+   "w": "las",
+   "ini": 54.56,
+   "fin": 54.68
+  },
+  {
+   "w": "actividades",
+   "ini": 54.74,
+   "fin": 55.36
+  },
+  {
+   "w": "claras,",
+   "ini": 55.42,
+   "fin": 55.8
+  },
+  {
+   "w": "ya",
+   "ini": 56.12,
+   "fin": 56.22
+  },
+  {
+   "w": "puedes",
+   "ini": 56.3,
+   "fin": 56.6
+  },
+  {
+   "w": "ordenarlas,",
+   "ini": 56.68,
+   "fin": 57.36
+  },
+  {
+   "w": "estimarlas",
+   "ini": 57.56,
+   "fin": 58.28
+  },
+  {
+   "w": "y",
+   "ini": 58.42,
+   "fin": 58.46
+  },
+  {
+   "w": "asignarlas.",
+   "ini": 58.52,
+   "fin": 59.26
+  },
+  {
+   "w": "Ahora",
+   "ini": 60.1,
+   "fin": 60.36
+  },
+  {
+   "w": "te",
+   "ini": 60.42,
+   "fin": 60.5
+  },
+  {
+   "w": "toca.",
+   "ini": 60.58,
+   "fin": 60.86
+  },
+  {
+   "w": "Convierte",
+   "ini": 61.3,
+   "fin": 61.78
+  },
+  {
+   "w": "un",
+   "ini": 61.82,
+   "fin": 61.92
+  },
+  {
+   "w": "paquete",
+   "ini": 61.96,
+   "fin": 62.36
+  },
+  {
+   "w": "de",
+   "ini": 62.4,
+   "fin": 62.46
+  },
+  {
+   "w": "trabajo",
+   "ini": 62.54,
+   "fin": 62.92
+  },
+  {
+   "w": "de",
+   "ini": 62.96,
+   "fin": 63.04
+  },
+  {
+   "w": "tu",
+   "ini": 63.12,
+   "fin": 63.2
+  },
+  {
+   "w": "proyecto",
+   "ini": 63.28,
+   "fin": 63.78
+  },
+  {
+   "w": "en",
+   "ini": 63.98,
+   "fin": 64.08
+  },
+  {
+   "w": "actividades.",
+   "ini": 64.12,
+   "fin": 64.86
+  }
+ ]
+}

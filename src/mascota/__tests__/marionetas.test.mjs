@@ -2,7 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { existsSync } from "node:fs";
 import { fileURLToPath } from "node:url";
-import { ESPECIES, PALETAS_MASCOTA, tinteDe, IRIS_BICOLOR_OTRO } from "../mascotas.js";
+import { ESPECIES, PALETAS_MASCOTA, tinteDe } from "../mascotas.js";
 import { MARIONETAS, ANIMOS, svgMarioneta, tieneMarioneta, tablasPelaje, IRIS_NATURAL } from "../marionetas.js";
 import { PIEZAS } from "../marionetas-piezas.js";
 
@@ -137,12 +137,19 @@ test("★ los ojos van dibujados en vector, del color elegido, en todas las cara
     for (const forma of ["abierto", "triste", "racha"]) {
       assert.ok((t.match(new RegExp(`data-ojo="${forma}"`, "g")) || []).length >= 2, `${id}: ojos «${forma}»`);
     }
-    assert.ok(t.includes('fill="#3E7CC2"'), `${id}: sin el iris elegido`);
-    assert.ok(t.includes(`fill="${IRIS_BICOLOR_OTRO}"`), `${id}: la heterocromía no pinta el segundo color`);
+    const solo = svgMarioneta(id, { uid: "o", iris: "#3E7CC2" }).inner;
+    assert.notEqual(solo, svgMarioneta(id, { uid: "o" }).inner, `${id}: el iris elegido no cambia nada`);
+    assert.notEqual(t, solo, `${id}: la heterocromía no pinta el segundo color`);
+    /* 2.º ajuste: todo ojo abierto lleva párpado (recorte) y pestañitas. */
+    assert.ok((solo.match(/<clipPath id="mta-oj-/g) || []).length >= 6, `${id}: ojos sin párpado`);
     assert.ok((t.match(/data-ojo="feliz"/g) || []).length >= 2, `${id}: sin ojos felices`);
   }
-  const natural = svgMarioneta("gato", { uid: "o" }).inner;
-  assert.ok(natural.includes(`fill="${IRIS_NATURAL}"`), "sin ojos elegidos, el café natural");
+  assert.equal(svgMarioneta("gato", { uid: "o" }).inner, svgMarioneta("gato", { uid: "o", iris: IRIS_NATURAL }).inner, "sin ojos elegidos, el café natural");
+  /* 0180: las pestañas solo con hembra. */
+  for (const { id } of ESPECIES) {
+    const macho = svgMarioneta(id, { uid: "o" }).inner, hembra = svgMarioneta(id, { uid: "o", pestanas: true }).inner;
+    assert.ok(hembra.length > macho.length, `${id}: la hembra no lleva pestañas`);
+  }
 });
 
 test("★ el cuerpo a medida ensancha el torso y crece la cabeza sin despegarla del cuello", async () => {

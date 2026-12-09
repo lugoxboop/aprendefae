@@ -1,0 +1,12 @@
+Pía decora diez puestos para la feria, a cien pesos cada uno. ¿Va bien o va mal?
+Mirar solo cuánto gastó no te lo dice.
+Primero, el valor planificado: lo que debía estar hecho hoy, seis puestos. Seiscientos.
+Luego, el valor ganado: lo que de verdad terminó, cinco puestos. Quinientos.
+Y el costo real: lo que ya gastó. Seiscientos cincuenta.
+Valor ganado menos costo real: menos ciento cincuenta. Se pasó del presupuesto.
+Ahora, una trampa. ¿Va atrasada o adelantada?
+Atrasada. Valor ganado menos valor planificado: menos cien.
+Y valor ganado entre costo real da menos de uno: cada peso rinde menos de lo planificado.
+Felicidades: has hecho un análisis del valor ganado.
+¿Para qué te sirve? Con tres números sabes si vas tarde, si vas caro, o las dos.
+Ahora te toca: calcula el valor ganado de tu proyecto.

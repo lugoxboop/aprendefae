@@ -1,0 +1,12 @@
+Pía tiene veinte riesgos anotados, y tiempo para atender solo tres. ¿Por cuál empieza?
+Si los atiende en orden de llegada, el más grave puede quedar de último.
+Primero, a cada riesgo le preguntas: ¿qué tan probable es que pase?
+Luego: si pasa, ¿cuánto golpea el cronograma, el costo o la calidad? Eso es su impacto.
+Cruzas las dos respuestas en una cuadrícula: probabilidad hacia arriba, impacto hacia la derecha.
+El horno viejo: probable y grave. Arriba a la derecha, en rojo. Una llovizna: poco grave. Queda en verde.
+Ahora, una trampa. ¿Un riesgo muy probable, pero de impacto mínimo, va en rojo?
+No. Cuenta la combinación de las dos: muy probable pero leve no pasa delante de uno probable y grave.
+La prioridad va al registro de riesgos, y los de baja prioridad, a una lista de observación.
+Felicidades: has creado una matriz de probabilidad e impacto.
+¿Para qué te sirve? Pones tu tiempo primero en los riesgos rojos.
+Ahora te toca: ubica tres riesgos de tu proyecto en la matriz.
