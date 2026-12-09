@@ -24,6 +24,7 @@ Pasos 3 a 6. El tema ya está en `materia.json`; si no, se agrega ahí primero.
 - [ ] `node scripts/temas/indexar.mjs` y `node scripts/temas/migracion.mjs <materia>` corridos; `npm test` en verde.
 - [ ] Con `?equipo=1` la materia sale en el inicio con su color, icono y «En preparación».
 - [ ] Sin `?equipo=1` no sale, y la dirección directa vuelve al inicio.
+- [ ] Con `?equipo=1&facultad=<la suya>` sale en el hub de su facultad; con `?equipo=1&facultad=<otra>` NO sale (salvo transversal) y la dirección directa devuelve al hub (`scripts/facultades/video-facultades.mjs`).
 - [ ] El camino del tema está en orden (Aprender y video arriba, Hacer en el camino).
 - [ ] Cada Aprender, video y Hacer abre y cierra; el progreso no se pierde.
 - [ ] Los FP de cada Hacer suman (con sesión) y el ranking los cuenta.

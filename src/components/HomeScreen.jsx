@@ -10,7 +10,7 @@ import BotonOpinion from "./opinion/BotonOpinion.jsx";
 import PorQueFunciona from "./PorQueFunciona.jsx";
 import FilaAmigos from "./social/FilaAmigos.jsx";
 import BannerCasoDia from "./juego/BannerCasoDia.jsx";
-import { materiasPlantilla, materiaVisible } from "../materias/registro.js";
+import { materiasDeFacultad } from "../facultades/estructura.js";
 
 /*
  * ⚑ La tarjeta de Pensamiento Estratégico en la portada. false = no se enseña
@@ -159,8 +159,9 @@ export default function HomeScreen({ onSelectSubject, onQueEs, onAbrirMateria })
               * LAS MATERIAS DE LA PLANTILLA (9-dic-2026): salen solas de
               * temas/<materia>/materia.json. Mientras estén «en preparación»
               * solo las ve el equipo (?equipo=1); al publicarlas, todos.
+              * Este es el inicio de la FAE: solo las suyas y las transversales.
               */}
-            {materiasPlantilla().filter((m) => materiaVisible(m)).map((m) => (
+            {materiasDeFacultad("fae").map((m) => (
               <Entrada key={m.id} orden={4} modo="crece" estira>
               <SubjectCard
                 materia={m.id}

@@ -5,7 +5,8 @@ import "@fontsource/geist/600.css";
 import "@fontsource/geist/700.css";
 import "@fontsource/geist-mono/500.css";
 import { useAuth } from "../../auth/AuthProvider.jsx";
-import { FACULTADES } from "../../facultades/facultades.js";
+import { facultadesDelRegistro } from "../../facultades/facultades.js";
+import { equipoVe } from "../../materias/registro.js";
 
 /*
  * LA PORTADA DE PLANCK (9-dic-2026, pedido de Mateo; dirección A · Cuanto).
@@ -131,7 +132,7 @@ export default function EntradaPlanck() {
         </div>
 
         <ul className="pl-ent-facs pl-ent-sube" aria-label="Facultades" style={{ animationDelay: "440ms" }}>
-          {FACULTADES.map((f) => (
+          {facultadesDelRegistro(equipoVe()).map((f) => (
             <li key={f.id}>
               <span aria-hidden="true" style={{ width: 8, height: 8, borderRadius: 2, background: f.tono }} /> {f.nombre}
             </li>

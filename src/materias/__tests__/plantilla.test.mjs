@@ -11,7 +11,7 @@ import { SUBJECTS } from "../../data/subjects.js";
 
 const MATERIA_OK = {
   id: "algebra", nombre: "Álgebra", descripcion: "Una frase.", tono: "violeta", icono: "Sigma",
-  profesor: "Por confirmar", prefijo: "al-", estado: "preparacion", transversal: false,
+  profesor: "Por confirmar", prefijo: "al-", estado: "preparacion", transversal: false, facultades: ["fae"],
   temas: [{ id: "uno", nombre: "Uno", resumen: "Una frase." }],
 };
 const PIEZA_OK = { id: "al-uno-a01", tipo: "aprender", formato: "ficha", nombre: "A", concepto: "fundamentos/igualdad", subtema: "s", orden: 1, bases: [], casoDelDia: false, sala: false };
