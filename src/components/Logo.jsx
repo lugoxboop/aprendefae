@@ -2,30 +2,33 @@ import { useContext } from "react";
 import { NavigationContext } from "../navigation.js";
 
 /*
- * Marca AprendeFAE. Símbolo: dos nodos en la base y un vértice coral arriba,
- * unidos por un trazo — la idea de conectar puntos hasta llegar a lo alto.
+ * Marca Planck (desde el 9-dic-2026 la página entera es Planck; antes era
+ * «aprendeFAE»). Dos variantes:
+ *  - "full": el logotipo planck tal cual viene del kit (public/planck/), sin
+ *    redibujar. Su alto es 0,8 × size para que ocupe lo mismo que el anterior.
+ *  - "symbol": la tesela grafito con el cuanto azul, el mismo dibujo del
+ *    favicon, con un filo claro para que se lea sobre el fondo oscuro.
  *
  * Siempre es un elemento accionable y siempre lleva al inicio: el destino se
  * resuelve desde NavigationContext para que ningún lugar de uso tenga que
  * volver a cablearlo. `onClick` solo existe para casos que necesiten otra cosa.
  */
 
-const NAVY = "#1D3557";
-const LIGHT = "#F8F9FA";
-const CORAL = "#E76F51";
+const GRAFITO = "#121418";
+const CUANTO = "#6F86FF";
 
 export default function Logo({
   variant = "full",
   size = 32,
   theme = "dark",
   onClick,
-  label = "AprendeFAE — ir al inicio",
+  label = "Planck — ir al inicio",
 }) {
   const nav = useContext(NavigationContext);
   const handleClick = onClick || nav?.goHome;
 
-  /* Sobre fondo oscuro el trazo y los nodos base van en el neutro claro; el vértice siempre es coral. */
-  const ink = theme === "dark" ? LIGHT : NAVY;
+  const logotipo = theme === "dark" ? "/planck/planck-logo-oscuro.svg" : "/planck/planck-logo-claro.svg";
+  const alto = Math.round(size * 0.8);
 
   return (
     <button
@@ -37,7 +40,6 @@ export default function Logo({
       style={{
         display: "inline-flex",
         alignItems: "center",
-        gap: `${size * 0.28}px`,
         padding: 0,
         border: "none",
         background: "transparent",
@@ -45,32 +47,20 @@ export default function Logo({
         lineHeight: 1,
       }}
     >
-      <svg width={size} height={size} viewBox="0 0 32 32" fill="none" aria-hidden="true" style={{ display: "block" }}>
-        <path
-          d="M6 24 L16 7 L26 24"
-          stroke={ink}
-          strokeWidth="2.6"
-          strokeLinecap="round"
-          strokeLinejoin="round"
+      {variant === "full" ? (
+        /* 348×94 es la proporción del logotipo del kit. */
+        <img
+          src={logotipo}
+          alt=""
+          width={Math.round((alto * 348) / 94)}
+          height={alto}
+          style={{ display: "block", height: alto, width: "auto" }}
         />
-        <circle cx="6" cy="24" r="3.6" fill={ink} />
-        <circle cx="26" cy="24" r="3.6" fill={ink} />
-        <circle cx="16" cy="7" r="3.9" fill={CORAL} />
-      </svg>
-
-      {variant === "full" && (
-        <span
-          style={{
-            fontFamily: "Sora, sans-serif",
-            letterSpacing: "-0.035em",
-            fontSize: `${size * 0.6}px`,
-            color: ink,
-            whiteSpace: "nowrap",
-          }}
-        >
-          <span style={{ fontWeight: 300 }}>aprende</span>
-          <span style={{ fontWeight: 700 }}>FAE</span>
-        </span>
+      ) : (
+        <svg width={size} height={size} viewBox="0 0 32 32" fill="none" aria-hidden="true" style={{ display: "block" }}>
+          <rect x="0.5" y="0.5" width="31" height="31" rx="7" fill={GRAFITO} stroke={theme === "dark" ? "rgba(248,249,250,0.22)" : GRAFITO} />
+          <rect x="10" y="10" width="12" height="12" fill={CUANTO} />
+        </svg>
       )}
     </button>
   );

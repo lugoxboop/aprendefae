@@ -116,7 +116,7 @@ export function textoCompartir({ materia, fecha, respuestas = [], puntos = 0, pu
   const cuadros = respuestas.map((r) => (r.acerto ? "🟩" : "🟥")).join("");
   const [, mes, d] = String(fecha ?? "").split("-");
   const fechaCorta = d ? `${Number(d)}/${Number(mes)}` : "";
-  const lineas = [`AprendeFAE · Caso del Día ${m?.corto ?? ""} ${fechaCorta}`.trim(), `${cuadros} ${puntos} pts${puesto ? ` · puesto ${puesto}` : ""}`];
+  const lineas = [`Planck · Caso del Día ${m?.corto ?? ""} ${fechaCorta}`.trim(), `${cuadros} ${puntos} pts${puesto ? ` · puesto ${puesto}` : ""}`];
   return lineas.join("\n");
 }
 

@@ -65,7 +65,7 @@ export function csvDelPanel(estudiantes, subjectId) {
   ]);
 
   const encabezado = [
-    `# AprendeFAE — ${SUBJECTS[subjectId]?.name ?? subjectId}`,
+    `# Planck — ${SUBJECTS[subjectId]?.name ?? subjectId}`,
     `# Generado el ${new Date().toLocaleDateString("es-CO")}`,
     `# ${estudiantes.length} estudiantes en el informe`,
   ];

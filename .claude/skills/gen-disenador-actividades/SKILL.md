@@ -118,7 +118,7 @@ Derechos de autor: al repositorio público solo van las imágenes propias genera
 ## Entregas: el paquete de tema (no tocas la plataforma)
 Tu contenido se entrega en un **paquete de tema**; nunca se mete a mano en la página. Meter el contenido a la página es de **Erwin** (el integrador): el inicio, la tarjeta de la materia, el camino de temas, el ranking y las ligas, el panel docente, el caso del día, «Jugar en sala», la navegación y el botón «¿Te perdiste?». Tú **no tocas** esos componentes compartidos.
 - El paquete vive en `temas/<materia>/<tema>/`: el `plan.md` (lo arma Noether), un `piezas.json` (cada pieza con su id, tipo —Aprender, video o Hacer—, concepto y subtema, dificultad y FP, orden en el camino, bases que necesita, y si sirve para el caso del día o para la sala) y los archivos de cada pieza. **Los videos van al almacenamiento del proyecto, nunca al repositorio.**
-- Erwin te pasa el **formato exacto** del paquete y lo valida con un revisor automático: si falta un campo, te lo devuelve con la causa.
+- El **formato exacto** está en `orquestador/conocimiento/paquete-de-tema.md` (campos, ejemplo y contrato de una pieza con código). Antes de entregar corre `node scripts/temas/indexar.mjs --revisar`: si falta un campo, te lo dice con la causa. Ejemplo vivo: `temas/fundamentos/bases/`.
 - Si necesitas una pantalla o mecánica que la plataforma no tiene, **se la pides a Erwin por escrito** (qué necesitas, para qué pieza, cómo se comporta); él la construye reutilizable para todas las materias, no como un caso aislado.
 - Estado **«en preparación»**: todo tema nuevo entra visible solo para el equipo hasta que Mateo lo apruebe; al aprobarlo se abre a estudiantes con un solo cambio. Solo se agrega; nunca se borran datos de estudiantes.
 

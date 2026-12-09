@@ -1,5 +1,7 @@
 import { FAE } from "../theme.js";
 import { ArrowRight, TrendingUp, Compass, ClipboardCheck, Route, Truck } from "lucide-react";
+import { materiaPlantilla } from "../materias/registro.js";
+import { ICONOS } from "../materias/iconos.js";
 import { CaraTema, LucesTema, TONOS, variablesDeTono } from "./shared/TarjetaTema.jsx";
 import { SUBJECTS, temasVisibles, actividadesDeTipo, APRENDER, HACER } from "../data/subjects.js";
 
@@ -130,6 +132,18 @@ const MATERIAS = {
   "gestion-proyectos": { tono: "cielo", Glifo: ClipboardCheck, Icono: () => <ClipboardCheck size={34} color="#fff" strokeWidth={2.2} aria-hidden="true" focusable="false" /> },
 };
 
+/*
+ * Las materias de la plantilla (src/materias/, 9-dic-2026) traen tono e
+ * ícono en su materia.json: no hace falta tocar este archivo para agregarlas.
+ */
+function identidadDeMateria(materia) {
+  if (MATERIAS[materia]) return MATERIAS[materia];
+  const m = materiaPlantilla(materia);
+  if (!m) return MATERIAS.macroeconomia;
+  const I = ICONOS[m.icono] ?? ICONOS.Sigma;
+  return { tono: m.tono, Glifo: I, Icono: () => <I size={34} color="#fff" strokeWidth={2.2} aria-hidden="true" focusable="false" /> };
+}
+
 export function resumenDeMateria(id) {
   const temas = temasVisibles(SUBJECTS[id]);
   let aprender = 0;
@@ -164,8 +178,7 @@ export function resumenDeMateria(id) {
 const TITULO_LARGO = 22;
 
 function TarjetaMateria({ materia, title, label, onClick, resumen = null, nueva = false }) {
-  const id = MATERIAS[materia] ? materia : "macroeconomia";
-  const { tono, Glifo, Icono } = MATERIAS[id];
+  const { tono, Glifo, Icono } = identidadDeMateria(materia);
   const { rotulo, conteo } = resumen ?? resumenDeMateria(materia);
   return (
     <button
@@ -190,7 +203,7 @@ function TarjetaMateria({ materia, title, label, onClick, resumen = null, nueva 
           <span className="fae-tema__pastilla-anillo" />
           <Icono />
         </span>
-        {nueva && <span className="fae-materia__nueva">Nueva</span>}
+        {nueva && <span className="fae-materia__nueva">{typeof nueva === "string" ? nueva : "Nueva"}</span>}
       </div>
       <div className="fae-tema__pie">
         <p className="fae-tema__rotulo">{rotulo}</p>

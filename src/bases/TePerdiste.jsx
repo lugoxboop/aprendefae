@@ -25,6 +25,7 @@ import { basesVisibles } from "./interruptor.js";
 import { piezaActual, suscribirPieza } from "./pieza.js";
 import { concepto as buscarConcepto } from "./grafo.js";
 import { registrarAyuda } from "./registro.js";
+import { equipoVe } from "../materias/registro.js";
 
 const PanelTePerdiste = lazy(() => import("./PanelTePerdiste.jsx"));
 
@@ -50,7 +51,8 @@ export default function TePerdiste({ concepto = null, pieza: piezaId = null, mat
   const [abierto, setAbierto] = useState(false);
 
   const nodo = pieza ? buscarConcepto(pieza.concepto) : null;
-  if (!nodo || !basesVisibles()) return null;
+  /* El equipo (?equipo=1) lo ve siempre, para probar las materias en preparación. */
+  if (!nodo || !(basesVisibles() || equipoVe())) return null;
 
   const abrir = () => {
     setAbierto(true);
