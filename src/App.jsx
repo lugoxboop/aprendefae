@@ -19,7 +19,8 @@ import AuthDialog from "./components/auth/AuthDialog.jsx";
 import { useAuthOpcional } from "./auth/AuthProvider.jsx";
 import { supabaseConfigurado } from "./lib/supabase.js";
 import { useAccesoDocente } from "./docente/useAccesoDocente.js";
-import { facultadDe, VISTAS_GRI } from "./facultades/facultades.js";
+import { facultadDe, VISTAS_GRI, esAdministrador, leerVistaAdmin, guardarVistaAdmin } from "./facultades/facultades.js";
+import SelectorFacultad from "./components/entrada/SelectorFacultad.jsx";
 import EntradaPlanck from "./components/entrada/EntradaPlanck.jsx";
 import HubGobierno from "./components/entrada/HubGobierno.jsx";
 import AvisoFP from "./components/shared/AvisoFP.jsx";
@@ -194,6 +195,7 @@ export default function App() {
         {node}
       </div>
       <AccountControl conTitulo={VISTAS_CON_TITULO.has(view)} />
+      {admin && <SelectorFacultad actual={facultad} onCambiar={cambiarVistaAdmin} />}
       {/* Bruno, el tutor: solo dentro de un tema, donde hay actividades. */}
       {!VISTAS_SIN_BRUNO.has(view) && facultad !== "gri" && !(view === "materia" && String(ruta.extra ?? "").split(".").length < 3) && (
         <Bruno materia={view === "materia" ? String(ruta.extra ?? "").split(".")[0] : materiaDeVista(view)} tema={view === "materia" ? String(ruta.extra ?? "").split(".")[1] ?? view : view} />
@@ -226,9 +228,18 @@ export default function App() {
   const auth = useAuthOpcional();
   /* Comparte la respuesta en memoria con AuthDialog y la cabecera: no pregunta dos veces. */
   const acceso = useAccesoDocente();
+  const [vistaAdmin, setVistaAdmin] = useState(leerVistaAdmin);
   const conCuentas = supabaseConfigurado && Boolean(auth);
   const sinSaber = conCuentas && (auth.cargando || (auth.session && !auth.perfil && auth.leyendoPerfil));
-  const facultad = conCuentas && auth.perfil ? facultadDe(auth.perfil) : "fae";
+  /*
+   * Administración (Mateo, 9-dic): las dos cuentas de CORREOS_ADMIN eligen qué
+   * hub ver con el selector de abajo a la izquierda. Solo cambia la vista en
+   * este navegador; la facultad guardada no se toca.
+   */
+  const admin = conCuentas && esAdministrador(auth.session);
+  const facultadPropia = conCuentas && auth.perfil ? facultadDe(auth.perfil) : "fae";
+  const facultad = admin ? (vistaAdmin ?? facultadPropia) : facultadPropia;
+  const cambiarVistaAdmin = (id) => { guardarVistaAdmin(id); setVistaAdmin(id); setView("home"); };
 
   if (conCuentas && view === "home" && sinSaber) {
     return <div style={{ minHeight: "100vh", backgroundColor: "#121418" }} />;
