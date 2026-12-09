@@ -23,6 +23,7 @@
 - 2026-11-26 11:30 — Recién creado (encargo de Mateo). Hechas: las dos skills (`contenido-instagram`, `animacion-instagram`), bitácora e índice. PENDIENTE del montaje: clave de ElevenLabs + MCP (tras el plan Creator), app de Meta + token (tras el login de Mateo), bucket de Supabase, secretos de GitHub, scripts de `contenido/`, tareas programadas (6:30 radar, 7:30 ideas, noche métricas, lunes informe) y el Reel de prueba de 15–20 s para Mateo (parada 3).
 
 ## Decisiones tomadas y por qué
+- 2026-11-30 10:30 — Dos órdenes de Mateo, ya escritas en las skills: (1) **ninguna pieza lleva marca de agua** (ni logo fijo ni marca de la herramienta; el logo solo en la escena de cierre); (2) **ganchos estilo anime** («¿qué pasaría si…?», «si tal cosa…», isekai, poder secreto, cuenta regresiva), diferenciados, nada básico. Fórmulas y banco de premisas en `animacion-instagram`, sección 3. Ya me lo había pedido antes: no se repite.
 - 2026-11-26 — Nombre: Nino (lo puso Mateo). Separación: Jane hace las clases (Aprender); Nino hace la marca (Instagram). El manual de animación de Jane se adaptó en 2 puntos: aprobación por ideas (no por pieza) y voz por API con plan Creator.
 
 ## Pendientes

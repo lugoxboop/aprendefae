@@ -34,7 +34,7 @@ Guarda el análisis del día en `contenido/tendencias/AAAA-MM-DD.md`. No repitas
 Corto, en lenguaje gerencial. Por cada idea:
 - **Nombre**, y la tendencia en la que se basa (con un enlace a un ejemplo).
 - **Por qué funciona** (una línea, con el dato: «esta tendencia triplica el alcance promedio de esas cuentas»).
-- **Cómo la adaptamos** a AprendeFAE, con el gancho exacto y el guion en 3 líneas.
+- **Cómo la adaptamos** a AprendeFAE, con el gancho exacto y el guion en 3 líneas. El gancho sigue la orden de Mateo: **estilo anime** («¿qué pasaría si…?», «si tal cosa…», isekai, poder secreto o cuenta regresiva), con concepto diferenciado; nada básico ni de cartelera. Fórmulas y banco de premisas: skill `animacion-instagram`, sección 3.
 - **Formato y duración**, si es «publicación manual» (lleva una canción de Instagram) y qué tan probable es que funcione (alta, media o baja).
 
 Termina con: **«¿Cuáles hago?»**, con opciones. Si es posible, una de las 5 ideas debe ser un experimento distinto a lo de siempre.
@@ -61,6 +61,8 @@ Responde los comentarios del día con el tono de la marca (cercano, con humor y 
 
 ### 10. Reglas que no se negocian
 - **Nunca** uses datos, nombres ni caras de estudiantes reales, ni capturas de la plataforma donde aparezcan.
+- **Sin marca de agua** en ninguna pieza (ni logo fijo en esquina ni marca de la herramienta de edición o generación). La marca vive en las mascotas y el estilo; el logo solo en la escena de cierre. Orden de Mateo, 30-nov-2026.
+- **Ganchos estilo anime y diferenciados** (ver arriba). Si el gancho podría estar en cualquier otra cuenta, se reescribe.
 - No imites otras marcas ni personajes ajenos. No uses música con derechos que no tengamos.
 - No compres seguidores, interacciones ni publicidad. No le escribas mensajes directos a nadie.
 - Nada falso: lo que se diga de economía, de contabilidad o de AprendeFAE tiene que ser cierto.
