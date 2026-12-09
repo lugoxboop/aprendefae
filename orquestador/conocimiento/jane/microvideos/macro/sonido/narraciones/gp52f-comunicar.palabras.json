@@ -1,0 +1,825 @@
+{
+ "texto": "El carrito cambia de horario. Pía manda el mismo mensaje largo a todos y nadie lo lee entero. Un mensaje para todos no le sirve a ninguno. Primero, Pía mira a quién le habla. Don Tito quiere lo corto. El equipo, los detalles. Para don Tito, una línea: \"Desde el lunes abrimos a las 7:00\". Para el equipo, el turno de cada uno, qué cambia y desde cuándo. Y lo envía por el medio que dice el plan. A don Tito, una llamada. Al equipo, el chat del grupo. Ahora, una trampa. ¿Mandar más mensajes es comunicar mejor? No. Importa que cada quien reciba lo que necesita con el formato y el detalle adecuados. Felicidades, has creado las comunicaciones del proyecto. Pueden ser informes de desempeño, avance del cronograma o costos adaptados a cada interesado. ¿Para qué te sirve? Cada quien entiende rápido lo que le toca. Ahora te toca. Escribe el mismo aviso de dos formas: para tu jefe y para tu equipo.",
+ "palabras": [
+  {
+   "w": "El",
+   "ini": 0.1,
+   "fin": 0.2
+  },
+  {
+   "w": "carrito",
+   "ini": 0.28,
+   "fin": 0.72
+  },
+  {
+   "w": "cambia",
+   "ini": 0.92,
+   "fin": 1.22
+  },
+  {
+   "w": "de",
+   "ini": 1.26,
+   "fin": 1.34
+  },
+  {
+   "w": "horario.",
+   "ini": 1.38,
+   "fin": 1.82
+  },
+  {
+   "w": "Pía",
+   "ini": 2.66,
+   "fin": 2.92
+  },
+  {
+   "w": "manda",
+   "ini": 3.2,
+   "fin": 3.42
+  },
+  {
+   "w": "el",
+   "ini": 3.44,
+   "fin": 3.54
+  },
+  {
+   "w": "mismo",
+   "ini": 3.58,
+   "fin": 3.84
+  },
+  {
+   "w": "mensaje",
+   "ini": 3.88,
+   "fin": 4.28
+  },
+  {
+   "w": "largo",
+   "ini": 4.34,
+   "fin": 4.66
+  },
+  {
+   "w": "a",
+   "ini": 4.7,
+   "fin": 4.76
+  },
+  {
+   "w": "todos",
+   "ini": 4.86,
+   "fin": 5.2
+  },
+  {
+   "w": "y",
+   "ini": 5.56,
+   "fin": 5.62
+  },
+  {
+   "w": "nadie",
+   "ini": 5.74,
+   "fin": 6.1
+  },
+  {
+   "w": "lo",
+   "ini": 6.14,
+   "fin": 6.24
+  },
+  {
+   "w": "lee",
+   "ini": 6.28,
+   "fin": 6.46
+  },
+  {
+   "w": "entero.",
+   "ini": 6.5,
+   "fin": 6.88
+  },
+  {
+   "w": "Un",
+   "ini": 7.78,
+   "fin": 7.86
+  },
+  {
+   "w": "mensaje",
+   "ini": 7.9,
+   "fin": 8.36
+  },
+  {
+   "w": "para",
+   "ini": 8.4,
+   "fin": 8.6
+  },
+  {
+   "w": "todos",
+   "ini": 8.64,
+   "fin": 8.98
+  },
+  {
+   "w": "no",
+   "ini": 9.3,
+   "fin": 9.42
+  },
+  {
+   "w": "le",
+   "ini": 9.46,
+   "fin": 9.58
+  },
+  {
+   "w": "sirve",
+   "ini": 9.62,
+   "fin": 10.06
+  },
+  {
+   "w": "a",
+   "ini": 10.14,
+   "fin": 10.18
+  },
+  {
+   "w": "ninguno.",
+   "ini": 10.24,
+   "fin": 10.72
+  },
+  {
+   "w": "Primero,",
+   "ini": 11.7,
+   "fin": 12.04
+  },
+  {
+   "w": "Pía",
+   "ini": 12.52,
+   "fin": 12.72
+  },
+  {
+   "w": "mira",
+   "ini": 12.8,
+   "fin": 13.1
+  },
+  {
+   "w": "a",
+   "ini": 13.16,
+   "fin": 13.2
+  },
+  {
+   "w": "quién",
+   "ini": 13.3,
+   "fin": 13.48
+  },
+  {
+   "w": "le",
+   "ini": 13.52,
+   "fin": 13.6
+  },
+  {
+   "w": "habla.",
+   "ini": 13.64,
+   "fin": 13.92
+  },
+  {
+   "w": "Don",
+   "ini": 14.64,
+   "fin": 14.8
+  },
+  {
+   "w": "Tito",
+   "ini": 14.9,
+   "fin": 15.18
+  },
+  {
+   "w": "quiere",
+   "ini": 15.3,
+   "fin": 15.52
+  },
+  {
+   "w": "lo",
+   "ini": 15.54,
+   "fin": 15.62
+  },
+  {
+   "w": "corto.",
+   "ini": 15.7,
+   "fin": 16.02
+  },
+  {
+   "w": "El",
+   "ini": 16.56,
+   "fin": 16.64
+  },
+  {
+   "w": "equipo,",
+   "ini": 16.68,
+   "fin": 17.04
+  },
+  {
+   "w": "los",
+   "ini": 17.44,
+   "fin": 17.6
+  },
+  {
+   "w": "detalles.",
+   "ini": 17.66,
+   "fin": 18.2
+  },
+  {
+   "w": "Para",
+   "ini": 18.82,
+   "fin": 18.96
+  },
+  {
+   "w": "don",
+   "ini": 19,
+   "fin": 19.12
+  },
+  {
+   "w": "Tito,",
+   "ini": 19.2,
+   "fin": 19.46
+  },
+  {
+   "w": "una",
+   "ini": 19.72,
+   "fin": 19.84
+  },
+  {
+   "w": "línea:",
+   "ini": 19.92,
+   "fin": 20.22
+  },
+  {
+   "w": "\"Desde",
+   "ini": 20.88,
+   "fin": 21.14
+  },
+  {
+   "w": "el",
+   "ini": 21.16,
+   "fin": 21.22
+  },
+  {
+   "w": "lunes",
+   "ini": 21.28,
+   "fin": 21.66
+  },
+  {
+   "w": "abrimos",
+   "ini": 21.74,
+   "fin": 22.1
+  },
+  {
+   "w": "a",
+   "ini": 22.14,
+   "fin": 22.18
+  },
+  {
+   "w": "las",
+   "ini": 22.2,
+   "fin": 22.3
+  },
+  {
+   "w": "7:00\".",
+   "ini": 22.66,
+   "fin": 22.66
+  },
+  {
+   "w": "Para",
+   "ini": 23.48,
+   "fin": 23.62
+  },
+  {
+   "w": "el",
+   "ini": 23.66,
+   "fin": 23.72
+  },
+  {
+   "w": "equipo,",
+   "ini": 23.76,
+   "fin": 24.12
+  },
+  {
+   "w": "el",
+   "ini": 24.44,
+   "fin": 24.52
+  },
+  {
+   "w": "turno",
+   "ini": 24.62,
+   "fin": 24.9
+  },
+  {
+   "w": "de",
+   "ini": 24.94,
+   "fin": 25
+  },
+  {
+   "w": "cada",
+   "ini": 25.08,
+   "fin": 25.3
+  },
+  {
+   "w": "uno,",
+   "ini": 25.38,
+   "fin": 25.56
+  },
+  {
+   "w": "qué",
+   "ini": 25.9,
+   "fin": 26.04
+  },
+  {
+   "w": "cambia",
+   "ini": 26.12,
+   "fin": 26.68
+  },
+  {
+   "w": "y",
+   "ini": 26.74,
+   "fin": 26.78
+  },
+  {
+   "w": "desde",
+   "ini": 26.84,
+   "fin": 27.1
+  },
+  {
+   "w": "cuándo.",
+   "ini": 27.16,
+   "fin": 27.5
+  },
+  {
+   "w": "Y",
+   "ini": 28.14,
+   "fin": 28.18
+  },
+  {
+   "w": "lo",
+   "ini": 28.22,
+   "fin": 28.28
+  },
+  {
+   "w": "envía",
+   "ini": 28.32,
+   "fin": 28.64
+  },
+  {
+   "w": "por",
+   "ini": 28.68,
+   "fin": 28.8
+  },
+  {
+   "w": "el",
+   "ini": 28.82,
+   "fin": 28.9
+  },
+  {
+   "w": "medio",
+   "ini": 28.96,
+   "fin": 29.24
+  },
+  {
+   "w": "que",
+   "ini": 29.32,
+   "fin": 29.42
+  },
+  {
+   "w": "dice",
+   "ini": 29.46,
+   "fin": 29.66
+  },
+  {
+   "w": "el",
+   "ini": 29.7,
+   "fin": 29.78
+  },
+  {
+   "w": "plan.",
+   "ini": 29.86,
+   "fin": 30.14
+  },
+  {
+   "w": "A",
+   "ini": 30.6,
+   "fin": 30.64
+  },
+  {
+   "w": "don",
+   "ini": 30.68,
+   "fin": 30.82
+  },
+  {
+   "w": "Tito,",
+   "ini": 30.92,
+   "fin": 31.2
+  },
+  {
+   "w": "una",
+   "ini": 31.54,
+   "fin": 31.66
+  },
+  {
+   "w": "llamada.",
+   "ini": 31.72,
+   "fin": 32.1
+  },
+  {
+   "w": "Al",
+   "ini": 32.64,
+   "fin": 32.7
+  },
+  {
+   "w": "equipo,",
+   "ini": 32.759,
+   "fin": 33.14
+  },
+  {
+   "w": "el",
+   "ini": 33.42,
+   "fin": 33.5
+  },
+  {
+   "w": "chat",
+   "ini": 33.6,
+   "fin": 33.86
+  },
+  {
+   "w": "del",
+   "ini": 33.92,
+   "fin": 34.02
+  },
+  {
+   "w": "grupo.",
+   "ini": 34.08,
+   "fin": 34.42
+  },
+  {
+   "w": "Ahora,",
+   "ini": 35.34,
+   "fin": 35.64
+  },
+  {
+   "w": "una",
+   "ini": 36,
+   "fin": 36.14
+  },
+  {
+   "w": "trampa.",
+   "ini": 36.22,
+   "fin": 36.62
+  },
+  {
+   "w": "¿Mandar",
+   "ini": 37.2,
+   "fin": 37.54
+  },
+  {
+   "w": "más",
+   "ini": 37.66,
+   "fin": 37.82
+  },
+  {
+   "w": "mensajes",
+   "ini": 37.88,
+   "fin": 38.48
+  },
+  {
+   "w": "es",
+   "ini": 38.62,
+   "fin": 38.74
+  },
+  {
+   "w": "comunicar",
+   "ini": 38.78,
+   "fin": 39.28
+  },
+  {
+   "w": "mejor?",
+   "ini": 39.34,
+   "fin": 39.68
+  },
+  {
+   "w": "No.",
+   "ini": 40.6,
+   "fin": 40.74
+  },
+  {
+   "w": "Importa",
+   "ini": 41.44,
+   "fin": 41.88
+  },
+  {
+   "w": "que",
+   "ini": 41.94,
+   "fin": 42.06
+  },
+  {
+   "w": "cada",
+   "ini": 42.1,
+   "fin": 42.26
+  },
+  {
+   "w": "quien",
+   "ini": 42.34,
+   "fin": 42.58
+  },
+  {
+   "w": "reciba",
+   "ini": 42.66,
+   "fin": 43.04
+  },
+  {
+   "w": "lo",
+   "ini": 43.08,
+   "fin": 43.14
+  },
+  {
+   "w": "que",
+   "ini": 43.18,
+   "fin": 43.26
+  },
+  {
+   "w": "necesita",
+   "ini": 43.3,
+   "fin": 43.84
+  },
+  {
+   "w": "con",
+   "ini": 44.2,
+   "fin": 44.32
+  },
+  {
+   "w": "el",
+   "ini": 44.34,
+   "fin": 44.44
+  },
+  {
+   "w": "formato",
+   "ini": 44.48,
+   "fin": 45.02
+  },
+  {
+   "w": "y",
+   "ini": 45.08,
+   "fin": 45.12
+  },
+  {
+   "w": "el",
+   "ini": 45.18,
+   "fin": 45.24
+  },
+  {
+   "w": "detalle",
+   "ini": 45.28,
+   "fin": 45.66
+  },
+  {
+   "w": "adecuados.",
+   "ini": 45.72,
+   "fin": 46.3
+  },
+  {
+   "w": "Felicidades,",
+   "ini": 46.98,
+   "fin": 47.66
+  },
+  {
+   "w": "has",
+   "ini": 48.1,
+   "fin": 48.22
+  },
+  {
+   "w": "creado",
+   "ini": 48.28,
+   "fin": 48.66
+  },
+  {
+   "w": "las",
+   "ini": 48.7,
+   "fin": 48.82
+  },
+  {
+   "w": "comunicaciones",
+   "ini": 48.88,
+   "fin": 49.7
+  },
+  {
+   "w": "del",
+   "ini": 49.72,
+   "fin": 49.84
+  },
+  {
+   "w": "proyecto.",
+   "ini": 49.9,
+   "fin": 50.4
+  },
+  {
+   "w": "Pueden",
+   "ini": 51.14,
+   "fin": 51.38
+  },
+  {
+   "w": "ser",
+   "ini": 51.42,
+   "fin": 51.54
+  },
+  {
+   "w": "informes",
+   "ini": 51.58,
+   "fin": 52.02
+  },
+  {
+   "w": "de",
+   "ini": 52.06,
+   "fin": 52.12
+  },
+  {
+   "w": "desempeño,",
+   "ini": 52.16,
+   "fin": 52.78
+  },
+  {
+   "w": "avance",
+   "ini": 53.14,
+   "fin": 53.46
+  },
+  {
+   "w": "del",
+   "ini": 53.5,
+   "fin": 53.6
+  },
+  {
+   "w": "cronograma",
+   "ini": 53.66,
+   "fin": 54.24
+  },
+  {
+   "w": "o",
+   "ini": 54.46,
+   "fin": 54.5
+  },
+  {
+   "w": "costos",
+   "ini": 54.62,
+   "fin": 55.04
+  },
+  {
+   "w": "adaptados",
+   "ini": 55.38,
+   "fin": 55.94
+  },
+  {
+   "w": "a",
+   "ini": 55.98,
+   "fin": 56.04
+  },
+  {
+   "w": "cada",
+   "ini": 56.14,
+   "fin": 56.36
+  },
+  {
+   "w": "interesado.",
+   "ini": 56.4,
+   "fin": 57
+  },
+  {
+   "w": "¿Para",
+   "ini": 57.8,
+   "fin": 57.96
+  },
+  {
+   "w": "qué",
+   "ini": 58.02,
+   "fin": 58.1
+  },
+  {
+   "w": "te",
+   "ini": 58.14,
+   "fin": 58.24
+  },
+  {
+   "w": "sirve?",
+   "ini": 58.3,
+   "fin": 58.62
+  },
+  {
+   "w": "Cada",
+   "ini": 59.36,
+   "fin": 59.56
+  },
+  {
+   "w": "quien",
+   "ini": 59.66,
+   "fin": 59.98
+  },
+  {
+   "w": "entiende",
+   "ini": 60.04,
+   "fin": 60.46
+  },
+  {
+   "w": "rápido",
+   "ini": 60.56,
+   "fin": 60.98
+  },
+  {
+   "w": "lo",
+   "ini": 61.02,
+   "fin": 61.08
+  },
+  {
+   "w": "que",
+   "ini": 61.14,
+   "fin": 61.22
+  },
+  {
+   "w": "le",
+   "ini": 61.26,
+   "fin": 61.32
+  },
+  {
+   "w": "toca.",
+   "ini": 61.4,
+   "fin": 61.7
+  },
+  {
+   "w": "Ahora",
+   "ini": 62.68,
+   "fin": 62.96
+  },
+  {
+   "w": "te",
+   "ini": 63.02,
+   "fin": 63.1
+  },
+  {
+   "w": "toca.",
+   "ini": 63.16,
+   "fin": 63.46
+  },
+  {
+   "w": "Escribe",
+   "ini": 63.96,
+   "fin": 64.36
+  },
+  {
+   "w": "el",
+   "ini": 64.4,
+   "fin": 64.459
+  },
+  {
+   "w": "mismo",
+   "ini": 64.519,
+   "fin": 64.76
+  },
+  {
+   "w": "aviso",
+   "ini": 64.8,
+   "fin": 65.18
+  },
+  {
+   "w": "de",
+   "ini": 65.379,
+   "fin": 65.459
+  },
+  {
+   "w": "dos",
+   "ini": 65.48,
+   "fin": 65.64
+  },
+  {
+   "w": "formas:",
+   "ini": 65.72,
+   "fin": 66.1
+  },
+  {
+   "w": "para",
+   "ini": 66.5,
+   "fin": 66.66
+  },
+  {
+   "w": "tu",
+   "ini": 66.72,
+   "fin": 66.8
+  },
+  {
+   "w": "jefe",
+   "ini": 66.88,
+   "fin": 67.36
+  },
+  {
+   "w": "y",
+   "ini": 67.42,
+   "fin": 67.48
+  },
+  {
+   "w": "para",
+   "ini": 67.56,
+   "fin": 67.74
+  },
+  {
+   "w": "tu",
+   "ini": 67.8,
+   "fin": 67.88
+  },
+  {
+   "w": "equipo.",
+   "ini": 67.92,
+   "fin": 68.3
+  }
+ ]
+}
