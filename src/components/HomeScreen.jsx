@@ -10,7 +10,6 @@ import BotonOpinion from "./opinion/BotonOpinion.jsx";
 import PorQueFunciona from "./PorQueFunciona.jsx";
 import FilaAmigos from "./social/FilaAmigos.jsx";
 import BannerCasoDia from "./juego/BannerCasoDia.jsx";
-import RespaldoPlanck from "./RespaldoPlanck.jsx";
 
 /*
  * ⚑ La tarjeta de Pensamiento Estratégico en la portada. false = no se enseña
@@ -173,11 +172,14 @@ export default function HomeScreen({ onSelectSubject, onQueEs }) {
             <Footer onQueEs={onQueEs} />
           </div>
           {/*
-            * El respaldo de la empresa: "AprendeFAE es de planck". Única
-            * aparición de Planck que ve el estudiante (regla del libro de
-            * marca). Logo en imagen, tema oscuro porque el sitio es oscuro.
+            * Desde el 9-dic-2026 la página entera es Planck: ya no hay
+            * «AprendeFAE es de planck». Lo que queda al pie es para quién es
+            * esta portada, la de Administración de Empresas.
             */}
-          <RespaldoPlanck theme="dark" style={{ marginTop: "2px" }} />
+          <p style={{ margin: "2px 0 0", fontSize: "12.5px", lineHeight: "18px", color: "#A8B6C8", textAlign: "center" }}>
+            Administración de Empresas{" "}
+            <span style={{ whiteSpace: "nowrap" }}>· Externado</span>
+          </p>
         </Entrada>
 
         {/*

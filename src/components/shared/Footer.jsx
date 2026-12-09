@@ -11,7 +11,7 @@
  * ═══════════ LOS DOS SON ENLACES DISTINTOS A PROPÓSITO ═══════════
  *
  * «Política de privacidad» es un <a> real a /privacidad, un documento estático
- * que vive fuera de la aplicación. «Qué es aprendeFAE» es una vista del sitio,
+ * que vive fuera de la aplicación. «Qué es Planck» es una vista del sitio,
  * así que navega por el hash como cualquier otra y hereda la entrada animada y
  * la vuelta atrás del navegador. Mezclar los dos mecanismos en un mismo pie es
  * feo por dentro y no se nota por fuera, que es el orden correcto.
@@ -46,7 +46,7 @@ export default function Footer({ onQueEs, sinQueEs = false }) {
       {!sinQueEs && (
         <>
           <button type="button" onClick={onQueEs} style={enlace} data-que-es>
-            <span style={subrayado}>Qué es aprendeFAE</span>
+            <span style={subrayado}>Qué es Planck</span>
           </button>
           <span aria-hidden="true" style={{ color: "rgba(248,249,250,0.28)", fontSize: "12px" }}>·</span>
         </>

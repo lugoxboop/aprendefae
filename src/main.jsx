@@ -31,7 +31,7 @@ instalarRecargaTrasDespliegue(window);
 instalarMovimiento(document);
 
 /* Al llegar por el fallback, el título viene del index del SPA: se corrige. */
-if (isPrivacidad) document.title = "Política de privacidad · AprendeFAE";
+if (isPrivacidad) document.title = "Política de privacidad · Planck";
 
 createRoot(document.getElementById("root")).render(
   isPrivacidad ? (

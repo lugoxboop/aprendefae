@@ -45,9 +45,9 @@ const SECTIONS = [
   {
     heading: "Videos de YouTube dentro de la plataforma",
     paragraphs: [
-      "Algunos temas incluyen videos alojados en YouTube que se reproducen dentro de AprendeFAE. Ese material no es nuestro: lo produce el canal que se indica junto a cada video, y lo señalamos siempre para que sepas cuándo estás viendo contenido externo.",
+      "Algunos temas incluyen videos alojados en YouTube que se reproducen dentro de Planck. Ese material no es nuestro: lo produce el canal que se indica junto a cada video, y lo señalamos siempre para que sepas cuándo estás viendo contenido externo.",
       "Usamos el reproductor de YouTube en modo de privacidad mejorada (dominio youtube-nocookie.com), que evita que Google escriba cookies publicitarias en tu navegador mientras no reproduzcas nada. El video tampoco se carga al abrir la página: solo cuando bajas hasta él.",
-      "Cuando el video se carga y cuando le das play, Google recibe datos técnicos de tu conexión, como tu dirección IP, el tipo de dispositivo y el navegador que usas. Ese intercambio ocurre entre tu navegador y Google, y se rige por la política de privacidad de Google, no por esta. AprendeFAE no recibe ni guarda información sobre qué videos ves ni cuánto los ves.",
+      "Cuando el video se carga y cuando le das play, Google recibe datos técnicos de tu conexión, como tu dirección IP, el tipo de dispositivo y el navegador que usas. Ese intercambio ocurre entre tu navegador y Google, y se rige por la política de privacidad de Google, no por esta. Planck no recibe ni guarda información sobre qué videos ves ni cuánto los ves.",
     ],
   },
   {
@@ -57,7 +57,7 @@ const SECTIONS = [
       "Este acceso está limitado de las siguientes formas:",
     ],
     bullets: [
-      "Solo los correos que el equipo de AprendeFAE autoriza expresamente y uno por uno tienen acceso al panel. No es posible solicitarlo ni activarlo desde la plataforma.",
+      "Solo los correos que el equipo de Planck autoriza expresamente y uno por uno tienen acceso al panel. No es posible solicitarlo ni activarlo desde la plataforma.",
       "Cada profesor autorizado solo puede ver las materias que tiene asignadas.",
       "El profesor ve tu nombre, tu apodo, tu progreso, tus puntos, tu porcentaje de aciertos y la fecha de tu última actividad. No ve tu correo electrónico ni ningún otro dato de tu cuenta de Google.",
       "El profesor no puede modificar tu progreso, tus puntos ni ningún dato de tu perfil: el acceso es solo de lectura.",
@@ -126,7 +126,7 @@ export default function PrivacidadView() {
             margin: "0 0 10px",
           }}
         >
-          Política de privacidad de aprendeFAE
+          Política de privacidad de Planck
         </h1>
         <p style={{ fontSize: "14px", color: "rgba(248,249,250,0.5)", margin: "0 0 40px" }}>
           Última actualización: 3 de septiembre de 2026

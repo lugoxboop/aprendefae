@@ -229,22 +229,19 @@ export { FONDOS_DE_MATERIA };
  * logo tiene que hacer su trabajo.
  */
 function logo(ctx, x, y, escala) {
+  /* Símbolo de Planck: la tesela grafito con el cuanto azul (el mismo del favicon). */
   ctx.save();
   ctx.translate(x, y);
   ctx.scale(escala, escala);
-  ctx.strokeStyle = "rgba(248,249,250,0.85)";
-  ctx.lineWidth = 2.6;
-  ctx.lineJoin = "round";
+  ctx.fillStyle = "#121418";
   ctx.beginPath();
-  ctx.moveTo(2, 20);
-  ctx.lineTo(12, 3);
-  ctx.lineTo(22, 20);
+  if (ctx.roundRect) ctx.roundRect(0, 0, 24, 24, 5.25); else ctx.rect(0, 0, 24, 24);
+  ctx.fill();
+  ctx.strokeStyle = "rgba(248,249,250,0.18)";
+  ctx.lineWidth = 0.75;
   ctx.stroke();
-  ctx.fillStyle = "rgba(248,249,250,0.85)";
-  ctx.beginPath(); ctx.arc(2, 20, 3.1, 0, 7); ctx.fill();
-  ctx.beginPath(); ctx.arc(22, 20, 3.1, 0, 7); ctx.fill();
-  ctx.fillStyle = FAE.coral;
-  ctx.beginPath(); ctx.arc(12, 3, 3.4, 0, 7); ctx.fill();
+  ctx.fillStyle = "#6F86FF";
+  ctx.fillRect(7.5, 7.5, 9, 9);
   ctx.restore();
 }
 
@@ -277,7 +274,7 @@ export function dibujarResumen(resumen, apodo) {
   logo(ctx, M, 74, 1.9);
   ctx.fillStyle = "rgba(248,249,250,0.9)";
   ctx.font = "700 30px Sora, sans-serif";
-  ctx.fillText("aprendeFAE", M + 62, 100);
+  ctx.fillText("planck", M + 62, 100);
 
   ctx.fillStyle = resumen.cerrado ? FAE.teal : FAE.ambar;
   ctx.font = "700 22px Sora, sans-serif";

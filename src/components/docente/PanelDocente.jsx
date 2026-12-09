@@ -426,7 +426,7 @@ export default function PanelDocente({ actividadInicial = null, onBack }) {
       <Marco onBack={onBack}>
         <h1 style={{ fontFamily: "Sora, sans-serif", fontSize: "22px", margin: "0 0 10px" }}>Panel docente</h1>
         <p style={{ fontSize: "15px", lineHeight: 1.6, color: "rgba(248,249,250,0.65)", maxWidth: "52ch" }}>
-          Esta cuenta no está autorizada. El acceso lo habilita el equipo de AprendeFAE
+          Esta cuenta no está autorizada. El acceso lo habilita el equipo de Planck
           correo por correo; no hay forma de solicitarlo desde aquí.
         </p>
       </Marco>
