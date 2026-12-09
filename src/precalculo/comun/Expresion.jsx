@@ -28,7 +28,7 @@ function Parte({ p, marcar }) {
   return <span className={cls} data-k={p.k} data-marca={marcar && p.marca ? "1" : undefined} dangerouslySetInnerHTML={{ __html: texAHtml(p.tex) }} />;
 }
 
-export default function Expresion({ partes, lectura, chica = false, marcar = true }) {
+export default function Expresion({ partes, lectura, chica = false, marcar = true, sinCorte = false }) {
   const caja = useRef(null);
   const previo = useRef({ rects: new Map(), partes: [] });
   const [fantasmas, setFantasmas] = useState([]);
@@ -99,7 +99,7 @@ export default function Expresion({ partes, lectura, chica = false, marcar = tru
   }, [fantasmas]);
 
   return (
-    <div className={`pc-expr${chica ? " pc-chica" : ""}`} ref={caja} role="math" aria-label={lectura}>
+    <div className={`pc-expr${chica ? " pc-chica" : ""}`} style={sinCorte ? { flexWrap: "nowrap" } : undefined} ref={caja} role="math" aria-label={lectura}>
       {partes.map((p) => <Parte key={p.k} p={p} marcar={marcar} />)}
       {fantasmas.map((f) => (
         <span key={f.id} className={`pc-tok pc-fantasma ${f.p.rol ? `t-${f.p.rol}` : ""}`} aria-hidden="true" style={{ left: f.x, top: f.y }}
@@ -118,6 +118,7 @@ export function e(cadena, pref = "p") {
   return cadena.split("|").map((t, i) => {
     let [cuerpo, k] = t.split("#");
     k = k || `${pref}${i}`;
+    if (cuerpo === "BR") return { k: k.startsWith(pref) ? `${pref}br${i}` : k, br: true };
     if (["+", "-", "=", "·", "(", ")", "−"].includes(cuerpo)) return { k, op: cuerpo === "−" ? "-" : cuerpo };
     const [tex, rol] = cuerpo.split(":");
     return { k, tex, rol: rol || undefined };

@@ -43,3 +43,10 @@ test("sabe si un factor se puede seguir factorizando", () => {
   assert.ok(seSigueFactorizando(leer("x^2+5x+6")));
   assert.ok(!seSigueFactorizando(leer("x^2+x+1")));
 });
+
+test("acepta cualquiera de varias respuestas", () => {
+  const ej = { respuestas: ["2", "3"], pideFactorizada: false };
+  assert.equal(revisar("3", ej).estado, "bien");
+  assert.equal(revisar("2", ej).estado, "bien");
+  assert.equal(revisar("8", ej).estado, "error");
+});

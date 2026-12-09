@@ -1,3 +1,5 @@
+import { texAHtml as _tex } from "./Formula.jsx";
+
 /*
  * Escenas dibujadas del piloto (SVG, sin imágenes externas).
  *
@@ -39,6 +41,7 @@ export function Baldosas({ filas, cols, armado = true, conMonton = !armado, rotu
   });
   const alto = conMonton ? Math.max(H, my + altoFila) : H; /* con montón: el mismo alto armado o no, nada salta */
   const M = 34; /* margen para rótulos de lados */
+  const ox = conMonton ? Math.max(0, (Math.max(W, limite) - W) / 2) : 0; /* el rectángulo armado, centrado */
   const vbW = (conMonton ? Math.max(W, limite) : W) + M + 8;
   const vbH = Math.max(H, alto) + M + 8;
   const lado = (lista, eje) => {
@@ -56,14 +59,16 @@ export function Baldosas({ filas, cols, armado = true, conMonton = !armado, rotu
   return (
     <svg className="pc-bald" viewBox={`${-M} ${-M} ${vbW} ${vbH}`} width={Math.min(ancho, vbW * 1.25)} style={{ maxWidth: "100%", height: "auto", display: "block", margin: "0 auto" }} role="img" aria-label={titulo}>
       <g aria-hidden="true">
+        <g transform={`translate(${ox} 0)`}>
         {armado && lado(cols, "arriba")}
         {armado && lado(filas, "izq")}
         {armado && rotuloArriba && <text x={W / 2} y={-18} textAnchor="middle" fill="var(--pc-ink)">{rotuloArriba}</text>}
         {armado && rotuloIzq && <text x={-18} y={H / 2} textAnchor="middle" dominantBaseline="middle" fill="var(--pc-ink)" transform={`rotate(-90 -18 ${H / 2})`}>{rotuloIzq}</text>}
+        </g>
         {piezas.map((p, i) => {
           const m = monton[p.id];
           const enSitio = armado;
-          const tx = enSitio ? p.x : m.x, ty = enSitio ? p.y : m.y;
+          const tx = enSitio ? p.x + ox : m.x, ty = enSitio ? p.y : m.y;
           const w = !enSitio && p.rol === "lin" ? X : p.w, h = !enSitio && p.rol === "lin" ? U : p.h;
           const oculta = ocultar.includes(p.rol) || ocultar.includes(p.id);
           return (
@@ -74,7 +79,7 @@ export function Baldosas({ filas, cols, armado = true, conMonton = !armado, rotu
           );
         })}
         {ocultar.length > 0 && armado && piezas.filter((p) => ocultar.includes(p.rol) || ocultar.includes(p.id)).map((p) => (
-          <rect key={"h" + p.id} className="b-hueco" x={p.x + 1} y={p.y + 1} width={p.w - 2} height={p.h - 2} rx="3" />
+          <rect key={"h" + p.id} className="b-hueco" x={p.x + ox + 1} y={p.y + 1} width={p.w - 2} height={p.h - 2} rx="3" />
         ))}
       </g>
     </svg>
@@ -122,6 +127,60 @@ export function Balanza({ izq, der, etqIzq, etqDer, bloquesIzq, bloquesDer, titu
       </g>
       <Plato p={pi} bl={bloquesIzq} etq={etqIzq} />
       <Plato p={pd} bl={bloquesDer} etq={etqDer} />
+    </svg>
+  );
+}
+
+/*
+ * <TablaProductos> — la abstracción honesta del piso de baldosas cuando hay
+ * signos negativos (plan §1): la misma cuadrícula, sin áreas. Cada celda es el
+ * producto de su fila por su columna, con el color de su papel.
+ *   lados: { arriba: [{tex, rol}], izq: [{tex, rol}] }, celdas: [[{tex, rol}]]
+ */
+export function TablaProductos({ arriba, izq, celdas, titulo, ocultas = [] }) {
+  const c = (t, extra = {}) => <span dangerouslySetInnerHTML={{ __html: _tex(t) }} {...extra} />;
+  return (
+    <table className="pc-tabla" aria-label={titulo}>
+      <thead><tr><th aria-hidden="true">×</th>{arriba.map((a, i) => <th key={i} scope="col" className={a.rol ? `t-${a.rol}` : ""}>{c(a.tex)}</th>)}</tr></thead>
+      <tbody>
+        {izq.map((f, r) => (
+          <tr key={r}>
+            <th scope="row" className={f.rol ? `t-${f.rol}` : ""}>{c(f.tex)}</th>
+            {celdas[r].map((x, k) => (
+              <td key={k} className={x.rol ? `t-${x.rol}` : ""} data-oculta={ocultas.includes(`${r}-${k}`) ? "1" : undefined}>{c(x.tex)}</td>
+            ))}
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  );
+}
+
+/*
+ * <CuadradoMenos> — prueba geométrica de a² − b² = (a + b)(a − b), con x > 3.
+ * fase 0: el cuadrado x² · fase 1: se quita la esquina 3×3 · fase 2: la franja
+ * de abajo se corta y GIRA hasta el costado (se mueve, no aparece).
+ */
+export function CuadradoMenos({ fase }) {
+  const A = 150, B = 50; /* x y 3 en unidades de dibujo */
+  const T = "transform 900ms cubic-bezier(.3,.9,.4,1)";
+  return (
+    <svg viewBox="-34 -34 250 222" width="100%" style={{ maxWidth: 300, display: "block", margin: "0 auto" }} role="img"
+      aria-label={fase === 0 ? "Un cuadrado de lado x" : fase === 1 ? "El cuadrado sin la esquina de 3 por 3" : "La franja de abajo, girada al costado: un rectángulo de x más 3 por x menos 3"}>
+      <g className="pc-bald">
+        {/* parte de arriba: x por (x − 3) */}
+        <rect x="0" y="0" width={A} height={A - B} rx="3" fill="var(--t-cuad)" />
+        {/* franja que se mueve: (x − 3) por 3 */}
+        <g style={{ transform: fase >= 2 ? `translate(${A + B}px, 0px) rotate(90deg)` : `translate(0px, ${A - B}px)`, transition: T }}>
+          <rect x="0" y="0" width={A - B} height={B} rx="3" fill="var(--t-cuad)" stroke="var(--pc-ink)" strokeWidth="2" />
+        </g>
+        {/* la esquina 3×3 */}
+        <rect x={A - B} y={A - B} width={B} height={B} rx="3" fill={fase === 0 ? "var(--t-cte)" : "none"} stroke={fase === 0 ? "none" : "var(--pc-ink3)"} strokeDasharray="4 4" style={{ opacity: fase >= 2 ? 0 : 1, transition: "opacity 400ms" }} />
+        {fase === 1 && <text x={A - B / 2} y={A - B / 2 + 6} textAnchor="middle" fill="var(--pc-ink2)" style={{ fontStyle: "normal" }}>−9</text>}
+        {/* rótulos */}
+        {fase < 2 && <><text x={A / 2} y={-14} textAnchor="middle" fill="var(--pc-ink)">x</text><text x={-16} y={A / 2} textAnchor="middle" fill="var(--pc-ink)">x</text></>}
+        {fase >= 2 && <><text x={(A + B) / 2} y={-14} textAnchor="middle" fill="var(--pc-ink)">x + 3</text><text x={-16} y={(A - B) / 2} textAnchor="middle" fill="var(--pc-ink)" transform={`rotate(-90 -16 ${(A - B) / 2})`}>x − 3</text></>}
+      </g>
     </svg>
   );
 }

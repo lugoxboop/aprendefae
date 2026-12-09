@@ -98,7 +98,7 @@
 .pc-banda svg { flex: 0 0 auto; margin-top: 2px; }
 
 /* ── Entrada matemática ─────────────────────────────────────────── */
-.pc-entrada { display: flex; flex-direction: column; gap: 8px; }
+.pc-entrada { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
 .pc-campo-fila { display: flex; gap: 8px; }
 .pc-campo { flex: 1; min-width: 0; min-height: 48px; border-radius: 10px; border: 1px solid var(--pc-borde-fuerte, #6b7280); background: var(--pc-s2); color: var(--pc-ink); font: 500 18px var(--pc-mono); padding: 0 12px; }
 .pc-teclas { display: grid; grid-template-columns: repeat(8, 1fr); gap: 4px; }
@@ -139,3 +139,18 @@
 .pc-bald .lado { stroke-width: 3; stroke-linecap: round; }
 .pc-pieza { transition: transform 600ms var(--pc-ease), opacity 400ms ease; }
 @media (prefers-reduced-motion: reduce) { .pc-pieza { transition: opacity 150ms ease; } }
+
+/* Tabla de productos (signos negativos: sin baldosas) */
+.pc-tabla { border-collapse: separate; border-spacing: 4px; margin: 0 auto; font-size: 20px; }
+.pc-tabla th, .pc-tabla td { min-width: 64px; height: 48px; text-align: center; border-radius: 8px; }
+.pc-tabla thead th, .pc-tabla tbody th { font-weight: 400; }
+.pc-tabla thead th:first-child { color: var(--pc-ink3); font-size: 16px; }
+.pc-tabla td { background: color-mix(in srgb, currentColor 14%, var(--pc-s2)); border: 1px solid color-mix(in srgb, currentColor 45%, transparent); transition: opacity 400ms ease; }
+.pc-tabla td[data-oculta="1"] { opacity: 0; }
+
+/* Diagrama de decisión (F9) */
+.pc-diagrama { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; }
+.pc-diagrama li { display: flex; gap: 6px; align-items: center; min-height: 40px; padding: 6px 8px; border-radius: 8px; border: 1px solid var(--pc-borde); font-size: 13px; color: var(--pc-ink3); }
+.pc-diagrama li[data-estado="actual"] { border-color: var(--pc-accent); color: var(--pc-ink); background: var(--pc-accent-soft); }
+.pc-diagrama li[data-estado="hecho"] { color: var(--pc-ink2); }
+.pc-diagrama-num { font-family: var(--pc-mono); font-size: 12px; width: 20px; height: 20px; border-radius: 10px; display: inline-grid; place-items: center; background: var(--pc-s2); flex: 0 0 auto; }

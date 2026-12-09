@@ -63,6 +63,7 @@ archivo, y solo si vas a editarlo.** Quien cree, mueva o renombre un documento
 | Archivo | Qué contiene | Cuándo leerlo |
 |---|---|---|
 | `temas/sistema-visual.md` | Estética común de Jane, Noether y Gen: colores con significado, **color fijo por término** (medido), KaTeX a 320 px, movimiento estilo Manim, mascotas fieles, componentes compartidos y vocabulario | Antes de producir cualquier pieza de un tema de matemáticas |
+| `src/precalculo/` · `/piloto-precalculo/` | Los 19 Aprender del piloto (F1–F11 y bases B0–B7) y sus piezas comunes (fórmula KaTeX, expresión animada, paso a paso, respuesta abierta, ficha, baldosas, balanza). Vista previa solo en desarrollo; `catalogo.js` trae id y etiqueta de cada pieza; recorrido medido en `scripts/precalculo/recorrido.cjs` | Al construir o revisar un Aprender de matemáticas |
 | `temas/precalculo/factorizacion/plan.md` | Plan del tema piloto: ideas F1–F11, qué confunde, formato por idea, errores típicos, cadena de bases B0–B7 hasta «qué es una igualdad», actividades de Gen y orden | Jane, Gen o Noether, antes de producir algo de factorización |
 
 ## Material pesado (buscar, casi nunca abrir entero)

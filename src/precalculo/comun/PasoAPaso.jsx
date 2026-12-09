@@ -17,7 +17,7 @@ import { Autoexplicacion, EntradaMate } from "./piezas.jsx";
  * En un paso con `hueco`, la expresión no avanza hasta que el estudiante escribe
  * una respuesta equivalente; entonces sí se anima hacia el paso.
  */
-export default function PasoAPaso({ pasos, onFin }) {
+export default function PasoAPaso({ pasos, onFin, onPaso }) {
   const [i, setI] = useState(0);
   const [resuelto, setResuelto] = useState(() => pasos.map((p) => !p.pregunta && !p.hueco));
   const paso = pasos[i];
@@ -25,7 +25,10 @@ export default function PasoAPaso({ pasos, onFin }) {
   const visibles = hueco ? pasos[i - 1] : paso;
   const marcar = () => setResuelto((r) => r.map((v, k) => (k === i ? true : v)));
   const ultimo = i === pasos.length - 1;
-  const previos = pasos.slice(Math.max(0, i - 2), i).map((p, k) => ({ p, n: Math.max(0, i - 2) + k + 1 }));
+  const firma = (p) => p.partes.map((q) => q.tex || q.op || "").join("");
+  /* El historial no repite un paso que se ve igual al siguiente (solo cambió la explicación). */
+  const previos = pasos.slice(Math.max(0, i - 2), i).map((p, k) => ({ p, n: Math.max(0, i - 2) + k + 1 }))
+    .filter(({ p, n }) => firma(p) !== firma(pasos[n] === paso && hueco ? pasos[i - 1] : pasos[n]));
   return (
     <div className="pc-pasos">
       <div className="pc-pizarra">
@@ -47,7 +50,7 @@ export default function PasoAPaso({ pasos, onFin }) {
         </>
       )}
       <button type="button" className="pc-boton" style={{ flex: "0 0 auto" }} disabled={!resuelto[i] || (ultimo && false)}
-        onClick={() => (ultimo ? onFin?.() : setI(i + 1))} hidden={ultimo && !onFin}>
+        onClick={() => (ultimo ? onFin?.() : (setI(i + 1), onPaso?.(i + 1)))} hidden={ultimo && !onFin}>
         {ultimo ? "Listo" : "Siguiente paso"}
       </button>
     </div>

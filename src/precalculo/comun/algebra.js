@@ -238,14 +238,16 @@ export function seSigueFactorizando(n) {
  *   "ilegible"    no se pudo leer
  */
 export function revisar(escrito, ejercicio) {
-  const { respuesta, errores = [], pideFactorizada = true } = ejercicio;
+  const { errores = [], pideFactorizada = true } = ejercicio;
+  const respuestas = ejercicio.respuestas || [ejercicio.respuesta];
   let arbol;
   try {
     arbol = leer(escrito);
   } catch {
     return { estado: "ilegible" };
   }
-  if (equivalentes(arbol, respuesta)) {
+  const respuesta = respuestas.find((r) => equivalentes(arbol, r));
+  if (respuesta) {
     if (!pideFactorizada) return { estado: "bien" };
     const fs = factores(arbol).filter((f) => !esConstante(f));
     const total = factores(arbol);

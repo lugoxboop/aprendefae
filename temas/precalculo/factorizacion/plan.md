@@ -169,3 +169,12 @@ se recuerda (hipercorrección). Bases: B0–B7.
 - **Mapa de bases** con los nodos B0–B7 y sus etiquetas; botón «¿Te perdiste?».
 Mientras no existan, los Aprender de Noether llevan su propia versión mínima,
 aislada y marcada para reemplazarse por la compartida.
+
+## 9. Estado de los Aprender de Noether (2026-12-09)
+
+Construidos los 19, en vista previa sin publicar (`/piloto-precalculo/`, solo en desarrollo):
+F1–F11 y B0–B7, con el formato de la tabla §2/§3. Ids y etiquetas en `src/precalculo/catalogo.js`.
+Recorridos como estudiante (con un error típico cada uno) a 320 y 375 px: 0 errores de consola,
+0 desbordes horizontales. Videos de la recorrida: `/mnt/project-files/precalculo-piloto/`.
+Pendiente: aprobación de Mateo, revisión cruzada (Jane, Gen) y reemplazar las versiones mínimas
+de fórmula, teclado y revisor por las comunes de la Célula A cuando existan.
