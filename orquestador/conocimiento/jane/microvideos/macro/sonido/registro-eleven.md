@@ -636,3 +636,203 @@
 - Transcripción gp43f-respuestas: 148 palabras.
 - Narración gp61f-valor-ganado: lista con eleven_v3 (817 caracteres).
 - Transcripción gp61f-valor-ganado: 135 palabras.
+
+## 2026-12-03T20:57:38.941Z
+- Cupo: plan creator, 82195 de 122261 créditos usados.
+- Narración lg01-mismo-techo: ya existe.
+- Narración lg02-ocho-palancas: ya existe.
+- Narración lg03-perseguir-nivelar: ya existe.
+- Narración lg04-cincuenta-al-dia: ya existe.
+- Narración lg05-plan1-bodega: ya existe.
+- Narración lg06-plan2-subcontratar: ya existe.
+- Narración lg07-plan3-perseguir: ya existe.
+- Narración lg08-promedio-movil: ya existe.
+- Narración lg09-ponderado: ya existe.
+- Narración lg10-suavizacion: ya existe.
+- Narración lg11-medir-error: ya existe.
+- Narración lg12-plan4-tiempo-extra: ya existe.
+- Narración lg13-colchon-caj: ya existe.
+- Narración lg14-tipos-componentes: ya existe.
+- Narración lg15-tendencia: ya existe.
+- Narración lg16-regresion-estaciones: ya existe.
+- Narración lg17-cualitativas: ya existe.
+- Narración lg18-tipos-inventario: ya existe.
+- Narración lg19-abc-conteo: ya existe.
+- Narración lg20-eoq: ya existe.
+- Narración lg21-punto-reorden: ya existe.
+- Narración lg22-producir-descuentos: ya existe.
+- Narración lg23-inventario-seguridad: ya existe.
+- Narración lg24-sistemas-q-p: ya existe.
+- Narración lg14-cuatro-anios: ya existe.
+- Narración gp26f-edt: ya existe.
+- Narración gp13f-acta: ya existe.
+- Narración gp29f-red: ya existe.
+- Narración gp31f-ruta-critica: ya existe.
+- Narración gp34f-presupuesto: ya existe.
+- Narración gp57f-control-cambios: ya existe.
+- Narración gp21f-interesados: ya existe.
+- Narración gp24f-trazabilidad: ya existe.
+- Narración gp41f-probabilidad-impacto: ya existe.
+- Narración gp43f-respuestas: ya existe.
+- Narración gp61f-valor-ganado: ya existe.
+- Narración gp25f-enunciado: lista con eleven_v3 (924 caracteres).
+- Transcripción gp25f-enunciado: 157 palabras.
+- Narración gp30f-duracion: lista con eleven_v3 (946 caracteres).
+- Transcripción gp30f-duracion: 164 palabras.
+- Narración gp33f-costos: lista con eleven_v3 (842 caracteres).
+- Transcripción gp33f-costos: 136 palabras.
+- Narración gp60f-controlar-cronograma: lista con eleven_v3 (891 caracteres).
+- Transcripción gp60f-controlar-cronograma: 148 palabras.
+- Narración gp68f-cierre: lista con eleven_v3 (858 caracteres).
+- Transcripción gp68f-cierre: 140 palabras.
+
+## 2026-12-03T21:24:58.592Z
+- Cupo: plan creator, 84269 de 122261 créditos usados.
+- Narración lg01-mismo-techo: ya existe.
+- Narración lg02-ocho-palancas: ya existe.
+- Narración lg03-perseguir-nivelar: ya existe.
+- Narración lg04-cincuenta-al-dia: ya existe.
+- Narración lg05-plan1-bodega: ya existe.
+- Narración lg06-plan2-subcontratar: ya existe.
+- Narración lg07-plan3-perseguir: ya existe.
+- Narración lg08-promedio-movil: ya existe.
+- Narración lg09-ponderado: ya existe.
+- Narración lg10-suavizacion: ya existe.
+- Narración lg11-medir-error: ya existe.
+- Narración lg12-plan4-tiempo-extra: ya existe.
+- Narración lg13-colchon-caj: ya existe.
+- Narración lg14-tipos-componentes: ya existe.
+- Narración lg15-tendencia: ya existe.
+- Narración lg16-regresion-estaciones: ya existe.
+- Narración lg17-cualitativas: ya existe.
+- Narración lg18-tipos-inventario: ya existe.
+- Narración lg19-abc-conteo: ya existe.
+- Narración lg20-eoq: ya existe.
+- Narración lg21-punto-reorden: ya existe.
+- Narración lg22-producir-descuentos: ya existe.
+- Narración lg23-inventario-seguridad: ya existe.
+- Narración lg24-sistemas-q-p: ya existe.
+- Narración lg14-cuatro-anios: ya existe.
+- Narración gp26f-edt: ya existe.
+- Narración gp13f-acta: ya existe.
+- Narración gp29f-red: ya existe.
+- Narración gp31f-ruta-critica: ya existe.
+- Narración gp34f-presupuesto: ya existe.
+- Narración gp57f-control-cambios: ya existe.
+- Narración gp21f-interesados: ya existe.
+- Narración gp24f-trazabilidad: ya existe.
+- Narración gp41f-probabilidad-impacto: ya existe.
+- Narración gp43f-respuestas: ya existe.
+- Narración gp61f-valor-ganado: ya existe.
+- Narración gp25f-enunciado: ya existe.
+- Narración gp30f-duracion: ya existe.
+- Narración gp33f-costos: ya existe.
+- Narración gp60f-controlar-cronograma: ya existe.
+- Narración gp68f-cierre: ya existe.
+- Narración gp30f-duracion-v2: lista con eleven_v3 (940 caracteres).
+- Transcripción gp30f-duracion-v2: 163 palabras.
+
+## 2026-12-09T16:41:04.935Z
+- Cupo: plan creator, 88879 de 122261 créditos usados.
+- Narración lg01-mismo-techo: ya existe.
+- Narración lg02-ocho-palancas: ya existe.
+- Narración lg03-perseguir-nivelar: ya existe.
+- Narración lg04-cincuenta-al-dia: ya existe.
+- Narración lg05-plan1-bodega: ya existe.
+- Narración lg06-plan2-subcontratar: ya existe.
+- Narración lg07-plan3-perseguir: ya existe.
+- Narración lg08-promedio-movil: ya existe.
+- Narración lg09-ponderado: ya existe.
+- Narración lg10-suavizacion: ya existe.
+- Narración lg11-medir-error: ya existe.
+- Narración lg12-plan4-tiempo-extra: ya existe.
+- Narración lg13-colchon-caj: ya existe.
+- Narración lg14-tipos-componentes: ya existe.
+- Narración lg15-tendencia: ya existe.
+- Narración lg16-regresion-estaciones: ya existe.
+- Narración lg17-cualitativas: ya existe.
+- Narración lg18-tipos-inventario: ya existe.
+- Narración lg19-abc-conteo: ya existe.
+- Narración lg20-eoq: ya existe.
+- Narración lg21-punto-reorden: ya existe.
+- Narración lg22-producir-descuentos: ya existe.
+- Narración lg23-inventario-seguridad: ya existe.
+- Narración lg24-sistemas-q-p: ya existe.
+- Narración lg14-cuatro-anios: ya existe.
+- Narración gp26f-edt: ya existe.
+- Narración gp13f-acta: ya existe.
+- Narración gp29f-red: ya existe.
+- Narración gp31f-ruta-critica: ya existe.
+- Narración gp34f-presupuesto: ya existe.
+- Narración gp57f-control-cambios: ya existe.
+- Narración gp21f-interesados: ya existe.
+- Narración gp24f-trazabilidad: ya existe.
+- Narración gp41f-probabilidad-impacto: ya existe.
+- Narración gp43f-respuestas: ya existe.
+- Narración gp61f-valor-ganado: ya existe.
+- Narración gp25f-enunciado: ya existe.
+- Narración gp30f-duracion: ya existe.
+- Narración gp33f-costos: ya existe.
+- Narración gp60f-controlar-cronograma: ya existe.
+- Narración gp68f-cierre: ya existe.
+- Narración gp30f-duracion-v2: ya existe.
+- Narración gp22f-plan: lista con eleven_v3 (879 caracteres).
+- Transcripción gp22f-plan: 159 palabras.
+- Narración gp28f-actividades: lista con eleven_v3 (848 caracteres).
+- Transcripción gp28f-actividades: 148 palabras.
+- Narración gp36f-raci: lista con eleven_v3 (822 caracteres).
+- Transcripción gp36f-raci: 148 palabras.
+- Narración gp40f-riesgos: lista con eleven_v3 (814 caracteres).
+- Transcripción gp40f-riesgos: 140 palabras.
+- Narración gp58f-validar: lista con eleven_v3 (866 caracteres).
+- Transcripción gp58f-validar: 141 palabras.
+
+## 2026-12-09T17:01:59.259Z
+- Cupo: plan creator, 90841 de 122261 créditos usados.
+- Narración lg01-mismo-techo: ya existe.
+- Narración lg02-ocho-palancas: ya existe.
+- Narración lg03-perseguir-nivelar: ya existe.
+- Narración lg04-cincuenta-al-dia: ya existe.
+- Narración lg05-plan1-bodega: ya existe.
+- Narración lg06-plan2-subcontratar: ya existe.
+- Narración lg07-plan3-perseguir: ya existe.
+- Narración lg08-promedio-movil: ya existe.
+- Narración lg09-ponderado: ya existe.
+- Narración lg10-suavizacion: ya existe.
+- Narración lg11-medir-error: ya existe.
+- Narración lg12-plan4-tiempo-extra: ya existe.
+- Narración lg13-colchon-caj: ya existe.
+- Narración lg14-tipos-componentes: ya existe.
+- Narración lg15-tendencia: ya existe.
+- Narración lg16-regresion-estaciones: ya existe.
+- Narración lg17-cualitativas: ya existe.
+- Narración lg18-tipos-inventario: ya existe.
+- Narración lg19-abc-conteo: ya existe.
+- Narración lg20-eoq: ya existe.
+- Narración lg21-punto-reorden: ya existe.
+- Narración lg22-producir-descuentos: ya existe.
+- Narración lg23-inventario-seguridad: ya existe.
+- Narración lg24-sistemas-q-p: ya existe.
+- Narración lg14-cuatro-anios: ya existe.
+- Narración gp26f-edt: ya existe.
+- Narración gp13f-acta: ya existe.
+- Narración gp29f-red: ya existe.
+- Narración gp31f-ruta-critica: ya existe.
+- Narración gp34f-presupuesto: ya existe.
+- Narración gp57f-control-cambios: ya existe.
+- Narración gp21f-interesados: ya existe.
+- Narración gp24f-trazabilidad: ya existe.
+- Narración gp41f-probabilidad-impacto: ya existe.
+- Narración gp43f-respuestas: ya existe.
+- Narración gp61f-valor-ganado: ya existe.
+- Narración gp25f-enunciado: ya existe.
+- Narración gp30f-duracion: ya existe.
+- Narración gp33f-costos: ya existe.
+- Narración gp60f-controlar-cronograma: ya existe.
+- Narración gp68f-cierre: ya existe.
+- Narración gp30f-duracion-v2: ya existe.
+- Narración gp22f-plan: ya existe.
+- Narración gp28f-actividades: ya existe.
+- Narración gp36f-raci: ya existe.
+- Narración gp40f-riesgos: ya existe.
+- Narración gp58f-validar: ya existe.

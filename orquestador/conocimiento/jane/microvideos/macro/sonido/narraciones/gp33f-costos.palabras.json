@@ -1,0 +1,685 @@
+{
+ "texto": "¿Cuánto cuesta el carrito? Al principio, Pía solo puede decir entre poco y mucho. Y es normal. Al inicio, el rango puede ir de -25 a +75%. Primero, Pía estima cada recurso: madera, tela, vitrina y mano de obra. Luego lo suma: 2 millones. Y agrega una reserva para contingencias, por si sube la tela. Con más información, el rango se cierra: de -5 a +10%. Ahora, una trampa. ¿2 millones es un número exacto? No. Toda estimación tiene un rango y se refina a medida que se sabe más. Por eso la acompaña su base: cómo se calculó, supuestos, restricciones, rango y confianza. Felicidades. Has estimado los costos del proyecto. ¿Para qué te sirve? Sabes cuánta plata pedir y cuánto te puedes equivocar. Ahora te toca. Estima el costo de tu proyecto con su rango.",
+ "palabras": [
+  {
+   "w": "¿Cuánto",
+   "ini": 0.04,
+   "fin": 0.32
+  },
+  {
+   "w": "cuesta",
+   "ini": 0.4,
+   "fin": 0.68
+  },
+  {
+   "w": "el",
+   "ini": 0.72,
+   "fin": 0.78
+  },
+  {
+   "w": "carrito?",
+   "ini": 0.84,
+   "fin": 1.26
+  },
+  {
+   "w": "Al",
+   "ini": 2.38,
+   "fin": 2.48
+  },
+  {
+   "w": "principio,",
+   "ini": 2.52,
+   "fin": 3.1
+  },
+  {
+   "w": "Pía",
+   "ini": 3.54,
+   "fin": 3.8
+  },
+  {
+   "w": "solo",
+   "ini": 3.9,
+   "fin": 4.1
+  },
+  {
+   "w": "puede",
+   "ini": 4.18,
+   "fin": 4.42
+  },
+  {
+   "w": "decir",
+   "ini": 4.46,
+   "fin": 4.8
+  },
+  {
+   "w": "entre",
+   "ini": 5.34,
+   "fin": 5.6
+  },
+  {
+   "w": "poco",
+   "ini": 5.72,
+   "fin": 6.04
+  },
+  {
+   "w": "y",
+   "ini": 6.38,
+   "fin": 6.44
+  },
+  {
+   "w": "mucho.",
+   "ini": 6.54,
+   "fin": 6.88
+  },
+  {
+   "w": "Y",
+   "ini": 7.7,
+   "fin": 7.76
+  },
+  {
+   "w": "es",
+   "ini": 7.82,
+   "fin": 7.92
+  },
+  {
+   "w": "normal.",
+   "ini": 7.96,
+   "fin": 8.34
+  },
+  {
+   "w": "Al",
+   "ini": 9.14,
+   "fin": 9.22
+  },
+  {
+   "w": "inicio,",
+   "ini": 9.26,
+   "fin": 9.68
+  },
+  {
+   "w": "el",
+   "ini": 10.14,
+   "fin": 10.22
+  },
+  {
+   "w": "rango",
+   "ini": 10.32,
+   "fin": 10.6
+  },
+  {
+   "w": "puede",
+   "ini": 10.7,
+   "fin": 10.94
+  },
+  {
+   "w": "ir",
+   "ini": 11.02,
+   "fin": 11.16
+  },
+  {
+   "w": "de",
+   "ini": 11.22,
+   "fin": 11.32
+  },
+  {
+   "w": "-25",
+   "ini": 11.34,
+   "fin": 12.44
+  },
+  {
+   "w": "a",
+   "ini": 12.86,
+   "fin": 12.9
+  },
+  {
+   "w": "+75%.",
+   "ini": 13.38,
+   "fin": 14.92
+  },
+  {
+   "w": "Primero,",
+   "ini": 16.059,
+   "fin": 16.42
+  },
+  {
+   "w": "Pía",
+   "ini": 16.88,
+   "fin": 17.22
+  },
+  {
+   "w": "estima",
+   "ini": 17.3,
+   "fin": 17.7
+  },
+  {
+   "w": "cada",
+   "ini": 17.8,
+   "fin": 18.02
+  },
+  {
+   "w": "recurso:",
+   "ini": 18.08,
+   "fin": 18.58
+  },
+  {
+   "w": "madera,",
+   "ini": 19.28,
+   "fin": 19.7
+  },
+  {
+   "w": "tela,",
+   "ini": 20.3,
+   "fin": 20.6
+  },
+  {
+   "w": "vitrina",
+   "ini": 21.1,
+   "fin": 21.6
+  },
+  {
+   "w": "y",
+   "ini": 21.98,
+   "fin": 22.04
+  },
+  {
+   "w": "mano",
+   "ini": 22.14,
+   "fin": 22.4
+  },
+  {
+   "w": "de",
+   "ini": 22.44,
+   "fin": 22.54
+  },
+  {
+   "w": "obra.",
+   "ini": 22.64,
+   "fin": 22.88
+  },
+  {
+   "w": "Luego",
+   "ini": 23.96,
+   "fin": 24.22
+  },
+  {
+   "w": "lo",
+   "ini": 24.26,
+   "fin": 24.34
+  },
+  {
+   "w": "suma:",
+   "ini": 24.44,
+   "fin": 24.7
+  },
+  {
+   "w": "2",
+   "ini": 25.48,
+   "fin": 25.68
+  },
+  {
+   "w": "millones.",
+   "ini": 25.74,
+   "fin": 26.28
+  },
+  {
+   "w": "Y",
+   "ini": 26.92,
+   "fin": 26.98
+  },
+  {
+   "w": "agrega",
+   "ini": 27.04,
+   "fin": 27.4
+  },
+  {
+   "w": "una",
+   "ini": 27.46,
+   "fin": 27.6
+  },
+  {
+   "w": "reserva",
+   "ini": 27.64,
+   "fin": 28.1
+  },
+  {
+   "w": "para",
+   "ini": 28.14,
+   "fin": 28.32
+  },
+  {
+   "w": "contingencias,",
+   "ini": 28.36,
+   "fin": 29.18
+  },
+  {
+   "w": "por",
+   "ini": 29.52,
+   "fin": 29.64
+  },
+  {
+   "w": "si",
+   "ini": 29.7,
+   "fin": 29.76
+  },
+  {
+   "w": "sube",
+   "ini": 29.86,
+   "fin": 30.04
+  },
+  {
+   "w": "la",
+   "ini": 30.1,
+   "fin": 30.16
+  },
+  {
+   "w": "tela.",
+   "ini": 30.24,
+   "fin": 30.5
+  },
+  {
+   "w": "Con",
+   "ini": 31.54,
+   "fin": 31.68
+  },
+  {
+   "w": "más",
+   "ini": 31.72,
+   "fin": 31.88
+  },
+  {
+   "w": "información,",
+   "ini": 31.94,
+   "fin": 32.619
+  },
+  {
+   "w": "el",
+   "ini": 33.02,
+   "fin": 33.14
+  },
+  {
+   "w": "rango",
+   "ini": 33.24,
+   "fin": 33.52
+  },
+  {
+   "w": "se",
+   "ini": 33.58,
+   "fin": 33.7
+  },
+  {
+   "w": "cierra:",
+   "ini": 33.76,
+   "fin": 34.1
+  },
+  {
+   "w": "de",
+   "ini": 34.88,
+   "fin": 34.96
+  },
+  {
+   "w": "-5",
+   "ini": 34.98,
+   "fin": 35.64
+  },
+  {
+   "w": "a",
+   "ini": 36.02,
+   "fin": 36.06
+  },
+  {
+   "w": "+10%.",
+   "ini": 36.5,
+   "fin": 37.6
+  },
+  {
+   "w": "Ahora,",
+   "ini": 38.78,
+   "fin": 39.06
+  },
+  {
+   "w": "una",
+   "ini": 39.34,
+   "fin": 39.5
+  },
+  {
+   "w": "trampa.",
+   "ini": 39.58,
+   "fin": 39.96
+  },
+  {
+   "w": "¿2",
+   "ini": 40.9,
+   "fin": 41.1
+  },
+  {
+   "w": "millones",
+   "ini": 41.16,
+   "fin": 41.76
+  },
+  {
+   "w": "es",
+   "ini": 41.96,
+   "fin": 42.08
+  },
+  {
+   "w": "un",
+   "ini": 42.14,
+   "fin": 42.26
+  },
+  {
+   "w": "número",
+   "ini": 42.32,
+   "fin": 42.6
+  },
+  {
+   "w": "exacto?",
+   "ini": 42.66,
+   "fin": 43.18
+  },
+  {
+   "w": "No.",
+   "ini": 44.38,
+   "fin": 44.52
+  },
+  {
+   "w": "Toda",
+   "ini": 45.4,
+   "fin": 45.62
+  },
+  {
+   "w": "estimación",
+   "ini": 45.68,
+   "fin": 46.36
+  },
+  {
+   "w": "tiene",
+   "ini": 46.42,
+   "fin": 46.68
+  },
+  {
+   "w": "un",
+   "ini": 46.72,
+   "fin": 46.82
+  },
+  {
+   "w": "rango",
+   "ini": 46.9,
+   "fin": 47.24
+  },
+  {
+   "w": "y",
+   "ini": 47.66,
+   "fin": 47.72
+  },
+  {
+   "w": "se",
+   "ini": 47.76,
+   "fin": 47.86
+  },
+  {
+   "w": "refina",
+   "ini": 47.92,
+   "fin": 48.42
+  },
+  {
+   "w": "a",
+   "ini": 48.48,
+   "fin": 48.52
+  },
+  {
+   "w": "medida",
+   "ini": 48.58,
+   "fin": 48.96
+  },
+  {
+   "w": "que",
+   "ini": 49,
+   "fin": 49.1
+  },
+  {
+   "w": "se",
+   "ini": 49.14,
+   "fin": 49.26
+  },
+  {
+   "w": "sabe",
+   "ini": 49.34,
+   "fin": 49.58
+  },
+  {
+   "w": "más.",
+   "ini": 49.64,
+   "fin": 49.9
+  },
+  {
+   "w": "Por",
+   "ini": 50.78,
+   "fin": 50.9
+  },
+  {
+   "w": "eso",
+   "ini": 50.94,
+   "fin": 51.16
+  },
+  {
+   "w": "la",
+   "ini": 51.22,
+   "fin": 51.3
+  },
+  {
+   "w": "acompaña",
+   "ini": 51.38,
+   "fin": 51.96
+  },
+  {
+   "w": "su",
+   "ini": 52,
+   "fin": 52.1
+  },
+  {
+   "w": "base:",
+   "ini": 52.16,
+   "fin": 52.5
+  },
+  {
+   "w": "cómo",
+   "ini": 53.24,
+   "fin": 53.44
+  },
+  {
+   "w": "se",
+   "ini": 53.48,
+   "fin": 53.58
+  },
+  {
+   "w": "calculó,",
+   "ini": 53.64,
+   "fin": 54.1
+  },
+  {
+   "w": "supuestos,",
+   "ini": 54.74,
+   "fin": 55.42
+  },
+  {
+   "w": "restricciones,",
+   "ini": 55.82,
+   "fin": 56.7
+  },
+  {
+   "w": "rango",
+   "ini": 57.24,
+   "fin": 57.62
+  },
+  {
+   "w": "y",
+   "ini": 58.02,
+   "fin": 58.06
+  },
+  {
+   "w": "confianza.",
+   "ini": 58.14,
+   "fin": 58.82
+  },
+  {
+   "w": "Felicidades.",
+   "ini": 60.02,
+   "fin": 60.76
+  },
+  {
+   "w": "Has",
+   "ini": 61.18,
+   "fin": 61.34
+  },
+  {
+   "w": "estimado",
+   "ini": 61.4,
+   "fin": 61.9
+  },
+  {
+   "w": "los",
+   "ini": 61.92,
+   "fin": 62.08
+  },
+  {
+   "w": "costos",
+   "ini": 62.14,
+   "fin": 62.5
+  },
+  {
+   "w": "del",
+   "ini": 62.54,
+   "fin": 62.66
+  },
+  {
+   "w": "proyecto.",
+   "ini": 62.7,
+   "fin": 63.18
+  },
+  {
+   "w": "¿Para",
+   "ini": 63.3,
+   "fin": 64.4
+  },
+  {
+   "w": "qué",
+   "ini": 64.44,
+   "fin": 64.54
+  },
+  {
+   "w": "te",
+   "ini": 64.58,
+   "fin": 64.68
+  },
+  {
+   "w": "sirve?",
+   "ini": 64.739,
+   "fin": 65.06
+  },
+  {
+   "w": "Sabes",
+   "ini": 66.08,
+   "fin": 66.4
+  },
+  {
+   "w": "cuánta",
+   "ini": 66.46,
+   "fin": 66.82
+  },
+  {
+   "w": "plata",
+   "ini": 66.88,
+   "fin": 67.16
+  },
+  {
+   "w": "pedir",
+   "ini": 67.2,
+   "fin": 67.52
+  },
+  {
+   "w": "y",
+   "ini": 67.88,
+   "fin": 67.98
+  },
+  {
+   "w": "cuánto",
+   "ini": 68.04,
+   "fin": 68.4
+  },
+  {
+   "w": "te",
+   "ini": 68.46,
+   "fin": 68.58
+  },
+  {
+   "w": "puedes",
+   "ini": 68.62,
+   "fin": 68.94
+  },
+  {
+   "w": "equivocar.",
+   "ini": 69,
+   "fin": 69.54
+  },
+  {
+   "w": "Ahora",
+   "ini": 70.72,
+   "fin": 70.96
+  },
+  {
+   "w": "te",
+   "ini": 71,
+   "fin": 71.1
+  },
+  {
+   "w": "toca.",
+   "ini": 71.16,
+   "fin": 71.48
+  },
+  {
+   "w": "Estima",
+   "ini": 72.04,
+   "fin": 72.44
+  },
+  {
+   "w": "el",
+   "ini": 72.48,
+   "fin": 72.58
+  },
+  {
+   "w": "costo",
+   "ini": 72.64,
+   "fin": 72.94
+  },
+  {
+   "w": "de",
+   "ini": 72.98,
+   "fin": 73.06
+  },
+  {
+   "w": "tu",
+   "ini": 73.1,
+   "fin": 73.2
+  },
+  {
+   "w": "proyecto",
+   "ini": 73.24,
+   "fin": 73.76
+  },
+  {
+   "w": "con",
+   "ini": 74.1,
+   "fin": 74.26
+  },
+  {
+   "w": "su",
+   "ini": 74.32,
+   "fin": 74.42
+  },
+  {
+   "w": "rango.",
+   "ini": 74.5,
+   "fin": 74.84
+  }
+ ]
+}

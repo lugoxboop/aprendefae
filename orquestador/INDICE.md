@@ -9,7 +9,7 @@ buscador (`node scripts/canon.mjs "<término>"`) → y solo al final abrir el
 archivo, y solo si vas a editarlo.** Quien cree, mueva o renombre un documento
 **actualiza su línea aquí en el mismo cambio**.
 
-Última actualización: 2026-12-01 (Erwin).
+Última actualización: 2026-12-09 (Miku).
 
 ---
 
@@ -78,6 +78,7 @@ archivo, y solo si vas a editarlo.** Quien cree, mueva o renombre un documento
 | `orquestador/conocimiento/roles/` (5) | Definiciones de rol (células, compilación, gen, levi, xeno) | Al capacitar o revisar un rol |
 | `.claude/skills/gen-disenador-actividades/` | Skill de **Gen**, el diseñador de **actividades (los Hacer)**: convierte un tema en actividades lúdicas y muy visuales | Al diseñar o rediseñar actividades |
 | `.claude/skills/jane-aprender-animaciones/` | Skill de **Jane**, directora de **Aprender y animación**: microvideos con narrador y mascotas que actúan, escenas interactivas (Remotion/Manim), con la guía de estilo | Al hacer Aprender, animaciones o microvideos |
+| `.claude/skills/noether-aprender-interactivos/` | Skill de **Noether** (dorado), director de los **Aprender que NO son video** (explicaciones interactivas, simuladores, ejemplos resueltos, fichas) y **arquitecto de cada tema** (arma el `plan.md`); trae las 10 reglas de matemáticas | Al llegar un tema nuevo, un Aprender interactivo o un simulador |
 | `.claude/skills/contenido-instagram/` | Skill de **Nino**, el **agente de contenido de Instagram** (marca): investiga tendencias, propone ideas, produce y publica Reels/carruseles/historias con las mascotas, todo por API | Al trabajar el contenido o las redes de AprendeFAE |
 | `.claude/skills/animacion-instagram/` | Manual técnico de animación para Instagram (lo escribió Jane): formatos, zonas seguras, guion, voz Brian por API, Remotion, sonido, render y mascotas | Al producir cualquier pieza de Instagram (la usa Nino) |
 | `orquestador/conocimiento/herramientas.md` | Las herramientas y sondas de la casa (qué mide cada una) | Antes de medir |

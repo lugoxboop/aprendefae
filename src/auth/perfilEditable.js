@@ -61,7 +61,7 @@ export const COLUMNAS_PERFIL =
   "mascota_especie, mascota_nombre, mascota_paleta, mascota_ojos, " +
   /* 0174: el cuerpo a medida (complexión y cabeza, de -2 a 2). */
   "mascota_complexion, mascota_cabeza, " +
-  /* 0180: macho o hembra (hembra = pestañas). */
+  /* 0181: macho o hembra (hembra = pestañas). */
   "mascota_sexo";
 
 /** Solo las columnas editables del cambio, con los textos sin espacios en los extremos. */

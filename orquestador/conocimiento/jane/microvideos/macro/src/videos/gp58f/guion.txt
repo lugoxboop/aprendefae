@@ -1,0 +1,12 @@
+Pía terminó el pastel de bodas que encargó Carmen. ¿Ya está listo?
+No del todo: falta que Carmen lo acepte.
+Primero, Pía saca los criterios de aceptación: tres pisos, sin nueces, flores blancas.
+Luego, Carmen inspecciona: mide, examina y compara contra cada criterio.
+Tres pisos: sí. Sin nueces: sí. Flores blancas… son rosadas.
+Ahora, una trampa. Calidad ya revisó el pastel. ¿Entonces ya está aceptado?
+No. Controlar la calidad revisa que esté correcto. Validar el alcance es que el cliente lo acepte.
+Lo que cumple, se firma: son los entregables aceptados.
+Lo que no, se documenta con sus razones, y puede pedir un cambio para reparar el defecto.
+Felicidades: has validado el alcance.
+¿Para qué te sirve? Cada entrega queda aceptada por escrito, y nadie discute después.
+Ahora te toca: escribe tres criterios de aceptación para algo que vas a entregar.
