@@ -67,11 +67,11 @@ function Inicio({ t }) {
   const cam = mover(t, { s: 1.08, x: 540, y: 980 }, [{ a: S(2) - 0.3, b: S(2) + 0.6, s: 1.0, x: 540, y: 920 }]);
   return (
     <EscenaV3 cam={cam} mundo="taller" t={t} dx={g.dx} dy={g.dy}>
-      <Globo x={760} y={240} w={500} txt="«¡ponle una sombrilla!»" p={rampa(t, M.sombrilla - 0.9, 0.3)} cx={880} tam={42} />
-      <Globo x={300} y={250} w={440} txt="«¡y una nevera!»" p={rampa(t, M.nevera - 0.6, 0.3)} cx={190} tam={42} />
+      <Globo x={760} y={240} w={500} txt="«¡ponle una sombrilla!»" p={rampa(t, M.sombrilla - 0.9, 0.3) * (1 - rampa(t, M.alcance2 - 0.8, 0.3))} cx={880} tam={42} />
+      <Globo x={300} y={250} w={440} txt="«¡y una nevera!»" p={rampa(t, M.nevera - 0.6, 0.3) * (1 - rampa(t, M.alcance2 - 0.8, 0.3))} cx={190} tam={42} />
       <Carrito x={540} y={1160} t={t} sombrilla={rampa(t, M.sombrilla - 0.3, 0.6)} nevera={rampa(t, M.nevera - 0.2, 0.6)} />
       <Rotulo x={540} y={560} txt="❓ ¿quién decide qué entra?" p={rampa(t, M.decide - 0.4, 0.35)} tam={54} fondo="#FFF0C8" giro={-2} />
-      <Chip x={540} y={420} ic="📘" txt="reglas del alcance: ninguna" p={rampa(t, M.alcance2 - 0.5, 0.35)} tam={46} fondo="#FFE1D8" marca={ROJO3} giro={2} />
+      <Chip x={540} y={330} ic="📘" txt="reglas del alcance: ninguna" p={rampa(t, M.alcance2 - 0.5, 0.35)} tam={46} fondo="#FFE1D8" marca={ROJO3} giro={2} />
       <Actor esp={CARMEN.esp} x={880} y={1640} t={t} alto={380} semilla={CARMEN.semilla} cara="feliz" bi={-90 * pulso(t, M.sombrilla - 0.9, 1)} />
       <Actor esp={RAMON.esp} x={190} y={1640} t={t} alto={380} semilla={RAMON.semilla} cara="feliz" bd={-90 * pulso(t, M.nevera - 0.6, 1)} />
       <Actor esp={PIA.esp} x={540} y={1700} t={t} alto={300} semilla={PIA.semilla} cara={t > M.decide - 0.4 ? "triste" : "tranquila"} />

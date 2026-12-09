@@ -118,7 +118,7 @@ function PlanPlano({ t }) {
       <Chip x={760} y={790} ic="🔄" txt="cada viernes" p={rampa(t, M.viernes - 0.5, 0.35) * f5} tam={52} fondo="#FFF0C8" giro={3} />
       <Medidor x={540} y={700} w={820} p={f6} t={t} aguja={aguja} brilloRojo={pulso(t, M.actua6 - 0.3, 0.8)} />
       <Chip x={760} y={640} ic="🚨" txt="> 10 %: se actúa" p={rampa(t, M.actua6 - 0.4, 0.3) * (1 - rampa(t, M.trampa - 0.4, 0.3))} tam={44} fondo="#FFE1D8" marca={ROJO3} giro={2} />
-      <Chip x={540} y={1050} ic="👀" txt="5 %: se vigila" p={okZona * f6} tam={54} fondo="#DDF5E6" marca={VERDE3} giro={-2} />
+      <Chip x={540} y={620} ic="👀" txt="5 %: se vigila" p={okZona * f6} tam={54} fondo="#DDF5E6" marca={VERDE3} giro={-2} />
       <Actor esp={RAMON.esp} x={enReto ? 110 : 150} y={1620} t={t} alto={350} semilla={RAMON.semilla} cara="feliz" op={enReto ? 0.5 : 1} bd={-80 * pulso(t, M.viernes - 0.5, 1)} />
       <Actor esp={PIA.esp} x={enReto ? 990 : 930} y={1620} t={t} alto={380} semilla={PIA.semilla} cara={t > M.no && t < E(8) ? "guino" : "feliz"}
         bd={-90 * pulso(t, M.unidad - 0.3, 1) - 80 * pulso(t, M.umbral - 0.3, 1)} />

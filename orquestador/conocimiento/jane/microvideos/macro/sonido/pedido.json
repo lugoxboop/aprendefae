@@ -441,6 +441,36 @@
       "voz": "jBlmi27XRORxjPquUeCh",
       "modelo": "eleven_v3",
       "texto": "Ramón pregunta: ¿qué tan probable es terminar a tiempo? Una matriz de colores no da ese número.\n\nHace falta medirlo con números.\n\nPrimero, Pía le da a cada tarea un rango: el toldo tarda entre dos y cinco días.\n\nLuego, el computador elige un valor al azar en cada rango y calcula la fecha final.\n\nY lo repite mil veces. Cada resultado cae como un punto.\n\nAl acumularlos, dibujan una curva en S: la probabilidad de terminar antes de cada fecha.\n\nAhora, una trampa. La meta es el día veinte, y la curva marca treinta por ciento. ¿Vamos bien?\n\nNo. Solo tres de cada diez simulaciones llegan a tiempo. Hace falta una reserva o un cambio.\n\nFelicidades: has hecho una simulación de Monte Carlo, el corazón del análisis cuantitativo de riesgos.\n\nSu resultado va al informe de riesgos. Y el diagrama de tornado muestra qué riesgo mueve más la fecha.\n\n¿Para qué te sirve? Cambias «creo que llegamos» por «hay un treinta por ciento».\n\nAhora te toca: piensa qué riesgo movería más la fecha de tu proyecto."
+    },
+    {
+      "id": "gp46f-incidentes",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "La feria empezó y, a media mañana, se daña la batidora. ¿Quién la arregla, y para cuándo?\n\nSi nadie lo anota, se olvida.\n\nPrimero, Pía escribe el incidente: la batidora no gira.\n\nLuego, le pone prioridad: alta, porque sin masa no hay pan.\n\nY anota quién lo resuelve y para cuándo: Ramón, antes de las once.\n\nAhora, una trampa. ¿Ramón puede comprar una batidora nueva, más cara, sin preguntar?\n\nNo. Si eso cambia el presupuesto, primero va una solicitud de cambio.\n\nFelicidades: has creado el registro de incidentes.\n\nSale de dirigir y gestionar el trabajo, junto con los entregables y los datos de desempeño.\n\n¿Para qué te sirve? Ningún problema se queda sin dueño.\n\nAhora te toca: escribe un incidente de tu proyecto, con su prioridad y su responsable."
+    },
+    {
+      "id": "gp47f-lecciones",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Carmen sabe cuándo el pan está listo con solo mirarlo. Pero eso no está escrito en ningún lado.\n\nSi Carmen falta, nadie sabe hacerlo.\n\nPrimero, Pía escribe lo que sí se puede escribir: la receta. Eso es conocimiento explícito.\n\nEl ojo de Carmen es tácito: difícil de poner en palabras. Se aprende mirando y haciendo juntos.\n\nLuego, Pía anota qué pasó: un día el pan salió crudo, y se perdieron veinte panes.\n\nY qué recomiendan: medir el tiempo del horno y revisar el color.\n\nAhora, una trampa. ¿Esto se escribe solo al final del proyecto?\n\nNo. Se empieza temprano y se actualiza durante todo el proyecto.\n\nFelicidades: has creado el registro de lecciones aprendidas.\n\nAl cierre, pasa al repositorio de lecciones aprendidas de la organización.\n\n¿Para qué te sirve? Lo que aprendió uno, lo sabe todo el equipo.\n\nAhora te toca: escribe una lección aprendida de un proyecto que ya hayas hecho."
+    },
+    {
+      "id": "gp48f-auditoria",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "El plan dice cómo debe salir el pan. Pero, ¿el equipo lo está siguiendo?\n\nRevisar pan por pan no basta: hay que revisar cómo se trabaja.\n\nPrimero, llega alguien de fuera del equipo: Don Tito.\n\nRevisa el proceso: ¿pesan la masa? ¿Anotan el tiempo del horno?\n\nEncuentra una buena práctica: Ramón pesa cada pan. Y una brecha: nadie anota el tiempo.\n\nAhora, una trampa. ¿La auditoría la debe hacer alguien del mismo equipo?\n\nPor lo general, no. Suele hacerla alguien externo al proyecto, para mirar con otros ojos.\n\nFelicidades: has hecho una auditoría de calidad.\n\nSus hallazgos van al informe de calidad, con las mejoras recomendadas.\n\n¿Para qué te sirve? Corriges cómo se trabaja antes de que salgan panes malos.\n\nAhora te toca: piensa quién podría auditar tu proyecto, y qué revisaría."
+    },
+    {
+      "id": "gp49f-asignaciones",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "La feria crece. Pía necesita un ayudante más, y hay tres candidatos.\n\n¿A quién elige? Escoger a ojo puede salir caro.\n\nPrimero, elige criterios: disponibilidad, costo y experiencia.\n\nLuego les da peso: la disponibilidad vale el doble.\n\nY califica a cada uno del uno al cinco. Ramón suma diecisiete puntos; Carmen, doce.\n\nAhora, una trampa. Carmen es la que cobra menos. ¿Gana ella?\n\nNo. Gana quien suma más con todos los criterios y sus pesos: Ramón.\n\nFelicidades: has creado las asignaciones del equipo del proyecto.\n\nCada persona, con su rol y sus responsabilidades.\n\nY aparte, el calendario de recursos: Ramón trabaja de jueves a domingo, y el horno extra llega el viernes.\n\n¿Para qué te sirve? Cada puesto tiene a la persona correcta, cuando hace falta.\n\nAhora te toca: elige tres criterios para escoger a una persona de tu equipo."
+    },
+    {
+      "id": "gp50f-tuckman",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "El equipo de Pía es nuevo. Cada uno trabaja por su lado y casi no hablan.\n\n¿Cómo se vuelve un equipo de verdad?\n\nPrimero, se conocen. Esa es la formación.\n\nLuego chocan: Ramón quiere hornear temprano; Carmen, tarde. Eso es la turbulencia.\n\nY acuerdan reglas: aprenden a confiar. Es la normalización.\n\nDespués funcionan como una sola unidad: el desempeño. Y al final, la disolución: terminan y se despiden.\n\nAhora, una trampa. ¿Un equipo siempre sube, y nunca baja?\n\nNo. Puede estancarse en una etapa, o volver a una anterior.\n\nFelicidades: has recorrido la escalera de Tuckman.\n\n¿Para qué te sirve? Sabes en qué etapa está tu equipo, y cómo ayudarlo a avanzar.\n\nAhora te toca: ¿en qué etapa de Tuckman está hoy tu equipo?"
     }
   ],
   "efectos": [

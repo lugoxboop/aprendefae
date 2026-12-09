@@ -1,0 +1,12 @@
+Carmen sabe cuándo el pan está listo con solo mirarlo. Pero eso no está escrito en ningún lado.
+Si Carmen falta, nadie sabe hacerlo.
+Primero, Pía escribe lo que sí se puede escribir: la receta. Eso es conocimiento explícito.
+El ojo de Carmen es tácito: difícil de poner en palabras. Se aprende mirando y haciendo juntos.
+Luego, Pía anota qué pasó: un día el pan salió crudo, y se perdieron veinte panes.
+Y qué recomiendan: medir el tiempo del horno y revisar el color.
+Ahora, una trampa. ¿Esto se escribe solo al final del proyecto?
+No. Se empieza temprano y se actualiza durante todo el proyecto.
+Felicidades: has creado el registro de lecciones aprendidas.
+Al cierre, pasa al repositorio de lecciones aprendidas de la organización.
+¿Para qué te sirve? Lo que aprendió uno, lo sabe todo el equipo.
+Ahora te toca: escribe una lección aprendida de un proyecto que ya hayas hecho.
