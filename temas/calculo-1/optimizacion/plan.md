@@ -23,7 +23,7 @@ campaña que minimiza el costo por voto.
 | O6 | **Formas indeterminadas y regla de l'Hospital** | Derivar el cociente con la regla del cociente; aplicarla sin 0/0 o ∞/∞ | **PyR** «¿sirve l'Hospital aquí?» (un caso que no es indeterminado) + **ER** | T7 M5, T9 | `calculo-1/lhospital` |
 | O7 | **Trazado de curvas** (dominio, cortes, simetría, asíntotas, f′, f″) | Saltar pasos o hacerlos en desorden | **ER** de una curva completa con la **lista de Stewart** como checklist que se va marcando; la curva se arma por capas | O3–O6, T7 | `calculo-1/trazado-curvas` |
 | O8 | **Optimización: aplicaciones en negocios y economía** (plantear, derivar, verificar) | No verificar que es máximo; optimizar la variable equivocada | **ER** que se retira con el recaudo y el costo por voto + **VID** de Jane (el problema que se plantea) + **SIM** del recaudo vs tasa | O2, O5, T10 | `calculo-1/optimizacion` |
-| O9 | **Aversión al riesgo** con la derivada: utilidad cóncava (u″ < 0) averso, lineal neutral, convexa amante | Confundir la forma con el nivel de utilidad | **SIM**: dos premios con la misma ganancia esperada; la cuerda vs. la curva muestra por qué el cóncavo prefiere lo seguro + **FI** de clasificación. *(Pendiente de Mateo: §7)* | O4 | `calculo-1/aversion-riesgo` |
+| O9 | **Aversión al riesgo** con la derivada: utilidad cóncava (u″ < 0) averso, lineal neutral, convexa amante | Confundir la forma con el nivel de utilidad | **SIM**: dos premios con la misma ganancia esperada; la cuerda vs. la curva muestra por qué el cóncavo prefiere lo seguro + **FI** de clasificación. *(Confirmado por Mateo, §7)* | O4 | `calculo-1/aversion-riesgo` |
 
 ### Errores típicos
 
@@ -59,6 +59,5 @@ concavidad vs crecimiento. Formatos: PyR para las intuiciones falsas, SIM para l
 procedimientos largos (trazado y optimización, efecto del ejemplo resuelto y retirada).
 **Jane.** _(pendiente)_ · **Gen.** _(pendiente)_
 
-## 7. Pregunta para Mateo
-O9 (aversión al riesgo) está en las competencias y resultados del programa, pero en ninguna sesión. Queda planeada al
-final; se construye solo si Mateo confirma que entra.
+## 7. Decisión de Mateo (2026-12-09)
+O9 (aversión al riesgo) **entra**, al final del tema, aunque no tenga sesión propia en el programa.

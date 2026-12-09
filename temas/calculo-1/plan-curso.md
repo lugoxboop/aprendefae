@@ -146,7 +146,10 @@ Lotes de Noether (cada lote: construir, autoevaluar contra el Kit, recorrer a 32
 5. **T9.**
 6. **T10 + T11.**
 
-## 8. Preguntas para Mateo (no bloquean: avanzo con lo que dice el programa)
+## 8. Preguntas para Mateo — respondidas el 2026-12-09
+
+> **Decidido por Mateo (9-dic):** 1) la aversión al riesgo **sí entra**, al final de T11 (O9); 2) derivadas de seno y coseno en **un solo Aprender corto** (G5). La 3 sigue como está.
+
 
 1. **Aversión al riesgo.** Está en las competencias y en los resultados de aprendizaje («clasifica los
    diferentes tipos de aversión al riesgo haciendo uso de la derivada»), pero **no aparece en ninguna
