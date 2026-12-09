@@ -1,0 +1,12 @@
+Ramón cree que Carmen compra la harina. Carmen cree que Ramón. El lunes, no hay harina.
+Nadie sabía quién hacía qué.
+Primero, Pía pone las tareas en filas y las personas en columnas.
+Luego, en cada cruce, una letra. R: quién lo hace. A: quién responde al final.
+C: a quién se consulta. I: a quién se informa.
+Harina: Ramón la compra, Pía responde, Carmen es consultada y el equipo, informado.
+Ahora, una trampa. ¿Pueden dos personas tener la A en la misma tarea?
+No. Una sola persona responde por cada tarea, para que no haya dudas.
+Felicidades: has creado una matriz RACI.
+Es parte del plan de gestión de los recursos, junto con el acta de constitución del equipo.
+¿Para qué te sirve? Cada tarea tiene dueño, y nadie se queda esperando al otro.
+Ahora te toca: arma la matriz RACI de tres tareas de tu proyecto.
