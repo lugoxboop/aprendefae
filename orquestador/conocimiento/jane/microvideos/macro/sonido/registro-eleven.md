@@ -838,6 +838,7 @@
 - Narración gp58f-validar: ya existe.
 
 ## 2026-12-09T18:28:58.704Z
+## 2026-12-09T18:39:15.004Z
 - Cupo: plan creator, 92887 de 122261 créditos usados.
 - Narración lg01-mismo-techo: ya existe.
 - Narración lg02-ocho-palancas: ya existe.
@@ -889,6 +890,11 @@
 
 ## 2026-12-09T18:57:52.975Z
 - Cupo: plan creator, 93950 de 122261 créditos usados.
+- Narración pc07f-metodo-ac: lista con eleven_v3 (1247 caracteres).
+- Transcripción pc07f-metodo-ac: 219 palabras.
+
+## 2026-12-09T18:41:47.940Z
+- Cupo: plan creator, 93470 de 122261 créditos usados.
 - Narración lg01-mismo-techo: ya existe.
 - Narración lg02-ocho-palancas: ya existe.
 - Narración lg03-perseguir-nivelar: ya existe.
@@ -936,3 +942,6 @@
 - Narración gp36f-raci: ya existe.
 - Narración gp40f-riesgos: ya existe.
 - Narración gp58f-validar: ya existe.
+- Narración pc07f-metodo-ac: ya existe.
+- Narración pc07f-metodo-ac-v2: lista con eleven_v3 (1026 caracteres).
+- Transcripción pc07f-metodo-ac-v2: 180 palabras.

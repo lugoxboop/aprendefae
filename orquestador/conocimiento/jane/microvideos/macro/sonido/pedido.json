@@ -381,6 +381,18 @@
       "voz": "jBlmi27XRORxjPquUeCh",
       "modelo": "eleven_v3",
       "texto": "Pía terminó el pastel de bodas que encargó Carmen. ¿Ya está listo?\n\nNo del todo: falta que Carmen lo acepte.\n\nPrimero, Pía saca los criterios de aceptación: tres pisos, sin nueces, flores blancas.\n\nLuego, Carmen inspecciona: mide, examina y compara contra cada criterio.\n\nTres pisos: sí. Sin nueces: sí. Flores blancas… son rosadas.\n\nAhora, una trampa. Calidad ya revisó el pastel. ¿Entonces ya está aceptado?\n\nNo. Controlar la calidad revisa que esté correcto. Validar el alcance es que el cliente lo acepte.\n\nLo que cumple, se firma: son los entregables aceptados.\n\nLo que no, se documenta con sus razones, y puede pedir un cambio para reparar el defecto.\n\nFelicidades: has validado el alcance.\n\n¿Para qué te sirve? Cada entrega queda aceptada por escrito, y nadie discute después.\n\nAhora te toca: escribe tres criterios de aceptación para algo que vas a entregar."
+    },
+    {
+      "id": "pc07f-metodo-ac",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Teo tiene dos baldosas grandes, siete tiras y tres cuadritos. Quiere un piso rectangular sin que le sobre ninguna.\n\nEn símbolos: dos equis al cuadrado, más siete equis, más tres. ¿Cuánto mide cada lado?\n\nFactorizar es eso: tienes el área y buscas los lados.\n\nCon un dos delante, el truco de siempre no basta. Primero multiplicas a por c, el dos por el tres: seis.\n\nAhora, dos números que multipliquen seis y sumen siete. ¿Tres y cuatro, o uno y seis?\n\nUno y seis. Tres y cuatro suman siete, pero multiplican doce.\n\nCon ellos partes las siete equis: una equis más seis equis. Vale lo mismo, pero ahora hay cuatro términos.\n\nAgrupas de a dos y sacas el factor común. De los primeros sale equis: equis por, dos equis más uno.\n\nDe los otros sale tres: tres por, dos equis más uno. ¡El mismo paréntesis!\n\nEse paréntesis repetido sale al frente: dos equis más uno, por, equis más tres.\n\nCompruébalo en el piso: dos equis más uno de alto, equis más tres de ancho. No sobra ninguna baldosa.\n\nEl error de siempre: hallar el uno y el seis, y escribir equis más uno, por, equis más seis.\n\nMultiplica de vuelta: da equis al cuadrado más siete equis más seis. Se perdió el dos.\n\nPor eso, primero a por c, y al final, comprueba. Ahora te toca con otros números."
+    },
+    {
+      "id": "pc07f-metodo-ac-v2",
+      "voz": "jBlmi27XRORxjPquUeCh",
+      "modelo": "eleven_v3",
+      "texto": "Teo tiene dos baldosas grandes, siete tiras y tres cuadritos, y quiere un piso rectangular sin que sobre ninguna.\n\nEn símbolos: dos equis al cuadrado, más siete equis, más tres. ¿Qué lados tiene?\n\nFactorizar es eso: del área, a los lados.\n\nCon un dos delante, primero multiplicas a por c: dos por tres, seis.\n\nDos números que multipliquen seis y sumen siete. ¿Tres y cuatro, o uno y seis?\n\nUno y seis: tres por cuatro da doce.\n\nCon ellos partes siete equis en equis más seis equis. Vale lo mismo, pero ahora son cuatro términos.\n\nDe los dos primeros sacas el factor común equis: equis por, dos equis más uno.\n\nDe los otros, el tres: tres por, dos equis más uno. ¡El mismo paréntesis!\n\nSale al frente: dos equis más uno, por, equis más tres.\n\nEn el piso: dos equis más uno de alto, equis más tres de ancho. No sobra nada.\n\nEl error de siempre: escribir equis más uno, por, equis más seis.\n\nMultiplica de vuelta: equis al cuadrado más siete equis más seis. Se perdió el dos.\n\nPrimero a por c; al final, comprueba. Ahora te toca."
     }
   ],
   "efectos": [
