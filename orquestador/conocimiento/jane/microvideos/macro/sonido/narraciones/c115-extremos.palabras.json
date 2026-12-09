@@ -1,0 +1,680 @@
+{
+ "texto": "La tensión entre dos países subió, bajó y volvió a subir. ¿Cuándo tocó techo? El índice de Inés: T al cubo menos 6T al cuadrado más 9T más 10. En un techo o en un piso, la pendiente es cero. Derivas: 3T al cuadrado menos 12T más 9 igual a cero. Factorizas: 3 por T menos 1 por T menos 3. Puntos críticos: 1 y 3. ¿Techo o piso? Lo dice la segunda derivada: 6T menos 12. En 1 da -6. ¿Techo o piso? Techo. La curva se dobla hacia abajo. Máximo local: 14. En 3 da +6. Se dobla hacia arriba. Mínimo local: 10. El error de siempre: creer que todo punto crítico es techo o piso. T al cubo en cero no es ninguno. Deriva, iguala a cero y clasifica. Ahora te toca.",
+ "palabras": [
+  {
+   "w": "La",
+   "ini": 0.08,
+   "fin": 0.14
+  },
+  {
+   "w": "tensión",
+   "ini": 0.2,
+   "fin": 0.56
+  },
+  {
+   "w": "entre",
+   "ini": 0.6,
+   "fin": 0.82
+  },
+  {
+   "w": "dos",
+   "ini": 0.86,
+   "fin": 1
+  },
+  {
+   "w": "países",
+   "ini": 1.1,
+   "fin": 1.62
+  },
+  {
+   "w": "subió,",
+   "ini": 1.94,
+   "fin": 2.46
+  },
+  {
+   "w": "bajó",
+   "ini": 2.66,
+   "fin": 3.04
+  },
+  {
+   "w": "y",
+   "ini": 3.34,
+   "fin": 3.42
+  },
+  {
+   "w": "volvió",
+   "ini": 3.46,
+   "fin": 3.86
+  },
+  {
+   "w": "a",
+   "ini": 3.88,
+   "fin": 3.94
+  },
+  {
+   "w": "subir.",
+   "ini": 4.019,
+   "fin": 4.36
+  },
+  {
+   "w": "¿Cuándo",
+   "ini": 5.1,
+   "fin": 5.42
+  },
+  {
+   "w": "tocó",
+   "ini": 5.5,
+   "fin": 5.72
+  },
+  {
+   "w": "techo?",
+   "ini": 5.8,
+   "fin": 6.12
+  },
+  {
+   "w": "El",
+   "ini": 7.34,
+   "fin": 7.42
+  },
+  {
+   "w": "índice",
+   "ini": 7.5,
+   "fin": 7.9
+  },
+  {
+   "w": "de",
+   "ini": 7.92,
+   "fin": 8
+  },
+  {
+   "w": "Inés:",
+   "ini": 8.06,
+   "fin": 8.46
+  },
+  {
+   "w": "T",
+   "ini": 9.1,
+   "fin": 9.22
+  },
+  {
+   "w": "al",
+   "ini": 9.28,
+   "fin": 9.4
+  },
+  {
+   "w": "cubo",
+   "ini": 9.48,
+   "fin": 9.76
+  },
+  {
+   "w": "menos",
+   "ini": 10.4,
+   "fin": 10.78
+  },
+  {
+   "w": "6T",
+   "ini": 10.86,
+   "fin": 11.36
+  },
+  {
+   "w": "al",
+   "ini": 11.4,
+   "fin": 11.48
+  },
+  {
+   "w": "cuadrado",
+   "ini": 11.54,
+   "fin": 12.04
+  },
+  {
+   "w": "más",
+   "ini": 12.62,
+   "fin": 12.82
+  },
+  {
+   "w": "9T",
+   "ini": 13.06,
+   "fin": 13.64
+  },
+  {
+   "w": "más",
+   "ini": 14.2,
+   "fin": 14.36
+  },
+  {
+   "w": "10.",
+   "ini": 14.42,
+   "fin": 14.76
+  },
+  {
+   "w": "En",
+   "ini": 15.84,
+   "fin": 15.92
+  },
+  {
+   "w": "un",
+   "ini": 15.96,
+   "fin": 16.059
+  },
+  {
+   "w": "techo",
+   "ini": 16.14,
+   "fin": 16.46
+  },
+  {
+   "w": "o",
+   "ini": 16.64,
+   "fin": 16.72
+  },
+  {
+   "w": "en",
+   "ini": 16.74,
+   "fin": 16.82
+  },
+  {
+   "w": "un",
+   "ini": 16.88,
+   "fin": 16.96
+  },
+  {
+   "w": "piso,",
+   "ini": 17.02,
+   "fin": 17.32
+  },
+  {
+   "w": "la",
+   "ini": 17.62,
+   "fin": 17.7
+  },
+  {
+   "w": "pendiente",
+   "ini": 17.76,
+   "fin": 18.34
+  },
+  {
+   "w": "es",
+   "ini": 18.38,
+   "fin": 18.52
+  },
+  {
+   "w": "cero.",
+   "ini": 18.6,
+   "fin": 18.86
+  },
+  {
+   "w": "Derivas:",
+   "ini": 20.04,
+   "fin": 20.54
+  },
+  {
+   "w": "3T",
+   "ini": 21.32,
+   "fin": 21.78
+  },
+  {
+   "w": "al",
+   "ini": 21.84,
+   "fin": 21.92
+  },
+  {
+   "w": "cuadrado",
+   "ini": 21.98,
+   "fin": 22.46
+  },
+  {
+   "w": "menos",
+   "ini": 22.78,
+   "fin": 23.08
+  },
+  {
+   "w": "12T",
+   "ini": 23.2,
+   "fin": 23.78
+  },
+  {
+   "w": "más",
+   "ini": 24.3,
+   "fin": 24.48
+  },
+  {
+   "w": "9",
+   "ini": 24.58,
+   "fin": 24.88
+  },
+  {
+   "w": "igual",
+   "ini": 25.54,
+   "fin": 25.84
+  },
+  {
+   "w": "a",
+   "ini": 25.86,
+   "fin": 25.9
+  },
+  {
+   "w": "cero.",
+   "ini": 25.98,
+   "fin": 26.22
+  },
+  {
+   "w": "Factorizas:",
+   "ini": 27.1,
+   "fin": 27.76
+  },
+  {
+   "w": "3",
+   "ini": 28.34,
+   "fin": 28.66
+  },
+  {
+   "w": "por",
+   "ini": 29.18,
+   "fin": 29.32
+  },
+  {
+   "w": "T",
+   "ini": 29.46,
+   "fin": 29.58
+  },
+  {
+   "w": "menos",
+   "ini": 29.66,
+   "fin": 29.94
+  },
+  {
+   "w": "1",
+   "ini": 30.04,
+   "fin": 30.22
+  },
+  {
+   "w": "por",
+   "ini": 30.66,
+   "fin": 30.8
+  },
+  {
+   "w": "T",
+   "ini": 30.92,
+   "fin": 31.08
+  },
+  {
+   "w": "menos",
+   "ini": 31.34,
+   "fin": 31.6
+  },
+  {
+   "w": "3.",
+   "ini": 31.7,
+   "fin": 32
+  },
+  {
+   "w": "Puntos",
+   "ini": 33.16,
+   "fin": 33.52
+  },
+  {
+   "w": "críticos:",
+   "ini": 33.58,
+   "fin": 34.2
+  },
+  {
+   "w": "1",
+   "ini": 34.7,
+   "fin": 34.92
+  },
+  {
+   "w": "y",
+   "ini": 35.46,
+   "fin": 35.5
+  },
+  {
+   "w": "3.",
+   "ini": 35.6,
+   "fin": 35.96
+  },
+  {
+   "w": "¿Techo",
+   "ini": 35.98,
+   "fin": 37.18
+  },
+  {
+   "w": "o",
+   "ini": 37.34,
+   "fin": 37.4
+  },
+  {
+   "w": "piso?",
+   "ini": 37.5,
+   "fin": 37.84
+  },
+  {
+   "w": "Lo",
+   "ini": 38.76,
+   "fin": 38.84
+  },
+  {
+   "w": "dice",
+   "ini": 38.9,
+   "fin": 39.16
+  },
+  {
+   "w": "la",
+   "ini": 39.2,
+   "fin": 39.26
+  },
+  {
+   "w": "segunda",
+   "ini": 39.34,
+   "fin": 39.7
+  },
+  {
+   "w": "derivada:",
+   "ini": 39.74,
+   "fin": 40.22
+  },
+  {
+   "w": "6T",
+   "ini": 41.04,
+   "fin": 41.58
+  },
+  {
+   "w": "menos",
+   "ini": 41.86,
+   "fin": 42.16
+  },
+  {
+   "w": "12.",
+   "ini": 42.24,
+   "fin": 42.58
+  },
+  {
+   "w": "En",
+   "ini": 43.4,
+   "fin": 43.5
+  },
+  {
+   "w": "1",
+   "ini": 43.6,
+   "fin": 43.78
+  },
+  {
+   "w": "da",
+   "ini": 44,
+   "fin": 44.12
+  },
+  {
+   "w": "-6.",
+   "ini": 44.2,
+   "fin": 44.92
+  },
+  {
+   "w": "¿Techo",
+   "ini": 45.58,
+   "fin": 45.94
+  },
+  {
+   "w": "o",
+   "ini": 46.2,
+   "fin": 46.26
+  },
+  {
+   "w": "piso?",
+   "ini": 46.4,
+   "fin": 46.76
+  },
+  {
+   "w": "Techo.",
+   "ini": 47.72,
+   "fin": 48.06
+  },
+  {
+   "w": "La",
+   "ini": 48.58,
+   "fin": 48.66
+  },
+  {
+   "w": "curva",
+   "ini": 48.74,
+   "fin": 49.02
+  },
+  {
+   "w": "se",
+   "ini": 49.1,
+   "fin": 49.2
+  },
+  {
+   "w": "dobla",
+   "ini": 49.24,
+   "fin": 49.54
+  },
+  {
+   "w": "hacia",
+   "ini": 49.56,
+   "fin": 49.76
+  },
+  {
+   "w": "abajo.",
+   "ini": 49.8,
+   "fin": 50.16
+  },
+  {
+   "w": "Máximo",
+   "ini": 51.02,
+   "fin": 51.42
+  },
+  {
+   "w": "local:",
+   "ini": 51.46,
+   "fin": 51.84
+  },
+  {
+   "w": "14.",
+   "ini": 52.46,
+   "fin": 53.04
+  },
+  {
+   "w": "En",
+   "ini": 53.94,
+   "fin": 54.04
+  },
+  {
+   "w": "3",
+   "ini": 54.12,
+   "fin": 54.44
+  },
+  {
+   "w": "da",
+   "ini": 54.7,
+   "fin": 54.84
+  },
+  {
+   "w": "+6.",
+   "ini": 55.14,
+   "fin": 55.86
+  },
+  {
+   "w": "Se",
+   "ini": 56.26,
+   "fin": 56.36
+  },
+  {
+   "w": "dobla",
+   "ini": 56.4,
+   "fin": 56.72
+  },
+  {
+   "w": "hacia",
+   "ini": 56.76,
+   "fin": 56.96
+  },
+  {
+   "w": "arriba.",
+   "ini": 57,
+   "fin": 57.38
+  },
+  {
+   "w": "Mínimo",
+   "ini": 58.24,
+   "fin": 58.58
+  },
+  {
+   "w": "local:",
+   "ini": 58.64,
+   "fin": 59.04
+  },
+  {
+   "w": "10.",
+   "ini": 59.72,
+   "fin": 60.16
+  },
+  {
+   "w": "El",
+   "ini": 61.28,
+   "fin": 61.36
+  },
+  {
+   "w": "error",
+   "ini": 61.4,
+   "fin": 61.7
+  },
+  {
+   "w": "de",
+   "ini": 61.74,
+   "fin": 61.82
+  },
+  {
+   "w": "siempre:",
+   "ini": 61.94,
+   "fin": 62.38
+  },
+  {
+   "w": "creer",
+   "ini": 62.82,
+   "fin": 63.08
+  },
+  {
+   "w": "que",
+   "ini": 63.14,
+   "fin": 63.28
+  },
+  {
+   "w": "todo",
+   "ini": 63.34,
+   "fin": 63.54
+  },
+  {
+   "w": "punto",
+   "ini": 63.64,
+   "fin": 63.88
+  },
+  {
+   "w": "crítico",
+   "ini": 63.96,
+   "fin": 64.42
+  },
+  {
+   "w": "es",
+   "ini": 64.62,
+   "fin": 64.78
+  },
+  {
+   "w": "techo",
+   "ini": 64.86,
+   "fin": 65.2
+  },
+  {
+   "w": "o",
+   "ini": 65.379,
+   "fin": 65.459
+  },
+  {
+   "w": "piso.",
+   "ini": 65.58,
+   "fin": 65.9
+  },
+  {
+   "w": "T",
+   "ini": 66.8,
+   "fin": 66.9
+  },
+  {
+   "w": "al",
+   "ini": 66.94,
+   "fin": 67.06
+  },
+  {
+   "w": "cubo",
+   "ini": 67.14,
+   "fin": 67.42
+  },
+  {
+   "w": "en",
+   "ini": 67.66,
+   "fin": 67.78
+  },
+  {
+   "w": "cero",
+   "ini": 67.86,
+   "fin": 68.12
+  },
+  {
+   "w": "no",
+   "ini": 68.52,
+   "fin": 68.64
+  },
+  {
+   "w": "es",
+   "ini": 68.68,
+   "fin": 68.84
+  },
+  {
+   "w": "ninguno.",
+   "ini": 68.88,
+   "fin": 69.34
+  },
+  {
+   "w": "Deriva,",
+   "ini": 70.18,
+   "fin": 70.56
+  },
+  {
+   "w": "iguala",
+   "ini": 70.96,
+   "fin": 71.34
+  },
+  {
+   "w": "a",
+   "ini": 71.38,
+   "fin": 71.44
+  },
+  {
+   "w": "cero",
+   "ini": 71.52,
+   "fin": 71.78
+  },
+  {
+   "w": "y",
+   "ini": 72.02,
+   "fin": 72.08
+  },
+  {
+   "w": "clasifica.",
+   "ini": 72.16,
+   "fin": 72.84
+  },
+  {
+   "w": "Ahora",
+   "ini": 73.74,
+   "fin": 74.08
+  },
+  {
+   "w": "te",
+   "ini": 74.26,
+   "fin": 74.36
+  },
+  {
+   "w": "toca.",
+   "ini": 74.44,
+   "fin": 74.74
+  }
+ ]
+}

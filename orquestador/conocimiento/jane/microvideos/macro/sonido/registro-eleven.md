@@ -945,3 +945,40 @@
 - Narración pc07f-metodo-ac: ya existe.
 - Narración pc07f-metodo-ac-v2: lista con eleven_v3 (1026 caracteres).
 - Transcripción pc07f-metodo-ac-v2: 180 palabras.
+
+## 2026-12-09T22:09:14.291Z
+- Cupo: plan creator, 96448 de 122261 créditos usados.
+- Narración c101-desigualdad: lista con eleven_v3 (829 caracteres).
+- Transcripción c101-desigualdad: 145 palabras.
+- Narración c102-pendiente: lista con eleven_v3 (774 caracteres).
+- Transcripción c102-pendiente: 125 palabras.
+- Narración c103-funcion: lista con eleven_v3 (710 caracteres).
+- Transcripción c103-funcion: 124 palabras.
+- Narración c104-transformaciones: lista con eleven_v3 (803 caracteres).
+- Transcripción c104-transformaciones: 151 palabras.
+- Narración c105-por-secciones: lista con eleven_v3 (728 caracteres).
+- Transcripción c105-por-secciones: 122 palabras.
+- Narración c106-exponencial: lista con eleven_v3 (769 caracteres).
+- Transcripción c106-exponencial: 121 palabras.
+- Narración c107-logaritmo: lista con eleven_v3 (778 caracteres).
+- Transcripción c107-logaritmo: 124 palabras.
+- Narración c108-interes-compuesto: lista con eleven_v3 (762 caracteres).
+- Transcripción c108-interes-compuesto: 118 palabras.
+- Narración c109-limite: lista con eleven_v3 (719 caracteres).
+- Transcripción c109-limite: 119 palabras.
+- Narración c110-asintotas: lista con eleven_v3 (746 caracteres).
+- Transcripción c110-asintotas: 130 palabras.
+- Narración c111-derivada: lista con eleven_v3 (767 caracteres).
+- Transcripción c111-derivada: 136 palabras.
+- Narración c112-producto: lista con eleven_v3 (779 caracteres).
+- Transcripción c112-producto: 131 palabras.
+- Narración c113-cadena: lista con eleven_v3 (750 caracteres).
+- Transcripción c113-cadena: 123 palabras.
+- Narración c114-marginal: lista con eleven_v3 (772 caracteres).
+- Transcripción c114-marginal: 112 palabras.
+- Narración c115-extremos: lista con eleven_v3 (751 caracteres).
+- Transcripción c115-extremos: 135 palabras.
+- Narración c116-lhopital: lista con eleven_v3 (775 caracteres).
+- Transcripción c116-lhopital: 141 palabras.
+- Narración c117-optimizacion: lista con eleven_v3 (827 caracteres).
+- Transcripción c117-optimizacion: 139 palabras.

@@ -1,0 +1,625 @@
+{
+ "texto": "¿En cuántos años se duplica una deuda al 10%? La incógnita está en el exponente. Planteas: 100 por 1,1 a la T igual a 200. Divides entre 100. 1,1 a la T igual a 2. Para bajar la T, sacas logaritmo a los dos lados. El logaritmo responde: ¿a qué potencia elevo la base para llegar a este número? Y su ley útil: el logaritmo de una potencia baja el exponente adelante. T por logaritmo de 1,1 igual a logaritmo de 2. ¿Cuántos años? ¿7,3 o 10? 7,3. Compruébalo. 1,1 a la 7,3 da 2. El error de siempre: tachar los logaritmos. Logaritmo de 2 entre logaritmo de 1,1 no es 2 entre 1,1. Aísla la potencia, saca logaritmo y despeja. Ahora te toca.",
+ "palabras": [
+  {
+   "w": "¿En",
+   "ini": 0.14,
+   "fin": 0.24
+  },
+  {
+   "w": "cuántos",
+   "ini": 0.32,
+   "fin": 0.66
+  },
+  {
+   "w": "años",
+   "ini": 0.76,
+   "fin": 1.04
+  },
+  {
+   "w": "se",
+   "ini": 1.2,
+   "fin": 1.28
+  },
+  {
+   "w": "duplica",
+   "ini": 1.32,
+   "fin": 1.78
+  },
+  {
+   "w": "una",
+   "ini": 1.84,
+   "fin": 1.98
+  },
+  {
+   "w": "deuda",
+   "ini": 2.04,
+   "fin": 2.42
+  },
+  {
+   "w": "al",
+   "ini": 2.54,
+   "fin": 2.64
+  },
+  {
+   "w": "10%?",
+   "ini": 2.68,
+   "fin": 3.46
+  },
+  {
+   "w": "La",
+   "ini": 4.26,
+   "fin": 4.32
+  },
+  {
+   "w": "incógnita",
+   "ini": 4.38,
+   "fin": 4.98
+  },
+  {
+   "w": "está",
+   "ini": 5.18,
+   "fin": 5.48
+  },
+  {
+   "w": "en",
+   "ini": 5.5,
+   "fin": 5.58
+  },
+  {
+   "w": "el",
+   "ini": 5.62,
+   "fin": 5.7
+  },
+  {
+   "w": "exponente.",
+   "ini": 5.74,
+   "fin": 6.42
+  },
+  {
+   "w": "Planteas:",
+   "ini": 7.14,
+   "fin": 7.76
+  },
+  {
+   "w": "100",
+   "ini": 8.48,
+   "fin": 8.82
+  },
+  {
+   "w": "por",
+   "ini": 9.3,
+   "fin": 9.42
+  },
+  {
+   "w": "1,1",
+   "ini": 9.5,
+   "fin": 10.28
+  },
+  {
+   "w": "a",
+   "ini": 10.42,
+   "fin": 10.48
+  },
+  {
+   "w": "la",
+   "ini": 10.52,
+   "fin": 10.6
+  },
+  {
+   "w": "T",
+   "ini": 10.72,
+   "fin": 10.88
+  },
+  {
+   "w": "igual",
+   "ini": 11.24,
+   "fin": 11.54
+  },
+  {
+   "w": "a",
+   "ini": 11.56,
+   "fin": 11.6
+  },
+  {
+   "w": "200.",
+   "ini": 11.76,
+   "fin": 12.24
+  },
+  {
+   "w": "Divides",
+   "ini": 13.04,
+   "fin": 13.48
+  },
+  {
+   "w": "entre",
+   "ini": 13.6,
+   "fin": 13.86
+  },
+  {
+   "w": "100.",
+   "ini": 13.94,
+   "fin": 14.22
+  },
+  {
+   "w": "1,1",
+   "ini": 14.92,
+   "fin": 15.7
+  },
+  {
+   "w": "a",
+   "ini": 15.86,
+   "fin": 15.92
+  },
+  {
+   "w": "la",
+   "ini": 15.98,
+   "fin": 16.059
+  },
+  {
+   "w": "T",
+   "ini": 16.18,
+   "fin": 16.34
+  },
+  {
+   "w": "igual",
+   "ini": 16.68,
+   "fin": 17.08
+  },
+  {
+   "w": "a",
+   "ini": 17.24,
+   "fin": 17.32
+  },
+  {
+   "w": "2.",
+   "ini": 17.38,
+   "fin": 17.68
+  },
+  {
+   "w": "Para",
+   "ini": 18.42,
+   "fin": 18.56
+  },
+  {
+   "w": "bajar",
+   "ini": 18.6,
+   "fin": 18.86
+  },
+  {
+   "w": "la",
+   "ini": 18.92,
+   "fin": 18.98
+  },
+  {
+   "w": "T,",
+   "ini": 19.08,
+   "fin": 19.22
+  },
+  {
+   "w": "sacas",
+   "ini": 19.72,
+   "fin": 20.08
+  },
+  {
+   "w": "logaritmo",
+   "ini": 20.16,
+   "fin": 20.74
+  },
+  {
+   "w": "a",
+   "ini": 20.9,
+   "fin": 20.94
+  },
+  {
+   "w": "los",
+   "ini": 21,
+   "fin": 21.14
+  },
+  {
+   "w": "dos",
+   "ini": 21.2,
+   "fin": 21.36
+  },
+  {
+   "w": "lados.",
+   "ini": 21.44,
+   "fin": 21.82
+  },
+  {
+   "w": "El",
+   "ini": 22.4,
+   "fin": 22.48
+  },
+  {
+   "w": "logaritmo",
+   "ini": 22.52,
+   "fin": 22.98
+  },
+  {
+   "w": "responde:",
+   "ini": 23.08,
+   "fin": 23.6
+  },
+  {
+   "w": "¿a",
+   "ini": 24.06,
+   "fin": 24.14
+  },
+  {
+   "w": "qué",
+   "ini": 24.2,
+   "fin": 24.34
+  },
+  {
+   "w": "potencia",
+   "ini": 24.36,
+   "fin": 24.84
+  },
+  {
+   "w": "elevo",
+   "ini": 24.88,
+   "fin": 25.16
+  },
+  {
+   "w": "la",
+   "ini": 25.2,
+   "fin": 25.28
+  },
+  {
+   "w": "base",
+   "ini": 25.32,
+   "fin": 25.66
+  },
+  {
+   "w": "para",
+   "ini": 25.78,
+   "fin": 25.92
+  },
+  {
+   "w": "llegar",
+   "ini": 25.98,
+   "fin": 26.26
+  },
+  {
+   "w": "a",
+   "ini": 26.28,
+   "fin": 26.34
+  },
+  {
+   "w": "este",
+   "ini": 26.38,
+   "fin": 26.6
+  },
+  {
+   "w": "número?",
+   "ini": 26.66,
+   "fin": 26.96
+  },
+  {
+   "w": "Y",
+   "ini": 27.7,
+   "fin": 27.74
+  },
+  {
+   "w": "su",
+   "ini": 27.82,
+   "fin": 27.9
+  },
+  {
+   "w": "ley",
+   "ini": 27.98,
+   "fin": 28.16
+  },
+  {
+   "w": "útil:",
+   "ini": 28.22,
+   "fin": 28.54
+  },
+  {
+   "w": "el",
+   "ini": 28.98,
+   "fin": 29.06
+  },
+  {
+   "w": "logaritmo",
+   "ini": 29.1,
+   "fin": 29.58
+  },
+  {
+   "w": "de",
+   "ini": 29.62,
+   "fin": 29.68
+  },
+  {
+   "w": "una",
+   "ini": 29.74,
+   "fin": 29.86
+  },
+  {
+   "w": "potencia",
+   "ini": 29.94,
+   "fin": 30.54
+  },
+  {
+   "w": "baja",
+   "ini": 30.8,
+   "fin": 31.08
+  },
+  {
+   "w": "el",
+   "ini": 31.12,
+   "fin": 31.18
+  },
+  {
+   "w": "exponente",
+   "ini": 31.24,
+   "fin": 31.82
+  },
+  {
+   "w": "adelante.",
+   "ini": 31.86,
+   "fin": 32.4
+  },
+  {
+   "w": "T",
+   "ini": 32.98,
+   "fin": 33.14
+  },
+  {
+   "w": "por",
+   "ini": 33.6,
+   "fin": 33.72
+  },
+  {
+   "w": "logaritmo",
+   "ini": 33.76,
+   "fin": 34.24
+  },
+  {
+   "w": "de",
+   "ini": 34.28,
+   "fin": 34.38
+  },
+  {
+   "w": "1,1",
+   "ini": 34.44,
+   "fin": 35.22
+  },
+  {
+   "w": "igual",
+   "ini": 35.58,
+   "fin": 36
+  },
+  {
+   "w": "a",
+   "ini": 36.2,
+   "fin": 36.26
+  },
+  {
+   "w": "logaritmo",
+   "ini": 36.32,
+   "fin": 36.84
+  },
+  {
+   "w": "de",
+   "ini": 36.88,
+   "fin": 36.96
+  },
+  {
+   "w": "2.",
+   "ini": 37,
+   "fin": 37.28
+  },
+  {
+   "w": "¿Cuántos",
+   "ini": 37.3,
+   "fin": 38.64
+  },
+  {
+   "w": "años?",
+   "ini": 38.74,
+   "fin": 39.06
+  },
+  {
+   "w": "¿7,3",
+   "ini": 39.38,
+   "fin": 40.36
+  },
+  {
+   "w": "o",
+   "ini": 40.64,
+   "fin": 40.68
+  },
+  {
+   "w": "10?",
+   "ini": 40.76,
+   "fin": 41.1
+  },
+  {
+   "w": "7,3.",
+   "ini": 42.24,
+   "fin": 42.96
+  },
+  {
+   "w": "Compruébalo.",
+   "ini": 43.62,
+   "fin": 44.18
+  },
+  {
+   "w": "1,1",
+   "ini": 44.8,
+   "fin": 45.66
+  },
+  {
+   "w": "a",
+   "ini": 45.88,
+   "fin": 45.92
+  },
+  {
+   "w": "la",
+   "ini": 45.98,
+   "fin": 46.04
+  },
+  {
+   "w": "7,3",
+   "ini": 46.42,
+   "fin": 47.04
+  },
+  {
+   "w": "da",
+   "ini": 47.4,
+   "fin": 47.54
+  },
+  {
+   "w": "2.",
+   "ini": 47.84,
+   "fin": 48.18
+  },
+  {
+   "w": "El",
+   "ini": 48.98,
+   "fin": 49.06
+  },
+  {
+   "w": "error",
+   "ini": 49.1,
+   "fin": 49.34
+  },
+  {
+   "w": "de",
+   "ini": 49.4,
+   "fin": 49.46
+  },
+  {
+   "w": "siempre:",
+   "ini": 49.56,
+   "fin": 49.96
+  },
+  {
+   "w": "tachar",
+   "ini": 50.34,
+   "fin": 50.74
+  },
+  {
+   "w": "los",
+   "ini": 50.78,
+   "fin": 50.92
+  },
+  {
+   "w": "logaritmos.",
+   "ini": 50.98,
+   "fin": 51.62
+  },
+  {
+   "w": "Logaritmo",
+   "ini": 52.32,
+   "fin": 52.76
+  },
+  {
+   "w": "de",
+   "ini": 52.8,
+   "fin": 52.88
+  },
+  {
+   "w": "2",
+   "ini": 52.94,
+   "fin": 53.2
+  },
+  {
+   "w": "entre",
+   "ini": 53.32,
+   "fin": 53.54
+  },
+  {
+   "w": "logaritmo",
+   "ini": 53.6,
+   "fin": 54.08
+  },
+  {
+   "w": "de",
+   "ini": 54.12,
+   "fin": 54.2
+  },
+  {
+   "w": "1,1",
+   "ini": 54.3,
+   "fin": 55.04
+  },
+  {
+   "w": "no",
+   "ini": 55.46,
+   "fin": 55.58
+  },
+  {
+   "w": "es",
+   "ini": 55.66,
+   "fin": 55.84
+  },
+  {
+   "w": "2",
+   "ini": 56.04,
+   "fin": 56.3
+  },
+  {
+   "w": "entre",
+   "ini": 56.42,
+   "fin": 56.68
+  },
+  {
+   "w": "1,1.",
+   "ini": 56.78,
+   "fin": 57.5
+  },
+  {
+   "w": "Aísla",
+   "ini": 58.36,
+   "fin": 58.76
+  },
+  {
+   "w": "la",
+   "ini": 58.8,
+   "fin": 58.86
+  },
+  {
+   "w": "potencia,",
+   "ini": 58.94,
+   "fin": 59.52
+  },
+  {
+   "w": "saca",
+   "ini": 59.9,
+   "fin": 60.14
+  },
+  {
+   "w": "logaritmo",
+   "ini": 60.18,
+   "fin": 60.76
+  },
+  {
+   "w": "y",
+   "ini": 61,
+   "fin": 61.04
+  },
+  {
+   "w": "despeja.",
+   "ini": 61.12,
+   "fin": 61.66
+  },
+  {
+   "w": "Ahora",
+   "ini": 62.52,
+   "fin": 62.8
+  },
+  {
+   "w": "te",
+   "ini": 62.86,
+   "fin": 62.96
+  },
+  {
+   "w": "toca.",
+   "ini": 63.02,
+   "fin": 63.32
+  }
+ ]
+}
