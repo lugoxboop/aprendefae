@@ -348,6 +348,55 @@ const R = {
     await boton(p, 'Salto'); await s('p2-salto'); await boton(p, 'Tangente vertical'); await s('p2-vertical'); await sig(p);
     await opN(p, 0); await s('p3-error'); await sig(p);
   },
+  // ── Lote 5: T9 Reglas de derivación ──
+  'c1-reg-a01-potencia': async (p, s) => {
+    await opN(p, 1); await s('p1-error'); await sig(p);
+    await paso(p); await paso(p); await opN(p, 1); await s('p2-autoexp-error'); await opN(p, 0); await paso(p); await s('p2-fin'); await sig(p);
+    await esc(p, '12x^3-10x^2'); await s('p3-error'); await esc(p, '12x^2-10x'); await s('p3-bien'); await sig(p);
+  },
+  'c1-reg-a02-exponencial': async (p, s) => {
+    await opN(p, 0); await s('p1-error'); await sig(p);
+    await rango(p, 1); await rango(p, 1.5); await s('p2'); await sig(p);
+    await esc(p, '5xe^(x-1)+2x'); await s('p3-error'); await esc(p, '5e^x+2x'); await s('p3-bien'); await sig(p);
+  },
+  'c1-reg-a03-producto': async (p, s) => {
+    await opN(p, 0); await s('p1-error'); await sig(p);
+    await rango(p, 0.3); await s('p2-rectangulo'); await sig(p);
+    await paso(p); await paso(p); await opN(p, 1); await s('p3-autoexp-error'); await opN(p, 0); await s('p3-fin'); await sig(p);
+    await esc(p, '6x'); await s('p4-error'); await esc(p, '9x^2-4x+3'); await s('p4-bien'); await sig(p);
+  },
+  'c1-reg-a04-cociente': async (p, s) => {
+    await paso(p); await opN(p, 1); await s('p1-autoexp-error'); await opN(p, 0); await paso(p); await s('p1-fin'); await sig(p);
+    await paso(p); await paso(p); await esc(p, '2/(2x)'); await s('p2-error'); await esc(p, '(2-2x^2)/(x^2+1)^2'); await s('p2-bien'); await sig(p);
+    await esc(p, '2'); await s('p3-error'); await esc(p, '-500/q^2'); await s('p3-bien'); await sig(p);
+  },
+  'c1-reg-a05-trigonometricas': async (p, s) => {
+    await rango(p, 1.5); await s('p1-medio'); await rango(p, 3.5); await s('p1-pi'); await sig(p);
+    await opN(p, 0); await s('p2-error'); await sig(p);
+  },
+  'c1-reg-a06-cadena': async (p, s) => {
+    await opN(p, 0); await p.waitForTimeout(300); await s('p1-revelado'); await sig(p);
+    await paso(p); await opN(p, 1); await s('p2-autoexp-error'); await opN(p, 0); await paso(p); await s('p2-fin'); await sig(p);
+    await paso(p); await esc(p, '3(x^2+5)^2'); await s('p3-error'); await esc(p, '6x(x^2+5)^2'); await s('p3-bien'); await sig(p);
+    await esc(p, 'e^(x^2)'); await s('p4-error'); await esc(p, '2xe^(x^2)'); await s('p4-bien'); await sig(p);
+  },
+  'c1-reg-a07-implicita': async (p, s) => {
+    await opN(p, 0); await s('p1-error'); await sig(p);
+    await opN(p, 1); await s('p2-autoexp-error'); await opN(p, 0); await paso(p); await s('p2-fin'); await sig(p);
+    await esc(p, '-4/3'); await s('p3-error'); await esc(p, '-0,75'); await s('p3-bien'); await sig(p);
+  },
+  'c1-reg-a08-logaritmo': async (p, s) => {
+    await paso(p); await opN(p, 1); await s('p1-autoexp-error'); await opN(p, 0); await paso(p); await s('p1-fin'); await sig(p);
+    await opN(p, 0); await s('p2-error'); await sig(p);
+    await esc(p, '1/(x^3+2x)'); await s('p3-error'); await esc(p, '(3x^2+2)/(x^3+2x)'); await s('p3-bien'); await sig(p);
+  },
+  'c1-reg-a09-estrategia': async (p, s) => {
+    await opN(p, 1); await s('p1-autoexp-error'); await opN(p, 0); await paso(p); await paso(p); await s('p1-fin'); await sig(p);
+    const t = async (n) => { await p.locator('[aria-label="Regla"] button', { hasText: n }).click(); await p.waitForTimeout(300); };
+    await t('Producto'); await s('p2-error'); await t('Potencia'); await s('p2-bien'); await boton(p, 'Siguiente caso');
+    await t('Producto'); await boton(p, 'Siguiente caso'); await t('Cociente'); await boton(p, 'Siguiente caso');
+    await t('Cadena'); await boton(p, 'Siguiente caso'); await t('logarítmica'); await s('p2-ultimo'); await boton(p, 'Terminar'); await sig(p);
+  },
 };
 
 (async () => {

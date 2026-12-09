@@ -127,6 +127,12 @@ function tokens(s) {
   while (i < t.length) {
     const c = t[i];
     if (/[\d.,]/.test(c)) { let j = i; while (j < t.length && /[\d.,]/.test(t[j])) j++; out.push({ k: "n", v: Number(t.slice(i, j).replace(",", ".")) }); i = j; continue; }
+    if (c === "√") { out.push({ k: "f", v: "sqrt" }); i++; continue; }
+    /* funciones con nombre (ln, sen/sin, cos, sqrt, exp) y las constantes e y pi */
+    const fn = /^(sqrt|raiz|ln|log|sen|sin|cos|exp)/.exec(t.slice(i));
+    if (fn) { out.push({ k: "f", v: fn[1] }); i += fn[1].length; continue; }
+    if (t.startsWith("pi", i)) { out.push({ k: "n", v: Math.PI }); i += 2; continue; }
+    if (c === "e") { out.push({ k: "n", v: Math.E }); i++; continue; }
     if (/[a-z]/.test(c)) { out.push({ k: "v", v: c }); i++; continue; }
     if ("+-*/^()".includes(c)) { out.push({ k: c }); i++; continue; }
     throw new Error("símbolo");
@@ -135,11 +141,13 @@ function tokens(s) {
   const r = [];
   for (let k = 0; k < out.length; k++) {
     const a = r[r.length - 1]; const b = out[k];
-    if (a && (a.k === "n" || a.k === "v" || a.k === ")") && (b.k === "n" || b.k === "v" || b.k === "(")) r.push({ k: "*" });
+    if (a && (a.k === "n" || a.k === "v" || a.k === ")") && (b.k === "n" || b.k === "v" || b.k === "(" || b.k === "f")) r.push({ k: "*" });
     r.push(b);
   }
   return r;
 }
+
+const FUNC = { sqrt: Math.sqrt, raiz: Math.sqrt, ln: Math.log, log: Math.log10, sen: Math.sin, sin: Math.sin, cos: Math.cos, exp: Math.exp };
 
 function compilar(s) {
   const ts = tokens(s);
@@ -152,6 +160,7 @@ function compilar(s) {
     if (t.k === "n") { i++; return () => t.v; }
     if (t.k === "v") { i++; return (env) => { if (!(t.v in env)) throw new Error("variable"); return env[t.v]; }; }
     if (t.k === "(") { i++; const e = suma(); tomar(")"); return e; }
+    if (t.k === "f") { i++; const arg = primario(); const g = FUNC[t.v]; return (env) => g(arg(env)); }
     if (t.k === "-") { i++; const e = potencia(); return (env) => -e(env); }
     if (t.k === "+") { i++; return potencia(); }
     throw new Error("token");
@@ -222,11 +231,15 @@ export function mismaExpresion(a, b) {
   let fa; let fb;
   try { fa = compilar(a); fb = compilar(b); } catch { return false; }
   const muestras = [[0.7, 1.3, -0.4], [2.1, -0.6, 1.9], [-1.7, 0.45, 3.2], [3.3, 2.2, -2.5], [0.15, -1.1, 0.8]];
+  /* Donde las dos no existen (p. ej. ln o √ de un negativo) la muestra no cuenta; donde solo una existe, no son iguales. */
+  let validas = 0;
   for (const [u, v, w] of muestras) {
     const env = { x: u, a: v, h: w, t: u + w, q: v - u, y: w - v, b: u * 0.5 + 1, m: v + 2, k: w - 1 };
     let ya; let yb;
     try { ya = fa(env); yb = fb(env); } catch { return false; }
+    if (!Number.isFinite(ya) && !Number.isFinite(yb)) continue;
     if (!Number.isFinite(ya) || !Number.isFinite(yb) || Math.abs(ya - yb) > 1e-7 * (1 + Math.abs(ya))) return false;
+    validas++;
   }
-  return true;
+  return validas >= 2;
 }

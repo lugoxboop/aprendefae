@@ -56,3 +56,11 @@ G1 → H «Deriva rápido» → G2 → **repaso Parcial 2** (T5–T8 y §3.1) �
 ER que se retira (procedimientos: efecto del ejemplo resuelto), PyR en los errores de «linealidad ilusoria» (aplicar
 reglas que se parecen: Van Dooren et al., 2008), video de Jane para producto y cadena (movimiento).
 **Jane.** _(pendiente)_ · **Gen.** _(pendiente)_
+
+## 7. Estado de los Aprender de Noether (2026-12-09)
+
+Construidos los 9 (G1–G9) en `piezas/`, con `piezas.json` (ids `c1-reg-a01…a09`). G5 (seno y coseno) es
+un solo Aprender corto, como decidió Mateo. El revisor de expresiones ahora entiende e, ln, sen, cos y √
+(y compara solo donde las dos expresiones existen); `Respuesta` acepta `teclas` para un teclado con e y ln.
+G3 explica el producto con el rectángulo que crece (se dice que es fiel con f, g > 0). Recorridos a 320 y
+375 px: 9/9 terminan, 0 errores, 0 desborde. Video: `lote5-aprender-*`.

@@ -43,3 +43,16 @@ test("expresiones equivalentes", () => {
   assert.ok(!mismaExpresion("(x+1)^2", "x^2+1"));
   assert.ok(!mismaExpresion("x+", "x"));
 });
+
+test("funciones y constantes: e, ln, sen, cos, √", async () => {
+  const { mismaExpresion } = await import("./revisar.js");
+  const assert = (await import("node:assert")).default;
+  assert.ok(mismaExpresion("e^x", "exp(x)"));
+  assert.ok(mismaExpresion("3e^(3x)", "3exp(3x)"));
+  assert.ok(mismaExpresion("1/x", "(ln(x))^0/x"));
+  assert.ok(mismaExpresion("cos(x)", "cos x"));
+  assert.ok(!mismaExpresion("cos(x)", "-sen(x)"));
+  assert.ok(mismaExpresion("2x·e^(x^2)", "2x e^(x^2)"));
+  assert.ok(mismaExpresion("√(x)", "x^(1/2)"));
+  assert.ok(mismaExpresion("12(3x+1)^3", "4(3x+1)^3*3"));
+});

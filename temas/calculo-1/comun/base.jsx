@@ -125,9 +125,10 @@ const TECLAS = {
  * tipo: "numero" | "intervalo" | "recta".
  * correcta: número | texto del conjunto | { m, b } o { vertical } | expresión. otras: más respuestas válidas.
  * tipicos: [{ resp, mensaje }] para nombrar el error típico (se compara igual que la correcta).
+ * teclas: otras teclas para el teclado (p. ej. ["x", "e", "^", "ln", "(", ")"]).
  * tolerancia: para respuestas redondeadas (p. ej. 0,05 acepta 11,55 y 11,6 si la exacta es 11,552).
  */
-export function Respuesta({ tipo = "numero", correcta, otras = [], tipicos = [], alAcertar, etiqueta = "Tu respuesta", placeholder, tolerancia = 1e-6, onBien, onFallo }) {
+export function Respuesta({ tipo = "numero", correcta, otras = [], tipicos = [], alAcertar, etiqueta = "Tu respuesta", placeholder, tolerancia = 1e-6, teclas, onBien, onFallo }) {
   const [texto, setTexto] = useState("");
   const [res, setRes] = useState(null);
   const ref = useRef(null);
@@ -166,8 +167,8 @@ export function Respuesta({ tipo = "numero", correcta, otras = [], tipicos = [],
         <button type="button" className="c1-boton c1-boton-chico" onClick={comprobar} disabled={!texto || fin}>Comprobar</button>
       </div>
       {!fin && (
-        <div className="c1-teclas" role="group" aria-label="Símbolos" style={{ gridTemplateColumns: `repeat(${Math.min(TECLAS[tipo].length + 1, 7)}, 1fr)` }}>
-          {TECLAS[tipo].map((t) => <button key={t} type="button" className="c1-tecla" onClick={() => poner(t)}>{t}</button>)}
+        <div className="c1-teclas" role="group" aria-label="Símbolos" style={{ gridTemplateColumns: `repeat(${Math.min((teclas ?? TECLAS[tipo]).length + 1, 7)}, 1fr)` }}>
+          {(teclas ?? TECLAS[tipo]).map((t) => <button key={t} type="button" className="c1-tecla" onClick={() => poner(t)}>{t}</button>)}
           <button type="button" className="c1-tecla" aria-label="Borrar" onClick={borrar}>⌫</button>
         </div>
       )}
