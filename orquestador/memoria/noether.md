@@ -22,6 +22,8 @@
 ## En qué estoy ahora
 - 2026-12-09 11:52 — Recién creado (encargo «ENCARGO PARA MIKU 1.0», vía Miku). Primera misión: el **tema piloto de Precálculo, factorización**, completo y con su cadena de bases hasta «qué es una igualdad». Es la parada: no se publica a estudiantes hasta que Mateo lo apruebe. PENDIENTE: montar el equipo de tres, el plan del tema, mis Aprender de factorización, `temas/sistema-visual.md`, y coordinar con Jane (video), Gen (actividades) y la Célula A (mapa de bases + botón «¿Te perdiste?»).
 
+- 2026-12-09 12:25 — Listos para revisión: `temas/precalculo/factorizacion/plan.md` y `temas/sistema-visual.md`. Siguiente: Aprender de factorización y bases B0–B7. Sin fuente del profesor: referencia provisional Stewart 7.ª ed. §1.3–1.5.
+
 ## Decisiones tomadas y por qué
 - 2026-12-09 — Nombre: Noether (lo puso Mateo). No es Fermi: Fermi es el robot del panel docente que genera actividades a los profesores, y conserva su nombre.
 
@@ -30,4 +32,5 @@
 - Con lo aprendido en el piloto, ajustar las skills de los tres antes de seguir con las demás materias (Precálculo, Prospectiva y las que lleguen).
 
 ## Lo que aprendí que no hay que repetir
--
+- Navegador: siempre Browser 1 (deviceId f2862de3-a1c8-4831-a270-560ca59e8c86), nunca el de Mateo.
+- Colores de término: azul = acción, teal = correcto, coral = error; por eso los términos van en violeta/cian/ámbar/rosa (medidos ≥ 4,5:1).
