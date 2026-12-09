@@ -34,7 +34,7 @@
 - Errores del material se corrigen en el diseño y se listan en `macro-2026/mapa.md`.
 
 ## Pendientes
-- Piloto Precálculo · factorización: esperar el `temas/precalculo/…/plan.md` de Noether y diseñar ahí los Hacer con las mecánicas de matemáticas (M1–M4 de la skill). Construcción depende del issue #851 (Erwin: teclado, KaTeX, revisor).
+- Piloto Precálculo · factorización: esperar el `temas/precalculo/…/plan.md` de Noether y diseñar ahí los Hacer con las mecánicas de matemáticas (M1–M4 de la skill). Construcción depende del issue #849 (Erwin: teclado, KaTeX, revisor).
 
 ## Lo que aprendí que no hay que repetir
 -

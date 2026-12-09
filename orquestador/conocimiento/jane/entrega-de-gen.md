@@ -74,4 +74,4 @@ No era de Gen: sus Aprender son de las células B a E.
 ## 5. Lo que Gen necesita para el piloto de Precálculo
 - De **Noether**: el `plan.md` con las ideas, la lista de errores típicos (p. ej. (a+b)² = a²+b², sacar factor común «a medias»), el ejemplo resuelto completo de cada método y los colores por término.
 - De **Jane**: qué ideas llevan video, para enlazar el botón Repasar.
-- De **Erwin** (Célula A): teclado matemático, KaTeX y revisor de expresiones (issue #851).
+- De **Erwin** (Célula A): teclado matemático, KaTeX y revisor de expresiones (issue #849).
