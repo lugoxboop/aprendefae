@@ -38,7 +38,7 @@
 | [x] | pc-po-h07-costo-promedio | P8 | Costo promedio | Cada término entra al divisor; escribir el cociente | fácil |
 | [x] | pc-po-h08-division-larga | P9 | Completa la división larga | Llenar los huecos de la división (ejemplo que se retira) | difícil |
 | [x] | pc-po-h09-esta-bien | P10 | ¿Está bien la división? | A-B-C-D (la única) + comprobación con el algoritmo | medio |
-| [ ] | pc-po-h10-repaso | T2 + T3 | Repaso del evento | Escribir, tipos mezclados (Saber Pro) | medio |
+| [x] | pc-po-h10-repaso | T2 + T3 | Repaso del evento | Escribir, tipos mezclados (Saber Pro) | medio |
 
 ## h01 · Reparte el monomio (spec)
 
@@ -208,3 +208,19 @@
   r 2 → bien · v5 (x² + 4x + 6) ÷ (x + 2) = x + 2, r 0 → el residuo está mal. 20 retros propias.
 - **Caso del día y sala:** sí (bloque `preguntas` con 3, cada una con su dato completo).
 - **Puntaje:** medio, 25 FP × % de acierto.
+
+## h10 · Repaso del evento (spec)
+
+- **Ingenio:** práctica mezclada (M3). El informe de cierre del evento tiene ocho casillas,
+  intercaladas T2 y T3 como en Saber Pro, cada una con su subtema escrito. m4 vuelve al ingreso
+  de h02 con x = 10 (hilo). Respaldo: práctica intercalada y espaciada (Rohrer y Taylor, 2007).
+- **Contexto (19):** «El evento terminó. El informe de cierre tiene ocho casillas con cuentas de los
+  temas 2 y 3, mezcladas.» **Rol:** analista de presupuestos.
+- **Reto (7):** «Llena las ocho casillas del informe de cierre.»
+- **Visual:** portada con Teo, el tablero de corcho ilustrado y el gato; en juego, Teo con el
+  informe de 8 casillas (✓/✗ además del color) y la hoja de cada caso.
+- **Ítems:** m1 (3x² − 2x + 1) − (x² − 5x + 4) → 2x² + 3x − 3 · m2 2x³·(−3x²) → −6x⁵ · m3 (x − 5)(x + 5) → x² − 25 ·
+  m4 ingreso con x = 10 → 7 500 · m5 (2x + 1)(x − 3) → 2x² − 5x − 3 · m6 (x + 4)² → x² + 8x + 16 ·
+  m7 (12x³ − 8x²) ÷ 4x → 3x² − 2x · m8 residuo de (x² + 2x + 5) ÷ (x + 1) con cociente x + 1 → 4.
+- **Caso del día y sala:** sí (3 preguntas con su dato completo).
+- **Puntaje:** medio, 25 FP × % al primer intento.
