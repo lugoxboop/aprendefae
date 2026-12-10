@@ -53,8 +53,8 @@
     {
       "id": "h09",
       "titulo": "¿Puntos o por ciento?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-8y7npw@f97cc707"
     },
     {
       "id": "h10",
@@ -82,5 +82,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T22:28:05.381Z"
+  "actualizado": "2026-12-10T22:29:17.969Z"
 }
