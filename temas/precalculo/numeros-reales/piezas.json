@@ -260,6 +260,37 @@
         "c4": "(½)/(¾) = 2/3: fracción de fracciones, solo",
         "c5": "1 − (½)² · 4/3 = 2/3, solo"
       }
+    },
+    {
+      "id": "pc-num-h10-conjunto",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿En qué conjunto cae?",
+      "concepto": "precalculo/conjuntos-numericos",
+      "subtema": "irracionales-y-reales",
+      "orden": 10,
+      "bases": [
+        "precalculo/irracionales",
+        "precalculo/racionales",
+        "precalculo/enteros"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h10-conjunto.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "k1": "7: ℕ",
+        "k2": "−4: ℤ",
+        "k3": "0,75: ℚ (decimal finito)",
+        "k4": "√2: I",
+        "k5": "√9 = 3: ℕ (una raíz no siempre es irracional)",
+        "k6": "π: I",
+        "k7": "0,333…: ℚ (periódico)",
+        "k8": "22/7: ℚ, no es π (E-N10)",
+        "k9": "−2/3: ℚ",
+        "k10": "1,0100100010…: I (no periódico)"
+      }
     }
   ]
 }

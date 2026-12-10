@@ -40,7 +40,7 @@
 | [x] | pc-num-h07-cual-mayor | N8 | ¿Qué proyecto recibe más? | Comparar fracciones; las barras se llenan | fácil |
 | [x] | pc-num-h08-reparto | N9–N10 | El reparto del pasante | Predecir ½+⅓, revelar con barras, operar | medio |
 | [x] | pc-num-h09-combinada | N11 | La operación del informe | Ejemplos que se retiran (pasos con fracciones) | difícil |
-| [ ] | pc-num-h10-conjunto | N12–N13 | ¿En qué conjunto cae? | A-B-C-D; el número cae en su anillo (la única) | fácil |
+| [x] | pc-num-h10-conjunto | N12–N13 | ¿En qué conjunto cae? | A-B-C-D; el número cae en su anillo (la única) | fácil |
 | [ ] | pc-num-h11-sello | N14 | El sello de las reglas | Sellar «vale / no vale»; el gato comprueba | medio |
 | [ ] | pc-num-h12-repaso | N1–N14 | Repaso del informe anual | Escribir, tipos mezclados (Saber Pro) | medio |
 
@@ -208,3 +208,23 @@
   1 − (½)²·4/3 = 2/3. Retro propia por error típico (restar antes de dividir, tachar
   en una suma, invertir la de arriba).
 - **Puntaje:** difícil, 50 FP × % de operaciones con todos sus recuadros al primer intento.
+
+## h10 · ¿En qué conjunto cae? (spec)
+
+- **Ingenio:** la única A-B-C-D del tema, con componente animado: el archivo de la
+  oficina tiene cajones anidados (ℕ ⊂ ℤ ⊂ ℚ, I aparte, todo en ℝ). El analista elige
+  el cajón MÁS PEQUEÑO y la cifra cae en su anillo; el gato escribe la cadena de
+  pertenencia (7 ∈ ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ). Opciones barajadas en cada cifra. Naturales como en
+  Stewart §1.1 (1, 2, 3…; el 0 no se pregunta). Respaldo: clasificación con
+  contraejemplos + recuperación.
+- **Nota de fidelidad:** el plan pide N12–N14 «sin mascota» dentro del diagrama: el
+  diagrama va solo; Teo y el gato quedan fuera de él (encabezado y cierre).
+- **Contexto (26):** «Teo archiva cada cifra del informe por tipo de número. Los cajones
+  van uno dentro de otro; cada cifra va al más pequeño que le sirve.» **Rol:** analista.
+- **Reto (8):** «Elige el cajón más pequeño para cada cifra.» · En juego (7): «¿En qué
+  cajón va, el más pequeño?»
+- **Visual:** portada con Teo y el archivador de cajones ilustrado; diagrama grande con
+  cada anillo de color y trazo distintos (continuo, rayado, punteado) y su símbolo escrito.
+- **Ítems:** 7 · −4 · 0,75 · √2 · √9 · π · 0,333… · 22/7 · −2/3 · 1,0100100010…
+  Retro propia por opción (regla por cajón + nota del ítem: √9 = 3, 22/7 no es π, periódico = fracción).
+- **Puntaje:** fácil, 10 FP × % de aciertos.
