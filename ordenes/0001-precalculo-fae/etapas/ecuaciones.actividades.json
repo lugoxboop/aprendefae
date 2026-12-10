@@ -69,7 +69,12 @@
       "ref": "claude/project-thread-tdc5s7@7b5370c1"
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-10T20:32:26.974Z",
+      "texto": "Hilo: decisiones de la oficina para la cumbre; panda = balanza (Q1-Q4), conejo = pasante, gato comprueba, Teo trae problemas y salón"
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T20:28:18.965Z"
+  "actualizado": "2026-12-10T20:32:26.974Z"
 }
