@@ -35,7 +35,7 @@
 | [x] | pc-po-h04-que-notable | P4–P5 | ¿Qué producto notable es? | Unir producto con su desarrollo (líneas que se dibujan) | fácil |
 | [x] | pc-po-h05-cuadrado-stand | P4 | El cuadrado del stand | Tocar los pedazos que faltan del cuadrado y escribir | medio |
 | [x] | pc-po-h06-desarrolla | P6–P7 | Desarrolla sin la tabla | Reconocer la forma y escribir el desarrollo | medio |
-| [ ] | pc-po-h07-costo-promedio | P8 | Costo promedio | Cada término entra al divisor; escribir el cociente | fácil |
+| [x] | pc-po-h07-costo-promedio | P8 | Costo promedio | Cada término entra al divisor; escribir el cociente | fácil |
 | [ ] | pc-po-h08-division-larga | P9 | Completa la división larga | Llenar los huecos de la división (ejemplo que se retira) | difícil |
 | [ ] | pc-po-h09-esta-bien | P10 | ¿Está bien la división? | A-B-C-D (la única) + comprobación con el algoritmo | medio |
 | [ ] | pc-po-h10-repaso | T2 + T3 | Repaso del evento | Escribir, tipos mezclados (Saber Pro) | medio |
@@ -147,3 +147,22 @@
 - **Ítems:** d1 (x − 5)² → x² − 10x + 25 · d2 (3x + 2)(3x − 2) → 9x² − 4 · d3 (x + 2)(x + 5) → x² + 7x + 10 ·
   d4 (x + 2)³ → x³ + 6x² + 12x + 8 (E-P6) · d5 (x − 1)³ → x³ − 3x² + 3x − 1.
 - **Puntaje:** medio, 25 FP × % de ítems con forma y desarrollo al primer intento.
+
+## h07 · Costo promedio (spec)
+
+- **Ingenio:** costo promedio = costo total ÷ asistentes (plan §1). La fracción se parte: cada
+  término del dividendo baja con su propia copia del divisor (rosa) y se resuelve; el cociente
+  sale en cian (leyenda en la hoja, además del color). q1 guiado («Partir la fracción»); q2–q4
+  escribe primero y la fracción se parte para confirmar (M4). Al acertar, el gato multiplica de
+  vuelta: divisor · cociente = dividendo ✓. Respaldo: ejemplo que se retira (Renkl y Atkinson,
+  2003); comprobación por la operación inversa (plan P8).
+- **Contexto (21):** «La oficina cobra el evento a las delegaciones. Costo promedio = costo total ÷
+  número de asistentes (miles de pesos, cifras inventadas).» **Rol:** analista de presupuestos.
+- **Reto (8):** «Divide cada término del costo entre el divisor.» · «¿Cuál es el costo promedio por
+  asistente?» (7)
+- **Visual:** portada con Teo entre la estiba de sillas y la bolsa de dinero ilustradas; en juego la
+  hoja grande con la fracción que se parte y el cuadro del gato.
+- **Ítems:** q1 (6x³ + 3x) ÷ 3x → 2x² + 1 (E-P7) · q2 (10x² + 5x) ÷ 5x → 2x + 1 · q3 (8x⁴ − 4x³ + 12x²) ÷ 4x² →
+  2x² − x + 3 · q4 (9x³ − 6x) ÷ (−3x) → −3x² + 2 (sin contexto de asistentes: un divisor negativo no
+  es un número de personas; es «la hoja de cálculo de Teo»).
+- **Puntaje:** fácil, 10 FP × % al primer intento.

@@ -171,6 +171,30 @@
         "d4": "(x+2)³: cubo, 8 bloques → x³+6x²+12x+8 (E-P6)",
         "d5": "(x−1)³: cubo con signos → x³−3x²+3x−1"
       }
+    },
+    {
+      "id": "pc-po-h07-costo-promedio",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Costo promedio",
+      "concepto": "precalculo/polinomio-entre-monomio",
+      "subtema": "division",
+      "orden": 7,
+      "bases": [
+        "precalculo/leyes-exponentes",
+        "precalculo/producto-monomios"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h07-costo-promedio.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "q1": "(6x³+3x)÷3x → 2x²+1, partiendo la fracción (E-P7)",
+        "q2": "(10x²+5x)÷5x → 2x+1",
+        "q3": "(8x⁴−4x³+12x²)÷4x² → 2x²−x+3",
+        "q4": "(9x³−6x)÷(−3x) → −3x²+2"
+      }
     }
   ]
 }
