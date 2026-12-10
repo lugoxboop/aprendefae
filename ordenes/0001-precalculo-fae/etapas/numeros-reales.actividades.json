@@ -59,8 +59,8 @@
     {
       "id": "h10",
       "titulo": "¿En qué conjunto cae?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-wcbssw@defb404c"
     },
     {
       "id": "h11",
@@ -82,5 +82,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T12:32:55.785Z"
+  "actualizado": "2026-12-10T12:36:56.285Z"
 }
