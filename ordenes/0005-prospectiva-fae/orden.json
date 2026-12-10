@@ -1,0 +1,18 @@
+{
+  "id": "0005-prospectiva-fae",
+  "n": 5,
+  "materia": "prospectiva",
+  "nombre": "Prospectiva",
+  "facultad": "fae",
+  "estado": "nueva",
+  "llegada": "2026-12-10T22:18:05.410Z",
+  "issue": null,
+  "temas": [],
+  "decisiones": [],
+  "origen": {
+    "tipo": "canon",
+    "carpeta": null,
+    "titulo": null,
+    "url": null
+  }
+}
