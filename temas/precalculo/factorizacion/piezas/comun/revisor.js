@@ -154,3 +154,10 @@ export function revisar(texto, { pedida, forma = "libre", tipicos = [] } = {}) {
   }
   return { ok: true, motivo: "ok" };
 }
+
+/* Valor de una expresión escrita para un x dado (la comprobación del gato: «probemos x = 2»). */
+export function valorEn(texto, x) {
+  const p = poliDe(texto);
+  if (!p) return null;
+  return Object.entries(p).reduce((acc, [g, c]) => acc + c * x ** Number(g), 0);
+}

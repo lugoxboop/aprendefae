@@ -32,7 +32,7 @@
 |---|---|---|---|---|---|
 | [x] | pc-fac-h01-producto-o-suma | F1 | ¿Producto o suma? | Clasificar etiquetas; el piso se arma con los factores | fácil |
 | [x] | pc-fac-h02-factor-comun | F2 | Lo que se repite en todos | Escribir con ejemplos que se retiran | medio |
-| [ ] | pc-fac-h03-libreta-errores | F2 | La libreta del aprendiz | Encontrar el error (E-b, E-i, F2) y corregir | medio |
+| [x] | pc-fac-h03-libreta-errores | F2 | La libreta del aprendiz | Encontrar el error (E-b, E-i, F2) y corregir | medio |
 | [ ] | pc-fac-h04-dos-grupos | F3 | Los dos grupos | Construir: agrupar y sacar el común | medio |
 | [ ] | pc-fac-h05-cual-patron | F4/F5 | ¿Qué patrón es? | A-B-C-D con revelado animado (la única) | medio |
 | [ ] | pc-fac-h06-piso-cuadrado | F5 | El piso cuadrado | Completar el piso (x+a)²: faltan las franjas 2ab | medio |
@@ -77,3 +77,20 @@
   incompleto (F2), distinta. Tras 2 fallos aparece «Ver respuesta».
 - **Revisor mínimo:** `piezas/comun/revisor.js` (equivalencia + producto + nada común adentro).
 - **Puntaje:** medio, 25 FP × % de aciertos al primer intento.
+
+## h03 · La libreta del aprendiz (spec)
+
+- **Ingenio:** encuentra el error (M2) + comprobación numérica. Se toca la *primera*
+  línea mala (o «No hay error») y se escribe la correcta; el gato con gafas prueba
+  x = 2 con la etiqueta, la libreta y la corrección. La página 2 enseña lo fino:
+  3(2x²+3x) da el mismo número (equivalente) y aun así no está terminada.
+  Respaldo: aprender de ejemplos erróneos (Große y Renkl, 2007; Adams et al., 2014).
+- **Contexto (19):** «El aprendiz de Teo factorizó cinco etiquetas en su libreta.
+  Antes de cortar baldosas, revisas cada página.» **Rol:** inspector.
+- **Reto (8):** «Toca la primera línea con error y corrígela.»
+- **Páginas:** 3x+3→3(x) (E-b) · 6x²+9x→3(2x²+3x) (F2) · −x²+4x→−x(x+4) (E-i) ·
+  10x²−5x→5x(2x−1) (sin error) · −2x−8 con el error en la línea del medio (E-i).
+  Retro propia por línea tocada; la línea que viene después del error se marca
+  «arrastra el error» (no «bien»: no es igual a la etiqueta).
+- **Visual:** el bloc cuadriculado ilustrado es la página; sin baldosas porque hay
+  negativos (regla 10). **Puntaje:** medio, 25 FP × % de páginas bien al primer intento.
