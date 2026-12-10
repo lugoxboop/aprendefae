@@ -17,11 +17,11 @@
     {
       "id": "materia",
       "titulo": "materia.json en preparación con los temas (PR a main)",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#881 (linea/0001-precalculo-fae/alta@b3050c4)"
     }
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T01:39:29.231Z"
+  "actualizado": "2026-12-10T01:41:26.392Z"
 }
