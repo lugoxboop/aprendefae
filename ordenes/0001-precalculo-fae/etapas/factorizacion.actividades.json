@@ -59,8 +59,8 @@
     {
       "id": "h10",
       "titulo": "La balanza en cero",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-ws9mjw@0bee3ac9"
     },
     {
       "id": "h11",
@@ -82,5 +82,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T04:38:04.771Z"
+  "actualizado": "2026-12-10T04:41:24.310Z"
 }
