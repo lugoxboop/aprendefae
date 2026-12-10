@@ -11,8 +11,8 @@
     {
       "id": "h02",
       "titulo": "Completa la tabla de razones",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-8y7npw@4e5453a1"
     },
     {
       "id": "h03",
@@ -82,5 +82,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T22:12:44.125Z"
+  "actualizado": "2026-12-10T22:14:29.903Z"
 }
