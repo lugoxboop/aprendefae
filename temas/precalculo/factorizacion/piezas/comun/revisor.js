@@ -111,7 +111,7 @@ export function factores(n) {
   if (n.op === "()") return factores(n.a);
   if (n.op === "neg") return [{ op: "n", v: -1 }, ...factores(n.a)];
   if (n.op === "*") return n.hijos.flatMap(factores);
-  if (n.op === "^") return Array(n.e).fill(n.a);
+  if (n.op === "^") return Array(n.e).fill(0).flatMap(() => factores(n.a));
   return [n];
 }
 
@@ -160,4 +160,33 @@ export function valorEn(texto, x) {
   const p = poliDe(texto);
   if (!p) return null;
   return Object.entries(p).reduce((acc, [g, c]) => acc + c * x ** Number(g), 0);
+}
+
+/* ¿Este factor (polinomio con coeficientes enteros) ya no se parte en los reales con enteros?
+   Sin factor común (número > 1 o x), y si es de grado 2, sin raíces racionales; grado ≥ 3,
+   sin raíz entera pequeña. Suficiente para el repaso del tema. */
+export function primo(p) {
+  const ent = Object.entries(p).map(([g, c]) => [Number(g), c]);
+  const grado = Math.max(...ent.map(([g]) => g));
+  if (grado <= 1) return !quedaComun(p) || ent.length === 1;
+  if (quedaComun(p)) return false;
+  if (grado === 2) {
+    const a = p[2] ?? 0, b = p[1] ?? 0, c = p[0] ?? 0;
+    const d = b * b - 4 * a * c;
+    if (d < 0) return true;
+    const r = Math.round(Math.sqrt(d));
+    return r * r !== d;
+  }
+  for (let x = -12; x <= 12; x++) if (ent.reduce((s, [g, c]) => s + c * x ** g, 0) === 0) return false;
+  return true;
+}
+
+/* Factorizada por completo: equivalente, producto (o ya primo) y cada factor con suma, primo. */
+export function revisarCompleta(texto, pedida) {
+  const r = revisar(texto, { pedida, forma: "libre" });
+  if (!r.ok) return r;
+  const arbol = leer(texto);
+  if (!esProducto(arbol)) return primo(poli(arbol)) ? { ok: true, motivo: "ok" } : { ok: false, motivo: "suma" };
+  const sumas = factores(arbol).filter((f) => f.op === "+");
+  return sumas.every((f) => primo(poli(f))) ? { ok: true, motivo: "ok" } : { ok: false, motivo: "incompleto" };
 }

@@ -41,7 +41,7 @@
 | [x] | pc-fac-h09-hasta-el-fondo | F9 | Hasta el fondo | Microdesafíos encadenados | difícil |
 | [x] | pc-fac-h10-producto-cero | F10 | La balanza en cero | Escribir soluciones; E-g, E-h | difícil |
 | [x] | pc-fac-h11-se-cancela | F11 | ¿Se puede cancelar? | Tocar lo cancelable; E-f | difícil |
-| [ ] | pc-fac-h12-repaso-mezclado | F2–F11 | Repaso mezclado | Escribir, tipos mezclados | difícil |
+| [x] | pc-fac-h12-repaso-mezclado | F2–F11 | Repaso mezclado | Escribir, tipos mezclados | difícil |
 | [ ] | alinear | — | Pasada de alineación con los Aprender | (etapa `factorizacion.alinear`) | — |
 
 ## h01 · ¿Producto o suma? (spec)
@@ -215,3 +215,25 @@
 - **Reto (7):** «Cancela solo lo que se puede cancelar.»
 - **Fracciones:** (x+2)/x (no se cancela) · x(x+3)/(x(x−1)) · (x²−9)/(x−3) ·
   (2x+4)/(x+2) · (x²+5x+6)/(x²+2x). **Puntaje:** difícil, 50 FP × % limpias.
+
+## h12 · Repaso mezclado (spec)
+
+- **Ingenio:** práctica mezclada y de recuperación (Rohrer y Taylor 2007; M3): 6
+  pedidos al azar de un banco de 10, sin decir el método, clavados en el tablero de
+  corcho ilustrado. Se escribe la factorización **completa** o se toca «No se parte en
+  los reales». Revisor: equivalencia + producto + cada factor primo
+  (`revisarCompleta`). Tras un fallo, pista del método; tras dos, «Ver respuesta».
+- **Contexto (17):** «Fin de semana en el taller: llegan seis pedidos mezclados y nadie
+  dice qué método toca.» **Rol:** inspector. **Reto (6):** «Factoriza cada pedido por completo.»
+- **Repaso espaciado:** a los 2 y 7 días (plan §5) lo agenda la plataforma: se pide a Erwin.
+- **Puntaje:** difícil, 50 FP × % al primer intento.
+
+## Para Erwin al integrar (anotado también en la orden)
+
+1. Conceptos que faltan en `src/bases/mapa.js`: agrupación, trinomio ax²+bx+c,
+   estrategia, producto cero, fracciones algebraicas. Mientras, las piezas apuntan
+   al concepto padre más cercano.
+2. `piezas/comun/revisor.js` y `entrada.jsx` son la versión mínima hasta el teclado y
+   revisor comunes (#849); misma idea: equivalencia + forma.
+3. Repaso espaciado de h12 a los 2 y 7 días.
+4. El `plan.md` del tema vive en el PR #853 (Noether); este paquete lo necesita.
