@@ -8,7 +8,12 @@
   "llegada": "2026-12-10T01:44:09Z",
   "issue": null,
   "temas": [],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-10T02:00:40.890Z",
+      "texto": "En cola por orden de llegada de las carpetas al buzón (PC2 llegó antes que PC1). Si Mateo prefiere PC1 primero, se reordena sin perder nada."
+    }
+  ],
   "origen": {
     "tipo": "drive",
     "carpeta": "1SjzLIkzj_wlaseIv6E5GvNxsXT08duuV",

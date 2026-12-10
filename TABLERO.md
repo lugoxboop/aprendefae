@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-10T02:00:38.533Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-10T02:00:40.891Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -49,6 +49,12 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 
 Alta: ▶ · Cierre: — · Aviso a Mateo: —
 
+
+<details><summary>Decisiones tomadas por los agentes (1)</summary>
+
+- **erwin** · orden: En cola por orden de llegada de las carpetas al buzón (PC2 llegó antes que PC1). Si Mateo prefiere PC1 primero, se reordena sin perder nada.
+
+</details>
 
 ## 3. Pensamiento crítico 1 — gri
 
