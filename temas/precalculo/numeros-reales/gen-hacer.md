@@ -35,7 +35,7 @@
 | [x] | pc-num-h02-saldo-final | N2 | El saldo final | Escribir el número; el punto se mueve en la recta; patrón del producto | fácil |
 | [x] | pc-num-h03-tira-sumadora | N3–N4 | La tira de la sumadora | Encontrar el error (E-N3, E-N4, E-N5) y corregir | medio |
 | [x] | pc-num-h04-que-va-primero | N4 | ¿Qué va primero? | Tocar la operación que toca; se colapsa a su resultado | medio |
-| [ ] | pc-num-h05-primos | N5–N6 | Códigos primos y el árbol | Clasificar en tres bandejas + completar el árbol | fácil |
+| [x] | pc-num-h05-primos | N5–N6 | Códigos primos y el árbol | Clasificar en tres bandejas + completar el árbol | fácil |
 | [ ] | pc-num-h06-cumbre | N7 | La cumbre y las reuniones | Decidir M. C. D. o m. c. m. y escribir el número | medio |
 | [ ] | pc-num-h07-cual-mayor | N8 | ¿Qué proyecto recibe más? | Comparar fracciones; las barras se llenan | fácil |
 | [ ] | pc-num-h08-reparto | N9–N10 | El reparto del pasante | Predecir ½+⅓, revelar con barras, operar | medio |
@@ -119,3 +119,24 @@
 - **Ítems:** j1 6+4·3 · j2 12÷3·2 (E-N5) · j3 18−6÷2+1 · j4 (−3)²−2·5 · j5 2+3·(4−1)² ·
   j6 10−(2+3)²÷5. Retro propia por operador equivocado en cada paso (ver código).
 - **Puntaje:** medio, 25 FP × % de cuentas sin toques equivocados.
+
+## h05 · Las mesas y el árbol (spec)
+
+- **Nota:** se llamaba «Códigos primos y el árbol» en la lista; el nombre final es
+  «Las mesas y el árbol» (la escena de la cumbre explica la definición).
+- **Ingenio:** parte 1, simulador + clasificar: una delegación de N personas; el
+  deslizador cambia el número de mesas iguales y se ve si sobra alguien (puestos
+  punteados en coral con «sobran r ✗»). Compuesto = algún reparto sin sobrantes;
+  primo = ninguno; el 1 = un solo divisor. Parte 2: completar el árbol de factores
+  (hojas primas en rosa con anillo punteado, rótulo «◌ = factor primo»). Dos árboles
+  de 60 por caminos distintos dan los mismos primos. Respaldo: descubrimiento guiado
+  con retro (Alfieri y otros, 2011) + recuperación.
+- **Contexto (23):** «Llegan delegaciones a una cumbre. Teo quiere sentar cada una en
+  mesas iguales: más de una mesa y más de un delegado por mesa.» **Rol:** analista.
+- **Reto (7):** «Mueve las mesas y clasifica cada número.» · En juego (6): «¿N es primo
+  o compuesto?» · Árbol (9): «¿Qué número va en el círculo «?»?»
+- **Visual:** portada con Teo y la mesa redonda ilustrada; mesas de madera con sillas
+  que se reacomodan al mover el deslizador; árbol grande en SVG.
+- **Ítems:** 9 · 7 · 51 (parece primo) · 1 (E-N6) · 29 · árbol 60 = 6·10 · 84 = 4·21 ·
+  60 = 4·15. Retro propia por bandeja elegida y por hueco («Busca el número que por 7 da 21»).
+- **Puntaje:** fácil, 10 FP × % de ítems al primer intento (un árbol cuenta si todos sus huecos salen al primer intento).

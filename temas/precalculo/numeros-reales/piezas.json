@@ -131,6 +131,33 @@
         "j5": "2 + 3 · (4 − 1)²",
         "j6": "10 − (2 + 3)² ÷ 5"
       }
+    },
+    {
+      "id": "pc-num-h05-primos",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Las mesas y el árbol",
+      "concepto": "precalculo/divisibilidad",
+      "subtema": "divisibilidad",
+      "orden": 5,
+      "bases": [
+        "precalculo/jerarquia-operaciones"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h05-primos.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "c1": "9: compuesto (3 mesas de 3)",
+        "c2": "7: primo",
+        "c3": "51: compuesto (3 · 17), parece primo",
+        "c4": "1: ni primo ni compuesto (E-N6)",
+        "c5": "29: primo",
+        "a1": "Árbol de 60 = 6 · 10: completar hojas",
+        "a2": "Árbol de 84 = 4 · 21: completar 21 y su factor",
+        "a3": "Árbol de 60 = 4 · 15: otro camino, mismos primos (N6)"
+      }
     }
   ]
 }
