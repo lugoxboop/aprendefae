@@ -65,7 +65,7 @@ function Uno({ t }) {
   const zonaBien = rampa(t, M.respuesta + 0.2, 0.5) * (1 - rampa(t, M.error - 0.3, 0.3) + rampa(t, M.todo12 - 0.2, 0.3)) * finSale;
   const zonaMal = rampa(t, M.justo - 0.4, 0.4) * (1 - rampa(t, M.todo12 - 0.3, 0.3));
   const graf = (
-    <Grafica x={40} y={110} w={1000} h={600} dom={[-0.6, 10.6]} ran={[-2, 28]} p={1}
+    <Grafica x={40} y={110} w={1000} h={600} dom={[0, 10.6]} ran={[-2, 28]} p={1}
       margen={{ l: 100, r: 40, t: 50, b: 80 }}
       ticks={{ x: [[3, "3"], [5, "5"], [7, "7"], [10, "10"]], y: [[21, "21"]] }} ejes={{ x: "x", y: "R" }}
       curvas={[{ f: R, de: 0, a: 10, p: rampa(t, 0.05, 1.3) * finSale, color: ROL.f, grosor: 11 }]}
@@ -114,8 +114,8 @@ function Uno({ t }) {
         <RectaSignos x={20} y={40} w={760} a={-0.6} b={10.6} p={1} marcas={[{ v: 3, tex: "3", p: rampa(t, M.tres7 - 0.2, 0.3) }, { v: 7, tex: "7", p: rampa(t, M.siete7 - 0.2, 0.3) }]} zonas={zonas} />
       </Panel>
       {sonda(2, M.dos8, M.positivo8 - 0.3)}{sonda(5, M.cinco9, M.negativo9 - 0.2)}{sonda(8, M.ocho9, M.positivo9 - 0.2)}
-      <Sello x={420} y={1000} bien={false} txt="no sirve" p={rampa(t, M.nosirve - 0.2, 0.3) * (1 - rampa(t, M.cinco9 - 0.3, 0.3))} tam={42} />
-      <Sello x={420} y={1000} bien txt="sirve" p={rampa(t, M.sirve9 - 0.2, 0.3) * (1 - rampa(t, M.ocho9 - 0.3, 0.3))} tam={42} />
+      <Sello x={420} y={1370} bien={false} txt="no sirve" p={rampa(t, M.nosirve - 0.2, 0.3) * (1 - rampa(t, M.cinco9 - 0.3, 0.3))} tam={42} />
+      <Sello x={420} y={1370} bien txt="sirve" p={rampa(t, M.sirve9 - 0.2, 0.3) * (1 - rampa(t, M.ocho9 - 0.3, 0.3))} tam={42} />
       {/* la respuesta */}
       <Panel x={60} y={760} w={960} h={260} p={rampa(t, M.respuesta - 0.2, 0.35) * (1 - rampa(t, M.error - 0.3, 0.3)) + rampa(t, M.todo12 - 0.1, 0.3) * finSale * (t > M.todo12 ? 1 : 0)}>
         <Tex x={480} y={90} tex={`3 < ${col("x", "x")} < 7`} tam={96} color={COL.bien} />
