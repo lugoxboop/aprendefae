@@ -30,7 +30,7 @@
 | | Id | Idea | Nombre | Mecánica | Dific. |
 |---|---|---|---|---|---|
 | [x] | pc-po-h01-reparte | P1–P2 | Reparte el monomio | Escribir el producto; el monomio reparte casilla por casilla | fácil |
-| [ ] | pc-po-h02-ingreso | P3 | El ingreso del evento | Destapar la tabla de productos, juntar semejantes y escribir (se retira) | medio |
+| [x] | pc-po-h02-ingreso | P3 | El ingreso del evento | Destapar la tabla de productos, juntar semejantes y escribir (se retira) | medio |
 | [ ] | pc-po-h03-cuentas-pasante | P1–P3 | Las cuentas del pasante | ¿Bien o error? y corregir; el gato prueba con x = 2 | medio |
 | [ ] | pc-po-h04-que-notable | P4–P5 | ¿Qué producto notable es? | Unir producto con su desarrollo (líneas que se dibujan) | fácil |
 | [ ] | pc-po-h05-cuadrado-stand | P4 | El cuadrado del stand | Tocar los pedazos que faltan del cuadrado y escribir | medio |
@@ -57,3 +57,21 @@
 - **Ítems:** m1 3x²·4x³ → 12x⁵ (E-P1) · m2 (−2x)·5x⁴ → −10x⁵ · m3 2x(x + 3) → 2x² + 6x (E-P2) ·
   m4 3x(x² + 2x + 4) → 3x³ + 6x² + 12x · m5 −4x(x² − 2x + 1) → −4x³ + 8x² − 4x. Retro propia por típico.
 - **Puntaje:** fácil, 10 FP × % al primer intento.
+
+## h02 · El ingreso del evento (spec)
+
+- **Ingenio:** la tabla de productos no deja escapar ningún término. i1 e i2 guiados: el
+  analista destapa cada casilla, toca «Juntar semejantes» y los productos del mismo grado se
+  mueven a juntarse; luego escribe. i3 e i4: escribe primero y la tabla y los semejantes
+  confirman (M4). i2 es el hilo del plan §1: (20 + x)(300 − 5x). Respaldo: ejemplo que se
+  retira (Renkl y Atkinson, 2003); contigüidad y señalización (Mayer).
+- **Contexto (22):** «La oficina vende boletas para su evento. Si la boleta sube x mil pesos, se
+  venden 5x boletas menos (cifras inventadas).» **Rol:** analista de presupuestos.
+- **Reto (11):** «Multiplica cada término por cada término y saca el ingreso.» · En juego:
+  «Escribe el polinomio, ya reducido.» (5)
+- **Visual:** portada con Teo entre el sobre de boletas y la bolsa de dinero ilustrados; en juego
+  la hoja del producto, la tabla de productos (área en i1 e i4; tabla con signos en i2 e i3) y
+  la franja de semejantes.
+- **Ítems:** i1 (x + 2)(x + 3) → x² + 5x + 6 (E-P3) · i2 (20 + x)(300 − 5x) → −5x² + 200x + 6 000 ·
+  i3 (2x − 1)(x + 4) → 2x² + 7x − 4 · i4 (x + 1)(x² + 2x + 3) → x³ + 3x² + 5x + 3.
+- **Puntaje:** medio, 25 FP × % al primer intento.

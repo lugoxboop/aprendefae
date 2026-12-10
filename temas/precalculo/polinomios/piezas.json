@@ -46,6 +46,30 @@
         "m4": "3x(x²+2x+4) → 3x³+6x²+12x",
         "m5": "−4x(x²−2x+1) → −4x³+8x²−4x (signos)"
       }
+    },
+    {
+      "id": "pc-po-h02-ingreso",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "El ingreso del evento",
+      "concepto": "precalculo/producto-polinomios",
+      "subtema": "multiplicacion",
+      "orden": 2,
+      "bases": [
+        "precalculo/monomio-por-polinomio",
+        "precalculo/terminos-semejantes"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h02-ingreso.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "i1": "(x+2)(x+3) → x²+5x+6, destapando la tabla (E-P3)",
+        "i2": "(20+x)(300−5x) → −5x²+200x+6000, destapando",
+        "i3": "(2x−1)(x+4) → 2x²+7x−4",
+        "i4": "(x+1)(x²+2x+3) → x³+3x²+5x+3 (trinomio)"
+      }
     }
   ]
 }
