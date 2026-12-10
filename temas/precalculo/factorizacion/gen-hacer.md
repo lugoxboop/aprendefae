@@ -40,7 +40,7 @@
 | [x] | pc-fac-h08-metodo-ac | F7 | Método ac, de la mano a solo | Ejemplos que se retiran (4 pasos) | difícil |
 | [x] | pc-fac-h09-hasta-el-fondo | F9 | Hasta el fondo | Microdesafíos encadenados | difícil |
 | [x] | pc-fac-h10-producto-cero | F10 | La balanza en cero | Escribir soluciones; E-g, E-h | difícil |
-| [ ] | pc-fac-h11-se-cancela | F11 | ¿Se puede cancelar? | Tocar lo cancelable; E-f | difícil |
+| [x] | pc-fac-h11-se-cancela | F11 | ¿Se puede cancelar? | Tocar lo cancelable; E-f | difícil |
 | [ ] | pc-fac-h12-repaso-mezclado | F2–F11 | Repaso mezclado | Escribir, tipos mezclados | difícil |
 | [ ] | alinear | — | Pasada de alineación con los Aprender | (etapa `factorizacion.alinear`) | — |
 
@@ -201,3 +201,17 @@
   entre x») · (x−2)(x−3)=6 (E-g: con 8 o 9, «el truco solo vale si el otro lado es 0»)
   · x²+x−12=0. **Puntaje:** difícil, 50 FP × % de ecuaciones limpias.
 - **Concepto:** `precalculo/factorizar` hasta que el mapa tenga el de producto cero.
+
+## h11 · ¿Se puede cancelar? (spec)
+
+- **Ingenio:** tocar lo cancelable. Cada pedazo de la fracción es una ficha: los
+  factores con borde continuo, los términos con borde punteado (no depende del
+  color). Se toca una ficha de arriba y una de abajo; solo se cancelan factores
+  iguales. Si se intenta tachar un término, el gato con gafas comprueba con x = 1 y
+  muestra que el valor cambia (E-f; plan F11 «se prueba con x = 1»). «Factorizar
+  primero» parte la suma en factores y aparecen los cancelables.
+- **Contexto (19):** «El aprendiz simplifica fracciones tachando arriba y abajo. El gato
+  con gafas comprueba cada tachón con x = 1.» **Rol:** inspector.
+- **Reto (7):** «Cancela solo lo que se puede cancelar.»
+- **Fracciones:** (x+2)/x (no se cancela) · x(x+3)/(x(x−1)) · (x²−9)/(x−3) ·
+  (2x+4)/(x+2) · (x²+5x+6)/(x²+2x). **Puntaje:** difícil, 50 FP × % limpias.

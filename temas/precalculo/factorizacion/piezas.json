@@ -283,6 +283,32 @@
         "z4": "(x−2)(x−3)=6: el truco solo vale con 0 (E-g)",
         "z5": "x²+x−12=0: factorizar y resolver"
       }
+    },
+    {
+      "id": "pc-fac-h11-se-cancela",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Se puede cancelar?",
+      "concepto": "precalculo/factorizar",
+      "subtema": "para-que-sirve",
+      "orden": 11,
+      "bases": [
+        "precalculo/factor-comun",
+        "precalculo/diferencia-de-cuadrados",
+        "precalculo/trinomio-x2-bx-c"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h11-se-cancela.jsx",
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "k1": "(x+2)/x: no se cancela nada (E-f)",
+        "k2": "x(x+3)/(x(x−1)): cancelar el factor x",
+        "k3": "(x²−9)/(x−3): factorizar y cancelar (x−3)",
+        "k4": "(2x+4)/(x+2): factor común y cancelar",
+        "k5": "(x²+5x+6)/(x²+2x): factorizar los dos pisos"
+      }
     }
   ]
 }
