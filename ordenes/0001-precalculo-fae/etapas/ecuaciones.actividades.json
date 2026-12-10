@@ -23,8 +23,8 @@
     {
       "id": "h04",
       "titulo": "¿Qué tasa hace falta?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-tdc5s7@0cc5ae3a"
     },
     {
       "id": "h05",
@@ -71,5 +71,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T20:16:05.745Z"
+  "actualizado": "2026-12-10T20:17:38.174Z"
 }
