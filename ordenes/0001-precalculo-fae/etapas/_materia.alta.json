@@ -11,7 +11,7 @@
     {
       "id": "temas",
       "titulo": "Lista de temas",
-      "hecha": false,
+      "hecha": true,
       "ref": null
     },
     {
@@ -23,5 +23,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T01:39:24.673Z"
+  "actualizado": "2026-12-10T01:39:29.231Z"
 }
