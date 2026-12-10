@@ -1,0 +1,15 @@
+{
+  "estado": "en-curso",
+  "dueno": "jane",
+  "piezas": [
+    {
+      "id": "er07",
+      "titulo": "R7 sumar con distinto denominador",
+      "hecha": false,
+      "ref": null
+    }
+  ],
+  "decisiones": [],
+  "bloqueo": null,
+  "actualizado": "2026-12-10T16:29:29.771Z"
+}
