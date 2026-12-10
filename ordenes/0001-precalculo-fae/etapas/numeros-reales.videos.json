@@ -11,11 +11,11 @@
     {
       "id": "n4",
       "titulo": "N4 jerarquía de operaciones (ejemplo resuelto corto)",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-gwpbms@675a5c9 #888"
     }
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T02:28:46.670Z"
+  "actualizado": "2026-12-10T04:36:21.477Z"
 }
