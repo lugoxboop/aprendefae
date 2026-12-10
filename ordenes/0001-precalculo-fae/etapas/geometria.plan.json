@@ -1,0 +1,15 @@
+{
+  "estado": "en-curso",
+  "dueno": "noether",
+  "piezas": [
+    {
+      "id": "plan",
+      "titulo": "Plan completo (ideas, errores, bases, Gen, orden)",
+      "hecha": false,
+      "ref": null
+    }
+  ],
+  "decisiones": [],
+  "bloqueo": null,
+  "actualizado": "2026-12-10T14:15:34.611Z"
+}
