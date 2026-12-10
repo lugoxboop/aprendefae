@@ -75,7 +75,12 @@
       "ref": null
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-10T22:12:44.124Z",
+      "texto": "Lo común no se copia (#909): los Hacer de T7 importan personajes, campo de número y ronda de temas/precalculo/ecuaciones/piezas/comun (PR #908); la rama sale de #908 y su PR apunta a ella. Erwin: subir ese común a la casa de matemáticas. Lo nuevo de T7 (cintas, tabla de razones, área fija) va en proporciones/piezas/comun/delegacion.jsx, sin cuento dentro."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T22:12:41.437Z"
+  "actualizado": "2026-12-10T22:12:44.125Z"
 }
