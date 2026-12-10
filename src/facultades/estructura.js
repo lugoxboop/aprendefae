@@ -33,9 +33,14 @@ export function facultadesDeMateria(id) {
 export const esTransversal = (id) => Boolean(materiaPlantilla(id)?.transversal);
 export const materiaEnFacultad = (id, facultad) => facultadesDeMateria(id).includes(facultad);
 
-/* Las tarjetas de la plantilla que salen en el inicio o el hub de una facultad. */
+/*
+ * Las tarjetas de la plantilla que salen en el inicio de una facultad.
+ * Las TRANSVERSALES (Fundamentos) no salen (Mateo, 10-dic-2026: «Fundamentos
+ * es el mapa de bases que se usa por detrás, no una materia del inicio»):
+ * siguen abriéndose desde «¿Te perdiste?».
+ */
 export function materiasDeFacultad(facultad, equipo = equipoVe()) {
-  return materiasPlantilla().filter((m) => materiaVisible(m, equipo) && materiaEnFacultad(m.id, facultad));
+  return materiasPlantilla().filter((m) => !m.transversal && materiaVisible(m, equipo) && materiaEnFacultad(m.id, facultad));
 }
 
 /*
