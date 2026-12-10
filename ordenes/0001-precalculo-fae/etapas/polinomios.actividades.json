@@ -23,8 +23,8 @@
     {
       "id": "pc-po-h04-que-notable",
       "titulo": "¿Qué producto notable es?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-eauv4j@50c30344"
     },
     {
       "id": "pc-po-h05-cuadrado-stand",
@@ -65,5 +65,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T16:13:45.498Z"
+  "actualizado": "2026-12-10T16:16:14.102Z"
 }
