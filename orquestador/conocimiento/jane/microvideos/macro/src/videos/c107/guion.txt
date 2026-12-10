@@ -1,0 +1,21 @@
+¿En cuántos años se duplica una deuda al diez por ciento? La incógnita está en el exponente.
+
+Planteas: cien, por uno coma uno a la te, igual a doscientos.
+
+Divides entre cien: uno coma uno a la te, igual a dos.
+
+Para bajar la te, sacas logaritmo a los dos lados.
+
+El logaritmo responde: ¿a qué potencia elevo la base para llegar a este número?
+
+Y su ley útil: el logaritmo de una potencia baja el exponente adelante.
+
+Te, por logaritmo de uno coma uno, igual a logaritmo de dos.
+
+¿Cuántos años: siete coma tres, o diez?
+
+Siete coma tres. Compruébalo: uno coma uno a la siete coma tres da dos.
+
+El error de siempre: tachar los logaritmos. Logaritmo de dos entre logaritmo de uno coma uno no es dos entre uno coma uno.
+
+Aísla la potencia, saca logaritmo y despeja. Ahora te toca.

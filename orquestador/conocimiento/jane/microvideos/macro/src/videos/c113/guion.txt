@@ -1,0 +1,19 @@
+El dólar sube en Nueva York, y cambia lo que recauda la DIAN. ¿Cuánto?
+
+Sofía ve dos engranajes. Primero: el dólar sube cuarenta pesos por semana.
+
+Segundo: por cada peso que sube el dólar, los aranceles recaudan tres millones más.
+
+El recaudo depende del dólar, y el dólar, del tiempo. Una función dentro de otra.
+
+¿El recaudo sube cuarenta y tres millones por semana, o ciento veinte?
+
+Ciento veinte: cuarenta pesos, cada uno arrastra tres millones. Se multiplican.
+
+Felicidades: has creado la regla de la cadena. De ye sobre de equis, igual a de ye sobre de u, por de u sobre de equis.
+
+Más eslabones, más engranajes que multiplicar.
+
+La derivada de efe de ge de equis: la de afuera, por la de adentro.
+
+Ahora te toca: arma la cadena y multiplica.

@@ -1,0 +1,21 @@
+Un censo con dos resultados para el mismo año no le sirve a nadie.
+
+Ramiro planea los colegios de su municipio y necesita la población de cada año.
+
+De un lado, los años: las entradas.
+
+Del otro, la población: las salidas.
+
+Y une cada año con una sola población. Una regla que no duda.
+
+Dos años terminan con la misma población. ¿Eso rompe la regla?
+
+No: dos entradas pueden compartir salida. Lo prohibido es que una entrada tenga dos.
+
+Felicidades: has creado una función. A cada entrada, exactamente una salida.
+
+Se puede mostrar con una frase, una tabla, una gráfica o una fórmula. Es la misma función.
+
+Con ella, Ramiro sabe cuántos pupitres pedir cada año.
+
+Ahora te toca: decide qué tablas son funciones.
