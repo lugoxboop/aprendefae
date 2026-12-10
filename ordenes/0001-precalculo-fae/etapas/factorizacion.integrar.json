@@ -1,0 +1,39 @@
+{
+  "estado": "en-curso",
+  "dueno": "erwin",
+  "piezas": [
+    {
+      "id": "aprender",
+      "titulo": "11 Aprender de Noether en el paquete",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "hacer",
+      "titulo": "12 Hacer de Gen",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "videos",
+      "titulo": "3 videos de Jane",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "prueba",
+      "titulo": "Video 320/375 y verificador",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "fusion",
+      "titulo": "Fusionado y desplegado",
+      "hecha": false,
+      "ref": null
+    }
+  ],
+  "decisiones": [],
+  "bloqueo": null,
+  "actualizado": "2026-12-10T18:32:44.351Z"
+}
