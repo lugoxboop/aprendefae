@@ -5,8 +5,8 @@
     {
       "id": "n12",
       "titulo": "N12 irracionales: la diagonal del cuadrado (Felicidades)",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-gwpbms@8a19edb #888"
     },
     {
       "id": "n4",
@@ -22,5 +22,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T04:36:24.089Z"
+  "actualizado": "2026-12-10T04:42:43.072Z"
 }
