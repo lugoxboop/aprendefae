@@ -54,6 +54,22 @@
       "casoDelDia": false,
       "sala": false,
       "archivo": "piezas/n2-signos.jsx"
+    },
+    {
+      "id": "pc-nre-a03-potencias",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Potenciación y radicación",
+      "concepto": "precalculo/potencias-y-raices",
+      "subtema": "enteros-y-jerarquia",
+      "orden": 3,
+      "bases": [
+        "precalculo/operaciones-con-signos",
+        "fundamentos/potencias"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/n3-potencias.jsx"
     }
   ]
 }

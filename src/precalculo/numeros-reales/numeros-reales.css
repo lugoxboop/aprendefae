@@ -64,3 +64,21 @@
 .pc .nr-cierre { display: grid; gap: 10px; }
 /* N2 · el botón elegido se nota (no solo por aria-pressed) */
 .pc .nr-ficha[aria-pressed="true"] { border-color: var(--pc-accent); box-shadow: inset 0 0 0 1px var(--pc-accent); background: var(--pc-s2); }
+
+/* N3 · potencias y raíces: base/lado cian, exponente ámbar, el menos violeta. */
+.pc .nr-cte { fill: var(--t-cte); } .pc .nr-ink { fill: var(--pc-ink); }
+.pc .nr-ronda-txt { fill: var(--pc-ink2); font: 600 12px var(--pc-sans); }
+.pc .nr-ronda-n { fill: var(--pc-ink); font: 700 13px var(--pc-mono); }
+.pc .nr-persona { fill: var(--t-lin); } .pc .nr-persona-0 { fill: var(--pc-ink2); }
+@media (prefers-reduced-motion: no-preference) {
+  .pc .nr-ronda[data-nueva="1"] circle { animation: nr-aparece .4s var(--pc-ease) backwards; }
+}
+.pc .nr-potencia { font-size: 17px; }
+.pc .nr-dos-controles { display: grid; gap: 8px; }
+.pc .nr-cuadrado, .pc .nr-juntar { max-width: 260px; margin: 0 auto; }
+.pc .nr-baldosa { fill: var(--t-lin); opacity: .85; }
+.pc .nr-b-lin { fill: var(--t-lin); } .pc .nr-b-gris { fill: var(--pc-ink2); }
+.pc .nr-mas { fill: var(--pc-ink2); font: 700 22px var(--pc-sans); transition: opacity .3s; }
+.pc .nr-tesela { transition: transform .7s var(--pc-ease); }
+@media (prefers-reduced-motion: reduce) { .pc .nr-tesela { transition: none; } }
+.pc .nr-comparar { display: grid; gap: 8px; justify-items: center; font-size: 16px; overflow-x: auto; }

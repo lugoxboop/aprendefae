@@ -15,6 +15,8 @@ const MONITOR = "Eres monitor de Precálculo y revisas el taller de un compañer
 const PISO = "Diseñas el piso de un local con baldosas de álgebra: cuadrados x², tiras x y cuadritos 1.";
 const BASE = "Repasas una base que necesitas para factorizar en Precálculo.";
 const OFICINA = "Llevas las cuentas de una oficina de cooperación (cifras inventadas).";
+const RUMOR = "Analizas cómo se difunde un rumor en un grupo de chat (cifras inventadas).";
+const TALLER_N = "Resuelves el taller de números reales de Precálculo.";
 const EJEMPLO = "Sigues un ejemplo resuelto del taller de Precálculo.";
 
 const o = (texto, bien, devolucion) => ({ texto, bien, devolucion });
@@ -193,6 +195,21 @@ export const PREGUNTAS = {
   "n2-q4": { pieza: "pc-nre-a02-signos", subtema: "precalculo/operaciones-con-signos", rol: "Cada fila de la tabla multiplica por −2 un número que baja de uno en uno.", situacion: "3 · (−2) = −6: tres deudas de 2 millones. Mira cómo cambia el resultado.",
     pregunta: "¿Cuánto vale (−1) · (−2)?",
     opciones: [o("−2, porque el resultado lleva el signo menos.", false, "Mira el patrón: cada fila sube 2. Después de 0 no puede volver a bajar."), o("2, porque cada fila el resultado sube 2.", true, "Eso. El patrón no se rompe en el 0: después de 0 viene 2.")] },
+  /* ── T1 · N3 · potenciación y radicación ── */
+  "n3-q1": { pieza: "pc-nre-a03-potencias", subtema: "precalculo/potencias-y-raices", rol: RUMOR, situacion: "Una persona lo publica y en la ronda 1 se lo envía a 2 personas. Desde ahí, solo quienes lo recibieron en la ronda anterior lo reenvían, cada uno a 2 personas nuevas.", largo: "la regla de reenvío completa evita dos lecturas (prueba en frío)",
+    pregunta: "¿Cuántas personas nuevas reciben el rumor en la ronda 3?",
+    opciones: [o("6, porque cada ronda suma 2 personas nuevas.", false, "Sumar 2 por ronda da 2 · 3 = 6. Pero cada persona nueva también reenvía: cada ronda se duplica. Míralo ronda por ronda."), o("8, porque cada ronda duplica a la ronda anterior.", true, "Bien pensado. Ahora vas a ver por qué 2³ es 2 · 2 · 2."), o("14, porque se cuentan todos los que ya lo tienen.", false, "Ese es el total acumulado. La pregunta es solo por las personas nuevas de la ronda 3. Míralo ronda por ronda.")] },
+  "n3-q2": { pieza: "pc-nre-a03-potencias", subtema: "precalculo/potencias-y-raices", rol: TALLER_N, situacion: "En el taller aparece −3², escrito así: sin paréntesis.", datos: "-3^2",
+    pregunta: "¿Cuánto vale −3²?",
+    opciones: [o("−9, porque el exponente eleva solo el 3.", true, "Eso. El menos queda por fuera. Míralo paso a paso."), o("9, porque menos por menos da más.", false, "Sería así con paréntesis: (−3)². Sin paréntesis, el exponente no alcanza el menos. Míralo paso a paso.")] },
+  "n3-q3": { pieza: "pc-nre-a03-potencias", subtema: "precalculo/potencias-y-raices", rol: TALLER_N, situacion: "El ejercicio siguiente del taller pone el menos dentro del paréntesis, junto con el 3.", datos: "(-3)^2",
+    pregunta: "¿Cuánto vale (−3)²?",
+    opciones: [o("−9, porque el paréntesis no cambia el resultado.", false, "Aquí el paréntesis mete el menos en la base: (−3) · (−3). Mismo signo, positivo."), o("9, porque la base −3 se multiplica dos veces.", true, "Exacto: el paréntesis hace que la base sea −3. Poner o quitar el paréntesis cambia el resultado.")] },
+  "n3-q4": { pieza: "pc-nre-a03-potencias", subtema: "precalculo/potencias-y-raices", rol: TALLER_N, situacion: "Un compañero escribió √(9 + 16) = √9 + √16 = 3 + 4 = 7.", datos: "\\sqrt{9+16}",
+    pregunta: "¿Cuánto vale √(9 + 16)?",
+    opciones: [o("5, porque 9 + 16 = 25 y 5² = 25.", true, "Eso. Primero lo de adentro de la raíz. Míralo abajo con baldosas."), o("7, porque √9 + √16 = 3 + 4.", false, "Es el error más común: la raíz no se reparte en una suma. 7² = 49, no 25. Míralo abajo con baldosas.")] },
+  "n3-q5": { pieza: "pc-nre-a03-potencias", subtema: "precalculo/potencias-y-raices", rol: "Embaldosas un piso cuadrado con baldosas cuadradas iguales (cifras inventadas).", situacion: "Tienes 25 baldosas y se usan todas, sin cortar ninguna. Cambia el lado con los botones.",
+    pregunta: "¿Cuántas baldosas tiene cada lado del piso?" },
 };
 
 export const palabras = (s) => (s || "").replace(/[−+·=()]/g, " ").split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length;
