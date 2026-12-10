@@ -17,8 +17,8 @@
     {
       "id": "errores",
       "titulo": "Errores típicos",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-728hsr@d0257e7c"
     },
     {
       "id": "gen",
@@ -35,5 +35,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T02:07:18.318Z"
+  "actualizado": "2026-12-10T02:07:20.797Z"
 }
