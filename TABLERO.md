@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-10T02:00:31.014Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-10T02:00:33.712Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -8,6 +8,7 @@ Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su d
 | # | Materia | Facultad | Estado | Llegada |
 |---|---|---|---|---|
 | 1 | Precálculo | gri | en curso ← en la línea | 2026-12-10 |
+| 2 | Pensamiento crítico 2 | gri | nueva (esperando a Erwin) | 2026-12-10 |
 
 ## 1. Precálculo — gri
 
@@ -39,3 +40,10 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 - **erwin** · orden: Factorización es el tema 4 (orden del sílabo). Su plan y sus 19 Aprender (PR #853) siguen valiendo: Noether los registra como hechos con --ref '#853' sin esperar los planes 1 a 3, y Jane y Gen avanzan en ese tema desde ya.
 
 </details>
+
+## 2. Pensamiento crítico 2 — gri
+
+[carpeta del buzón](https://drive.google.com/drive/folders/1SjzLIkzj_wlaseIv6E5GvNxsXT08duuV) (privada)
+
+Alta: ▶ · Cierre: — · Aviso a Mateo: —
+
