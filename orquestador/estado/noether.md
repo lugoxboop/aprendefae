@@ -1,3 +1,10 @@
+2026-12-10 11:23 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · PR #885 → #887 → #890 → #893 → este (apilados, sin publicar)
+- Aprender: **N3 potenciación y radicación** (`src/precalculo/numeros-reales/N3Potencias.jsx`): rumor que se reenvía (2³ = 8, no 6), −3² con el menos que espera afuera, cuadrado de baldosas (√25 = 5) y las baldosas de 9 y 16 que viajan a un 5 × 5 (√(9 + 16) = 5, no 7). Verificador aparte PASA a 320 y 375 en la 2.ª ronda; prueba en frío de n3-q1…q5 (q1 reescrita 3 veces). Videos en precalculo/n3-potencias-*.mp4.
+- Siguiente turno: N4 jerarquía de las operaciones.
+
+---
 2026-12-10 09:32 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
 
 ## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · PR #885 → #887 → #890 → #893 (apilados, sin publicar)

@@ -19,6 +19,7 @@ import F10ProductoCero, { F10 } from "./factorizacion/F10ProductoCero.jsx";
 import F11Fracciones, { F11 } from "./factorizacion/F11Fracciones.jsx";
 import N1Enteros, { N1 } from "./numeros-reales/N1Enteros.jsx";
 import N2Signos, { N2 } from "./numeros-reales/N2Signos.jsx";
+import N3Potencias, { N3 } from "./numeros-reales/N3Potencias.jsx";
 
 export const PIEZAS = [
   { grupo: "Bases", def: B0, C: B0Igualdad, requiere: [] },
@@ -42,4 +43,5 @@ export const PIEZAS = [
   { grupo: "Factorización", def: F11, C: F11Fracciones, requiere: ["fu-equivalencia", "pc-fac-dif-cuadrados", "pc-fac-trinomio-simple"] },
   { grupo: "Números reales", def: N1, C: N1Enteros, requiere: ["fundamentos/operaciones"] },
   { grupo: "Números reales", def: N2, C: N2Signos, requiere: ["precalculo/enteros"] },
+  { grupo: "Números reales", def: N3, C: N3Potencias, requiere: ["precalculo/operaciones-con-signos", "fundamentos/potencias"] },
 ];
