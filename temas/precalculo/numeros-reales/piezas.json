@@ -318,6 +318,41 @@
         "r7": "−(7 − 2) = −7 − 2: no vale (E-N11)",
         "r8": "3(x + 4) = 3x + 4: no vale (reparto a medias)"
       }
+    },
+    {
+      "id": "pc-num-h12-repaso",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "El informe anual",
+      "concepto": "precalculo/fracciones-combinadas",
+      "subtema": "repaso",
+      "orden": 12,
+      "bases": [
+        "precalculo/enteros",
+        "precalculo/operaciones-con-signos",
+        "precalculo/jerarquia-operaciones",
+        "precalculo/mcd-mcm",
+        "precalculo/divisibilidad",
+        "precalculo/suma-fracciones",
+        "precalculo/producto-fracciones",
+        "precalculo/conjuntos-numericos"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h12-repaso.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "q1": "Saldo menor entre −12, 5, −3, 0, 8 (N1)",
+        "q2": "−6 + 10 − 7 (N2)",
+        "q3": "30 − 4 · 2² (N4)",
+        "q4": "m. c. m.(9, 12) = 36 (N7)",
+        "q5": "91 = 7 · 13: menor número de paquetes (N5–N6)",
+        "q6": "1 − (2/5 + 1/4) = 7/20 (N9)",
+        "q7": "2/3 ÷ 1/6 = 4 (N10)",
+        "q8": "(1/2 + 1/4) · 2/3 = 1/2 (N11)",
+        "q9": "¿Cuántos irracionales entre −5, 0,5, √16, π, 2/3, √3? (N12–N13)"
+      }
     }
   ]
 }

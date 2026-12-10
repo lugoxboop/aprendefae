@@ -42,7 +42,7 @@
 | [x] | pc-num-h09-combinada | N11 | La operación del informe | Ejemplos que se retiran (pasos con fracciones) | difícil |
 | [x] | pc-num-h10-conjunto | N12–N13 | ¿En qué conjunto cae? | A-B-C-D; el número cae en su anillo (la única) | fácil |
 | [x] | pc-num-h11-sello | N14 | El sello de las reglas | Sellar «vale / no vale»; el gato comprueba | medio |
-| [ ] | pc-num-h12-repaso | N1–N14 | Repaso del informe anual | Escribir, tipos mezclados (Saber Pro) | medio |
+| [x] | pc-num-h12-repaso | N1–N14 | Repaso del informe anual | Escribir, tipos mezclados (Saber Pro) | medio |
 
 ## h01 · Ordena los saldos (spec)
 
@@ -244,3 +244,19 @@
   (8−3)−1 = 8−(3−1) · 2(3·4) = (2·3)(2·4) · −(7−2) = −7−2 (E-N11) · 3(x+4) = 3x+4.
   Retro propia por sello + la propiedad o la corrección escrita.
 - **Puntaje:** medio, 25 FP × % de aciertos.
+
+## h12 · El informe anual (spec)
+
+- **Nota:** en la lista se llamaba «Repaso del informe anual»; el nombre final es «El informe anual».
+- **Ingenio:** cierre del hilo. A cada página del informe anual le falta una cifra de un
+  tipo distinto y sin aviso (saldo, jerarquía, m. c. m., primos, fracciones, conjuntos):
+  el analista elige el método y escribe. Cada página lista se archiva en la pila de la
+  derecha. Respaldo: práctica intercalada (Rohrer y Taylor, 2007) + recuperación; la
+  plataforma la vuelve a ofrecer a los 2 y 7 días (repaso espaciado), pedido a Erwin.
+- **Contexto (22):** «Cierre del año: Teo arma el informe anual. A cada página le falta
+  una cifra, y cada una pide un cálculo distinto.» **Rol:** analista.
+- **Reto (8):** «Completa la cifra que falta en cada página.» · Cada página trae su caso
+  (≤ 20 palabras) y su pregunta (≤ 8).
+- **Ítems:** 9 páginas, una por idea N1–N13 (ver `items` en piezas.json); retro propia por
+  error típico (2–3 por página).
+- **Puntaje:** medio, 25 FP × % de páginas al primer intento.
