@@ -63,7 +63,12 @@
       "ref": null
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-10T18:16:49.708Z",
+      "texto": "R2 no tiene Hacer nuevo: es pc-fac-h11-se-cancela del piloto (#850); quedan 9 piezas"
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T18:16:46.865Z"
+  "actualizado": "2026-12-10T18:16:49.709Z"
 }
