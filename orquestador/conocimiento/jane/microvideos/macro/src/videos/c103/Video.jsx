@@ -107,7 +107,7 @@ function Uno({ t }) {
       puntos={POB.map((v, k) => ({ x: k, y: v, p: rampa(t, M.grafica + k * 0.12, 0.3), color: COL.cte, r: 16 }))} />
     <Panel x={560} y={560} w={470} h={420} p={rampa(t, M.formula - 0.3, 0.35) * cuatro}>
       <div style={{ position: "absolute", left: 30, top: 24, fontFamily: "Sora", fontWeight: 800, fontSize: 30, color: COL.tinta2 }}>FÓRMULA</div>
-      <Tex x={235} y={200} tex={`${col("y", "P")}(${col("x", "t")}) = 124-(${col("x", "t")}-2)^2`} tam={44} />
+      <Tex x={235} y={200} tex={`${col("y", "P")}(${col("x", "t")}) = 124-(${col("x", "t")}-2)^2`} tam={37} />
       <Tex x={235} y={300} tex={`\\scriptsize ${col("x", "t")}\\text{: años desde 2020}`} tam={44} color={COL.tinta2} />
     </Panel>
     <Rotulo x={540} y={1040} txt="la misma función" p={rampa(t, M.misma9 - 0.3, 0.3) * cuatro} tam={50} fondo="#FFF0C8" giro={-2} />
@@ -129,7 +129,7 @@ function Uno({ t }) {
       {flechas}{fichas}{salidas}{prohibido}
       <Sello x={540} y={1040} bien txt="dos entradas, una salida: vale" p={rampa(t, M.compartir - 0.2, 0.3) * (1 - rampa(t, M.prohibido - 0.3, 0.3))} tam={40} />
       {rep}
-      <Rotulo x={540} y={1120} txt="2022 → 124 mil habitantes: con eso se planean los pupitres" p={rampa(t, M.pupitres - 0.4, 0.3) * (1 - rampa(t, M.ahora - 0.1, 0.3))} tam={38} fondo="#FFF0C8" giro={1} />
+      <Rotulo x={540} y={1120} txt="P(2) = 124 mil hab.: así planea pupitres" p={rampa(t, M.pupitres - 0.4, 0.3) * (1 - rampa(t, M.ahora - 0.1, 0.3))} tam={38} fondo="#FFF0C8" giro={1} />
       <Actor esp="panda-traje" x={910} y={1580} t={t} alto={440} semilla={3} cara={cara}
         bd={-80 * pulso(t, M.ramiro - 0.2, 1.2) - 70 * (pulso(t, M.lado3 - 0.3, 0.9) + pulso(t, M.otro - 0.3, 0.9) + pulso(t, M.une - 0.2, 1.2))}
         bi={-60 * pulso(t, M.felic, 1.3)} ladeo={-7 * pulso(t, M.nadie - 0.4, 1.2) + 7 * pulso(t, M.rompe - 0.3, 1.4)}
