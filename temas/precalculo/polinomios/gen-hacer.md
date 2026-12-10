@@ -37,7 +37,7 @@
 | [x] | pc-po-h06-desarrolla | P6–P7 | Desarrolla sin la tabla | Reconocer la forma y escribir el desarrollo | medio |
 | [x] | pc-po-h07-costo-promedio | P8 | Costo promedio | Cada término entra al divisor; escribir el cociente | fácil |
 | [x] | pc-po-h08-division-larga | P9 | Completa la división larga | Llenar los huecos de la división (ejemplo que se retira) | difícil |
-| [ ] | pc-po-h09-esta-bien | P10 | ¿Está bien la división? | A-B-C-D (la única) + comprobación con el algoritmo | medio |
+| [x] | pc-po-h09-esta-bien | P10 | ¿Está bien la división? | A-B-C-D (la única) + comprobación con el algoritmo | medio |
 | [ ] | pc-po-h10-repaso | T2 + T3 | Repaso del evento | Escribir, tipos mezclados (Saber Pro) | medio |
 
 ## h01 · Reparte el monomio (spec)
@@ -188,3 +188,23 @@
 - **Ítems:** dl1 (x² + 5x + 6) ÷ (x + 2) → x + 3, residuo 0 · dl2 (2x² + 3x − 5) ÷ (x − 1) → 2x + 5, residuo 0 ·
   dl3 (x³ − 8) ÷ (x − 2) → x² + 2x + 4 · dl4 (x² + 3x + 5) ÷ (x + 1) → x + 2, residuo 3.
 - **Puntaje:** difícil, 50 FP × % de divisiones sin fallo.
+
+## h09 · ¿Está bien la división? (spec) — la única A-B-C-D
+
+- **Ingenio:** no se repite la división: se comprueba con el algoritmo (dividendo = divisor ·
+  cociente + residuo, y grado del residuo menor que el del divisor). El pasante entrega su ficha;
+  el analista elige entre «Está bien», «El cociente no cuadra», «Se paró antes: el residuo aún
+  cabe», «El residuo está mal» (orden aleatorio). Al responder, el gato arma la comprobación
+  renglón por renglón con ✓/✗ y texto. v3 cuadra la igualdad pero el residuo aún cabe: la
+  igualdad sola no basta. Respaldo: autoexplicación (Chi et al., 1994); comprobación por la
+  operación inversa (plan P10).
+- **Contexto (20):** «El pasante hizo las divisiones del reparto. No hace falta repetirlas: se
+  comprueba que dividendo = divisor · cociente + residuo.» **Rol:** analista de presupuestos.
+- **Reto (8):** «Revisa cada división: ¿está bien o qué falla?» · «¿La división del pasante está bien?» (6)
+- **Visual:** portada con el conejo, la ficha de fichero ilustrada y el gato; en juego la ficha
+  del pasante (dividendo, cociente, residuo) y el cuadro del gato que comprueba.
+- **Ítems:** v1 (x² + 5x + 7) ÷ (x + 2) = x + 3, r 1 → bien · v2 (x² − 1) ÷ (x − 1) = x − 1 → el cociente
+  no cuadra · v3 (x³ + x² + 2) ÷ x² = x, r x² + 2 → se paró antes · v4 (2x² + x + 1) ÷ (x + 1) = 2x − 1,
+  r 2 → bien · v5 (x² + 4x + 6) ÷ (x + 2) = x + 2, r 0 → el residuo está mal. 20 retros propias.
+- **Caso del día y sala:** sí (bloque `preguntas` con 3, cada una con su dato completo).
+- **Puntaje:** medio, 25 FP × % de acierto.

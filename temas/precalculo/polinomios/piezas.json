@@ -220,6 +220,66 @@
         "dl3": "(x³−8)÷(x−2): poner 0x² y 0x (E-P8) y escribir el cociente x²+2x+4",
         "dl4": "(x²+3x+5)÷(x+1): cociente x+2, residuo 3"
       }
+    },
+    {
+      "id": "pc-po-h09-esta-bien",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Está bien la división?",
+      "concepto": "precalculo/algoritmo-division",
+      "subtema": "division",
+      "orden": 9,
+      "bases": [
+        "precalculo/division-larga",
+        "precalculo/producto-polinomios"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "archivo": "piezas/h09-esta-bien.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "v1": "(x²+5x+7)÷(x+2) = x+3, r 1: está bien",
+        "v2": "(x²−1)÷(x−1) = x−1: el cociente no cuadra",
+        "v3": "(x³+x²+2)÷x² = x, r x²+2: se paró antes",
+        "v4": "(2x²+x+1)÷(x+1) = 2x−1, r 2: está bien",
+        "v5": "(x²+4x+6)÷(x+2) = x+2, r 0: el residuo está mal"
+      },
+      "preguntas": [
+        {
+          "consigna": "Revisas una división: (x² + 5x + 7) ÷ (x + 2) dio cociente x + 3 y residuo 1. ¿Está bien?",
+          "opciones": [
+            "Sí: (x + 2)(x + 3) + 1 = x² + 5x + 7",
+            "No: el cociente debería ser x + 5",
+            "No: el residuo debería ser 0",
+            "No: el residuo debería ser 7"
+          ],
+          "correcta": 0,
+          "retro": "Comprueba: divisor · cociente + residuo = x² + 5x + 6 + 1, el dividendo."
+        },
+        {
+          "consigna": "El pasante dividió (x² − 1) ÷ (x − 1) y anotó cociente x − 1, residuo 0. ¿Qué falla?",
+          "opciones": [
+            "El cociente: (x − 1)(x − 1) = x² − 2x + 1",
+            "Nada: está bien",
+            "El residuo: debería ser 1",
+            "El divisor: no se puede dividir"
+          ],
+          "correcta": 0,
+          "retro": "(x − 1)(x − 1) deja −2x; el cociente correcto es x + 1."
+        },
+        {
+          "consigna": "Dividiste (x³ + x² + 2) ÷ x² y te dio cociente x, residuo x² + 2. ¿Terminaste?",
+          "opciones": [
+            "No: el residuo tiene grado 2 y aún cabe",
+            "Sí: la igualdad cuadra",
+            "Sí: el residuo nunca importa",
+            "No: el cociente debería ser x²"
+          ],
+          "correcta": 0,
+          "retro": "El residuo debe tener menor grado que el divisor: falta + 1 en el cociente."
+        }
+      ]
     }
   ]
 }
