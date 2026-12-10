@@ -53,8 +53,8 @@
     {
       "id": "h09",
       "titulo": "Hasta el fondo",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-ws9mjw@08765ccc"
     },
     {
       "id": "h10",
@@ -82,5 +82,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T04:34:09.323Z"
+  "actualizado": "2026-12-10T04:38:04.771Z"
 }
