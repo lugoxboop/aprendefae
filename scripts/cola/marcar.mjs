@@ -30,7 +30,7 @@ const fallar = (m) => { console.error(m); process.exit(2); };
 const rutaOrden = (id) => `ordenes/${id}/orden.json`;
 const rutaEtapa = (id, k) => `ordenes/${id}/etapas/${k}.json`;
 const buscar = (datos, id) => datos.find((d) => d.orden.id === id) ?? fallar(`no existe la orden «${id}»`);
-const slug = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const slug = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
 function etapa(fn) {
   const [agente, id, k, ...resto] = args;
