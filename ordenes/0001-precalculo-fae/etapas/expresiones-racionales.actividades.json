@@ -41,8 +41,8 @@
     {
       "id": "h07",
       "titulo": "Los dos traductores",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-w9k895@0c4e2015"
     },
     {
       "id": "h08",
@@ -70,5 +70,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T18:24:30.442Z"
+  "actualizado": "2026-12-10T18:26:23.150Z"
 }
