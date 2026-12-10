@@ -39,7 +39,7 @@
 | [x] | pc-fac-h07-par-que-cuadra | F6 | El par que cuadra | Simulador: dos ruedas de divisores | medio |
 | [x] | pc-fac-h08-metodo-ac | F7 | Método ac, de la mano a solo | Ejemplos que se retiran (4 pasos) | difícil |
 | [x] | pc-fac-h09-hasta-el-fondo | F9 | Hasta el fondo | Microdesafíos encadenados | difícil |
-| [ ] | pc-fac-h10-producto-cero | F10 | La balanza en cero | Escribir soluciones; E-g, E-h | difícil |
+| [x] | pc-fac-h10-producto-cero | F10 | La balanza en cero | Escribir soluciones; E-g, E-h | difícil |
 | [ ] | pc-fac-h11-se-cancela | F11 | ¿Se puede cancelar? | Tocar lo cancelable; E-f | difícil |
 | [ ] | pc-fac-h12-repaso-mezclado | F2–F11 | Repaso mezclado | Escribir, tipos mezclados | difícil |
 | [ ] | alinear | — | Pasada de alineación con los Aprender | (etapa `factorizacion.alinear`) | — |
@@ -186,3 +186,18 @@
 - **Reto (6):** «Parte cada bloque hasta el fondo.»
 - **Etiquetas:** 2x²−8 · x⁴−16 · 3x³+6x²−24x · x³−x. **Puntaje:** difícil, 50 FP × %.
 - **Concepto:** `precalculo/factorizar` hasta que el mapa tenga el de estrategia (F9).
+
+## h10 · La balanza en cero (spec)
+
+- **Ingenio:** el panda sostiene la balanza de la igualdad (plan §7). Izquierda: una
+  expresión en x; derecha: un número. Cada valor que el inspector pone es una pesa:
+  la viga ilustrada se nivela solo si los dos lados valen lo mismo (y se inclina
+  hacia el lado que pesa más). Hay que encontrar todas y decir «son todas».
+  Predice y comprueba en vivo; une B0 (igualdad) con F10.
+- **Contexto (19):** «El panda cuida la balanza de la igualdad: solo se queda quieta si
+  los dos lados valen lo mismo.» **Rol:** inspector.
+- **Reto (8):** «Encuentra todos los x que equilibran la balanza.»
+- **Ecuaciones:** (x−2)(x−3)=0 · x(x+5)=0 · x²−4x=0 (E-h: «falta x = 0, no dividas
+  entre x») · (x−2)(x−3)=6 (E-g: con 8 o 9, «el truco solo vale si el otro lado es 0»)
+  · x²+x−12=0. **Puntaje:** difícil, 50 FP × % de ecuaciones limpias.
+- **Concepto:** `precalculo/factorizar` hasta que el mapa tenga el de producto cero.

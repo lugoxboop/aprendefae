@@ -26,6 +26,10 @@
     {
       "id": "estrategia",
       "nombre": "Factorizar por completo"
+    },
+    {
+      "id": "para-que-sirve",
+      "nombre": "Para qué sirve factorizar"
     }
   ],
   "piezas": [
@@ -253,6 +257,31 @@
         "f2": "x⁴−16: dos veces diferencia de cuadrados; x²+4 se queda (F10, E-d)",
         "f3": "3x³+6x²−24x: factor común y luego trinomio",
         "f4": "x³−x: factor común y luego diferencia de cuadrados"
+      }
+    },
+    {
+      "id": "pc-fac-h10-producto-cero",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "La balanza en cero",
+      "concepto": "precalculo/factorizar",
+      "subtema": "para-que-sirve",
+      "orden": 10,
+      "bases": [
+        "fundamentos/igualdad",
+        "precalculo/trinomio-x2-bx-c"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h10-producto-cero.jsx",
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "z1": "(x−2)(x−3)=0: las dos soluciones",
+        "z2": "x(x+5)=0: no olvidar x = 0",
+        "z3": "x²−4x=0: factorizar, no dividir entre x (E-h)",
+        "z4": "(x−2)(x−3)=6: el truco solo vale con 0 (E-g)",
+        "z5": "x²+x−12=0: factorizar y resolver"
       }
     }
   ]
