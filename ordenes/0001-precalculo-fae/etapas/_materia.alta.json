@@ -5,8 +5,8 @@
     {
       "id": "orden",
       "titulo": "Registrar la orden y su tarjeta",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#880"
     },
     {
       "id": "temas",
@@ -23,5 +23,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T01:39:11.036Z"
+  "actualizado": "2026-12-10T01:39:24.673Z"
 }
