@@ -349,6 +349,32 @@
           "retro": "(50 − 40) ÷ 40 = 0,25 = 25 %."
         }
       ]
+    },
+    {
+      "id": "pc-pr-h10-cambia-unidad",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Cambia la unidad",
+      "concepto": "precalculo/conversion-unidades",
+      "subtema": "conversion-de-unidades",
+      "orden": 10,
+      "bases": [
+        "precalculo/producto-fracciones",
+        "precalculo/racionales",
+        "precalculo/conversion-area-volumen"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h10-cambia-unidad.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "u1": "2,5 km → 2500 m (factor 1000 m / 1 km)",
+        "u2": "600 mil pesos a 4 mil por dólar → 150 dólares (E-P10: típico 2400)",
+        "u3": "72 km/h → 20 m/s (dos factores)",
+        "u4": "3 m² → 30 000 cm² (E-P11: típico 300; cuadrado 100 × 100)",
+        "u5": "0,5 m³ → 500 litros (1 m³ = 1000 L)"
+      }
     }
   ]
 }

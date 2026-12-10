@@ -61,9 +61,9 @@ export const CSS_PR = `
 export function Escena({ izq = null, mascota, der = null, alto = 200, children = null, style = null }) {
   return (
     <div className="of-escena of-escena--piso" data-escena style={{ display: "flex", alignItems: "flex-end", justifyContent: "center", gap: 2, padding: "10px 6px 0", minHeight: alto, ...style }}>
-      {izq && <Ilustrado id={izq.id} alto={izq.alto ?? 84} style={{ flex: "none", marginBottom: izq.abajo ?? 22 }} />}
+      {izq && <Ilustrado id={izq.id} alto={izq.alto ?? 84} style={{ flex: "none", marginBottom: izq.abajo ?? 22, maxWidth: 112, height: "auto" }} />}
       {mascota}
-      {der && <Ilustrado id={der.id} alto={der.alto ?? 84} style={{ flex: "none", marginBottom: der.abajo ?? 22 }} />}
+      {der && <Ilustrado id={der.id} alto={der.alto ?? 84} style={{ flex: "none", marginBottom: der.abajo ?? 22, maxWidth: 112, height: "auto" }} />}
       {children}
     </div>
   );

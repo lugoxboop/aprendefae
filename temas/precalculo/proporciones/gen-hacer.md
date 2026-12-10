@@ -45,6 +45,6 @@
 | [x] | pc-pr-h07-tres-preguntas | P8 | Las tres preguntas del porcentaje | Barra de 100 con la incógnita y escribir | fácil |
 | [x] | pc-pr-h08-libreta-porcentajes | P9–P11 | La libreta de los porcentajes | Tocar la línea mala (E-P6, E-P7, E-P9) y corregir | medio |
 | [x] | pc-pr-h09-puntos-o-porciento | P10 | ¿Puntos o por ciento? | A-B-C-D con barras animadas (la única) | medio |
-| [ ] | pc-pr-h10-cambia-unidad | P12–P13 | Cambia la unidad | Elegir el factor que cancela y escribir | medio |
+| [x] | pc-pr-h10-cambia-unidad | P12–P13 | Cambia la unidad | Elegir el factor que cancela y escribir | medio |
 | [ ] | pc-pr-h11-saber-pro | P14 | Problema tipo Saber Pro | Elegir la herramienta y escribir | difícil |
 | [ ] | pc-pr-h12-repaso-mezclado | T6–T7 | Repaso mezclado | Escribir, tipos mezclados | medio |
