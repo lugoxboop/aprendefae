@@ -5,8 +5,8 @@
     {
       "id": "h01",
       "titulo": "Ordena los saldos",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-wcbssw@3ff6f943"
     },
     {
       "id": "h02",
@@ -77,5 +77,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T12:11:56.266Z"
+  "actualizado": "2026-12-10T12:11:58.954Z"
 }
