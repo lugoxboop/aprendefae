@@ -168,6 +168,31 @@
         "v5": "3⁻² = 1/9",
         "v6": "10⁻² = 1/100"
       }
+    },
+    {
+      "id": "pc-ea-h07-libreta-exponentes",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "La libreta de exponentes",
+      "concepto": "precalculo/leyes-exponentes",
+      "subtema": "leyes-exponentes",
+      "orden": 7,
+      "bases": [
+        "precalculo/potencias-y-raices"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h07-libreta-exponentes.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "l1": "x²·x³ = x⁶ (E-A6)",
+        "l2": "2³·2⁴ = 4⁷ (E-A7)",
+        "l3": "x⁵·x = x⁶ (bien)",
+        "l4": "(x²)³ = x⁵",
+        "l5": "(2x)³ = 2x³ (E-A8)",
+        "l6": "x⁶ ÷ x² = x³"
+      }
     }
   ]
 }

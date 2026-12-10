@@ -39,7 +39,7 @@
 | [x] | pc-ea-h04-resta-presupuestos | A5 | Suma y resta los presupuestos | Escribir el polinomio (revisor por equivalencia) | medio |
 | [x] | pc-ea-h05-resta-pasante | A5 | La resta del pasante | Tocar los términos mal restados (E-A5) | medio |
 | [x] | pc-ea-h06-cuanto-vale | A8 | ¿Cuánto vale? | El fondo que se duplica, hacia atrás; escribir el número | fácil |
-| [ ] | pc-ea-h07-libreta-exponentes | A6–A8 | La libreta de exponentes | ¿Bien o error? y corregir; los factores se despliegan | medio |
+| [x] | pc-ea-h07-libreta-exponentes | A6–A8 | La libreta de exponentes | ¿Bien o error? y corregir; los factores se despliegan | medio |
 | [ ] | pc-ea-h08-igual-o-distinto | A9 | ¿Igual o distinto? | A-B-C-D con el cuadrado del salón (la única) | medio |
 | [ ] | pc-ea-h09-simplifica | A10 | Simplifica el informe | Ejemplo que se retira + escribir con exponentes positivos | difícil |
 | [ ] | pc-ea-h10-repaso | A1–A11 + T1 | Repaso del informe de misión | Escribir, tipos mezclados (Saber Pro) | medio |
@@ -145,3 +145,19 @@
   (x⁰ = 0) · v6 10⁻² = 1/100. Retro propia por típico (−8, −6, 1/6, 0…), sin regalar el número.
 - **Decisión:** 4^(1/2) del plan §4 pasa a h10 (A11 va después en el camino).
 - **Puntaje:** fácil, 10 FP × % al primer intento.
+
+## h07 · La libreta de exponentes (spec)
+
+- **Ingenio:** encontrar el error (M2) con despliegue. Cada línea de la libreta del pasante se
+  juzga «Está bien / Tiene error» (sello ✓ BIEN / ✗ ERROR, texto). Si tiene error, se abre el
+  despliegue en factores (el SIM de A6: x²·x³ → x·x · x·x·x; en la división, factores tachados
+  arriba y abajo) y se escribe el lado derecho correcto. Plan §6: la escena es el despliegue;
+  conejo en la cabecera, conejo + gato en la portada. Respaldo: ejemplos con errores
+  (Große y Renkl, 2007) y la regla con su porqué.
+- **Contexto (22):** «Para el informe de crecimiento del fondo, el pasante simplificó potencias en
+  su libreta. Algunas líneas tienen error; otras no.» **Rol:** analista de presupuestos.
+- **Reto (8):** «Revisa cada línea: ¿está bien o tiene error?» · En juego (8): «¿Esta línea está bien
+  o tiene error?» · «Escribe la línea correcta (lado derecho).» (6)
+- **Ítems:** l1 x²·x³ = x⁶ → x⁵ (E-A6) · l2 2³·2⁴ = 4⁷ → 2⁷ (E-A7) · l3 x⁵·x = x⁶ (bien) · l4 (x²)³ = x⁵ → x⁶ ·
+  l5 (2x)³ = 2x³ → 8x³ (E-A8) · l6 x⁶ ÷ x² = x³ → x⁴. Retro propia por juicio y por típico escrito.
+- **Puntaje:** medio, 25 FP × % de líneas con juicio y corrección al primer intento.
