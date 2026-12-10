@@ -17,11 +17,11 @@
     {
       "id": "prueba",
       "titulo": "Prueba a 320 y 375 px",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-ws9mjw@70d439a9"
     }
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T18:07:57.191Z"
+  "actualizado": "2026-12-10T18:11:19.203Z"
 }
