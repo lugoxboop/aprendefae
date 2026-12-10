@@ -75,6 +75,64 @@
         "t3": "3 cajas → 45; 1 caja → 15 (÷ 3); 7 cajas → 105 (× 7)",
         "t4": "4 delegados → 6 maletas; 15 maletas → 10 delegados (típico 13 y cruce malo 22,5)"
       }
+    },
+    {
+      "id": "pc-pr-h03-directa-inversa",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Directa, inversa o ninguna?",
+      "concepto": "precalculo/proporcionalidad-directa",
+      "subtema": "razones-y-proporciones",
+      "orden": 3,
+      "bases": [
+        "precalculo/proporcion",
+        "precalculo/proporcionalidad-inversa"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "archivo": "piezas/h03-directa-inversa.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "c1": "delegados → kg de arroz (2,6)(4,12)(8,24): directa",
+        "c2": "delegados → días de comida (10,12)(20,6)(30,4): inversa",
+        "c3": "taxi km → miles de pesos (2,10)(4,16)(6,22): ninguna (banderazo, E-P3)",
+        "c4": "km/h → horas (40,3)(60,2)(120,1): inversa",
+        "c5": "litros → km (5,60)(10,120)(15,180): directa",
+        "c6": "noches → hotel con aseo (1,150)(2,250)(3,350): ninguna (E-P3)"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres coordinador de la delegación. Con 10 delegados la comida alcanza 12 días; con 20, 6 días; con 30, 4 días. ¿Cómo son delegados y días?",
+          "opciones": [
+            "Inversamente proporcionales",
+            "Directamente proporcionales",
+            "Ni lo uno ni lo otro"
+          ],
+          "correcta": 0,
+          "retro": "x · y = 120 en las tres filas: inversa."
+        },
+        {
+          "consigna": "Eres coordinador de la delegación. El taxi cobra 10 mil por 2 km, 16 mil por 4 km y 22 mil por 6 km. ¿Cómo son km y precio?",
+          "opciones": [
+            "Ni lo uno ni lo otro",
+            "Directamente proporcionales",
+            "Inversamente proporcionales"
+          ],
+          "correcta": 0,
+          "retro": "Hay banderazo: 10 ÷ 2 = 5 pero 16 ÷ 4 = 4."
+        },
+        {
+          "consigna": "Eres coordinador de la delegación. El bus recorre 60 km con 5 litros, 120 km con 10 y 180 km con 15. ¿Cómo son litros y km?",
+          "opciones": [
+            "Directamente proporcionales",
+            "Inversamente proporcionales",
+            "Ni lo uno ni lo otro"
+          ],
+          "correcta": 0,
+          "retro": "km ÷ litros = 12 siempre: directa."
+        }
+      ]
     }
   ]
 }
