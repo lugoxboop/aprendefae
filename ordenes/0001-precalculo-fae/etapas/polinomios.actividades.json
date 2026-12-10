@@ -29,8 +29,8 @@
     {
       "id": "pc-po-h05-cuadrado-stand",
       "titulo": "El cuadrado del stand",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-eauv4j@33fcb3b1"
     },
     {
       "id": "pc-po-h06-desarrolla",
@@ -65,5 +65,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T16:16:14.102Z"
+  "actualizado": "2026-12-10T16:17:50.717Z"
 }
