@@ -1,0 +1,36 @@
+{
+  "materia": "precalculo",
+  "tema": "proporciones",
+  "estado": "preparacion",
+  "subtemas": [
+    { "id": "razones-y-proporciones", "nombre": "Razones y proporciones" },
+    { "id": "regla-de-tres", "nombre": "Regla de tres" },
+    { "id": "porcentajes", "nombre": "Porcentajes" },
+    { "id": "conversion-de-unidades", "nombre": "Conversión de unidades" },
+    { "id": "repaso", "nombre": "Repaso mezclado" }
+  ],
+  "piezas": [
+    {
+      "id": "pc-pr-h01-arma-delegacion",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Arma la delegación",
+      "concepto": "precalculo/razon",
+      "subtema": "razones-y-proporciones",
+      "orden": 1,
+      "bases": ["precalculo/racionales", "precalculo/mcd-mcm", "fundamentos/fracciones"],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h01-arma-delegacion.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "r1": "hombres : mujeres = 3 : 2 → mujeres = 2/5 del total (típico 2/3)",
+        "r2": "grandes : pequeñas = 4 : 1 → pequeñas = 1/5",
+        "r3": "periodistas : diplomáticos = 2 : 5 → diplomáticos : periodistas = 5/2 (el orden importa)",
+        "r4": "30 personas, 3 : 2 → 12 mujeres (cinta = 6)",
+        "r5": "8 mujeres, 3 : 2 → 20 en total (cinta = 4)"
+      }
+    }
+  ]
+}
