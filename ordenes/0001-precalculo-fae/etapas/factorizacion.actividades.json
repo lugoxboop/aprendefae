@@ -29,8 +29,8 @@
     {
       "id": "h05",
       "titulo": "¿Qué patrón es?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-ws9mjw@340d717f"
     },
     {
       "id": "h06",
@@ -82,5 +82,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T04:20:51.642Z"
+  "actualizado": "2026-12-10T04:22:57.855Z"
 }
