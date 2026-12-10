@@ -28,6 +28,9 @@ irreversible (borrar o dañar datos de estudiantes, tocar contenido ya aprobado,
 que tumbe la plataforma), o que falte un material sin el cual es imposible seguir. Aun
 así, se le escribe y **se sigue con lo demás** mientras responde.
 
+> **Cómo se usa (técnico):** `linea-tecnica.md` — rama `cola`, `scripts/cola/turno.mjs`,
+> `scripts/cola/marcar.mjs` y el [tablero](https://github.com/lugoxboop/aprendefae/blob/cola/TABLERO.md).
+
 ## 1. El buzón de entrada (lo único que toca Mateo)
 - Carpeta privada en el Google Drive de Planck (cuenta lugox173, la del perfil de Chrome de
   los agentes): **«Planck · Entrada»** — `https://drive.google.com/drive/folders/1GrBtkQsM5atBXp60UL65okxdBVOaYGFz`
