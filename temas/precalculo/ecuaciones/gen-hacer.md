@@ -29,7 +29,10 @@
    objetos de escena de `public/gestion-proyectos/ilustrados/`. A mano solo lo exacto:
    el modelo de área de completar el cuadrado, la parábola del discriminante y las fichas.
 6. **Puntaje con la escala de la casa** (plan §4). **A-B-C-D: solo h03** (1 de 11).
-7. **Q11 sin irracionales:** todas las respuestas son racionales, porque el campo de
+7. **Mascotas en Q8–Q11:** el plan §6 propone «sin mascota» en completar el cuadrado y la
+   fórmula; manda la REGLA MAESTRA de Mateo (visual con mascotas en la acción): Teo embaldosa
+   y el gato proyecta la parábola, siempre fuera del modelo exacto, que queda limpio.
+8. **Q11 sin irracionales:** todas las respuestas son racionales, porque el campo de
    soluciones aún no tiene raíz (#849). Completar el cuadrado y la fórmula se practican con
    discriminante cuadrado perfecto; las de raíz irracional esperan el teclado común.
 
@@ -44,7 +47,7 @@
 | [x] | (enlace) pc-fac-h10-producto-cero | Q6 | La balanza en cero | Ya construida en el piloto | — |
 | [x] | pc-ec-h05-soluciones-perdidas | Q6–Q7 | Las soluciones perdidas | Tocar la línea mala (E-Q4, E-Q5, E-Q6) y escribir todas las soluciones | medio |
 | [x] | pc-ec-h06-esquina-que-falta | Q8–Q9 | La esquina que falta | Completar el cuadrado con el modelo de área; luego la fórmula | medio |
-| [ ] | pc-ec-h07-cuantas-soluciones | Q10 | ¿Cuántas soluciones? | Escribir el discriminante, decidir y ver la parábola | fácil |
+| [x] | pc-ec-h07-cuantas-soluciones | Q10 | ¿Cuántas soluciones? | Escribir el discriminante, decidir y ver la parábola | fácil |
 | [ ] | pc-ec-h08-elige-metodo | Q11 | Elige el método | Elegir método y resolver, mezclado | difícil |
 | [ ] | pc-ec-h09-sirve-solucion | Q12 | ¿Sirve esa solución? | Tocar las soluciones que se descartan; el gato prueba | medio |
 | [ ] | pc-ec-h10-plantea-resuelve | Q13 | Plantea y resuelve | Armar la ecuación con fichas y responder en el contexto | difícil |
@@ -151,3 +154,19 @@
 - **Visual:** portada con Teo entre el patio cuadriculado y la regla ilustrados; en juego, la
   hoja con el modelo de área a lo ancho (≈ 300 px) y la ficha de la fórmula en c4.
 - **Puntaje:** medio, 25 FP × % (cuenta si la esquina y las soluciones salen al primer intento).
+
+## h07 · ¿Cuántas soluciones? (spec)
+
+- **Ingenio:** dos pasos. 1) Escribir D = b² − 4ac con a, b, c en fichas (con su signo).
+  2) Decidir 0, 1 o 2 (tres botones con número y texto). Entonces el gato proyecta la parábola
+  en la pizarra ilustrada (datos exactos, a mano, trazo que se dibuja): los cortes con el eje x
+  con aro y valor (≈ si no es entero) o el rótulo «no toca el eje x». d2 (D = 0) y d3 (D < 0)
+  rompen «siempre hay dos». d5 con a negativo (parábola hacia abajo). d1 primero, d2–d4 al
+  azar, d5 al final. Respaldo: doble codificación número + gráfica (Mayer); anticipa T10.
+- **Contexto (24):** «Antes de resolver una ecuación con x², Teo quiere saber cuántas
+  soluciones reales tiene. El discriminante b² − 4ac lo dice sin resolver.» **Rol:** analista.
+  **Reto (8):** «Calcula el discriminante y di cuántas soluciones hay.»
+- **Visual:** portada con Teo entre la pantalla de proyección ilustrada y el gato; en juego,
+  Teo con la ecuación, las fichas a/b/c y la pizarra ilustrada con la parábola (≈ 340 px).
+- **Retro:** típicos de signo en −4ac por ítem; por opción, según D. **Puntaje:** fácil,
+  10 FP × % (cuentan los dos pasos). Sirve para la sala y el caso del día.

@@ -173,6 +173,32 @@
         "c3": "x² + 10x = −9: esquina 5 × 5 → −1 y −9",
         "c4": "2x² + 3x − 2 = 0 con la fórmula → 1/2 y −2 (típicos E-Q7 y signo de −b)"
       }
+    },
+    {
+      "id": "pc-ec-h07-cuantas-soluciones",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Cuántas soluciones?",
+      "concepto": "precalculo/discriminante",
+      "subtema": "cuadraticas",
+      "orden": 7,
+      "bases": [
+        "precalculo/formula-cuadratica",
+        "precalculo/operaciones-con-signos",
+        "precalculo/potencias-y-raices"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "archivo": "piezas/h07-cuantas-soluciones.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "d1": "x² − 6x + 5 = 0 → D = 16, dos",
+        "d2": "x² − 4x + 4 = 0 → D = 0, una",
+        "d3": "x² + 2x + 5 = 0 → D = −16, ninguna",
+        "d4": "2x² + 3x + 4 = 0 → D = −23, ninguna",
+        "d5": "−x² + 4x − 1 = 0 → D = 12, dos (a negativo)"
+      }
     }
   ]
 }
