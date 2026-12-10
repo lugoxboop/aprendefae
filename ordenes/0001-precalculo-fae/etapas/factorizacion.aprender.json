@@ -5,11 +5,11 @@
     {
       "id": "pr853",
       "titulo": "19 Aprender F1–F11 y B0–B7 (PR #853)",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#853"
     }
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T02:05:11.341Z"
+  "actualizado": "2026-12-10T02:05:13.993Z"
 }
