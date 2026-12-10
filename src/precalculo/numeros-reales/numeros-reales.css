@@ -43,3 +43,24 @@
 .pc .nr-pista { margin-top: -6px; }
 .pc .nr-fila-marcar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
 .pc .nr-fila-marcar .pc-control { flex: 1 1 auto; gap: 10px; }
+
+/* N2 · la flecha del movimiento (sumar es moverse): a la derecha cian, a la izquierda violeta. */
+.pc .nr-flecha line { stroke-width: 3; stroke-linecap: round; }
+.pc .nr-flecha[data-rol="lin"] line { stroke: var(--t-lin); } .pc .nr-flecha[data-rol="lin"] path, .pc .nr-flecha[data-rol="lin"] text { fill: var(--t-lin); }
+.pc .nr-flecha[data-rol="cuad"] line { stroke: var(--t-cuad); } .pc .nr-flecha[data-rol="cuad"] path, .pc .nr-flecha[data-rol="cuad"] text { fill: var(--t-cuad); }
+.pc .nr-flecha text { font: 700 14px var(--pc-mono); }
+@media (prefers-reduced-motion: no-preference) {
+  .pc .nr-flecha { animation: nr-aparece .35s var(--pc-ease); }
+}
+@keyframes nr-aparece { from { opacity: 0; } to { opacity: 1; } }
+/* N2 · la tabla del patrón del producto */
+.pc .nr-tabla { width: 100%; border-collapse: collapse; font-family: var(--pc-mono); font-size: 16px; }
+.pc .nr-tabla td { padding: 5px 6px; text-align: center; border-bottom: 1px solid var(--pc-borde); }
+.pc .nr-tabla td.nr-salto { font-size: 13px; color: var(--t-cte); font-family: var(--pc-sans); white-space: nowrap; }
+.pc .nr-tabla tr[data-nueva="1"] td:first-child { color: var(--pc-ink); }
+@media (prefers-reduced-motion: no-preference) {
+  .pc .nr-tabla tr[data-nueva="1"] { animation: nr-aparece .35s var(--pc-ease); }
+}
+.pc .nr-cierre { display: grid; gap: 10px; }
+/* N2 · el botón elegido se nota (no solo por aria-pressed) */
+.pc .nr-ficha[aria-pressed="true"] { border-color: var(--pc-accent); box-shadow: inset 0 0 0 1px var(--pc-accent); background: var(--pc-s2); }
