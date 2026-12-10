@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-10T20:32:32.110Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-10T20:32:34.632Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -42,7 +42,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 - proporciones.videos (jane): Sin cupo de voz: ElevenLabs (plan creator) tiene 366 de 122 261 créditos libres (10-dic 18:09 UTC) y un video gasta ~950. El cupo se renueva el 26-dic 11:12 a. m. Bogotá. Se retoma entonces, o antes si Mateo amplía el plan.
 - trigonometria.videos (jane): Sin cupo de voz: ElevenLabs (plan creator) tiene 366 de 122 261 créditos libres (10-dic 18:09 UTC) y un video gasta ~950. El cupo se renueva el 26-dic 11:12 a. m. Bogotá. Se retoma entonces, o antes si Mateo amplía el plan.
 
-<details><summary>Decisiones tomadas por los agentes (45)</summary>
+<details><summary>Decisiones tomadas por los agentes (46)</summary>
 
 - **erwin** · orden: Precálculo no tiene sílabo del profesor: la lista de temas sale del canon de la casa (Stewart, Precálculo 7.ª ed., referencia que ya usa el piloto). Si Mateo sube el sílabo a la carpeta, Erwin ajusta la lista (solo agrega o reordena temas sin trabajo).
 - **erwin** · orden: Tema 1 (factorización) ya tiene plan y 19 Aprender de Noether en el PR #853 (src/precalculo/ y temas/precalculo/factorizacion/plan.md). Noether, en su primer turno, registra factorizacion.plan y factorizacion.aprender como hechas con --ref '#853' en vez de rehacerlas; Erwin migra esas piezas al formato de paquete en la integración.
@@ -54,6 +54,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 - **gen** · ecuaciones.actividades: Hilo: decisiones de la oficina para la cumbre; panda = balanza (Q1-Q4), conejo = pasante, gato comprueba, Teo trae problemas y salón
 - **gen** · ecuaciones.actividades: Q6 sin Hacer nuevo: se enlaza pc-fac-h10-producto-cero (#850); E-Q4 y E-Q5 van en h05
 - **gen** · ecuaciones.actividades: Mascotas también en completar el cuadrado y la fórmula (manda la regla maestra sobre el plan §6), fuera del modelo exacto
+- **gen** · ecuaciones.actividades: Cuadráticas con soluciones racionales hasta que el teclado común (#849) tenga raíz
 - **noether** · ecuaciones.plan: Despejar fórmulas y ecuaciones con fracciones algebraicas entran (Stewart §1.5); radicales y valor absoluto no (el sílabo no los nombra). B0 y F10 del piloto se reutilizan.
 - **gen** · expresiones-algebraicas.actividades: Hilo: presupuesto de una misión de la oficina de cooperación; estudiante = analista de presupuestos; conejo = pasante en los encuentra-el-error
 - **gen** · expresiones-algebraicas.actividades: 4^(1/2) del plan §4 pasa del Hacer «¿Cuánto vale?» al repaso h10: A11 va después en el camino
