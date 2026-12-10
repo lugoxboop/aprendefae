@@ -29,8 +29,8 @@
     {
       "id": "fusion",
       "titulo": "Fusionado y desplegado",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#900"
     }
   ],
   "decisiones": [
@@ -40,5 +40,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T18:32:53.967Z"
+  "actualizado": "2026-12-10T18:43:00.878Z"
 }
