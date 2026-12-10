@@ -38,7 +38,7 @@
 | | Id | Idea | Nombre | Mecánica | Dific. |
 |---|---|---|---|---|---|
 | [x] | pc-ec-h01-balanza-dias | Q1–Q2 | La balanza de los días | Elegir la operación; la balanza la hace en los dos platos (se retira: b5 se escribe) | fácil |
-| [ ] | pc-ec-h02-libreta-lineal | Q2–Q3 | La libreta del pasante | Tocar la primera línea mala (E-Q1, E-Q2, E-Q3) y escribir x | medio |
+| [x] | pc-ec-h02-libreta-lineal | Q2–Q3 | La libreta del pasante | Tocar la primera línea mala (E-Q1, E-Q2, E-Q3) y escribir x | medio |
 | [ ] | pc-ec-h03-una-ninguna-infinitas | Q4 | ¿Una, ninguna o infinitas? | A-B-C (la única) + la balanza prueba valores | fácil |
 | [ ] | pc-ec-h04-que-tasa | Q5 | ¿Qué tasa hace falta? | Despejar la letra pedida y escribir el número | medio |
 | [x] | (enlace) pc-fac-h10-producto-cero | Q6 | La balanza en cero | Ya construida en el piloto | — |
@@ -68,3 +68,20 @@
 - **Ítems:** b1 2x + 6 = 10 · b2 3x − 4 = 11 · b3 5x + 3 = 2x + 15 · b4 x/4 + 1 = 3 ·
   b5 4x − 7 = 2x + 5 (típicos: −1 signo al pasar, 2 y 1/3).
 - **Puntaje:** fácil, 10 FP × %: cuenta el ítem si llega por la ruta corta (sin pasos que alejan).
+
+## h02 · La libreta del pasante (spec)
+
+- **Ingenio:** el conejo pasante resolvió en su libreta; se toca la **primera** línea mala (o
+  «No hay error») y se escribe el x bueno. Luego la **balanza prueba en la original** los dos
+  valores (botones «Libreta» y «Bueno»): con el de la libreta la viga se inclina, con el bueno
+  se nivela, y cada plato muestra la sustitución y su valor. e1 E-Q1, e2 E-Q2, e3 y e5 E-Q3,
+  e4 sin error (buscar errores donde no hay también se practica). e1 primero, e2–e4 al azar,
+  e5 al final. Respaldo: ejemplos erróneos (Große y Renkl, 2007); comprobar sustituyendo (Q1).
+- **Contexto (23):** «El pasante resolvió en su libreta las ecuaciones de la cumbre. A veces
+  hace una operación en un solo término o en un solo lado.» **Rol:** analista. **Reto (9):**
+  «Toca la primera línea con error y corrígela.» · En juego: «¿Cuánto vale x de verdad?» (6)
+- **Visual:** portada con el conejo entre la libreta y el escritorio ilustrados; en juego, la
+  libreta de papel rayado (líneas-botón ≥ 52 px; la mala con ✗ y borde, la buena con ✓) y la
+  balanza ilustrada que se inclina o se nivela con texto «≠ inclinada» / «= nivelada».
+- **Retro:** propia por línea y típicos por página (el valor de la libreta y uno más).
+  **Puntaje:** medio, 25 FP × % (cuenta si no hubo toques errados ni fallos).
