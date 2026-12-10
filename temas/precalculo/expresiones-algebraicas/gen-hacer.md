@@ -35,7 +35,7 @@
 |---|---|---|---|---|---|
 | [x] | pc-ea-h01-cuanto-cuesta | A2 | ¿Cuánto cuesta la misión? | Los números caen al hueco con paréntesis; escribir el valor | fácil |
 | [x] | pc-ea-h02-receta | A1–A3 | La receta del presupuesto | Tocar y clasificar piezas; sellar polinomio sí/no y grado | fácil |
-| [ ] | pc-ea-h03-semejantes | A4 | Junta los semejantes | Llevar términos a su bandeja; fichas que se apilan | fácil |
+| [x] | pc-ea-h03-semejantes | A4 | Junta los semejantes | Llevar términos a su bandeja; fichas que se apilan | fácil |
 | [ ] | pc-ea-h04-resta-presupuestos | A5 | Suma y resta los presupuestos | Escribir el polinomio (revisor por equivalencia) | medio |
 | [ ] | pc-ea-h05-resta-pasante | A5 | La resta del pasante | Tocar los términos mal restados (E-A5) | medio |
 | [ ] | pc-ea-h06-cuanto-vale | A8 | ¿Cuánto vale? | El fondo que se duplica, hacia atrás; escribir el número | fácil |
@@ -79,3 +79,19 @@
   trampa «2 términos») · p4 √x + 1 (no) · p5 2x⁴ − x + 9 (4) · p6 3/x (no). Retro propia por bandeja
   y por grado equivocado, sin regalar el número.
 - **Puntaje:** fácil, 10 FP × % de ítems sin error.
+
+## h03 · Junta los semejantes (spec)
+
+- **Ingenio:** cada término trae sus fichas de álgebra (x² cuadrado violeta, x tira cian,
+  1 cuadrito ámbar, y tira vertical rosa; forma + color + rótulo). Tocar un término y su bandeja
+  (bandeja de madera ilustrada): las fichas caen y se apilan; la bandeja muestra el total.
+  Luego se escribe la fórmula corta. Ronda 3: la nota del pasante «3x + 2x² = 5x³», el analista
+  decide y el gato prueba con x = 2 (14 ≠ 40). Respaldo: de lo concreto a lo simbólico
+  (Fyfe et al., 2014) y refutación con contraejemplo.
+- **Contexto (24):** «Teo pegó dos fórmulas de costo en una y quedó larga. Cada término trae sus
+  fichas: x² cuadrado, x tira, 1 cuadrito.» **Rol:** analista de presupuestos.
+- **Reto (9):** «Junta los términos semejantes y escribe la fórmula corta.» · «Toca un término y
+  luego su bandeja.» (8) · «Escribe la fórmula corta.» (4) · «¿Vale lo que escribió el pasante?» (6)
+- **Ítems:** s1 2x² + 3x + 1 + x² + 2x + 4 → 3x² + 5x + 5 · s2 2x + 3y + 4x + y → 6x + 4y (E-A3: 10xy) ·
+  s3 3x + 2x² = 5x³ → no vale (E-A4). Retro propia por bandeja equivocada y por típico escrito.
+- **Puntaje:** fácil, 10 FP × % de rondas sin error.

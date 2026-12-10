@@ -73,6 +73,28 @@
         "p5": "2x⁴ − x + 9: grado 4",
         "p6": "3/x: no es polinomio"
       }
+    },
+    {
+      "id": "pc-ea-h03-semejantes",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Junta los semejantes",
+      "concepto": "precalculo/terminos-semejantes",
+      "subtema": "suma-resta-polinomios",
+      "orden": 3,
+      "bases": [
+        "precalculo/polinomio"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h03-semejantes.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "s1": "Agrupar 2x² + 3x + 1 + x² + 2x + 4",
+        "s2": "Agrupar 2x + 3y + 4x + y (E-A3)",
+        "s3": "¿3x + 2x² = 5x³? con prueba numérica (E-A4)"
+      }
     }
   ]
 }
