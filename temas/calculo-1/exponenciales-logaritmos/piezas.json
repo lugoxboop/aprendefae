@@ -1,0 +1,162 @@
+{
+  "materia": "calculo-1",
+  "tema": "exponenciales-logaritmos",
+  "estado": "preparacion",
+  "subtemas": [
+    {
+      "id": "exponencial",
+      "nombre": "Funciones exponenciales"
+    },
+    {
+      "id": "logaritmo",
+      "nombre": "Inversas y logaritmos"
+    },
+    {
+      "id": "ecuaciones",
+      "nombre": "Ecuaciones y modelos"
+    }
+  ],
+  "piezas": [
+    {
+      "id": "c1-exp-a01-exponencial",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/l1-exponencial.jsx",
+      "nombre": "La función exponencial",
+      "concepto": "calculo-1/funcion-exponencial",
+      "subtema": "exponencial",
+      "orden": 1,
+      "bases": [
+        "calculo-1/catalogo-funciones"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-exp-a02-numero-e",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/l2-numero-e.jsx",
+      "nombre": "El número e",
+      "concepto": "calculo-1/numero-e",
+      "subtema": "exponencial",
+      "orden": 2,
+      "bases": [
+        "calculo-1/funcion-exponencial"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-exp-a03-inversa",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/l3-inversa.jsx",
+      "nombre": "Funciones inversas",
+      "concepto": "calculo-1/funcion-inversa",
+      "subtema": "logaritmo",
+      "orden": 3,
+      "bases": [
+        "calculo-1/funcion",
+        "calculo-1/reflexiones"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-exp-a04-logaritmo",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/l4-logaritmo.jsx",
+      "nombre": "El logaritmo",
+      "concepto": "calculo-1/logaritmo",
+      "subtema": "logaritmo",
+      "orden": 4,
+      "bases": [
+        "calculo-1/funcion-exponencial",
+        "calculo-1/funcion-inversa"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-exp-a05-leyes",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/l5-leyes.jsx",
+      "nombre": "Leyes de los logaritmos",
+      "concepto": "calculo-1/leyes-logaritmos",
+      "subtema": "logaritmo",
+      "orden": 5,
+      "bases": [
+        "calculo-1/logaritmo",
+        "fundamentos/potencias"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-exp-a06-ln",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/l6-ln.jsx",
+      "nombre": "Logaritmo natural y cambio de base",
+      "concepto": "calculo-1/logaritmo-natural",
+      "subtema": "logaritmo",
+      "orden": 6,
+      "bases": [
+        "calculo-1/logaritmo",
+        "calculo-1/numero-e"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-exp-a07-ecuacion-exponencial",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/l7-ecuacion-exponencial.jsx",
+      "nombre": "Ecuaciones exponenciales",
+      "concepto": "calculo-1/ecuacion-exponencial",
+      "subtema": "ecuaciones",
+      "orden": 7,
+      "bases": [
+        "calculo-1/leyes-logaritmos",
+        "calculo-1/logaritmo-natural"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-exp-a08-ecuacion-logaritmica",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/l8-ecuacion-logaritmica.jsx",
+      "nombre": "Ecuaciones logarítmicas",
+      "concepto": "calculo-1/ecuacion-logaritmica",
+      "subtema": "ecuaciones",
+      "orden": 8,
+      "bases": [
+        "calculo-1/leyes-logaritmos",
+        "calculo-1/dominio-rango"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-exp-a09-crecimiento",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/l9-crecimiento.jsx",
+      "nombre": "Crecimiento y decaimiento exponencial",
+      "concepto": "calculo-1/crecimiento-exponencial",
+      "subtema": "ecuaciones",
+      "orden": 9,
+      "bases": [
+        "calculo-1/ecuacion-exponencial"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    }
+  ]
+}

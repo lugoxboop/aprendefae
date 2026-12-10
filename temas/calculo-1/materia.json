@@ -8,12 +8,64 @@
   "prefijo": "c1-",
   "estado": "preparacion",
   "transversal": false,
-  "facultades": ["gri"],
+  "facultades": [
+    "gri"
+  ],
   "temas": [
-    { "id": "desigualdades", "nombre": "Ecuaciones y desigualdades", "resumen": "Desigualdades lineales y no lineales, y la ecuación de la recta." },
-    { "id": "funciones", "nombre": "Funciones", "resumen": "Qué es una función, cómo se representa y el catálogo de funciones esenciales." },
-    { "id": "limites", "nombre": "Límites", "resumen": "Calcular límites y entender qué dicen sobre una función." },
-    { "id": "derivadas", "nombre": "Derivadas", "resumen": "Qué significa la derivada y sus reglas de cálculo." },
-    { "id": "aplicaciones", "nombre": "Aplicaciones", "resumen": "Interés compuesto, razones de cambio y optimización." }
+    {
+      "id": "desigualdades",
+      "nombre": "Desigualdades",
+      "resumen": "Desigualdades lineales y no lineales, con intervalos y valor absoluto."
+    },
+    {
+      "id": "rectas",
+      "nombre": "Geometría de coordenadas y rectas",
+      "resumen": "Distancia, pendiente y ecuación de la recta; paralelas y perpendiculares."
+    },
+    {
+      "id": "funciones",
+      "nombre": "Funciones",
+      "resumen": "Cuatro maneras de representar una función, el catálogo esencial y funciones por secciones."
+    },
+    {
+      "id": "transformaciones",
+      "nombre": "Nuevas funciones a partir de funciones viejas",
+      "resumen": "Desplazar, reflejar, contraer y alargar una gráfica."
+    },
+    {
+      "id": "exponenciales-logaritmos",
+      "nombre": "Exponenciales, inversas y logaritmos",
+      "resumen": "Crecimiento exponencial, el número e, logaritmos y sus ecuaciones."
+    },
+    {
+      "id": "interes-compuesto",
+      "nombre": "Interés compuesto",
+      "resumen": "Interés simple y compuesto, capitalización continua y tasa efectiva."
+    },
+    {
+      "id": "limites",
+      "nombre": "Límites",
+      "resumen": "Qué es un límite, sus leyes, límites infinitos y asíntotas."
+    },
+    {
+      "id": "derivada",
+      "nombre": "La derivada",
+      "resumen": "Tangentes, tasa de cambio instantánea y la derivada como función."
+    },
+    {
+      "id": "reglas-derivacion",
+      "nombre": "Reglas de derivación",
+      "resumen": "Potencias, producto, cociente, cadena, implícita y logarítmica."
+    },
+    {
+      "id": "razones-de-cambio",
+      "nombre": "Razones de cambio y marginalidad",
+      "resumen": "Qué tan rápido cambia algo justo ahora; costo e ingreso marginal."
+    },
+    {
+      "id": "optimizacion",
+      "nombre": "Máximos, mínimos y optimización",
+      "resumen": "Extremos, forma de la gráfica, L'Hospital y optimización en economía."
+    }
   ]
 }

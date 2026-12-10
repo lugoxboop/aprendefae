@@ -1,0 +1,163 @@
+{
+  "materia": "calculo-1",
+  "tema": "optimizacion",
+  "estado": "preparacion",
+  "subtemas": [
+    {
+      "id": "extremos",
+      "nombre": "Extremos"
+    },
+    {
+      "id": "forma",
+      "nombre": "Forma de la curva"
+    },
+    {
+      "id": "aplicaciones",
+      "nombre": "Aplicaciones"
+    }
+  ],
+  "piezas": [
+    {
+      "id": "c1-opt-a01-extremos",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/o1-extremos.jsx",
+      "nombre": "Máximos, mínimos y números críticos",
+      "concepto": "calculo-1/maximos-minimos",
+      "subtema": "extremos",
+      "orden": 1,
+      "bases": [
+        "calculo-1/derivada-funcion"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-opt-a02-intervalo-cerrado",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/o2-intervalo-cerrado.jsx",
+      "nombre": "Método del intervalo cerrado",
+      "concepto": "calculo-1/intervalo-cerrado",
+      "subtema": "extremos",
+      "orden": 2,
+      "bases": [
+        "calculo-1/maximos-minimos"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-opt-a03-crece-decrece",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/o3-crece-decrece.jsx",
+      "nombre": "Crece y decrece con f′",
+      "concepto": "calculo-1/primera-derivada",
+      "subtema": "forma",
+      "orden": 3,
+      "bases": [
+        "calculo-1/maximos-minimos",
+        "calculo-1/desigualdad-signo"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-opt-a04-concavidad",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/o4-concavidad.jsx",
+      "nombre": "Concavidad y puntos de inflexión",
+      "concepto": "calculo-1/concavidad",
+      "subtema": "forma",
+      "orden": 4,
+      "bases": [
+        "calculo-1/primera-derivada"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-opt-a05-segunda-derivada",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/o5-segunda-derivada.jsx",
+      "nombre": "Prueba de la segunda derivada",
+      "concepto": "calculo-1/segunda-derivada",
+      "subtema": "forma",
+      "orden": 5,
+      "bases": [
+        "calculo-1/concavidad"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-opt-a06-lhospital",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/o6-lhospital.jsx",
+      "nombre": "Formas indeterminadas y l'Hospital",
+      "concepto": "calculo-1/lhospital",
+      "subtema": "forma",
+      "orden": 6,
+      "bases": [
+        "calculo-1/limite-factorizar",
+        "calculo-1/regla-cociente"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-opt-a07-trazado",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/o7-trazado.jsx",
+      "nombre": "Trazado de curvas",
+      "concepto": "calculo-1/trazado-curvas",
+      "subtema": "forma",
+      "orden": 7,
+      "bases": [
+        "calculo-1/primera-derivada",
+        "calculo-1/concavidad",
+        "calculo-1/limite-infinito",
+        "calculo-1/limite-al-infinito"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-opt-a08-optimizacion",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/o8-optimizacion.jsx",
+      "nombre": "Optimización en gobierno y economía",
+      "concepto": "calculo-1/optimizacion",
+      "subtema": "aplicaciones",
+      "orden": 8,
+      "bases": [
+        "calculo-1/intervalo-cerrado",
+        "calculo-1/segunda-derivada",
+        "calculo-1/costo-marginal"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-opt-a09-aversion-riesgo",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/o9-aversion-riesgo.jsx",
+      "nombre": "Aversión al riesgo con la derivada",
+      "concepto": "calculo-1/aversion-riesgo",
+      "subtema": "aplicaciones",
+      "orden": 9,
+      "bases": [
+        "calculo-1/concavidad"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    }
+  ]
+}

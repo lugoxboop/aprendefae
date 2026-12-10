@@ -1,0 +1,133 @@
+{
+  "materia": "calculo-1",
+  "tema": "transformaciones",
+  "estado": "preparacion",
+  "subtemas": [
+    {
+      "id": "mover",
+      "nombre": "Desplazar y reflejar"
+    },
+    {
+      "id": "estirar",
+      "nombre": "Alargar y contraer"
+    },
+    {
+      "id": "combinar",
+      "nombre": "Combinar y componer"
+    }
+  ],
+  "piezas": [
+    {
+      "id": "c1-tra-a01-vertical",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/x1-vertical.jsx",
+      "nombre": "Desplazamientos verticales: f(x) + k",
+      "concepto": "calculo-1/desplazamiento-vertical",
+      "subtema": "mover",
+      "orden": 1,
+      "bases": [
+        "calculo-1/catalogo-funciones"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-tra-a02-horizontal",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/x2-horizontal.jsx",
+      "nombre": "Desplazamientos horizontales: f(x − h)",
+      "concepto": "calculo-1/desplazamiento-horizontal",
+      "subtema": "mover",
+      "orden": 2,
+      "bases": [
+        "calculo-1/desplazamiento-vertical",
+        "calculo-1/notacion-funcional"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-tra-a03-reflexiones",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/x3-reflexiones.jsx",
+      "nombre": "Reflexiones: −f(x) y f(−x)",
+      "concepto": "calculo-1/reflexiones",
+      "subtema": "mover",
+      "orden": 3,
+      "bases": [
+        "calculo-1/desplazamiento-vertical",
+        "calculo-1/simetria"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-tra-a04-alargamiento-vertical",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/x4-alargamiento-vertical.jsx",
+      "nombre": "Alargamientos y contracciones verticales: c·f(x)",
+      "concepto": "calculo-1/alargamiento-vertical",
+      "subtema": "estirar",
+      "orden": 4,
+      "bases": [
+        "calculo-1/desplazamiento-vertical"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-tra-a05-alargamiento-horizontal",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/x5-alargamiento-horizontal.jsx",
+      "nombre": "Alargamientos y contracciones horizontales: f(cx)",
+      "concepto": "calculo-1/alargamiento-horizontal",
+      "subtema": "estirar",
+      "orden": 5,
+      "bases": [
+        "calculo-1/desplazamiento-horizontal",
+        "calculo-1/alargamiento-vertical"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-tra-a06-combinar",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/x6-combinar.jsx",
+      "nombre": "Combinar transformaciones: el orden importa",
+      "concepto": "calculo-1/combinar-transformaciones",
+      "subtema": "combinar",
+      "orden": 6,
+      "bases": [
+        "calculo-1/desplazamiento-vertical",
+        "calculo-1/desplazamiento-horizontal",
+        "calculo-1/reflexiones",
+        "calculo-1/alargamiento-vertical",
+        "calculo-1/alargamiento-horizontal"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-tra-a07-composicion",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/x7-composicion.jsx",
+      "nombre": "Composición de funciones: máquinas en cadena",
+      "concepto": "calculo-1/composicion",
+      "subtema": "combinar",
+      "orden": 7,
+      "bases": [
+        "calculo-1/funcion"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    }
+  ]
+}
