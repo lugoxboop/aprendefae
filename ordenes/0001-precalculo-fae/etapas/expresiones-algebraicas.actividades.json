@@ -17,8 +17,8 @@
     {
       "id": "h03",
       "titulo": "Junta los semejantes",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-8wtu1w@590b95d9"
     },
     {
       "id": "h04",
@@ -65,5 +65,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T14:19:55.905Z"
+  "actualizado": "2026-12-10T14:21:43.441Z"
 }
