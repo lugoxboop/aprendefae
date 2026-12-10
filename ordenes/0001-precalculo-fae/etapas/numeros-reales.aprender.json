@@ -23,8 +23,8 @@
     {
       "id": "N4",
       "titulo": "Jerarquía de las operaciones",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#899"
     },
     {
       "id": "N5",
@@ -106,5 +106,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T16:23:36.759Z"
+  "actualizado": "2026-12-10T18:29:00.217Z"
 }
