@@ -17,8 +17,8 @@
     {
       "id": "h03",
       "titulo": "¿Directa, inversa o ninguna?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-8y7npw@fff9b492"
     },
     {
       "id": "h04",
@@ -82,5 +82,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T22:14:29.903Z"
+  "actualizado": "2026-12-10T22:16:42.191Z"
 }
