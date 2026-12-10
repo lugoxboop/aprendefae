@@ -67,8 +67,12 @@
     {
       "fecha": "2026-12-10T18:16:49.708Z",
       "texto": "R2 no tiene Hacer nuevo: es pc-fac-h11-se-cancela del piloto (#850); quedan 9 piezas"
+    },
+    {
+      "fecha": "2026-12-10T18:31:06.700Z",
+      "texto": "Respuesta con forma de fracción (numerador y denominador) y revisor propio por producto cruzado en piezas/comun/racional.js, hasta el común de #849"
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T18:30:57.277Z"
+  "actualizado": "2026-12-10T18:31:06.700Z"
 }
