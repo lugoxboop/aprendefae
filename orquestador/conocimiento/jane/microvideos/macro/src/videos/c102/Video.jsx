@@ -54,7 +54,7 @@ function Barra({ x1, y1, x2, y2, p, color, tex, lado = 1 }) {
       <line x1={x1 - (vert ? 18 : 0)} y1={y1 - (vert ? 0 : 18)} x2={x1 + (vert ? 18 : 0)} y2={y1 + (vert ? 0 : 18)} stroke={color} strokeWidth={8} />
       {q > 0.95 && <line x1={x2 - (vert ? 18 : 0)} y1={y2 - (vert ? 0 : 18)} x2={x2 + (vert ? 18 : 0)} y2={y2 + (vert ? 0 : 18)} stroke={color} strokeWidth={8} />}
     </svg>
-    {tex && <Tex x={(x1 + x2) / 2 + (vert ? -150 * lado : 0)} y={(y1 + y2) / 2 + (vert ? 0 : 58 * lado)} tex={tex} tam={58} p={rampa(p, 0.6, 0.4)} />}
+    {tex && <Tex x={(x1 + x2) / 2 + (vert ? -195 * lado : 0)} y={(y1 + y2) / 2 + (vert ? 0 : 58 * lado)} tex={tex} tam={58} p={rampa(p, 0.6, 0.4)} />}
   </>);
 }
 
@@ -83,7 +83,7 @@ function Uno({ t }) {
   const lineaB = (rampa(t, 0.25, 1.1) * (1 - rampa(t, M.ines - 0.3, 0.4)) + rampa(t, M.paisb - 0.2, 0.8)) * finSale;
   const reves = t > M.reves - 0.2 && t < M.felic - 0.3;
   const graf = (
-    <Grafica x={GR.x} y={GR.y} w={GR.w} h={GR.h} dom={GR.dom} ran={GR.ran} p={1 - enPerp * 0.85} margen={GR.margen} cero={false}
+    <Grafica x={GR.x} y={GR.y} w={GR.w} h={GR.h} dom={GR.dom} ran={GR.ran} p={1 - enPerp} margen={GR.margen} cero={false}
       ticks={{ x: [[2020, "2020"], [2024, "2024"]], y: [[35, "35"], [50, "50"], [70, "70"]] }} ejes={{ x: "\\text{año}", y: "\\%\\,\\text{PIB}" }}
       curvas={[{ f: A, de: 2019.6, a: 2024.8, p: lineaA, color: "#F28B6A", grosor: 11 }, { f: Bp, de: 2019.6, a: 2024.8, p: Math.min(1, lineaB), color: "#7FB3FF", grosor: 11 }]}
       puntos={[{ x: 2020, y: 50, p: rampa(t, M.cincuenta - 0.2, 0.3) * finSale, color: MANGO, r: 18, pulso: reves ? pulso(t, M.no7, 1) : 0 }, { x: 2024, y: 70, p: rampa(t, M.setenta - 0.2, 0.3) * finSale, color: MANGO, r: 18 }]}
@@ -113,8 +113,8 @@ function Uno({ t }) {
   const perp = enPerp > 0 && (
     <Grafica x={140} y={140} w={760} h={760} dom={[-3, 3]} ran={[-3, 3]} p={enPerp} margen={{ l: 40, r: 40, t: 40, b: 40 }}
       curvas={[{ f: (x) => 2 * x, p: rampa(t, M.pendientes10, 0.6), color: "#F28B6A", grosor: 11 }, { f: (x) => -x / 2, p: rampa(t, M.pendientes10 + 0.3, 0.6), color: "#7FB3FF", grosor: 11 }]}
-      marcas={[{ x: 1.1, y: 2.6, tex: "m=2", p: rampa(t, M.pendientes10, 0.3), tam: 50, color: "#F28B6A" }, { x: 2.0, y: -1.5, tex: "m=-\\tfrac{1}{2}", p: rampa(t, M.pendientes10 + 0.3, 0.3), tam: 50, color: "#7FB3FF" },
-        { x: -1.6, y: -2.3, tex: "2\\cdot\\left(-\\tfrac{1}{2}\\right) = -1", p: rampa(t, M.menos10 - 0.2, 0.3), tam: 52, color: COL.tinta }]}
+      marcas={[{ x: 2.2, y: 2.0, tex: "m=2", p: rampa(t, M.pendientes10, 0.3), tam: 50, color: "#F28B6A" }, { x: -2.0, y: 1.7, tex: "m=-\\tfrac{1}{2}", p: rampa(t, M.pendientes10 + 0.3, 0.3), tam: 50, color: "#7FB3FF" },
+        { x: 1.65, y: -2.5, tex: "2\\cdot\\left(-\\tfrac{1}{2}\\right) = -1", p: rampa(t, M.menos10 - 0.2, 0.3), tam: 44, color: COL.tinta }]}
     />
   );
   /* cuadrito de ángulo recto en el origen (rotado según la recta m = 2) */
@@ -129,7 +129,7 @@ function Uno({ t }) {
       <Bandera x={GR.x + X(2024.5)} y={GR.y + Y(Bp(2024.5)) - 10} c1="#7FB3FF" c2="#F3EDE2" letra="B" p={Math.min(1, lineaB) * rampa(t, 1.2, 0.4) * (1 - enPerp)} />
       <Rotulo x={540} y={980} txt="¿Cuál sube más rápido?" p={rampa(t, M.rapido - 0.5, 0.3) * (1 - rampa(t, M.ines - 0.1, 0.3))} tam={50} fondo="#FFF0C8" giro={-2} />
       {division}
-      <Rotulo x={660} y={1170} txt="5 puntos por año" p={rampa(t, M.cinco5 - 0.1, 0.3) * (1 - rampa(t, RETO.t0 - 1.0, 0.3))} tam={46} fondo="#FFF0C8" giro={2} />
+      <Rotulo x={540} y={1180} txt="5 puntos por año" p={rampa(t, M.cinco5 - 0.1, 0.3) * (1 - rampa(t, RETO.t0 - 1.0, 0.3))} tam={46} fondo="#FFF0C8" giro={2} />
       <Panel x={60} y={930} w={760} h={240} p={defP}>
         <Tex x={380} y={120} tex={`m = \\dfrac{${col("y", "\\Delta y")}}{${col("x", "\\Delta x")}}`} tam={84} />
       </Panel>
