@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-10T22:18:05.854Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-10T22:18:15.211Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -148,3 +148,13 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 
 Alta: ▶ · Cierre: — · Aviso a Mateo: —
 
+| Tema | Plan | Aprender | Videos | Actividades | Alinear | Integrar |
+|---|---|---|---|---|---|---|
+| 1. ¿Qué es la prospectiva? | — | — | — | — | — | — |
+| 2. Tendencias y señales de cambio | — | — | — | — | — | — |
+| 3. Variables clave | — | — | — | — | — | — |
+| 4. Juego de actores | — | — | — | — | — | — |
+| 5. Método Delphi y consulta a expertos | — | — | — | — | — | — |
+| 6. Construcción de escenarios | — | — | — | — | — | — |
+| 7. De los escenarios a la estrategia | — | — | — | — | — | — |
+| 8. Los desafíos globales al 2040 | — | — | — | — | — | — |

@@ -7,7 +7,40 @@
   "estado": "nueva",
   "llegada": "2026-12-10T22:18:05.410Z",
   "issue": null,
-  "temas": [],
+  "temas": [
+    {
+      "id": "que-es-prospectiva",
+      "nombre": "¿Qué es la prospectiva?"
+    },
+    {
+      "id": "tendencias",
+      "nombre": "Tendencias y señales de cambio"
+    },
+    {
+      "id": "variables-clave",
+      "nombre": "Variables clave"
+    },
+    {
+      "id": "actores",
+      "nombre": "Juego de actores"
+    },
+    {
+      "id": "delphi",
+      "nombre": "Método Delphi y consulta a expertos"
+    },
+    {
+      "id": "escenarios",
+      "nombre": "Construcción de escenarios"
+    },
+    {
+      "id": "prospectiva-estrategica",
+      "nombre": "De los escenarios a la estrategia"
+    },
+    {
+      "id": "retos-2040",
+      "nombre": "Los desafíos globales al 2040"
+    }
+  ],
   "decisiones": [],
   "origen": {
     "tipo": "canon",
