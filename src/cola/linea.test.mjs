@@ -84,3 +84,18 @@ test("el tablero muestra etapas, bloqueos y decisiones", () => {
   assert.match(md, /Stewart/);
   assert.equal(claves(o).length, 2 + 1 + 3 * 6);
 });
+
+import { leerCarpeta } from "./linea.js";
+test("las carpetas de Mateo se leen aunque vengan con guion corto y sin tildes", () => {
+  const facultades = [{ id: "fae", sigla: "FAE", nombre: "Administración de Empresas" }, { id: "gri", sigla: "GRI", nombre: "Gobierno y Relaciones Internacionales" }];
+  const materias = [{ id: "precalculo", nombre: "Precálculo" }, { id: "calculo-1", nombre: "Cálculo 1" }];
+  const ver = (t) => leerCarpeta(t, { facultades, materias });
+  assert.deepEqual([ver("Precalculo- gobierno y relaciones").materia, ver("Precalculo- gobierno y relaciones").facultad], ["precalculo", "gri"]);
+  assert.equal(ver("Calculo 1- Gobierno y relaciones").materia, "calculo-1");
+  const pc2 = ver("Pensamiento critico 2-Gobierno y relaciones");
+  assert.deepEqual([pc2.materia, pc2.nombre, pc2.materiaExiste, pc2.facultad], ["pensamiento-critico-2", "Pensamiento critico 2", false, "gri"]);
+  assert.equal(ver("Pensamiento critico 1 - Gobierno y relaciones").facultad, "gri");
+  assert.equal(ver("Cálculo 2 — FAE").facultad, "fae");
+  assert.equal(ver("Ética — Derecho").facultad, null);
+  assert.equal(ver("Sin facultad").ok, false);
+});

@@ -44,7 +44,11 @@ reintenta solo.
   carpeta por su id.
 - Mateo pide una materia creando **«[Materia] — [Facultad]»** dentro del buzón (la
   facultad por nombre o sigla: «FAE», «Gobierno», «GRI»…), con el sílabo y, si
-  quiere, `notas.txt`.
+  quiere, `notas.txt`. Llega escrito como sale del celular («Precalculo- gobierno y
+  relaciones»): `node scripts/cola/carpeta.mjs "<nombre>"` lo lee (último guion,
+  sin tildes, facultad por id, sigla o comienzo del nombre) y `marcar.mjs nueva
+  --titulo "<nombre>" --carpeta <id> --llegada <createdTime>` lo usa. Se registran en
+  el orden en que se crearon las carpetas.
 
 ## 2. Las etapas y sus dueños (por tema)
 

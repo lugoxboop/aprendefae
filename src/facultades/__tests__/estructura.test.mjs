@@ -15,14 +15,14 @@ test("las facultades salen de sus fichas (temas/_facultades)", () => {
 
 test("una materia dice a qué facultades sirve; lo viejo es de la FAE", () => {
   assert.deepEqual(facultadesDeMateria("calculo-1"), ["gri"]);
-  assert.deepEqual(facultadesDeMateria("precalculo"), ["fae"]);
+  assert.deepEqual(facultadesDeMateria("precalculo"), ["gri"], "Mateo, 10-dic: Precálculo es de Gobierno");
   assert.deepEqual(facultadesDeMateria("macroeconomia"), ["fae"]);
   assert.deepEqual(facultadesDeMateria("fundamentos"), ["fae", "gri"]);
 });
 
 test("cada inicio ve lo suyo y lo transversal (con el equipo)", () => {
-  assert.deepEqual(materiasDeFacultad("gri", true).map((m) => m.id).sort(), ["calculo-1", "fundamentos"]);
-  assert.deepEqual(materiasDeFacultad("fae", true).map((m) => m.id).sort(), ["fundamentos", "precalculo"]);
+  assert.deepEqual(materiasDeFacultad("gri", true).map((m) => m.id).sort(), ["calculo-1", "fundamentos", "precalculo"]);
+  assert.deepEqual(materiasDeFacultad("fae", true).map((m) => m.id).sort(), ["fundamentos"]);
   assert.deepEqual(materiasDeFacultad("gri", false), [], "en preparación: un estudiante no ve nada todavía");
 });
 
@@ -36,7 +36,7 @@ test("★ «¿Te perdiste?» lleva a Fundamentos desde Gobierno, aunque la facul
 
 test("la facultad fija sigue cerrando lo de otras facultades", () => {
   assert.equal(vistaPermitida("macroeconomia", null, "gri"), false);
-  assert.equal(vistaPermitida("materia", "precalculo", "gri"), false);
+  assert.equal(vistaPermitida("materia", "precalculo", "fae"), false);
   assert.equal(vistaPermitida("materia", "calculo-1", "fae"), false);
   assert.equal(vistaPermitida("materia", "calculo-1.funciones", "gri"), true);
   assert.equal(vistaPermitida("macroeconomia", null, "fae"), true);

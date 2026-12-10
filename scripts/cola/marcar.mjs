@@ -12,15 +12,19 @@
  *   desbloquear <agente> <orden> <clave>
  *
  * Solo Erwin (la orden):
+ *   nueva  --titulo "<nombre de la carpeta>" --carpeta <idDrive>     (materia y facultad salen del nombre)
  *   nueva  --materia <id> --nombre "<Nombre>" --facultad <id> [--carpeta <idDrive> --titulo "<carpeta>"]
  *          [--origen drive|panel-docente|canon] [--llegada <ISO>]
  *   temas  <orden> '[{"id":"…","nombre":"…"}]'
- *   orden  <orden> --estado <nueva|en-curso|esperando-visto-bueno|publicada|retirada> [--issue <n>] [--decision "texto"]
+ *   orden  <orden> [--estado <nueva|en-curso|esperando-visto-bueno|publicada|retirada>] [--issue <n>] [--decision "texto"]
+ *          [--facultad <id>] [--carpeta <idDrive> --titulo "<carpeta>"] [--profesor "<nombre>"]   (correcciones)
  *
  * <clave> = <tema>.<etapa> (p. ej. factorizacion.plan) o _materia.<alta|cierre|aviso>.
  */
 import { AGENTES, ESTADOS_ORDEN, empezar, marcarPieza, terminar, decidir, bloquear, desbloquear, comprobarDueno, partirClave } from "../../src/cola/linea.js";
 import { guardar } from "./almacen.mjs";
+import { catalogo } from "./carpeta.mjs";
+import { leerCarpeta } from "../../src/cola/linea.js";
 
 const args = process.argv.slice(2);
 const op = args.shift();
@@ -60,9 +64,16 @@ try {
     case "bloquear": msg = etapa((a, k, et, [m]) => bloquear(a, k, et, m ?? fallar("falta el motivo"))); break;
     case "desbloquear": msg = etapa((a, k, et) => desbloquear(a, k, et)); break;
     case "nueva": {
-      const materia = opcion("materia"), nombre = opcion("nombre"), facultad = opcion("facultad");
-      if (!materia || !nombre || !facultad) fallar("nueva necesita --materia, --nombre y --facultad");
-      const carpeta = opcion("carpeta"), titulo = opcion("titulo"), tipo = opcion("origen") ?? (carpeta ? "drive" : "canon");
+      let materia = opcion("materia"), nombre = opcion("nombre"), facultad = opcion("facultad");
+      const carpeta = opcion("carpeta"), titulo = opcion("titulo");
+      if (titulo && (!materia || !nombre || !facultad)) {
+        const l = leerCarpeta(titulo, catalogo());
+        if (!l.ok) fallar(l.motivo);
+        if (!l.facultad && !facultad) fallar(`no reconozco la facultad «${l.facultadTexto}»: créala (materias-y-facultades.md) o pasa --facultad <id>`);
+        materia ??= l.materia; nombre ??= l.nombre; facultad ??= l.facultad;
+      }
+      if (!materia || !nombre || !facultad) fallar("nueva necesita --titulo o --materia, --nombre y --facultad");
+      const tipo = opcion("origen") ?? (carpeta ? "drive" : "canon");
       const llegada = opcion("llegada") ?? new Date().toISOString();
       msg = guardar((datos) => {
         if (carpeta && datos.some((d) => d.orden.origen?.carpeta === carpeta)) fallar(`la carpeta ${carpeta} ya tiene orden`);
@@ -90,12 +101,16 @@ try {
     case "orden": {
       const [id] = args;
       const estado = opcion("estado"), issue = opcion("issue"), decision = opcion("decision");
+      const facultad = opcion("facultad"), carpeta = opcion("carpeta"), titulo = opcion("titulo"), profesor = opcion("profesor");
       if (estado && !ESTADOS_ORDEN.includes(estado)) fallar(`estado inválido: ${estado}`);
       msg = guardar((datos) => {
         const d = buscar(datos, id);
         const o = { ...d.orden };
         if (estado) o.estado = estado;
         if (issue) o.issue = Number(issue);
+        if (facultad) o.facultad = facultad;
+        if (profesor) o.profesor = profesor;
+        if (carpeta) o.origen = { ...(o.origen ?? {}), tipo: "drive", carpeta, url: `https://drive.google.com/drive/folders/${carpeta}`, titulo: titulo ?? o.origen?.titulo ?? null };
         if (decision) o.decisiones = [...(o.decisiones ?? []), { fecha: new Date().toISOString(), texto: decision }];
         return { archivos: { [rutaOrden(id)]: o }, mensaje: `erwin ${id} orden${estado ? " " + estado : ""}` };
       });

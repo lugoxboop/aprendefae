@@ -34,7 +34,7 @@ procedencia: decidido
 | Materia | Facultades | Estado |
 |---|---|---|
 | Macro, Proyectos, Logística (antes de la plantilla) | FAE | publicadas |
-| Precálculo | FAE | en preparación (piloto de factorización) |
+| Precálculo (prof. Daniel Arbeláez Alvarado; sílabo en el buzón de la línea) | GRI | en preparación, en la línea de producción (orden 0001) |
 | Cálculo 1 (prof. Daniel Arbeláez Alvarado; sílabo en la carpeta del proyecto `silabos/`) | GRI | en preparación, solo el espacio (Mateo: «no hagas nada más») |
 | Fundamentos | todas (transversal) | en preparación |
 
