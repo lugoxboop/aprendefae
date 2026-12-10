@@ -5,8 +5,8 @@
     {
       "id": "f7",
       "titulo": "F7 método ac (ejemplo resuelto animado)",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#853 (fuente en claude/project-thread-k9o6ik; final project-files jane/precalculo/factorizacion/pc07f-metodo-ac.mp4)"
     },
     {
       "id": "f1",
@@ -23,5 +23,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T02:09:40.830Z"
+  "actualizado": "2026-12-10T02:09:47.054Z"
 }
