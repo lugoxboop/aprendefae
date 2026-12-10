@@ -291,6 +291,33 @@
         "k9": "−2/3: ℚ",
         "k10": "1,0100100010…: I (no periódico)"
       }
+    },
+    {
+      "id": "pc-num-h11-sello",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "El sello de las reglas",
+      "concepto": "precalculo/propiedades-reales",
+      "subtema": "irracionales-y-reales",
+      "orden": 11,
+      "bases": [
+        "precalculo/operaciones-con-signos"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h11-sello.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "r1": "3 + 8 = 8 + 3: vale (conmutativa)",
+        "r2": "9 − 4 = 4 − 9: no vale",
+        "r3": "(2 + 5) + 1 = 2 + (5 + 1): vale (asociativa)",
+        "r4": "4(5 + 2) = 4·5 + 4·2: vale (distributiva, área)",
+        "r5": "(8 − 3) − 1 = 8 − (3 − 1): no vale",
+        "r6": "2(3·4) = (2·3)(2·4): no vale",
+        "r7": "−(7 − 2) = −7 − 2: no vale (E-N11)",
+        "r8": "3(x + 4) = 3x + 4: no vale (reparto a medias)"
+      }
     }
   ]
 }

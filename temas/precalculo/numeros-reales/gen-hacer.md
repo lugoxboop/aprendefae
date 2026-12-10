@@ -41,7 +41,7 @@
 | [x] | pc-num-h08-reparto | N9–N10 | El reparto del pasante | Predecir ½+⅓, revelar con barras, operar | medio |
 | [x] | pc-num-h09-combinada | N11 | La operación del informe | Ejemplos que se retiran (pasos con fracciones) | difícil |
 | [x] | pc-num-h10-conjunto | N12–N13 | ¿En qué conjunto cae? | A-B-C-D; el número cae en su anillo (la única) | fácil |
-| [ ] | pc-num-h11-sello | N14 | El sello de las reglas | Sellar «vale / no vale»; el gato comprueba | medio |
+| [x] | pc-num-h11-sello | N14 | El sello de las reglas | Sellar «vale / no vale»; el gato comprueba | medio |
 | [ ] | pc-num-h12-repaso | N1–N14 | Repaso del informe anual | Escribir, tipos mezclados (Saber Pro) | medio |
 
 ## h01 · Ordena los saldos (spec)
@@ -228,3 +228,19 @@
 - **Ítems:** 7 · −4 · 0,75 · √2 · √9 · π · 0,333… · 22/7 · −2/3 · 1,0100100010…
   Retro propia por opción (regla por cajón + nota del ítem: √9 = 3, 22/7 no es π, periódico = fracción).
 - **Puntaje:** fácil, 10 FP × % de aciertos.
+
+## h11 · El sello de las reglas (spec)
+
+- **Ingenio:** el pasante clavó en el tablero de corcho ilustrado sus «atajos». El
+  analista sella cada tarjeta VALE o NO VALE (el sello cae con golpe animado) y el gato
+  comprueba los dos lados con números (un contraejemplo basta); en la distributiva sale
+  el rectángulo partido (escena B3 del piloto), y en 3(x + 4) = 3x + 4 la parte que se
+  quedó sin multiplicar aparece punteada con «¿y este?». Respaldo: contraejemplos
+  (refutación) + recuperación.
+- **Contexto (21):** «El pasante clavó en el tablero sus atajos para hacer cuentas
+  rápido. Algunos son propiedades de los reales; otros, errores.» **Rol:** analista.
+- **Reto (7):** «Sella cada atajo: vale o no vale.» · En juego (5): «¿Este atajo vale siempre?»
+- **Ítems (de menos a más):** 3+8 = 8+3 · 9−4 = 4−9 · (2+5)+1 = 2+(5+1) · 4(5+2) = 4·5+4·2 ·
+  (8−3)−1 = 8−(3−1) · 2(3·4) = (2·3)(2·4) · −(7−2) = −7−2 (E-N11) · 3(x+4) = 3x+4.
+  Retro propia por sello + la propiedad o la corrección escrita.
+- **Puntaje:** medio, 25 FP × % de aciertos.
