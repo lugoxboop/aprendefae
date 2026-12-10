@@ -87,7 +87,12 @@
       "ref": null
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-10T04:13:00.439Z",
+      "texto": "Los Aprender de T1 se construyen sobre los componentes del piloto #853 (src/precalculo/comun), trayendo esa rama a la de trabajo; no se crean componentes paralelos. Ids con prefijo pc-."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T04:12:58.016Z"
+  "actualizado": "2026-12-10T04:13:00.439Z"
 }
