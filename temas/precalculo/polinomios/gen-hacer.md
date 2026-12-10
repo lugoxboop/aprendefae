@@ -31,7 +31,7 @@
 |---|---|---|---|---|---|
 | [x] | pc-po-h01-reparte | P1–P2 | Reparte el monomio | Escribir el producto; el monomio reparte casilla por casilla | fácil |
 | [x] | pc-po-h02-ingreso | P3 | El ingreso del evento | Destapar la tabla de productos, juntar semejantes y escribir (se retira) | medio |
-| [ ] | pc-po-h03-cuentas-pasante | P1–P3 | Las cuentas del pasante | ¿Bien o error? y corregir; el gato prueba con x = 2 | medio |
+| [x] | pc-po-h03-cuentas-pasante | P1–P3 | Las cuentas del pasante | ¿Bien o error? y corregir; el gato prueba con x = 2 | medio |
 | [ ] | pc-po-h04-que-notable | P4–P5 | ¿Qué producto notable es? | Unir producto con su desarrollo (líneas que se dibujan) | fácil |
 | [ ] | pc-po-h05-cuadrado-stand | P4 | El cuadrado del stand | Tocar los pedazos que faltan del cuadrado y escribir | medio |
 | [ ] | pc-po-h06-desarrolla | P6–P7 | Desarrolla sin la tabla | Reconocer la forma y escribir el desarrollo | medio |
@@ -75,3 +75,19 @@
 - **Ítems:** i1 (x + 2)(x + 3) → x² + 5x + 6 (E-P3) · i2 (20 + x)(300 − 5x) → −5x² + 200x + 6 000 ·
   i3 (2x − 1)(x + 4) → 2x² + 7x − 4 · i4 (x + 1)(x² + 2x + 3) → x³ + 3x² + 5x + 3.
 - **Puntaje:** medio, 25 FP × % al primer intento.
+
+## h03 · Las cuentas del pasante (spec)
+
+- **Ingenio:** encontrar el error (M2). El pasante multiplicó en su libreta; el analista dice
+  «Está bien» o «Tiene error» y, si lo tiene, escribe el lado derecho correcto. Siempre el gato
+  comprueba con x = 2 en el producto original y en lo del pasante (≠ deja el error a la vista;
+  = explica por qué e5, que parece corta, está bien). Respaldo: ejemplos con errores (Große y
+  Renkl, 2007); refutación con contraejemplo numérico.
+- **Contexto (23):** «El pasante multiplicó las fórmulas del evento en su libreta. Algunas líneas
+  tienen error; otras no. El gato comprueba con x = 2.» **Rol:** analista de presupuestos.
+- **Reto (8):** «Revisa cada línea: ¿está bien o tiene error?» · «Escribe el lado derecho correcto.» (6)
+- **Visual:** portada con el conejo, la libreta anillada y la sumadora ilustradas; en juego, el
+  conejo (se entristece si hubo error) junto a la libreta y el cuadro del gato con los dos valores.
+- **Ítems:** e1 3x²·4x³ = 12x⁶ ✗ (E-P1) · e2 2x(x + 3) = 2x² + 3 ✗ (E-P2) · e3 (x + 4)(x − 1) =
+  x² + 3x − 4 ✓ · e4 (x + 2)(x + 3) = x² + 6 ✗ (E-P3) · e5 (x + 1)(x² − x + 2) = x³ + x + 2 ✓.
+- **Puntaje:** medio, 25 FP × % de líneas juzgadas y corregidas al primer intento.
