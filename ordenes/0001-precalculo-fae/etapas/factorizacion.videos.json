@@ -1,0 +1,27 @@
+{
+  "estado": "en-curso",
+  "dueno": "jane",
+  "piezas": [
+    {
+      "id": "f7",
+      "titulo": "F7 método ac (ejemplo resuelto animado)",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "f1",
+      "titulo": "F1 qué es factorizar (Felicidades)",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "f4",
+      "titulo": "F4 diferencia de cuadrados (prueba geométrica)",
+      "hecha": false,
+      "ref": null
+    }
+  ],
+  "decisiones": [],
+  "bloqueo": null,
+  "actualizado": "2026-12-10T02:09:40.830Z"
+}
