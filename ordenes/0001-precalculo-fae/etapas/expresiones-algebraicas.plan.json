@@ -9,7 +9,12 @@
       "ref": "claude/project-thread-728hsr@202affbf"
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-10T02:09:03.385Z",
+      "texto": "Exponentes fraccionarios entran como ficha corta al final (Stewart §1.2; los usa Cálculo 1) aunque el sílabo solo diga leyes de los exponentes."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T02:09:00.869Z"
+  "actualizado": "2026-12-10T02:09:03.385Z"
 }
