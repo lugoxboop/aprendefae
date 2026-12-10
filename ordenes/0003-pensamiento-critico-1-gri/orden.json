@@ -1,0 +1,18 @@
+{
+  "id": "0003-pensamiento-critico-1-gri",
+  "n": 3,
+  "materia": "pensamiento-critico-1",
+  "nombre": "Pensamiento crítico 1",
+  "facultad": "gri",
+  "estado": "nueva",
+  "llegada": "2026-12-10T01:45:48Z",
+  "issue": null,
+  "temas": [],
+  "decisiones": [],
+  "origen": {
+    "tipo": "drive",
+    "carpeta": "1fxaaHT3iIQDACagEAhX4EDGoT-kkUzLt",
+    "titulo": "Pensamiento critico 1 - Gobierno y relaciones",
+    "url": "https://drive.google.com/drive/folders/1fxaaHT3iIQDACagEAhX4EDGoT-kkUzLt"
+  }
+}
