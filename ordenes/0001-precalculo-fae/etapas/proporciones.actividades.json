@@ -47,8 +47,8 @@
     {
       "id": "h08",
       "titulo": "La libreta de los porcentajes",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-8y7npw@154792a7"
     },
     {
       "id": "h09",
@@ -82,5 +82,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T22:26:24.540Z"
+  "actualizado": "2026-12-10T22:28:05.381Z"
 }
