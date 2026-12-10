@@ -1,0 +1,51 @@
+{
+  "materia": "precalculo",
+  "tema": "polinomios",
+  "estado": "preparacion",
+  "subtemas": [
+    {
+      "id": "multiplicacion",
+      "nombre": "Multiplicación de polinomios"
+    },
+    {
+      "id": "productos-notables",
+      "nombre": "Productos notables"
+    },
+    {
+      "id": "division",
+      "nombre": "División de polinomios"
+    },
+    {
+      "id": "repaso",
+      "nombre": "Repaso mezclado"
+    }
+  ],
+  "piezas": [
+    {
+      "id": "pc-po-h01-reparte",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Reparte el monomio",
+      "concepto": "precalculo/monomio-por-polinomio",
+      "subtema": "multiplicacion",
+      "orden": 1,
+      "bases": [
+        "precalculo/producto-monomios",
+        "precalculo/leyes-exponentes",
+        "precalculo/distributiva"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h01-reparte.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "m1": "3x²·4x³ → 12x⁵ (E-P1)",
+        "m2": "(−2x)·5x⁴ → −10x⁵",
+        "m3": "2x(x+3) → 2x²+6x, destapando la tabla (E-P2)",
+        "m4": "3x(x²+2x+4) → 3x³+6x²+12x",
+        "m5": "−4x(x²−2x+1) → −4x³+8x²−4x (signos)"
+      }
+    }
+  ]
+}

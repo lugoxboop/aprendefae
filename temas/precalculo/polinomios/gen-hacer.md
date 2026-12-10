@@ -1,0 +1,59 @@
+# Operaciones con polinomios (Precálculo, T3) · los Hacer de Gen — casillas
+
+> Etapa `polinomios.actividades` de la orden `0001-precalculo-fae`.
+> Plan: `temas/precalculo/polinomios/plan.md` (Noether, PR #885). **Se marca
+> cada casilla al subir su pieza**; el turno siguiente retoma en la primera sin marcar.
+> Nada visible a estudiantes: el paquete va en `estado: "preparacion"`.
+
+## Decisiones de Gen (reversibles, anotadas también en la orden)
+
+1. **Hilo de historia, el del plan §1:** el evento de la oficina de cooperación. Teo (zorro
+   con gorra) lo organiza; el estudiante sigue siendo el **analista de presupuestos** del T2;
+   el gato con gafas comprueba poniendo números; el conejo es el pasante que se equivoca
+   (los «encuentra el error»). Cifras inventadas, y se dice.
+2. **Lo común es propio del tema** (`piezas/comun/`): `oficina.jsx`, `numeros.js`,
+   `algebra.js` y `presupuesto.jsx` copiados del T2 (PR #892) más `evento.jsx` (polinomios en
+   x, tabla de productos y semejantes que se juntan). El paquete se fusiona solo. Todo
+   marcado para reemplazo por el teclado y revisor comunes (#849).
+3. **Tabla de productos con fidelidad (plan §1):** si todos los términos son positivos se
+   dibuja como área (anchos proporcionales); con signos es tabla sin baldosas y lo dice en
+   pantalla. Nunca un área negativa.
+4. **Paso 6:** objetos de la escena tomados de los ilustrados de Gemini ya revisados
+   (`public/gestion-proyectos/ilustrados/`). La tabla de productos, los cuadrados de los
+   productos notables, el cubo de bloques y la división larga van a mano: son modelos exactos.
+5. **Puntaje con la escala de la casa** (§4 del plan). **A-B-C-D: solo h09** (1 de 10).
+6. Conceptos `precalculo/*` nuevos: los crea Erwin (#880); hasta entonces `indexar --revisar`
+   avisa que no están en el mapa de bases.
+
+## Casillas (una por Hacer del plan §4)
+
+| | Id | Idea | Nombre | Mecánica | Dific. |
+|---|---|---|---|---|---|
+| [x] | pc-po-h01-reparte | P1–P2 | Reparte el monomio | Escribir el producto; el monomio reparte casilla por casilla | fácil |
+| [ ] | pc-po-h02-ingreso | P3 | El ingreso del evento | Destapar la tabla de productos, juntar semejantes y escribir (se retira) | medio |
+| [ ] | pc-po-h03-cuentas-pasante | P1–P3 | Las cuentas del pasante | ¿Bien o error? y corregir; el gato prueba con x = 2 | medio |
+| [ ] | pc-po-h04-que-notable | P4–P5 | ¿Qué producto notable es? | Unir producto con su desarrollo (líneas que se dibujan) | fácil |
+| [ ] | pc-po-h05-cuadrado-stand | P4 | El cuadrado del stand | Tocar los pedazos que faltan del cuadrado y escribir | medio |
+| [ ] | pc-po-h06-desarrolla | P6–P7 | Desarrolla sin la tabla | Reconocer la forma y escribir el desarrollo | medio |
+| [ ] | pc-po-h07-costo-promedio | P8 | Costo promedio | Cada término entra al divisor; escribir el cociente | fácil |
+| [ ] | pc-po-h08-division-larga | P9 | Completa la división larga | Llenar los huecos de la división (ejemplo que se retira) | difícil |
+| [ ] | pc-po-h09-esta-bien | P10 | ¿Está bien la división? | A-B-C-D (la única) + comprobación con el algoritmo | medio |
+| [ ] | pc-po-h10-repaso | T2 + T3 | Repaso del evento | Escribir, tipos mezclados (Saber Pro) | medio |
+
+## h01 · Reparte el monomio (spec)
+
+- **Ingenio:** Teo arma la tarima del evento. m1–m2 (P1): al responder, los factores se
+  despliegan (coeficientes ámbar que se multiplican; x cian agrupadas que se cuentan). m3–m5
+  (P2): el monomio rosa reparte en la tabla de productos. m3 guiado: el analista toca cada
+  casilla y ve salir cada producto; m4 y m5 escribe primero y la tabla confirma (M4). m3 y m4
+  son área (todo positivo); m5 tiene signos y la tabla lo dice. Respaldo: concreto → símbolo
+  (Fyfe et al., 2014), ejemplo que se retira (Renkl y Atkinson, 2003).
+- **Contexto (20):** «Teo arma la tarima del evento. Cada medida es una fórmula en x (metros,
+  cifras inventadas) y hay que multiplicarlas.» **Rol:** analista de presupuestos.
+- **Reto (7):** «Multiplica: el monomio va a cada término.» · En juego: «Escribe el producto.» (3) ·
+  «Escribe el producto, ya sin paréntesis.» (6)
+- **Visual:** portada con Teo (170 px) entre la tarima en obra y la regla de madera ilustradas;
+  en juego, Teo (104 px) con el título del caso, la hoja con el producto y la tabla grande.
+- **Ítems:** m1 3x²·4x³ → 12x⁵ (E-P1) · m2 (−2x)·5x⁴ → −10x⁵ · m3 2x(x + 3) → 2x² + 6x (E-P2) ·
+  m4 3x(x² + 2x + 4) → 3x³ + 6x² + 12x · m5 −4x(x² − 2x + 1) → −4x³ + 8x² − 4x. Retro propia por típico.
+- **Puntaje:** fácil, 10 FP × % al primer intento.
