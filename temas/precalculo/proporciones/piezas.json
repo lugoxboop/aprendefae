@@ -268,6 +268,31 @@
           "retro": "Si 15 % son 30, 100 % son 200."
         }
       ]
+    },
+    {
+      "id": "pc-pr-h08-libreta-porcentajes",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "La libreta de los porcentajes",
+      "concepto": "precalculo/aumento-descuento",
+      "subtema": "porcentajes",
+      "orden": 8,
+      "bases": [
+        "precalculo/porcentaje",
+        "precalculo/porcentaje-inverso"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h08-libreta-porcentajes.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "s1": "E-P6: 500 +20 % −20 % → 480 (libreta 500)",
+        "s2": "E-P7: 200 −10 % −10 % → 162 (libreta 160)",
+        "s3": "E-P9: 595 con IVA → 500 (libreta 481,95)",
+        "s4": "sin error: 30 +10 % → 33",
+        "s5": "44 con propina 10 % → 40 (libreta 44 · 0,9 = 39,6)"
+      }
     }
   ]
 }
