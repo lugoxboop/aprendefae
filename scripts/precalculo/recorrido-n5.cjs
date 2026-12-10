@@ -1,0 +1,54 @@
+// Recorrido de N5 (divisibilidad y números primos) a un ancho dado: capturas + video. Uso: node scripts/precalculo/recorrido-n5.cjs 320
+const { chromium } = require('playwright');
+(async () => {
+  const w = +process.argv[2];
+  const b = await chromium.launch();
+  const ctx = await b.newContext({ viewport: { width: w, height: 700 }, deviceScaleFactor: 1, recordVideo: { dir: `/tmp/n5/v${w}`, size: { width: w, height: 700 } } });
+  const p = await ctx.newPage();
+  const errs = [];
+  p.on('console', m => { if (m.type() === 'error') errs.push(m.text()); });
+  p.on('pageerror', e => errs.push(String(e)));
+  await p.goto('http://localhost:5199/piloto-precalculo/#pc-nre-a05-divisibilidad'); await p.waitForTimeout(1500);
+  let k = 0; const s = async (n) => { const o = await p.evaluate(() => document.documentElement.scrollWidth > innerWidth); if (o) errs.push(`desborde en ${n}`); await p.screenshot({ path: `/tmp/n5/${w}-${String(k++).padStart(2,'0')}-${n}.png`, fullPage: true }); await p.screenshot({ path: `/tmp/n5/${w}-${String(k-1).padStart(2,'0')}-${n}-ventana.png` }); };
+  const sig = async () => { await p.getByRole('button', { name: 'Siguiente', exact: true }).click(); await p.waitForTimeout(700); };
+  const boton = async (n, t = 600) => { await p.getByRole('button', { name: n, exact: typeof n === 'string' }).first().click(); await p.waitForTimeout(t); };
+  const escribe = async (v) => { const c = p.locator('input.pc-campo').last(); await c.fill(v); await p.getByRole('button', { name: 'Comprobar' }).last().click(); await p.waitForTimeout(600); };
+  // P1: mesas 5 → bajar a 4, 3, 2, 1 y subir a 6 y 12
+  await s('p1');
+  for (const n of [4, 3]) { await boton('Bajar mesas', 900); }
+  await s('p1-tres');
+  await boton('Bajar mesas', 500); await boton('Bajar mesas', 500);
+  for (let i = 0; i < 5; i++) await boton('Subir mesas', 300);
+  await s('p1-seis');
+  for (let i = 0; i < 6; i++) await boton('Subir mesas', 300);
+  await p.waitForTimeout(600); await s('p1-todos');
+  await sig(); await s('p2');
+  await boton(/^3 es divisible por 12/); await s('p2-error');
+  await boton(/^12 es divisible por 3/); await s('p2-bien');
+  await sig(); await s('p3');
+  await boton('7', 700); await s('p3-siete');
+  await boton('12', 700); await s('p3-doce');
+  await boton('1', 700); await s('p3-uno');
+  await p.getByRole('button', { name: 'Ver la definición' }).click(); await p.waitForTimeout(500); await s('p3-ficha');
+  await p.getByRole('button', { name: 'Cerrar' }).click(); await p.waitForTimeout(500);
+  await sig(); await s('p4');
+  await boton(/^Sí: si no lo divide/); await s('p4-error');
+  await boton(/^No: 51 tiene/); await s('p4-bien');
+  await boton('Probar con 3 mesas', 1500); await s('p4-armado');
+  await sig(); await s('p5');
+  await boton('Grupos de 5', 700); await s('p5-cinco');
+  await boton('85', 700); await s('p5-85');
+  await boton('Grupos de 10', 700); await s('p5-85-10');
+  await boton('90', 700); await s('p5-90');
+  await sig(); await s('p6');
+  await boton('Juntar lo que sobra', 1500); await s('p6-51');
+  await boton('74', 700); await boton('Juntar lo que sobra', 1500); await s('p6-74');
+  await boton('87', 700); await boton('Juntar lo que sobra', 1500); await s('p6-87');
+  await sig(); await s('p7');
+  await escribe('29'); await s('p7-error'); await escribe('3'); await p.waitForTimeout(700); await s('p7-bien');
+  await p.getByRole('button', { name: 'Ver la definición' }).click(); await p.waitForTimeout(500); await s('p7-ficha');
+  await p.getByRole('button', { name: 'Cerrar' }).click(); await p.waitForTimeout(800);
+  const fin = await p.getByRole('button', { name: 'Terminar' }).isEnabled(); if (!fin) errs.push('Terminar no se activa');
+  await ctx.close(); await b.close();
+  console.log(w, errs.length ? errs.join('\n') : 'sin errores');
+})();

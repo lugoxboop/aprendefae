@@ -29,7 +29,7 @@ import "./numeros-reales.css";
  * Fidelidad: la barra del saldo está a escala (5 px por millón).
  */
 
-function AlaVista({ children, bloque = "nearest" }) {
+export function AlaVista({ children, bloque = "nearest" }) {
   const ref = useRef(null);
   useEffect(() => {
     const suave = window.matchMedia?.("(prefers-reduced-motion: no-preference)").matches;
@@ -39,7 +39,7 @@ function AlaVista({ children, bloque = "nearest" }) {
   return <div ref={ref} className="nr-banda nr-cierre">{children}</div>;
 }
 
-function Prediccion({ q, onElegir }) {
+export function Prediccion({ q, onElegir }) {
   const [elegida, setElegida] = useState(null);
   const op = elegida != null ? q.opciones[elegida] : null;
   return (

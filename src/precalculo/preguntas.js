@@ -229,6 +229,23 @@ export const PREGUNTAS = {
     pregunta: "¿Qué cuenta queda después de ese paso?" },
   "n4-q7": { pieza: "pc-nre-a04-jerarquia", subtema: "precalculo/jerarquia-operaciones", rol: TALLER_N, situacion: "Esta cuenta ya no tiene ejemplo: la resuelves tú de principio a fin y escribes solo el número.", datos: "40 - 3 \\cdot (2 + 2)^2 \\div 6",
     pregunta: "¿Cuánto vale la cuenta?" },
+  /* ── N5 · divisibilidad y números primos ── */
+  "n5-q1": { pieza: "pc-nre-a05-divisibilidad", subtema: "precalculo/divisibilidad", rol: OFICINA, situacion: "Hay 12 delegados para sentar en mesas con el mismo número de puestos, sin que sobre ninguno.",
+    pregunta: "¿Con cuántas mesas se sientan sin que sobre nadie?" },
+  "n5-q2": { pieza: "pc-nre-a05-divisibilidad", subtema: "precalculo/divisibilidad", rol: OFICINA, situacion: "Los 12 delegados quedaron en 3 mesas de 4, sin que sobre ninguno.",
+    pregunta: "¿Qué frase describe este reparto?",
+    opciones: [o("3 es divisible por 12, y 12 divide a 3.", false, "Al revés. El que divide es el que cabe exacto: el 3 cabe en 12 (cuatro veces); el 12 no cabe en 3."), o("12 es divisible por 3, y 3 divide a 12.", true, "Eso. Las dos frases dicen lo mismo: 12 = 3 · 4.")] },
+  "n5-q3": { pieza: "pc-nre-a05-divisibilidad", subtema: "precalculo/divisibilidad", rol: TALLER_N, situacion: "Un primo tiene exactamente dos divisores: el 1 y él mismo. Toca cada número para ver sus divisores.",
+    pregunta: "¿Cuáles de estos números son primos?" },
+  "n5-q4": { pieza: "pc-nre-a05-divisibilidad", subtema: "precalculo/divisibilidad", rol: TALLER_N, situacion: "Un compañero escribió en el taller: «51 es primo, porque no es par ni termina en 5».",
+    pregunta: "¿Tiene razón tu compañero?",
+    opciones: [o("Sí: si no lo divide el 2 ni el 5, es primo.", false, "No basta: falta probar otros divisores, como el 3. Míralo con las mesas."), o("No: 51 tiene otro divisor, distinto de 1 y de 51.", true, "Eso. Míralo con las mesas: 51 delegados caben en 3 mesas de 17.")] },
+  "n5-q5": { pieza: "pc-nre-a05-divisibilidad", subtema: "precalculo/divisibilidad", rol: TALLER_N, situacion: "Cada número se dibuja como decenas (columnas de 10) y unidades sueltas. Elige un número y en qué grupos repartirlo.",
+    pregunta: "¿Qué parte del número decide si se reparte exacto?" },
+  "n5-q6": { pieza: "pc-nre-a05-divisibilidad", subtema: "precalculo/divisibilidad", rol: TALLER_N, situacion: "Repartes el número en grupos de 3: a cada decena se le quitan 9 en grupos de 3 y le sobra 1.",
+    pregunta: "¿Qué pasa al juntar todo lo que sobra?" },
+  "n5-q7": { pieza: "pc-nre-a05-divisibilidad", subtema: "precalculo/divisibilidad", rol: TALLER_N, situacion: "Quieres saber si 87 es primo. Usa los criterios del 2, del 3 y del 5 para probar divisores.", datos: "87",
+    pregunta: "¿Cuál es el menor divisor de 87 mayor que 1?" },
 };
 
 export const palabras = (s) => (s || "").replace(/[−+·=()]/g, " ").split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length;

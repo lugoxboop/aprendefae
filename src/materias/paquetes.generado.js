@@ -426,6 +426,21 @@ export const PAQUETES = {
         "archivo": "piezas/n4-jerarquia.jsx"
       },
       {
+        "id": "pc-nre-a05-divisibilidad",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Divisibilidad y números primos",
+        "concepto": "precalculo/divisibilidad",
+        "subtema": "divisibilidad",
+        "orden": 5,
+        "bases": [
+          "precalculo/jerarquia-operaciones"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/n5-divisibilidad.jsx"
+      },
+      {
         "id": "pc-num-h01-ordena-saldos",
         "tipo": "hacer",
         "formato": "componente",
@@ -2098,6 +2113,7 @@ export const COMPONENTES = {
   "pc-nre-a02-signos": () => import("../../temas/precalculo/numeros-reales/piezas/n2-signos.jsx"),
   "pc-nre-a03-potencias": () => import("../../temas/precalculo/numeros-reales/piezas/n3-potencias.jsx"),
   "pc-nre-a04-jerarquia": () => import("../../temas/precalculo/numeros-reales/piezas/n4-jerarquia.jsx"),
+  "pc-nre-a05-divisibilidad": () => import("../../temas/precalculo/numeros-reales/piezas/n5-divisibilidad.jsx"),
   "pc-num-h01-ordena-saldos": () => import("../../temas/precalculo/numeros-reales/piezas/h01-ordena-saldos.jsx"),
   "pc-num-h02-saldo-final": () => import("../../temas/precalculo/numeros-reales/piezas/h02-saldo-final.jsx"),
   "pc-num-h03-tira-sumadora": () => import("../../temas/precalculo/numeros-reales/piezas/h03-tira-sumadora.jsx"),
