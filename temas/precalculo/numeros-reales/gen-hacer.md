@@ -34,7 +34,7 @@
 | [x] | pc-num-h01-ordena-saldos | N1 | Ordena los saldos | Tocar en orden → vuelan a la recta; distancia al 0 | fácil |
 | [x] | pc-num-h02-saldo-final | N2 | El saldo final | Escribir el número; el punto se mueve en la recta; patrón del producto | fácil |
 | [x] | pc-num-h03-tira-sumadora | N3–N4 | La tira de la sumadora | Encontrar el error (E-N3, E-N4, E-N5) y corregir | medio |
-| [ ] | pc-num-h04-que-va-primero | N4 | ¿Qué va primero? | Tocar la operación que toca; se colapsa a su resultado | medio |
+| [x] | pc-num-h04-que-va-primero | N4 | ¿Qué va primero? | Tocar la operación que toca; se colapsa a su resultado | medio |
 | [ ] | pc-num-h05-primos | N5–N6 | Códigos primos y el árbol | Clasificar en tres bandejas + completar el árbol | fácil |
 | [ ] | pc-num-h06-cumbre | N7 | La cumbre y las reuniones | Decidir M. C. D. o m. c. m. y escribir el número | medio |
 | [ ] | pc-num-h07-cual-mayor | N8 | ¿Qué proyecto recibe más? | Comparar fracciones; las barras se llenan | fácil |
@@ -103,3 +103,19 @@
   (E-N4) · t4 2·5² = 50 sin error · t5 20−2³·2 → 4 · t6 8−3+2 → 7. Retro propia por línea
   tocada y por el error de la tira escrito como respuesta.
 - **Puntaje:** medio, 25 FP × % de cuentas con toque y resultado al primer intento.
+
+## h04 · ¿Qué va primero? (spec)
+
+- **Ingenio:** la calculadora de la oficina se dañó; la cuenta aparece en una pantalla
+  LCD donde cada operador es un botón. El analista toca el que va primero: su tramo se
+  enmarca y colapsa a su resultado (el movimiento del Aprender N4), hasta que queda un
+  número. Respaldo: recuperación del procedimiento un paso a la vez con retro inmediata.
+- **Contexto (22):** «La calculadora de la oficina se dañó. Teo dicta seis cuentas del
+  informe y tú las resuelves en la pantalla, paso a paso.» **Rol:** analista financiero.
+- **Reto (6):** «Toca la operación que va primero.»
+- **Visual:** portada con Teo y la calculadora ilustrada apagada; pantalla LCD verde
+  grande con fichas de 44–48 px; el tramo que colapsa con marco azul y «→ resultado»;
+  el operador equivocado se tacha (no solo color).
+- **Ítems:** j1 6+4·3 · j2 12÷3·2 (E-N5) · j3 18−6÷2+1 · j4 (−3)²−2·5 · j5 2+3·(4−1)² ·
+  j6 10−(2+3)²÷5. Retro propia por operador equivocado en cada paso (ver código).
+- **Puntaje:** medio, 25 FP × % de cuentas sin toques equivocados.

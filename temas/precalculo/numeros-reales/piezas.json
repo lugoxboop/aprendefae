@@ -105,6 +105,32 @@
         "t5": "20 − 2³ · 2: restó antes de multiplicar",
         "t6": "8 − 3 + 2 escrito como 8 − 5"
       }
+    },
+    {
+      "id": "pc-num-h04-que-va-primero",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Qué va primero?",
+      "concepto": "precalculo/jerarquia-operaciones",
+      "subtema": "enteros-y-jerarquia",
+      "orden": 4,
+      "bases": [
+        "precalculo/operaciones-con-signos",
+        "precalculo/potencias-y-raices"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h04-que-va-primero.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "j1": "6 + 4 · 3",
+        "j2": "12 ÷ 3 · 2 (E-N5)",
+        "j3": "18 − 6 ÷ 2 + 1 (izquierda a derecha)",
+        "j4": "(−3)² − 2 · 5",
+        "j5": "2 + 3 · (4 − 1)²",
+        "j6": "10 − (2 + 3)² ÷ 5"
+      }
     }
   ]
 }
