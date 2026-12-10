@@ -59,8 +59,8 @@
     {
       "id": "h10",
       "titulo": "Repaso de la cumbre",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-w9k895@bdd25f05"
     }
   ],
   "decisiones": [
@@ -70,5 +70,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T18:29:27.470Z"
+  "actualizado": "2026-12-10T18:30:57.277Z"
 }
