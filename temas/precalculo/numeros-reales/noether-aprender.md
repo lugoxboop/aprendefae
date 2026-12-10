@@ -9,7 +9,7 @@
 - [x] N1 Enteros y la recta numérica — `src/precalculo/numeros-reales/N1Enteros.jsx` · paquete `piezas/n1-enteros.jsx` (fila en `piezas.borrador.json`: pasa a `piezas.json` cuando Erwin cree `precalculo/enteros` en el mapa) · verificador PASA a 320 y 375 (4.ª ronda) · videos en el almacenamiento del proyecto (precalculo/n1-enteros-*.mp4)
 - [x] N2 Operaciones con signos — `src/precalculo/numeros-reales/N2Signos.jsx` · paquete `piezas/n2-signos.jsx` (fila en `piezas.borrador.json`) · preguntas n2-q1…q4 en `src/precalculo/preguntas.js` · verificador PASA a 320 y 375 (3.ª ronda) · videos en el almacenamiento del proyecto (precalculo/n2-signos-*.mp4) · recorrido `scripts/precalculo/recorrido-n2.cjs`
 - [x] N3 Potenciación y radicación — `src/precalculo/numeros-reales/N3Potencias.jsx` · paquete `piezas/n3-potencias.jsx` (fila en `piezas.borrador.json`) · preguntas n3-q1…q5 en `src/precalculo/preguntas.js` (prueba en frío: q1 en 4 rondas, q3 y q5 en 2) · verificador PASA a 320 y 375 (2.ª ronda) · videos en el almacenamiento del proyecto (precalculo/n3-potencias-*.mp4) · recorrido `scripts/precalculo/recorrido-n3.cjs`
-- [ ] N4 Jerarquía de las operaciones
+- [x] N4 Jerarquía de las operaciones — `src/precalculo/numeros-reales/N4Jerarquia.jsx` · paquete `piezas/n4-jerarquia.jsx` (fila en `piezas.borrador.json`) · preguntas n4-q1…q7 en `src/precalculo/preguntas.js` (prueba en frío: 7/7 claras en la 2.ª ronda; q2, q5, q6 y q7 reescritas) · verificador PASA a 320 y 375 (2.ª ronda) · videos en el almacenamiento del proyecto (precalculo/n4-jerarquia-*.mp4) · recorrido `scripts/precalculo/recorrido-n4.cjs`
 - [ ] N5 Divisibilidad y números primos
 - [ ] N6 Descomposición en factores primos
 - [ ] N7 M. C. D. y m. c. m.

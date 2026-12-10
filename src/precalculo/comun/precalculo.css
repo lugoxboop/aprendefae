@@ -157,3 +157,6 @@
 .pc-diagrama li[data-estado="actual"] { border-color: var(--pc-accent); color: var(--pc-ink); background: var(--pc-accent-soft); }
 .pc-diagrama li[data-estado="hecho"] { color: var(--pc-ink2); }
 .pc-diagrama-num { font-family: var(--pc-mono); font-size: 12px; width: 20px; height: 20px; border-radius: 10px; display: inline-grid; place-items: center; background: var(--pc-s2); flex: 0 0 auto; }
+
+/* La banda de respuesta se trae a la vista sin quedar bajo la barra fija de botones. */
+.pc-a-la-vista { scroll-margin-bottom: 96px; scroll-margin-top: 16px; }
