@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-10T02:00:25.887Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-10T02:00:28.488Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -17,14 +17,18 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 
 | Tema | Plan | Aprender | Videos | Actividades | Alinear | Integrar |
 |---|---|---|---|---|---|---|
-| 1. Factorización | ▶ | — | — | — | — | — |
-| 2. Exponentes y radicales | — | — | — | — | — | — |
-| 3. Expresiones racionales | — | — | — | — | — | — |
-| 4. Ecuaciones | — | — | — | — | — | — |
-| 5. Desigualdades y valor absoluto | — | — | — | — | — | — |
-| 6. Funciones y sus gráficas | — | — | — | — | — | — |
-| 7. Funciones polinómicas y racionales | — | — | — | — | — | — |
-| 8. Exponenciales y logaritmos | — | — | — | — | — | — |
+| 1. Números reales | ▶ | — | — | — | — | — |
+| 2. Expresiones algebraicas | — | — | — | — | — | — |
+| 3. Operaciones con polinomios | — | — | — | — | — | — |
+| 4. Factorización | — | — | — | — | — | — |
+| 5. Fracciones algebraicas | — | — | — | — | — | — |
+| 6. Ecuaciones | — | — | — | — | — | — |
+| 7. Razones, proporciones y porcentajes | — | — | — | — | — | — |
+| 8. Intervalos y desigualdades | — | — | — | — | — | — |
+| 9. Rectas y función lineal | — | — | — | — | — | — |
+| 10. Función cuadrática | — | — | — | — | — | — |
+| 11. Objetos geométricos | — | — | — | — | — | — |
+| 12. Trigonometría | — | — | — | — | — | — |
 
 <details><summary>Decisiones tomadas por los agentes (4)</summary>
 

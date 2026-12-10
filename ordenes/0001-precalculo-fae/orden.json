@@ -9,36 +9,52 @@
   "issue": 880,
   "temas": [
     {
+      "id": "numeros-reales",
+      "nombre": "Números reales"
+    },
+    {
+      "id": "expresiones-algebraicas",
+      "nombre": "Expresiones algebraicas"
+    },
+    {
+      "id": "polinomios",
+      "nombre": "Operaciones con polinomios"
+    },
+    {
       "id": "factorizacion",
       "nombre": "Factorización"
     },
     {
-      "id": "exponentes-radicales",
-      "nombre": "Exponentes y radicales"
-    },
-    {
       "id": "expresiones-racionales",
-      "nombre": "Expresiones racionales"
+      "nombre": "Fracciones algebraicas"
     },
     {
       "id": "ecuaciones",
       "nombre": "Ecuaciones"
     },
     {
+      "id": "proporciones",
+      "nombre": "Razones, proporciones y porcentajes"
+    },
+    {
       "id": "desigualdades",
-      "nombre": "Desigualdades y valor absoluto"
+      "nombre": "Intervalos y desigualdades"
     },
     {
-      "id": "funciones",
-      "nombre": "Funciones y sus gráficas"
+      "id": "funciones-lineales",
+      "nombre": "Rectas y función lineal"
     },
     {
-      "id": "polinomios-racionales",
-      "nombre": "Funciones polinómicas y racionales"
+      "id": "funcion-cuadratica",
+      "nombre": "Función cuadrática"
     },
     {
-      "id": "exponenciales-logaritmos",
-      "nombre": "Exponenciales y logaritmos"
+      "id": "geometria",
+      "nombre": "Objetos geométricos"
+    },
+    {
+      "id": "trigonometria",
+      "nombre": "Trigonometría"
     }
   ],
   "decisiones": [
