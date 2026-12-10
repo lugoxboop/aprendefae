@@ -1,0 +1,93 @@
+{
+  "estado": "en-curso",
+  "dueno": "noether",
+  "piezas": [
+    {
+      "id": "N1",
+      "titulo": "Enteros y recta numérica",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "N2",
+      "titulo": "Operaciones con signos",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "N3",
+      "titulo": "Potenciación y radicación",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "N4",
+      "titulo": "Jerarquía de las operaciones",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "N5",
+      "titulo": "Divisibilidad y primos",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "N6",
+      "titulo": "Factores primos",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "N7",
+      "titulo": "M. C. D. y m. c. m.",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "N8",
+      "titulo": "Racionales",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "N9",
+      "titulo": "Suma y resta de fracciones",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "N10",
+      "titulo": "Producto y cociente de fracciones",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "N11",
+      "titulo": "Combinadas con fracciones",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "N12",
+      "titulo": "Irracionales",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "N13",
+      "titulo": "Los reales y sus conjuntos",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "N14",
+      "titulo": "Propiedades de los reales",
+      "hecha": false,
+      "ref": null
+    }
+  ],
+  "decisiones": [],
+  "bloqueo": null,
+  "actualizado": "2026-12-10T04:12:58.016Z"
+}
