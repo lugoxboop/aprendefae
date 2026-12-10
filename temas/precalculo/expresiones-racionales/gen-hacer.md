@@ -32,7 +32,7 @@
 | | Id | Idea | Nombre | Mecánica | Dific. |
 |---|---|---|---|---|---|
 | [x] | pc-fr-h01-valores-prohibidos | R1 | Los valores prohibidos | Tocar en la recta los x que anulan el denominador; el gato prueba cada uno | fácil |
-| [ ] | (enlace) pc-fac-h11-se-cancela | R2 | ¿Se puede cancelar? | Ya construida en el piloto | — |
+| [x] | (enlace) pc-fac-h11-se-cancela | R2 | ¿Se puede cancelar? | Ya construida en el piloto | — |
 | [ ] | pc-fr-h03-costo-delegado | R3 | Costo por delegado | Tachar factores comunes entre las dos fracciones y escribir lo que queda (se retira) | medio |
 | [ ] | pc-fr-h04-libreta-division | R4 | La libreta del pasante | Encontrar la línea mala (E-R3) y escribir el resultado bueno | medio |
 | [ ] | pc-fr-h05-menos-reparte | R5 | El menos que reparte | Escribir la resta; el menos cae sobre el paréntesis y voltea los signos | medio |
