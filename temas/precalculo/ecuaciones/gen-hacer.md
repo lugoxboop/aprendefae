@@ -42,7 +42,7 @@
 | [x] | pc-ec-h03-una-ninguna-infinitas | Q4 | ¿Una, ninguna o infinitas? | A-B-C (la única) + la balanza prueba valores | fácil |
 | [x] | pc-ec-h04-que-tasa | Q5 | ¿Qué tasa hace falta? | Despejar la letra pedida y escribir el número | medio |
 | [x] | (enlace) pc-fac-h10-producto-cero | Q6 | La balanza en cero | Ya construida en el piloto | — |
-| [ ] | pc-ec-h05-soluciones-perdidas | Q6–Q7 | Las soluciones perdidas | Tocar la línea mala (E-Q4, E-Q5, E-Q6) y escribir todas las soluciones | medio |
+| [x] | pc-ec-h05-soluciones-perdidas | Q6–Q7 | Las soluciones perdidas | Tocar la línea mala (E-Q4, E-Q5, E-Q6) y escribir todas las soluciones | medio |
 | [ ] | pc-ec-h06-esquina-que-falta | Q8–Q9 | La esquina que falta | Completar el cuadrado con el modelo de área; luego la fórmula | medio |
 | [ ] | pc-ec-h07-cuantas-soluciones | Q10 | ¿Cuántas soluciones? | Escribir el discriminante, decidir y ver la parábola | fácil |
 | [ ] | pc-ec-h08-elige-metodo | Q11 | Elige el método | Elegir método y resolver, mezclado | difícil |
@@ -116,3 +116,20 @@
 - **Ítems:** t1 r de I = Prt (0,05) · t2 t (3 años) · t3 a de P = 2l + 2a (8 m) · t4 C de
   F = 9C/5 + 32 (25 °C). Típicos por paso (despejar a medias, dividir solo un factor, al revés).
 - **Puntaje:** medio, 25 FP × % (cuenta si los dos pasos salen al primer intento).
+
+## h05 · Las soluciones perdidas (spec)
+
+- **Ingenio:** el pasante resolvió cuadráticas y en unas páginas **perdió** soluciones (dividir
+  entre x, olvidar el ±) y en otra las **inventó** (producto cero con 6). Se toca la primera
+  línea mala y se escriben **todas** las soluciones como fichas (`soluciones.jsx`). Al cerrar,
+  la línea mala queda con la etiqueta rosa «↑ aquí se perdió x = 0» y el panda prueba cada
+  valor (libreta y tuyos) en la original: los dos lados en números y ✓/✗. p1 E-Q4, p2 y p5
+  E-Q5 (en p5 la línea buena ÷ 2 va antes de la mala ÷ x), p3 E-Q6, p4 sin error.
+  Respaldo: Große y Renkl (2007); predecir cuántas y comprobar (plan Q7).
+- **Contexto (24):** «El pasante resolvió ecuaciones con x² para la cumbre. En algunas páginas
+  perdió soluciones; en otras, inventó soluciones que no sirven.» **Rol:** analista.
+  **Reto (9):** «Toca la línea mala y escribe todas las soluciones.»
+- **Visual:** portada con el conejo (triste) entre el montón de hojas y la libreta ilustrados;
+  en juego, la libreta y la tabla de la balanza con el panda.
+- **Retro:** por línea, por solución que falta o sobra (`falta`/`sobra`) y el típico de la
+  libreta. **Puntaje:** medio, 25 FP × %.

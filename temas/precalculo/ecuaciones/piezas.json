@@ -122,6 +122,32 @@
         "t3": "P = 2l + 2a → a = (P − 2l)/2; con P = 46, l = 15: a = 8",
         "t4": "F = 9C/5 + 32 → C = 5(F − 32)/9; con F = 77: C = 25"
       }
+    },
+    {
+      "id": "pc-ec-h05-soluciones-perdidas",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Las soluciones perdidas",
+      "concepto": "precalculo/perder-soluciones",
+      "subtema": "cuadraticas",
+      "orden": 5,
+      "bases": [
+        "precalculo/producto-cero",
+        "precalculo/factorizar",
+        "precalculo/potencias-y-raices"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h05-soluciones-perdidas.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "p1": "(x − 2)(x − 3) = 6; producto cero con 6 (E-Q4) → 0 y 5",
+        "p2": "x² = 3x; divide entre x (E-Q5) → 0 y 3",
+        "p3": "x² = 16; olvida el ± (E-Q6) → 4 y −4",
+        "p4": "x² + 2x = 8 → −4 y 2, sin error",
+        "p5": "2x² = 10x; la línea 2 divide entre x (E-Q5) → 0 y 5"
+      }
     }
   ]
 }
