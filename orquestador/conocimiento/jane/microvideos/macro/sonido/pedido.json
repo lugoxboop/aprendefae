@@ -101,16 +101,10 @@
   },
   "narrar": [
     {
-      "id": "po06-cubo-binomio",
+      "id": "po06-cubo-binomio-v2",
       "voz": "jBlmi27XRORxjPquUeCh",
       "modelo": "eleven_v3",
-      "texto": "¿A más be, al cubo, es a al cubo más be al cubo? Casi todos lo creen.\n\nPruébalo con uno y uno. Uno más uno es dos, y dos al cubo es ocho. Pero uno más uno da dos. Faltan seis.\n\nArma el cubo. Cada lado mide a más be, y lo partes en a y en be, en las tres direcciones.\n\nSi lo desarmas, ¿cuántos bloques salen: dos u ocho?\n\nOcho. Uno grande, a al cubo. Uno pequeño, be al cubo.\n\nTres losas, de a por a por be: tres a al cuadrado be.\n\nY tres barras, de a por be por be: tres a be al cuadrado.\n\nSúmalos todos. Eso es el cubo de un binomio: a al cubo, más tres a al cuadrado be, más tres a be al cuadrado, más be al cubo.\n\nCon uno y uno: uno, más tres, más tres, más uno. Ocho. Ahora sí.\n\nY si es a menos be, los signos se alternan: más, menos, más, menos.\n\nLa señal: un binomio al cubo da cuatro términos, nunca dos.\n\nAhora te toca: desarrolla sin multiplicar término a término."
-    },
-    {
-      "id": "po09-division-larga",
-      "voz": "jBlmi27XRORxjPquUeCh",
-      "modelo": "eleven_v3",
-      "texto": "Dos equis cuadrado, más cinco equis, menos uno, entre equis más tres. Parece difícil, pero ya sabes hacerlo.\n\nEs la división larga de la escuela: divides, multiplicas, restas y bajas.\n\nDivides el primer término entre el primero: dos equis cuadrado entre equis, dos equis.\n\nMultiplicas: dos equis por equis más tres. Dos equis cuadrado, más seis equis.\n\nAhora restas. ¿El menos le cambia el signo solo al primer término, o a los dos?\n\nA los dos. Restas todo el renglón: cinco equis menos seis equis, menos equis.\n\nBajas el menos uno, y repites. Menos equis entre equis: menos uno.\n\nMultiplicas: menos equis, menos tres. Restas, cambiando los dos signos: queda dos.\n\nDos no tiene equis: su grado es menor que el del divisor. Ahí paras. Cociente, dos equis menos uno. Residuo, dos.\n\nCompruébalo: el divisor por el cociente, más el residuo, vuelve a dar el dividendo.\n\nEl error de siempre: cambiar solo el primer signo. Cinco equis más seis equis da once equis, y todo sale mal.\n\nLa señal: al restar, el menos llega a todo el renglón.\n\nAhora te toca: completa la división larga."
+      "texto": "¿A más be, al cubo, es a al cubo más be al cubo? Casi todos lo creen.\n\nPruébalo con uno y uno. Uno más uno es dos, y dos al cubo es ocho. Pero uno al cubo más uno al cubo da dos. Faltan seis.\n\nArma el cubo. Cada lado mide a más be, y lo partes en a y en be, en las tres direcciones.\n\nSi lo desarmas, ¿cuántos bloques salen: dos u ocho?\n\nOcho. Uno grande, a al cubo. Uno pequeño, be al cubo.\n\nTres losas, de a por a por be: tres a al cuadrado be.\n\nY tres barras, de a por be por be: tres a be al cuadrado.\n\nSúmalos todos. Eso es el cubo de un binomio: a al cubo, más tres a al cuadrado be, más tres a be al cuadrado, más be al cubo.\n\nCon uno y uno: uno, más tres, más tres, más uno. Ocho. Ahora sí.\n\nY si es a menos be, los signos se alternan: más, menos, más, menos.\n\nLa señal: un binomio al cubo da cuatro términos, nunca dos.\n\nAhora te toca: desarrolla sin multiplicar término a término."
     }
   ],
   "efectos": [

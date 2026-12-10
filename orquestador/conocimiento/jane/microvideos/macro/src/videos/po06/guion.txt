@@ -1,6 +1,6 @@
 ¿A más be, al cubo, es a al cubo más be al cubo? Casi todos lo creen.
 
-Pruébalo con uno y uno. Uno más uno es dos, y dos al cubo es ocho. Pero uno más uno da dos. Faltan seis.
+Pruébalo con uno y uno. Uno más uno es dos, y dos al cubo es ocho. Pero uno al cubo más uno al cubo da dos. Faltan seis.
 
 Arma el cubo. Cada lado mide a más be, y lo partes en a y en be, en las tres direcciones.
 
