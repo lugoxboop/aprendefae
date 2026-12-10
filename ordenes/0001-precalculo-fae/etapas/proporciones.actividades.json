@@ -23,8 +23,8 @@
     {
       "id": "h04",
       "titulo": "¿Cuántos días alcanza?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-8y7npw@d9b467d5"
     },
     {
       "id": "h05",
@@ -82,5 +82,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T22:16:42.191Z"
+  "actualizado": "2026-12-10T22:19:20.676Z"
 }
