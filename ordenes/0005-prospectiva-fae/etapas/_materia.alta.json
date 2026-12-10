@@ -11,11 +11,11 @@
     {
       "id": "espacio",
       "titulo": "Materia en FAE (#913)",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#913"
     }
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T22:18:20.133Z"
+  "actualizado": "2026-12-10T22:18:22.531Z"
 }
