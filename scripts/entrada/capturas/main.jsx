@@ -12,6 +12,7 @@ import { instalarMovimiento } from "../../../src/estilo/movimiento.js";
  * cuenta de mentira que se comporta como el de verdad, paso a paso.
  *   ?estado=nuevo          sin cuenta: portada → Google → apodo → facultad → mascota → hub
  *   ?estado=fae | gri      ya con cuenta completa de esa facultad
+ *   ?estado=admin          cuenta de administración: selector de facultad abajo a la izquierda
  * Nada sale a la red (supabase-falso.js, google-falso.jsx).
  */
 try { instalarMovimiento(document); } catch { /* sigue sin él */ }
@@ -23,9 +24,11 @@ const cuentaHecha = (facultad) => ({
 });
 
 function AuthFalso({ children }) {
-  const yaDentro = estado === "fae" || estado === "gri";
-  const [session, setSession] = useState(yaDentro ? { user: { id: "u-banco", email: "kiko@prueba.local" } } : null);
-  const [perfil, setPerfil] = useState(yaDentro ? cuentaHecha(estado) : null);
+  const yaDentro = estado === "fae" || estado === "gri" || estado === "admin";
+  /* ?estado=admin: una de las cuentas de administración (selector de facultad). */
+  const correo = estado === "admin" ? "administrador.planck@gmail.com" : "kiko@prueba.local";
+  const [session, setSession] = useState(yaDentro ? { user: { id: "u-banco", email: correo } } : null);
+  const [perfil, setPerfil] = useState(yaDentro ? cuentaHecha(estado === "admin" ? "fae" : estado) : null);
   const [motivoLogin, setMotivoLogin] = useState(null);
 
   window.__entrarConGoogle = () => { setMotivoLogin(null); setSession({ user: { id: "u-banco", email: "kiko@prueba.local" } }); };

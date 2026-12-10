@@ -4,7 +4,71 @@
  * src/materias/__tests__/plantilla.test.mjs falla si este archivo y temas/ no
  * dicen lo mismo.
  */
+export const FACULTADES_PLANTILLA = [
+  {
+    "id": "fae",
+    "sigla": "FAE",
+    "nombre": "Administración de Empresas",
+    "resumen": "Macro, Proyectos, Logística…",
+    "tono": "#2A9D8F",
+    "logo": null,
+    "estado": "publicado",
+    "nueva": false
+  },
+  {
+    "id": "gri",
+    "sigla": "GRI",
+    "nombre": "Gobierno y Relaciones Internacionales",
+    "resumen": "Contenido en camino",
+    "tono": "#C4475E",
+    "logo": null,
+    "estado": "publicado",
+    "nueva": true
+  }
+];
+
 export const MATERIAS_PLANTILLA = [
+  {
+    "id": "calculo-1",
+    "nombre": "Cálculo 1",
+    "descripcion": "Funciones, límites y derivadas de una variable, aplicadas a tasas de cambio, interés compuesto y optimización.",
+    "tono": "cielo",
+    "icono": "LineChart",
+    "profesor": "Daniel Arbeláez Alvarado",
+    "prefijo": "c1-",
+    "estado": "preparacion",
+    "transversal": false,
+    "facultades": [
+      "gri"
+    ],
+    "temas": [
+      {
+        "id": "desigualdades",
+        "nombre": "Ecuaciones y desigualdades",
+        "resumen": "Desigualdades lineales y no lineales, y la ecuación de la recta."
+      },
+      {
+        "id": "funciones",
+        "nombre": "Funciones",
+        "resumen": "Qué es una función, cómo se representa y el catálogo de funciones esenciales."
+      },
+      {
+        "id": "limites",
+        "nombre": "Límites",
+        "resumen": "Calcular límites y entender qué dicen sobre una función."
+      },
+      {
+        "id": "derivadas",
+        "nombre": "Derivadas",
+        "resumen": "Qué significa la derivada y sus reglas de cálculo."
+      },
+      {
+        "id": "aplicaciones",
+        "nombre": "Aplicaciones",
+        "resumen": "Interés compuesto, razones de cambio y optimización."
+      }
+    ]
+  },
   {
     "id": "fundamentos",
     "nombre": "Fundamentos",
@@ -26,18 +90,76 @@ export const MATERIAS_PLANTILLA = [
   {
     "id": "precalculo",
     "nombre": "Precálculo",
-    "descripcion": "El álgebra que necesitas para cálculo, empezando por factorizar.",
+    "descripcion": "Números, álgebra, ecuaciones y funciones: la base para Cálculo y para las preguntas tipo Saber Pro.",
     "tono": "violeta",
     "icono": "Sigma",
-    "profesor": "Por confirmar",
+    "profesor": "Daniel Arbeláez Alvarado",
     "prefijo": "pc-",
     "estado": "preparacion",
     "transversal": false,
+    "facultades": [
+      "gri"
+    ],
     "temas": [
+      {
+        "id": "numeros-reales",
+        "nombre": "Números reales",
+        "resumen": "Enteros, jerarquía de operaciones, divisibilidad, M. C. D. y m. c. m., fracciones e irracionales."
+      },
+      {
+        "id": "expresiones-algebraicas",
+        "nombre": "Expresiones algebraicas",
+        "resumen": "Qué es una expresión algebraica, suma y resta de polinomios y leyes de los exponentes."
+      },
+      {
+        "id": "polinomios",
+        "nombre": "Operaciones con polinomios",
+        "resumen": "Multiplicar polinomios, productos notables y división de polinomios."
+      },
       {
         "id": "factorizacion",
         "nombre": "Factorización",
         "resumen": "Escribir una expresión como una multiplicación, y para qué sirve."
+      },
+      {
+        "id": "expresiones-racionales",
+        "nombre": "Fracciones algebraicas",
+        "resumen": "Sumar, restar, multiplicar y dividir expresiones algebraicas con fracciones."
+      },
+      {
+        "id": "ecuaciones",
+        "nombre": "Ecuaciones",
+        "resumen": "Ecuaciones lineales y cuadráticas, y cómo plantearlas desde un problema."
+      },
+      {
+        "id": "proporciones",
+        "nombre": "Razones, proporciones y porcentajes",
+        "resumen": "Razones, regla de tres, porcentajes y conversión de unidades."
+      },
+      {
+        "id": "desigualdades",
+        "nombre": "Intervalos y desigualdades",
+        "resumen": "Operar con intervalos y resolver desigualdades lineales y cuadráticas."
+      },
+      {
+        "id": "funciones-lineales",
+        "nombre": "Rectas y función lineal",
+        "resumen": "Funciones, la recta, sistemas 2 × 2 y rectas paralelas y perpendiculares."
+      },
+      {
+        "id": "funcion-cuadratica",
+        "nombre": "Función cuadrática",
+        "resumen": "La parábola: vértice, cortes y para qué sirve."
+      },
+      {
+        "id": "geometria",
+        "nombre": "Objetos geométricos",
+        "resumen": "Círculos, paralelogramos, esferas, cajas y cilindros: áreas y volúmenes."
+      },
+      {
+        "id": "trigonometria",
+        "nombre": "Trigonometría",
+        "resumen": "Razones trigonométricas y algunas identidades."
       }
     ]
   }

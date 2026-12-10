@@ -1,7 +1,8 @@
+import { useMateriasSala } from "../../facultades/useFacultad.js";
 import { useEffect, useMemo, useState } from "react";
 import { Check, Sparkles, Shuffle, Layers } from "lucide-react";
 import {
-  MATERIAS_SALAS, NOMBRE_MATERIA, materiaSala, temasDeSala, itemsDeMateria, muestraDeTema, armarPreguntasSala, aPreguntaSala,
+  MATERIAS_SALAS as TODAS_LAS_MATERIAS_SALAS, NOMBRE_MATERIA, materiaSala, temasDeSala, itemsDeMateria, muestraDeTema, armarPreguntasSala, aPreguntaSala,
   CANTIDADES, DURACIONES, TODA,
 } from "../../entreno/banco-salas.js";
 import { Carita, perfilDeTarjeta } from "../social/amigos-comun.jsx";
@@ -32,6 +33,7 @@ const miles = (n) => Number(n).toLocaleString("es-CO");
 
 /** Paso 1: las materias, en tarjetas grandes con su color. */
 export function PasoMateria({ materia, onElegir }) {
+  const MATERIAS_SALAS = useMateriasSala(TODAS_LAS_MATERIAS_SALAS);
   return (
     <div className="sal-materias-g" role="group" aria-label="Materias">
       {MATERIAS_SALAS.map((m, k) => {
@@ -128,6 +130,7 @@ export function MuestraCaso({ materia, tema }) {
 
 /** La actividad de una sala ya abierta (hoja «Cambiar» del lobby): todo en una vista. */
 export function ElegirActividad({ valor, onCambio }) {
+  const MATERIAS_SALAS = useMateriasSala(TODAS_LAS_MATERIAS_SALAS);
   const temas = useMemo(() => temasDeSala(valor.materia), [valor.materia]);
   useEffect(() => {
     if (!temas.some((t) => t.id === valor.tema)) onCambio({ ...valor, tema: temas[0]?.id ?? null });

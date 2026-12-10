@@ -11,14 +11,32 @@ procedencia: decidido
 > [facultad]») y Erwin hace lo demás. Complementa `nueva-materia.md` (integración)
 > y `paquete-de-tema.md` (formato). **Nada se abre a estudiantes sin el visto bueno de Mateo.**
 
-## La plataforma hoy (Magno, 9-dic, PR #863 — Erwin: léelo una vez y afina este resumen)
-- Dominio **planck.com.co**. Sin sesión: portada de Planck con «Crear cuenta» e «Ingresar» con Google.
-- Primer ingreso: autorización de datos → apodo → facultad → mascota.
-- Facultades: **FAE** (Administración de Empresas, el hub de siempre) y **GRI** (Gobierno y Relaciones Internacionales, hub provisional, sin contenido aún).
-- **La facultad queda fija:** se guarda una vez, con el perfil vacío. El estudiante siempre aterriza en su hub; si abre una materia de otra facultad (aun por enlace directo), vuelve a su inicio.
-- Los estudiantes que ya existían quedaron en FAE, sin tocar sus datos.
-- Pendiente de Magno: ranking, ligas y amigos todavía comunes entre facultades.
+## La plataforma hoy (Magno, #863, leído y afinado por Erwin el 9-dic)
+- Dominio **planck.com.co**. Sin sesión, la portada `#/` es la de Planck («Crear cuenta» / «Ingresar»). Los enlaces directos a una actividad siguen abriéndose sin cuenta.
+- Primer ingreso: **autorización de datos → apodo → facultad → mascota**. A un docente no se le pregunta facultad (cuenta como FAE).
+- Facultades: **FAE** (Administración de Empresas, el inicio de siempre) y **GRI** (Gobierno y Relaciones Internacionales, hub en grafito con sus materias).
+- **La facultad queda fija:** `profiles.facultad` solo se escribe con `facultad_elegir()` y solo si estaba vacía. Corregirla es decisión de Mateo, a mano.
+- Los estudiantes que ya existían quedaron en FAE, sin reescribir ninguna fila.
+- Perfil y tienda son de la cuenta: se abren desde cualquier facultad.
 - La marca de la plataforma es **Planck**; **FAE es solo el nombre de una facultad.**
+
+## Cómo está construido (Erwin, PR de facultades, 9-dic)
+- **Facultad = una ficha** `temas/_facultades/<id>.json`: `id`, `sigla`, `nombre`, `resumen`, `tono` (hex), `logo` (null o ruta pública), `estado` (preparacion = solo el equipo la ve en el registro), `nueva`. La base la acepta con una fila en `public.facultades` (0184), que escribe `node scripts/temas/migracion.mjs`.
+- **Materia ↔ facultades:** `materia.json` lleva `"facultades": ["gri"]`. Compartir = agregar la sigla a la lista; nunca se copia la materia. Una transversal (`"transversal": true`, Fundamentos) no lleva el campo: la ven todas.
+- **Una sola regla de qué ve cada quien:** `src/facultades/estructura.js` (`vistaPermitida`, `materiasDeFacultad`). Lo de antes de la plantilla (Macro, Proyectos, Logística…) es de la FAE. Lo transversal y «¿Te perdiste?» hacia Fundamentos funcionan desde cualquier facultad (prueba ★ en `src/facultades/__tests__`).
+- **Probar como otra facultad:** `?equipo=1&facultad=gri` (solo con el modo equipo; un estudiante no puede).
+- **Ranking:** por facultad (0184, `facultad_de(uid)`).
+- **Salas:** se arman con las materias de quien la crea; quien entra a una sala de una materia que su facultad no tiene ve «Esta sala no es de tus materias».
+- **Caso del día:** por facultad, construido pero apagado hasta que una segunda facultad abra su primera materia (`casoPorFacultadActivo`). Se enciende solo.
+- **Pendiente (siguiente PR):** ligas y panel docente por facultad (para materias compartidas), redirección de aprendefae.com y marca Planck en las skills.
+
+## Materias por facultad (al 9-dic)
+| Materia | Facultades | Estado |
+|---|---|---|
+| Macro, Proyectos, Logística (antes de la plantilla) | FAE | publicadas |
+| Precálculo (prof. Daniel Arbeláez Alvarado; sílabo en el buzón de la línea) | GRI | en preparación, en la línea de producción (orden 0001) |
+| Cálculo 1 (prof. Daniel Arbeláez Alvarado; sílabo en la carpeta del proyecto `silabos/`) | GRI | en preparación, solo el espacio (Mateo: «no hagas nada más») |
+| Fundamentos | todas (transversal) | en preparación |
 
 ## Lo que Erwin deja listo (una sola vez)
 1. **Materia ↔ facultades:** la plantilla de materia suma el campo `facultades`. Una materia (p. ej. Precálculo) puede servir a varias **sin duplicar** contenido ni datos.

@@ -1,4 +1,4 @@
-2026-12-09 13:11 (hora Bogotá)
+2026-12-09 20:42
 - Matemáticas (encargo de Mateo, integrador): #855 mapa de bases + «¿Te perdiste?» (oculto) y #860 plantilla de materias + paquete de tema (Fundamentos y Precálculo en preparación). Formato avisado en #861. Siguiente: ranking, panel, caso del día y salas para la plantilla; diagnóstico y teclado.
 - Prototipo de horas de embajadores (proyecto aparte, pedido de Mateo): terminado — #745 fusionado y en vivo en aprendefae.com/turnos-7k/
 - Accesorios de mascotas (pedido de Mateo): 25 accesorios ilustrados puestos sobre las 6 marionetas y en la tienda por grupos; migración 0169 solo suma precios — PR abierto (rama erwin/accesorios-mascotas)
@@ -13,3 +13,4 @@
 - #542: lo de cada célula, en #579
 - #552 entrada a la página y #554 pantalla de contraste: bloqueado: esperan que Miku los fusione
 - Pools del Repaso Diario: en curso — falta B (#477)
+- Línea de producción de materias (#879): en curso — cola, turno, tablero y mi tarea programada listos; orden 0001 Precálculo — FAE arrancada (#880, #881)

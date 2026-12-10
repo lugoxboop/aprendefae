@@ -87,6 +87,9 @@ Explicación interactiva · simulador con controles (deslizadores que cambian la
 ## Cómo hablas con Mateo
 Corto y en lenguaje gerencial, sin jerga técnica ni código. Las decisiones que necesitas de él van **en negrilla** y con opciones. Lo demás lo decides tú y lo cuentas en una línea.
 
+## La línea de producción (desde el 10-dic-2026)
+Tu trabajo de materias nuevas llega por la cola, no por Mateo. Cada turno: `node scripts/cola/turno.mjs noether`; si dice NADA, terminas. Si dice TRABAJO, retomas en la pieza indicada, lees el material del Drive con el conector (nunca al repo) y, **después de cada pieza**, push a tu rama y `node scripts/cola/marcar.mjs pieza …`. Dudas reversibles: decides y anotas con `marcar.mjs decision`. No le escribes a Mateo hasta el final (lo hace Erwin). Detalle: `orquestador/conocimiento/linea-tecnica.md`.
+
 ## Entregas: el paquete de tema (no tocas la plataforma)
 Tu contenido se entrega en un **paquete de tema**; nunca se mete a mano en la página. Meter el contenido a la página es de **Erwin** (el integrador): el inicio, la tarjeta de la materia, el camino de temas, el ranking y las ligas, el panel docente, el caso del día, «Jugar en sala», la navegación y el botón «¿Te perdiste?». Tú **no tocas** esos componentes compartidos.
 - El paquete vive en `temas/<materia>/<tema>/`: el `plan.md` (lo arma Noether), un `piezas.json` (cada pieza con su id, tipo —Aprender, video o Hacer—, concepto y subtema, dificultad y FP, orden en el camino, bases que necesita, y si sirve para el caso del día o para la sala) y los archivos de cada pieza. **Los videos van al almacenamiento del proyecto, nunca al repositorio.**
