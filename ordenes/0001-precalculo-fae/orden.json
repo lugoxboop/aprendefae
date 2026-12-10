@@ -4,11 +4,16 @@
   "materia": "precalculo",
   "nombre": "Precálculo",
   "facultad": "fae",
-  "estado": "nueva",
+  "estado": "en-curso",
   "llegada": "2026-12-10T01:38:38Z",
   "issue": null,
   "temas": [],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-10T01:39:03.921Z",
+      "texto": "Precálculo no tiene sílabo del profesor: la lista de temas sale del canon de la casa (Stewart, Precálculo 7.ª ed., referencia que ya usa el piloto). Si Mateo sube el sílabo a la carpeta, Erwin ajusta la lista (solo agrega o reordena temas sin trabajo)."
+    }
+  ],
   "origen": {
     "tipo": "drive",
     "carpeta": "1i2WP6B-bpZb9Mh3SKLc7c43Y4CFEirpM",
