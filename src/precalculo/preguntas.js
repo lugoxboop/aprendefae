@@ -229,6 +229,23 @@ export const PREGUNTAS = {
     pregunta: "¿Qué cuenta queda después de ese paso?" },
   "n4-q7": { pieza: "pc-nre-a04-jerarquia", subtema: "precalculo/jerarquia-operaciones", rol: TALLER_N, situacion: "Esta cuenta ya no tiene ejemplo: la resuelves tú de principio a fin y escribes solo el número.", datos: "40 - 3 \\cdot (2 + 2)^2 \\div 6",
     pregunta: "¿Cuánto vale la cuenta?" },
+  /* ── N5 · divisibilidad y números primos ── */
+  "n5-q1": { pieza: "pc-nre-a05-divisibilidad", subtema: "precalculo/divisibilidad", rol: "Organizas una reunión de la oficina de cooperación (cifras inventadas).", situacion: "Hay 12 delegados y todas las mesas tienen el mismo número de puestos. Se vale una sola mesa con los 12, o 12 mesas de 1.", largo: "la aclaración de 1 mesa y de 12 mesas de 1 evita la duda de si cuentan (prueba en frío, 2.ª ronda)",
+    pregunta: "¿Con qué cantidades de mesas se sientan todos sin que sobre nadie?" },
+  "n5-q2": { pieza: "pc-nre-a05-divisibilidad", subtema: "precalculo/divisibilidad", rol: "Organizas la reunión de la oficina de cooperación.", situacion: "Los 12 delegados quedaron en 3 mesas iguales, sin que sobre nadie: 12 = 3 · 4. «a divide a b» quiere decir que b se reparte en a mesas iguales sin que sobre nadie.", largo: "la definición va en el enunciado: «12 divide a 3» suena a «12 entre 3» (prueba en frío, 4.ª ronda)",
+    pregunta: "¿Qué frase es correcta?",
+    opciones: [o("12 divide a 3.", false, "Al revés. El que divide es el que cabe exacto: el 3 cabe en 12 cuatro veces; el 12 no cabe en 3."), o("3 divide a 4.", false, "4 en 3 mesas iguales no se puede: sobra 1. Aquí lo que se reparte son los 12 delegados, y caben en 3 mesas: 3 divide a 12."), o("3 divide a 12.", true, "Eso. Y es lo mismo que decir «12 es divisible por 3»: las dos frases dicen 12 = 3 · 4.")] },
+  "n5-q3": { pieza: "pc-nre-a05-divisibilidad", subtema: "precalculo/divisibilidad", rol: TALLER_N, situacion: "Un primo tiene exactamente dos divisores distintos: el 1 y él mismo. Toca cada número; puede haber varios primos.",
+    pregunta: "¿Cuáles de estos números son primos?" },
+  "n5-q4": { pieza: "pc-nre-a05-divisibilidad", subtema: "precalculo/divisibilidad", rol: TALLER_N, situacion: "Un compañero escribió en el taller: «51 es primo, porque no es par ni termina en 5».",
+    pregunta: "¿Tiene razón tu compañero?",
+    opciones: [o("Sí: no lo divide el 2 ni el 5, así que es primo.", false, "No basta: faltan otros divisores, como el 3. Pruébalo con las mesas."), o("No: 51 = 7 · 7 + 2, así que lo divide el 7.", false, "Si sobran 2, el 7 no cabe exacto: 7 no divide a 51. Pero otro número sí. Pruébalo con las mesas."), o("No: 51 = 3 · 17, así que el 3 es otro divisor.", true, "Eso. Compruébalo: prueba sentar los 51 delegados en 3 mesas.")] },
+  "n5-q5": { pieza: "pc-nre-a05-divisibilidad", subtema: "precalculo/divisibilidad", rol: TALLER_N, situacion: "«÷ 2», «÷ 5» y «÷ 10» reparten en grupos de 2, de 5 y de 10. Cada número se dibuja como decenas (columnas de 10) y unidades.", largo: "define los tres botones de reparto (prueba en frío, 2.ª ronda)",
+    pregunta: "¿Qué decide si sobra algo: las decenas o las unidades?" },
+  "n5-q6": { pieza: "pc-nre-a05-divisibilidad", subtema: "precalculo/divisibilidad", rol: TALLER_N, situacion: "Repartes 74 en grupos de 3. Cada decena deja 1 suelto (amarillo), porque 10 = 9 + 1. Las unidades también quedan sueltas.",
+    pregunta: "¿Cuántos amarillos hay en total, antes de agruparlos de 3 en 3?" },
+  "n5-q7": { pieza: "pc-nre-a05-divisibilidad", subtema: "precalculo/divisibilidad", rol: TALLER_N, situacion: "Quieres saber si 87 es primo. Usa los criterios del 2, del 3 y del 5 para probar divisores.", datos: "87",
+    pregunta: "¿Cuál es el menor divisor de 87 mayor que 1?" },
 };
 
 export const palabras = (s) => (s || "").replace(/[−+·=()]/g, " ").split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length;
