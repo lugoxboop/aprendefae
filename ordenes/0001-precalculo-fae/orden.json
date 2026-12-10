@@ -16,6 +16,10 @@
     {
       "fecha": "2026-12-10T01:39:06.441Z",
       "texto": "Tema 1 (factorización) ya tiene plan y 19 Aprender de Noether en el PR #853 (src/precalculo/ y temas/precalculo/factorizacion/plan.md). Noether, en su primer turno, registra factorizacion.plan y factorizacion.aprender como hechas con --ref '#853' en vez de rehacerlas; Erwin migra esas piezas al formato de paquete en la integración."
+    },
+    {
+      "fecha": "2026-12-10T01:39:08.777Z",
+      "texto": "Sin trigonometría: Precálculo para FAE (economía/administración) se queda en álgebra, funciones, exponenciales y logaritmos, como Cálculo 1 de Gobierno."
     }
   ],
   "origen": {
