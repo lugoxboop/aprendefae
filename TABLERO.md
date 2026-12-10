@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-10T20:16:15.216Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-10T20:16:17.498Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -121,7 +121,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 | 3. Funciones | ✅ | ✅ | ▶ | ▶ | — | — |
 | 4. Nuevas funciones a partir de funciones viejas | ✅ | ✅ | ▶ | ▶ | — | — |
 | 5. Exponenciales, inversas y logaritmos | ✅ | ✅ | ▶ | ▶ | — | — |
-| 6. Interés compuesto | ✅ | 🔧 0/1 | ▶ | ▶ | — | — |
+| 6. Interés compuesto | ✅ | 🔧 1/1 | ▶ | ▶ | — | — |
 | 7. Límites | ▶ | — | — | — | — | — |
 | 8. La derivada | — | — | — | — | — | — |
 | 9. Reglas de derivación | — | — | — | — | — | — |
