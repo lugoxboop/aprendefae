@@ -260,7 +260,7 @@ export const PREGUNTAS = {
     pregunta: "¿Qué producto de primos da 90?" },
   "n6-q5": { pieza: "pc-nre-a06-factores-primos", subtema: "precalculo/factores-primos", rol: EJEMPLO, situacion: "El ejemplo empezó con 72 = 8 · 9; los dos pasos que faltan los haces tú. Primero, parte el 8 y el 9 hasta que solo queden primos, sin potencias.", largo: "aclara quién hace los pasos y que las potencias van después (prueba en frío, 1.ª ronda)",
     pregunta: "¿Qué producto de primos da 72?" },
-  "n6-q6": { pieza: "pc-nre-a06-factores-primos", subtema: "precalculo/factores-primos", rol: EJEMPLO, situacion: "Quedó 72 = 2 · 2 · 2 · 3 · 3. Un factor que se repite se escribe como potencia: 5 · 5 · 5 = 5³. La tecla a³ eleva el número escrito antes.", largo: "explica la tecla del exponente (prueba en frío, 2.ª ronda)",
+  "n6-q6": { pieza: "pc-nre-a06-factores-primos", subtema: "precalculo/factores-primos", rol: EJEMPLO, situacion: "Quedó 72 = 2 · 2 · 2 · 3 · 3. Un factor que se repite se escribe como potencia: 5 · 5 · 5 = 5³. Las teclas a², a³ y aⁿ elevan el número escrito antes.", largo: "explica la tecla del exponente (prueba en frío, 2.ª ronda)",
     pregunta: "¿Cómo queda 72 escrito con potencias?" },
   "n6-q7": { pieza: "pc-nre-a06-factores-primos", subtema: "precalculo/factores-primos", rol: TALLER_N, situacion: "Ya sin ejemplo: descompón el número en factores primos y junta en potencias los que se repiten.", datos: "150",
     pregunta: "¿Cuál es la descomposición de 150 en factores primos?" },
