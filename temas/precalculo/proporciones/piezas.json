@@ -293,6 +293,62 @@
         "s4": "sin error: 30 +10 % → 33",
         "s5": "44 con propina 10 % → 40 (libreta 44 · 0,9 = 39,6)"
       }
+    },
+    {
+      "id": "pc-pr-h09-puntos-o-porciento",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Puntos o por ciento?",
+      "concepto": "precalculo/cambio-porcentual",
+      "subtema": "porcentajes",
+      "orden": 9,
+      "bases": [
+        "precalculo/porcentaje",
+        "precalculo/racionales"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "archivo": "piezas/h09-puntos-o-porciento.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "a1": "desempleo 10 % → 12 %: subió 2 puntos porcentuales (E-P8)",
+        "a2": "mismo: subió 20 % (típico 16,7 % dividiendo entre el nuevo)",
+        "a3": "inflación 5 % → 4 %: bajó 1 punto, un 20 %",
+        "a4": "inscritos 40 → 50: +25 % (típico 20 %)"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres coordinador de la delegación. El desempleo del país sede pasó de 10 % a 12 % (cifras inventadas). ¿Cómo se dice bien?",
+          "opciones": [
+            "Subió 2 puntos porcentuales",
+            "Subió 2 %",
+            "Subió 12 %"
+          ],
+          "correcta": 0,
+          "retro": "La resta, 12 − 10, son 2 puntos porcentuales."
+        },
+        {
+          "consigna": "Eres coordinador de la delegación. El desempleo pasó de 10 % a 12 %. ¿En qué porcentaje subió?",
+          "opciones": [
+            "20 %",
+            "2 %",
+            "16,7 %"
+          ],
+          "correcta": 0,
+          "retro": "(12 − 10) ÷ 10 = 0,2 = 20 %."
+        },
+        {
+          "consigna": "Eres coordinador de la delegación. Los inscritos a la cumbre pasaron de 40 a 50. ¿Cuál fue el cambio porcentual?",
+          "opciones": [
+            "+25 %",
+            "+20 %",
+            "+10 %"
+          ],
+          "correcta": 0,
+          "retro": "(50 − 40) ÷ 40 = 0,25 = 25 %."
+        }
+      ]
     }
   ]
 }
