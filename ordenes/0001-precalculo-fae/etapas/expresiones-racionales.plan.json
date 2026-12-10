@@ -9,7 +9,12 @@
       "ref": "claude/project-thread-728hsr@ecbdbf94"
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-10T02:11:28.068Z",
+      "texto": "F11 del piloto es R2 (simplificar) y no se rehace; dominio y simplificar se enseñan antes de sumar aunque el sílabo empiece por la suma."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T02:11:25.782Z"
+  "actualizado": "2026-12-10T02:11:28.068Z"
 }
