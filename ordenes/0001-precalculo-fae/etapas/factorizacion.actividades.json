@@ -41,8 +41,8 @@
     {
       "id": "h07",
       "titulo": "El par que cuadra",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-ws9mjw@9524e31b"
     },
     {
       "id": "h08",
@@ -82,5 +82,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T04:25:33.469Z"
+  "actualizado": "2026-12-10T04:32:43.020Z"
 }
