@@ -110,6 +110,8 @@ Aprender → práctica corta → siguiente idea (nunca todos los Aprender juntos
 | Numerador | `.t-lin` | cian | N8–N11 (en pantallas de fracciones no hay signos que choquen) |
 | Denominador | `.t-cte` | ámbar #F2C14E | N8–N11: el tamaño de la parte |
 | Factor primo / divisor común | `.t-fac` | rosa #F592CF | N5–N7, simplificar en N8: el mismo rosa que «factor común» en factorización, a propósito |
+| Base / lado del cuadrado | `.t-lin` | cian | N3: la base de la potencia y el lado (la raíz) |
+| Exponente | `.t-cte` | ámbar | N3: cuenta los factores; el menos de −3 sigue en violeta |
 | La operación que toca ahora (jerarquía) | marco `--border` grueso + se mueve | — | N4, N11: posición y movimiento, no color (el azul de acción no colorea términos) |
 
 Máximo 4 colores de término por pantalla. Mascotas: el zorro del piloto lleva la cuenta de la oficina en

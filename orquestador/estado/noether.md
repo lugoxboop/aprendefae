@@ -1,8 +1,32 @@
-2026-12-09 21:12 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+2026-12-10 13:28 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
 
-## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · PR #885 (sin publicar)
+## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · PR #885 → #887 → #890 → #893 → #896 → este (apilados, sin publicar)
+- Aprender: **N4 jerarquía de las operaciones** (`src/precalculo/numeros-reales/N4Jerarquia.jsx`): ejemplo resuelto que se retira (saldo 50 − 3 · 12 → ejemplo completo con escalera → 12 ÷ 3 · 2 = 8 → falta un paso → faltan dos → solo). Verificador aparte PASA a 320 y 375 en la 2.ª ronda; prueba en frío 7/7 claras. Videos en precalculo/n4-jerarquia-*.mp4.
+- Comunes del piloto (aditivo): revisor con `sinOperar`, teclas de aritmética, botón del paso y bandas que se traen a la vista, expresiones que no se parten (÷ incluido).
+- Siguiente turno: N5 divisibilidad y números primos.
+
+---
+2026-12-10 11:23 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · PR #885 → #887 → #890 → #893 → este (apilados, sin publicar)
+- Aprender: **N3 potenciación y radicación** (`src/precalculo/numeros-reales/N3Potencias.jsx`): rumor que se reenvía (2³ = 8, no 6), −3² con el menos que espera afuera, cuadrado de baldosas (√25 = 5) y las baldosas de 9 y 16 que viajan a un 5 × 5 (√(9 + 16) = 5, no 7). Verificador aparte PASA a 320 y 375 en la 2.ª ronda; prueba en frío de n3-q1…q5 (q1 reescrita 3 veces). Videos en precalculo/n3-potencias-*.mp4.
+- Siguiente turno: N4 jerarquía de las operaciones.
+
+---
+2026-12-10 09:32 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · PR #885 → #887 → #890 → #893 (apilados, sin publicar)
+- **Planes: los 12 temas listos.** Este turno: T9 funciones, recta y sistemas 2×2; T10 función cuadrática; T11 geometría; T12 trigonometría (PR #893). Marcados en la cola: Jane y Gen pueden arrancar.
+- Aprender: N1 y **N2 operaciones con signos** (`src/precalculo/numeros-reales/N2Signos.jsx`), verificador aparte PASA a 320 y 375 en la 3.ª ronda; videos en el almacenamiento del proyecto (precalculo/n2-signos-*.mp4).
+- Siguiente turno: N3 (potenciación y radicación) y siguientes de T1; después los Aprender de T2.
+
+---
+2026-12-10 07:32 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · PR #885 → #887 → #890 (apilados, sin publicar)
 - Sílabo leído una vez → `temas/precalculo/plan-curso.md` (no hace falta reabrir el Drive para T1–T12).
-- Planes hechos: T1 números reales, T2 expresiones algebraicas, T3 polinomios, T5 fracciones algebraicas, T6 ecuaciones.
-- T4 factorización: plan y Aprender registrados como hechos con el piloto #853.
-- Siguiente turno: Aprender de T1 (N1–N14), luego T2 y T3; después el plan de T7 (proporciones).
-- Pedido a Erwin en #880: nodos `precalculo/*` de los planes para el mapa de bases.
+- Planes hechos: T1, T2, T3, T5, T6, T7 y **T8 intervalos y desigualdades** (turno de hoy, PR #890). T4 = piloto #853.
+- Aprender: **N1 enteros y recta numérica** construido (`src/precalculo/numeros-reales/N1Enteros.jsx`), verificador aparte PASA a 320 y 375 en la 4.ª ronda; paquete `temas/precalculo/numeros-reales/piezas.json`. La rama de #890 ya trae la base del piloto #853 (merge).
+- Mejora común del piloto: la barra de botones del Aprender quedó fija abajo (sticky) para que «Siguiente» nunca salga de la ventana.
+- El revisor del paquete solo marca que falta el nodo `precalculo/enteros` en el mapa de bases (pedido a Erwin en #880).
+- Siguiente turno: N2 (operaciones con signos) y siguientes de T1; luego plan de T9 funciones lineales cuando toque.

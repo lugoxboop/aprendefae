@@ -80,6 +80,11 @@ node scripts/cola/turno.mjs <erwin|noether|jane|gen>
 - `ERROR …` (código 1): sin red o sin rama; termina, lo reintenta el siguiente turno.
 - Erwin recibe además `BUZON …`: hace **una** consulta al buzón (carpetas hijas) y
   compara con las ya registradas.
+- **Órdenes en paralelo y etapas en pausa** (Mateo, 10-dic): la línea trabaja la
+  orden más antigua, y además las que Erwin marca con
+  `marcar.mjs orden <id> --paralela si`. Con `--pausa videos` nadie toma esa etapa
+  en esa orden e `integrar` no la espera (se completa al quitar la pausa con
+  `--pausa ninguna`). Un `TRABAJO` puede traer varias órdenes: empieza por la primera.
 
 ## 4. Guardado por pieza (contra los cortes de tokens)
 

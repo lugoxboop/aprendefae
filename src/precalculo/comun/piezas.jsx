@@ -19,9 +19,21 @@ export function Banda({ tipo, children }) {
   return (
     <p className="pc-banda" data-tipo={tipo} role="status">
       {tipo === "bien" ? <IconoBien /> : tipo === "casi" ? <IconoCasi /> : <IconoError />}
-      <span>{children}</span>
+      <span>{typeof children === "string" ? pegar(children) : children}</span>
     </p>
   );
+}
+
+/* Trae a la vista lo que aparece abajo (la banda de respuesta), sin quedar bajo la barra fija. */
+function ALaVista({ children, activo }) {
+  const ref = useRef(null);
+  useEffect(() => {
+    if (!activo) return;
+    const suave = window.matchMedia?.("(prefers-reduced-motion: no-preference)").matches;
+    const t = setTimeout(() => ref.current?.scrollIntoView({ block: "nearest", behavior: suave ? "smooth" : "auto" }), 60);
+    return () => clearTimeout(t);
+  }, [activo]);
+  return <div ref={ref} className="pc-a-la-vista">{children}</div>;
 }
 
 /* ── Fórmula en línea dentro de un texto ───────────────────────────── */
@@ -38,7 +50,7 @@ export function M({ t }) {
  * de los datos; `datos={false}` cuando ya está en pantalla.
  */
 /* Una expresión no se parte al final de la línea: espacios duros alrededor de − + · =. */
-const pegar = (t) => t.replace(/ ([−+·=]) /g, "\u00A0$1\u00A0");
+export const pegar = (t) => t.replace(/ ([−+·=÷]) /g, "\u00A0$1\u00A0");
 
 export function Enunciado({ q, datos = true, children }) {
   const contexto = pegar([q.rol, q.situacion].filter(Boolean).join(" "));
@@ -66,10 +78,10 @@ export function Autoexplicacion({ q, pregunta = q?.pregunta, opciones = q?.opcio
       {opciones.map((o, i) => (
         <button key={i} type="button" className="pc-opcion" aria-pressed={elegida === i} data-bien={o.bien ? "1" : "0"}
           onClick={() => { setElegida(i); if (o.bien) onBien?.(); }}>
-          {o.texto}
+          {pegar(o.texto)}
         </button>
       ))}
-      {op && <Banda tipo={op.bien ? "bien" : "error"}>{op.devolucion}</Banda>}
+      {op && <ALaVista activo={elegida}><Banda tipo={op.bien ? "bien" : "error"}>{op.devolucion}</Banda></ALaVista>}
     </div>
   );
 }
@@ -81,14 +93,21 @@ export function Autoexplicacion({ q, pregunta = q?.pregunta, opciones = q?.opcio
  * que el revisor va a leer. El revisor acepta equivalentes y nombra el error típico.
  * Versión mínima: la Célula A entrega el teclado matemático común.
  */
+/* Teclas de aritmética (T1, jerarquía): con ellas el campo abre el teclado numérico. */
+export const TECLAS_ARIT = [
+  { v: "·", l: "·", a: "Por" }, { v: "÷", l: "÷", a: "Entre" }, { v: "+", l: "+" }, { v: "−", l: "−" },
+  { v: "(", l: "(" }, { v: ")", l: ")" }, { v: "⌫", l: "⌫", a: "Borrar" },
+];
+
 const TECLAS = [
   { v: "x", l: "x" }, { v: "²", l: "x²", t: "x²" }, { v: "^", l: "^" }, { v: "(", l: "(" },
   { v: ")", l: ")" }, { v: "+", l: "+" }, { v: "−", l: "−" }, { v: "⌫", l: "⌫", a: "Borrar" },
 ];
 
-function aTex(s) {
+function aTex(s, div = false) {
   try {
-    return normalizar(s).replace(/\^(\d+)/g, "^{$1}").replace(/\*/g, "\\cdot ");
+    const t = normalizar(s).replace(/\^(\d+)/g, "^{$1}").replace(/\*/g, "\\cdot ");
+    return div ? t.replace(/\//g, "\\div ") : t;
   } catch {
     return s;
   }
@@ -129,19 +148,19 @@ export function EntradaMate({ q, datos = true, ejercicio, etiqueta = "Tu respues
       {q && <Enunciado q={q} datos={datos} />}
       <label htmlFor={id} className="pc-rotulo">{etiqueta}</label>
       <div className="pc-campo-fila">
-        <input id={id} ref={ref} readOnly={fin} className="pc-campo" value={texto} placeholder={placeholder} autoComplete="off" autoCorrect="off" autoCapitalize="off" spellCheck={false} inputMode={teclas ? "text" : "decimal"}
+        <input id={id} ref={ref} readOnly={fin} className="pc-campo" value={texto} placeholder={placeholder} autoComplete="off" autoCorrect="off" autoCapitalize="off" spellCheck={false} inputMode={teclas === true ? "text" : "decimal"}
           onChange={(ev) => { setTexto(ev.target.value); setRes(null); }} onKeyDown={(ev) => { if (ev.key === "Enter" && texto) comprobar(); }} />
         <button type="button" className="pc-boton pc-boton-chico" onClick={comprobar} disabled={!texto || fin}>Comprobar</button>
       </div>
       {teclas && <div className="pc-teclas" role="group" aria-label="Símbolos">
-        {TECLAS.map((t) => (
+        {(Array.isArray(teclas) ? teclas : TECLAS).map((t) => (
           <button key={t.l} type="button" className="pc-tecla" aria-label={t.a || t.l} onClick={() => poner(t)} disabled={fin}>{t.l}</button>
         ))}
       </div>}
       {teclas && <div className="pc-vista" aria-hidden="true">
-        {texto ? <span dangerouslySetInnerHTML={{ __html: texAHtml(aTex(texto)) }} /> : <span className="pc-vista-vacia">Aquí ves lo que escribes</span>}
+        {texto ? <span dangerouslySetInnerHTML={{ __html: texAHtml(aTex(texto, Array.isArray(teclas))) }} /> : <span className="pc-vista-vacia">Aquí ves lo que escribes</span>}
       </div>}
-      {res && <Banda tipo={tipo}>{mensaje}</Banda>}
+      {res && <ALaVista activo={res}><Banda tipo={tipo}>{mensaje}</Banda></ALaVista>}
     </div>
   );
 }
@@ -168,13 +187,13 @@ export function Ficha({ titulo, definicion, ejemplos = [], contraejemplos = [], 
           {ejemplos.length > 0 && <div className="pc-ficha-lista" aria-label="Ejemplos">
             {ejemplos.map((x, i) => (
               <div className="pc-ficha-item" key={"e" + i}><svg width="20" height="20" viewBox="0 0 24 24" aria-label="Sí"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="var(--pc-ok)" strokeWidth="2.6" strokeLinecap="round" /></svg>
-                <div><M t={x.tex} /><small>{x.nota}</small></div></div>
+                <div><M t={x.tex} /><small>{pegar(x.nota)}</small></div></div>
             ))}
           </div>}
           {contraejemplos.length > 0 && <div className="pc-ficha-lista" aria-label="Contraejemplos">
             {contraejemplos.map((x, i) => (
               <div className="pc-ficha-item" key={"c" + i}><svg width="20" height="20" viewBox="0 0 24 24" aria-label="No"><path d="M6 6l12 12M18 6L6 18" stroke="var(--pc-err)" strokeWidth="2.6" strokeLinecap="round" /></svg>
-                <div><M t={x.tex} /><small>{x.nota}</small></div></div>
+                <div><M t={x.tex} /><small>{pegar(x.nota)}</small></div></div>
             ))}
           </div>}
           <form method="dialog"><button className="pc-boton" style={{ width: "100%" }}>Cerrar</button></form>
