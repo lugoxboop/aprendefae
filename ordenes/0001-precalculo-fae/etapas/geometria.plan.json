@@ -9,7 +9,12 @@
       "ref": "claude/project-thread-ip3qvu@8a82ed82"
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-10T14:15:39.872Z",
+      "texto": "Solo las figuras del sílabo (conos y pirámides no entran); área de superficie solo de cilindro y esfera; la fórmula de la esfera se da con el porqué de Arquímedes, sin deducirla. PR #893."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T14:15:37.359Z"
+  "actualizado": "2026-12-10T14:15:39.872Z"
 }
