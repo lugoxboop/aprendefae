@@ -35,8 +35,8 @@
     {
       "id": "pc-po-h06-desarrolla",
       "titulo": "Desarrolla sin la tabla",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-eauv4j@926e81e8"
     },
     {
       "id": "pc-po-h07-costo-promedio",
@@ -65,5 +65,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T16:17:50.717Z"
+  "actualizado": "2026-12-10T16:20:08.537Z"
 }
