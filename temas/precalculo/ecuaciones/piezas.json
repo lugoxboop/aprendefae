@@ -253,6 +253,31 @@
         "s4": "2x/(x − 1) − 2/(x − 1) = x → 1 se descarta, queda 2",
         "s5": "6/(x + 2) = x − 3 → 4 y −3 sirven"
       }
+    },
+    {
+      "id": "pc-ec-h10-plantea-resuelve",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Plantea y resuelve",
+      "concepto": "precalculo/plantear-ecuacion",
+      "subtema": "aplicaciones",
+      "orden": 10,
+      "bases": [
+        "precalculo/ecuacion-lineal",
+        "precalculo/despejar-formula",
+        "precalculo/producto-cero"
+      ],
+      "casoDelDia": true,
+      "sala": false,
+      "archivo": "piezas/h10-plantea-resuelve.jsx",
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "p1": "Presupuesto: 2x + 15 = 47 → 16 días (con pista)",
+        "p2": "Interés: 60·3·x = 9 → 0,05",
+        "p3": "Salón: x(x + 3) = 40 → 5 m; −8 se descarta (E-Q9)",
+        "p4": "Mezcla: 20x + 30(10 − x) = 240 → 6 kg"
+      }
     }
   ]
 }

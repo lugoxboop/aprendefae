@@ -50,7 +50,7 @@
 | [x] | pc-ec-h07-cuantas-soluciones | Q10 | ¿Cuántas soluciones? | Escribir el discriminante, decidir y ver la parábola | fácil |
 | [x] | pc-ec-h08-elige-metodo | Q11 | Elige el método | Elegir método y resolver, mezclado | difícil |
 | [x] | pc-ec-h09-sirve-solucion | Q12 | ¿Sirve esa solución? | Tocar las soluciones que se descartan; el gato prueba | medio |
-| [ ] | pc-ec-h10-plantea-resuelve | Q13 | Plantea y resuelve | Armar la ecuación con fichas y responder en el contexto | difícil |
+| [x] | pc-ec-h10-plantea-resuelve | Q13 | Plantea y resuelve | Armar la ecuación con fichas y responder en el contexto | difícil |
 | [ ] | pc-ec-h11-repaso-salon | T4–T6 | Repaso del salón | Escribir las soluciones, tipos mezclados | medio |
 
 ## h01 · La balanza de los días (spec)
@@ -200,3 +200,19 @@
   analista. **Reto (5):** «Toca los candidatos que se descartan.»
 - **Retro:** por candidato mal descartado y por «todas sirven» cuando no; tras 2 fallos se
   muestra la respuesta. **Puntaje:** medio, 25 FP × %.
+
+## h10 · Plantea y resuelve (spec)
+
+- **Ingenio:** estilo Saber Pro, los cuatro problemas del plan (presupuesto, interés, salón,
+  mezcla), con la incógnita ya nombrada en un rótulo cian. Se **arma** la ecuación llevando
+  fichas a los dos platos de la balanza del panda; cada ficha mal traducida queda punteada con
+  su retro («2(x + 15)», «x + (x + 3)», «20x + 30x»…). Con la balanza armada y nivelada, se
+  resuelve y se responde en el contexto (la unidad se dice). En el salón, −8 resuelve la
+  ecuación pero no es un ancho (E-Q9). Retirada: p1 con la pista «lo que se gasta = lo que
+  hay». Respaldo: traducir antes de calcular (plan Q13); Renkl y Atkinson (2003).
+- **Contexto (25):** «Teo trae cuatro problemas de la cumbre escritos en palabras. Primero se
+  traducen a una ecuación; después se resuelven y se responde con su unidad.» **Rol:**
+  analista. **Reto (8):** «Arma la ecuación en la balanza y responde.» · Cada problema:
+  situación con todos los datos (≤ 33 palabras) y una sola pregunta.
+- **Puntaje:** difícil, 50 FP × % (cuenta si no hubo fichas malas y la respuesta salió al
+  primer intento). Sirve para el caso del día (problema corto y completo).
