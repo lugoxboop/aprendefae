@@ -65,11 +65,11 @@
     {
       "id": "h11",
       "titulo": "Repaso del salón",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-tdc5s7@7b5370c1"
     }
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T20:27:09.028Z"
+  "actualizado": "2026-12-10T20:28:18.965Z"
 }
