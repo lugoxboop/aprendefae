@@ -14,10 +14,14 @@
  * esté «en preparación» solo lo ve el equipo (registro.js · equipoVe).
  */
 import { Suspense, useEffect, useMemo, useState, useLayoutEffect } from "react";
-import { ChevronLeft, BookOpen, PlayCircle, Sparkles, Sigma, Lock } from "lucide-react";
+import { ChevronLeft, Sigma } from "lucide-react";
 import { ICONOS } from "./iconos.js";
 import { FAE } from "../theme.js";
-import { TONOS } from "../components/shared/TarjetaTema.jsx";
+import { TONOS, identidadDeTema } from "../components/shared/TarjetaTema.jsx";
+import TopicIndexView from "../components/TopicIndexView.jsx";
+import { CapaFondoGP } from "../gestion-proyectos/comun/FondoGP.jsx";
+import CarteleraAprender from "../macro2026/comun/CarteleraAprender.jsx";
+import { CSS_TEMA_MITADES, MitadesTema } from "../components/shared/TemaMitades.jsx";
 import { Raiz, Boton } from "../macro2026/comun/ui.jsx";
 import { INK } from "../macro2026/comun/colores-da.js";
 import FondoGP from "../gestion-proyectos/comun/FondoGP.jsx";
@@ -31,9 +35,9 @@ import { useAuth } from "../auth/AuthProvider.jsx";
 import VideoYouTube from "../components/shared/VideoYouTube.jsx";
 import TePerdiste from "../bases/TePerdiste.jsx";
 import { useConceptoDePieza } from "../bases/pieza.js";
-import { leerVistas, guardarVista } from "../macro2026/comun/CarteleraAprender.jsx";
+import { guardarVista } from "../macro2026/comun/CarteleraAprender.jsx";
 import {
-  materiaPlantilla, materiaVisible, temaVisible, paqueteDe, aprenderDeTema, hacerDeTema,
+  materiaPlantilla, materiaVisible, temaVisible, aprenderDeTema, hacerDeTema,
   piezaPlantilla, cargadorDe, leerExtra, extraDe, temaServidor, equipoVe,
 } from "./registro.js";
 import FichaConcepto from "./FichaConcepto.jsx";
@@ -102,87 +106,120 @@ function Cabecera({ volver, texto, titulo, derecha = null }) {
   );
 }
 
-/* ── El índice de la materia ─────────────────────────────────────────── */
-function Indice({ m, onIr, onBack }) {
+/*
+ * ── El índice y el tema: LOS MISMOS DE LA FAE (Mateo, 10-dic-2026) ──────
+ * «GRI tiene que ser una copia literal de la FAE; lo único que cambia es el
+ * contenido.» El índice es TopicIndexView (el de Logística, Proyectos y
+ * Macro: cabecera, Repaso, cuadrícula de temas con su entrada escalonada,
+ * tarjetas partidas Aprender | Hacer, liga y ranking) y el tema es el de
+ * Logística: la cartelera de Aprender y el camino de Hacer bajo el mismo
+ * selector (shared/TemaMitades.jsx). Aquí solo se traduce el materia.json.
+ */
+const CLAVE_VISTAS = (m) => `fae-plantilla-vistas-${m.id}`;
+const esVideo = (pz) => pz.formato === "youtube" || pz.formato === "almacenamiento";
+
+/* Lo que se ve de un tema: sin paquete visible, el tema existe pero está vacío (como en la FAE). */
+function contenidoDe(m, temaId, equipo = equipoVe()) {
+  if (!temaVisible(m, temaId, equipo)) return { aprender: [], hacer: [] };
+  return { aprender: aprenderDeTema(m.id, temaId), hacer: hacerDeTema(m.id, temaId) };
+}
+
+/* Los temas del materia.json con la forma que lee TopicIndexView (data/subjects.js). */
+function temasParaIndice(m) {
+  return m.temas.map((t) => {
+    const { aprender, hacer } = contenidoDe(m, t.id);
+    return {
+      id: t.id,
+      title: t.nombre,
+      actividades: [
+        ...aprender.map((pz) => ({ id: pz.id, clasificacion: { tipo: "aprender" } })),
+        ...hacer.map((pz) => ({ id: pz.id, clasificacion: { tipo: "hacer", dificultad: pz.dificultad } })),
+      ],
+    };
+  });
+}
+
+function Indice({ m, onIr }) {
   const Icono = ICONOS[m.icono] ?? Sigma;
-  const equipo = equipoVe();
+  const tono = TONOS[m.tono] ?? TONOS.violeta;
+  const topics = useMemo(() => temasParaIndice(m), [m]);
+  const abrir = (temaId, modo = null) => {
+    const { aprender } = contenidoDe(m, temaId);
+    onIr(modo ?? (aprender.length > 0 ? "aprender" : "hacer"), extraDe(m.id, temaId));
+  };
   return (
-    <main className="mp-hoja" data-materia-plantilla={m.id}>
-      <Cabecera volver={onBack} texto="Inicio" titulo={m.nombre} />
-      <section className="mp-portada" aria-labelledby="mp-titulo">
-        <span className="mp-portada-agua" aria-hidden="true"><Icono size={170} strokeWidth={1.1} /></span>
-        {m.estado !== "publicado" && <span className="mp-estado"><Lock size={13} strokeWidth={2.6} aria-hidden="true" /> En preparación · solo el equipo</span>}
-        <h2 id="mp-titulo" className="mp-titulo">{m.nombre}</h2>
-        <p className="mp-lema">{m.descripcion}</p>
-        <p className="mp-profe">{m.transversal ? "Materia transversal · la usan todas" : `Profesor: ${m.profesor}`}</p>
-      </section>
-      <h2 className="mp-h2">Temas</h2>
-      <ul className="mp-temas">
-        {m.temas.map((t, i) => {
-          const abierto = temaVisible(m, t.id, equipo);
-          const p = paqueteDe(m.id, t.id);
-          const nA = p ? aprenderDeTema(m.id, t.id).length : 0;
-          const nH = p ? hacerDeTema(m.id, t.id).length : 0;
-          return (
-            <li key={t.id}>
-              <button type="button" className="mp-tema" aria-disabled={abierto ? undefined : "true"} data-tema={t.id}
-                onClick={() => abierto && onIr(nA > 0 ? "aprender" : "hacer", extraDe(m.id, t.id))}>
-                <span className="mp-tema-num">Tema {i + 1}</span>
-                <h3>{t.nombre}</h3>
-                <p>{t.resumen}</p>
-                <span className="mp-tema-pie">
-                  {abierto
-                    ? <>{nA > 0 && <span className="mp-chip">{nA} para aprender</span>}{nH > 0 && <span className="mp-chip">{nH} {nH === 1 ? "reto" : "retos"}</span>}{p?.estado !== "publicado" && <span className="mp-chip">En preparación</span>}</>
-                    : <span className="mp-chip">Próximamente</span>}
-                </span>
-              </button>
-            </li>
-          );
-        })}
-      </ul>
-    </main>
+    <div data-materia-plantilla={m.id}>
+      <TopicIndexView
+        subjectId={m.id}
+        name={m.nombre}
+        accent={tono.base}
+        hoverBg={`rgba(${tono.rgb},0.12)`}
+        hoverBorder={`rgba(${tono.rgb},0.7)`}
+        background={<CapaFondoGP />}
+        topics={topics}
+        renderTopicIcon={() => <Icono size={26} strokeWidth={2} aria-hidden="true" />}
+        onOpenTopic={abrir}
+      />
+    </div>
   );
 }
 
-/* ── El tema: mitad Aprender (lista) y mitad Hacer (camino) ─────────── */
 function Tema({ m, temaId, modo, onIr }) {
-  const t = m.temas.find((x) => x.id === temaId);
-  const aprender = aprenderDeTema(m.id, temaId);
-  const retos = hacerDeTema(m.id, temaId);
-  const mitad = modo === "hacer" || aprender.length === 0 ? "hacer" : "aprender";
+  const i = m.temas.findIndex((x) => x.id === temaId);
+  const t = m.temas[i];
+  const { aprender, hacer } = contenidoDe(m, temaId);
+  const soloHacer = aprender.length === 0;
+  const mitad = modo === "hacer" || soloHacer ? "hacer" : "aprender";
   const hechas = useCompletadas();
-  const clave = `fae-plantilla-vistas-${m.id}`;
-  const vistas = useMemo(() => leerVistas(clave), [clave]);
-  const nodos = nodosDe(retos.map((pz) => ({ id: pz.id, nombre: pz.nombre, clasificacion: { dificultad: pz.dificultad } })), hechas);
-  const Ico = { ficha: Sparkles, componente: BookOpen, youtube: PlayCircle, almacenamiento: PlayCircle };
+  const acento = identidadDeTema(m.id, { id: temaId }, i).tono.claro;
+  const nodos = nodosDe(hacer.map((pz) => ({ id: pz.id, nombre: pz.nombre, clasificacion: { dificultad: pz.dificultad } })), hechas);
+  const piezas = useMemo(() => aprender.map((pz) => ({
+    id: pz.id, nombre: pz.nombre, grupo: 0, tipo: esVideo(pz) ? "video" : "interactiva",
+    texto: pz.resumen, accion: esVideo(pz) ? "Ver el video" : "Empezar",
+  })), [aprender]);
+  const mitades = (
+    <MitadesTema mitad={mitad} aprender={aprender.length} hacer={hacer.length}
+      onAprender={() => onIr("aprender", extraDe(m.id, temaId))} onHacer={() => onIr("hacer", extraDe(m.id, temaId))} />
+  );
+  const ceja = m.nombre.toUpperCase();
   return (
-    <main className="mp-hoja" data-tema-plantilla={`${m.id}/${temaId}`} data-mitad={mitad}>
-      <Cabecera volver={() => onIr(null, m.id)} texto={m.nombre} titulo={t?.nombre ?? ""} />
-      <div className="mp-mitades" role="group" aria-label="Mitad del tema">
-        <button type="button" className="mp-mitad" aria-pressed={mitad === "aprender" ? "true" : "false"} onClick={() => onIr("aprender", extraDe(m.id, temaId))}>Aprender · {aprender.length}</button>
-        <button type="button" className="mp-mitad" aria-pressed={mitad === "hacer" ? "true" : "false"} onClick={() => onIr("hacer", extraDe(m.id, temaId))}>Hacer · {retos.length}</button>
-      </div>
-      {mitad === "aprender" ? (
-        <ul className="mp-aps">
-          {aprender.map((pz) => {
-            const I = Ico[pz.formato] ?? BookOpen;
-            return (
-              <li key={pz.id}>
-                <button type="button" className="mp-ap" data-pieza={pz.id} onClick={() => onIr("aprender", extraDe(m.id, temaId, pz.id))}>
-                  <span className="mp-ap-ico"><I size={20} aria-hidden="true" /></span>
-                  <span className="mp-ap-n">{pz.nombre}</span>
-                  {vistas.has(pz.id) && <span className="mp-ap-v">✓ Visto</span>}
-                </button>
-              </li>
-            );
-          })}
-        </ul>
-      ) : (
-        <div style={{ marginTop: 16 }} data-camino-plantilla>
-          <CaminoHacer nodos={nodos} onAbrir={(id) => onIr("hacer", extraDe(m.id, temaId, id))} vacio="Este tema todavía no tiene retos." />
+    <FondoGP style={{ color: INK }}>
+      <Raiz data-tema-plantilla={`${m.id}/${temaId}`} data-mitad={mitad}>
+        <div style={{ padding: "16px 16px 56px", maxWidth: 672, margin: "0 auto" }}>
+          <div className="fae-cabecera-titulo" style={{ display: "flex", alignItems: "center", maxWidth: 640, margin: "0 auto 12px" }}>
+            <Boton onClick={() => onIr(null, m.id)} data-volver-indice>‹ {m.nombre}</Boton>
+          </div>
+          <div className="lgt" style={{ "--lgt-acento": acento }}>
+            <style>{CSS_TEMA_MITADES}</style>
+            {mitad === "hacer" && (
+              <header className="lgt-cabeza">
+                <p className="lgt-ceja">{ceja} · HACER</p>
+                <h1 className="lgt-titulo">{t?.nombre}</h1>
+                <p className="lgt-resumen" data-resumen>{hacer.length} {hacer.length === 1 ? "reto" : "retos"}{t?.resumen ? ` · ${t.resumen}` : ""}</p>
+              </header>
+            )}
+            {mitad === "hacer" && !soloHacer && mitades}
+            {mitad === "aprender" ? (
+              <CarteleraAprender
+                temaId={`${m.id}.${temaId}`}
+                ceja={`${ceja} · APRENDER`}
+                titulo={t?.nombre ?? ""}
+                acento={acento}
+                piezas={piezas}
+                claveVistas={CLAVE_VISTAS(m)}
+                bajoCabeza={mitades}
+                onAbrir={(p) => onIr("aprender", extraDe(m.id, temaId, p.id))}
+                puente={hacer.length > 0 ? { sub: `${hacer.length} ${hacer.length === 1 ? "reto" : "retos"} de ${t?.nombre}`, onClick: () => onIr("hacer", extraDe(m.id, temaId)) } : null}
+              />
+            ) : (
+              <div data-camino-plantilla>
+                <CaminoHacer nodos={nodos} onAbrir={(id) => onIr("hacer", extraDe(m.id, temaId, id))} vacio="Este tema todavía no tiene retos." />
+              </div>
+            )}
+          </div>
         </div>
-      )}
-    </main>
+      </Raiz>
+    </FondoGP>
   );
 }
 
@@ -252,7 +289,7 @@ function Pieza({ m, pz, onIr }) {
   const mitad = pz.tipo === "hacer" ? "hacer" : "aprender";
   const volver = () => onIr(mitad, extraDe(m.id, pz.temaId));
   const siguienteAprender = () => {
-    guardarVista(`fae-plantilla-vistas-${m.id}`, pz.id);
+    guardarVista(CLAVE_VISTAS(m), pz.id);
     const lista = aprenderDeTema(m.id, pz.temaId);
     const sig = lista[lista.findIndex((x) => x.id === pz.id) + 1];
     onIr(sig ? "aprender" : "hacer", extraDe(m.id, pz.temaId, sig?.id));
@@ -278,7 +315,8 @@ export default function VistaMateria({ modo = null, extra = null, onIr, onBack }
   const visible = materiaVisible(m);
   const pz = piezaId ? piezaPlantilla(piezaId) : null;
   const piezaOk = pz && pz.materiaId === materiaId && pz.temaId === temaId && temaVisible(m, temaId);
-  const temaOk = temaId && temaVisible(m, temaId);
+  /* Un tema del materia.json se abre aunque su paquete no haya llegado: vacío, como un tema de la FAE sin material. */
+  const temaOk = temaId && m?.temas.some((t) => t.id === temaId);
   /* Lo que no existe o no se puede ver vuelve a la portada, sin pantalla en blanco. */
   useEffect(() => { if (!visible) onBack?.(); }, [visible, onBack]);
   /* Índice → tema → pieza no pasan por el cambio de vista de App: sin esto el
@@ -286,16 +324,15 @@ export default function VistaMateria({ modo = null, extra = null, onIr, onBack }
   useLayoutEffect(() => { window.scrollTo(0, 0); }, [materiaId, temaId, piezaId]);
   if (!visible) return null;
   const ir = (mod, ex) => onIr("materia", mod, ex);
-  let cuerpo;
-  if (piezaOk) cuerpo = <Pieza key={pz.id} m={m} pz={pz} onIr={ir} />;
-  else if (temaOk) cuerpo = <Tema m={m} temaId={temaId} modo={modo} onIr={ir} />;
-  else cuerpo = <Indice m={m} onIr={ir} onBack={onBack} />;
+  /* El índice y el tema pintan su propia página, igual que en la FAE. */
+  if (!piezaOk && temaOk) return <Tema m={m} temaId={temaId} modo={modo} onIr={ir} />;
+  if (!piezaOk) return <Indice m={m} onIr={ir} />;
   return (
     <FondoGP style={{ color: INK }}>
       <Raiz data-vista-materia={m.id}>
         <div className="mp" style={estiloTono(m)}>
           <style>{CSS}</style>
-          <Suspense fallback={null}>{cuerpo}</Suspense>
+          <Suspense fallback={null}><Pieza key={pz.id} m={m} pz={pz} onIr={ir} /></Suspense>
         </div>
       </Raiz>
     </FondoGP>

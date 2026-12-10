@@ -23,7 +23,6 @@ import { facultadDe, esAdministrador, leerVistaAdmin, guardarVistaAdmin } from "
 import { vistaPermitida, facultadPrevia, FACULTAD_HISTORICA } from "./facultades/estructura.js";
 import SelectorFacultad from "./components/entrada/SelectorFacultad.jsx";
 import EntradaPlanck from "./components/entrada/EntradaPlanck.jsx";
-import HubGobierno from "./components/entrada/HubGobierno.jsx";
 import AvisoFP from "./components/shared/AvisoFP.jsx";
 import MomentoRacha from "./components/racha/MomentoRacha.jsx";
 
@@ -272,7 +271,8 @@ export default function App() {
    * las que sirve; «¿Te perdiste?» puede llevar a Fundamentos desde cualquiera.
    */
   if (facultad !== FACULTAD_HISTORICA && (view === "home" || !vistaPermitida(view, ruta.extra, facultad))) {
-    return wrap(<HubGobierno facultad={facultad} onAbrirMateria={(id) => navegar("materia", null, { extra: id })} />);
+    /* La misma portada de la FAE, con las materias de SU facultad (Mateo, 10-dic: «copia literal»). */
+    return wrap(<HomeScreen facultad={facultad} onSelectSubject={(subject) => setView(subject)} onQueEs={() => setView("que-es")} onAbrirMateria={(id) => navegar("materia", null, { extra: id })} />);
   }
   if (facultad === FACULTAD_HISTORICA && !vistaPermitida(view, ruta.extra, facultad)) {
     return wrap(<HomeScreen onSelectSubject={(subject) => setView(subject)} onQueEs={() => setView("que-es")} onAbrirMateria={(id) => navegar("materia", null, { extra: id })} />);
