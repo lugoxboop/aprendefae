@@ -1,0 +1,845 @@
+{
+ "texto": "2x cuadrado más 5x menos 1 entre x más 3. Parece difícil, pero ya sabes hacerlo. Es la división larga de la escuela. Divides, multiplicas, restas y bajas. Divides el primer término entre el primero: 2x cuadrado entre x, 2x. Multiplicas: 2x por x más 3, 2x cuadrado más 6x. Ahora restas. ¿El menos le cambia el signo solo al primer término o a los dos? A los dos. Restas todo el renglón: 5x menos 6x menos x. Bajas el -1 y repites: -x entre x, -1. Multiplicas: -x menos 3. Restas cambiando los dos signos. Queda 2. 2 no tiene x, su grado es menor que el del divisor. Ahí paras. Cociente: 2x menos 1. Residuo: 2. Compruébalo. El divisor por el cociente más el residuo vuelve a dar el dividendo. El error de siempre: cambiar solo el primer signo. 5x más 6x da 11x y todo sale mal. La señal, al restar, el menos llega a todo el renglón. Ahora te toca. Completa la división larga.",
+ "palabras": [
+  {
+   "w": "2x",
+   "ini": 0.12,
+   "fin": 0.82
+  },
+  {
+   "w": "cuadrado",
+   "ini": 0.88,
+   "fin": 1.36
+  },
+  {
+   "w": "más",
+   "ini": 1.84,
+   "fin": 2.18
+  },
+  {
+   "w": "5x",
+   "ini": 2.56,
+   "fin": 3
+  },
+  {
+   "w": "menos",
+   "ini": 3.44,
+   "fin": 3.74
+  },
+  {
+   "w": "1",
+   "ini": 3.84,
+   "fin": 4.019
+  },
+  {
+   "w": "entre",
+   "ini": 4.6,
+   "fin": 4.94
+  },
+  {
+   "w": "x",
+   "ini": 5.2,
+   "fin": 5.54
+  },
+  {
+   "w": "más",
+   "ini": 5.6,
+   "fin": 5.74
+  },
+  {
+   "w": "3.",
+   "ini": 5.78,
+   "fin": 6.04
+  },
+  {
+   "w": "Parece",
+   "ini": 7.08,
+   "fin": 7.4
+  },
+  {
+   "w": "difícil,",
+   "ini": 7.44,
+   "fin": 7.92
+  },
+  {
+   "w": "pero",
+   "ini": 8.26,
+   "fin": 8.44
+  },
+  {
+   "w": "ya",
+   "ini": 8.54,
+   "fin": 8.68
+  },
+  {
+   "w": "sabes",
+   "ini": 8.76,
+   "fin": 9.06
+  },
+  {
+   "w": "hacerlo.",
+   "ini": 9.1,
+   "fin": 9.52
+  },
+  {
+   "w": "Es",
+   "ini": 10.42,
+   "fin": 10.54
+  },
+  {
+   "w": "la",
+   "ini": 10.58,
+   "fin": 10.66
+  },
+  {
+   "w": "división",
+   "ini": 10.7,
+   "fin": 11.16
+  },
+  {
+   "w": "larga",
+   "ini": 11.22,
+   "fin": 11.48
+  },
+  {
+   "w": "de",
+   "ini": 11.52,
+   "fin": 11.58
+  },
+  {
+   "w": "la",
+   "ini": 11.6,
+   "fin": 11.64
+  },
+  {
+   "w": "escuela.",
+   "ini": 11.66,
+   "fin": 12.06
+  },
+  {
+   "w": "Divides,",
+   "ini": 12.64,
+   "fin": 13.18
+  },
+  {
+   "w": "multiplicas,",
+   "ini": 13.4,
+   "fin": 14.16
+  },
+  {
+   "w": "restas",
+   "ini": 14.54,
+   "fin": 15.04
+  },
+  {
+   "w": "y",
+   "ini": 15.24,
+   "fin": 15.3
+  },
+  {
+   "w": "bajas.",
+   "ini": 15.36,
+   "fin": 15.8
+  },
+  {
+   "w": "Divides",
+   "ini": 16.9,
+   "fin": 17.26
+  },
+  {
+   "w": "el",
+   "ini": 17.32,
+   "fin": 17.42
+  },
+  {
+   "w": "primer",
+   "ini": 17.44,
+   "fin": 17.7
+  },
+  {
+   "w": "término",
+   "ini": 17.8,
+   "fin": 18.18
+  },
+  {
+   "w": "entre",
+   "ini": 18.38,
+   "fin": 18.62
+  },
+  {
+   "w": "el",
+   "ini": 18.66,
+   "fin": 18.72
+  },
+  {
+   "w": "primero:",
+   "ini": 18.78,
+   "fin": 19.14
+  },
+  {
+   "w": "2x",
+   "ini": 20.1,
+   "fin": 20.74
+  },
+  {
+   "w": "cuadrado",
+   "ini": 20.8,
+   "fin": 21.28
+  },
+  {
+   "w": "entre",
+   "ini": 21.52,
+   "fin": 21.82
+  },
+  {
+   "w": "x,",
+   "ini": 21.92,
+   "fin": 22.26
+  },
+  {
+   "w": "2x.",
+   "ini": 22.94,
+   "fin": 23.72
+  },
+  {
+   "w": "Multiplicas:",
+   "ini": 24.82,
+   "fin": 25.58
+  },
+  {
+   "w": "2x",
+   "ini": 26.38,
+   "fin": 26.98
+  },
+  {
+   "w": "por",
+   "ini": 27.08,
+   "fin": 27.28
+  },
+  {
+   "w": "x",
+   "ini": 27.52,
+   "fin": 27.82
+  },
+  {
+   "w": "más",
+   "ini": 27.88,
+   "fin": 28.04
+  },
+  {
+   "w": "3,",
+   "ini": 28.1,
+   "fin": 28.38
+  },
+  {
+   "w": "2x",
+   "ini": 29.28,
+   "fin": 29.96
+  },
+  {
+   "w": "cuadrado",
+   "ini": 30.02,
+   "fin": 30.48
+  },
+  {
+   "w": "más",
+   "ini": 30.96,
+   "fin": 31.2
+  },
+  {
+   "w": "6x.",
+   "ini": 31.62,
+   "fin": 32.14
+  },
+  {
+   "w": "Ahora",
+   "ini": 33.26,
+   "fin": 33.5
+  },
+  {
+   "w": "restas.",
+   "ini": 33.6,
+   "fin": 34.06
+  },
+  {
+   "w": "¿El",
+   "ini": 34.08,
+   "fin": 35.18
+  },
+  {
+   "w": "menos",
+   "ini": 35.28,
+   "fin": 35.6
+  },
+  {
+   "w": "le",
+   "ini": 35.68,
+   "fin": 35.76
+  },
+  {
+   "w": "cambia",
+   "ini": 35.82,
+   "fin": 36.08
+  },
+  {
+   "w": "el",
+   "ini": 36.1,
+   "fin": 36.16
+  },
+  {
+   "w": "signo",
+   "ini": 36.24,
+   "fin": 36.58
+  },
+  {
+   "w": "solo",
+   "ini": 36.84,
+   "fin": 37.06
+  },
+  {
+   "w": "al",
+   "ini": 37.1,
+   "fin": 37.16
+  },
+  {
+   "w": "primer",
+   "ini": 37.22,
+   "fin": 37.48
+  },
+  {
+   "w": "término",
+   "ini": 37.56,
+   "fin": 37.96
+  },
+  {
+   "w": "o",
+   "ini": 38.38,
+   "fin": 38.44
+  },
+  {
+   "w": "a",
+   "ini": 38.48,
+   "fin": 38.52
+  },
+  {
+   "w": "los",
+   "ini": 38.56,
+   "fin": 38.7
+  },
+  {
+   "w": "dos?",
+   "ini": 38.76,
+   "fin": 39.02
+  },
+  {
+   "w": "A",
+   "ini": 40.04,
+   "fin": 40.08
+  },
+  {
+   "w": "los",
+   "ini": 40.14,
+   "fin": 40.28
+  },
+  {
+   "w": "dos.",
+   "ini": 40.36,
+   "fin": 40.64
+  },
+  {
+   "w": "Restas",
+   "ini": 41.38,
+   "fin": 41.86
+  },
+  {
+   "w": "todo",
+   "ini": 42.06,
+   "fin": 42.32
+  },
+  {
+   "w": "el",
+   "ini": 42.36,
+   "fin": 42.44
+  },
+  {
+   "w": "renglón:",
+   "ini": 42.52,
+   "fin": 42.98
+  },
+  {
+   "w": "5x",
+   "ini": 43.92,
+   "fin": 44.38
+  },
+  {
+   "w": "menos",
+   "ini": 44.64,
+   "fin": 45
+  },
+  {
+   "w": "6x",
+   "ini": 45.4,
+   "fin": 45.88
+  },
+  {
+   "w": "menos",
+   "ini": 46.38,
+   "fin": 46.76
+  },
+  {
+   "w": "x.",
+   "ini": 47,
+   "fin": 47.36
+  },
+  {
+   "w": "Bajas",
+   "ini": 48.44,
+   "fin": 48.78
+  },
+  {
+   "w": "el",
+   "ini": 48.82,
+   "fin": 48.92
+  },
+  {
+   "w": "-1",
+   "ini": 48.94,
+   "fin": 49.5
+  },
+  {
+   "w": "y",
+   "ini": 49.88,
+   "fin": 49.94
+  },
+  {
+   "w": "repites:",
+   "ini": 50.02,
+   "fin": 50.56
+  },
+  {
+   "w": "-x",
+   "ini": 51.32,
+   "fin": 52.08
+  },
+  {
+   "w": "entre",
+   "ini": 52.2,
+   "fin": 52.52
+  },
+  {
+   "w": "x,",
+   "ini": 52.6,
+   "fin": 52.9
+  },
+  {
+   "w": "-1.",
+   "ini": 52.92,
+   "fin": 54.12
+  },
+  {
+   "w": "Multiplicas:",
+   "ini": 55.04,
+   "fin": 55.76
+  },
+  {
+   "w": "-x",
+   "ini": 56.34,
+   "fin": 57.14
+  },
+  {
+   "w": "menos",
+   "ini": 57.5,
+   "fin": 57.86
+  },
+  {
+   "w": "3.",
+   "ini": 57.96,
+   "fin": 58.24
+  },
+  {
+   "w": "Restas",
+   "ini": 59.3,
+   "fin": 59.76
+  },
+  {
+   "w": "cambiando",
+   "ini": 60,
+   "fin": 60.54
+  },
+  {
+   "w": "los",
+   "ini": 60.58,
+   "fin": 60.7
+  },
+  {
+   "w": "dos",
+   "ini": 60.76,
+   "fin": 60.9
+  },
+  {
+   "w": "signos.",
+   "ini": 60.94,
+   "fin": 61.36
+  },
+  {
+   "w": "Queda",
+   "ini": 61.98,
+   "fin": 62.28
+  },
+  {
+   "w": "2.",
+   "ini": 62.72,
+   "fin": 62.74
+  },
+  {
+   "w": "2",
+   "ini": 63.78,
+   "fin": 64.04
+  },
+  {
+   "w": "no",
+   "ini": 64.26,
+   "fin": 64.36
+  },
+  {
+   "w": "tiene",
+   "ini": 64.44,
+   "fin": 64.68
+  },
+  {
+   "w": "x,",
+   "ini": 64.739,
+   "fin": 65.04
+  },
+  {
+   "w": "su",
+   "ini": 65.459,
+   "fin": 65.54
+  },
+  {
+   "w": "grado",
+   "ini": 65.6,
+   "fin": 65.86
+  },
+  {
+   "w": "es",
+   "ini": 65.9,
+   "fin": 66.02
+  },
+  {
+   "w": "menor",
+   "ini": 66.08,
+   "fin": 66.42
+  },
+  {
+   "w": "que",
+   "ini": 66.5,
+   "fin": 66.6
+  },
+  {
+   "w": "el",
+   "ini": 66.64,
+   "fin": 66.72
+  },
+  {
+   "w": "del",
+   "ini": 66.76,
+   "fin": 66.86
+  },
+  {
+   "w": "divisor.",
+   "ini": 66.92,
+   "fin": 67.4
+  },
+  {
+   "w": "Ahí",
+   "ini": 68.2,
+   "fin": 68.44
+  },
+  {
+   "w": "paras.",
+   "ini": 68.48,
+   "fin": 68.82
+  },
+  {
+   "w": "Cociente:",
+   "ini": 69.66,
+   "fin": 70.28
+  },
+  {
+   "w": "2x",
+   "ini": 70.86,
+   "fin": 71.52
+  },
+  {
+   "w": "menos",
+   "ini": 71.74,
+   "fin": 72
+  },
+  {
+   "w": "1.",
+   "ini": 72.12,
+   "fin": 72.28
+  },
+  {
+   "w": "Residuo:",
+   "ini": 73.2,
+   "fin": 73.74
+  },
+  {
+   "w": "2.",
+   "ini": 74.2,
+   "fin": 74.46
+  },
+  {
+   "w": "Compruébalo.",
+   "ini": 75.62,
+   "fin": 76.2
+  },
+  {
+   "w": "El",
+   "ini": 76.8,
+   "fin": 76.88
+  },
+  {
+   "w": "divisor",
+   "ini": 76.92,
+   "fin": 77.34
+  },
+  {
+   "w": "por",
+   "ini": 77.42,
+   "fin": 77.5
+  },
+  {
+   "w": "el",
+   "ini": 77.54,
+   "fin": 77.62
+  },
+  {
+   "w": "cociente",
+   "ini": 77.66,
+   "fin": 78.22
+  },
+  {
+   "w": "más",
+   "ini": 78.62,
+   "fin": 78.88
+  },
+  {
+   "w": "el",
+   "ini": 78.94,
+   "fin": 79.04
+  },
+  {
+   "w": "residuo",
+   "ini": 79.1,
+   "fin": 79.58
+  },
+  {
+   "w": "vuelve",
+   "ini": 80.08,
+   "fin": 80.34
+  },
+  {
+   "w": "a",
+   "ini": 80.36,
+   "fin": 80.4
+  },
+  {
+   "w": "dar",
+   "ini": 80.44,
+   "fin": 80.6
+  },
+  {
+   "w": "el",
+   "ini": 80.64,
+   "fin": 80.72
+  },
+  {
+   "w": "dividendo.",
+   "ini": 80.76,
+   "fin": 81.28
+  },
+  {
+   "w": "El",
+   "ini": 82.2,
+   "fin": 82.28
+  },
+  {
+   "w": "error",
+   "ini": 82.34,
+   "fin": 82.66
+  },
+  {
+   "w": "de",
+   "ini": 82.7,
+   "fin": 82.78
+  },
+  {
+   "w": "siempre:",
+   "ini": 82.9,
+   "fin": 83.3
+  },
+  {
+   "w": "cambiar",
+   "ini": 83.78,
+   "fin": 84.22
+  },
+  {
+   "w": "solo",
+   "ini": 84.38,
+   "fin": 84.64
+  },
+  {
+   "w": "el",
+   "ini": 84.68,
+   "fin": 84.76
+  },
+  {
+   "w": "primer",
+   "ini": 84.8,
+   "fin": 85.04
+  },
+  {
+   "w": "signo.",
+   "ini": 85.14,
+   "fin": 85.46
+  },
+  {
+   "w": "5x",
+   "ini": 86.74,
+   "fin": 87.18
+  },
+  {
+   "w": "más",
+   "ini": 87.42,
+   "fin": 87.62
+  },
+  {
+   "w": "6x",
+   "ini": 88.02,
+   "fin": 88.5
+  },
+  {
+   "w": "da",
+   "ini": 88.84,
+   "fin": 89
+  },
+  {
+   "w": "11x",
+   "ini": 89.24,
+   "fin": 90.02
+  },
+  {
+   "w": "y",
+   "ini": 90.54,
+   "fin": 90.6
+  },
+  {
+   "w": "todo",
+   "ini": 90.8,
+   "fin": 91.08
+  },
+  {
+   "w": "sale",
+   "ini": 91.16,
+   "fin": 91.38
+  },
+  {
+   "w": "mal.",
+   "ini": 91.44,
+   "fin": 91.72
+  },
+  {
+   "w": "La",
+   "ini": 92.78,
+   "fin": 92.84
+  },
+  {
+   "w": "señal,",
+   "ini": 92.92,
+   "fin": 93.32
+  },
+  {
+   "w": "al",
+   "ini": 93.94,
+   "fin": 94.04
+  },
+  {
+   "w": "restar,",
+   "ini": 94.1,
+   "fin": 94.54
+  },
+  {
+   "w": "el",
+   "ini": 95.02,
+   "fin": 95.12
+  },
+  {
+   "w": "menos",
+   "ini": 95.24,
+   "fin": 95.58
+  },
+  {
+   "w": "llega",
+   "ini": 95.74,
+   "fin": 96.02
+  },
+  {
+   "w": "a",
+   "ini": 96.06,
+   "fin": 96.1
+  },
+  {
+   "w": "todo",
+   "ini": 96.3,
+   "fin": 96.56
+  },
+  {
+   "w": "el",
+   "ini": 96.6,
+   "fin": 96.68
+  },
+  {
+   "w": "renglón.",
+   "ini": 96.74,
+   "fin": 97.24
+  },
+  {
+   "w": "Ahora",
+   "ini": 98.3,
+   "fin": 98.56
+  },
+  {
+   "w": "te",
+   "ini": 98.6,
+   "fin": 98.7
+  },
+  {
+   "w": "toca.",
+   "ini": 98.74,
+   "fin": 99.04
+  },
+  {
+   "w": "Completa",
+   "ini": 99.46,
+   "fin": 99.96
+  },
+  {
+   "w": "la",
+   "ini": 100.02,
+   "fin": 100.1
+  },
+  {
+   "w": "división",
+   "ini": 100.14,
+   "fin": 100.56
+  },
+  {
+   "w": "larga.",
+   "ini": 100.62,
+   "fin": 100.9
+  }
+ ]
+}
