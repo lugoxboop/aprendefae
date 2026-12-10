@@ -5,8 +5,8 @@
     {
       "id": "fuente",
       "titulo": "Mapa del curso desde el sílabo",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-728hsr@07014496"
     },
     {
       "id": "ideas",
@@ -35,5 +35,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T02:04:57.934Z"
+  "actualizado": "2026-12-10T02:05:46.625Z"
 }
