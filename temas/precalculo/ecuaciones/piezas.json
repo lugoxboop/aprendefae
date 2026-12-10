@@ -278,6 +278,35 @@
         "p3": "Salón: x(x + 3) = 40 → 5 m; −8 se descarta (E-Q9)",
         "p4": "Mezcla: 20x + 30(10 − x) = 240 → 6 kg"
       }
+    },
+    {
+      "id": "pc-ec-h11-repaso-salon",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Repaso del salón",
+      "concepto": "precalculo/plantear-ecuacion",
+      "subtema": "repaso",
+      "orden": 11,
+      "bases": [
+        "precalculo/factorizar",
+        "precalculo/expresion-racional",
+        "precalculo/ecuacion-lineal",
+        "precalculo/discriminante",
+        "precalculo/ecuacion-racional"
+      ],
+      "casoDelDia": false,
+      "sala": true,
+      "archivo": "piezas/h11-repaso-salon.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "r1": "T6 lineal: 3(x − 2) = x + 4 → 5",
+        "r2": "T4: x² − 9x + 20 = 0 → 4 y 5",
+        "r3": "T6 fracciones: x/3 + x/6 = 5 → 10",
+        "r4": "T5: (x² − 4)/(x − 2) = 10 → 8 (x ≠ 2)",
+        "r5": "T6 discriminante: x² + 4x + 7 = 0 → no tiene",
+        "r6": "T6 racional: 3/(x − 1) = 6/(x + 1) → 3"
+      }
     }
   ]
 }

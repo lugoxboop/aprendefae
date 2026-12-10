@@ -51,7 +51,7 @@
 | [x] | pc-ec-h08-elige-metodo | Q11 | Elige el método | Elegir método y resolver, mezclado | difícil |
 | [x] | pc-ec-h09-sirve-solucion | Q12 | ¿Sirve esa solución? | Tocar las soluciones que se descartan; el gato prueba | medio |
 | [x] | pc-ec-h10-plantea-resuelve | Q13 | Plantea y resuelve | Armar la ecuación con fichas y responder en el contexto | difícil |
-| [ ] | pc-ec-h11-repaso-salon | T4–T6 | Repaso del salón | Escribir las soluciones, tipos mezclados | medio |
+| [x] | pc-ec-h11-repaso-salon | T4–T6 | Repaso del salón | Escribir las soluciones, tipos mezclados | medio |
 
 ## h01 · La balanza de los días (spec)
 
@@ -216,3 +216,28 @@
   situación con todos los datos (≤ 33 palabras) y una sola pregunta.
 - **Puntaje:** difícil, 50 FP × % (cuenta si no hubo fichas malas y la respuesta salió al
   primer intento). Sirve para el caso del día (problema corto y completo).
+
+## h11 · Repaso del salón (spec)
+
+- **Ingenio:** seis cuentas del cierre, una por tipo (T6 lineal, T4 factorización, T6 lineal
+  con fracciones, T5 simplificar antes, T6 discriminante, T6 con fracciones algebraicas), en
+  orden aleatorio y con la **misma** respuesta (fichas o «No tiene solución»), para que la
+  interfaz no delate el tipo (M3). Tras responder aparece «Era: T… · …» (para ver qué tipo era).
+  Cada tarjeta lleva su objeto ilustrado. Respaldo: Rohrer y Taylor (2007). El repaso a los 2
+  y 7 días lo agenda la plataforma (se pide a Erwin).
+- **Contexto (23):** «Cierra la cumbre. Teo cuadra las seis cuentas finales del salón, cada una
+  de un tipo distinto. Mira qué es antes de operar.» **Rol:** analista. **Reto (7):** «Resuelve
+  cada cuenta: escribe todas las soluciones.» · En juego: «¿Qué x la cumplen?» (4)
+- **Retro:** típicos por cuenta, falta/sobra. **Puntaje:** medio, 25 FP × %. Sirve para la sala.
+
+## Pendiente para Erwin al integrar
+
+- Conceptos nuevos del plan §3 (#880): los 13 de «Etiqueta» (`precalculo/resolver-ecuacion`,
+  `ecuacion-lineal`, `lineal-con-fracciones`, `casos-especiales-ecuacion`, `despejar-formula`,
+  `perder-soluciones`, `completar-cuadrado`, `formula-cuadratica`, `discriminante`,
+  `elegir-metodo-cuadratica`, `ecuacion-racional`, `plantear-ecuacion`; `producto-cero` = F10).
+  Hasta entonces `indexar --revisar` avisa por esos nombres (nada más).
+- Q6 = `pc-fac-h10-producto-cero` (paquete de factorización, PR #850).
+- Teclado y revisor comunes (#849): reemplazan `PreguntaNumero`, `PreguntaExpresion` y
+  `PreguntaSoluciones`; con raíz en el teclado se pueden sumar cuadráticas con soluciones
+  irracionales a h06 y h08.
