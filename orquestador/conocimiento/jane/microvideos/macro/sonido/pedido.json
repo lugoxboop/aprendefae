@@ -101,106 +101,16 @@
   },
   "narrar": [
     {
-      "id": "c101-desigualdad",
+      "id": "pc01f-que-es",
       "voz": "jBlmi27XRORxjPquUeCh",
       "modelo": "eleven_v3",
-      "texto": "Peaje muy barato: recauda poco. Muy caro: nadie pasa. ¿Dónde está la zona buena?\n\nPara Sofía, de Hacienda, el recaudo es equis por diez menos equis, con el precio en miles.\n\nQuiere recaudar más de veintiún millones. Eso es una desigualdad.\n\nTodo a un lado: equis al cuadrado menos diez equis más veintiuno. ¿Mayor o menor que cero?\n\nMenor: multiplicaste por menos uno, y eso voltea el signo.\n\nFactorizas: equis menos tres, por equis menos siete.\n\nTres y siete parten la recta en tres zonas.\n\nPruebas una en cada zona. Con dos: menos por menos, positivo. No sirve.\n\nCon cinco: negativo. Sirve. Con ocho: positivo otra vez.\n\nLa respuesta es una zona: entre tres mil y siete mil pesos.\n\nEl error de siempre: no voltear el signo. Te da justo las zonas que recaudan menos.\n\nTodo a un lado, factoriza y prueba cada zona. Ahora te toca."
+      "texto": "Te dan un área y te piden los lados. ¿Se puede ir hacia atrás?\n\nPrimero, al derecho. Teo arma un piso de equis más uno, por equis más dos.\n\nLo llena: un cuadrado grande, tres tiras y dos cuadritos.\n\nEquis al cuadrado, más tres equis, más dos. De los lados al área: eso es multiplicar.\n\nAhora, la película al revés: las baldosas llegan sueltas.\n\n¿Las tres tiras van juntas, o una de un lado y dos del otro?\n\nJuntas no cierra: los dos cuadritos quedan colgando.\n\nUna abajo y dos al lado: los cuadritos tapan la esquina. No sobra nada.\n\nMides los lados: equis más uno, y equis más dos.\n\nFelicidades: has creado una factorización. La misma área, escrita como un producto.\n\nNo cambió nada: multiplica de vuelta y vuelve a dar lo mismo.\n\nDel área a los lados. Ahora te toca armar el rectángulo."
     },
     {
-      "id": "c102-pendiente",
+      "id": "pc04f-diferencia",
       "voz": "jBlmi27XRORxjPquUeCh",
       "modelo": "eleven_v3",
-      "texto": "Dos países se endeudan. ¿Cuál se endeuda más rápido?\n\nInés, de la Cancillería, mira el país A: en dos mil veinte debía el cincuenta por ciento de su PIB. En dos mil veinticuatro, el setenta.\n\nCuánto subió: veinte puntos. Es el cambio en ye.\n\nEn cuánto tiempo: cuatro años. Es el cambio en equis.\n\nDivides: cinco puntos por año.\n\n¿Y si restas al revés, el viejo menos el nuevo? ¿Cambia?\n\nNo: menos veinte entre menos cuatro sigue dando cinco.\n\nFelicidades: has creado la pendiente. Cambio en ye, sobre cambio en equis.\n\nEl país B empezó más abajo, pero también sube cinco por año. Misma pendiente: rectas paralelas.\n\nY si las pendientes multiplicadas dan menos uno, las rectas se cortan en ángulo recto: son perpendiculares.\n\nAhora te toca: di qué país se endeuda más rápido."
-    },
-    {
-      "id": "c103-funcion",
-      "voz": "jBlmi27XRORxjPquUeCh",
-      "modelo": "eleven_v3",
-      "texto": "Un censo con dos resultados para el mismo año no le sirve a nadie.\n\nRamiro planea los colegios de su municipio y necesita la población de cada año.\n\nDe un lado, los años: las entradas.\n\nDel otro, la población: las salidas.\n\nY une cada año con una sola población. Una regla que no duda.\n\nDos años terminan con la misma población. ¿Eso rompe la regla?\n\nNo: dos entradas pueden compartir salida. Lo prohibido es que una entrada tenga dos.\n\nFelicidades: has creado una función. A cada entrada, exactamente una salida.\n\nSe puede mostrar con una frase, una tabla, una gráfica o una fórmula. Es la misma función.\n\nCon ella, Ramiro sabe cuántos pupitres pedir cada año.\n\nAhora te toca: decide qué tablas son funciones."
-    },
-    {
-      "id": "c104-transformaciones",
-      "voz": "jBlmi27XRORxjPquUeCh",
-      "modelo": "eleven_v3",
-      "texto": "Equis menos tres mueve la gráfica a la derecha. ¿A la derecha, con un menos?\n\nSofía tiene el gasto de un programa: efe de equis, con equis en años.\n\nEl Congreso lo aplaza tres años. Todo pasa igual, pero después.\n\nLo del año uno ahora pasa en el cuatro. Para leerlo, restas: cuatro menos tres.\n\nPor eso es efe de equis menos tres, y la gráfica se corre a la derecha.\n\nY si cada año suma un costo fijo de dos, ¿la gráfica va a la derecha, o hacia arriba?\n\nHacia arriba: lo que va fuera de efe cambia la salida.\n\nDentro del paréntesis: horizontal y al revés del signo. Fuera: vertical y con el signo.\n\nUn menos delante la refleja. Un dos delante la estira al doble.\n\nEl error de siempre: correrla a la izquierda. Compruébalo: el año uno tiene que llegar al cuatro.\n\nAhora te toca: predice cada movimiento."
-    },
-    {
-      "id": "c105-por-secciones",
-      "voz": "jBlmi27XRORxjPquUeCh",
-      "modelo": "eleven_v3",
-      "texto": "Te suben el sueldo y pasas al siguiente tramo del impuesto. ¿Terminas ganando menos?\n\nRamiro diseña un impuesto con dos reglas.\n\nHasta diez millones, pagas cero.\n\nPor cada peso que pase de diez millones, pagas el veinte por ciento.\n\nCada regla manda en su tramo. La frontera: diez millones.\n\nSi ganas once, ¿pagas el veinte por ciento de los once, o solo del millón que pasa?\n\nSolo del millón que pasa: doscientos mil pesos. Ganar más nunca te deja con menos.\n\nFelicidades: has creado una función definida por secciones. Una regla para cada tramo.\n\nEn la gráfica: plana hasta diez, y después sube. Nunca cae.\n\nAsí funciona la renta en Colombia, con más tramos y otras tarifas.\n\nAhora te toca: calcula el impuesto de cada sueldo."
-    },
-    {
-      "id": "c106-exponencial",
-      "voz": "jBlmi27XRORxjPquUeCh",
-      "modelo": "eleven_v3",
-      "texto": "Una deuda de cien que sube diez por año se duplica en diez años. Una que sube el diez por ciento, en poco más de siete.\n\nInés sigue una deuda de cien mil millones de dólares, al diez por ciento anual.\n\nPrimer año: cien por uno coma uno. Ciento diez.\n\nSegundo año: ¿ciento veinte, o ciento veintiuno?\n\nCiento veintiuno: el diez por ciento ahora es de ciento diez. Crece sobre lo que ya creció.\n\nCada año multiplicas otra vez por uno coma uno.\n\nPara no repetirlo, usas un exponente: cien, por uno coma uno a la te.\n\nFelicidades: has creado una función exponencial. La variable va en el exponente.\n\nAl principio parece lenta. Después, se dispara.\n\nLa lineal suma lo mismo cada año. La exponencial multiplica por lo mismo.\n\nAhora te toca: ¿qué tabla suma y cuál multiplica?"
-    },
-    {
-      "id": "c107-logaritmo",
-      "voz": "jBlmi27XRORxjPquUeCh",
-      "modelo": "eleven_v3",
-      "texto": "¿En cuántos años se duplica una deuda al diez por ciento? La incógnita está en el exponente.\n\nPlanteas: cien, por uno coma uno a la te, igual a doscientos.\n\nDivides entre cien: uno coma uno a la te, igual a dos.\n\nPara bajar la te, sacas logaritmo a los dos lados.\n\nEl logaritmo responde: ¿a qué potencia elevo la base para llegar a este número?\n\nY su ley útil: el logaritmo de una potencia baja el exponente adelante.\n\nTe, por logaritmo de uno coma uno, igual a logaritmo de dos.\n\n¿Cuántos años: siete coma tres, o diez?\n\nSiete coma tres. Compruébalo: uno coma uno a la siete coma tres da dos.\n\nEl error de siempre: tachar los logaritmos. Logaritmo de dos entre logaritmo de uno coma uno no es dos entre uno coma uno.\n\nAísla la potencia, saca logaritmo y despeja. Ahora te toca."
-    },
-    {
-      "id": "c108-interes-compuesto",
-      "voz": "jBlmi27XRORxjPquUeCh",
-      "modelo": "eleven_v3",
-      "texto": "Mismo dinero, misma tasa. Uno recibe más solo porque le pagan más seguido.\n\nUn fondo del Estado tiene mil millones al doce por ciento anual.\n\nCon un pago al año: mil ciento veinte.\n\nCon seis por ciento cada seis meses, el segundo pago gana sobre el primero: mil ciento veintitrés coma seis.\n\nEs el interés que gana interés.\n\nUno por ciento cada mes: mil ciento veintiséis coma ocho.\n\nSi le pagaran cada segundo, ¿crecería sin límite?\n\nNo: se acerca a mil ciento veintisiete coma cinco. Ese tope lleva el número e.\n\nFelicidades: has creado el interés compuesto. Capital, por uno más la tasa entre los periodos, elevado a los periodos por los años.\n\nEn un crédito o un bono, pregunta cada cuánto se capitaliza.\n\nAhora te toca: compara pago anual, mensual y diario."
-    },
-    {
-      "id": "c109-limite",
-      "voz": "jBlmi27XRORxjPquUeCh",
-      "modelo": "eleven_v3",
-      "texto": "La hoja de cálculo dice: división entre cero. Pero la respuesta existe.\n\nLa fórmula de Sofía: equis al cuadrado menos nueve, entre equis menos tres. En tres da cero entre cero.\n\nAsí que se acerca. Dos coma nueve da cinco coma nueve.\n\nDos coma noventa y nueve: cinco coma noventa y nueve.\n\nPor el otro lado, tres coma cero uno da seis coma cero uno.\n\n¿A qué valor se acerca: a cero, o a seis?\n\nA seis. Aunque en tres no haya valor.\n\nFelicidades: has creado el límite. Cuando equis tiende a tres, el límite es seis.\n\nEn la gráfica, una recta con un hueco. El límite mira hacia dónde va, no lo que pasa en el punto.\n\nSi cada lado se acercara a un número distinto, el límite no existiría.\n\nAhora te toca: completa la tabla."
-    },
-    {
-      "id": "c110-asintotas",
-      "voz": "jBlmi27XRORxjPquUeCh",
-      "modelo": "eleven_v3",
-      "texto": "Vacunar a más gente abarata cada vacuna. ¿Hasta que salga gratis?\n\nEl costo por persona, en miles de pesos: dos más cien entre equis, con equis en miles de vacunados.\n\nAsíntota horizontal: mira qué pasa cuando equis crece sin fin.\n\nCien entre mil: cero coma uno. Entre un millón: casi nada. Ese término se apaga.\n\n¿El costo llega a cero, o se acerca a dos mil pesos?\n\nA dos mil: la vacuna nunca deja de costar. Ye igual a dos es la asíntota horizontal.\n\nAsíntota vertical: busca dónde se anula el denominador. Equis igual a cero.\n\nCerca de cero, cien entre casi nada se dispara: un límite infinito.\n\nEl error de siempre: buscar la vertical donde se anula el numerador.\n\nHorizontal: equis al infinito. Vertical: denominador en cero. Ahora te toca."
-    },
-    {
-      "id": "c111-derivada",
-      "voz": "jBlmi27XRORxjPquUeCh",
-      "modelo": "eleven_v3",
-      "texto": "La aprobación del gobierno bajó seis puntos en un mes. Pero hoy, ¿qué tan rápido baja?\n\nRamiro tiene la curva de aprobación, día por día.\n\nToma dos días y traza una recta entre ellos: una secante.\n\nSu pendiente es la tasa de cambio promedio: puntos que bajó, entre días que pasaron.\n\nUn mes es mucho. Acerca el segundo día: una semana, un día.\n\nLa secante gira cada vez menos, hasta asentarse.\n\nSi los dos días se juntan, ¿la pendiente es cero entre cero, o un número?\n\nUn número: el límite de esas pendientes. La recta que queda toca la curva en hoy: la tangente.\n\nFelicidades: has creado la derivada. La pendiente de la tangente: la tasa de cambio instantánea.\n\nHoy, la aprobación baja medio punto por día.\n\nAhora te toca: acerca la secante hasta volverla tangente."
-    },
-    {
-      "id": "c112-producto",
-      "voz": "jBlmi27XRORxjPquUeCh",
-      "modelo": "eleven_v3",
-      "texto": "El precio del café sube. Las toneladas exportadas bajan. ¿El ingreso del país sube o baja?\n\nIngreso: precio por cantidad.\n\nEl precio: doscientos dólares la tonelada, y sube diez por mes.\n\nLa cantidad: cincuenta mil toneladas, y baja dos mil por mes.\n\nTentación: multiplicar los cambios. Diez por menos dos mil: negativo. ¿Baja?\n\nNo, sube. La derivada de un producto no es el producto de las derivadas.\n\nRegla del producto: cambio del primero por el segundo, más el primero por el cambio del segundo.\n\nDiez por cincuenta mil: quinientos mil. Doscientos por menos dos mil: menos cuatrocientos mil.\n\nEl ingreso sube cien mil dólares por mes.\n\nPara un cociente, la idea es parecida, con una resta y el de abajo al cuadrado.\n\nDeriva uno, deja el otro, al revés, y suma. Ahora te toca."
-    },
-    {
-      "id": "c113-cadena",
-      "voz": "jBlmi27XRORxjPquUeCh",
-      "modelo": "eleven_v3",
-      "texto": "El dólar sube en Nueva York, y cambia lo que recauda la DIAN. ¿Cuánto?\n\nSofía ve dos engranajes. Primero: el dólar sube cuarenta pesos por semana.\n\nSegundo: por cada peso que sube el dólar, los aranceles recaudan tres millones más.\n\nEl recaudo depende del dólar, y el dólar, del tiempo. Una función dentro de otra.\n\n¿El recaudo sube cuarenta y tres millones por semana, o ciento veinte?\n\nCiento veinte: cuarenta pesos, cada uno arrastra tres millones. Se multiplican.\n\nFelicidades: has creado la regla de la cadena. De ye sobre de equis, igual a de ye sobre de u, por de u sobre de equis.\n\nMás eslabones, más engranajes que multiplicar.\n\nLa derivada de efe de ge de equis: la de afuera, por la de adentro.\n\nAhora te toca: arma la cadena y multiplica."
-    },
-    {
-      "id": "c114-marginal",
-      "voz": "jBlmi27XRORxjPquUeCh",
-      "modelo": "eleven_v3",
-      "texto": "¿Cuánto cuesta el colegio número ciento uno? No es el promedio.\n\nRamiro dota colegios. Cien le costaron cinco mil doscientos millones: cincuenta y dos por colegio.\n\nPero el costo fijo ya está pagado.\n\nRamiro deriva el costo: en cien colegios, la tasa de cambio es treinta y cuatro millones por colegio.\n\n¿El colegio ciento uno cuesta cincuenta y dos millones, o cerca de treinta y cuatro?\n\nCerca de treinta y cuatro. Haciendo la resta: treinta y cuatro coma cero dos.\n\nFelicidades: has creado el costo marginal. La derivada del costo: lo que cuesta una unidad más.\n\nEl promedio mira hacia atrás. El marginal, al siguiente paso.\n\nSi un colegio más trae más de treinta y cuatro millones en beneficios, vale la pena.\n\nAhora te toca: compara el costo marginal con el promedio."
-    },
-    {
-      "id": "c115-extremos",
-      "voz": "jBlmi27XRORxjPquUeCh",
-      "modelo": "eleven_v3",
-      "texto": "La tensión entre dos países subió, bajó y volvió a subir. ¿Cuándo tocó techo?\n\nEl índice de Inés: te al cubo, menos seis te al cuadrado, más nueve te, más diez.\n\nEn un techo o en un piso, la pendiente es cero.\n\nDerivas: tres te al cuadrado, menos doce te, más nueve. Igual a cero.\n\nFactorizas: tres, por te menos uno, por te menos tres. Puntos críticos: uno y tres.\n\n¿Techo o piso? Lo dice la segunda derivada: seis te menos doce.\n\nEn uno da menos seis. ¿Techo, o piso?\n\nTecho: la curva se dobla hacia abajo. Máximo local: catorce.\n\nEn tres da más seis: se dobla hacia arriba. Mínimo local: diez.\n\nEl error de siempre: creer que todo punto crítico es techo o piso. Te al cubo, en cero, no es ninguno.\n\nDeriva, iguala a cero y clasifica. Ahora te toca."
-    },
-    {
-      "id": "c116-lhopital",
-      "voz": "jBlmi27XRORxjPquUeCh",
-      "modelo": "eleven_v3",
-      "texto": "Arriba va a cero. Abajo también. ¿Cero entre cero da cero, uno, o cualquier cosa?\n\nSofía busca el límite de e a la dos equis menos uno, entre equis, cuando equis tiende a cero.\n\nReemplazar da cero entre cero: una forma indeterminada. Falta trabajo.\n\nLo que decide es qué tan rápido va cada uno a cero. Esa rapidez es la derivada.\n\nRegla de L'Hôpital: derivas arriba y derivas abajo, cada uno por su lado.\n\nArriba: dos, por e a la dos equis. Abajo: uno.\n\nReemplazas cero. ¿Da dos, o vuelve a dar cero entre cero?\n\nDos: el de arriba va a cero el doble de rápido.\n\nEl error de siempre: usar la regla del cociente. Se deriva arriba y abajo por separado.\n\nY solo vale con cero entre cero, o infinito entre infinito.\n\nRevisa la forma, deriva por separado, reemplaza. Ahora te toca."
-    },
-    {
-      "id": "c117-optimizacion",
-      "voz": "jBlmi27XRORxjPquUeCh",
-      "modelo": "eleven_v3",
-      "texto": "Subir un impuesto puede bajar lo que recauda el Estado. ¿Cómo así?\n\nCon tarifa cero, Ramiro recauda cero.\n\nSube la tarifa y el recaudo crece. Pero cada punto más encoge la base: se produce o se declara menos.\n\nEn este modelo simple, la base es cien, por uno menos te. Recaudo: cien te menos cien te al cuadrado.\n\nCon tarifa del cien por ciento, ¿recauda todo, o nada?\n\nNada: la base llega a cero. En el camino, el recaudo tocó techo.\n\nDerivas: cien menos doscientos te. Igual a cero: te igual a cero coma cinco.\n\nSegunda derivada negativa: es un máximo. Recaudo: veinticinco.\n\nFelicidades: has creado tu primer modelo de optimización. Modelas, derivas, igualas a cero y compruebas.\n\nEs la idea de la curva de Laffer. Que hay un techo se acepta; dónde queda, se discute.\n\nAhora te toca: encuentra la tarifa óptima con otra base."
+      "texto": "A un cuadrado le arrancan una esquina. ¿Todavía sirve para armar un rectángulo?\n\nTeo tiene una baldosa de equis por equis, y le quita un cuadro de tres por tres.\n\nQueda una ele: equis al cuadrado, menos nueve.\n\nCorta la franja de la derecha. ¿La pones encima tal cual, o la giras?\n\nLa giras: así mide lo mismo que el otro pedazo, y encaja.\n\nMides los lados: equis más tres de alto, equis menos tres de ancho.\n\nEquis al cuadrado menos nueve es equis más tres, por equis menos tres.\n\nFelicidades: has creado la diferencia de cuadrados. Cuadrado menos cuadrado es suma por diferencia de los lados.\n\nOjo con equis al cuadrado más nueve: equis más tres por equis menos tres da menos nueve, no más.\n\nUna suma de cuadrados no se parte así. Ahora te toca factorizar cuatro equis al cuadrado, menos veinticinco."
     }
   ],
   "efectos": [
