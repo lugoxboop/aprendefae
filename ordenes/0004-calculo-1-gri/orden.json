@@ -8,7 +8,12 @@
   "llegada": "2026-12-10T01:46:15Z",
   "issue": null,
   "temas": [],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-10T02:00:43.366Z",
+      "texto": "Cálculo 1 ya existe en GRI como espacio, y hay trabajo previo sin fusionar (PR #873 plan del curso, PR #875 Aprender T1 y T2): al darla de alta, Erwin lo revisa y Noether lo registra en vez de rehacerlo."
+    }
+  ],
   "origen": {
     "tipo": "drive",
     "carpeta": "1paPoO5HCGpVsAW5YsBsXq3CPLACwvZQ3",
