@@ -6,7 +6,7 @@
 > Formula, PasoAPaso, escenas, KaTeX, Enunciado de preguntas claras). Se trae esa rama a la de
 > trabajo; no se duplican componentes. Prefijo de ids `pc-`.
 
-- [x] N1 Enteros y la recta numérica — `src/precalculo/numeros-reales/N1Enteros.jsx` · paquete `piezas/n1-enteros.jsx` · verificador PASA a 320 y 375 (4.ª ronda) · videos en el almacenamiento del proyecto (precalculo/n1-enteros-*.mp4)
+- [x] N1 Enteros y la recta numérica — `src/precalculo/numeros-reales/N1Enteros.jsx` · paquete `piezas/n1-enteros.jsx` (fila en `piezas.borrador.json`: pasa a `piezas.json` cuando Erwin cree `precalculo/enteros` en el mapa) · verificador PASA a 320 y 375 (4.ª ronda) · videos en el almacenamiento del proyecto (precalculo/n1-enteros-*.mp4)
 - [ ] N2 Operaciones con signos
 - [ ] N3 Potenciación y radicación
 - [ ] N4 Jerarquía de las operaciones
