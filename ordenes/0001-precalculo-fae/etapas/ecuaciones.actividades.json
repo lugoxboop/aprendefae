@@ -5,8 +5,8 @@
     {
       "id": "h01",
       "titulo": "La balanza de los días",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-tdc5s7@832981cd"
     },
     {
       "id": "h02",
@@ -71,5 +71,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T20:07:28.618Z"
+  "actualizado": "2026-12-10T20:12:51.652Z"
 }
