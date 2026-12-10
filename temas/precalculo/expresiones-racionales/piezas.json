@@ -169,6 +169,31 @@
         "t3": "1/x + 1/x² → (x+1)/x²; solo",
         "t4": "1/(x−1) − 1/(x+1) → 2/((x−1)(x+1)); resta, solo"
       }
+    },
+    {
+      "id": "pc-fr-h08-igual-distinto",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Igual o distinto?",
+      "concepto": "precalculo/errores-racionales",
+      "subtema": "suma-resta",
+      "orden": 8,
+      "bases": [
+        "precalculo/suma-racional",
+        "precalculo/expresiones-equivalentes"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h08-igual-distinto.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "q1": "1/x + 1/y vs 1/(x+y): distintas (E-R6), siempre primera",
+        "q2": "(x+y)/5 vs x/5 + y/5: iguales",
+        "q3": "6/(x+y) vs 6/x + 6/y: distintas (E-R7)",
+        "q4": "1/x + 1/y vs (x+y)/(xy): iguales",
+        "q5": "(x+3)/3 vs x: distintas (E-R2)"
+      }
     }
   ]
 }

@@ -38,7 +38,7 @@
 | [x] | pc-fr-h05-menos-reparte | R5 | El menos que reparte | Escribir la resta; el menos cae sobre el paréntesis y voltea los signos | medio |
 | [x] | pc-fr-h06-denominador-comun | R6 | El denominador común | Construir el m. c. d. con fichas de factores y exponentes | medio |
 | [x] | pc-fr-h07-traductores | R7 | Los dos traductores | Escribir la suma; barras de avance por hora que se mueven con x | difícil |
-| [ ] | pc-fr-h08-igual-distinto | R8 | ¿Igual o distinto? | A-B-C (la única) + el gato prueba con números | fácil |
+| [x] | pc-fr-h08-igual-distinto | R8 | ¿Igual o distinto? | A-B-C (la única) + el gato prueba con números | fácil |
 | [ ] | pc-fr-h09-fraccion-compleja | R9 | El edificio de fracciones | Elegir método y escribir el resultado | difícil |
 | [ ] | pc-fr-h10-repaso | T1+F+T5 | Repaso de la cumbre | Escribir, tipos mezclados (Saber Pro) | medio |
 
@@ -144,3 +144,17 @@
   (B con rayas, no solo color; cada barra con su valor en texto).
 - **Ítems y retro:** ver `piezas.json`; típicos E-R5 en t1–t3 y E-R4 en t4.
   **Puntaje:** difícil, 50 FP × %.
+
+## h08 · ¿Igual o distinto? (spec) — la única de selección
+
+- **Ingenio:** dos tarjetas con un «?» en medio; se elige «Sí: dan lo mismo para todo
+  valor» o «No: con algún valor dan distinto». Al elegir, el «?» se vuelve «=» o «≠» y el gato
+  prueba dos pares de números. Tres atajos falsos del plan (E-R6, E-R7, E-R2) y dos
+  verdaderos, para que no se responda «siempre falso». q1 va primero; el resto y las
+  opciones, al azar. Respaldo: un contraejemplo basta (B2, plan R8).
+- **Contexto (26):** «En los pasillos de la cumbre, Teo oyó «atajos» para operar fracciones.
+  Antes de usarlos en el informe, el analista revisa si cada uno es cierto.» **Rol:** analista.
+  **Reto (6):** «¿Las dos expresiones son la misma?»
+- **Visual:** portada con Teo entre la nota adhesiva y la pantalla de proyección ilustradas;
+  en juego, la mesa con las dos tarjetas grandes y el signo; tabla del gato.
+- **Retro:** propia por ítem y por opción (10). **Puntaje:** fácil, 10 FP × %.
