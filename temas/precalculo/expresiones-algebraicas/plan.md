@@ -126,6 +126,11 @@ mismo color en las tres representaciones (señalización, Mayer).
 
 ## 8. Decisiones (reversibles, anotadas en la orden)
 
+0. **Se reutiliza el piloto #853, no se rehace:** B1 (la letra es un número; término y coeficiente) es la
+   base de A1; B2 (expresiones equivalentes, un contraejemplo basta) es la «prueba de equivalencia» de todo
+   el tema; B4 (potencias, producto de potencias) es el arranque de A6. Al construir se amplían esos
+   componentes; Erwin decide en la integración si quedan como piezas aparte o se funden.
+
 1. **Exponentes fraccionarios (A11) entran** aunque el sílabo solo dice «leyes de los exponentes»: Stewart
    los trata en la misma sección (§1.2) y Cálculo 1 los usa. Es una ficha corta, al final.
 2. La multiplicación de polinomios y los productos notables quedan para el tema 3; A9 solo deja la

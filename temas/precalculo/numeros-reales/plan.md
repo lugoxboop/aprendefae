@@ -129,6 +129,12 @@ Tres representaciones con el mismo color (concreto → dibujo → símbolo; Fyfe
 
 ## 8. Decisiones (reversibles, anotadas en la orden)
 
+0. **Lo que ya existe en el piloto #853 no se rehace, se reutiliza.** Las bases B0–B7 de factorización
+   tocan ideas de este tema: B5 (por qué menos por menos da más) es la mitad del PyR de N2; B7 (factores
+   de un número, rectángulos con 12 baldosas) es el arranque de N6 y N7; B3 (distributiva como rectángulo
+   partido) es la escena de N14. Al construir, se parte de esos componentes y se amplían; Erwin decide en la
+   integración si B5, B7 y B3 quedan como piezas propias o se funden con N2, N7 y N14.
+
 1. Divisibilidad, primos, M. C. D. y m. c. m. se rastrean a Gobran (Stewart no los trata); notación del
    profesor «M. C. D.» y «m. c. m.».
 2. Leyes de los exponentes **no** entran aquí (son del tema 2, sesión 8): N3 solo da el significado de
