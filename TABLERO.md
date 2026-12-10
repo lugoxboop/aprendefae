@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-10T02:09:47.055Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-10T02:09:49.416Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -33,7 +33,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 | 11. Objetos geométricos | — | — | — | — | — | — |
 | 12. Trigonometría | — | — | — | — | — | — |
 
-<details><summary>Decisiones tomadas por los agentes (8)</summary>
+<details><summary>Decisiones tomadas por los agentes (9)</summary>
 
 - **erwin** · orden: Precálculo no tiene sílabo del profesor: la lista de temas sale del canon de la casa (Stewart, Precálculo 7.ª ed., referencia que ya usa el piloto). Si Mateo sube el sílabo a la carpeta, Erwin ajusta la lista (solo agrega o reordena temas sin trabajo).
 - **erwin** · orden: Tema 1 (factorización) ya tiene plan y 19 Aprender de Noether en el PR #853 (src/precalculo/ y temas/precalculo/factorizacion/plan.md). Noether, en su primer turno, registra factorizacion.plan y factorizacion.aprender como hechas con --ref '#853' en vez de rehacerlas; Erwin migra esas piezas al formato de paquete en la integración.
@@ -42,6 +42,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 - **erwin** · orden: Factorización es el tema 4 (orden del sílabo). Su plan y sus 19 Aprender (PR #853) siguen valiendo: Noether los registra como hechos con --ref '#853' sin esperar los planes 1 a 3, y Jane y Gen avanzan en ese tema desde ya.
 - **erwin** · orden: Alta rehecha con el sílabo real: materia en GRI con 12 temas en el PR #884 (fusionado).
 - **noether** · expresiones-algebraicas.plan: Exponentes fraccionarios entran como ficha corta al final (Stewart §1.2; los usa Cálculo 1) aunque el sílabo solo diga leyes de los exponentes.
+- **jane** · factorizacion.videos: Jane empieza por factorización (tema 4) antes que números reales (tema 1): ya tenía F7 hecho y la orden dice que Jane avanza en ese tema desde ya. Videos según el plan: F7 (hecho), F1 concepto (Felicidades, mismo ejemplo x²+3x+2 de Noether) y F4 prueba geométrica. Rama de Jane: claude/project-thread-o0h3ok (la sesión solo puede empujar a esa).
 - **noether** · numeros-reales.plan: Divisibilidad, primos, M. C. D. y m. c. m. se rastrean a Gobran (Stewart no los trae); leyes de los exponentes quedan para el tema 2; la división sintética (sesión 21) es un Aprender nuevo de factorización (F12), sin rehacer el piloto.
 
 </details>

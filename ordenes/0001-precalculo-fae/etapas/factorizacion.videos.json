@@ -21,7 +21,12 @@
       "ref": null
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-10T02:09:49.415Z",
+      "texto": "Jane empieza por factorización (tema 4) antes que números reales (tema 1): ya tenía F7 hecho y la orden dice que Jane avanza en ese tema desde ya. Videos según el plan: F7 (hecho), F1 concepto (Felicidades, mismo ejemplo x²+3x+2 de Noether) y F4 prueba geométrica. Rama de Jane: claude/project-thread-o0h3ok (la sesión solo puede empujar a esa)."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T02:09:47.054Z"
+  "actualizado": "2026-12-10T02:09:49.415Z"
 }
