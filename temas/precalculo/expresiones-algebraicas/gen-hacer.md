@@ -34,7 +34,7 @@
 | | Id | Idea | Nombre | Mecánica | Dific. |
 |---|---|---|---|---|---|
 | [x] | pc-ea-h01-cuanto-cuesta | A2 | ¿Cuánto cuesta la misión? | Los números caen al hueco con paréntesis; escribir el valor | fácil |
-| [ ] | pc-ea-h02-receta | A1–A3 | La receta del presupuesto | Tocar y clasificar piezas; sellar polinomio sí/no y grado | fácil |
+| [x] | pc-ea-h02-receta | A1–A3 | La receta del presupuesto | Tocar y clasificar piezas; sellar polinomio sí/no y grado | fácil |
 | [ ] | pc-ea-h03-semejantes | A4 | Junta los semejantes | Llevar términos a su bandeja; fichas que se apilan | fácil |
 | [ ] | pc-ea-h04-resta-presupuestos | A5 | Suma y resta los presupuestos | Escribir el polinomio (revisor por equivalencia) | medio |
 | [ ] | pc-ea-h05-resta-pasante | A5 | La resta del pasante | Tocar los términos mal restados (E-A5) | medio |
@@ -61,3 +61,21 @@
   e2 −x², x=−3 → −9 (E-A2) · e3 −x²+2x, x=−3 → −15. Retro propia por error típico (olvidar los
   fijos, cambiar d y p, elevar 2·5, el menos de afuera).
 - **Puntaje:** fácil, 10 FP × % al primer intento.
+
+## h02 · La receta del presupuesto (spec)
+
+- **Ingenio:** la receta se desarma en piezas; tocar una pieza y luego su bandeja
+  (coeficiente / variable / constante) la hace volar ahí. Ronda 2: 4x² − x + 7 (el −1 escondido).
+  Parte 2: sellar tarjetas para la carpeta «Polinomios» y, si lo son, tocar su grado.
+  Respaldo: conceptos por ejemplos y contraejemplos; retro inmediata por toque.
+- **Contexto (17):** «Teo archiva las fórmulas de costos. Antes, hay que saber de qué piezas
+  está hecha cada una.» **Rol:** analista de presupuestos.
+- **Reto (9):** «Lleva cada pieza de la fórmula a su bandeja.» · «Toca una pieza y luego su
+  bandeja.» (8) · «¿Va a la carpeta «Polinomios»?» (5) · «¿De qué grado es?» (4)
+- **Visual:** portada con Teo entre la carpeta y el sello de goma ilustrados; hoja de la receta;
+  tres bandejas grandes con nombre y pista escrita; tarjeta de papel que recibe el sello
+  («POLINOMIO» / «NO ES POLINOMIO», texto, no solo color).
+- **Ítems:** k1 850d + 1 200p + 3 000 · k2 4x² − x + 7 · p1 5x² (2) · p2 x⁻¹ + 2 (no) · p3 x⁵ + 2x (5;
+  trampa «2 términos») · p4 √x + 1 (no) · p5 2x⁴ − x + 9 (4) · p6 3/x (no). Retro propia por bandeja
+  y por grado equivocado, sin regalar el número.
+- **Puntaje:** fácil, 10 FP × % de ítems sin error.

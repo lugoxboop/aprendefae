@@ -46,6 +46,33 @@
         "e2": "−x² con x=−3 → −9 (E-A2)",
         "e3": "−x²+2x con x=−3 → −15"
       }
+    },
+    {
+      "id": "pc-ea-h02-receta",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "La receta del presupuesto",
+      "concepto": "precalculo/polinomio",
+      "subtema": "expresiones",
+      "orden": 2,
+      "bases": [
+        "precalculo/expresion-algebraica"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h02-receta.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "k1": "Clasificar las piezas de 850d + 1 200p + 3 000",
+        "k2": "Clasificar las piezas de 4x² − x + 7 (coeficiente −1)",
+        "p1": "5x²: polinomio de grado 2",
+        "p2": "x⁻¹ + 2: no es polinomio",
+        "p3": "x⁵ + 2x: grado 5 (no 2 términos)",
+        "p4": "√x + 1: no es polinomio",
+        "p5": "2x⁴ − x + 9: grado 4",
+        "p6": "3/x: no es polinomio"
+      }
     }
   ]
 }
