@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-10T12:12:09.018Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-10T12:12:11.657Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -26,9 +26,9 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 | 4. Factorización | ✅ | ✅ | ✅ | ✅ | ▶ | — |
 | 5. Fracciones algebraicas | ✅ | ▶ | ▶ | ▶ | — | — |
 | 6. Ecuaciones | ✅ | ▶ | ▶ | ▶ | — | — |
-| 7. Razones, proporciones y porcentajes | ✅ | — | ▶ | ▶ | — | — |
-| 8. Intervalos y desigualdades | 🔧 1/1 | — | — | — | — | — |
-| 9. Rectas y función lineal | — | — | — | — | — | — |
+| 7. Razones, proporciones y porcentajes | ✅ | ▶ | ▶ | ▶ | — | — |
+| 8. Intervalos y desigualdades | ✅ | — | ▶ | ▶ | — | — |
+| 9. Rectas y función lineal | ▶ | — | — | — | — | — |
 | 10. Función cuadrática | — | — | — | — | — | — |
 | 11. Objetos geométricos | — | — | — | — | — | — |
 | 12. Trigonometría | — | — | — | — | — | — |
