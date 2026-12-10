@@ -27,7 +27,7 @@ import { Tex, Pizarra, Sello, Medida, COL, c } from "../pc/mate.jsx";
 import DATOS from "./tiempos.json";
 
 /* reto después de la escena 7 → su pausa va en extra[7] */
-const T = crearTiempo(DATOS, { extra: [0.2, 0.3, 0.3, 0.3, 0.3, 0.3, 0.3, RETO_S + 0.5, 0.3, 0.35, 0.3, 0.3], cola: 1.9 });
+const T = crearTiempo(DATOS, { extra: [0.2, 0.3, 0.3, 0.3, 0.3, 0.3, 0.3, RETO_S + 0.5, 0.3, 0.35, 0.3, 0.3], cola: 2.4 });
 const { E, W } = T;
 const M = {
   fraccion1: W(1, "fracción,"), verdad: W(1, "¿verdad?"), diagonal1: W(1, "diagonal,"), no1: W(1, "no."),
@@ -45,7 +45,7 @@ const M = {
 };
 const RETO = { t0: E(7) + 0.15, a: "Sí, con más cifras", b: "Nunca", gana: "b", y: 620, pregunta: "¿Llegas exacto a 2?" };
 const FIN = T.DURACION_S;
-const VUELTA = FIN - 1.7;
+const VUELTA = FIN - 2.0;
 
 /* ── Geometría de las baldosas (px del cuadro): lado 1 = 250 px ── */
 const U = 250;
@@ -155,8 +155,8 @@ function Uno({ t }) {
   </>);
 
   /* ── la pizarra ── */
-  const nCif = Math.floor(clamp01((t - M.nunca - 0.2) / 4.6) * 18);
-  const raiz2 = `\\sqrt{2}=1{,}${CIFRAS.slice(0, Math.max(5, Math.min(18, nCif)))}\\ldots`;
+  const nCif = Math.floor(clamp01((t - M.nunca - 0.2) / 4.6) * 13);
+  const raiz2 = `\\sqrt{2}=1{,}${CIFRAS.slice(0, Math.max(5, Math.min(13, nCif)))}\\ldots`;
   const piz = (
     <Pizarra x={50} y={96} w={980} h={560} marco={enError ? COL.error : undefined}>
       <Tex x={490} y={210} tex={`${c("lin", "d")}=\\dfrac{?}{?}`} tam={110} p={sale(M.teo2 - 0.2) + (t > VUELTA ? final : 0)} />
@@ -169,7 +169,7 @@ function Uno({ t }) {
       <Tex x={490} y={330} tex={`1{,}414^2=1{,}999396`} tam={88} p={rampa(t, M.uno7 - 0.1, 0.35) * sale(M.nunca - 0.3)} />
       <Sello x={790} y={410} bien={false} txt="casi" p={rampa(t, M.casi - 0.3, 0.3) * sale(M.nunca - 0.3)} tam={38} giro={-4} />
       {/* nunca: cifras sin fin */}
-      <Tex x={490} y={190} tex={raiz2} tam={nCif > 12 ? 58 : 66} p={rampa(t, M.nunca - 0.1, 0.3) * sale(M.ojo - 0.3)} />
+      <Tex x={490} y={190} tex={raiz2} tam={62} p={rampa(t, M.nunca - 0.1, 0.3) * sale(M.ojo - 0.3)} />
       <Sello x={490} y={320} bien={false} txt="sin fin y sin repetirse" p={rampa(t, M.repetirse - 0.5, 0.3) * sale(M.felic - 0.3)} tam={40} giro={-2} />
       <Tex x={490} y={440} tex={`${c("lin", "\\sqrt{2}")}\\neq\\dfrac{a}{b}`} tam={84} p={rampa(t, M.ninguna - 0.2, 0.35) * sale(M.felic - 0.3)} />
       <Tex x={490} y={380} tex={`\\text{decimal infinito}\\;\\textbf{no}\\;\\text{periódico}`} tam={54} p={rampa(t, M.decimal9 - 0.1, 0.35) * sale(M.ojo - 0.3)} />
@@ -178,7 +178,7 @@ function Uno({ t }) {
       <Sello x={490} y={260} bien txt="se repite: racional" p={rampa(t, M.repite - 0.3, 0.3) * sale(M.ahora - 0.3)} tam={40} giro={-2} />
       <Tex x={490} y={360} tex={`\\pi=3{,}14159\\ldots`} tam={66} p={rampa(t, M.pi - 0.2, 0.35) * sale(M.ahora - 0.3)} />
       <Tex x={490} y={450} tex={`\\tfrac{22}{7}=3{,}\\textcolor{${COL.error}}{\\overline{142857}}`} tam={66} p={rampa(t, M.veintidos - 0.1, 0.35) * sale(M.ahora - 0.3)} />
-      <Sello x={830} y={500} bien={false} txt="≠ π" p={rampa(t, M.acerca - 0.6, 0.3) * sale(M.ahora - 0.3)} tam={40} giro={5} />
+      <Sello x={860} y={360} bien={false} txt="≠ π" p={rampa(t, M.acerca - 0.6, 0.3) * sale(M.ahora - 0.3)} tam={40} giro={5} />
       {/* te toca */}
       <Tex x={490} y={210} tex={`\\sqrt{4}\\quad \\sqrt{5}\\quad 0{,}25\\quad \\pi`} tam={92} p={rampa(t, M.ahora - 0.1, 0.4) * sale(VUELTA)} />
       <Sello x={490} y={380} bien txt="te toca: ¿cuáles son irracionales?" p={rampa(t, M.ahora, 0.3) * sale(VUELTA)} tam={40} giro={-2} />

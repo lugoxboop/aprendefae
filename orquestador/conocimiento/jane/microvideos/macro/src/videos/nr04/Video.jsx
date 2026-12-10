@@ -167,7 +167,7 @@ function Uno({ t }) {
       <Tex x={LCX} y={340} tex={"\\overrightarrow{\\;12\\div 3\\cdot 2\\;}"} tam={84} p={rampa(t, M.senal, 0.35) * (1 - rampa(t, M.ahora10 - 0.3, 0.3))} />
       <Sello x={LCX} y={470} bien txt="mismo rango: gana la izquierda" p={rampa(t, M.izq9 - 0.3, 0.3) * (1 - rampa(t, M.ahora10 - 0.3, 0.3))} tam={40} giro={-2} />
       {/* te toca */}
-      <Tex x={LCX} y={LCY + 20} tex={"30-6\\div 2\\cdot 3+2^2=\\;?"} tam={80} p={rampa(t, M.calcula - 0.3, 0.4) * (1 - rampa(t, VUELTA, 0.25))} />
+      <Tex x={LCX} y={LCY + 20} tex={"30-6\\div 2\\cdot 3+2^2=\\;?"} tam={64} p={rampa(t, M.calcula - 0.3, 0.4) * (1 - rampa(t, VUELTA, 0.25))} />
       <Sello x={LCX} y={400} bien txt="te toca" p={rampa(t, M.ahora10 - 0.1, 0.3) * (1 - final)} tam={46} giro={-2} />
     </Pizarra>
   );
@@ -182,8 +182,8 @@ function Uno({ t }) {
   const levantaLia = pulso(t, M.veintisiete1 - 0.3, 1.2);
   return (
     <EscenaV3 cam={cam} mundo="despacho" t={t} dx={g.dx} dy={g.dy}>
-      {piz}
       <Escalera t={t} />
+      {piz}
       <Tarjeta x={200} y={1080 - 40 * levantaTeo} txt="21" p={tarjetas} bien={juzga} giro={-4} />
       <Tarjeta x={880} y={1080 - 40 * levantaLia} txt="27" p={tarjLia} mal={juzga} giro={4} />
       <Chispas x={200} y={1080} t={t} t0={M.teo8} color={COL.bien} r={180} />
