@@ -201,6 +201,30 @@
         "t4": "x²−7x+10: b negativo, los dos negativos",
         "t5": "x²−x−12: los dos signos en juego"
       }
+    },
+    {
+      "id": "pc-fac-h08-metodo-ac",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Método ac, de la mano a solo",
+      "concepto": "precalculo/trinomio-x2-bx-c",
+      "subtema": "trinomios",
+      "orden": 8,
+      "bases": [
+        "precalculo/trinomio-x2-bx-c",
+        "precalculo/factor-comun"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h08-metodo-ac.jsx",
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "a1": "2x²+7x+3: ejemplo completo, solo el resultado (E-F7)",
+        "a2": "3x²+10x+8: el par y el resultado",
+        "a3": "2x²+5x−3: a·c, el par y el resultado (c negativo)",
+        "a4": "6x²+x−2: solo, sin pasos"
+      }
     }
   ]
 }

@@ -37,7 +37,7 @@
 | [x] | pc-fac-h05-cual-patron | F4/F5 | ¿Qué patrón es? | A-B-C-D con revelado animado (la única) | medio |
 | [x] | pc-fac-h06-piso-cuadrado | F5 | El piso cuadrado | Completar el piso (x+a)²: faltan las franjas 2ab | medio |
 | [x] | pc-fac-h07-par-que-cuadra | F6 | El par que cuadra | Simulador: dos ruedas de divisores | medio |
-| [ ] | pc-fac-h08-metodo-ac | F7 | Método ac, de la mano a solo | Ejemplos que se retiran (4 pasos) | difícil |
+| [x] | pc-fac-h08-metodo-ac | F7 | Método ac, de la mano a solo | Ejemplos que se retiran (4 pasos) | difícil |
 | [ ] | pc-fac-h09-hasta-el-fondo | F9 | Hasta el fondo | Microdesafíos encadenados | difícil |
 | [ ] | pc-fac-h10-producto-cero | F10 | La balanza en cero | Escribir soluciones; E-g, E-h | difícil |
 | [ ] | pc-fac-h11-se-cancela | F11 | ¿Se puede cancelar? | Tocar lo cancelable; E-f | difícil |
@@ -154,3 +154,20 @@
 - **Reto (9):** «Gira las ruedas hasta encontrar el par que cuadra.»
 - **Etiquetas:** x²+5x+6 · x²+7x+12 · x²+x−6 · x²−7x+10 · x²−x−12. **Puntaje:** medio, 25 FP × %.
 - La retro sube sola por encima de la barra fija (`RetroTT` en el taller común).
+
+## h08 · Método ac, de la mano a solo (spec)
+
+- **Ingenio:** ejemplos que se retiran (M4; Renkl y Atkinson) en cuatro etiquetas:
+  2x²+7x+3 (el ejemplo del video de Jane, completo salvo el resultado, con una
+  autoexplicación «¿por qué 1 y 6?», Chi 1989) → 3x²+10x+8 (faltan par y
+  resultado) → 2x²+5x−3 (faltan a·c, par y resultado) → 6x²+x−2 (solo). Mismas
+  palabras del video: «multiplicamos a·c», «partimos 7x en x + 6x», «agrupamos»,
+  «comprobar». El par se busca con las ruedas de h07 (transferencia). Detecta
+  E-F7 («tus factores dan x², no 2x²: ¿dónde quedó el 2?»), a + c en vez de a·c,
+  y el par que multiplica c en vez de a·c. Con términos positivos el resultado se
+  ve como piso (2x+1)(x+3).
+- **Contexto (21):** «Llegan etiquetas con un número delante de x². Teo usa el método
+  ac: multiplica a·c, parte bx en dos y agrupa.» **Rol:** inspector.
+- **Reto (8):** «Completa los pasos que faltan del método ac.»
+- **Concepto:** `precalculo/trinomio-x2-bx-c` hasta que el mapa tenga el de ax²+bx+c.
+- **Puntaje:** difícil, 50 FP × % de etiquetas limpias.
