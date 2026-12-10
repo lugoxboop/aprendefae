@@ -1,0 +1,18 @@
+{
+  "id": "0004-calculo-1-gri",
+  "n": 4,
+  "materia": "calculo-1",
+  "nombre": "Cálculo 1",
+  "facultad": "gri",
+  "estado": "nueva",
+  "llegada": "2026-12-10T01:46:15Z",
+  "issue": null,
+  "temas": [],
+  "decisiones": [],
+  "origen": {
+    "tipo": "drive",
+    "carpeta": "1paPoO5HCGpVsAW5YsBsXq3CPLACwvZQ3",
+    "titulo": "Calculo 1- Gobierno y relaciones",
+    "url": "https://drive.google.com/drive/folders/1paPoO5HCGpVsAW5YsBsXq3CPLACwvZQ3"
+  }
+}
