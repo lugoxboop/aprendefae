@@ -47,8 +47,8 @@
     {
       "id": "pc-po-h08-division-larga",
       "titulo": "Completa la división larga",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-eauv4j@881e1d4a"
     },
     {
       "id": "pc-po-h09-esta-bien",
@@ -65,5 +65,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T16:21:29.249Z"
+  "actualizado": "2026-12-10T16:25:04.630Z"
 }
