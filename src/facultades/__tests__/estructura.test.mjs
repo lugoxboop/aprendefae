@@ -22,7 +22,7 @@ test("una materia dice a qué facultades sirve; lo viejo es de la FAE", () => {
 
 test("cada inicio ve lo suyo y lo transversal (con el equipo)", () => {
   assert.deepEqual(materiasDeFacultad("gri", true).map((m) => m.id).sort(), ["calculo-1", "fundamentos", "precalculo"]);
-  assert.deepEqual(materiasDeFacultad("fae", true).map((m) => m.id).sort(), ["fundamentos"]);
+  assert.deepEqual(materiasDeFacultad("fae", true).map((m) => m.id).sort(), ["fundamentos", "prospectiva"], "Mateo, 10-dic: Prospectiva es de Administración");
   assert.deepEqual(materiasDeFacultad("gri", false), [], "en preparación: un estudiante no ve nada todavía");
 });
 
