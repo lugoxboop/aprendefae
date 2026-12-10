@@ -9,7 +9,12 @@
       "ref": "claude/project-thread-mzbclp@aeac2f5d"
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-10T12:12:09.017Z",
+      "texto": "Valor absoluto y desigualdades racionales no entran (el sílabo nombra solo lineales y cuadráticas); operaciones entre intervalos = unión e intersección; la parábola se usa en D10 solo como dibujo del signo. Sin balanza: el espejo en 0 explica por qué se voltea."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T12:12:06.371Z"
+  "actualizado": "2026-12-10T12:12:09.017Z"
 }
