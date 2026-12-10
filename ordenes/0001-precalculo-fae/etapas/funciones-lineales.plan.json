@@ -9,7 +9,12 @@
       "ref": "claude/project-thread-ip3qvu@12191c3d"
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-10T14:12:52.521Z",
+      "texto": "Sistemas: sustitución, igualación y eliminación (Cramer no entra). Funciones: definición, notación, dominio y rango, gráfica y recta vertical (composición, inversa y transformaciones no entran). Distancia y punto medio no entran. PR #893."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T14:12:50.027Z"
+  "actualizado": "2026-12-10T14:12:52.522Z"
 }
