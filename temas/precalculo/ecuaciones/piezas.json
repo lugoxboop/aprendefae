@@ -148,6 +148,31 @@
         "p4": "x² + 2x = 8 → −4 y 2, sin error",
         "p5": "2x² = 10x; la línea 2 divide entre x (E-Q5) → 0 y 5"
       }
+    },
+    {
+      "id": "pc-ec-h06-esquina-que-falta",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "La esquina que falta",
+      "concepto": "precalculo/completar-cuadrado",
+      "subtema": "cuadraticas",
+      "orden": 6,
+      "bases": [
+        "precalculo/cuadrado-binomio",
+        "precalculo/resolver-ecuacion",
+        "precalculo/formula-cuadratica"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h06-esquina-que-falta.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "c1": "x² + 6x = 16: esquina 3 × 3, (x + 3)² = 25 → 2 y −8 (con los pasos)",
+        "c2": "x² + 4x = 12: esquina 2 × 2 → 2 y −6",
+        "c3": "x² + 10x = −9: esquina 5 × 5 → −1 y −9",
+        "c4": "2x² + 3x − 2 = 0 con la fórmula → 1/2 y −2 (típicos E-Q7 y signo de −b)"
+      }
     }
   ]
 }

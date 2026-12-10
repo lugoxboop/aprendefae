@@ -43,7 +43,7 @@
 | [x] | pc-ec-h04-que-tasa | Q5 | ¿Qué tasa hace falta? | Despejar la letra pedida y escribir el número | medio |
 | [x] | (enlace) pc-fac-h10-producto-cero | Q6 | La balanza en cero | Ya construida en el piloto | — |
 | [x] | pc-ec-h05-soluciones-perdidas | Q6–Q7 | Las soluciones perdidas | Tocar la línea mala (E-Q4, E-Q5, E-Q6) y escribir todas las soluciones | medio |
-| [ ] | pc-ec-h06-esquina-que-falta | Q8–Q9 | La esquina que falta | Completar el cuadrado con el modelo de área; luego la fórmula | medio |
+| [x] | pc-ec-h06-esquina-que-falta | Q8–Q9 | La esquina que falta | Completar el cuadrado con el modelo de área; luego la fórmula | medio |
 | [ ] | pc-ec-h07-cuantas-soluciones | Q10 | ¿Cuántas soluciones? | Escribir el discriminante, decidir y ver la parábola | fácil |
 | [ ] | pc-ec-h08-elige-metodo | Q11 | Elige el método | Elegir método y resolver, mezclado | difícil |
 | [ ] | pc-ec-h09-sirve-solucion | Q12 | ¿Sirve esa solución? | Tocar las soluciones que se descartan; el gato prueba | medio |
@@ -133,3 +133,21 @@
   en juego, la libreta y la tabla de la balanza con el panda.
 - **Retro:** por línea, por solución que falta o sobra (`falta`/`sobra`) y el típico de la
   libreta. **Puntaje:** medio, 25 FP × %.
+
+## h06 · La esquina que falta (spec)
+
+- **Ingenio:** Teo embaldosa los salones. x² + bx es un piso: cuadrado x² (violeta) y dos tiras
+  de b/2 por x (cian). El analista elige la esquina con − n + y la pone: solo la de b/2 × b/2
+  cierra («queda un hueco» / «se sale», con texto); entonces el piso se enmarca «✓ un cuadrado
+  de lado x + 3», cae la ficha rosa «+ 9 a los dos lados» y aparecen los pasos. Luego se
+  escriben **todas** las soluciones (el ±, E-Q6). c4 pasa a la fórmula (a = 2), presentada como
+  lo que sale de completar el cuadrado (Q9); típicos E-Q7 y signo de −b. Modelo de área exacto
+  a mano (medidas). Retirada: c1 con los dos pasos, c2 uno, c3 ninguno.
+  Respaldo: representación concreta → simbólica (Mayer); Renkl y Atkinson (2003).
+- **Contexto (28):** «Teo embaldosa los salones de la cumbre. x² + 6x = 16 es un piso: un
+  cuadrado y dos tiras. Le falta una esquina para ser un cuadrado completo.» **Rol:** analista.
+  **Reto (8):** «Completa el cuadrado y halla todos los x.» · En juego: «¿De qué tamaño es la
+  esquina?» (7) · «Escribe todas las soluciones.» (4)
+- **Visual:** portada con Teo entre el patio cuadriculado y la regla ilustrados; en juego, la
+  hoja con el modelo de área a lo ancho (≈ 300 px) y la ficha de la fórmula en c4.
+- **Puntaje:** medio, 25 FP × % (cuenta si la esquina y las soluciones salen al primer intento).
