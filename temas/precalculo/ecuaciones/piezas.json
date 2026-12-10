@@ -227,6 +227,32 @@
         "e5": "x² = 5x → factorizar: 0 y 5",
         "e6": "4x² = 9 → raíz o factorizar: 3/2 y −3/2"
       }
+    },
+    {
+      "id": "pc-ec-h09-sirve-solucion",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Sirve esa solución?",
+      "concepto": "precalculo/ecuacion-racional",
+      "subtema": "aplicaciones",
+      "orden": 9,
+      "bases": [
+        "precalculo/expresion-racional",
+        "precalculo/lineal-con-fracciones",
+        "precalculo/producto-cero"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h09-sirve-solucion.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "s1": "x/(x − 3) = 3/(x − 3) + 2 → candidato 3 se descarta: sin solución",
+        "s2": "1/x + 1/2 = 3/4 → 4 sirve",
+        "s3": "x²/(x − 1) = 1/(x − 1) → 1 se descarta, queda −1",
+        "s4": "2x/(x − 1) − 2/(x − 1) = x → 1 se descarta, queda 2",
+        "s5": "6/(x + 2) = x − 3 → 4 y −3 sirven"
+      }
     }
   ]
 }

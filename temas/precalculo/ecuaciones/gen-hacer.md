@@ -49,7 +49,7 @@
 | [x] | pc-ec-h06-esquina-que-falta | Q8–Q9 | La esquina que falta | Completar el cuadrado con el modelo de área; luego la fórmula | medio |
 | [x] | pc-ec-h07-cuantas-soluciones | Q10 | ¿Cuántas soluciones? | Escribir el discriminante, decidir y ver la parábola | fácil |
 | [x] | pc-ec-h08-elige-metodo | Q11 | Elige el método | Elegir método y resolver, mezclado | difícil |
-| [ ] | pc-ec-h09-sirve-solucion | Q12 | ¿Sirve esa solución? | Tocar las soluciones que se descartan; el gato prueba | medio |
+| [x] | pc-ec-h09-sirve-solucion | Q12 | ¿Sirve esa solución? | Tocar las soluciones que se descartan; el gato prueba | medio |
 | [ ] | pc-ec-h10-plantea-resuelve | Q13 | Plantea y resuelve | Armar la ecuación con fichas y responder en el contexto | difícil |
 | [ ] | pc-ec-h11-repaso-salon | T4–T6 | Repaso del salón | Escribir las soluciones, tipos mezclados | medio |
 
@@ -185,3 +185,18 @@
   **Rol:** analista. **Reto (9):** «Elige el método más corto y halla todos los x.»
 - **Retro:** por ítem y método (24) + falta/típicos. **Puntaje:** difícil, 50 FP × % (cuenta si
   el método es un atajo y las soluciones salen al primer intento; el método queda en el detalle).
+
+## h09 · ¿Sirve esa solución? (spec)
+
+- **Ingenio:** la hoja muestra la ecuación, la ficha rosa «× (denominador) a los dos lados» y lo
+  que quedó. Los candidatos del pasante cuelgan como pesas; se tocan las que se descartan
+  (quedan tachadas, punteadas y con «se descarta»: no solo color) o «Todas sirven». Al cerrar,
+  aparece la restricción «x ≠ …» con marco ámbar y rótulo (T5 R1, nunca coral), y el gato prueba
+  cada candidato en la original: «÷ 0 → no existe» o los dos lados en números; debajo, la
+  solución final o «No tiene solución». s2 y s5 no descartan nada. s1 primero, el resto al azar.
+  Respaldo: comprobación como hábito (plan Q12); refutación con números.
+- **Contexto (28):** «El pasante resolvió ecuaciones con x en el denominador: multiplicó por el
+  denominador y halló candidatos. Pero un x que hace 0 un denominador no sirve.» **Rol:**
+  analista. **Reto (5):** «Toca los candidatos que se descartan.»
+- **Retro:** por candidato mal descartado y por «todas sirven» cuando no; tras 2 fallos se
+  muestra la respuesta. **Puntaje:** medio, 25 FP × %.
