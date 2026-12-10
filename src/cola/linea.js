@@ -85,6 +85,23 @@ export function ordenActiva(ordenes) {
 }
 
 /*
+ * Las órdenes en las que se trabaja ahora: la de la línea y, además, las que
+ * Erwin marcó `"paralela": true` (Mateo, 10-dic: Cálculo 1 avanza en paralelo
+ * a Precálculo en todo lo que no necesita voz). Por número de llegada.
+ */
+export function ordenesEnTrabajo(ordenes) {
+  const linea = ordenActiva(ordenes);
+  return [...ordenes]
+    .filter((o) => ACTIVA.has(o.estado) && (o === linea || o.id === linea?.id || o.paralela === true))
+    .sort((a, b) => a.n - b.n);
+}
+
+/* Etapas en pausa en una orden (`"pausa": ["videos"]`): nadie las toma, y
+ * las que dependen de ellas (integrar) no las esperan. Se retoman quitando la
+ * pausa; lo integrado sin ellas se completa después. */
+export const enPausa = (orden, k) => (orden.pausa ?? []).includes(partirClave(k).etapa);
+
+/*
  * Lo que le toca a `agente` en la orden: etapas suyas, no hechas, no
  * bloqueadas, con requisitos cumplidos. Primero lo que ya empezó (para
  * retomar en la primera casilla sin marcar), luego por tema y etapa.
@@ -96,9 +113,9 @@ export function pendientesDe(agente, orden, etapas) {
     const { tema, etapa } = partirClave(k);
     if (ETAPA[etapa].dueno !== agente) continue;
     const et = etapas[k];
-    if (hecha(et) || et?.estado === "bloqueada") continue;
+    if (hecha(et) || et?.estado === "bloqueada" || enPausa(orden, k)) continue;
     const i = tema == null ? null : temas.indexOf(tema);
-    if (!requisitos(orden, etapa, i).every((r) => hecha(etapas[r]))) continue;
+    if (!requisitos(orden, etapa, i).every((r) => hecha(etapas[r]) || enPausa(orden, r))) continue;
     out.push({ clave: k, tema, etapa, i, etapaDatos: et ?? null });
   }
   const pos = (x) => (x.etapaDatos?.estado === "en-curso" ? 0 : 1);
@@ -198,7 +215,7 @@ export function tablero(datos, { generado = ahora() } = {}) {
   }
   L.push("| # | Materia | Facultad | Estado | Llegada |", "|---|---|---|---|---|");
   for (const o of [...ordenes].sort((a, b) => a.n - b.n)) {
-    const marca = activa && o.id === activa.id ? " ← en la línea" : "";
+    const marca = activa && o.id === activa.id ? " ← en la línea" : (o.paralela && ACTIVA.has(o.estado) ? " ← en paralelo" : "");
     L.push(`| ${o.n} | ${o.nombre} | ${o.facultad} | ${ESTADO_ORDEN_TXT[o.estado] ?? o.estado}${marca} | ${(o.llegada ?? "").slice(0, 10)} |`);
   }
   for (const { orden: o, etapas } of [...datos].sort((a, b) => a.orden.n - b.orden.n)) {
@@ -229,22 +246,29 @@ export function tablero(datos, { generado = ahora() } = {}) {
   return L.join("\n") + "\n";
 }
 
-/* Resumen de una línea para el turno de un agente. */
+/* Resumen para el turno de un agente: la orden de la línea y las paralelas. */
 export function resumenTurno(agente, datos) {
-  const activa = ordenActiva(datos.map((d) => d.orden));
-  if (!activa) return { hay: false, lineas: [`NADA ${agente}: no hay orden activa en la cola`] };
-  const { etapas } = datos.find((d) => d.orden.id === activa.id);
-  const p = pendientesDe(agente, activa, etapas);
-  if (!p.length) return { hay: false, lineas: [`NADA ${agente}: nada en tu etapa en ${activa.id}`] };
-  const lineas = [`TRABAJO ${agente} · orden ${activa.id} (${activa.nombre} — ${activa.facultad})`];
-  if (activa.origen?.carpeta) lineas.push(`material: carpeta de Drive ${activa.origen.carpeta} (léela con el conector de Google Drive; NUNCA al repo)`);
-  for (const x of p) {
-    const et = x.etapaDatos;
-    const sig = primeraSinMarcar(et);
-    const estado = et?.estado === "en-curso" ? `retoma en «${sig?.id ?? "cerrar la etapa"}» (${piezasHechas(et)}/${et.piezas.length})` : "por empezar";
-    lineas.push(`- ${x.clave} · ${ETAPA[x.etapa].nombre} · ${estado}`);
+  const enTrabajo = ordenesEnTrabajo(datos.map((d) => d.orden));
+  if (!enTrabajo.length) return { hay: false, lineas: [`NADA ${agente}: no hay orden activa en la cola`] };
+  const lineas = [];
+  let primera = null;
+  for (const activa of enTrabajo) {
+    const { etapas } = datos.find((d) => d.orden.id === activa.id);
+    const p = pendientesDe(agente, activa, etapas);
+    if (!p.length) continue;
+    if (!primera) primera = { activa, pendientes: p };
+    lineas.push(`TRABAJO ${agente} · orden ${activa.id} (${activa.nombre} — ${activa.facultad})${activa.paralela ? " · en paralelo" : ""}`);
+    if (activa.origen?.carpeta) lineas.push(`material: carpeta de Drive ${activa.origen.carpeta} (léela con el conector de Google Drive; NUNCA al repo)`);
+    if (activa.pausa?.length) lineas.push(`en pausa en esta orden (no las tomes): ${activa.pausa.join(", ")}`);
+    for (const x of p) {
+      const et = x.etapaDatos;
+      const sig = primeraSinMarcar(et);
+      const estado = et?.estado === "en-curso" ? `retoma en «${sig?.id ?? "cerrar la etapa"}» (${piezasHechas(et)}/${et.piezas.length})` : "por empezar";
+      lineas.push(`- ${x.clave} · ${ETAPA[x.etapa].nombre} · ${estado}`);
+    }
   }
-  return { hay: true, lineas, activa, pendientes: p };
+  if (!primera) return { hay: false, lineas: [`NADA ${agente}: nada en tu etapa en ${enTrabajo.map((o) => o.id).join(", ")}`] };
+  return { hay: true, lineas, ...primera };
 }
 
 /* ── El nombre de una carpeta del buzón ─────────────────────────────────────

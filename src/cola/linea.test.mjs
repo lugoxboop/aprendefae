@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { pendientesDe, empezar, marcarPieza, terminar, bloquear, ordenActiva, resumenTurno, tablero, claves, comprobarDueno } from "./linea.js";
+import { ordenesEnTrabajo, pendientesDe, empezar, marcarPieza, terminar, bloquear, ordenActiva, resumenTurno, tablero, claves, comprobarDueno } from "./linea.js";
 
 const orden = (extra = {}) => ({ id: "0001-precalculo-fae", n: 1, nombre: "Precálculo", facultad: "fae", estado: "en-curso",
   temas: [{ id: "a", nombre: "A" }, { id: "b", nombre: "B" }, { id: "c", nombre: "C" }], ...extra });
@@ -98,4 +98,21 @@ test("las carpetas de Mateo se leen aunque vengan con guion corto y sin tildes",
   assert.equal(ver("Cálculo 2 — FAE").facultad, "fae");
   assert.equal(ver("Ética — Derecho").facultad, null);
   assert.equal(ver("Sin facultad").ok, false);
+});
+
+test("una orden paralela se trabaja a la vez que la de la línea, y sus etapas en pausa no se ofrecen", () => {
+  const o1 = { id: "1", n: 1, nombre: "A", facultad: "gri", estado: "en-curso", temas: [{ id: "t" }] };
+  const o2 = { id: "2", n: 2, nombre: "B", facultad: "gri", estado: "nueva", temas: [{ id: "u" }], paralela: true, pausa: ["videos"] };
+  const o3 = { id: "3", n: 3, nombre: "C", facultad: "gri", estado: "nueva", temas: [] };
+  assert.deepEqual(ordenesEnTrabajo([o3, o2, o1]).map((o) => o.id), ["1", "2"]);
+  const h = { estado: "hecha" };
+  const et2 = { "_materia.alta": h, "u.plan": h };
+  assert.deepEqual(pendientesDe("jane", o2, et2), []);
+  const r = resumenTurno("noether", [{ orden: o1, etapas: { "_materia.alta": h, "t.plan": h, "t.aprender": h } }, { orden: o2, etapas: et2 }]);
+  assert.equal(r.hay, true);
+  assert.equal(r.activa.id, "2");
+  assert.ok(r.lineas[0].includes("en paralelo"));
+  // integrar no espera los videos en pausa
+  const et3 = { ...et2, "u.aprender": h, "u.actividades": h, "u.alinear": h };
+  assert.deepEqual(pendientesDe("erwin", o2, et3).map((x) => x.clave), ["u.integrar"]);
 });
