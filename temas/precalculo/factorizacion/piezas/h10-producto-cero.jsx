@@ -111,7 +111,7 @@ export default function H10ProductoCero({ pieza, terminar, onFallo }) {
       detalle.current.push({ item: z.id, ok, respuesta: buenas.join(", "), orden: i + 1 });
       if (!ok) onFallo?.({ item: z.id });
       setListo(true);
-      setRetro({ estado: "bien", texto: `Son todas: x = ${z.sol.map(num).join(" y x = ")}. Propiedad del producto cero: cada una anula un factor.` });
+      setRetro({ estado: "bien", texto: `Son todas: x = ${z.sol.map(num).join(" y x = ")}. ${z.der === 0 ? "Propiedad del producto cero: cada una anula un factor." : "Con 0 al otro lado, cada una anuló un factor."}` });
       return;
     }
     limpio.current = false;

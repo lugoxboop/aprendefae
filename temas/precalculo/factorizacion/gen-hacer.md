@@ -259,3 +259,9 @@ método ac, tiras, cuadritos, franjas, tabla de productos). Cambios:
    no la respuesta.
 3. **Mascota:** el Aprender dice «el zorro, que arma pisos»; los Hacer y el video de
    Jane lo llaman **Teo**. Se queda Teo (mismo personaje, el nombre no regala nada).
+4. **Prueba (10-dic):** h01, h02, h09, h10, h11 y h12 abiertos a 320 y 375 px: 0 errores
+   de consola, 0 desbordes. Jugados los ítems cambiados de h02 (error típico «2» y
+   respuesta «2x») y h10 (hasta z4: E-g con x = 11, luego 6 y −1). Al jugar salió un
+   error de fondo en h10: en la ecuación con 10 al otro lado decía «cada una anula un
+   factor», falso para (x−1)(x−4) con x = 6; ahora dice «con 0 al otro lado, cada una
+   anuló un factor». Capturas en `/mnt/project-files/precalculo-factorizacion/gen-alinear/`.
