@@ -47,8 +47,8 @@
     {
       "id": "h08",
       "titulo": "Elige el método",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-tdc5s7@d8cc245f"
     },
     {
       "id": "h09",
@@ -71,5 +71,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T20:22:43.393Z"
+  "actualizado": "2026-12-10T20:24:14.095Z"
 }
