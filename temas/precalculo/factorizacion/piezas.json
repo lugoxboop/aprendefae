@@ -38,6 +38,181 @@
   ],
   "piezas": [
     {
+      "id": "pc-fac-a01-que-es",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "¿Qué es factorizar?",
+      "concepto": "precalculo/factorizar",
+      "subtema": "que-es-factorizar",
+      "orden": 1,
+      "bases": [
+        "precalculo/expresiones-equivalentes",
+        "precalculo/distributiva"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a01-que-es.jsx"
+    },
+    {
+      "id": "pc-fac-a02-factor-comun",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Factor común",
+      "concepto": "precalculo/factor-comun",
+      "subtema": "factor-comun",
+      "orden": 2,
+      "bases": [
+        "precalculo/factorizar",
+        "fundamentos/potencias"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a02-factor-comun.jsx"
+    },
+    {
+      "id": "pc-fac-a03-agrupacion",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Agrupación de términos",
+      "concepto": "precalculo/factor-comun",
+      "subtema": "agrupacion",
+      "orden": 3,
+      "bases": [
+        "precalculo/factor-comun"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a03-agrupacion.jsx"
+    },
+    {
+      "id": "pc-fac-a04-diferencia-cuadrados",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Diferencia de cuadrados",
+      "concepto": "precalculo/diferencia-de-cuadrados",
+      "subtema": "productos-notables",
+      "orden": 4,
+      "bases": [
+        "precalculo/producto-de-binomios",
+        "fundamentos/potencias"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a04-diferencia-cuadrados.jsx"
+    },
+    {
+      "id": "pc-fac-a05-cuadrado-perfecto",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Trinomio cuadrado perfecto",
+      "concepto": "precalculo/trinomio-cuadrado-perfecto",
+      "subtema": "productos-notables",
+      "orden": 5,
+      "bases": [
+        "precalculo/producto-de-binomios"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a05-cuadrado-perfecto.jsx"
+    },
+    {
+      "id": "pc-fac-a06-trinomio-simple",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Trinomios x² + bx + c",
+      "concepto": "precalculo/trinomio-x2-bx-c",
+      "subtema": "trinomios",
+      "orden": 6,
+      "bases": [
+        "precalculo/factorizar",
+        "precalculo/producto-de-binomios"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a06-trinomio-simple.jsx"
+    },
+    {
+      "id": "pc-fac-a07-trinomio-ac",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Trinomios ax² + bx + c: método ac",
+      "concepto": "precalculo/trinomio-x2-bx-c",
+      "subtema": "trinomios",
+      "orden": 7,
+      "bases": [
+        "precalculo/trinomio-x2-bx-c",
+        "precalculo/factor-comun"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a07-trinomio-ac.jsx"
+    },
+    {
+      "id": "pc-fac-a08-cubos",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Suma y diferencia de cubos",
+      "concepto": "precalculo/factorizar",
+      "subtema": "productos-notables",
+      "orden": 8,
+      "bases": [
+        "precalculo/diferencia-de-cuadrados",
+        "fundamentos/potencias"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a08-cubos.jsx"
+    },
+    {
+      "id": "pc-fac-a09-estrategia",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Factorizar por completo: la estrategia",
+      "concepto": "precalculo/factorizar",
+      "subtema": "estrategia",
+      "orden": 9,
+      "bases": [
+        "precalculo/factor-comun",
+        "precalculo/diferencia-de-cuadrados",
+        "precalculo/trinomio-x2-bx-c"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a09-estrategia.jsx"
+    },
+    {
+      "id": "pc-fac-a10-producto-cero",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Producto cero: resolver factorizando",
+      "concepto": "precalculo/factorizar",
+      "subtema": "para-que-sirve",
+      "orden": 10,
+      "bases": [
+        "precalculo/factor-comun",
+        "precalculo/trinomio-x2-bx-c"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a10-producto-cero.jsx"
+    },
+    {
+      "id": "pc-fac-a11-fracciones",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Simplificar fracciones factorizando",
+      "concepto": "precalculo/factorizar",
+      "subtema": "para-que-sirve",
+      "orden": 11,
+      "bases": [
+        "precalculo/diferencia-de-cuadrados",
+        "precalculo/trinomio-x2-bx-c"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a11-fracciones.jsx"
+    },
+    {
       "id": "pc-fac-h01-producto-o-suma",
       "tipo": "hacer",
       "formato": "componente",
