@@ -119,6 +119,7 @@ function P1Terminar({ listo }) {
         <AlaVista>
           <div className="pc-pizarra nr-escena">
             <Kits n={60} grupos={4} alto={74} titulo="60 delegados en 4 mesas de 15" />
+            <p className="nr-cuenta">Como en N5: 60 = 4 · 15 es sentar 60 delegados en 4 mesas de 15.</p>
             <Arbol datos={[60, [4, 2, 2], [15, 3, 5]]} nivel={partido ? 2 : 1} />
             <Expresion partes={partido ? P1_B : P1_A} lectura={partido ? "60 igual a 2 por 2 por 3 por 5" : "60 igual a 4 por 15"} />
           </div>
@@ -141,14 +142,14 @@ const PASOS_60 = [
     porque: "Se empieza con cualquier par que dé 60. Aquí, 6 · 10." },
   { nivel: 2, lectura: "60 igual a 2 por 3 por 2 por 5",
     partes: [t("n", "60"), op("eq", "="), t("p1", "2", { rol: F, desde: "a" }), op("x1", "·"), t("p2", "3", { rol: F, desde: "a" }), op("x2", "·"), t("p3", "2", { rol: F, desde: "b" }), op("x3", "·"), t("p4", "5", { rol: F, desde: "b" })],
-    porque: "El 6 y el 10 no son primos: se parten. 6 = 2 · 3 y 10 = 2 · 5.",
+    porque: "El 6 y el 10 se parten otra vez: 6 = 2 · 3 y 10 = 2 · 5.",
     pregunta: Q("n6-q2") },
   { nivel: 2, lectura: "60 igual a 2 por 2 por 3 por 5",
     partes: [t("n", "60"), op("eq", "="), t("p1", "2", { rol: F }), op("x1", "·"), t("p3", "2", { rol: F, hacia: "p1" }), op("x2", "·"), t("p2", "3", { rol: F }), op("x3", "·"), t("p4", "5", { rol: F })],
     porque: "Se ordenan de menor a mayor: así se leen y se comparan rápido." },
   { nivel: 2, lectura: "60 igual a 2 al cuadrado por 3 por 5",
     partes: [t("n", "60"), op("eq", "="), t("p1", "2^{2}", { rol: F }), op("x2", "·"), t("p2", "3", { rol: F }), op("x3", "·"), t("p4", "5", { rol: F })],
-    porque: "El 2 aparece dos veces: 2 · 2 = 2². Es lo mismo que salió con 4 · 15." },
+    porque: "El 2 aparece dos veces: 2 · 2 = 2². Esa es la descomposición de 60 en factores primos." },
 ];
 
 function P2Ejemplo({ listo }) {
@@ -173,20 +174,22 @@ const INICIOS = [
 
 function P3Caminos({ listo }) {
   const q = Q("n6-q3");
-  const [sel, setSel] = useState(0);
+  const [sel, setSel] = useState(null);
+  const [predijo, setPredijo] = useState(false);
   const [nivel, setNivel] = useState(0);
   const [vistos, setVistos] = useState(() => new Set());
-  const ini = INICIOS[sel];
+  const ini = INICIOS[sel ?? 0];
   const D = profundidad(ini.d);
   useEffect(() => {
     setNivel(0);
+    if (sel == null) return undefined;
     const ts = Array.from({ length: D }, (_, k) => setTimeout(() => setNivel(k + 1), 250 + k * 750));
     const fin = setTimeout(() => setVistos((v) => { const s = new Set(v); s.add(sel); return s; }), 250 + D * 750);
     return () => { ts.forEach(clearTimeout); clearTimeout(fin); };
   }, [sel]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => { if (vistos.size >= 3) listo(); }, [vistos.size >= 3]); // eslint-disable-line react-hooks/exhaustive-deps
   const hojasOrden = hojas(armar(ini.d)).map((h) => h.v).sort((a, b) => a - b);
-  const completo = nivel >= D;
+  const completo = sel != null && nivel >= D;
   /* Las hojas quedan bajo la barra fija a 320: al completarse el árbol, se traen a la vista. */
   const hojasRef = useRef(null);
   useEffect(() => {
@@ -197,6 +200,8 @@ function P3Caminos({ listo }) {
   return (
     <>
       <Enunciado q={q} />
+      <Prediccion q={q} onElegir={() => setPredijo(true)} />
+      {predijo && <>
       <div className="nr-fichas nr-fichas-3" role="group" aria-label="Primer par">
         {INICIOS.map((x, k) => (
           <button key={x.id} type="button" className="pc-opcion nr-ficha" aria-pressed={sel === k} aria-label={`Empezar con ${x.id.replace("·", " por ")}`}
@@ -204,19 +209,20 @@ function P3Caminos({ listo }) {
         ))}
       </div>
       <div className="pc-pizarra nr-escena" aria-live="polite">
-        <Arbol key={ini.id} datos={ini.d} nivel={nivel} />
+        {sel == null ? <p className="nr-cuenta">Toca un par para empezar el árbol.</p> : <Arbol key={ini.id} datos={ini.d} nivel={nivel} />}
         <p ref={hojasRef} className="nr-cuenta nr-hojas" data-listo={completo ? "1" : "0"}>Hojas: <strong className="t-fac">{completo ? hojasOrden.join(" · ") : "…"}</strong></p>
       </div>
       <p className="pc-texto-2 pc-dato">Caminos probados: {vistos.size} de 5</p>
+      </>}
       {vistos.size >= 3 && (
         <AlaVista>
           <Banda tipo="bien">Distinto camino, las mismas hojas: 60 = 2² · 3 · 5 siempre. Por eso se habla de «la» descomposición de 60: es única.</Banda>
           <Ficha titulo="Descomposición en factores primos"
             definicion={<>Teorema fundamental de la aritmética: todo entero mayor que 1 es primo o se escribe como producto de números primos, y esa descomposición es única, salvo el orden de los factores. Los primos que se repiten se escriben como potencia.</>}
             ejemplos={[
-              { tex: "60 = 2^2 \\cdot 3 \\cdot 5", nota: "Con cualquier árbol sale lo mismo." },
-              { tex: "90 = 2 \\cdot 3^2 \\cdot 5", nota: "El 3 se repite: 3²." },
-              { tex: "13 = 13", nota: "Un primo ya es su propia descomposición." },
+              { tex: "60 = \\htmlClass{t-fac}{2^2} \\cdot \\htmlClass{t-fac}{3} \\cdot \\htmlClass{t-fac}{5}", nota: "Con cualquier árbol sale lo mismo." },
+              { tex: "45 = \\htmlClass{t-fac}{3^2} \\cdot \\htmlClass{t-fac}{5}", nota: "El 3 se repite: 3²." },
+              { tex: "13 = \\htmlClass{t-fac}{13}", nota: "Un primo ya es su propia descomposición." },
             ]}
             contraejemplos={[
               { tex: "60 = 4 \\cdot 15", nota: "Da 60, pero 4 y 15 no son primos." },
@@ -308,7 +314,7 @@ export const N6 = {
   pantallas: [
     { C: P1Terminar, titulo: "¿Ya terminó?" },
     { C: P2Ejemplo, titulo: "El árbol de 60, paso a paso" },
-    { C: P3Caminos, titulo: "Otro camino, las mismas hojas" },
+    { C: P3Caminos, titulo: "¿Importa cómo empiezas?" },
     { C: P4UnPaso, titulo: "Te falta un paso" },
     { C: P5DosPasos, titulo: "Te faltan dos" },
     { C: P6Solo, titulo: "Ahora tú solo" },
