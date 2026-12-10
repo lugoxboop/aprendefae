@@ -182,6 +182,33 @@
         "s4": "Vuelos cada 4 y 10 días: m. c. m. = 20",
         "s5": "18 y 30 delegados en mesas: M. C. D. = 6"
       }
+    },
+    {
+      "id": "pc-num-h07-cual-mayor",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Qué proyecto recibe más?",
+      "concepto": "precalculo/racionales",
+      "subtema": "racionales",
+      "orden": 7,
+      "bases": [
+        "precalculo/mcd-mcm",
+        "fundamentos/fracciones"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h07-cual-mayor.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "f1": "1/4 contra 1/3 (más partes no es más)",
+        "f2": "3/4 contra 2/3",
+        "f3": "3/6 contra 1/2: equivalentes",
+        "f4": "1/3 contra 0,333…: periódico = fracción",
+        "f5": "5/8 contra 3/5",
+        "e1": "Ajustar ?/8 = 1/2",
+        "e2": "Ajustar ?/12 = 2/3"
+      }
     }
   ]
 }

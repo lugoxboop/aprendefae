@@ -37,7 +37,7 @@
 | [x] | pc-num-h04-que-va-primero | N4 | ¿Qué va primero? | Tocar la operación que toca; se colapsa a su resultado | medio |
 | [x] | pc-num-h05-primos | N5–N6 | Códigos primos y el árbol | Clasificar en tres bandejas + completar el árbol | fácil |
 | [x] | pc-num-h06-cumbre | N7 | La cumbre y las reuniones | Decidir M. C. D. o m. c. m. y escribir el número | medio |
-| [ ] | pc-num-h07-cual-mayor | N8 | ¿Qué proyecto recibe más? | Comparar fracciones; las barras se llenan | fácil |
+| [x] | pc-num-h07-cual-mayor | N8 | ¿Qué proyecto recibe más? | Comparar fracciones; las barras se llenan | fácil |
 | [ ] | pc-num-h08-reparto | N9–N10 | El reparto del pasante | Predecir ½+⅓, revelar con barras, operar | medio |
 | [ ] | pc-num-h09-combinada | N11 | La operación del informe | Ejemplos que se retiran (pasos con fracciones) | difícil |
 | [ ] | pc-num-h10-conjunto | N12–N13 | ¿En qué conjunto cae? | A-B-C-D; el número cae en su anillo (la única) | fácil |
@@ -158,3 +158,20 @@
   por el producto (48, 40) y por divisores comunes no máximos.
 - **Caso del día y sala:** buena candidata (situación completa, estilo Saber Pro); queda en `false` hasta escribirle su bloque `preguntas` en la pasada de alineación.
 - **Puntaje:** medio, 25 FP × % de casos con decisión y número al primer intento.
+
+## h07 · ¿Qué proyecto recibe más? (spec)
+
+- **Ingenio:** el fondo (bolsa de dinero ilustrada) se reparte entre Agua y Salud.
+  Parte 1, predice y revela: el analista apuesta y las dos barras del mismo tamaño se
+  llenan, con los dos puntos en la recta de 0 a 1. Parte 2, simulador: mover el
+  numerador de Salud hasta igualar a Agua (equivalentes), con la barra en vivo.
+  Respaldo: refutación de la intuición falsa (Kowalski y Taylor, 2009); contigüidad (Mayer).
+- **Contexto (22):** «El fondo de la oficina se reparte en fracciones entre dos
+  proyectos: Agua y Salud. La junta quiere saber cuál recibe más.» **Rol:** analista.
+- **Reto (7):** «Apuesta qué proyecto recibe más del fondo.» · En juego (5): «¿Qué
+  proyecto recibe más?» · Ajuste (7): «Mueve el numerador de Salud hasta igualar.»
+- **Visual:** barras grandes partidas en d partes (numerador cian / denominador ámbar
+  en la fracción, y «n de d partes» escrito); recta 0–1 con los dos puntos rotulados.
+- **Ítems:** 1/4 vs 1/3 · 3/4 vs 2/3 · 3/6 vs 1/2 (igual) · 1/3 vs 0,333… (igual) ·
+  5/8 vs 3/5 · ?/8 = 1/2 · ?/12 = 2/3. Retro propia por opción; en el ajuste, «se pasa / le falta».
+- **Puntaje:** fácil, 10 FP × % al primer intento.
