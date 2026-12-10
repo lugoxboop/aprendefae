@@ -95,6 +95,30 @@
         "s2": "Agrupar 2x + 3y + 4x + y (E-A3)",
         "s3": "¿3x + 2x² = 5x³? con prueba numérica (E-A4)"
       }
+    },
+    {
+      "id": "pc-ea-h04-resta-presupuestos",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Suma y resta los presupuestos",
+      "concepto": "precalculo/suma-resta-polinomios",
+      "subtema": "suma-resta-polinomios",
+      "orden": 4,
+      "bases": [
+        "precalculo/terminos-semejantes",
+        "precalculo/operaciones-con-signos"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h04-resta-presupuestos.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "r1": "Sumar dos presupuestos en d y p",
+        "r2": "Restar dos presupuestos en d y p",
+        "r3": "(4x² − 3x + 5) − (x² + 2x − 7)",
+        "r4": "(2x² + x − 6) − (−x² + 4x − 6)"
+      }
     }
   ]
 }

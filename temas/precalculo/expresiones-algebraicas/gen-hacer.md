@@ -36,7 +36,7 @@
 | [x] | pc-ea-h01-cuanto-cuesta | A2 | ¿Cuánto cuesta la misión? | Los números caen al hueco con paréntesis; escribir el valor | fácil |
 | [x] | pc-ea-h02-receta | A1–A3 | La receta del presupuesto | Tocar y clasificar piezas; sellar polinomio sí/no y grado | fácil |
 | [x] | pc-ea-h03-semejantes | A4 | Junta los semejantes | Llevar términos a su bandeja; fichas que se apilan | fácil |
-| [ ] | pc-ea-h04-resta-presupuestos | A5 | Suma y resta los presupuestos | Escribir el polinomio (revisor por equivalencia) | medio |
+| [x] | pc-ea-h04-resta-presupuestos | A5 | Suma y resta los presupuestos | Escribir el polinomio (revisor por equivalencia) | medio |
 | [ ] | pc-ea-h05-resta-pasante | A5 | La resta del pasante | Tocar los términos mal restados (E-A5) | medio |
 | [ ] | pc-ea-h06-cuanto-vale | A8 | ¿Cuánto vale? | El fondo que se duplica, hacia atrás; escribir el número | fácil |
 | [ ] | pc-ea-h07-libreta-exponentes | A6–A8 | La libreta de exponentes | ¿Bien o error? y corregir; los factores se despliegan | medio |
@@ -95,3 +95,21 @@
 - **Ítems:** s1 2x² + 3x + 1 + x² + 2x + 4 → 3x² + 5x + 5 · s2 2x + 3y + 4x + y → 6x + 4y (E-A3: 10xy) ·
   s3 3x + 2x² = 5x³ → no vale (E-A4). Retro propia por bandeja equivocada y por típico escrito.
 - **Puntaje:** fácil, 10 FP × % de rondas sin error.
+
+## h04 · Suma y resta los presupuestos (spec)
+
+- **Ingenio:** fórmulas en columnas alineadas por término (formato de A5; sin «fichas negativas»).
+  Sumar: columna por columna. Restar: cada signo de la fila de abajo se voltea, uno por uno,
+  con el término viejo tachado encima. Ejemplo que se retira (M4): en r2 el analista toca
+  «Repartir el menos» y lo ve; en r3 y r4 lo hace solo y la animación confirma. Respaldo:
+  ejemplo resuelto con retirada (Renkl y Atkinson, 2003); contigüidad espacial (Mayer).
+- **Contexto (23):** «Llegan cotizaciones en fórmulas (cientos de miles, cifras inventadas). Para
+  compararlas, se escriben en columnas: cada término bajo su semejante.» **Rol:** analista.
+- **Reto (8):** «Suma o resta las fórmulas, columna por columna.» · «¿Cuál es la fórmula del costo
+  total?» (7) · «¿Cuánto más cobra A que B?» (6) · «Escribe A − B, ya reducida.» (5)
+- **Visual:** Teo (110 px) con el título del caso; hoja de columnas con encabezado de color + letra
+  (d / p / FIJO; x² / x / FIJO); fila de resultado con huecos que se llenan.
+- **Ítems:** r1 viáticos + transporte → 16d + 17p + 48 · r2 A − B → 2d + 7p + 12 (guiado) ·
+  r3 (4x² − 3x + 5) − (x² + 2x − 7) → 3x² − 5x + 12 · r4 (2x² + x − 6) − (−x² + 4x − 6) → 3x² − 3x.
+  Típicos con retro propia: E-A5 (solo cambia el primero), constante sin voltear, d y p juntos.
+- **Puntaje:** medio, 25 FP × % al primer intento.
