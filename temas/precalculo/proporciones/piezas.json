@@ -375,6 +375,35 @@
         "u4": "3 m² → 30 000 cm² (E-P11: típico 300; cuadrado 100 × 100)",
         "u5": "0,5 m³ → 500 litros (1 m³ = 1000 L)"
       }
+    },
+    {
+      "id": "pc-pr-h11-saber-pro",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Problema tipo Saber Pro",
+      "concepto": "precalculo/elegir-herramienta-proporcion",
+      "subtema": "repaso",
+      "orden": 11,
+      "bases": [
+        "precalculo/razon",
+        "precalculo/regla-de-tres-directa",
+        "precalculo/regla-de-tres-inversa",
+        "precalculo/porcentaje",
+        "precalculo/conversion-unidades"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h11-saber-pro.jsx",
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "s1": "inversa: 6 traductores 8 días; 4 → 12",
+        "s2": "porcentaje: 15 % de 2400 dólares → 360",
+        "s3": "conversión: 150 dólares a 4 mil pesos → 600 mil",
+        "s4": "directa: 5 L 60 km; 180 km → 15 L",
+        "s5": "razón: 18 delegados 2 : 1 → 6 de universidades",
+        "s6": "porcentaje al revés: 238 con IVA → 200"
+      }
     }
   ]
 }
