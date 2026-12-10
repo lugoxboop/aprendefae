@@ -35,8 +35,8 @@
     {
       "id": "h06",
       "titulo": "El piso cuadrado",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-ws9mjw@5143108d"
     },
     {
       "id": "h07",
@@ -82,5 +82,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T04:22:57.855Z"
+  "actualizado": "2026-12-10T04:25:33.469Z"
 }
