@@ -1,3 +1,12 @@
+2026-12-10 15:34 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · PR apilado sobre #905 de Erwin (que ya trae N1–N4 y pasa el borrador a piezas.json), sin publicar
+- Aprender: **N5 divisibilidad y números primos** (`src/precalculo/numeros-reales/N5Divisibilidad.jsx`): 12 delegados en mesas iguales (la historia del Hacer h05 de Gen) → «3 divide a 12» → ficha primo / compuesto / ni lo uno ni lo otro (el 1) → predice y revela de 51 = 3 · 17 → criterios del 2, 5 y 10 (10 = 2 · 5) y del 3 (10 = 9 + 1) con dibujo → solo: menor divisor de 87. Verificador aparte PASA a 320 y 375 en la 2.ª ronda; prueba en frío en 5 rondas. Videos en precalculo/n5-divisibilidad-*.mp4.
+- Fila directa en `piezas.json` (el nodo `precalculo/divisibilidad` ya existe en el mapa).
+- Ficha común: ahora abre en el título (antes, una ficha larga abría en «Cerrar»).
+- Siguiente turno: N6 descomposición en factores primos.
+
+---
 2026-12-10 13:28 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
 
 ## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · PR #885 → #887 → #890 → #893 → #896 → este (apilados, sin publicar)
