@@ -1,0 +1,58 @@
+import { useState } from "react";
+import Expresion from "./Expresion.jsx";
+import { Autoexplicacion, EntradaMate } from "./piezas.jsx";
+
+/*
+ * EJEMPLO RESUELTO PASO A PASO, que se retira (regla 3).
+ *
+ *   <PasoAPaso pasos={[
+ *     { partes, lectura, porque: "≤ 40 palabras" },
+ *     { partes, lectura, porque, pregunta: { texto, opciones:[{texto,bien,devolucion}] } },
+ *     { partes, lectura, porque, hueco: { ejercicio, etiqueta } },   ← lo escribe el estudiante
+ *   ]} onFin={…} />
+ *
+ * Un paso por toque. La expresión de arriba es UNA sola y se transforma: cada
+ * término viaja a su sitio nuevo (Expresion). Arriba, en pequeño, los dos pasos
+ * anteriores, para no perder el hilo sin llenar la pantalla a 320 px.
+ * En un paso con `hueco`, la expresión no avanza hasta que el estudiante escribe
+ * una respuesta equivalente; entonces sí se anima hacia el paso.
+ */
+export default function PasoAPaso({ pasos, onFin, onPaso }) {
+  const [i, setI] = useState(0);
+  const [resuelto, setResuelto] = useState(() => pasos.map((p) => !p.pregunta && !p.hueco));
+  const paso = pasos[i];
+  const hueco = paso.hueco && !resuelto[i];
+  const visibles = hueco ? pasos[i - 1] : paso;
+  const marcar = () => setResuelto((r) => r.map((v, k) => (k === i ? true : v)));
+  const ultimo = i === pasos.length - 1;
+  const firma = (p) => p.partes.map((q) => q.tex || q.op || "").join("");
+  /* El historial no repite un paso que se ve igual al siguiente (solo cambió la explicación). */
+  const previos = pasos.slice(Math.max(0, i - 2), i).map((p, k) => ({ p, n: Math.max(0, i - 2) + k + 1 }))
+    .filter(({ p, n }) => firma(p) !== firma(pasos[n] === paso && hueco ? pasos[i - 1] : pasos[n]));
+  return (
+    <div className="pc-pasos">
+      <div className="pc-pizarra">
+        {previos.filter(({ p }) => !(hueco && p === visibles)).map(({ p, n }) => (
+          <div className="pc-paso-prev" key={n}><span className="pc-paso-num">{n}</span><Expresion partes={p.partes} lectura={p.lectura} chica marcar={false} /></div>
+        ))}
+        <div className="pc-paso-prev"><span className="pc-paso-num" aria-hidden="true">{hueco ? i : i + 1}</span>
+          <Expresion partes={visibles.partes} lectura={visibles.lectura} /></div>
+      </div>
+      {hueco ? (
+        <>
+          {!paso.hueco.q && <p className="pc-porque"><strong>Te toca:</strong> {paso.hueco.pide}</p>}
+          <EntradaMate q={paso.hueco.q} datos={false} ejercicio={paso.hueco.ejercicio} etiqueta={paso.hueco.q ? "Tu respuesta" : (paso.hueco.etiqueta || "Escribe el paso")} onBien={() => setTimeout(marcar, 700)} />
+        </>
+      ) : (
+        <>
+          {paso.porque && <p className="pc-porque">{paso.porque}</p>}
+          {paso.pregunta && <Autoexplicacion key={i} q={paso.pregunta.pregunta ? paso.pregunta : undefined} pregunta={paso.pregunta.texto ?? paso.pregunta.pregunta} opciones={paso.pregunta.opciones} onBien={marcar} />}
+        </>
+      )}
+      <button type="button" className="pc-boton" style={{ flex: "0 0 auto" }} disabled={!resuelto[i] || (ultimo && false)}
+        onClick={() => (ultimo ? onFin?.() : (setI(i + 1), onPaso?.(i + 1)))} hidden={ultimo && !onFin}>
+        {ultimo ? "Listo" : "Siguiente paso"}
+      </button>
+    </div>
+  );
+}

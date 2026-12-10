@@ -1,0 +1,41 @@
+/*
+ * Catálogo del piloto de Precálculo: cada Aprender de Noether con su id y su
+ * ETIQUETA de concepto (la que leen el botón «¿Te perdiste?» y el diagnóstico;
+ * ver temas/precalculo/factorizacion/plan.md §3). Sin publicar: no está en
+ * subjects.js ni en ninguna ruta del sitio.
+ */
+import B0Igualdad, { B0 } from "./bases/B0Igualdad.jsx";
+import { B1, B2, B3, B4, B5, B6, B7, B1Pieza, B2Pieza, B3Pieza, B4Pieza, B5Pieza, B6Pieza, B7Pieza } from "./bases/Bases.jsx";
+import F1QueEs, { F1 } from "./factorizacion/F1QueEs.jsx";
+import F2FactorComun, { F2 } from "./factorizacion/F2FactorComun.jsx";
+import F3Agrupacion, { F3 } from "./factorizacion/F3Agrupacion.jsx";
+import F4DiferenciaCuadrados, { F4 } from "./factorizacion/F4DiferenciaCuadrados.jsx";
+import F5CuadradoPerfecto, { F5 } from "./factorizacion/F5CuadradoPerfecto.jsx";
+import F6TrinomioSimple, { F6 } from "./factorizacion/F6TrinomioSimple.jsx";
+import F7TrinomioAC, { F7 } from "./factorizacion/F7TrinomioAC.jsx";
+import F8Cubos, { F8 } from "./factorizacion/F8Cubos.jsx";
+import F9Estrategia, { F9 } from "./factorizacion/F9Estrategia.jsx";
+import F10ProductoCero, { F10 } from "./factorizacion/F10ProductoCero.jsx";
+import F11Fracciones, { F11 } from "./factorizacion/F11Fracciones.jsx";
+
+export const PIEZAS = [
+  { grupo: "Bases", def: B0, C: B0Igualdad, requiere: [] },
+  { grupo: "Bases", def: B1, C: B1Pieza, requiere: ["fu-igualdad"] },
+  { grupo: "Bases", def: B2, C: B2Pieza, requiere: ["fu-variable-expresion"] },
+  { grupo: "Bases", def: B3, C: B3Pieza, requiere: ["fu-equivalencia"] },
+  { grupo: "Bases", def: B4, C: B4Pieza, requiere: ["fu-variable-expresion"] },
+  { grupo: "Bases", def: B5, C: B5Pieza, requiere: ["fu-distributiva"] },
+  { grupo: "Bases", def: B6, C: B6Pieza, requiere: ["fu-distributiva", "fu-potencias", "fu-signos"] },
+  { grupo: "Bases", def: B7, C: B7Pieza, requiere: [] },
+  { grupo: "Factorización", def: F1, C: F1QueEs, requiere: ["fu-equivalencia", "fu-distributiva"] },
+  { grupo: "Factorización", def: F2, C: F2FactorComun, requiere: ["fu-distributiva", "fu-potencias", "fu-factores-numero"] },
+  { grupo: "Factorización", def: F3, C: F3Agrupacion, requiere: ["pc-fac-comun", "fu-signos"] },
+  { grupo: "Factorización", def: F4, C: F4DiferenciaCuadrados, requiere: ["fu-multiplicar-binomios", "fu-potencias"] },
+  { grupo: "Factorización", def: F5, C: F5CuadradoPerfecto, requiere: ["fu-multiplicar-binomios"] },
+  { grupo: "Factorización", def: F6, C: F6TrinomioSimple, requiere: ["pc-fac-que-es", "fu-signos", "fu-multiplicar-binomios"] },
+  { grupo: "Factorización", def: F7, C: F7TrinomioAC, requiere: ["pc-fac-agrupacion", "pc-fac-trinomio-simple"] },
+  { grupo: "Factorización", def: F8, C: F8Cubos, requiere: ["pc-fac-dif-cuadrados", "fu-potencias"] },
+  { grupo: "Factorización", def: F9, C: F9Estrategia, requiere: ["pc-fac-comun", "pc-fac-dif-cuadrados", "pc-fac-trinomio-simple"] },
+  { grupo: "Factorización", def: F10, C: F10ProductoCero, requiere: ["fu-igualdad", "pc-fac-comun", "pc-fac-trinomio-simple"] },
+  { grupo: "Factorización", def: F11, C: F11Fracciones, requiere: ["fu-equivalencia", "pc-fac-dif-cuadrados", "pc-fac-trinomio-simple"] },
+];
