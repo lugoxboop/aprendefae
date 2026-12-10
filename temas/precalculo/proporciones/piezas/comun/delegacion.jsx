@@ -137,17 +137,19 @@ function FilaRazon({ f, op }) {
  * Rectángulo de área fija: x · y = k. Se dibuja con cuadritos de 1 × 1 (k pequeños)
  * para que se VEA que el área no cambia aunque cambien los lados.
  */
-export function AreaFija({ x, y, maxX = 24, maxY = 12, rotX, rotY, etiqueta }) {
-  const W = 340, H = 190, m = 26;
-  const u = Math.min((W - m - 8) / maxX, (H - m - 8) / maxY);
-  const ancho = x * u, alto = y * u;
+export function AreaFija({ antes = null, x, y, maxX = 24, maxY = 12, rotX, rotY, etiqueta }) {
+  const W = 340, H = 190, m = 30;
+  const ux = (W - m - 8) / maxX, uy = (H - m - 8) / maxY;
+  const ancho = x * ux, alto = y * uy;
   const celdas = [];
-  if (x * y <= 400 && Number.isInteger(x) && Number.isInteger(y)) for (let i = 0; i < x; i++) for (let j = 0; j < y; j++) celdas.push([i, j]);
+  if (x <= 30 && x * y <= 400 && Number.isInteger(x) && Number.isInteger(y)) for (let i = 0; i < x; i++) for (let j = 0; j < y; j++) celdas.push([i, j]);
   return (
     <div className="pr-area" role="img" aria-label={etiqueta}>
       <svg viewBox={`0 0 ${W} ${H}`} aria-hidden="true">
         <rect x={m} y={H - m - alto} width={ancho} height={alto} rx="3" fill={PAPEL.k} opacity=".9" style={{ transition: "all 520ms cubic-bezier(.3,.9,.4,1)" }} />
-        {celdas.map(([i, j]) => <rect key={`${i}-${j}`} x={m + i * u} y={H - m - (j + 1) * u} width={u} height={u} fill="none" stroke="#0d1220" strokeOpacity=".35" strokeWidth="1" />)}
+        {celdas.map(([i, j]) => <rect key={`${i}-${j}`} x={m + i * ux} y={H - m - (j + 1) * uy} width={ux} height={uy} fill="none" stroke="#0d1220" strokeOpacity=".35" strokeWidth="1" />)}
+        {antes && <rect x={m} y={H - m - antes[1] * uy} width={antes[0] * ux} height={antes[1] * uy} fill="none" stroke="#121418" strokeWidth="2" strokeDasharray="5 4" />}
+        {antes && <text x={m + antes[0] * ux - 4} y={H - m - antes[1] * uy - 5} textAnchor="end" fill="#121418" style={{ font: "700 11px Geist Mono, monospace" }}>antes</text>}
         <line x1={m} y1={H - m} x2={W - 4} y2={H - m} stroke={PAPEL.a} strokeWidth="3" />
         <line x1={m} y1={H - m} x2={m} y2={4} stroke={PAPEL.b} strokeWidth="3" strokeDasharray="6 4" />
         <text x={m + ancho / 2} y={H - 8} textAnchor="middle" fill={PAPEL.a} style={{ font: "700 13px Geist Mono, monospace" }}>{rotX}</text>

@@ -133,6 +133,32 @@
           "retro": "km ÷ litros = 12 siempre: directa."
         }
       ]
+    },
+    {
+      "id": "pc-pr-h04-cuantos-dias",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Cuántos días alcanza?",
+      "concepto": "precalculo/regla-de-tres-inversa",
+      "subtema": "regla-de-tres",
+      "orden": 4,
+      "bases": [
+        "precalculo/regla-de-tres-directa",
+        "precalculo/proporcionalidad-directa",
+        "precalculo/proporcionalidad-inversa"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h04-cuantos-dias.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "d1": "directa: 12 delegados 30 kg; 20 delegados → 50 kg",
+        "d2": "inversa (gemela de d1): 12 delegados 10 días; 20 → 6 días (típico directa 50/3)",
+        "d3": "directa: 3 traductores 45 páginas/día; 5 → 75",
+        "d4": "inversa (gemela de d3): 3 traductores 10 días; 5 → 6 días",
+        "d5": "inversa: 60 km/h 4 h; 80 km/h → 3 h"
+      }
     }
   ]
 }
