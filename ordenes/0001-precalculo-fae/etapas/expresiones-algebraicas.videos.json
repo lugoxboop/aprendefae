@@ -1,0 +1,21 @@
+{
+  "estado": "en-curso",
+  "dueno": "jane",
+  "piezas": [
+    {
+      "id": "ea05",
+      "titulo": "A5 restar polinomios (ejemplo resuelto)",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "ea06",
+      "titulo": "A6 producto de potencias de igual base",
+      "hecha": false,
+      "ref": null
+    }
+  ],
+  "decisiones": [],
+  "bloqueo": null,
+  "actualizado": "2026-12-10T12:48:17.184Z"
+}
