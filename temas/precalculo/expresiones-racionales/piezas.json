@@ -42,6 +42,32 @@
         "d4": "(2x+1)/(x²+x−6): x ≠ −3, 2",
         "d5": "(x²−4)/(x²+4): ninguno (±2 solo anulan arriba)"
       }
+    },
+    {
+      "id": "pc-fr-h03-costo-delegado",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Costo por delegado",
+      "concepto": "precalculo/producto-racional",
+      "subtema": "multiplicacion-division",
+      "orden": 3,
+      "bases": [
+        "precalculo/expresion-racional",
+        "precalculo/simplificar-racional",
+        "precalculo/producto-fracciones",
+        "precalculo/factorizar"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h03-costo-delegado.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "c1": "(x+2)/(x−1) · (x−1)/(x+5) → (x+2)/(x+5); Teo cancela (guiado)",
+        "c2": "(x²−4)/(3x) · 6x/(x+2) → 2(x−2); cancelas tú",
+        "c3": "(x²+3x)/(x−2) · (x²−4)/(x²+5x+6) → x",
+        "c4": "(x²−1)/(x²+2x) · x/(x−1) → (x+1)/(x+2); sin fichas, confirman al final"
+      }
     }
   ]
 }

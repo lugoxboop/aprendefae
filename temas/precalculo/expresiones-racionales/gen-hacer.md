@@ -33,7 +33,7 @@
 |---|---|---|---|---|---|
 | [x] | pc-fr-h01-valores-prohibidos | R1 | Los valores prohibidos | Tocar en la recta los x que anulan el denominador; el gato prueba cada uno | fácil |
 | [x] | (enlace) pc-fac-h11-se-cancela | R2 | ¿Se puede cancelar? | Ya construida en el piloto | — |
-| [ ] | pc-fr-h03-costo-delegado | R3 | Costo por delegado | Tachar factores comunes entre las dos fracciones y escribir lo que queda (se retira) | medio |
+| [x] | pc-fr-h03-costo-delegado | R3 | Costo por delegado | Tachar factores comunes entre las dos fracciones y escribir lo que queda (se retira) | medio |
 | [ ] | pc-fr-h04-libreta-division | R4 | La libreta del pasante | Encontrar la línea mala (E-R3) y escribir el resultado bueno | medio |
 | [ ] | pc-fr-h05-menos-reparte | R5 | El menos que reparte | Escribir la resta; el menos cae sobre el paréntesis y voltea los signos | medio |
 | [ ] | pc-fr-h06-denominador-comun | R6 | El denominador común | Construir el m. c. d. con fichas de factores y exponentes | medio |
@@ -60,3 +60,22 @@
   tampoco existe) · d4 (2x+1)/(x²+x−6) · d5 (x²−4)/(x²+4) (ninguno). Retro propia: cero del
   numerador, valor que no anula, falta uno (pista por ítem). «Ver respuesta» tras 2 fallos.
 - **Puntaje:** fácil, 10 FP × % al primer intento.
+
+## h03 · Costo por delegado (spec)
+
+- **Ingenio:** las dos fracciones llegan factorizadas en fichas (un factor por ficha). Se toca
+  un factor de arriba y su igual abajo, en cualquiera de las dos: se tachan en rosa («÷ = 1»).
+  Lo que queda se multiplica y se escribe en la respuesta con forma de fracción. Enseña a
+  cancelar **antes** de multiplicar (error del plan R3). Ejemplo que se retira (M4): c1 Teo
+  cancela; c2–c3 cancelas tú; c4 sin fichas, que confirman al final. Respaldo: Renkl y
+  Atkinson (2003); señalización en rosa (Mayer).
+- **Contexto (26):** «Teo calcula el costo de cada delegado: costo por sala × salas por
+  delegado. Las dos son fracciones en x (cifras inventadas) y llegan factorizadas.» **Rol:**
+  analista. **Reto (10):** «Cancela lo que se repite y multiplica lo que queda.» · En juego:
+  «Toca un factor arriba y su igual abajo.» (8) · «¿Cuál es el costo por delegado?» (6)
+- **Visual:** portada con Teo entre la calculadora y la carpeta ilustradas; en juego, la hoja
+  con la multiplicación original y la mesa de fichas (borde cian arriba, ámbar abajo, tachón
+  rosa; la leyenda lo dice con forma y texto).
+- **Ítems:** ver `piezas.json`. Retro propia: par equivocado («x − 2 y x + 2 no son el mismo
+  factor»), fracción volteada, factor que se queda, «aún hay un factor que se cancela».
+- **Puntaje:** medio, 25 FP × % (un ítem cuenta si no hubo pares equivocados ni fallos).
