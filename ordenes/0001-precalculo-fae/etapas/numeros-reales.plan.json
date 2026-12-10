@@ -1,0 +1,39 @@
+{
+  "estado": "en-curso",
+  "dueno": "noether",
+  "piezas": [
+    {
+      "id": "fuente",
+      "titulo": "Mapa del curso desde el sílabo",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "ideas",
+      "titulo": "Ideas, qué confunde y formato",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "errores",
+      "titulo": "Errores típicos",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "gen",
+      "titulo": "Bases y actividades de Gen",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "orden",
+      "titulo": "Orden, colores y las cuatro preguntas",
+      "hecha": false,
+      "ref": null
+    }
+  ],
+  "decisiones": [],
+  "bloqueo": null,
+  "actualizado": "2026-12-10T02:04:57.934Z"
+}
