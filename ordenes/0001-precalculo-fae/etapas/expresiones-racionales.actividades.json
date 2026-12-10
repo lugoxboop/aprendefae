@@ -47,8 +47,8 @@
     {
       "id": "h08",
       "titulo": "¿Igual o distinto?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-w9k895@cc9b4e2d"
     },
     {
       "id": "h09",
@@ -70,5 +70,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T18:26:23.150Z"
+  "actualizado": "2026-12-10T18:27:47.806Z"
 }
