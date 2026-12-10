@@ -1,0 +1,25 @@
+Dos equis cuadrado, más cinco equis, menos uno, entre equis más tres. Parece difícil, pero ya sabes hacerlo.
+
+Es la división larga de la escuela: divides, multiplicas, restas y bajas.
+
+Divides el primer término entre el primero: dos equis cuadrado entre equis, dos equis.
+
+Multiplicas: dos equis por equis más tres. Dos equis cuadrado, más seis equis.
+
+Ahora restas. ¿El menos le cambia el signo solo al primer término, o a los dos?
+
+A los dos. Restas todo el renglón: cinco equis menos seis equis, menos equis.
+
+Bajas el menos uno, y repites. Menos equis entre equis: menos uno.
+
+Multiplicas: menos equis, menos tres. Restas, cambiando los dos signos: queda dos.
+
+Dos no tiene equis: su grado es menor que el del divisor. Ahí paras. Cociente, dos equis menos uno. Residuo, dos.
+
+Compruébalo: el divisor por el cociente, más el residuo, vuelve a dar el dividendo.
+
+El error de siempre: cambiar solo el primer signo. Cinco equis más seis equis da once equis, y todo sale mal.
+
+La señal: al restar, el menos llega a todo el renglón.
+
+Ahora te toca: completa la división larga.

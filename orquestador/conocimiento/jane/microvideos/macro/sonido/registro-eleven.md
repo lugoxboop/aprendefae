@@ -1020,3 +1020,14 @@
 - Cupo: plan creator, 119684 de 122261 créditos usados.
 - Narración ea06-producto-v2: lista con eleven_v3 (945 caracteres).
 - Transcripción ea06-producto-v2: 168 palabras.
+
+## 2026-12-10T14:11:45.329Z
+- Cupo: plan creator, 120124 de 122261 créditos usados.
+- Narración po06-cubo-binomio: lista con eleven_v3 (873 caracteres).
+- Transcripción po06-cubo-binomio: 183 palabras.
+- Narración po09-division-larga: lista con eleven_v3 (1074 caracteres).
+- Transcripción po09-division-larga: 168 palabras.
+
+## 2026-12-10T14:21:12.824Z
+- Narración po06-cubo-binomio-v2: lista con eleven_v3 (889 caracteres).
+- Transcripción po06-cubo-binomio-v2: 187 palabras.
