@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-10T14:34:34.569Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-10T14:34:37.415Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -33,7 +33,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 | 11. Objetos geométricos | ✅ | ▶ | ▶ | ▶ | — | — |
 | 12. Trigonometría | ✅ | ▶ | ▶ | ▶ | — | — |
 
-<details><summary>Decisiones tomadas por los agentes (30)</summary>
+<details><summary>Decisiones tomadas por los agentes (31)</summary>
 
 - **erwin** · orden: Precálculo no tiene sílabo del profesor: la lista de temas sale del canon de la casa (Stewart, Precálculo 7.ª ed., referencia que ya usa el piloto). Si Mateo sube el sílabo a la carpeta, Erwin ajusta la lista (solo agrega o reordena temas sin trabajo).
 - **erwin** · orden: Tema 1 (factorización) ya tiene plan y 19 Aprender de Noether en el PR #853 (src/precalculo/ y temas/precalculo/factorizacion/plan.md). Noether, en su primer turno, registra factorizacion.plan y factorizacion.aprender como hechas con --ref '#853' en vez de rehacerlas; Erwin migra esas piezas al formato de paquete en la integración.
@@ -43,6 +43,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 - **erwin** · orden: Alta rehecha con el sílabo real: materia en GRI con 12 temas en el PR #884 (fusionado).
 - **noether** · desigualdades.plan: Valor absoluto y desigualdades racionales no entran (el sílabo nombra solo lineales y cuadráticas); operaciones entre intervalos = unión e intersección; la parábola se usa en D10 solo como dibujo del signo. Sin balanza: el espejo en 0 explica por qué se voltea.
 - **noether** · ecuaciones.plan: Despejar fórmulas y ecuaciones con fracciones algebraicas entran (Stewart §1.5); radicales y valor absoluto no (el sílabo no los nombra). B0 y F10 del piloto se reutilizan.
+- **gen** · expresiones-algebraicas.actividades: Hilo: presupuesto de una misión de la oficina de cooperación; estudiante = analista de presupuestos; conejo = pasante en los encuentra-el-error
 - **noether** · expresiones-algebraicas.plan: Exponentes fraccionarios entran como ficha corta al final (Stewart §1.2; los usa Cálculo 1) aunque el sílabo solo diga leyes de los exponentes.
 - **jane** · expresiones-algebraicas.videos: Videos elegidos: A5 (restar polinomios, el menos que se reparte) y A6 (producto de potencias contando factores, con el cociente en una escena). A8 y A9 quedan para Noether y Gen.
 - **jane** · expresiones-algebraicas.videos: A6 sin mascota (plan §6); las fichas x actúan. A5 con Teo y Lía solo reaccionando. El error x⁶÷x²=x³ queda para el «Encuentra el error» de Gen.
