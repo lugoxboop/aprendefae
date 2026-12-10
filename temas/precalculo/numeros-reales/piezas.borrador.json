@@ -1,0 +1,27 @@
+{
+  "materia": "precalculo",
+  "tema": "numeros-reales",
+  "estado": "preparacion",
+  "subtemas": [
+    { "id": "enteros-y-jerarquia", "nombre": "Enteros y jerarquía de las operaciones" },
+    { "id": "divisibilidad", "nombre": "Divisibilidad, primos, M. C. D. y m. c. m." },
+    { "id": "racionales", "nombre": "Números racionales" },
+    { "id": "fracciones-combinadas", "nombre": "Operaciones combinadas con fracciones" },
+    { "id": "irracionales-y-reales", "nombre": "Irracionales, reales y conjuntos" }
+  ],
+  "piezas": [
+    {
+      "id": "pc-nre-a01-enteros",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Números enteros y la recta numérica",
+      "concepto": "precalculo/enteros",
+      "subtema": "enteros-y-jerarquia",
+      "orden": 1,
+      "bases": ["fundamentos/operaciones"],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/n1-enteros.jsx"
+    }
+  ]
+}

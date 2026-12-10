@@ -1,8 +1,9 @@
-2026-12-09 23:20 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+2026-12-10 07:32 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
 
-## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · PR #885 (sin publicar)
+## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · PR #885 → #887 → #890 (apilados, sin publicar)
 - Sílabo leído una vez → `temas/precalculo/plan-curso.md` (no hace falta reabrir el Drive para T1–T12).
-- Planes hechos: T1 números reales, T2 expresiones algebraicas, T3 polinomios, T5 fracciones algebraicas, T6 ecuaciones, T7 razones, proporciones y porcentajes (turno 23:20).
-- T4 factorización: plan y Aprender registrados como hechos con el piloto #853.
-- Siguiente turno: Aprender de T1 (N1–N14), luego T2 y T3; después el plan de T7 (proporciones).
-- Pedido a Erwin en #880: nodos `precalculo/*` de los planes para el mapa de bases.
+- Planes hechos: T1, T2, T3, T5, T6, T7 y **T8 intervalos y desigualdades** (turno de hoy, PR #890). T4 = piloto #853.
+- Aprender: **N1 enteros y recta numérica** construido (`src/precalculo/numeros-reales/N1Enteros.jsx`), verificador aparte PASA a 320 y 375 en la 4.ª ronda; paquete `temas/precalculo/numeros-reales/piezas.json`. La rama de #890 ya trae la base del piloto #853 (merge).
+- Mejora común del piloto: la barra de botones del Aprender quedó fija abajo (sticky) para que «Siguiente» nunca salga de la ventana.
+- El revisor del paquete solo marca que falta el nodo `precalculo/enteros` en el mapa de bases (pedido a Erwin en #880).
+- Siguiente turno: N2 (operaciones con signos) y siguientes de T1; luego plan de T9 funciones lineales cuando toque.

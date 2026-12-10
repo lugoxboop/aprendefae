@@ -1,0 +1,187 @@
+/*
+ * TODAS las preguntas del piloto de Precálculo, en un solo lugar y medibles
+ * (orquestador/conocimiento/preguntas-claras.md, orden de Mateo del 9-dic):
+ *   rol → una sola situación → todos los datos → la pregunta (un verbo, una sola cosa).
+ * Contexto (rol + situación) ≤ 30 palabras y pregunta ≤ 12, salvo que se
+ * necesite más para que se entienda (entonces `largo: "por qué"`).
+ * Los nombres son los de la fuente (factorizar, factor común, forma factorizada…).
+ * `antes` guarda el texto viejo para el antes/después de Mateo.
+ * `subtema` es la etiqueta de concepto de la pieza (botón «¿Te perdiste?»).
+ * En las opciones, `bien` marca la correcta; su posición varía y su largo se
+ * parece al de las demás (una prueba lo mide).
+ */
+const TALLER = "Resuelves el taller de factorización de Precálculo.";
+const MONITOR = "Eres monitor de Precálculo y revisas el taller de un compañero.";
+const PISO = "Diseñas el piso de un local con baldosas de álgebra: cuadrados x², tiras x y cuadritos 1.";
+const BASE = "Repasas una base que necesitas para factorizar en Precálculo.";
+const OFICINA = "Llevas las cuentas de una oficina de cooperación (cifras inventadas).";
+const EJEMPLO = "Sigues un ejemplo resuelto del taller de Precálculo.";
+
+const o = (texto, bien, devolucion) => ({ texto, bien, devolucion });
+
+export const PREGUNTAS = {
+  /* ── B0 · igualdad ── */
+  "b0-q1": { pieza: "fu26-b0-igualdad", subtema: "fu-igualdad", rol: BASE, situacion: "En esta igualdad falta un número: el del cuadro.", datos: "2 + 3 = \\square + 1",
+    pregunta: "¿Qué número va en el cuadro?", antes: "Completa la igualdad. Sin pensarlo mucho: lo primero que te salga. · ¿Qué número va en el cuadro?" },
+  "b0-q2": { pieza: "fu26-b0-igualdad", subtema: "fu-igualdad", rol: "La balanza muestra la misma igualdad: 2 + 3 a la izquierda, el cuadro + 1 a la derecha.", situacion: "Cambia el valor del cuadro con los botones.",
+    pregunta: "¿Con qué valor del cuadro queda nivelada?", antes: "El «=» es una balanza… Cambia el número del cuadro hasta nivelarla." },
+  "b0-q3": { pieza: "fu26-b0-igualdad", subtema: "fu-igualdad", rol: "Tienes dos igualdades con x. Elige una y prueba varios valores de x en la balanza.", situacion: "",
+    datos: "\\text{A: } 2(x+3) = 2x+6 \\qquad \\text{B: } x+3 = 2x",
+    pregunta: "¿Cuál se cumple para todos los valores de x?", antes: "Con letras, prueba varios valores de x. ¿La balanza se queda nivelada?" },
+
+  /* ── B1 · variable y expresión ── */
+  "b1-q1": { pieza: "fu26-b1-variable", subtema: "fu-variable-expresion", rol: "Cambia el valor de x con los botones y compara los dos resultados.", situacion: "",
+    datos: "2x \\quad \\text{y} \\quad x^2", pregunta: "¿2x y x² dan lo mismo para todos los valores de x?", antes: "(sin pregunta: solo instrucción de mover x)" },
+
+  /* ── B2 · equivalencia ── */
+  "b2-q1": { pieza: "fu26-b2-equivalencia", subtema: "fu-equivalencia", rol: MONITOR, situacion: "Tu compañero escribió que estas dos expresiones son equivalentes.", datos: "(x+1)^2 \\quad \\text{y} \\quad x^2+1",
+    pregunta: "¿Son equivalentes las dos expresiones?", antes: "¿(x+1)² y x²+1 son la misma expresión? Predice y luego prueba. · Predice",
+    opciones: [o("Sí, son equivalentes.", false, "Pruébalo abajo con varios valores de x."), o("No, no son equivalentes.", true, "Compruébalo abajo: basta un valor donde no coincidan.")] },
+
+  /* ── B3 · distributiva ── */
+  "b3-q1": { pieza: "fu26-b3-distributiva", subtema: "fu-distributiva", rol: BASE, situacion: "Te piden quitar el paréntesis multiplicando.", datos: "4(x+5)",
+    pregunta: "¿Cuál es la forma desarrollada de 4(x + 5)?", antes: "Tu turno: desarrolla (quita el paréntesis). · Forma desarrollada" },
+
+  /* ── B4 · potencias ── */
+  "b4-q1": { pieza: "fu26-b4-potencias", subtema: "fu-potencias", rol: EJEMPLO, situacion: "En el ejemplo, x² · x³ se escribió como (x · x) · (x · x · x).", pregunta: "¿Por qué x² · x³ da x⁵?", antes: "¿Por qué se suman los exponentes y no se multiplican?",
+    opciones: [o("Porque se suman las bases x.", false, "Las bases no se suman: x + x sería 2x. Se cuentan las x multiplicadas."), o("Porque son 2 + 3 = 5 equis multiplicadas.", true, "Eso. x² · x³ = x⁵, no x⁶ (error E-j)."), o("No da x⁵: da x⁶, porque 2 · 3 = 6.", false, "x⁶ serían 6 equis; arriba hay 5. Ese es el error E-j.")] },
+  "b4-q2": { pieza: "fu26-b4-potencias", subtema: "fu-potencias", rol: "Cambia el valor de x con los botones y compara los dos resultados.", situacion: "", datos: "2x^2 \\quad \\text{y} \\quad (2x)^2",
+    pregunta: "¿2x² y (2x)² dan lo mismo para todo x?", antes: "¿2x² y (2x)² son lo mismo?" },
+
+  /* ── B5 · signos ── */
+  "b5-q1": { pieza: "fu26-b5-signos", subtema: "fu-signos", rol: BASE, situacion: "El signo menos de adelante multiplica a todo el paréntesis.", datos: "-(x-3)",
+    pregunta: "¿Cómo queda −(x − 3) sin paréntesis?", antes: "Tu turno: quita el paréntesis. El menos de adelante multiplica a todo. · Sin paréntesis" },
+
+  /* ── B6 · multiplicar binomios ── */
+  "b6-q1": { pieza: "fu26-b6-binomios", subtema: "fu-multiplicar-binomios", rol: BASE, situacion: "Te piden multiplicar dos binomios.", datos: "(x+4)(x+1)",
+    pregunta: "¿Cuál es la forma desarrollada de (x + 4)(x + 1)?", antes: "Tu turno: desarrolla. · Forma desarrollada" },
+
+  /* ── B7 · factores de un número ── */
+  "b7-q1": { pieza: "fu26-b7-factores", subtema: "fu-factores-numero", rol: "Diseñas un piso rectangular con exactamente 12 cuadritos iguales, en filas completas. Una sola fila también vale.", situacion: "Prueba anchos de 1 a 12 con los botones.",
+    pregunta: "¿Con qué anchos (cuadritos por fila) quedan todas completas?", antes: "12 cuadritos. ¿De qué anchos se puede armar un rectángulo sin que sobre ni falte?" },
+  "b7-q2": { pieza: "fu26-b7-factores", subtema: "fu-factores-numero", rol: BASE, situacion: "El mayor factor común es el número más grande que divide a los dos.", datos: "12 \\quad \\text{y} \\quad 18",
+    pregunta: "¿Cuál es el mayor factor común de 12 y 18?", antes: "El mayor factor común de dos números es… · Mayor factor común de 12 y 18" },
+
+  /* ── F1 · qué es factorizar ── */
+  "f1-q1": { pieza: "pc26-fac-a01-que-es", subtema: "pc-fac-que-es", rol: PISO, situacion: "Tienes 1 cuadrado x², 3 tiras x y 2 cuadritos 1. Debes usarlas todas en un rectángulo.",
+    largo: "el inventario de baldosas es el dato del problema", pregunta: "¿Cuánto mide cada lado del rectángulo?", antes: "Me llegaron 1 baldosa grande, 3 tiras y 2 cuadritos. Quiero un piso rectangular con todas." },
+  "f1-q2": { pieza: "pc26-fac-a01-que-es", subtema: "pc-fac-que-es", rol: "Cambia el valor de x con los botones y compara las dos formas.", situacion: "", datos: "(x+1)(x+2) \\quad \\text{y} \\quad x^2+3x+2",
+    pregunta: "¿Las dos formas dan lo mismo para cada x?", antes: "¿Factorizar cambió el valor? Pruébalo con varios x." },
+  "f1-q3": { pieza: "pc26-fac-a01-que-es", subtema: "pc-fac-que-es", rol: TALLER, situacion: "Piensa en el rectángulo de baldosas que forma esta expresión.", datos: "x^2+5x+6",
+    pregunta: "¿Cuál es la forma factorizada de x² + 5x + 6?", antes: "Ahora tú: arma en tu cabeza el piso de x²+5x+6 y escribe sus lados como producto. · Forma factorizada" },
+
+  /* ── F2 · factor común ── */
+  "f2-q1": { pieza: "pc26-fac-a02-factor-comun", subtema: "pc-fac-comun", rol: EJEMPLO, situacion: "En el ejemplo, 6x² + 9x quedó como 3x(2x + 3).", pregunta: "¿Por qué se saca 3x, en vez de solo 3?", antes: "¿Por qué se saca 3x y no solo 3?",
+    opciones: [o("Porque así adentro queda solo x.", false, "Adentro queda 2x + 3, no x. Se saca 3x porque es lo más grande que comparten."), o("Porque la x siempre es factor común.", false, "No siempre: en 4x + 4 la x no está en los dos términos, así que no sale."), o("Porque 3x es el mayor factor común.", true, "Exacto. Con solo 3 quedaría 3(2x² + 3x), y adentro todavía hay una x común.")] },
+  "f2-q2": { pieza: "pc26-fac-a02-factor-comun", subtema: "pc-fac-comun", rol: EJEMPLO, situacion: "El factor común de 4x y 4 es 4.", datos: "4x + 4",
+    pregunta: "¿Cuál es la forma factorizada de 4x + 4?", antes: "Te toca: saca el 4 y escribe la forma factorizada." },
+  "f2-q3": { pieza: "pc26-fac-a02-factor-comun", subtema: "pc-fac-comun", rol: EJEMPLO, situacion: "Escribe el número y la potencia de x que dividen a los dos términos.", datos: "10x^3 \\quad \\text{y} \\quad 15x^2",
+    pregunta: "¿Cuál es el mayor factor común de 10x³ y 15x²?", antes: "Te toca: escribe el factor común (número y potencia de x)." },
+  "f2-q4": { pieza: "pc26-fac-a02-factor-comun", subtema: "pc-fac-comun", rol: EJEMPLO, situacion: "El factor común es 5x².", datos: "10x^3 - 15x^2",
+    pregunta: "¿Cuál es la forma factorizada de 10x³ − 15x²?", antes: "Te toca: escribe la forma factorizada completa." },
+  "f2-q5": { pieza: "pc26-fac-a02-factor-comun", subtema: "pc-fac-comun", rol: TALLER, situacion: "El primer término es negativo: saca el factor común con su signo menos.", datos: "-2x^2 + 8x",
+    pregunta: "¿Cuál es la forma factorizada de −2x² + 8x?", antes: "Solo, y con un signo menos adelante. Saca el factor común con su signo: · Forma factorizada" },
+
+  /* ── F3 · agrupación ── */
+  "f3-q1": { pieza: "pc26-fac-a03-agrupacion", subtema: "pc-fac-agrupacion", rol: EJEMPLO, situacion: "Al agrupar x³ + 2x² + 3x + 6, quedó x²(x + 2) + 3(x + 2).", pregunta: "¿Qué le falta a x²(x + 2) + 3(x + 2)?", antes: "¿Por qué no paramos aquí?",
+    opciones: [o("Volver a agrupar los cuatro términos.", false, "La agrupación está bien: lo prueba que salió el mismo paréntesis dos veces."), o("Sacar (x + 2) como factor común.", true, "Eso. Todavía es una suma de dos términos; el paréntesis repetido es el factor común."), o("Sacar la x de la segunda pareja.", false, "El 3 de la segunda pareja no tiene x. Lo común a las dos es (x + 2).")] },
+  "f3-q2": { pieza: "pc26-fac-a03-agrupacion", subtema: "pc-fac-agrupacion", rol: EJEMPLO, situacion: "Ya tienes x²(x − 3) + 4(x − 3).", datos: "x^3 - 3x^2 + 4x - 12",
+    pregunta: "¿Cuál es la forma factorizada de x³ − 3x² + 4x − 12?", antes: "Te toca: saca el paréntesis repetido y escribe la forma factorizada." },
+  "f3-q3": { pieza: "pc26-fac-a03-agrupacion", subtema: "pc-fac-agrupacion", rol: EJEMPLO, situacion: "En la segunda pareja, −5x − 5, el factor común es −5.", datos: "-5x - 5",
+    pregunta: "¿Cómo queda −5x − 5 al sacar el factor −5?", antes: "Te toca: saca el factor común de la segunda pareja, −5x − 5 (con su signo)." },
+  "f3-q4": { pieza: "pc26-fac-a03-agrupacion", subtema: "pc-fac-agrupacion", rol: EJEMPLO, situacion: "Ya tienes x²(x + 1) − 5(x + 1). Factoriza con coeficientes enteros.", datos: "x^3 + x^2 - 5x - 5",
+    pregunta: "¿Cuál es la forma factorizada de x³ + x² − 5x − 5?", antes: "Te toca: escribe la forma factorizada completa." },
+
+  /* ── F4 · diferencia de cuadrados ── */
+  "f4-q1": { pieza: "pc26-fac-a04-dif-cuadrados", subtema: "pc-fac-dif-cuadrados", rol: TALLER, situacion: "Todavía no has visto el método: inténtalo de todos modos.", datos: "x^2 - 9",
+    pregunta: "¿Qué producto de dos factores es igual a x² − 9?", antes: "Antes del método, inténtalo: ¿puedes escribir esto como un producto? · Tu intento" },
+  "f4-q2": { pieza: "pc26-fac-a04-dif-cuadrados", subtema: "pc-fac-dif-cuadrados", rol: EJEMPLO, situacion: "(x + 3)(x − 3) da x² − 9.", datos: "x^2 + 9",
+    pregunta: "¿Se puede factorizar x² + 9 con números reales?", antes: "Entonces, ¿se puede factorizar x² + 9 de la misma forma?",
+    opciones: [o("Sí: x² + 9 = (x + 3)(x + 3).", false, "(x + 3)² da x² + 6x + 9: sobra el término del medio."), o("Sí: x² + 9 = (x + 3)(x − 3).", false, "Multiplícalo: da x² − 9, no x² + 9. Ese es el error E-d."), o("No: con reales no se factoriza.", true, "Exacto. Con más no se cancela nada: la suma de cuadrados no se factoriza con reales.")] },
+  "f4-q3": { pieza: "pc26-fac-a04-dif-cuadrados", subtema: "pc-fac-dif-cuadrados", rol: TALLER, situacion: "Los dos términos son cuadrados: 4x² = (2x)² y 25 = 5².", datos: "4x^2 - 25",
+    pregunta: "¿Cuál es la forma factorizada de 4x² − 25?", antes: "Tu turno. Primero: ¿de qué es cuadrado cada término? · Forma factorizada" },
+
+  /* ── F5 · trinomio cuadrado perfecto ── */
+  "f5-q1": { pieza: "pc26-fac-a05-tcp", subtema: "pc-fac-tcp", rol: "Diseñas un piso cuadrado.", situacion: "Cada lado mide x + 3.", datos: "(x+3)^2",
+    pregunta: "¿Cuál es su área, escrita sin paréntesis?", antes: "Un piso cuadrado de lado x+3. ¿Cuánto mide su área? · Escríbela desarrollada (sin paréntesis)" },
+  "f5-q2": { pieza: "pc26-fac-a05-tcp", subtema: "pc-fac-tcp", rol: EJEMPLO, situacion: "Quieres saber si x² + 10x + 25 es (x + 5)². Los extremos ya son cuadrados: x² y 5².", pregunta: "¿Qué falta comprobar para que sea (x + 5)²?", antes: "¿Por qué hay que revisar el término del medio?",
+    opciones: [o("Que x² y 25 sean cuadrados.", false, "Eso ya está comprobado. No basta: x² + 9x + 25 tiene esos extremos y no es (x + 5)²."), o("Que tenga tres términos.", false, "Muchos trinomios no son cuadrados perfectos, como x² + 7x + 12."), o("Que 10x sea 2 · x · 5.", true, "Eso: las dos franjas iguales. Con extremos cuadrados y ese medio, es (x + 5)².")] },
+  "f5-q3": { pieza: "pc26-fac-a05-tcp", subtema: "pc-fac-tcp", rol: TALLER, situacion: "El término del medio es negativo.", datos: "x^2 - 6x + 9",
+    pregunta: "¿Cuál es la forma factorizada de x² − 6x + 9?", antes: "Tu turno, con un menos en el medio: · Forma factorizada" },
+
+  /* ── F6 · trinomio x² + bx + c ── */
+  "f6-q1": { pieza: "pc26-fac-a06-trinomio-simple", subtema: "pc-fac-trinomio-simple", rol: PISO, situacion: "El piso es x² + 7x + 12. Cambia los dos números de los lados con los botones.",
+    largo: "el rol del piso necesita nombrar las tres baldosas", datos: "x^2 + 7x + 12", pregunta: "¿Qué dos números multiplican 12 y suman 7?", antes: "Piso de x²+7x+12. Busca los dos números de los lados." },
+  "f6-q2": { pieza: "pc26-fac-a06-trinomio-simple", subtema: "pc-fac-trinomio-simple", rol: EJEMPLO, situacion: "El trinomio es x² − 2x − 15.", pregunta: "¿Qué par multiplica −15 y suma −2?", antes: "¿Cuál par sirve, y por qué?",
+    opciones: [o("−3 y 5", false, "Multiplican −15, pero suman +2. El término del medio es −2x."), o("1 y −15", false, "Multiplican −15, pero suman −14."), o("3 y −5", true, "Eso: 3 · (−5) = −15 y 3 + (−5) = −2.")] },
+  "f6-q3": { pieza: "pc26-fac-a06-trinomio-simple", subtema: "pc-fac-trinomio-simple", rol: TALLER, situacion: "Busca dos números que multipliquen −12 y sumen +1.", datos: "x^2 + x - 12",
+    pregunta: "¿Cuál es la forma factorizada de x² + x − 12?", antes: "Tu turno: dos números que multipliquen −12 y sumen +1. · Forma factorizada" },
+
+  /* ── F7 · método ac ── */
+  "f7-q1": { pieza: "pc26-fac-a07-trinomio-ac", subtema: "pc-fac-trinomio-ac", rol: EJEMPLO, situacion: "En 2x² + 7x + 3, a · c = 2 · 3 = 6.", pregunta: "¿Por qué se parte 7x en x + 6x?", antes: "¿Por qué partir 7x en x + 6x y no en 3x + 4x?",
+    opciones: [o("Porque 1 · 6 = 6 y 1 + 6 = 7.", true, "Eso: multiplican a · c y suman b. Con 3x + 4x las parejas no comparten paréntesis (3 · 4 = 12)."), o("Porque 1 + 6 = 7; el producto da igual.", false, "3 + 4 también suma 7, y con 3x + 4x no sale el mismo paréntesis: también deben multiplicar a · c = 6."), o("Porque 6 es el número mayor.", false, "No es por tamaño: es porque 1 · 6 = a · c y 1 + 6 = b.")] },
+  "f7-q2": { pieza: "pc26-fac-a07-trinomio-ac", subtema: "pc-fac-trinomio-ac", rol: EJEMPLO, situacion: "Ya tienes x(3x + 4) + 2(3x + 4).", datos: "3x^2 + 10x + 8",
+    pregunta: "¿Cuál es la forma factorizada de 3x² + 10x + 8?", antes: "Te toca: escribe la forma factorizada." },
+  "f7-q3": { pieza: "pc26-fac-a07-trinomio-ac", subtema: "pc-fac-trinomio-ac", rol: TALLER, situacion: "Aquí a · c = 6 · (−2) = −12.", datos: "6x^2 - x - 2",
+    pregunta: "¿Cuál es la forma factorizada de 6x² − x − 2?", antes: "Solo, con signos. Pista: a·c = −12; busca dos números que multipliquen −12 y sumen −1. · Forma factorizada" },
+
+  /* ── F8 · cubos ── */
+  "f8-q1": { pieza: "pc26-fac-a08-cubos", subtema: "pc-fac-cubos", rol: MONITOR, situacion: "Tu compañero escribió esta igualdad.", datos: "x^3 + 8 = (x+2)^3",
+    pregunta: "¿Es correcta la igualdad de tu compañero?", antes: "Muchos escriben x³+8 = (x+2)³. ¿Será? · Pruébalo antes de responder: ¿es cierta esa igualdad?",
+    opciones: [o("Sí: con x = 0 da 8 y 8.", false, "Un valor que coincide no demuestra nada. Prueba x = 1: da 9 y 27."), o("No: con x = 1 da 9 y 27.", true, "Eso. Un solo contraejemplo basta para tumbar una identidad.")] },
+  "f8-q2": { pieza: "pc26-fac-a08-cubos", subtema: "pc-fac-cubos", rol: EJEMPLO, situacion: "Ya tienes x³ + 8 = (x + 2)(x² − 2x + 4). Factorizas con enteros.", pregunta: "¿Por qué x² − 2x + 4 queda sin factorizar?", antes: "¿Por qué el segundo factor no se sigue factorizando?",
+    opciones: [o("Porque tiene tres términos.", false, "x² + 5x + 6 también tiene tres y sí se factoriza. Decide el par de números."), o("Porque su primer coeficiente es 1.", false, "x² + 5x + 6 también empieza con 1 y sí se factoriza. Decide el par de números."), o("Ningún par de enteros da 4 y −2.", true, "Exacto (F6): no hay dos enteros que multipliquen 4 y sumen −2.")] },
+  "f8-q3": { pieza: "pc26-fac-a08-cubos", subtema: "pc-fac-cubos", rol: TALLER, situacion: "27 es un cubo: 27 = 3³.", datos: "x^3 - 27",
+    pregunta: "¿Cuál es la forma factorizada de x³ − 27?", antes: "Tu turno, con resta. Primero: ¿de qué es cubo 27? · Forma factorizada" },
+
+  /* ── F9 · estrategia ── */
+  "f9-q1": { pieza: "pc26-fac-a09-estrategia", subtema: "pc-fac-estrategia", rol: EJEMPLO, situacion: "", pregunta: "¿Tiene 2x² − 8 un factor común distinto de 1?", antes: "¿Tiene factor común?",
+    opciones: [o("Sí: el 2.", true, "Bien: siempre se mira primero. Simplifica todo lo que sigue."), o("No: ninguno.", false, "2 divide a 2x² y a 8.")] },
+  "f9-q2": { pieza: "pc26-fac-a09-estrategia", subtema: "pc-fac-estrategia", rol: EJEMPLO, situacion: "", pregunta: "¿Qué patrón tiene x² − 4?", antes: "Adentro quedan dos términos. ¿Qué patrón es?",
+    opciones: [o("Trinomio cuadrado perfecto", false, "Un trinomio tiene tres términos; aquí hay dos."), o("Diferencia de cuadrados", true, "Eso: dos términos restados, los dos cuadrados (x² y 2²).")] },
+  "f9-q3": { pieza: "pc26-fac-a09-estrategia", subtema: "pc-fac-estrategia", rol: EJEMPLO, situacion: "Al factorizar 2x² − 8 llegaste a 2(x + 2)(x − 2).", pregunta: "¿Se puede factorizar más 2(x + 2)(x − 2)?", antes: "¿Algún factor se puede seguir factorizando?",
+    opciones: [o("Sí: x + 2 tiene factor común.", false, "x + 2 no tiene factor común ni patrón: es de grado 1."), o("No: ya está completa.", true, "Ahora sí. Quien para en 2(x² − 4) comete el error E-e.")] },
+  "f9-q4": { pieza: "pc26-fac-a09-estrategia", subtema: "pc-fac-estrategia", rol: EJEMPLO, situacion: "", pregunta: "¿Tiene x³ − 2x² − 3x un factor común?", antes: "¿Tiene factor común?",
+    opciones: [o("No: son términos distintos.", false, "Distintos, pero los tres tienen x."), o("Sí: los tres tienen x.", true, "Eso: la x sale como factor común.")] },
+  "f9-q5": { pieza: "pc26-fac-a09-estrategia", subtema: "pc-fac-estrategia", rol: EJEMPLO, situacion: "", pregunta: "¿Qué método sirve para x² − 2x − 3?", antes: "Quedan tres términos con x² sola. ¿Qué método?",
+    opciones: [o("Diferencia de cuadrados", false, "Esa es para dos términos restados; aquí hay tres."), o("Trinomio x² + bx + c", true, "Eso (F6): dos números que multiplican −3 y suman −2: 1 y −3.")] },
+  "f9-q6": { pieza: "pc26-fac-a09-estrategia", subtema: "pc-fac-estrategia", rol: EJEMPLO, situacion: "", pregunta: "¿Se puede factorizar más x(x + 1)(x − 3)?", antes: "¿Se puede seguir?",
+    opciones: [o("No: ya está completa.", true, "Completa: todos los factores son de grado 1."), o("Sí: sacando otra x.", false, "La x ya salió; adentro no queda x común.")] },
+  "f9-q7": { pieza: "pc26-fac-a09-estrategia", subtema: "pc-fac-estrategia", rol: TALLER, situacion: "Factoriza por completo con números reales. Si no se puede, escríbela tal como está.", datos: "3x^2 - 27",
+    pregunta: "¿Cuál es la forma factorizada completa de 3x² − 27?", antes: "Mezclados, como en un examen. Factoriza por completo; si no se puede, escríbela igual. · Expresión 1" },
+  "f9-q8": { pieza: "pc26-fac-a09-estrategia", subtema: "pc-fac-estrategia", rol: TALLER, situacion: "Factoriza por completo con números reales. Si no se puede, escríbela tal como está.", datos: "x^2 + 25",
+    pregunta: "¿Cómo queda x² + 25 factorizada por completo?", antes: "(misma consigna) · Expresión 2" },
+
+  /* ── F10 · producto cero ── */
+  "f10-q1": { pieza: "pc26-fac-a10-producto-cero", subtema: "pc-fac-producto-cero", rol: TALLER, situacion: "Resuelves esta ecuación. Basta con un valor.", datos: "(x-2)(x-3) = 0",
+    pregunta: "¿Qué valor de x cumple la ecuación?", antes: "Si una multiplicación da 0, ¿qué puedes decir de sus factores? · Escribe un valor de x que la cumpla" },
+  "f10-q2": { pieza: "pc26-fac-a10-producto-cero", subtema: "pc-fac-producto-cero", rol: "Un truco tentador: igualar cada factor a 6 (x − 2 = 6, así x = 8).", situacion: "Prueba valores de x en la balanza.", datos: "(x-2)(x-3) = 6",
+    pregunta: "¿Qué dos valores de x nivelan la balanza?", antes: "Ahora (x−2)(x−3) = 6. Un truco tentador… Pruébalo en la balanza." },
+  "f10-q3": { pieza: "pc26-fac-a10-producto-cero", subtema: "pc-fac-producto-cero", rol: EJEMPLO, situacion: "Alguien divide x² = 4x entre x y obtiene x = 4.", pregunta: "¿Qué solución se pierde al dividir entre x?", antes: "¿Por qué no conviene dividir entre x?",
+    opciones: [o("La solución x = 4.", false, "x = 4 sí aparece al dividir. La que se pierde es otra."), o("Ninguna: da lo mismo.", false, "Prueba x = 0: 0² = 4 · 0 se cumple, y dividiendo desaparece."), o("La solución x = 0.", true, "Exacto: x puede ser 0, y no se divide entre 0 (error E-h).")] },
+  "f10-q4": { pieza: "pc26-fac-a10-producto-cero", subtema: "pc-fac-producto-cero", rol: TALLER, situacion: "Vas a resolver x² − 5x + 6 = 0. Primero, factoriza el lado izquierdo.", datos: "x^2 - 5x + 6",
+    pregunta: "¿Cuál es la forma factorizada de x² − 5x + 6?", antes: "Tu turno: resuelve x² − 5x + 6 = 0. Primero, factoriza el lado izquierdo. · Lado izquierdo factorizado" },
+  "f10-q5": { pieza: "pc26-fac-a10-producto-cero", subtema: "pc-fac-producto-cero", rol: EJEMPLO, situacion: "Ya tienes (x − 2)(x − 3) = 0. Basta con un valor.",
+    pregunta: "¿Qué valor de x cumple x² − 5x + 6 = 0?", antes: "Escribe una de las soluciones" },
+
+  /* ── F11 · fracciones ── */
+  "f11-q1": { pieza: "pc26-fac-a11-fracciones", subtema: "pc-fac-fracciones", rol: MONITOR, situacion: "Tu compañero simplificó (x + 2)/x tachando las dos x, y escribió que da 2.", datos: "\\dfrac{x+2}{x} \\;\\longrightarrow\\; 2",
+    pregunta: "¿Es correcta la simplificación de tu compañero?", antes: "Arriba hay una x y abajo otra. ¿Se tachan? · Predice: ¿es cierto?",
+    opciones: [o("Sí: la x se cancela arriba y abajo.", false, "Es el error más común (E-f). Pruébalo con números abajo."), o("No: arriba la x suma, no multiplica.", true, "Eso. Compruébalo con números abajo.")] },
+  "f11-q2": { pieza: "pc26-fac-a11-fracciones", subtema: "pc-fac-fracciones", rol: EJEMPLO, situacion: "Al simplificar (x² − 9)/(x − 3), queda x + 3 con x ≠ 3.", pregunta: "¿Por qué aparece «x ≠ 3»?", antes: "¿Por qué aparece «x ≠ 3»?",
+    opciones: [o("Porque x + 3 no puede ser 6.", false, "x + 3 sí puede valer 6. El problema es la división entre 0 de la original."), o("Porque x = 3 anula el denominador.", true, "Exacto: la fracción original no existe en x = 3, y simplificar no lo arregla.")] },
+  "f11-q3": { pieza: "pc26-fac-a11-fracciones", subtema: "pc-fac-fracciones", rol: TALLER, situacion: "Factoriza primero el numerador y luego cancela factores. Escribe solo la expresión simplificada.", datos: "\\dfrac{x^2+5x+6}{x+2}",
+    pregunta: "¿Cuál es la forma simplificada de esta fracción?", antes: "Tu turno: simplifica. Factoriza primero el numerador. · Simplificada" },
+  /* ── T1 · N1 · enteros y recta numérica (tema numeros-reales; sin «antes»: son nuevas) ── */
+  "n1-q1": { pieza: "pc-nre-a01-enteros", subtema: "precalculo/enteros", rol: OFICINA, situacion: "La cuenta A cerró el mes con saldo de −8 millones; la cuenta B, con −2 millones.",
+    pregunta: "¿Cuál de los dos saldos es mayor?",
+    opciones: [o("−8 millones, porque 8 es más que 2.", false, "Es la intuición más común. Pero A debe 8 y B debe 2: ¿quién está mejor? Míralo en la recta."), o("−2 millones, porque esa cuenta debe menos.", true, "Bien pensado. En la recta lo vas a ver: −2 queda a la derecha de −8."), o("Son iguales: las dos cuentas deben.", false, "Las dos deben, pero no lo mismo: A debe 8 y B debe 2. Míralo en la recta.")] },
+  "n1-q2": { pieza: "pc-nre-a01-enteros", subtema: "precalculo/enteros", rol: "La recta muestra el saldo de una cuenta.", situacion: "Mueve el saldo a −8 y después a −2.",
+    pregunta: "¿Cuál de los dos queda más a la derecha?" },
+  "n1-q3": { pieza: "pc-nre-a01-enteros", subtema: "precalculo/enteros", rol: OFICINA, situacion: "Cuatro proyectos cerraron el mes con saldos de 3, −8, 5 y −2 millones. Tócalos de menor a mayor.",
+    pregunta: "¿Cuál es el orden de los saldos, de menor a mayor?" },
+  "n1-q4": { pieza: "pc-nre-a01-enteros", subtema: "precalculo/enteros", rol: OFICINA, situacion: "Dos cuentas están a 5 millones del saldo cero: una a favor y otra en contra. Márcalas en la recta.",
+    pregunta: "¿Qué saldos tienen esas dos cuentas?" },
+};
+
+export const palabras = (s) => (s || "").replace(/[−+·=()]/g, " ").split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length;
