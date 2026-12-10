@@ -92,7 +92,9 @@ function Cubo({ cx, cy, U, cortes, abre, color, brillo, rotulo, op = 1, alza = 0
     const sx = seg(cortes[0], cel.i), sy = seg(cortes[1], cel.j), sz = seg(cortes[2], cel.k);
     if (!sx || !sy || !sz) return;
     const sep = 0.62 * abre;
-    const dx = (cel.i ? 1 : -1) * sep * (cortes[0] >= 0.5), dy = (cel.j ? 1 : -1) * sep * (cortes[1] >= 0.5), dz = (cel.k ? 1 : -1) * sep * (cortes[2] >= 0.5);
+    /* b³ sale más hacia delante y a³ más hacia atrás, para que ninguno tape al otro */
+    const extra = cel.n === 3 ? 0.85 * abre : cel.n === 0 ? -0.4 * abre : 0;
+    const dx = ((cel.i ? 1 : -1) * sep + extra) * (cortes[0] >= 0.5), dy = ((cel.j ? 1 : -1) * sep + extra) * (cortes[1] >= 0.5), dz = (cel.k ? 1 : -1) * sep * (cortes[2] >= 0.5);
     /* separación que respira en el instante del corte (el bloque «se suelta») */
     const zas = 0.05 * (pulso(t, cortes.t?.[0] ?? -9, 0.4) + pulso(t, cortes.t?.[1] ?? -9, 0.4) + pulso(t, cortes.t?.[2] ?? -9, 0.4));
     const o = [sx[0] + dx + (cel.i ? zas : -zas), sy[0] + dy + (cel.j ? zas : -zas), sz[0] + dz + (cel.k ? zas : -zas)];
@@ -130,11 +132,11 @@ function Aristas({ cx, cy, U, p, partido }) {
   const tramos = partido ? [[0, A, "a"], [A, L, "b"]] : [[0, L, "a+b"]];
   tramos.forEach(([u0, u1, s], n) => {
     const m = (u0 + u1) / 2;
-    const [x1, y1] = pos(m, L + 0.55, 0), [x2, y2] = pos(L + 0.55, m, 0), [x3, y3] = pos(L + 0.3, L + 0.3, m);
+    const [x1, y1] = pos(m, L + 0.7, 0), [x2, y2] = pos(L + 0.7, m, 0), [x3, y3] = pos(L + 0.15, -0.15, m);
     const col = s === "a" ? COL.cuad : s === "b" ? COL.cte : COL.tinta;
     marcas.push(<Tex key={"i" + n} x={x1} y={y1 + 30} tex={`\\textcolor{${col}}{${s}}`} tam={58} p={p} />);
     marcas.push(<Tex key={"d" + n} x={x2} y={y2 + 30} tex={`\\textcolor{${col}}{${s}}`} tam={58} p={p} />);
-    marcas.push(<Tex key={"v" + n} x={x3 + 70} y={y3} tex={`\\textcolor{${col}}{${s}}`} tam={58} p={p} />);
+    marcas.push(<Tex key={"v" + n} x={x3 + 50} y={y3} tex={`\\textcolor{${col}}{${s}}`} tam={58} p={p} />);
   });
   return <>{marcas}</>;
 }
@@ -180,7 +182,7 @@ function Uno({ t }) {
   const piz = (
     <Pizarra x={PIZ.x} y={PIZ.y} w={PIZ.w} h={PIZ.h} marco={t < M.arma3 - 0.4 || t > VUELTA + 0.3 ? COL.error : undefined}>
       {/* la fórmula falsa del gancho */}
-      <Tex x={CX} y={190} tex={`(a+b)^3=${tx(0)}+${tx(3)}\\,\\textcolor{${COL.error}}{?}`} tam={96} p={falsaOp} />
+      <Tex x={CX} y={190} tex={`(a+b)^3=${tx(0)}+${tx(3)}\\,\\textcolor{${COL.error}}{?}`} tam={80} p={falsaOp} />
       {tachar > 0 && falsaOp > 0 && <div style={{ position: "absolute", left: 470, top: 186, width: 400 * tachar, height: 12, borderRadius: 6, background: COL.error, transform: "rotate(-8deg)", opacity: falsaOp }} />}
 
       {/* los dos bloques solos del gancho: a³ grande y b³ pequeño, con caída y aplaste */}
@@ -207,23 +209,23 @@ function Uno({ t }) {
       {/* conteo grande: 8 */}
       <Tex x={860} y={420} tex={`\\textcolor{${COL.tinta}}{8}`} tam={130} p={rampa(t, M.ocho5 + 0.15, 0.3) * (1 - rampa(t, M.losas6 - 0.3, 0.3))} halo="#FFF4C8" />
       {/* × 3 de losas y barras */}
-      <Tex x={150} y={420} tex={`3\\times ${tx(1)}`} tam={70} p={rampa(t, M.tres6b - 0.2, 0.3) * (1 - rampa(t, M.suma8, 0.3))} />
-      <Tex x={830} y={420} tex={`3\\times ${tx(2)}`} tam={70} p={rampa(t, M.tres7 - 0.2, 0.3) * (1 - rampa(t, M.suma8, 0.3))} />
+      <Tex x={230} y={290} tex={`3\\times ${tx(1)}`} tam={70} p={rampa(t, M.tres6b - 0.2, 0.3) * (1 - rampa(t, M.suma8, 0.3))} />
+      <Tex x={750} y={290} tex={`3\\times ${tx(2)}`} tam={70} p={rampa(t, M.tres7 - 0.2, 0.3) * (1 - rampa(t, M.suma8, 0.3))} />
 
       {/* la fórmula de verdad */}
       <Sello x={CX} y={110} bien txt="cubo de un binomio" p={rampa(t, M.cubo8 - 0.2, 0.3) * (1 - rampa(t, M.menos10 - 0.5, 0.3))} tam={44} giro={-2} />
       <Tex x={CX} y={230} tex={"(a+b)^3="} tam={84} p={verdadOp} />
-      <Tex x={CX} y={350} tex={`${tx(0)}+${tx(1, "3a^2b")}+${tx(2, "3ab^2")}+${tx(3)}`} tam={84} p={verdadOp} halo={pulso(t, M.eso8 + 0.3, 1.0) > 0.1 ? "#FFF4C8" : undefined} />
+      <Tex x={CX} y={350} tex={`${tx(0)}+${tx(1, "3a^2b")}+${tx(2, "3ab^2")}+${tx(3)}`} tam={72} p={verdadOp} halo={pulso(t, M.eso8 + 0.3, 1.0) > 0.1 ? "#FFF4C8" : undefined} />
       <Chispas x={CX} y={350} t={t} t0={M.eso8 + 0.2} color="#FFF4C8" r={360} />
-      <Tex x={CX - 60} y={1190} tex={`1+3+3+1=\\textcolor{${COL.bien}}{8}`} tam={80} p={rampa(t, M.con9 + 0.3, 0.35) * (1 - rampa(t, M.menos10 - 0.5, 0.3))} />
+      <Tex x={400} y={1190} tex={`1+3+3+1=\\textcolor{${COL.bien}}{8}`} tam={66} p={rampa(t, M.con9 + 0.3, 0.35) * (1 - rampa(t, M.menos10 - 0.5, 0.3))} />
       <Sello x={830} y={1190} bien txt="cuadra" p={rampa(t, M.si9 - 0.2, 0.3) * (1 - rampa(t, M.menos10 - 0.5, 0.3))} tam={40} giro={-5} />
 
       {/* a − b: los signos se alternan */}
       <Tex x={CX} y={360} tex={"(a-b)^3="} tam={92} p={rampa(t, M.menos10 - 0.4, 0.35) * (1 - rampa(t, M.senal11 - 0.4, 0.3))} />
-      <Tex x={CX} y={500} tex={`${tx(0)}\\,\\textcolor{${COL.error}}{-}\\,${tx(1, "3a^2b")}\\,\\textcolor{${COL.bien}}{+}\\,${tx(2, "3ab^2")}\\,\\textcolor{${COL.error}}{-}\\,${tx(3)}`} tam={70}
+      <Tex x={CX} y={500} tex={`${tx(0)}-${tx(1, "3a^2b")}+${tx(2, "3ab^2")}-${tx(3)}`} tam={70}
         p={rampa(t, M.menos10 + 0.1, 0.35) * (1 - rampa(t, M.senal11 - 0.4, 0.3))} />
       {["+", "−", "+", "−"].map((s, i) => (
-        <Tex key={"s" + i} x={250 + i * 160} y={680} tex={`\\textcolor{${i % 2 ? COL.error : COL.bien}}{${s === "+" ? "+" : "-"}}`} tam={110}
+        <Tex key={"s" + i} x={250 + i * 160} y={680} tex={s === "+" ? "+" : "-"} color={COL.tinta} tam={110}
           p={rampa(t, M.alternan10 + 0.15 + i * 0.28, 0.25) * (1 - rampa(t, M.senal11 - 0.4, 0.3))} />
       ))}
 

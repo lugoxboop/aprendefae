@@ -157,8 +157,7 @@ function Uno({ t }) {
       {/* dividendo (tinta) y divisor (rosa) */}
       <Pieza t={t} tex="2x^2" x={CX[0]} y={R0} a={0.0} br={brDiv1} fuera={1 - galera} />
       <Pieza t={t} tex="+5x" x={CX[1]} y={R0} a={0.12} fuera={1 - galera} />
-      <Pieza t={t} tex="-1" x={CX[2]} y={R0} a={0.24} z={M.bajas7 - 0.05} fuera={1 - galera} />
-      <Pieza t={t} tex="-1" x={CX[2]} y={R0} a={VUELTA + 0.3} fuera={1 - galera} />
+      <Pieza t={t} tex="-1" x={CX[2]} y={R0} a={0.24} fuera={1 - galera} />
       <Pieza t={t} tex="x+3" x={DVX} y={R0} a={0.4} col={DIV} br={[...brDiv1, ...brDiv2, M.por4 - 0.2, M.mult8 - 0.1, M.divisor9 - 0.3]} fuera={1 - galera} />
       {/* el cociente, debajo del divisor */}
       <Pieza t={t} tex="2x" x={DVX - 50} y={COCY} a={M.dos3 - 0.45} de={{ x: (CX[0] + DVX) / 2, y: R0 - 40 }} col={COC} br={[M.mult4 - 0.1, M.cociente9]} z={VUELTA} fuera={1 - galera} />
@@ -229,11 +228,11 @@ function Uno({ t }) {
       })()}
 
       {/* ── la señal ── */}
-      <Tex x={490} y={420} tex={`-\\big(2x^2+6x\\big)=-2x^2-6x`} tam={64} p={rampa(t, M.senal12 - 0.1, 0.35) * (1 - rampa(t, M.ahora13 - 0.3, 0.3))} />
+      <Tex x={490} y={420} tex={`-\\big(2x^2+6x\\big)=-2x^2-6x`} tam={56} p={rampa(t, M.senal12 - 0.1, 0.35) * (1 - rampa(t, M.ahora13 - 0.3, 0.3))} />
       <Sello x={490} y={600} bien txt="el menos llega a todo el renglón" p={rampa(t, M.todo12 - 0.2, 0.3) * (1 - rampa(t, M.ahora13 - 0.3, 0.3))} tam={42} giro={-2} />
 
       {/* ── te toca ── */}
-      <Tex x={490} y={420} tex={`\\dfrac{3x^2+10x+5}{${k(DIV, "x+2")}}=\\;?`} tam={92} p={rampa(t, M.ahora13 - 0.1, 0.35) * (1 - rampa(t, VUELTA, 0.25))} />
+      <Tex x={490} y={420} tex={`\\dfrac{3x^2+10x+5}{${k(DIV, "x+2")}}=\\;?`} tam={80} p={rampa(t, M.ahora13 - 0.1, 0.35) * (1 - rampa(t, VUELTA, 0.25))} />
       <Sello x={490} y={640} bien txt="te toca: completa la división" p={rampa(t, M.completa13 - 0.3, 0.3) * (1 - rampa(t, VUELTA, 0.3))} tam={44} giro={-2} />
 
       <Verbos t={t} ver={verbosOp} activo={activo} />
