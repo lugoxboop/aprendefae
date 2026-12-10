@@ -7,7 +7,7 @@
 > trabajo; no se duplican componentes. Prefijo de ids `pc-`.
 
 - [x] N1 Enteros y la recta numérica — `src/precalculo/numeros-reales/N1Enteros.jsx` · paquete `piezas/n1-enteros.jsx` (fila en `piezas.borrador.json`: pasa a `piezas.json` cuando Erwin cree `precalculo/enteros` en el mapa) · verificador PASA a 320 y 375 (4.ª ronda) · videos en el almacenamiento del proyecto (precalculo/n1-enteros-*.mp4)
-- [ ] N2 Operaciones con signos
+- [x] N2 Operaciones con signos — `src/precalculo/numeros-reales/N2Signos.jsx` · paquete `piezas/n2-signos.jsx` (fila en `piezas.borrador.json`) · preguntas n2-q1…q4 en `src/precalculo/preguntas.js` · verificador PASA a 320 y 375 (3.ª ronda) · videos en el almacenamiento del proyecto (precalculo/n2-signos-*.mp4) · recorrido `scripts/precalculo/recorrido-n2.cjs`
 - [ ] N3 Potenciación y radicación
 - [ ] N4 Jerarquía de las operaciones
 - [ ] N5 Divisibilidad y números primos

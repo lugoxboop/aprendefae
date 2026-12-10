@@ -24,7 +24,7 @@ import "./numeros-reales.css";
 const MIN = -10, MAX = 10;
 
 /* La banda de respuesta se trae a la vista al aparecer (la barra de botones es fija abajo). */
-function Banda(props) {
+export function Banda(props) {
   const ref = useRef(null);
   useEffect(() => {
     const suave = window.matchMedia?.("(prefers-reduced-motion: no-preference)").matches;
@@ -32,10 +32,10 @@ function Banda(props) {
   }, [typeof props.children === "string" ? props.children : "", props.tipo]);
   return <div ref={ref} className="nr-banda"><BandaBase {...props} /></div>;
 }
-const rol = (v) => (v > 0 ? "lin" : v < 0 ? "cuad" : "cero");
-const millones = (v) => `${v < 0 ? "−" : ""}${Math.abs(v)}`;
+export const rol = (v) => (v > 0 ? "lin" : v < 0 ? "cuad" : "cero");
+export const millones = (v) => `${v < 0 ? "−" : ""}${Math.abs(v)}`;
 const unidad = (v) => (Math.abs(v) === 1 ? "millón" : "millones");
-const tex = (v) => (v < 0 ? `\\htmlClass{t-cuad}{-${-v}}` : v > 0 ? `\\htmlClass{t-lin}{${v}}` : "0");
+export const tex = (v) => (v < 0 ? `\\htmlClass{t-cuad}{-${-v}}` : v > 0 ? `\\htmlClass{t-lin}{${v}}` : "0");
 
 /* Dos rótulos a menos de 3 unidades (≈ 37 px) se pisan, también mientras el punto viaja: el de la derecha sube un nivel. */
 function conNivel(puntos) {
@@ -46,7 +46,8 @@ function conNivel(puntos) {
 }
 
 /* ── La recta (SVG). Los puntos viajan por transform (nunca saltan). ── */
-function Recta({ puntos = [], distancia = null, titulo }) {
+/* `flecha` (opcional, la usa N2): { desde, hasta, rotulo } — el movimiento de una suma, bajo la recta. */
+export function Recta({ puntos = [], distancia = null, flecha = null, titulo }) {
   const W = 270, H = 116, pad = 12, y = 44;
   const px = (v) => pad + ((v - MIN) / (MAX - MIN)) * (W - 2 * pad);
   const marcas = [];
@@ -70,6 +71,15 @@ function Recta({ puntos = [], distancia = null, titulo }) {
           <line x1={px(0)} x2={px(0)} y1={y + 29} y2={y + 39} />
           <line x1={px(distancia)} x2={px(distancia)} y1={y + 29} y2={y + 39} />
           <text x={Math.min(Math.max((px(0) + px(distancia)) / 2, 40), W - 40)} y={y + 54} textAnchor="middle">a {Math.abs(distancia)} del 0</text>
+        </g>
+      )}
+      {flecha && flecha.desde !== flecha.hasta && (
+        <g className="nr-flecha" data-rol={rol(flecha.hasta - flecha.desde)}>
+          <line x1={px(flecha.desde)} x2={px(flecha.hasta) + (flecha.hasta > flecha.desde ? -6 : 6)} y1={y + 34} y2={y + 34} />
+          <path d={flecha.hasta > flecha.desde
+            ? `M${px(flecha.hasta)},${y + 34} l-8,-5 v10 z`
+            : `M${px(flecha.hasta)},${y + 34} l8,-5 v10 z`} />
+          {flecha.rotulo && <text x={Math.min(Math.max((px(flecha.desde) + px(flecha.hasta)) / 2, 30), W - 30)} y={y + 54} textAnchor="middle">{flecha.rotulo}</text>}
         </g>
       )}
       {conNivel(puntos).map((p) => (

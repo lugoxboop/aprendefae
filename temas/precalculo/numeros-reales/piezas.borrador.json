@@ -3,11 +3,26 @@
   "tema": "numeros-reales",
   "estado": "preparacion",
   "subtemas": [
-    { "id": "enteros-y-jerarquia", "nombre": "Enteros y jerarquía de las operaciones" },
-    { "id": "divisibilidad", "nombre": "Divisibilidad, primos, M. C. D. y m. c. m." },
-    { "id": "racionales", "nombre": "Números racionales" },
-    { "id": "fracciones-combinadas", "nombre": "Operaciones combinadas con fracciones" },
-    { "id": "irracionales-y-reales", "nombre": "Irracionales, reales y conjuntos" }
+    {
+      "id": "enteros-y-jerarquia",
+      "nombre": "Enteros y jerarquía de las operaciones"
+    },
+    {
+      "id": "divisibilidad",
+      "nombre": "Divisibilidad, primos, M. C. D. y m. c. m."
+    },
+    {
+      "id": "racionales",
+      "nombre": "Números racionales"
+    },
+    {
+      "id": "fracciones-combinadas",
+      "nombre": "Operaciones combinadas con fracciones"
+    },
+    {
+      "id": "irracionales-y-reales",
+      "nombre": "Irracionales, reales y conjuntos"
+    }
   ],
   "piezas": [
     {
@@ -18,10 +33,27 @@
       "concepto": "precalculo/enteros",
       "subtema": "enteros-y-jerarquia",
       "orden": 1,
-      "bases": ["fundamentos/operaciones"],
+      "bases": [
+        "fundamentos/operaciones"
+      ],
       "casoDelDia": false,
       "sala": false,
       "archivo": "piezas/n1-enteros.jsx"
+    },
+    {
+      "id": "pc-nre-a02-signos",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Operaciones con signos",
+      "concepto": "precalculo/operaciones-con-signos",
+      "subtema": "enteros-y-jerarquia",
+      "orden": 2,
+      "bases": [
+        "precalculo/enteros"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/n2-signos.jsx"
     }
   ]
 }

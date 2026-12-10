@@ -182,6 +182,17 @@ export const PREGUNTAS = {
     pregunta: "¿Cuál es el orden de los saldos, de menor a mayor?" },
   "n1-q4": { pieza: "pc-nre-a01-enteros", subtema: "precalculo/enteros", rol: OFICINA, situacion: "Dos cuentas están a 5 millones del saldo cero: una a favor y otra en contra. Márcalas en la recta.",
     pregunta: "¿Qué saldos tienen esas dos cuentas?" },
+  /* ── T1 · N2 · operaciones con signos ── */
+  "n2-q1": { pieza: "pc-nre-a02-signos", subtema: "precalculo/operaciones-con-signos", rol: OFICINA, situacion: "La oficina tiene un saldo de 5 millones. Le perdonan una deuda de 3 millones: se le resta −3.",
+    pregunta: "¿Cuánto vale 5 − (−3), el saldo nuevo?",
+    opciones: [o("2 millones, porque restar siempre hace bajar el saldo.", false, "Restar 3 sí baja el saldo. Pero aquí se resta una deuda, −3. Míralo en la recta."), o("8 millones, porque quitar una deuda hace subir el saldo.", true, "Bien pensado. En la recta vas a ver por qué restar −3 es lo mismo que sumar 3."), o("−8 millones, porque menos con menos da negativo.", false, "La oficina no quedó debiendo: le quitaron una deuda. Míralo en la recta.")] },
+  "n2-q2": { pieza: "pc-nre-a02-signos", subtema: "precalculo/operaciones-con-signos", rol: OFICINA, situacion: "El saldo está en 3 millones y llega un gasto de 5 millones: se suma −5. Ajústalo en la recta.",
+    pregunta: "¿Dónde queda el saldo después de sumar −5?" },
+  "n2-q3": { pieza: "pc-nre-a02-signos", subtema: "precalculo/operaciones-con-signos", rol: OFICINA, situacion: "El saldo está en 5 millones. Prueba restarle 3 y después restarle −3.",
+    pregunta: "¿Qué cambia entre restar 3 y restar −3?" },
+  "n2-q4": { pieza: "pc-nre-a02-signos", subtema: "precalculo/operaciones-con-signos", rol: "Cada fila de la tabla multiplica por −2 un número que baja de uno en uno.", situacion: "3 · (−2) = −6: tres deudas de 2 millones. Mira cómo cambia el resultado.",
+    pregunta: "¿Cuánto vale (−1) · (−2)?",
+    opciones: [o("−2, porque el resultado lleva el signo menos.", false, "Mira el patrón: cada fila sube 2. Después de 0 no puede volver a bajar."), o("2, porque cada fila el resultado sube 2.", true, "Eso. El patrón no se rompe en el 0: después de 0 viene 2.")] },
 };
 
 export const palabras = (s) => (s || "").replace(/[−+·=()]/g, " ").split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length;
