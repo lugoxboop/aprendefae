@@ -40,7 +40,7 @@
 | [x] | pc-ea-h05-resta-pasante | A5 | La resta del pasante | Tocar los términos mal restados (E-A5) | medio |
 | [x] | pc-ea-h06-cuanto-vale | A8 | ¿Cuánto vale? | El fondo que se duplica, hacia atrás; escribir el número | fácil |
 | [x] | pc-ea-h07-libreta-exponentes | A6–A8 | La libreta de exponentes | ¿Bien o error? y corregir; los factores se despliegan | medio |
-| [ ] | pc-ea-h08-igual-o-distinto | A9 | ¿Igual o distinto? | A-B-C-D con el cuadrado del salón (la única) | medio |
+| [x] | pc-ea-h08-igual-o-distinto | A9 | ¿Igual o distinto? | A-B-C-D con el cuadrado del salón (la única) | medio |
 | [ ] | pc-ea-h09-simplifica | A10 | Simplifica el informe | Ejemplo que se retira + escribir con exponentes positivos | difícil |
 | [ ] | pc-ea-h10-repaso | A1–A11 + T1 | Repaso del informe de misión | Escribir, tipos mezclados (Saber Pro) | medio |
 
@@ -161,3 +161,19 @@
 - **Ítems:** l1 x²·x³ = x⁶ → x⁵ (E-A6) · l2 2³·2⁴ = 4⁷ → 2⁷ (E-A7) · l3 x⁵·x = x⁶ (bien) · l4 (x²)³ = x⁵ → x⁶ ·
   l5 (2x)³ = 2x³ → 8x³ (E-A8) · l6 x⁶ ÷ x² = x³ → x⁴. Retro propia por juicio y por típico escrito.
 - **Puntaje:** medio, 25 FP × % de líneas con juicio y corrección al primer intento.
+
+## h08 · ¿Igual o distinto? (spec) — la única A-B-C-D
+
+- **Ingenio:** el salón cuadrado pasa de lado x a x + y; el pasante cree que el piso mide x² + y².
+  Cuadrado a escala (área fiel, todo positivo): al responder se pintan x², y² y las dos franjas xy
+  punteadas que faltaban (color + rótulo + trazo). Con números (3 + 2, baldosas de 1 m²), luego en
+  letras, y al final √(x² + 9) ≠ x + 3 refutado por el gato con x = 4. Respaldo: refutación con
+  contraejemplo y modelo de área (Mayer).
+- **Contexto (20):** «La oficina amplía su salón cuadrado y hay que comprar baldosas. El pasante
+  hizo la cuenta del piso nuevo.» **Rol:** analista de presupuestos.
+- **Reto (7):** «Revisa la cuenta del pasante antes de comprar.» · Preguntas: «¿Cuántas baldosas de
+  1 m² cubren el piso nuevo?» (9) · «¿Cuántas baldosas le faltan?» (4) · «¿Cuánto mide el piso
+  nuevo?» (5) · «¿Vale lo que escribió el pasante?» (6)
+- **Ítems:** i1 25 (13, 20, 10) · i2 12 (6, 0, 5) · i3 x² + 2xy + y² (x² + y², x² + xy + y², 2x + 2y) ·
+  i4 «No: da 5 y 7». Retro propia por opción; opciones barajadas en cada intento.
+- **Puntaje:** medio, 25 FP × % al primer intento.

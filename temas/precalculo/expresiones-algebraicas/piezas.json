@@ -193,6 +193,29 @@
         "l5": "(2x)³ = 2x³ (E-A8)",
         "l6": "x⁶ ÷ x² = x³"
       }
+    },
+    {
+      "id": "pc-ea-h08-igual-o-distinto",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Igual o distinto?",
+      "concepto": "precalculo/potencia-de-suma",
+      "subtema": "leyes-exponentes",
+      "orden": 8,
+      "bases": [
+        "precalculo/leyes-exponentes"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h08-igual-o-distinto.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "i1": "(3 + 2)²: baldosas del salón",
+        "i2": "Baldosas que faltan con 3² + 2²",
+        "i3": "(x + y)² en general (E-A10)",
+        "i4": "√(x² + 9) con x = 4"
+      }
     }
   ]
 }
