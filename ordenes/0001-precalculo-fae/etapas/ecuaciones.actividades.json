@@ -59,8 +59,8 @@
     {
       "id": "h10",
       "titulo": "Plantea y resuelve",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-tdc5s7@53cb37d9"
     },
     {
       "id": "h11",
@@ -71,5 +71,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T20:25:37.738Z"
+  "actualizado": "2026-12-10T20:27:09.028Z"
 }
