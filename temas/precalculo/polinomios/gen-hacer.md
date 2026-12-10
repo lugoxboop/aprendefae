@@ -34,7 +34,7 @@
 | [x] | pc-po-h03-cuentas-pasante | P1–P3 | Las cuentas del pasante | ¿Bien o error? y corregir; el gato prueba con x = 2 | medio |
 | [x] | pc-po-h04-que-notable | P4–P5 | ¿Qué producto notable es? | Unir producto con su desarrollo (líneas que se dibujan) | fácil |
 | [x] | pc-po-h05-cuadrado-stand | P4 | El cuadrado del stand | Tocar los pedazos que faltan del cuadrado y escribir | medio |
-| [ ] | pc-po-h06-desarrolla | P6–P7 | Desarrolla sin la tabla | Reconocer la forma y escribir el desarrollo | medio |
+| [x] | pc-po-h06-desarrolla | P6–P7 | Desarrolla sin la tabla | Reconocer la forma y escribir el desarrollo | medio |
 | [ ] | pc-po-h07-costo-promedio | P8 | Costo promedio | Cada término entra al divisor; escribir el cociente | fácil |
 | [ ] | pc-po-h08-division-larga | P9 | Completa la división larga | Llenar los huecos de la división (ejemplo que se retira) | difícil |
 | [ ] | pc-po-h09-esta-bien | P10 | ¿Está bien la división? | A-B-C-D (la única) + comprobación con el algoritmo | medio |
@@ -128,3 +128,22 @@
 - **Ítems:** c1 (x + 3)² → x² + 6x + 9 · c2 (x + 5)² → x² + 10x + 25 · c3 (x − 4)² → x² − 8x + 16 ·
   c4 (2x + 1)² → 4x² + 4x + 1. Típicos con retro propia (lo del pasante, un solo rectángulo, signos).
 - **Puntaje:** medio, 25 FP × % al primer intento.
+
+## h06 · Desarrolla sin la tabla (spec)
+
+- **Ingenio:** microdesafíos encadenados. Primero tocar qué forma tiene el producto (cuadrado de
+  un binomio / suma por diferencia / cubo de un binomio / ninguno: se multiplica), con retro
+  propia por forma equivocada; luego escribir el desarrollo con el atajo. En (x + 2)³ el cubo
+  se desarma en sus 8 bloques isométricos (1 x·x·x, 3 x·x·2, 3 x·2·2, 1 2·2·2; al resolver,
+  6x², 12x, 8); en (x − 1)³ no hay bloques (no hay volumen negativo) y al resolver se ven los
+  coeficientes 1, 3, 3, 1 con signos alternos. Respaldo: reconocer la estructura antes de
+  operar (P7; Rittle-Johnson y Star, 2007).
+- **Contexto (20):** «Teo pide áreas y volúmenes de stands y cajas del evento. Con un producto
+  notable se calcula rápido, sin la tabla.» **Rol:** analista de presupuestos.
+- **Reto (8):** «Di qué forma tiene y escribe el desarrollo.» · «¿Qué forma tiene este producto?» (5) ·
+  «Escribe el desarrollo, ya reducido.» (5)
+- **Visual:** portada con Teo entre las cajas de madera y el bloque de madera ilustrados; en
+  juego la hoja grande del producto, las cuatro formas y los bloques del cubo.
+- **Ítems:** d1 (x − 5)² → x² − 10x + 25 · d2 (3x + 2)(3x − 2) → 9x² − 4 · d3 (x + 2)(x + 5) → x² + 7x + 10 ·
+  d4 (x + 2)³ → x³ + 6x² + 12x + 8 (E-P6) · d5 (x − 1)³ → x³ − 3x² + 3x − 1.
+- **Puntaje:** medio, 25 FP × % de ítems con forma y desarrollo al primer intento.

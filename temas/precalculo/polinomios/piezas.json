@@ -145,6 +145,32 @@
         "c3": "(x−4)² = x²−16 → x²−8x+16 (E-P5)",
         "c4": "(2x+1)² = 4x²+1 → 4x²+4x+1"
       }
+    },
+    {
+      "id": "pc-po-h06-desarrolla",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Desarrolla sin la tabla",
+      "concepto": "precalculo/productos-notables",
+      "subtema": "productos-notables",
+      "orden": 6,
+      "bases": [
+        "precalculo/cuadrado-binomio",
+        "precalculo/suma-por-diferencia",
+        "precalculo/cubo-binomio"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h06-desarrolla.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "d1": "(x−5)²: cuadrado de un binomio → x²−10x+25",
+        "d2": "(3x+2)(3x−2): suma por diferencia → 9x²−4",
+        "d3": "(x+2)(x+5): ninguno → x²+7x+10",
+        "d4": "(x+2)³: cubo, 8 bloques → x³+6x²+12x+8 (E-P6)",
+        "d5": "(x−1)³: cubo con signos → x³−3x²+3x−1"
+      }
     }
   ]
 }
