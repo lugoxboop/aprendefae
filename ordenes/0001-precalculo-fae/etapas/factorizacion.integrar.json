@@ -33,7 +33,12 @@
       "ref": null
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-10T18:32:53.967Z",
+      "texto": "Integrado sin esperar los videos (Mateo pidió ver el avance ya). Defectos del verificador para corregir: F1 a 320 columna estrecha y mascota abajo; Bruno flotante tapa texto en F1; «x + 1» se parte; parpadeo «?» del nodo 7."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T18:32:51.596Z"
+  "actualizado": "2026-12-10T18:32:53.967Z"
 }
