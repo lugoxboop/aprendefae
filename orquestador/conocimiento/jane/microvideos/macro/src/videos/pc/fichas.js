@@ -37,6 +37,26 @@ export const EST = {
   errorDes: [
     { k: "d0", tex: "=" }, { k: "d1", tex: "x^2", rol: "cuad" }, { k: "d2", tex: "+" }, { k: "d3", tex: "7x", rol: "lin" }, { k: "d4", tex: "+" }, { k: "d5", tex: "6", rol: "cte" },
   ],
+  /* ── F1 · qué es factorizar: lados → área (multiplicar) y área → lados (factorizar) ── */
+  f1lados: [
+    { k: "p1", tex: "(" }, { k: "x1", tex: "x", rol: "lin" }, { k: "o1", tex: "+" }, { k: "u1", tex: "1", rol: "cte" }, { k: "p2", tex: ")" },
+    { k: "p3", tex: "(" }, { k: "x2", tex: "x", rol: "lin" }, { k: "o2", tex: "+" }, { k: "u2", tex: "2", rol: "cte" }, { k: "p4", tex: ")" },
+  ],
+  f1area: [
+    { k: "A", tex: "x^2", rol: "cuad", desde: "x1" }, { k: "oa", tex: "+", desde: "o1" }, { k: "B", tex: "3x", rol: "lin", desde: "x2" }, { k: "ob", tex: "+", desde: "o2" }, { k: "C", tex: "2", rol: "cte", desde: "u2" },
+  ],
+  f1vuelta: [
+    { k: "r1", tex: "(", desde: "A" }, { k: "y1", tex: "x", rol: "lin", desde: "A" }, { k: "q1", tex: "+", desde: "oa" }, { k: "v1", tex: "1", rol: "cte", desde: "B" }, { k: "r2", tex: ")", desde: "B" },
+    { k: "r3", tex: "(", desde: "B" }, { k: "y2", tex: "x", rol: "lin", desde: "B" }, { k: "q2", tex: "+", desde: "ob" }, { k: "v2", tex: "2", rol: "cte", desde: "C" }, { k: "r4", tex: ")", desde: "C" },
+  ],
+  /* ── F4 · diferencia de cuadrados ── */
+  f4dif: [
+    { k: "A", tex: "x^2", rol: "cuad" }, { k: "m", tex: "-" }, { k: "B", tex: "9", rol: "cte" },
+  ],
+  f4fac: [
+    { k: "p1", tex: "(", desde: "A" }, { k: "x1", tex: "x", rol: "lin", desde: "A" }, { k: "o1", tex: "+", desde: "m" }, { k: "t1", tex: "3", rol: "cte", desde: "B" }, { k: "p2", tex: ")", desde: "B" },
+    { k: "p3", tex: "(", desde: "A" }, { k: "x2", tex: "x", rol: "lin", desde: "A" }, { k: "m", tex: "-" }, { k: "t2", tex: "3", rol: "cte", desde: "B" }, { k: "p4", tex: ")", desde: "B" },
+  ],
 };
 /* en el paso a la forma final, el paréntesis repetido se funde con el primero */
 export const HACIA_FINAL = { q2: "q1", r2: "r1", p3: "p1", p4: "p2", o5: "o4" };
