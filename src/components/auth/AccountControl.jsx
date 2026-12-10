@@ -1,5 +1,5 @@
 import { useState, useEffect, useRef, useContext, useCallback } from "react";
-import { BarChart2, Radio, UserRound, Users, PawPrint, ShoppingBag, LogOut, X, ChevronRight, House } from "lucide-react";
+import { BarChart2, Radio, UserRound, Users, PawPrint, ShoppingBag, LogOut, LogIn, X, ChevronRight, House } from "lucide-react";
 import { FAE, ANCHO_ESTRECHO } from "../../theme.js";
 import { useAuth } from "../../auth/AuthProvider.jsx";
 import { NavigationContext } from "../../navigation.js";
@@ -13,7 +13,6 @@ import { useAccesoDocente, recordadoComoDocente } from "../../docente/useAccesoD
 import AvatarEstudiante from "../avatar/AvatarEstudiante.jsx";
 import IconoCristal from "../shared/IconoCristal.jsx";
 import IconoRacha from "../shared/IconoRacha.jsx";
-import GoogleSignInButton from "./GoogleSignInButton.jsx";
 
 /*
  * Control de cuenta fijo arriba a la IZQUIERDA (desde el 15-nov; antes a la derecha), en todas las páginas.
@@ -777,7 +776,7 @@ const ENVOLTORIO = {
 };
 
 export default function AccountControl({ conTitulo = false }) {
-  const { disponible, cargando, perfil, session, cerrarSesion } = useAuth();
+  const { disponible, cargando, perfil, session, cerrarSesion, pedirCuenta } = useAuth();
   const posicion = usePosicionPastilla();
 
   /* Sin credenciales configuradas no se anuncia un login que no existe. */
@@ -797,7 +796,27 @@ export default function AccountControl({ conTitulo = false }) {
     return (
       <div style={ENVOLTORIO} className={clasePastilla(posicion)}>
         <EstiloCuenta />
-        <GoogleSignInButton size="medium" adaptable fondo={FONDO_FLOTANTE} />
+        {/*
+          «Entrar» abre la pantalla de ingreso (IngresoPaso), y no el botón de
+          Google directo como antes (3-dic-2026, Ley 1581): así todo ingreso
+          pasa por la casilla de autorización, y el script de Google no se
+          descarga en cada visita sino solo cuando alguien decide entrar.
+        */}
+        <button
+          type="button"
+          onClick={() => pedirCuenta("guardar tu progreso")}
+          className="fae-entrar"
+          style={{
+            display: "inline-flex", alignItems: "center", justifyContent: "center", gap: "8px",
+            minHeight: "44px", minWidth: "44px", padding: "0 18px", borderRadius: "999px",
+            background: FONDO_FLOTANTE, color: FAE.text, border: "1px solid rgba(248,249,250,0.22)",
+            fontFamily: "Sora, sans-serif", fontSize: "14px", fontWeight: 600, cursor: "pointer",
+            boxShadow: "0 6px 18px rgba(0,0,0,0.28)",
+          }}
+        >
+          <LogIn size={17} aria-hidden="true" />
+          Entrar
+        </button>
       </div>
     );
   }

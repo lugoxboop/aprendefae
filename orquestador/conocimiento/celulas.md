@@ -287,7 +287,7 @@ y sin los enlaces no había forma de hablar con ningún general.
 
 | Quién | Papel | Chat |
 |---|---|---|
-| **Erwin** | coordinador | `https://claude.ai/chat/cd6485c4-8575-43fd-b359-4778899bda4a` |
+| **Erwin** | coordinador + **integrador** (dueño de meter el contenido a la página) + **dueño de la estructura de facultades y materias** (planck.com.co) | `https://claude.ai/chat/cd6485c4-8575-43fd-b359-4778899bda4a` |
 | **Sakuta** | general, Célula B | `https://claude.ai/chat/c8bbd8ed-9d58-4e11-abad-cdb40e9f2544` |
 | **L** | general, Célula C | `https://claude.ai/chat/91b2355d-d780-4b41-a18c-46b4b678a3a5` |
 | **Yujiro** | general, Célula D | `https://claude.ai/chat/1b446339-13ab-43c3-9115-04fe08a52fe2` |

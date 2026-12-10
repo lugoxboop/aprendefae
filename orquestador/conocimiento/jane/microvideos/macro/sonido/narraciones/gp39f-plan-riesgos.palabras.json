@@ -1,0 +1,800 @@
+{
+ "texto": "Pía planea la feria del domingo. ¿Y si llueve? ¿Y si llega un pedido enorme? Si cada quien juzga a su manera, nadie se pone de acuerdo. Primero, Pía decide cómo se gestionarán los riesgos, quién lo hace, con qué dinero y cada cuánto. Luego, las categorías: técnicos, del clima, de dinero y de personas. Después, ¿qué es probabilidad alta? Pasa más de la mitad de las veces. Baja, casi nunca. ¿Y qué es impacto alto? Más de 1 día de atraso o más de 500 000 pesos. Con eso arma la matriz de probabilidad e impacto. Ahora, una trampa. ¿Este plan ya dice qué riesgos tiene el proyecto? No, dice cómo se van a gestionar. Encontrarlos es identificar los riesgos. Felicidades, has creado el plan de gestión de los riesgos. ¿Para qué te sirve? Todos miden los riesgos con la misma regla. Ahora te toca. Escribe qué es impacto alto en tu proyecto y tres categorías de riesgo.",
+ "palabras": [
+  {
+   "w": "Pía",
+   "ini": 0.06,
+   "fin": 0.26
+  },
+  {
+   "w": "planea",
+   "ini": 0.36,
+   "fin": 0.72
+  },
+  {
+   "w": "la",
+   "ini": 0.76,
+   "fin": 0.84
+  },
+  {
+   "w": "feria",
+   "ini": 0.94,
+   "fin": 1.16
+  },
+  {
+   "w": "del",
+   "ini": 1.2,
+   "fin": 1.32
+  },
+  {
+   "w": "domingo.",
+   "ini": 1.36,
+   "fin": 1.82
+  },
+  {
+   "w": "¿Y",
+   "ini": 2.6,
+   "fin": 2.68
+  },
+  {
+   "w": "si",
+   "ini": 2.74,
+   "fin": 2.82
+  },
+  {
+   "w": "llueve?",
+   "ini": 2.88,
+   "fin": 3.22
+  },
+  {
+   "w": "¿Y",
+   "ini": 3.82,
+   "fin": 3.9
+  },
+  {
+   "w": "si",
+   "ini": 3.96,
+   "fin": 4.04
+  },
+  {
+   "w": "llega",
+   "ini": 4.1,
+   "fin": 4.36
+  },
+  {
+   "w": "un",
+   "ini": 4.4,
+   "fin": 4.46
+  },
+  {
+   "w": "pedido",
+   "ini": 4.5,
+   "fin": 4.8
+  },
+  {
+   "w": "enorme?",
+   "ini": 4.86,
+   "fin": 5.24
+  },
+  {
+   "w": "Si",
+   "ini": 6.38,
+   "fin": 6.46
+  },
+  {
+   "w": "cada",
+   "ini": 6.56,
+   "fin": 6.8
+  },
+  {
+   "w": "quien",
+   "ini": 6.86,
+   "fin": 7.08
+  },
+  {
+   "w": "juzga",
+   "ini": 7.16,
+   "fin": 7.52
+  },
+  {
+   "w": "a",
+   "ini": 7.54,
+   "fin": 7.6
+  },
+  {
+   "w": "su",
+   "ini": 7.66,
+   "fin": 7.74
+  },
+  {
+   "w": "manera,",
+   "ini": 7.78,
+   "fin": 8.119
+  },
+  {
+   "w": "nadie",
+   "ini": 8.56,
+   "fin": 8.92
+  },
+  {
+   "w": "se",
+   "ini": 8.98,
+   "fin": 9.06
+  },
+  {
+   "w": "pone",
+   "ini": 9.16,
+   "fin": 9.38
+  },
+  {
+   "w": "de",
+   "ini": 9.4,
+   "fin": 9.46
+  },
+  {
+   "w": "acuerdo.",
+   "ini": 9.5,
+   "fin": 9.9
+  },
+  {
+   "w": "Primero,",
+   "ini": 10.78,
+   "fin": 11.12
+  },
+  {
+   "w": "Pía",
+   "ini": 11.58,
+   "fin": 11.76
+  },
+  {
+   "w": "decide",
+   "ini": 11.8,
+   "fin": 12.28
+  },
+  {
+   "w": "cómo",
+   "ini": 12.34,
+   "fin": 12.58
+  },
+  {
+   "w": "se",
+   "ini": 12.64,
+   "fin": 12.74
+  },
+  {
+   "w": "gestionarán",
+   "ini": 12.78,
+   "fin": 13.32
+  },
+  {
+   "w": "los",
+   "ini": 13.36,
+   "fin": 13.46
+  },
+  {
+   "w": "riesgos,",
+   "ini": 13.56,
+   "fin": 14.02
+  },
+  {
+   "w": "quién",
+   "ini": 14.42,
+   "fin": 14.6
+  },
+  {
+   "w": "lo",
+   "ini": 14.64,
+   "fin": 14.72
+  },
+  {
+   "w": "hace,",
+   "ini": 14.8,
+   "fin": 15.06
+  },
+  {
+   "w": "con",
+   "ini": 15.32,
+   "fin": 15.44
+  },
+  {
+   "w": "qué",
+   "ini": 15.5,
+   "fin": 15.6
+  },
+  {
+   "w": "dinero",
+   "ini": 15.64,
+   "fin": 16
+  },
+  {
+   "w": "y",
+   "ini": 16.26,
+   "fin": 16.3
+  },
+  {
+   "w": "cada",
+   "ini": 16.379,
+   "fin": 16.56
+  },
+  {
+   "w": "cuánto.",
+   "ini": 16.64,
+   "fin": 17.02
+  },
+  {
+   "w": "Luego,",
+   "ini": 17.88,
+   "fin": 18.18
+  },
+  {
+   "w": "las",
+   "ini": 18.4,
+   "fin": 18.54
+  },
+  {
+   "w": "categorías:",
+   "ini": 18.58,
+   "fin": 19.22
+  },
+  {
+   "w": "técnicos,",
+   "ini": 19.76,
+   "fin": 20.3
+  },
+  {
+   "w": "del",
+   "ini": 20.62,
+   "fin": 20.74
+  },
+  {
+   "w": "clima,",
+   "ini": 20.82,
+   "fin": 21.16
+  },
+  {
+   "w": "de",
+   "ini": 21.48,
+   "fin": 21.54
+  },
+  {
+   "w": "dinero",
+   "ini": 21.6,
+   "fin": 21.98
+  },
+  {
+   "w": "y",
+   "ini": 22.2,
+   "fin": 22.24
+  },
+  {
+   "w": "de",
+   "ini": 22.3,
+   "fin": 22.36
+  },
+  {
+   "w": "personas.",
+   "ini": 22.44,
+   "fin": 22.98
+  },
+  {
+   "w": "Después,",
+   "ini": 23.6,
+   "fin": 24.04
+  },
+  {
+   "w": "¿qué",
+   "ini": 24.34,
+   "fin": 24.48
+  },
+  {
+   "w": "es",
+   "ini": 24.52,
+   "fin": 24.64
+  },
+  {
+   "w": "probabilidad",
+   "ini": 24.72,
+   "fin": 25.38
+  },
+  {
+   "w": "alta?",
+   "ini": 25.52,
+   "fin": 25.8
+  },
+  {
+   "w": "Pasa",
+   "ini": 26.34,
+   "fin": 26.56
+  },
+  {
+   "w": "más",
+   "ini": 26.64,
+   "fin": 26.82
+  },
+  {
+   "w": "de",
+   "ini": 26.86,
+   "fin": 26.94
+  },
+  {
+   "w": "la",
+   "ini": 26.98,
+   "fin": 27.02
+  },
+  {
+   "w": "mitad",
+   "ini": 27.08,
+   "fin": 27.4
+  },
+  {
+   "w": "de",
+   "ini": 27.44,
+   "fin": 27.5
+  },
+  {
+   "w": "las",
+   "ini": 27.52,
+   "fin": 27.64
+  },
+  {
+   "w": "veces.",
+   "ini": 27.68,
+   "fin": 28.08
+  },
+  {
+   "w": "Baja,",
+   "ini": 28.76,
+   "fin": 29.1
+  },
+  {
+   "w": "casi",
+   "ini": 29.52,
+   "fin": 29.76
+  },
+  {
+   "w": "nunca.",
+   "ini": 29.82,
+   "fin": 30.16
+  },
+  {
+   "w": "¿Y",
+   "ini": 30.88,
+   "fin": 30.96
+  },
+  {
+   "w": "qué",
+   "ini": 31.06,
+   "fin": 31.18
+  },
+  {
+   "w": "es",
+   "ini": 31.24,
+   "fin": 31.46
+  },
+  {
+   "w": "impacto",
+   "ini": 31.54,
+   "fin": 32
+  },
+  {
+   "w": "alto?",
+   "ini": 32.119,
+   "fin": 32.38
+  },
+  {
+   "w": "Más",
+   "ini": 32.92,
+   "fin": 33.1
+  },
+  {
+   "w": "de",
+   "ini": 33.16,
+   "fin": 33.22
+  },
+  {
+   "w": "1",
+   "ini": 33.26,
+   "fin": 33.32
+  },
+  {
+   "w": "día",
+   "ini": 33.36,
+   "fin": 33.52
+  },
+  {
+   "w": "de",
+   "ini": 33.56,
+   "fin": 33.6
+  },
+  {
+   "w": "atraso",
+   "ini": 33.64,
+   "fin": 34.08
+  },
+  {
+   "w": "o",
+   "ini": 34.46,
+   "fin": 34.52
+  },
+  {
+   "w": "más",
+   "ini": 34.58,
+   "fin": 34.74
+  },
+  {
+   "w": "de",
+   "ini": 34.8,
+   "fin": 34.86
+  },
+  {
+   "w": "500",
+   "ini": 34.96,
+   "fin": 35.48
+  },
+  {
+   "w": "000",
+   "ini": 35.5,
+   "fin": 35.66
+  },
+  {
+   "w": "pesos.",
+   "ini": 35.74,
+   "fin": 36.14
+  },
+  {
+   "w": "Con",
+   "ini": 36.66,
+   "fin": 36.78
+  },
+  {
+   "w": "eso",
+   "ini": 36.84,
+   "fin": 37.06
+  },
+  {
+   "w": "arma",
+   "ini": 37.12,
+   "fin": 37.3
+  },
+  {
+   "w": "la",
+   "ini": 37.34,
+   "fin": 37.4
+  },
+  {
+   "w": "matriz",
+   "ini": 37.44,
+   "fin": 37.82
+  },
+  {
+   "w": "de",
+   "ini": 37.86,
+   "fin": 37.92
+  },
+  {
+   "w": "probabilidad",
+   "ini": 37.98,
+   "fin": 38.6
+  },
+  {
+   "w": "e",
+   "ini": 38.62,
+   "fin": 38.66
+  },
+  {
+   "w": "impacto.",
+   "ini": 38.7,
+   "fin": 39.2
+  },
+  {
+   "w": "Ahora,",
+   "ini": 40.22,
+   "fin": 40.5
+  },
+  {
+   "w": "una",
+   "ini": 40.74,
+   "fin": 40.86
+  },
+  {
+   "w": "trampa.",
+   "ini": 40.94,
+   "fin": 41.3
+  },
+  {
+   "w": "¿Este",
+   "ini": 41.88,
+   "fin": 42.12
+  },
+  {
+   "w": "plan",
+   "ini": 42.22,
+   "fin": 42.5
+  },
+  {
+   "w": "ya",
+   "ini": 42.8,
+   "fin": 42.92
+  },
+  {
+   "w": "dice",
+   "ini": 42.96,
+   "fin": 43.26
+  },
+  {
+   "w": "qué",
+   "ini": 43.42,
+   "fin": 43.56
+  },
+  {
+   "w": "riesgos",
+   "ini": 43.64,
+   "fin": 44.18
+  },
+  {
+   "w": "tiene",
+   "ini": 44.28,
+   "fin": 44.5
+  },
+  {
+   "w": "el",
+   "ini": 44.52,
+   "fin": 44.62
+  },
+  {
+   "w": "proyecto?",
+   "ini": 44.64,
+   "fin": 45.12
+  },
+  {
+   "w": "No,",
+   "ini": 46.1,
+   "fin": 46.24
+  },
+  {
+   "w": "dice",
+   "ini": 46.8,
+   "fin": 47.06
+  },
+  {
+   "w": "cómo",
+   "ini": 47.22,
+   "fin": 47.44
+  },
+  {
+   "w": "se",
+   "ini": 47.52,
+   "fin": 47.62
+  },
+  {
+   "w": "van",
+   "ini": 47.66,
+   "fin": 47.78
+  },
+  {
+   "w": "a",
+   "ini": 47.8,
+   "fin": 47.84
+  },
+  {
+   "w": "gestionar.",
+   "ini": 47.88,
+   "fin": 48.4
+  },
+  {
+   "w": "Encontrarlos",
+   "ini": 49.24,
+   "fin": 50.02
+  },
+  {
+   "w": "es",
+   "ini": 50.12,
+   "fin": 50.3
+  },
+  {
+   "w": "identificar",
+   "ini": 50.9,
+   "fin": 51.62
+  },
+  {
+   "w": "los",
+   "ini": 51.68,
+   "fin": 51.82
+  },
+  {
+   "w": "riesgos.",
+   "ini": 51.92,
+   "fin": 52.44
+  },
+  {
+   "w": "Felicidades,",
+   "ini": 53.26,
+   "fin": 53.98
+  },
+  {
+   "w": "has",
+   "ini": 54.28,
+   "fin": 54.42
+  },
+  {
+   "w": "creado",
+   "ini": 54.48,
+   "fin": 54.82
+  },
+  {
+   "w": "el",
+   "ini": 54.84,
+   "fin": 54.9
+  },
+  {
+   "w": "plan",
+   "ini": 54.98,
+   "fin": 55.14
+  },
+  {
+   "w": "de",
+   "ini": 55.18,
+   "fin": 55.24
+  },
+  {
+   "w": "gestión",
+   "ini": 55.28,
+   "fin": 55.66
+  },
+  {
+   "w": "de",
+   "ini": 55.68,
+   "fin": 55.74
+  },
+  {
+   "w": "los",
+   "ini": 55.78,
+   "fin": 55.88
+  },
+  {
+   "w": "riesgos.",
+   "ini": 55.98,
+   "fin": 56.44
+  },
+  {
+   "w": "¿Para",
+   "ini": 56.92,
+   "fin": 57.08
+  },
+  {
+   "w": "qué",
+   "ini": 57.14,
+   "fin": 57.24
+  },
+  {
+   "w": "te",
+   "ini": 57.28,
+   "fin": 57.36
+  },
+  {
+   "w": "sirve?",
+   "ini": 57.42,
+   "fin": 57.76
+  },
+  {
+   "w": "Todos",
+   "ini": 58.42,
+   "fin": 58.74
+  },
+  {
+   "w": "miden",
+   "ini": 58.84,
+   "fin": 59.08
+  },
+  {
+   "w": "los",
+   "ini": 59.1,
+   "fin": 59.22
+  },
+  {
+   "w": "riesgos",
+   "ini": 59.34,
+   "fin": 59.78
+  },
+  {
+   "w": "con",
+   "ini": 59.84,
+   "fin": 59.96
+  },
+  {
+   "w": "la",
+   "ini": 60,
+   "fin": 60.06
+  },
+  {
+   "w": "misma",
+   "ini": 60.12,
+   "fin": 60.4
+  },
+  {
+   "w": "regla.",
+   "ini": 60.46,
+   "fin": 60.8
+  },
+  {
+   "w": "Ahora",
+   "ini": 61.34,
+   "fin": 61.58
+  },
+  {
+   "w": "te",
+   "ini": 61.64,
+   "fin": 61.72
+  },
+  {
+   "w": "toca.",
+   "ini": 61.78,
+   "fin": 62.08
+  },
+  {
+   "w": "Escribe",
+   "ini": 62.5,
+   "fin": 62.9
+  },
+  {
+   "w": "qué",
+   "ini": 63.04,
+   "fin": 63.16
+  },
+  {
+   "w": "es",
+   "ini": 63.22,
+   "fin": 63.34
+  },
+  {
+   "w": "impacto",
+   "ini": 63.4,
+   "fin": 63.88
+  },
+  {
+   "w": "alto",
+   "ini": 63.96,
+   "fin": 64.16
+  },
+  {
+   "w": "en",
+   "ini": 64.18,
+   "fin": 64.239
+  },
+  {
+   "w": "tu",
+   "ini": 64.28,
+   "fin": 64.34
+  },
+  {
+   "w": "proyecto",
+   "ini": 64.4,
+   "fin": 64.94
+  },
+  {
+   "w": "y",
+   "ini": 65.2,
+   "fin": 65.26
+  },
+  {
+   "w": "tres",
+   "ini": 65.379,
+   "fin": 65.6
+  },
+  {
+   "w": "categorías",
+   "ini": 65.66,
+   "fin": 66.26
+  },
+  {
+   "w": "de",
+   "ini": 66.3,
+   "fin": 66.38
+  },
+  {
+   "w": "riesgo.",
+   "ini": 66.44,
+   "fin": 66.84
+  }
+ ]
+}

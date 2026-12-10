@@ -9,7 +9,7 @@ buscador (`node scripts/canon.mjs "<término>"`) → y solo al final abrir el
 archivo, y solo si vas a editarlo.** Quien cree, mueva o renombre un documento
 **actualiza su línea aquí en el mismo cambio**.
 
-Última actualización: 2026-12-09 (Miku).
+Última actualización: 2026-12-10 (Erwin).
 
 ---
 
@@ -33,6 +33,7 @@ archivo, y solo si vas a editarlo.** Quien cree, mueva o renombre un documento
 | `orquestador/conocimiento/kit-de-calidad.md` | Kit de Estándar de Calidad, texto literal (D1–D9) | El auditor, al dar nivel |
 | `orquestador/conocimiento/kit.md` · `kit.md` (raíz) | Kit resumido | Consulta rápida de una dimensión |
 | `orquestador/conocimiento/enganche.md` | La barra de enganche (E1–E12): qué hace que una pieza enganche | Diseño y pedagógico, al crear una pieza |
+| `orquestador/conocimiento/preguntas-claras.md` | Cómo se redacta una pregunta/explicación que se entienda (nombres nunca se cambian, toda pregunta es del tema, plantilla rol→situación→datos→pregunta, prueba en frío) | Gen, Jane y Noether, al escribir o corregir preguntas |
 | `orquestador/conocimiento/calidad/` | Notas de calidad puntuales (b5, c7) | Solo si se nombran |
 
 ## Marca y diseño
@@ -59,6 +60,21 @@ archivo, y solo si vas a editarlo.** Quien cree, mueva o renombre un documento
 |---|---|---|
 | `orquestador/conocimiento/logistica/plan.md` | Brief de arranque: dónde vive cada cosa, los 7 módulos, la estética fija (ámbar, «la ruta del producto») y las casillas | Gen, Jane o quien construya, antes de tocar la materia |
 
+## Privacidad y datos personales
+| Archivo | Qué contiene | Cuándo leerlo |
+|---|---|---|
+| `orquestador/conocimiento/privacidad/cookies-sic.md` | Inventario de cookies/almacenamiento, brechas ante la SIC (Ley 1581) y plan | Antes de tocar cookies, autorización de datos, política o analítica |
+
+## Matemáticas: lo compartido (Célula A, desde el 9-dic-2026)
+| Archivo | Qué contiene | Cuándo leerlo |
+|---|---|---|
+| `orquestador/conocimiento/bases/mapa-de-bases.md` | Mapa de bases (prerrequisitos en datos), Fundamentos, botón «¿Te perdiste?», forma de un nodo y cómo se etiqueta una pieza | Noether, Gen o Jane antes de etiquetar una pieza de matemáticas o tocar el mapa |
+| `orquestador/conocimiento/paquete-de-tema.md` | El paquete de tema (`temas/<materia>/<tema>/`: plan.md, piezas.json, piezas/) y la materia por plantilla (materia.json): campos, reglas del revisor, contrato de una pieza con código, «en preparación» | Jane, Gen o Noether antes de entregar un tema; quien integre |
+| `orquestador/conocimiento/nueva-materia.md` | Checklist de integración de una materia o tema nuevo (revisor, inicio, camino, FP, panel, caso del día, sala, «¿Te perdiste?», video a 320/375) | Erwin, en cada integración |
+| `orquestador/conocimiento/materias-y-facultades.md` | Estructura de facultades y materias en planck.com.co: facultad fija, materia ↔ varias facultades, transversales (Fundamentos), ranking/ligas por facultad, y el vocabulario de Mateo («crea/abre/comparte [materia] para/en/con [facultad]») | Erwin, al crear/abrir/compartir una materia o facultad |
+| `orquestador/conocimiento/linea-de-produccion.md` | La línea de producción de materias: buzón en Drive, cola con etapas por tema (Erwin→Noether→Jane+Gen→Erwin), turnos cada 2 h, cortes de tokens, tablero y el único mensaje final a Mateo | Al montar o correr la línea de producción; los 4 agentes y Erwin |
+| `orquestador/conocimiento/linea-tecnica.md` | Cómo funciona por dentro: buzón por el conector de Drive, rama `cola` (estado por etapa y pieza), `scripts/cola/turno.mjs` (NADA/TRABAJO), `marcar.mjs` (guardado por pieza), tablero, plantilla de las tareas programadas y lo previsto del panel docente | Cada turno de la línea (Erwin, Noether, Jane, Gen) y al tocar `scripts/cola/` |
+
 ## Material pesado (buscar, casi nunca abrir entero)
 | Carpeta | Qué contiene | Cuándo leerlo |
 |---|---|---|
@@ -74,6 +90,7 @@ archivo, y solo si vas a editarlo.** Quien cree, mueva o renombre un documento
 | `.claude/skills/gen-disenador-actividades/` | Skill de **Gen**, el diseñador de **actividades (los Hacer)**: convierte un tema en actividades lúdicas y muy visuales | Al diseñar o rediseñar actividades |
 | `.claude/skills/jane-aprender-animaciones/` | Skill de **Jane**, directora de **Aprender y animación**: microvideos con narrador y mascotas que actúan, escenas interactivas (Remotion/Manim), con la guía de estilo | Al hacer Aprender, animaciones o microvideos |
 | `.claude/skills/noether-aprender-interactivos/` | Skill de **Noether** (dorado), director de los **Aprender que NO son video** (explicaciones interactivas, simuladores, ejemplos resueltos, fichas) y **arquitecto de cada tema** (arma el `plan.md`); trae las 10 reglas de matemáticas | Al llegar un tema nuevo, un Aprender interactivo o un simulador |
+| `.claude/skills/erwin-integrador/` | Skill de **Erwin**: coordinador de la Célula A, dueño de lo compartido e **integrador y dueño de la estructura de facultades y materias**; mete a la página el contenido de Jane, Gen y Noether | Al integrar un tema, o crear/abrir/compartir materias o facultades |
 | `.claude/skills/contenido-instagram/` | Skill de **Nino**, el **agente de contenido de Instagram** (marca): investiga tendencias, propone ideas, produce y publica Reels/carruseles/historias con las mascotas, todo por API | Al trabajar el contenido o las redes de AprendeFAE |
 | `.claude/skills/animacion-instagram/` | Manual técnico de animación para Instagram (lo escribió Jane): formatos, zonas seguras, guion, voz Brian por API, Remotion, sonido, render y mascotas | Al producir cualquier pieza de Instagram (la usa Nino) |
 | `orquestador/conocimiento/herramientas.md` | Las herramientas y sondas de la casa (qué mide cada una) | Antes de medir |

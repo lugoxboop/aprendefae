@@ -10,7 +10,7 @@ import BotonOpinion from "./opinion/BotonOpinion.jsx";
 import PorQueFunciona from "./PorQueFunciona.jsx";
 import FilaAmigos from "./social/FilaAmigos.jsx";
 import BannerCasoDia from "./juego/BannerCasoDia.jsx";
-import RespaldoPlanck from "./RespaldoPlanck.jsx";
+import { materiasDeFacultad } from "../facultades/estructura.js";
 
 /*
  * ⚑ La tarjeta de Pensamiento Estratégico en la portada. false = no se enseña
@@ -23,7 +23,7 @@ export const PORTADA_ESTRATEGICO = false;
 const MATERIAS_EN_PORTADA = 3 + (PORTADA_ESTRATEGICO ? 1 : 0);
 
 /* Pantalla de entrada: degradado en malla + titular rotativo + las materias en curso. */
-export default function HomeScreen({ onSelectSubject, onQueEs }) {
+export default function HomeScreen({ onSelectSubject, onQueEs, onAbrirMateria }) {
   return (
     <div
       style={{
@@ -155,6 +155,23 @@ export default function HomeScreen({ onSelectSubject, onQueEs }) {
               onClick={() => onSelectSubject("logistica")}
             />
             </Entrada>
+            {/*
+              * LAS MATERIAS DE LA PLANTILLA (9-dic-2026): salen solas de
+              * temas/<materia>/materia.json. Mientras estén «en preparación»
+              * solo las ve el equipo (?equipo=1); al publicarlas, todos.
+              * Este es el inicio de la FAE: solo las suyas y las transversales.
+              */}
+            {materiasDeFacultad("fae").map((m) => (
+              <Entrada key={m.id} orden={4} modo="crece" estira>
+              <SubjectCard
+                materia={m.id}
+                title={m.nombre}
+                label={`Card ${m.nombre}`}
+                nueva={m.estado === "publicado" ? true : "En preparación"}
+                onClick={() => onAbrirMateria?.(m.id)}
+              />
+              </Entrada>
+            ))}
           </div>
         </div>
 
@@ -173,11 +190,14 @@ export default function HomeScreen({ onSelectSubject, onQueEs }) {
             <Footer onQueEs={onQueEs} />
           </div>
           {/*
-            * El respaldo de la empresa: "AprendeFAE es de planck". Única
-            * aparición de Planck que ve el estudiante (regla del libro de
-            * marca). Logo en imagen, tema oscuro porque el sitio es oscuro.
+            * Desde el 9-dic-2026 la página entera es Planck: ya no hay
+            * «AprendeFAE es de planck». Lo que queda al pie es para quién es
+            * esta portada, la de Administración de Empresas.
             */}
-          <RespaldoPlanck theme="dark" style={{ marginTop: "2px" }} />
+          <p style={{ margin: "2px 0 0", fontSize: "12.5px", lineHeight: "18px", color: "#A8B6C8", textAlign: "center" }}>
+            Administración de Empresas{" "}
+            <span style={{ whiteSpace: "nowrap" }}>· Externado</span>
+          </p>
         </Entrada>
 
         {/*

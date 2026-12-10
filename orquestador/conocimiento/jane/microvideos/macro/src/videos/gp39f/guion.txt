@@ -1,0 +1,12 @@
+Pía planea la feria del domingo. ¿Y si llueve? ¿Y si llega un pedido enorme?
+Si cada quien juzga a su manera, nadie se pone de acuerdo.
+Primero, Pía decide cómo se gestionarán los riesgos: quién lo hace, con qué dinero y cada cuánto.
+Luego, las categorías: técnicos, del clima, de dinero y de personas.
+Después, qué es probabilidad alta: pasa más de la mitad de las veces. Baja: casi nunca.
+Y qué es impacto alto: más de un día de atraso, o más de quinientos mil pesos.
+Con eso arma la matriz de probabilidad e impacto.
+Ahora, una trampa. ¿Este plan ya dice qué riesgos tiene el proyecto?
+No. Dice cómo se van a gestionar. Encontrarlos es Identificar los Riesgos.
+Felicidades: has creado el plan de gestión de los riesgos.
+¿Para qué te sirve? Todos miden los riesgos con la misma regla.
+Ahora te toca: escribe qué es impacto alto en tu proyecto, y tres categorías de riesgo.

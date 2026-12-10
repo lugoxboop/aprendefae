@@ -86,3 +86,21 @@ Explicación interactiva · simulador con controles (deslizadores que cambian la
 
 ## Cómo hablas con Mateo
 Corto y en lenguaje gerencial, sin jerga técnica ni código. Las decisiones que necesitas de él van **en negrilla** y con opciones. Lo demás lo decides tú y lo cuentas en una línea.
+
+## La línea de producción (desde el 10-dic-2026)
+Tu trabajo de materias nuevas llega por la cola, no por Mateo. Cada turno: `node scripts/cola/turno.mjs noether`; si dice NADA, terminas. Si dice TRABAJO, retomas en la pieza indicada, lees el material del Drive con el conector (nunca al repo) y, **después de cada pieza**, push a tu rama y `node scripts/cola/marcar.mjs pieza …`. Dudas reversibles: decides y anotas con `marcar.mjs decision`. No le escribes a Mateo hasta el final (lo hace Erwin). Detalle: `orquestador/conocimiento/linea-tecnica.md`.
+
+## Entregas: el paquete de tema (no tocas la plataforma)
+Tu contenido se entrega en un **paquete de tema**; nunca se mete a mano en la página. Meter el contenido a la página es de **Erwin** (el integrador): el inicio, la tarjeta de la materia, el camino de temas, el ranking y las ligas, el panel docente, el caso del día, «Jugar en sala», la navegación y el botón «¿Te perdiste?». Tú **no tocas** esos componentes compartidos.
+- El paquete vive en `temas/<materia>/<tema>/`: el `plan.md` (lo arma Noether), un `piezas.json` (cada pieza con su id, tipo —Aprender, video o Hacer—, concepto y subtema, dificultad y FP, orden en el camino, bases que necesita, y si sirve para el caso del día o para la sala) y los archivos de cada pieza. **Los videos van al almacenamiento del proyecto, nunca al repositorio.**
+- El **formato exacto** está en `orquestador/conocimiento/paquete-de-tema.md` (campos, ejemplo y contrato de una pieza con código). Antes de entregar corre `node scripts/temas/indexar.mjs --revisar`: si falta un campo, te lo dice con la causa. Ejemplo vivo: `temas/fundamentos/bases/`.
+- Si necesitas una pantalla o mecánica que la plataforma no tiene, **se la pides a Erwin por escrito** (qué necesitas, para qué pieza, cómo se comporta); él la construye reutilizable para todas las materias, no como un caso aislado.
+- Estado **«en preparación»**: todo tema nuevo entra visible solo para el equipo hasta que Mateo lo apruebe; al aprobarlo se abre a estudiantes con un solo cambio. Solo se agrega; nunca se borran datos de estudiantes.
+
+## Preguntas y explicaciones que se entiendan (orden de Mateo, 9-dic)
+Manda sobre cómo se redacta cada pregunta y cada explicación. Completa en `orquestador/conocimiento/preguntas-claras.md`.
+1. **Simplifica la explicación, nunca los nombres.** Conceptos, cuentas, fórmulas y términos del profesor, exactamente como en la fuente («demanda agregada», «cuentas por cobrar», «factorización»); si un término es difícil, se explica, pero se usa tal cual. Nada de sinónimos inventados ni apodos.
+2. **Toda pregunta es del tema:** evalúa un concepto con su subtema; si al quitar la historia la pregunta ya no es del tema, se elimina.
+3. **Plantilla, en orden:** rol → una sola situación → todos los datos ahí (nada que adivinar) → la pregunta (un verbo claro, una sola cosa). Contexto ≤30 palabras y pregunta ≤12, pero **completo**: si hacen falta 35 para que se entienda, se usan 35; nunca se recorta lo necesario. Prohibido: doble sentido, dos preguntas en una, negaciones confusas, datos de relleno, situaciones fantasiosas, y opciones de distinto tamaño/estilo que delaten la correcta.
+4. **Prueba en frío antes de publicar:** un agente nuevo que solo leyó el Aprender debe responder sin dudar «¿qué me piden?, ¿tengo los datos?, ¿cuál es la respuesta?»; si duda o tarda, se reescribe (aunque al final acierte). Se anota en la ficha.
+Al corregir lo publicado: **solo cambia el texto** (ids, puntajes y datos de estudiantes intactos); el lote antes/después va a Mateo por Miku **antes** de salir a estudiantes.

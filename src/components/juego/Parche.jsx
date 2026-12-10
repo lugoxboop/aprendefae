@@ -31,7 +31,7 @@ export default function Parche({ id, onSalir }) {
   if (!t) return <div className="jg-tarjeta" style={{ minHeight: 360, opacity: 0.5 }} aria-busy="true" />;
 
   const enlace = enlaceParche(t.codigo);
-  const mensaje = `Únete a mi parche «${t.nombre}» en AprendeFAE y compitamos con el Caso del Día: ${enlace} (código ${t.codigo})`;
+  const mensaje = `Únete a mi parche «${t.nombre}» en Planck y compitamos con el Caso del Día: ${enlace} (código ${t.codigo})`;
   const copiar = async () => {
     try { await navigator.clipboard.writeText(enlace); setCopiado(true); setTimeout(() => setCopiado(false), 2200); } catch { /* sin permiso */ }
   };

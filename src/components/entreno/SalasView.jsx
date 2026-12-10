@@ -10,7 +10,8 @@ import { ESTILO_AMIGOS, Escenario, Carita, Boton, perfilDeTarjeta } from "../soc
 import { crearSala, unirse, entrar, rechazar, limpiarCodigo, mensajeSala, amigosParaInvitar, useMisSalas, leerEstado } from "../../entreno/datos.js";
 import { CSS_SALAS } from "./estilo-salas.js";
 import { ElegirAmigos, paqueteDeActividad, separarElegidos, Pasos, PasoTema } from "./piezas-sala.jsx";
-import { materiaSala, temasDeSala, MATERIAS_SALAS } from "../../entreno/banco-salas.js";
+import { materiaSala, temasDeSala, MATERIAS_SALAS as TODAS_LAS_MATERIAS_SALAS } from "../../entreno/banco-salas.js";
+import { useMateriasSala } from "../../facultades/useFacultad.js";
 import Sala, { Arena } from "./Sala.jsx";
 
 /*
@@ -109,6 +110,7 @@ function SinSesion({ pedirCuenta }) {
 /* ═══════════ LA PORTADA DE LAS SALAS ═══════════ */
 
 function Inicio({ yo, aviso, setAviso, onCrear, onAbrir }) {
+  const MATERIAS_SALAS = useMateriasSala(TODAS_LAS_MATERIAS_SALAS);
   const mis = useMisSalas(true);
   const [codigo, setCodigo] = useState("");
   const [entrando, setEntrando] = useState(false);
@@ -230,15 +232,16 @@ const MODOS_SALA = [
   { id: "maraton", nombre: "Maratón", icono: "🏃", cantidad: 10, duracion: 60, lema: "Con calma, más casos" },
 ];
 const CLAVE_MATERIA = "aprendefae-juego-materia";
-function materiaGuardada() {
+function materiaGuardada(MATERIAS_SALAS = TODAS_LAS_MATERIAS_SALAS) {
   try { const v = localStorage.getItem(CLAVE_MATERIA); if (MATERIAS_SALAS.some((m) => m.id === v)) return v; } catch { /* sin almacenamiento */ }
-  return MATERIAS_SALAS[0].id;
+  return MATERIAS_SALAS[0]?.id ?? null;
 }
 const temaInicial = (materia) => temasDeSala(materia)[0]?.id ?? null;
 
 function Crear({ yo, duelo = null, onCreada, onCancelar }) {
-  const [materia, setMateria] = useState(materiaGuardada);
-  const [tema, setTema] = useState(() => temaInicial(materiaGuardada()));
+  const MATERIAS_SALAS = useMateriasSala(TODAS_LAS_MATERIAS_SALAS);
+  const [materia, setMateria] = useState(() => materiaGuardada(MATERIAS_SALAS));
+  const [tema, setTema] = useState(() => temaInicial(materiaGuardada(MATERIAS_SALAS)));
   const [modo, setModo] = useState(duelo ? "relampago" : "clasica");
   const [verTemas, setVerTemas] = useState(false);
   const [amigos, setAmigos] = useState([]);

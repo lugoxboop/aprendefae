@@ -151,6 +151,10 @@ que está repartido y lo que no.
 
 El rango del coordinador es **0150 a 0199**, y la 0150 ya está gastada.
 
+**La plantilla de materias tiene el 0300 a 0499** (9-dic-2026, Erwin): ahí
+solo escribe `scripts/temas/migracion.mjs`, que genera las filas del catálogo
+de los paquetes de tema que se integran. Nadie escribe a mano en ese rango.
+
 **Dónde entra cada tema nuevo en el índice, decidido por el coordinador antes
 de que las células lleguen ahí.** D y E van a añadir cada una un tema a
 `SUBJECTS.contabilidad.topics`, y si las dos lo ponen al final chocan en la

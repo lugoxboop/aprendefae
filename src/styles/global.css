@@ -11,14 +11,41 @@
 @import "@fontsource/inter/500.css";
 @import "@fontsource/inter/600.css";
 @import "@fontsource/inter/700.css";
+/* Geist, la letra de Planck (9-dic-2026, Mateo eligió «Grafito + letra
+ * Planck»): solo en las pantallas generales, ver .planck-general abajo. */
+@import "@fontsource/geist/400.css";
+@import "@fontsource/geist/500.css";
+@import "@fontsource/geist/600.css";
+@import "@fontsource/geist/700.css";
 @import "tailwindcss";
 /* Capa de marca Planck: tokens en claro y oscuro + utilidades Tailwind. Durante
  * la migración, Sora/Inter siguen cargándose arriba; planck.css trae Geist. */
 @import "./planck.css";
 
+/* Grafito de Planck desde el arranque (antes navy #0f1b2e): la primera
+ * pantalla es la portada, y así no destella azul antes de pintarla. Las
+ * materias pintan su propio fondo encima. */
 html,
 body {
-  background: #0f1b2e;
+  background: #121418;
+}
+
+/*
+ * PANTALLAS GENERALES CON LA MARCA PLANCK (9-dic-2026). Las pantallas que
+ * montan el fondo vivo a pantalla completa (portada, perfil, amigos, tienda,
+ * salas, Caso del Día, clase en vivo, panel docente, «Qué es») ponen esta
+ * clase en <html> mientras están abiertas (MeshGradientBackground). Ahí todo
+ * el texto va en Geist —una pantalla entera en una sola familia, regla del
+ * libro de marca— y el fondo es grafito. Las actividades no la llevan: siguen
+ * en Sora/Inter con sus colores de aprendizaje.
+ * El !important es a propósito: casi todo el sitio pone la letra en línea.
+ */
+html.planck-general,
+html.planck-general body {
+  background: #121418;
+}
+html.planck-general body *:not(code):not(kbd):not(pre) {
+  font-family: "Geist", system-ui, -apple-system, "Segoe UI", sans-serif !important;
 }
 * {
   box-sizing: border-box;

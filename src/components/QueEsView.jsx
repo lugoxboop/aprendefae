@@ -59,7 +59,7 @@ export default function QueEsView({ onBack }) {
         </div>
 
         <h1 {...entrada(1, "sube")} style={{ ...entrada(1, "sube").style, fontFamily: "Sora, sans-serif", fontSize: "clamp(28px, 6vw, 38px)", fontWeight: 700, letterSpacing: "-0.03em", lineHeight: 1.15, margin: "0 0 10px" }}>
-          Qué es aprendeFAE
+          Qué es Planck
         </h1>
         <p {...entrada(2, "sube")} style={{ ...entrada(2, "sube").style, margin: "0 0 32px", fontSize: "17px", lineHeight: 1.6, color: FAE.node }}>
           Un sitio para estudiar las materias de la facultad jugando con ellas, en vez de releer apuntes.

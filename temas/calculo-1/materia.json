@@ -1,0 +1,19 @@
+{
+  "id": "calculo-1",
+  "nombre": "Cálculo 1",
+  "descripcion": "Funciones, límites y derivadas de una variable, aplicadas a tasas de cambio, interés compuesto y optimización.",
+  "tono": "cielo",
+  "icono": "LineChart",
+  "profesor": "Daniel Arbeláez Alvarado",
+  "prefijo": "c1-",
+  "estado": "preparacion",
+  "transversal": false,
+  "facultades": ["gri"],
+  "temas": [
+    { "id": "desigualdades", "nombre": "Ecuaciones y desigualdades", "resumen": "Desigualdades lineales y no lineales, y la ecuación de la recta." },
+    { "id": "funciones", "nombre": "Funciones", "resumen": "Qué es una función, cómo se representa y el catálogo de funciones esenciales." },
+    { "id": "limites", "nombre": "Límites", "resumen": "Calcular límites y entender qué dicen sobre una función." },
+    { "id": "derivadas", "nombre": "Derivadas", "resumen": "Qué significa la derivada y sus reglas de cálculo." },
+    { "id": "aplicaciones", "nombre": "Aplicaciones", "resumen": "Interés compuesto, razones de cambio y optimización." }
+  ]
+}

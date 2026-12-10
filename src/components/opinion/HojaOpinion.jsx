@@ -143,7 +143,7 @@ export default function HojaOpinion({ abierta, onCerrar, origen = "inicio" }) {
     <div
       role="dialog"
       aria-modal="true"
-      aria-label="Dinos qué te parece aprendeFAE"
+      aria-label="Dinos qué te parece Planck"
       data-mv-velo
       onClick={onCerrar}
       style={{
@@ -205,7 +205,7 @@ export default function HojaOpinion({ abierta, onCerrar, origen = "inicio" }) {
               letterSpacing: "-0.02em", lineHeight: 1.25, color: FAE.text,
               margin: "0 44px 6px 0",
             }}>
-              ¿Qué te parece aprendeFAE?
+              ¿Qué te parece Planck?
             </h2>
             <p style={{ margin: "0 0 18px", fontSize: "13.5px", lineHeight: 1.55, color: "rgba(248,249,250,0.72)" }}>
               La hicimos para ti, así que la arreglamos con lo que nos digas. Lo bueno sirve;

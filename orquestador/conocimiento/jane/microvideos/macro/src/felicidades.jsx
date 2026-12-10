@@ -15,8 +15,18 @@ import * as gp30f from "./videos/gp30f/Video.jsx";
 import * as gp33f from "./videos/gp33f/Video.jsx";
 import * as gp60f from "./videos/gp60f/Video.jsx";
 import * as gp68f from "./videos/gp68f/Video.jsx";
+import * as gp22f from "./videos/gp22f/Video.jsx";
+import * as gp28f from "./videos/gp28f/Video.jsx";
+import * as gp36f from "./videos/gp36f/Video.jsx";
+import * as gp40f from "./videos/gp40f/Video.jsx";
+import * as gp58f from "./videos/gp58f/Video.jsx";
+import * as gp35f from "./videos/gp35f/Video.jsx";
+import * as gp38f from "./videos/gp38f/Video.jsx";
+import * as gp39f from "./videos/gp39f/Video.jsx";
+import * as gp44f from "./videos/gp44f/Video.jsx";
+import * as gp45f from "./videos/gp45f/Video.jsx";
 const FPS = 30;
-export const V = [["GP26F", gp26f], ["GP13F", gp13f], ["GP29F", gp29f], ["GP31F", gp31f], ["GP34F", gp34f], ["GP57F", gp57f], ["GP21F", gp21f], ["GP24F", gp24f], ["GP41F", gp41f], ["GP43F", gp43f], ["GP61F", gp61f], ["GP25F", gp25f], ["GP30F", gp30f], ["GP33F", gp33f], ["GP60F", gp60f], ["GP68F", gp68f]];
+export const V = [["GP26F", gp26f], ["GP13F", gp13f], ["GP29F", gp29f], ["GP31F", gp31f], ["GP34F", gp34f], ["GP57F", gp57f], ["GP21F", gp21f], ["GP24F", gp24f], ["GP41F", gp41f], ["GP43F", gp43f], ["GP61F", gp61f], ["GP25F", gp25f], ["GP30F", gp30f], ["GP33F", gp33f], ["GP60F", gp60f], ["GP68F", gp68f], ["GP22F", gp22f], ["GP28F", gp28f], ["GP36F", gp36f], ["GP40F", gp40f], ["GP58F", gp58f], ["GP35F", gp35f], ["GP38F", gp38f], ["GP39F", gp39f], ["GP44F", gp44f], ["GP45F", gp45f]];
 const Root = () => (<>
   {V.map(([id, m]) => <Composition key={id} id={id} component={m[id]} durationInFrames={Math.round(m.DURACION * FPS)} fps={FPS} width={1080} height={1920} defaultProps={{ sinSonido: false, retoSilencio: m.RETO_SILENCIO }} />)}
 </>);

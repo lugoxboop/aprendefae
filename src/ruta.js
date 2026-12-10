@@ -98,6 +98,17 @@ export const VISTAS = new Set([
    */
   "macro-2026",
   /*
+   * Fundamentos y el mapa de bases (src/bases/, Célula A, 9-dic-2026): vista
+   * previa interna del piloto de matemáticas. Solo por dirección.
+   */
+  "fundamentos",
+  /*
+   * LA PLANTILLA DE MATERIAS (src/materias/, 9-dic-2026): toda materia que
+   * entra por temas/<materia>/materia.json vive aquí, con la materia, el
+   * tema y la pieza en `extra` separados por puntos.
+   */
+  "materia",
+  /*
    * Gestión de Proyectos (src/gestion-proyectos/): la página de la materia
    * (Materia.jsx), #/gestion-proyectos/previa la vista previa interna y
    * #/gestion-proyectos/hacer/<id> cada Hacer publicada.

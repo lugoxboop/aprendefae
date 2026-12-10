@@ -1,3 +1,4 @@
+import { materiasPlantilla } from "../materias/registro.js";
 import { FAE } from "../theme.js";
 import {
   crearEscena, avanzarEscena, posicionDe, faseDelArco, formatearMonto,
@@ -205,12 +206,39 @@ function fondoContabilidad(ctx) {
  * POR_DEFECTO es para `materiaPrincipal: null` —quien todavía no ha hecho
  * nada—, que es un caso legítimo y no una materia sin declarar.
  */
+/*
+ * La plantilla de materias (9-dic-2026): cada una recibe SU fondo, una
+ * cuadrícula de papel milimetrado con signos en el tono de su materia.json.
+ * Es una función nueva por materia (no una compartida), así la prueba de
+ * «fondo distinto» la sigue exigiendo.
+ */
+const TONO_HEX = { violeta: "155,140,255", cielo: "120,190,240", ambar: "233,196,106", menta: "120,220,190", rosa: "240,140,190", indigo: "130,140,240", lima: "190,225,110", durazno: "244,162,97" };
+function fondoDePlantilla(m) {
+  const rgb = TONO_HEX[m.tono] ?? TONO_HEX.violeta;
+  const signos = ["+", "=", "×", "x²", "÷", "%"];
+  const fondo = (ctx) => {
+    const { width: W, height: H } = ctx.canvas;
+    ctx.save();
+    ctx.strokeStyle = `rgba(${rgb},0.10)`;
+    ctx.lineWidth = 2;
+    for (let x = 0; x <= W; x += 64) { ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, H); ctx.stroke(); }
+    for (let y = 0; y <= H; y += 64) { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y); ctx.stroke(); }
+    ctx.fillStyle = `rgba(${rgb},0.16)`;
+    ctx.font = "700 64px Sora, sans-serif";
+    signos.forEach((s, i) => ctx.fillText(s, W * (0.08 + 0.15 * i), H * (0.18 + 0.12 * (i % 3))));
+    ctx.restore();
+  };
+  Object.defineProperty(fondo, "name", { value: `fondoPlantilla_${m.id}` });
+  return fondo;
+}
+
 const FONDOS_DE_MATERIA = {
   macroeconomia: fondoOfertaDemanda,
   "pensamiento-estrategico": fondoAjedrez,
   contabilidad: fondoContabilidad,
   "gestion-proyectos": fondoProyectos,
   logistica: fondoLogistica,
+  ...Object.fromEntries(materiasPlantilla().map((m) => [m.id, fondoDePlantilla(m)])),
 };
 
 const POR_DEFECTO = fondoOfertaDemanda;
@@ -229,22 +257,19 @@ export { FONDOS_DE_MATERIA };
  * logo tiene que hacer su trabajo.
  */
 function logo(ctx, x, y, escala) {
+  /* Símbolo de Planck: la tesela grafito con el cuanto azul (el mismo del favicon). */
   ctx.save();
   ctx.translate(x, y);
   ctx.scale(escala, escala);
-  ctx.strokeStyle = "rgba(248,249,250,0.85)";
-  ctx.lineWidth = 2.6;
-  ctx.lineJoin = "round";
+  ctx.fillStyle = "#121418";
   ctx.beginPath();
-  ctx.moveTo(2, 20);
-  ctx.lineTo(12, 3);
-  ctx.lineTo(22, 20);
+  if (ctx.roundRect) ctx.roundRect(0, 0, 24, 24, 5.25); else ctx.rect(0, 0, 24, 24);
+  ctx.fill();
+  ctx.strokeStyle = "rgba(248,249,250,0.18)";
+  ctx.lineWidth = 0.75;
   ctx.stroke();
-  ctx.fillStyle = "rgba(248,249,250,0.85)";
-  ctx.beginPath(); ctx.arc(2, 20, 3.1, 0, 7); ctx.fill();
-  ctx.beginPath(); ctx.arc(22, 20, 3.1, 0, 7); ctx.fill();
-  ctx.fillStyle = FAE.coral;
-  ctx.beginPath(); ctx.arc(12, 3, 3.4, 0, 7); ctx.fill();
+  ctx.fillStyle = "#6F86FF";
+  ctx.fillRect(7.5, 7.5, 9, 9);
   ctx.restore();
 }
 
@@ -277,7 +302,7 @@ export function dibujarResumen(resumen, apodo) {
   logo(ctx, M, 74, 1.9);
   ctx.fillStyle = "rgba(248,249,250,0.9)";
   ctx.font = "700 30px Sora, sans-serif";
-  ctx.fillText("aprendeFAE", M + 62, 100);
+  ctx.fillText("planck", M + 62, 100);
 
   ctx.fillStyle = resumen.cerrado ? FAE.teal : FAE.ambar;
   ctx.font = "700 22px Sora, sans-serif";
@@ -352,7 +377,7 @@ export function dibujarResumen(resumen, apodo) {
   ctx.fillStyle = "rgba(248,249,250,0.35)";
   ctx.font = "400 24px Inter, sans-serif";
   ctx.fillText(
-    resumen.cerrado ? "aprendefae.com" : "Avance en curso · aprendefae.com",
+    resumen.cerrado ? "planck.com.co" : "Avance en curso · planck.com.co",
     M,
     H - 70
   );
