@@ -43,8 +43,8 @@ export const CSS_PR = `
 .pr-tabla th { font: 600 12.5px/1.25 Geist, Inter, sans-serif; color: #565C66; padding: 4px 6px 6px; text-align: center; }
 .pr-tabla td { text-align: center; padding: 8px 4px; border-top: 1px solid #d9cfbd; }
 .pr-tabla td.pr-a { color: #0b7d93; } .pr-tabla td.pr-b { color: #6b4fd8; }
-.pr-tabla td.pr-op { width: 74px; padding: 0; border: 0; }
-.pr-op { display: inline-block; padding: 3px 7px; border-radius: 8px; border: 2px dashed #b3277f; background: #FDE3F3; color: #7d1356; font: 700 14px/1.1 "Geist Mono", monospace; white-space: nowrap; }
+.pr-tabla td.pr-op { width: 66px; padding: 0; border: 0; }
+.pr-op { display: inline-block; transform: translateY(-50%); padding: 3px 6px; border-radius: 8px; border: 2px dashed #b3277f; background: #FDE3F3; color: #7d1356; font: 700 14px/1.1 "Geist Mono", monospace; white-space: nowrap; }
 .pr-op[data-roto="1"] { border-color: #b0402a; background: #FCE3DB; color: #8a2a17; text-decoration: line-through; }
 .pr-hueco { display: inline-grid; place-items: center; min-width: 56px; height: 34px; padding: 0 6px; border-radius: 8px; border: 2px dashed #6F86FF; color: #3b4fd0; background: rgba(111,134,255,.1); }
 .pr-elige { display: grid; gap: 8px; }
@@ -111,7 +111,7 @@ export function BarraCintas({ grupos, etiqueta, marcadas = [], onTocar = null, t
 export function TablaRazones({ colA, colB, filas, ops = [], etiqueta }) {
   return (
     <table className="pr-tabla" aria-label={etiqueta}>
-      <thead><tr><th>{colA}</th><th aria-hidden="true" /><th>{colB}</th></tr></thead>
+      <thead><tr><th aria-hidden="true" /><th>{colA}</th><th>{colB}</th><th aria-hidden="true" /></tr></thead>
       <tbody>
         {filas.map((f, k) => (
           <FilaRazon key={k} f={f} op={k > 0 ? ops[k - 1] : null} />
@@ -122,11 +122,13 @@ export function TablaRazones({ colA, colB, filas, ops = [], etiqueta }) {
 }
 function FilaRazon({ f, op }) {
   const celda = (v) => (v === null || v === undefined ? <span className="pr-hueco">?</span> : v);
+  const chip = op && <span className="pr-op of-cae" data-roto={op.roto ? "1" : undefined}>{op.texto}</span>;
   return (
     <tr>
+      <td className="pr-op">{chip}</td>
       <td className="pr-a">{celda(f.a)}</td>
-      <td className="pr-op">{op && <span className="pr-op of-cae" data-roto={op.roto ? "1" : undefined}>{op.texto}</span>}</td>
       <td className="pr-b">{celda(f.b)}</td>
+      <td className="pr-op">{chip}</td>
     </tr>
   );
 }

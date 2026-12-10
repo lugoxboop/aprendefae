@@ -37,7 +37,7 @@
 | | Id | Idea | Nombre | Mecánica | Dific. |
 |---|---|---|---|---|---|
 | [x] | pc-pr-h01-arma-delegacion | P1 | Arma la delegación | Construir la barra de cintas (+/−) y escribir la fracción o el número | fácil |
-| [ ] | pc-pr-h02-tabla-razones | P2 | Completa la tabla de razones | Predecir el hueco; la tabla muestra la operación en las dos columnas | fácil |
+| [x] | pc-pr-h02-tabla-razones | P2 | Completa la tabla de razones | Predecir el hueco; la tabla muestra la operación en las dos columnas | fácil |
 | [ ] | pc-pr-h03-directa-inversa | P3–P4 | ¿Directa, inversa o ninguna? | Clasificar tarjetas con tabla en tres cajas; el gato calcula y/x y x·y | medio |
 | [ ] | pc-pr-h04-cuantos-dias | P5–P6 | ¿Cuántos días alcanza? | ¿Sube o baja? y escribir; directa con tabla, inversa con área fija | medio |
 | [ ] | pc-pr-h05-libreta-proporciones | P2–P6 | La libreta de las proporciones | Tocar la línea mala (E-P2, E-P4, E-P5) y corregir | medio |

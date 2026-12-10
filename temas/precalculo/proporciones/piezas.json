@@ -3,11 +3,26 @@
   "tema": "proporciones",
   "estado": "preparacion",
   "subtemas": [
-    { "id": "razones-y-proporciones", "nombre": "Razones y proporciones" },
-    { "id": "regla-de-tres", "nombre": "Regla de tres" },
-    { "id": "porcentajes", "nombre": "Porcentajes" },
-    { "id": "conversion-de-unidades", "nombre": "Conversión de unidades" },
-    { "id": "repaso", "nombre": "Repaso mezclado" }
+    {
+      "id": "razones-y-proporciones",
+      "nombre": "Razones y proporciones"
+    },
+    {
+      "id": "regla-de-tres",
+      "nombre": "Regla de tres"
+    },
+    {
+      "id": "porcentajes",
+      "nombre": "Porcentajes"
+    },
+    {
+      "id": "conversion-de-unidades",
+      "nombre": "Conversión de unidades"
+    },
+    {
+      "id": "repaso",
+      "nombre": "Repaso mezclado"
+    }
   ],
   "piezas": [
     {
@@ -18,7 +33,11 @@
       "concepto": "precalculo/razon",
       "subtema": "razones-y-proporciones",
       "orden": 1,
-      "bases": ["precalculo/racionales", "precalculo/mcd-mcm", "fundamentos/fracciones"],
+      "bases": [
+        "precalculo/racionales",
+        "precalculo/mcd-mcm",
+        "fundamentos/fracciones"
+      ],
       "casoDelDia": false,
       "sala": false,
       "archivo": "piezas/h01-arma-delegacion.jsx",
@@ -30,6 +49,31 @@
         "r3": "periodistas : diplomáticos = 2 : 5 → diplomáticos : periodistas = 5/2 (el orden importa)",
         "r4": "30 personas, 3 : 2 → 12 mujeres (cinta = 6)",
         "r5": "8 mujeres, 3 : 2 → 20 en total (cinta = 4)"
+      }
+    },
+    {
+      "id": "pc-pr-h02-tabla-razones",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Completa la tabla de razones",
+      "concepto": "precalculo/proporcion",
+      "subtema": "razones-y-proporciones",
+      "orden": 2,
+      "bases": [
+        "precalculo/razon",
+        "precalculo/producto-fracciones",
+        "precalculo/ecuacion-lineal"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h02-tabla-razones.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "t1": "2 mesas → 6 delegados; 6 mesas → 18 (× 3; típico aditivo 10)",
+        "t2": "4 → 12; 10 mesas → 30 (× 2,5; típico 18)",
+        "t3": "3 cajas → 45; 1 caja → 15 (÷ 3); 7 cajas → 105 (× 7)",
+        "t4": "4 delegados → 6 maletas; 15 maletas → 10 delegados (típico 13 y cruce malo 22,5)"
       }
     }
   ]
