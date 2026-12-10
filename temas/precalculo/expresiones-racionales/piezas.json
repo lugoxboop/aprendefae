@@ -219,6 +219,36 @@
         "f3": "(x − 4/x)/(1 + 2/x) → x − 2; paso del método elegido",
         "f4": "(1/x + 1/(x+1)) / (1/(x(x+1))) → 2x + 1; sin pasos"
       }
+    },
+    {
+      "id": "pc-fr-h10-repaso",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Repaso de la cumbre",
+      "concepto": "precalculo/suma-racional",
+      "subtema": "repaso",
+      "orden": 10,
+      "bases": [
+        "precalculo/suma-fracciones",
+        "precalculo/factorizar",
+        "precalculo/simplificar-racional",
+        "precalculo/division-racional",
+        "precalculo/suma-mismo-denominador",
+        "precalculo/fraccion-compleja"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h10-repaso.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "r1": "5/6 − 1/4 → 7/12 (T1)",
+        "r2": "(x²−5x+6)/(x−3) → x−2 (R2)",
+        "r3": "1/x + 1/(x+1) → (2x+1)/(x(x+1)) (R7)",
+        "r4": "(x²−1)/x ÷ (x+1)/x² → x(x−1) (R4)",
+        "r5": "(3x+1)/(x−2) − (x+5)/(x−2) → 2 (R5)",
+        "r6": "(1 − 1/x)/(x − 1) → 1/x (R9)"
+      }
     }
   ]
 }

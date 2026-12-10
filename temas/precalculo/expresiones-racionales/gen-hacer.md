@@ -40,7 +40,7 @@
 | [x] | pc-fr-h07-traductores | R7 | Los dos traductores | Escribir la suma; barras de avance por hora que se mueven con x | difícil |
 | [x] | pc-fr-h08-igual-distinto | R8 | ¿Igual o distinto? | A-B-C (la única) + el gato prueba con números | fácil |
 | [x] | pc-fr-h09-fraccion-compleja | R9 | El edificio de fracciones | Elegir método y escribir el resultado | difícil |
-| [ ] | pc-fr-h10-repaso | T1+F+T5 | Repaso de la cumbre | Escribir, tipos mezclados (Saber Pro) | medio |
+| [x] | pc-fr-h10-repaso | T1+F+T5 | Repaso de la cumbre | Escribir, tipos mezclados (Saber Pro) | medio |
 
 ## h01 · Los valores prohibidos (spec)
 
@@ -174,3 +174,25 @@
   del edificio de la fracción (grande, ≥ 170 px de alto).
 - **Retro:** típicos por ítem (volteada, el signo de 2 − x, cancelar (x + 2), dividir entre
   1/(x(x + 1))). **Puntaje:** difícil, 50 FP × %. El método elegido queda en el detalle.
+
+## h10 · Repaso de la cumbre (spec)
+
+- **Ingenio:** seis cuentas del informe final, una por idea (T1 fracciones, R2, R7, R4, R5,
+  R9), en orden aleatorio y con la misma respuesta de dos pisos, para que la interfaz no
+  delate el tipo: lo que se practica es **decidir** qué hacer (M3). Estilo Saber Pro: una
+  situación corta con todos los datos y una sola pregunta. Respaldo: práctica intercalada
+  (Rohrer y Taylor, 2007). El repaso a los 2 y 7 días lo agenda la plataforma (se pide a Erwin).
+- **Contexto (26):** «Cierra la cumbre. Teo arma el informe final con seis cuentas sueltas,
+  cada una de un tipo distinto. Mira bien qué te piden antes de operar.» **Rol:** analista.
+  **Reto (6):** «Resuelve cada cuenta del informe final.»
+- **Visual:** portada con Teo (feliz) entre el pendón y la carpeta de argollas ilustrados; en
+  juego, la tarjeta del caso con la cuenta grande.
+- **Retro:** típicos por ítem (ver el archivo). **Puntaje:** medio, 25 FP × %.
+
+## Pendiente para Erwin al integrar
+
+- Conceptos nuevos del plan §3 (#880): `precalculo/expresion-racional`, `producto-racional`,
+  `division-racional`, `suma-mismo-denominador`, `mcd-algebraico`, `suma-racional`,
+  `errores-racionales`, `fraccion-compleja`. Hasta entonces `indexar --revisar` avisa.
+- R2 = `pc-fac-h11-se-cancela` (paquete de factorización, PR #850).
+- Teclado y revisor comunes (#849): reemplazan `PreguntaFraccion` y `racional.js`.
