@@ -1,0 +1,81 @@
+{
+  "estado": "en-curso",
+  "dueno": "gen",
+  "piezas": [
+    {
+      "id": "h01",
+      "titulo": "Ordena los saldos",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h02",
+      "titulo": "El saldo final",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h03",
+      "titulo": "La tira de la sumadora",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h04",
+      "titulo": "¿Qué va primero?",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h05",
+      "titulo": "Códigos primos y el árbol",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h06",
+      "titulo": "La cumbre y las reuniones",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h07",
+      "titulo": "¿Qué proyecto recibe más?",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h08",
+      "titulo": "El reparto del pasante",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h09",
+      "titulo": "La operación del informe",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h10",
+      "titulo": "¿En qué conjunto cae?",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h11",
+      "titulo": "El sello de las reglas",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h12",
+      "titulo": "Repaso del informe anual",
+      "hecha": false,
+      "ref": null
+    }
+  ],
+  "decisiones": [],
+  "bloqueo": null,
+  "actualizado": "2026-12-10T12:11:56.266Z"
+}
