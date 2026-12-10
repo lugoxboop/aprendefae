@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-10T20:15:02.958Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-10T20:15:05.465Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -117,8 +117,8 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 | Tema | Plan | Aprender | Videos | Actividades | Alinear | Integrar |
 |---|---|---|---|---|---|---|
 | 1. Desigualdades | ✅ | ✅ | ▶ | ▶ | — | — |
-| 2. Geometría de coordenadas y rectas | 🔧 1/1 | — | — | — | — | — |
-| 3. Funciones | — | — | — | — | — | — |
+| 2. Geometría de coordenadas y rectas | ✅ | — | ▶ | ▶ | — | — |
+| 3. Funciones | ▶ | — | — | — | — | — |
 | 4. Nuevas funciones a partir de funciones viejas | — | — | — | — | — | — |
 | 5. Exponenciales, inversas y logaritmos | — | — | — | — | — | — |
 | 6. Interés compuesto | — | — | — | — | — | — |
