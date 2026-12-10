@@ -1,0 +1,27 @@
+{
+  "estado": "en-curso",
+  "dueno": "erwin",
+  "piezas": [
+    {
+      "id": "orden",
+      "titulo": "Registrar la orden y su tarjeta",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "temas",
+      "titulo": "Lista de temas",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "materia",
+      "titulo": "materia.json en preparación con los temas (PR a main)",
+      "hecha": false,
+      "ref": null
+    }
+  ],
+  "decisiones": [],
+  "bloqueo": null,
+  "actualizado": "2026-12-10T01:39:11.036Z"
+}
