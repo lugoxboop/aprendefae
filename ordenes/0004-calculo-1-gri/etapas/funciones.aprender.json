@@ -1,0 +1,15 @@
+{
+  "estado": "en-curso",
+  "dueno": "noether",
+  "piezas": [
+    {
+      "id": "lote",
+      "titulo": "10 Aprender en paquete (#875, integrados en #907)",
+      "hecha": false,
+      "ref": null
+    }
+  ],
+  "decisiones": [],
+  "bloqueo": null,
+  "actualizado": "2026-12-10T20:15:22.963Z"
+}
