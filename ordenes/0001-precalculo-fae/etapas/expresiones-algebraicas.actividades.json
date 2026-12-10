@@ -29,8 +29,8 @@
     {
       "id": "h05",
       "titulo": "La resta del pasante",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-8wtu1w@7f291c98"
     },
     {
       "id": "h06",
@@ -65,5 +65,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T14:23:52.279Z"
+  "actualizado": "2026-12-10T14:25:15.499Z"
 }
