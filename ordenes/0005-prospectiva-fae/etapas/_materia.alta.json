@@ -5,8 +5,8 @@
     {
       "id": "temas",
       "titulo": "8 temas provisionales",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#913"
     },
     {
       "id": "espacio",
@@ -17,5 +17,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T22:18:17.634Z"
+  "actualizado": "2026-12-10T22:18:20.133Z"
 }
