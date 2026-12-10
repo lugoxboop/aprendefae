@@ -1,0 +1,69 @@
+{
+  "estado": "en-curso",
+  "dueno": "gen",
+  "piezas": [
+    {
+      "id": "h01",
+      "titulo": "Los valores prohibidos",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h02",
+      "titulo": "R2 enlazada a pc-fac-h11",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h03",
+      "titulo": "Costo por delegado",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h04",
+      "titulo": "La libreta del pasante",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h05",
+      "titulo": "El menos que reparte",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h06",
+      "titulo": "El denominador común",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h07",
+      "titulo": "Los dos traductores",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h08",
+      "titulo": "¿Igual o distinto?",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h09",
+      "titulo": "El edificio de fracciones",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h10",
+      "titulo": "Repaso de la cumbre",
+      "hecha": false,
+      "ref": null
+    }
+  ],
+  "decisiones": [],
+  "bloqueo": null,
+  "actualizado": "2026-12-10T18:14:14.800Z"
+}
