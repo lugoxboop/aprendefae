@@ -16,13 +16,13 @@ import { CSS_TALLER, Ilustrado, RetroTT } from "./comun/taller.jsx";
 
 /* f = factor (multiplica a todo su lado), t = término (suma). k = clave para emparejar factores iguales. */
 export const FRACCIONES = [
-  { id: "k1", num: [{ t: "x", f: 0 }, { t: "+2", f: 0 }], den: [{ t: "x", f: 1, k: "x" }], resultado: null,
-    trampa: "Con x = 1: la fracción da 3. Tachando las x daría 2.", mini: "La libreta dice: (x + 2)/x = 2." },
+  { id: "k1", num: [{ t: "x", f: 0 }, { t: "+5", f: 0 }], den: [{ t: "x", f: 1, k: "x" }], resultado: null,
+    trampa: "Con x = 1: la fracción da 6. Tachando las x daría 5.", mini: "La libreta dice: (x + 5)/x = 5." },
   { id: "k2", num: [{ t: "x", f: 1, k: "x" }, { t: "(x+3)", f: 1, k: "x+3" }], den: [{ t: "x", f: 1, k: "x" }, { t: "(x-1)", f: 1, k: "x-1" }], resultado: "\\dfrac{x+3}{x-1}",
     mini: "Esta ya viene factorizada arriba y abajo." },
-  { id: "k3", num: [{ t: "x^2", f: 0 }, { t: "-9", f: 0 }], den: [{ t: "(x-3)", f: 1, k: "x-3" }],
-    fact: { num: [{ t: "(x+3)", f: 1, k: "x+3" }, { t: "(x-3)", f: 1, k: "x-3" }] }, resultado: "x+3",
-    trampa: "Con x = 1: la fracción da 4. Tachando así daría otra cosa.", mini: "Arriba hay una suma: ¿se ve algún factor?" },
+  { id: "k3", num: [{ t: "x^2", f: 0 }, { t: "-16", f: 0 }], den: [{ t: "(x-4)", f: 1, k: "x-4" }],
+    fact: { num: [{ t: "(x+4)", f: 1, k: "x+4" }, { t: "(x-4)", f: 1, k: "x-4" }] }, resultado: "x+4",
+    trampa: "Con x = 1: la fracción da 5. Tachando así daría otra cosa.", mini: "Arriba hay una suma: ¿se ve algún factor?" },
   { id: "k4", num: [{ t: "2x", f: 0 }, { t: "+4", f: 0 }], den: [{ t: "(x+2)", f: 1, k: "x+2" }],
     fact: { num: [{ t: "2", f: 1, k: "2" }, { t: "(x+2)", f: 1, k: "x+2" }] }, resultado: "2",
     trampa: "Con x = 1: la fracción da 2. Tachando un término no da 2.", mini: "Arriba, dos términos con algo en común." },
@@ -101,7 +101,7 @@ export default function H11SeCancela({ pieza, terminar, onFallo }) {
   }
 
   function factorizar() {
-    if (!fr.fact) { limpio.current = false; setRetro({ estado: "mal", texto: "Aquí no hay nada que factorizar más: x + 2 no tiene factor común." }); return; }
+    if (!fr.fact) { limpio.current = false; setRetro({ estado: "mal", texto: "Aquí no hay nada que factorizar más: x + 5 no tiene factor común." }); return; }
     setFactorizada(true); setSel(null); setTachadas({ num: [], den: [] }); setGato(null);
     setRetro({ estado: "bien", texto: "Factorizada: ahora cada ficha multiplica a todo su lado." });
   }
@@ -117,7 +117,7 @@ export default function H11SeCancela({ pieza, terminar, onFallo }) {
     detalle.current.push({ item: fr.id, ok, respuesta: fr.resultado ?? "no se cancela", orden: i + 1 });
     if (!ok) onFallo?.({ item: fr.id });
     setListo(true);
-    setRetro({ estado: "bien", texto: fr.resultado ? "Simplificada. Lo que queda ya no comparte factores." : "Bien: aquí no se cancela nada. (x + 2)/x se queda así." });
+    setRetro({ estado: "bien", texto: fr.resultado ? "Simplificada. Lo que queda ya no comparte factores." : "Bien: aquí no se cancela nada. (x + 5)/x se queda así." });
   }
 
   function seguir() {

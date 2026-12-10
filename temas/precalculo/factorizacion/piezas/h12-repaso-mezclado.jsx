@@ -17,7 +17,7 @@ import EntradaMate from "./comun/entrada.jsx";
 import { revisarCompleta } from "./comun/revisor.js";
 
 export const BANCO = [
-  { id: "m1", tex: "6x^2+9x", final: "3x(2x+3)", pista: "Pista: los dos términos comparten 3 y x." },
+  { id: "m1", tex: "6x^2+15x", final: "3x(2x+5)", pista: "Pista: los dos términos comparten 3 y x." },
   { id: "m2", tex: "x^2-49", final: "(x+7)(x-7)", pista: "Pista: dos cuadrados que se restan." },
   { id: "m3", tex: "x^2+10x+25", final: "(x+5)^2", pista: "Pista: 25 = 5² y 10x = 2·5·x." },
   { id: "m4", tex: "x^2-2x-15", final: "(x-5)(x+3)", pista: "Pista: dos números que multiplican −15 y suman −2." },

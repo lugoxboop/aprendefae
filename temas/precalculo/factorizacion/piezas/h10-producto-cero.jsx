@@ -5,7 +5,7 @@
  * A la izquierda, una expresión con x; a la derecha, un número. El inspector
  * pone valores de x como pesas: la balanza (columna y viga ilustradas) se
  * nivela solo si los dos lados valen lo mismo. Hay que encontrar TODOS y luego
- * decir «son todos». Errores del plan: E-g ((x−2)(x−3)=6 → x=8 o 9: el truco
+ * decir «son todos». Errores del plan: E-g ((x−1)(x−4)=10 → x=11 o 14: el truco
  * solo vale con 0) y E-h (x² = 4x → x = 4, se pierde x = 0 al dividir entre x).
  */
 import { useRef, useState } from "react";
@@ -21,11 +21,11 @@ const num = (n) => (n < 0 ? `−${-n}` : `${n}`);
 export const ECUACIONES = [
   { id: "z1", izq: "(x-2)(x-3)", der: 0, sol: [2, 3], mini: "Primera: ya viene factorizada." },
   { id: "z2", izq: "x(x+5)", der: 0, sol: [0, -5], mini: "Fíjate en el factor que está solo." },
-  { id: "z3", izq: "x^2-4x", der: 0, sol: [0, 4], mini: "Esta no viene factorizada.",
-    falta: { 0: "Falta x = 0. No dividas entre x: factoriza x(x − 4)." } },
-  { id: "z4", izq: "(x-2)(x-3)", der: 6, sol: [0, 5], mini: "Cuidado: el lado derecho ya no es 0.",
-    especial: { 8: "Con x = 8: 6·5 = 30. El truco solo vale si el otro lado es 0.", 9: "Con x = 9: 7·6 = 42. El truco solo vale si el otro lado es 0." },
-    pista: "Pasa el 6 al otro lado: x² − 5x = 0, y factoriza." },
+  { id: "z3", izq: "x^2-7x", der: 0, sol: [0, 7], mini: "Esta no viene factorizada.",
+    falta: { 0: "Falta x = 0. No dividas entre x: factoriza x(x − 7)." } },
+  { id: "z4", izq: "(x-1)(x-4)", der: 10, sol: [6, -1], mini: "Cuidado: el lado derecho ya no es 0.",
+    especial: { 11: "Con x = 11: 10·7 = 70. El truco solo vale si el otro lado es 0.", 14: "Con x = 14: 13·10 = 130. El truco solo vale si el otro lado es 0." },
+    pista: "Pasa el 10 al otro lado: x² − 5x − 6 = 0, y factoriza." },
   { id: "z5", izq: "x^2+x-12", der: 0, sol: [3, -4], mini: "La última: factoriza primero." },
 ];
 
@@ -111,7 +111,7 @@ export default function H10ProductoCero({ pieza, terminar, onFallo }) {
       detalle.current.push({ item: z.id, ok, respuesta: buenas.join(", "), orden: i + 1 });
       if (!ok) onFallo?.({ item: z.id });
       setListo(true);
-      setRetro({ estado: "bien", texto: `Son todas: x = ${z.sol.map(num).join(" y x = ")}. Cada una anula un factor.` });
+      setRetro({ estado: "bien", texto: `Son todas: x = ${z.sol.map(num).join(" y x = ")}. Propiedad del producto cero: cada una anula un factor.` });
       return;
     }
     limpio.current = false;

@@ -154,7 +154,7 @@ export default function H01ProductoOSuma({ pieza, terminar, onFallo }) {
           <span className="h01-ico" aria-hidden="true">×</span>Producto<small>forma factorizada</small>
         </button>
         <button type="button" className="h01-carpeta" data-op="suma" data-estado={estadoDe(S)} disabled={resuelto} onClick={() => elegir(S)}>
-          <span className="h01-ico" aria-hidden="true">+</span>Suma<small>forma desarrollada</small>
+          <span className="h01-ico" aria-hidden="true">+</span>Suma<small>sin factorizar</small>
         </button>
       </div>
       {ultimo && <RetroTT estado={ultimo === it.es ? "bien" : "mal"}>{ultimo === it.es ? it.bien : `${it.mal} Elige la otra.`}</RetroTT>}

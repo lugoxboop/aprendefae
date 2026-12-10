@@ -42,7 +42,7 @@
 | [x] | pc-fac-h10-producto-cero | F10 | La balanza en cero | Escribir soluciones; E-g, E-h | difícil |
 | [x] | pc-fac-h11-se-cancela | F11 | ¿Se puede cancelar? | Tocar lo cancelable; E-f | difícil |
 | [x] | pc-fac-h12-repaso-mezclado | F2–F11 | Repaso mezclado | Escribir, tipos mezclados | difícil |
-| [ ] | alinear | — | Pasada de alineación con los Aprender | (etapa `factorizacion.alinear`) | — |
+| [x] | alinear | — | Pasada de alineación con los Aprender | (etapa `factorizacion.alinear`) | — |
 
 ## h01 · ¿Producto o suma? (spec)
 
@@ -72,7 +72,7 @@
   todas las filas va afuera del paréntesis: es el factor común.» **Rol:** inspector.
 - **Reto (6):** «Escribe lo que falta para factorizar.» Cada pedido trae su línea
   de hilo («Este pedido llega sin pista», …) y su consigna corta.
-- **Ítems:** 4x+8 = 4(□) · 6x²+9x = □(2x+3) · 5x²+10x · 3x+3 (E-b) · 12x²+8x (F2).
+- **Ítems:** 4x+8 = 4(□) · 4x²+6x = □(2x+3) · 5x²+10x · 3x+3 (E-b) · 12x²+8x (F2).
   Retro propia por error típico (2 por ítem) + motivos del revisor: suma (F15),
   incompleto (F2), distinta. Tras 2 fallos aparece «Ver respuesta».
 - **Revisor mínimo:** `piezas/comun/revisor.js` (equivalencia + producto + nada común adentro).
@@ -197,8 +197,8 @@
 - **Contexto (19):** «El panda cuida la balanza de la igualdad: solo se queda quieta si
   los dos lados valen lo mismo.» **Rol:** inspector.
 - **Reto (8):** «Encuentra todos los x que equilibran la balanza.»
-- **Ecuaciones:** (x−2)(x−3)=0 · x(x+5)=0 · x²−4x=0 (E-h: «falta x = 0, no dividas
-  entre x») · (x−2)(x−3)=6 (E-g: con 8 o 9, «el truco solo vale si el otro lado es 0»)
+- **Ecuaciones:** (x−2)(x−3)=0 · x(x+5)=0 · x²−7x=0 (E-h: «falta x = 0, no dividas
+  entre x») · (x−1)(x−4)=10 (E-g: con 11 o 14, «el truco solo vale si el otro lado es 0»)
   · x²+x−12=0. **Puntaje:** difícil, 50 FP × % de ecuaciones limpias.
 - **Concepto:** `precalculo/factorizar` hasta que el mapa tenga el de producto cero.
 
@@ -213,7 +213,7 @@
 - **Contexto (19):** «El aprendiz simplifica fracciones tachando arriba y abajo. El gato
   con gafas comprueba cada tachón con x = 1.» **Rol:** inspector.
 - **Reto (7):** «Cancela solo lo que se puede cancelar.»
-- **Fracciones:** (x+2)/x (no se cancela) · x(x+3)/(x(x−1)) · (x²−9)/(x−3) ·
+- **Fracciones:** (x+5)/x (no se cancela) · x(x+3)/(x(x−1)) · (x²−16)/(x−4) ·
   (2x+4)/(x+2) · (x²+5x+6)/(x²+2x). **Puntaje:** difícil, 50 FP × % limpias.
 
 ## h12 · Repaso mezclado (spec)
@@ -237,3 +237,25 @@
    revisor comunes (#849); misma idea: equivalencia + forma.
 3. Repaso espaciado de h12 a los 2 y 7 días.
 4. El `plan.md` del tema vive en el PR #853 (Noether); este paquete lo necesita.
+
+## Pasada de alineación con los Aprender (etapa `factorizacion.alinear`, 10-dic)
+
+Comparé los textos de los 12 Hacer con los 11 Aprender de Noether (PR #853,
+`src/precalculo/factorizacion/F1…F11`). Casi todo ya coincidía (factor común,
+agrupación, diferencia de cuadrados, trinomio cuadrado perfecto, término del medio,
+método ac, tiras, cuadritos, franjas, tabla de productos). Cambios:
+
+1. **Nombres iguales a los del Aprender:** h01 «forma desarrollada» → «sin factorizar»
+   (F1 no enseña «desarrollada»); h09 «cada bloque es primo» → «ningún factor se puede
+   factorizar más» y el cierre dice «Factorizada por completo» (nombre de F9); h10
+   nombra la **propiedad del producto cero** al cerrar (nombre de F10).
+2. **Ningún ítem repite un ejemplo resuelto del Aprender** (si no, se recuerda la
+   respuesta en vez de practicar): h02 6x²+9x → 4x²+6x; h10 x²=4x → x²−7x=0 y
+   (x−2)(x−3)=6 → (x−1)(x−4)=10 (soluciones 6 y −1; E-g ahora da 11 o 14);
+   h11 (x+2)/x → (x+5)/x y (x²−9)/(x−3) → (x²−16)/(x−4); h12 6x²+9x → 6x²+15x.
+   Se queda a propósito h08 2x²+7x+3 como primer ejemplo completo: es el mismo de
+   F7 y del video de Jane (plan §6), y ahí Teo lo muestra, no se evalúa. h03 sigue
+   mostrando 6x²+9x = 3(2x²+3x) como página de la libreta: se pide encontrar el error,
+   no la respuesta.
+3. **Mascota:** el Aprender dice «el zorro, que arma pisos»; los Hacer y el video de
+   Jane lo llaman **Teo**. Se queda Teo (mismo personaje, el nombre no regala nada).

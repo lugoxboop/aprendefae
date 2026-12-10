@@ -86,9 +86,9 @@ export default function H09HastaElFondo({ pieza, terminar, onFallo }) {
 
   function metodo(m) {
     if (terminado) {
-      if (m === FIN) { anotar(limpio.current, e.pasos[e.pasos.length - 1].queda); setFase("listo"); setRetro({ estado: "bien", texto: e.id === "f2" ? "Hasta el fondo. x² + 4 se queda: suma de cuadrados." : "Hasta el fondo: ningún bloque se parte más." }); return; }
+      if (m === FIN) { anotar(limpio.current, e.pasos[e.pasos.length - 1].queda); setFase("listo"); setRetro({ estado: "bien", texto: e.id === "f2" ? "Hasta el fondo. x² + 4 se queda: suma de cuadrados." : "Factorizada por completo: ningún factor se puede seguir partiendo." }); return; }
       limpio.current = false; setMalos((v) => [...v, m]);
-      setRetro({ estado: "mal", texto: "Ya no queda nada por partir: cada bloque es primo." });
+      setRetro({ estado: "mal", texto: "Ya no queda nada por partir: ningún factor se puede factorizar más." });
       return;
     }
     if (m === e.pasos[paso].m) { setFase("escribir"); setRetro({ estado: "bien", texto: "Ese método. Ahora escribe cómo queda." }); return; }
