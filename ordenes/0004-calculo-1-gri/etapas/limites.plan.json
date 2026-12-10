@@ -5,11 +5,11 @@
     {
       "id": "plan",
       "titulo": "plan.md (#875)",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#875"
     }
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T20:16:22.689Z"
+  "actualizado": "2026-12-10T20:16:24.921Z"
 }
