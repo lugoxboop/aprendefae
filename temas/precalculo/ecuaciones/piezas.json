@@ -98,6 +98,30 @@
         "q5": "5 − 2x = −2x + 1 → ninguna",
         "q6": "3(x − 1) = 2x − 3 → una (x = 0: cero también es solución)"
       }
+    },
+    {
+      "id": "pc-ec-h04-que-tasa",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Qué tasa hace falta?",
+      "concepto": "precalculo/despejar-formula",
+      "subtema": "lineales",
+      "orden": 4,
+      "bases": [
+        "precalculo/ecuacion-lineal",
+        "precalculo/evaluar-expresion"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h04-que-tasa.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "t1": "I = P·r·t → r = I/(P·t); con I = 6, P = 40, t = 3: r = 0,05 (con la operación de Teo)",
+        "t2": "I = P·r·t → t = I/(P·r); con I = 9, P = 60, r = 0,05: t = 3",
+        "t3": "P = 2l + 2a → a = (P − 2l)/2; con P = 46, l = 15: a = 8",
+        "t4": "F = 9C/5 + 32 → C = 5(F − 32)/9; con F = 77: C = 25"
+      }
     }
   ]
 }

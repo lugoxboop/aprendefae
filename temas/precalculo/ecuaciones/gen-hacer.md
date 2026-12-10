@@ -40,7 +40,7 @@
 | [x] | pc-ec-h01-balanza-dias | Q1–Q2 | La balanza de los días | Elegir la operación; la balanza la hace en los dos platos (se retira: b5 se escribe) | fácil |
 | [x] | pc-ec-h02-libreta-lineal | Q2–Q3 | La libreta del pasante | Tocar la primera línea mala (E-Q1, E-Q2, E-Q3) y escribir x | medio |
 | [x] | pc-ec-h03-una-ninguna-infinitas | Q4 | ¿Una, ninguna o infinitas? | A-B-C (la única) + la balanza prueba valores | fácil |
-| [ ] | pc-ec-h04-que-tasa | Q5 | ¿Qué tasa hace falta? | Despejar la letra pedida y escribir el número | medio |
+| [x] | pc-ec-h04-que-tasa | Q5 | ¿Qué tasa hace falta? | Despejar la letra pedida y escribir el número | medio |
 | [x] | (enlace) pc-fac-h10-producto-cero | Q6 | La balanza en cero | Ya construida en el piloto | — |
 | [ ] | pc-ec-h05-soluciones-perdidas | Q6–Q7 | Las soluciones perdidas | Tocar la línea mala (E-Q4, E-Q5, E-Q6) y escribir todas las soluciones | medio |
 | [ ] | pc-ec-h06-esquina-que-falta | Q8–Q9 | La esquina que falta | Completar el cuadrado con el modelo de área; luego la fórmula | medio |
@@ -101,3 +101,18 @@
   balanza a lo ancho con la ecuación debajo y la tabla de prueba del panda.
 - **Retro:** propia por ítem y opción (18). **Puntaje:** fácil, 10 FP × % (cuenta al primer toque).
   Sirve para la sala y el caso del día (respuesta cerrada y corta).
+
+## h04 · ¿Qué tasa hace falta? (spec)
+
+- **Ingenio:** dos pasos por fórmula. 1) Despejar la letra marcada (cian, en recuadro) con el
+  revisor por equivalencia (acepta I/(Pt), I/P/t…). 2) Con los datos en la hoja, escribir el
+  número. El objeto ilustrado de cada fórmula acompaña a Teo (caja fuerte, reloj de arena,
+  cinta métrica, termómetro). Retirada: t1 trae la ficha rosa de Teo «÷ (P·t) a los dos
+  lados»; t2–t4 sin ayuda. Respaldo: Renkl y Atkinson (2003); mismo procedimiento de Q2 con
+  letras (plan Q5).
+- **Contexto (22):** «Teo, el tesorero, usa fórmulas como I = P·r·t (interés simple). Cada
+  letra es un número; él necesita la que no conoce.» **Rol:** analista. **Reto (7):** «Despeja
+  la letra marcada y calcula su valor.» · En juego: «Escribe r = …» (3) y la pregunta del número.
+- **Ítems:** t1 r de I = Prt (0,05) · t2 t (3 años) · t3 a de P = 2l + 2a (8 m) · t4 C de
+  F = 9C/5 + 32 (25 °C). Típicos por paso (despejar a medias, dividir solo un factor, al revés).
+- **Puntaje:** medio, 25 FP × % (cuenta si los dos pasos salen al primer intento).
