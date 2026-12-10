@@ -18,6 +18,8 @@
  *   temas  <orden> '[{"id":"…","nombre":"…"}]'
  *   orden  <orden> [--estado <nueva|en-curso|esperando-visto-bueno|publicada|retirada>] [--issue <n>] [--decision "texto"]
  *          [--facultad <id>] [--carpeta <idDrive> --titulo "<carpeta>"] [--profesor "<nombre>"]   (correcciones)
+ *          [--paralela si|no]          trabajar esta orden a la vez que la de la línea
+ *          [--pausa videos[,…]|ninguna] etapas que nadie toma por ahora (integrar no las espera)
  *
  * <clave> = <tema>.<etapa> (p. ej. factorizacion.plan) o _materia.<alta|cierre|aviso>.
  */
@@ -102,6 +104,7 @@ try {
       const [id] = args;
       const estado = opcion("estado"), issue = opcion("issue"), decision = opcion("decision");
       const facultad = opcion("facultad"), carpeta = opcion("carpeta"), titulo = opcion("titulo"), profesor = opcion("profesor");
+      const paralela = opcion("paralela"), pausa = opcion("pausa");
       if (estado && !ESTADOS_ORDEN.includes(estado)) fallar(`estado inválido: ${estado}`);
       msg = guardar((datos) => {
         const d = buscar(datos, id);
@@ -109,6 +112,8 @@ try {
         if (estado) o.estado = estado;
         if (issue) o.issue = Number(issue);
         if (facultad) o.facultad = facultad;
+        if (paralela) o.paralela = paralela === "si";
+        if (pausa != null) o.pausa = pausa === "" || pausa === "ninguna" ? [] : pausa.split(",").map((x) => x.trim());
         if (profesor) o.profesor = profesor;
         if (carpeta) o.origen = { ...(o.origen ?? {}), tipo: "drive", carpeta, url: `https://drive.google.com/drive/folders/${carpeta}`, titulo: titulo ?? o.origen?.titulo ?? null };
         if (decision) o.decisiones = [...(o.decisiones ?? []), { fecha: new Date().toISOString(), texto: decision }];
