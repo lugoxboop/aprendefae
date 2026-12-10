@@ -33,7 +33,12 @@
       "ref": "claude/project-thread-728hsr@d0257e7c"
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-10T02:07:27.905Z",
+      "texto": "Divisibilidad, primos, M. C. D. y m. c. m. se rastrean a Gobran (Stewart no los trae); leyes de los exponentes quedan para el tema 2; la división sintética (sesión 21) es un Aprender nuevo de factorización (F12), sin rehacer el piloto."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T02:07:25.507Z"
+  "actualizado": "2026-12-10T02:07:27.905Z"
 }
