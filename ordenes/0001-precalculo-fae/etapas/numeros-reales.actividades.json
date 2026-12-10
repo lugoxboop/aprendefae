@@ -47,8 +47,8 @@
     {
       "id": "h08",
       "titulo": "El reparto del pasante",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-wcbssw@0fb4d495"
     },
     {
       "id": "h09",
@@ -82,5 +82,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T12:28:10.893Z"
+  "actualizado": "2026-12-10T12:30:34.435Z"
 }
