@@ -11,8 +11,8 @@
     {
       "id": "h02",
       "titulo": "R2 enlazada a pc-fac-h11",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-w9k895@03151bbf"
     },
     {
       "id": "h03",
@@ -65,5 +65,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T18:16:32.993Z"
+  "actualizado": "2026-12-10T18:16:46.865Z"
 }
