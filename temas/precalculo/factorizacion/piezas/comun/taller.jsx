@@ -15,6 +15,7 @@
  *   - <Teo>      la marioneta de la casa (zorro + gorra), ≥ 180 px al protagonizar.
  * Solo términos positivos en el piso: con signos negativos no hay área (regla 10).
  */
+import { useEffect, useRef } from "react";
 import Formula from "../../../../../src/mate/Formula.jsx";
 import Mascota from "../../../../../src/components/Mascota.jsx";
 import { ILUSTRADOS_GP, rutaIlustradoGP } from "../../../../../src/gestion-proyectos/comun/ilustrados.js";
@@ -41,7 +42,7 @@ export const CSS_TALLER = `
 .tt-boton--primario { background: #6F86FF; border-color: #6F86FF; color: #0d1220; }
 .tt-boton:disabled { opacity: .55; cursor: default; }
 .tt-boton:focus-visible { outline: 3px solid #F2C14E; outline-offset: 2px; }
-.tt-retro { margin: 0; padding: 12px 14px; border-radius: 12px; font-size: 15px; line-height: 1.45; border: 1.5px solid; display: flex; gap: 10px; align-items: flex-start; }
+.tt-retro { scroll-margin-bottom: calc(112px + env(safe-area-inset-bottom, 0px)); margin: 0; padding: 12px 14px; border-radius: 12px; font-size: 15px; line-height: 1.45; border: 1.5px solid; display: flex; gap: 10px; align-items: flex-start; }
 .tt-retro[data-estado="bien"] { border-color: #4FC2B2; background: rgba(79,194,178,.12); }
 .tt-retro[data-estado="mal"] { border-color: #F28B6A; background: rgba(242,139,106,.12); }
 .tt-retro b { flex: none; font-size: 18px; line-height: 1.2; }
@@ -133,10 +134,17 @@ export function Sueltas({ n2 = 0, n1 = 0, n0 = 0, U = 14, etiqueta }) {
   );
 }
 
+/* La retro sube entera por encima de la barra fija del botón (lección del 9-dic en HacerPreguntas). */
 export function RetroTT({ estado, children }) {
+  const ref = useRef(null);
+  useEffect(() => {
+    if (!children || !ref.current) return;
+    const quieto = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+    ref.current.scrollIntoView?.({ block: "nearest", behavior: quieto ? "auto" : "smooth" });
+  }, [children]);
   if (!children) return <div role="status" aria-live="polite" />;
   return (
-    <p role="status" aria-live="polite" className="tt-retro tt-cae" data-estado={estado} data-retro>
+    <p ref={ref} role="status" aria-live="polite" className="tt-retro tt-cae" data-estado={estado} data-retro>
       <b aria-hidden="true">{estado === "bien" ? "✓" : "✗"}</b><span>{children}</span>
     </p>
   );

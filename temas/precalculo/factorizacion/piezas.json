@@ -18,6 +18,10 @@
     {
       "id": "productos-notables",
       "nombre": "Diferencia de cuadrados y trinomio cuadrado perfecto"
+    },
+    {
+      "id": "trinomios",
+      "nombre": "Trinomios x² + bx + c y ax² + bx + c"
     }
   ],
   "piezas": [
@@ -171,6 +175,31 @@
         "c2": "(x+2)²: cerrar el piso con 4 tiras",
         "c3": "(x+5)²: cerrar el piso con 10 tiras",
         "c4": "x²+8x+16 = (x+4)²: factorizar desde el piso"
+      }
+    },
+    {
+      "id": "pc-fac-h07-par-que-cuadra",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "El par que cuadra",
+      "concepto": "precalculo/trinomio-x2-bx-c",
+      "subtema": "trinomios",
+      "orden": 7,
+      "bases": [
+        "precalculo/producto-de-binomios",
+        "fundamentos/operaciones"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h07-par-que-cuadra.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "t1": "x²+5x+6: par que multiplica 6 y suma 5 (E-c)",
+        "t2": "x²+7x+12",
+        "t3": "x²+x−6: c negativo, signos distintos (F7)",
+        "t4": "x²−7x+10: b negativo, los dos negativos",
+        "t5": "x²−x−12: los dos signos en juego"
       }
     }
   ]

@@ -36,7 +36,7 @@
 | [x] | pc-fac-h04-dos-grupos | F3 | Los dos grupos | Construir: agrupar y sacar el común | medio |
 | [x] | pc-fac-h05-cual-patron | F4/F5 | ¿Qué patrón es? | A-B-C-D con revelado animado (la única) | medio |
 | [x] | pc-fac-h06-piso-cuadrado | F5 | El piso cuadrado | Completar el piso (x+a)²: faltan las franjas 2ab | medio |
-| [ ] | pc-fac-h07-par-que-cuadra | F6 | El par que cuadra | Simulador: dos ruedas de divisores | medio |
+| [x] | pc-fac-h07-par-que-cuadra | F6 | El par que cuadra | Simulador: dos ruedas de divisores | medio |
 | [ ] | pc-fac-h08-metodo-ac | F7 | Método ac, de la mano a solo | Ejemplos que se retiran (4 pasos) | difícil |
 | [ ] | pc-fac-h09-hasta-el-fondo | F9 | Hasta el fondo | Microdesafíos encadenados | difícil |
 | [ ] | pc-fac-h10-producto-cero | F10 | La balanza en cero | Escribir soluciones; E-g, E-h | difícil |
@@ -140,3 +140,17 @@
   cuadritos de la esquina; faltan las tiras x.» **Rol:** inspector.
 - **Reto (9):** «Agrega las tiras que faltan para cerrar el cuadrado.»
 - **Pedidos:** x+3 · x+2 · x+5 · x²+8x+16 al revés. **Puntaje:** medio, 25 FP × %.
+
+## h07 · El par que cuadra (spec)
+
+- **Ingenio:** simulador con controles (plan F6, «la caja de pares»). Dos ruedas
+  (− / +) eligen p y q; en vivo se ven producto (contra c) y suma (contra b) con
+  su marca ✓, y el piso (x+p)(x+q) se arma con esos lados; cuadra (borde verde)
+  solo con producto = c y suma = b. Con negativos, tabla de productos (regla 10).
+  Retro según el error: E-c (el par suma c), signos invertidos (F7), solo producto
+  o solo suma bien. Luego se escribe la forma factorizada.
+- **Contexto (18):** «Para armar x² + bx + c, Teo necesita dos números: que
+  multipliquen c y que sumen b.» **Rol:** inspector.
+- **Reto (9):** «Gira las ruedas hasta encontrar el par que cuadra.»
+- **Etiquetas:** x²+5x+6 · x²+7x+12 · x²+x−6 · x²−7x+10 · x²−x−12. **Puntaje:** medio, 25 FP × %.
+- La retro sube sola por encima de la barra fija (`RetroTT` en el taller común).
