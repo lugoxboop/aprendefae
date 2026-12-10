@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-10T02:12:35.614Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-10T02:12:38.490Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -24,9 +24,9 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 | 2. Expresiones algebraicas | ✅ | ▶ | ▶ | ▶ | — | — |
 | 3. Operaciones con polinomios | ✅ | ▶ | ▶ | ▶ | — | — |
 | 4. Factorización | ✅ | ✅ | 🔧 1/3 | ▶ | — | — |
-| 5. Fracciones algebraicas | ✅ | — | ▶ | ▶ | — | — |
-| 6. Ecuaciones | 🔧 1/1 | — | — | — | — | — |
-| 7. Razones, proporciones y porcentajes | — | — | — | — | — | — |
+| 5. Fracciones algebraicas | ✅ | ▶ | ▶ | ▶ | — | — |
+| 6. Ecuaciones | ✅ | — | ▶ | ▶ | — | — |
+| 7. Razones, proporciones y porcentajes | ▶ | — | — | — | — | — |
 | 8. Intervalos y desigualdades | — | — | — | — | — | — |
 | 9. Rectas y función lineal | — | — | — | — | — | — |
 | 10. Función cuadrática | — | — | — | — | — | — |
