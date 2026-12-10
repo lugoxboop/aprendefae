@@ -5,8 +5,8 @@
     {
       "id": "h01",
       "titulo": "¿Cuánto cuesta la misión?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-8wtu1w@c624d230"
     },
     {
       "id": "h02",
@@ -65,5 +65,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T14:09:06.144Z"
+  "actualizado": "2026-12-10T14:12:29.326Z"
 }
