@@ -35,8 +35,8 @@
     {
       "id": "h06",
       "titulo": "¿Cuánto vale?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-8wtu1w@be5b4ee3"
     },
     {
       "id": "h07",
@@ -65,5 +65,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T14:25:15.499Z"
+  "actualizado": "2026-12-10T14:26:45.707Z"
 }
