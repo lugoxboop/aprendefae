@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-10T18:07:57.193Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-10T18:10:52.239Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -26,7 +26,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 | 4. Factorización | ✅ | ✅ | ✅ | ✅ | 🔧 2/3 | — |
 | 5. Fracciones algebraicas | ✅ | ▶ | ✅ | ▶ | — | — |
 | 6. Ecuaciones | ✅ | ▶ | ⛔ | ▶ | — | — |
-| 7. Razones, proporciones y porcentajes | ✅ | ▶ | ▶ | ▶ | — | — |
+| 7. Razones, proporciones y porcentajes | ✅ | ▶ | ⛔ | ▶ | — | — |
 | 8. Intervalos y desigualdades | ✅ | ▶ | ▶ | ▶ | — | — |
 | 9. Rectas y función lineal | ✅ | ▶ | ▶ | ▶ | — | — |
 | 10. Función cuadrática | ✅ | ▶ | ▶ | ▶ | — | — |
@@ -35,6 +35,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 
 **Bloqueado:**
 - ecuaciones.videos (jane): Sin cupo de voz: ElevenLabs (plan creator) tiene 366 de 122 261 créditos libres (10-dic 16:31 UTC); un video gasta ~950. Se retoma cuando se renueve el cupo o Mateo lo amplíe.
+- proporciones.videos (jane): Sin cupo de voz: ElevenLabs (plan creator) tiene 366 de 122 261 créditos libres (10-dic 18:09 UTC) y un video gasta ~950. El cupo se renueva el 26-dic 11:12 a. m. Bogotá. Se retoma entonces, o antes si Mateo amplía el plan.
 
 <details><summary>Decisiones tomadas por los agentes (37)</summary>
 
