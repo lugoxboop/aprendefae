@@ -17,8 +17,8 @@
     {
       "id": "f4",
       "titulo": "F4 diferencia de cuadrados (prueba geométrica)",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#886 (claude/project-thread-o0h3ok@af02584; final project-files jane/precalculo/factorizacion/pc04f-diferencia.mp4)"
     }
   ],
   "decisiones": [
@@ -28,5 +28,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T02:22:26.921Z"
+  "actualizado": "2026-12-10T02:28:35.022Z"
 }
