@@ -21,7 +21,12 @@
       "ref": "claude/project-thread-ws9mjw@70d439a9"
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-10T18:11:21.848Z",
+      "texto": "Los Hacer cambian 6 ítems que repetían ejemplos resueltos de los Aprender; el zorro se queda como Teo (igual que el video de Jane)"
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T18:11:19.203Z"
+  "actualizado": "2026-12-10T18:11:21.849Z"
 }
