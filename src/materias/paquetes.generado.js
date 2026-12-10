@@ -93,12 +93,12 @@ export const MATERIAS_PLANTILLA = [
     "descripcion": "El álgebra que necesitas para cálculo, empezando por factorizar.",
     "tono": "violeta",
     "icono": "Sigma",
-    "profesor": "Por confirmar",
+    "profesor": "Daniel Arbeláez Alvarado",
     "prefijo": "pc-",
     "estado": "preparacion",
     "transversal": false,
     "facultades": [
-      "fae"
+      "gri"
     ],
     "temas": [
       {
