@@ -41,8 +41,8 @@
     {
       "id": "h07",
       "titulo": "La libreta de exponentes",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-8wtu1w@17ba717d"
     },
     {
       "id": "h08",
@@ -65,5 +65,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T14:26:45.707Z"
+  "actualizado": "2026-12-10T14:28:58.083Z"
 }
