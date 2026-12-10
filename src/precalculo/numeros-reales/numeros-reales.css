@@ -99,3 +99,18 @@
 .pc .nr-factura { fill: var(--t-cuad); }
 .pc .nr-factura-txt { fill: var(--pc-bg); font: 700 13px var(--pc-mono); }
 .pc .nr-quedan { fill: var(--pc-bg); font: 700 15px var(--pc-mono); }
+
+/* N5 · divisibilidad: kits en cian, el divisor en rosa (.t-fac), lo que sobra en ámbar punteado (no coral: sobrar es la respuesta «no», no un error). */
+.pc .nr-fac { fill: var(--t-fac); }
+.pc .nr-kit { fill: var(--t-lin); opacity: .9; }
+.pc .nr-sobra { fill: transparent; fill: color-mix(in srgb, var(--t-cte) 35%, transparent); stroke: var(--t-cte); stroke-width: 1.5; stroke-dasharray: 3 2; }
+.pc .nr-uno { fill: var(--t-cte); }
+.pc .nr-corte { stroke: var(--t-fac); stroke-width: 2; }
+.pc .nr-kits, .pc .nr-decenas { max-width: 340px; margin: 0 auto; }
+.pc .nr-fichas-3 { grid-template-columns: repeat(3, 1fr); }
+.pc .nr-ficha-fac { color: var(--t-fac); }
+.pc .nr-formas { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; align-items: flex-end; }
+.pc .nr-forma { margin: 0; display: grid; gap: 2px; justify-items: center; }
+.pc .nr-forma figcaption { font-size: 14px; }
+.pc .nr-forma { flex: 1 1 100px; max-width: 200px; }
+.pc .nr-reglas { display: grid; gap: 4px; font-size: 15px; }

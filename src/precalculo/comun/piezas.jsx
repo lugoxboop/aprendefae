@@ -178,11 +178,11 @@ export function Ficha({ titulo, definicion, ejemplos = [], contraejemplos = [], 
   }, []);
   return (
     <>
-      <button type="button" className="pc-enlace" onClick={() => ref.current?.showModal()}>{boton}</button>
+      <button type="button" className="pc-enlace" onClick={() => { const d = ref.current; d?.showModal(); /* abre arriba, en el título: una ficha larga no debe empezar en «Cerrar» */ d?.querySelector("h2")?.focus(); if (d) d.scrollTop = 0; }}>{boton}</button>
       <dialog ref={ref} className="pc-ficha" aria-labelledby={tituloId}>
         <div className="pc-ficha-cuerpo">
           <span className="pc-rotulo">Ficha</span>
-          <h2 id={tituloId}>{titulo}</h2>
+          <h2 id={tituloId} tabIndex={-1} style={{ outline: "none" }}>{titulo}</h2>
           <p className="pc-ficha-def">{definicion}</p>
           {ejemplos.length > 0 && <div className="pc-ficha-lista" aria-label="Ejemplos">
             {ejemplos.map((x, i) => (
