@@ -103,7 +103,7 @@
 - **Visual:** portada con el panda entre el reloj de arena y la carpeta ilustrados; en juego, la
   balanza a lo ancho con la ecuación debajo y la tabla de prueba del panda.
 - **Retro:** propia por ítem y opción (18). **Puntaje:** fácil, 10 FP × % (cuenta al primer toque).
-  Sirve para la sala y el caso del día (respuesta cerrada y corta).
+  Sirve para la sala y el caso del día: 3 preguntas propias en `piezas.json` (rol, datos, una pregunta).
 
 ## h04 · ¿Qué tasa hace falta? (spec)
 
@@ -169,7 +169,7 @@
 - **Visual:** portada con Teo entre la pantalla de proyección ilustrada y el gato; en juego,
   Teo con la ecuación, las fichas a/b/c y la pizarra ilustrada con la parábola (≈ 340 px).
 - **Retro:** típicos de signo en −4ac por ítem; por opción, según D. **Puntaje:** fácil,
-  10 FP × % (cuentan los dos pasos). Sirve para la sala y el caso del día.
+  10 FP × % (cuentan los dos pasos). Sirve para la sala y el caso del día (3 preguntas propias).
 
 ## h08 · Elige el método (spec)
 
@@ -215,7 +215,7 @@
   analista. **Reto (8):** «Arma la ecuación en la balanza y responde.» · Cada problema:
   situación con todos los datos (≤ 33 palabras) y una sola pregunta.
 - **Puntaje:** difícil, 50 FP × % (cuenta si no hubo fichas malas y la respuesta salió al
-  primer intento). Sirve para el caso del día (problema corto y completo).
+  primer intento).
 
 ## h11 · Repaso del salón (spec)
 
@@ -228,7 +228,7 @@
 - **Contexto (23):** «Cierra la cumbre. Teo cuadra las seis cuentas finales del salón, cada una
   de un tipo distinto. Mira qué es antes de operar.» **Rol:** analista. **Reto (7):** «Resuelve
   cada cuenta: escribe todas las soluciones.» · En juego: «¿Qué x la cumplen?» (4)
-- **Retro:** típicos por cuenta, falta/sobra. **Puntaje:** medio, 25 FP × %. Sirve para la sala.
+- **Retro:** típicos por cuenta, falta/sobra. **Puntaje:** medio, 25 FP × %.
 
 ## Pendiente para Erwin al integrar
 

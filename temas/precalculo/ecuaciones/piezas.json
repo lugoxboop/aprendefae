@@ -97,7 +97,39 @@
         "q4": "4x − 8 = 4(x − 2) → infinitas",
         "q5": "5 − 2x = −2x + 1 → ninguna",
         "q6": "3(x − 1) = 2x − 3 → una (x = 0: cero también es solución)"
-      }
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de la cumbre. Al quitar las x de los dos lados de x + 1 = x + 2 queda 1 = 2. ¿Cuántas soluciones tiene?",
+          "opciones": [
+            "Ninguna",
+            "Una",
+            "Infinitas"
+          ],
+          "correcta": 0,
+          "retro": "1 = 2 es falso con cualquier x: ninguna."
+        },
+        {
+          "consigna": "Eres analista de la cumbre. La ecuación 2(x + 3) = 2x + 6 queda 6 = 6 al quitar 2x de los dos lados. ¿Cuántas soluciones tiene?",
+          "opciones": [
+            "Infinitas",
+            "Ninguna",
+            "Una: x = 0"
+          ],
+          "correcta": 0,
+          "retro": "6 = 6 es verdad con cualquier x: infinitas."
+        },
+        {
+          "consigna": "Eres analista de la cumbre. Al resolver 3(x − 1) = 2x − 3 queda x = 0. ¿Cuántas soluciones tiene?",
+          "opciones": [
+            "Una: x = 0",
+            "Ninguna",
+            "Infinitas"
+          ],
+          "correcta": 0,
+          "retro": "x = 0 es una solución: 3(−1) = −3."
+        }
+      ]
     },
     {
       "id": "pc-ec-h04-que-tasa",
@@ -198,7 +230,39 @@
         "d3": "x² + 2x + 5 = 0 → D = −16, ninguna",
         "d4": "2x² + 3x + 4 = 0 → D = −23, ninguna",
         "d5": "−x² + 4x − 1 = 0 → D = 12, dos (a negativo)"
-      }
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de la cumbre. En x² − 6x + 5 = 0, el discriminante b² − 4ac da 16. ¿Cuántas soluciones reales hay?",
+          "opciones": [
+            "Dos",
+            "Una",
+            "Ninguna"
+          ],
+          "correcta": 0,
+          "retro": "D > 0: +√16 y −√16 dan dos soluciones."
+        },
+        {
+          "consigna": "Eres analista de la cumbre. En x² − 4x + 4 = 0, el discriminante b² − 4ac da 0. ¿Cuántas soluciones reales hay?",
+          "opciones": [
+            "Una",
+            "Dos",
+            "Ninguna"
+          ],
+          "correcta": 0,
+          "retro": "D = 0: +√0 y −√0 son lo mismo, una solución."
+        },
+        {
+          "consigna": "Eres analista de la cumbre. En x² + 2x + 5 = 0, el discriminante b² − 4ac da −16. ¿Cuántas soluciones reales hay?",
+          "opciones": [
+            "Ninguna",
+            "Una",
+            "Dos"
+          ],
+          "correcta": 0,
+          "retro": "D < 0: ningún real al cuadrado da negativo."
+        }
+      ]
     },
     {
       "id": "pc-ec-h08-elige-metodo",
@@ -267,7 +331,7 @@
         "precalculo/despejar-formula",
         "precalculo/producto-cero"
       ],
-      "casoDelDia": true,
+      "casoDelDia": false,
       "sala": false,
       "archivo": "piezas/h10-plantea-resuelve.jsx",
       "dificultad": "dificil",
@@ -295,7 +359,7 @@
         "precalculo/ecuacion-racional"
       ],
       "casoDelDia": false,
-      "sala": true,
+      "sala": false,
       "archivo": "piezas/h11-repaso-salon.jsx",
       "dificultad": "medio",
       "fp": 25,
