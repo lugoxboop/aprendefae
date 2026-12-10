@@ -1,0 +1,69 @@
+{
+  "estado": "en-curso",
+  "dueno": "gen",
+  "piezas": [
+    {
+      "id": "h01",
+      "titulo": "¿Cuánto cuesta la misión?",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h02",
+      "titulo": "La receta del presupuesto",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h03",
+      "titulo": "Junta los semejantes",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h04",
+      "titulo": "Suma y resta los presupuestos",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h05",
+      "titulo": "La resta del pasante",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h06",
+      "titulo": "¿Cuánto vale?",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h07",
+      "titulo": "La libreta de exponentes",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h08",
+      "titulo": "¿Igual o distinto?",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h09",
+      "titulo": "Simplifica el informe",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h10",
+      "titulo": "Repaso mezclado T1 + T2",
+      "hecha": false,
+      "ref": null
+    }
+  ],
+  "decisiones": [],
+  "bloqueo": null,
+  "actualizado": "2026-12-10T14:09:06.144Z"
+}
