@@ -42,7 +42,7 @@
 | [x] | pc-pr-h04-cuantos-dias | P5–P6 | ¿Cuántos días alcanza? | ¿Sube o baja? y escribir; directa con tabla, inversa con área fija | medio |
 | [x] | pc-pr-h05-libreta-proporciones | P2–P6 | La libreta de las proporciones | Tocar la línea mala (E-P2, E-P4, E-P5) y corregir | medio |
 | [x] | pc-pr-h06-comision-crece | P7 | La comisión que crece | Flecha por magnitud contra la incógnita y escribir | difícil |
-| [ ] | pc-pr-h07-tres-preguntas | P8 | Las tres preguntas del porcentaje | Barra de 100 con la incógnita y escribir | fácil |
+| [x] | pc-pr-h07-tres-preguntas | P8 | Las tres preguntas del porcentaje | Barra de 100 con la incógnita y escribir | fácil |
 | [ ] | pc-pr-h08-libreta-porcentajes | P9–P11 | La libreta de los porcentajes | Tocar la línea mala (E-P6, E-P7, E-P9) y corregir | medio |
 | [ ] | pc-pr-h09-puntos-o-porciento | P10 | ¿Puntos o por ciento? | A-B-C-D con barras animadas (la única) | medio |
 | [ ] | pc-pr-h10-cambia-unidad | P12–P13 | Cambia la unidad | Elegir el factor que cancela y escribir | medio |
