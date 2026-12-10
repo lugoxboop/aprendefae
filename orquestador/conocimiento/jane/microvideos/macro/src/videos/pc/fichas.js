@@ -57,6 +57,27 @@ export const EST = {
     { k: "p1", tex: "(", desde: "A" }, { k: "x1", tex: "x", rol: "lin", desde: "A" }, { k: "o1", tex: "+", desde: "m" }, { k: "t1", tex: "3", rol: "cte", desde: "B" }, { k: "p2", tex: ")", desde: "B" },
     { k: "p3", tex: "(", desde: "A" }, { k: "x2", tex: "x", rol: "lin", desde: "A" }, { k: "m", tex: "-" }, { k: "t2", tex: "3", rol: "cte", desde: "B" }, { k: "p4", tex: ")", desde: "B" },
   ],
+  /* ── Números reales N4 · jerarquía de las operaciones: 20 − 12 ÷ 3 · 2 + 3² ── */
+  nr4a: [
+    { k: "a", tex: "20" }, { k: "m1", tex: "-" }, { k: "b", tex: "12" }, { k: "d", tex: "\\div" }, { k: "c", tex: "3" }, { k: "x", tex: "\\cdot" }, { k: "e", tex: "2" },
+    { k: "s", tex: "+" }, { k: "p", tex: "3^2" },
+  ],
+  nr4b: [
+    { k: "a", tex: "20" }, { k: "m1", tex: "-" }, { k: "b", tex: "12" }, { k: "d", tex: "\\div" }, { k: "c", tex: "3" }, { k: "x", tex: "\\cdot" }, { k: "e", tex: "2" },
+    { k: "s", tex: "+" }, { k: "n9", tex: "9", desde: "p" },
+  ],
+  nr4c: [
+    { k: "a", tex: "20" }, { k: "m1", tex: "-" }, { k: "q4", tex: "4", desde: "b" }, { k: "x", tex: "\\cdot" }, { k: "e", tex: "2" }, { k: "s", tex: "+" }, { k: "n9", tex: "9" },
+  ],
+  nr4d: [
+    { k: "a", tex: "20" }, { k: "m1", tex: "-" }, { k: "r8", tex: "8", desde: "q4" }, { k: "s", tex: "+" }, { k: "n9", tex: "9" },
+  ],
+  nr4e: [
+    { k: "v12", tex: "12", desde: "a" }, { k: "s", tex: "+" }, { k: "n9", tex: "9" },
+  ],
+  nr4f: [
+    { k: "w21", tex: "21", desde: "v12" },
+  ],
 };
 /* en el paso a la forma final, el paréntesis repetido se funde con el primero */
 export const HACIA_FINAL = { q2: "q1", r2: "r1", p3: "p1", p4: "p2", o5: "o4" };
