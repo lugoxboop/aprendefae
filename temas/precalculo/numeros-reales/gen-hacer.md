@@ -33,7 +33,7 @@
 |---|---|---|---|---|---|
 | [x] | pc-num-h01-ordena-saldos | N1 | Ordena los saldos | Tocar en orden → vuelan a la recta; distancia al 0 | fácil |
 | [x] | pc-num-h02-saldo-final | N2 | El saldo final | Escribir el número; el punto se mueve en la recta; patrón del producto | fácil |
-| [ ] | pc-num-h03-tira-sumadora | N3–N4 | La tira de la sumadora | Encontrar el error (E-N3, E-N4, E-N5) y corregir | medio |
+| [x] | pc-num-h03-tira-sumadora | N3–N4 | La tira de la sumadora | Encontrar el error (E-N3, E-N4, E-N5) y corregir | medio |
 | [ ] | pc-num-h04-que-va-primero | N4 | ¿Qué va primero? | Tocar la operación que toca; se colapsa a su resultado | medio |
 | [ ] | pc-num-h05-primos | N5–N6 | Códigos primos y el árbol | Clasificar en tres bandejas + completar el árbol | fácil |
 | [ ] | pc-num-h06-cumbre | N7 | La cumbre y las reuniones | Decidir M. C. D. o m. c. m. y escribir el número | medio |
@@ -84,3 +84,22 @@
   p1 3·(−1)=−3 · p2 (−3)·(−1)=3 · p3 (−2)·(−5)=10. Retro propia por error típico
   (2–3 por ítem, ver código); «Ver respuesta» tras 2 fallos.
 - **Puntaje:** fácil, 10 FP × % de ítems al primer intento.
+
+## h03 · La tira de la sumadora (spec)
+
+- **Ingenio:** encontrar el error (M2). La sumadora ilustrada imprime una tira de papel
+  con la cuenta y los pasos del pasante (conejo). El analista toca la PRIMERA línea
+  mala (se tacha; las de abajo quedan «↳ arrastra») o «No hay error», y escribe el
+  resultado correcto. El gato cierra con la regla en una línea. Respaldo: ejemplos
+  con errores + autoexplicación (Große y Renkl, 2007).
+- **Contexto (21):** «El pasante pasó seis cuentas por la sumadora y anotó los pasos en
+  la tira. Antes del informe, tú las revisas.» **Rol:** analista financiero.
+- **Reto (8):** «Toca la primera línea con error y corrígela.» · En juego (6): «Toca la
+  primera línea con error.» · (5) «¿Cuál es el resultado correcto?»
+- **Visual:** la sumadora ilustrada arriba y la tira saliendo (animación de impresión,
+  borde rasgado); estados de línea con marca escrita (✗ error / ↳ arrastra / ✓ bien),
+  no solo color.
+- **Ítems (de menos a más):** t1 −3²+10 → 1 (E-N3) · t2 12÷3·2 → 8 (E-N5) · t3 √(9+16)−2 → 3
+  (E-N4) · t4 2·5² = 50 sin error · t5 20−2³·2 → 4 · t6 8−3+2 → 7. Retro propia por línea
+  tocada y por el error de la tira escrito como respuesta.
+- **Puntaje:** medio, 25 FP × % de cuentas con toque y resultado al primer intento.

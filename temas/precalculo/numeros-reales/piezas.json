@@ -79,6 +79,32 @@
         "p2": "Patrón (−3)·2… → (−3)·(−1)",
         "p3": "(−2)·(−5) con el patrón"
       }
+    },
+    {
+      "id": "pc-num-h03-tira-sumadora",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "La tira de la sumadora",
+      "concepto": "precalculo/jerarquia-operaciones",
+      "subtema": "enteros-y-jerarquia",
+      "orden": 3,
+      "bases": [
+        "precalculo/operaciones-con-signos",
+        "precalculo/potencias-y-raices"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h03-tira-sumadora.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "t1": "−3² + 10 escrito como 9 + 10 (E-N3)",
+        "t2": "12 ÷ 3 · 2 escrito como 12 ÷ 6 (E-N5)",
+        "t3": "√(9 + 16) escrito como 3 + 4 (E-N4)",
+        "t4": "2 · 5² sin error",
+        "t5": "20 − 2³ · 2: restó antes de multiplicar",
+        "t6": "8 − 3 + 2 escrito como 8 − 5"
+      }
     }
   ]
 }
