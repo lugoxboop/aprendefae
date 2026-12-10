@@ -5,11 +5,11 @@
     {
       "id": "plan",
       "titulo": "Plan completo (ideas, errores, bases, Gen, orden)",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-mzbclp@aeac2f5d"
     }
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T12:12:04.018Z"
+  "actualizado": "2026-12-10T12:12:06.371Z"
 }
