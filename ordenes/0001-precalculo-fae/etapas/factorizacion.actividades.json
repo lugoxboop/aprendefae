@@ -47,8 +47,8 @@
     {
       "id": "h08",
       "titulo": "Método ac",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-ws9mjw@2d5c9d75"
     },
     {
       "id": "h09",
@@ -82,5 +82,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T04:32:43.020Z"
+  "actualizado": "2026-12-10T04:34:09.323Z"
 }
