@@ -37,8 +37,12 @@
     {
       "fecha": "2026-12-10T18:32:53.967Z",
       "texto": "Integrado sin esperar los videos (Mateo pidió ver el avance ya). Defectos del verificador para corregir: F1 a 320 columna estrecha y mascota abajo; Bruno flotante tapa texto en F1; «x + 1» se parte; parpadeo «?» del nodo 7."
+    },
+    {
+      "fecha": "2026-12-10T20:23:12.265Z",
+      "texto": "Pieza «videos» espera los mp4 renderizados de Jane (F1 y F4, #886 trae solo las fuentes de Remotion). Se integran cuando estén en el almacenamiento; no bloquea lo demás."
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T18:43:00.878Z"
+  "actualizado": "2026-12-10T20:23:12.265Z"
 }

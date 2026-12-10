@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-10T20:22:43.395Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-10T20:23:12.267Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -10,7 +10,7 @@ Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su d
 | 1 | Precálculo | gri | en curso ← en la línea | 2026-12-10 |
 | 2 | Pensamiento crítico 2 | gri | nueva (esperando a Erwin) | 2026-12-10 |
 | 3 | Pensamiento crítico 1 | gri | nueva (esperando a Erwin) | 2026-12-10 |
-| 4 | Cálculo 1 | gri | en curso | 2026-12-10 |
+| 4 | Cálculo 1 | gri | en curso ← en paralelo | 2026-12-10 |
 
 ## 1. Precálculo — gri
 
@@ -42,7 +42,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 - proporciones.videos (jane): Sin cupo de voz: ElevenLabs (plan creator) tiene 366 de 122 261 créditos libres (10-dic 18:09 UTC) y un video gasta ~950. El cupo se renueva el 26-dic 11:12 a. m. Bogotá. Se retoma entonces, o antes si Mateo amplía el plan.
 - trigonometria.videos (jane): Sin cupo de voz: ElevenLabs (plan creator) tiene 366 de 122 261 créditos libres (10-dic 18:09 UTC) y un video gasta ~950. El cupo se renueva el 26-dic 11:12 a. m. Bogotá. Se retoma entonces, o antes si Mateo amplía el plan.
 
-<details><summary>Decisiones tomadas por los agentes (41)</summary>
+<details><summary>Decisiones tomadas por los agentes (42)</summary>
 
 - **erwin** · orden: Precálculo no tiene sílabo del profesor: la lista de temas sale del canon de la casa (Stewart, Precálculo 7.ª ed., referencia que ya usa el piloto). Si Mateo sube el sílabo a la carpeta, Erwin ajusta la lista (solo agrega o reordena temas sin trabajo).
 - **erwin** · orden: Tema 1 (factorización) ya tiene plan y 19 Aprender de Noether en el PR #853 (src/precalculo/ y temas/precalculo/factorizacion/plan.md). Noether, en su primer turno, registra factorizacion.plan y factorizacion.aprender como hechas con --ref '#853' en vez de rehacerlas; Erwin migra esas piezas al formato de paquete en la integración.
@@ -67,6 +67,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 - **gen** · factorizacion.actividades: Para la integración: faltan en el mapa de bases agrupación, trinomio ax²+bx+c, estrategia, producto cero y fracciones (las piezas apuntan al concepto padre); revisor y entrada mínimos hasta #849; repaso espaciado de h12 a los 2 y 7 días lo agenda la plataforma; el plan.md del tema está en #853.
 - **gen** · factorizacion.alinear: Los Hacer cambian 6 ítems que repetían ejemplos resueltos de los Aprender; el zorro se queda como Teo (igual que el video de Jane)
 - **erwin** · factorizacion.integrar: Integrado sin esperar los videos (Mateo pidió ver el avance ya). Defectos del verificador para corregir: F1 a 320 columna estrecha y mascota abajo; Bruno flotante tapa texto en F1; «x + 1» se parte; parpadeo «?» del nodo 7.
+- **erwin** · factorizacion.integrar: Pieza «videos» espera los mp4 renderizados de Jane (F1 y F4, #886 trae solo las fuentes de Remotion). Se integran cuando estén en el almacenamiento; no bloquea lo demás.
 - **jane** · factorizacion.videos: Jane empieza por factorización (tema 4) antes que números reales (tema 1): ya tenía F7 hecho y la orden dice que Jane avanza en ese tema desde ya. Videos según el plan: F7 (hecho), F1 concepto (Felicidades, mismo ejemplo x²+3x+2 de Noether) y F4 prueba geométrica. Rama de Jane: claude/project-thread-o0h3ok (la sesión solo puede empujar a esa).
 - **jane** · factorizacion.videos: F1 y F4 en formato Felicidades con los mismos ejemplos de Noether; F5 y F10 quedan en predice-y-revela de Noether (sin video). Todo en PR #886 (borrador).
 - **noether** · funcion-cuadratica.plan: Una sesión → 10 ideas que enlazan T6/T8/T9 sin repetirlas; transformaciones generales no entran; vértice como promedio de raíces y por forma canónica; contexto ingreso y utilidad. PR #893.
