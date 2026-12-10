@@ -17,8 +17,8 @@
     {
       "id": "h03",
       "titulo": "La tira de la sumadora",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-wcbssw@d66fbbff"
     },
     {
       "id": "h04",
@@ -82,5 +82,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T12:15:38.630Z"
+  "actualizado": "2026-12-10T12:17:59.349Z"
 }
