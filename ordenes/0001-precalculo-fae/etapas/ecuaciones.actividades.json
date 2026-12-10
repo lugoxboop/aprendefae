@@ -17,8 +17,8 @@
     {
       "id": "h03",
       "titulo": "¿Una, ninguna o infinitas?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-tdc5s7@8fdca10e"
     },
     {
       "id": "h04",
@@ -71,5 +71,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T20:14:40.719Z"
+  "actualizado": "2026-12-10T20:16:05.745Z"
 }
