@@ -1,0 +1,47 @@
+{
+  "materia": "precalculo",
+  "tema": "expresiones-racionales",
+  "estado": "preparacion",
+  "subtemas": [
+    {
+      "id": "multiplicacion-division",
+      "nombre": "Dominio, simplificar, multiplicar y dividir"
+    },
+    {
+      "id": "suma-resta",
+      "nombre": "Suma y resta de fracciones algebraicas"
+    },
+    {
+      "id": "repaso",
+      "nombre": "Repaso mezclado"
+    }
+  ],
+  "piezas": [
+    {
+      "id": "pc-fr-h01-valores-prohibidos",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Los valores prohibidos",
+      "concepto": "precalculo/expresion-racional",
+      "subtema": "multiplicacion-division",
+      "orden": 1,
+      "bases": [
+        "precalculo/factorizar",
+        "precalculo/diferencia-de-cuadrados",
+        "precalculo/trinomio-x2-bx-c"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h01-valores-prohibidos.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "d1": "(x−1)/(x+2): x ≠ −2; el 1 de arriba no prohíbe (E-R1)",
+        "d2": "7/(x(x−5)): x ≠ 0, 5",
+        "d3": "(x+3)/(x²−9): x ≠ 3, −3 (0/0 tampoco existe)",
+        "d4": "(2x+1)/(x²+x−6): x ≠ −3, 2",
+        "d5": "(x²−4)/(x²+4): ninguno (±2 solo anulan arriba)"
+      }
+    }
+  ]
+}

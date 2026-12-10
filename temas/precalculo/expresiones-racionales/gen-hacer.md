@@ -1,0 +1,62 @@
+# Fracciones algebraicas (Precálculo, T5) · los Hacer de Gen — casillas
+
+> Etapa `expresiones-racionales.actividades` de la orden `0001-precalculo-fae`.
+> Plan: `temas/precalculo/expresiones-racionales/plan.md` (Noether, PR #885). **Se marca
+> cada casilla al subir su pieza**; el turno siguiente retoma en la primera sin marcar.
+> Nada visible a estudiantes: el paquete va en `estado: "preparacion"`.
+
+## Decisiones de Gen (reversibles, anotadas también en la orden)
+
+1. **Hilo de historia, el del plan §1:** la cumbre de la oficina de cooperación. Teo (zorro
+   con gorra) la organiza; el estudiante sigue siendo el **analista de presupuestos** de T2 y
+   T3; el gato con gafas comprueba poniendo números; el conejo es el pasante que se equivoca
+   (los «encuentra el error»). Cifras inventadas, y se dice.
+2. **R2 no tiene Hacer nuevo:** su Hacer es `pc-fac-h11-se-cancela` del piloto (PR #850),
+   igual que su Aprender es F11 (decisión 1 del plan). Erwin lo enlaza al integrar.
+   Quedan 9 piezas nuevas.
+3. **Lo común es propio del tema** (`piezas/comun/`): `oficina.jsx`, `presupuesto.jsx`,
+   `algebra.js`, `numeros.js` copiados del T3 (PR #895) y **`racional.js(x)` nuevo**: la
+   respuesta con forma de fracción (numerador arriba, denominador abajo) y un revisor exacto
+   por producto cruzado (N·De ≡ Ne·D) que además exige la forma simplificada (mismo grado
+   del denominador que la respuesta en mínima expresión). Marcado para reemplazo por #849.
+4. **Colores del plan §6:** numerador cian, denominador ámbar, factor que se cancela rosa;
+   la restricción «x ≠ …» va con marco y rótulo, nunca coral. Ningún color va solo.
+5. **Paso 6:** objetos de la escena tomados de los ilustrados de Gemini ya revisados
+   (`public/gestion-proyectos/ilustrados/`: mesa de conferencias, mástil de banderas,
+   credencial, máquina de escribir, carpeta…). A mano solo lo exacto: la recta de valores,
+   las barras de avance de los traductores y las fracciones.
+6. **Puntaje con la escala de la casa** (plan §4). **A-B-C-D: solo h08** (1 de 9).
+
+## Casillas (una por Hacer del plan §4)
+
+| | Id | Idea | Nombre | Mecánica | Dific. |
+|---|---|---|---|---|---|
+| [x] | pc-fr-h01-valores-prohibidos | R1 | Los valores prohibidos | Tocar en la recta los x que anulan el denominador; el gato prueba cada uno | fácil |
+| [ ] | (enlace) pc-fac-h11-se-cancela | R2 | ¿Se puede cancelar? | Ya construida en el piloto | — |
+| [ ] | pc-fr-h03-costo-delegado | R3 | Costo por delegado | Tachar factores comunes entre las dos fracciones y escribir lo que queda (se retira) | medio |
+| [ ] | pc-fr-h04-libreta-division | R4 | La libreta del pasante | Encontrar la línea mala (E-R3) y escribir el resultado bueno | medio |
+| [ ] | pc-fr-h05-menos-reparte | R5 | El menos que reparte | Escribir la resta; el menos cae sobre el paréntesis y voltea los signos | medio |
+| [ ] | pc-fr-h06-denominador-comun | R6 | El denominador común | Construir el m. c. d. con fichas de factores y exponentes | medio |
+| [ ] | pc-fr-h07-traductores | R7 | Los dos traductores | Escribir la suma; barras de avance por hora que se mueven con x | difícil |
+| [ ] | pc-fr-h08-igual-distinto | R8 | ¿Igual o distinto? | A-B-C (la única) + el gato prueba con números | fácil |
+| [ ] | pc-fr-h09-fraccion-compleja | R9 | El edificio de fracciones | Elegir método y escribir el resultado | difícil |
+| [ ] | pc-fr-h10-repaso | T1+F+T5 | Repaso de la cumbre | Escribir, tipos mezclados (Saber Pro) | medio |
+
+## h01 · Los valores prohibidos (spec)
+
+- **Ingenio:** el analista marca en la recta los x que anulan el **denominador**; el gato
+  prueba cada uno abajo («0 → no existe») y la recta queda con aros vacíos (el hueco del
+  plan R1). Distractor: los ceros del numerador (E-R1); el gato muestra 0 ÷ 3 = 0, que sí
+  existe. Respaldo: predecir y comprobar con números (refutación); recuperación.
+- **Contexto (27):** «Para la cumbre de la oficina, Teo guarda sus fórmulas de costos como
+  fracciones con x. Si el denominador da 0, la cuenta no existe: ese x queda prohibido.»
+  **Rol:** analista de presupuestos de la cumbre. **Reto (7):** «Marca en la recta los x
+  prohibidos.» · En juego: «¿Qué x hacen 0 el denominador?» (7)
+- **Visual:** portada con Teo (165 px) entre el mástil de banderas y la mesa de
+  conferencias ilustrados; en juego, la hoja con la fracción (numerador cian, denominador
+  ámbar, con rótulo), la recta −6…6 (a mano, modelo exacto) y 13 botones de 46 px + «Ninguno».
+  Lo marcado va con aro punteado y borde ámbar; lo comprobado, con texto («0 → no existe»).
+- **Ítems:** d1 (x−1)/(x+2) · d2 7/(x(x−5)) · d3 (x+3)/(x²−9) (−3 anula los dos: 0/0
+  tampoco existe) · d4 (2x+1)/(x²+x−6) · d5 (x²−4)/(x²+4) (ninguno). Retro propia: cero del
+  numerador, valor que no anula, falta uno (pista por ítem). «Ver respuesta» tras 2 fallos.
+- **Puntaje:** fácil, 10 FP × % al primer intento.
