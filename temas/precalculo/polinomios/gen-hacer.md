@@ -33,7 +33,7 @@
 | [x] | pc-po-h02-ingreso | P3 | El ingreso del evento | Destapar la tabla de productos, juntar semejantes y escribir (se retira) | medio |
 | [x] | pc-po-h03-cuentas-pasante | P1–P3 | Las cuentas del pasante | ¿Bien o error? y corregir; el gato prueba con x = 2 | medio |
 | [x] | pc-po-h04-que-notable | P4–P5 | ¿Qué producto notable es? | Unir producto con su desarrollo (líneas que se dibujan) | fácil |
-| [ ] | pc-po-h05-cuadrado-stand | P4 | El cuadrado del stand | Tocar los pedazos que faltan del cuadrado y escribir | medio |
+| [x] | pc-po-h05-cuadrado-stand | P4 | El cuadrado del stand | Tocar los pedazos que faltan del cuadrado y escribir | medio |
 | [ ] | pc-po-h06-desarrolla | P6–P7 | Desarrolla sin la tabla | Reconocer la forma y escribir el desarrollo | medio |
 | [ ] | pc-po-h07-costo-promedio | P8 | Costo promedio | Cada término entra al divisor; escribir el cociente | fácil |
 | [ ] | pc-po-h08-division-larga | P9 | Completa la división larga | Llenar los huecos de la división (ejemplo que se retira) | difícil |
@@ -110,3 +110,21 @@
   x² + 9 · r2 n4 (2x + 1)², n5 (a + 5)(a − 5), n6 (y − 4)² contra 4x² + 4x + 1, a² − 25,
   y² − 8y + 16, y² − 16. Retro propia por cada par equivocado (18 textos).
 - **Puntaje:** fácil, 10 FP × % de pares sin fallo.
+
+## h05 · El cuadrado del stand (spec)
+
+- **Ingenio:** encontrar el error con el dibujo. El pasante escribió (x + 3)² = x² + 9: en la tabla
+  del cuadrado solo están sus dos esquinas (x² y 9); los otros pedazos son huecos punteados.
+  El analista los toca, aparecen los dos rectángulos 3x, la nota del pasante se tacha, los
+  semejantes se juntan y escribe el área completa. c3 (x − 4)² = x² − 16 (E-P5): tabla con signos,
+  sin áreas, y (−4)(−4) = +16. Respaldo: revelar contra la intuición falsa (plan P4);
+  concreto → símbolo (Fyfe et al., 2014).
+- **Contexto (22):** «El pasante calculó el piso de un stand cuadrado de lado x + 3 y escribió
+  x² + 9. Teo no está seguro.» **Rol:** analista de presupuestos.
+- **Reto (9):** «Encuentra los pedazos que faltan y corrige el área.» · «Toca los pedazos que el
+  pasante no puso.» (8) · «Escribe el área correcta, ya reducida.» (6)
+- **Visual:** portada con Teo, el plano cuadriculado ilustrado y el conejo; en juego, el conejo
+  con su nota y la tabla del cuadrado (área en c1, c2, c4).
+- **Ítems:** c1 (x + 3)² → x² + 6x + 9 · c2 (x + 5)² → x² + 10x + 25 · c3 (x − 4)² → x² − 8x + 16 ·
+  c4 (2x + 1)² → 4x² + 4x + 1. Típicos con retro propia (lo del pasante, un solo rectángulo, signos).
+- **Puntaje:** medio, 25 FP × % al primer intento.

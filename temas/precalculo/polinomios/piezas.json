@@ -121,6 +121,30 @@
         "n5": "(a+5)(a−5) ↔ a²−25",
         "n6": "(y−4)² ↔ y²−8y+16 (trampa y²−16, E-P5)"
       }
+    },
+    {
+      "id": "pc-po-h05-cuadrado-stand",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "El cuadrado del stand",
+      "concepto": "precalculo/cuadrado-binomio",
+      "subtema": "productos-notables",
+      "orden": 5,
+      "bases": [
+        "precalculo/producto-polinomios",
+        "precalculo/potencia-de-suma"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h05-cuadrado-stand.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "c1": "(x+3)² = x²+9 del pasante → x²+6x+9 (E-P4)",
+        "c2": "(x+5)² = x²+25 → x²+10x+25",
+        "c3": "(x−4)² = x²−16 → x²−8x+16 (E-P5)",
+        "c4": "(2x+1)² = 4x²+1 → 4x²+4x+1"
+      }
     }
   ]
 }
