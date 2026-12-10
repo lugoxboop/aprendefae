@@ -79,8 +79,12 @@
     {
       "fecha": "2026-12-10T22:12:44.124Z",
       "texto": "Lo común no se copia (#909): los Hacer de T7 importan personajes, campo de número y ronda de temas/precalculo/ecuaciones/piezas/comun (PR #908); la rama sale de #908 y su PR apunta a ella. Erwin: subir ese común a la casa de matemáticas. Lo nuevo de T7 (cintas, tabla de razones, área fija) va en proporciones/piezas/comun/delegacion.jsx, sin cuento dentro."
+    },
+    {
+      "fecha": "2026-12-10T22:46:30.366Z",
+      "texto": "Un Hacer por fila del plan §4 (12). A-B-C-D solo en h09. Los conceptos y bases nuevos del plan (precalculo/razon, proporcion, regla-de-tres-*, porcentaje, etc.) faltan en el mapa de bases: indexar solo avisa por eso (pedido en #880)."
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T22:35:10.751Z"
+  "actualizado": "2026-12-10T22:46:30.366Z"
 }
