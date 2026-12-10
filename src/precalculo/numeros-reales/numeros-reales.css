@@ -1,0 +1,101 @@
+/*
+ * T1 Números reales (Noether) — la recta numérica y el saldo.
+ * Tokens de temas/sistema-visual.md: a favor = --t-lin (cian), en contra =
+ * --t-cuad (violeta). Coral (--pc-err) solo para error. Todo bajo .pc.
+ */
+.pc .nr-escena { display: grid; gap: 6px; }
+.pc .nr-recta { width: 100%; height: auto; display: block; overflow: visible; }
+.pc .nr-lado { stroke-width: 4; stroke-linecap: round; }
+.pc .nr-lado-cuad { stroke: var(--t-cuad); }
+.pc .nr-lado-lin { stroke: var(--t-lin); }
+.pc .nr-lado-txt { font: 600 13px var(--pc-sans); }
+.pc .nr-cuad { fill: var(--t-cuad); } .pc .nr-lin { fill: var(--t-lin); }
+.pc .nr-marca { stroke: var(--pc-ink2); stroke-width: 1.5; }
+.pc .nr-num { fill: var(--pc-ink2); font: 500 14px var(--pc-mono); }
+.pc .nr-dist line { stroke: var(--t-cte); stroke-width: 2; }
+.pc .nr-dist text { fill: var(--t-cte); font: 600 14px var(--pc-sans); }
+.pc .nr-punto circle { stroke: var(--pc-bg); stroke-width: 2.5; fill: var(--pc-ink); }
+.pc .nr-punto[data-rol="lin"] circle { fill: var(--t-lin); }
+.pc .nr-punto[data-rol="cuad"] circle { fill: var(--t-cuad); }
+.pc .nr-punto-txt { fill: var(--pc-ink); font: 700 15px var(--pc-mono); }
+@media (prefers-reduced-motion: no-preference) {
+  .pc .nr-punto { transition: transform .35s var(--pc-ease); }
+}
+.pc .nr-cuenta { margin: 0; font-size: 15px; color: var(--pc-ink2); text-align: center; }
+.pc .nr-cuenta strong { font-family: var(--pc-mono); font-size: 17px; }
+.pc .nr-control { display: grid; gap: 6px; }
+/* Deslizador nativo con el color de la marca; sin accent-color queda el del navegador (funciona igual). */
+.pc .nr-rango { width: 100%; min-height: 44px; margin: 0; accent-color: var(--pc-accent); }
+.pc .nr-rango[data-rol="lin"] { accent-color: var(--t-lin); }
+.pc .nr-rango[data-rol="cuad"] { accent-color: var(--t-cuad); }
+.pc .nr-rango:focus-visible { outline: 2px solid var(--pc-accent); outline-offset: 2px; }
+.pc .nr-fichas { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.pc .nr-ficha { text-align: center; font: 700 17px var(--pc-mono); padding: 10px 4px; }
+.pc .nr-ficha[data-rol="lin"] { color: var(--t-lin); } .pc .nr-ficha[data-rol="cuad"] { color: var(--t-cuad); }
+.pc .nr-ficha:disabled { opacity: .45; cursor: default; }
+.pc .nr-nowrap { white-space: nowrap; }
+@media (prefers-reduced-motion: no-preference) {
+  .pc .nr-punto circle { animation: nr-aparece .3s var(--pc-ease); transform-box: fill-box; transform-origin: center; }
+  @keyframes nr-aparece { from { opacity: 0; transform: scale(.3); } }
+}
+/* deja sitio a la barra de botones fija al traer la banda a la vista */
+.pc .nr-banda { scroll-margin-bottom: 96px; scroll-margin-top: 16px; }
+.pc .nr-pista { margin-top: -6px; }
+.pc .nr-fila-marcar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+.pc .nr-fila-marcar .pc-control { flex: 1 1 auto; gap: 10px; }
+
+/* N2 · la flecha del movimiento (sumar es moverse): a la derecha cian, a la izquierda violeta. */
+.pc .nr-flecha line { stroke-width: 3; stroke-linecap: round; }
+.pc .nr-flecha[data-rol="lin"] line { stroke: var(--t-lin); } .pc .nr-flecha[data-rol="lin"] path, .pc .nr-flecha[data-rol="lin"] text { fill: var(--t-lin); }
+.pc .nr-flecha[data-rol="cuad"] line { stroke: var(--t-cuad); } .pc .nr-flecha[data-rol="cuad"] path, .pc .nr-flecha[data-rol="cuad"] text { fill: var(--t-cuad); }
+.pc .nr-flecha text { font: 700 14px var(--pc-mono); }
+@media (prefers-reduced-motion: no-preference) {
+  .pc .nr-flecha { animation: nr-aparece .35s var(--pc-ease); }
+}
+@keyframes nr-aparece { from { opacity: 0; } to { opacity: 1; } }
+/* N2 · la tabla del patrón del producto */
+.pc .nr-tabla { width: 100%; border-collapse: collapse; font-family: var(--pc-mono); font-size: 16px; }
+.pc .nr-tabla td { padding: 5px 6px; text-align: center; border-bottom: 1px solid var(--pc-borde); }
+.pc .nr-tabla td.nr-salto { font-size: 13px; color: var(--t-cte); font-family: var(--pc-sans); white-space: nowrap; }
+.pc .nr-tabla tr[data-nueva="1"] td:first-child { color: var(--pc-ink); }
+@media (prefers-reduced-motion: no-preference) {
+  .pc .nr-tabla tr[data-nueva="1"] { animation: nr-aparece .35s var(--pc-ease); }
+}
+.pc .nr-cierre { display: grid; gap: 10px; }
+/* N2 · el botón elegido se nota (no solo por aria-pressed) */
+.pc .nr-ficha[aria-pressed="true"] { border-color: var(--pc-accent); box-shadow: inset 0 0 0 1px var(--pc-accent); background: var(--pc-s2); }
+
+/* N3 · potencias y raíces: base/lado cian, exponente ámbar, el menos violeta. */
+.pc .nr-cte { fill: var(--t-cte); } .pc .nr-ink { fill: var(--pc-ink); }
+.pc .nr-ronda-txt { fill: var(--pc-ink2); font: 600 12px var(--pc-sans); }
+.pc .nr-ronda-n { fill: var(--pc-ink); font: 700 13px var(--pc-mono); }
+.pc .nr-persona { fill: var(--t-lin); } .pc .nr-persona-0 { fill: var(--pc-ink2); }
+@media (prefers-reduced-motion: no-preference) {
+  .pc .nr-ronda[data-nueva="1"] circle { animation: nr-aparece .4s var(--pc-ease) backwards; }
+}
+.pc .nr-potencia { font-size: 17px; }
+.pc .nr-dos-controles { display: grid; gap: 8px; }
+.pc .nr-cuadrado, .pc .nr-juntar { max-width: 260px; margin: 0 auto; }
+.pc .nr-baldosa { fill: var(--t-lin); opacity: .85; }
+.pc .nr-b-lin { fill: var(--t-lin); } .pc .nr-b-gris { fill: var(--pc-ink2); }
+.pc .nr-mas { fill: var(--pc-ink2); font: 700 22px var(--pc-sans); transition: opacity .3s; }
+.pc .nr-tesela { transition: transform .7s var(--pc-ease); }
+@media (prefers-reduced-motion: reduce) { .pc .nr-tesela { transition: none; } }
+.pc .nr-comparar { display: grid; gap: 8px; justify-items: center; font-size: 16px; overflow-x: auto; }
+
+/* N4 · jerarquía: la escalera en una fila (el escalón que toca, con marco; no con color) */
+.pc .nr-escalera { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; }
+.pc .nr-escalera li { display: grid; gap: 1px; justify-items: center; text-align: center; padding: 4px 2px; border: 1px solid var(--pc-borde); border-radius: 8px; color: var(--pc-ink2); }
+.pc .nr-escalera li[data-actual="1"] { border: 2px solid var(--pc-ink); color: var(--pc-ink); background: var(--pc-s2); }
+.pc .nr-esc-s { font: 700 14px var(--pc-mono); white-space: nowrap; }
+.pc .nr-esc-n { font: 500 11px/1.2 var(--pc-sans); }
+@media (prefers-reduced-motion: no-preference) {
+  .pc .nr-escalera li { transition: border-color .25s, background-color .25s; }
+}
+/* N4 · la barra del saldo (cian) y las facturas (violeta), a escala */
+.pc .nr-saldo { max-width: 360px; margin: 0 auto; }
+.pc .nr-saldo-barra { fill: var(--t-lin); transition: opacity .5s; }
+.pc .nr-saldo-barra[data-pagado="1"] { opacity: .22; }
+.pc .nr-factura { fill: var(--t-cuad); }
+.pc .nr-factura-txt { fill: var(--pc-bg); font: 700 13px var(--pc-mono); }
+.pc .nr-quedan { fill: var(--pc-bg); font: 700 15px var(--pc-mono); }
