@@ -7,7 +7,40 @@
   "estado": "en-curso",
   "llegada": "2026-12-10T01:38:38Z",
   "issue": 880,
-  "temas": [],
+  "temas": [
+    {
+      "id": "factorizacion",
+      "nombre": "Factorización"
+    },
+    {
+      "id": "exponentes-radicales",
+      "nombre": "Exponentes y radicales"
+    },
+    {
+      "id": "expresiones-racionales",
+      "nombre": "Expresiones racionales"
+    },
+    {
+      "id": "ecuaciones",
+      "nombre": "Ecuaciones"
+    },
+    {
+      "id": "desigualdades",
+      "nombre": "Desigualdades y valor absoluto"
+    },
+    {
+      "id": "funciones",
+      "nombre": "Funciones y sus gráficas"
+    },
+    {
+      "id": "polinomios-racionales",
+      "nombre": "Funciones polinómicas y racionales"
+    },
+    {
+      "id": "exponenciales-logaritmos",
+      "nombre": "Exponenciales y logaritmos"
+    }
+  ],
   "decisiones": [
     {
       "fecha": "2026-12-10T01:39:03.921Z",

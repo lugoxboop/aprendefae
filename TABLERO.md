@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-10T01:39:24.674Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-10T01:39:26.968Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -15,6 +15,16 @@ Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su d
 
 Alta: 🔧 1/3 · Cierre: — · Aviso a Mateo: —
 
+| Tema | Plan | Aprender | Videos | Actividades | Alinear | Integrar |
+|---|---|---|---|---|---|---|
+| 1. Factorización | — | — | — | — | — | — |
+| 2. Exponentes y radicales | — | — | — | — | — | — |
+| 3. Expresiones racionales | — | — | — | — | — | — |
+| 4. Ecuaciones | — | — | — | — | — | — |
+| 5. Desigualdades y valor absoluto | — | — | — | — | — | — |
+| 6. Funciones y sus gráficas | — | — | — | — | — | — |
+| 7. Funciones polinómicas y racionales | — | — | — | — | — | — |
+| 8. Exponenciales y logaritmos | — | — | — | — | — | — |
 
 <details><summary>Decisiones tomadas por los agentes (3)</summary>
 
