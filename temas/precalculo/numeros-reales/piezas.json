@@ -1,0 +1,37 @@
+{
+  "materia": "precalculo",
+  "tema": "numeros-reales",
+  "estado": "preparacion",
+  "subtemas": [
+    { "id": "enteros-y-jerarquia", "nombre": "Enteros, signos y jerarquía" },
+    { "id": "divisibilidad", "nombre": "Divisibilidad, primos, M. C. D. y m. c. m." },
+    { "id": "racionales", "nombre": "Números racionales y operaciones con fracciones" },
+    { "id": "fracciones-combinadas", "nombre": "Operaciones combinadas con fracciones" },
+    { "id": "irracionales-y-reales", "nombre": "Irracionales, reales y sus propiedades" },
+    { "id": "repaso", "nombre": "Repaso mezclado" }
+  ],
+  "piezas": [
+    {
+      "id": "pc-num-h01-ordena-saldos",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Ordena los saldos",
+      "concepto": "precalculo/enteros",
+      "subtema": "enteros-y-jerarquia",
+      "orden": 1,
+      "bases": ["fundamentos/operaciones"],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h01-ordena-saldos.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "r1": "Ordenar 4 saldos (−8, −2, 0, +5) en la recta (E-N1)",
+        "r2": "Ordenar 5 saldos con tres deudas (−10, −6, −1, 3, 7)",
+        "d1": "¿Más lejos de 0? −9 o 6 (valor absoluto)",
+        "d2": "¿Más lejos de 0? −4 o 4: igual",
+        "d3": "¿Más lejos de 0? −3 o 7"
+      }
+    }
+  ]
+}

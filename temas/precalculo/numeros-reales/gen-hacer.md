@@ -1,0 +1,65 @@
+# Números reales (Precálculo, T1) · los Hacer de Gen — casillas
+
+> Etapa `numeros-reales.actividades` de la orden `0001-precalculo-fae` (Precálculo GRI).
+> Plan: `temas/precalculo/numeros-reales/plan.md` (Noether, PR #885). **Se marca cada
+> casilla al subir su pieza**; el turno siguiente retoma en la primera sin marcar.
+> Nada visible a estudiantes: el paquete va en `estado: "preparacion"`.
+
+## Decisiones de Gen (reversibles, anotadas también en la orden)
+
+1. **Hilo de historia, el del plan:** la cuenta de una **oficina de cooperación
+   internacional**. Teo (zorro con gorra) es el **tesorero**; el estudiante es el
+   **analista financiero** que revisa saldos, repartos y reuniones antes de los
+   informes. El gato con gafas comprueba con números. Cifras inventadas, y se dice.
+   En N12–N14 el plan pide «sin mascota»; la regla maestra pide mascotas en la
+   escena: van en la portada y al comprobar, nunca dentro del diagrama abstracto.
+2. **Lo común es propio del tema** (`piezas/comun/oficina.jsx` y `numeros.js`): no
+   depende del PR #850 de factorización, para que este paquete se fusione solo.
+   Revisor de números exacto (enteros, decimales, fracciones; exige simplificar
+   cuando se pide), marcado para reemplazo por el común de #849.
+3. **Paso 6:** objetos de la escena tomados de los ilustrados de Gemini ya
+   revisados (`public/gestion-proyectos/ilustrados/`: libro contable, calculadora,
+   sumadora, calendario, mesa de conferencias, bolsa de dinero…). La recta, las
+   barras de fracción y los árboles de factores van a mano: son modelos con
+   medidas exactas (la excepción del paso 6), montados sobre la pizarra.
+4. **Puntaje con la escala de la casa** (`facil` 10, `medio` 25, `dificil` 50), el
+   mismo del §4 del plan. **A-B-C-D: solo h10** (1 de 12).
+5. **Conceptos `precalculo/*` nuevos:** los 14 nodos del plan los crea Erwin (issue
+   #880); hasta entonces `indexar --revisar` avisa que no están en el mapa de bases.
+
+## Casillas (una por Hacer del plan §4)
+
+| | Id | Idea | Nombre | Mecánica | Dific. |
+|---|---|---|---|---|---|
+| [x] | pc-num-h01-ordena-saldos | N1 | Ordena los saldos | Tocar en orden → vuelan a la recta; distancia al 0 | fácil |
+| [ ] | pc-num-h02-saldo-final | N2 | El saldo final | Escribir el número; el punto se mueve en la recta; patrón del producto | fácil |
+| [ ] | pc-num-h03-tira-sumadora | N3–N4 | La tira de la sumadora | Encontrar el error (E-N3, E-N4, E-N5) y corregir | medio |
+| [ ] | pc-num-h04-que-va-primero | N4 | ¿Qué va primero? | Tocar la operación que toca; se colapsa a su resultado | medio |
+| [ ] | pc-num-h05-primos | N5–N6 | Códigos primos y el árbol | Clasificar en tres bandejas + completar el árbol | fácil |
+| [ ] | pc-num-h06-cumbre | N7 | La cumbre y las reuniones | Decidir M. C. D. o m. c. m. y escribir el número | medio |
+| [ ] | pc-num-h07-cual-mayor | N8 | ¿Qué proyecto recibe más? | Comparar fracciones; las barras se llenan | fácil |
+| [ ] | pc-num-h08-reparto | N9–N10 | El reparto del pasante | Predecir ½+⅓, revelar con barras, operar | medio |
+| [ ] | pc-num-h09-combinada | N11 | La operación del informe | Ejemplos que se retiran (pasos con fracciones) | difícil |
+| [ ] | pc-num-h10-conjunto | N12–N13 | ¿En qué conjunto cae? | A-B-C-D; el número cae en su anillo (la única) | fácil |
+| [ ] | pc-num-h11-sello | N14 | El sello de las reglas | Sellar «vale / no vale»; el gato comprueba | medio |
+| [ ] | pc-num-h12-repaso | N1–N14 | Repaso del informe anual | Escribir, tipos mezclados (Saber Pro) | medio |
+
+## h01 · Ordena los saldos (spec)
+
+- **Ingenio:** cada proyecto tiene un saldo entero; tocarlos del menor al mayor los
+  hace volar a su sitio en la recta (el orden se ve como posición). Ronda 3: valor
+  absoluto = distancia al 0, con el tramo dibujado. Respaldo: práctica de
+  recuperación con retro inmediata; señalización (Mayer) con color + signo escrito.
+- **Contexto (23):** «Teo, el tesorero, lleva el saldo de cada proyecto. Unos tienen
+  plata a favor; otros deben (saldo negativo). Millones, cifras inventadas.»
+- **Rol:** analista financiero de la oficina de cooperación.
+- **Reto (8):** «Toca los saldos del menor al mayor.» · Ronda 3 (6): «¿Cuál está más lejos de 0?»
+- **Visual:** portada con Teo (170 px) entre el libro contable y la calculadora
+  ilustrados; en juego, pizarra cuadriculada con la recta −10 a 12 (deuda violeta a
+  la izquierda, a favor cian a la derecha, rotulados con texto) y tarjetas grandes
+  con nombre del proyecto y saldo con signo.
+- **Ítems (de menos a más):** r1 −8, −2, 0, +5 · r2 −10, −6, −1, 3, 7 · d1 −9 vs 6 ·
+  d2 −4 vs 4 (igual) · d3 −3 vs 7. Retro propia por toque equivocado (E-N1: «−2 está
+  más cerca de 0 que −8: debe menos») y por opción en d1–d3.
+- **Puntaje:** fácil, 10 FP × % de rondas sin error. Tarjetas barajadas en cada intento.
+- **Evidencia:** `/mnt/project-files/precalculo-numeros-reales/gen-hacer/h01-*`.
