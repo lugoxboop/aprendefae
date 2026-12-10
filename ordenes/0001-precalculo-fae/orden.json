@@ -1,0 +1,18 @@
+{
+  "id": "0001-precalculo-fae",
+  "n": 1,
+  "materia": "precalculo",
+  "nombre": "Precálculo",
+  "facultad": "fae",
+  "estado": "nueva",
+  "llegada": "2026-12-10T01:38:38Z",
+  "issue": null,
+  "temas": [],
+  "decisiones": [],
+  "origen": {
+    "tipo": "drive",
+    "carpeta": "1i2WP6B-bpZb9Mh3SKLc7c43Y4CFEirpM",
+    "titulo": "Precálculo — FAE",
+    "url": "https://drive.google.com/drive/folders/1i2WP6B-bpZb9Mh3SKLc7c43Y4CFEirpM"
+  }
+}
