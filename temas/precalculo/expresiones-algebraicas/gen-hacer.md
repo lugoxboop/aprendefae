@@ -1,0 +1,63 @@
+# Expresiones algebraicas (Precálculo, T2) · los Hacer de Gen — casillas
+
+> Etapa `expresiones-algebraicas.actividades` de la orden `0001-precalculo-fae`.
+> Plan: `temas/precalculo/expresiones-algebraicas/plan.md` (Noether, PR #885). **Se marca
+> cada casilla al subir su pieza**; el turno siguiente retoma en la primera sin marcar.
+> Nada visible a estudiantes: el paquete va en `estado: "preparacion"`.
+
+## Decisiones de Gen (reversibles, anotadas también en la orden)
+
+1. **Hilo de historia, el del plan §1:** el presupuesto de una misión de la oficina de
+   cooperación del T1. Teo (zorro con gorra) es el tesorero; el estudiante es el
+   **analista de presupuestos**; el gato con gafas comprueba poniendo números; el
+   conejo es el pasante que se equivoca (los «encuentra el error»). Cifras inventadas, y se dice.
+   En A6–A11 el plan pide «sin mascota» en la escena de factores: las mascotas van en la
+   portada y al comprobar, nunca dentro del despliegue de factores.
+2. **Lo común es propio del tema** (`piezas/comun/`): `oficina.jsx` y `numeros.js` copiados
+   del T1 (PR #889) más `algebra.js` (revisor nuevo) y `presupuesto.jsx`. El paquete se
+   fusiona solo, sin depender de #889 ni #850. Todo marcado para reemplazo por #849.
+3. **Revisor de expresiones nuevo** (`algebra.js`): suma de monomios exacta, varias letras,
+   exponentes enteros negativos, división entre monomios. Compara por equivalencia y luego
+   la forma: sin paréntesis, reducida (sin semejantes sueltos), exponentes positivos.
+4. **4^(1/2) sale de «¿Cuánto vale?»** (plan §4) y pasa al repaso: A11 (exponentes
+   fraccionarios) va después en el camino (plan §5) y ninguna actividad usa un concepto
+   antes de su Aprender.
+5. **Paso 6:** objetos de la escena tomados de los ilustrados de Gemini ya revisados
+   (`public/gestion-proyectos/ilustrados/`). La hoja de presupuesto, las fichas de álgebra,
+   el cuadrado de área y los factores desplegados van a mano: son modelos exactos.
+6. **Puntaje con la escala de la casa** (§4 del plan). **A-B-C-D: solo h08** (1 de 10).
+7. Conceptos `precalculo/*` nuevos: los crea Erwin (#880); hasta entonces `indexar --revisar`
+   avisa que no están en el mapa de bases.
+
+## Casillas (una por Hacer del plan §4)
+
+| | Id | Idea | Nombre | Mecánica | Dific. |
+|---|---|---|---|---|---|
+| [x] | pc-ea-h01-cuanto-cuesta | A2 | ¿Cuánto cuesta la misión? | Los números caen al hueco con paréntesis; escribir el valor | fácil |
+| [ ] | pc-ea-h02-receta | A1–A3 | La receta del presupuesto | Tocar y clasificar piezas; sellar polinomio sí/no y grado | fácil |
+| [ ] | pc-ea-h03-semejantes | A4 | Junta los semejantes | Llevar términos a su bandeja; fichas que se apilan | fácil |
+| [ ] | pc-ea-h04-resta-presupuestos | A5 | Suma y resta los presupuestos | Escribir el polinomio (revisor por equivalencia) | medio |
+| [ ] | pc-ea-h05-resta-pasante | A5 | La resta del pasante | Tocar los términos mal restados (E-A5) | medio |
+| [ ] | pc-ea-h06-cuanto-vale | A8 | ¿Cuánto vale? | El fondo que se duplica, hacia atrás; escribir el número | fácil |
+| [ ] | pc-ea-h07-libreta-exponentes | A6–A8 | La libreta de exponentes | ¿Bien o error? y corregir; los factores se despliegan | medio |
+| [ ] | pc-ea-h08-igual-o-distinto | A9 | ¿Igual o distinto? | A-B-C-D con el cuadrado del salón (la única) | medio |
+| [ ] | pc-ea-h09-simplifica | A10 | Simplifica el informe | Ejemplo que se retira + escribir con exponentes positivos | difícil |
+| [ ] | pc-ea-h10-repaso | A1–A11 + T1 | Repaso del informe de misión | Escribir, tipos mezclados (Saber Pro) | medio |
+
+## h01 · ¿Cuánto cuesta la misión? (spec)
+
+- **Ingenio:** Costo = 850·d + 1 200·p + 3 000. El analista toca «Poner los números» y cada
+  número cae en su hueco con paréntesis (el movimiento de A2), del color de su letra; luego
+  escribe el costo. Parte 2: la hoja de cálculo de Teo con x negativo (E-A2).
+  Respaldo: recuperación (se escribe) y señalización (Mayer).
+- **Contexto (23):** «Cada misión cuesta 850 por día, 1 200 por persona y 3 000 fijos (miles de
+  pesos, cifras inventadas). d = días, p = personas.» **Rol:** analista de presupuestos.
+- **Reto (10):** «Pon los números en los huecos y calcula el costo.» · En juego: «¿Cuánto cuesta
+  la misión?» (5) · «¿Qué número muestra la celda?» (6).
+- **Visual:** portada con Teo (170 px) entre la maleta y la calculadora ilustradas; en juego,
+  panel con Teo (112 px) y los datos d, p (color + texto), la hoja de presupuesto rayada con
+  los huecos punteados que se llenan.
+- **Ítems:** c1 d=4,p=3 → 10 000 · c2 d=2,p=5 → 10 700 · c3 d=10,p=1 → 12 700 · e1 2x², x=5 → 50 ·
+  e2 −x², x=−3 → −9 (E-A2) · e3 −x²+2x, x=−3 → −15. Retro propia por error típico (olvidar los
+  fijos, cambiar d y p, elevar 2·5, el menos de afuera).
+- **Puntaje:** fácil, 10 FP × % al primer intento.
