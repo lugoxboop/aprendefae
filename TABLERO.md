@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-10T22:18:24.987Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-10T22:18:27.775Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -158,3 +158,9 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 | 6. Construcción de escenarios | — | — | — | — | — | — |
 | 7. De los escenarios a la estrategia | — | — | — | — | — | — |
 | 8. Los desafíos globales al 2040 | — | — | — | — | — | — |
+
+<details><summary>Decisiones tomadas por los agentes (1)</summary>
+
+- **erwin** · _materia.alta: Sin sílabo en el buzón ni en las fichas: temario estándar de prospectiva para Administración, PROVISIONAL (8 temas). Si Mateo sube el sílabo, Erwin ajusta la lista sin rehacer lo hecho. No es matemáticas: pedagogía general + lo que sirva de las reglas de mate (el porqué, errores típicos, práctica mezclada).
+
+</details>

@@ -15,7 +15,12 @@
       "ref": "#913"
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-10T22:18:27.773Z",
+      "texto": "Sin sílabo en el buzón ni en las fichas: temario estándar de prospectiva para Administración, PROVISIONAL (8 temas). Si Mateo sube el sílabo, Erwin ajusta la lista sin rehacer lo hecho. No es matemáticas: pedagogía general + lo que sirva de las reglas de mate (el porqué, errores típicos, práctica mezclada)."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T22:18:24.984Z"
+  "actualizado": "2026-12-10T22:18:27.773Z"
 }
