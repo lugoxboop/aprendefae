@@ -23,8 +23,8 @@
     {
       "id": "prueba",
       "titulo": "Video 320/375 y verificador",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "verificador PASA; video en project-files precalculo-integracion"
     },
     {
       "id": "fusion",
@@ -35,5 +35,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T18:32:49.117Z"
+  "actualizado": "2026-12-10T18:32:51.596Z"
 }
