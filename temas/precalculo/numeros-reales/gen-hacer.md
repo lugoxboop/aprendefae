@@ -38,7 +38,7 @@
 | [x] | pc-num-h05-primos | N5–N6 | Códigos primos y el árbol | Clasificar en tres bandejas + completar el árbol | fácil |
 | [x] | pc-num-h06-cumbre | N7 | La cumbre y las reuniones | Decidir M. C. D. o m. c. m. y escribir el número | medio |
 | [x] | pc-num-h07-cual-mayor | N8 | ¿Qué proyecto recibe más? | Comparar fracciones; las barras se llenan | fácil |
-| [ ] | pc-num-h08-reparto | N9–N10 | El reparto del pasante | Predecir ½+⅓, revelar con barras, operar | medio |
+| [x] | pc-num-h08-reparto | N9–N10 | El reparto del pasante | Predecir ½+⅓, revelar con barras, operar | medio |
 | [ ] | pc-num-h09-combinada | N11 | La operación del informe | Ejemplos que se retiran (pasos con fracciones) | difícil |
 | [ ] | pc-num-h10-conjunto | N12–N13 | ¿En qué conjunto cae? | A-B-C-D; el número cae en su anillo (la única) | fácil |
 | [ ] | pc-num-h11-sello | N14 | El sello de las reglas | Sellar «vale / no vale»; el gato comprueba | medio |
@@ -175,3 +175,20 @@
 - **Ítems:** 1/4 vs 1/3 · 3/4 vs 2/3 · 3/6 vs 1/2 (igual) · 1/3 vs 0,333… (igual) ·
   5/8 vs 3/5 · ?/8 = 1/2 · ?/12 = 2/3. Retro propia por opción; en el ajuste, «se pasa / le falta».
 - **Puntaje:** fácil, 10 FP × % al primer intento.
+
+## h08 · El reparto del pasante (spec)
+
+- **Ingenio:** el pasante (conejo) armó el reparto en fracciones del fondo. a1 predice
+  y revela: «½ + ⅓ = 2/5, ¿cuadra?» y aparece la barra de 2/5, más corta que ½ sola
+  (E-N8); luego se escribe 5/6 y las barras se recortan en sextos. a2 resta con común
+  denominador. m1 multiplicar = parte de una parte (rectángulo de área). d1–d2 dividir
+  = cuántas porciones caben (la barra se llena de bloques numerados). Respaldo:
+  refutación + concreto → dibujo → símbolo (Fyfe, McNeil y Borjas, 2014).
+- **Contexto (21):** «El pasante armó el reparto del fondo entre donantes y proyectos.
+  Todo va en fracciones del fondo. Revisas cada cuenta.» **Rol:** analista.
+- **Reto (8):** «Calcula cada fracción y compárala con el pasante.» · En juego, una
+  pregunta por caso (≤ 9 palabras, ver código).
+- **Ítems:** ½+⅓ = 5/6 · ¾−1/6 = 7/12 · ⅔·¾ = 1/2 (se exige simplificar) · ¾÷1/8 = 6 ·
+  2÷2/5 = 5. Retro propia por error típico (sumar arriba y abajo, sumar en vez de
+  multiplicar, invertir la primera, multiplicar en vez de dividir).
+- **Puntaje:** medio, 25 FP × % de cuentas al primer intento (a1 exige además «No cuadra»).

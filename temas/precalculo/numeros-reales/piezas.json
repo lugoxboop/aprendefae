@@ -209,6 +209,31 @@
         "e1": "Ajustar ?/8 = 1/2",
         "e2": "Ajustar ?/12 = 2/3"
       }
+    },
+    {
+      "id": "pc-num-h08-reparto",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "El reparto del pasante",
+      "concepto": "precalculo/suma-fracciones",
+      "subtema": "racionales",
+      "orden": 8,
+      "bases": [
+        "precalculo/racionales",
+        "precalculo/mcd-mcm"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h08-reparto.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "a1": "½ + ⅓: predice si 2/5 cuadra (E-N8) y escribe 5/6",
+        "a2": "¾ − 1/6 = 7/12",
+        "m1": "⅔ de ¾ = 1/2 (área)",
+        "d1": "¾ ÷ 1/8 = 6 (cuántas caben)",
+        "d2": "2 ÷ 2/5 = 5"
+      }
     }
   ]
 }
