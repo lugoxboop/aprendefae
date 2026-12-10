@@ -53,8 +53,8 @@
     {
       "id": "pc-po-h09-esta-bien",
       "titulo": "¿Está bien la división?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-eauv4j@818ddd4d"
     },
     {
       "id": "pc-po-h10-repaso",
@@ -65,5 +65,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T16:25:04.630Z"
+  "actualizado": "2026-12-10T16:26:52.908Z"
 }
