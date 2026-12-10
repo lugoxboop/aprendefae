@@ -11,6 +11,7 @@ import PorQueFunciona from "./PorQueFunciona.jsx";
 import FilaAmigos from "./social/FilaAmigos.jsx";
 import BannerCasoDia from "./juego/BannerCasoDia.jsx";
 import { materiasDeFacultad } from "../facultades/estructura.js";
+import { SelectorFacultadEnPagina } from "./entrada/SelectorFacultad.jsx";
 
 /*
  * ⚑ La tarjeta de Pensamiento Estratégico en la portada. false = no se enseña
@@ -74,6 +75,12 @@ export default function HomeScreen({ onSelectSubject, onQueEs, onAbrirMateria })
         <Entrada orden={0} modo="baja" style={{ alignSelf: "flex-end" }}>
           <Logo variant="full" size={30} theme="dark" />
         </Entrada>
+        {/*
+          * Solo para administración y el equipo: ver la otra facultad (10-dic).
+          * A la MISMA altura que en el hub de Gobierno (86 px; 108 desde 720),
+          * para que no salte bajo el dedo al cambiar (verificador, 10-dic).
+          */}
+        <SelectorFacultadEnPagina className="pl-selfac-en-fae" />
 
         <div
           style={{
