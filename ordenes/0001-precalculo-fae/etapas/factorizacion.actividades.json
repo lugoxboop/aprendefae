@@ -17,8 +17,8 @@
     {
       "id": "h03",
       "titulo": "La libreta del aprendiz",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-ws9mjw@9ceb5da2"
     },
     {
       "id": "h04",
@@ -82,5 +82,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T04:14:32.149Z"
+  "actualizado": "2026-12-10T04:17:47.994Z"
 }
