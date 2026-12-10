@@ -22,6 +22,7 @@ import N2Signos, { N2 } from "./numeros-reales/N2Signos.jsx";
 import N3Potencias, { N3 } from "./numeros-reales/N3Potencias.jsx";
 import N4Jerarquia, { N4 } from "./numeros-reales/N4Jerarquia.jsx";
 import N5Divisibilidad, { N5 } from "./numeros-reales/N5Divisibilidad.jsx";
+import N6FactoresPrimos, { N6 } from "./numeros-reales/N6FactoresPrimos.jsx";
 
 export const PIEZAS = [
   { grupo: "Bases", def: B0, C: B0Igualdad, requiere: [] },
@@ -48,4 +49,5 @@ export const PIEZAS = [
   { grupo: "Números reales", def: N3, C: N3Potencias, requiere: ["precalculo/operaciones-con-signos", "fundamentos/potencias"] },
   { grupo: "Números reales", def: N4, C: N4Jerarquia, requiere: ["precalculo/operaciones-con-signos", "precalculo/potencias-y-raices"] },
   { grupo: "Números reales", def: N5, C: N5Divisibilidad, requiere: ["precalculo/jerarquia-operaciones"] },
+  { grupo: "Números reales", def: N6, C: N6FactoresPrimos, requiere: ["precalculo/divisibilidad"] },
 ];

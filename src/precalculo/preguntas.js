@@ -246,6 +246,24 @@ export const PREGUNTAS = {
     pregunta: "¿Cuántos amarillos hay en total, antes de agruparlos de 3 en 3?" },
   "n5-q7": { pieza: "pc-nre-a05-divisibilidad", subtema: "precalculo/divisibilidad", rol: TALLER_N, situacion: "Quieres saber si 87 es primo. Usa los criterios del 2, del 3 y del 5 para probar divisores.", datos: "87",
     pregunta: "¿Cuál es el menor divisor de 87 mayor que 1?" },
+  /* ── N6 · descomposición en factores primos ── */
+  "n6-q1": { pieza: "pc-nre-a06-factores-primos", subtema: "precalculo/factores-primos", rol: MONITOR, situacion: "Le pidieron descomponer 60 en factores primos y escribió 60 = 4 · 15.",
+    pregunta: "¿Terminó la descomposición?",
+    opciones: [o("Sí: 4 · 15 da 60, así que ya terminó.", false, "4 · 15 sí da 60, pero «factores primos» pide que cada factor sea primo, y ni el 4 ni el 15 lo son."), o("No: el 4 y el 15 todavía se pueden partir.", true, "Eso: 4 = 2 · 2 y 15 = 3 · 5. Mira cómo se abre el árbol."), o("No: tenía que empezar con 6 · 10.", false, "Se puede empezar con cualquier par que dé 60. Lo que falta es que el 4 y el 15 no son primos.")] },
+  "n6-q2": { pieza: "pc-nre-a06-factores-primos", subtema: "precalculo/factores-primos", rol: EJEMPLO, situacion: "El árbol de 60 quedó con las hojas 2, 3, 2 y 5. Un compañero propone partir también el 5, como 5 = 1 · 5.", largo: "la pregunta anterior se regalaba con el color y la pantalla 1; ahora pide el porqué de detenerse (prueba en frío, 2.ª ronda)",
+    pregunta: "¿Sirve partir el 5 así?",
+    opciones: [o("Sí: 1 · 5 también da 5.", false, "Da 5, pero no aporta nada: el 1 no es primo y el 5 sigue igual. Por eso un primo es una hoja."), o("No: el 1 no es primo y no aporta nada.", true, "Eso. Un primo solo se escribe como 1 · él mismo: partirlo no da nada nuevo, así que el árbol para ahí."), o("Sí: así el árbol queda más completo.", false, "Un árbol con 1 no es más completo: el 1 no es primo y no se escribe en la descomposición.")] },
+  "n6-q3": { pieza: "pc-nre-a06-factores-primos", subtema: "precalculo/factores-primos", rol: TALLER_N, situacion: "El árbol de 60 se puede empezar con 2 · 30, 3 · 20, 4 · 15, 5 · 12 o 6 · 10. Antes de probar, predice.", largo: "nombra los cinco pares para que la predicción tenga datos (prueba en frío, 2.ª ronda)",
+    pregunta: "¿Cambian las hojas finales según el par?",
+    opciones: [o("Sí: cada par da hojas distintas.", false, "Pruébalo con los botones: mira las hojas de cada camino."), o("No: siempre salen las mismas hojas.", true, "Compruébalo con los botones: mira las hojas de cada camino."), o("Depende: cambian si el par tiene un primo.", false, "Pruébalo con los botones: 2 · 30 y 4 · 15 tienen pares distintos; mira sus hojas.")] },
+  "n6-q4": { pieza: "pc-nre-a06-factores-primos", subtema: "precalculo/factores-primos", rol: EJEMPLO, situacion: "El ejemplo empezó con 90 = 9 · 10; este paso lo haces tú. Parte el 9 y el 10 hasta que solo queden primos, en cualquier orden y sin potencias.", largo: "aclara quién hace el paso y que aún no van potencias (prueba en frío, 1.ª ronda)",
+    pregunta: "¿Qué producto de primos da 90?" },
+  "n6-q5": { pieza: "pc-nre-a06-factores-primos", subtema: "precalculo/factores-primos", rol: EJEMPLO, situacion: "El ejemplo empezó con 72 = 8 · 9; los dos pasos que faltan los haces tú. Primero, parte el 8 y el 9 hasta que solo queden primos, sin potencias.", largo: "aclara quién hace los pasos y que las potencias van después (prueba en frío, 1.ª ronda)",
+    pregunta: "¿Qué producto de primos da 72?" },
+  "n6-q6": { pieza: "pc-nre-a06-factores-primos", subtema: "precalculo/factores-primos", rol: EJEMPLO, situacion: "Quedó 72 = 2 · 2 · 2 · 3 · 3. Un factor que se repite se escribe como potencia: 5 · 5 · 5 = 5³. Las teclas a², a³ y aⁿ elevan el número escrito antes.", largo: "explica la tecla del exponente (prueba en frío, 2.ª ronda)",
+    pregunta: "¿Cómo queda 72 escrito con potencias?" },
+  "n6-q7": { pieza: "pc-nre-a06-factores-primos", subtema: "precalculo/factores-primos", rol: TALLER_N, situacion: "Ya sin ejemplo: descompón el número en factores primos y junta en potencias los que se repiten.", datos: "150",
+    pregunta: "¿Cuál es la descomposición de 150 en factores primos?" },
 };
 
 export const palabras = (s) => (s || "").replace(/[−+·=()]/g, " ").split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length;
