@@ -44,28 +44,58 @@ export const MATERIAS_PLANTILLA = [
     "temas": [
       {
         "id": "desigualdades",
-        "nombre": "Ecuaciones y desigualdades",
-        "resumen": "Desigualdades lineales y no lineales, y la ecuación de la recta."
+        "nombre": "Desigualdades",
+        "resumen": "Desigualdades lineales y no lineales, con intervalos y valor absoluto."
+      },
+      {
+        "id": "rectas",
+        "nombre": "Geometría de coordenadas y rectas",
+        "resumen": "Distancia, pendiente y ecuación de la recta; paralelas y perpendiculares."
       },
       {
         "id": "funciones",
         "nombre": "Funciones",
-        "resumen": "Qué es una función, cómo se representa y el catálogo de funciones esenciales."
+        "resumen": "Cuatro maneras de representar una función, el catálogo esencial y funciones por secciones."
+      },
+      {
+        "id": "transformaciones",
+        "nombre": "Nuevas funciones a partir de funciones viejas",
+        "resumen": "Desplazar, reflejar, contraer y alargar una gráfica."
+      },
+      {
+        "id": "exponenciales-logaritmos",
+        "nombre": "Exponenciales, inversas y logaritmos",
+        "resumen": "Crecimiento exponencial, el número e, logaritmos y sus ecuaciones."
+      },
+      {
+        "id": "interes-compuesto",
+        "nombre": "Interés compuesto",
+        "resumen": "Interés simple y compuesto, capitalización continua y tasa efectiva."
       },
       {
         "id": "limites",
         "nombre": "Límites",
-        "resumen": "Calcular límites y entender qué dicen sobre una función."
+        "resumen": "Qué es un límite, sus leyes, límites infinitos y asíntotas."
       },
       {
-        "id": "derivadas",
-        "nombre": "Derivadas",
-        "resumen": "Qué significa la derivada y sus reglas de cálculo."
+        "id": "derivada",
+        "nombre": "La derivada",
+        "resumen": "Tangentes, tasa de cambio instantánea y la derivada como función."
       },
       {
-        "id": "aplicaciones",
-        "nombre": "Aplicaciones",
-        "resumen": "Interés compuesto, razones de cambio y optimización."
+        "id": "reglas-derivacion",
+        "nombre": "Reglas de derivación",
+        "resumen": "Potencias, producto, cociente, cadena, implícita y logarítmica."
+      },
+      {
+        "id": "razones-de-cambio",
+        "nombre": "Razones de cambio y marginalidad",
+        "resumen": "Qué tan rápido cambia algo justo ahora; costo e ingreso marginal."
+      },
+      {
+        "id": "optimizacion",
+        "nombre": "Máximos, mínimos y optimización",
+        "resumen": "Extremos, forma de la gráfica, L'Hospital y optimización en economía."
       }
     ]
   },
@@ -166,6 +196,1545 @@ export const MATERIAS_PLANTILLA = [
 ];
 
 export const PAQUETES = {
+  "calculo-1/desigualdades": {
+    "materia": "calculo-1",
+    "tema": "desigualdades",
+    "estado": "preparacion",
+    "subtemas": [
+      {
+        "id": "intervalos",
+        "nombre": "Intervalos"
+      },
+      {
+        "id": "lineales",
+        "nombre": "Desigualdades lineales"
+      },
+      {
+        "id": "no-lineales",
+        "nombre": "Desigualdades no lineales"
+      },
+      {
+        "id": "valor-absoluto",
+        "nombre": "Valor absoluto"
+      }
+    ],
+    "piezas": [
+      {
+        "id": "c1-des-a01-intervalos",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/d1-intervalos.jsx",
+        "nombre": "Intervalos: ¿qué números sirven?",
+        "concepto": "calculo-1/intervalos",
+        "subtema": "intervalos",
+        "orden": 1,
+        "bases": [
+          "fundamentos/leer-grafica"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-des-a02-desigualdad-lineal",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/d2-lineal.jsx",
+        "nombre": "Desigualdad lineal: el tope de gastos",
+        "concepto": "calculo-1/desigualdad-lineal",
+        "subtema": "lineales",
+        "orden": 2,
+        "bases": [
+          "fundamentos/ecuacion",
+          "calculo-1/intervalos"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-des-a03-signo",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/d3-signo.jsx",
+        "nombre": "El signo se voltea con un negativo",
+        "concepto": "calculo-1/desigualdad-signo",
+        "subtema": "lineales",
+        "orden": 3,
+        "bases": [
+          "calculo-1/desigualdad-lineal"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-des-a04-doble",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/d4-doble.jsx",
+        "nombre": "Desigualdad doble: entre dos topes",
+        "concepto": "calculo-1/desigualdad-doble",
+        "subtema": "lineales",
+        "orden": 4,
+        "bases": [
+          "calculo-1/desigualdad-lineal",
+          "calculo-1/desigualdad-signo"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-des-a05-polinomial",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/d5-polinomial.jsx",
+        "nombre": "Desigualdad polinomial: la tabla de signos",
+        "concepto": "calculo-1/desigualdad-polinomial",
+        "subtema": "no-lineales",
+        "orden": 5,
+        "bases": [
+          "calculo-1/intervalos",
+          "precalculo/factorizar"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-des-a06-racional",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/d6-racional.jsx",
+        "nombre": "Desigualdad racional: el denominador manda",
+        "concepto": "calculo-1/desigualdad-racional",
+        "subtema": "no-lineales",
+        "orden": 6,
+        "bases": [
+          "calculo-1/desigualdad-polinomial"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-des-a07-valor-absoluto",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/d7-valor-absoluto.jsx",
+        "nombre": "Valor absoluto: una distancia",
+        "concepto": "calculo-1/valor-absoluto",
+        "subtema": "valor-absoluto",
+        "orden": 7,
+        "bases": [
+          "calculo-1/intervalos"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-des-a08-valor-absoluto-desigualdad",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/d8-valor-absoluto-desigualdad.jsx",
+        "nombre": "Valor absoluto: cerca y lejos",
+        "concepto": "calculo-1/desigualdad-valor-absoluto",
+        "subtema": "valor-absoluto",
+        "orden": 8,
+        "bases": [
+          "calculo-1/desigualdad-doble",
+          "calculo-1/valor-absoluto"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-des-a09-estrategia",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/d9-estrategia.jsx",
+        "nombre": "¿Qué hago primero? Estrategia",
+        "concepto": "calculo-1/desigualdades",
+        "subtema": "no-lineales",
+        "orden": 9,
+        "bases": [
+          "calculo-1/desigualdad-lineal",
+          "calculo-1/desigualdad-polinomial",
+          "calculo-1/desigualdad-racional",
+          "calculo-1/desigualdad-valor-absoluto"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      }
+    ]
+  },
+  "calculo-1/rectas": {
+    "materia": "calculo-1",
+    "tema": "rectas",
+    "estado": "preparacion",
+    "subtemas": [
+      {
+        "id": "plano",
+        "nombre": "Plano cartesiano"
+      },
+      {
+        "id": "pendiente",
+        "nombre": "Pendiente"
+      },
+      {
+        "id": "ecuacion-recta",
+        "nombre": "Ecuaciones de la recta"
+      },
+      {
+        "id": "modelo",
+        "nombre": "La recta como modelo"
+      }
+    ],
+    "piezas": [
+      {
+        "id": "c1-rec-a01-plano-distancia",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/r1-plano-distancia.jsx",
+        "nombre": "El plano y la distancia entre dos puntos",
+        "concepto": "calculo-1/plano-distancia",
+        "subtema": "plano",
+        "orden": 1,
+        "bases": [
+          "fundamentos/leer-grafica"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-rec-a02-pendiente",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/r2-pendiente.jsx",
+        "nombre": "La pendiente: cuánto sube por cada paso",
+        "concepto": "calculo-1/pendiente",
+        "subtema": "pendiente",
+        "orden": 2,
+        "bases": [
+          "calculo-1/plano-distancia",
+          "fundamentos/fracciones"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-rec-a03-punto-pendiente",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/r3-punto-pendiente.jsx",
+        "nombre": "Forma punto-pendiente",
+        "concepto": "calculo-1/recta-punto-pendiente",
+        "subtema": "ecuacion-recta",
+        "orden": 3,
+        "bases": [
+          "calculo-1/pendiente"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-rec-a04-pendiente-interseccion",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/r4-pendiente-interseccion.jsx",
+        "nombre": "y = mx + b, horizontales y verticales",
+        "concepto": "calculo-1/recta-pendiente-interseccion",
+        "subtema": "ecuacion-recta",
+        "orden": 4,
+        "bases": [
+          "calculo-1/pendiente"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-rec-a05-paralelas-perpendiculares",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/r5-paralelas-perpendiculares.jsx",
+        "nombre": "Paralelas y perpendiculares",
+        "concepto": "calculo-1/paralelas-perpendiculares",
+        "subtema": "ecuacion-recta",
+        "orden": 5,
+        "bases": [
+          "calculo-1/recta-pendiente-interseccion"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-rec-a06-modelo-lineal",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/r6-modelo-lineal.jsx",
+        "nombre": "La recta como modelo: tasa y valor inicial",
+        "concepto": "calculo-1/modelo-lineal",
+        "subtema": "modelo",
+        "orden": 6,
+        "bases": [
+          "calculo-1/recta-punto-pendiente",
+          "calculo-1/recta-pendiente-interseccion"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      }
+    ]
+  },
+  "calculo-1/funciones": {
+    "materia": "calculo-1",
+    "tema": "funciones",
+    "estado": "preparacion",
+    "subtemas": [
+      {
+        "id": "idea",
+        "nombre": "Qué es una función"
+      },
+      {
+        "id": "leer",
+        "nombre": "Representar y leer una función"
+      },
+      {
+        "id": "tipos",
+        "nombre": "Tipos de funciones"
+      }
+    ],
+    "piezas": [
+      {
+        "id": "c1-fun-a01-funcion",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/u1-funcion.jsx",
+        "nombre": "Qué es una función: la máquina",
+        "concepto": "calculo-1/funcion",
+        "subtema": "idea",
+        "orden": 1,
+        "bases": [
+          "calculo-1/intervalos"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-fun-a02-representaciones",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/u2-representaciones.jsx",
+        "nombre": "Cuatro maneras de representar una función",
+        "concepto": "calculo-1/representaciones",
+        "subtema": "idea",
+        "orden": 2,
+        "bases": [
+          "calculo-1/funcion"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-fun-a03-dominio-rango",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/u3-dominio-rango.jsx",
+        "nombre": "Dominio y rango",
+        "concepto": "calculo-1/dominio-rango",
+        "subtema": "leer",
+        "orden": 3,
+        "bases": [
+          "calculo-1/funcion",
+          "calculo-1/intervalos"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-fun-a04-notacion",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/u4-notacion.jsx",
+        "nombre": "La notación f(x) y evaluar f(a + h)",
+        "concepto": "calculo-1/notacion-funcional",
+        "subtema": "leer",
+        "orden": 4,
+        "bases": [
+          "calculo-1/funcion"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-fun-a05-recta-vertical",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/u5-recta-vertical.jsx",
+        "nombre": "La prueba de la recta vertical",
+        "concepto": "calculo-1/recta-vertical",
+        "subtema": "idea",
+        "orden": 5,
+        "bases": [
+          "calculo-1/funcion"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-fun-a06-por-secciones",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/u6-por-secciones.jsx",
+        "nombre": "Funciones definidas por secciones",
+        "concepto": "calculo-1/por-secciones",
+        "subtema": "tipos",
+        "orden": 6,
+        "bases": [
+          "calculo-1/notacion-funcional",
+          "calculo-1/intervalos"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-fun-a07-simetria",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/u7-simetria.jsx",
+        "nombre": "Simetría: funciones pares e impares",
+        "concepto": "calculo-1/simetria",
+        "subtema": "leer",
+        "orden": 7,
+        "bases": [
+          "calculo-1/notacion-funcional"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-fun-a08-creciente",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/u8-creciente.jsx",
+        "nombre": "Funciones crecientes y decrecientes",
+        "concepto": "calculo-1/creciente-decreciente",
+        "subtema": "leer",
+        "orden": 8,
+        "bases": [
+          "calculo-1/representaciones"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-fun-a09-catalogo",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/u9-catalogo.jsx",
+        "nombre": "Catálogo de funciones esenciales",
+        "concepto": "calculo-1/catalogo-funciones",
+        "subtema": "tipos",
+        "orden": 9,
+        "bases": [
+          "calculo-1/representaciones"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-fun-a10-modelo",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/u10-modelo.jsx",
+        "nombre": "El modelo matemático: escoger la función",
+        "concepto": "calculo-1/modelo-matematico",
+        "subtema": "tipos",
+        "orden": 10,
+        "bases": [
+          "calculo-1/catalogo-funciones",
+          "calculo-1/modelo-lineal"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      }
+    ]
+  },
+  "calculo-1/transformaciones": {
+    "materia": "calculo-1",
+    "tema": "transformaciones",
+    "estado": "preparacion",
+    "subtemas": [
+      {
+        "id": "mover",
+        "nombre": "Desplazar y reflejar"
+      },
+      {
+        "id": "estirar",
+        "nombre": "Alargar y contraer"
+      },
+      {
+        "id": "combinar",
+        "nombre": "Combinar y componer"
+      }
+    ],
+    "piezas": [
+      {
+        "id": "c1-tra-a01-vertical",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/x1-vertical.jsx",
+        "nombre": "Desplazamientos verticales: f(x) + k",
+        "concepto": "calculo-1/desplazamiento-vertical",
+        "subtema": "mover",
+        "orden": 1,
+        "bases": [
+          "calculo-1/catalogo-funciones"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-tra-a02-horizontal",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/x2-horizontal.jsx",
+        "nombre": "Desplazamientos horizontales: f(x − h)",
+        "concepto": "calculo-1/desplazamiento-horizontal",
+        "subtema": "mover",
+        "orden": 2,
+        "bases": [
+          "calculo-1/desplazamiento-vertical",
+          "calculo-1/notacion-funcional"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-tra-a03-reflexiones",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/x3-reflexiones.jsx",
+        "nombre": "Reflexiones: −f(x) y f(−x)",
+        "concepto": "calculo-1/reflexiones",
+        "subtema": "mover",
+        "orden": 3,
+        "bases": [
+          "calculo-1/desplazamiento-vertical",
+          "calculo-1/simetria"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-tra-a04-alargamiento-vertical",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/x4-alargamiento-vertical.jsx",
+        "nombre": "Alargamientos y contracciones verticales: c·f(x)",
+        "concepto": "calculo-1/alargamiento-vertical",
+        "subtema": "estirar",
+        "orden": 4,
+        "bases": [
+          "calculo-1/desplazamiento-vertical"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-tra-a05-alargamiento-horizontal",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/x5-alargamiento-horizontal.jsx",
+        "nombre": "Alargamientos y contracciones horizontales: f(cx)",
+        "concepto": "calculo-1/alargamiento-horizontal",
+        "subtema": "estirar",
+        "orden": 5,
+        "bases": [
+          "calculo-1/desplazamiento-horizontal",
+          "calculo-1/alargamiento-vertical"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-tra-a06-combinar",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/x6-combinar.jsx",
+        "nombre": "Combinar transformaciones: el orden importa",
+        "concepto": "calculo-1/combinar-transformaciones",
+        "subtema": "combinar",
+        "orden": 6,
+        "bases": [
+          "calculo-1/desplazamiento-vertical",
+          "calculo-1/desplazamiento-horizontal",
+          "calculo-1/reflexiones",
+          "calculo-1/alargamiento-vertical",
+          "calculo-1/alargamiento-horizontal"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-tra-a07-composicion",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/x7-composicion.jsx",
+        "nombre": "Composición de funciones: máquinas en cadena",
+        "concepto": "calculo-1/composicion",
+        "subtema": "combinar",
+        "orden": 7,
+        "bases": [
+          "calculo-1/funcion"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      }
+    ]
+  },
+  "calculo-1/exponenciales-logaritmos": {
+    "materia": "calculo-1",
+    "tema": "exponenciales-logaritmos",
+    "estado": "preparacion",
+    "subtemas": [
+      {
+        "id": "exponencial",
+        "nombre": "Funciones exponenciales"
+      },
+      {
+        "id": "logaritmo",
+        "nombre": "Inversas y logaritmos"
+      },
+      {
+        "id": "ecuaciones",
+        "nombre": "Ecuaciones y modelos"
+      }
+    ],
+    "piezas": [
+      {
+        "id": "c1-exp-a01-exponencial",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/l1-exponencial.jsx",
+        "nombre": "La función exponencial",
+        "concepto": "calculo-1/funcion-exponencial",
+        "subtema": "exponencial",
+        "orden": 1,
+        "bases": [
+          "calculo-1/catalogo-funciones"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-exp-a02-numero-e",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/l2-numero-e.jsx",
+        "nombre": "El número e",
+        "concepto": "calculo-1/numero-e",
+        "subtema": "exponencial",
+        "orden": 2,
+        "bases": [
+          "calculo-1/funcion-exponencial"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-exp-a03-inversa",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/l3-inversa.jsx",
+        "nombre": "Funciones inversas",
+        "concepto": "calculo-1/funcion-inversa",
+        "subtema": "logaritmo",
+        "orden": 3,
+        "bases": [
+          "calculo-1/funcion",
+          "calculo-1/reflexiones"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-exp-a04-logaritmo",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/l4-logaritmo.jsx",
+        "nombre": "El logaritmo",
+        "concepto": "calculo-1/logaritmo",
+        "subtema": "logaritmo",
+        "orden": 4,
+        "bases": [
+          "calculo-1/funcion-exponencial",
+          "calculo-1/funcion-inversa"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-exp-a05-leyes",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/l5-leyes.jsx",
+        "nombre": "Leyes de los logaritmos",
+        "concepto": "calculo-1/leyes-logaritmos",
+        "subtema": "logaritmo",
+        "orden": 5,
+        "bases": [
+          "calculo-1/logaritmo",
+          "fundamentos/potencias"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-exp-a06-ln",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/l6-ln.jsx",
+        "nombre": "Logaritmo natural y cambio de base",
+        "concepto": "calculo-1/logaritmo-natural",
+        "subtema": "logaritmo",
+        "orden": 6,
+        "bases": [
+          "calculo-1/logaritmo",
+          "calculo-1/numero-e"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-exp-a07-ecuacion-exponencial",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/l7-ecuacion-exponencial.jsx",
+        "nombre": "Ecuaciones exponenciales",
+        "concepto": "calculo-1/ecuacion-exponencial",
+        "subtema": "ecuaciones",
+        "orden": 7,
+        "bases": [
+          "calculo-1/leyes-logaritmos",
+          "calculo-1/logaritmo-natural"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-exp-a08-ecuacion-logaritmica",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/l8-ecuacion-logaritmica.jsx",
+        "nombre": "Ecuaciones logarítmicas",
+        "concepto": "calculo-1/ecuacion-logaritmica",
+        "subtema": "ecuaciones",
+        "orden": 8,
+        "bases": [
+          "calculo-1/leyes-logaritmos",
+          "calculo-1/dominio-rango"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-exp-a09-crecimiento",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/l9-crecimiento.jsx",
+        "nombre": "Crecimiento y decaimiento exponencial",
+        "concepto": "calculo-1/crecimiento-exponencial",
+        "subtema": "ecuaciones",
+        "orden": 9,
+        "bases": [
+          "calculo-1/ecuacion-exponencial"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      }
+    ]
+  },
+  "calculo-1/interes-compuesto": {
+    "materia": "calculo-1",
+    "tema": "interes-compuesto",
+    "estado": "preparacion",
+    "subtemas": [
+      {
+        "id": "compuesto",
+        "nombre": "Interés compuesto"
+      },
+      {
+        "id": "decidir",
+        "nombre": "Despejar y comparar"
+      }
+    ],
+    "piezas": [
+      {
+        "id": "c1-int-a01-simple-compuesto",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/i1-simple-compuesto.jsx",
+        "nombre": "Interés simple contra compuesto",
+        "concepto": "calculo-1/interes-simple-compuesto",
+        "subtema": "compuesto",
+        "orden": 1,
+        "bases": [
+          "calculo-1/modelo-lineal",
+          "calculo-1/funcion-exponencial"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-int-a02-formula",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/i2-formula.jsx",
+        "nombre": "La fórmula del interés compuesto",
+        "concepto": "calculo-1/interes-compuesto",
+        "subtema": "compuesto",
+        "orden": 2,
+        "bases": [
+          "calculo-1/interes-simple-compuesto",
+          "fundamentos/porcentajes"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-int-a03-continua",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/i3-continua.jsx",
+        "nombre": "Capitalización continua",
+        "concepto": "calculo-1/capitalizacion-continua",
+        "subtema": "compuesto",
+        "orden": 3,
+        "bases": [
+          "calculo-1/interes-compuesto",
+          "calculo-1/numero-e"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-int-a04-despejar",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/i4-despejar.jsx",
+        "nombre": "Despejar el tiempo o la tasa",
+        "concepto": "calculo-1/despejar-interes",
+        "subtema": "decidir",
+        "orden": 4,
+        "bases": [
+          "calculo-1/interes-compuesto",
+          "calculo-1/ecuacion-exponencial"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-int-a05-tasa-efectiva",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/i5-tasa-efectiva.jsx",
+        "nombre": "Comparar opciones: la tasa efectiva",
+        "concepto": "calculo-1/tasa-efectiva",
+        "subtema": "decidir",
+        "orden": 5,
+        "bases": [
+          "calculo-1/capitalizacion-continua"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      }
+    ]
+  },
+  "calculo-1/limites": {
+    "materia": "calculo-1",
+    "tema": "limites",
+    "estado": "preparacion",
+    "subtemas": [
+      {
+        "id": "idea",
+        "nombre": "Qué es un límite"
+      },
+      {
+        "id": "calcular",
+        "nombre": "Calcular límites"
+      },
+      {
+        "id": "infinito",
+        "nombre": "Infinito y estrategia"
+      }
+    ],
+    "piezas": [
+      {
+        "id": "c1-lim-a01-limite",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/m1-limite.jsx",
+        "nombre": "El límite de una función",
+        "concepto": "calculo-1/limite",
+        "subtema": "idea",
+        "orden": 1,
+        "bases": [
+          "calculo-1/funcion"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-lim-a02-laterales",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/m2-laterales.jsx",
+        "nombre": "Límites laterales",
+        "concepto": "calculo-1/limites-laterales",
+        "subtema": "idea",
+        "orden": 2,
+        "bases": [
+          "calculo-1/limite"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-lim-a03-infinito",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/m3-infinito.jsx",
+        "nombre": "Límites infinitos y asíntotas verticales",
+        "concepto": "calculo-1/limite-infinito",
+        "subtema": "infinito",
+        "orden": 3,
+        "bases": [
+          "calculo-1/limites-laterales",
+          "calculo-1/desigualdad-racional"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-lim-a04-leyes",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/m4-leyes.jsx",
+        "nombre": "Leyes de los límites",
+        "concepto": "calculo-1/leyes-limites",
+        "subtema": "calcular",
+        "orden": 4,
+        "bases": [
+          "calculo-1/limite"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-lim-a05-factorizar",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/m5-factorizar.jsx",
+        "nombre": "Forma 0/0: factorizar",
+        "concepto": "calculo-1/limite-factorizar",
+        "subtema": "calcular",
+        "orden": 5,
+        "bases": [
+          "calculo-1/leyes-limites"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-lim-a06-racionalizar",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/m6-racionalizar.jsx",
+        "nombre": "Forma 0/0 con raíces: racionalizar",
+        "concepto": "calculo-1/limite-racionalizar",
+        "subtema": "calcular",
+        "orden": 6,
+        "bases": [
+          "calculo-1/limite-factorizar"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-lim-a07-al-infinito",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/m7-al-infinito.jsx",
+        "nombre": "Límites al infinito",
+        "concepto": "calculo-1/limite-al-infinito",
+        "subtema": "infinito",
+        "orden": 7,
+        "bases": [
+          "calculo-1/leyes-limites"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-lim-a08-grados",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/m8-grados.jsx",
+        "nombre": "Comparar grados",
+        "concepto": "calculo-1/limite-grados",
+        "subtema": "infinito",
+        "orden": 8,
+        "bases": [
+          "calculo-1/limite-al-infinito"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-lim-a09-estrategia",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/m9-estrategia.jsx",
+        "nombre": "¿Qué hago con este límite?",
+        "concepto": "calculo-1/limites",
+        "subtema": "infinito",
+        "orden": 9,
+        "bases": [
+          "calculo-1/limite-infinito",
+          "calculo-1/limite-factorizar",
+          "calculo-1/limite-racionalizar",
+          "calculo-1/limite-al-infinito"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      }
+    ]
+  },
+  "calculo-1/derivada": {
+    "materia": "calculo-1",
+    "tema": "derivada",
+    "estado": "preparacion",
+    "subtemas": [
+      {
+        "id": "tangente",
+        "nombre": "De la secante a la tangente"
+      },
+      {
+        "id": "derivada",
+        "nombre": "La derivada"
+      }
+    ],
+    "piezas": [
+      {
+        "id": "c1-der-a01-tasa-promedio",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/v1-tasa-promedio.jsx",
+        "nombre": "Tasa de cambio promedio",
+        "concepto": "calculo-1/tasa-promedio",
+        "subtema": "tangente",
+        "orden": 1,
+        "bases": [
+          "calculo-1/pendiente",
+          "calculo-1/notacion-funcional"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-der-a02-tangente",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/v2-tangente.jsx",
+        "nombre": "De la secante a la tangente",
+        "concepto": "calculo-1/recta-tangente",
+        "subtema": "tangente",
+        "orden": 2,
+        "bases": [
+          "calculo-1/tasa-promedio",
+          "calculo-1/limite"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-der-a03-definicion",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/v3-definicion.jsx",
+        "nombre": "Definición de derivada",
+        "concepto": "calculo-1/definicion-derivada",
+        "subtema": "derivada",
+        "orden": 3,
+        "bases": [
+          "calculo-1/recta-tangente",
+          "calculo-1/limite-factorizar"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-der-a04-interpretacion",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/v4-interpretacion.jsx",
+        "nombre": "La derivada como razón de cambio",
+        "concepto": "calculo-1/razon-instantanea",
+        "subtema": "derivada",
+        "orden": 4,
+        "bases": [
+          "calculo-1/definicion-derivada"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-der-a05-derivada-funcion",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/v5-derivada-funcion.jsx",
+        "nombre": "La derivada como función",
+        "concepto": "calculo-1/derivada-funcion",
+        "subtema": "derivada",
+        "orden": 5,
+        "bases": [
+          "calculo-1/razon-instantanea",
+          "calculo-1/creciente-decreciente"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-der-a06-derivabilidad",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/v6-derivabilidad.jsx",
+        "nombre": "Dónde no hay derivada",
+        "concepto": "calculo-1/derivabilidad",
+        "subtema": "derivada",
+        "orden": 6,
+        "bases": [
+          "calculo-1/derivada-funcion",
+          "calculo-1/limites-laterales"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      }
+    ]
+  },
+  "calculo-1/reglas-derivacion": {
+    "materia": "calculo-1",
+    "tema": "reglas-derivacion",
+    "estado": "preparacion",
+    "subtemas": [
+      {
+        "id": "basicas",
+        "nombre": "Reglas básicas"
+      },
+      {
+        "id": "combinar",
+        "nombre": "Producto, cociente y cadena"
+      },
+      {
+        "id": "especiales",
+        "nombre": "Implícita, logaritmos y estrategia"
+      }
+    ],
+    "piezas": [
+      {
+        "id": "c1-reg-a01-potencia",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/g1-potencia.jsx",
+        "nombre": "Regla de la potencia",
+        "concepto": "calculo-1/regla-potencia",
+        "subtema": "basicas",
+        "orden": 1,
+        "bases": [
+          "calculo-1/definicion-derivada"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-reg-a02-exponencial",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/g2-exponencial.jsx",
+        "nombre": "Derivada de la exponencial",
+        "concepto": "calculo-1/derivada-exponencial",
+        "subtema": "basicas",
+        "orden": 2,
+        "bases": [
+          "calculo-1/regla-potencia",
+          "calculo-1/numero-e"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-reg-a03-producto",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/g3-producto.jsx",
+        "nombre": "Regla del producto",
+        "concepto": "calculo-1/regla-producto",
+        "subtema": "combinar",
+        "orden": 3,
+        "bases": [
+          "calculo-1/regla-potencia"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-reg-a04-cociente",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/g4-cociente.jsx",
+        "nombre": "Regla del cociente",
+        "concepto": "calculo-1/regla-cociente",
+        "subtema": "combinar",
+        "orden": 4,
+        "bases": [
+          "calculo-1/regla-producto"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-reg-a05-trigonometricas",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/g5-trigonometricas.jsx",
+        "nombre": "Derivadas de seno y coseno",
+        "concepto": "calculo-1/derivada-trigonometrica",
+        "subtema": "basicas",
+        "orden": 5,
+        "bases": [
+          "calculo-1/derivada-funcion"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-reg-a06-cadena",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/g6-cadena.jsx",
+        "nombre": "Regla de la cadena",
+        "concepto": "calculo-1/regla-cadena",
+        "subtema": "combinar",
+        "orden": 6,
+        "bases": [
+          "calculo-1/regla-potencia",
+          "calculo-1/composicion"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-reg-a07-implicita",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/g7-implicita.jsx",
+        "nombre": "Derivación implícita",
+        "concepto": "calculo-1/derivacion-implicita",
+        "subtema": "especiales",
+        "orden": 7,
+        "bases": [
+          "calculo-1/regla-cadena"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-reg-a08-logaritmo",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/g8-logaritmo.jsx",
+        "nombre": "Derivada del logaritmo",
+        "concepto": "calculo-1/derivada-logaritmo",
+        "subtema": "especiales",
+        "orden": 8,
+        "bases": [
+          "calculo-1/regla-cadena",
+          "calculo-1/leyes-logaritmos"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-reg-a09-estrategia",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/g9-estrategia.jsx",
+        "nombre": "¿Qué regla uso?",
+        "concepto": "calculo-1/reglas-derivacion",
+        "subtema": "especiales",
+        "orden": 9,
+        "bases": [
+          "calculo-1/regla-producto",
+          "calculo-1/regla-cociente",
+          "calculo-1/regla-cadena",
+          "calculo-1/derivada-logaritmo"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      }
+    ]
+  },
+  "calculo-1/razones-de-cambio": {
+    "materia": "calculo-1",
+    "tema": "razones-de-cambio",
+    "estado": "preparacion",
+    "subtemas": [
+      {
+        "id": "contexto",
+        "nombre": "Razones de cambio en contexto"
+      },
+      {
+        "id": "marginal",
+        "nombre": "Análisis marginal"
+      }
+    ],
+    "piezas": [
+      {
+        "id": "c1-raz-a01-razon",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/z1-razon.jsx",
+        "nombre": "Razón de cambio en contexto",
+        "concepto": "calculo-1/razon-de-cambio",
+        "subtema": "contexto",
+        "orden": 1,
+        "bases": [
+          "calculo-1/razon-instantanea"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-raz-a02-costo-marginal",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/z2-costo-marginal.jsx",
+        "nombre": "Costo marginal",
+        "concepto": "calculo-1/costo-marginal",
+        "subtema": "marginal",
+        "orden": 2,
+        "bases": [
+          "calculo-1/razon-de-cambio"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-raz-a03-utilidad-marginal",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/z3-utilidad-marginal.jsx",
+        "nombre": "Ingreso y utilidad marginal",
+        "concepto": "calculo-1/ingreso-utilidad-marginal",
+        "subtema": "marginal",
+        "orden": 3,
+        "bases": [
+          "calculo-1/costo-marginal"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-raz-a04-promedio",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/z4-promedio.jsx",
+        "nombre": "Costo promedio y marginal",
+        "concepto": "calculo-1/costo-promedio",
+        "subtema": "marginal",
+        "orden": 4,
+        "bases": [
+          "calculo-1/costo-marginal"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-raz-a05-leer-tasa",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/z5-leer-tasa.jsx",
+        "nombre": "Leer la tasa en una frase",
+        "concepto": "calculo-1/interpretar-derivada",
+        "subtema": "contexto",
+        "orden": 5,
+        "bases": [
+          "calculo-1/razon-de-cambio",
+          "calculo-1/costo-marginal"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      }
+    ]
+  },
+  "calculo-1/optimizacion": {
+    "materia": "calculo-1",
+    "tema": "optimizacion",
+    "estado": "preparacion",
+    "subtemas": [
+      {
+        "id": "extremos",
+        "nombre": "Extremos"
+      },
+      {
+        "id": "forma",
+        "nombre": "Forma de la curva"
+      },
+      {
+        "id": "aplicaciones",
+        "nombre": "Aplicaciones"
+      }
+    ],
+    "piezas": [
+      {
+        "id": "c1-opt-a01-extremos",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/o1-extremos.jsx",
+        "nombre": "Máximos, mínimos y números críticos",
+        "concepto": "calculo-1/maximos-minimos",
+        "subtema": "extremos",
+        "orden": 1,
+        "bases": [
+          "calculo-1/derivada-funcion"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-opt-a02-intervalo-cerrado",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/o2-intervalo-cerrado.jsx",
+        "nombre": "Método del intervalo cerrado",
+        "concepto": "calculo-1/intervalo-cerrado",
+        "subtema": "extremos",
+        "orden": 2,
+        "bases": [
+          "calculo-1/maximos-minimos"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-opt-a03-crece-decrece",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/o3-crece-decrece.jsx",
+        "nombre": "Crece y decrece con f′",
+        "concepto": "calculo-1/primera-derivada",
+        "subtema": "forma",
+        "orden": 3,
+        "bases": [
+          "calculo-1/maximos-minimos",
+          "calculo-1/desigualdad-signo"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-opt-a04-concavidad",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/o4-concavidad.jsx",
+        "nombre": "Concavidad y puntos de inflexión",
+        "concepto": "calculo-1/concavidad",
+        "subtema": "forma",
+        "orden": 4,
+        "bases": [
+          "calculo-1/primera-derivada"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-opt-a05-segunda-derivada",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/o5-segunda-derivada.jsx",
+        "nombre": "Prueba de la segunda derivada",
+        "concepto": "calculo-1/segunda-derivada",
+        "subtema": "forma",
+        "orden": 5,
+        "bases": [
+          "calculo-1/concavidad"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-opt-a06-lhospital",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/o6-lhospital.jsx",
+        "nombre": "Formas indeterminadas y l'Hospital",
+        "concepto": "calculo-1/lhospital",
+        "subtema": "forma",
+        "orden": 6,
+        "bases": [
+          "calculo-1/limite-factorizar",
+          "calculo-1/regla-cociente"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-opt-a07-trazado",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/o7-trazado.jsx",
+        "nombre": "Trazado de curvas",
+        "concepto": "calculo-1/trazado-curvas",
+        "subtema": "forma",
+        "orden": 7,
+        "bases": [
+          "calculo-1/primera-derivada",
+          "calculo-1/concavidad",
+          "calculo-1/limite-infinito",
+          "calculo-1/limite-al-infinito"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-opt-a08-optimizacion",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/o8-optimizacion.jsx",
+        "nombre": "Optimización en gobierno y economía",
+        "concepto": "calculo-1/optimizacion",
+        "subtema": "aplicaciones",
+        "orden": 8,
+        "bases": [
+          "calculo-1/intervalo-cerrado",
+          "calculo-1/segunda-derivada",
+          "calculo-1/costo-marginal"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      },
+      {
+        "id": "c1-opt-a09-aversion-riesgo",
+        "tipo": "aprender",
+        "formato": "componente",
+        "archivo": "piezas/o9-aversion-riesgo.jsx",
+        "nombre": "Aversión al riesgo con la derivada",
+        "concepto": "calculo-1/aversion-riesgo",
+        "subtema": "aplicaciones",
+        "orden": 9,
+        "bases": [
+          "calculo-1/concavidad"
+        ],
+        "casoDelDia": false,
+        "sala": false
+      }
+    ]
+  },
   "fundamentos/bases": {
     "materia": "fundamentos",
     "tema": "bases",
@@ -2094,6 +3663,90 @@ export const PAQUETES = {
 
 /* El código de cada pieza con formato «componente», cargado solo al abrirla. */
 export const COMPONENTES = {
+  "c1-des-a01-intervalos": () => import("../../temas/calculo-1/desigualdades/piezas/d1-intervalos.jsx"),
+  "c1-des-a02-desigualdad-lineal": () => import("../../temas/calculo-1/desigualdades/piezas/d2-lineal.jsx"),
+  "c1-des-a03-signo": () => import("../../temas/calculo-1/desigualdades/piezas/d3-signo.jsx"),
+  "c1-des-a04-doble": () => import("../../temas/calculo-1/desigualdades/piezas/d4-doble.jsx"),
+  "c1-des-a05-polinomial": () => import("../../temas/calculo-1/desigualdades/piezas/d5-polinomial.jsx"),
+  "c1-des-a06-racional": () => import("../../temas/calculo-1/desigualdades/piezas/d6-racional.jsx"),
+  "c1-des-a07-valor-absoluto": () => import("../../temas/calculo-1/desigualdades/piezas/d7-valor-absoluto.jsx"),
+  "c1-des-a08-valor-absoluto-desigualdad": () => import("../../temas/calculo-1/desigualdades/piezas/d8-valor-absoluto-desigualdad.jsx"),
+  "c1-des-a09-estrategia": () => import("../../temas/calculo-1/desigualdades/piezas/d9-estrategia.jsx"),
+  "c1-rec-a01-plano-distancia": () => import("../../temas/calculo-1/rectas/piezas/r1-plano-distancia.jsx"),
+  "c1-rec-a02-pendiente": () => import("../../temas/calculo-1/rectas/piezas/r2-pendiente.jsx"),
+  "c1-rec-a03-punto-pendiente": () => import("../../temas/calculo-1/rectas/piezas/r3-punto-pendiente.jsx"),
+  "c1-rec-a04-pendiente-interseccion": () => import("../../temas/calculo-1/rectas/piezas/r4-pendiente-interseccion.jsx"),
+  "c1-rec-a05-paralelas-perpendiculares": () => import("../../temas/calculo-1/rectas/piezas/r5-paralelas-perpendiculares.jsx"),
+  "c1-rec-a06-modelo-lineal": () => import("../../temas/calculo-1/rectas/piezas/r6-modelo-lineal.jsx"),
+  "c1-fun-a01-funcion": () => import("../../temas/calculo-1/funciones/piezas/u1-funcion.jsx"),
+  "c1-fun-a02-representaciones": () => import("../../temas/calculo-1/funciones/piezas/u2-representaciones.jsx"),
+  "c1-fun-a03-dominio-rango": () => import("../../temas/calculo-1/funciones/piezas/u3-dominio-rango.jsx"),
+  "c1-fun-a04-notacion": () => import("../../temas/calculo-1/funciones/piezas/u4-notacion.jsx"),
+  "c1-fun-a05-recta-vertical": () => import("../../temas/calculo-1/funciones/piezas/u5-recta-vertical.jsx"),
+  "c1-fun-a06-por-secciones": () => import("../../temas/calculo-1/funciones/piezas/u6-por-secciones.jsx"),
+  "c1-fun-a07-simetria": () => import("../../temas/calculo-1/funciones/piezas/u7-simetria.jsx"),
+  "c1-fun-a08-creciente": () => import("../../temas/calculo-1/funciones/piezas/u8-creciente.jsx"),
+  "c1-fun-a09-catalogo": () => import("../../temas/calculo-1/funciones/piezas/u9-catalogo.jsx"),
+  "c1-fun-a10-modelo": () => import("../../temas/calculo-1/funciones/piezas/u10-modelo.jsx"),
+  "c1-tra-a01-vertical": () => import("../../temas/calculo-1/transformaciones/piezas/x1-vertical.jsx"),
+  "c1-tra-a02-horizontal": () => import("../../temas/calculo-1/transformaciones/piezas/x2-horizontal.jsx"),
+  "c1-tra-a03-reflexiones": () => import("../../temas/calculo-1/transformaciones/piezas/x3-reflexiones.jsx"),
+  "c1-tra-a04-alargamiento-vertical": () => import("../../temas/calculo-1/transformaciones/piezas/x4-alargamiento-vertical.jsx"),
+  "c1-tra-a05-alargamiento-horizontal": () => import("../../temas/calculo-1/transformaciones/piezas/x5-alargamiento-horizontal.jsx"),
+  "c1-tra-a06-combinar": () => import("../../temas/calculo-1/transformaciones/piezas/x6-combinar.jsx"),
+  "c1-tra-a07-composicion": () => import("../../temas/calculo-1/transformaciones/piezas/x7-composicion.jsx"),
+  "c1-exp-a01-exponencial": () => import("../../temas/calculo-1/exponenciales-logaritmos/piezas/l1-exponencial.jsx"),
+  "c1-exp-a02-numero-e": () => import("../../temas/calculo-1/exponenciales-logaritmos/piezas/l2-numero-e.jsx"),
+  "c1-exp-a03-inversa": () => import("../../temas/calculo-1/exponenciales-logaritmos/piezas/l3-inversa.jsx"),
+  "c1-exp-a04-logaritmo": () => import("../../temas/calculo-1/exponenciales-logaritmos/piezas/l4-logaritmo.jsx"),
+  "c1-exp-a05-leyes": () => import("../../temas/calculo-1/exponenciales-logaritmos/piezas/l5-leyes.jsx"),
+  "c1-exp-a06-ln": () => import("../../temas/calculo-1/exponenciales-logaritmos/piezas/l6-ln.jsx"),
+  "c1-exp-a07-ecuacion-exponencial": () => import("../../temas/calculo-1/exponenciales-logaritmos/piezas/l7-ecuacion-exponencial.jsx"),
+  "c1-exp-a08-ecuacion-logaritmica": () => import("../../temas/calculo-1/exponenciales-logaritmos/piezas/l8-ecuacion-logaritmica.jsx"),
+  "c1-exp-a09-crecimiento": () => import("../../temas/calculo-1/exponenciales-logaritmos/piezas/l9-crecimiento.jsx"),
+  "c1-int-a01-simple-compuesto": () => import("../../temas/calculo-1/interes-compuesto/piezas/i1-simple-compuesto.jsx"),
+  "c1-int-a02-formula": () => import("../../temas/calculo-1/interes-compuesto/piezas/i2-formula.jsx"),
+  "c1-int-a03-continua": () => import("../../temas/calculo-1/interes-compuesto/piezas/i3-continua.jsx"),
+  "c1-int-a04-despejar": () => import("../../temas/calculo-1/interes-compuesto/piezas/i4-despejar.jsx"),
+  "c1-int-a05-tasa-efectiva": () => import("../../temas/calculo-1/interes-compuesto/piezas/i5-tasa-efectiva.jsx"),
+  "c1-lim-a01-limite": () => import("../../temas/calculo-1/limites/piezas/m1-limite.jsx"),
+  "c1-lim-a02-laterales": () => import("../../temas/calculo-1/limites/piezas/m2-laterales.jsx"),
+  "c1-lim-a03-infinito": () => import("../../temas/calculo-1/limites/piezas/m3-infinito.jsx"),
+  "c1-lim-a04-leyes": () => import("../../temas/calculo-1/limites/piezas/m4-leyes.jsx"),
+  "c1-lim-a05-factorizar": () => import("../../temas/calculo-1/limites/piezas/m5-factorizar.jsx"),
+  "c1-lim-a06-racionalizar": () => import("../../temas/calculo-1/limites/piezas/m6-racionalizar.jsx"),
+  "c1-lim-a07-al-infinito": () => import("../../temas/calculo-1/limites/piezas/m7-al-infinito.jsx"),
+  "c1-lim-a08-grados": () => import("../../temas/calculo-1/limites/piezas/m8-grados.jsx"),
+  "c1-lim-a09-estrategia": () => import("../../temas/calculo-1/limites/piezas/m9-estrategia.jsx"),
+  "c1-der-a01-tasa-promedio": () => import("../../temas/calculo-1/derivada/piezas/v1-tasa-promedio.jsx"),
+  "c1-der-a02-tangente": () => import("../../temas/calculo-1/derivada/piezas/v2-tangente.jsx"),
+  "c1-der-a03-definicion": () => import("../../temas/calculo-1/derivada/piezas/v3-definicion.jsx"),
+  "c1-der-a04-interpretacion": () => import("../../temas/calculo-1/derivada/piezas/v4-interpretacion.jsx"),
+  "c1-der-a05-derivada-funcion": () => import("../../temas/calculo-1/derivada/piezas/v5-derivada-funcion.jsx"),
+  "c1-der-a06-derivabilidad": () => import("../../temas/calculo-1/derivada/piezas/v6-derivabilidad.jsx"),
+  "c1-reg-a01-potencia": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g1-potencia.jsx"),
+  "c1-reg-a02-exponencial": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g2-exponencial.jsx"),
+  "c1-reg-a03-producto": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g3-producto.jsx"),
+  "c1-reg-a04-cociente": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g4-cociente.jsx"),
+  "c1-reg-a05-trigonometricas": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g5-trigonometricas.jsx"),
+  "c1-reg-a06-cadena": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g6-cadena.jsx"),
+  "c1-reg-a07-implicita": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g7-implicita.jsx"),
+  "c1-reg-a08-logaritmo": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g8-logaritmo.jsx"),
+  "c1-reg-a09-estrategia": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g9-estrategia.jsx"),
+  "c1-raz-a01-razon": () => import("../../temas/calculo-1/razones-de-cambio/piezas/z1-razon.jsx"),
+  "c1-raz-a02-costo-marginal": () => import("../../temas/calculo-1/razones-de-cambio/piezas/z2-costo-marginal.jsx"),
+  "c1-raz-a03-utilidad-marginal": () => import("../../temas/calculo-1/razones-de-cambio/piezas/z3-utilidad-marginal.jsx"),
+  "c1-raz-a04-promedio": () => import("../../temas/calculo-1/razones-de-cambio/piezas/z4-promedio.jsx"),
+  "c1-raz-a05-leer-tasa": () => import("../../temas/calculo-1/razones-de-cambio/piezas/z5-leer-tasa.jsx"),
+  "c1-opt-a01-extremos": () => import("../../temas/calculo-1/optimizacion/piezas/o1-extremos.jsx"),
+  "c1-opt-a02-intervalo-cerrado": () => import("../../temas/calculo-1/optimizacion/piezas/o2-intervalo-cerrado.jsx"),
+  "c1-opt-a03-crece-decrece": () => import("../../temas/calculo-1/optimizacion/piezas/o3-crece-decrece.jsx"),
+  "c1-opt-a04-concavidad": () => import("../../temas/calculo-1/optimizacion/piezas/o4-concavidad.jsx"),
+  "c1-opt-a05-segunda-derivada": () => import("../../temas/calculo-1/optimizacion/piezas/o5-segunda-derivada.jsx"),
+  "c1-opt-a06-lhospital": () => import("../../temas/calculo-1/optimizacion/piezas/o6-lhospital.jsx"),
+  "c1-opt-a07-trazado": () => import("../../temas/calculo-1/optimizacion/piezas/o7-trazado.jsx"),
+  "c1-opt-a08-optimizacion": () => import("../../temas/calculo-1/optimizacion/piezas/o8-optimizacion.jsx"),
+  "c1-opt-a09-aversion-riesgo": () => import("../../temas/calculo-1/optimizacion/piezas/o9-aversion-riesgo.jsx"),
   "pc-nre-a01-enteros": () => import("../../temas/precalculo/numeros-reales/piezas/n1-enteros.jsx"),
   "pc-nre-a02-signos": () => import("../../temas/precalculo/numeros-reales/piezas/n2-signos.jsx"),
   "pc-nre-a03-potencias": () => import("../../temas/precalculo/numeros-reales/piezas/n3-potencias.jsx"),

@@ -1,0 +1,167 @@
+{
+  "materia": "calculo-1",
+  "tema": "desigualdades",
+  "estado": "preparacion",
+  "subtemas": [
+    {
+      "id": "intervalos",
+      "nombre": "Intervalos"
+    },
+    {
+      "id": "lineales",
+      "nombre": "Desigualdades lineales"
+    },
+    {
+      "id": "no-lineales",
+      "nombre": "Desigualdades no lineales"
+    },
+    {
+      "id": "valor-absoluto",
+      "nombre": "Valor absoluto"
+    }
+  ],
+  "piezas": [
+    {
+      "id": "c1-des-a01-intervalos",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/d1-intervalos.jsx",
+      "nombre": "Intervalos: ¿qué números sirven?",
+      "concepto": "calculo-1/intervalos",
+      "subtema": "intervalos",
+      "orden": 1,
+      "bases": [
+        "fundamentos/leer-grafica"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-des-a02-desigualdad-lineal",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/d2-lineal.jsx",
+      "nombre": "Desigualdad lineal: el tope de gastos",
+      "concepto": "calculo-1/desigualdad-lineal",
+      "subtema": "lineales",
+      "orden": 2,
+      "bases": [
+        "fundamentos/ecuacion",
+        "calculo-1/intervalos"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-des-a03-signo",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/d3-signo.jsx",
+      "nombre": "El signo se voltea con un negativo",
+      "concepto": "calculo-1/desigualdad-signo",
+      "subtema": "lineales",
+      "orden": 3,
+      "bases": [
+        "calculo-1/desigualdad-lineal"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-des-a04-doble",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/d4-doble.jsx",
+      "nombre": "Desigualdad doble: entre dos topes",
+      "concepto": "calculo-1/desigualdad-doble",
+      "subtema": "lineales",
+      "orden": 4,
+      "bases": [
+        "calculo-1/desigualdad-lineal",
+        "calculo-1/desigualdad-signo"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-des-a05-polinomial",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/d5-polinomial.jsx",
+      "nombre": "Desigualdad polinomial: la tabla de signos",
+      "concepto": "calculo-1/desigualdad-polinomial",
+      "subtema": "no-lineales",
+      "orden": 5,
+      "bases": [
+        "calculo-1/intervalos",
+        "precalculo/factorizar"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-des-a06-racional",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/d6-racional.jsx",
+      "nombre": "Desigualdad racional: el denominador manda",
+      "concepto": "calculo-1/desigualdad-racional",
+      "subtema": "no-lineales",
+      "orden": 6,
+      "bases": [
+        "calculo-1/desigualdad-polinomial"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-des-a07-valor-absoluto",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/d7-valor-absoluto.jsx",
+      "nombre": "Valor absoluto: una distancia",
+      "concepto": "calculo-1/valor-absoluto",
+      "subtema": "valor-absoluto",
+      "orden": 7,
+      "bases": [
+        "calculo-1/intervalos"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-des-a08-valor-absoluto-desigualdad",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/d8-valor-absoluto-desigualdad.jsx",
+      "nombre": "Valor absoluto: cerca y lejos",
+      "concepto": "calculo-1/desigualdad-valor-absoluto",
+      "subtema": "valor-absoluto",
+      "orden": 8,
+      "bases": [
+        "calculo-1/desigualdad-doble",
+        "calculo-1/valor-absoluto"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-des-a09-estrategia",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/d9-estrategia.jsx",
+      "nombre": "¿Qué hago primero? Estrategia",
+      "concepto": "calculo-1/desigualdades",
+      "subtema": "no-lineales",
+      "orden": 9,
+      "bases": [
+        "calculo-1/desigualdad-lineal",
+        "calculo-1/desigualdad-polinomial",
+        "calculo-1/desigualdad-racional",
+        "calculo-1/desigualdad-valor-absoluto"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    }
+  ]
+}

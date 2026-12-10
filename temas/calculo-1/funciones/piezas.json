@@ -1,0 +1,174 @@
+{
+  "materia": "calculo-1",
+  "tema": "funciones",
+  "estado": "preparacion",
+  "subtemas": [
+    {
+      "id": "idea",
+      "nombre": "Qué es una función"
+    },
+    {
+      "id": "leer",
+      "nombre": "Representar y leer una función"
+    },
+    {
+      "id": "tipos",
+      "nombre": "Tipos de funciones"
+    }
+  ],
+  "piezas": [
+    {
+      "id": "c1-fun-a01-funcion",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/u1-funcion.jsx",
+      "nombre": "Qué es una función: la máquina",
+      "concepto": "calculo-1/funcion",
+      "subtema": "idea",
+      "orden": 1,
+      "bases": [
+        "calculo-1/intervalos"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-fun-a02-representaciones",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/u2-representaciones.jsx",
+      "nombre": "Cuatro maneras de representar una función",
+      "concepto": "calculo-1/representaciones",
+      "subtema": "idea",
+      "orden": 2,
+      "bases": [
+        "calculo-1/funcion"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-fun-a03-dominio-rango",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/u3-dominio-rango.jsx",
+      "nombre": "Dominio y rango",
+      "concepto": "calculo-1/dominio-rango",
+      "subtema": "leer",
+      "orden": 3,
+      "bases": [
+        "calculo-1/funcion",
+        "calculo-1/intervalos"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-fun-a04-notacion",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/u4-notacion.jsx",
+      "nombre": "La notación f(x) y evaluar f(a + h)",
+      "concepto": "calculo-1/notacion-funcional",
+      "subtema": "leer",
+      "orden": 4,
+      "bases": [
+        "calculo-1/funcion"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-fun-a05-recta-vertical",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/u5-recta-vertical.jsx",
+      "nombre": "La prueba de la recta vertical",
+      "concepto": "calculo-1/recta-vertical",
+      "subtema": "idea",
+      "orden": 5,
+      "bases": [
+        "calculo-1/funcion"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-fun-a06-por-secciones",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/u6-por-secciones.jsx",
+      "nombre": "Funciones definidas por secciones",
+      "concepto": "calculo-1/por-secciones",
+      "subtema": "tipos",
+      "orden": 6,
+      "bases": [
+        "calculo-1/notacion-funcional",
+        "calculo-1/intervalos"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-fun-a07-simetria",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/u7-simetria.jsx",
+      "nombre": "Simetría: funciones pares e impares",
+      "concepto": "calculo-1/simetria",
+      "subtema": "leer",
+      "orden": 7,
+      "bases": [
+        "calculo-1/notacion-funcional"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-fun-a08-creciente",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/u8-creciente.jsx",
+      "nombre": "Funciones crecientes y decrecientes",
+      "concepto": "calculo-1/creciente-decreciente",
+      "subtema": "leer",
+      "orden": 8,
+      "bases": [
+        "calculo-1/representaciones"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-fun-a09-catalogo",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/u9-catalogo.jsx",
+      "nombre": "Catálogo de funciones esenciales",
+      "concepto": "calculo-1/catalogo-funciones",
+      "subtema": "tipos",
+      "orden": 9,
+      "bases": [
+        "calculo-1/representaciones"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-fun-a10-modelo",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/u10-modelo.jsx",
+      "nombre": "El modelo matemático: escoger la función",
+      "concepto": "calculo-1/modelo-matematico",
+      "subtema": "tipos",
+      "orden": 10,
+      "bases": [
+        "calculo-1/catalogo-funciones",
+        "calculo-1/modelo-lineal"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    }
+  ]
+}

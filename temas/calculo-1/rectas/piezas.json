@@ -1,0 +1,117 @@
+{
+  "materia": "calculo-1",
+  "tema": "rectas",
+  "estado": "preparacion",
+  "subtemas": [
+    {
+      "id": "plano",
+      "nombre": "Plano cartesiano"
+    },
+    {
+      "id": "pendiente",
+      "nombre": "Pendiente"
+    },
+    {
+      "id": "ecuacion-recta",
+      "nombre": "Ecuaciones de la recta"
+    },
+    {
+      "id": "modelo",
+      "nombre": "La recta como modelo"
+    }
+  ],
+  "piezas": [
+    {
+      "id": "c1-rec-a01-plano-distancia",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/r1-plano-distancia.jsx",
+      "nombre": "El plano y la distancia entre dos puntos",
+      "concepto": "calculo-1/plano-distancia",
+      "subtema": "plano",
+      "orden": 1,
+      "bases": [
+        "fundamentos/leer-grafica"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-rec-a02-pendiente",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/r2-pendiente.jsx",
+      "nombre": "La pendiente: cuánto sube por cada paso",
+      "concepto": "calculo-1/pendiente",
+      "subtema": "pendiente",
+      "orden": 2,
+      "bases": [
+        "calculo-1/plano-distancia",
+        "fundamentos/fracciones"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-rec-a03-punto-pendiente",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/r3-punto-pendiente.jsx",
+      "nombre": "Forma punto-pendiente",
+      "concepto": "calculo-1/recta-punto-pendiente",
+      "subtema": "ecuacion-recta",
+      "orden": 3,
+      "bases": [
+        "calculo-1/pendiente"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-rec-a04-pendiente-interseccion",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/r4-pendiente-interseccion.jsx",
+      "nombre": "y = mx + b, horizontales y verticales",
+      "concepto": "calculo-1/recta-pendiente-interseccion",
+      "subtema": "ecuacion-recta",
+      "orden": 4,
+      "bases": [
+        "calculo-1/pendiente"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-rec-a05-paralelas-perpendiculares",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/r5-paralelas-perpendiculares.jsx",
+      "nombre": "Paralelas y perpendiculares",
+      "concepto": "calculo-1/paralelas-perpendiculares",
+      "subtema": "ecuacion-recta",
+      "orden": 5,
+      "bases": [
+        "calculo-1/recta-pendiente-interseccion"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    },
+    {
+      "id": "c1-rec-a06-modelo-lineal",
+      "tipo": "aprender",
+      "formato": "componente",
+      "archivo": "piezas/r6-modelo-lineal.jsx",
+      "nombre": "La recta como modelo: tasa y valor inicial",
+      "concepto": "calculo-1/modelo-lineal",
+      "subtema": "modelo",
+      "orden": 6,
+      "bases": [
+        "calculo-1/recta-punto-pendiente",
+        "calculo-1/recta-pendiente-interseccion"
+      ],
+      "casoDelDia": false,
+      "sala": false
+    }
+  ]
+}

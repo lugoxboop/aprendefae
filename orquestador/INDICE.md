@@ -124,3 +124,9 @@ archivo, y solo si vas a editarlo.** Quien cree, mueva o renombre un documento
   `(obsoleto)` aquí.
 - Es un índice, no un resumen: una línea por archivo o por carpeta. Si crece de
   ~150 líneas, agrupa carpetas en vez de listar archivo por archivo.
+
+## Cálculo 1 · GRI (arquitecto: Noether)
+| Archivo | Qué contiene | Cuándo leerlo |
+|---|---|---|
+| `temas/calculo-1/plan-curso.md` | Plan del curso del profesor Arbeláez (FI302I): 11 temas en su orden, fuente (Stewart), colores de cálculo (entrada/salida/pendiente/constante), mascotas fieles, cadena de bases, lotes y preguntas a Mateo | Jane, Gen, Noether o Erwin antes de producir o integrar algo de Cálculo 1 |
+| `temas/calculo-1/<tema>/plan.md` | Plan de cada tema: ideas, qué confunde, formato, errores típicos, bases, Hacer de Gen y orden | Antes de producir una pieza de ese tema |
