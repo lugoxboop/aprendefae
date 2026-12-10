@@ -5,8 +5,8 @@
     {
       "id": "ea05",
       "titulo": "A5 restar polinomios (ejemplo resuelto)",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-2gtz5i@986d813 (#891)"
     },
     {
       "id": "ea06",
@@ -17,5 +17,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T12:48:17.184Z"
+  "actualizado": "2026-12-10T12:48:19.566Z"
 }
