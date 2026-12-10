@@ -1,0 +1,15 @@
+{
+  "estado": "en-curso",
+  "dueno": "noether",
+  "piezas": [
+    {
+      "id": "pr853",
+      "titulo": "Plan del piloto (PR #853)",
+      "hecha": false,
+      "ref": null
+    }
+  ],
+  "decisiones": [],
+  "bloqueo": null,
+  "actualizado": "2026-12-10T02:05:00.506Z"
+}
