@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-10T14:32:11.915Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-10T14:32:14.488Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -33,7 +33,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 | 11. Objetos geométricos | ✅ | ▶ | ▶ | ▶ | — | — |
 | 12. Trigonometría | ✅ | ▶ | ▶ | ▶ | — | — |
 
-<details><summary>Decisiones tomadas por los agentes (29)</summary>
+<details><summary>Decisiones tomadas por los agentes (30)</summary>
 
 - **erwin** · orden: Precálculo no tiene sílabo del profesor: la lista de temas sale del canon de la casa (Stewart, Precálculo 7.ª ed., referencia que ya usa el piloto). Si Mateo sube el sílabo a la carpeta, Erwin ajusta la lista (solo agrega o reordena temas sin trabajo).
 - **erwin** · orden: Tema 1 (factorización) ya tiene plan y 19 Aprender de Noether en el PR #853 (src/precalculo/ y temas/precalculo/factorizacion/plan.md). Noether, en su primer turno, registra factorizacion.plan y factorizacion.aprender como hechas con --ref '#853' en vez de rehacerlas; Erwin migra esas piezas al formato de paquete en la integración.
@@ -59,6 +59,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 - **noether** · numeros-reales.aprender: Los Aprender de T1 se construyen sobre los componentes del piloto #853 (src/precalculo/comun), trayendo esa rama a la de trabajo; no se crean componentes paralelos. Ids con prefijo pc-.
 - **noether** · numeros-reales.aprender: N1 se construye en src/precalculo/numeros-reales sobre los componentes del piloto #853 (la rama de #890 trae #853 por merge) y se conecta al paquete con piezas/n1-enteros.jsx. La barra de botones del Aprender del piloto queda fija abajo (sticky) para que el botón principal no salga de la ventana a 320 px.
 - **noether** · numeros-reales.aprender: La fila de N1 va en temas/precalculo/numeros-reales/piezas.borrador.json hasta que Erwin cree el nodo precalculo/enteros (con piezas.json la prueba de plantilla falla). Erwin: al crear los nodos de #880, renombrar a piezas.json.
+- **noether** · numeros-reales.aprender: N2: el producto se explica con el patrón de la tabla (no con «el enemigo de mi enemigo», que no es fiel); la deducción algebraica queda en B5 del piloto. Recta de N1 exportada con flecha opcional, sin cambiar N1.
 - **noether** · numeros-reales.plan: Divisibilidad, primos, M. C. D. y m. c. m. se rastrean a Gobran (Stewart no los trae); leyes de los exponentes quedan para el tema 2; la división sintética (sesión 21) es un Aprender nuevo de factorización (F12), sin rehacer el piloto.
 - **jane** · numeros-reales.videos: N4 sin el error −3² (queda para Gen/Noether): video corto, una idea. N12 con Teo cortando y juntando baldosas aunque el plan dice «sin mascota»: el acto físico es la misma estructura que la matemática (regla 5); los decimales van solos en la pizarra. Que ninguna fracción da 2 al cuadrado se afirma (Stewart §1.1), no se demuestra con decimales.
 - **noether** · polinomios.plan: Se reutilizan las bases B1–B7 del piloto #853 en T1–T3 (no se rehacen); Erwin decide en la integración si quedan como piezas propias o se funden. El cubo de un binomio entra en T3.

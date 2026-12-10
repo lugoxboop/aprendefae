@@ -99,8 +99,12 @@
     {
       "fecha": "2026-12-10T12:35:09.180Z",
       "texto": "La fila de N1 va en temas/precalculo/numeros-reales/piezas.borrador.json hasta que Erwin cree el nodo precalculo/enteros (con piezas.json la prueba de plantilla falla). Erwin: al crear los nodos de #880, renombrar a piezas.json."
+    },
+    {
+      "fecha": "2026-12-10T14:32:14.485Z",
+      "texto": "N2: el producto se explica con el patrón de la tabla (no con «el enemigo de mi enemigo», que no es fiel); la deducción algebraica queda en B5 del piloto. Recta de N1 exportada con flecha opcional, sin cambiar N1."
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T14:32:11.914Z"
+  "actualizado": "2026-12-10T14:32:14.485Z"
 }
