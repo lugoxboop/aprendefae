@@ -195,6 +195,31 @@
         "q3": "(8x⁴−4x³+12x²)÷4x² → 2x²−x+3",
         "q4": "(9x³−6x)÷(−3x) → −3x²+2"
       }
+    },
+    {
+      "id": "pc-po-h08-division-larga",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Completa la división larga",
+      "concepto": "precalculo/division-larga",
+      "subtema": "division",
+      "orden": 8,
+      "bases": [
+        "precalculo/polinomio-entre-monomio",
+        "precalculo/producto-polinomios",
+        "precalculo/suma-resta-polinomios"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h08-division-larga.jsx",
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "dl1": "(x²+5x+6)÷(x+2): Teo hace 2 pasos, el analista resta, divide y da el residuo (E-P9)",
+        "dl2": "(2x²+3x−5)÷(x−1): divide y resta solo",
+        "dl3": "(x³−8)÷(x−2): poner 0x² y 0x (E-P8) y escribir el cociente x²+2x+4",
+        "dl4": "(x²+3x+5)÷(x+1): cociente x+2, residuo 3"
+      }
     }
   ]
 }

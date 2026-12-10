@@ -36,7 +36,7 @@
 | [x] | pc-po-h05-cuadrado-stand | P4 | El cuadrado del stand | Tocar los pedazos que faltan del cuadrado y escribir | medio |
 | [x] | pc-po-h06-desarrolla | P6–P7 | Desarrolla sin la tabla | Reconocer la forma y escribir el desarrollo | medio |
 | [x] | pc-po-h07-costo-promedio | P8 | Costo promedio | Cada término entra al divisor; escribir el cociente | fácil |
-| [ ] | pc-po-h08-division-larga | P9 | Completa la división larga | Llenar los huecos de la división (ejemplo que se retira) | difícil |
+| [x] | pc-po-h08-division-larga | P9 | Completa la división larga | Llenar los huecos de la división (ejemplo que se retira) | difícil |
 | [ ] | pc-po-h09-esta-bien | P10 | ¿Está bien la división? | A-B-C-D (la única) + comprobación con el algoritmo | medio |
 | [ ] | pc-po-h10-repaso | T2 + T3 | Repaso del evento | Escribir, tipos mezclados (Saber Pro) | medio |
 
@@ -166,3 +166,25 @@
   2x² − x + 3 · q4 (9x³ − 6x) ÷ (−3x) → −3x² + 2 (sin contexto de asistentes: un divisor negativo no
   es un número de personas; es «la hoja de cálculo de Teo»).
 - **Puntaje:** fácil, 10 FP × % al primer intento.
+
+## h08 · Completa la división larga (spec)
+
+- **Ingenio:** la división larga en columnas por grado (x³ | x² | x | NÚM., con color + rótulo),
+  con los cuatro pasos de 1 573 ÷ 12 encendidos arriba (Divide, Multiplica, Resta y baja). Los
+  huecos se llenan en orden. Ejemplo que se retira (M4): dl1 Teo hace los dos primeros pasos
+  (aparecen con su nota) y el analista sigue; dl2 el analista divide y resta (los productos
+  salen solos); dl3 primero toca los dos huecos «+0?» de x³ − 8 (E-P8) y escribe el cociente
+  entero; dl4 cociente y residuo 3 (no «salió mal»: lo retoma h09). La fila que se resta va
+  marcada «−( )»: el menos va a todos sus términos (E-P9, con retro propia). Respaldo: comparar
+  con el procedimiento de números (Rittle-Johnson y Star, 2007); ejemplo que se retira (Renkl y
+  Atkinson, 2003).
+- **Contexto (25):** «Teo reparte el material del evento entre mesas y grupos. Las cantidades son
+  polinomios, y se dividen como con números: divide, multiplica, resta, baja.» **Rol:** analista.
+- **Reto (6):** «Completa los huecos de la división larga.» · Preguntas por hueco (≤ 9 palabras):
+  «Resta (el menos va a los dos) y baja el 6.», «Divide: 3x ÷ x. ¿Qué va en el cociente?»,
+  «Escribe el cociente completo.», «¿Cuál es el residuo?»…
+- **Visual:** portada con Teo entre la estiba de sillas y el libro contable ilustrados; en juego,
+  la hoja grande de la división con huecos punteados (el actual resaltado).
+- **Ítems:** dl1 (x² + 5x + 6) ÷ (x + 2) → x + 3, residuo 0 · dl2 (2x² + 3x − 5) ÷ (x − 1) → 2x + 5, residuo 0 ·
+  dl3 (x³ − 8) ÷ (x − 2) → x² + 2x + 4 · dl4 (x² + 3x + 5) ÷ (x + 1) → x + 2, residuo 3.
+- **Puntaje:** difícil, 50 FP × % de divisiones sin fallo.
