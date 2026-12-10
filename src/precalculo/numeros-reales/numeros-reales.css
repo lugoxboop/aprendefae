@@ -114,3 +114,20 @@
 .pc .nr-forma figcaption { font-size: 14px; }
 .pc .nr-forma { flex: 1 1 100px; max-width: 200px; }
 .pc .nr-reglas { display: grid; gap: 4px; font-size: 15px; }
+
+/* N6 · árbol de factores: los primos en rosa (.t-fac); los compuestos en tinta neutra; el que falta partir, con borde punteado.
+   Cada nudo sale del sitio de su padre y viaja (transform, .nr-tesela); las ramas aparecen con un fundido. */
+.pc .nr-arbol { max-width: 320px; margin: 0 auto; }
+.pc .nr-nudo circle { fill: var(--pc-s2, var(--pc-bg)); stroke: var(--pc-ink2); stroke-width: 1.5; }
+.pc .nr-nudo text { fill: var(--pc-ink); font: 700 15px var(--pc-mono); }
+.pc .nr-nudo[data-primo="1"] circle { stroke: var(--t-fac); stroke-width: 2.5; fill: color-mix(in srgb, var(--t-fac) 16%, var(--pc-bg)); }
+.pc .nr-nudo[data-primo="1"] text { fill: var(--t-fac); }
+.pc .nr-nudo[data-abierto="1"] circle { stroke-dasharray: 4 3; stroke-width: 2; }
+.pc .nr-nudo[data-ver="0"] { opacity: 0; }
+.pc .nr-rama { stroke: var(--pc-ink2); stroke-width: 1.5; opacity: 1; }
+.pc .nr-rama[data-ver="0"] { opacity: 0; }
+@media (prefers-reduced-motion: no-preference) {
+  .pc .nr-nudo { transition: transform .7s var(--pc-ease), opacity .4s; }
+  .pc .nr-rama { transition: opacity .4s .35s; }
+}
+.pc .nr-hojas { scroll-margin-bottom: 96px; }

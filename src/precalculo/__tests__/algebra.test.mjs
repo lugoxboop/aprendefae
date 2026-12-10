@@ -50,3 +50,23 @@ test("acepta cualquiera de varias respuestas", () => {
   assert.equal(revisar("2", ej).estado, "bien");
   assert.equal(revisar("8", ej).estado, "error");
 });
+
+test("revisa la descomposición en factores primos (N6)", async () => {
+  const { revisarPrimos } = await import("../comun/algebra.js");
+  assert.equal(revisarPrimos("2·2·3·5", 60).estado, "bien");
+  assert.equal(revisarPrimos("2²·3·5", 60).estado, "bien");
+  assert.equal(revisarPrimos("5*3*2^2", 60).estado, "bien");
+  assert.equal(revisarPrimos("2x2x3x5", 60).estado, "bien");
+  assert.equal(revisarPrimos("4·15", 60).estado, "a-medias");
+  assert.equal(revisarPrimos("1·2²·3·5", 60).estado, "a-medias");
+  assert.equal(revisarPrimos("60", 60).estado, "desarrollada");
+  assert.equal(revisarPrimos("2·3·5", 60).estado, "error");
+  assert.equal(revisarPrimos("2+58", 60).estado, "error");
+  assert.equal(revisarPrimos("2·3·3·5", 90, { conPotencias: true }).estado, "a-medias");
+  assert.equal(revisarPrimos("2·3²·5", 90, { conPotencias: true }).estado, "bien");
+  assert.equal(revisarPrimos("2³·3²", 72, { conPotencias: true }).estado, "bien");
+  assert.equal(revisarPrimos("2·3·25", 150).estado, "a-medias");
+  assert.match(revisarPrimos("2·3·25", 150).mensaje, /25 = 5 · 5/);
+  assert.match(revisarPrimos("2·2·2·3·3", 72, { conPotencias: true }).mensaje, /2³/);
+  assert.equal(revisar("2·3²·5", { primos: 90, conPotencias: true }).estado, "bien");
+});

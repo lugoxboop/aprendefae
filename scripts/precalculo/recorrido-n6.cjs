@@ -1,0 +1,48 @@
+// Recorrido de N6 (descomposición en factores primos) a un ancho dado: capturas + video. Uso: node scripts/precalculo/recorrido-n6.cjs 320
+const { chromium } = require('playwright');
+(async () => {
+  const w = +process.argv[2];
+  const b = await chromium.launch();
+  const ctx = await b.newContext({ viewport: { width: w, height: 700 }, deviceScaleFactor: 1, recordVideo: { dir: `/tmp/n6/v${w}`, size: { width: w, height: 700 } } });
+  const p = await ctx.newPage();
+  const errs = [];
+  p.on('console', m => { if (m.type() === 'error') errs.push(m.text()); });
+  p.on('pageerror', e => errs.push(String(e)));
+  await p.goto('http://localhost:5199/piloto-precalculo/#pc-nre-a06-factores-primos'); await p.waitForTimeout(1500);
+  let k = 0; const s = async (n) => { const o = await p.evaluate(() => document.documentElement.scrollWidth > innerWidth); if (o) errs.push(`desborde en ${n}`); await p.screenshot({ path: `/tmp/n6/${w}-${String(k++).padStart(2,'0')}-${n}.png`, fullPage: true }); await p.screenshot({ path: `/tmp/n6/${w}-${String(k-1).padStart(2,'0')}-${n}-ventana.png` }); };
+  const sig = async () => { await p.getByRole('button', { name: 'Siguiente', exact: true }).click(); await p.waitForTimeout(700); };
+  const boton = async (n, t = 600) => { await p.getByRole('button', { name: n, exact: typeof n === 'string' }).first().click(); await p.waitForTimeout(t); };
+  const paso = async (t = 900) => { await p.getByRole('button', { name: 'Siguiente paso' }).click(); await p.waitForTimeout(t); };
+  const escribe = async (v) => { const c = p.locator('input.pc-campo').last(); await c.fill(v); await p.getByRole('button', { name: 'Comprobar' }).last().click(); await p.waitForTimeout(700); };
+  // P1
+  await s('p1');
+  await boton(/^Sí: 4/); await s('p1-error');
+  await boton(/^No: el 4/); await s('p1-bien');
+  await boton('Partir el 4 y el 15', 1600); await s('p1-partido');
+  await sig(); await s('p2');
+  await paso(); await s('p2-paso2');
+  await boton(/^Porque son números/); await s('p2-error');
+  await boton(/^Porque son primos/); await s('p2-bien');
+  await paso(); await s('p2-paso3');
+  await paso(); await s('p2-paso4');
+  await boton('Listo', 600);
+  await sig(); await p.waitForTimeout(2200); await s('p3');
+  await boton('Empezar con 3 por 20', 2800); await s('p3-3x20');
+  await boton('Empezar con 5 por 12', 2800); await s('p3-5x12');
+  await p.waitForTimeout(500); await s('p3-cierre');
+  await p.getByRole('button', { name: 'Ver la definición' }).click(); await p.waitForTimeout(500); await s('p3-ficha');
+  await p.getByRole('button', { name: 'Cerrar' }).click(); await p.waitForTimeout(500);
+  await sig(); await s('p4');
+  await paso(); await s('p4-hueco');
+  await escribe('3·3·10'); await s('p4-amedias'); await escribe('3·3·2·5'); await p.waitForTimeout(900); await s('p4-bien');
+  await paso(); await s('p4-final'); await boton('Listo', 600);
+  await sig(); await s('p5');
+  await paso(); await escribe('2·4·3·3'); await s('p5-amedias'); await escribe('2·2·2·3·3'); await p.waitForTimeout(900); await s('p5-bien1');
+  await paso(); await escribe('2·2·2·3·3'); await s('p5-sinpot'); await escribe('2³·3²'); await p.waitForTimeout(900); await s('p5-bien2');
+  await boton('Listo', 600);
+  await sig(); await s('p6');
+  await escribe('2·3·25'); await s('p6-amedias'); await escribe('2·3·5²'); await p.waitForTimeout(900); await s('p6-bien');
+  const fin = await p.getByRole('button', { name: 'Terminar' }).isEnabled().catch(() => false); if (!fin) errs.push('Terminar no se activa');
+  await ctx.close(); await b.close();
+  console.log(w, errs.length ? errs.join('\n') : 'sin errores');
+})();
