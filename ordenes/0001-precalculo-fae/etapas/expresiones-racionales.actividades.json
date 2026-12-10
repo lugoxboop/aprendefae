@@ -53,8 +53,8 @@
     {
       "id": "h09",
       "titulo": "El edificio de fracciones",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-w9k895@352e5b30"
     },
     {
       "id": "h10",
@@ -70,5 +70,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T18:27:47.806Z"
+  "actualizado": "2026-12-10T18:29:27.470Z"
 }
