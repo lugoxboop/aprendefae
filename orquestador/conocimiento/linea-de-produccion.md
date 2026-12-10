@@ -29,8 +29,11 @@ que tumbe la plataforma), o que falte un material sin el cual es imposible segui
 así, se le escribe y **se sigue con lo demás** mientras responde.
 
 ## 1. El buzón de entrada (lo único que toca Mateo)
-- Carpeta privada en el Google Drive de Planck: **«Planck · Entrada»**. **No va en el
-  repositorio** (es público; los sílabos y el material del profesor no pueden quedar a la vista).
+- Carpeta privada en el Google Drive de Planck (cuenta lugox173, la del perfil de Chrome de
+  los agentes): **«Planck · Entrada»** — `https://drive.google.com/drive/folders/1GrBtkQsM5atBXp60UL65okxdBVOaYGFz`
+  (id `1GrBtkQsM5atBXp60UL65okxdBVOaYGFz`). **No va en el repositorio** (es público; los
+  sílabos y el material del profesor no pueden quedar a la vista). Erwin define cómo leen los
+  agentes esa carpeta (por el navegador, en su perfil), sin que el material llegue al repo.
 - Para pedir una materia, Mateo crea dentro una subcarpeta **«[Materia] — [Facultad]»**
   (p. ej. «Cálculo 2 — Economía»), mete el sílabo y lo que tenga. Desde el celular.
 - Indicaciones opcionales en un `notas.txt` dentro de la misma carpeta («lo que más
