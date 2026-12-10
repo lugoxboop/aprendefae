@@ -11,8 +11,8 @@
     {
       "id": "f1",
       "titulo": "F1 qué es factorizar (Felicidades)",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-o0h3ok@d031c5f (final: project-files jane/precalculo/factorizacion/pc01f-que-es.mp4)"
     },
     {
       "id": "f4",
@@ -28,5 +28,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T02:09:49.415Z"
+  "actualizado": "2026-12-10T02:22:26.921Z"
 }
