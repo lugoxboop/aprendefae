@@ -15,7 +15,12 @@
       "ref": "claude/project-thread-2gtz5i@986d813 (#891)"
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-10T12:48:24.427Z",
+      "texto": "Videos elegidos: A5 (restar polinomios, el menos que se reparte) y A6 (producto de potencias contando factores, con el cociente en una escena). A8 y A9 quedan para Noether y Gen."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T12:48:22.014Z"
+  "actualizado": "2026-12-10T12:48:24.427Z"
 }
