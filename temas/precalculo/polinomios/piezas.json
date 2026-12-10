@@ -95,6 +95,32 @@
         "e4": "(x+2)(x+3) = x²+6: error → x²+5x+6 (E-P3)",
         "e5": "(x+1)(x²−x+2) = x³+x+2: está bien (se cancelan)"
       }
+    },
+    {
+      "id": "pc-po-h04-que-notable",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Qué producto notable es?",
+      "concepto": "precalculo/productos-notables",
+      "subtema": "productos-notables",
+      "orden": 4,
+      "bases": [
+        "precalculo/cuadrado-binomio",
+        "precalculo/suma-por-diferencia"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h04-que-notable.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "n1": "(x+3)² ↔ x²+6x+9 (trampa x²+9, E-P4)",
+        "n2": "(x−3)² ↔ x²−6x+9",
+        "n3": "(x+3)(x−3) ↔ x²−9",
+        "n4": "(2x+1)² ↔ 4x²+4x+1",
+        "n5": "(a+5)(a−5) ↔ a²−25",
+        "n6": "(y−4)² ↔ y²−8y+16 (trampa y²−16, E-P5)"
+      }
     }
   ]
 }

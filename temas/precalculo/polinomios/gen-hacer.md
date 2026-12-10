@@ -32,7 +32,7 @@
 | [x] | pc-po-h01-reparte | P1–P2 | Reparte el monomio | Escribir el producto; el monomio reparte casilla por casilla | fácil |
 | [x] | pc-po-h02-ingreso | P3 | El ingreso del evento | Destapar la tabla de productos, juntar semejantes y escribir (se retira) | medio |
 | [x] | pc-po-h03-cuentas-pasante | P1–P3 | Las cuentas del pasante | ¿Bien o error? y corregir; el gato prueba con x = 2 | medio |
-| [ ] | pc-po-h04-que-notable | P4–P5 | ¿Qué producto notable es? | Unir producto con su desarrollo (líneas que se dibujan) | fácil |
+| [x] | pc-po-h04-que-notable | P4–P5 | ¿Qué producto notable es? | Unir producto con su desarrollo (líneas que se dibujan) | fácil |
 | [ ] | pc-po-h05-cuadrado-stand | P4 | El cuadrado del stand | Tocar los pedazos que faltan del cuadrado y escribir | medio |
 | [ ] | pc-po-h06-desarrolla | P6–P7 | Desarrolla sin la tabla | Reconocer la forma y escribir el desarrollo | medio |
 | [ ] | pc-po-h07-costo-promedio | P8 | Costo promedio | Cada término entra al divisor; escribir el cociente | fácil |
@@ -91,3 +91,22 @@
 - **Ítems:** e1 3x²·4x³ = 12x⁶ ✗ (E-P1) · e2 2x(x + 3) = 2x² + 3 ✗ (E-P2) · e3 (x + 4)(x − 1) =
   x² + 3x − 4 ✓ · e4 (x + 2)(x + 3) = x² + 6 ✗ (E-P3) · e5 (x + 1)(x² − x + 2) = x³ + x + 2 ✓.
 - **Puntaje:** medio, 25 FP × % de líneas juzgadas y corregidas al primer intento.
+
+## h04 · ¿Qué producto notable es? (spec)
+
+- **Ingenio:** emparejar con movimiento. Tocar un producto y luego su desarrollo: una línea se
+  dibuja entre los dos. Par correcto: la línea queda y aparece el nombre («cuadrado de un
+  binomio», «suma por diferencia»). Par malo: la línea coral tiembla y la retro dice qué
+  término lo delata. Cada ronda trae un desarrollo trampa que sobra (x² + 9, E-P4; y² − 16,
+  E-P5) y al final se dice que no sale de ningún producto notable. Orden aleatorio.
+  Respaldo: contraste de ejemplos y contraejemplos (Rittle-Johnson y Star, 2007).
+- **Contexto (24):** «Teo arma los stands del evento. Para no multiplicar todo cada vez, usa
+  productos notables: cuadrado de un binomio y suma por diferencia.» **Rol:** analista.
+- **Reto (7):** «Une cada producto con su desarrollo.» · «Toca un producto y luego su
+  desarrollo.» (8) · «Ahora toca su desarrollo.» (4)
+- **Visual:** portada con Teo entre la carpa y la cinta métrica ilustradas; en juego, mesa de
+  cartas de papel con las líneas de unión (verde = par, coral = no; además el nombre escrito).
+- **Ítems:** r1 n1 (x + 3)², n2 (x − 3)², n3 (x + 3)(x − 3) contra x² + 6x + 9, x² − 6x + 9, x² − 9,
+  x² + 9 · r2 n4 (2x + 1)², n5 (a + 5)(a − 5), n6 (y − 4)² contra 4x² + 4x + 1, a² − 25,
+  y² − 8y + 16, y² − 16. Retro propia por cada par equivocado (18 textos).
+- **Puntaje:** fácil, 10 FP × % de pares sin fallo.
