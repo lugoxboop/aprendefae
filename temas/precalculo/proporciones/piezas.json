@@ -404,6 +404,37 @@
         "s5": "razón: 18 delegados 2 : 1 → 6 de universidades",
         "s6": "porcentaje al revés: 238 con IVA → 200"
       }
+    },
+    {
+      "id": "pc-pr-h12-repaso-mezclado",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Repaso mezclado",
+      "concepto": "precalculo/elegir-herramienta-proporcion",
+      "subtema": "repaso",
+      "orden": 12,
+      "bases": [
+        "precalculo/ecuacion-lineal",
+        "precalculo/proporcion",
+        "precalculo/porcentaje",
+        "precalculo/regla-de-tres-inversa",
+        "precalculo/conversion-unidades",
+        "precalculo/cambio-porcentual"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h12-repaso-mezclado.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "r1": "T6: 8x + 6 = 70 → 8",
+        "r2": "proporción 5/4 = x/12 → 15",
+        "r3": "300 + IVA 19 % → 357",
+        "r4": "inversa: 4 buses 9 viajes; 6 → 6",
+        "r5": "1,8 km → 1800 m",
+        "r6": "50 → 60 cafés: +20 %",
+        "r7": "T6: 2(x − 3) = x + 4 → 10"
+      }
     }
   ]
 }

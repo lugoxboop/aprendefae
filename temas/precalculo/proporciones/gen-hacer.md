@@ -47,4 +47,4 @@
 | [x] | pc-pr-h09-puntos-o-porciento | P10 | ¿Puntos o por ciento? | A-B-C-D con barras animadas (la única) | medio |
 | [x] | pc-pr-h10-cambia-unidad | P12–P13 | Cambia la unidad | Elegir el factor que cancela y escribir | medio |
 | [x] | pc-pr-h11-saber-pro | P14 | Problema tipo Saber Pro | Elegir la herramienta y escribir | difícil |
-| [ ] | pc-pr-h12-repaso-mezclado | T6–T7 | Repaso mezclado | Escribir, tipos mezclados | medio |
+| [x] | pc-pr-h12-repaso-mezclado | T6–T7 | Repaso mezclado | Escribir, tipos mezclados | medio |
