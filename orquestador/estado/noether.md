@@ -1,3 +1,10 @@
+2026-12-10 17:31 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · PR #914 apilado sobre #910 (N5), sin publicar
+- Aprender: **N6 descomposición en factores primos** (`src/precalculo/numeros-reales/N6FactoresPrimos.jsx`): predice y revela de 60 = 4 · 15 → ejemplo completo 60 = 6 · 10 → predicción y cinco caminos con las mismas hojas (unicidad) → 90 con un paso tuyo → 72 con dos → 150 solo. Árbol de factores animado; `revisarPrimos` en el revisor común (lo usa N7). Verificador PASA a 320 y 375 en la 2.ª ronda; prueba en frío en 3 rondas. Videos en precalculo/n6-factores-primos-*.mp4.
+- Siguiente turno: N7 M. C. D. y m. c. m.
+
+---
 2026-12-10 15:34 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
 
 ## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · PR apilado sobre #905 de Erwin (que ya trae N1–N4 y pasa el borrador a piezas.json), sin publicar
