@@ -38,7 +38,7 @@
 | [x] | pc-fac-h06-piso-cuadrado | F5 | El piso cuadrado | Completar el piso (x+a)²: faltan las franjas 2ab | medio |
 | [x] | pc-fac-h07-par-que-cuadra | F6 | El par que cuadra | Simulador: dos ruedas de divisores | medio |
 | [x] | pc-fac-h08-metodo-ac | F7 | Método ac, de la mano a solo | Ejemplos que se retiran (4 pasos) | difícil |
-| [ ] | pc-fac-h09-hasta-el-fondo | F9 | Hasta el fondo | Microdesafíos encadenados | difícil |
+| [x] | pc-fac-h09-hasta-el-fondo | F9 | Hasta el fondo | Microdesafíos encadenados | difícil |
 | [ ] | pc-fac-h10-producto-cero | F10 | La balanza en cero | Escribir soluciones; E-g, E-h | difícil |
 | [ ] | pc-fac-h11-se-cancela | F11 | ¿Se puede cancelar? | Tocar lo cancelable; E-f | difícil |
 | [ ] | pc-fac-h12-repaso-mezclado | F2–F11 | Repaso mezclado | Escribir, tipos mezclados | difícil |
@@ -171,3 +171,18 @@
 - **Reto (8):** «Completa los pasos que faltan del método ac.»
 - **Concepto:** `precalculo/trinomio-x2-bx-c` hasta que el mapa tenga el de ax²+bx+c.
 - **Puntaje:** difícil, 50 FP × % de etiquetas limpias.
+
+## h09 · Hasta el fondo (spec)
+
+- **Ingenio:** microdesafíos encadenados con práctica mezclada (Rohrer y Taylor):
+  cada etiqueta es un bloque de madera ilustrado que se parte por pasos. En cada
+  paso se elige el método (6 botones: factor común, diferencia de cuadrados,
+  trinomio cuadrado perfecto, trinomio con par, agrupación, «ya no se parte») y se
+  escribe cómo queda; los bloques se parten en pantalla. Elegir «ya no se parte»
+  antes de tiempo es E-e y tiene retro propia por paso; x²+4 se queda entero (E-d).
+  El revisor exige equivalencia, producto y más factores que antes.
+- **Contexto (22):** «Cada etiqueta es un bloque de madera. Teo lo parte con un método
+  a la vez, hasta que ningún pedazo se pueda partir.» **Rol:** inspector.
+- **Reto (6):** «Parte cada bloque hasta el fondo.»
+- **Etiquetas:** 2x²−8 · x⁴−16 · 3x³+6x²−24x · x³−x. **Puntaje:** difícil, 50 FP × %.
+- **Concepto:** `precalculo/factorizar` hasta que el mapa tenga el de estrategia (F9).

@@ -22,6 +22,10 @@
     {
       "id": "trinomios",
       "nombre": "Trinomios x² + bx + c y ax² + bx + c"
+    },
+    {
+      "id": "estrategia",
+      "nombre": "Factorizar por completo"
     }
   ],
   "piezas": [
@@ -224,6 +228,31 @@
         "a2": "3x²+10x+8: el par y el resultado",
         "a3": "2x²+5x−3: a·c, el par y el resultado (c negativo)",
         "a4": "6x²+x−2: solo, sin pasos"
+      }
+    },
+    {
+      "id": "pc-fac-h09-hasta-el-fondo",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Hasta el fondo",
+      "concepto": "precalculo/factorizar",
+      "subtema": "estrategia",
+      "orden": 9,
+      "bases": [
+        "precalculo/factor-comun",
+        "precalculo/diferencia-de-cuadrados",
+        "precalculo/trinomio-x2-bx-c"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h09-hasta-el-fondo.jsx",
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "f1": "2x²−8: factor común y luego diferencia de cuadrados (E-e)",
+        "f2": "x⁴−16: dos veces diferencia de cuadrados; x²+4 se queda (F10, E-d)",
+        "f3": "3x³+6x²−24x: factor común y luego trinomio",
+        "f4": "x³−x: factor común y luego diferencia de cuadrados"
       }
     }
   ]
