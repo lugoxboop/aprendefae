@@ -75,7 +75,12 @@
       "ref": null
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-10T12:12:01.636Z",
+      "texto": "Hilo: oficina de cooperación (Teo tesorero, estudiante analista financiero). Lo común es propio del tema (oficina.jsx, numeros.js), sin depender de #850. Paso 6 con ilustrados de Gemini ya revisados; recta, barras y árboles a mano (modelos exactos). Solo h10 con A-B-C-D. Conceptos precalculo/* esperan el mapa de bases de Erwin (#880). Rama claude/project-thread-wcbssw."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T12:11:58.954Z"
+  "actualizado": "2026-12-10T12:12:01.637Z"
 }
