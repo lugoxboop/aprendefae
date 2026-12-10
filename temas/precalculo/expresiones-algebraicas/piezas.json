@@ -142,6 +142,32 @@
         "t3": "(x²+5x+4)−(x²−2x+4) = 7x: sin error",
         "t4": "(3x²−2x+6)−(x²−2x−3): constante mal"
       }
+    },
+    {
+      "id": "pc-ea-h06-cuanto-vale",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Cuánto vale?",
+      "concepto": "precalculo/exponente-cero-negativo",
+      "subtema": "leyes-exponentes",
+      "orden": 6,
+      "bases": [
+        "precalculo/leyes-exponentes",
+        "precalculo/racionales"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h06-cuanto-vale.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "v1": "2⁰ = 1",
+        "v2": "2⁻¹ = 1/2",
+        "v3": "2⁻³ = 1/8 (E-A9)",
+        "v4": "5⁰ = 1 (x⁰ = 0)",
+        "v5": "3⁻² = 1/9",
+        "v6": "10⁻² = 1/100"
+      }
     }
   ]
 }

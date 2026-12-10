@@ -38,7 +38,7 @@
 | [x] | pc-ea-h03-semejantes | A4 | Junta los semejantes | Llevar términos a su bandeja; fichas que se apilan | fácil |
 | [x] | pc-ea-h04-resta-presupuestos | A5 | Suma y resta los presupuestos | Escribir el polinomio (revisor por equivalencia) | medio |
 | [x] | pc-ea-h05-resta-pasante | A5 | La resta del pasante | Tocar los términos mal restados (E-A5) | medio |
-| [ ] | pc-ea-h06-cuanto-vale | A8 | ¿Cuánto vale? | El fondo que se duplica, hacia atrás; escribir el número | fácil |
+| [x] | pc-ea-h06-cuanto-vale | A8 | ¿Cuánto vale? | El fondo que se duplica, hacia atrás; escribir el número | fácil |
 | [ ] | pc-ea-h07-libreta-exponentes | A6–A8 | La libreta de exponentes | ¿Bien o error? y corregir; los factores se despliegan | medio |
 | [ ] | pc-ea-h08-igual-o-distinto | A9 | ¿Igual o distinto? | A-B-C-D con el cuadrado del salón (la única) | medio |
 | [ ] | pc-ea-h09-simplifica | A10 | Simplifica el informe | Ejemplo que se retira + escribir con exponentes positivos | difícil |
@@ -130,3 +130,18 @@
   él 4d + 11p + 55 → malas p y fijo (E-A5) · t3 (x²+5x+4)−(x²−2x+4), él 7x → sin error ·
   t4 (3x²−2x+6)−(x²−2x−3), él 2x² + 3 → mala la constante. Retro propia por hoja (acierto y fallo).
 - **Puntaje:** medio, 25 FP × % de hojas con la selección exacta.
+
+## h06 · ¿Cuánto vale? (spec)
+
+- **Ingenio:** un fondo que se multiplica por b cada año y hoy vale 1 millón vale bᵗ en el año t.
+  Un año atrás es ÷ b: 2⁰ = 1 es «hoy», 2⁻³ es «hace 3 años» = ⅛ (nunca negativo, E-A9). Fila de
+  años con la bolsa ilustrada que encoge con su valor (lado ∝ √valor), el valor exacto escrito,
+  «hoy» enmarcado y el año pedido con «?». Respaldo: recuperación + patrón con su porqué
+  (Rittle-Johnson et al., 2015).
+- **Contexto (22):** «El fondo de becas se duplica cada año; hoy (año 0) tiene 1 millón. Para el
+  informe, Teo pide cuánto había antes.» **Rol:** analista de presupuestos.
+- **Reto (7):** «Escribe cuánto valía el fondo ese año.» · En juego (3): «¿Cuánto vale bᵗ?»
+- **Ítems:** v1 2⁰ = 1 · v2 2⁻¹ = ½ · v3 2⁻³ = ⅛ (E-A9) · v4 3⁻² = 1/9 (fondo que se triplica) · v5 5⁰ = 1
+  (x⁰ = 0) · v6 10⁻² = 1/100. Retro propia por típico (−8, −6, 1/6, 0…), sin regalar el número.
+- **Decisión:** 4^(1/2) del plan §4 pasa a h10 (A11 va después en el camino).
+- **Puntaje:** fácil, 10 FP × % al primer intento.
