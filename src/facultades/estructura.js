@@ -72,6 +72,23 @@ export function facultadPrevia({ ubicacion = typeof window !== "undefined" ? win
 }
 
 /*
+ * EL SELECTOR CAMBIA LA FACULTAD DE PRUEBA (10-dic-2026, Mateo: «un botón,
+ * sin tocar la URL»). Guarda la elegida en la pestaña y quita «facultad=» de
+ * la dirección, que si no volvería a mandar sobre el botón al recargar.
+ */
+export function fijarFacultadPrevia(id) {
+  if (!FACULTAD[id] || typeof window === "undefined") return;
+  try { window.sessionStorage.setItem(CLAVE_PREVIA, id); } catch { /* privado */ }
+  try {
+    const u = new URL(window.location.href);
+    if (u.searchParams.has("facultad")) {
+      u.searchParams.delete("facultad");
+      window.history.replaceState(window.history.state, "", u);
+    }
+  } catch { /* sin history: la pestaña ya guardó la elección */ }
+}
+
+/*
  * EL CASO DEL DÍA POR FACULTAD. Construido, pero se enciende SOLO cuando una
  * segunda facultad tiene su primera materia abierta (orden de Mateo). Hasta
  * entonces el caso del día sigue igual para todos.

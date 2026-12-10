@@ -1,3 +1,4 @@
+import { SelectorFacultadEnPagina } from "./SelectorFacultad.jsx";
 import { Lock, ArrowRight } from "lucide-react";
 import "@fontsource/geist/400.css";
 import "@fontsource/geist/600.css";
@@ -70,6 +71,7 @@ export default function HubGobierno({ facultad = "gri", onAbrirMateria }) {
       </header>
 
       <main className="pl-hub-main">
+        <SelectorFacultadEnPagina style={{ marginBottom: 18 }} />
         <section className="pl-hub-banda" style={{ "--c": f.tono }}>
           <div className="pl-hub-masc" aria-hidden="true">
             <Mascota especie={especie} perfil={perfil?.mascota_especie ? perfil : undefined} tamano={grande ? 190 : 104} animo="feliz" />

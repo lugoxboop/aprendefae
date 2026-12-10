@@ -20,8 +20,9 @@ import { useAuthOpcional } from "./auth/AuthProvider.jsx";
 import { supabaseConfigurado } from "./lib/supabase.js";
 import { useAccesoDocente } from "./docente/useAccesoDocente.js";
 import { facultadDe, esAdministrador, leerVistaAdmin, guardarVistaAdmin } from "./facultades/facultades.js";
-import { vistaPermitida, facultadPrevia, FACULTAD_HISTORICA } from "./facultades/estructura.js";
-import SelectorFacultad from "./components/entrada/SelectorFacultad.jsx";
+import { vistaPermitida, facultadPrevia, fijarFacultadPrevia, FACULTAD_HISTORICA } from "./facultades/estructura.js";
+import { equipoVe } from "./materias/registro.js";
+import { SelectorFacultadContext } from "./components/entrada/SelectorFacultad.jsx";
 import EntradaPlanck from "./components/entrada/EntradaPlanck.jsx";
 import HubGobierno from "./components/entrada/HubGobierno.jsx";
 import AvisoFP from "./components/shared/AvisoFP.jsx";
@@ -192,11 +193,12 @@ export default function App() {
         * div al cambiar de pantalla, la animación no se reinicia y solo se
         * vería la primera vez de la sesión.
         */}
-      <div className="fae-vista-entra" key={view}>
-        {node}
-      </div>
+      <SelectorFacultadContext.Provider value={verSelector ? { actual: facultad, onCambiar: cambiarVistaAdmin } : null}>
+        <div className="fae-vista-entra" key={view}>
+          {node}
+        </div>
+      </SelectorFacultadContext.Provider>
       <AccountControl conTitulo={VISTAS_CON_TITULO.has(view)} />
-      {admin && <SelectorFacultad actual={facultad} onCambiar={cambiarVistaAdmin} />}
       {/* Bruno, el tutor: solo dentro de un tema, donde hay actividades. */}
       {!VISTAS_SIN_BRUNO.has(view) && (facultad === FACULTAD_HISTORICA || view === "materia") && !(view === "materia" && String(ruta.extra ?? "").split(".").length < 3) && (
         <Bruno materia={view === "materia" ? String(ruta.extra ?? "").split(".")[0] : materiaDeVista(view)} tema={view === "materia" ? String(ruta.extra ?? "").split(".")[1] ?? view : view} />
@@ -241,7 +243,19 @@ export default function App() {
   const facultadPropia = conCuentas && auth.perfil ? facultadDe(auth.perfil) : FACULTAD_HISTORICA;
   /* El equipo también puede probar como otra facultad (?equipo=1&facultad=gri); un estudiante, nunca. */
   const facultad = facultadPrevia() ?? (admin ? (vistaAdmin ?? facultadPropia) : facultadPropia);
-  const cambiarVistaAdmin = (id) => { guardarVistaAdmin(id); setVistaAdmin(id); setView("home"); };
+  /*
+   * El selector también sale en modo equipo (?equipo=1), con o sin cuenta
+   * (Mateo, 10-dic: «quiero el botón, no tocar la dirección»). Antes solo
+   * salía con sesión de administrador y, si la dirección traía «facultad=»,
+   * el botón no podía con ella: ahora la elección del botón manda.
+   */
+  const equipo = equipoVe();
+  const verSelector = admin || equipo;
+  const cambiarVistaAdmin = (id) => {
+    if (admin) guardarVistaAdmin(id);
+    if (equipo) fijarFacultadPrevia(id);
+    setVistaAdmin(id); setView("home");
+  };
 
   if (conCuentas && view === "home" && sinSaber) {
     return <div style={{ minHeight: "100vh", backgroundColor: "#121418" }} />;
@@ -260,7 +274,9 @@ export default function App() {
   if (conCuentas && view === "home" && ((!auth.session && !facultadPrevia()) || registrando)) {
     return (
       <NavigationContext.Provider value={navigation}>
-        <EntradaPlanck />
+        <SelectorFacultadContext.Provider value={verSelector ? { actual: facultadPrevia(), onCambiar: cambiarVistaAdmin } : null}>
+          <EntradaPlanck />
+        </SelectorFacultadContext.Provider>
         <AuthDialog />
       </NavigationContext.Provider>
     );
