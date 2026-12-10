@@ -1,0 +1,11 @@
+{
+  "estado": "bloqueada",
+  "dueno": "jane",
+  "piezas": [],
+  "decisiones": [],
+  "bloqueo": {
+    "fecha": "2026-12-10T16:32:26.927Z",
+    "motivo": "Sin cupo de voz: ElevenLabs (plan creator) tiene 366 de 122 261 créditos libres (10-dic 16:31 UTC); un video gasta ~950. Se retoma cuando se renueve el cupo o Mateo lo amplíe."
+  },
+  "actualizado": "2026-12-10T16:32:26.929Z"
+}
