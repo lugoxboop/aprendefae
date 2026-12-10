@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-10T22:46:33.857Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-10T23:26:01.792Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -10,7 +10,7 @@ Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su d
 | 1 | Precálculo | gri | en curso ← en la línea | 2026-12-10 |
 | 2 | Pensamiento crítico 2 | gri | nueva (esperando a Erwin) | 2026-12-10 |
 | 3 | Pensamiento crítico 1 | gri | nueva (esperando a Erwin) | 2026-12-10 |
-| 4 | Cálculo 1 | gri | en curso | 2026-12-10 |
+| 4 | Cálculo 1 | gri | en curso ← en paralelo | 2026-12-10 |
 | 5 | Prospectiva | fae | en curso | 2026-12-10 |
 
 ## 1. Precálculo — gri
@@ -162,8 +162,9 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 | 7. De los escenarios a la estrategia | — | — | — | — | — | — |
 | 8. Los desafíos globales al 2040 | — | — | — | — | — | — |
 
-<details><summary>Decisiones tomadas por los agentes (1)</summary>
+<details><summary>Decisiones tomadas por los agentes (2)</summary>
 
+- **erwin** · orden: Mateo (10-dic, 6:25 p. m.): PAUSA. El material de la profe no está en el buzón (quedó en otra cuenta). No se construye nada sobre el temario provisional; se retoma cuando el material entre al buzón.
 - **erwin** · _materia.alta: Sin sílabo en el buzón ni en las fichas: temario estándar de prospectiva para Administración, PROVISIONAL (8 temas). Si Mateo sube el sílabo, Erwin ajusta la lista sin rehacer lo hecho. No es matemáticas: pedagogía general + lo que sirva de las reglas de mate (el porqué, errores típicos, práctica mezclada).
 
 </details>

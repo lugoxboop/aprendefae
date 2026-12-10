@@ -41,15 +41,25 @@
       "nombre": "Los desafíos globales al 2040"
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-10T23:26:01.788Z",
+      "texto": "Mateo (10-dic, 6:25 p. m.): PAUSA. El material de la profe no está en el buzón (quedó en otra cuenta). No se construye nada sobre el temario provisional; se retoma cuando el material entre al buzón."
+    }
+  ],
   "origen": {
     "tipo": "canon",
     "carpeta": null,
     "titulo": null,
     "url": null
   },
-  "paralela": true,
+  "paralela": false,
   "pausa": [
-    "videos"
+    "plan",
+    "aprender",
+    "videos",
+    "actividades",
+    "alinear",
+    "integrar"
   ]
 }
