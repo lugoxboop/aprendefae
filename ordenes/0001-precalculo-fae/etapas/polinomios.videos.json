@@ -1,0 +1,21 @@
+{
+  "estado": "en-curso",
+  "dueno": "jane",
+  "piezas": [
+    {
+      "id": "po06",
+      "titulo": "P6 cubo de un binomio",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "po09",
+      "titulo": "P9 división larga",
+      "hecha": false,
+      "ref": null
+    }
+  ],
+  "decisiones": [],
+  "bloqueo": null,
+  "actualizado": "2026-12-10T14:09:29.407Z"
+}
