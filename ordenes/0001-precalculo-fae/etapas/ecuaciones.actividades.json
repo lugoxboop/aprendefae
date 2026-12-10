@@ -29,8 +29,8 @@
     {
       "id": "h05",
       "titulo": "Las soluciones perdidas",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-tdc5s7@1f481622"
     },
     {
       "id": "h06",
@@ -71,5 +71,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T20:17:38.174Z"
+  "actualizado": "2026-12-10T20:19:05.358Z"
 }
