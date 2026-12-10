@@ -5,8 +5,8 @@
     {
       "id": "h01",
       "titulo": "Arma la delegación",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-8y7npw@a6b8fd92"
     },
     {
       "id": "h02",
@@ -77,5 +77,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T22:08:24.713Z"
+  "actualizado": "2026-12-10T22:12:41.437Z"
 }
