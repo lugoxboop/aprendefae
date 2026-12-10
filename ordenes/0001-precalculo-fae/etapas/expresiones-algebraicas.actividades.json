@@ -75,8 +75,12 @@
     {
       "fecha": "2026-12-10T14:34:42.839Z",
       "texto": "Revisor de expresiones propio del tema (piezas/comun/algebra.js) hasta el común de #849: equivalencia + forma (sin paréntesis, reducida, exponentes positivos)"
+    },
+    {
+      "fecha": "2026-12-10T14:34:46.391Z",
+      "texto": "Lo común copiado de T1 (#889) para que el paquete se fusione solo; A-B-C-D solo en h08 (1 de 10)"
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T14:34:42.839Z"
+  "actualizado": "2026-12-10T14:34:46.391Z"
 }
