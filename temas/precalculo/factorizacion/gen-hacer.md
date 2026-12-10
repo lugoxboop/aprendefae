@@ -31,7 +31,7 @@
 | | Id | Idea | Nombre | Mecánica | Dific. |
 |---|---|---|---|---|---|
 | [x] | pc-fac-h01-producto-o-suma | F1 | ¿Producto o suma? | Clasificar etiquetas; el piso se arma con los factores | fácil |
-| [ ] | pc-fac-h02-factor-comun | F2 | Lo que se repite en todos | Escribir con ejemplos que se retiran | medio |
+| [x] | pc-fac-h02-factor-comun | F2 | Lo que se repite en todos | Escribir con ejemplos que se retiran | medio |
 | [ ] | pc-fac-h03-libreta-errores | F2 | La libreta del aprendiz | Encontrar el error (E-b, E-i, F2) y corregir | medio |
 | [ ] | pc-fac-h04-dos-grupos | F3 | Los dos grupos | Construir: agrupar y sacar el común | medio |
 | [ ] | pc-fac-h05-cual-patron | F4/F5 | ¿Qué patrón es? | A-B-C-D con revelado animado (la única) | medio |
@@ -61,3 +61,19 @@
   (8 etiquetas, retro propia por ítem y por opción, ≤15 palabras).
 - **Puntaje:** fácil, 10 FP × % de aciertos al primer intento. Un fallo exige
   elegir la buena antes de seguir (la retro se lee) y avisa `onFallo`.
+
+## h02 · Lo que se repite en todos (spec)
+
+- **Ingenio:** ejemplos que se retiran (Renkl y Atkinson): pedido 1 da el factor y
+  falta lo de adentro; el 2 da lo de adentro y falta el factor; 3 a 5, todo. Las
+  baldosas llegan sueltas y, al acertar, se arman en filas iguales con el factor
+  común como lado rosa (señalización, Mayer). Recuperación: se escribe, no se elige.
+- **Contexto (23):** «Teo quiere cada piso en filas iguales. Lo que se repite en
+  todas las filas va afuera del paréntesis: es el factor común.» **Rol:** inspector.
+- **Reto (6):** «Escribe lo que falta para factorizar.» Cada pedido trae su línea
+  de hilo («Este pedido llega sin pista», …) y su consigna corta.
+- **Ítems:** 4x+8 = 4(□) · 6x²+9x = □(2x+3) · 5x²+10x · 3x+3 (E-b) · 12x²+8x (F2).
+  Retro propia por error típico (2 por ítem) + motivos del revisor: suma (F15),
+  incompleto (F2), distinta. Tras 2 fallos aparece «Ver respuesta».
+- **Revisor mínimo:** `piezas/comun/revisor.js` (equivalencia + producto + nada común adentro).
+- **Puntaje:** medio, 25 FP × % de aciertos al primer intento.

@@ -3,7 +3,14 @@
   "tema": "factorizacion",
   "estado": "preparacion",
   "subtemas": [
-    { "id": "que-es-factorizar", "nombre": "Qué es factorizar" }
+    {
+      "id": "que-es-factorizar",
+      "nombre": "Qué es factorizar"
+    },
+    {
+      "id": "factor-comun",
+      "nombre": "Factor común"
+    }
   ],
   "piezas": [
     {
@@ -14,7 +21,10 @@
       "concepto": "precalculo/factorizar",
       "subtema": "que-es-factorizar",
       "orden": 1,
-      "bases": ["precalculo/expresiones-equivalentes", "precalculo/distributiva"],
+      "bases": [
+        "precalculo/expresiones-equivalentes",
+        "precalculo/distributiva"
+      ],
       "casoDelDia": false,
       "sala": false,
       "archivo": "piezas/h01-producto-o-suma.jsx",
@@ -29,6 +39,31 @@
         "e6": "x²+4x: suma de dos términos",
         "e7": "x(x+1)+2(x+1): suma de productos (la trampa)",
         "e8": "(x+1)²: potencia de un binomio = producto"
+      }
+    },
+    {
+      "id": "pc-fac-h02-factor-comun",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Lo que se repite en todos",
+      "concepto": "precalculo/factor-comun",
+      "subtema": "factor-comun",
+      "orden": 2,
+      "bases": [
+        "precalculo/factorizar",
+        "fundamentos/potencias"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h02-factor-comun.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "p1": "4x+8 = 4(□): lo que va dentro",
+        "p2": "6x²+9x = □(2x+3): el factor común",
+        "p3": "5x²+10x: factorizar solo",
+        "p4": "3x+3: no perder el 1 (E-b)",
+        "p5": "12x²+8x: el mayor factor común (F2)"
       }
     }
   ]
