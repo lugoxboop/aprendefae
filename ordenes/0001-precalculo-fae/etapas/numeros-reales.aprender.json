@@ -95,8 +95,12 @@
     {
       "fecha": "2026-12-10T12:32:17.077Z",
       "texto": "N1 se construye en src/precalculo/numeros-reales sobre los componentes del piloto #853 (la rama de #890 trae #853 por merge) y se conecta al paquete con piezas/n1-enteros.jsx. La barra de botones del Aprender del piloto queda fija abajo (sticky) para que el botón principal no salga de la ventana a 320 px."
+    },
+    {
+      "fecha": "2026-12-10T12:35:09.180Z",
+      "texto": "La fila de N1 va en temas/precalculo/numeros-reales/piezas.borrador.json hasta que Erwin cree el nodo precalculo/enteros (con piezas.json la prueba de plantilla falla). Erwin: al crear los nodos de #880, renombrar a piezas.json."
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T12:32:17.077Z"
+  "actualizado": "2026-12-10T12:35:09.180Z"
 }
