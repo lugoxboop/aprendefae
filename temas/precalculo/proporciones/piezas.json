@@ -185,6 +185,31 @@
         "p4": "sin error: 3 noches 450 mil, 5 → 750 mil",
         "p5": "E-P4 escondido: dice inversa y calcula directa; 6 técnicos 4 h, 8 → 3 h"
       }
+    },
+    {
+      "id": "pc-pr-h06-comision-crece",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "La comisión que crece",
+      "concepto": "precalculo/regla-de-tres-compuesta",
+      "subtema": "regla-de-tres",
+      "orden": 6,
+      "bases": [
+        "precalculo/regla-de-tres-directa",
+        "precalculo/regla-de-tres-inversa",
+        "precalculo/producto-fracciones"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h06-comision-crece.jsx",
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "k1": "6 delegados 4 días 480 mil; 8 delegados 5 días → 800 (D, D)",
+        "k2": "4 traductores 120 páginas 3 días; 5 traductores 200 páginas → 4 días (I, D)",
+        "k3": "5 buses 200 delegados 4 viajes; 2 buses 160 delegados → 8 viajes (I, D)",
+        "k4": "3 técnicos 8 h/día 6 cabinas 4 días; 4 técnicos 6 h 12 cabinas → 8 días (I, I, D)"
+      }
     }
   ]
 }
