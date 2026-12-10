@@ -92,6 +92,31 @@
         "e3": "6/(x−2) ÷ 3/(x²−4): invirtió las dos → 2(x+2)",
         "e4": "x/(x+4) ÷ x²/(x+4): canceló mal al final → 1/x"
       }
+    },
+    {
+      "id": "pc-fr-h05-menos-reparte",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "El menos que reparte",
+      "concepto": "precalculo/suma-mismo-denominador",
+      "subtema": "suma-resta",
+      "orden": 5,
+      "bases": [
+        "precalculo/suma-resta-polinomios",
+        "precalculo/suma-fracciones",
+        "precalculo/simplificar-racional"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h05-menos-reparte.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "s1": "3x/(x+1) + 2x/(x+1) → 5x/(x+1)",
+        "s2": "(x+1)/(x−2) − (x−3)/(x−2) → 4/(x−2) (E-R4)",
+        "s3": "(2x+5)/(x+3) − (x+2)/(x+3) → 1",
+        "s4": "(x²−x)/(x+2) − (x²−3x−4)/(x+2) → 2"
+      }
     }
   ]
 }

@@ -35,7 +35,7 @@
 | [x] | (enlace) pc-fac-h11-se-cancela | R2 | ¿Se puede cancelar? | Ya construida en el piloto | — |
 | [x] | pc-fr-h03-costo-delegado | R3 | Costo por delegado | Tachar factores comunes entre las dos fracciones y escribir lo que queda (se retira) | medio |
 | [x] | pc-fr-h04-libreta-division | R4 | La libreta del pasante | Encontrar la línea mala (E-R3) y escribir el resultado bueno | medio |
-| [ ] | pc-fr-h05-menos-reparte | R5 | El menos que reparte | Escribir la resta; el menos cae sobre el paréntesis y voltea los signos | medio |
+| [x] | pc-fr-h05-menos-reparte | R5 | El menos que reparte | Escribir la resta; el menos cae sobre el paréntesis y voltea los signos | medio |
 | [ ] | pc-fr-h06-denominador-comun | R6 | El denominador común | Construir el m. c. d. con fichas de factores y exponentes | medio |
 | [ ] | pc-fr-h07-traductores | R7 | Los dos traductores | Escribir la suma; barras de avance por hora que se mueven con x | difícil |
 | [ ] | pc-fr-h08-igual-distinto | R8 | ¿Igual o distinto? | A-B-C (la única) + el gato prueba con números | fácil |
@@ -94,3 +94,19 @@
   libreta de papel rayado con margen rojo y una línea por botón (≥ 52 px); la mala queda con
   ✗ y borde (no solo color). Tabla del gato con los tres valores.
 - **Retro:** propia por línea (3 por página) + típicos por página. **Puntaje:** medio, 25 FP × %.
+
+## h05 · El menos que reparte (spec)
+
+- **Ingenio:** predecir y revelar. Se escribe el resultado **antes** de ver el procedimiento.
+  Al comprobar (bien, o con el error típico), el segundo numerador entra entre paréntesis,
+  el menos rosa cae sobre él y cada ficha gira mostrando su signo nuevo. El gato pone x = 5
+  en la cuenta y en lo escrito. E-R4 es el típico de s2–s4. Respaldo: refutación e
+  hipercorrección (Butterfield y Metcalfe, 2001).
+- **Contexto (22):** «Teo junta presupuestos con el mismo denominador: se opera solo lo de
+  arriba. Unos se suman y otros se restan (cifras inventadas).» **Rol:** analista.
+  **Reto (7):** «Escribe el resultado en una sola fracción.»
+- **Visual:** portada con Teo entre la factura y la carpeta ilustradas; en juego, la mesa con
+  la cuenta en colores (numerador cian, denominador ámbar) y la revelación con fichas que
+  giran (borde punteado rosa = signo cambiado, no solo color).
+- **Ítems:** s1 suma (el denominador no se suma) · s2 E-R4 · s3 y s4 terminan en 1 y 2
+  (simplificar). **Puntaje:** medio, 25 FP × %.
