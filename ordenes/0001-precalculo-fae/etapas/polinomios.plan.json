@@ -9,7 +9,12 @@
       "ref": "claude/project-thread-728hsr@5b968cca"
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-10T02:10:33.075Z",
+      "texto": "Se reutilizan las bases B1–B7 del piloto #853 en T1–T3 (no se rehacen); Erwin decide en la integración si quedan como piezas propias o se funden. El cubo de un binomio entra en T3."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T02:10:30.749Z"
+  "actualizado": "2026-12-10T02:10:33.075Z"
 }
