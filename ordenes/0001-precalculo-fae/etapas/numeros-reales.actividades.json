@@ -41,8 +41,8 @@
     {
       "id": "h07",
       "titulo": "¿Qué proyecto recibe más?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-wcbssw@e0cc8541"
     },
     {
       "id": "h08",
@@ -82,5 +82,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T12:26:09.093Z"
+  "actualizado": "2026-12-10T12:28:10.893Z"
 }
