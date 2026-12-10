@@ -1,0 +1,63 @@
+# Factorización (Precálculo) · los Hacer de Gen — casillas
+
+> Etapa `factorizacion.actividades` de la orden `0001-precalculo-fae`.
+> Plan: `temas/precalculo/factorizacion/plan.md` (Noether, PR #853). Preparación:
+> `gen-hacer-preparacion.md` (errores F1-F15). **Se marca cada casilla al subir su
+> pieza**; el turno siguiente retoma en la primera sin marcar.
+> Nada visible a estudiantes: el paquete va en `estado: "preparacion"`.
+
+## Decisiones de Gen (reversibles, anotadas también en la orden)
+
+1. **El hilo de historia es el del plan:** el taller de baldosas de **Teo** (zorro
+   con gorra). El estudiante es su **inspector de obra**: revisa etiquetas, cuentas
+   y pisos antes de que se instalen. Gato con gafas = comprueba con números;
+   panda = balanza (F10). Mismos colores por papel (`sistema-visual.md` §4).
+2. **Puntaje con la escala de la casa** (`facil` 10, `medio` 25, `dificil` 50),
+   no el 15/20 sugerido en el §4 del plan.
+3. **A-B-C-D: solo h05** (1 de 12).
+4. **Paso 6 sin imágenes nuevas en este lote:** los objetos se toman de los
+   ilustrados de Gemini ya revisados (`public/gestion-proyectos/ilustrados/`:
+   banco de taller, patio, cinta métrica, libreta, bandeja…). Las baldosas x², x y 1
+   se dibujan a mano porque son un modelo con medidas exactas (la excepción del
+   paso 6) y van montadas sobre el patio ilustrado.
+5. **Teclado y revisor (issue #849, Erwin) aún no existen:** cada pieza que pide
+   escribir trae una versión mínima aislada (`piezas/comun/revisor.js` y botones de
+   símbolos), con la misma interfaz que pedí en #849, marcada para reemplazo.
+6. Las piezas con concepto que aún no está en `src/bases/mapa.js` (agrupación,
+   trinomio ac, estrategia, producto cero, fracciones) se piden a Erwin al integrar.
+
+## Casillas (una por Hacer del plan §4)
+
+| | Id | Idea | Nombre | Mecánica | Dific. |
+|---|---|---|---|---|---|
+| [x] | pc-fac-h01-producto-o-suma | F1 | ¿Producto o suma? | Clasificar etiquetas; el piso se arma con los factores | fácil |
+| [ ] | pc-fac-h02-factor-comun | F2 | Lo que se repite en todos | Escribir con ejemplos que se retiran | medio |
+| [ ] | pc-fac-h03-libreta-errores | F2 | La libreta del aprendiz | Encontrar el error (E-b, E-i, F2) y corregir | medio |
+| [ ] | pc-fac-h04-dos-grupos | F3 | Los dos grupos | Construir: agrupar y sacar el común | medio |
+| [ ] | pc-fac-h05-cual-patron | F4/F5 | ¿Qué patrón es? | A-B-C-D con revelado animado (la única) | medio |
+| [ ] | pc-fac-h06-piso-cuadrado | F5 | El piso cuadrado | Completar el piso (x+a)²: faltan las franjas 2ab | medio |
+| [ ] | pc-fac-h07-par-que-cuadra | F6 | El par que cuadra | Simulador: dos ruedas de divisores | medio |
+| [ ] | pc-fac-h08-metodo-ac | F7 | Método ac, de la mano a solo | Ejemplos que se retiran (4 pasos) | difícil |
+| [ ] | pc-fac-h09-hasta-el-fondo | F9 | Hasta el fondo | Microdesafíos encadenados | difícil |
+| [ ] | pc-fac-h10-producto-cero | F10 | La balanza en cero | Escribir soluciones; E-g, E-h | difícil |
+| [ ] | pc-fac-h11-se-cancela | F11 | ¿Se puede cancelar? | Tocar lo cancelable; E-f | difícil |
+| [ ] | pc-fac-h12-repaso-mezclado | F2–F11 | Repaso mezclado | Escribir, tipos mezclados | difícil |
+| [ ] | alinear | — | Pasada de alineación con los Aprender | (etapa `factorizacion.alinear`) | — |
+
+## h01 · ¿Producto o suma? (spec)
+
+- **Ingenio:** la diferencia entre forma factorizada y desarrollada es *qué se hace
+  de último*. Cuando el estudiante acierta un producto, el piso de baldosas se
+  arma con esos lados (factorizar = los lados del rectángulo); una suma deja las
+  baldosas sueltas. Respaldo: práctica de recuperación + señalización (Mayer).
+- **Contexto (24 palabras):** «Teo arma pisos con baldosas. Cada pedido llega con
+  una etiqueta: unas dicen los lados del piso; otras, solo cuántas baldosas sumar.»
+- **Rol:** «Eres el inspector del taller.»
+- **Reto (8):** «¿Esta etiqueta es un producto o una suma?»
+- **Visual:** banco de taller ilustrado + Teo (≥180 px) + etiqueta grande en el
+  centro + el piso sobre el patio ilustrado. Dos botones-carpeta grandes con
+  ícono distinto (× rectángulo / + baldosas sueltas): no depende del color.
+- **Ítems (orden fijo, de menos a más):** ver `piezas/h01-producto-o-suma.jsx`
+  (8 etiquetas, retro propia por ítem y por opción, ≤15 palabras).
+- **Puntaje:** fácil, 10 FP × % de aciertos al primer intento. Un fallo exige
+  elegir la buena antes de seguir (la retro se lee) y avisa `onFallo`.

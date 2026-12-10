@@ -1,0 +1,35 @@
+{
+  "materia": "precalculo",
+  "tema": "factorizacion",
+  "estado": "preparacion",
+  "subtemas": [
+    { "id": "que-es-factorizar", "nombre": "Qué es factorizar" }
+  ],
+  "piezas": [
+    {
+      "id": "pc-fac-h01-producto-o-suma",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Producto o suma?",
+      "concepto": "precalculo/factorizar",
+      "subtema": "que-es-factorizar",
+      "orden": 1,
+      "bases": ["precalculo/expresiones-equivalentes", "precalculo/distributiva"],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h01-producto-o-suma.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "e1": "(x+2)(x+3): producto de dos binomios",
+        "e2": "x²+5x+6: suma (forma desarrollada)",
+        "e3": "3(x+1): número por binomio",
+        "e4": "3x+3: suma de dos términos",
+        "e5": "x(x+4): x por binomio",
+        "e6": "x²+4x: suma de dos términos",
+        "e7": "x(x+1)+2(x+1): suma de productos (la trampa)",
+        "e8": "(x+1)²: potencia de un binomio = producto"
+      }
+    }
+  ]
+}
