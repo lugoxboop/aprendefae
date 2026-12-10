@@ -48,7 +48,7 @@
 | [x] | pc-ec-h05-soluciones-perdidas | Q6–Q7 | Las soluciones perdidas | Tocar la línea mala (E-Q4, E-Q5, E-Q6) y escribir todas las soluciones | medio |
 | [x] | pc-ec-h06-esquina-que-falta | Q8–Q9 | La esquina que falta | Completar el cuadrado con el modelo de área; luego la fórmula | medio |
 | [x] | pc-ec-h07-cuantas-soluciones | Q10 | ¿Cuántas soluciones? | Escribir el discriminante, decidir y ver la parábola | fácil |
-| [ ] | pc-ec-h08-elige-metodo | Q11 | Elige el método | Elegir método y resolver, mezclado | difícil |
+| [x] | pc-ec-h08-elige-metodo | Q11 | Elige el método | Elegir método y resolver, mezclado | difícil |
 | [ ] | pc-ec-h09-sirve-solucion | Q12 | ¿Sirve esa solución? | Tocar las soluciones que se descartan; el gato prueba | medio |
 | [ ] | pc-ec-h10-plantea-resuelve | Q13 | Plantea y resuelve | Armar la ecuación con fichas y responder en el contexto | difícil |
 | [ ] | pc-ec-h11-repaso-salon | T4–T6 | Repaso del salón | Escribir las soluciones, tipos mezclados | medio |
@@ -170,3 +170,18 @@
   Teo con la ecuación, las fichas a/b/c y la pizarra ilustrada con la parábola (≈ 340 px).
 - **Retro:** típicos de signo en −4ac por ítem; por opción, según D. **Puntaje:** fácil,
   10 FP × % (cuentan los dos pasos). Sirve para la sala y el caso del día.
+
+## h08 · Elige el método (spec)
+
+- **Ingenio:** seis cuadráticas mezcladas (orden aleatorio, M3). En el tablero de corcho de
+  Teo (ilustrado, como marco) hay cuatro fichas clavadas: Factorizar, Raíz cuadrada, Completar
+  el cuadrado, Fórmula, cada una con su «cuándo» (la pista del diagrama de Q11). Se elige una;
+  la hoja muestra el **primer paso de ese método** (todos funcionan) y la retro dice si era el
+  atajo y por qué; la ficha elegida queda con borde (sólido = atajo, punteado = largo) y el
+  atajo se señala. Luego se escriben todas las soluciones. e3 y e6 tienen dos atajos válidos.
+  Respaldo: Rohrer y Taylor (2007); Rittle-Johnson y Star (2007).
+- **Contexto (28):** «Es la víspera de la cumbre y llegan seis ecuaciones con x², mezcladas.
+  Teo tiene cuatro métodos en su tablero. Todos sirven, pero uno suele ser más corto.»
+  **Rol:** analista. **Reto (9):** «Elige el método más corto y halla todos los x.»
+- **Retro:** por ítem y método (24) + falta/típicos. **Puntaje:** difícil, 50 FP × % (cuenta si
+  el método es un atajo y las soluciones salen al primer intento; el método queda en el detalle).

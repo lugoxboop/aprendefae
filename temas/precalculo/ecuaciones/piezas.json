@@ -199,6 +199,34 @@
         "d4": "2x² + 3x + 4 = 0 → D = −23, ninguna",
         "d5": "−x² + 4x − 1 = 0 → D = 12, dos (a negativo)"
       }
+    },
+    {
+      "id": "pc-ec-h08-elige-metodo",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Elige el método",
+      "concepto": "precalculo/elegir-metodo-cuadratica",
+      "subtema": "cuadraticas",
+      "orden": 8,
+      "bases": [
+        "precalculo/producto-cero",
+        "precalculo/completar-cuadrado",
+        "precalculo/formula-cuadratica",
+        "precalculo/factorizar"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h08-elige-metodo.jsx",
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "e1": "(x − 3)² = 25 → raíz: 8 y −2",
+        "e2": "x² − 7x + 12 = 0 → factorizar: 3 y 4",
+        "e3": "x² + 8x = 20 → completar o factorizar: 2 y −10",
+        "e4": "6x² − x − 2 = 0 → fórmula: 2/3 y −1/2",
+        "e5": "x² = 5x → factorizar: 0 y 5",
+        "e6": "4x² = 9 → raíz o factorizar: 3/2 y −3/2"
+      }
     }
   ]
 }
