@@ -159,6 +159,32 @@
         "d4": "inversa (gemela de d3): 3 traductores 10 días; 5 → 6 días",
         "d5": "inversa: 60 km/h 4 h; 80 km/h → 3 h"
       }
+    },
+    {
+      "id": "pc-pr-h05-libreta-proporciones",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "La libreta de las proporciones",
+      "concepto": "precalculo/regla-de-tres-directa",
+      "subtema": "regla-de-tres",
+      "orden": 5,
+      "bases": [
+        "precalculo/proporcion",
+        "precalculo/regla-de-tres-inversa",
+        "precalculo/proporcionalidad-inversa"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h05-libreta-proporciones.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "p1": "E-P2 aditivo: 2 mesas 6 delegados, 5 mesas → 15 (libreta 9)",
+        "p2": "E-P4: 8 delegados 15 días, 12 → 10 días (libreta 22,5 como directa)",
+        "p3": "E-P5 cruzado: 4 maletas 60 kg, 10 → 150 kg (libreta 4·10÷60)",
+        "p4": "sin error: 3 noches 450 mil, 5 → 750 mil",
+        "p5": "E-P4 escondido: dice inversa y calcula directa; 6 técnicos 4 h, 8 → 3 h"
+      }
     }
   ]
 }
