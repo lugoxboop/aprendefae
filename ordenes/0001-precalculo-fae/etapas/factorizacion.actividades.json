@@ -75,7 +75,12 @@
       "ref": null
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-10T04:11:00.484Z",
+      "texto": "Hilo: taller de baldosas de Teo, el estudiante es inspector. FP con la escala de la casa (10/25/50). Solo h05 con A-B-C-D. Paso 6 con ilustrados de Gemini ya revisados; baldosas a mano (modelo exacto). Teclado/revisor mínimos propios hasta #849. Paquete en piezas.json de temas/precalculo/factorizacion (rama de PR #850); plan.md vive en #853."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T04:10:53.297Z"
+  "actualizado": "2026-12-10T04:11:00.484Z"
 }
