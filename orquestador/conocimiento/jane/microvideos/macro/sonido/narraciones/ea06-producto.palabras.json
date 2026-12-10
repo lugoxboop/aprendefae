@@ -1,0 +1,835 @@
+{
+ "texto": "X al cuadrado por X al cubo. Casi todos dicen X a la sexta. Pruébalo con X igual a dos. Cuatro por ocho, 32, pero dos a la sexta es 64. No cuadra. Entonces, mira qué dice el exponente. ¿Cuántas veces se multiplica la base? X al cuadrado es X por X. X al cubo, X por X por X. Juntas los dos productos. ¿Cuántas X quedan multiplicándose? ¿Cinco o seis? Cinco. Los exponentes se suman porque cuentas factores, no porque los multipliques. X a la quinta. Con X igual a dos, 32. Ahora sí cuadra. Eso es una ley de los exponentes. Al multiplicar potencias de la misma base, sumas los exponentes y al dividir, los factores se cancelan de a pares. X a la sexta entre X al cuadrado deja X a la cuarta. Ojo, la base no se toca. Dos al cubo por dos a la cuarta es dos a la séptima, no cuatro a la séptima. Ahora te toca. Encuentra el error.",
+ "palabras": [
+  {
+   "w": "X",
+   "ini": 0.24,
+   "fin": 0.46
+  },
+  {
+   "w": "al",
+   "ini": 0.52,
+   "fin": 0.6
+  },
+  {
+   "w": "cuadrado",
+   "ini": 0.66,
+   "fin": 1.16
+  },
+  {
+   "w": "por",
+   "ini": 1.38,
+   "fin": 1.52
+  },
+  {
+   "w": "X",
+   "ini": 1.68,
+   "fin": 1.88
+  },
+  {
+   "w": "al",
+   "ini": 1.94,
+   "fin": 2.02
+  },
+  {
+   "w": "cubo.",
+   "ini": 2.12,
+   "fin": 2.4
+  },
+  {
+   "w": "Casi",
+   "ini": 3.06,
+   "fin": 3.28
+  },
+  {
+   "w": "todos",
+   "ini": 3.36,
+   "fin": 3.66
+  },
+  {
+   "w": "dicen",
+   "ini": 3.7,
+   "fin": 4.1
+  },
+  {
+   "w": "X",
+   "ini": 4.6,
+   "fin": 4.9
+  },
+  {
+   "w": "a",
+   "ini": 4.94,
+   "fin": 4.98
+  },
+  {
+   "w": "la",
+   "ini": 5.04,
+   "fin": 5.08
+  },
+  {
+   "w": "sexta.",
+   "ini": 5.18,
+   "fin": 5.58
+  },
+  {
+   "w": "Pruébalo",
+   "ini": 6.54,
+   "fin": 7
+  },
+  {
+   "w": "con",
+   "ini": 7.22,
+   "fin": 7.48
+  },
+  {
+   "w": "X",
+   "ini": 7.6,
+   "fin": 7.94
+  },
+  {
+   "w": "igual",
+   "ini": 8.08,
+   "fin": 8.34
+  },
+  {
+   "w": "a",
+   "ini": 8.36,
+   "fin": 8.4
+  },
+  {
+   "w": "dos.",
+   "ini": 8.44,
+   "fin": 8.76
+  },
+  {
+   "w": "Cuatro",
+   "ini": 9.7,
+   "fin": 10.04
+  },
+  {
+   "w": "por",
+   "ini": 10.16,
+   "fin": 10.3
+  },
+  {
+   "w": "ocho,",
+   "ini": 10.36,
+   "fin": 10.62
+  },
+  {
+   "w": "32,",
+   "ini": 10.76,
+   "fin": 11.48
+  },
+  {
+   "w": "pero",
+   "ini": 12.02,
+   "fin": 12.26
+  },
+  {
+   "w": "dos",
+   "ini": 12.46,
+   "fin": 12.64
+  },
+  {
+   "w": "a",
+   "ini": 12.68,
+   "fin": 12.72
+  },
+  {
+   "w": "la",
+   "ini": 12.78,
+   "fin": 12.82
+  },
+  {
+   "w": "sexta",
+   "ini": 12.92,
+   "fin": 13.3
+  },
+  {
+   "w": "es",
+   "ini": 13.52,
+   "fin": 13.7
+  },
+  {
+   "w": "64.",
+   "ini": 14.18,
+   "fin": 14.84
+  },
+  {
+   "w": "No",
+   "ini": 15.38,
+   "fin": 15.46
+  },
+  {
+   "w": "cuadra.",
+   "ini": 15.56,
+   "fin": 15.9
+  },
+  {
+   "w": "Entonces,",
+   "ini": 16.5,
+   "fin": 17.08
+  },
+  {
+   "w": "mira",
+   "ini": 17.32,
+   "fin": 17.54
+  },
+  {
+   "w": "qué",
+   "ini": 17.62,
+   "fin": 17.72
+  },
+  {
+   "w": "dice",
+   "ini": 17.76,
+   "fin": 18
+  },
+  {
+   "w": "el",
+   "ini": 18.04,
+   "fin": 18.1
+  },
+  {
+   "w": "exponente.",
+   "ini": 18.14,
+   "fin": 18.76
+  },
+  {
+   "w": "¿Cuántas",
+   "ini": 19.48,
+   "fin": 19.88
+  },
+  {
+   "w": "veces",
+   "ini": 19.96,
+   "fin": 20.3
+  },
+  {
+   "w": "se",
+   "ini": 20.44,
+   "fin": 20.52
+  },
+  {
+   "w": "multiplica",
+   "ini": 20.58,
+   "fin": 21.12
+  },
+  {
+   "w": "la",
+   "ini": 21.18,
+   "fin": 21.24
+  },
+  {
+   "w": "base?",
+   "ini": 21.28,
+   "fin": 21.6
+  },
+  {
+   "w": "X",
+   "ini": 22.58,
+   "fin": 22.72
+  },
+  {
+   "w": "al",
+   "ini": 22.76,
+   "fin": 22.86
+  },
+  {
+   "w": "cuadrado",
+   "ini": 22.9,
+   "fin": 23.32
+  },
+  {
+   "w": "es",
+   "ini": 23.62,
+   "fin": 23.86
+  },
+  {
+   "w": "X",
+   "ini": 23.96,
+   "fin": 24.28
+  },
+  {
+   "w": "por",
+   "ini": 24.38,
+   "fin": 24.5
+  },
+  {
+   "w": "X.",
+   "ini": 24.68,
+   "fin": 24.94
+  },
+  {
+   "w": "X",
+   "ini": 25.7,
+   "fin": 25.96
+  },
+  {
+   "w": "al",
+   "ini": 26,
+   "fin": 26.1
+  },
+  {
+   "w": "cubo,",
+   "ini": 26.16,
+   "fin": 26.4
+  },
+  {
+   "w": "X",
+   "ini": 27.06,
+   "fin": 27.36
+  },
+  {
+   "w": "por",
+   "ini": 27.5,
+   "fin": 27.62
+  },
+  {
+   "w": "X",
+   "ini": 27.72,
+   "fin": 28.04
+  },
+  {
+   "w": "por",
+   "ini": 28.14,
+   "fin": 28.26
+  },
+  {
+   "w": "X.",
+   "ini": 28.36,
+   "fin": 28.7
+  },
+  {
+   "w": "Juntas",
+   "ini": 29.52,
+   "fin": 29.94
+  },
+  {
+   "w": "los",
+   "ini": 30.04,
+   "fin": 30.18
+  },
+  {
+   "w": "dos",
+   "ini": 30.24,
+   "fin": 30.36
+  },
+  {
+   "w": "productos.",
+   "ini": 30.44,
+   "fin": 31
+  },
+  {
+   "w": "¿Cuántas",
+   "ini": 31.68,
+   "fin": 32.02
+  },
+  {
+   "w": "X",
+   "ini": 32.04,
+   "fin": 32.36
+  },
+  {
+   "w": "quedan",
+   "ini": 32.4,
+   "fin": 32.64
+  },
+  {
+   "w": "multiplicándose?",
+   "ini": 32.7,
+   "fin": 33.54
+  },
+  {
+   "w": "¿Cinco",
+   "ini": 34.14,
+   "fin": 34.54
+  },
+  {
+   "w": "o",
+   "ini": 34.9,
+   "fin": 34.94
+  },
+  {
+   "w": "seis?",
+   "ini": 35.04,
+   "fin": 35.4
+  },
+  {
+   "w": "Cinco.",
+   "ini": 36.22,
+   "fin": 36.6
+  },
+  {
+   "w": "Los",
+   "ini": 37.22,
+   "fin": 37.36
+  },
+  {
+   "w": "exponentes",
+   "ini": 37.42,
+   "fin": 38.08
+  },
+  {
+   "w": "se",
+   "ini": 38.12,
+   "fin": 38.2
+  },
+  {
+   "w": "suman",
+   "ini": 38.3,
+   "fin": 38.66
+  },
+  {
+   "w": "porque",
+   "ini": 38.86,
+   "fin": 39.12
+  },
+  {
+   "w": "cuentas",
+   "ini": 39.16,
+   "fin": 39.52
+  },
+  {
+   "w": "factores,",
+   "ini": 39.58,
+   "fin": 40.06
+  },
+  {
+   "w": "no",
+   "ini": 40.66,
+   "fin": 40.76
+  },
+  {
+   "w": "porque",
+   "ini": 40.84,
+   "fin": 41.08
+  },
+  {
+   "w": "los",
+   "ini": 41.12,
+   "fin": 41.22
+  },
+  {
+   "w": "multipliques.",
+   "ini": 41.28,
+   "fin": 41.98
+  },
+  {
+   "w": "X",
+   "ini": 42.86,
+   "fin": 43.26
+  },
+  {
+   "w": "a",
+   "ini": 43.4,
+   "fin": 43.44
+  },
+  {
+   "w": "la",
+   "ini": 43.48,
+   "fin": 43.54
+  },
+  {
+   "w": "quinta.",
+   "ini": 43.62,
+   "fin": 43.98
+  },
+  {
+   "w": "Con",
+   "ini": 44.66,
+   "fin": 44.78
+  },
+  {
+   "w": "X",
+   "ini": 44.92,
+   "fin": 45.1
+  },
+  {
+   "w": "igual",
+   "ini": 45.16,
+   "fin": 45.38
+  },
+  {
+   "w": "a",
+   "ini": 45.4,
+   "fin": 45.44
+  },
+  {
+   "w": "dos,",
+   "ini": 45.5,
+   "fin": 45.72
+  },
+  {
+   "w": "32.",
+   "ini": 46.16,
+   "fin": 46.86
+  },
+  {
+   "w": "Ahora",
+   "ini": 47.62,
+   "fin": 47.98
+  },
+  {
+   "w": "sí",
+   "ini": 48.16,
+   "fin": 48.28
+  },
+  {
+   "w": "cuadra.",
+   "ini": 48.38,
+   "fin": 48.76
+  },
+  {
+   "w": "Eso",
+   "ini": 49.5,
+   "fin": 49.66
+  },
+  {
+   "w": "es",
+   "ini": 49.68,
+   "fin": 49.78
+  },
+  {
+   "w": "una",
+   "ini": 49.84,
+   "fin": 49.98
+  },
+  {
+   "w": "ley",
+   "ini": 50.08,
+   "fin": 50.26
+  },
+  {
+   "w": "de",
+   "ini": 50.3,
+   "fin": 50.36
+  },
+  {
+   "w": "los",
+   "ini": 50.4,
+   "fin": 50.52
+  },
+  {
+   "w": "exponentes.",
+   "ini": 50.58,
+   "fin": 51.28
+  },
+  {
+   "w": "Al",
+   "ini": 51.86,
+   "fin": 51.94
+  },
+  {
+   "w": "multiplicar",
+   "ini": 51.98,
+   "fin": 52.48
+  },
+  {
+   "w": "potencias",
+   "ini": 52.56,
+   "fin": 53.16
+  },
+  {
+   "w": "de",
+   "ini": 53.2,
+   "fin": 53.26
+  },
+  {
+   "w": "la",
+   "ini": 53.3,
+   "fin": 53.34
+  },
+  {
+   "w": "misma",
+   "ini": 53.4,
+   "fin": 53.7
+  },
+  {
+   "w": "base,",
+   "ini": 53.74,
+   "fin": 54.02
+  },
+  {
+   "w": "sumas",
+   "ini": 54.54,
+   "fin": 54.92
+  },
+  {
+   "w": "los",
+   "ini": 55,
+   "fin": 55.14
+  },
+  {
+   "w": "exponentes",
+   "ini": 55.2,
+   "fin": 55.92
+  },
+  {
+   "w": "y",
+   "ini": 56.54,
+   "fin": 56.58
+  },
+  {
+   "w": "al",
+   "ini": 56.64,
+   "fin": 56.72
+  },
+  {
+   "w": "dividir,",
+   "ini": 56.76,
+   "fin": 57.14
+  },
+  {
+   "w": "los",
+   "ini": 57.54,
+   "fin": 57.66
+  },
+  {
+   "w": "factores",
+   "ini": 57.74,
+   "fin": 58.12
+  },
+  {
+   "w": "se",
+   "ini": 58.16,
+   "fin": 58.22
+  },
+  {
+   "w": "cancelan",
+   "ini": 58.3,
+   "fin": 58.78
+  },
+  {
+   "w": "de",
+   "ini": 58.8,
+   "fin": 58.86
+  },
+  {
+   "w": "a",
+   "ini": 58.88,
+   "fin": 58.92
+  },
+  {
+   "w": "pares.",
+   "ini": 59,
+   "fin": 59.38
+  },
+  {
+   "w": "X",
+   "ini": 59.98,
+   "fin": 60.28
+  },
+  {
+   "w": "a",
+   "ini": 60.32,
+   "fin": 60.36
+  },
+  {
+   "w": "la",
+   "ini": 60.4,
+   "fin": 60.46
+  },
+  {
+   "w": "sexta",
+   "ini": 60.56,
+   "fin": 60.96
+  },
+  {
+   "w": "entre",
+   "ini": 61.16,
+   "fin": 61.46
+  },
+  {
+   "w": "X",
+   "ini": 61.48,
+   "fin": 61.78
+  },
+  {
+   "w": "al",
+   "ini": 61.82,
+   "fin": 61.9
+  },
+  {
+   "w": "cuadrado",
+   "ini": 61.96,
+   "fin": 62.36
+  },
+  {
+   "w": "deja",
+   "ini": 62.78,
+   "fin": 63.1
+  },
+  {
+   "w": "X",
+   "ini": 63.38,
+   "fin": 63.76
+  },
+  {
+   "w": "a",
+   "ini": 63.8,
+   "fin": 63.84
+  },
+  {
+   "w": "la",
+   "ini": 63.88,
+   "fin": 63.96
+  },
+  {
+   "w": "cuarta.",
+   "ini": 64.04,
+   "fin": 64.42
+  },
+  {
+   "w": "Ojo,",
+   "ini": 65.34,
+   "fin": 65.56
+  },
+  {
+   "w": "la",
+   "ini": 66.04,
+   "fin": 66.12
+  },
+  {
+   "w": "base",
+   "ini": 66.18,
+   "fin": 66.52
+  },
+  {
+   "w": "no",
+   "ini": 66.68,
+   "fin": 66.78
+  },
+  {
+   "w": "se",
+   "ini": 66.88,
+   "fin": 66.98
+  },
+  {
+   "w": "toca.",
+   "ini": 67.06,
+   "fin": 67.36
+  },
+  {
+   "w": "Dos",
+   "ini": 68.3,
+   "fin": 68.46
+  },
+  {
+   "w": "al",
+   "ini": 68.5,
+   "fin": 68.6
+  },
+  {
+   "w": "cubo",
+   "ini": 68.68,
+   "fin": 68.96
+  },
+  {
+   "w": "por",
+   "ini": 69.1,
+   "fin": 69.24
+  },
+  {
+   "w": "dos",
+   "ini": 69.3,
+   "fin": 69.46
+  },
+  {
+   "w": "a",
+   "ini": 69.5,
+   "fin": 69.54
+  },
+  {
+   "w": "la",
+   "ini": 69.58,
+   "fin": 69.64
+  },
+  {
+   "w": "cuarta",
+   "ini": 69.7,
+   "fin": 70.06
+  },
+  {
+   "w": "es",
+   "ini": 70.42,
+   "fin": 70.6
+  },
+  {
+   "w": "dos",
+   "ini": 70.96,
+   "fin": 71.2
+  },
+  {
+   "w": "a",
+   "ini": 71.34,
+   "fin": 71.38
+  },
+  {
+   "w": "la",
+   "ini": 71.44,
+   "fin": 71.5
+  },
+  {
+   "w": "séptima,",
+   "ini": 71.6,
+   "fin": 72.04
+  },
+  {
+   "w": "no",
+   "ini": 72.68,
+   "fin": 72.8
+  },
+  {
+   "w": "cuatro",
+   "ini": 72.92,
+   "fin": 73.26
+  },
+  {
+   "w": "a",
+   "ini": 73.3,
+   "fin": 73.34
+  },
+  {
+   "w": "la",
+   "ini": 73.38,
+   "fin": 73.44
+  },
+  {
+   "w": "séptima.",
+   "ini": 73.52,
+   "fin": 73.96
+  },
+  {
+   "w": "Ahora",
+   "ini": 74.76,
+   "fin": 75.04
+  },
+  {
+   "w": "te",
+   "ini": 75.1,
+   "fin": 75.18
+  },
+  {
+   "w": "toca.",
+   "ini": 75.26,
+   "fin": 75.54
+  },
+  {
+   "w": "Encuentra",
+   "ini": 76,
+   "fin": 76.5
+  },
+  {
+   "w": "el",
+   "ini": 76.54,
+   "fin": 76.6
+  },
+  {
+   "w": "error.",
+   "ini": 76.66,
+   "fin": 76.92
+  }
+ ]
+}

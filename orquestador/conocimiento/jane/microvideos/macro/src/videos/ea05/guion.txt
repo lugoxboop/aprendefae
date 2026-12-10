@@ -1,0 +1,23 @@
+Un signo menos delante de un paréntesis. Casi todos lo dejan a medias.
+
+Cinco equis cuadrado, más dos equis, menos cuatro. Y le restas: equis cuadrado, menos tres equis, más dos.
+
+¿Ese menos le cambia el signo solo a equis cuadrado, o a los tres términos?
+
+A los tres. Restar es sumar el opuesto, y el opuesto de un polinomio es el opuesto de cada término.
+
+El menos entra al paréntesis: menos equis cuadrado, más tres equis, menos dos.
+
+Ahora juntas los términos semejantes. Cinco equis cuadrado menos equis cuadrado: cuatro equis cuadrado.
+
+Dos equis más tres equis: cinco equis. Menos cuatro menos dos: menos seis.
+
+Resultado: cuatro equis cuadrado, más cinco equis, menos seis.
+
+Compruébalo con equis igual a uno: la resta original da tres, y el resultado también da tres.
+
+El error de siempre cambia solo el primer signo. Sale cuatro equis cuadrado, menos equis, menos dos. Con equis igual a uno da uno, no tres.
+
+La señal: el menos llega a cada término del paréntesis, no solo al primero.
+
+Ahora te toca: resta los presupuestos.

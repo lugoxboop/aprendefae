@@ -1008,3 +1008,15 @@
 - Transcripción nr12f-irracionales: 144 palabras.
 - Narración nr04-jerarquia: lista con eleven_v3 (864 caracteres).
 - Transcripción nr04-jerarquia: 147 palabras.
+
+## 2026-12-10T12:11:43.310Z
+- Cupo: plan creator, 118764 de 122261 créditos usados.
+- Narración ea05-restar: lista con eleven_v3 (1034 caracteres).
+- Transcripción ea05-restar: 155 palabras.
+- Narración ea06-producto: lista con eleven_v3 (941 caracteres).
+- Transcripción ea06-producto: 166 palabras.
+
+## 2026-12-10T12:34:54.455Z
+- Cupo: plan creator, 119684 de 122261 créditos usados.
+- Narración ea06-producto-v2: lista con eleven_v3 (945 caracteres).
+- Transcripción ea06-producto-v2: 168 palabras.
