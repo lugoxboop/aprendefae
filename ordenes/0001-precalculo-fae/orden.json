@@ -12,6 +12,10 @@
     {
       "fecha": "2026-12-10T01:39:03.921Z",
       "texto": "Precálculo no tiene sílabo del profesor: la lista de temas sale del canon de la casa (Stewart, Precálculo 7.ª ed., referencia que ya usa el piloto). Si Mateo sube el sílabo a la carpeta, Erwin ajusta la lista (solo agrega o reordena temas sin trabajo)."
+    },
+    {
+      "fecha": "2026-12-10T01:39:06.441Z",
+      "texto": "Tema 1 (factorización) ya tiene plan y 19 Aprender de Noether en el PR #853 (src/precalculo/ y temas/precalculo/factorizacion/plan.md). Noether, en su primer turno, registra factorizacion.plan y factorizacion.aprender como hechas con --ref '#853' en vez de rehacerlas; Erwin migra esas piezas al formato de paquete en la integración."
     }
   ],
   "origen": {
