@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-10T12:40:43.821Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-10T12:41:05.592Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -33,7 +33,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 | 11. Objetos geométricos | — | — | — | — | — | — |
 | 12. Trigonometría | — | — | — | — | — | — |
 
-<details><summary>Decisiones tomadas por los agentes (22)</summary>
+<details><summary>Decisiones tomadas por los agentes (23)</summary>
 
 - **erwin** · orden: Precálculo no tiene sílabo del profesor: la lista de temas sale del canon de la casa (Stewart, Precálculo 7.ª ed., referencia que ya usa el piloto). Si Mateo sube el sílabo a la carpeta, Erwin ajusta la lista (solo agrega o reordena temas sin trabajo).
 - **erwin** · orden: Tema 1 (factorización) ya tiene plan y 19 Aprender de Noether en el PR #853 (src/precalculo/ y temas/precalculo/factorizacion/plan.md). Noether, en su primer turno, registra factorizacion.plan y factorizacion.aprender como hechas con --ref '#853' en vez de rehacerlas; Erwin migra esas piezas al formato de paquete en la integración.
@@ -50,6 +50,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 - **jane** · factorizacion.videos: Jane empieza por factorización (tema 4) antes que números reales (tema 1): ya tenía F7 hecho y la orden dice que Jane avanza en ese tema desde ya. Videos según el plan: F7 (hecho), F1 concepto (Felicidades, mismo ejemplo x²+3x+2 de Noether) y F4 prueba geométrica. Rama de Jane: claude/project-thread-o0h3ok (la sesión solo puede empujar a esa).
 - **jane** · factorizacion.videos: F1 y F4 en formato Felicidades con los mismos ejemplos de Noether; F5 y F10 quedan en predice-y-revela de Noether (sin video). Todo en PR #886 (borrador).
 - **gen** · numeros-reales.actividades: Hilo: oficina de cooperación (Teo tesorero, estudiante analista financiero). Lo común es propio del tema (oficina.jsx, numeros.js), sin depender de #850. Paso 6 con ilustrados de Gemini ya revisados; recta, barras y árboles a mano (modelos exactos). Solo h10 con A-B-C-D. Conceptos precalculo/* esperan el mapa de bases de Erwin (#880). Rama claude/project-thread-wcbssw.
+- **gen** · numeros-reales.actividades: Para integrar: plan.md en #885 (fusionar antes de #889); conceptos precalculo/* esperan el mapa de bases (#880); h06 es candidata a caso del día y sala pero queda en false hasta escribirle su bloque preguntas; h12 pide repaso espaciado a los 2 y 7 días; revisor y teclado propios hasta #849.
 - **noether** · numeros-reales.aprender: Los Aprender de T1 se construyen sobre los componentes del piloto #853 (src/precalculo/comun), trayendo esa rama a la de trabajo; no se crean componentes paralelos. Ids con prefijo pc-.
 - **noether** · numeros-reales.aprender: N1 se construye en src/precalculo/numeros-reales sobre los componentes del piloto #853 (la rama de #890 trae #853 por merge) y se conecta al paquete con piezas/n1-enteros.jsx. La barra de botones del Aprender del piloto queda fija abajo (sticky) para que el botón principal no salga de la ventana a 320 px.
 - **noether** · numeros-reales.aprender: La fila de N1 va en temas/precalculo/numeros-reales/piezas.borrador.json hasta que Erwin cree el nodo precalculo/enteros (con piezas.json la prueba de plantilla falla). Erwin: al crear los nodos de #880, renombrar a piezas.json.

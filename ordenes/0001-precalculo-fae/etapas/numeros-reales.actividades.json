@@ -79,8 +79,12 @@
     {
       "fecha": "2026-12-10T12:12:01.636Z",
       "texto": "Hilo: oficina de cooperación (Teo tesorero, estudiante analista financiero). Lo común es propio del tema (oficina.jsx, numeros.js), sin depender de #850. Paso 6 con ilustrados de Gemini ya revisados; recta, barras y árboles a mano (modelos exactos). Solo h10 con A-B-C-D. Conceptos precalculo/* esperan el mapa de bases de Erwin (#880). Rama claude/project-thread-wcbssw."
+    },
+    {
+      "fecha": "2026-12-10T12:41:05.590Z",
+      "texto": "Para integrar: plan.md en #885 (fusionar antes de #889); conceptos precalculo/* esperan el mapa de bases (#880); h06 es candidata a caso del día y sala pero queda en false hasta escribirle su bloque preguntas; h12 pide repaso espaciado a los 2 y 7 días; revisor y teclado propios hasta #849."
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T12:40:43.820Z"
+  "actualizado": "2026-12-10T12:41:05.590Z"
 }
