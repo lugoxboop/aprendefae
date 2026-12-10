@@ -234,6 +234,32 @@
         "d1": "¾ ÷ 1/8 = 6 (cuántas caben)",
         "d2": "2 ÷ 2/5 = 5"
       }
+    },
+    {
+      "id": "pc-num-h09-combinada",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "La operación del informe",
+      "concepto": "precalculo/fracciones-combinadas",
+      "subtema": "fracciones-combinadas",
+      "orden": 9,
+      "bases": [
+        "precalculo/jerarquia-operaciones",
+        "precalculo/suma-fracciones",
+        "precalculo/producto-fracciones"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h09-combinada.jsx",
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "c1": "(½ + ⅓) · 6/5 = 1: falta el último paso",
+        "c2": "2/3 − ¼ ÷ 3/8 = 0: faltan dos pasos",
+        "c3": "(3 + 6)/3 = 3: no tachar en una suma (E-N9)",
+        "c4": "(½)/(¾) = 2/3: fracción de fracciones, solo",
+        "c5": "1 − (½)² · 4/3 = 2/3, solo"
+      }
     }
   ]
 }

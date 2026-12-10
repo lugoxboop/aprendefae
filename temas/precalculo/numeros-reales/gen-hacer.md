@@ -39,7 +39,7 @@
 | [x] | pc-num-h06-cumbre | N7 | La cumbre y las reuniones | Decidir M. C. D. o m. c. m. y escribir el número | medio |
 | [x] | pc-num-h07-cual-mayor | N8 | ¿Qué proyecto recibe más? | Comparar fracciones; las barras se llenan | fácil |
 | [x] | pc-num-h08-reparto | N9–N10 | El reparto del pasante | Predecir ½+⅓, revelar con barras, operar | medio |
-| [ ] | pc-num-h09-combinada | N11 | La operación del informe | Ejemplos que se retiran (pasos con fracciones) | difícil |
+| [x] | pc-num-h09-combinada | N11 | La operación del informe | Ejemplos que se retiran (pasos con fracciones) | difícil |
 | [ ] | pc-num-h10-conjunto | N12–N13 | ¿En qué conjunto cae? | A-B-C-D; el número cae en su anillo (la única) | fácil |
 | [ ] | pc-num-h11-sello | N14 | El sello de las reglas | Sellar «vale / no vale»; el gato comprueba | medio |
 | [ ] | pc-num-h12-repaso | N1–N14 | Repaso del informe anual | Escribir, tipos mezclados (Saber Pro) | medio |
@@ -192,3 +192,19 @@
   2÷2/5 = 5. Retro propia por error típico (sumar arriba y abajo, sumar en vez de
   multiplicar, invertir la primera, multiplicar en vez de dividir).
 - **Puntaje:** medio, 25 FP × % de cuentas al primer intento (a1 exige además «No cuadra»).
+
+## h09 · La operación del informe (spec)
+
+- **Ingenio:** ejemplos que se retiran (M4; Renkl y Atkinson, 2003). En la hoja del
+  informe Teo deja cada vez menos pasos hechos: c1 solo falta el último; c2 faltan dos;
+  c3 todos los valores con los pasos marcados; c4 y c5, solo. Cada recuadro trae su
+  «Regla» antes de escribir (autoexplicación). Se exige el resultado simplificado.
+- **Contexto (20):** «El informe trae cinco operaciones con fracciones. Teo resolvió
+  parte de cada una; cada vez deja menos pasos hechos.» **Rol:** analista.
+- **Reto (4):** «Completa los pasos que faltan.» · En juego (7): «¿Qué valor va en el recuadro?»
+- **Visual:** Teo y la carpeta de argollas ilustrada; hoja de cuaderno con margen
+  rojo, el recuadro punteado y los valores ya puestos en verde con negrilla.
+- **Ítems:** (½+⅓)·6/5 = 1 · 2/3 − ¼÷3/8 = 0 · (3+6)/3 = 3 (E-N9) · (½)/(¾) = 2/3 ·
+  1 − (½)²·4/3 = 2/3. Retro propia por error típico (restar antes de dividir, tachar
+  en una suma, invertir la de arriba).
+- **Puntaje:** difícil, 50 FP × % de operaciones con todos sus recuadros al primer intento.
