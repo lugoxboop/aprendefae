@@ -9,7 +9,12 @@
       "ref": "claude/project-thread-728hsr@6bdf2a75"
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-10T02:12:35.613Z",
+      "texto": "Despejar fórmulas y ecuaciones con fracciones algebraicas entran (Stewart §1.5); radicales y valor absoluto no (el sílabo no los nombra). B0 y F10 del piloto se reutilizan."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T02:12:33.224Z"
+  "actualizado": "2026-12-10T02:12:35.613Z"
 }
