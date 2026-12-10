@@ -41,8 +41,8 @@
     {
       "id": "pc-po-h07-costo-promedio",
       "titulo": "Costo promedio",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-eauv4j@45096553"
     },
     {
       "id": "pc-po-h08-division-larga",
@@ -65,5 +65,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T16:20:08.537Z"
+  "actualizado": "2026-12-10T16:21:29.249Z"
 }
