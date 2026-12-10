@@ -241,6 +241,34 @@
         "s4": "x⁷y²/(x³y⁵) → x⁴/y³",
         "s5": "(x⁻²y)³·x⁸ → x²y³"
       }
+    },
+    {
+      "id": "pc-ea-h10-repaso",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Repaso del informe de misión",
+      "concepto": "precalculo/expresion-algebraica",
+      "subtema": "repaso",
+      "orden": 10,
+      "bases": [
+        "precalculo/simplificar-exponentes",
+        "precalculo/racionales"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h10-repaso.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "m1": "−2² + 3 (T1)",
+        "m2": "1/2 + 1/3 (T1)",
+        "m3": "Evaluar 3x² − x en x = −2",
+        "m4": "4x − (x − 5)",
+        "m5": "2⁻²",
+        "m6": "x⁴·x²",
+        "m7": "9^(1/2)",
+        "m8": "8^(2/3)"
+      }
     }
   ]
 }

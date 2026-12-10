@@ -42,7 +42,7 @@
 | [x] | pc-ea-h07-libreta-exponentes | A6–A8 | La libreta de exponentes | ¿Bien o error? y corregir; los factores se despliegan | medio |
 | [x] | pc-ea-h08-igual-o-distinto | A9 | ¿Igual o distinto? | A-B-C-D con el cuadrado del salón (la única) | medio |
 | [x] | pc-ea-h09-simplifica | A10 | Simplifica el informe | Ejemplo que se retira + escribir con exponentes positivos | difícil |
-| [ ] | pc-ea-h10-repaso | A1–A11 + T1 | Repaso del informe de misión | Escribir, tipos mezclados (Saber Pro) | medio |
+| [x] | pc-ea-h10-repaso | A1–A11 + T1 | Repaso del informe de misión | Escribir, tipos mezclados (Saber Pro) | medio |
 
 ## h01 · ¿Cuánto cuesta la misión? (spec)
 
@@ -192,3 +192,15 @@
   s5 (x⁻²y)³·x⁸ → x²y³. Típicos de valor con retro propia; los de forma (x⁻², y⁻³) por el revisor
   («da lo mismo, pero deja los exponentes positivos»).
 - **Puntaje:** difícil, 50 FP × % al primer intento.
+
+## h10 · Repaso del informe de misión (spec)
+
+- **Ingenio:** práctica mezclada (M3): el informe de cierre tiene ocho casillas de T1 y T2
+  intercaladas; cada una dice su subtema (texto, no solo color) y la tira del informe se llena
+  con ✓ / ✗. Respaldo: práctica intercalada y espaciada (Rohrer y Taylor, 2007).
+- **Contexto (20):** «La misión terminó. El informe de cierre tiene ocho casillas con cuentas de los
+  temas 1 y 2, mezcladas.» **Rol:** analista de presupuestos.
+- **Reto (8):** «Llena las ocho casillas del informe de cierre.» · Preguntas de 2 a 7 palabras.
+- **Ítems:** m1 −2² + 3 = −1 · m2 ½ + ⅓ = 5/6 · m3 3x² − x, x = −2 → 14 · m4 4x − (x − 5) → 3x + 5 ·
+  m5 2⁻² = ¼ · m6 x⁴·x² → x⁶ · m7 9^(1/2) = 3 · m8 8^(2/3) = 4. Retro propia por típico.
+- **Puntaje:** medio, 25 FP × % al primer intento. Va después de A11 en el camino.
