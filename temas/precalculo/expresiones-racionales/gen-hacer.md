@@ -37,7 +37,7 @@
 | [x] | pc-fr-h04-libreta-division | R4 | La libreta del pasante | Encontrar la línea mala (E-R3) y escribir el resultado bueno | medio |
 | [x] | pc-fr-h05-menos-reparte | R5 | El menos que reparte | Escribir la resta; el menos cae sobre el paréntesis y voltea los signos | medio |
 | [x] | pc-fr-h06-denominador-comun | R6 | El denominador común | Construir el m. c. d. con fichas de factores y exponentes | medio |
-| [ ] | pc-fr-h07-traductores | R7 | Los dos traductores | Escribir la suma; barras de avance por hora que se mueven con x | difícil |
+| [x] | pc-fr-h07-traductores | R7 | Los dos traductores | Escribir la suma; barras de avance por hora que se mueven con x | difícil |
 | [ ] | pc-fr-h08-igual-distinto | R8 | ¿Igual o distinto? | A-B-C (la única) + el gato prueba con números | fácil |
 | [ ] | pc-fr-h09-fraccion-compleja | R9 | El edificio de fracciones | Elegir método y escribir el resultado | difícil |
 | [ ] | pc-fr-h10-repaso | T1+F+T5 | Repaso de la cumbre | Escribir, tipos mezclados (Saber Pro) | medio |
@@ -126,3 +126,21 @@
   tarjetas de denominador (borde ámbar) y la bandeja con el total en vivo en TeX.
 - **Retro:** «x² − 4 no cabe: le falta (x − 2)» · «12 no cabe: 2 va dos veces» · «Todos
   caben, pero sobra x: basta una vez». **Puntaje:** medio, 25 FP × %.
+
+## h07 · Los dos traductores (spec)
+
+- **Ingenio:** el problema del plan R7 primero. A tarda x horas (avanza 1/x por hora), B
+  tarda otra cantidad. Un control de x (2 a 8) mueve las barras de avance de A, de B y de los
+  dos juntos sobre el documento (modelo exacto, a mano). Tras el primer intento aparece «tu
+  fórmula» como cuarta barra: si está bien, coincide para todo x («Mueve x»); con E-R5 no
+  alcanza. Ejemplo que se retira: t1 trae m. c. d. y amplificación; t2 solo el m. c. d.; t3 y
+  t4 nada; t4 resta. Respaldo: problema antes de la explicación (Kapur, 2016); Renkl y
+  Atkinson (2003); equivalencia «para todo x» (B2).
+- **Contexto (30):** «Dos traductores pasan un documento de la cumbre. Si uno tarda x horas en
+  hacerlo solo, en una hora avanza 1/x. Teo paga por hora de los dos juntos.» **Rol:**
+  analista. **Reto (10):** «Escribe en una sola fracción cuánto avanzan en una hora.»
+- **Visual:** portada con la traductora A (panda) y el traductor B (conejo) a los lados de la
+  máquina de escribir ilustrada; en juego, los dos en la cabecera y el simulador de barras
+  (B con rayas, no solo color; cada barra con su valor en texto).
+- **Ítems y retro:** ver `piezas.json`; típicos E-R5 en t1–t3 y E-R4 en t4.
+  **Puntaje:** difícil, 50 FP × %.
