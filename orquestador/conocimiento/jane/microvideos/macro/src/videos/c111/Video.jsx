@@ -114,10 +114,10 @@ function Uno({ t }) {
     </Panel>
   );
   /* la definición, que llega con el Felicidades */
-  const defP = rampa(t, M.instant - 0.6, 0.5) * (1 - rampa(t, FIN - 1.6, 0.5));
+  const defP = rampa(t, M.hoy10 - 0.3, 0.5) * (1 - rampa(t, FIN - 1.6, 0.5));
   const def = (
-    <Panel x={40} y={1040} w={760} h={190} p={defP}>
-      <Tex x={380} y={95} tex={`${col("d", "f'(a)")} = \\lim_{h\\to 0}\\dfrac{${col("y", "f(a+h)-f(a)")}}{${col("x", "h")}}`} tam={58} />
+    <Panel x={80} y={1040} w={670} h={160} p={defP}>
+      <Tex x={335} y={80} tex={`${col("d", "f'(a)")} = \\lim_{h\\to 0}\\dfrac{${col("y", "f(a+h)-f(a)")}}{${col("x", "h")}}`} tam={38} />
     </Panel>
   );
   const cara = t < M.ramiro ? "triste" : enReto ? "tranquila" : t > M.felic - 0.2 && t < M.felic + 2.4 ? "estrellas" : t > M.medio - 0.2 ? "feliz" : "tranquila";
