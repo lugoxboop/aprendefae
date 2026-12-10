@@ -1,3 +1,11 @@
+2026-12-10 09:32 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · PR #885 → #887 → #890 → #893 (apilados, sin publicar)
+- **Planes: los 12 temas listos.** Este turno: T9 funciones, recta y sistemas 2×2; T10 función cuadrática; T11 geometría; T12 trigonometría (PR #893). Marcados en la cola: Jane y Gen pueden arrancar.
+- Aprender: N1 y **N2 operaciones con signos** (`src/precalculo/numeros-reales/N2Signos.jsx`), verificador aparte PASA a 320 y 375 en la 3.ª ronda; videos en el almacenamiento del proyecto (precalculo/n2-signos-*.mp4).
+- Siguiente turno: N3 (potenciación y radicación) y siguientes de T1; después los Aprender de T2.
+
+---
 2026-12-10 07:32 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
 
 ## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · PR #885 → #887 → #890 (apilados, sin publicar)
