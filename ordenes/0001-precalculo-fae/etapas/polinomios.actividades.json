@@ -59,11 +59,11 @@
     {
       "id": "pc-po-h10-repaso",
       "titulo": "Repaso del evento",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-eauv4j@f1d97104"
     }
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T16:26:52.908Z"
+  "actualizado": "2026-12-10T16:28:19.927Z"
 }
