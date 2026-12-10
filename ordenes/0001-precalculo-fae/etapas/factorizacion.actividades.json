@@ -11,8 +11,8 @@
     {
       "id": "h02",
       "titulo": "Lo que se repite en todos",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-ws9mjw@42438250"
     },
     {
       "id": "h03",
@@ -82,5 +82,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T04:11:00.484Z"
+  "actualizado": "2026-12-10T04:14:32.149Z"
 }
