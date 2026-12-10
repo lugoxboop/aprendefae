@@ -210,6 +210,25 @@ export const PREGUNTAS = {
     opciones: [o("5, porque 9 + 16 = 25 y 5² = 25.", true, "Eso. Primero lo de adentro de la raíz. Míralo abajo con baldosas."), o("7, porque √9 + √16 = 3 + 4.", false, "Es el error más común: la raíz no se reparte en una suma. 7² = 49, no 25. Míralo abajo con baldosas.")] },
   "n3-q5": { pieza: "pc-nre-a03-potencias", subtema: "precalculo/potencias-y-raices", rol: "Embaldosas un piso cuadrado con baldosas cuadradas iguales (cifras inventadas).", situacion: "Tienes 25 baldosas y se usan todas, sin cortar ninguna. Cambia el lado con los botones.",
     pregunta: "¿Cuántas baldosas tiene cada lado del piso?" },
+
+  /* ── N4 · jerarquía de las operaciones ── */
+  "n4-q1": { pieza: "pc-nre-a04-jerarquia", subtema: "precalculo/jerarquia-operaciones", rol: OFICINA, situacion: "El saldo es de 50 millones y se pagan 3 facturas de 12 millones cada una, como muestra la cuenta.", largo: "la cuenta de la pizarra es el dato: sin ella no hay jerarquía que decidir",
+    pregunta: "¿Cuántos millones quedan de saldo?",
+    opciones: [o("564, porque primero 50 − 3 = 47 y luego 47 · 12.", false, "Así la oficina pagaría 47 facturas de 12, no 3. Las 3 facturas son un solo monto: 3 · 12 = 36. Míralo en el dibujo."), o("14, porque las 3 facturas suman 36 y 50 − 36 = 14.", true, "Eso. Míralo en el dibujo: las 3 facturas salen juntas del saldo.")] },
+  "n4-q2": { pieza: "pc-nre-a04-jerarquia", subtema: "precalculo/jerarquia-operaciones", rol: EJEMPLO, situacion: "En este paso, la cuenta está en 50 − 2 · 4².",
+    pregunta: "¿Por qué se calcula 4² antes que 2 · 4?",
+    opciones: [o("Porque da igual: 2 · 4² y (2 · 4)² valen lo mismo.", false, "No valen lo mismo: 2 · 4² = 2 · 16 = 32, pero (2 · 4)² = 8² = 64. La potencia está en un escalón más alto."), o("Porque siempre se opera de derecha a izquierda.", false, "No: en un mismo escalón se va de izquierda a derecha. Aquí decide que la potencia está en un escalón más alto."), o("Porque las potencias se calculan antes que las multiplicaciones.", true, "Exacto. Y la razón: 4² abrevia 4 · 4, así que es un solo número, 16, que se calcula primero.")] },
+  "n4-q3": { pieza: "pc-nre-a04-jerarquia", subtema: "precalculo/jerarquia-operaciones", rol: TALLER_N, situacion: "Dos compañeros resolvieron 12 ÷ 3 · 2: uno obtuvo 8 y el otro, 2.", datos: "12 \\div 3 \\cdot 2",
+    pregunta: "¿Cuánto vale 12 ÷ 3 · 2?",
+    opciones: [o("8, porque se opera de izquierda a derecha.", true, "Eso. Míralo paso a paso: dividir entre 3 es multiplicar por ⅓."), o("2, porque se multiplica antes de dividir.", false, "Es el error más común: multiplicar y dividir están en el mismo escalón. Míralo paso a paso.")] },
+  "n4-q4": { pieza: "pc-nre-a04-jerarquia", subtema: "precalculo/jerarquia-operaciones", rol: EJEMPLO, situacion: "Al ejemplo le falta el último paso. Ya está en 30 − 4 + 3: solo quedan una resta y una suma.",
+    pregunta: "¿Cuál es el resultado de 30 − 4 + 3?" },
+  "n4-q5": { pieza: "pc-nre-a04-jerarquia", subtema: "precalculo/jerarquia-operaciones", rol: EJEMPLO, situacion: "El ejemplo empieza en 2 · 3² − (7 − 1) ÷ 2. Haz solo el paréntesis y la potencia, y escribe la cuenta que queda.",
+    pregunta: "¿Qué cuenta queda después de ese paso?" },
+  "n4-q6": { pieza: "pc-nre-a04-jerarquia", subtema: "precalculo/jerarquia-operaciones", rol: EJEMPLO, situacion: "Ahora la cuenta está en 2 · 9 − 6 ÷ 2. Haz la multiplicación y la división, sin hacer todavía la resta.",
+    pregunta: "¿Qué cuenta queda después de ese paso?" },
+  "n4-q7": { pieza: "pc-nre-a04-jerarquia", subtema: "precalculo/jerarquia-operaciones", rol: TALLER_N, situacion: "Esta cuenta ya no tiene ejemplo: la resuelves tú de principio a fin y escribes solo el número.", datos: "40 - 3 \\cdot (2 + 2)^2 \\div 6",
+    pregunta: "¿Cuánto vale la cuenta?" },
 };
 
 export const palabras = (s) => (s || "").replace(/[−+·=()]/g, " ").split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length;

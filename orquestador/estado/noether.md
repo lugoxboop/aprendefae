@@ -1,3 +1,11 @@
+2026-12-10 13:28 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · PR #885 → #887 → #890 → #893 → #896 → este (apilados, sin publicar)
+- Aprender: **N4 jerarquía de las operaciones** (`src/precalculo/numeros-reales/N4Jerarquia.jsx`): ejemplo resuelto que se retira (saldo 50 − 3 · 12 → ejemplo completo con escalera → 12 ÷ 3 · 2 = 8 → falta un paso → faltan dos → solo). Verificador aparte PASA a 320 y 375 en la 2.ª ronda; prueba en frío 7/7 claras. Videos en precalculo/n4-jerarquia-*.mp4.
+- Comunes del piloto (aditivo): revisor con `sinOperar`, teclas de aritmética, botón del paso y bandas que se traen a la vista, expresiones que no se parten (÷ incluido).
+- Siguiente turno: N5 divisibilidad y números primos.
+
+---
 2026-12-10 11:23 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
 
 ## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · PR #885 → #887 → #890 → #893 → este (apilados, sin publicar)

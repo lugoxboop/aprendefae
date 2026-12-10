@@ -82,3 +82,20 @@
 .pc .nr-tesela { transition: transform .7s var(--pc-ease); }
 @media (prefers-reduced-motion: reduce) { .pc .nr-tesela { transition: none; } }
 .pc .nr-comparar { display: grid; gap: 8px; justify-items: center; font-size: 16px; overflow-x: auto; }
+
+/* N4 · jerarquía: la escalera en una fila (el escalón que toca, con marco; no con color) */
+.pc .nr-escalera { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; }
+.pc .nr-escalera li { display: grid; gap: 1px; justify-items: center; text-align: center; padding: 4px 2px; border: 1px solid var(--pc-borde); border-radius: 8px; color: var(--pc-ink2); }
+.pc .nr-escalera li[data-actual="1"] { border: 2px solid var(--pc-ink); color: var(--pc-ink); background: var(--pc-s2); }
+.pc .nr-esc-s { font: 700 14px var(--pc-mono); white-space: nowrap; }
+.pc .nr-esc-n { font: 500 11px/1.2 var(--pc-sans); }
+@media (prefers-reduced-motion: no-preference) {
+  .pc .nr-escalera li { transition: border-color .25s, background-color .25s; }
+}
+/* N4 · la barra del saldo (cian) y las facturas (violeta), a escala */
+.pc .nr-saldo { max-width: 360px; margin: 0 auto; }
+.pc .nr-saldo-barra { fill: var(--t-lin); transition: opacity .5s; }
+.pc .nr-saldo-barra[data-pagado="1"] { opacity: .22; }
+.pc .nr-factura { fill: var(--t-cuad); }
+.pc .nr-factura-txt { fill: var(--pc-bg); font: 700 13px var(--pc-mono); }
+.pc .nr-quedan { fill: var(--pc-bg); font: 700 15px var(--pc-mono); }
