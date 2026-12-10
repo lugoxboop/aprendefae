@@ -137,9 +137,18 @@ export default function App() {
    * tema 2, sin cabecera. Es de layout para que pase antes de la foto de la
    * transición de vista, que corre dentro del mismo flushSync.
    */
+  /*
+   * LA PANTALLA, no solo la vista. Las materias de la plantilla (las de
+   * Gobierno) viven todas en la vista «materia»: su índice, cada tema y cada
+   * pieza se distinguen por la dirección. Sin esto, un tema se abría con el
+   * desplazamiento del índice y saltaba arriba (lo vio el verificador, 10-dic).
+   * En las vistas de siempre la pantalla es la vista y nada cambia.
+   */
+  const extraMateria = view === "materia" ? String(ruta.extra ?? "").split("?")[0] : "";
+  const pantalla = view === "materia" ? `materia:${extraMateria.split(".").slice(0, 2).join(".")}` : view;
   useLayoutEffect(() => {
     if (typeof window !== "undefined") window.scrollTo(0, 0);
-  }, [view]);
+  }, [view, extraMateria]);
 
   /* A dónde vuelve el perfil o el panel docente: a donde estaba, no al inicio. */
   const [prevView, setPrevView] = useState("home");
@@ -191,7 +200,7 @@ export default function App() {
         * div al cambiar de pantalla, la animación no se reinicia y solo se
         * vería la primera vez de la sesión.
         */}
-      <div className="fae-vista-entra" key={view}>
+      <div className="fae-vista-entra" key={pantalla}>
         {node}
       </div>
       <AccountControl conTitulo={VISTAS_CON_TITULO.has(view)} />
