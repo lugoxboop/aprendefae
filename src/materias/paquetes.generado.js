@@ -192,6 +192,62 @@ export const MATERIAS_PLANTILLA = [
         "resumen": "Razones trigonométricas y algunas identidades."
       }
     ]
+  },
+  {
+    "id": "prospectiva",
+    "nombre": "Prospectiva",
+    "descripcion": "Pensar el futuro para decidir hoy: tendencias, actores, escenarios y estrategia para las organizaciones.",
+    "tono": "ambar",
+    "icono": "Atom",
+    "profesor": "Por confirmar",
+    "prefijo": "pro-",
+    "estado": "preparacion",
+    "transversal": false,
+    "facultades": [
+      "fae"
+    ],
+    "temas": [
+      {
+        "id": "que-es-prospectiva",
+        "nombre": "¿Qué es la prospectiva?",
+        "resumen": "Futuro y futuros posibles: previsión, pronóstico y prospectiva; las escuelas francesa y anglosajona."
+      },
+      {
+        "id": "tendencias",
+        "nombre": "Tendencias y señales de cambio",
+        "resumen": "Megatendencias, tendencias, hechos portadores de futuro, señales débiles y rupturas."
+      },
+      {
+        "id": "variables-clave",
+        "nombre": "Variables clave",
+        "resumen": "Análisis estructural: qué variables mueven el sistema y cuáles dependen de las demás."
+      },
+      {
+        "id": "actores",
+        "nombre": "Juego de actores",
+        "resumen": "Quién puede cambiar el futuro: poder, objetivos, alianzas y conflictos entre actores."
+      },
+      {
+        "id": "delphi",
+        "nombre": "Método Delphi y consulta a expertos",
+        "resumen": "Rondas, consenso y disenso: cómo preguntarles a los expertos sin que se contagien."
+      },
+      {
+        "id": "escenarios",
+        "nombre": "Construcción de escenarios",
+        "resumen": "Ejes de incertidumbre, análisis morfológico y escenarios probables, deseables y de ruptura."
+      },
+      {
+        "id": "prospectiva-estrategica",
+        "nombre": "De los escenarios a la estrategia",
+        "resumen": "Escenario apuesta, backcasting y opciones estratégicas para una organización."
+      },
+      {
+        "id": "retos-2040",
+        "nombre": "Los desafíos globales al 2040",
+        "resumen": "Los grandes problemas del milenio hacia 2040 y lo que significan para una empresa."
+      }
+    ]
   }
 ];
 
