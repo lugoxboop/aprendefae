@@ -3673,6 +3673,382 @@ export const PAQUETES = {
         }
       }
     ]
+  },
+  "precalculo/ecuaciones": {
+    "materia": "precalculo",
+    "tema": "ecuaciones",
+    "estado": "preparacion",
+    "subtemas": [
+      {
+        "id": "lineales",
+        "nombre": "Ecuaciones lineales"
+      },
+      {
+        "id": "cuadraticas",
+        "nombre": "Ecuaciones cuadráticas"
+      },
+      {
+        "id": "aplicaciones",
+        "nombre": "Fracciones algebraicas y problemas"
+      },
+      {
+        "id": "repaso",
+        "nombre": "Repaso mezclado"
+      }
+    ],
+    "piezas": [
+      {
+        "id": "pc-ec-h01-balanza-dias",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "La balanza de los días",
+        "concepto": "precalculo/ecuacion-lineal",
+        "subtema": "lineales",
+        "orden": 1,
+        "bases": [
+          "precalculo/resolver-ecuacion",
+          "precalculo/operaciones-con-signos",
+          "fundamentos/ecuacion"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h01-balanza-dias.jsx",
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "b1": "2x + 6 = 10 → x = 2 (con pista: primero −6)",
+          "b2": "3x − 4 = 11 → x = 5",
+          "b3": "5x + 3 = 2x + 15 → x = 4 (x en los dos platos)",
+          "b4": "x/4 + 1 = 3 → x = 8",
+          "b5": "4x − 7 = 2x + 5 → x = 6, sin fichas (se escribe)"
+        }
+      },
+      {
+        "id": "pc-ec-h02-libreta-lineal",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "La libreta del pasante",
+        "concepto": "precalculo/ecuacion-lineal",
+        "subtema": "lineales",
+        "orden": 2,
+        "bases": [
+          "precalculo/resolver-ecuacion",
+          "precalculo/lineal-con-fracciones",
+          "precalculo/mcd-mcm"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h02-libreta-lineal.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "e1": "4x + 8 = 20; la libreta divide solo 4x (E-Q1) → x = 3",
+          "e2": "3x − 4 = 8; signo al pasar (E-Q2) → x = 4",
+          "e3": "x/2 + 3 = 5; multiplica solo x/2 (E-Q3) → x = 4",
+          "e4": "5x − 2 = 3x + 6 → x = 4, sin error",
+          "e5": "x/3 + 1/2 = 5/6; 6 · 1/2 mal (E-Q3) → x = 1"
+        }
+      },
+      {
+        "id": "pc-ec-h03-una-ninguna-infinitas",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "¿Una, ninguna o infinitas?",
+        "concepto": "precalculo/casos-especiales-ecuacion",
+        "subtema": "lineales",
+        "orden": 3,
+        "bases": [
+          "precalculo/ecuacion-lineal",
+          "precalculo/resolver-ecuacion"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "archivo": "piezas/h03-una-ninguna-infinitas.jsx",
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "q1": "x + 1 = x + 2 → ninguna (1 = 2)",
+          "q2": "2(x + 3) = 2x + 6 → infinitas",
+          "q3": "3x + 1 = x + 7 → una (x = 3)",
+          "q4": "4x − 8 = 4(x − 2) → infinitas",
+          "q5": "5 − 2x = −2x + 1 → ninguna",
+          "q6": "3(x − 1) = 2x − 3 → una (x = 0: cero también es solución)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de la cumbre. Al quitar las x de los dos lados de x + 1 = x + 2 queda 1 = 2. ¿Cuántas soluciones tiene?",
+            "opciones": [
+              "Ninguna",
+              "Una",
+              "Infinitas"
+            ],
+            "correcta": 0,
+            "retro": "1 = 2 es falso con cualquier x: ninguna."
+          },
+          {
+            "consigna": "Eres analista de la cumbre. La ecuación 2(x + 3) = 2x + 6 queda 6 = 6 al quitar 2x de los dos lados. ¿Cuántas soluciones tiene?",
+            "opciones": [
+              "Infinitas",
+              "Ninguna",
+              "Una: x = 0"
+            ],
+            "correcta": 0,
+            "retro": "6 = 6 es verdad con cualquier x: infinitas."
+          },
+          {
+            "consigna": "Eres analista de la cumbre. Al resolver 3(x − 1) = 2x − 3 queda x = 0. ¿Cuántas soluciones tiene?",
+            "opciones": [
+              "Una: x = 0",
+              "Ninguna",
+              "Infinitas"
+            ],
+            "correcta": 0,
+            "retro": "x = 0 es una solución: 3(−1) = −3."
+          }
+        ]
+      },
+      {
+        "id": "pc-ec-h04-que-tasa",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "¿Qué tasa hace falta?",
+        "concepto": "precalculo/despejar-formula",
+        "subtema": "lineales",
+        "orden": 4,
+        "bases": [
+          "precalculo/ecuacion-lineal",
+          "precalculo/evaluar-expresion"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h04-que-tasa.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "t1": "I = P·r·t → r = I/(P·t); con I = 6, P = 40, t = 3: r = 0,05 (con la operación de Teo)",
+          "t2": "I = P·r·t → t = I/(P·r); con I = 9, P = 60, r = 0,05: t = 3",
+          "t3": "P = 2l + 2a → a = (P − 2l)/2; con P = 46, l = 15: a = 8",
+          "t4": "F = 9C/5 + 32 → C = 5(F − 32)/9; con F = 77: C = 25"
+        }
+      },
+      {
+        "id": "pc-ec-h05-soluciones-perdidas",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "Las soluciones perdidas",
+        "concepto": "precalculo/perder-soluciones",
+        "subtema": "cuadraticas",
+        "orden": 5,
+        "bases": [
+          "precalculo/producto-cero",
+          "precalculo/factorizar",
+          "precalculo/potencias-y-raices"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h05-soluciones-perdidas.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "p1": "(x − 2)(x − 3) = 6; producto cero con 6 (E-Q4) → 0 y 5",
+          "p2": "x² = 3x; divide entre x (E-Q5) → 0 y 3",
+          "p3": "x² = 16; olvida el ± (E-Q6) → 4 y −4",
+          "p4": "x² + 2x = 8 → −4 y 2, sin error",
+          "p5": "2x² = 10x; la línea 2 divide entre x (E-Q5) → 0 y 5"
+        }
+      },
+      {
+        "id": "pc-ec-h06-esquina-que-falta",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "La esquina que falta",
+        "concepto": "precalculo/completar-cuadrado",
+        "subtema": "cuadraticas",
+        "orden": 6,
+        "bases": [
+          "precalculo/cuadrado-binomio",
+          "precalculo/resolver-ecuacion",
+          "precalculo/formula-cuadratica"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h06-esquina-que-falta.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "c1": "x² + 6x = 16: esquina 3 × 3, (x + 3)² = 25 → 2 y −8 (con los pasos)",
+          "c2": "x² + 4x = 12: esquina 2 × 2 → 2 y −6",
+          "c3": "x² + 10x = −9: esquina 5 × 5 → −1 y −9",
+          "c4": "2x² + 3x − 2 = 0 con la fórmula → 1/2 y −2 (típicos E-Q7 y signo de −b)"
+        }
+      },
+      {
+        "id": "pc-ec-h07-cuantas-soluciones",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "¿Cuántas soluciones?",
+        "concepto": "precalculo/discriminante",
+        "subtema": "cuadraticas",
+        "orden": 7,
+        "bases": [
+          "precalculo/formula-cuadratica",
+          "precalculo/operaciones-con-signos",
+          "precalculo/potencias-y-raices"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "archivo": "piezas/h07-cuantas-soluciones.jsx",
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "d1": "x² − 6x + 5 = 0 → D = 16, dos",
+          "d2": "x² − 4x + 4 = 0 → D = 0, una",
+          "d3": "x² + 2x + 5 = 0 → D = −16, ninguna",
+          "d4": "2x² + 3x + 4 = 0 → D = −23, ninguna",
+          "d5": "−x² + 4x − 1 = 0 → D = 12, dos (a negativo)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de la cumbre. En x² − 6x + 5 = 0, el discriminante b² − 4ac da 16. ¿Cuántas soluciones reales hay?",
+            "opciones": [
+              "Dos",
+              "Una",
+              "Ninguna"
+            ],
+            "correcta": 0,
+            "retro": "D > 0: +√16 y −√16 dan dos soluciones."
+          },
+          {
+            "consigna": "Eres analista de la cumbre. En x² − 4x + 4 = 0, el discriminante b² − 4ac da 0. ¿Cuántas soluciones reales hay?",
+            "opciones": [
+              "Una",
+              "Dos",
+              "Ninguna"
+            ],
+            "correcta": 0,
+            "retro": "D = 0: +√0 y −√0 son lo mismo, una solución."
+          },
+          {
+            "consigna": "Eres analista de la cumbre. En x² + 2x + 5 = 0, el discriminante b² − 4ac da −16. ¿Cuántas soluciones reales hay?",
+            "opciones": [
+              "Ninguna",
+              "Una",
+              "Dos"
+            ],
+            "correcta": 0,
+            "retro": "D < 0: ningún real al cuadrado da negativo."
+          }
+        ]
+      },
+      {
+        "id": "pc-ec-h08-elige-metodo",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "Elige el método",
+        "concepto": "precalculo/elegir-metodo-cuadratica",
+        "subtema": "cuadraticas",
+        "orden": 8,
+        "bases": [
+          "precalculo/producto-cero",
+          "precalculo/completar-cuadrado",
+          "precalculo/formula-cuadratica",
+          "precalculo/factorizar"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h08-elige-metodo.jsx",
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "e1": "(x − 3)² = 25 → raíz: 8 y −2",
+          "e2": "x² − 7x + 12 = 0 → factorizar: 3 y 4",
+          "e3": "x² + 8x = 20 → completar o factorizar: 2 y −10",
+          "e4": "6x² − x − 2 = 0 → fórmula: 2/3 y −1/2",
+          "e5": "x² = 5x → factorizar: 0 y 5",
+          "e6": "4x² = 9 → raíz o factorizar: 3/2 y −3/2"
+        }
+      },
+      {
+        "id": "pc-ec-h09-sirve-solucion",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "¿Sirve esa solución?",
+        "concepto": "precalculo/ecuacion-racional",
+        "subtema": "aplicaciones",
+        "orden": 9,
+        "bases": [
+          "precalculo/expresion-racional",
+          "precalculo/lineal-con-fracciones",
+          "precalculo/producto-cero"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h09-sirve-solucion.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "s1": "x/(x − 3) = 3/(x − 3) + 2 → candidato 3 se descarta: sin solución",
+          "s2": "1/x + 1/2 = 3/4 → 4 sirve",
+          "s3": "x²/(x − 1) = 1/(x − 1) → 1 se descarta, queda −1",
+          "s4": "2x/(x − 1) − 2/(x − 1) = x → 1 se descarta, queda 2",
+          "s5": "6/(x + 2) = x − 3 → 4 y −3 sirven"
+        }
+      },
+      {
+        "id": "pc-ec-h10-plantea-resuelve",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "Plantea y resuelve",
+        "concepto": "precalculo/plantear-ecuacion",
+        "subtema": "aplicaciones",
+        "orden": 10,
+        "bases": [
+          "precalculo/ecuacion-lineal",
+          "precalculo/despejar-formula",
+          "precalculo/producto-cero"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h10-plantea-resuelve.jsx",
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "p1": "Presupuesto: 2x + 15 = 47 → 16 días (con pista)",
+          "p2": "Interés: 60·3·x = 9 → 0,05",
+          "p3": "Salón: x(x + 3) = 40 → 5 m; −8 se descarta (E-Q9)",
+          "p4": "Mezcla: 20x + 30(10 − x) = 240 → 6 kg"
+        }
+      },
+      {
+        "id": "pc-ec-h11-repaso-salon",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "Repaso del salón",
+        "concepto": "precalculo/plantear-ecuacion",
+        "subtema": "repaso",
+        "orden": 11,
+        "bases": [
+          "precalculo/factorizar",
+          "precalculo/expresion-racional",
+          "precalculo/ecuacion-lineal",
+          "precalculo/discriminante",
+          "precalculo/ecuacion-racional"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h11-repaso-salon.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "r1": "T6 lineal: 3(x − 2) = x + 4 → 5",
+          "r2": "T4: x² − 9x + 20 = 0 → 4 y 5",
+          "r3": "T6 fracciones: x/3 + x/6 = 5 → 10",
+          "r4": "T5: (x² − 4)/(x − 2) = 10 → 8 (x ≠ 2)",
+          "r5": "T6 discriminante: x² + 4x + 7 = 0 → no tiene",
+          "r6": "T6 racional: 3/(x − 1) = 6/(x + 1) → 3"
+        }
+      }
+    ]
   }
 };
 
@@ -3830,4 +4206,15 @@ export const COMPONENTES = {
   "pc-fr-h08-igual-distinto": () => import("../../temas/precalculo/expresiones-racionales/piezas/h08-igual-distinto.jsx"),
   "pc-fr-h09-fraccion-compleja": () => import("../../temas/precalculo/expresiones-racionales/piezas/h09-fraccion-compleja.jsx"),
   "pc-fr-h10-repaso": () => import("../../temas/precalculo/expresiones-racionales/piezas/h10-repaso.jsx"),
+  "pc-ec-h01-balanza-dias": () => import("../../temas/precalculo/ecuaciones/piezas/h01-balanza-dias.jsx"),
+  "pc-ec-h02-libreta-lineal": () => import("../../temas/precalculo/ecuaciones/piezas/h02-libreta-lineal.jsx"),
+  "pc-ec-h03-una-ninguna-infinitas": () => import("../../temas/precalculo/ecuaciones/piezas/h03-una-ninguna-infinitas.jsx"),
+  "pc-ec-h04-que-tasa": () => import("../../temas/precalculo/ecuaciones/piezas/h04-que-tasa.jsx"),
+  "pc-ec-h05-soluciones-perdidas": () => import("../../temas/precalculo/ecuaciones/piezas/h05-soluciones-perdidas.jsx"),
+  "pc-ec-h06-esquina-que-falta": () => import("../../temas/precalculo/ecuaciones/piezas/h06-esquina-que-falta.jsx"),
+  "pc-ec-h07-cuantas-soluciones": () => import("../../temas/precalculo/ecuaciones/piezas/h07-cuantas-soluciones.jsx"),
+  "pc-ec-h08-elige-metodo": () => import("../../temas/precalculo/ecuaciones/piezas/h08-elige-metodo.jsx"),
+  "pc-ec-h09-sirve-solucion": () => import("../../temas/precalculo/ecuaciones/piezas/h09-sirve-solucion.jsx"),
+  "pc-ec-h10-plantea-resuelve": () => import("../../temas/precalculo/ecuaciones/piezas/h10-plantea-resuelve.jsx"),
+  "pc-ec-h11-repaso-salon": () => import("../../temas/precalculo/ecuaciones/piezas/h11-repaso-salon.jsx"),
 };
