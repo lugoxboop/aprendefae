@@ -5,8 +5,8 @@
     {
       "id": "terminos",
       "titulo": "Nombres y términos iguales a los Aprender",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-ws9mjw@07ce3176"
     },
     {
       "id": "ejemplos",
@@ -23,5 +23,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T18:06:49.138Z"
+  "actualizado": "2026-12-10T18:07:54.452Z"
 }
