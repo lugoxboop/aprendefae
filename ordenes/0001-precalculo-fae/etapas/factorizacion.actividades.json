@@ -23,8 +23,8 @@
     {
       "id": "h04",
       "titulo": "Los dos grupos",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-ws9mjw@2cd69985"
     },
     {
       "id": "h05",
@@ -82,5 +82,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T04:17:47.994Z"
+  "actualizado": "2026-12-10T04:20:51.642Z"
 }
