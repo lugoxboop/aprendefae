@@ -11,8 +11,8 @@
     {
       "id": "hacer",
       "titulo": "12 Hacer de Gen",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#900"
     },
     {
       "id": "videos",
@@ -35,5 +35,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T18:32:46.739Z"
+  "actualizado": "2026-12-10T18:32:49.117Z"
 }
