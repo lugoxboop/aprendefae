@@ -63,7 +63,12 @@
       "ref": "claude/project-thread-eauv4j@f1d97104"
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-10T16:28:32.655Z",
+      "texto": "Hilo: el evento de la oficina (plan §1); analista de presupuestos como en T2. Lo común copiado del T2 + evento.jsx (tabla de productos: área solo con términos positivos, con signos tabla sin áreas). Única A-B-C-D: h09. Teclado/revisor propios hasta #849. Paquete en PR #895, fusionar después de #885."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T16:28:19.927Z"
+  "actualizado": "2026-12-10T16:28:32.655Z"
 }
