@@ -5,8 +5,8 @@
     {
       "id": "N1",
       "titulo": "Enteros y recta numérica",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-mzbclp@1aae65d3"
     },
     {
       "id": "N2",
@@ -94,5 +94,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T04:13:00.439Z"
+  "actualizado": "2026-12-10T12:32:14.439Z"
 }
