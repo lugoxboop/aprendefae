@@ -246,3 +246,33 @@ export function resumenTurno(agente, datos) {
   }
   return { hay: true, lineas, activa, pendientes: p };
 }
+
+/* ── El nombre de una carpeta del buzón ─────────────────────────────────────
+ * Mateo escribe como le sale desde el celular: «Precalculo- gobierno y
+ * relaciones», «Pensamiento critico 2-Gobierno y relaciones», «Cálculo 2 — FAE».
+ * Se parte en el ÚLTIMO guion (-, –, —) y la facultad se busca por id, sigla o
+ * nombre sin tildes ni mayúsculas, también por el comienzo del nombre
+ * («gobierno y relaciones» → Gobierno y Relaciones Internacionales → gri).
+ * La materia se reconoce si ya existe (mismo nombre sin tildes). */
+export const normal = (s) => String(s ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+export const slugDe = (s) => normal(s).replace(/ /g, "-");
+
+export function leerCarpeta(titulo, { facultades = [], materias = [] } = {}) {
+  const m = String(titulo).match(/^(.*\S)\s*[-–—]+\s*(\S.*)$/);
+  if (!m) return { ok: false, motivo: `«${titulo}» no tiene la forma «Materia — Facultad»` };
+  const [, crudoMateria, crudoFacultad] = m;
+  const q = normal(crudoFacultad);
+  const fac = facultades.find((f) => [f.id, f.sigla].some((x) => normal(x) === q))
+    ?? facultades.find((f) => normal(f.nombre) === q)
+    ?? facultades.find((f) => q.length >= 5 && (normal(f.nombre).startsWith(q) || q.startsWith(normal(f.nombre))));
+  const nm = normal(crudoMateria);
+  const mat = materias.find((x) => normal(x.nombre) === nm || x.id === slugDe(crudoMateria));
+  return {
+    ok: true,
+    materia: mat?.id ?? slugDe(crudoMateria),
+    nombre: mat?.nombre ?? crudoMateria.trim(),
+    materiaExiste: Boolean(mat),
+    facultad: fac?.id ?? null,
+    facultadTexto: crudoFacultad.trim(),
+  };
+}

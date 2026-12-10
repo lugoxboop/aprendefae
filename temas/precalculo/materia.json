@@ -1,56 +1,76 @@
 {
   "id": "precalculo",
   "nombre": "Precálculo",
-  "descripcion": "El álgebra que necesitas para cálculo, empezando por factorizar.",
+  "descripcion": "Números, álgebra, ecuaciones y funciones: la base para Cálculo y para las preguntas tipo Saber Pro.",
   "tono": "violeta",
   "icono": "Sigma",
-  "profesor": "Por confirmar",
+  "profesor": "Daniel Arbeláez Alvarado",
   "prefijo": "pc-",
   "estado": "preparacion",
   "transversal": false,
   "facultades": [
-    "fae"
+    "gri"
   ],
   "temas": [
+    {
+      "id": "numeros-reales",
+      "nombre": "Números reales",
+      "resumen": "Enteros, jerarquía de operaciones, divisibilidad, M. C. D. y m. c. m., fracciones e irracionales."
+    },
+    {
+      "id": "expresiones-algebraicas",
+      "nombre": "Expresiones algebraicas",
+      "resumen": "Qué es una expresión algebraica, suma y resta de polinomios y leyes de los exponentes."
+    },
+    {
+      "id": "polinomios",
+      "nombre": "Operaciones con polinomios",
+      "resumen": "Multiplicar polinomios, productos notables y división de polinomios."
+    },
     {
       "id": "factorizacion",
       "nombre": "Factorización",
       "resumen": "Escribir una expresión como una multiplicación, y para qué sirve."
     },
     {
-      "id": "exponentes-radicales",
-      "nombre": "Exponentes y radicales",
-      "resumen": "Las reglas de las potencias y las raíces, y cómo pasar de una a otra."
-    },
-    {
       "id": "expresiones-racionales",
-      "nombre": "Expresiones racionales",
-      "resumen": "Simplificar, sumar y dividir fracciones con letras, usando la factorización."
+      "nombre": "Fracciones algebraicas",
+      "resumen": "Sumar, restar, multiplicar y dividir expresiones algebraicas con fracciones."
     },
     {
       "id": "ecuaciones",
       "nombre": "Ecuaciones",
-      "resumen": "Resolver ecuaciones lineales, cuadráticas y otras que se reducen a ellas."
+      "resumen": "Ecuaciones lineales y cuadráticas, y cómo plantearlas desde un problema."
+    },
+    {
+      "id": "proporciones",
+      "nombre": "Razones, proporciones y porcentajes",
+      "resumen": "Razones, regla de tres, porcentajes y conversión de unidades."
     },
     {
       "id": "desigualdades",
-      "nombre": "Desigualdades y valor absoluto",
-      "resumen": "Resolver desigualdades y escribir la solución como intervalo."
+      "nombre": "Intervalos y desigualdades",
+      "resumen": "Operar con intervalos y resolver desigualdades lineales y cuadráticas."
     },
     {
-      "id": "funciones",
-      "nombre": "Funciones y sus gráficas",
-      "resumen": "Qué es una función, su dominio y cómo se lee y transforma su gráfica."
+      "id": "funciones-lineales",
+      "nombre": "Rectas y función lineal",
+      "resumen": "Funciones, la recta, sistemas 2 × 2 y rectas paralelas y perpendiculares."
     },
     {
-      "id": "polinomios-racionales",
-      "nombre": "Funciones polinómicas y racionales",
-      "resumen": "Ceros, forma de la gráfica y asíntotas de polinomios y cocientes."
+      "id": "funcion-cuadratica",
+      "nombre": "Función cuadrática",
+      "resumen": "La parábola: vértice, cortes y para qué sirve."
     },
     {
-      "id": "exponenciales-logaritmos",
-      "nombre": "Exponenciales y logaritmos",
-      "resumen": "Crecimiento, interés compuesto y logaritmos para despejar exponentes."
+      "id": "geometria",
+      "nombre": "Objetos geométricos",
+      "resumen": "Círculos, paralelogramos, esferas, cajas y cilindros: áreas y volúmenes."
+    },
+    {
+      "id": "trigonometria",
+      "nombre": "Trigonometría",
+      "resumen": "Razones trigonométricas y algunas identidades."
     }
   ]
 }
