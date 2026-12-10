@@ -33,7 +33,7 @@
 | [x] | pc-fac-h01-producto-o-suma | F1 | ¿Producto o suma? | Clasificar etiquetas; el piso se arma con los factores | fácil |
 | [x] | pc-fac-h02-factor-comun | F2 | Lo que se repite en todos | Escribir con ejemplos que se retiran | medio |
 | [x] | pc-fac-h03-libreta-errores | F2 | La libreta del aprendiz | Encontrar el error (E-b, E-i, F2) y corregir | medio |
-| [ ] | pc-fac-h04-dos-grupos | F3 | Los dos grupos | Construir: agrupar y sacar el común | medio |
+| [x] | pc-fac-h04-dos-grupos | F3 | Los dos grupos | Construir: agrupar y sacar el común | medio |
 | [ ] | pc-fac-h05-cual-patron | F4/F5 | ¿Qué patrón es? | A-B-C-D con revelado animado (la única) | medio |
 | [ ] | pc-fac-h06-piso-cuadrado | F5 | El piso cuadrado | Completar el piso (x+a)²: faltan las franjas 2ab | medio |
 | [ ] | pc-fac-h07-par-que-cuadra | F6 | El par que cuadra | Simulador: dos ruedas de divisores | medio |
@@ -94,3 +94,19 @@
   «arrastra el error» (no «bien»: no es igual a la etiqueta).
 - **Visual:** el bloc cuadriculado ilustrado es la página; sin baldosas porque hay
   negativos (regla 10). **Puntaje:** medio, 25 FP × % de páginas bien al primer intento.
+
+## h04 · Los dos grupos (spec)
+
+- **Ingenio:** construir por pasos con andamiaje (Renkl): (1) ¿con qué término va el
+  primero? —se aceptan todas las parejas válidas; una inválida se explica—,
+  (2) en cada bandeja ilustrada se elige el factor (mayor común con +, con −, o a
+  medias) y se ve en vivo qué queda adentro; cuando los dos paréntesis coinciden
+  se iluminan en rosa y la expresión completa aparece; (3) se escribe la forma
+  factorizada. Detecta «paréntesis con signo contrario» (F11) y «quedarse a
+  medio camino» (respuesta con + entre dos productos).
+- **Contexto (24):** «Llegan pedidos de cuatro términos sin un factor común en todos.
+  Teo los reparte en dos bandejas y saca el común de cada una.» **Rol:** inspector.
+- **Reto (8):** «Arma dos bandejas que dejen el mismo paréntesis.»
+- **Pedidos:** x³+2x²+3x+6 · x³+2x²−3x−6 · 2x³−x²+6x−3 · x³−5x²−2x+10.
+- **Concepto:** `precalculo/factor-comun` mientras el mapa no tenga `precalculo/agrupacion`
+  (se pide a Erwin al integrar). **Puntaje:** medio, 25 FP × % limpio al primer intento.

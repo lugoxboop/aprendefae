@@ -10,6 +10,10 @@
     {
       "id": "factor-comun",
       "nombre": "Factor común"
+    },
+    {
+      "id": "agrupacion",
+      "nombre": "Agrupación"
     }
   ],
   "piezas": [
@@ -89,6 +93,30 @@
         "l3": "−x²+4x = −x(x+4): signo al sacar un negativo (E-i)",
         "l4": "10x²−5x = 5x(2x−1): página sin error",
         "l5": "−2x−8: el error está en la línea del medio (E-i)"
+      }
+    },
+    {
+      "id": "pc-fac-h04-dos-grupos",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Los dos grupos",
+      "concepto": "precalculo/factor-comun",
+      "subtema": "agrupacion",
+      "orden": 4,
+      "bases": [
+        "precalculo/factor-comun",
+        "fundamentos/potencias"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h04-dos-grupos.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "g1": "x³+2x²+3x+6: agrupar con todos los signos +",
+        "g2": "x³+2x²−3x−6: sacar −3 en el segundo grupo (F11)",
+        "g3": "2x³−x²+6x−3: paréntesis común con coeficiente",
+        "g4": "x³−5x²−2x+10: signo del segundo grupo (F11)"
       }
     }
   ]
