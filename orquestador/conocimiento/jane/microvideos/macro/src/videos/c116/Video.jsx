@@ -115,8 +115,8 @@ function Uno({ t }) {
       </Panel>
       <Sello x={560} y={800} bien={false} txt="forma indeterminada" p={rampa(t, M.indeterminada - 0.3, 0.25) * (1 - rampa(t, M.decide - 0.4, 0.3))} tam={46} giro={-4} />
       <Panel x={40} y={890} w={790} h={250} p={regP}>
-        <Tex x={395} y={50} tex={"\\text{regla de L'Hôpital}"} tam={38} color={COL.tinta2} />
-        <Tex x={395} y={150} tex={`\\lim \\dfrac{${col("f", "f")}}{${col("x", "g")}} = \\lim \\dfrac{${col("f", "f'")}}{${col("x", "g'")}}`} tam={76} />
+        <Tex x={395} y={34} tex={"\\text{regla de L'Hôpital}"} tam={34} color={COL.tinta2} />
+        <Tex x={395} y={158} tex={`\\lim \\dfrac{${col("f", "f")}}{${col("x", "g")}} = \\lim \\dfrac{${col("f", "f'")}}{${col("x", "g'")}}`} tam={70} />
       </Panel>
       <Panel x={40} y={890} w={790} h={290} p={pasosP}>
         <Pasos t={t} pasos={pasos} x={0} y={10} w={790} alto={135} tam={60} maxVis={2} brillo={brillo} />
