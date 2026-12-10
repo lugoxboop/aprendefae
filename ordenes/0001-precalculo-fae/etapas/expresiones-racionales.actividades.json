@@ -17,8 +17,8 @@
     {
       "id": "h03",
       "titulo": "Costo por delegado",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-w9k895@b7b0dd6e"
     },
     {
       "id": "h04",
@@ -70,5 +70,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T18:16:49.709Z"
+  "actualizado": "2026-12-10T18:19:00.699Z"
 }
