@@ -32,7 +32,7 @@
 | | Id | Idea | Nombre | Mecánica | Dific. |
 |---|---|---|---|---|---|
 | [x] | pc-num-h01-ordena-saldos | N1 | Ordena los saldos | Tocar en orden → vuelan a la recta; distancia al 0 | fácil |
-| [ ] | pc-num-h02-saldo-final | N2 | El saldo final | Escribir el número; el punto se mueve en la recta; patrón del producto | fácil |
+| [x] | pc-num-h02-saldo-final | N2 | El saldo final | Escribir el número; el punto se mueve en la recta; patrón del producto | fácil |
 | [ ] | pc-num-h03-tira-sumadora | N3–N4 | La tira de la sumadora | Encontrar el error (E-N3, E-N4, E-N5) y corregir | medio |
 | [ ] | pc-num-h04-que-va-primero | N4 | ¿Qué va primero? | Tocar la operación que toca; se colapsa a su resultado | medio |
 | [ ] | pc-num-h05-primos | N5–N6 | Códigos primos y el árbol | Clasificar en tres bandejas + completar el árbol | fácil |
@@ -63,3 +63,24 @@
   más cerca de 0 que −8: debe menos») y por opción en d1–d3.
 - **Puntaje:** fácil, 10 FP × % de rondas sin error. Tarjetas barajadas en cada intento.
 - **Evidencia:** `/mnt/project-files/precalculo-numeros-reales/gen-hacer/h01-*`.
+
+## h02 · El saldo final (spec)
+
+- **Ingenio:** el saldo de Becas es un punto en la recta; cada comprobante lo mueve
+  (sumar = derecha, restar = izquierda, anular un cargo = restar un negativo = subir).
+  El analista escribe el saldo y el punto camina. Parte 2: el gato dice en pantalla
+  que un saldo no se multiplica por una deuda (fidelidad, plan §1) y pasa al patrón
+  de la tabla, que sí es la razón del signo del producto. Respaldo: recuperación
+  (se escribe) y doble codificación número + movimiento (Mayer).
+- **Contexto (20):** «La cuenta del proyecto Becas arranca en −3 millones (debe). Teo
+  te pasa los comprobantes del mes, uno por uno.» **Rol:** analista financiero.
+- **Reto (7):** «Escribe el saldo después de cada comprobante.» · En juego (5): «¿Cuál es
+  el saldo nuevo?» · Patrón (8): «Sigue el patrón: ¿qué va en el hueco?»
+- **Visual:** portada con Teo entre la factura y la sumadora ilustradas; en juego,
+  panel de la cuenta con Teo (104 px), el saldo grande con «debe / a favor» escrito y
+  la recta −12 a 10 con el punto que se mueve; el comprobante sobre papel con la
+  factura ilustrada. Patrón: tabla grande con el hueco punteado.
+- **Ítems:** m1 −3+7=4 · m2 4−9=−5 · m3 −5−6=−11 · m4 −11−(−4)=−7 · m5 5−(−3)=8 (E-N2) ·
+  p1 3·(−1)=−3 · p2 (−3)·(−1)=3 · p3 (−2)·(−5)=10. Retro propia por error típico
+  (2–3 por ítem, ver código); «Ver respuesta» tras 2 fallos.
+- **Puntaje:** fácil, 10 FP × % de ítems al primer intento.
