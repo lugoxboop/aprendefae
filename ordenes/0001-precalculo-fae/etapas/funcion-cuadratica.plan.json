@@ -9,7 +9,12 @@
       "ref": "claude/project-thread-ip3qvu@42b7440b"
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-10T14:14:00.190Z",
+      "texto": "Una sesión → 10 ideas que enlazan T6/T8/T9 sin repetirlas; transformaciones generales no entran; vértice como promedio de raíces y por forma canónica; contexto ingreso y utilidad. PR #893."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T14:13:57.571Z"
+  "actualizado": "2026-12-10T14:14:00.190Z"
 }
