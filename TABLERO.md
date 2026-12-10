@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-10T22:18:27.775Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-10T22:18:30.354Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -11,7 +11,7 @@ Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su d
 | 2 | Pensamiento crítico 2 | gri | nueva (esperando a Erwin) | 2026-12-10 |
 | 3 | Pensamiento crítico 1 | gri | nueva (esperando a Erwin) | 2026-12-10 |
 | 4 | Cálculo 1 | gri | en curso ← en paralelo | 2026-12-10 |
-| 5 | Prospectiva | fae | nueva (esperando a Erwin) | 2026-12-10 |
+| 5 | Prospectiva | fae | en curso ← en paralelo | 2026-12-10 |
 
 ## 1. Precálculo — gri
 

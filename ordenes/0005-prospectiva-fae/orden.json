@@ -4,7 +4,7 @@
   "materia": "prospectiva",
   "nombre": "Prospectiva",
   "facultad": "fae",
-  "estado": "nueva",
+  "estado": "en-curso",
   "llegada": "2026-12-10T22:18:05.410Z",
   "issue": null,
   "temas": [
@@ -47,5 +47,9 @@
     "carpeta": null,
     "titulo": null,
     "url": null
-  }
+  },
+  "paralela": true,
+  "pausa": [
+    "videos"
+  ]
 }
