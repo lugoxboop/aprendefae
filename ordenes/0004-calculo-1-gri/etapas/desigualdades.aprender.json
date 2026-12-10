@@ -9,7 +9,12 @@
       "ref": "#875"
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-10T20:17:36.173Z",
+      "texto": "Registrado por Erwin el 10-dic por orden de Mateo: planes y 84 Aprender ya estaban hechos en el PR #875 (integrados en #907). Noether solo retoca si la alineación de Gen lo pide."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T20:14:57.163Z"
+  "actualizado": "2026-12-10T20:17:36.174Z"
 }
