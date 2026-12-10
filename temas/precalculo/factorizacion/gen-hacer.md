@@ -35,7 +35,7 @@
 | [x] | pc-fac-h03-libreta-errores | F2 | La libreta del aprendiz | Encontrar el error (E-b, E-i, F2) y corregir | medio |
 | [x] | pc-fac-h04-dos-grupos | F3 | Los dos grupos | Construir: agrupar y sacar el común | medio |
 | [x] | pc-fac-h05-cual-patron | F4/F5 | ¿Qué patrón es? | A-B-C-D con revelado animado (la única) | medio |
-| [ ] | pc-fac-h06-piso-cuadrado | F5 | El piso cuadrado | Completar el piso (x+a)²: faltan las franjas 2ab | medio |
+| [x] | pc-fac-h06-piso-cuadrado | F5 | El piso cuadrado | Completar el piso (x+a)²: faltan las franjas 2ab | medio |
 | [ ] | pc-fac-h07-par-que-cuadra | F6 | El par que cuadra | Simulador: dos ruedas de divisores | medio |
 | [ ] | pc-fac-h08-metodo-ac | F7 | Método ac, de la mano a solo | Ejemplos que se retiran (4 pasos) | difícil |
 | [ ] | pc-fac-h09-hasta-el-fondo | F9 | Hasta el fondo | Microdesafíos encadenados | difícil |
@@ -126,3 +126,17 @@
 - **Ítems:** x²−9 · x²+6x+9 · x²+9 (E-d) · x²−10x+25 · 4x²−25 · x²+5x+9 (trampa).
   Retro propia por opción y por ítem (18 textos, ≤ 15 palabras).
 - **Puntaje:** medio, 25 FP × % de aciertos.
+
+## h06 · El piso cuadrado (spec)
+
+- **Ingenio:** ataca E-a, (a+b)² = a²+b². Teo ya puso x² y los a² cuadritos; el
+  inspector agrega tiras x con − / + y ve los huecos en vivo. Solo cierra con 2a
+  tiras (las dos franjas ab); con a tiras la retro dice «queda una franja vacía»;
+  si se pasa, las que sobran quedan fuera del piso. Luego escribe el término del
+  medio. Pedido 4 va al revés (factorizar): x²+8x+16 → ajustar el lado x+□ hasta
+  que calce y escribir (x+4)². Respaldo: hipercorrección (el error predicho y
+  refutado se recuerda) y manipulación concreta → símbolo (CRA).
+- **Contexto (20):** «Un cliente quiere pisos cuadrados. Teo ya puso el x² y los
+  cuadritos de la esquina; faltan las tiras x.» **Rol:** inspector.
+- **Reto (9):** «Agrega las tiras que faltan para cerrar el cuadrado.»
+- **Pedidos:** x+3 · x+2 · x+5 · x²+8x+16 al revés. **Puntaje:** medio, 25 FP × %.

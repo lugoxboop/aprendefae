@@ -148,6 +148,30 @@
         "q5": "4x²−25: diferencia de cuadrados con coeficiente",
         "q6": "x²+5x+9: parece trinomio cuadrado y no lo es"
       }
+    },
+    {
+      "id": "pc-fac-h06-piso-cuadrado",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "El piso cuadrado",
+      "concepto": "precalculo/trinomio-cuadrado-perfecto",
+      "subtema": "productos-notables",
+      "orden": 6,
+      "bases": [
+        "precalculo/producto-de-binomios",
+        "precalculo/factorizar"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h06-piso-cuadrado.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "c1": "(x+3)²: cerrar el piso con 6 tiras (E-a)",
+        "c2": "(x+2)²: cerrar el piso con 4 tiras",
+        "c3": "(x+5)²: cerrar el piso con 10 tiras",
+        "c4": "x²+8x+16 = (x+4)²: factorizar desde el piso"
+      }
     }
   ]
 }
