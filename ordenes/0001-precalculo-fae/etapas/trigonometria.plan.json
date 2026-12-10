@@ -9,7 +9,12 @@
       "ref": "claude/project-thread-ip3qvu@e0dec1bb"
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-10T14:15:56.632Z",
+      "texto": "Triángulo rectángulo + circunferencia unitaria; gráficas de seno/coseno y leyes de senos y cosenos no entran; identidades = pitagórica, tan = sen/cos y recíprocas; radianes sí entran. PR #893."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T14:15:54.165Z"
+  "actualizado": "2026-12-10T14:15:56.632Z"
 }

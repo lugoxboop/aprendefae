@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-10T14:15:54.166Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-10T14:15:56.633Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -33,7 +33,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 | 11. Objetos geométricos | ✅ | — | ▶ | ▶ | — | — |
 | 12. Trigonometría | 🔧 1/1 | — | — | — | — | — |
 
-<details><summary>Decisiones tomadas por los agentes (28)</summary>
+<details><summary>Decisiones tomadas por los agentes (29)</summary>
 
 - **erwin** · orden: Precálculo no tiene sílabo del profesor: la lista de temas sale del canon de la casa (Stewart, Precálculo 7.ª ed., referencia que ya usa el piloto). Si Mateo sube el sílabo a la carpeta, Erwin ajusta la lista (solo agrega o reordena temas sin trabajo).
 - **erwin** · orden: Tema 1 (factorización) ya tiene plan y 19 Aprender de Noether en el PR #853 (src/precalculo/ y temas/precalculo/factorizacion/plan.md). Noether, en su primer turno, registra factorizacion.plan y factorizacion.aprender como hechas con --ref '#853' en vez de rehacerlas; Erwin migra esas piezas al formato de paquete en la integración.
@@ -63,6 +63,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 - **jane** · numeros-reales.videos: N4 sin el error −3² (queda para Gen/Noether): video corto, una idea. N12 con Teo cortando y juntando baldosas aunque el plan dice «sin mascota»: el acto físico es la misma estructura que la matemática (regla 5); los decimales van solos en la pizarra. Que ninguna fracción da 2 al cuadrado se afirma (Stewart §1.1), no se demuestra con decimales.
 - **noether** · polinomios.plan: Se reutilizan las bases B1–B7 del piloto #853 en T1–T3 (no se rehacen); Erwin decide en la integración si quedan como piezas propias o se funden. El cubo de un binomio entra en T3.
 - **noether** · proporciones.plan: Regla de tres compuesta, puntos porcentuales y porcentaje al revés (IVA) entran; variación con potencias no (el sílabo no la nombra). Inversa con rectángulo de área fija, no con tabla de razones.
+- **noether** · trigonometria.plan: Triángulo rectángulo + circunferencia unitaria; gráficas de seno/coseno y leyes de senos y cosenos no entran; identidades = pitagórica, tan = sen/cos y recíprocas; radianes sí entran. PR #893.
 
 </details>
 
