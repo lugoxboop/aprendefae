@@ -36,7 +36,7 @@
 | [x] | pc-num-h03-tira-sumadora | N3–N4 | La tira de la sumadora | Encontrar el error (E-N3, E-N4, E-N5) y corregir | medio |
 | [x] | pc-num-h04-que-va-primero | N4 | ¿Qué va primero? | Tocar la operación que toca; se colapsa a su resultado | medio |
 | [x] | pc-num-h05-primos | N5–N6 | Códigos primos y el árbol | Clasificar en tres bandejas + completar el árbol | fácil |
-| [ ] | pc-num-h06-cumbre | N7 | La cumbre y las reuniones | Decidir M. C. D. o m. c. m. y escribir el número | medio |
+| [x] | pc-num-h06-cumbre | N7 | La cumbre y las reuniones | Decidir M. C. D. o m. c. m. y escribir el número | medio |
 | [ ] | pc-num-h07-cual-mayor | N8 | ¿Qué proyecto recibe más? | Comparar fracciones; las barras se llenan | fácil |
 | [ ] | pc-num-h08-reparto | N9–N10 | El reparto del pasante | Predecir ½+⅓, revelar con barras, operar | medio |
 | [ ] | pc-num-h09-combinada | N11 | La operación del informe | Ejemplos que se retiran (pasos con fracciones) | difícil |
@@ -140,3 +140,21 @@
 - **Ítems:** 9 · 7 · 51 (parece primo) · 1 (E-N6) · 29 · árbol 60 = 6·10 · 84 = 4·21 ·
   60 = 4·15. Retro propia por bandeja elegida y por hueco («Busca el número que por 7 da 21»).
 - **Puntaje:** fácil, 10 FP × % de ítems al primer intento (un árbol cuenta si todos sus huecos salen al primer intento).
+
+## h06 · La cumbre y las reuniones (spec)
+
+- **Ingenio:** cada caso pide decidir primero M. C. D. (repartir en partes iguales, lo
+  más grandes) o m. c. m. (hacer coincidir dos ciclos), con dos cartas de ícono
+  distinto (barras cortadas / dos ritmos de saltos); luego escribir el número. El
+  modelo revela: barras repartidas en grupos o tramos (M. C. D.) o el primer punto
+  donde caen juntos los dos ritmos (m. c. m.). Respaldo: decidir el método =
+  práctica intercalada (Rohrer y Taylor, 2007); modelo visual (Mayer).
+- **Contexto (20):** «La oficina organiza una cumbre. Unos casos piden repartir en
+  partes iguales; otros, hacer coincidir fechas. Cifras inventadas.» **Rol:** analista.
+- **Reto (8):** «Decide M. C. D. o m. c. m. y calcula.» · En juego (7): «¿Esto es M. C. D.
+  o m. c. m.?» y luego la pregunta del caso (≤ 7).
+- **Ítems:** s1 kits 24/36 → 12 · s2 comités 6/8 → 24 · s3 rollos 45/60 → 15 · s4 vuelos
+  4/10 → 20 · s5 mesas 18/30 → 6. Retro propia por decisión, por usar el otro (E-N7),
+  por el producto (48, 40) y por divisores comunes no máximos.
+- **Caso del día y sala:** buena candidata (situación completa, estilo Saber Pro); queda en `false` hasta escribirle su bloque `preguntas` en la pasada de alineación.
+- **Puntaje:** medio, 25 FP × % de casos con decisión y número al primer intento.

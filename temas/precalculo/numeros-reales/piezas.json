@@ -158,6 +158,30 @@
         "a2": "Árbol de 84 = 4 · 21: completar 21 y su factor",
         "a3": "Árbol de 60 = 4 · 15: otro camino, mismos primos (N6)"
       }
+    },
+    {
+      "id": "pc-num-h06-cumbre",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "La cumbre y las reuniones",
+      "concepto": "precalculo/mcd-mcm",
+      "subtema": "divisibilidad",
+      "orden": 6,
+      "bases": [
+        "precalculo/factores-primos"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h06-cumbre.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "s1": "24 cuadernos y 36 lapiceros en kits: M. C. D. = 12",
+        "s2": "Comités cada 6 y 8 meses: m. c. m. = 24",
+        "s3": "Rollos de 45 y 60 m en pendones: M. C. D. = 15",
+        "s4": "Vuelos cada 4 y 10 días: m. c. m. = 20",
+        "s5": "18 y 30 delegados en mesas: M. C. D. = 6"
+      }
     }
   ]
 }
