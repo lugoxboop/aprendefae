@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-10T15:02:11.345Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-10T15:02:13.802Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -33,7 +33,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 | 11. Objetos geométricos | ✅ | ▶ | ▶ | ▶ | — | — |
 | 12. Trigonometría | ✅ | ▶ | ▶ | ▶ | — | — |
 
-<details><summary>Decisiones tomadas por los agentes (34)</summary>
+<details><summary>Decisiones tomadas por los agentes (35)</summary>
 
 - **erwin** · orden: Precálculo no tiene sílabo del profesor: la lista de temas sale del canon de la casa (Stewart, Precálculo 7.ª ed., referencia que ya usa el piloto). Si Mateo sube el sílabo a la carpeta, Erwin ajusta la lista (solo agrega o reordena temas sin trabajo).
 - **erwin** · orden: Tema 1 (factorización) ya tiene plan y 19 Aprender de Noether en el PR #853 (src/precalculo/ y temas/precalculo/factorizacion/plan.md). Noether, en su primer turno, registra factorizacion.plan y factorizacion.aprender como hechas con --ref '#853' en vez de rehacerlas; Erwin migra esas piezas al formato de paquete en la integración.
@@ -67,6 +67,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 - **noether** · numeros-reales.plan: Divisibilidad, primos, M. C. D. y m. c. m. se rastrean a Gobran (Stewart no los trae); leyes de los exponentes quedan para el tema 2; la división sintética (sesión 21) es un Aprender nuevo de factorización (F12), sin rehacer el piloto.
 - **jane** · numeros-reales.videos: N4 sin el error −3² (queda para Gen/Noether): video corto, una idea. N12 con Teo cortando y juntando baldosas aunque el plan dice «sin mascota»: el acto físico es la misma estructura que la matemática (regla 5); los decimales van solos en la pizarra. Que ninguna fracción da 2 al cuadrado se afirma (Stewart §1.1), no se demuestra con decimales.
 - **noether** · polinomios.plan: Se reutilizan las bases B1–B7 del piloto #853 en T1–T3 (no se rehacen); Erwin decide en la integración si quedan como piezas propias o se funden. El cubo de un binomio entra en T3.
+- **jane** · polinomios.videos: P6 sin mascota ni «felicidades» (es fórmula); colores a³ violeta, 3a²b cian, 3ab² rosa, b³ ámbar, signos en tinta. P9 en galera colombiana (mismo algoritmo de Stewart §3.2), el −1 del dividendo se queda y baja una copia; dura 79,5 s (no se corta un paso).
 - **noether** · proporciones.plan: Regla de tres compuesta, puntos porcentuales y porcentaje al revés (IVA) entran; variación con potencias no (el sílabo no la nombra). Inversa con rectángulo de área fija, no con tabla de razones.
 - **noether** · trigonometria.plan: Triángulo rectángulo + circunferencia unitaria; gráficas de seno/coseno y leyes de senos y cosenos no entran; identidades = pitagórica, tan = sen/cos y recíprocas; radianes sí entran. PR #893.
 

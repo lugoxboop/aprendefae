@@ -15,7 +15,12 @@
       "ref": "#894"
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-10T15:02:13.800Z",
+      "texto": "P6 sin mascota ni «felicidades» (es fórmula); colores a³ violeta, 3a²b cian, 3ab² rosa, b³ ámbar, signos en tinta. P9 en galera colombiana (mismo algoritmo de Stewart §3.2), el −1 del dividendo se queda y baja una copia; dura 79,5 s (no se corta un paso)."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T15:02:11.340Z"
+  "actualizado": "2026-12-10T15:02:13.800Z"
 }
