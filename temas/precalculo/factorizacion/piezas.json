@@ -14,6 +14,10 @@
     {
       "id": "agrupacion",
       "nombre": "Agrupación"
+    },
+    {
+      "id": "productos-notables",
+      "nombre": "Diferencia de cuadrados y trinomio cuadrado perfecto"
     }
   ],
   "piezas": [
@@ -117,6 +121,32 @@
         "g2": "x³+2x²−3x−6: sacar −3 en el segundo grupo (F11)",
         "g3": "2x³−x²+6x−3: paréntesis común con coeficiente",
         "g4": "x³−5x²−2x+10: signo del segundo grupo (F11)"
+      }
+    },
+    {
+      "id": "pc-fac-h05-cual-patron",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Qué patrón es?",
+      "concepto": "precalculo/diferencia-de-cuadrados",
+      "subtema": "productos-notables",
+      "orden": 5,
+      "bases": [
+        "precalculo/producto-de-binomios",
+        "fundamentos/potencias"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h05-cual-patron.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "q1": "x²−9: diferencia de cuadrados",
+        "q2": "x²+6x+9: trinomio cuadrado perfecto",
+        "q3": "x²+9: suma de cuadrados, no se parte (E-d)",
+        "q4": "x²−10x+25: trinomio cuadrado con signo menos",
+        "q5": "4x²−25: diferencia de cuadrados con coeficiente",
+        "q6": "x²+5x+9: parece trinomio cuadrado y no lo es"
       }
     }
   ]

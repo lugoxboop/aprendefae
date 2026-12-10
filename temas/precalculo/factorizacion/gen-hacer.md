@@ -34,7 +34,7 @@
 | [x] | pc-fac-h02-factor-comun | F2 | Lo que se repite en todos | Escribir con ejemplos que se retiran | medio |
 | [x] | pc-fac-h03-libreta-errores | F2 | La libreta del aprendiz | Encontrar el error (E-b, E-i, F2) y corregir | medio |
 | [x] | pc-fac-h04-dos-grupos | F3 | Los dos grupos | Construir: agrupar y sacar el común | medio |
-| [ ] | pc-fac-h05-cual-patron | F4/F5 | ¿Qué patrón es? | A-B-C-D con revelado animado (la única) | medio |
+| [x] | pc-fac-h05-cual-patron | F4/F5 | ¿Qué patrón es? | A-B-C-D con revelado animado (la única) | medio |
 | [ ] | pc-fac-h06-piso-cuadrado | F5 | El piso cuadrado | Completar el piso (x+a)²: faltan las franjas 2ab | medio |
 | [ ] | pc-fac-h07-par-que-cuadra | F6 | El par que cuadra | Simulador: dos ruedas de divisores | medio |
 | [ ] | pc-fac-h08-metodo-ac | F7 | Método ac, de la mano a solo | Ejemplos que se retiran (4 pasos) | difícil |
@@ -110,3 +110,19 @@
 - **Pedidos:** x³+2x²+3x+6 · x³+2x²−3x−6 · 2x³−x²+6x−3 · x³−5x²−2x+10.
 - **Concepto:** `precalculo/factor-comun` mientras el mapa no tenga `precalculo/agrupacion`
   (se pide a Erwin al integrar). **Puntaje:** medio, 25 FP × % limpio al primer intento.
+
+## h05 · ¿Qué patrón es? (spec) — la única A-B-C del tema
+
+- **Ingenio:** reconocer el patrón antes de factorizar (F9 lo exige). Tres opciones
+  fijas (diferencia de cuadrados / trinomio cuadrado perfecto / ninguno), en orden
+  aleatorio. El componente animado es el **revelado**, que enseña el porqué:
+  el cuadrado sin esquina cuya franja gira y forma (a+b)(a−b) (prueba geométrica del
+  plan F4); el piso cuadrado (x+3)² con sus dos franjas 3x (F5, E-a); la tabla de
+  productos para (x−5)² (con negativos no hay área, regla 10); baldosas que no
+  cierran en rectángulo para «ninguno».
+- **Contexto (19):** «Algunos pedidos tienen forma especial. Antes de cortar baldosas,
+  Teo quiere saber qué patrón trae cada etiqueta.» **Rol:** inspector.
+- **Reto (5):** «¿Qué patrón tiene esta etiqueta?»
+- **Ítems:** x²−9 · x²+6x+9 · x²+9 (E-d) · x²−10x+25 · 4x²−25 · x²+5x+9 (trampa).
+  Retro propia por opción y por ítem (18 textos, ≤ 15 palabras).
+- **Puntaje:** medio, 25 FP × % de aciertos.
