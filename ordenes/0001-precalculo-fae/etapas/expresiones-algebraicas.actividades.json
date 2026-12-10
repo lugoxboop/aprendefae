@@ -11,8 +11,8 @@
     {
       "id": "h02",
       "titulo": "La receta del presupuesto",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-8wtu1w@b2e7bffd"
     },
     {
       "id": "h03",
@@ -65,5 +65,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T14:12:29.326Z"
+  "actualizado": "2026-12-10T14:19:55.905Z"
 }
