@@ -3,7 +3,7 @@
   "n": 1,
   "materia": "precalculo",
   "nombre": "Precálculo",
-  "facultad": "fae",
+  "facultad": "gri",
   "estado": "en-curso",
   "llegada": "2026-12-10T01:38:38Z",
   "issue": 880,
@@ -53,12 +53,17 @@
     {
       "fecha": "2026-12-10T01:39:08.777Z",
       "texto": "Sin trigonometría: Precálculo para FAE (economía/administración) se queda en álgebra, funciones, exponenciales y logaritmos, como Cálculo 1 de Gobierno."
+    },
+    {
+      "fecha": "2026-12-10T02:00:25.886Z",
+      "texto": "Corrección de Mateo (10-dic): Precálculo es de GRI y tiene sílabo real (FIGO201I, prof. Daniel Arbeláez Alvarado). Quedan sin efecto las dos decisiones anteriores (Stewart como fuente y sin trigonometría): manda el sílabo. El id de la orden conserva «fae» solo como clave interna."
     }
   ],
   "origen": {
     "tipo": "drive",
-    "carpeta": "1i2WP6B-bpZb9Mh3SKLc7c43Y4CFEirpM",
-    "titulo": "Precálculo — FAE",
-    "url": "https://drive.google.com/drive/folders/1i2WP6B-bpZb9Mh3SKLc7c43Y4CFEirpM"
-  }
+    "carpeta": "183mqBIIWW41RlXrNPWSN3iQ0OON4ddw1",
+    "titulo": "Precalculo- gobierno y relaciones",
+    "url": "https://drive.google.com/drive/folders/183mqBIIWW41RlXrNPWSN3iQ0OON4ddw1"
+  },
+  "profesor": "Daniel Arbeláez Alvarado"
 }
