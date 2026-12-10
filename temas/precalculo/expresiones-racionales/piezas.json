@@ -194,6 +194,31 @@
         "q4": "1/x + 1/y vs (x+y)/(xy): iguales",
         "q5": "(x+3)/3 vs x: distintas (E-R2)"
       }
+    },
+    {
+      "id": "pc-fr-h09-fraccion-compleja",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "El edificio de fracciones",
+      "concepto": "precalculo/fraccion-compleja",
+      "subtema": "multiplicacion-division",
+      "orden": 9,
+      "bases": [
+        "precalculo/division-racional",
+        "precalculo/suma-racional",
+        "precalculo/mcd-algebraico"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h09-fraccion-compleja.jsx",
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "f1": "(1 + 1/x)/(1 − 1/x) → (x+1)/(x−1); primer paso de los dos métodos",
+        "f2": "(1/x − 1/2)/(x − 2) → −1/(2x); paso del método elegido",
+        "f3": "(x − 4/x)/(1 + 2/x) → x − 2; paso del método elegido",
+        "f4": "(1/x + 1/(x+1)) / (1/(x(x+1))) → 2x + 1; sin pasos"
+      }
     }
   ]
 }

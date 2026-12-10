@@ -39,7 +39,7 @@
 | [x] | pc-fr-h06-denominador-comun | R6 | El denominador común | Construir el m. c. d. con fichas de factores y exponentes | medio |
 | [x] | pc-fr-h07-traductores | R7 | Los dos traductores | Escribir la suma; barras de avance por hora que se mueven con x | difícil |
 | [x] | pc-fr-h08-igual-distinto | R8 | ¿Igual o distinto? | A-B-C (la única) + el gato prueba con números | fácil |
-| [ ] | pc-fr-h09-fraccion-compleja | R9 | El edificio de fracciones | Elegir método y escribir el resultado | difícil |
+| [x] | pc-fr-h09-fraccion-compleja | R9 | El edificio de fracciones | Elegir método y escribir el resultado | difícil |
 | [ ] | pc-fr-h10-repaso | T1+F+T5 | Repaso de la cumbre | Escribir, tipos mezclados (Saber Pro) | medio |
 
 ## h01 · Los valores prohibidos (spec)
@@ -158,3 +158,19 @@
 - **Visual:** portada con Teo entre la nota adhesiva y la pantalla de proyección ilustradas;
   en juego, la mesa con las dos tarjetas grandes y el signo; tabla del gato.
 - **Retro:** propia por ítem y por opción (10). **Puntaje:** fácil, 10 FP × %.
+
+## h09 · El edificio de fracciones (spec)
+
+- **Ingenio:** la fracción compleja es un edificio (piso de arriba, raya gruesa, piso de
+  abajo, con rótulos). Se **elige** el método (los dos del plan R9: por separado, o por el
+  m. c. d.); la hoja muestra su primer paso y el analista termina y escribe. El gato pone
+  x = 3 en el edificio y en lo escrito. Retirada: f1 muestra el primer paso de los dos (sin
+  el final), f2–f3 solo el elegido, f4 nada. Respaldo: comparar procedimientos
+  (Rittle-Johnson y Star, 2007); Renkl y Atkinson (2003).
+- **Contexto (23):** «Algunas cuentas de la cumbre quedaron como edificios: una fracción
+  encima de otra. Teo necesita cada una como una sola fracción simplificada.» **Rol:**
+  analista. **Reto (8):** «Elige un método y simplifica el edificio.»
+- **Visual:** portada con Teo junto al edificio de oficinas ilustrado; en juego, Teo al pie
+  del edificio de la fracción (grande, ≥ 170 px de alto).
+- **Retro:** típicos por ítem (volteada, el signo de 2 − x, cancelar (x + 2), dividir entre
+  1/(x(x + 1))). **Puntaje:** difícil, 50 FP × %. El método elegido queda en el detalle.
