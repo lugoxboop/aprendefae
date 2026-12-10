@@ -12,6 +12,7 @@ import FilaAmigos from "./social/FilaAmigos.jsx";
 import BannerCasoDia from "./juego/BannerCasoDia.jsx";
 import { materiasDeFacultad, FACULTAD_HISTORICA, casoPorFacultadActivo } from "../facultades/estructura.js";
 import { FACULTAD } from "../facultades/facultades.js";
+import { SelectorFacultadEnPagina } from "./entrada/SelectorFacultad.jsx";
 
 /*
  * ⚑ La tarjeta de Pensamiento Estratégico en la portada. false = no se enseña
@@ -91,6 +92,12 @@ export default function HomeScreen({ facultad = FACULTAD_HISTORICA, onSelectSubj
         <Entrada orden={0} modo="baja" style={{ alignSelf: "flex-end" }}>
           <Logo variant="full" size={30} theme="dark" />
         </Entrada>
+        {/*
+          * Solo para administración y el equipo: ver la otra facultad (10-dic).
+          * A la MISMA altura que en el hub de Gobierno (86 px; 108 desde 720),
+          * para que no salte bajo el dedo al cambiar (verificador, 10-dic).
+          */}
+        <SelectorFacultadEnPagina className="pl-selfac-en-fae" />
 
         <div
           style={{

@@ -5,7 +5,7 @@ import { mkdirSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 /*
  * VIDEO DE LA ENTRADA PLANCK (regla p, evidencia visual).
- *   node scripts/entrada/capturas/grabar.mjs <carpeta> [--recorrido=gri|fae|cuenta-gri|admin] [--modo=video|fotos] [--tamanos=320x568,375x667]
+ *   node scripts/entrada/capturas/grabar.mjs <carpeta> [--recorrido=gri|fae|cuenta-gri|admin|equipo-admin|equipo-sin-cuenta] [--modo=video|fotos] [--tamanos=320x568,375x667]
  *
  * Monta la App real con una cuenta de mentira (main.jsx) y hace con el DEDO
  * lo que haría un estudiante nuevo: portada → «Crear cuenta» → casilla de la
@@ -89,6 +89,33 @@ for (const [ancho, alto] of TAMANOS) {
     pasos.vuelveAFae = await pg.locator("[data-hub-facultad]").count() === 0;
     await pg.goto(url("gri")); await pg.waitForTimeout(1200);
     pasos.estudianteSinSelector = await pg.locator("[data-selector-facultad]").count() === 0;
+  } else if (REC === "equipo-admin" || REC === "equipo-sin-cuenta") {
+    /*
+     * 10-dic (Mateo: «el botón, sin tocar la dirección»): se entra con
+     * ?equipo=1&facultad=gri, como venía probando, y se cambia con el botón.
+     * Antes: con cuenta el botón no podía con la dirección; sin cuenta no salía.
+     */
+    const estado = REC === "equipo-admin" ? "admin" : "nuevo";
+    await pg.evaluate(() => { localStorage.removeItem("planck-facultad-vista"); sessionStorage.clear(); });
+    await pg.goto(url(`${estado}&equipo=1&facultad=gri`)); await pg.waitForSelector("[data-hub-facultad=gri]");
+    t0 = Date.now();
+    await pg.waitForTimeout(1500); await foto("entra-en-gobierno");
+    pasos.haySelector = await pg.locator("[data-selector-facultad]").count() === 1;
+    if (pasos.haySelector) {
+      pasos.aFae = await tocar(pg.locator("[data-ver-facultad=fae]"), "a-fae");
+      await pg.waitForTimeout(1400); await foto("fae");
+      pasos.veFae = await pg.locator("[data-hub-facultad]").count() === 0 && await pg.locator("[data-entrada-planck]").count() === 0;
+      pasos.direccion = await pg.evaluate(() => location.search);
+      pasos.aGobierno = await tocar(pg.locator("[data-ver-facultad=gri]"), "a-gobierno");
+      await pg.waitForTimeout(1400); await foto("gobierno-otra-vez");
+      pasos.veGobierno = await pg.locator("[data-hub-facultad=gri]").count() === 1;
+      pasos.aFaeOtraVez = await tocar(pg.locator("[data-ver-facultad=fae]"), "a-fae-2");
+      await pg.waitForTimeout(800);
+      await pg.reload(); await pg.waitForTimeout(1800); await foto("recarga");
+      pasos.recargaSigueEnFae = await pg.locator("[data-hub-facultad]").count() === 0 && await pg.locator("[data-entrada-planck]").count() === 0;
+    } else {
+      await pg.waitForTimeout(2500);
+    }
   } else if (REC === "cuenta-gri") {
     t0 = Date.now();
     await pg.goto(url("gri", "#/macroeconomia")); await pg.waitForSelector("[data-hub-facultad]");

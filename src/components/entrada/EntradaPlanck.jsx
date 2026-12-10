@@ -1,3 +1,4 @@
+import { SelectorFacultadEnPagina } from "./SelectorFacultad.jsx";
 import { ArrowRight } from "lucide-react";
 import "@fontsource/geist/400.css";
 import "@fontsource/geist/500.css";
@@ -105,6 +106,7 @@ export default function EntradaPlanck() {
         <span className="pl-mono" style={{ fontSize: 11, color: "#8E94A0" }}>Externado · 2026</span>
       </header>
 
+      <SelectorFacultadEnPagina style={{ position: "relative", padding: "0 20px 8px" }} />
       <main className="pl-ent-main">
         <div className="pl-ent-cuad" aria-hidden="true">
           {Array.from({ length: 9 }, (_, i) => (
