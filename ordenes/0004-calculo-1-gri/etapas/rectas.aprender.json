@@ -5,11 +5,11 @@
     {
       "id": "lote",
       "titulo": "6 Aprender en paquete (#875, integrados en #907)",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#875"
     }
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T20:15:08.114Z"
+  "actualizado": "2026-12-10T20:15:10.987Z"
 }
