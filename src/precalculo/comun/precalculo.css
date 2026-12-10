@@ -43,7 +43,7 @@
 .pc-pantalla { flex: 1; display: flex; flex-direction: column; gap: 14px; }
 .pc-texto { margin: 0; color: var(--pc-ink); }
 .pc-texto-2 { margin: 0; color: var(--pc-ink2); font-size: 15px; }
-.pc-pie { padding: 12px 0 calc(8px + env(safe-area-inset-bottom)); display: flex; gap: 8px; margin-top: 16px; }
+.pc-pie { padding: 12px 0 calc(8px + env(safe-area-inset-bottom)); display: flex; gap: 8px; margin-top: 16px; position: sticky; bottom: 0; z-index: 2; background: var(--pc-bg); }
 
 .pc-boton { min-height: 48px; min-width: 44px; padding: 0 18px; border-radius: 12px; border: 0; font: 600 16px/1 var(--pc-sans); cursor: pointer; background: var(--pc-accent); color: var(--pc-on-accent); flex: 1; }
 .pc-boton:disabled { background: var(--pc-s2); color: var(--pc-ink3); cursor: not-allowed; }

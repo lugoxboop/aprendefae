@@ -14,6 +14,7 @@ const TALLER = "Resuelves el taller de factorización de Precálculo.";
 const MONITOR = "Eres monitor de Precálculo y revisas el taller de un compañero.";
 const PISO = "Diseñas el piso de un local con baldosas de álgebra: cuadrados x², tiras x y cuadritos 1.";
 const BASE = "Repasas una base que necesitas para factorizar en Precálculo.";
+const OFICINA = "Llevas las cuentas de una oficina de cooperación (cifras inventadas).";
 const EJEMPLO = "Sigues un ejemplo resuelto del taller de Precálculo.";
 
 const o = (texto, bien, devolucion) => ({ texto, bien, devolucion });
@@ -171,6 +172,16 @@ export const PREGUNTAS = {
     opciones: [o("Porque x + 3 no puede ser 6.", false, "x + 3 sí puede valer 6. El problema es la división entre 0 de la original."), o("Porque x = 3 anula el denominador.", true, "Exacto: la fracción original no existe en x = 3, y simplificar no lo arregla.")] },
   "f11-q3": { pieza: "pc26-fac-a11-fracciones", subtema: "pc-fac-fracciones", rol: TALLER, situacion: "Factoriza primero el numerador y luego cancela factores. Escribe solo la expresión simplificada.", datos: "\\dfrac{x^2+5x+6}{x+2}",
     pregunta: "¿Cuál es la forma simplificada de esta fracción?", antes: "Tu turno: simplifica. Factoriza primero el numerador. · Simplificada" },
+  /* ── T1 · N1 · enteros y recta numérica (tema numeros-reales; sin «antes»: son nuevas) ── */
+  "n1-q1": { pieza: "pc-nre-a01-enteros", subtema: "precalculo/enteros", rol: OFICINA, situacion: "La cuenta A cerró el mes con saldo de −8 millones; la cuenta B, con −2 millones.",
+    pregunta: "¿Cuál de los dos saldos es mayor?",
+    opciones: [o("−8 millones, porque 8 es más que 2.", false, "Es la intuición más común. Pero A debe 8 y B debe 2: ¿quién está mejor? Míralo en la recta."), o("−2 millones, porque esa cuenta debe menos.", true, "Bien pensado. En la recta lo vas a ver: −2 queda a la derecha de −8."), o("Son iguales: las dos cuentas deben.", false, "Las dos deben, pero no lo mismo: A debe 8 y B debe 2. Míralo en la recta.")] },
+  "n1-q2": { pieza: "pc-nre-a01-enteros", subtema: "precalculo/enteros", rol: "La recta muestra el saldo de una cuenta.", situacion: "Mueve el saldo a −8 y después a −2.",
+    pregunta: "¿Cuál de los dos queda más a la derecha?" },
+  "n1-q3": { pieza: "pc-nre-a01-enteros", subtema: "precalculo/enteros", rol: OFICINA, situacion: "Cuatro proyectos cerraron el mes con saldos de 3, −8, 5 y −2 millones. Tócalos de menor a mayor.",
+    pregunta: "¿Cuál es el orden de los saldos, de menor a mayor?" },
+  "n1-q4": { pieza: "pc-nre-a01-enteros", subtema: "precalculo/enteros", rol: OFICINA, situacion: "Dos cuentas están a 5 millones del saldo cero: una a favor y otra en contra. Márcalas en la recta.",
+    pregunta: "¿Qué saldos tienen esas dos cuentas?" },
 };
 
 export const palabras = (s) => (s || "").replace(/[−+·=()]/g, " ").split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length;

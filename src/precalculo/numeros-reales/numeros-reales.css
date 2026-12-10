@@ -1,0 +1,45 @@
+/*
+ * T1 Números reales (Noether) — la recta numérica y el saldo.
+ * Tokens de temas/sistema-visual.md: a favor = --t-lin (cian), en contra =
+ * --t-cuad (violeta). Coral (--pc-err) solo para error. Todo bajo .pc.
+ */
+.pc .nr-escena { display: grid; gap: 6px; }
+.pc .nr-recta { width: 100%; height: auto; display: block; overflow: visible; }
+.pc .nr-lado { stroke-width: 4; stroke-linecap: round; }
+.pc .nr-lado-cuad { stroke: var(--t-cuad); }
+.pc .nr-lado-lin { stroke: var(--t-lin); }
+.pc .nr-lado-txt { font: 600 13px var(--pc-sans); }
+.pc .nr-cuad { fill: var(--t-cuad); } .pc .nr-lin { fill: var(--t-lin); }
+.pc .nr-marca { stroke: var(--pc-ink2); stroke-width: 1.5; }
+.pc .nr-num { fill: var(--pc-ink2); font: 500 14px var(--pc-mono); }
+.pc .nr-dist line { stroke: var(--t-cte); stroke-width: 2; }
+.pc .nr-dist text { fill: var(--t-cte); font: 600 14px var(--pc-sans); }
+.pc .nr-punto circle { stroke: var(--pc-bg); stroke-width: 2.5; fill: var(--pc-ink); }
+.pc .nr-punto[data-rol="lin"] circle { fill: var(--t-lin); }
+.pc .nr-punto[data-rol="cuad"] circle { fill: var(--t-cuad); }
+.pc .nr-punto-txt { fill: var(--pc-ink); font: 700 15px var(--pc-mono); }
+@media (prefers-reduced-motion: no-preference) {
+  .pc .nr-punto { transition: transform .35s var(--pc-ease); }
+}
+.pc .nr-cuenta { margin: 0; font-size: 15px; color: var(--pc-ink2); text-align: center; }
+.pc .nr-cuenta strong { font-family: var(--pc-mono); font-size: 17px; }
+.pc .nr-control { display: grid; gap: 6px; }
+/* Deslizador nativo con el color de la marca; sin accent-color queda el del navegador (funciona igual). */
+.pc .nr-rango { width: 100%; min-height: 44px; margin: 0; accent-color: var(--pc-accent); }
+.pc .nr-rango[data-rol="lin"] { accent-color: var(--t-lin); }
+.pc .nr-rango[data-rol="cuad"] { accent-color: var(--t-cuad); }
+.pc .nr-rango:focus-visible { outline: 2px solid var(--pc-accent); outline-offset: 2px; }
+.pc .nr-fichas { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.pc .nr-ficha { text-align: center; font: 700 17px var(--pc-mono); padding: 10px 4px; }
+.pc .nr-ficha[data-rol="lin"] { color: var(--t-lin); } .pc .nr-ficha[data-rol="cuad"] { color: var(--t-cuad); }
+.pc .nr-ficha:disabled { opacity: .45; cursor: default; }
+.pc .nr-nowrap { white-space: nowrap; }
+@media (prefers-reduced-motion: no-preference) {
+  .pc .nr-punto circle { animation: nr-aparece .3s var(--pc-ease); transform-box: fill-box; transform-origin: center; }
+  @keyframes nr-aparece { from { opacity: 0; transform: scale(.3); } }
+}
+/* deja sitio a la barra de botones fija al traer la banda a la vista */
+.pc .nr-banda { scroll-margin-bottom: 96px; scroll-margin-top: 16px; }
+.pc .nr-pista { margin-top: -6px; }
+.pc .nr-fila-marcar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+.pc .nr-fila-marcar .pc-control { flex: 1 1 auto; gap: 10px; }

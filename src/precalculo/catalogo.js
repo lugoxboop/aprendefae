@@ -17,6 +17,7 @@ import F8Cubos, { F8 } from "./factorizacion/F8Cubos.jsx";
 import F9Estrategia, { F9 } from "./factorizacion/F9Estrategia.jsx";
 import F10ProductoCero, { F10 } from "./factorizacion/F10ProductoCero.jsx";
 import F11Fracciones, { F11 } from "./factorizacion/F11Fracciones.jsx";
+import N1Enteros, { N1 } from "./numeros-reales/N1Enteros.jsx";
 
 export const PIEZAS = [
   { grupo: "Bases", def: B0, C: B0Igualdad, requiere: [] },
@@ -38,4 +39,5 @@ export const PIEZAS = [
   { grupo: "Factorización", def: F9, C: F9Estrategia, requiere: ["pc-fac-comun", "pc-fac-dif-cuadrados", "pc-fac-trinomio-simple"] },
   { grupo: "Factorización", def: F10, C: F10ProductoCero, requiere: ["fu-igualdad", "pc-fac-comun", "pc-fac-trinomio-simple"] },
   { grupo: "Factorización", def: F11, C: F11Fracciones, requiere: ["fu-equivalencia", "pc-fac-dif-cuadrados", "pc-fac-trinomio-simple"] },
+  { grupo: "Números reales", def: N1, C: N1Enteros, requiere: ["fundamentos/operaciones"] },
 ];
