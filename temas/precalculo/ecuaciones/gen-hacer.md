@@ -39,7 +39,7 @@
 |---|---|---|---|---|---|
 | [x] | pc-ec-h01-balanza-dias | Q1–Q2 | La balanza de los días | Elegir la operación; la balanza la hace en los dos platos (se retira: b5 se escribe) | fácil |
 | [x] | pc-ec-h02-libreta-lineal | Q2–Q3 | La libreta del pasante | Tocar la primera línea mala (E-Q1, E-Q2, E-Q3) y escribir x | medio |
-| [ ] | pc-ec-h03-una-ninguna-infinitas | Q4 | ¿Una, ninguna o infinitas? | A-B-C (la única) + la balanza prueba valores | fácil |
+| [x] | pc-ec-h03-una-ninguna-infinitas | Q4 | ¿Una, ninguna o infinitas? | A-B-C (la única) + la balanza prueba valores | fácil |
 | [ ] | pc-ec-h04-que-tasa | Q5 | ¿Qué tasa hace falta? | Despejar la letra pedida y escribir el número | medio |
 | [x] | (enlace) pc-fac-h10-producto-cero | Q6 | La balanza en cero | Ya construida en el piloto | — |
 | [ ] | pc-ec-h05-soluciones-perdidas | Q6–Q7 | Las soluciones perdidas | Tocar la línea mala (E-Q4, E-Q5, E-Q6) y escribir todas las soluciones | medio |
@@ -85,3 +85,19 @@
   balanza ilustrada que se inclina o se nivela con texto «≠ inclinada» / «= nivelada».
 - **Retro:** propia por línea y típicos por página (el valor de la libreta y uno más).
   **Puntaje:** medio, 25 FP × % (cuenta si no hubo toques errados ni fallos).
+
+## h03 · ¿Una, ninguna o infinitas? (spec) — la única de selección
+
+- **Ingenio:** predecir y revelar. Se apuesta entre «Una», «Ninguna» o «Infinitas soluciones»
+  (iconos 1, 0, ∞ además del texto). Al acertar (o tras dos fallos) cae la ficha rosa que quita
+  las x de los dos platos: «1 y 2» inclina la viga (≠), «6 y 6» la nivela (=), «2x + 1 y 7»
+  deja una x por despejar. Debajo, el panda prueba tres x en la original con ✓/✗ y texto.
+  q6 (3(x − 1) = 2x − 3, x = 0) separa «x = 0» de «infinitas» (error del plan). q1 primero;
+  ítems y opciones al azar. Respaldo: refutación (Butterfield y Metcalfe, 2001).
+- **Contexto (26):** «No toda ecuación tiene una sola respuesta. Algunas no se cumplen con
+  ningún x; otras, con todos. El panda lo prueba en su balanza.» **Rol:** analista.
+  **Reto (6):** «¿Cuántas soluciones tiene cada ecuación?»
+- **Visual:** portada con el panda entre el reloj de arena y la carpeta ilustrados; en juego, la
+  balanza a lo ancho con la ecuación debajo y la tabla de prueba del panda.
+- **Retro:** propia por ítem y opción (18). **Puntaje:** fácil, 10 FP × % (cuenta al primer toque).
+  Sirve para la sala y el caso del día (respuesta cerrada y corta).
