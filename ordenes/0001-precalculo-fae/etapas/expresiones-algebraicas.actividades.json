@@ -53,8 +53,8 @@
     {
       "id": "h09",
       "titulo": "Simplifica el informe",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-8wtu1w@8745034a"
     },
     {
       "id": "h10",
@@ -65,5 +65,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T14:30:21.511Z"
+  "actualizado": "2026-12-10T14:33:02.786Z"
 }
