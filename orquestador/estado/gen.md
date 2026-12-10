@@ -1,8 +1,9 @@
-2026-12-10 13:31 (Bogotá) · turno automático de Gen
+2026-12-10 15:32 (Bogotá) — Gen, turno automático de la línea de producción.
 
-- `factorizacion.alinear` **hecha**: los 12 Hacer alineados con los Aprender F1–F11 (nombres
-  y 6 ítems que repetían ejemplos resueltos), en la rama del PR #850.
-- `expresiones-racionales.actividades` **hecha**: 9 Hacer nuevos + R2 enlazada a
-  `pc-fac-h11`, paquete en `temas/precalculo/expresiones-racionales/`, PR #898 (borrador,
-  sin publicar). Fusionar después de #885.
-- Siguiente en la cola de Gen: `ecuaciones.actividades` (y las `alinear` cuando estén los Aprender).
+- **Precálculo · ecuaciones (T6, orden 0001): etapa `actividades` HECHA.** 11 Hacer nuevos en
+  `temas/precalculo/ecuaciones/` (PR #908, borrador, sin publicar) + Q6 enlazada a
+  `pc-fac-h10-producto-cero` (#850). Casillas y specs: `temas/precalculo/ecuaciones/gen-hacer.md`.
+  Videos a 320 y 375 px: carpeta del proyecto `precalculo-ecuaciones/gen-hacer/`.
+- `indexar --revisar`: solo avisa por los conceptos nuevos del plan (#880, de Erwin).
+- Pendiente de Gen en este tema: `ecuaciones.alinear` cuando estén los Aprender, y la prueba en frío.
+- Siguiente en la cola de Gen: `proporciones.actividades` (T7).
