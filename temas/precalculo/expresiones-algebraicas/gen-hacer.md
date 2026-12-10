@@ -41,7 +41,7 @@
 | [x] | pc-ea-h06-cuanto-vale | A8 | ¿Cuánto vale? | El fondo que se duplica, hacia atrás; escribir el número | fácil |
 | [x] | pc-ea-h07-libreta-exponentes | A6–A8 | La libreta de exponentes | ¿Bien o error? y corregir; los factores se despliegan | medio |
 | [x] | pc-ea-h08-igual-o-distinto | A9 | ¿Igual o distinto? | A-B-C-D con el cuadrado del salón (la única) | medio |
-| [ ] | pc-ea-h09-simplifica | A10 | Simplifica el informe | Ejemplo que se retira + escribir con exponentes positivos | difícil |
+| [x] | pc-ea-h09-simplifica | A10 | Simplifica el informe | Ejemplo que se retira + escribir con exponentes positivos | difícil |
 | [ ] | pc-ea-h10-repaso | A1–A11 + T1 | Repaso del informe de misión | Escribir, tipos mezclados (Saber Pro) | medio |
 
 ## h01 · ¿Cuánto cuesta la misión? (spec)
@@ -177,3 +177,18 @@
 - **Ítems:** i1 25 (13, 20, 10) · i2 12 (6, 0, 5) · i3 x² + 2xy + y² (x² + y², x² + xy + y², 2x + 2y) ·
   i4 «No: da 5 y 7». Retro propia por opción; opciones barajadas en cada intento.
 - **Puntaje:** medio, 25 FP × % al primer intento.
+
+## h09 · Simplifica el informe (spec)
+
+- **Ingenio:** ejemplos que se retiran (M4). s1 ejemplo resuelto: en cada paso el analista toca
+  qué ley se usó (autoexplicación; cuatro leyes barajadas). s2 a medias: escribe el último paso.
+  s3–s5 solos. Al acertar, el gato pone x = 2 (y = 3) en la original y en la respuesta: dan igual
+  (prueba de equivalencia, plan §1). Respaldo: Renkl y Atkinson (2003); autoexplicación (Chi et al., 1994).
+- **Contexto (21):** «El informe técnico del fondo trae fórmulas largas. Teo las quiere cortas y sin
+  exponentes negativos antes de enviarlo.» **Rol:** analista de presupuestos.
+- **Reto (7):** «Simplifica y deja todos los exponentes positivos.» · «¿Qué ley se usó en este paso?» (7) ·
+  «Escribe el último paso, con exponente positivo.» (7) · «Simplifica con exponentes positivos.» (4)
+- **Ítems:** s1 (x³y⁻²)²·x⁻¹ = x⁵/y⁴ (tres leyes) · s2 x³·x⁻⁵ → 1/x² · s3 (2x²)³ → 8x⁶ · s4 x⁷y²/(x³y⁵) → x⁴/y³ ·
+  s5 (x⁻²y)³·x⁸ → x²y³. Típicos de valor con retro propia; los de forma (x⁻², y⁻³) por el revisor
+  («da lo mismo, pero deja los exponentes positivos»).
+- **Puntaje:** difícil, 50 FP × % al primer intento.

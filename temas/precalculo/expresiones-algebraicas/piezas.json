@@ -216,6 +216,31 @@
         "i3": "(x + y)² en general (E-A10)",
         "i4": "√(x² + 9) con x = 4"
       }
+    },
+    {
+      "id": "pc-ea-h09-simplifica",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Simplifica el informe",
+      "concepto": "precalculo/simplificar-exponentes",
+      "subtema": "leyes-exponentes",
+      "orden": 9,
+      "bases": [
+        "precalculo/leyes-exponentes",
+        "precalculo/exponente-cero-negativo"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h09-simplifica.jsx",
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "s1": "Ejemplo resuelto: ¿qué ley se usó?",
+        "s2": "x³·x⁻⁵ → 1/x²",
+        "s3": "(2x²)³ → 8x⁶",
+        "s4": "x⁷y²/(x³y⁵) → x⁴/y³",
+        "s5": "(x⁻²y)³·x⁸ → x²y³"
+      }
     }
   ]
 }

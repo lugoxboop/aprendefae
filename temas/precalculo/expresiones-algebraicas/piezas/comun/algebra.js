@@ -162,8 +162,11 @@ export function revisarExpresion(texto, { pedida, sinParentesis = true, reducida
   if (!String(texto ?? "").trim()) return { ok: false, motivo: "vacio" };
   const r = leerExpresion(texto);
   if (!r) return { ok: false, motivo: "ilegible" };
-  for (const t of tipicos) if (equivalentes(r, leerExpresion(t.resp))) return { ok: false, motivo: "tipico", retro: t.retro };
-  if (!equivalentes(r, leerExpresion(pedida))) return { ok: false, motivo: /[a-z]\d/.test(normal(texto)) ? "exponente" : "distinto" };
+  // Los típicos son errores de VALOR: solo se miran si no es equivalente (los de forma van por motivo).
+  if (!equivalentes(r, leerExpresion(pedida))) {
+    for (const t of tipicos) if (equivalentes(r, leerExpresion(t.resp))) return { ok: false, motivo: "tipico", retro: t.retro };
+    return { ok: false, motivo: /[a-z]\d/.test(normal(texto)) ? "exponente" : "distinto" };
+  }
   if (sinParentesis && r.forma.parentesis) return { ok: false, motivo: "parentesis" };
   if (reducida && (r.forma.terminos > Object.keys(r.mapa).length || r.forma.letraRepetida)) return { ok: false, motivo: "reducida" };
   if (exponentesPositivos && (r.forma.expNegativo || r.forma.expCero)) return { ok: false, motivo: "positivos" };
