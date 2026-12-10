@@ -1,6 +1,6 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Expresion from "./Expresion.jsx";
-import { Autoexplicacion, EntradaMate } from "./piezas.jsx";
+import { Autoexplicacion, EntradaMate, pegar } from "./piezas.jsx";
 
 /*
  * EJEMPLO RESUELTO PASO A PASO, que se retira (regla 3).
@@ -17,7 +17,7 @@ import { Autoexplicacion, EntradaMate } from "./piezas.jsx";
  * En un paso con `hueco`, la expresión no avanza hasta que el estudiante escribe
  * una respuesta equivalente; entonces sí se anima hacia el paso.
  */
-export default function PasoAPaso({ pasos, onFin, onPaso }) {
+export default function PasoAPaso({ pasos, onFin, onPaso, onEstado }) {
   const [i, setI] = useState(0);
   const [resuelto, setResuelto] = useState(() => pasos.map((p) => !p.pregunta && !p.hueco));
   const paso = pasos[i];
@@ -25,6 +25,17 @@ export default function PasoAPaso({ pasos, onFin, onPaso }) {
   const visibles = hueco ? pasos[i - 1] : paso;
   const marcar = () => setResuelto((r) => r.map((v, k) => (k === i ? true : v)));
   const ultimo = i === pasos.length - 1;
+  /* Quién está a la vista: con un hueco sin resolver se ve el paso anterior (p. ej. la escalera de N4). */
+  useEffect(() => { onEstado?.({ i, hueco: Boolean(hueco) }); }, [i, hueco]); // eslint-disable-line react-hooks/exhaustive-deps
+  /* El botón del paso no se queda bajo la barra fija: al avanzar o al desbloquearse, se trae a la vista. */
+  const boton = useRef(null);
+  const listoPaso = resuelto[i];
+  useEffect(() => {
+    if (i === 0 && !listoPaso) return;
+    const suave = window.matchMedia?.("(prefers-reduced-motion: no-preference)").matches;
+    const t = setTimeout(() => boton.current?.scrollIntoView({ block: "nearest", behavior: suave ? "smooth" : "auto" }), 120);
+    return () => clearTimeout(t);
+  }, [i, listoPaso]);
   const firma = (p) => p.partes.map((q) => q.tex || q.op || "").join("");
   /* El historial no repite un paso que se ve igual al siguiente (solo cambió la explicación). */
   const previos = pasos.slice(Math.max(0, i - 2), i).map((p, k) => ({ p, n: Math.max(0, i - 2) + k + 1 }))
@@ -41,15 +52,15 @@ export default function PasoAPaso({ pasos, onFin, onPaso }) {
       {hueco ? (
         <>
           {!paso.hueco.q && <p className="pc-porque"><strong>Te toca:</strong> {paso.hueco.pide}</p>}
-          <EntradaMate q={paso.hueco.q} datos={false} ejercicio={paso.hueco.ejercicio} etiqueta={paso.hueco.q ? "Tu respuesta" : (paso.hueco.etiqueta || "Escribe el paso")} onBien={() => setTimeout(marcar, 700)} />
+          <EntradaMate q={paso.hueco.q} datos={false} ejercicio={paso.hueco.ejercicio} etiqueta={paso.hueco.q ? "Tu respuesta" : (paso.hueco.etiqueta || "Escribe el paso")} teclas={paso.hueco.teclas ?? true} onBien={() => setTimeout(marcar, 700)} />
         </>
       ) : (
         <>
-          {paso.porque && <p className="pc-porque">{paso.porque}</p>}
+          {paso.porque && <p className="pc-porque">{pegar(paso.porque)}</p>}
           {paso.pregunta && <Autoexplicacion key={i} q={paso.pregunta.pregunta ? paso.pregunta : undefined} pregunta={paso.pregunta.texto ?? paso.pregunta.pregunta} opciones={paso.pregunta.opciones} onBien={marcar} />}
         </>
       )}
-      <button type="button" className="pc-boton" style={{ flex: "0 0 auto" }} disabled={!resuelto[i] || (ultimo && false)}
+      <button ref={boton} type="button" className="pc-boton pc-a-la-vista" style={{ flex: "0 0 auto" }} disabled={!resuelto[i] || (ultimo && false)}
         onClick={() => (ultimo ? onFin?.() : (setI(i + 1), onPaso?.(i + 1)))} hidden={ultimo && !onFin}>
         {ultimo ? "Listo" : "Siguiente paso"}
       </button>

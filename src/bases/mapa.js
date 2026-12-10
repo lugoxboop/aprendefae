@@ -55,6 +55,7 @@ export const TEMAS_BASE = {
   "precalculo/numeros-reales": { materia: "precalculo", id: "numeros-reales", nombre: "Números reales" },
   "precalculo/expresiones-algebraicas": { materia: "precalculo", id: "expresiones-algebraicas", nombre: "Expresiones algebraicas" },
   "precalculo/polinomios": { materia: "precalculo", id: "polinomios", nombre: "Operaciones con polinomios" },
+  "precalculo/expresiones-racionales": { materia: "precalculo", id: "expresiones-racionales", nombre: "Fracciones algebraicas" },
 };
 
 const F = "fundamentos";
@@ -518,6 +519,81 @@ export const CONCEPTOS = [
     materia: P, tema: "polinomios",
     bases: ["precalculo/division-larga"],
     ficha: { idea: "Algoritmo de la división: dividendo = divisor · cociente + residuo, con grado del residuo menor que el del divisor.", ejemplos: [], minutos: 2 },
+    aprender: null, video: null, estado: "provisional",
+  },
+
+  /* ── Precálculo · T5 fracciones algebraicas (10-dic-2026). De la columna «Etiqueta»
+   * de temas/precalculo/expresiones-racionales/plan.md. Provisionales. ── */
+  {
+    id: "precalculo/expresion-racional",
+    nombre: "Expresión racional y su dominio",
+    materia: P, tema: "expresiones-racionales",
+    bases: ["precalculo/racionales", "precalculo/factorizar"],
+    ficha: { idea: "Expresión racional: cociente de polinomios; el denominador no puede valer 0.", ejemplos: [], minutos: 2 },
+    aprender: null, video: null, estado: "provisional",
+  },
+  {
+    id: "precalculo/simplificar-racional",
+    nombre: "Simplificar expresiones racionales",
+    materia: P, tema: "expresiones-racionales",
+    bases: ["precalculo/expresion-racional", "precalculo/factorizar"],
+    ficha: { idea: "Simplificar: factorizar y cancelar factores, nunca términos.", ejemplos: [], minutos: 2 },
+    aprender: null, video: null, estado: "provisional",
+  },
+  {
+    id: "precalculo/producto-racional",
+    nombre: "Multiplicar expresiones racionales",
+    materia: P, tema: "expresiones-racionales",
+    bases: ["precalculo/simplificar-racional", "precalculo/producto-fracciones"],
+    ficha: { idea: "Multiplicar: factorizar todo, cancelar factores comunes y multiplicar lo que queda.", ejemplos: [], minutos: 2 },
+    aprender: null, video: null, estado: "provisional",
+  },
+  {
+    id: "precalculo/division-racional",
+    nombre: "Dividir expresiones racionales",
+    materia: P, tema: "expresiones-racionales",
+    bases: ["precalculo/producto-racional"],
+    ficha: { idea: "Dividir: multiplicar por el recíproco del divisor.", ejemplos: [], minutos: 2 },
+    aprender: null, video: null, estado: "provisional",
+  },
+  {
+    id: "precalculo/suma-mismo-denominador",
+    nombre: "Sumar y restar con igual denominador",
+    materia: P, tema: "expresiones-racionales",
+    bases: ["precalculo/suma-resta-polinomios"],
+    ficha: { idea: "Con igual denominador se opera el numerador completo, entre paréntesis.", ejemplos: [], minutos: 2 },
+    aprender: null, video: null, estado: "provisional",
+  },
+  {
+    id: "precalculo/mcd-algebraico",
+    nombre: "Mínimo común denominador",
+    materia: P, tema: "expresiones-racionales",
+    bases: ["precalculo/mcd-mcm", "precalculo/factorizar"],
+    ficha: { idea: "Mínimo común denominador: el m. c. m. de los denominadores, con sus factores.", ejemplos: [], minutos: 2 },
+    aprender: null, video: null, estado: "provisional",
+  },
+  {
+    id: "precalculo/suma-racional",
+    nombre: "Sumar y restar con distinto denominador",
+    materia: P, tema: "expresiones-racionales",
+    bases: ["precalculo/suma-mismo-denominador", "precalculo/mcd-algebraico"],
+    ficha: { idea: "Llevar al denominador común, amplificar cada fracción, operar el numerador y simplificar.", ejemplos: [], minutos: 2 },
+    aprender: null, video: null, estado: "provisional",
+  },
+  {
+    id: "precalculo/errores-racionales",
+    nombre: "Errores de reparto en fracciones",
+    materia: P, tema: "expresiones-racionales",
+    bases: ["precalculo/suma-racional", "precalculo/suma-fracciones"],
+    ficha: { idea: "1/x + 1/y no es 1/(x + y): el denominador no se reparte.", ejemplos: [], minutos: 2 },
+    aprender: null, video: null, estado: "provisional",
+  },
+  {
+    id: "precalculo/fraccion-compleja",
+    nombre: "Fracciones complejas",
+    materia: P, tema: "expresiones-racionales",
+    bases: ["precalculo/division-racional", "precalculo/suma-racional"],
+    ficha: { idea: "Fracción compleja: simplificar arriba y abajo, o multiplicar todo por el denominador común.", ejemplos: [], minutos: 2 },
     aprender: null, video: null, estado: "provisional",
   },
 ];

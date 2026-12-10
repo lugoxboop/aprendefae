@@ -17,6 +17,10 @@ import F8Cubos, { F8 } from "./factorizacion/F8Cubos.jsx";
 import F9Estrategia, { F9 } from "./factorizacion/F9Estrategia.jsx";
 import F10ProductoCero, { F10 } from "./factorizacion/F10ProductoCero.jsx";
 import F11Fracciones, { F11 } from "./factorizacion/F11Fracciones.jsx";
+import N1Enteros, { N1 } from "./numeros-reales/N1Enteros.jsx";
+import N2Signos, { N2 } from "./numeros-reales/N2Signos.jsx";
+import N3Potencias, { N3 } from "./numeros-reales/N3Potencias.jsx";
+import N4Jerarquia, { N4 } from "./numeros-reales/N4Jerarquia.jsx";
 
 export const PIEZAS = [
   { grupo: "Bases", def: B0, C: B0Igualdad, requiere: [] },
@@ -38,4 +42,8 @@ export const PIEZAS = [
   { grupo: "Factorización", def: F9, C: F9Estrategia, requiere: ["pc-fac-comun", "pc-fac-dif-cuadrados", "pc-fac-trinomio-simple"] },
   { grupo: "Factorización", def: F10, C: F10ProductoCero, requiere: ["fu-igualdad", "pc-fac-comun", "pc-fac-trinomio-simple"] },
   { grupo: "Factorización", def: F11, C: F11Fracciones, requiere: ["fu-equivalencia", "pc-fac-dif-cuadrados", "pc-fac-trinomio-simple"] },
+  { grupo: "Números reales", def: N1, C: N1Enteros, requiere: ["fundamentos/operaciones"] },
+  { grupo: "Números reales", def: N2, C: N2Signos, requiere: ["precalculo/enteros"] },
+  { grupo: "Números reales", def: N3, C: N3Potencias, requiere: ["precalculo/operaciones-con-signos", "fundamentos/potencias"] },
+  { grupo: "Números reales", def: N4, C: N4Jerarquia, requiere: ["precalculo/operaciones-con-signos", "precalculo/potencias-y-raices"] },
 ];

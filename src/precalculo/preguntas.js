@@ -14,6 +14,9 @@ const TALLER = "Resuelves el taller de factorización de Precálculo.";
 const MONITOR = "Eres monitor de Precálculo y revisas el taller de un compañero.";
 const PISO = "Diseñas el piso de un local con baldosas de álgebra: cuadrados x², tiras x y cuadritos 1.";
 const BASE = "Repasas una base que necesitas para factorizar en Precálculo.";
+const OFICINA = "Llevas las cuentas de una oficina de cooperación (cifras inventadas).";
+const RUMOR = "Analizas cómo se difunde un rumor en un grupo de chat (cifras inventadas).";
+const TALLER_N = "Resuelves el taller de números reales de Precálculo.";
 const EJEMPLO = "Sigues un ejemplo resuelto del taller de Precálculo.";
 
 const o = (texto, bien, devolucion) => ({ texto, bien, devolucion });
@@ -171,6 +174,61 @@ export const PREGUNTAS = {
     opciones: [o("Porque x + 3 no puede ser 6.", false, "x + 3 sí puede valer 6. El problema es la división entre 0 de la original."), o("Porque x = 3 anula el denominador.", true, "Exacto: la fracción original no existe en x = 3, y simplificar no lo arregla.")] },
   "f11-q3": { pieza: "pc26-fac-a11-fracciones", subtema: "pc-fac-fracciones", rol: TALLER, situacion: "Factoriza primero el numerador y luego cancela factores. Escribe solo la expresión simplificada.", datos: "\\dfrac{x^2+5x+6}{x+2}",
     pregunta: "¿Cuál es la forma simplificada de esta fracción?", antes: "Tu turno: simplifica. Factoriza primero el numerador. · Simplificada" },
+  /* ── T1 · N1 · enteros y recta numérica (tema numeros-reales; sin «antes»: son nuevas) ── */
+  "n1-q1": { pieza: "pc-nre-a01-enteros", subtema: "precalculo/enteros", rol: OFICINA, situacion: "La cuenta A cerró el mes con saldo de −8 millones; la cuenta B, con −2 millones.",
+    pregunta: "¿Cuál de los dos saldos es mayor?",
+    opciones: [o("−8 millones, porque 8 es más que 2.", false, "Es la intuición más común. Pero A debe 8 y B debe 2: ¿quién está mejor? Míralo en la recta."), o("−2 millones, porque esa cuenta debe menos.", true, "Bien pensado. En la recta lo vas a ver: −2 queda a la derecha de −8."), o("Son iguales: las dos cuentas deben.", false, "Las dos deben, pero no lo mismo: A debe 8 y B debe 2. Míralo en la recta.")] },
+  "n1-q2": { pieza: "pc-nre-a01-enteros", subtema: "precalculo/enteros", rol: "La recta muestra el saldo de una cuenta.", situacion: "Mueve el saldo a −8 y después a −2.",
+    pregunta: "¿Cuál de los dos queda más a la derecha?" },
+  "n1-q3": { pieza: "pc-nre-a01-enteros", subtema: "precalculo/enteros", rol: OFICINA, situacion: "Cuatro proyectos cerraron el mes con saldos de 3, −8, 5 y −2 millones. Tócalos de menor a mayor.",
+    pregunta: "¿Cuál es el orden de los saldos, de menor a mayor?" },
+  "n1-q4": { pieza: "pc-nre-a01-enteros", subtema: "precalculo/enteros", rol: OFICINA, situacion: "Dos cuentas están a 5 millones del saldo cero: una a favor y otra en contra. Márcalas en la recta.",
+    pregunta: "¿Qué saldos tienen esas dos cuentas?" },
+  /* ── T1 · N2 · operaciones con signos ── */
+  "n2-q1": { pieza: "pc-nre-a02-signos", subtema: "precalculo/operaciones-con-signos", rol: OFICINA, situacion: "La oficina tiene un saldo de 5 millones. Le perdonan una deuda de 3 millones: se le resta −3.",
+    pregunta: "¿Cuánto vale 5 − (−3), el saldo nuevo?",
+    opciones: [o("2 millones, porque restar siempre hace bajar el saldo.", false, "Restar 3 sí baja el saldo. Pero aquí se resta una deuda, −3. Míralo en la recta."), o("8 millones, porque quitar una deuda hace subir el saldo.", true, "Bien pensado. En la recta vas a ver por qué restar −3 es lo mismo que sumar 3."), o("−8 millones, porque menos con menos da negativo.", false, "La oficina no quedó debiendo: le quitaron una deuda. Míralo en la recta.")] },
+  "n2-q2": { pieza: "pc-nre-a02-signos", subtema: "precalculo/operaciones-con-signos", rol: OFICINA, situacion: "El saldo está en 3 millones y llega un gasto de 5 millones: se suma −5. Ajústalo en la recta.",
+    pregunta: "¿Dónde queda el saldo después de sumar −5?" },
+  "n2-q3": { pieza: "pc-nre-a02-signos", subtema: "precalculo/operaciones-con-signos", rol: OFICINA, situacion: "El saldo está en 5 millones. Prueba restarle 3 y después restarle −3.",
+    pregunta: "¿Qué cambia entre restar 3 y restar −3?" },
+  "n2-q4": { pieza: "pc-nre-a02-signos", subtema: "precalculo/operaciones-con-signos", rol: "Cada fila de la tabla multiplica por −2 un número que baja de uno en uno.", situacion: "3 · (−2) = −6: tres deudas de 2 millones. Mira cómo cambia el resultado.",
+    pregunta: "¿Cuánto vale (−1) · (−2)?",
+    opciones: [o("−2, porque el resultado lleva el signo menos.", false, "Mira el patrón: cada fila sube 2. Después de 0 no puede volver a bajar."), o("2, porque cada fila el resultado sube 2.", true, "Eso. El patrón no se rompe en el 0: después de 0 viene 2.")] },
+  /* ── T1 · N3 · potenciación y radicación ── */
+  "n3-q1": { pieza: "pc-nre-a03-potencias", subtema: "precalculo/potencias-y-raices", rol: RUMOR, situacion: "Una persona lo publica y en la ronda 1 se lo envía a 2 personas. Desde ahí, solo quienes lo recibieron en la ronda anterior lo reenvían, cada uno a 2 personas nuevas.", largo: "la regla de reenvío completa evita dos lecturas (prueba en frío)",
+    pregunta: "¿Cuántas personas nuevas reciben el rumor en la ronda 3?",
+    opciones: [o("6, porque cada ronda suma 2 personas nuevas.", false, "Sumar 2 por ronda da 2 · 3 = 6. Pero cada persona nueva también reenvía: cada ronda se duplica. Míralo ronda por ronda."), o("8, porque cada ronda duplica a la ronda anterior.", true, "Bien pensado. Ahora vas a ver por qué 2³ es 2 · 2 · 2."), o("14, porque se cuentan todos los que ya lo tienen.", false, "Ese es el total acumulado. La pregunta es solo por las personas nuevas de la ronda 3. Míralo ronda por ronda.")] },
+  "n3-q2": { pieza: "pc-nre-a03-potencias", subtema: "precalculo/potencias-y-raices", rol: TALLER_N, situacion: "En el taller aparece −3², escrito así: sin paréntesis.", datos: "-3^2",
+    pregunta: "¿Cuánto vale −3²?",
+    opciones: [o("−9, porque el exponente eleva solo el 3.", true, "Eso. El menos queda por fuera. Míralo paso a paso."), o("9, porque menos por menos da más.", false, "Sería así con paréntesis: (−3)². Sin paréntesis, el exponente no alcanza el menos. Míralo paso a paso.")] },
+  "n3-q3": { pieza: "pc-nre-a03-potencias", subtema: "precalculo/potencias-y-raices", rol: TALLER_N, situacion: "El ejercicio siguiente del taller pone el menos dentro del paréntesis, junto con el 3.", datos: "(-3)^2",
+    pregunta: "¿Cuánto vale (−3)²?",
+    opciones: [o("−9, porque el paréntesis no cambia el resultado.", false, "Aquí el paréntesis mete el menos en la base: (−3) · (−3). Mismo signo, positivo."), o("9, porque la base −3 se multiplica dos veces.", true, "Exacto: el paréntesis hace que la base sea −3. Poner o quitar el paréntesis cambia el resultado.")] },
+  "n3-q4": { pieza: "pc-nre-a03-potencias", subtema: "precalculo/potencias-y-raices", rol: TALLER_N, situacion: "Un compañero escribió √(9 + 16) = √9 + √16 = 3 + 4 = 7.", datos: "\\sqrt{9+16}",
+    pregunta: "¿Cuánto vale √(9 + 16)?",
+    opciones: [o("5, porque 9 + 16 = 25 y 5² = 25.", true, "Eso. Primero lo de adentro de la raíz. Míralo abajo con baldosas."), o("7, porque √9 + √16 = 3 + 4.", false, "Es el error más común: la raíz no se reparte en una suma. 7² = 49, no 25. Míralo abajo con baldosas.")] },
+  "n3-q5": { pieza: "pc-nre-a03-potencias", subtema: "precalculo/potencias-y-raices", rol: "Embaldosas un piso cuadrado con baldosas cuadradas iguales (cifras inventadas).", situacion: "Tienes 25 baldosas y se usan todas, sin cortar ninguna. Cambia el lado con los botones.",
+    pregunta: "¿Cuántas baldosas tiene cada lado del piso?" },
+
+  /* ── N4 · jerarquía de las operaciones ── */
+  "n4-q1": { pieza: "pc-nre-a04-jerarquia", subtema: "precalculo/jerarquia-operaciones", rol: OFICINA, situacion: "El saldo es de 50 millones y se pagan 3 facturas de 12 millones cada una, como muestra la cuenta.", largo: "la cuenta de la pizarra es el dato: sin ella no hay jerarquía que decidir",
+    pregunta: "¿Cuántos millones quedan de saldo?",
+    opciones: [o("564, porque primero 50 − 3 = 47 y luego 47 · 12.", false, "Así la oficina pagaría 47 facturas de 12, no 3. Las 3 facturas son un solo monto: 3 · 12 = 36. Míralo en el dibujo."), o("14, porque las 3 facturas suman 36 y 50 − 36 = 14.", true, "Eso. Míralo en el dibujo: las 3 facturas salen juntas del saldo.")] },
+  "n4-q2": { pieza: "pc-nre-a04-jerarquia", subtema: "precalculo/jerarquia-operaciones", rol: EJEMPLO, situacion: "En este paso, la cuenta está en 50 − 2 · 4².",
+    pregunta: "¿Por qué se calcula 4² antes que 2 · 4?",
+    opciones: [o("Porque da igual: 2 · 4² y (2 · 4)² valen lo mismo.", false, "No valen lo mismo: 2 · 4² = 2 · 16 = 32, pero (2 · 4)² = 8² = 64. La potencia está en un escalón más alto."), o("Porque siempre se opera de derecha a izquierda.", false, "No: en un mismo escalón se va de izquierda a derecha. Aquí decide que la potencia está en un escalón más alto."), o("Porque las potencias se calculan antes que las multiplicaciones.", true, "Exacto. Y la razón: 4² abrevia 4 · 4, así que es un solo número, 16, que se calcula primero.")] },
+  "n4-q3": { pieza: "pc-nre-a04-jerarquia", subtema: "precalculo/jerarquia-operaciones", rol: TALLER_N, situacion: "Dos compañeros resolvieron 12 ÷ 3 · 2: uno obtuvo 8 y el otro, 2.", datos: "12 \\div 3 \\cdot 2",
+    pregunta: "¿Cuánto vale 12 ÷ 3 · 2?",
+    opciones: [o("8, porque se opera de izquierda a derecha.", true, "Eso. Míralo paso a paso: dividir entre 3 es multiplicar por ⅓."), o("2, porque se multiplica antes de dividir.", false, "Es el error más común: multiplicar y dividir están en el mismo escalón. Míralo paso a paso.")] },
+  "n4-q4": { pieza: "pc-nre-a04-jerarquia", subtema: "precalculo/jerarquia-operaciones", rol: EJEMPLO, situacion: "Al ejemplo le falta el último paso. Ya está en 30 − 4 + 3: solo quedan una resta y una suma.",
+    pregunta: "¿Cuál es el resultado de 30 − 4 + 3?" },
+  "n4-q5": { pieza: "pc-nre-a04-jerarquia", subtema: "precalculo/jerarquia-operaciones", rol: EJEMPLO, situacion: "El ejemplo empieza en 2 · 3² − (7 − 1) ÷ 2. Haz solo el paréntesis y la potencia, y escribe la cuenta que queda.",
+    pregunta: "¿Qué cuenta queda después de ese paso?" },
+  "n4-q6": { pieza: "pc-nre-a04-jerarquia", subtema: "precalculo/jerarquia-operaciones", rol: EJEMPLO, situacion: "Ahora la cuenta está en 2 · 9 − 6 ÷ 2. Haz la multiplicación y la división, sin hacer todavía la resta.",
+    pregunta: "¿Qué cuenta queda después de ese paso?" },
+  "n4-q7": { pieza: "pc-nre-a04-jerarquia", subtema: "precalculo/jerarquia-operaciones", rol: TALLER_N, situacion: "Esta cuenta ya no tiene ejemplo: la resuelves tú de principio a fin y escribes solo el número.", datos: "40 - 3 \\cdot (2 + 2)^2 \\div 6",
+    pregunta: "¿Cuánto vale la cuenta?" },
 };
 
 export const palabras = (s) => (s || "").replace(/[−+·=()]/g, " ").split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length;

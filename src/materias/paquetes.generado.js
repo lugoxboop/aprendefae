@@ -364,6 +364,68 @@ export const PAQUETES = {
     ],
     "piezas": [
       {
+        "id": "pc-nre-a01-enteros",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Números enteros y la recta numérica",
+        "concepto": "precalculo/enteros",
+        "subtema": "enteros-y-jerarquia",
+        "orden": 1,
+        "bases": [
+          "fundamentos/operaciones"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/n1-enteros.jsx"
+      },
+      {
+        "id": "pc-nre-a02-signos",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Operaciones con signos",
+        "concepto": "precalculo/operaciones-con-signos",
+        "subtema": "enteros-y-jerarquia",
+        "orden": 2,
+        "bases": [
+          "precalculo/enteros"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/n2-signos.jsx"
+      },
+      {
+        "id": "pc-nre-a03-potencias",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Potenciación y radicación",
+        "concepto": "precalculo/potencias-y-raices",
+        "subtema": "enteros-y-jerarquia",
+        "orden": 3,
+        "bases": [
+          "precalculo/operaciones-con-signos",
+          "fundamentos/potencias"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/n3-potencias.jsx"
+      },
+      {
+        "id": "pc-nre-a04-jerarquia",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Jerarquía de las operaciones",
+        "concepto": "precalculo/jerarquia-operaciones",
+        "subtema": "enteros-y-jerarquia",
+        "orden": 4,
+        "bases": [
+          "precalculo/operaciones-con-signos",
+          "precalculo/potencias-y-raices"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/n4-jerarquia.jsx"
+      },
+      {
         "id": "pc-num-h01-ordena-saldos",
         "tipo": "hacer",
         "formato": "componente",
@@ -1773,11 +1835,269 @@ export const PAQUETES = {
         }
       }
     ]
+  },
+  "precalculo/expresiones-racionales": {
+    "materia": "precalculo",
+    "tema": "expresiones-racionales",
+    "estado": "preparacion",
+    "subtemas": [
+      {
+        "id": "multiplicacion-division",
+        "nombre": "Dominio, simplificar, multiplicar y dividir"
+      },
+      {
+        "id": "suma-resta",
+        "nombre": "Suma y resta de fracciones algebraicas"
+      },
+      {
+        "id": "repaso",
+        "nombre": "Repaso mezclado"
+      }
+    ],
+    "piezas": [
+      {
+        "id": "pc-fr-h01-valores-prohibidos",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "Los valores prohibidos",
+        "concepto": "precalculo/expresion-racional",
+        "subtema": "multiplicacion-division",
+        "orden": 1,
+        "bases": [
+          "precalculo/factorizar",
+          "precalculo/diferencia-de-cuadrados",
+          "precalculo/trinomio-x2-bx-c"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h01-valores-prohibidos.jsx",
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "d1": "(x−1)/(x+2): x ≠ −2; el 1 de arriba no prohíbe (E-R1)",
+          "d2": "7/(x(x−5)): x ≠ 0, 5",
+          "d3": "(x+3)/(x²−9): x ≠ 3, −3 (0/0 tampoco existe)",
+          "d4": "(2x+1)/(x²+x−6): x ≠ −3, 2",
+          "d5": "(x²−4)/(x²+4): ninguno (±2 solo anulan arriba)"
+        }
+      },
+      {
+        "id": "pc-fr-h03-costo-delegado",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "Costo por delegado",
+        "concepto": "precalculo/producto-racional",
+        "subtema": "multiplicacion-division",
+        "orden": 3,
+        "bases": [
+          "precalculo/expresion-racional",
+          "precalculo/simplificar-racional",
+          "precalculo/producto-fracciones",
+          "precalculo/factorizar"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h03-costo-delegado.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "c1": "(x+2)/(x−1) · (x−1)/(x+5) → (x+2)/(x+5); Teo cancela (guiado)",
+          "c2": "(x²−4)/(3x) · 6x/(x+2) → 2(x−2); cancelas tú",
+          "c3": "(x²+3x)/(x−2) · (x²−4)/(x²+5x+6) → x",
+          "c4": "(x²−1)/(x²+2x) · x/(x−1) → (x+1)/(x+2); sin fichas, confirman al final"
+        }
+      },
+      {
+        "id": "pc-fr-h04-libreta-division",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "La libreta del pasante",
+        "concepto": "precalculo/division-racional",
+        "subtema": "multiplicacion-division",
+        "orden": 4,
+        "bases": [
+          "precalculo/producto-racional",
+          "precalculo/producto-fracciones"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h04-libreta-division.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "e1": "(x+1)/x ÷ (x+1)/x²: invirtió la primera (E-R3) → x",
+          "e2": "(x²−9)/(2x) ÷ (x+3)/(4x): sin error → 2(x−3)",
+          "e3": "6/(x−2) ÷ 3/(x²−4): invirtió las dos → 2(x+2)",
+          "e4": "x/(x+4) ÷ x²/(x+4): canceló mal al final → 1/x"
+        }
+      },
+      {
+        "id": "pc-fr-h05-menos-reparte",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "El menos que reparte",
+        "concepto": "precalculo/suma-mismo-denominador",
+        "subtema": "suma-resta",
+        "orden": 5,
+        "bases": [
+          "precalculo/suma-resta-polinomios",
+          "precalculo/suma-fracciones",
+          "precalculo/simplificar-racional"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h05-menos-reparte.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "s1": "3x/(x+1) + 2x/(x+1) → 5x/(x+1)",
+          "s2": "(x+1)/(x−2) − (x−3)/(x−2) → 4/(x−2) (E-R4)",
+          "s3": "(2x+5)/(x+3) − (x+2)/(x+3) → 1",
+          "s4": "(x²−x)/(x+2) − (x²−3x−4)/(x+2) → 2"
+        }
+      },
+      {
+        "id": "pc-fr-h06-denominador-comun",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "El denominador común",
+        "concepto": "precalculo/mcd-algebraico",
+        "subtema": "suma-resta",
+        "orden": 6,
+        "bases": [
+          "precalculo/mcd-mcm",
+          "precalculo/factorizar",
+          "precalculo/diferencia-de-cuadrados",
+          "precalculo/trinomio-x2-bx-c"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h06-denominador-comun.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "m1": "12 y 18 con primos → 2²·3² = 36",
+          "m2": "x(x+1) y x(x−1) → x(x+1)(x−1)",
+          "m3": "x²−4 y x+2 (factorizar) → (x+2)(x−2)",
+          "m4": "x²(x+3) y x(x+3)² → x²(x+3)²",
+          "m5": "x²+5x+6 y x²−9 (factorizar) → (x+2)(x+3)(x−3)"
+        }
+      },
+      {
+        "id": "pc-fr-h07-traductores",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "Los dos traductores",
+        "concepto": "precalculo/suma-racional",
+        "subtema": "suma-resta",
+        "orden": 7,
+        "bases": [
+          "precalculo/mcd-algebraico",
+          "precalculo/suma-mismo-denominador",
+          "precalculo/suma-fracciones"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h07-traductores.jsx",
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "t1": "1/x + 1/(x+2) → (2x+2)/(x(x+2)); m. c. d. y amplificación dados (E-R5)",
+          "t2": "1/x + 1/(2x) → 3/(2x); m. c. d. dado",
+          "t3": "1/x + 1/x² → (x+1)/x²; solo",
+          "t4": "1/(x−1) − 1/(x+1) → 2/((x−1)(x+1)); resta, solo"
+        }
+      },
+      {
+        "id": "pc-fr-h08-igual-distinto",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "¿Igual o distinto?",
+        "concepto": "precalculo/errores-racionales",
+        "subtema": "suma-resta",
+        "orden": 8,
+        "bases": [
+          "precalculo/suma-racional",
+          "precalculo/expresiones-equivalentes"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h08-igual-distinto.jsx",
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "q1": "1/x + 1/y vs 1/(x+y): distintas (E-R6), siempre primera",
+          "q2": "(x+y)/5 vs x/5 + y/5: iguales",
+          "q3": "6/(x+y) vs 6/x + 6/y: distintas (E-R7)",
+          "q4": "1/x + 1/y vs (x+y)/(xy): iguales",
+          "q5": "(x+3)/3 vs x: distintas (E-R2)"
+        }
+      },
+      {
+        "id": "pc-fr-h09-fraccion-compleja",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "El edificio de fracciones",
+        "concepto": "precalculo/fraccion-compleja",
+        "subtema": "multiplicacion-division",
+        "orden": 9,
+        "bases": [
+          "precalculo/division-racional",
+          "precalculo/suma-racional",
+          "precalculo/mcd-algebraico"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h09-fraccion-compleja.jsx",
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "f1": "(1 + 1/x)/(1 − 1/x) → (x+1)/(x−1); primer paso de los dos métodos",
+          "f2": "(1/x − 1/2)/(x − 2) → −1/(2x); paso del método elegido",
+          "f3": "(x − 4/x)/(1 + 2/x) → x − 2; paso del método elegido",
+          "f4": "(1/x + 1/(x+1)) / (1/(x(x+1))) → 2x + 1; sin pasos"
+        }
+      },
+      {
+        "id": "pc-fr-h10-repaso",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "Repaso de la cumbre",
+        "concepto": "precalculo/suma-racional",
+        "subtema": "repaso",
+        "orden": 10,
+        "bases": [
+          "precalculo/suma-fracciones",
+          "precalculo/factorizar",
+          "precalculo/simplificar-racional",
+          "precalculo/division-racional",
+          "precalculo/suma-mismo-denominador",
+          "precalculo/fraccion-compleja"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h10-repaso.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "r1": "5/6 − 1/4 → 7/12 (T1)",
+          "r2": "(x²−5x+6)/(x−3) → x−2 (R2)",
+          "r3": "1/x + 1/(x+1) → (2x+1)/(x(x+1)) (R7)",
+          "r4": "(x²−1)/x ÷ (x+1)/x² → x(x−1) (R4)",
+          "r5": "(3x+1)/(x−2) − (x+5)/(x−2) → 2 (R5)",
+          "r6": "(1 − 1/x)/(x − 1) → 1/x (R9)"
+        }
+      }
+    ]
   }
 };
 
 /* El código de cada pieza con formato «componente», cargado solo al abrirla. */
 export const COMPONENTES = {
+  "pc-nre-a01-enteros": () => import("../../temas/precalculo/numeros-reales/piezas/n1-enteros.jsx"),
+  "pc-nre-a02-signos": () => import("../../temas/precalculo/numeros-reales/piezas/n2-signos.jsx"),
+  "pc-nre-a03-potencias": () => import("../../temas/precalculo/numeros-reales/piezas/n3-potencias.jsx"),
+  "pc-nre-a04-jerarquia": () => import("../../temas/precalculo/numeros-reales/piezas/n4-jerarquia.jsx"),
   "pc-num-h01-ordena-saldos": () => import("../../temas/precalculo/numeros-reales/piezas/h01-ordena-saldos.jsx"),
   "pc-num-h02-saldo-final": () => import("../../temas/precalculo/numeros-reales/piezas/h02-saldo-final.jsx"),
   "pc-num-h03-tira-sumadora": () => import("../../temas/precalculo/numeros-reales/piezas/h03-tira-sumadora.jsx"),
@@ -1832,4 +2152,13 @@ export const COMPONENTES = {
   "pc-fac-h10-producto-cero": () => import("../../temas/precalculo/factorizacion/piezas/h10-producto-cero.jsx"),
   "pc-fac-h11-se-cancela": () => import("../../temas/precalculo/factorizacion/piezas/h11-se-cancela.jsx"),
   "pc-fac-h12-repaso-mezclado": () => import("../../temas/precalculo/factorizacion/piezas/h12-repaso-mezclado.jsx"),
+  "pc-fr-h01-valores-prohibidos": () => import("../../temas/precalculo/expresiones-racionales/piezas/h01-valores-prohibidos.jsx"),
+  "pc-fr-h03-costo-delegado": () => import("../../temas/precalculo/expresiones-racionales/piezas/h03-costo-delegado.jsx"),
+  "pc-fr-h04-libreta-division": () => import("../../temas/precalculo/expresiones-racionales/piezas/h04-libreta-division.jsx"),
+  "pc-fr-h05-menos-reparte": () => import("../../temas/precalculo/expresiones-racionales/piezas/h05-menos-reparte.jsx"),
+  "pc-fr-h06-denominador-comun": () => import("../../temas/precalculo/expresiones-racionales/piezas/h06-denominador-comun.jsx"),
+  "pc-fr-h07-traductores": () => import("../../temas/precalculo/expresiones-racionales/piezas/h07-traductores.jsx"),
+  "pc-fr-h08-igual-distinto": () => import("../../temas/precalculo/expresiones-racionales/piezas/h08-igual-distinto.jsx"),
+  "pc-fr-h09-fraccion-compleja": () => import("../../temas/precalculo/expresiones-racionales/piezas/h09-fraccion-compleja.jsx"),
+  "pc-fr-h10-repaso": () => import("../../temas/precalculo/expresiones-racionales/piezas/h10-repaso.jsx"),
 };

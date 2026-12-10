@@ -30,6 +30,68 @@
   ],
   "piezas": [
     {
+      "id": "pc-nre-a01-enteros",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Números enteros y la recta numérica",
+      "concepto": "precalculo/enteros",
+      "subtema": "enteros-y-jerarquia",
+      "orden": 1,
+      "bases": [
+        "fundamentos/operaciones"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/n1-enteros.jsx"
+    },
+    {
+      "id": "pc-nre-a02-signos",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Operaciones con signos",
+      "concepto": "precalculo/operaciones-con-signos",
+      "subtema": "enteros-y-jerarquia",
+      "orden": 2,
+      "bases": [
+        "precalculo/enteros"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/n2-signos.jsx"
+    },
+    {
+      "id": "pc-nre-a03-potencias",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Potenciación y radicación",
+      "concepto": "precalculo/potencias-y-raices",
+      "subtema": "enteros-y-jerarquia",
+      "orden": 3,
+      "bases": [
+        "precalculo/operaciones-con-signos",
+        "fundamentos/potencias"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/n3-potencias.jsx"
+    },
+    {
+      "id": "pc-nre-a04-jerarquia",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Jerarquía de las operaciones",
+      "concepto": "precalculo/jerarquia-operaciones",
+      "subtema": "enteros-y-jerarquia",
+      "orden": 4,
+      "bases": [
+        "precalculo/operaciones-con-signos",
+        "precalculo/potencias-y-raices"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/n4-jerarquia.jsx"
+    },
+    {
       "id": "pc-num-h01-ordena-saldos",
       "tipo": "hacer",
       "formato": "componente",

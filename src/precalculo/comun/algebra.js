@@ -248,6 +248,10 @@ export function revisar(escrito, ejercicio) {
   }
   const respuesta = respuestas.find((r) => equivalentes(arbol, r));
   if (respuesta) {
+    /* Aritmética (T1, jerarquía): equivalente no basta si aún quedan operaciones de ese
+       escalón. `sinOperar` es una expresión regular sobre lo escrito ya normalizado. */
+    if (ejercicio.sinOperar && new RegExp(ejercicio.sinOperar).test(normalizar(escrito)))
+      return { estado: "desarrollada", mensaje: ejercicio.mensajeSinOperar || "Es equivalente, pero todavía quedan operaciones por hacer." };
     if (!pideFactorizada) return { estado: "bien" };
     const fs = factores(arbol).filter((f) => !esConstante(f));
     const total = factores(arbol);
