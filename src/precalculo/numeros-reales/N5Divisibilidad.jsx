@@ -86,7 +86,7 @@ function P1Repartir({ listo }) {
   return (
     <>
       <Enunciado q={q}>
-        <div className="pc-pizarra nr-escena"><Kits n={12} grupos={g} alto={150} /></div>
+        <div className="pc-pizarra nr-escena"><Kits n={12} grupos={g} alto={128} /></div>
       </Enunciado>
       <p className="pc-texto-2 pc-dato">Mesas que sirven ({hallados.size} de 6): <span className="t-fac">{[...hallados].sort((a, b) => a - b).join(", ") || "—"}</span></p>
       <Stepper nombre="mesas" etiqueta={<span className="t-fac">Mesas</span>} valor={g} min={1} max={12} onCambio={cambiar} />
@@ -154,7 +154,7 @@ function P3Clasificar({ listo }) {
         ))}
       </div>
       {n != null && (
-        <AlaVista>
+        <AlaVista key={n}>
           <div className="pc-pizarra nr-escena" aria-live="polite">
             <p className="nr-cuenta">Divisores de {n}: <strong className="t-fac">{divisores(n).join(", ")}</strong></p>
             <div className="nr-formas">
@@ -171,7 +171,7 @@ function P3Clasificar({ listo }) {
       )}
       {vistos.has(1) && vistos.size >= 3 && (
         <Ficha titulo="Números primos y compuestos"
-          definicion={<>Un entero <i>a</i> es divisible por <i>b</i> (b ≠ 0) si <i>a</i> = <i>b</i> · <i>k</i> para algún entero <i>k</i>; se dice que <i>b</i> divide a <i>a</i>. Un número primo es un entero mayor que 1 cuyos únicos divisores positivos son 1 y él mismo. Un compuesto es un entero mayor que 1 que no es primo. El 1 no es ni primo ni compuesto.</>}
+          definicion={<>Un entero <i>a</i> es divisible por <i>b</i> <span className="nr-nowrap">(b ≠ 0)</span> si <i>a</i> = <i>b</i> · <i>k</i> para algún entero <i>k</i>; se dice que <i>b</i> divide a <i>a</i>. Un número primo es un entero mayor que 1 cuyos únicos divisores positivos son 1 y él mismo. Un compuesto es un entero mayor que 1 que no es primo. El 1 no es ni primo ni compuesto.</>}
           ejemplos={[
             { tex: "7: \\; 1, 7", nota: "Primo: exactamente dos divisores." },
             { tex: "2: \\; 1, 2", nota: "Primo, y el único primo par." },
@@ -199,7 +199,8 @@ function P4Cincuenta({ listo }) {
       {elegida && (
         <AlaVista>
           <div className="pc-pizarra nr-escena">
-            <Kits n={51} grupos={armado ? 3 : 1} alto={armado ? 90 : 56} titulo={armado ? "51 delegados en 3 mesas de 17, sin que sobre ninguno" : "51 delegados en una sola mesa"} />
+            <Kits n={51} grupos={armado ? 3 : 1} rotulos={armado} alto={armado ? 90 : 40} titulo={armado ? "51 delegados en 3 mesas de 17, sin que sobre ninguno" : "51 delegados en una sola mesa"} />
+            {!armado && <p className="nr-cuenta">51 delegados en una sola mesa</p>}
             {armado && <div className="pc-expr nr-potencia"><M t="51 = \htmlClass{t-fac}{3} \cdot 17" /></div>}
           </div>
           {!armado && <button type="button" className="pc-boton pc-boton-chico" onClick={() => { setArmado(true); setTimeout(listo, 900); }}>Probar con 3 mesas</button>}
@@ -280,7 +281,7 @@ function P5Criterios({ listo }) {
       </div>
       <div className="pc-pizarra nr-escena"><Decenas n={n} d={d} /></div>
       <Banda tipo={sobra ? "casi" : "bien"}>
-        {`Cada decena se parte exacto en grupos de ${d}. Solo deciden las ${u} unidades: ${sobra ? `sobran ${sobra}, así que ${n} no es divisible por ${d}` : `no sobra nada, así que ${n} es divisible por ${d}`}.`}
+        {`Cada decena se parte exacto en grupos de ${d}. ${u ? `Solo deciden las ${u} unidades` : "No hay unidades sueltas"}: ${sobra ? `sobran ${sobra}, así que ${n} no es divisible por ${d}` : `no sobra nada, así que ${n} es divisible por ${d}`}.`}
       </Banda>
       {vistos.size >= 3 && (
         <AlaVista>
@@ -297,10 +298,10 @@ function P5Criterios({ listo }) {
 }
 
 /* ── P6 · Criterio del 3 (con su porqué: 10 = 9 + 1) ─────────────────── */
-const N_P6 = [51, 74, 87];
+const N_P6 = [74, 51, 87];
 function P6Tres({ listo }) {
   const q = Q("n5-q6");
-  const [n, setN] = useState(51);
+  const [n, setN] = useState(74);
   const [juntado, setJuntado] = useState(false);
   const [vistos, setVistos] = useState(() => new Set());
   const t = Math.floor(n / 10), u = n % 10, s = t + u;
@@ -312,7 +313,7 @@ function P6Tres({ listo }) {
         {N_P6.map((v) => <button key={v} type="button" className="pc-opcion nr-ficha" aria-pressed={n === v} onClick={() => { setN(v); setJuntado(false); }}>{v}</button>)}
       </div>
       <div className="pc-pizarra nr-escena">
-        <p className="nr-cuenta"><M t={`10 = \\htmlClass{t-fac}{9} + \\htmlClass{t-cte}{1}`} />: el <span className="t-cte">1</span> de cada decena sobra.</p>
+        <p className="nr-cuenta"><M t={`10 = 9 + \\htmlClass{t-cte}{1}`} />: el <span className="t-cte">1</span> de cada decena sobra.</p>
         <Decenas n={n} d={3} tres juntar={juntado} />
       </div>
       {!juntado && <button type="button" className="pc-boton pc-boton-chico" onClick={juntar}>Juntar lo que sobra</button>}
