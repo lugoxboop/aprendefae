@@ -1,0 +1,69 @@
+{
+  "estado": "en-curso",
+  "dueno": "gen",
+  "piezas": [
+    {
+      "id": "pc-po-h01-reparte",
+      "titulo": "Reparte el monomio",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "pc-po-h02-ingreso",
+      "titulo": "El ingreso del evento",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "pc-po-h03-cuentas-pasante",
+      "titulo": "Las cuentas del pasante",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "pc-po-h04-que-notable",
+      "titulo": "¿Qué producto notable es?",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "pc-po-h05-cuadrado-stand",
+      "titulo": "El cuadrado del stand",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "pc-po-h06-desarrolla",
+      "titulo": "Desarrolla sin la tabla",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "pc-po-h07-costo-promedio",
+      "titulo": "Costo promedio",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "pc-po-h08-division-larga",
+      "titulo": "Completa la división larga",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "pc-po-h09-esta-bien",
+      "titulo": "¿Está bien la división?",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "pc-po-h10-repaso",
+      "titulo": "Repaso del evento",
+      "hecha": false,
+      "ref": null
+    }
+  ],
+  "decisiones": [],
+  "bloqueo": null,
+  "actualizado": "2026-12-10T16:08:58.606Z"
+}
