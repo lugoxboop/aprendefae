@@ -101,16 +101,16 @@
   },
   "narrar": [
     {
-      "id": "pc01f-que-es",
+      "id": "nr12f-irracionales",
       "voz": "jBlmi27XRORxjPquUeCh",
       "modelo": "eleven_v3",
-      "texto": "Te dan un área y te piden los lados. ¿Se puede ir hacia atrás?\n\nPrimero, al derecho. Teo arma un piso de equis más uno, por equis más dos.\n\nLo llena: un cuadrado grande, tres tiras y dos cuadritos.\n\nEquis al cuadrado, más tres equis, más dos. De los lados al área: eso es multiplicar.\n\nAhora, la película al revés: las baldosas llegan sueltas.\n\n¿Las tres tiras van juntas, o una de un lado y dos del otro?\n\nJuntas no cierra: los dos cuadritos quedan colgando.\n\nUna abajo y dos al lado: los cuadritos tapan la esquina. No sobra nada.\n\nMides los lados: equis más uno, y equis más dos.\n\nFelicidades: has creado una factorización. La misma área, escrita como un producto.\n\nNo cambió nada: multiplica de vuelta y vuelve a dar lo mismo.\n\nDel área a los lados. Ahora te toca armar el rectángulo."
+      "texto": "Todo largo se puede escribir como una fracción, ¿verdad? Esta diagonal, no.\n\nTeo pone dos baldosas de uno por uno. Área total: dos.\n\nLas corta por la diagonal: cuatro triángulos iguales.\n\nLos junta con las esquinas rectas al centro: un cuadrado nuevo. Su lado es la diagonal; su área, dos.\n\nEntonces la diagonal es el número que al cuadrado da dos: raíz de dos.\n\nUno coma cuatro, al cuadrado, da uno coma noventa y seis. Se queda corto.\n\nUno coma cuatro uno cuatro da uno coma nueve nueve nueve. Casi. ¿Con más cifras, por fin llegas a dos?\n\nNunca. Las cifras siguen sin fin y sin repetirse: ninguna fracción da exactamente dos al cuadrado.\n\nFelicidades: has creado un número irracional. Un decimal infinito y no periódico.\n\nOjo: un tercio también es infinito, cero coma tres tres tres, pero se repite. Es racional.\n\nY pi no es veintidós séptimos: veintidós séptimos solo se le acerca.\n\nAhora te toca decidir qué números son irracionales."
     },
     {
-      "id": "pc04f-diferencia",
+      "id": "nr04-jerarquia",
       "voz": "jBlmi27XRORxjPquUeCh",
       "modelo": "eleven_v3",
-      "texto": "A un cuadrado le arrancan una esquina. ¿Todavía sirve para armar un rectángulo?\n\nTeo tiene una baldosa de equis por equis, y le quita un cuadro de tres por tres.\n\nQueda una ele: equis al cuadrado, menos nueve.\n\nCorta la franja de la derecha. ¿La pones encima tal cual, o la giras?\n\nLa giras: así mide lo mismo que el otro pedazo, y encaja.\n\nMides los lados: equis más tres de alto, equis menos tres de ancho.\n\nEquis al cuadrado menos nueve es equis más tres, por equis menos tres.\n\nFelicidades: has creado la diferencia de cuadrados. Cuadrado menos cuadrado es suma por diferencia de los lados.\n\nOjo con equis al cuadrado más nueve: equis más tres por equis menos tres da menos nueve, no más.\n\nUna suma de cuadrados no se parte así. Ahora te toca factorizar cuatro equis al cuadrado, menos veinticinco."
+      "texto": "La misma cuenta, dos resultados: Teo saca veintiuno y Lía, veintisiete. Solo uno tiene razón.\n\nVeinte, menos doce entre tres por dos, más tres al cuadrado.\n\nPara que todos lleguen al mismo número hay un orden: paréntesis, potencias, multiplicar y dividir, y al final sumar y restar.\n\nParéntesis no hay. Potencia sí: tres al cuadrado es nueve.\n\nAhora, doce entre tres por dos. ¿Primero el por, o de izquierda a derecha?\n\nDe izquierda a derecha: multiplicar y dividir tienen el mismo rango. Doce entre tres, cuatro. Cuatro por dos, ocho.\n\nQueda veinte menos ocho más nueve. Igual, de izquierda a derecha: doce, más nueve, veintiuno.\n\nTeo tenía razón. Lía hizo primero tres por dos: doce entre seis le dio dos, y terminó en veintisiete.\n\nLa señal: si dos operaciones tienen el mismo rango, gana la que está más a la izquierda.\n\nAhora te toca: calcula sin calculadora."
     }
   ],
   "efectos": [

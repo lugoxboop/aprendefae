@@ -1,0 +1,23 @@
+Todo largo se puede escribir como una fracción, ¿verdad? Esta diagonal, no.
+
+Teo pone dos baldosas de uno por uno. Área total: dos.
+
+Las corta por la diagonal: cuatro triángulos iguales.
+
+Los junta con las esquinas rectas al centro: un cuadrado nuevo. Su lado es la diagonal; su área, dos.
+
+Entonces la diagonal es el número que al cuadrado da dos: raíz de dos.
+
+Uno coma cuatro, al cuadrado, da uno coma noventa y seis. Se queda corto.
+
+Uno coma cuatro uno cuatro da uno coma nueve nueve nueve. Casi. ¿Con más cifras, por fin llegas a dos?
+
+Nunca. Las cifras siguen sin fin y sin repetirse: ninguna fracción da exactamente dos al cuadrado.
+
+Felicidades: has creado un número irracional. Un decimal infinito y no periódico.
+
+Ojo: un tercio también es infinito, cero coma tres tres tres, pero se repite. Es racional.
+
+Y pi no es veintidós séptimos: veintidós séptimos solo se le acerca.
+
+Ahora te toca decidir qué números son irracionales.
