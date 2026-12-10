@@ -23,8 +23,8 @@
     {
       "id": "h04",
       "titulo": "Suma y resta los presupuestos",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-8wtu1w@dbb91a07"
     },
     {
       "id": "h05",
@@ -65,5 +65,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T14:21:43.441Z"
+  "actualizado": "2026-12-10T14:23:52.279Z"
 }
