@@ -127,7 +127,7 @@ function Uno({ t }) {
       <Panel x={30} y={900} w={800} h={460} p={rampa(t, M.derivas - 0.3, 0.3) * (1 - rampa(t, M.felic - 0.35, 0.3))}>
         <Pasos t={t} pasos={pasos2} x={0} y={14} w={800} alto={108} tam={46} maxVis={4} />
       </Panel>
-      <Rotulo x={700} y={1060} txt="un modelo: el techo real se discute" p={rampa(t, M.discute - 0.5, 0.3) * finSale} tam={40} fondo="#FFF0C8" giro={-1} />
+      <Rotulo x={520} y={1060} txt="un modelo: el techo real se discute" p={rampa(t, M.discute - 0.5, 0.3) * finSale} tam={40} fondo="#FFF0C8" giro={-1} />
       <Actor esp="panda-traje" x={935} y={1580} t={t} alto={440} semilla={3} cara={cara}
         bd={-90 * Math.min(1, pulso(t, M.bajar - 0.8, 1.5) + pulso(t, M.sube3 - 0.3, 1.4) + pulso(t, M.nada6 - 0.1, 1.2))}
         bi={-60 * pulso(t, M.felic - 0.1, 1.4)} ladeo={-7 * pulso(t, M.asi - 0.4, 1.2) + 6 * pulso(t, M.todo - 0.3, 1.4)}
