@@ -1,9 +1,9 @@
-2026-12-09 23:48 (Bogotá) — Gen, turno automático de la línea de producción.
+2026-12-10 15:32 (Bogotá) — Gen, turno automático de la línea de producción.
 
-- **Precálculo · factorización (orden 0001): etapa `actividades` HECHA.** 12 Hacer en
-  `temas/precalculo/factorizacion/` (PR #850, sin publicar; fusionar después de #853).
-  Casillas y specs: `temas/precalculo/factorizacion/gen-hacer.md`.
-- Pendiente de Gen en este tema: `factorizacion.alinear` (cuando estén los Aprender) y la
-  prueba en frío de las consignas.
-- Siguiente: los temas de Precálculo con plan (números reales, expresiones algebraicas,
-  polinomios, fracciones algebraicas, ecuaciones; planes en #885).
+- **Precálculo · ecuaciones (T6, orden 0001): etapa `actividades` HECHA.** 11 Hacer nuevos en
+  `temas/precalculo/ecuaciones/` (PR #908, borrador, sin publicar) + Q6 enlazada a
+  `pc-fac-h10-producto-cero` (#850). Casillas y specs: `temas/precalculo/ecuaciones/gen-hacer.md`.
+  Videos a 320 y 375 px: carpeta del proyecto `precalculo-ecuaciones/gen-hacer/`.
+- `indexar --revisar`: solo avisa por los conceptos nuevos del plan (#880, de Erwin).
+- Pendiente de Gen en este tema: `ecuaciones.alinear` cuando estén los Aprender, y la prueba en frío.
+- Siguiente en la cola de Gen: `proporciones.actividades` (T7).
