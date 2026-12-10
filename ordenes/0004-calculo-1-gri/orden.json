@@ -7,7 +7,52 @@
   "estado": "nueva",
   "llegada": "2026-12-10T01:46:15Z",
   "issue": null,
-  "temas": [],
+  "temas": [
+    {
+      "id": "desigualdades",
+      "nombre": "Desigualdades"
+    },
+    {
+      "id": "rectas",
+      "nombre": "Geometría de coordenadas y rectas"
+    },
+    {
+      "id": "funciones",
+      "nombre": "Funciones"
+    },
+    {
+      "id": "transformaciones",
+      "nombre": "Nuevas funciones a partir de funciones viejas"
+    },
+    {
+      "id": "exponenciales-logaritmos",
+      "nombre": "Exponenciales, inversas y logaritmos"
+    },
+    {
+      "id": "interes-compuesto",
+      "nombre": "Interés compuesto"
+    },
+    {
+      "id": "limites",
+      "nombre": "Límites"
+    },
+    {
+      "id": "derivada",
+      "nombre": "La derivada"
+    },
+    {
+      "id": "reglas-derivacion",
+      "nombre": "Reglas de derivación"
+    },
+    {
+      "id": "razones-de-cambio",
+      "nombre": "Razones de cambio y marginalidad"
+    },
+    {
+      "id": "optimizacion",
+      "nombre": "Máximos, mínimos y optimización"
+    }
+  ],
   "decisiones": [
     {
       "fecha": "2026-12-10T02:00:43.366Z",
