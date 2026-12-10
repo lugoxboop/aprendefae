@@ -5,8 +5,8 @@
     {
       "id": "po06",
       "titulo": "P6 cubo de un binomio",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#894"
     },
     {
       "id": "po09",
@@ -17,5 +17,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T14:09:29.407Z"
+  "actualizado": "2026-12-10T15:02:08.637Z"
 }
