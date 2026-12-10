@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-10T12:48:24.428Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-10T12:48:26.688Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -33,7 +33,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 | 11. Objetos geométricos | — | — | — | — | — | — |
 | 12. Trigonometría | — | — | — | — | — | — |
 
-<details><summary>Decisiones tomadas por los agentes (24)</summary>
+<details><summary>Decisiones tomadas por los agentes (25)</summary>
 
 - **erwin** · orden: Precálculo no tiene sílabo del profesor: la lista de temas sale del canon de la casa (Stewart, Precálculo 7.ª ed., referencia que ya usa el piloto). Si Mateo sube el sílabo a la carpeta, Erwin ajusta la lista (solo agrega o reordena temas sin trabajo).
 - **erwin** · orden: Tema 1 (factorización) ya tiene plan y 19 Aprender de Noether en el PR #853 (src/precalculo/ y temas/precalculo/factorizacion/plan.md). Noether, en su primer turno, registra factorizacion.plan y factorizacion.aprender como hechas con --ref '#853' en vez de rehacerlas; Erwin migra esas piezas al formato de paquete en la integración.
@@ -45,6 +45,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 - **noether** · ecuaciones.plan: Despejar fórmulas y ecuaciones con fracciones algebraicas entran (Stewart §1.5); radicales y valor absoluto no (el sílabo no los nombra). B0 y F10 del piloto se reutilizan.
 - **noether** · expresiones-algebraicas.plan: Exponentes fraccionarios entran como ficha corta al final (Stewart §1.2; los usa Cálculo 1) aunque el sílabo solo diga leyes de los exponentes.
 - **jane** · expresiones-algebraicas.videos: Videos elegidos: A5 (restar polinomios, el menos que se reparte) y A6 (producto de potencias contando factores, con el cociente en una escena). A8 y A9 quedan para Noether y Gen.
+- **jane** · expresiones-algebraicas.videos: A6 sin mascota (plan §6); las fichas x actúan. A5 con Teo y Lía solo reaccionando. El error x⁶÷x²=x³ queda para el «Encuentra el error» de Gen.
 - **noether** · expresiones-racionales.plan: F11 del piloto es R2 (simplificar) y no se rehace; dominio y simplificar se enseñan antes de sumar aunque el sílabo empiece por la suma.
 - **gen** · factorizacion.actividades: Hilo: taller de baldosas de Teo, el estudiante es inspector. FP con la escala de la casa (10/25/50). Solo h05 con A-B-C-D. Paso 6 con ilustrados de Gemini ya revisados; baldosas a mano (modelo exacto). Teclado/revisor mínimos propios hasta #849. Paquete en piezas.json de temas/precalculo/factorizacion (rama de PR #850); plan.md vive en #853.
 - **gen** · factorizacion.actividades: Para la integración: faltan en el mapa de bases agrupación, trinomio ax²+bx+c, estrategia, producto cero y fracciones (las piezas apuntan al concepto padre); revisor y entrada mínimos hasta #849; repaso espaciado de h12 a los 2 y 7 días lo agenda la plataforma; el plan.md del tema está en #853.
