@@ -11,8 +11,8 @@
     {
       "id": "h02",
       "titulo": "El saldo final",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-wcbssw@c7ebcbe1"
     },
     {
       "id": "h03",
@@ -82,5 +82,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T12:12:01.637Z"
+  "actualizado": "2026-12-10T12:15:38.630Z"
 }
