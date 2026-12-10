@@ -126,9 +126,9 @@ function Uno({ t }) {
       <Rotulo x={LCX + 50} y={510} txt="suma" p={rampa(t, M.suma8 - 0.2, 0.3) * (1 - rampa(t, M.ojo - 0.3, 0.3))} tam={36} fondo="#FFF0C8" giro={-3} />
       <Rotulo x={LCX + 290} y={510} txt="diferencia" p={rampa(t, M.por8, 0.3) * (1 - rampa(t, M.ojo - 0.3, 0.3))} tam={36} fondo="#FFF0C8" giro={3} />
       {/* el error E-d */}
-      <Tex x={LCX} y={150} tex={`${c("cuad", "x^2")}+${c("cte", "9")}\\;\\overset{?}{=}\\;(${c("lin", "x")}+${c("cte", "3")})(${c("lin", "x")}-${c("cte", "3")})`} tam={70}
+      <Tex x={LCX} y={150} tex={`${c("cuad", "x^2")}+${c("cte", "9")}\\;\\overset{?}{=}\\;(${c("lin", "x")}+${c("cte", "3")})(${c("lin", "x")}-${c("cte", "3")})`} tam={62}
         p={rampa(t, M.ojo - 0.1, 0.35) * (1 - rampa(t, M.ahora10 - 0.3, 0.3))} />
-      <Tex x={LCX} y={290} tex={`(${c("lin", "x")}+${c("cte", "3")})(${c("lin", "x")}-${c("cte", "3")})=${c("cuad", "x^2")}\\,${c("lin", "-3x+3x")}\\,-${c("cte", "9")}`} tam={60}
+      <Tex x={LCX} y={290} tex={`(${c("lin", "x")}+${c("cte", "3")})(${c("lin", "x")}-${c("cte", "3")})=${c("cuad", "x^2")}-${c("cte", "9")}`} tam={66}
         p={rampa(t, M.mas9 + 0.6, 0.35) * (1 - rampa(t, M.ahora10 - 0.3, 0.3))} />
       <Sello x={LCX} y={420} bien={false} txt="da − 9, no + 9" p={rampa(t, M.nueve9 - 0.2, 0.3) * (1 - rampa(t, M.ahora10 - 0.3, 0.3))} tam={44} />
       <Sello x={LCX} y={510} bien={false} txt="la suma de cuadrados no se parte" p={rampa(t, M.parte - 0.3, 0.3) * (1 - rampa(t, M.ahora10 - 0.3, 0.3))} tam={36} giro={2} />
@@ -188,7 +188,7 @@ function Uno({ t }) {
       {piz}
       <Piso />
       {piso}
-      <Logro t={t} t0={M.felic - 0.05} hasta={M.cuadrado8} termino="diferencia de cuadrados" y={420} tam={104} />
+      <Logro t={t} t0={M.felic - 0.05} hasta={M.cuadrado8} termino="diferencia de cuadrados" y={420} tam={64} />
       <Actor esp={TEO.esp} x={920} y={1560} t={t} alto={450} semilla={TEO.semilla} cara={cara}
         bd={-85 * empuja - 60 * pulso(t, M.ahora10 - 0.2, 1.2)} bi={-60 * pulso(t, M.felic - 0.1, 1.4) - 50 * pulso(t, M.encaja - 0.2, 1.0)}
         ladeo={-6 * pulso(t, M.rectangulo1 - 0.4, 1.4) + 6 * pulso(t, M.no9 - 0.4, 1.3) + 5 * pulso(t, M.arrancan - 0.2, 0.8)}
