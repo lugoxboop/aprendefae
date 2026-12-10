@@ -1,0 +1,21 @@
+{
+  "estado": "en-curso",
+  "dueno": "erwin",
+  "piezas": [
+    {
+      "id": "temas",
+      "titulo": "11 temas del programa (plan del curso de Noether, #875)",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "espacio",
+      "titulo": "Materia en GRI (#907)",
+      "hecha": false,
+      "ref": null
+    }
+  ],
+  "decisiones": [],
+  "bloqueo": null,
+  "actualizado": "2026-12-10T20:14:23.471Z"
+}
