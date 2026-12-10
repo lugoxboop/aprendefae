@@ -16,6 +16,41 @@
       "id": "factorizacion",
       "nombre": "Factorización",
       "resumen": "Escribir una expresión como una multiplicación, y para qué sirve."
+    },
+    {
+      "id": "exponentes-radicales",
+      "nombre": "Exponentes y radicales",
+      "resumen": "Las reglas de las potencias y las raíces, y cómo pasar de una a otra."
+    },
+    {
+      "id": "expresiones-racionales",
+      "nombre": "Expresiones racionales",
+      "resumen": "Simplificar, sumar y dividir fracciones con letras, usando la factorización."
+    },
+    {
+      "id": "ecuaciones",
+      "nombre": "Ecuaciones",
+      "resumen": "Resolver ecuaciones lineales, cuadráticas y otras que se reducen a ellas."
+    },
+    {
+      "id": "desigualdades",
+      "nombre": "Desigualdades y valor absoluto",
+      "resumen": "Resolver desigualdades y escribir la solución como intervalo."
+    },
+    {
+      "id": "funciones",
+      "nombre": "Funciones y sus gráficas",
+      "resumen": "Qué es una función, su dominio y cómo se lee y transforma su gráfica."
+    },
+    {
+      "id": "polinomios-racionales",
+      "nombre": "Funciones polinómicas y racionales",
+      "resumen": "Ceros, forma de la gráfica y asíntotas de polinomios y cocientes."
+    },
+    {
+      "id": "exponenciales-logaritmos",
+      "nombre": "Exponenciales y logaritmos",
+      "resumen": "Crecimiento, interés compuesto y logaritmos para despejar exponentes."
     }
   ]
 }
