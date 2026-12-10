@@ -1,0 +1,21 @@
+{
+  "estado": "en-curso",
+  "dueno": "erwin",
+  "piezas": [
+    {
+      "id": "temas",
+      "titulo": "8 temas provisionales",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "espacio",
+      "titulo": "Materia en FAE (#913)",
+      "hecha": false,
+      "ref": null
+    }
+  ],
+  "decisiones": [],
+  "bloqueo": null,
+  "actualizado": "2026-12-10T22:18:17.634Z"
+}
