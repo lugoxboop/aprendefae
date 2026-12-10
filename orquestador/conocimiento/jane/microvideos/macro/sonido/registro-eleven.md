@@ -1001,3 +1001,10 @@
 - Transcripción gp44f-adquisiciones: 161 palabras.
 - Narración gp45f-involucramiento: lista con eleven_v3 (887 caracteres).
 - Transcripción gp45f-involucramiento: 159 palabras.
+
+## 2026-12-10T04:11:13.657Z
+- Cupo: plan creator, 117927 de 122261 créditos usados.
+- Narración nr12f-irracionales: lista con eleven_v3 (938 caracteres).
+- Transcripción nr12f-irracionales: 144 palabras.
+- Narración nr04-jerarquia: lista con eleven_v3 (864 caracteres).
+- Transcripción nr04-jerarquia: 147 palabras.

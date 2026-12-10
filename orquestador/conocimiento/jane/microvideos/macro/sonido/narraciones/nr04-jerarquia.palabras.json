@@ -1,0 +1,740 @@
+{
+ "texto": "La misma cuenta, dos resultados. Teo saca 21 y Lía 27. Solo uno tiene razón. 20 menos 12 entre 3 por 2 más 3 al cuadrado. Para que todos lleguen al mismo número, hay un orden: paréntesis, potencias, multiplicar y dividir y, al final, sumar y restar. Paréntesis no hay. Potencia, sí. 3 al cuadrado es 9. Ahora, 12 entre 3 por 2. ¿Primero el \"por\" o de izquierda a derecha? De izquierda a derecha. Multiplicar y dividir tienen el mismo rango. 12 entre 3, 4. 4 por 2, 8. Queda 20 menos 8 más 9. Igual, de izquierda a derecha, 12 más 9, 21. Teo tenía razón. Lía hizo primero 3 por 2. 12 entre 6 le dio 2 y terminó en 27. La señal: si dos operaciones tienen el mismo rango, gana la que está más a la izquierda. Ahora te toca. Calcula sin calculadora.",
+ "palabras": [
+  {
+   "w": "La",
+   "ini": 0.12,
+   "fin": 0.2
+  },
+  {
+   "w": "misma",
+   "ini": 0.28,
+   "fin": 0.58
+  },
+  {
+   "w": "cuenta,",
+   "ini": 0.66,
+   "fin": 1.02
+  },
+  {
+   "w": "dos",
+   "ini": 1.42,
+   "fin": 1.6
+  },
+  {
+   "w": "resultados.",
+   "ini": 1.7,
+   "fin": 2.36
+  },
+  {
+   "w": "Teo",
+   "ini": 2.86,
+   "fin": 3.1
+  },
+  {
+   "w": "saca",
+   "ini": 3.4,
+   "fin": 3.64
+  },
+  {
+   "w": "21",
+   "ini": 3.74,
+   "fin": 4.18
+  },
+  {
+   "w": "y",
+   "ini": 4.56,
+   "fin": 4.6
+  },
+  {
+   "w": "Lía",
+   "ini": 4.7,
+   "fin": 4.98
+  },
+  {
+   "w": "27.",
+   "ini": 5.34,
+   "fin": 5.98
+  },
+  {
+   "w": "Solo",
+   "ini": 6.58,
+   "fin": 6.8
+  },
+  {
+   "w": "uno",
+   "ini": 6.94,
+   "fin": 7.16
+  },
+  {
+   "w": "tiene",
+   "ini": 7.42,
+   "fin": 7.68
+  },
+  {
+   "w": "razón.",
+   "ini": 7.74,
+   "fin": 8.16
+  },
+  {
+   "w": "20",
+   "ini": 9.36,
+   "fin": 9.66
+  },
+  {
+   "w": "menos",
+   "ini": 9.92,
+   "fin": 10.16
+  },
+  {
+   "w": "12",
+   "ini": 10.24,
+   "fin": 10.56
+  },
+  {
+   "w": "entre",
+   "ini": 10.6,
+   "fin": 10.84
+  },
+  {
+   "w": "3",
+   "ini": 10.94,
+   "fin": 11.14
+  },
+  {
+   "w": "por",
+   "ini": 11.18,
+   "fin": 11.28
+  },
+  {
+   "w": "2",
+   "ini": 11.34,
+   "fin": 11.58
+  },
+  {
+   "w": "más",
+   "ini": 11.94,
+   "fin": 12.1
+  },
+  {
+   "w": "3",
+   "ini": 12.2,
+   "fin": 12.42
+  },
+  {
+   "w": "al",
+   "ini": 12.46,
+   "fin": 12.54
+  },
+  {
+   "w": "cuadrado.",
+   "ini": 12.6,
+   "fin": 13.02
+  },
+  {
+   "w": "Para",
+   "ini": 13.88,
+   "fin": 14
+  },
+  {
+   "w": "que",
+   "ini": 14.06,
+   "fin": 14.18
+  },
+  {
+   "w": "todos",
+   "ini": 14.22,
+   "fin": 14.46
+  },
+  {
+   "w": "lleguen",
+   "ini": 14.5,
+   "fin": 14.78
+  },
+  {
+   "w": "al",
+   "ini": 14.82,
+   "fin": 14.9
+  },
+  {
+   "w": "mismo",
+   "ini": 14.96,
+   "fin": 15.2
+  },
+  {
+   "w": "número,",
+   "ini": 15.26,
+   "fin": 15.58
+  },
+  {
+   "w": "hay",
+   "ini": 15.8,
+   "fin": 16
+  },
+  {
+   "w": "un",
+   "ini": 16.04,
+   "fin": 16.14
+  },
+  {
+   "w": "orden:",
+   "ini": 16.2,
+   "fin": 16.5
+  },
+  {
+   "w": "paréntesis,",
+   "ini": 17.06,
+   "fin": 17.68
+  },
+  {
+   "w": "potencias,",
+   "ini": 18.02,
+   "fin": 18.66
+  },
+  {
+   "w": "multiplicar",
+   "ini": 19.02,
+   "fin": 19.62
+  },
+  {
+   "w": "y",
+   "ini": 19.66,
+   "fin": 19.68
+  },
+  {
+   "w": "dividir",
+   "ini": 19.74,
+   "fin": 20.1
+  },
+  {
+   "w": "y,",
+   "ini": 20.5,
+   "fin": 20.54
+  },
+  {
+   "w": "al",
+   "ini": 20.6,
+   "fin": 20.66
+  },
+  {
+   "w": "final,",
+   "ini": 20.74,
+   "fin": 21.04
+  },
+  {
+   "w": "sumar",
+   "ini": 21.32,
+   "fin": 21.66
+  },
+  {
+   "w": "y",
+   "ini": 21.68,
+   "fin": 21.74
+  },
+  {
+   "w": "restar.",
+   "ini": 21.82,
+   "fin": 22.18
+  },
+  {
+   "w": "Paréntesis",
+   "ini": 23.14,
+   "fin": 23.74
+  },
+  {
+   "w": "no",
+   "ini": 23.82,
+   "fin": 23.94
+  },
+  {
+   "w": "hay.",
+   "ini": 23.98,
+   "fin": 24.16
+  },
+  {
+   "w": "Potencia,",
+   "ini": 24.6,
+   "fin": 25.18
+  },
+  {
+   "w": "sí.",
+   "ini": 25.48,
+   "fin": 25.66
+  },
+  {
+   "w": "3",
+   "ini": 26.18,
+   "fin": 26.4
+  },
+  {
+   "w": "al",
+   "ini": 26.44,
+   "fin": 26.52
+  },
+  {
+   "w": "cuadrado",
+   "ini": 26.58,
+   "fin": 26.98
+  },
+  {
+   "w": "es",
+   "ini": 27.18,
+   "fin": 27.34
+  },
+  {
+   "w": "9.",
+   "ini": 27.4,
+   "fin": 27.7
+  },
+  {
+   "w": "Ahora,",
+   "ini": 28.46,
+   "fin": 28.74
+  },
+  {
+   "w": "12",
+   "ini": 29.36,
+   "fin": 29.72
+  },
+  {
+   "w": "entre",
+   "ini": 29.76,
+   "fin": 30.06
+  },
+  {
+   "w": "3",
+   "ini": 30.18,
+   "fin": 30.4
+  },
+  {
+   "w": "por",
+   "ini": 30.46,
+   "fin": 30.58
+  },
+  {
+   "w": "2.",
+   "ini": 30.66,
+   "fin": 30.9
+  },
+  {
+   "w": "¿Primero",
+   "ini": 31.58,
+   "fin": 31.92
+  },
+  {
+   "w": "el",
+   "ini": 31.96,
+   "fin": 32.02
+  },
+  {
+   "w": "\"por\"",
+   "ini": 32.1,
+   "fin": 32.299
+  },
+  {
+   "w": "o",
+   "ini": 32.74,
+   "fin": 32.78
+  },
+  {
+   "w": "de",
+   "ini": 32.84,
+   "fin": 32.9
+  },
+  {
+   "w": "izquierda",
+   "ini": 32.94,
+   "fin": 33.38
+  },
+  {
+   "w": "a",
+   "ini": 33.42,
+   "fin": 33.46
+  },
+  {
+   "w": "derecha?",
+   "ini": 33.5,
+   "fin": 33.92
+  },
+  {
+   "w": "De",
+   "ini": 34.82,
+   "fin": 34.9
+  },
+  {
+   "w": "izquierda",
+   "ini": 34.94,
+   "fin": 35.42
+  },
+  {
+   "w": "a",
+   "ini": 35.44,
+   "fin": 35.48
+  },
+  {
+   "w": "derecha.",
+   "ini": 35.52,
+   "fin": 35.94
+  },
+  {
+   "w": "Multiplicar",
+   "ini": 36.52,
+   "fin": 37.16
+  },
+  {
+   "w": "y",
+   "ini": 37.2,
+   "fin": 37.22
+  },
+  {
+   "w": "dividir",
+   "ini": 37.28,
+   "fin": 37.68
+  },
+  {
+   "w": "tienen",
+   "ini": 37.9,
+   "fin": 38.2
+  },
+  {
+   "w": "el",
+   "ini": 38.24,
+   "fin": 38.32
+  },
+  {
+   "w": "mismo",
+   "ini": 38.38,
+   "fin": 38.66
+  },
+  {
+   "w": "rango.",
+   "ini": 38.72,
+   "fin": 39.04
+  },
+  {
+   "w": "12",
+   "ini": 39.74,
+   "fin": 40.04
+  },
+  {
+   "w": "entre",
+   "ini": 40.06,
+   "fin": 40.3
+  },
+  {
+   "w": "3,",
+   "ini": 40.38,
+   "fin": 40.64
+  },
+  {
+   "w": "4.",
+   "ini": 41.5,
+   "fin": 41.52
+  },
+  {
+   "w": "4",
+   "ini": 41.52,
+   "fin": 41.54
+  },
+  {
+   "w": "por",
+   "ini": 42.6,
+   "fin": 42.7
+  },
+  {
+   "w": "2,",
+   "ini": 42.76,
+   "fin": 43
+  },
+  {
+   "w": "8.",
+   "ini": 43.52,
+   "fin": 43.86
+  },
+  {
+   "w": "Queda",
+   "ini": 44.52,
+   "fin": 44.76
+  },
+  {
+   "w": "20",
+   "ini": 44.98,
+   "fin": 45.28
+  },
+  {
+   "w": "menos",
+   "ini": 45.48,
+   "fin": 45.76
+  },
+  {
+   "w": "8",
+   "ini": 45.8,
+   "fin": 46.18
+  },
+  {
+   "w": "más",
+   "ini": 46.44,
+   "fin": 46.64
+  },
+  {
+   "w": "9.",
+   "ini": 46.74,
+   "fin": 47.06
+  },
+  {
+   "w": "Igual,",
+   "ini": 47.72,
+   "fin": 48.06
+  },
+  {
+   "w": "de",
+   "ini": 48.36,
+   "fin": 48.42
+  },
+  {
+   "w": "izquierda",
+   "ini": 48.46,
+   "fin": 48.88
+  },
+  {
+   "w": "a",
+   "ini": 48.9,
+   "fin": 48.94
+  },
+  {
+   "w": "derecha,",
+   "ini": 48.98,
+   "fin": 49.4
+  },
+  {
+   "w": "12",
+   "ini": 50.02,
+   "fin": 50.44
+  },
+  {
+   "w": "más",
+   "ini": 50.68,
+   "fin": 50.84
+  },
+  {
+   "w": "9,",
+   "ini": 51.1,
+   "fin": 51.24
+  },
+  {
+   "w": "21.",
+   "ini": 51.82,
+   "fin": 52.38
+  },
+  {
+   "w": "Teo",
+   "ini": 53.06,
+   "fin": 53.28
+  },
+  {
+   "w": "tenía",
+   "ini": 53.38,
+   "fin": 53.74
+  },
+  {
+   "w": "razón.",
+   "ini": 53.78,
+   "fin": 54.2
+  },
+  {
+   "w": "Lía",
+   "ini": 54.78,
+   "fin": 55.04
+  },
+  {
+   "w": "hizo",
+   "ini": 55.22,
+   "fin": 55.46
+  },
+  {
+   "w": "primero",
+   "ini": 55.52,
+   "fin": 55.9
+  },
+  {
+   "w": "3",
+   "ini": 56.02,
+   "fin": 56.22
+  },
+  {
+   "w": "por",
+   "ini": 56.28,
+   "fin": 56.4
+  },
+  {
+   "w": "2.",
+   "ini": 56.48,
+   "fin": 56.72
+  },
+  {
+   "w": "12",
+   "ini": 57.34,
+   "fin": 57.64
+  },
+  {
+   "w": "entre",
+   "ini": 57.66,
+   "fin": 57.9
+  },
+  {
+   "w": "6",
+   "ini": 58,
+   "fin": 58.26
+  },
+  {
+   "w": "le",
+   "ini": 58.4,
+   "fin": 58.46
+  },
+  {
+   "w": "dio",
+   "ini": 58.5,
+   "fin": 58.64
+  },
+  {
+   "w": "2",
+   "ini": 58.68,
+   "fin": 58.94
+  },
+  {
+   "w": "y",
+   "ini": 59.3,
+   "fin": 59.34
+  },
+  {
+   "w": "terminó",
+   "ini": 59.46,
+   "fin": 59.94
+  },
+  {
+   "w": "en",
+   "ini": 60.1,
+   "fin": 60.22
+  },
+  {
+   "w": "27.",
+   "ini": 60.36,
+   "fin": 60.96
+  },
+  {
+   "w": "La",
+   "ini": 62.02,
+   "fin": 62.08
+  },
+  {
+   "w": "señal:",
+   "ini": 62.16,
+   "fin": 62.62
+  },
+  {
+   "w": "si",
+   "ini": 63.24,
+   "fin": 63.32
+  },
+  {
+   "w": "dos",
+   "ini": 63.38,
+   "fin": 63.56
+  },
+  {
+   "w": "operaciones",
+   "ini": 63.62,
+   "fin": 64.319
+  },
+  {
+   "w": "tienen",
+   "ini": 64.44,
+   "fin": 64.72
+  },
+  {
+   "w": "el",
+   "ini": 64.76,
+   "fin": 64.84
+  },
+  {
+   "w": "mismo",
+   "ini": 64.879,
+   "fin": 65.14
+  },
+  {
+   "w": "rango,",
+   "ini": 65.22,
+   "fin": 65.519
+  },
+  {
+   "w": "gana",
+   "ini": 65.96,
+   "fin": 66.18
+  },
+  {
+   "w": "la",
+   "ini": 66.22,
+   "fin": 66.28
+  },
+  {
+   "w": "que",
+   "ini": 66.36,
+   "fin": 66.42
+  },
+  {
+   "w": "está",
+   "ini": 66.46,
+   "fin": 66.78
+  },
+  {
+   "w": "más",
+   "ini": 67.04,
+   "fin": 67.24
+  },
+  {
+   "w": "a",
+   "ini": 67.28,
+   "fin": 67.3
+  },
+  {
+   "w": "la",
+   "ini": 67.34,
+   "fin": 67.4
+  },
+  {
+   "w": "izquierda.",
+   "ini": 67.44,
+   "fin": 67.92
+  },
+  {
+   "w": "Ahora",
+   "ini": 68.88,
+   "fin": 69.14
+  },
+  {
+   "w": "te",
+   "ini": 69.2,
+   "fin": 69.28
+  },
+  {
+   "w": "toca.",
+   "ini": 69.34,
+   "fin": 69.64
+  },
+  {
+   "w": "Calcula",
+   "ini": 70.02,
+   "fin": 70.54
+  },
+  {
+   "w": "sin",
+   "ini": 70.76,
+   "fin": 70.92
+  },
+  {
+   "w": "calculadora.",
+   "ini": 70.98,
+   "fin": 71.64
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+La misma cuenta, dos resultados: Teo saca veintiuno y Lía, veintisiete. Solo uno tiene razón.
+
+Veinte, menos doce entre tres por dos, más tres al cuadrado.
+
+Para que todos lleguen al mismo número hay un orden: paréntesis, potencias, multiplicar y dividir, y al final sumar y restar.
+
+Paréntesis no hay. Potencia sí: tres al cuadrado es nueve.
+
+Ahora, doce entre tres por dos. ¿Primero el por, o de izquierda a derecha?
+
+De izquierda a derecha: multiplicar y dividir tienen el mismo rango. Doce entre tres, cuatro. Cuatro por dos, ocho.
+
+Queda veinte menos ocho más nueve. Igual, de izquierda a derecha: doce, más nueve, veintiuno.
+
+Teo tenía razón. Lía hizo primero tres por dos: doce entre seis le dio dos, y terminó en veintisiete.
+
+La señal: si dos operaciones tienen el mismo rango, gana la que está más a la izquierda.
+
+Ahora te toca: calcula sin calculadora.
