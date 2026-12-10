@@ -23,8 +23,8 @@
     {
       "id": "h04",
       "titulo": "¿Qué va primero?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-wcbssw@850713c0"
     },
     {
       "id": "h05",
@@ -82,5 +82,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T12:17:59.349Z"
+  "actualizado": "2026-12-10T12:21:00.579Z"
 }
