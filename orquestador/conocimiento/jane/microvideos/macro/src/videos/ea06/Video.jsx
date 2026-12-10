@@ -33,7 +33,7 @@ const M = {
   cinco6: W(6, "Cinco."), suman6: W(6, "suman"), cuentas6: W(6, "cuentas"),
   quinta7: W(7, "quinta."), treinta7: W(7, "treinta"), cuadra7: W(7, "cuadra."),
   ley8: W(8, "ley"), misma8: W(8, "misma"), sumas8: W(8, "sumas"),
-  dividir9: W(9, "dividir,"), cancelan9: W(9, "cancelan"), sexta9: W(9, "sexta"), cuarta9: W(9, "cuarta."),
+  dividir9: W(9, "dividir,"), cancelan9: W(9, "cancela"), sexta9: W(9, "sexta"), cuarta9: W(9, "cuarta."),
   ojo10: W(10, "Ojo:"), dos10: W(10, "Dos"), septima10: W(10, "séptima,"), cuatro10: W(10, "cuatro", 0.8, 1),
   ahora11: W(11, "Ahora"), error11: W(11, "error."),
 };
@@ -119,7 +119,7 @@ function Division({ t }) {
   if (ent <= 0 || fuera >= 1) return null;
   const can = [M.cancelan9 - 0.1, M.cancelan9 + 0.35];
   const final = rampa(t, M.cuarta9 - 0.7, 0.5);
-  const op = (1 - fuera) * (1 - rampa(final, 0.6, 0.4));
+  const op = 1 - fuera;
   return (<>
     {DA.map((x, i) => {
       const caeK = rampa(t, M.dividir9 - 0.3 + i * 0.05, 0.4);
@@ -132,8 +132,8 @@ function Division({ t }) {
       const c = rampa(t, can[i], 0.7);
       return <Ficha key={"b" + i} x={x} y={DY2 + 200 * (1 - sale(rampa(t, M.dividir9 - 0.1 + i * 0.05, 0.4)))} op={rampa(t, M.dividir9 - 0.1, 0.3) * op * (1 - rampa(c, 0.6, 0.4))} tachada={Math.min(1, c * 1.6)} esc={0.85 - 0.3 * rampa(c, 0.6, 0.4)} />;
     })}
-    <Tex x={CX} y={900} tex={`\\dfrac{${pw("x", "6")}}{${pw("x", "2")}}=${pw("x", "4")}`} tam={84} p={rampa(t, M.cuarta9 - 0.3, 0.35) * (1 - fuera)} />
-    <Tex x={CX} y={1080} tex={`\\textcolor{${X}}{6-2=4}`} tam={60} p={rampa(t, M.cuarta9, 0.35) * (1 - fuera)} />
+    <Tex x={CX} y={830} tex={`\\dfrac{${pw("x", "6")}}{${pw("x", "2")}}=${pw("x", "4")}`} tam={96} p={rampa(t, M.sexta9 - 0.2, 0.35) * (1 - fuera)} halo={pulso(t, M.cuarta9, 1.0) > 0.1 ? "#FFF4C8" : undefined} />
+    <Tex x={CX} y={1010} tex={`\\textcolor{${X}}{6-2=4}`} tam={70} p={rampa(t, M.cuarta9, 0.35) * (1 - fuera)} />
   </>);
 }
 
@@ -178,7 +178,7 @@ function Uno({ t }) {
       <Sello x={CX} y={760} bien txt="cuadra" p={rampa(t, M.cuadra7 - 0.2, 0.3) * (1 - rampa(t, M.ley8 - 0.4, 0.3))} tam={40} giro={-4} />
       <Chispas x={470} y={440} t={t} t0={M.quinta7} color="#FFF4C8" r={260} />
       {/* la ley */}
-      <Tex x={CX} y={420} tex={`${pw("a", "m")}\\cdot ${pw("a", "n")}=${pw("a", "m+n")}`} tam={120} p={rampa(t, M.ley8 - 0.2, 0.35) * (1 - rampa(t, M.dividir9 - 0.4, 0.3))} />
+      <Tex x={CX} y={420} tex={`${pw("a", "m")}\\cdot ${pw("a", "n")}=${pw("a", "m+n")}`} tam={100} p={rampa(t, M.ley8 - 0.2, 0.35) * (1 - rampa(t, M.dividir9 - 0.4, 0.3))} />
       <Sello x={CX} y={640} bien txt="misma base: sumas los exponentes" p={rampa(t, M.sumas8 - 0.3, 0.3) * (1 - rampa(t, M.dividir9 - 0.4, 0.3))} tam={40} giro={-2} />
       <Chispas x={CX} y={420} t={t} t0={M.ley8} color={X} r={320} />
       <Division t={t} />
@@ -213,7 +213,7 @@ fx(M.ojo10 - 0.2, "whoosh", 0.18); fx(M.septima10, "ding", 0.22); fx(M.cuatro10,
 fx(M.ahora11 - 0.1, "ding-doble", 0.26); fx(M.error11 - 0.3, "tiza", 0.22);
 fx(VUELTA, "el-whoosh", 0.24); fx(VUELTA + 0.4, "pop-suave", 0.22);
 
-const CLAVE = /^(exponentes?|base\.?|factores|cinco\.?|ley|sumas|cancelan)[.,:;?…!¡»]*$/i;
+const CLAVE = /^(exponentes?|base\.?|factores|cinco\.?|ley|sumas|cancela)[.,:;?…!¡»]*$/i;
 export const DURACION = FIN;
 export const RETO_SILENCIO = [RETO.t0 - 0.2, RETO.t0 + RETO_S];
 export const EA06 = marcoLG({ T, planos: [{ tipo: "uno", desde: 0 }], pinta, sfx: SFX, clave: CLAVE, audio: "audio/ea06-producto.mp3", golpes: GOLPES, reto: RETO, musica: "musica" });

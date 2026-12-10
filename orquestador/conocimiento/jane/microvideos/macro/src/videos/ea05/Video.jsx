@@ -40,6 +40,7 @@ const M = {
 const RETO = { t0: E(3) + 0.15, a: "Solo a x²", b: "A los tres", gana: "b", y: 560, pregunta: "¿A qué términos les cambia el signo?" };
 const FIN = T.DURACION_S;
 const VUELTA = FIN - 1.6;   // todo vuelve al cuadro del gancho (bucle)
+const GANCHO = 1.0;         // el menos sale hacia x² (y solo hacia x²)
 
 const GOLPES = [{ t: 0.15, f: 0.4 }, { t: RETO.t0 + RETO_S, f: 0.6 }, { t: M.m1 + 0.05, f: 0.4 }, { t: M.m2 + 0.05, f: 0.4 }, { t: M.m3 + 0.05, f: 0.4 },
   { t: M.cuatro6, f: 0.45 }, { t: M.cinco7, f: 0.45 }, { t: M.seis7, f: 0.45 }, { t: M.resultado8, f: 0.7 }, { t: M.tres9b, f: 0.5 },
@@ -60,12 +61,12 @@ const MENOS = { x: 110, y: R2 }, PAR1 = 210, PAR2 = 915;
 
 /* volteos de la fila 2: {i, t, a: 1 voltea / 0 vuelve, vuela: el menos viaja hasta el término} */
 const VOLTEOS = [
-  { i: 0, t: -1, a: 1 },                                         // el gancho ya está «a medias»
+  { i: 0, t: GANCHO, a: 1, vuela: true },                        // el gancho: el menos solo llega al primero («a medias»)
   { i: 0, t: M.cinco2 - 0.5, a: 0 },                             // se deshace para leer la resta
   { i: 0, t: M.m1, a: 1, vuela: true }, { i: 1, t: M.m2, a: 1, vuela: true }, { i: 2, t: M.m3, a: 1, vuela: true },
   { i: 1, t: M.sale10 - 0.3, a: 0 }, { i: 2, t: M.sale10 - 0.2, a: 0 },       // el error de siempre
   { i: 1, t: M.senal11 - 0.1, a: 1, vuela: true }, { i: 2, t: M.senal11 + 0.2, a: 1, vuela: true },
-  { i: 1, t: VUELTA + 0.2, a: 0 }, { i: 2, t: VUELTA + 0.3, a: 0 },          // bucle: vuelve a «a medias»
+  { i: 0, t: VUELTA + 0.2, a: 0 }, { i: 1, t: VUELTA + 0.25, a: 0 }, { i: 2, t: VUELTA + 0.3, a: 0 },   // bucle: vuelve al cuadro inicial
 ];
 const volteo = (i, t) => {
   let v = 0;
@@ -73,7 +74,7 @@ const volteo = (i, t) => {
   return v;
 };
 /* «a medias» = momentos en que la fila 2 tiene el error (para el coral) */
-const aMedias = (t) => t < M.cinco2 - 0.4 || (t > M.sale10 - 0.3 && t < M.senal11 - 0.1) || t > VUELTA + 0.2;
+const aMedias = (t) => (t > GANCHO && t < M.cinco2 - 0.4) || (t > M.sale10 - 0.3 && t < M.senal11 - 0.1);
 
 /* un término que pasa de un tex a otro con un pequeño salto (no cambia de golpe: el viejo sale y el nuevo entra) */
 function Termino({ x, y, de, a, v, rol, tam = TAM, op = 1, mal = false, brillo = 0 }) {
@@ -122,7 +123,8 @@ function Uno({ t }) {
   ]);
   const final = rampa(t, VUELTA, 0.5);
   /* paréntesis y menos delante: hasta que el menos se reparte; vuelven en el bucle */
-  const parOp = Math.min(1, (1 - rampa(t, M.m3 + 0.3, 0.35)) + rampa(t, VUELTA + 0.4, 0.4));
+  /* el menos de fuera y el paréntesis se van cuando el menos sale a repartirse (nunca queda −(−x² …)) */
+  const parOp = Math.min(1, (1 - rampa(t, GANCHO - 0.42, 0.3)) + rampa(t, M.cinco2 - 0.5, 0.3) * (1 - rampa(t, M.m1 - 0.42, 0.3)) + rampa(t, VUELTA + 0.4, 0.4));
   const enError = t > M.sale10 - 0.3 && t < M.senal11 - 0.1;
   const r3op = (k) => rampa(t, SUMAS[k].t() + 0.35, 0.2) * (1 - final);
   const tocaOp = rampa(t, M.ahora12 - 0.2, 0.35) * (1 - rampa(t, VUELTA, 0.25));
@@ -151,7 +153,7 @@ function Uno({ t }) {
       ))}
       {/* signos de interrogación sobre los que el menos no tocó (gancho y bucle) */}
       {[1, 2].map((i) => <Tex key={"q" + i} x={COLX[i] + 70} y={R2 + 78} tex={"?"} tam={70} color={COL.error}
-        p={Math.min(1, (1 - rampa(t, M.cinco2 - 0.6, 0.3)) + rampa(t, VUELTA + 0.5, 0.3)) * filas} />)}
+        p={rampa(t, GANCHO + 0.2, 0.3) * (1 - rampa(t, M.cinco2 - 0.6, 0.3)) * filas} />)}
       <MenosQueViaja t={t} />
       {/* la raya y el resultado */}
       <div style={{ position: "absolute", left: 160, top: RAYA, width: 780 * rampa(t, M.juntas6 - 0.2, 0.5), height: 8, borderRadius: 4, background: COL.tinta, opacity: rayaOp }} />
@@ -179,7 +181,7 @@ function Uno({ t }) {
     </Pizarra>
   );
 
-  const triste = (t > M.error10 && t < M.senal11) || t < M.cinco2 - 0.6 || t > VUELTA + 0.3;
+  const triste = (t > M.error10 && t < M.senal11) || (t > GANCHO + 0.3 && t < M.cinco2 - 0.6);
   const cara = triste ? "triste" : t > M.resultado8 - 0.2 && t < M.error10 ? "estrellas" : t > M.senal11 ? "feliz" : "tranquila";
   const levanta = Math.min(1, rampa(t, M.uno9 - 0.5, 0.3) * (1 - rampa(t, M.error10 - 0.2, 0.3)));
   return (
