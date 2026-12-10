@@ -37,7 +37,8 @@ const acciones = pedido.acciones || [];
 if (acciones.includes("cupo")) {
   try {
     const s = await (await pide(`${API}/v1/user/subscription`, { headers: H })).json();
-    anota(`Cupo: plan ${s.tier}, ${s.character_count} de ${s.character_limit} créditos usados.`);
+    const renueva = s.next_character_count_reset_unix ? new Date(s.next_character_count_reset_unix * 1000).toISOString() : "¿?";
+    anota(`Cupo: plan ${s.tier}, ${s.character_count} de ${s.character_limit} créditos usados; se renueva ${renueva}.`);
   } catch (e) { anota(`Cupo: no se pudo leer (${e.message.slice(0, 120)}).`); }
 }
 
