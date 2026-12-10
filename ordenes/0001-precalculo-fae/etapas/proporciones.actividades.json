@@ -35,8 +35,8 @@
     {
       "id": "h06",
       "titulo": "La comisión que crece",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-8y7npw@ffaeb27f"
     },
     {
       "id": "h07",
@@ -82,5 +82,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T22:22:30.213Z"
+  "actualizado": "2026-12-10T22:24:05.888Z"
 }
