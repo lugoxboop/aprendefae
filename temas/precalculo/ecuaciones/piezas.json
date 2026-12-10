@@ -1,0 +1,51 @@
+{
+  "materia": "precalculo",
+  "tema": "ecuaciones",
+  "estado": "preparacion",
+  "subtemas": [
+    {
+      "id": "lineales",
+      "nombre": "Ecuaciones lineales"
+    },
+    {
+      "id": "cuadraticas",
+      "nombre": "Ecuaciones cuadráticas"
+    },
+    {
+      "id": "aplicaciones",
+      "nombre": "Fracciones algebraicas y problemas"
+    },
+    {
+      "id": "repaso",
+      "nombre": "Repaso mezclado"
+    }
+  ],
+  "piezas": [
+    {
+      "id": "pc-ec-h01-balanza-dias",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "La balanza de los días",
+      "concepto": "precalculo/ecuacion-lineal",
+      "subtema": "lineales",
+      "orden": 1,
+      "bases": [
+        "precalculo/resolver-ecuacion",
+        "precalculo/operaciones-con-signos",
+        "fundamentos/ecuacion"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h01-balanza-dias.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "b1": "2x + 6 = 10 → x = 2 (con pista: primero −6)",
+        "b2": "3x − 4 = 11 → x = 5",
+        "b3": "5x + 3 = 2x + 15 → x = 4 (x en los dos platos)",
+        "b4": "x/4 + 1 = 3 → x = 8",
+        "b5": "4x − 7 = 2x + 5 → x = 6, sin fichas (se escribe)"
+      }
+    }
+  ]
+}

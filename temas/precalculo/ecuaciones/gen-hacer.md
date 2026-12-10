@@ -1,0 +1,70 @@
+# Ecuaciones (Precálculo, T6) · los Hacer de Gen — casillas
+
+> Etapa `ecuaciones.actividades` de la orden `0001-precalculo-fae`.
+> Plan: `temas/precalculo/ecuaciones/plan.md` (Noether, en main). **Se marca cada casilla
+> al subir su pieza**; el turno siguiente retoma en la primera sin marcar.
+> Nada visible a estudiantes: el paquete va en `estado: "preparacion"`.
+
+## Decisiones de Gen (reversibles, anotadas también en la orden)
+
+1. **Hilo de historia, el del plan §1:** las decisiones de la oficina de cooperación para la
+   cumbre. El estudiante sigue siendo el **analista de presupuestos** (T2–T5). El **panda**
+   sostiene la balanza de la igualdad (Q1–Q4, como B0 del piloto); el **conejo** es el
+   pasante que se equivoca (los «encuentra el error»); el **gato** comprueba con números;
+   **Teo** (zorro) trae los problemas (Q5, Q13) y el salón (cuadráticas). Cifras inventadas,
+   y se dice.
+2. **Q6 no tiene Hacer propio:** su Hacer es `pc-fac-h10-producto-cero` del piloto (PR #850),
+   igual que su Aprender es F10 (decisión 1 del plan). Los errores E-Q4 y E-Q5 entran en h05.
+3. **Lo común es propio del tema** (`piezas/comun/`): `oficina.jsx`, `presupuesto.jsx`,
+   `algebra.js`, `numeros.js`, `racional.js` copiados del T5 (PR #898). Cambios: el revisor
+   distingue mayúsculas (I = P·r·t) y evalúa con x fraccionario. **Nuevos:** `lineal.js` (la
+   ecuación a·x + b = c·x + d exacta y la operación a los dos lados), `balanza.jsx` (la
+   balanza ilustrada B0 con la ficha rosa que cae en los dos platos) y `soluciones.jsx`
+   (escribir **todas** las soluciones como fichas, o «No tiene solución», con retro de la
+   que falta y la que sobra). Marcados para reemplazo por el teclado y revisor de #849.
+4. **Colores del plan §6:** x cian, constante ámbar, la operación a ambos lados rosa (ficha
+   con borde punteado y texto: nunca solo color), x² violeta. Sobre papel claro, los mismos
+   papeles en tono oscuro para el contraste.
+5. **Paso 6:** balanza (columna y viga) de los ilustrados de Gemini ya revisados de Macro;
+   objetos de escena de `public/gestion-proyectos/ilustrados/`. A mano solo lo exacto:
+   el modelo de área de completar el cuadrado, la parábola del discriminante y las fichas.
+6. **Puntaje con la escala de la casa** (plan §4). **A-B-C-D: solo h03** (1 de 11).
+7. **Q11 sin irracionales:** todas las respuestas son racionales, porque el campo de
+   soluciones aún no tiene raíz (#849). Completar el cuadrado y la fórmula se practican con
+   discriminante cuadrado perfecto; las de raíz irracional esperan el teclado común.
+
+## Casillas (una por Hacer del plan §4)
+
+| | Id | Idea | Nombre | Mecánica | Dific. |
+|---|---|---|---|---|---|
+| [x] | pc-ec-h01-balanza-dias | Q1–Q2 | La balanza de los días | Elegir la operación; la balanza la hace en los dos platos (se retira: b5 se escribe) | fácil |
+| [ ] | pc-ec-h02-libreta-lineal | Q2–Q3 | La libreta del pasante | Tocar la primera línea mala (E-Q1, E-Q2, E-Q3) y escribir x | medio |
+| [ ] | pc-ec-h03-una-ninguna-infinitas | Q4 | ¿Una, ninguna o infinitas? | A-B-C (la única) + la balanza prueba valores | fácil |
+| [ ] | pc-ec-h04-que-tasa | Q5 | ¿Qué tasa hace falta? | Despejar la letra pedida y escribir el número | medio |
+| [x] | (enlace) pc-fac-h10-producto-cero | Q6 | La balanza en cero | Ya construida en el piloto | — |
+| [ ] | pc-ec-h05-soluciones-perdidas | Q6–Q7 | Las soluciones perdidas | Tocar la línea mala (E-Q4, E-Q5, E-Q6) y escribir todas las soluciones | medio |
+| [ ] | pc-ec-h06-esquina-que-falta | Q8–Q9 | La esquina que falta | Completar el cuadrado con el modelo de área; luego la fórmula | medio |
+| [ ] | pc-ec-h07-cuantas-soluciones | Q10 | ¿Cuántas soluciones? | Escribir el discriminante, decidir y ver la parábola | fácil |
+| [ ] | pc-ec-h08-elige-metodo | Q11 | Elige el método | Elegir método y resolver, mezclado | difícil |
+| [ ] | pc-ec-h09-sirve-solucion | Q12 | ¿Sirve esa solución? | Tocar las soluciones que se descartan; el gato prueba | medio |
+| [ ] | pc-ec-h10-plantea-resuelve | Q13 | Plantea y resuelve | Armar la ecuación con fichas y responder en el contexto | difícil |
+| [ ] | pc-ec-h11-repaso-salon | T4–T6 | Repaso del salón | Escribir las soluciones, tipos mezclados | medio |
+
+## h01 · La balanza de los días (spec)
+
+- **Ingenio:** el panda pone la cuenta en la balanza (B0). El analista elige una operación
+  de cuatro fichas rosas; la balanza la hace **en los dos platos** (la ficha cae en los dos)
+  y la viga sigue nivelada: cada paso da una ecuación equivalente. Se termina cuando x queda
+  sola; el panda mete el valor en la original. Toda ficha es válida, pero no todas acercan
+  (retro propia por ficha; «Deshacer»). Retirada (M4): b1 con pista, b2–b4 sin pista, b5 sin
+  fichas (se escribe x). Respaldo: modelo fiel manipulable; Renkl y Atkinson (2003); Chi (1994).
+- **Contexto (28):** «El panda pone cada cuenta de la cumbre en una balanza: x es lo que no
+  se sabe. Lo que haces a un plato, la balanza lo hace al otro.» **Rol:** analista de
+  presupuestos de la cumbre. **Reto (7):** «Deja la x sola en un plato.» · En juego: «Haz lo
+  mismo a los dos platos.» (7) · b5: «Sin fichas: ¿cuánto vale x?» (5)
+- **Visual:** portada con el panda (165 px) entre el calendario y la bolsa de dinero
+  ilustrados; en juego, la balanza ilustrada a lo ancho (≈ 340 × 200 px) con los platos de
+  papel, el panda al pie y la lista de pasos con la operación en rosa al lado.
+- **Ítems:** b1 2x + 6 = 10 · b2 3x − 4 = 11 · b3 5x + 3 = 2x + 15 · b4 x/4 + 1 = 3 ·
+  b5 4x − 7 = 2x + 5 (típicos: −1 signo al pasar, 2 y 1/3).
+- **Puntaje:** fácil, 10 FP × %: cuenta el ítem si llega por la ruta corta (sin pasos que alejan).
