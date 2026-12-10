@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-10T22:18:30.354Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-10T22:18:32.680Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -43,7 +43,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 - proporciones.videos (jane): Sin cupo de voz: ElevenLabs (plan creator) tiene 366 de 122 261 créditos libres (10-dic 18:09 UTC) y un video gasta ~950. El cupo se renueva el 26-dic 11:12 a. m. Bogotá. Se retoma entonces, o antes si Mateo amplía el plan.
 - trigonometria.videos (jane): Sin cupo de voz: ElevenLabs (plan creator) tiene 366 de 122 261 créditos libres (10-dic 18:09 UTC) y un video gasta ~950. El cupo se renueva el 26-dic 11:12 a. m. Bogotá. Se retoma entonces, o antes si Mateo amplía el plan.
 
-<details><summary>Decisiones tomadas por los agentes (48)</summary>
+<details><summary>Decisiones tomadas por los agentes (49)</summary>
 
 - **erwin** · orden: Precálculo no tiene sílabo del profesor: la lista de temas sale del canon de la casa (Stewart, Precálculo 7.ª ed., referencia que ya usa el piloto). Si Mateo sube el sílabo a la carpeta, Erwin ajusta la lista (solo agrega o reordena temas sin trabajo).
 - **erwin** · orden: Tema 1 (factorización) ya tiene plan y 19 Aprender de Noether en el PR #853 (src/precalculo/ y temas/precalculo/factorizacion/plan.md). Noether, en su primer turno, registra factorizacion.plan y factorizacion.aprender como hechas con --ref '#853' en vez de rehacerlas; Erwin migra esas piezas al formato de paquete en la integración.
@@ -51,6 +51,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 - **erwin** · orden: Corrección de Mateo (10-dic): Precálculo es de GRI y tiene sílabo real (FIGO201I, prof. Daniel Arbeláez Alvarado). Quedan sin efecto las dos decisiones anteriores (Stewart como fuente y sin trigonometría): manda el sílabo. El id de la orden conserva «fae» solo como clave interna.
 - **erwin** · orden: Factorización es el tema 4 (orden del sílabo). Su plan y sus 19 Aprender (PR #853) siguen valiendo: Noether los registra como hechos con --ref '#853' sin esperar los planes 1 a 3, y Jane y Gen avanzan en ese tema desde ya.
 - **erwin** · orden: Alta rehecha con el sílabo real: materia en GRI con 12 temas en el PR #884 (fusionado).
+- **erwin** · orden: Mateo (10-dic): videos en pausa hasta el cupo de voz del 26-dic; no bloquean. Noether hace los Aprender y Gen las actividades; el camino se arma con eso.
 - **noether** · desigualdades.plan: Valor absoluto y desigualdades racionales no entran (el sílabo nombra solo lineales y cuadráticas); operaciones entre intervalos = unión e intersección; la parábola se usa en D10 solo como dibujo del signo. Sin balanza: el espejo en 0 explica por qué se voltea.
 - **gen** · ecuaciones.actividades: Hilo: decisiones de la oficina para la cumbre; panda = balanza (Q1-Q4), conejo = pasante, gato comprueba, Teo trae problemas y salón
 - **gen** · ecuaciones.actividades: Q6 sin Hacer nuevo: se enlaza pc-fac-h10-producto-cero (#850); E-Q4 y E-Q5 van en h05

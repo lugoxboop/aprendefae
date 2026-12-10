@@ -81,6 +81,10 @@
     {
       "fecha": "2026-12-10T02:03:13.464Z",
       "texto": "Alta rehecha con el sílabo real: materia en GRI con 12 temas en el PR #884 (fusionado)."
+    },
+    {
+      "fecha": "2026-12-10T22:18:32.677Z",
+      "texto": "Mateo (10-dic): videos en pausa hasta el cupo de voz del 26-dic; no bloquean. Noether hace los Aprender y Gen las actividades; el camino se arma con eso."
     }
   ],
   "origen": {
@@ -89,5 +93,8 @@
     "titulo": "Precalculo- gobierno y relaciones",
     "url": "https://drive.google.com/drive/folders/183mqBIIWW41RlXrNPWSN3iQ0OON4ddw1"
   },
-  "profesor": "Daniel Arbeláez Alvarado"
+  "profesor": "Daniel Arbeláez Alvarado",
+  "pausa": [
+    "videos"
+  ]
 }
