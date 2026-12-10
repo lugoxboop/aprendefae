@@ -15,7 +15,12 @@
       "ref": "#907"
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-10T20:14:33.249Z",
+      "texto": "Mateo (10-dic): Cálculo 1 arranca YA, en paralelo a Precálculo, en todo lo que no necesita voz. Temas = los 11 del plan del curso de Noether (#875), en el orden del profesor. Videos en pausa hasta el cupo de voz del 26-dic."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T20:14:30.719Z"
+  "actualizado": "2026-12-10T20:14:33.249Z"
 }
