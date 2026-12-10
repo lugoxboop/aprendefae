@@ -11,8 +11,8 @@
     {
       "id": "h02",
       "titulo": "La libreta del pasante",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-tdc5s7@320b9aec"
     },
     {
       "id": "h03",
@@ -71,5 +71,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T20:12:51.652Z"
+  "actualizado": "2026-12-10T20:14:40.719Z"
 }
