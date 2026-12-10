@@ -17,8 +17,8 @@
     {
       "id": "N3",
       "titulo": "Potenciación y radicación",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#896"
     },
     {
       "id": "N4",
@@ -106,5 +106,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T14:32:14.485Z"
+  "actualizado": "2026-12-10T16:23:36.759Z"
 }
