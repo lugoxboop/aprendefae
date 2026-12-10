@@ -4,7 +4,7 @@
   "materia": "calculo-1",
   "nombre": "Cálculo 1",
   "facultad": "gri",
-  "estado": "nueva",
+  "estado": "en-curso",
   "llegada": "2026-12-10T01:46:15Z",
   "issue": null,
   "temas": [
@@ -64,5 +64,9 @@
     "carpeta": "1paPoO5HCGpVsAW5YsBsXq3CPLACwvZQ3",
     "titulo": "Calculo 1- Gobierno y relaciones",
     "url": "https://drive.google.com/drive/folders/1paPoO5HCGpVsAW5YsBsXq3CPLACwvZQ3"
-  }
+  },
+  "paralela": true,
+  "pausa": [
+    "videos"
+  ]
 }
