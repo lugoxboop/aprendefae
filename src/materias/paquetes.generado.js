@@ -332,6 +332,923 @@ export const PAQUETES = {
       }
     ]
   },
+  "precalculo/numeros-reales": {
+    "materia": "precalculo",
+    "tema": "numeros-reales",
+    "estado": "preparacion",
+    "subtemas": [
+      {
+        "id": "enteros-y-jerarquia",
+        "nombre": "Enteros, signos y jerarquía"
+      },
+      {
+        "id": "divisibilidad",
+        "nombre": "Divisibilidad, primos, M. C. D. y m. c. m."
+      },
+      {
+        "id": "racionales",
+        "nombre": "Números racionales y operaciones con fracciones"
+      },
+      {
+        "id": "fracciones-combinadas",
+        "nombre": "Operaciones combinadas con fracciones"
+      },
+      {
+        "id": "irracionales-y-reales",
+        "nombre": "Irracionales, reales y sus propiedades"
+      },
+      {
+        "id": "repaso",
+        "nombre": "Repaso mezclado"
+      }
+    ],
+    "piezas": [
+      {
+        "id": "pc-num-h01-ordena-saldos",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "Ordena los saldos",
+        "concepto": "precalculo/enteros",
+        "subtema": "enteros-y-jerarquia",
+        "orden": 1,
+        "bases": [
+          "fundamentos/operaciones"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h01-ordena-saldos.jsx",
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "r1": "Ordenar 4 saldos (−8, −2, 0, +5) en la recta (E-N1)",
+          "r2": "Ordenar 5 saldos con tres deudas (−10, −6, −1, 3, 7)",
+          "d1": "¿Más lejos de 0? −9 o 6 (valor absoluto)",
+          "d2": "¿Más lejos de 0? −4 o 4: igual",
+          "d3": "¿Más lejos de 0? −3 o 7"
+        }
+      },
+      {
+        "id": "pc-num-h02-saldo-final",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "El saldo final",
+        "concepto": "precalculo/operaciones-con-signos",
+        "subtema": "enteros-y-jerarquia",
+        "orden": 2,
+        "bases": [
+          "precalculo/enteros"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h02-saldo-final.jsx",
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "m1": "−3 + 7 (abono que cruza el 0)",
+          "m2": "4 − 9 (pago que deja deuda)",
+          "m3": "−5 − 6 (dos deudas se juntan)",
+          "m4": "−11 − (−4) (anular un cargo)",
+          "m5": "5 − (−3) (E-N2)",
+          "p1": "Patrón 3·2, 3·1, 3·0 → 3·(−1)",
+          "p2": "Patrón (−3)·2… → (−3)·(−1)",
+          "p3": "(−2)·(−5) con el patrón"
+        }
+      },
+      {
+        "id": "pc-num-h03-tira-sumadora",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "La tira de la sumadora",
+        "concepto": "precalculo/jerarquia-operaciones",
+        "subtema": "enteros-y-jerarquia",
+        "orden": 3,
+        "bases": [
+          "precalculo/operaciones-con-signos",
+          "precalculo/potencias-y-raices"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h03-tira-sumadora.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "t1": "−3² + 10 escrito como 9 + 10 (E-N3)",
+          "t2": "12 ÷ 3 · 2 escrito como 12 ÷ 6 (E-N5)",
+          "t3": "√(9 + 16) escrito como 3 + 4 (E-N4)",
+          "t4": "2 · 5² sin error",
+          "t5": "20 − 2³ · 2: restó antes de multiplicar",
+          "t6": "8 − 3 + 2 escrito como 8 − 5"
+        }
+      },
+      {
+        "id": "pc-num-h04-que-va-primero",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "¿Qué va primero?",
+        "concepto": "precalculo/jerarquia-operaciones",
+        "subtema": "enteros-y-jerarquia",
+        "orden": 4,
+        "bases": [
+          "precalculo/operaciones-con-signos",
+          "precalculo/potencias-y-raices"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h04-que-va-primero.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "j1": "6 + 4 · 3",
+          "j2": "12 ÷ 3 · 2 (E-N5)",
+          "j3": "18 − 6 ÷ 2 + 1 (izquierda a derecha)",
+          "j4": "(−3)² − 2 · 5",
+          "j5": "2 + 3 · (4 − 1)²",
+          "j6": "10 − (2 + 3)² ÷ 5"
+        }
+      },
+      {
+        "id": "pc-num-h05-primos",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "Las mesas y el árbol",
+        "concepto": "precalculo/divisibilidad",
+        "subtema": "divisibilidad",
+        "orden": 5,
+        "bases": [
+          "precalculo/jerarquia-operaciones"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h05-primos.jsx",
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "c1": "9: compuesto (3 mesas de 3)",
+          "c2": "7: primo",
+          "c3": "51: compuesto (3 · 17), parece primo",
+          "c4": "1: ni primo ni compuesto (E-N6)",
+          "c5": "29: primo",
+          "a1": "Árbol de 60 = 6 · 10: completar hojas",
+          "a2": "Árbol de 84 = 4 · 21: completar 21 y su factor",
+          "a3": "Árbol de 60 = 4 · 15: otro camino, mismos primos (N6)"
+        }
+      },
+      {
+        "id": "pc-num-h06-cumbre",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "La cumbre y las reuniones",
+        "concepto": "precalculo/mcd-mcm",
+        "subtema": "divisibilidad",
+        "orden": 6,
+        "bases": [
+          "precalculo/factores-primos"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h06-cumbre.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "s1": "24 cuadernos y 36 lapiceros en kits: M. C. D. = 12",
+          "s2": "Comités cada 6 y 8 meses: m. c. m. = 24",
+          "s3": "Rollos de 45 y 60 m en pendones: M. C. D. = 15",
+          "s4": "Vuelos cada 4 y 10 días: m. c. m. = 20",
+          "s5": "18 y 30 delegados en mesas: M. C. D. = 6"
+        }
+      },
+      {
+        "id": "pc-num-h07-cual-mayor",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "¿Qué proyecto recibe más?",
+        "concepto": "precalculo/racionales",
+        "subtema": "racionales",
+        "orden": 7,
+        "bases": [
+          "precalculo/mcd-mcm",
+          "fundamentos/fracciones"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h07-cual-mayor.jsx",
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "f1": "1/4 contra 1/3 (más partes no es más)",
+          "f2": "3/4 contra 2/3",
+          "f3": "3/6 contra 1/2: equivalentes",
+          "f4": "1/3 contra 0,333…: periódico = fracción",
+          "f5": "5/8 contra 3/5",
+          "e1": "Ajustar ?/8 = 1/2",
+          "e2": "Ajustar ?/12 = 2/3"
+        }
+      },
+      {
+        "id": "pc-num-h08-reparto",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "El reparto del pasante",
+        "concepto": "precalculo/suma-fracciones",
+        "subtema": "racionales",
+        "orden": 8,
+        "bases": [
+          "precalculo/racionales",
+          "precalculo/mcd-mcm"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h08-reparto.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "a1": "½ + ⅓: predice si 2/5 cuadra (E-N8) y escribe 5/6",
+          "a2": "¾ − 1/6 = 7/12",
+          "m1": "⅔ de ¾ = 1/2 (área)",
+          "d1": "¾ ÷ 1/8 = 6 (cuántas caben)",
+          "d2": "2 ÷ 2/5 = 5"
+        }
+      },
+      {
+        "id": "pc-num-h09-combinada",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "La operación del informe",
+        "concepto": "precalculo/fracciones-combinadas",
+        "subtema": "fracciones-combinadas",
+        "orden": 9,
+        "bases": [
+          "precalculo/jerarquia-operaciones",
+          "precalculo/suma-fracciones",
+          "precalculo/producto-fracciones"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h09-combinada.jsx",
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "c1": "(½ + ⅓) · 6/5 = 1: falta el último paso",
+          "c2": "2/3 − ¼ ÷ 3/8 = 0: faltan dos pasos",
+          "c3": "(3 + 6)/3 = 3: no tachar en una suma (E-N9)",
+          "c4": "(½)/(¾) = 2/3: fracción de fracciones, solo",
+          "c5": "1 − (½)² · 4/3 = 2/3, solo"
+        }
+      },
+      {
+        "id": "pc-num-h10-conjunto",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "¿En qué conjunto cae?",
+        "concepto": "precalculo/conjuntos-numericos",
+        "subtema": "irracionales-y-reales",
+        "orden": 10,
+        "bases": [
+          "precalculo/irracionales",
+          "precalculo/racionales",
+          "precalculo/enteros"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h10-conjunto.jsx",
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "k1": "7: ℕ",
+          "k2": "−4: ℤ",
+          "k3": "0,75: ℚ (decimal finito)",
+          "k4": "√2: I",
+          "k5": "√9 = 3: ℕ (una raíz no siempre es irracional)",
+          "k6": "π: I",
+          "k7": "0,333…: ℚ (periódico)",
+          "k8": "22/7: ℚ, no es π (E-N10)",
+          "k9": "−2/3: ℚ",
+          "k10": "1,0100100010…: I (no periódico)"
+        }
+      },
+      {
+        "id": "pc-num-h11-sello",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "El sello de las reglas",
+        "concepto": "precalculo/propiedades-reales",
+        "subtema": "irracionales-y-reales",
+        "orden": 11,
+        "bases": [
+          "precalculo/operaciones-con-signos"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h11-sello.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "r1": "3 + 8 = 8 + 3: vale (conmutativa)",
+          "r2": "9 − 4 = 4 − 9: no vale",
+          "r3": "(2 + 5) + 1 = 2 + (5 + 1): vale (asociativa)",
+          "r4": "4(5 + 2) = 4·5 + 4·2: vale (distributiva, área)",
+          "r5": "(8 − 3) − 1 = 8 − (3 − 1): no vale",
+          "r6": "2(3·4) = (2·3)(2·4): no vale",
+          "r7": "−(7 − 2) = −7 − 2: no vale (E-N11)",
+          "r8": "3(x + 4) = 3x + 4: no vale (reparto a medias)"
+        }
+      },
+      {
+        "id": "pc-num-h12-repaso",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "El informe anual",
+        "concepto": "precalculo/fracciones-combinadas",
+        "subtema": "repaso",
+        "orden": 12,
+        "bases": [
+          "precalculo/enteros",
+          "precalculo/operaciones-con-signos",
+          "precalculo/jerarquia-operaciones",
+          "precalculo/mcd-mcm",
+          "precalculo/divisibilidad",
+          "precalculo/suma-fracciones",
+          "precalculo/producto-fracciones",
+          "precalculo/conjuntos-numericos"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h12-repaso.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "q1": "Saldo menor entre −12, 5, −3, 0, 8 (N1)",
+          "q2": "−6 + 10 − 7 (N2)",
+          "q3": "30 − 4 · 2² (N4)",
+          "q4": "m. c. m.(9, 12) = 36 (N7)",
+          "q5": "91 = 7 · 13: menor número de paquetes (N5–N6)",
+          "q6": "1 − (2/5 + 1/4) = 7/20 (N9)",
+          "q7": "2/3 ÷ 1/6 = 4 (N10)",
+          "q8": "(1/2 + 1/4) · 2/3 = 1/2 (N11)",
+          "q9": "¿Cuántos irracionales entre −5, 0,5, √16, π, 2/3, √3? (N12–N13)"
+        }
+      }
+    ]
+  },
+  "precalculo/expresiones-algebraicas": {
+    "materia": "precalculo",
+    "tema": "expresiones-algebraicas",
+    "estado": "preparacion",
+    "subtemas": [
+      {
+        "id": "expresiones",
+        "nombre": "Expresiones algebraicas y polinomios"
+      },
+      {
+        "id": "suma-resta-polinomios",
+        "nombre": "Términos semejantes, suma y resta de polinomios"
+      },
+      {
+        "id": "leyes-exponentes",
+        "nombre": "Leyes de los exponentes"
+      },
+      {
+        "id": "repaso",
+        "nombre": "Repaso mezclado"
+      }
+    ],
+    "piezas": [
+      {
+        "id": "pc-ea-h01-cuanto-cuesta",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "¿Cuánto cuesta la misión?",
+        "concepto": "precalculo/evaluar-expresion",
+        "subtema": "expresiones",
+        "orden": 1,
+        "bases": [
+          "precalculo/expresion-algebraica",
+          "precalculo/jerarquia-operaciones"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h01-cuanto-cuesta.jsx",
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "c1": "Costo de misión d=4, p=3 → 10 000",
+          "c2": "d=2, p=5 → 10 700 (cambiar d y p)",
+          "c3": "d=10, p=1 → 12 700",
+          "e1": "2x² con x=5 → 50",
+          "e2": "−x² con x=−3 → −9 (E-A2)",
+          "e3": "−x²+2x con x=−3 → −15"
+        }
+      },
+      {
+        "id": "pc-ea-h02-receta",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "La receta del presupuesto",
+        "concepto": "precalculo/polinomio",
+        "subtema": "expresiones",
+        "orden": 2,
+        "bases": [
+          "precalculo/expresion-algebraica"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h02-receta.jsx",
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "k1": "Clasificar las piezas de 850d + 1 200p + 3 000",
+          "k2": "Clasificar las piezas de 4x² − x + 7 (coeficiente −1)",
+          "p1": "5x²: polinomio de grado 2",
+          "p2": "x⁻¹ + 2: no es polinomio",
+          "p3": "x⁵ + 2x: grado 5 (no 2 términos)",
+          "p4": "√x + 1: no es polinomio",
+          "p5": "2x⁴ − x + 9: grado 4",
+          "p6": "3/x: no es polinomio"
+        }
+      },
+      {
+        "id": "pc-ea-h03-semejantes",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "Junta los semejantes",
+        "concepto": "precalculo/terminos-semejantes",
+        "subtema": "suma-resta-polinomios",
+        "orden": 3,
+        "bases": [
+          "precalculo/polinomio"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h03-semejantes.jsx",
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "s1": "Agrupar 2x² + 3x + 1 + x² + 2x + 4",
+          "s2": "Agrupar 2x + 3y + 4x + y (E-A3)",
+          "s3": "¿3x + 2x² = 5x³? con prueba numérica (E-A4)"
+        }
+      },
+      {
+        "id": "pc-ea-h04-resta-presupuestos",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "Suma y resta los presupuestos",
+        "concepto": "precalculo/suma-resta-polinomios",
+        "subtema": "suma-resta-polinomios",
+        "orden": 4,
+        "bases": [
+          "precalculo/terminos-semejantes",
+          "precalculo/operaciones-con-signos"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h04-resta-presupuestos.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "r1": "Sumar dos presupuestos en d y p",
+          "r2": "Restar dos presupuestos en d y p",
+          "r3": "(4x² − 3x + 5) − (x² + 2x − 7)",
+          "r4": "(2x² + x − 6) − (−x² + 4x − 6)"
+        }
+      },
+      {
+        "id": "pc-ea-h05-resta-pasante",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "La resta del pasante",
+        "concepto": "precalculo/suma-resta-polinomios",
+        "subtema": "suma-resta-polinomios",
+        "orden": 5,
+        "bases": [
+          "precalculo/terminos-semejantes"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h05-resta-pasante.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "t1": "(5x²+3x−2)−(2x²−4x+1): x y constante mal (E-A5)",
+          "t2": "(6d+8p+40)−(2d+3p+15): p y constante mal (E-A5)",
+          "t3": "(x²+5x+4)−(x²−2x+4) = 7x: sin error",
+          "t4": "(3x²−2x+6)−(x²−2x−3): constante mal"
+        }
+      },
+      {
+        "id": "pc-ea-h06-cuanto-vale",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "¿Cuánto vale?",
+        "concepto": "precalculo/exponente-cero-negativo",
+        "subtema": "leyes-exponentes",
+        "orden": 6,
+        "bases": [
+          "precalculo/leyes-exponentes",
+          "precalculo/racionales"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h06-cuanto-vale.jsx",
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "v1": "2⁰ = 1",
+          "v2": "2⁻¹ = 1/2",
+          "v3": "2⁻³ = 1/8 (E-A9)",
+          "v4": "5⁰ = 1 (x⁰ = 0)",
+          "v5": "3⁻² = 1/9",
+          "v6": "10⁻² = 1/100"
+        }
+      },
+      {
+        "id": "pc-ea-h07-libreta-exponentes",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "La libreta de exponentes",
+        "concepto": "precalculo/leyes-exponentes",
+        "subtema": "leyes-exponentes",
+        "orden": 7,
+        "bases": [
+          "precalculo/potencias-y-raices"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h07-libreta-exponentes.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "l1": "x²·x³ = x⁶ (E-A6)",
+          "l2": "2³·2⁴ = 4⁷ (E-A7)",
+          "l3": "x⁵·x = x⁶ (bien)",
+          "l4": "(x²)³ = x⁵",
+          "l5": "(2x)³ = 2x³ (E-A8)",
+          "l6": "x⁶ ÷ x² = x³"
+        }
+      },
+      {
+        "id": "pc-ea-h08-igual-o-distinto",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "¿Igual o distinto?",
+        "concepto": "precalculo/potencia-de-suma",
+        "subtema": "leyes-exponentes",
+        "orden": 8,
+        "bases": [
+          "precalculo/leyes-exponentes"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h08-igual-o-distinto.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "i1": "(3 + 2)²: baldosas del salón",
+          "i2": "Baldosas que faltan con 3² + 2²",
+          "i3": "(x + y)² en general (E-A10)",
+          "i4": "√(x² + 9) con x = 4"
+        }
+      },
+      {
+        "id": "pc-ea-h09-simplifica",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "Simplifica el informe",
+        "concepto": "precalculo/simplificar-exponentes",
+        "subtema": "leyes-exponentes",
+        "orden": 9,
+        "bases": [
+          "precalculo/leyes-exponentes",
+          "precalculo/exponente-cero-negativo"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h09-simplifica.jsx",
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "s1": "Ejemplo resuelto: ¿qué ley se usó?",
+          "s2": "x³·x⁻⁵ → 1/x²",
+          "s3": "(2x²)³ → 8x⁶",
+          "s4": "x⁷y²/(x³y⁵) → x⁴/y³",
+          "s5": "(x⁻²y)³·x⁸ → x²y³"
+        }
+      },
+      {
+        "id": "pc-ea-h10-repaso",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "Repaso del informe de misión",
+        "concepto": "precalculo/expresion-algebraica",
+        "subtema": "repaso",
+        "orden": 10,
+        "bases": [
+          "precalculo/simplificar-exponentes",
+          "precalculo/racionales"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h10-repaso.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "m1": "−2² + 3 (T1)",
+          "m2": "1/2 + 1/3 (T1)",
+          "m3": "Evaluar 3x² − x en x = −2",
+          "m4": "4x − (x − 5)",
+          "m5": "2⁻²",
+          "m6": "x⁴·x²",
+          "m7": "9^(1/2)",
+          "m8": "8^(2/3)"
+        }
+      }
+    ]
+  },
+  "precalculo/polinomios": {
+    "materia": "precalculo",
+    "tema": "polinomios",
+    "estado": "preparacion",
+    "subtemas": [
+      {
+        "id": "multiplicacion",
+        "nombre": "Multiplicación de polinomios"
+      },
+      {
+        "id": "productos-notables",
+        "nombre": "Productos notables"
+      },
+      {
+        "id": "division",
+        "nombre": "División de polinomios"
+      },
+      {
+        "id": "repaso",
+        "nombre": "Repaso mezclado"
+      }
+    ],
+    "piezas": [
+      {
+        "id": "pc-po-h01-reparte",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "Reparte el monomio",
+        "concepto": "precalculo/monomio-por-polinomio",
+        "subtema": "multiplicacion",
+        "orden": 1,
+        "bases": [
+          "precalculo/producto-monomios",
+          "precalculo/leyes-exponentes",
+          "precalculo/distributiva"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h01-reparte.jsx",
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "m1": "3x²·4x³ → 12x⁵ (E-P1)",
+          "m2": "(−2x)·5x⁴ → −10x⁵",
+          "m3": "2x(x+3) → 2x²+6x, destapando la tabla (E-P2)",
+          "m4": "3x(x²+2x+4) → 3x³+6x²+12x",
+          "m5": "−4x(x²−2x+1) → −4x³+8x²−4x (signos)"
+        }
+      },
+      {
+        "id": "pc-po-h02-ingreso",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "El ingreso del evento",
+        "concepto": "precalculo/producto-polinomios",
+        "subtema": "multiplicacion",
+        "orden": 2,
+        "bases": [
+          "precalculo/monomio-por-polinomio",
+          "precalculo/terminos-semejantes"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h02-ingreso.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "i1": "(x+2)(x+3) → x²+5x+6, destapando la tabla (E-P3)",
+          "i2": "(20+x)(300−5x) → −5x²+200x+6000, destapando",
+          "i3": "(2x−1)(x+4) → 2x²+7x−4",
+          "i4": "(x+1)(x²+2x+3) → x³+3x²+5x+3 (trinomio)"
+        }
+      },
+      {
+        "id": "pc-po-h03-cuentas-pasante",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "Las cuentas del pasante",
+        "concepto": "precalculo/producto-polinomios",
+        "subtema": "multiplicacion",
+        "orden": 3,
+        "bases": [
+          "precalculo/producto-monomios",
+          "precalculo/monomio-por-polinomio"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h03-cuentas-pasante.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "e1": "3x²·4x³ = 12x⁶: error → 12x⁵ (E-P1)",
+          "e2": "2x(x+3) = 2x²+3: error → 2x²+6x (E-P2)",
+          "e3": "(x+4)(x−1) = x²+3x−4: está bien",
+          "e4": "(x+2)(x+3) = x²+6: error → x²+5x+6 (E-P3)",
+          "e5": "(x+1)(x²−x+2) = x³+x+2: está bien (se cancelan)"
+        }
+      },
+      {
+        "id": "pc-po-h04-que-notable",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "¿Qué producto notable es?",
+        "concepto": "precalculo/productos-notables",
+        "subtema": "productos-notables",
+        "orden": 4,
+        "bases": [
+          "precalculo/cuadrado-binomio",
+          "precalculo/suma-por-diferencia"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h04-que-notable.jsx",
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "n1": "(x+3)² ↔ x²+6x+9 (trampa x²+9, E-P4)",
+          "n2": "(x−3)² ↔ x²−6x+9",
+          "n3": "(x+3)(x−3) ↔ x²−9",
+          "n4": "(2x+1)² ↔ 4x²+4x+1",
+          "n5": "(a+5)(a−5) ↔ a²−25",
+          "n6": "(y−4)² ↔ y²−8y+16 (trampa y²−16, E-P5)"
+        }
+      },
+      {
+        "id": "pc-po-h05-cuadrado-stand",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "El cuadrado del stand",
+        "concepto": "precalculo/cuadrado-binomio",
+        "subtema": "productos-notables",
+        "orden": 5,
+        "bases": [
+          "precalculo/producto-polinomios",
+          "precalculo/potencia-de-suma"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h05-cuadrado-stand.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "c1": "(x+3)² = x²+9 del pasante → x²+6x+9 (E-P4)",
+          "c2": "(x+5)² = x²+25 → x²+10x+25",
+          "c3": "(x−4)² = x²−16 → x²−8x+16 (E-P5)",
+          "c4": "(2x+1)² = 4x²+1 → 4x²+4x+1"
+        }
+      },
+      {
+        "id": "pc-po-h06-desarrolla",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "Desarrolla sin la tabla",
+        "concepto": "precalculo/productos-notables",
+        "subtema": "productos-notables",
+        "orden": 6,
+        "bases": [
+          "precalculo/cuadrado-binomio",
+          "precalculo/suma-por-diferencia",
+          "precalculo/cubo-binomio"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h06-desarrolla.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "d1": "(x−5)²: cuadrado de un binomio → x²−10x+25",
+          "d2": "(3x+2)(3x−2): suma por diferencia → 9x²−4",
+          "d3": "(x+2)(x+5): ninguno → x²+7x+10",
+          "d4": "(x+2)³: cubo, 8 bloques → x³+6x²+12x+8 (E-P6)",
+          "d5": "(x−1)³: cubo con signos → x³−3x²+3x−1"
+        }
+      },
+      {
+        "id": "pc-po-h07-costo-promedio",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "Costo promedio",
+        "concepto": "precalculo/polinomio-entre-monomio",
+        "subtema": "division",
+        "orden": 7,
+        "bases": [
+          "precalculo/leyes-exponentes",
+          "precalculo/producto-monomios"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h07-costo-promedio.jsx",
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "q1": "(6x³+3x)÷3x → 2x²+1, partiendo la fracción (E-P7)",
+          "q2": "(10x²+5x)÷5x → 2x+1",
+          "q3": "(8x⁴−4x³+12x²)÷4x² → 2x²−x+3",
+          "q4": "(9x³−6x)÷(−3x) → −3x²+2"
+        }
+      },
+      {
+        "id": "pc-po-h08-division-larga",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "Completa la división larga",
+        "concepto": "precalculo/division-larga",
+        "subtema": "division",
+        "orden": 8,
+        "bases": [
+          "precalculo/polinomio-entre-monomio",
+          "precalculo/producto-polinomios",
+          "precalculo/suma-resta-polinomios"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h08-division-larga.jsx",
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "dl1": "(x²+5x+6)÷(x+2): Teo hace 2 pasos, el analista resta, divide y da el residuo (E-P9)",
+          "dl2": "(2x²+3x−5)÷(x−1): divide y resta solo",
+          "dl3": "(x³−8)÷(x−2): poner 0x² y 0x (E-P8) y escribir el cociente x²+2x+4",
+          "dl4": "(x²+3x+5)÷(x+1): cociente x+2, residuo 3"
+        }
+      },
+      {
+        "id": "pc-po-h09-esta-bien",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "¿Está bien la división?",
+        "concepto": "precalculo/algoritmo-division",
+        "subtema": "division",
+        "orden": 9,
+        "bases": [
+          "precalculo/division-larga",
+          "precalculo/producto-polinomios"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "archivo": "piezas/h09-esta-bien.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "v1": "(x²+5x+7)÷(x+2) = x+3, r 1: está bien",
+          "v2": "(x²−1)÷(x−1) = x−1: el cociente no cuadra",
+          "v3": "(x³+x²+2)÷x² = x, r x²+2: se paró antes",
+          "v4": "(2x²+x+1)÷(x+1) = 2x−1, r 2: está bien",
+          "v5": "(x²+4x+6)÷(x+2) = x+2, r 0: el residuo está mal"
+        },
+        "preguntas": [
+          {
+            "consigna": "Revisas una división: (x² + 5x + 7) ÷ (x + 2) dio cociente x + 3 y residuo 1. ¿Está bien?",
+            "opciones": [
+              "Sí: (x + 2)(x + 3) + 1 = x² + 5x + 7",
+              "No: el cociente debería ser x + 5",
+              "No: el residuo debería ser 0",
+              "No: el residuo debería ser 7"
+            ],
+            "correcta": 0,
+            "retro": "Comprueba: divisor · cociente + residuo = x² + 5x + 6 + 1, el dividendo."
+          },
+          {
+            "consigna": "El pasante dividió (x² − 1) ÷ (x − 1) y anotó cociente x − 1, residuo 0. ¿Qué falla?",
+            "opciones": [
+              "El cociente: (x − 1)(x − 1) = x² − 2x + 1",
+              "Nada: está bien",
+              "El residuo: debería ser 1",
+              "El divisor: no se puede dividir"
+            ],
+            "correcta": 0,
+            "retro": "(x − 1)(x − 1) deja −2x; el cociente correcto es x + 1."
+          },
+          {
+            "consigna": "Dividiste (x³ + x² + 2) ÷ x² y te dio cociente x, residuo x² + 2. ¿Terminaste?",
+            "opciones": [
+              "No: el residuo tiene grado 2 y aún cabe",
+              "Sí: la igualdad cuadra",
+              "Sí: el residuo nunca importa",
+              "No: el cociente debería ser x²"
+            ],
+            "correcta": 0,
+            "retro": "El residuo debe tener menor grado que el divisor: falta + 1 en el cociente."
+          }
+        ]
+      }
+    ]
+  },
   "precalculo/factorizacion": {
     "materia": "precalculo",
     "tema": "factorizacion",
@@ -861,6 +1778,37 @@ export const PAQUETES = {
 
 /* El código de cada pieza con formato «componente», cargado solo al abrirla. */
 export const COMPONENTES = {
+  "pc-num-h01-ordena-saldos": () => import("../../temas/precalculo/numeros-reales/piezas/h01-ordena-saldos.jsx"),
+  "pc-num-h02-saldo-final": () => import("../../temas/precalculo/numeros-reales/piezas/h02-saldo-final.jsx"),
+  "pc-num-h03-tira-sumadora": () => import("../../temas/precalculo/numeros-reales/piezas/h03-tira-sumadora.jsx"),
+  "pc-num-h04-que-va-primero": () => import("../../temas/precalculo/numeros-reales/piezas/h04-que-va-primero.jsx"),
+  "pc-num-h05-primos": () => import("../../temas/precalculo/numeros-reales/piezas/h05-primos.jsx"),
+  "pc-num-h06-cumbre": () => import("../../temas/precalculo/numeros-reales/piezas/h06-cumbre.jsx"),
+  "pc-num-h07-cual-mayor": () => import("../../temas/precalculo/numeros-reales/piezas/h07-cual-mayor.jsx"),
+  "pc-num-h08-reparto": () => import("../../temas/precalculo/numeros-reales/piezas/h08-reparto.jsx"),
+  "pc-num-h09-combinada": () => import("../../temas/precalculo/numeros-reales/piezas/h09-combinada.jsx"),
+  "pc-num-h10-conjunto": () => import("../../temas/precalculo/numeros-reales/piezas/h10-conjunto.jsx"),
+  "pc-num-h11-sello": () => import("../../temas/precalculo/numeros-reales/piezas/h11-sello.jsx"),
+  "pc-num-h12-repaso": () => import("../../temas/precalculo/numeros-reales/piezas/h12-repaso.jsx"),
+  "pc-ea-h01-cuanto-cuesta": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h01-cuanto-cuesta.jsx"),
+  "pc-ea-h02-receta": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h02-receta.jsx"),
+  "pc-ea-h03-semejantes": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h03-semejantes.jsx"),
+  "pc-ea-h04-resta-presupuestos": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h04-resta-presupuestos.jsx"),
+  "pc-ea-h05-resta-pasante": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h05-resta-pasante.jsx"),
+  "pc-ea-h06-cuanto-vale": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h06-cuanto-vale.jsx"),
+  "pc-ea-h07-libreta-exponentes": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h07-libreta-exponentes.jsx"),
+  "pc-ea-h08-igual-o-distinto": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h08-igual-o-distinto.jsx"),
+  "pc-ea-h09-simplifica": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h09-simplifica.jsx"),
+  "pc-ea-h10-repaso": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h10-repaso.jsx"),
+  "pc-po-h01-reparte": () => import("../../temas/precalculo/polinomios/piezas/h01-reparte.jsx"),
+  "pc-po-h02-ingreso": () => import("../../temas/precalculo/polinomios/piezas/h02-ingreso.jsx"),
+  "pc-po-h03-cuentas-pasante": () => import("../../temas/precalculo/polinomios/piezas/h03-cuentas-pasante.jsx"),
+  "pc-po-h04-que-notable": () => import("../../temas/precalculo/polinomios/piezas/h04-que-notable.jsx"),
+  "pc-po-h05-cuadrado-stand": () => import("../../temas/precalculo/polinomios/piezas/h05-cuadrado-stand.jsx"),
+  "pc-po-h06-desarrolla": () => import("../../temas/precalculo/polinomios/piezas/h06-desarrolla.jsx"),
+  "pc-po-h07-costo-promedio": () => import("../../temas/precalculo/polinomios/piezas/h07-costo-promedio.jsx"),
+  "pc-po-h08-division-larga": () => import("../../temas/precalculo/polinomios/piezas/h08-division-larga.jsx"),
+  "pc-po-h09-esta-bien": () => import("../../temas/precalculo/polinomios/piezas/h09-esta-bien.jsx"),
   "pc-fac-a01-que-es": () => import("../../temas/precalculo/factorizacion/piezas/a01-que-es.jsx"),
   "pc-fac-a02-factor-comun": () => import("../../temas/precalculo/factorizacion/piezas/a02-factor-comun.jsx"),
   "pc-fac-a03-agrupacion": () => import("../../temas/precalculo/factorizacion/piezas/a03-agrupacion.jsx"),

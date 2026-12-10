@@ -13,7 +13,7 @@
  * su concepto: el contenido no tiene que hacer nada para tenerlo. Lo que
  * esté «en preparación» solo lo ve el equipo (registro.js · equipoVe).
  */
-import { Suspense, useEffect, useMemo, useState } from "react";
+import { Suspense, useEffect, useMemo, useState, useLayoutEffect } from "react";
 import { ChevronLeft, BookOpen, PlayCircle, Sparkles, Sigma, Lock } from "lucide-react";
 import { ICONOS } from "./iconos.js";
 import { FAE } from "../theme.js";
@@ -281,6 +281,9 @@ export default function VistaMateria({ modo = null, extra = null, onIr, onBack }
   const temaOk = temaId && temaVisible(m, temaId);
   /* Lo que no existe o no se puede ver vuelve a la portada, sin pantalla en blanco. */
   useEffect(() => { if (!visible) onBack?.(); }, [visible, onBack]);
+  /* Índice → tema → pieza no pasan por el cambio de vista de App: sin esto el
+   * camino abría con el desplazamiento heredado de la lista (verificador, 10-dic). */
+  useLayoutEffect(() => { window.scrollTo(0, 0); }, [materiaId, temaId, piezaId]);
   if (!visible) return null;
   const ir = (mod, ex) => onIr("materia", mod, ex);
   let cuerpo;

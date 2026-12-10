@@ -1,0 +1,358 @@
+{
+  "materia": "precalculo",
+  "tema": "numeros-reales",
+  "estado": "preparacion",
+  "subtemas": [
+    {
+      "id": "enteros-y-jerarquia",
+      "nombre": "Enteros, signos y jerarquía"
+    },
+    {
+      "id": "divisibilidad",
+      "nombre": "Divisibilidad, primos, M. C. D. y m. c. m."
+    },
+    {
+      "id": "racionales",
+      "nombre": "Números racionales y operaciones con fracciones"
+    },
+    {
+      "id": "fracciones-combinadas",
+      "nombre": "Operaciones combinadas con fracciones"
+    },
+    {
+      "id": "irracionales-y-reales",
+      "nombre": "Irracionales, reales y sus propiedades"
+    },
+    {
+      "id": "repaso",
+      "nombre": "Repaso mezclado"
+    }
+  ],
+  "piezas": [
+    {
+      "id": "pc-num-h01-ordena-saldos",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Ordena los saldos",
+      "concepto": "precalculo/enteros",
+      "subtema": "enteros-y-jerarquia",
+      "orden": 1,
+      "bases": [
+        "fundamentos/operaciones"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h01-ordena-saldos.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "r1": "Ordenar 4 saldos (−8, −2, 0, +5) en la recta (E-N1)",
+        "r2": "Ordenar 5 saldos con tres deudas (−10, −6, −1, 3, 7)",
+        "d1": "¿Más lejos de 0? −9 o 6 (valor absoluto)",
+        "d2": "¿Más lejos de 0? −4 o 4: igual",
+        "d3": "¿Más lejos de 0? −3 o 7"
+      }
+    },
+    {
+      "id": "pc-num-h02-saldo-final",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "El saldo final",
+      "concepto": "precalculo/operaciones-con-signos",
+      "subtema": "enteros-y-jerarquia",
+      "orden": 2,
+      "bases": [
+        "precalculo/enteros"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h02-saldo-final.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "m1": "−3 + 7 (abono que cruza el 0)",
+        "m2": "4 − 9 (pago que deja deuda)",
+        "m3": "−5 − 6 (dos deudas se juntan)",
+        "m4": "−11 − (−4) (anular un cargo)",
+        "m5": "5 − (−3) (E-N2)",
+        "p1": "Patrón 3·2, 3·1, 3·0 → 3·(−1)",
+        "p2": "Patrón (−3)·2… → (−3)·(−1)",
+        "p3": "(−2)·(−5) con el patrón"
+      }
+    },
+    {
+      "id": "pc-num-h03-tira-sumadora",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "La tira de la sumadora",
+      "concepto": "precalculo/jerarquia-operaciones",
+      "subtema": "enteros-y-jerarquia",
+      "orden": 3,
+      "bases": [
+        "precalculo/operaciones-con-signos",
+        "precalculo/potencias-y-raices"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h03-tira-sumadora.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "t1": "−3² + 10 escrito como 9 + 10 (E-N3)",
+        "t2": "12 ÷ 3 · 2 escrito como 12 ÷ 6 (E-N5)",
+        "t3": "√(9 + 16) escrito como 3 + 4 (E-N4)",
+        "t4": "2 · 5² sin error",
+        "t5": "20 − 2³ · 2: restó antes de multiplicar",
+        "t6": "8 − 3 + 2 escrito como 8 − 5"
+      }
+    },
+    {
+      "id": "pc-num-h04-que-va-primero",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Qué va primero?",
+      "concepto": "precalculo/jerarquia-operaciones",
+      "subtema": "enteros-y-jerarquia",
+      "orden": 4,
+      "bases": [
+        "precalculo/operaciones-con-signos",
+        "precalculo/potencias-y-raices"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h04-que-va-primero.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "j1": "6 + 4 · 3",
+        "j2": "12 ÷ 3 · 2 (E-N5)",
+        "j3": "18 − 6 ÷ 2 + 1 (izquierda a derecha)",
+        "j4": "(−3)² − 2 · 5",
+        "j5": "2 + 3 · (4 − 1)²",
+        "j6": "10 − (2 + 3)² ÷ 5"
+      }
+    },
+    {
+      "id": "pc-num-h05-primos",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Las mesas y el árbol",
+      "concepto": "precalculo/divisibilidad",
+      "subtema": "divisibilidad",
+      "orden": 5,
+      "bases": [
+        "precalculo/jerarquia-operaciones"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h05-primos.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "c1": "9: compuesto (3 mesas de 3)",
+        "c2": "7: primo",
+        "c3": "51: compuesto (3 · 17), parece primo",
+        "c4": "1: ni primo ni compuesto (E-N6)",
+        "c5": "29: primo",
+        "a1": "Árbol de 60 = 6 · 10: completar hojas",
+        "a2": "Árbol de 84 = 4 · 21: completar 21 y su factor",
+        "a3": "Árbol de 60 = 4 · 15: otro camino, mismos primos (N6)"
+      }
+    },
+    {
+      "id": "pc-num-h06-cumbre",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "La cumbre y las reuniones",
+      "concepto": "precalculo/mcd-mcm",
+      "subtema": "divisibilidad",
+      "orden": 6,
+      "bases": [
+        "precalculo/factores-primos"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h06-cumbre.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "s1": "24 cuadernos y 36 lapiceros en kits: M. C. D. = 12",
+        "s2": "Comités cada 6 y 8 meses: m. c. m. = 24",
+        "s3": "Rollos de 45 y 60 m en pendones: M. C. D. = 15",
+        "s4": "Vuelos cada 4 y 10 días: m. c. m. = 20",
+        "s5": "18 y 30 delegados en mesas: M. C. D. = 6"
+      }
+    },
+    {
+      "id": "pc-num-h07-cual-mayor",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Qué proyecto recibe más?",
+      "concepto": "precalculo/racionales",
+      "subtema": "racionales",
+      "orden": 7,
+      "bases": [
+        "precalculo/mcd-mcm",
+        "fundamentos/fracciones"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h07-cual-mayor.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "f1": "1/4 contra 1/3 (más partes no es más)",
+        "f2": "3/4 contra 2/3",
+        "f3": "3/6 contra 1/2: equivalentes",
+        "f4": "1/3 contra 0,333…: periódico = fracción",
+        "f5": "5/8 contra 3/5",
+        "e1": "Ajustar ?/8 = 1/2",
+        "e2": "Ajustar ?/12 = 2/3"
+      }
+    },
+    {
+      "id": "pc-num-h08-reparto",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "El reparto del pasante",
+      "concepto": "precalculo/suma-fracciones",
+      "subtema": "racionales",
+      "orden": 8,
+      "bases": [
+        "precalculo/racionales",
+        "precalculo/mcd-mcm"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h08-reparto.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "a1": "½ + ⅓: predice si 2/5 cuadra (E-N8) y escribe 5/6",
+        "a2": "¾ − 1/6 = 7/12",
+        "m1": "⅔ de ¾ = 1/2 (área)",
+        "d1": "¾ ÷ 1/8 = 6 (cuántas caben)",
+        "d2": "2 ÷ 2/5 = 5"
+      }
+    },
+    {
+      "id": "pc-num-h09-combinada",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "La operación del informe",
+      "concepto": "precalculo/fracciones-combinadas",
+      "subtema": "fracciones-combinadas",
+      "orden": 9,
+      "bases": [
+        "precalculo/jerarquia-operaciones",
+        "precalculo/suma-fracciones",
+        "precalculo/producto-fracciones"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h09-combinada.jsx",
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "c1": "(½ + ⅓) · 6/5 = 1: falta el último paso",
+        "c2": "2/3 − ¼ ÷ 3/8 = 0: faltan dos pasos",
+        "c3": "(3 + 6)/3 = 3: no tachar en una suma (E-N9)",
+        "c4": "(½)/(¾) = 2/3: fracción de fracciones, solo",
+        "c5": "1 − (½)² · 4/3 = 2/3, solo"
+      }
+    },
+    {
+      "id": "pc-num-h10-conjunto",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿En qué conjunto cae?",
+      "concepto": "precalculo/conjuntos-numericos",
+      "subtema": "irracionales-y-reales",
+      "orden": 10,
+      "bases": [
+        "precalculo/irracionales",
+        "precalculo/racionales",
+        "precalculo/enteros"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h10-conjunto.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "k1": "7: ℕ",
+        "k2": "−4: ℤ",
+        "k3": "0,75: ℚ (decimal finito)",
+        "k4": "√2: I",
+        "k5": "√9 = 3: ℕ (una raíz no siempre es irracional)",
+        "k6": "π: I",
+        "k7": "0,333…: ℚ (periódico)",
+        "k8": "22/7: ℚ, no es π (E-N10)",
+        "k9": "−2/3: ℚ",
+        "k10": "1,0100100010…: I (no periódico)"
+      }
+    },
+    {
+      "id": "pc-num-h11-sello",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "El sello de las reglas",
+      "concepto": "precalculo/propiedades-reales",
+      "subtema": "irracionales-y-reales",
+      "orden": 11,
+      "bases": [
+        "precalculo/operaciones-con-signos"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h11-sello.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "r1": "3 + 8 = 8 + 3: vale (conmutativa)",
+        "r2": "9 − 4 = 4 − 9: no vale",
+        "r3": "(2 + 5) + 1 = 2 + (5 + 1): vale (asociativa)",
+        "r4": "4(5 + 2) = 4·5 + 4·2: vale (distributiva, área)",
+        "r5": "(8 − 3) − 1 = 8 − (3 − 1): no vale",
+        "r6": "2(3·4) = (2·3)(2·4): no vale",
+        "r7": "−(7 − 2) = −7 − 2: no vale (E-N11)",
+        "r8": "3(x + 4) = 3x + 4: no vale (reparto a medias)"
+      }
+    },
+    {
+      "id": "pc-num-h12-repaso",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "El informe anual",
+      "concepto": "precalculo/fracciones-combinadas",
+      "subtema": "repaso",
+      "orden": 12,
+      "bases": [
+        "precalculo/enteros",
+        "precalculo/operaciones-con-signos",
+        "precalculo/jerarquia-operaciones",
+        "precalculo/mcd-mcm",
+        "precalculo/divisibilidad",
+        "precalculo/suma-fracciones",
+        "precalculo/producto-fracciones",
+        "precalculo/conjuntos-numericos"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h12-repaso.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "q1": "Saldo menor entre −12, 5, −3, 0, 8 (N1)",
+        "q2": "−6 + 10 − 7 (N2)",
+        "q3": "30 − 4 · 2² (N4)",
+        "q4": "m. c. m.(9, 12) = 36 (N7)",
+        "q5": "91 = 7 · 13: menor número de paquetes (N5–N6)",
+        "q6": "1 − (2/5 + 1/4) = 7/20 (N9)",
+        "q7": "2/3 ÷ 1/6 = 4 (N10)",
+        "q8": "(1/2 + 1/4) · 2/3 = 1/2 (N11)",
+        "q9": "¿Cuántos irracionales entre −5, 0,5, √16, π, 2/3, √3? (N12–N13)"
+      }
+    }
+  ]
+}

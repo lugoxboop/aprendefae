@@ -1,0 +1,285 @@
+{
+  "materia": "precalculo",
+  "tema": "polinomios",
+  "estado": "preparacion",
+  "subtemas": [
+    {
+      "id": "multiplicacion",
+      "nombre": "Multiplicación de polinomios"
+    },
+    {
+      "id": "productos-notables",
+      "nombre": "Productos notables"
+    },
+    {
+      "id": "division",
+      "nombre": "División de polinomios"
+    },
+    {
+      "id": "repaso",
+      "nombre": "Repaso mezclado"
+    }
+  ],
+  "piezas": [
+    {
+      "id": "pc-po-h01-reparte",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Reparte el monomio",
+      "concepto": "precalculo/monomio-por-polinomio",
+      "subtema": "multiplicacion",
+      "orden": 1,
+      "bases": [
+        "precalculo/producto-monomios",
+        "precalculo/leyes-exponentes",
+        "precalculo/distributiva"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h01-reparte.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "m1": "3x²·4x³ → 12x⁵ (E-P1)",
+        "m2": "(−2x)·5x⁴ → −10x⁵",
+        "m3": "2x(x+3) → 2x²+6x, destapando la tabla (E-P2)",
+        "m4": "3x(x²+2x+4) → 3x³+6x²+12x",
+        "m5": "−4x(x²−2x+1) → −4x³+8x²−4x (signos)"
+      }
+    },
+    {
+      "id": "pc-po-h02-ingreso",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "El ingreso del evento",
+      "concepto": "precalculo/producto-polinomios",
+      "subtema": "multiplicacion",
+      "orden": 2,
+      "bases": [
+        "precalculo/monomio-por-polinomio",
+        "precalculo/terminos-semejantes"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h02-ingreso.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "i1": "(x+2)(x+3) → x²+5x+6, destapando la tabla (E-P3)",
+        "i2": "(20+x)(300−5x) → −5x²+200x+6000, destapando",
+        "i3": "(2x−1)(x+4) → 2x²+7x−4",
+        "i4": "(x+1)(x²+2x+3) → x³+3x²+5x+3 (trinomio)"
+      }
+    },
+    {
+      "id": "pc-po-h03-cuentas-pasante",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Las cuentas del pasante",
+      "concepto": "precalculo/producto-polinomios",
+      "subtema": "multiplicacion",
+      "orden": 3,
+      "bases": [
+        "precalculo/producto-monomios",
+        "precalculo/monomio-por-polinomio"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h03-cuentas-pasante.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "e1": "3x²·4x³ = 12x⁶: error → 12x⁵ (E-P1)",
+        "e2": "2x(x+3) = 2x²+3: error → 2x²+6x (E-P2)",
+        "e3": "(x+4)(x−1) = x²+3x−4: está bien",
+        "e4": "(x+2)(x+3) = x²+6: error → x²+5x+6 (E-P3)",
+        "e5": "(x+1)(x²−x+2) = x³+x+2: está bien (se cancelan)"
+      }
+    },
+    {
+      "id": "pc-po-h04-que-notable",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Qué producto notable es?",
+      "concepto": "precalculo/productos-notables",
+      "subtema": "productos-notables",
+      "orden": 4,
+      "bases": [
+        "precalculo/cuadrado-binomio",
+        "precalculo/suma-por-diferencia"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h04-que-notable.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "n1": "(x+3)² ↔ x²+6x+9 (trampa x²+9, E-P4)",
+        "n2": "(x−3)² ↔ x²−6x+9",
+        "n3": "(x+3)(x−3) ↔ x²−9",
+        "n4": "(2x+1)² ↔ 4x²+4x+1",
+        "n5": "(a+5)(a−5) ↔ a²−25",
+        "n6": "(y−4)² ↔ y²−8y+16 (trampa y²−16, E-P5)"
+      }
+    },
+    {
+      "id": "pc-po-h05-cuadrado-stand",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "El cuadrado del stand",
+      "concepto": "precalculo/cuadrado-binomio",
+      "subtema": "productos-notables",
+      "orden": 5,
+      "bases": [
+        "precalculo/producto-polinomios",
+        "precalculo/potencia-de-suma"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h05-cuadrado-stand.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "c1": "(x+3)² = x²+9 del pasante → x²+6x+9 (E-P4)",
+        "c2": "(x+5)² = x²+25 → x²+10x+25",
+        "c3": "(x−4)² = x²−16 → x²−8x+16 (E-P5)",
+        "c4": "(2x+1)² = 4x²+1 → 4x²+4x+1"
+      }
+    },
+    {
+      "id": "pc-po-h06-desarrolla",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Desarrolla sin la tabla",
+      "concepto": "precalculo/productos-notables",
+      "subtema": "productos-notables",
+      "orden": 6,
+      "bases": [
+        "precalculo/cuadrado-binomio",
+        "precalculo/suma-por-diferencia",
+        "precalculo/cubo-binomio"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h06-desarrolla.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "d1": "(x−5)²: cuadrado de un binomio → x²−10x+25",
+        "d2": "(3x+2)(3x−2): suma por diferencia → 9x²−4",
+        "d3": "(x+2)(x+5): ninguno → x²+7x+10",
+        "d4": "(x+2)³: cubo, 8 bloques → x³+6x²+12x+8 (E-P6)",
+        "d5": "(x−1)³: cubo con signos → x³−3x²+3x−1"
+      }
+    },
+    {
+      "id": "pc-po-h07-costo-promedio",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Costo promedio",
+      "concepto": "precalculo/polinomio-entre-monomio",
+      "subtema": "division",
+      "orden": 7,
+      "bases": [
+        "precalculo/leyes-exponentes",
+        "precalculo/producto-monomios"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h07-costo-promedio.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "q1": "(6x³+3x)÷3x → 2x²+1, partiendo la fracción (E-P7)",
+        "q2": "(10x²+5x)÷5x → 2x+1",
+        "q3": "(8x⁴−4x³+12x²)÷4x² → 2x²−x+3",
+        "q4": "(9x³−6x)÷(−3x) → −3x²+2"
+      }
+    },
+    {
+      "id": "pc-po-h08-division-larga",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Completa la división larga",
+      "concepto": "precalculo/division-larga",
+      "subtema": "division",
+      "orden": 8,
+      "bases": [
+        "precalculo/polinomio-entre-monomio",
+        "precalculo/producto-polinomios",
+        "precalculo/suma-resta-polinomios"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h08-division-larga.jsx",
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "dl1": "(x²+5x+6)÷(x+2): Teo hace 2 pasos, el analista resta, divide y da el residuo (E-P9)",
+        "dl2": "(2x²+3x−5)÷(x−1): divide y resta solo",
+        "dl3": "(x³−8)÷(x−2): poner 0x² y 0x (E-P8) y escribir el cociente x²+2x+4",
+        "dl4": "(x²+3x+5)÷(x+1): cociente x+2, residuo 3"
+      }
+    },
+    {
+      "id": "pc-po-h09-esta-bien",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Está bien la división?",
+      "concepto": "precalculo/algoritmo-division",
+      "subtema": "division",
+      "orden": 9,
+      "bases": [
+        "precalculo/division-larga",
+        "precalculo/producto-polinomios"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "archivo": "piezas/h09-esta-bien.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "v1": "(x²+5x+7)÷(x+2) = x+3, r 1: está bien",
+        "v2": "(x²−1)÷(x−1) = x−1: el cociente no cuadra",
+        "v3": "(x³+x²+2)÷x² = x, r x²+2: se paró antes",
+        "v4": "(2x²+x+1)÷(x+1) = 2x−1, r 2: está bien",
+        "v5": "(x²+4x+6)÷(x+2) = x+2, r 0: el residuo está mal"
+      },
+      "preguntas": [
+        {
+          "consigna": "Revisas una división: (x² + 5x + 7) ÷ (x + 2) dio cociente x + 3 y residuo 1. ¿Está bien?",
+          "opciones": [
+            "Sí: (x + 2)(x + 3) + 1 = x² + 5x + 7",
+            "No: el cociente debería ser x + 5",
+            "No: el residuo debería ser 0",
+            "No: el residuo debería ser 7"
+          ],
+          "correcta": 0,
+          "retro": "Comprueba: divisor · cociente + residuo = x² + 5x + 6 + 1, el dividendo."
+        },
+        {
+          "consigna": "El pasante dividió (x² − 1) ÷ (x − 1) y anotó cociente x − 1, residuo 0. ¿Qué falla?",
+          "opciones": [
+            "El cociente: (x − 1)(x − 1) = x² − 2x + 1",
+            "Nada: está bien",
+            "El residuo: debería ser 1",
+            "El divisor: no se puede dividir"
+          ],
+          "correcta": 0,
+          "retro": "(x − 1)(x − 1) deja −2x; el cociente correcto es x + 1."
+        },
+        {
+          "consigna": "Dividiste (x³ + x² + 2) ÷ x² y te dio cociente x, residuo x² + 2. ¿Terminaste?",
+          "opciones": [
+            "No: el residuo tiene grado 2 y aún cabe",
+            "Sí: la igualdad cuadra",
+            "Sí: el residuo nunca importa",
+            "No: el cociente debería ser x²"
+          ],
+          "correcta": 0,
+          "retro": "El residuo debe tener menor grado que el divisor: falta + 1 en el cociente."
+        }
+      ]
+    }
+  ]
+}
