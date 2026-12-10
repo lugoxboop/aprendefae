@@ -17,8 +17,8 @@
     {
       "id": "videos",
       "titulo": "3 videos de Jane",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "en pausa (Mateo 10-dic): se agregan cuando Jane tenga voz"
     },
     {
       "id": "prueba",
@@ -44,5 +44,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T20:23:12.265Z"
+  "actualizado": "2026-12-10T22:18:45.077Z"
 }
