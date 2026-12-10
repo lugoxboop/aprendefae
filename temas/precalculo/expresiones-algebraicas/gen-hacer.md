@@ -37,7 +37,7 @@
 | [x] | pc-ea-h02-receta | A1–A3 | La receta del presupuesto | Tocar y clasificar piezas; sellar polinomio sí/no y grado | fácil |
 | [x] | pc-ea-h03-semejantes | A4 | Junta los semejantes | Llevar términos a su bandeja; fichas que se apilan | fácil |
 | [x] | pc-ea-h04-resta-presupuestos | A5 | Suma y resta los presupuestos | Escribir el polinomio (revisor por equivalencia) | medio |
-| [ ] | pc-ea-h05-resta-pasante | A5 | La resta del pasante | Tocar los términos mal restados (E-A5) | medio |
+| [x] | pc-ea-h05-resta-pasante | A5 | La resta del pasante | Tocar los términos mal restados (E-A5) | medio |
 | [ ] | pc-ea-h06-cuanto-vale | A8 | ¿Cuánto vale? | El fondo que se duplica, hacia atrás; escribir el número | fácil |
 | [ ] | pc-ea-h07-libreta-exponentes | A6–A8 | La libreta de exponentes | ¿Bien o error? y corregir; los factores se despliegan | medio |
 | [ ] | pc-ea-h08-igual-o-distinto | A9 | ¿Igual o distinto? | A-B-C-D con el cuadrado del salón (la única) | medio |
@@ -113,3 +113,20 @@
   r3 (4x² − 3x + 5) − (x² + 2x − 7) → 3x² − 5x + 12 · r4 (2x² + x − 6) − (−x² + 4x − 6) → 3x² − 3x.
   Típicos con retro propia: E-A5 (solo cambia el primero), constante sin voltear, d y p juntos.
 - **Puntaje:** medio, 25 FP × % al primer intento.
+
+## h05 · La resta del pasante (spec)
+
+- **Ingenio:** encontrar el error (M2). Hoja de cuaderno del pasante con A, −B y su resultado en
+  columnas; el analista toca las casillas malas (una o varias) y «Revisar», o «No hay error».
+  Se revela casilla por casilla (✓ bien / ✗ mal, con texto) y aparece la fila correcta.
+  Respaldo: ejemplos con errores + autoexplicación (Große y Renkl, 2007).
+- **Contexto (19):** «El pasante restó cuatro pares de cotizaciones en columnas. Antes de mandarlas
+  a Teo, tú revisas su hoja.» **Rol:** analista de presupuestos.
+- **Reto (9):** «Toca las casillas del resultado que están mal.» · En juego (6): «Toca las casillas
+  que están mal.»
+- **Visual:** portada con el conejo (pasante), la libreta anillada ilustrada y el gato; en juego,
+  el conejo (104 px, se entristece si hubo error) y la hoja rayada con margen.
+- **Ítems:** t1 (5x²+3x−2)−(2x²−4x+1), él 3x² − x − 1 → malas x y fijo (E-A5) · t2 (6d+8p+40)−(2d+3p+15),
+  él 4d + 11p + 55 → malas p y fijo (E-A5) · t3 (x²+5x+4)−(x²−2x+4), él 7x → sin error ·
+  t4 (3x²−2x+6)−(x²−2x−3), él 2x² + 3 → mala la constante. Retro propia por hoja (acierto y fallo).
+- **Puntaje:** medio, 25 FP × % de hojas con la selección exacta.

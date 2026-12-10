@@ -119,6 +119,29 @@
         "r3": "(4x² − 3x + 5) − (x² + 2x − 7)",
         "r4": "(2x² + x − 6) − (−x² + 4x − 6)"
       }
+    },
+    {
+      "id": "pc-ea-h05-resta-pasante",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "La resta del pasante",
+      "concepto": "precalculo/suma-resta-polinomios",
+      "subtema": "suma-resta-polinomios",
+      "orden": 5,
+      "bases": [
+        "precalculo/terminos-semejantes"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h05-resta-pasante.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "t1": "(5x²+3x−2)−(2x²−4x+1): x y constante mal (E-A5)",
+        "t2": "(6d+8p+40)−(2d+3p+15): p y constante mal (E-A5)",
+        "t3": "(x²+5x+4)−(x²−2x+4) = 7x: sin error",
+        "t4": "(3x²−2x+6)−(x²−2x−3): constante mal"
+      }
     }
   ]
 }
