@@ -1,0 +1,27 @@
+{
+  "estado": "en-curso",
+  "dueno": "gen",
+  "piezas": [
+    {
+      "id": "terminos",
+      "titulo": "Nombres y términos iguales a los Aprender",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "ejemplos",
+      "titulo": "Ítems distintos de los ejemplos resueltos",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "prueba",
+      "titulo": "Prueba a 320 y 375 px",
+      "hecha": false,
+      "ref": null
+    }
+  ],
+  "decisiones": [],
+  "bloqueo": null,
+  "actualizado": "2026-12-10T18:06:49.138Z"
+}
