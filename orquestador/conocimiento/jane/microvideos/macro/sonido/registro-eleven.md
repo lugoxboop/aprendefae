@@ -1015,3 +1015,8 @@
 - Transcripción ea05-restar: 155 palabras.
 - Narración ea06-producto: lista con eleven_v3 (941 caracteres).
 - Transcripción ea06-producto: 166 palabras.
+
+## 2026-12-10T12:34:54.455Z
+- Cupo: plan creator, 119684 de 122261 créditos usados.
+- Narración ea06-producto-v2: lista con eleven_v3 (945 caracteres).
+- Transcripción ea06-producto-v2: 168 palabras.
