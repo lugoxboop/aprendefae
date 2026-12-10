@@ -100,10 +100,10 @@
   },
   "narrar": [
     {
-      "id": "po06-cubo-binomio-v2",
+      "id": "er07-suma-racional",
       "voz": "jBlmi27XRORxjPquUeCh",
       "modelo": "eleven_v3",
-      "texto": "¿A más be, al cubo, es a al cubo más be al cubo? Casi todos lo creen.\n\nPruébalo con uno y uno. Uno más uno es dos, y dos al cubo es ocho. Pero uno al cubo más uno al cubo da dos. Faltan seis.\n\nArma el cubo. Cada lado mide a más be, y lo partes en a y en be, en las tres direcciones.\n\nSi lo desarmas, ¿cuántos bloques salen: dos u ocho?\n\nOcho. Uno grande, a al cubo. Uno pequeño, be al cubo.\n\nTres losas, de a por a por be: tres a al cuadrado be.\n\nY tres barras, de a por be por be: tres a be al cuadrado.\n\nSúmalos todos. Eso es el cubo de un binomio: a al cubo, más tres a al cuadrado be, más tres a be al cuadrado, más be al cubo.\n\nCon uno y uno: uno, más tres, más tres, más uno. Ocho. Ahora sí.\n\nY si es a menos be, los signos se alternan: más, menos, más, menos.\n\nLa señal: un binomio al cubo da cuatro términos, nunca dos.\n\nAhora te toca: desarrolla sin multiplicar término a término."
+      "texto": "Si sumas mal, dos traductores juntos trabajan más lento que uno solo.\n\nAna traduce un documento en equis horas. Beto tarda dos horas más.\n\nEn una hora, Ana hace uno sobre equis. Beto, uno sobre equis más dos. Juntos, la suma.\n\n¿Sumas arriba con arriba y abajo con abajo, o buscas un denominador común?\n\nDenominador común, como en un tercio más un quinto.\n\nNo comparten factores: el común es equis por equis más dos.\n\nA la fracción de Ana le falta equis más dos, arriba y abajo.\n\nA la de Beto le falta equis, arriba y abajo.\n\nMismo denominador: sumas los numeradores. Dos equis más dos.\n\nFactor común: dos por equis más uno. Nada que cancelar.\n\nCon equis igual a tres: un tercio más un quinto, ocho quinceavos. Coincide.\n\nEl error: arriba con arriba da dos sobre dos equis más dos. Con tres, un cuarto: más lentos que Ana sola.\n\nLa señal: primero el denominador común, después los numeradores.\n\nAhora te toca: suma el trabajo de los dos traductores."
     }
   ],
   "efectos": [

@@ -1,0 +1,27 @@
+Si sumas mal, dos traductores juntos trabajan más lento que uno solo.
+
+Ana traduce un documento en equis horas. Beto tarda dos horas más.
+
+En una hora, Ana hace uno sobre equis. Beto, uno sobre equis más dos. Juntos, la suma.
+
+¿Sumas arriba con arriba y abajo con abajo, o buscas un denominador común?
+
+Denominador común, como en un tercio más un quinto.
+
+No comparten factores: el común es equis por equis más dos.
+
+A la fracción de Ana le falta equis más dos, arriba y abajo.
+
+A la de Beto le falta equis, arriba y abajo.
+
+Mismo denominador: sumas los numeradores. Dos equis más dos.
+
+Factor común: dos por equis más uno. Nada que cancelar.
+
+Con equis igual a tres: un tercio más un quinto, ocho quinceavos. Coincide.
+
+El error: arriba con arriba da dos sobre dos equis más dos. Con tres, un cuarto: más lentos que Ana sola.
+
+La señal: primero el denominador común, después los numeradores.
+
+Ahora te toca: suma el trabajo de los dos traductores.
