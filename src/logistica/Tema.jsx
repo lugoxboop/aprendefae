@@ -15,7 +15,8 @@ import { useMemo } from "react";
 import { useCompletadas, nodosDe } from "../hacer/completadas.js";
 import CaminoHacer from "../components/shared/CaminoHacer.jsx";
 import { Raiz, Boton } from "../macro2026/comun/ui.jsx";
-import { BORDE, INK, INK_2, SUPERFICIE, TINTA_SOBRE_COLOR } from "../macro2026/comun/colores-da.js";
+import { INK } from "../macro2026/comun/colores-da.js";
+import { CSS_TEMA_MITADES as CSS, MitadesTema } from "../components/shared/TemaMitades.jsx";
 import FondoGP from "../gestion-proyectos/comun/FondoGP.jsx";
 import CarteleraAprender, { guardarVista } from "../macro2026/comun/CarteleraAprender.jsx";
 import { fuenteObjeto } from "../gestion-proyectos/comun/objetos.jsx";
@@ -31,18 +32,6 @@ export const ACENTO_LOG = { "log-planeacion": "#F8C595", "log-pronosticos": "#8F
 const FONDO_TEMA = { "log-planeacion": "/macro2026/fondos/plaza.webp", "log-pronosticos": "/macro2026/fondos/despacho.webp", "log-inventarios": "/macro2026/fondos/puerto.webp", "log-repaso": "/macro2026/fondos/plaza.webp" };
 const CLAVE_VISTAS = "fae-log-aprender-vistas";
 
-const CSS = `
-.lgt { --lgt-acento: #F8C595; display: grid; gap: 14px; }
-.lgt-cabeza { display: grid; gap: 6px; padding: 2px 2px 0; }
-.lgt-ceja { margin: 0; font: 600 12px/16px var(--planck-font-mono, ui-monospace, monospace); letter-spacing: .1em; color: var(--lgt-acento); }
-.lgt-titulo { margin: 0; font: 800 28px/32px var(--planck-font-sans, system-ui, sans-serif); letter-spacing: -.02em; color: ${INK}; overflow-wrap: anywhere; }
-.lgt-resumen { margin: 0; font-size: 14px; line-height: 20px; color: ${INK_2}; }
-.lgt-mitades { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 4px; border-radius: 999px; background: ${SUPERFICIE}; border: 1px solid ${BORDE}; }
-.lgt .lgt-mitad { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 999px; border: 0; background: transparent; color: ${INK_2}; font: 700 14px/18px var(--planck-font-sans, system-ui, sans-serif); cursor: pointer; touch-action: manipulation; }
-.lgt .lgt-mitad[aria-pressed="true"] { background: ${INK}; color: ${TINTA_SOBRE_COLOR}; }
-.lgt-mitad span { font: 600 12px/16px var(--planck-font-mono, ui-monospace, monospace); opacity: .75; margin-left: 4px; }
-.lgt .lgt-mitad:focus-visible { outline: 2px solid ${INK}; outline-offset: 3px; }
-`;
 
 /* La imagen de una lección en la cartelera: el objeto ilustrado de su escena. */
 const arte = (lec) => {
@@ -94,14 +83,8 @@ export default function TemaLogistica({ temaId, modo = null, extra = null, onBac
   const mitad = modo === "hacer" || soloHacer ? "hacer" : "aprender";
   const abierta = mitad === "aprender" && id ? lecciones.find((pz) => pz.id === id) : null;
   const mitades = (
-    <div className="lgt-mitades" role="group" aria-label="Mitad del tema">
-      <button type="button" className="lgt-mitad" aria-pressed={mitad === "aprender" ? "true" : "false"} onClick={() => onIr(temaId, "aprender")} data-mitad-btn="aprender">
-        Aprender<span>{lecciones.length}</span>
-      </button>
-      <button type="button" className="lgt-mitad" aria-pressed={mitad === "hacer" ? "true" : "false"} onClick={() => onIr(temaId, "hacer")} data-mitad-btn="hacer">
-        Hacer<span>{retos}</span>
-      </button>
-    </div>
+    <MitadesTema mitad={mitad} aprender={lecciones.length} hacer={retos}
+      onAprender={() => onIr(temaId, "aprender")} onHacer={() => onIr(temaId, "hacer")} />
   );
   const terminar = () => {
     guardarVista(CLAVE_VISTAS, abierta.id);

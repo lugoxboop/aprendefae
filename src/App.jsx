@@ -24,7 +24,6 @@ import { vistaPermitida, facultadPrevia, fijarFacultadPrevia, FACULTAD_HISTORICA
 import { equipoVe } from "./materias/registro.js";
 import { SelectorFacultadContext } from "./components/entrada/SelectorFacultad.jsx";
 import EntradaPlanck from "./components/entrada/EntradaPlanck.jsx";
-import HubGobierno from "./components/entrada/HubGobierno.jsx";
 import AvisoFP from "./components/shared/AvisoFP.jsx";
 import MomentoRacha from "./components/racha/MomentoRacha.jsx";
 
@@ -139,9 +138,18 @@ export default function App() {
    * tema 2, sin cabecera. Es de layout para que pase antes de la foto de la
    * transición de vista, que corre dentro del mismo flushSync.
    */
+  /*
+   * LA PANTALLA, no solo la vista. Las materias de la plantilla (las de
+   * Gobierno) viven todas en la vista «materia»: su índice, cada tema y cada
+   * pieza se distinguen por la dirección. Sin esto, un tema se abría con el
+   * desplazamiento del índice y saltaba arriba (lo vio el verificador, 10-dic).
+   * En las vistas de siempre la pantalla es la vista y nada cambia.
+   */
+  const extraMateria = view === "materia" ? String(ruta.extra ?? "").split("?")[0] : "";
+  const pantalla = view === "materia" ? `materia:${extraMateria.split(".").slice(0, 2).join(".")}` : view;
   useLayoutEffect(() => {
     if (typeof window !== "undefined") window.scrollTo(0, 0);
-  }, [view]);
+  }, [view, extraMateria]);
 
   /* A dónde vuelve el perfil o el panel docente: a donde estaba, no al inicio. */
   const [prevView, setPrevView] = useState("home");
@@ -194,7 +202,7 @@ export default function App() {
         * vería la primera vez de la sesión.
         */}
       <SelectorFacultadContext.Provider value={verSelector ? { actual: facultad, onCambiar: cambiarVistaAdmin } : null}>
-        <div className="fae-vista-entra" key={view}>
+        <div className="fae-vista-entra" key={pantalla}>
           {node}
         </div>
       </SelectorFacultadContext.Provider>
@@ -288,7 +296,8 @@ export default function App() {
    * las que sirve; «¿Te perdiste?» puede llevar a Fundamentos desde cualquiera.
    */
   if (facultad !== FACULTAD_HISTORICA && (view === "home" || !vistaPermitida(view, ruta.extra, facultad))) {
-    return wrap(<HubGobierno facultad={facultad} onAbrirMateria={(id) => navegar("materia", null, { extra: id })} />);
+    /* La misma portada de la FAE, con las materias de SU facultad (Mateo, 10-dic: «copia literal»). */
+    return wrap(<HomeScreen facultad={facultad} onSelectSubject={(subject) => setView(subject)} onQueEs={() => setView("que-es")} onAbrirMateria={(id) => navegar("materia", null, { extra: id })} />);
   }
   if (facultad === FACULTAD_HISTORICA && !vistaPermitida(view, ruta.extra, facultad)) {
     return wrap(<HomeScreen onSelectSubject={(subject) => setView(subject)} onQueEs={() => setView("que-es")} onAbrirMateria={(id) => navegar("materia", null, { extra: id })} />);

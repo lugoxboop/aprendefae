@@ -10,7 +10,8 @@ import BotonOpinion from "./opinion/BotonOpinion.jsx";
 import PorQueFunciona from "./PorQueFunciona.jsx";
 import FilaAmigos from "./social/FilaAmigos.jsx";
 import BannerCasoDia from "./juego/BannerCasoDia.jsx";
-import { materiasDeFacultad } from "../facultades/estructura.js";
+import { materiasDeFacultad, FACULTAD_HISTORICA, casoPorFacultadActivo } from "../facultades/estructura.js";
+import { FACULTAD } from "../facultades/facultades.js";
 import { SelectorFacultadEnPagina } from "./entrada/SelectorFacultad.jsx";
 
 /*
@@ -20,11 +21,27 @@ import { SelectorFacultadEnPagina } from "./entrada/SelectorFacultad.jsx";
  */
 export const PORTADA_ESTRATEGICO = false;
 
-/* Cuántas tarjetas enseña la portada: decide si van de a 3 o de a 2 por fila. */
-const MATERIAS_EN_PORTADA = 3 + (PORTADA_ESTRATEGICO ? 1 : 0);
+/* Las tarjetas de siempre de la FAE (Macro, Proyectos, Logística): deciden si van de a 3 o de a 2 por fila. */
+const MATERIAS_HISTORICAS = 3 + (PORTADA_ESTRATEGICO ? 1 : 0);
 
-/* Pantalla de entrada: degradado en malla + titular rotativo + las materias en curso. */
-export default function HomeScreen({ onSelectSubject, onQueEs, onAbrirMateria }) {
+/*
+ * Pantalla de entrada: degradado en malla + titular rotativo + las materias en curso.
+ *
+ * UNA SOLA PORTADA PARA TODAS LAS FACULTADES (Mateo, 10-dic-2026: «GRI tiene
+ * que ser una copia literal de la FAE; lo único que cambia es el contenido»).
+ * `facultad` solo decide QUÉ tarjetas salen y el nombre del pie: la marca, el
+ * titular y su entrada, los amigos, la coreografía, el fondo y el pie son los
+ * mismos. Las tarjetas de siempre (Macro, Proyectos, Logística) son de la FAE;
+ * las de la plantilla salen de materiasDeFacultad(facultad). Reemplaza al hub
+ * provisional de Gobierno (HubGobierno.jsx, que queda sin uso).
+ */
+export default function HomeScreen({ facultad = FACULTAD_HISTORICA, onSelectSubject, onQueEs, onAbrirMateria }) {
+  const esFae = facultad === FACULTAD_HISTORICA;
+  const plantilla = materiasDeFacultad(facultad);
+  const total = (esFae ? MATERIAS_HISTORICAS : 0) + plantilla.length;
+  /* El caso del día de otra facultad lleva a materias que no son suyas: sale cuando el caso se parta por facultad. */
+  const conCasoDelDia = esFae || casoPorFacultadActivo();
+  const nombreFacultad = FACULTAD[facultad]?.nombre ?? "Administración de Empresas";
   return (
     <div
       style={{
@@ -105,14 +122,15 @@ export default function HomeScreen({ onSelectSubject, onQueEs, onAbrirMateria })
           <FilaAmigos orden={2} />
 
           {/* El Caso del Día (3-dic): una franja, «HOY», con una sola acción. Sin sesión no sale. */}
-          <BannerCasoDia orden={2} />
+          {conCasoDelDia && <BannerCasoDia orden={2} />}
 
           {/*
             * La cuadrícula de materias: el número de columnas sale de cuántas
             * hay (ver .fae-materias en home.css). Al agregar o quitar una
-            * materia, actualizar MATERIAS_EN_PORTADA.
+            * materia de siempre, actualizar MATERIAS_HISTORICAS.
             */}
-          <div className="fae-materias" data-columnas={MATERIAS_EN_PORTADA % 3 === 0 ? 3 : 2}>
+          <div className="fae-materias" data-facultad={facultad} data-columnas={total % 3 === 0 ? 3 : 2}>
+            {esFae && <>
             <Entrada orden={2} modo="crece" estira>
             <SubjectCard
               materia="macroeconomia"
@@ -162,14 +180,15 @@ export default function HomeScreen({ onSelectSubject, onQueEs, onAbrirMateria })
               onClick={() => onSelectSubject("logistica")}
             />
             </Entrada>
+            </>}
             {/*
               * LAS MATERIAS DE LA PLANTILLA (9-dic-2026): salen solas de
               * temas/<materia>/materia.json. Mientras estén «en preparación»
               * solo las ve el equipo (?equipo=1); al publicarlas, todos.
-              * Este es el inicio de la FAE: solo las suyas y las transversales.
+              * Cada facultad ve solo las suyas y las transversales.
               */}
-            {materiasDeFacultad("fae").map((m) => (
-              <Entrada key={m.id} orden={4} modo="crece" estira>
+            {plantilla.map((m, i) => (
+              <Entrada key={m.id} orden={esFae ? 4 : Math.min(2 + i, 4)} modo="crece" estira>
               <SubjectCard
                 materia={m.id}
                 title={m.nombre}
@@ -199,10 +218,10 @@ export default function HomeScreen({ onSelectSubject, onQueEs, onAbrirMateria })
           {/*
             * Desde el 9-dic-2026 la página entera es Planck: ya no hay
             * «AprendeFAE es de planck». Lo que queda al pie es para quién es
-            * esta portada, la de Administración de Empresas.
+            * esta portada: el nombre de su facultad.
             */}
           <p style={{ margin: "2px 0 0", fontSize: "12.5px", lineHeight: "18px", color: "#A8B6C8", textAlign: "center" }}>
-            Administración de Empresas{" "}
+            {nombreFacultad}{" "}
             <span style={{ whiteSpace: "nowrap" }}>· Externado</span>
           </p>
         </Entrada>
