@@ -17,8 +17,8 @@
     {
       "id": "pc-po-h03-cuentas-pasante",
       "titulo": "Las cuentas del pasante",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-eauv4j@ba737412"
     },
     {
       "id": "pc-po-h04-que-notable",
@@ -65,5 +65,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T16:12:30.291Z"
+  "actualizado": "2026-12-10T16:13:45.498Z"
 }
