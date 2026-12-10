@@ -15,7 +15,12 @@
       "ref": "claude/project-thread-gwpbms@675a5c9 #888"
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-10T04:36:24.089Z",
+      "texto": "N4 sin el error −3² (queda para Gen/Noether): video corto, una idea. N12 con Teo cortando y juntando baldosas aunque el plan dice «sin mascota»: el acto físico es la misma estructura que la matemática (regla 5); los decimales van solos en la pizarra. Que ninguna fracción da 2 al cuadrado se afirma (Stewart §1.1), no se demuestra con decimales."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T04:36:21.477Z"
+  "actualizado": "2026-12-10T04:36:24.089Z"
 }
