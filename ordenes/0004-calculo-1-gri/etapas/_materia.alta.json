@@ -5,8 +5,8 @@
     {
       "id": "temas",
       "titulo": "11 temas del programa (plan del curso de Noether, #875)",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#907"
     },
     {
       "id": "espacio",
@@ -17,5 +17,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T20:14:23.471Z"
+  "actualizado": "2026-12-10T20:14:25.882Z"
 }
