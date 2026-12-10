@@ -1,0 +1,23 @@
+¿A más be, al cubo, es a al cubo más be al cubo? Casi todos lo creen.
+
+Pruébalo con uno y uno. Uno más uno es dos, y dos al cubo es ocho. Pero uno más uno da dos. Faltan seis.
+
+Arma el cubo. Cada lado mide a más be, y lo partes en a y en be, en las tres direcciones.
+
+Si lo desarmas, ¿cuántos bloques salen: dos u ocho?
+
+Ocho. Uno grande, a al cubo. Uno pequeño, be al cubo.
+
+Tres losas, de a por a por be: tres a al cuadrado be.
+
+Y tres barras, de a por be por be: tres a be al cuadrado.
+
+Súmalos todos. Eso es el cubo de un binomio: a al cubo, más tres a al cuadrado be, más tres a be al cuadrado, más be al cubo.
+
+Con uno y uno: uno, más tres, más tres, más uno. Ocho. Ahora sí.
+
+Y si es a menos be, los signos se alternan: más, menos, más, menos.
+
+La señal: un binomio al cubo da cuatro términos, nunca dos.
+
+Ahora te toca: desarrolla sin multiplicar término a término.
