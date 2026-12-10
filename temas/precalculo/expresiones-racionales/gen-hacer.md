@@ -34,7 +34,7 @@
 | [x] | pc-fr-h01-valores-prohibidos | R1 | Los valores prohibidos | Tocar en la recta los x que anulan el denominador; el gato prueba cada uno | fácil |
 | [x] | (enlace) pc-fac-h11-se-cancela | R2 | ¿Se puede cancelar? | Ya construida en el piloto | — |
 | [x] | pc-fr-h03-costo-delegado | R3 | Costo por delegado | Tachar factores comunes entre las dos fracciones y escribir lo que queda (se retira) | medio |
-| [ ] | pc-fr-h04-libreta-division | R4 | La libreta del pasante | Encontrar la línea mala (E-R3) y escribir el resultado bueno | medio |
+| [x] | pc-fr-h04-libreta-division | R4 | La libreta del pasante | Encontrar la línea mala (E-R3) y escribir el resultado bueno | medio |
 | [ ] | pc-fr-h05-menos-reparte | R5 | El menos que reparte | Escribir la resta; el menos cae sobre el paréntesis y voltea los signos | medio |
 | [ ] | pc-fr-h06-denominador-comun | R6 | El denominador común | Construir el m. c. d. con fichas de factores y exponentes | medio |
 | [ ] | pc-fr-h07-traductores | R7 | Los dos traductores | Escribir la suma; barras de avance por hora que se mueven con x | difícil |
@@ -79,3 +79,18 @@
 - **Ítems:** ver `piezas.json`. Retro propia: par equivocado («x − 2 y x + 2 no son el mismo
   factor»), fracción volteada, factor que se queda, «aún hay un factor que se cancela».
 - **Puntaje:** medio, 25 FP × % (un ítem cuenta si no hubo pares equivocados ni fallos).
+
+## h04 · La libreta del pasante (spec)
+
+- **Ingenio:** el conejo pasante dividió en su libreta; se toca la **primera** línea mala (o
+  «No hay error») y se escribe el resultado bueno. El gato pone el mismo x en la división
+  original, en la libreta y en lo tuyo: la libreta no coincide. e1 invierte la primera (E-R3),
+  e3 invierte las dos, e4 cancela mal al final, e2 está bien. e2 y e3 salen en orden
+  aleatorio. Respaldo: ejemplos erróneos (Große y Renkl, 2007).
+- **Contexto (29):** «El pasante dividió las cuentas de la cumbre en su libreta. Para dividir
+  se multiplica por la recíproca de la que divide. Antes de enviarlas, revisas cada página.»
+  **Rol:** analista. **Reto (9):** «Toca la primera línea con error y corrígela.»
+- **Visual:** portada con el conejo entre la libreta y el escritorio ilustrados; en juego, la
+  libreta de papel rayado con margen rojo y una línea por botón (≥ 52 px); la mala queda con
+  ✗ y borde (no solo color). Tabla del gato con los tres valores.
+- **Retro:** propia por línea (3 por página) + típicos por página. **Puntaje:** medio, 25 FP × %.

@@ -68,6 +68,30 @@
         "c3": "(x²+3x)/(x−2) · (x²−4)/(x²+5x+6) → x",
         "c4": "(x²−1)/(x²+2x) · x/(x−1) → (x+1)/(x+2); sin fichas, confirman al final"
       }
+    },
+    {
+      "id": "pc-fr-h04-libreta-division",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "La libreta del pasante",
+      "concepto": "precalculo/division-racional",
+      "subtema": "multiplicacion-division",
+      "orden": 4,
+      "bases": [
+        "precalculo/producto-racional",
+        "precalculo/producto-fracciones"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h04-libreta-division.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "e1": "(x+1)/x ÷ (x+1)/x²: invirtió la primera (E-R3) → x",
+        "e2": "(x²−9)/(2x) ÷ (x+3)/(4x): sin error → 2(x−3)",
+        "e3": "6/(x−2) ÷ 3/(x²−4): invirtió las dos → 2(x+2)",
+        "e4": "x/(x+4) ÷ x²/(x+4): canceló mal al final → 1/x"
+      }
     }
   ]
 }
