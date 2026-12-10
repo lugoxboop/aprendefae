@@ -91,8 +91,12 @@
     {
       "fecha": "2026-12-10T04:13:00.439Z",
       "texto": "Los Aprender de T1 se construyen sobre los componentes del piloto #853 (src/precalculo/comun), trayendo esa rama a la de trabajo; no se crean componentes paralelos. Ids con prefijo pc-."
+    },
+    {
+      "fecha": "2026-12-10T12:32:17.077Z",
+      "texto": "N1 se construye en src/precalculo/numeros-reales sobre los componentes del piloto #853 (la rama de #890 trae #853 por merge) y se conecta al paquete con piezas/n1-enteros.jsx. La barra de botones del Aprender del piloto queda fija abajo (sticky) para que el botón principal no salga de la ventana a 320 px."
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T12:32:14.439Z"
+  "actualizado": "2026-12-10T12:32:17.077Z"
 }
