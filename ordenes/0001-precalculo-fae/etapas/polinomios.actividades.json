@@ -5,8 +5,8 @@
     {
       "id": "pc-po-h01-reparte",
       "titulo": "Reparte el monomio",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-eauv4j@b598fd34"
     },
     {
       "id": "pc-po-h02-ingreso",
@@ -65,5 +65,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T16:08:58.606Z"
+  "actualizado": "2026-12-10T16:10:45.262Z"
 }
