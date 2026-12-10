@@ -29,8 +29,8 @@
     {
       "id": "h05",
       "titulo": "Códigos primos y el árbol",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-wcbssw@511bc333"
     },
     {
       "id": "h06",
@@ -82,5 +82,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T12:21:00.579Z"
+  "actualizado": "2026-12-10T12:23:40.107Z"
 }
