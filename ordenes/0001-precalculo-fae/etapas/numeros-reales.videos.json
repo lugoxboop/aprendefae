@@ -1,0 +1,21 @@
+{
+  "estado": "en-curso",
+  "dueno": "jane",
+  "piezas": [
+    {
+      "id": "n12",
+      "titulo": "N12 irracionales: la diagonal del cuadrado (Felicidades)",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "n4",
+      "titulo": "N4 jerarquía de operaciones (ejemplo resuelto corto)",
+      "hecha": false,
+      "ref": null
+    }
+  ],
+  "decisiones": [],
+  "bloqueo": null,
+  "actualizado": "2026-12-10T02:28:46.670Z"
+}
