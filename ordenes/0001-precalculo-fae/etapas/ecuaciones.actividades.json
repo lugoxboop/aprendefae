@@ -53,8 +53,8 @@
     {
       "id": "h09",
       "titulo": "¿Sirve esa solución?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-tdc5s7@c8f508af"
     },
     {
       "id": "h10",
@@ -71,5 +71,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-10T20:24:14.095Z"
+  "actualizado": "2026-12-10T20:25:37.738Z"
 }
