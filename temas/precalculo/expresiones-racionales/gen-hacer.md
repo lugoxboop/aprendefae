@@ -36,7 +36,7 @@
 | [x] | pc-fr-h03-costo-delegado | R3 | Costo por delegado | Tachar factores comunes entre las dos fracciones y escribir lo que queda (se retira) | medio |
 | [x] | pc-fr-h04-libreta-division | R4 | La libreta del pasante | Encontrar la línea mala (E-R3) y escribir el resultado bueno | medio |
 | [x] | pc-fr-h05-menos-reparte | R5 | El menos que reparte | Escribir la resta; el menos cae sobre el paréntesis y voltea los signos | medio |
-| [ ] | pc-fr-h06-denominador-comun | R6 | El denominador común | Construir el m. c. d. con fichas de factores y exponentes | medio |
+| [x] | pc-fr-h06-denominador-comun | R6 | El denominador común | Construir el m. c. d. con fichas de factores y exponentes | medio |
 | [ ] | pc-fr-h07-traductores | R7 | Los dos traductores | Escribir la suma; barras de avance por hora que se mueven con x | difícil |
 | [ ] | pc-fr-h08-igual-distinto | R8 | ¿Igual o distinto? | A-B-C (la única) + el gato prueba con números | fácil |
 | [ ] | pc-fr-h09-fraccion-compleja | R9 | El edificio de fracciones | Elegir método y escribir el resultado | difícil |
@@ -110,3 +110,19 @@
   giran (borde punteado rosa = signo cambiado, no solo color).
 - **Ítems:** s1 suma (el denominador no se suma) · s2 E-R4 · s3 y s4 terminan en 1 y 2
   (simplificar). **Puntaje:** medio, 25 FP × %.
+
+## h06 · El denominador común (spec)
+
+- **Ingenio:** construir el m. c. d. en una bandeja: una fila por factor distinto con
+  contador de exponente (− n +, botones de 46 px). Al comprobar, cada denominador muestra
+  «✓ cabe» o «✗ no cabe» (texto, no solo color). m1 con números (12 y 18 por primos), luego
+  polinomios en el mismo formato (pantalla partida del plan R6). m3 y m5 piden factorizar
+  primero. Errores del plan: falta un factor o su exponente mayor; sobra (multiplicar todo).
+  Respaldo: analogía con un caso conocido (Richland et al., 2007); efecto de generación.
+- **Contexto (23):** «Teo va a sumar costos con distinto denominador. Antes necesita el mínimo
+  común denominador: el más pequeño donde caben todos los denominadores.» **Rol:** analista.
+  **Reto (5):** «Arma el mínimo común denominador.»
+- **Visual:** portada con Teo entre la bandeja y el archivador ilustrados; en juego, las dos
+  tarjetas de denominador (borde ámbar) y la bandeja con el total en vivo en TeX.
+- **Retro:** «x² − 4 no cabe: le falta (x − 2)» · «12 no cabe: 2 va dos veces» · «Todos
+  caben, pero sobra x: basta una vez». **Puntaje:** medio, 25 FP × %.

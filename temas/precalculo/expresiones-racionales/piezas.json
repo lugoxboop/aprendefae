@@ -117,6 +117,33 @@
         "s3": "(2x+5)/(x+3) − (x+2)/(x+3) → 1",
         "s4": "(x²−x)/(x+2) − (x²−3x−4)/(x+2) → 2"
       }
+    },
+    {
+      "id": "pc-fr-h06-denominador-comun",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "El denominador común",
+      "concepto": "precalculo/mcd-algebraico",
+      "subtema": "suma-resta",
+      "orden": 6,
+      "bases": [
+        "precalculo/mcd-mcm",
+        "precalculo/factorizar",
+        "precalculo/diferencia-de-cuadrados",
+        "precalculo/trinomio-x2-bx-c"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h06-denominador-comun.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "m1": "12 y 18 con primos → 2²·3² = 36",
+        "m2": "x(x+1) y x(x−1) → x(x+1)(x−1)",
+        "m3": "x²−4 y x+2 (factorizar) → (x+2)(x−2)",
+        "m4": "x²(x+3) y x(x+3)² → x²(x+3)²",
+        "m5": "x²+5x+6 y x²−9 (factorizar) → (x+2)(x+3)(x−3)"
+      }
     }
   ]
 }
