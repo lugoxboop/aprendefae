@@ -13,6 +13,30 @@ Si una pieza necesita una pantalla o mecánica que no existe, se le pide a
 Erwin **por escrito** (issue con etiqueta `miku`): qué, para qué pieza y cómo
 se comporta. Erwin la construye para todas las materias.
 
+## Matemáticas reutilizables (Mateo, 10-dic-2026)
+
+Precálculo, Fundamentos y Cálculo 1 sirven para otras materias y facultades
+(fracciones, ecuaciones, trigonometría, figuras, funciones…). Se construyen una
+vez, como piezas de Lego, para enchufarlas después sin rehacerlas:
+
+1. **Una idea, un concepto, un dueño.** Antes de planear una idea, búscala en el
+   mapa de bases (`grep -n '"<palabra>' src/bases/mapa.js`). Si ya existe en
+   Fundamentos, Precálculo o Cálculo 1, **se enlaza** (`bases` o `concepto`), no
+   se rehace. Ejemplo: las desigualdades de Cálculo 1 y las de Precálculo T8 son
+   la misma idea; la segunda materia la enlaza.
+2. **La matemática separada del cuento.** El componente hace la matemática
+   (la recta, el paso a paso, el revisor); el contexto de la materia (la
+   oficina de cooperación, la campaña) entra por props o por un archivo
+   `contexto` del tema. Así Administración usa la misma pieza con su historia.
+3. **Lo común no se copia.** Álgebra, revisor de expresiones, `Expresion`,
+   `Formula`, `PasoAPaso` y gráficas se importan de donde ya están
+   (`src/precalculo/comun/`, `temas/calculo-1/comun/`). Si necesitas copiar un
+   archivo común a tu tema, no lo copies: pídeselo a Erwin y él lo sube a una
+   casa común de matemáticas para todas las materias.
+4. **Sin números de la materia dentro del componente** (fechas del curso,
+   sesión del profesor, nombre de la facultad): van en `piezas.json` o en el
+   texto del tema.
+
 ## 1. La materia: `temas/<materia>/materia.json`
 
 Una materia nueva es **un archivo**, no código:
