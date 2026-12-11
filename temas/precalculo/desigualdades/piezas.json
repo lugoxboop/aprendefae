@@ -124,6 +124,31 @@
         "d4": "x/3 − 1 ≥ 2 → [9, ∞)",
         "d5": "4 − 3x ≥ 2x − 6 → (−∞, 2] (voltear, E-D5)"
       }
+    },
+    {
+      "id": "pc-de-h05-libreta-lineales",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "La libreta de las desigualdades",
+      "concepto": "precalculo/desigualdad-lineal",
+      "subtema": "desigualdades-lineales",
+      "orden": 5,
+      "bases": [
+        "precalculo/propiedades-desigualdad",
+        "precalculo/desigualdad-doble"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h05-libreta-lineales.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "p1": "−3x + 2 < 11; no voltea al ÷(−3) (E-D5) → (−3, ∞)",
+        "p2": "x − 4 > −1; voltea al sumar (E-D6) → (3, ∞)",
+        "p3": "−1 < 2x + 3 ≤ 5; resta solo en el centro (E-D7) → (−2, 1]",
+        "p4": "2x − 5 ≥ 3x − 1 → x ≤ −4, sin error",
+        "p5": "−4 ≤ 2 − 3x < 5; no voltea la doble → (−1, 2]"
+      }
     }
   ]
 }

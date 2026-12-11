@@ -400,3 +400,96 @@ export function PruebaGato({ des, k, v = "x", titulo, nota }) {
 }
 import { Gato as GatoBase } from "../../../proporciones/piezas/comun/delegacion.jsx";
 function GatoProbador({ ok }) { return <GatoBase tamano={74} animo={ok ? "feliz" : "quieta"} />; }
+
+/*
+ * La libreta del pasante, versión conjuntos (h05, h09): tocar la PRIMERA línea mala (o
+ * «No hay error»), escribir el conjunto bueno y ver en la recta la respuesta de la
+ * libreta (violeta, arriba) contra la buena (cian). Matemática fuera del cuento: todo
+ * entra por props. paginas: [{ id, titulo, tex, lineas (TeX), mala (índice o null),
+ * libreta ("intervalo" o null si no es un conjunto), pedida, porLinea, bien, tipicos,
+ * min, max, rot }] · orden: la primera fija, las del medio al azar, la última fija.
+ */
+import { Conejo as ConejoBase, CSS_EA as CSS_EA_B, CSS_OF as CSS_OF_B, CSS_PR as CSS_PR_B, Escena as EscenaB, Portada as PortadaB, Progreso as ProgresoB, barajar as barajarB, BotonSeguir as BotonSeguirB, useRonda as useRondaB } from "../../../proporciones/piezas/comun/delegacion.jsx";
+import { CSS_LIB as CSS_LIB_B } from "../../../proporciones/piezas/comun/libreta.jsx";
+
+const CSS_LC = `
+.lc-enun { font-size: 22px; padding: 2px 0 8px; color: #121418; }
+.h05-libreta .katex { color: #1c2a5c; }
+.lc-ley { margin: 4px 0 0; display: flex; gap: 14px; font: 600 12.5px/1.2 "Geist Mono", monospace; color: #B6BBC5; padding: 0 6px; flex-wrap: wrap; }
+.lc-ley i { display: inline-block; width: 22px; height: 6px; border-radius: 3px; margin-right: 6px; vertical-align: middle; }
+`;
+export function LibretaConjunto({ id, paginas, portada, papel, pistaNoError, conTodo = false, terminar, onFallo }) {
+  const [empezado, setEmpezado] = useState(false);
+  const [orden] = useState(() => [paginas[0], ...barajarB(paginas.slice(1, -1)), paginas[paginas.length - 1]]);
+  const ronda = useRondaB(orden.length, terminar);
+  const [hallada, setHallada] = useState(false);
+  const [marcas, setMarcas] = useState({});
+  const [fallos, setFallos] = useState(0);
+  const [retro, setRetro] = useState(null);
+  const css = CSS_OF_B + CSS_EA_B + CSS_PR_B + CSS_DG + CSS_LIB_B + CSS_LC;
+  if (!empezado) {
+    return (
+      <PortadaB id={id} css={CSS_EA_B + CSS_PR_B + CSS_DG + CSS_LIB_B + CSS_LC} onEmpezar={() => setEmpezado(true)}
+        escena={<EscenaB izq={{ id: portada.objetos[0], alto: 84 }} mascota={<ConejoBase tamano={160} style={{ flex: "none", margin: "0 -4px" }} />} der={{ id: portada.objetos[1], alto: 88 }} alto={210} />}
+        papel={papel} contexto={portada.contexto} reto={portada.reto} />
+    );
+  }
+  const pg = orden[ronda.paso];
+  const escribir = hallada && pg.mala !== null && !ronda.resuelto;
+  function tocar(k) {
+    if (hallada || ronda.resuelto) return;
+    if (k === pg.mala) { setMarcas((m) => ({ ...m, [k]: "mala" })); setHallada(true); setRetro({ estado: "bien", texto: pg.porLinea[k] }); return; }
+    if (k === "no-error") {
+      if (pg.mala === null) { setMarcas(Object.fromEntries(pg.lineas.map((_, i) => [i, "bien"]))); setHallada(true); setRetro({ estado: "bien", texto: pg.bien ?? "Correcto: esta página no tiene error." }); ronda.anotar(pg.id, fallos === 0, "no hay error"); return; }
+      setFallos((f) => f + 1); onFallo?.({ item: pg.id }); setRetro({ estado: "mal", texto: pistaNoError }); return;
+    }
+    setFallos((f) => f + 1); onFallo?.({ item: pg.id });
+    setMarcas((m) => ({ ...m, [k]: "bien" }));
+    setRetro({ estado: "mal", texto: pg.porLinea[k] });
+  }
+  function seguir() { setHallada(false); setMarcas({}); setFallos(0); setRetro(null); ronda.seguir(); }
+  const lib = pg.libreta ? leer(pg.libreta)?.partes : null;
+  return (
+    <div className="of" data-pieza={id}>
+      <style>{css}</style>
+      <ProgresoB total={orden.length} resultados={ronda.resultados} />
+      <EscenaB mascota={<ConejoBase tamano={110} animo={hallada && pg.mala !== null ? "triste" : "tranquila"} style={{ flex: "none" }} />} der={{ id: pg.objeto ?? "libreta-anillada", alto: 60, abajo: 24 }} alto={132} style={{ justifyContent: "flex-start" }}>
+        <div style={{ paddingBottom: 30, minWidth: 0, flex: 1 }}>
+          <p className="of-rotulo">Página {ronda.paso + 1} · {pg.titulo}</p>
+          <p className="of-texto" style={{ fontSize: 14.5, marginTop: 4 }}>La libreta del pasante.</p>
+        </div>
+      </EscenaB>
+      <div className="h05-libreta of-cae" key={pg.id} data-escena>
+        <div className="lc-enun"><Formula tex={pg.tex} /></div>
+        {pg.lineas.map((l, k) => (
+          <button key={k} type="button" className="h05-linea" data-linea={k} data-marca={marcas[k]} disabled={hallada || ronda.resuelto} onClick={() => tocar(k)} aria-label={`Línea ${k + 1}`}><Formula tex={l} /></button>
+        ))}
+      </div>
+      {!hallada && <h2 className="of-consigna">Toca la primera línea con error.</h2>}
+      <RetroOF estado={retro?.estado}>{retro?.texto}</RetroOF>
+      {escribir && (
+        <>
+          <h2 className="of-consigna">¿Cuál es el conjunto solución correcto?</h2>
+          <PreguntaConjunto key={"q" + pg.id} pedida={pg.pedida} tipicos={pg.tipicos} conTodo={conTodo} etiqueta="El conjunto correcto" retroBien={pg.bien}
+            onResuelta={({ ok, respuesta }) => ronda.anotar(pg.id, ok && fallos === 0, respuesta)} onFallo={() => onFallo?.({ item: pg.id })} />
+        </>
+      )}
+      {ronda.resuelto && (
+        <div className="dg-pizarra of-cae" data-comprueba style={{ display: "grid", gap: 2 }}>
+          {pg.mala !== null && (
+            <>
+              <p className="lc-ley"><span><i style={{ background: T.dos }} />Libreta: {lib ? <Formula tex={texIntervalo(lib)} /> : (pg.libretaTexto ?? "no es un conjunto")}</span></p>
+              {lib && <RectaConjunto min={pg.min} max={pg.max} rotulos={pg.rot} partes={lib.map((q) => ({ ...q, color: "s" }))} />}
+            </>
+          )}
+          <p className="lc-ley"><span><i style={{ background: T.sol }} />{pg.mala !== null ? "Buena" : "La de la libreta, que está bien"}: <Formula tex={texIntervalo(leer(pg.pedida).partes)} /></span></p>
+          <RectaConjunto min={pg.min} max={pg.max} rotulos={pg.rot} partes={leer(pg.pedida).partes} />
+        </div>
+      )}
+      {!hallada && !ronda.resuelto && (
+        <BarraAccion><button type="button" className="of-boton" onClick={() => tocar("no-error")} data-no-error>No hay error en esta página</button></BarraAccion>
+      )}
+      <BotonSeguirB ronda={{ ...ronda, seguir }} />
+    </div>
+  );
+}
