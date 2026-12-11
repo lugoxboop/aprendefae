@@ -255,6 +255,32 @@
         "c4": "escribir f(g(x)) = (x − 4)² (E-X4, E-X5)",
         "c5": "escribir √(x + 5): la composición es un desplazamiento"
       }
+    },
+    {
+      "id": "c1-tra-h06-que-paso",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h06-que-paso.jsx",
+      "nombre": "¿Qué le pasó a la curva?",
+      "concepto": "calculo-1/combinar-transformaciones",
+      "subtema": "combinar",
+      "orden": 13,
+      "bases": [
+        "calculo-1/desplazamiento-horizontal",
+        "calculo-1/reflexiones",
+        "calculo-1/alargamiento-horizontal",
+        "calculo-1/combinar-transformaciones"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "e1": "√(x + 3): 3 a la izquierda (E-X1)",
+        "e2": "−√x: espejo en el eje x (E-X2)",
+        "e3": "√(3x): se contrae a lo ancho (E-X3)",
+        "e4": "2√(x − 1) − 3: tres pasos y su orden"
+      }
     }
   ]
 }
