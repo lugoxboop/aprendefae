@@ -29,8 +29,8 @@
     {
       "id": "h05",
       "titulo": "Calcula la pendiente",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-dp2z5s@79a8eeb5"
     },
     {
       "id": "h06",
@@ -95,5 +95,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T02:19:19.608Z"
+  "actualizado": "2026-12-11T02:21:40.545Z"
 }
