@@ -262,6 +262,32 @@
         "p4": "−x² + 4x − 1: −(2)² = 4 → máximo 3",
         "p5": "−3(x + 2)² + 4: rango (−∞, −2] → llega a 4 (E-C7)"
       }
+    },
+    {
+      "id": "pc-fc-h09-precio-memorias",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿A qué precio vender las memorias?",
+      "concepto": "precalculo/optimizar-cuadratica",
+      "subtema": "maximo-y-aplicaciones",
+      "orden": 9,
+      "bases": [
+        "precalculo/evaluar-expresion",
+        "precalculo/distributiva",
+        "precalculo/plantear-ecuacion"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h09-precio-memorias.jsx",
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "m1": "a 10 mil se venden 200 − 40 = 160",
+        "m2": "I(10) = 1600",
+        "m3": "precio del máximo: 25 (E-C8)",
+        "m4": "ingreso máximo: 2500 (E-C8)",
+        "m5": "para el comité: 25 mil, 100 memorias, 2,5 millones"
+      }
     }
   ]
 }
