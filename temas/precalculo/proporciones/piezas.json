@@ -1,0 +1,440 @@
+{
+  "materia": "precalculo",
+  "tema": "proporciones",
+  "estado": "preparacion",
+  "subtemas": [
+    {
+      "id": "razones-y-proporciones",
+      "nombre": "Razones y proporciones"
+    },
+    {
+      "id": "regla-de-tres",
+      "nombre": "Regla de tres"
+    },
+    {
+      "id": "porcentajes",
+      "nombre": "Porcentajes"
+    },
+    {
+      "id": "conversion-de-unidades",
+      "nombre": "Conversión de unidades"
+    },
+    {
+      "id": "repaso",
+      "nombre": "Repaso mezclado"
+    }
+  ],
+  "piezas": [
+    {
+      "id": "pc-pr-h01-arma-delegacion",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Arma la delegación",
+      "concepto": "precalculo/razon",
+      "subtema": "razones-y-proporciones",
+      "orden": 1,
+      "bases": [
+        "precalculo/racionales",
+        "precalculo/mcd-mcm",
+        "fundamentos/fracciones"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h01-arma-delegacion.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "r1": "hombres : mujeres = 3 : 2 → mujeres = 2/5 del total (típico 2/3)",
+        "r2": "grandes : pequeñas = 4 : 1 → pequeñas = 1/5",
+        "r3": "periodistas : diplomáticos = 2 : 5 → diplomáticos : periodistas = 5/2 (el orden importa)",
+        "r4": "30 personas, 3 : 2 → 12 mujeres (cinta = 6)",
+        "r5": "8 mujeres, 3 : 2 → 20 en total (cinta = 4)"
+      }
+    },
+    {
+      "id": "pc-pr-h02-tabla-razones",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Completa la tabla de razones",
+      "concepto": "precalculo/proporcion",
+      "subtema": "razones-y-proporciones",
+      "orden": 2,
+      "bases": [
+        "precalculo/razon",
+        "precalculo/producto-fracciones",
+        "precalculo/ecuacion-lineal"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h02-tabla-razones.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "t1": "2 mesas → 6 delegados; 6 mesas → 18 (× 3; típico aditivo 10)",
+        "t2": "4 → 12; 10 mesas → 30 (× 2,5; típico 18)",
+        "t3": "3 cajas → 45; 1 caja → 15 (÷ 3); 7 cajas → 105 (× 7)",
+        "t4": "4 delegados → 6 maletas; 15 maletas → 10 delegados (típico 13 y cruce malo 22,5)"
+      }
+    },
+    {
+      "id": "pc-pr-h03-directa-inversa",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Directa, inversa o ninguna?",
+      "concepto": "precalculo/proporcionalidad-directa",
+      "subtema": "razones-y-proporciones",
+      "orden": 3,
+      "bases": [
+        "precalculo/proporcion",
+        "precalculo/proporcionalidad-inversa"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "archivo": "piezas/h03-directa-inversa.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "c1": "delegados → kg de arroz (2,6)(4,12)(8,24): directa",
+        "c2": "delegados → días de comida (10,12)(20,6)(30,4): inversa",
+        "c3": "taxi km → miles de pesos (2,10)(4,16)(6,22): ninguna (banderazo, E-P3)",
+        "c4": "km/h → horas (40,3)(60,2)(120,1): inversa",
+        "c5": "litros → km (5,60)(10,120)(15,180): directa",
+        "c6": "noches → hotel con aseo (1,150)(2,250)(3,350): ninguna (E-P3)"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres coordinador de la delegación. Con 10 delegados la comida alcanza 12 días; con 20, 6 días; con 30, 4 días. ¿Cómo son delegados y días?",
+          "opciones": [
+            "Inversamente proporcionales",
+            "Directamente proporcionales",
+            "Ni lo uno ni lo otro"
+          ],
+          "correcta": 0,
+          "retro": "x · y = 120 en las tres filas: inversa."
+        },
+        {
+          "consigna": "Eres coordinador de la delegación. El taxi cobra 10 mil por 2 km, 16 mil por 4 km y 22 mil por 6 km. ¿Cómo son km y precio?",
+          "opciones": [
+            "Ni lo uno ni lo otro",
+            "Directamente proporcionales",
+            "Inversamente proporcionales"
+          ],
+          "correcta": 0,
+          "retro": "Hay banderazo: 10 ÷ 2 = 5 pero 16 ÷ 4 = 4."
+        },
+        {
+          "consigna": "Eres coordinador de la delegación. El bus recorre 60 km con 5 litros, 120 km con 10 y 180 km con 15. ¿Cómo son litros y km?",
+          "opciones": [
+            "Directamente proporcionales",
+            "Inversamente proporcionales",
+            "Ni lo uno ni lo otro"
+          ],
+          "correcta": 0,
+          "retro": "km ÷ litros = 12 siempre: directa."
+        }
+      ]
+    },
+    {
+      "id": "pc-pr-h04-cuantos-dias",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Cuántos días alcanza?",
+      "concepto": "precalculo/regla-de-tres-inversa",
+      "subtema": "regla-de-tres",
+      "orden": 4,
+      "bases": [
+        "precalculo/regla-de-tres-directa",
+        "precalculo/proporcionalidad-directa",
+        "precalculo/proporcionalidad-inversa"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h04-cuantos-dias.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "d1": "directa: 12 delegados 30 kg; 20 delegados → 50 kg",
+        "d2": "inversa (gemela de d1): 12 delegados 10 días; 20 → 6 días (típico directa 50/3)",
+        "d3": "directa: 3 traductores 45 páginas/día; 5 → 75",
+        "d4": "inversa (gemela de d3): 3 traductores 10 días; 5 → 6 días",
+        "d5": "inversa: 60 km/h 4 h; 80 km/h → 3 h"
+      }
+    },
+    {
+      "id": "pc-pr-h05-libreta-proporciones",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "La libreta de las proporciones",
+      "concepto": "precalculo/regla-de-tres-directa",
+      "subtema": "regla-de-tres",
+      "orden": 5,
+      "bases": [
+        "precalculo/proporcion",
+        "precalculo/regla-de-tres-inversa",
+        "precalculo/proporcionalidad-inversa"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h05-libreta-proporciones.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "p1": "E-P2 aditivo: 2 mesas 6 delegados, 5 mesas → 15 (libreta 9)",
+        "p2": "E-P4: 8 delegados 15 días, 12 → 10 días (libreta 22,5 como directa)",
+        "p3": "E-P5 cruzado: 4 maletas 60 kg, 10 → 150 kg (libreta 4·10÷60)",
+        "p4": "sin error: 3 noches 450 mil, 5 → 750 mil",
+        "p5": "E-P4 escondido: dice inversa y calcula directa; 6 técnicos 4 h, 8 → 3 h"
+      }
+    },
+    {
+      "id": "pc-pr-h06-comision-crece",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "La comisión que crece",
+      "concepto": "precalculo/regla-de-tres-compuesta",
+      "subtema": "regla-de-tres",
+      "orden": 6,
+      "bases": [
+        "precalculo/regla-de-tres-directa",
+        "precalculo/regla-de-tres-inversa",
+        "precalculo/producto-fracciones"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h06-comision-crece.jsx",
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "k1": "6 delegados 4 días 480 mil; 8 delegados 5 días → 800 (D, D)",
+        "k2": "4 traductores 120 páginas 3 días; 5 traductores 200 páginas → 4 días (I, D)",
+        "k3": "5 buses 200 delegados 4 viajes; 2 buses 160 delegados → 8 viajes (I, D)",
+        "k4": "3 técnicos 8 h/día 6 cabinas 4 días; 4 técnicos 6 h 12 cabinas → 8 días (I, I, D)"
+      }
+    },
+    {
+      "id": "pc-pr-h07-tres-preguntas",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Las tres preguntas del porcentaje",
+      "concepto": "precalculo/porcentaje",
+      "subtema": "porcentajes",
+      "orden": 7,
+      "bases": [
+        "precalculo/proporcion",
+        "fundamentos/porcentajes",
+        "precalculo/racionales"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "archivo": "piezas/h07-tres-preguntas.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "q1": "19 % de 200 mil (IVA) → 38",
+        "q2": "45 de 180 delegados → 25 %",
+        "q3": "30 es el 15 % de → 200 (típico 4,5: confundir la base)",
+        "q4": "54 dólares es el 30 % de → 180",
+        "q5": "12,5 % de 64 dólares → 8"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres coordinador de la delegación. La noche de hotel vale 200 mil pesos antes de IVA, y el IVA es 19 %. ¿Cuánto es el IVA?",
+          "opciones": [
+            "38 mil pesos",
+            "19 mil pesos",
+            "238 mil pesos"
+          ],
+          "correcta": 0,
+          "retro": "19/100 · 200 = 38 mil."
+        },
+        {
+          "consigna": "Eres coordinador de la delegación. De 180 delegados, 45 hablan francés. ¿Qué porcentaje habla francés?",
+          "opciones": [
+            "25 %",
+            "45 %",
+            "4 %"
+          ],
+          "correcta": 0,
+          "retro": "45 ÷ 180 = 0,25 = 25 %."
+        },
+        {
+          "consigna": "Eres coordinador de la delegación. 30 delegados tienen visa y son el 15 % de toda la delegación. ¿Cuántos delegados hay?",
+          "opciones": [
+            "200",
+            "4,5",
+            "45"
+          ],
+          "correcta": 0,
+          "retro": "Si 15 % son 30, 100 % son 200."
+        }
+      ]
+    },
+    {
+      "id": "pc-pr-h08-libreta-porcentajes",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "La libreta de los porcentajes",
+      "concepto": "precalculo/aumento-descuento",
+      "subtema": "porcentajes",
+      "orden": 8,
+      "bases": [
+        "precalculo/porcentaje",
+        "precalculo/porcentaje-inverso"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h08-libreta-porcentajes.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "s1": "E-P6: 500 +20 % −20 % → 480 (libreta 500)",
+        "s2": "E-P7: 200 −10 % −10 % → 162 (libreta 160)",
+        "s3": "E-P9: 595 con IVA → 500 (libreta 481,95)",
+        "s4": "sin error: 30 +10 % → 33",
+        "s5": "44 con propina 10 % → 40 (libreta 44 · 0,9 = 39,6)"
+      }
+    },
+    {
+      "id": "pc-pr-h09-puntos-o-porciento",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Puntos o por ciento?",
+      "concepto": "precalculo/cambio-porcentual",
+      "subtema": "porcentajes",
+      "orden": 9,
+      "bases": [
+        "precalculo/porcentaje",
+        "precalculo/racionales"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "archivo": "piezas/h09-puntos-o-porciento.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "a1": "desempleo 10 % → 12 %: subió 2 puntos porcentuales (E-P8)",
+        "a2": "mismo: subió 20 % (típico 16,7 % dividiendo entre el nuevo)",
+        "a3": "inflación 5 % → 4 %: bajó 1 punto, un 20 %",
+        "a4": "inscritos 40 → 50: +25 % (típico 20 %)"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres coordinador de la delegación. El desempleo del país sede pasó de 10 % a 12 % (cifras inventadas). ¿Cómo se dice bien?",
+          "opciones": [
+            "Subió 2 puntos porcentuales",
+            "Subió 2 %",
+            "Subió 12 %"
+          ],
+          "correcta": 0,
+          "retro": "La resta, 12 − 10, son 2 puntos porcentuales."
+        },
+        {
+          "consigna": "Eres coordinador de la delegación. El desempleo pasó de 10 % a 12 %. ¿En qué porcentaje subió?",
+          "opciones": [
+            "20 %",
+            "2 %",
+            "16,7 %"
+          ],
+          "correcta": 0,
+          "retro": "(12 − 10) ÷ 10 = 0,2 = 20 %."
+        },
+        {
+          "consigna": "Eres coordinador de la delegación. Los inscritos a la cumbre pasaron de 40 a 50. ¿Cuál fue el cambio porcentual?",
+          "opciones": [
+            "+25 %",
+            "+20 %",
+            "+10 %"
+          ],
+          "correcta": 0,
+          "retro": "(50 − 40) ÷ 40 = 0,25 = 25 %."
+        }
+      ]
+    },
+    {
+      "id": "pc-pr-h10-cambia-unidad",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Cambia la unidad",
+      "concepto": "precalculo/conversion-unidades",
+      "subtema": "conversion-de-unidades",
+      "orden": 10,
+      "bases": [
+        "precalculo/producto-fracciones",
+        "precalculo/racionales",
+        "precalculo/conversion-area-volumen"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h10-cambia-unidad.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "u1": "2,5 km → 2500 m (factor 1000 m / 1 km)",
+        "u2": "600 mil pesos a 4 mil por dólar → 150 dólares (E-P10: típico 2400)",
+        "u3": "72 km/h → 20 m/s (dos factores)",
+        "u4": "3 m² → 30 000 cm² (E-P11: típico 300; cuadrado 100 × 100)",
+        "u5": "0,5 m³ → 500 litros (1 m³ = 1000 L)"
+      }
+    },
+    {
+      "id": "pc-pr-h11-saber-pro",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Problema tipo Saber Pro",
+      "concepto": "precalculo/elegir-herramienta-proporcion",
+      "subtema": "repaso",
+      "orden": 11,
+      "bases": [
+        "precalculo/razon",
+        "precalculo/regla-de-tres-directa",
+        "precalculo/regla-de-tres-inversa",
+        "precalculo/porcentaje",
+        "precalculo/conversion-unidades"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h11-saber-pro.jsx",
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "s1": "inversa: 6 traductores 8 días; 4 → 12",
+        "s2": "porcentaje: 15 % de 2400 dólares → 360",
+        "s3": "conversión: 150 dólares a 4 mil pesos → 600 mil",
+        "s4": "directa: 5 L 60 km; 180 km → 15 L",
+        "s5": "razón: 18 delegados 2 : 1 → 6 de universidades",
+        "s6": "porcentaje al revés: 238 con IVA → 200"
+      }
+    },
+    {
+      "id": "pc-pr-h12-repaso-mezclado",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Repaso mezclado",
+      "concepto": "precalculo/elegir-herramienta-proporcion",
+      "subtema": "repaso",
+      "orden": 12,
+      "bases": [
+        "precalculo/ecuacion-lineal",
+        "precalculo/proporcion",
+        "precalculo/porcentaje",
+        "precalculo/regla-de-tres-inversa",
+        "precalculo/conversion-unidades",
+        "precalculo/cambio-porcentual"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h12-repaso-mezclado.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "r1": "T6: 8x + 6 = 70 → 8",
+        "r2": "proporción 5/4 = x/12 → 15",
+        "r3": "300 + IVA 19 % → 357",
+        "r4": "inversa: 4 buses 9 viajes; 6 → 6",
+        "r5": "1,8 km → 1800 m",
+        "r6": "50 → 60 cafés: +20 %",
+        "r7": "T6: 2(x − 3) = x + 4 → 10"
+      }
+    }
+  ]
+}
