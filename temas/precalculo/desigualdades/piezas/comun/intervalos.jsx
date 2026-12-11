@@ -187,7 +187,7 @@ export function RectaTocable({ cortes, sel, onTocar, min, max, deshabilitado = f
               onClick={() => !deshabilitado && onTocar({ tipo: "tramo", k })} onKeyDown={(e) => { if (!deshabilitado && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); onTocar({ tipo: "tramo", k }); } }}>
               <rect className="dg-foco" x={x1 + 3} y={Y - 22} width={Math.max(4, x2 - x1 - 6)} height="44" rx="10" fill={on ? "rgba(79,201,224,.12)" : "rgba(255,255,255,.03)"} stroke={on ? T.sol : "#3A3F49"} strokeDasharray={on ? undefined : "4 4"} />
               {on && <line x1={x1 + (k === 0 ? 0 : 8)} x2={x2 - (k === cortes.length ? 0 : 8)} y1={Y} y2={Y} stroke={T.sol} strokeWidth="7" strokeLinecap="round" />}
-              {debajo && <text x={(x1 + x2) / 2} y={Y + 44} textAnchor="middle" fill={debajo[k] === "+" ? T.sol : debajo[k] === "−" ? T.dos : "#B6BBC5"} style={{ font: "800 17px Geist Mono, monospace" }}>{debajo[k]}</text>}
+              {debajo && <text x={(x1 + x2) / 2} y={Y + 44} textAnchor="middle" fill={debajo[k] === "+" ? T.sol : debajo[k] === "−" ? T.dos : "#B6BBC5"} style={{ font: `800 ${String(debajo[k]).length > 2 ? 13 : 17}px Geist Mono, monospace` }}>{debajo[k]}</text>}
             </g>
           );
         })}
