@@ -287,7 +287,7 @@
       },
       "preguntas": [
         {
-          "consigna": "Eres analista de datos de la campaña. La aprobación A sube de 30 % en la semana 0 a 48 % en la semana 6, y luego baja hasta la semana 10. ¿En qué intervalo de semanas crece A?",
+          "consigna": "Eres analista de datos de la campaña. La aprobación A sube sin parar de 30 % en la semana 0 a 48 % en la semana 6, y luego baja hasta la semana 10. ¿En qué intervalo de semanas crece A?",
           "opciones": [
             "(0, 6)",
             "(30, 48)",

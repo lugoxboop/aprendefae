@@ -48,4 +48,10 @@
 
 ## Pasada de alineación con los Aprender (funciones.alinear)
 
-- [ ] Vocabulario igual al de U1–U10.
+- [x] Vocabulario igual al de U1–U10: «tramo» y «lo que pasa de» (U6, h05), «dominio» y «rango» con intervalos en la entrada (U3, U8: h03, h06), «espejo» en el eje vertical y «girar 180°» (U7, h06), «prueba de la recta vertical» (U5, h01), exponencial «no es potencia» (U9, h07). La «sombra» de h03 viene del plan U3 (lectura en la gráfica).
+
+## Prueba en frío (preguntas de h06 para caso del día y sala, 11-dic)
+
+Un agente nuevo que solo conocía la teoría respondió las 3: **3/3 bien**. P2 sin dudar. P1: dudó
+si la aprobación «sube sin bajar» entre 0 y 6 → se agregó «sube sin parar» a la consigna. P3:
+dudó por el concepto (el +1 rompe la imparidad), que es justo lo que evalúa; se deja.
