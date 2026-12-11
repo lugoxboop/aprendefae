@@ -78,6 +78,7 @@ export const TEMAS_BASE = {
   "precalculo/desigualdades": { materia: "precalculo", id: "desigualdades", nombre: "Intervalos y desigualdades" },
   "precalculo/funciones-lineales": { materia: "precalculo", id: "funciones-lineales", nombre: "Rectas y función lineal" },
   "precalculo/funcion-cuadratica": { materia: "precalculo", id: "funcion-cuadratica", nombre: "Función cuadrática" },
+  "precalculo/geometria": { materia: "precalculo", id: "geometria", nombre: "Objetos geométricos" },
 };
 
 const F = "fundamentos";
@@ -1829,6 +1830,81 @@ export const CONCEPTOS = [
     materia: P, tema: "funcion-cuadratica",
     bases: ["precalculo/funcion-cuadratica", "precalculo/coeficientes-parabola", "precalculo/vertice", "precalculo/forma-canonica", "precalculo/cortes-parabola"],
     ficha: { idea: "Elegir el camino: ¿vértice con −b/(2a) o con forma canónica?, ¿qué pide la pregunta: x del vértice o valor?", ejemplos: [], minutos: 2 },
+    aprender: null, video: null, estado: "provisional",
+  },
+
+  /* ── Precálculo · T11 objetos geométricos (11-dic-2026). De la columna «Etiqueta» de
+   * temas/precalculo/geometria/plan.md. Provisionales. ── */
+  {
+    id: "precalculo/area-perimetro",
+    nombre: "Área y perímetro",
+    materia: P, tema: "geometria",
+    bases: ["precalculo/jerarquia-operaciones", "precalculo/conversion-area-volumen"],
+    ficha: { idea: "Área y perímetro: área cuenta cuadritos, perímetro mide el borde; unidades m² y m", ejemplos: [], minutos: 2 },
+    aprender: null, video: null, estado: "provisional",
+  },
+  {
+    id: "precalculo/paralelogramo",
+    nombre: "Paralelogramo",
+    materia: P, tema: "geometria",
+    bases: ["precalculo/area-perimetro"],
+    ficha: { idea: "Paralelogramo: A = b · h, con h la altura perpendicular, no el lado inclinado", ejemplos: [], minutos: 2 },
+    aprender: null, video: null, estado: "provisional",
+  },
+  {
+    id: "precalculo/circulo",
+    nombre: "Círculo",
+    materia: P, tema: "geometria",
+    bases: ["precalculo/paralelogramo", "precalculo/irracionales"],
+    ficha: { idea: "Círculo: longitud C = 2πr, área A = πr²; el porqué del área", ejemplos: [], minutos: 2 },
+    aprender: null, video: null, estado: "provisional",
+  },
+  {
+    id: "precalculo/paralelepipedo",
+    nombre: "Volumen de prismas",
+    materia: P, tema: "geometria",
+    bases: ["precalculo/area-perimetro", "precalculo/conversion-area-volumen"],
+    ficha: { idea: "Volumen de prismas: V = (área de la base) · altura; paralelepípedo recto V = l · a · h", ejemplos: [], minutos: 2 },
+    aprender: null, video: null, estado: "provisional",
+  },
+  {
+    id: "precalculo/cilindro",
+    nombre: "Cilindro",
+    materia: P, tema: "geometria",
+    bases: ["precalculo/circulo", "precalculo/paralelepipedo"],
+    ficha: { idea: "Cilindro: V = πr²h; área lateral 2πrh (el rectángulo que se desenrolla)", ejemplos: [], minutos: 2 },
+    aprender: null, video: null, estado: "provisional",
+  },
+  {
+    id: "precalculo/esfera",
+    nombre: "Esfera",
+    materia: P, tema: "geometria",
+    bases: ["precalculo/cilindro", "precalculo/potencias-y-raices"],
+    ficha: { idea: "Esfera: V = (4/3)πr³, A = 4πr²", ejemplos: [], minutos: 2 },
+    aprender: null, video: null, estado: "provisional",
+  },
+  {
+    id: "precalculo/escala-area-volumen",
+    nombre: "Escala",
+    materia: P, tema: "geometria",
+    bases: ["precalculo/paralelepipedo", "precalculo/esfera", "precalculo/conversion-area-volumen"],
+    ficha: { idea: "Escala: duplicar las longitudes multiplica el área por 4 y el volumen por 8", ejemplos: [], minutos: 2 },
+    aprender: null, video: null, estado: "provisional",
+  },
+  {
+    id: "precalculo/problemas-geometria",
+    nombre: "Problemas con unidades",
+    materia: P, tema: "geometria",
+    bases: ["precalculo/cilindro", "precalculo/conversion-unidades"],
+    ficha: { idea: "Problemas con unidades: litros, m³, cm³ (1 L = 1 000 cm³)", ejemplos: [], minutos: 2 },
+    aprender: null, video: null, estado: "provisional",
+  },
+  {
+    id: "precalculo/elegir-geometria",
+    nombre: "Elegir la fórmula",
+    materia: P, tema: "geometria",
+    bases: ["precalculo/paralelepipedo", "precalculo/cilindro", "precalculo/esfera", "precalculo/escala-area-volumen", "precalculo/problemas-geometria"],
+    ficha: { idea: "Elegir la fórmula: ¿área, perímetro o volumen?, ¿qué figura?", ejemplos: [], minutos: 2 },
     aprender: null, video: null, estado: "provisional",
   },
 ];
