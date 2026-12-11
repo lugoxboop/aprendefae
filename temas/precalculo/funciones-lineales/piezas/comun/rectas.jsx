@@ -224,7 +224,7 @@ const verN = (v) => (Number.isInteger(v) ? String(v) : String(Math.round(v * 100
  * El par (x, y) que resuelve un sistema (M1). tipicos: [{ x, y, retro }].
  * Errores de base: solo x (E-L12), el par al revés, x bien y y mal.
  */
-export function PreguntaPar({ x, y, tipicos = [], retroBien, onResuelta, onFallo, etiqueta = "El par (x, y)" }) {
+export function PreguntaPar({ x, y, tipicos = [], retroBien, onResuelta, onFallo, onIntento, etiqueta = "El par (x, y)" }) {
   const [texto, setTexto] = useState("");
   const [fallos, setFallos] = useState(0);
   const [retro, setRetro] = useState(null);
@@ -237,6 +237,7 @@ export function PreguntaPar({ x, y, tipicos = [], retroBien, onResuelta, onFallo
     const r = leerPar(texto);
     if (!r) { setRetro({ estado: "mal", texto: "No logro leerlo. Escríbelo así: (2, −1)." }); return; }
     if (r.solo != null) { fallar(cerca(r.solo, r.letra === "y" ? y : x) ? `Falta ${r.letra === "y" ? "x" : "y"}: la solución es el par (x, y), un punto.` : "La solución es un par (x, y): un punto, dos números."); return; }
+    onIntento?.({ x: r.x, y: r.y });
     if (cerca(r.x, x) && cerca(r.y, y)) { setHecha(true); setRetro({ estado: "bien", texto: retroBien ?? "Correcto." }); onResuelta?.({ ok: fallos === 0, respuesta: texto, vio: false }); return; }
     for (const t of tipicos) if (cerca(r.x, t.x) && cerca(r.y, t.y)) { fallar(t.retro); return; }
     if (cerca(r.x, y) && cerca(r.y, x) && x !== y) { fallar("Están al revés: primero va x y después y."); return; }

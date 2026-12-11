@@ -45,7 +45,7 @@
 | [x] | pc-fl-h08-memorias | L9 | ¿Cuánto cuestan 300 memorias? | Leer m y b, escribir C(q) y el valor | medio |
 | [x] | pc-fl-h09-paralelas | L10 | ¿Paralelas, perpendiculares o ninguna? | A-B-C-D con las rectas animadas (la única) | fácil |
 | [x] | pc-fl-h10-perpendicular | L11 | La perpendicular por el punto | Escribir la ecuación | difícil |
-| [ ] | pc-fl-h11-resuelve | L12–L14 | Resuelve el sistema | Escribir el par (x, y) | medio |
+| [x] | pc-fl-h11-resuelve | L12–L14 | Resuelve el sistema | Escribir el par (x, y) | medio |
 | [ ] | pc-fl-h12-libreta-sistemas | L13–L14 | La libreta de los sistemas | Tocar la línea mala (E-L10, E-L11, E-L12) y corregir | difícil |
 | [ ] | pc-fl-h13-transporte | L15 | ¿Desde cuántos delegados conviene el otro transporte? | Plantear, resolver y responder en palabras | difícil |
 | [ ] | pc-fl-h14-saber-pro | L16 | Problema tipo Saber Pro | Elegir el camino y escribir | difícil |
