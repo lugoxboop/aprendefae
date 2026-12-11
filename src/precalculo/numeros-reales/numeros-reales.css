@@ -263,7 +263,7 @@
 .pc .nr-cifras th { text-align: left; padding: 5px 6px; font-weight: 600; white-space: nowrap; }
 .pc .nr-cifras td { text-align: left; letter-spacing: .04em; }
 .pc .nr-cifras tr[data-irr="1"] td { color: var(--t-cuad); }
-.pc .nr-difiere { outline: 2px solid var(--pc-ink); outline-offset: 1px; border-radius: 3px; }
+.pc .nr-difiere { display: inline-block; padding: 0 2px; margin: 0 3px; box-shadow: inset 0 0 0 2px var(--pc-ink); border-radius: 3px; }
 .pc .nr-zoom-punto circle { fill: var(--pc-ink); }
 .pc .nr-zoom-punto text { fill: var(--pc-ink); font: 600 14px var(--pc-mono); }
 .pc .nr-zoom-punto[data-irr="1"] circle { fill: var(--t-cuad); }
