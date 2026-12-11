@@ -484,6 +484,30 @@ export const PAQUETES = {
         "sala": false
       },
       {
+        "id": "c1-rec-h01-mide-pendiente",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h01-mide-pendiente.jsx",
+        "nombre": "Mide la pendiente",
+        "concepto": "calculo-1/pendiente",
+        "subtema": "pendiente",
+        "orden": 3,
+        "bases": [
+          "calculo-1/plano-distancia",
+          "fundamentos/fracciones"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "s1": "(1, 4) y (3, 10) → m = 3 (E-R1: 1/3)",
+          "s2": "(0, 9) y (3, 3) → m = −2 (signo)",
+          "s3": "(0, 2) y (4, 5) → m = 3/4 (E-R1: 4/3)",
+          "s4": "A (4, 2), B (0, 8) en desorden → m = −3/2 (orden de la resta)"
+        }
+      },
+      {
         "id": "c1-rec-a03-punto-pendiente",
         "tipo": "aprender",
         "formato": "componente",
@@ -491,7 +515,7 @@ export const PAQUETES = {
         "nombre": "Forma punto-pendiente",
         "concepto": "calculo-1/recta-punto-pendiente",
         "subtema": "ecuacion-recta",
-        "orden": 3,
+        "orden": 4,
         "bases": [
           "calculo-1/pendiente"
         ],
@@ -506,12 +530,38 @@ export const PAQUETES = {
         "nombre": "y = mx + b, horizontales y verticales",
         "concepto": "calculo-1/recta-pendiente-interseccion",
         "subtema": "ecuacion-recta",
-        "orden": 4,
+        "orden": 5,
         "bases": [
           "calculo-1/pendiente"
         ],
         "casoDelDia": false,
         "sala": false
+      },
+      {
+        "id": "c1-rec-h02-escribe-recta",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h02-escribe-recta.jsx",
+        "nombre": "Escribe la recta del presupuesto",
+        "concepto": "calculo-1/recta-punto-pendiente",
+        "subtema": "ecuacion-recta",
+        "orden": 6,
+        "bases": [
+          "calculo-1/pendiente",
+          "calculo-1/recta-pendiente-interseccion"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "q1": "5 en 2020, crece 2 → y = 2x + 5",
+          "q2": "9 en 2022, crece 3 → y − 9 = 3(x − 2) (E-R2)",
+          "q3": "10 en 2021, baja 2 → y = −2x + 12 (E-R2, signo)",
+          "q4": "7 en 2021 y 13 en 2024 → y = 2x + 5 (E-R1)",
+          "q5": "congelado en 8 → y = 8 (horizontal)",
+          "q6": "línea del año 2023 → x = 3 (vertical, E-R4)"
+        }
       },
       {
         "id": "c1-rec-a05-paralelas-perpendiculares",
@@ -521,12 +571,65 @@ export const PAQUETES = {
         "nombre": "Paralelas y perpendiculares",
         "concepto": "calculo-1/paralelas-perpendiculares",
         "subtema": "ecuacion-recta",
-        "orden": 5,
+        "orden": 7,
         "bases": [
           "calculo-1/recta-pendiente-interseccion"
         ],
         "casoDelDia": false,
         "sala": false
+      },
+      {
+        "id": "c1-rec-h03-clasifica",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h03-clasifica.jsx",
+        "nombre": "¿Paralelas, perpendiculares o ninguna?",
+        "concepto": "calculo-1/paralelas-perpendiculares",
+        "subtema": "ecuacion-recta",
+        "orden": 8,
+        "bases": [
+          "calculo-1/recta-pendiente-interseccion"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "c1": "y = 2x + 1 y y = 2x − 3 → paralelas",
+          "c2": "y = 2x y y = −x/2 + 3 → perpendiculares",
+          "c3": "y = 2x + 1 y y = −2x + 1 → ninguna (E-R3)",
+          "c4": "y = 3x − 1 y 2y = 6x + 4 → paralelas (despejar)",
+          "c5": "y = x/2 + 2 y y = 2x − 1 → ninguna (recíproca sin signo)",
+          "c6": "x = 2 y y = −1 → perpendiculares",
+          "c7": "y = −2x/3 + 1 y y = 3x/2 − 2 → perpendiculares"
+        }
+      },
+      {
+        "id": "c1-rec-h04-libreta",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h04-libreta.jsx",
+        "nombre": "La libreta de las rectas",
+        "concepto": "calculo-1/paralelas-perpendiculares",
+        "subtema": "ecuacion-recta",
+        "orden": 9,
+        "bases": [
+          "calculo-1/pendiente",
+          "calculo-1/recta-punto-pendiente",
+          "calculo-1/recta-pendiente-interseccion"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "p1": "m = 2/6 con (1, 4) y (3, 10) → 3 (E-R1)",
+          "p2": "y − 9 = 3(x + 2) → y = 3x + 3 (E-R2)",
+          "p3": "perpendicular a y = 2x + 1 con −2 → −1/2 (E-R3)",
+          "p4": "paralela por (1, 5): sin error",
+          "p5": "5/0 = 0 → x = 2 (E-R4)",
+          "p6": "perpendicular a −2/3x por (2, 1): faltó sumar 1 → y = 3/2x − 2"
+        }
       },
       {
         "id": "c1-rec-a06-modelo-lineal",
@@ -536,13 +639,73 @@ export const PAQUETES = {
         "nombre": "La recta como modelo: tasa y valor inicial",
         "concepto": "calculo-1/modelo-lineal",
         "subtema": "modelo",
-        "orden": 6,
+        "orden": 10,
         "bases": [
           "calculo-1/recta-punto-pendiente",
           "calculo-1/recta-pendiente-interseccion"
         ],
         "casoDelDia": false,
         "sala": false
+      },
+      {
+        "id": "c1-rec-h05-lee-recta",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h05-lee-recta.jsx",
+        "nombre": "Lee la recta",
+        "concepto": "calculo-1/modelo-lineal",
+        "subtema": "modelo",
+        "orden": 11,
+        "bases": [
+          "calculo-1/recta-punto-pendiente",
+          "calculo-1/recta-pendiente-interseccion"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "e1": "P = 5t + 60: el 5 es lo que crece por año (no %)",
+          "e2": "el 60 es el valor en 2020, t = 0 (no el final)",
+          "e3": "P en 2026: t = 6 → 90 (no t = 2026)",
+          "e4": "C = 2q + 500: el 2 en miles de pesos por cartilla",
+          "e5": "B = −150t + 2400: 150 becarios menos cada año"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de presupuesto del ministerio. El presupuesto de cultura es P = 5t + 60, en miles de millones, con t = años desde 2020. ¿Qué dice el 5?",
+            "opciones": [
+              "Crece 5 mil millones por año.",
+              "Es el presupuesto en 2025.",
+              "Crece 5 % por año.",
+              "El presupuesto empieza en 5."
+            ],
+            "correcta": 0,
+            "retro": "La pendiente es lo que se suma cada año: 5 mil millones por año."
+          },
+          {
+            "consigna": "Eres analista de presupuesto del ministerio. El presupuesto de cultura es P = 5t + 60, en miles de millones, con t = años desde 2020. ¿Cuánto será en 2026?",
+            "opciones": [
+              "90 mil millones",
+              "30 mil millones",
+              "10 190 mil millones",
+              "65 mil millones"
+            ],
+            "correcta": 0,
+            "retro": "2026 es t = 6: 5 · 6 + 60 = 90."
+          },
+          {
+            "consigna": "Eres analista de presupuesto del ministerio. Imprimir q cartillas cuesta C = 2q + 500, en miles de pesos. ¿En qué unidades está el 2?",
+            "opciones": [
+              "Miles de pesos por cartilla",
+              "Cartillas por mil pesos",
+              "Miles de pesos",
+              "Cartillas"
+            ],
+            "correcta": 0,
+            "retro": "La pendiente es ΔC/Δq: miles de pesos por cada cartilla."
+          }
+        ]
       }
     ]
   },
@@ -6505,10 +6668,15 @@ export const COMPONENTES = {
   "c1-des-a09-estrategia": () => import("../../temas/calculo-1/desigualdades/piezas/d9-estrategia.jsx"),
   "c1-rec-a01-plano-distancia": () => import("../../temas/calculo-1/rectas/piezas/r1-plano-distancia.jsx"),
   "c1-rec-a02-pendiente": () => import("../../temas/calculo-1/rectas/piezas/r2-pendiente.jsx"),
+  "c1-rec-h01-mide-pendiente": () => import("../../temas/calculo-1/rectas/piezas/h01-mide-pendiente.jsx"),
   "c1-rec-a03-punto-pendiente": () => import("../../temas/calculo-1/rectas/piezas/r3-punto-pendiente.jsx"),
   "c1-rec-a04-pendiente-interseccion": () => import("../../temas/calculo-1/rectas/piezas/r4-pendiente-interseccion.jsx"),
+  "c1-rec-h02-escribe-recta": () => import("../../temas/calculo-1/rectas/piezas/h02-escribe-recta.jsx"),
   "c1-rec-a05-paralelas-perpendiculares": () => import("../../temas/calculo-1/rectas/piezas/r5-paralelas-perpendiculares.jsx"),
+  "c1-rec-h03-clasifica": () => import("../../temas/calculo-1/rectas/piezas/h03-clasifica.jsx"),
+  "c1-rec-h04-libreta": () => import("../../temas/calculo-1/rectas/piezas/h04-libreta.jsx"),
   "c1-rec-a06-modelo-lineal": () => import("../../temas/calculo-1/rectas/piezas/r6-modelo-lineal.jsx"),
+  "c1-rec-h05-lee-recta": () => import("../../temas/calculo-1/rectas/piezas/h05-lee-recta.jsx"),
   "c1-fun-a01-funcion": () => import("../../temas/calculo-1/funciones/piezas/u1-funcion.jsx"),
   "c1-fun-a02-representaciones": () => import("../../temas/calculo-1/funciones/piezas/u2-representaciones.jsx"),
   "c1-fun-a03-dominio-rango": () => import("../../temas/calculo-1/funciones/piezas/u3-dominio-rango.jsx"),
