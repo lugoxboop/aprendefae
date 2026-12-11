@@ -205,6 +205,32 @@
         "l5": "2.000 L en frascos de 6,28 L → 318 llenos",
         "l6": "r 5 y 1.000 cm³ → h = 40/π ≈ 12,73 cm (despeje)"
       }
+    },
+    {
+      "id": "pc-ge-h08-saber-pro",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Problema tipo Saber Pro",
+      "concepto": "precalculo/elegir-geometria",
+      "subtema": "elegir",
+      "orden": 8,
+      "bases": [
+        "precalculo/conversion-unidades",
+        "precalculo/conversion-area-volumen",
+        "precalculo/potencias-y-raices"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h08-saber-pro.jsx",
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "q1": "cinta del borde, mesa d 3 m → perímetro, 3π ≈ 9,42 m",
+        "q2": "alfombra paralelogramo b 12, lado 8, h 6 → área 72 m²",
+        "q3": "relleno de caja 2 × 0,5 × 0,4 m → volumen 0,4 m³",
+        "q4": "papel del globo r 15 cm → área 900π ≈ 2.827,43 cm²",
+        "q5": "barril r 0,3 m, h 1 m → volumen 90π ≈ 282,74 L"
+      }
     }
   ]
 }

@@ -46,5 +46,5 @@
 | [x] | pc-ge-h05-que-formula | G5–G6 | ¿Qué fórmula es? | A-B-C-D con el objeto animado (la única) | fácil |
 | [x] | pc-ge-h06-si-se-duplica | G7 | Si se duplica el radio | Predecir el factor y verlo crecer en cubitos | medio |
 | [x] | pc-ge-h07-cuantos-litros | G8 | ¿Cuántos litros caben? | Escribir con conversión, paso a paso | difícil |
-| [ ] | pc-ge-h08-saber-pro | G9 | Problema tipo Saber Pro | Elegir la magnitud y escribir la medida | difícil |
+| [x] | pc-ge-h08-saber-pro | G9 | Problema tipo Saber Pro | Elegir la magnitud y escribir la medida | difícil |
 | [ ] | pc-ge-h09-repaso-mezclado | T7, T9–T11 | Repaso mezclado | Escribir, tipos mezclados | medio |
