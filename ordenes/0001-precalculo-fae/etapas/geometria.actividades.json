@@ -41,8 +41,8 @@
     {
       "id": "h07",
       "titulo": "¿Cuántos litros caben?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-giul4u@e3596f2d"
     },
     {
       "id": "h08",
@@ -72,5 +72,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T12:23:48.291Z"
+  "actualizado": "2026-12-11T12:25:47.586Z"
 }
