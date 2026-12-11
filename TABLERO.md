@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-11T16:18:24.110Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-11T16:18:26.710Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -184,9 +184,9 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 | 5. Factores de cambio | ✅ | ▶ | ▶ | ▶ | — | — |
 | 6. Variables estratégicas | ✅ | ▶ | ▶ | ▶ | — | — |
 | 7. Juego de actores | ✅ | ▶ | ▶ | ▶ | — | — |
-| 8. Método Delphi | ✅ | — | ▶ | ▶ | — | — |
-| 9. Escenarios | 🔧 0/0 | — | — | — | — | — |
-| 10. Del escenario apuesta a las estrategias | — | — | — | — | — | — |
+| 8. Método Delphi | ✅ | ▶ | ▶ | ▶ | — | — |
+| 9. Escenarios | ✅ | — | ▶ | ▶ | — | — |
+| 10. Del escenario apuesta a las estrategias | ▶ | — | — | — | — | — |
 
 <details><summary>Decisiones tomadas por los agentes (10)</summary>
 
