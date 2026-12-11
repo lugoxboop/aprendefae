@@ -61,7 +61,7 @@ export default function PasoAPaso({ pasos, onFin, onPaso, onEstado }) {
         </>
       )}
       <button ref={boton} type="button" className="pc-boton pc-a-la-vista" style={{ flex: "0 0 auto" }} disabled={!resuelto[i] || (ultimo && false)}
-        onClick={() => (ultimo ? onFin?.() : (setI(i + 1), onPaso?.(i + 1)))} hidden={ultimo && !onFin}>
+        onClick={() => (ultimo ? onFin?.() : (setI(i + 1), onPaso?.(i + 1)))} hidden={(ultimo && !onFin) || hueco}>
         {ultimo ? "Listo" : "Siguiente paso"}
       </button>
     </div>

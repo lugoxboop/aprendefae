@@ -198,3 +198,6 @@
 .pc .nr-dos-controles { display: grid; gap: 8px; }
 .pc .nr-division { margin: 0 auto; }
 .pc .nr-division td, .pc .nr-division th { text-align: center; padding: 2px 10px; }
+.pc .nr-cuenta .nr-no-existe { font-family: var(--pc-sans); font-size: 16px; }
+.pc [data-etiqueta="precalculo/racionales"] .pc-paso-prev { padding-block: 5px; }
+.pc [data-etiqueta="precalculo/racionales"] .pc-ficha-item .katex { display: inline-block; margin-bottom: 4px; }
