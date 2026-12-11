@@ -47,8 +47,8 @@
     {
       "id": "h08",
       "titulo": "La libreta del máximo",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-q9anab@5d51274b"
     },
     {
       "id": "h09",
@@ -84,5 +84,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T04:23:13.559Z"
+  "actualizado": "2026-12-11T04:24:23.134Z"
 }
