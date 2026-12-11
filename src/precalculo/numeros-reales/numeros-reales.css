@@ -131,3 +131,43 @@
   .pc .nr-rama { transition: opacity .4s .35s; }
 }
 .pc .nr-hojas { scroll-margin-bottom: 96px; }
+
+/* N7 · M. C. D. y m. c. m.: el primer número en cian, el segundo en ámbar, lo común en rosa (.t-fac).
+   Lo que sobra del panel va en gris punteado (el ámbar ya es «18»; coral solo es error). */
+.pc .nr-panel, .pc .nr-linea, .pc .nr-torres { max-width: 340px; margin: 0 auto; }
+.pc .nr-panel-rot { font: 600 13px var(--pc-sans); fill: currentColor; }
+.pc .nr-panel-fondo { fill: var(--pc-s2, var(--pc-bg)); stroke: var(--pc-ink2); stroke-width: 1.5; }
+.pc .nr-panel .nr-sobra { fill: color-mix(in srgb, var(--pc-ink2) 22%, transparent); stroke: var(--pc-ink2); stroke-dasharray: 4 3; }
+.pc .nr-cuadro { fill: color-mix(in srgb, var(--t-fac) 30%, var(--pc-bg)); stroke: var(--t-fac); stroke-width: 1.5; }
+@media (prefers-reduced-motion: no-preference) {
+  .pc .nr-cuadro { animation: nr-aparece .35s var(--pc-ease) backwards; transform-box: fill-box; transform-origin: center; }
+}
+.pc .nr-nocorta { white-space: nowrap; }
+.pc .nr-lista { text-align: left; font-size: 15px; }
+.pc .nr-lista > span:first-child { font-weight: 600; margin-right: 4px; }
+.pc .nr-reunion { transition: opacity .25s; }
+.pc .nr-reunion[data-ver="0"] { opacity: .35; }
+.pc .nr-torres .nr-num { font-size: 15px; }
+.pc .nr-coincide { stroke: var(--t-fac); stroke-width: 3; stroke-linecap: round; transition: opacity .3s; }
+.pc .nr-coincide[data-ver="0"] { opacity: 0; }
+.pc .nr-mes { fill: var(--pc-ink); font: 700 11px var(--pc-sans); }
+.pc .nr-clave { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.pc .nr-clave > div { display: grid; align-content: start; gap: 4px; padding: 10px; border: 1px solid var(--pc-borde); border-radius: 10px; background: var(--pc-s1); }
+.pc .nr-clave strong { font: 700 16px var(--pc-mono); }
+.pc .nr-clave span { font-size: 14px; line-height: 1.35; color: var(--pc-ink2); }
+.pc .nr-torres-fig { margin: 0; display: grid; gap: 4px; }
+.pc .nr-ladrillo rect { fill: transparent; stroke: var(--pc-ink2); stroke-width: 1.5; }
+.pc .nr-ladrillo text { font: 700 13px var(--pc-mono); fill: var(--pc-ink); }
+.pc .nr-ladrillo[data-hay="0"] { opacity: 0; }
+.pc .nr-ladrillo[data-rol="lin"] rect { stroke: var(--t-lin); }
+.pc .nr-ladrillo[data-rol="cte"] rect { stroke: var(--t-cte); }
+.pc .nr-ladrillo[data-enc="mcd"] rect { fill: color-mix(in srgb, var(--t-fac) 32%, var(--pc-bg)); stroke: var(--t-fac); stroke-width: 2.5; }
+.pc .nr-ladrillo[data-enc="mcm"][data-rol="lin"] rect { fill: color-mix(in srgb, var(--t-lin) 30%, var(--pc-bg)); stroke-width: 3; }
+.pc .nr-ladrillo[data-enc="mcm"][data-rol="cte"] rect { fill: color-mix(in srgb, var(--t-cte) 30%, var(--pc-bg)); stroke-width: 3; }
+.pc .nr-elegido[data-modo="mcm"] { fill: var(--pc-ink); }
+.pc .nr-elegido[data-cero="1"] { fill: var(--pc-ink2); font-weight: 500; }
+.pc .nr-elegido { font: 700 15px var(--pc-mono); fill: var(--t-fac); transition: opacity .3s .3s; }
+.pc .nr-elegido[data-ver="0"] { opacity: 0; }
+@media (prefers-reduced-motion: no-preference) {
+  .pc .nr-ladrillo rect { transition: fill .35s, stroke .35s; }
+}

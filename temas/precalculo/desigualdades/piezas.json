@@ -1,0 +1,371 @@
+{
+  "materia": "precalculo",
+  "tema": "desigualdades",
+  "estado": "preparacion",
+  "subtemas": [
+    {
+      "id": "intervalos",
+      "nombre": "Intervalos"
+    },
+    {
+      "id": "desigualdades-lineales",
+      "nombre": "Desigualdades lineales"
+    },
+    {
+      "id": "desigualdades-cuadraticas",
+      "nombre": "Desigualdades cuadráticas"
+    },
+    {
+      "id": "elegir",
+      "nombre": "Elegir el camino"
+    },
+    {
+      "id": "repaso",
+      "nombre": "Repaso mezclado"
+    }
+  ],
+  "piezas": [
+    {
+      "id": "pc-de-h01-tres-formas",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Tres formas, un conjunto",
+      "concepto": "precalculo/intervalos",
+      "subtema": "intervalos",
+      "orden": 1,
+      "bases": [
+        "precalculo/enteros",
+        "precalculo/conjuntos-numericos"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h01-tres-formas.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "r1": "18 ≤ t ≤ 24 (temperatura del salón) → [18, 24]",
+        "r2": "5 < m ≤ 12 (duración del discurso) → (5, 12]",
+        "r3": "v ≥ 12 (votos para aprobar) → [12, ∞)",
+        "r4": "t < −2 (alerta de hielo) → (−∞, −2)"
+      }
+    },
+    {
+      "id": "pc-de-h02-union-interseccion",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Unión o intersección?",
+      "concepto": "precalculo/operaciones-intervalos",
+      "subtema": "intervalos",
+      "orden": 2,
+      "bases": [
+        "precalculo/intervalos",
+        "precalculo/conjuntos-numericos"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h02-union-interseccion.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "i1": "[2, 8] ∩ [5, 11] = [5, 8]",
+        "i2": "(−∞, 2] ∪ [4, ∞): dos pedazos (E-D3)",
+        "i3": "(2, 6] ∩ [4, 9) = [4, 6] (extremos mezclados)",
+        "i4": "[1, 3] ∩ (5, 8] = ∅",
+        "i5": "[−2, 3) ∪ [1, 6] = [−2, 6] (se unen)"
+      }
+    },
+    {
+      "id": "pc-de-h03-se-voltea",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Se voltea o no?",
+      "concepto": "precalculo/propiedades-desigualdad",
+      "subtema": "desigualdades-lineales",
+      "orden": 3,
+      "bases": [
+        "precalculo/solucion-desigualdad",
+        "precalculo/enteros",
+        "precalculo/operaciones-con-signos"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h03-se-voltea.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "s1": "−2 < 5: +3 (se queda), ×(−1) (se voltea)",
+        "s2": "4 > 1: −6, ×2 (se quedan), ÷(−2) (se voltea)",
+        "s3": "3 < 9: +(−5) no voltea (E-D6), ×(−2) sí",
+        "s4": "−2x < 6 ÷ (−2) → x > −3 (E-D5)"
+      }
+    },
+    {
+      "id": "pc-de-h04-despeja",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Despeja la desigualdad",
+      "concepto": "precalculo/desigualdad-lineal",
+      "subtema": "desigualdades-lineales",
+      "orden": 4,
+      "bases": [
+        "precalculo/propiedades-desigualdad",
+        "precalculo/ecuacion-lineal",
+        "precalculo/intervalos"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h04-despeja.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "d1": "3x − 4 ≤ 11 → (−∞, 5] (E-D1)",
+        "d2": "7 − 2x > 1 → (−∞, 3) (voltear, E-D5)",
+        "d3": "5x + 2 < 3x + 10 → (−∞, 4)",
+        "d4": "x/3 − 1 ≥ 2 → [9, ∞)",
+        "d5": "4 − 3x ≥ 2x − 6 → (−∞, 2] (voltear, E-D5)"
+      }
+    },
+    {
+      "id": "pc-de-h05-libreta-lineales",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "La libreta de las desigualdades",
+      "concepto": "precalculo/desigualdad-lineal",
+      "subtema": "desigualdades-lineales",
+      "orden": 5,
+      "bases": [
+        "precalculo/propiedades-desigualdad",
+        "precalculo/desigualdad-doble"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h05-libreta-lineales.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "p1": "−3x + 2 < 11; no voltea al ÷(−3) (E-D5) → (−3, ∞)",
+        "p2": "x − 4 > −1; voltea al sumar (E-D6) → (3, ∞)",
+        "p3": "−1 < 2x + 3 ≤ 5; resta solo en el centro (E-D7) → (−2, 1]",
+        "p4": "2x − 5 ≥ 3x − 1 → x ≤ −4, sin error",
+        "p5": "−4 ≤ 2 − 3x < 5; no voltea la doble → (−1, 2]"
+      }
+    },
+    {
+      "id": "pc-de-h06-cuantos-delegados",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Cuántos delegados caben?",
+      "concepto": "precalculo/plantear-desigualdad",
+      "subtema": "desigualdades-lineales",
+      "orden": 6,
+      "bases": [
+        "precalculo/desigualdad-lineal",
+        "precalculo/plantear-ecuacion"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h06-cuantos-delegados.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "c1": "«a lo sumo»: 40 + 15d ≤ 260 → máximo 14 delegados",
+        "c2": "«al menos»: 35e + 80 ≥ 520 → mínimo 13 entradas (E-D8)",
+        "c3": "«más de»: 18 + 4n > 60 → desde 11 delegaciones",
+        "c4": "«menos de»: 140 + 23m < 500 → máximo 15 maletas"
+      }
+    },
+    {
+      "id": "pc-de-h07-al-menos-a-lo-sumo",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Al menos o a lo sumo?",
+      "concepto": "precalculo/plantear-desigualdad",
+      "subtema": "desigualdades-lineales",
+      "orden": 7,
+      "bases": [
+        "precalculo/intervalos",
+        "precalculo/solucion-desigualdad"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "archivo": "piezas/h07-al-menos-a-lo-sumo.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "a1": "«a lo sumo 80 personas» → p ≤ 80",
+        "a2": "«al menos 12 votos» → v ≥ 12 (E-D8)",
+        "a3": "«más de 3 horas» → r > 3",
+        "a4": "«no menos de 18 años» → e ≥ 18",
+        "a5": "«no más de 10 kg» → m ≤ 10"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres coordinador de logística de la cumbre. El reglamento dice: una propuesta se aprueba con al menos 12 votos. Si v son los votos, ¿qué desigualdad lo dice?",
+          "opciones": [
+            "v ≥ 12",
+            "v ≤ 12",
+            "v > 12",
+            "v < 12"
+          ],
+          "correcta": 0,
+          "retro": "«Al menos 12» es un piso: 12 votos alcanzan."
+        },
+        {
+          "consigna": "Eres coordinador de logística de la cumbre. El salón admite a lo sumo 80 personas. Si p son las personas, ¿qué desigualdad lo dice?",
+          "opciones": [
+            "p ≤ 80",
+            "p < 80",
+            "p ≥ 80",
+            "p > 80"
+          ],
+          "correcta": 0,
+          "retro": "«A lo sumo 80» es un techo que incluye el 80."
+        },
+        {
+          "consigna": "Eres coordinador de logística de la cumbre. La maleta de mano debe pesar no más de 10 kg. Si m es el peso, ¿qué desigualdad lo dice?",
+          "opciones": [
+            "m ≤ 10",
+            "m < 10",
+            "m ≥ 10",
+            "m > 10"
+          ],
+          "correcta": 0,
+          "retro": "«No más de 10» = 10 o menos: m ≤ 10."
+        }
+      ]
+    },
+    {
+      "id": "pc-de-h08-tabla-signos",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "La tabla de signos",
+      "concepto": "precalculo/desigualdad-cuadratica",
+      "subtema": "desigualdades-cuadraticas",
+      "orden": 8,
+      "bases": [
+        "precalculo/operaciones-intervalos",
+        "precalculo/solucion-desigualdad",
+        "precalculo/producto-cero"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h08-tabla-signos.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "t1": "(x − 2)(x − 5) < 0 → (2, 5)",
+        "t2": "(x + 1)(x − 3) ≥ 0 → (−∞, −1] ∪ [3, ∞) (E-D9)",
+        "t3": "x² − x − 6 > 0 → (−∞, −2) ∪ (3, ∞)",
+        "t4": "x² < 9 → (−3, 3) (E-D10)",
+        "t5": "(2 − x)(x + 4) ≤ 0 → (−∞, −4] ∪ [2, ∞)"
+      }
+    },
+    {
+      "id": "pc-de-h09-libreta-cuadraticas",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "La libreta de las cuadráticas",
+      "concepto": "precalculo/desigualdad-cuadratica",
+      "subtema": "desigualdades-cuadraticas",
+      "orden": 9,
+      "bases": [
+        "precalculo/desigualdad-cuadrado",
+        "precalculo/desigualdad-sin-raices",
+        "precalculo/discriminante"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h09-libreta-cuadraticas.jsx",
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "q1": "(x − 2)(x − 3) > 0; solo «los dos +» (E-D9) → (−∞, 2) ∪ (3, ∞)",
+        "q2": "x² < 16; x < ±4 (E-D10) → (−4, 4)",
+        "q3": "x² + 1 > 0; «no tiene solución» (E-D11) → ℝ",
+        "q4": "x² − 4x ≤ 0 → [0, 4], sin error",
+        "q5": "x² + 2x + 5 < 0; «sin cortes = ℝ» → ∅"
+      }
+    },
+    {
+      "id": "pc-de-h10-memorias",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Cuántas memorias sin perder?",
+      "concepto": "precalculo/aplicacion-desigualdad-cuadratica",
+      "subtema": "desigualdades-cuadraticas",
+      "orden": 10,
+      "bases": [
+        "precalculo/desigualdad-cuadratica",
+        "precalculo/desigualdad-cuadratica-grafica",
+        "precalculo/plantear-ecuacion"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h10-memorias.jsx",
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "m1": "U = I − C = −x² + 30x − 200 (pasar a un lado)",
+        "m2": "U ≥ 0 → [10, 20]",
+        "m3": "en palabras: entre 1000 y 2000 memorias no se pierde",
+        "m4": "tazas: −x² + 14x − 40 > 0 → (4, 10)",
+        "m5": "en palabras: más de 400 y menos de 1000 tazas"
+      }
+    },
+    {
+      "id": "pc-de-h11-saber-pro",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Problema tipo Saber Pro",
+      "concepto": "precalculo/elegir-desigualdad",
+      "subtema": "elegir",
+      "orden": 11,
+      "bases": [
+        "precalculo/desigualdad-lineal",
+        "precalculo/desigualdad-doble",
+        "precalculo/desigualdad-cuadratica"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h11-saber-pro.jsx",
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "k1": "doble: 15 ≤ 5 + 2k ≤ 25 → [5, 10]",
+        "k2": "cuadrática: x² − 6x + 8 < 0 → (2, 4)",
+        "k3": "lineal: −3(x − 2) ≥ 2x + 1 → (−∞, 1]",
+        "k4": "cuadrática: x² + 4 < 4x → ∅",
+        "k5": "doble con voltear: −1 < 2 − 3t < 8 → (−2, 1)"
+      }
+    },
+    {
+      "id": "pc-de-h12-repaso-mezclado",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Repaso mezclado",
+      "concepto": "precalculo/elegir-desigualdad",
+      "subtema": "repaso",
+      "orden": 12,
+      "bases": [
+        "precalculo/desigualdad-lineal",
+        "precalculo/desigualdad-cuadratica",
+        "precalculo/producto-cero",
+        "precalculo/proporcion",
+        "precalculo/porcentaje"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h12-repaso-mezclado.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "r1": "T8: 2x − 3 < 7 → (−∞, 5)",
+        "r2": "T6: x² − 5x + 6 = 0 → x = 2, x = 3",
+        "r3": "T7: 4 → 6 kg; 10 → 15 kg",
+        "r4": "T8: x² − 5x + 6 ≤ 0 → [2, 3] (contraste con r2)",
+        "r5": "T6: 3x − 4 = 2x + 5 → x = 9",
+        "r6": "T7: de 80 a 100 → sube 25 %"
+      }
+    }
+  ]
+}
