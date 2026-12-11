@@ -311,6 +311,32 @@
         "m4": "tazas: −x² + 14x − 40 > 0 → (4, 10)",
         "m5": "en palabras: más de 400 y menos de 1000 tazas"
       }
+    },
+    {
+      "id": "pc-de-h11-saber-pro",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Problema tipo Saber Pro",
+      "concepto": "precalculo/elegir-desigualdad",
+      "subtema": "elegir",
+      "orden": 11,
+      "bases": [
+        "precalculo/desigualdad-lineal",
+        "precalculo/desigualdad-doble",
+        "precalculo/desigualdad-cuadratica"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h11-saber-pro.jsx",
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "k1": "doble: 15 ≤ 5 + 2k ≤ 25 → [5, 10]",
+        "k2": "cuadrática: x² − 6x + 8 < 0 → (2, 4)",
+        "k3": "lineal: −3(x − 2) ≥ 2x + 1 → (−∞, 1]",
+        "k4": "cuadrática: x² + 4 < 4x → ∅",
+        "k5": "doble con voltear: −1 < 2 − 3t < 8 → (−2, 1)"
+      }
     }
   ]
 }
