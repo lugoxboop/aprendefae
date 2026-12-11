@@ -1001,6 +1001,30 @@ export const PAQUETES = {
         "sala": false
       },
       {
+        "id": "c1-fun-h02-tabla-grafica",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h02-tabla-grafica.jsx",
+        "nombre": "De la tabla a la gráfica",
+        "concepto": "calculo-1/representaciones",
+        "subtema": "idea",
+        "orden": 3,
+        "bases": [
+          "calculo-1/funcion",
+          "calculo-1/representaciones"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "s1": "tabla → gráfica: ubicar 3 puntos (sin invertir (t, V))",
+          "s2": "frase → gráfica: «4 abajo y recupera 2 por semana», con negativos",
+          "s3": "fórmula V(t) = t² − 2 → gráfica",
+          "s4": "gráfica → tabla: V(3) = 4 (E-U3: leer la salida en el eje horizontal)"
+        }
+      },
+      {
         "id": "c1-fun-a03-dominio-rango",
         "tipo": "aprender",
         "formato": "componente",
@@ -1008,13 +1032,37 @@ export const PAQUETES = {
         "nombre": "Dominio y rango",
         "concepto": "calculo-1/dominio-rango",
         "subtema": "leer",
-        "orden": 3,
+        "orden": 4,
         "bases": [
           "calculo-1/funcion",
           "calculo-1/intervalos"
         ],
         "casoDelDia": false,
         "sala": false
+      },
+      {
+        "id": "c1-fun-h03-dominio-rango",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h03-dominio-rango.jsx",
+        "nombre": "Dominio y rango: la sombra",
+        "concepto": "calculo-1/dominio-rango",
+        "subtema": "leer",
+        "orden": 5,
+        "bases": [
+          "calculo-1/dominio-rango",
+          "calculo-1/intervalos"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "d1": "dominio leído en la gráfica: [0, 8]",
+          "d2": "rango en la misma gráfica: [30, 54] (E-U3: rango en el eje x)",
+          "d3": "dominio de √(x − 2): [2, ∞) (el borde sí entra)",
+          "d4": "dominio de 1/(x − 3): (−∞, 3) ∪ (3, ∞) (E-U2)"
+        }
       },
       {
         "id": "c1-fun-a04-notacion",
@@ -1024,12 +1072,36 @@ export const PAQUETES = {
         "nombre": "La notación f(x) y evaluar f(a + h)",
         "concepto": "calculo-1/notacion-funcional",
         "subtema": "leer",
-        "orden": 4,
+        "orden": 6,
         "bases": [
           "calculo-1/funcion"
         ],
         "casoDelDia": false,
         "sala": false
+      },
+      {
+        "id": "c1-fun-h04-libreta",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h04-libreta.jsx",
+        "nombre": "La libreta de f(a + h)",
+        "concepto": "calculo-1/notacion-funcional",
+        "subtema": "leer",
+        "orden": 7,
+        "bases": [
+          "calculo-1/notacion-funcional"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "p1": "R(3 + 1) con R = t²: 16, no R(3) + 1 (E-U1)",
+          "p2": "A(2 + 5) con A = 30 + 3t: sin error",
+          "p3": "R(2 + 3): 25, no 2² + 3²",
+          "p4": "f(5) − f(2) con f = 2x + 1: f(2) es la salida de 2",
+          "p5": "A(4 + 2) − A(4) = 6 (E-U1; base de la derivada)"
+        }
       },
       {
         "id": "c1-fun-a05-recta-vertical",
@@ -1039,12 +1111,38 @@ export const PAQUETES = {
         "nombre": "La prueba de la recta vertical",
         "concepto": "calculo-1/recta-vertical",
         "subtema": "idea",
-        "orden": 5,
+        "orden": 8,
         "bases": [
           "calculo-1/funcion"
         ],
         "casoDelDia": false,
         "sala": false
+      },
+      {
+        "id": "c1-fun-h01-es-funcion",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h01-es-funcion.jsx",
+        "nombre": "¿Es función?",
+        "concepto": "calculo-1/recta-vertical",
+        "subtema": "idea",
+        "orden": 9,
+        "bases": [
+          "calculo-1/funcion",
+          "calculo-1/recta-vertical"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "r1": "tabla semana → aprobación: sí es función",
+          "r2": "votante → candidato con salida repetida: sí (E: dos entradas, misma salida)",
+          "r3": "candidato → votante: no, Ríos da dos salidas",
+          "r4": "curva de la encuesta: sí, la vertical la corta una vez",
+          "r5": "curva acostada del pasante: no, t = 3 da 30 y 50",
+          "r6": "recta horizontal A = 40: sí (E: probar con la horizontal)"
+        }
       },
       {
         "id": "c1-fun-a06-por-secciones",
@@ -1054,13 +1152,38 @@ export const PAQUETES = {
         "nombre": "Funciones definidas por secciones",
         "concepto": "calculo-1/por-secciones",
         "subtema": "tipos",
-        "orden": 6,
+        "orden": 10,
         "bases": [
           "calculo-1/notacion-funcional",
           "calculo-1/intervalos"
         ],
         "casoDelDia": false,
         "sala": false
+      },
+      {
+        "id": "c1-fun-h05-impuesto",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h05-impuesto.jsx",
+        "nombre": "¿Cuánto impuesto pagas?",
+        "concepto": "calculo-1/por-secciones",
+        "subtema": "tipos",
+        "orden": 11,
+        "bases": [
+          "calculo-1/por-secciones",
+          "calculo-1/notacion-funcional"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "c1": "T(25) = 1,5 (el % es de lo que pasa de 10)",
+          "c2": "T(8) = 0, primer tramo",
+          "c3": "T(80) = 13 (E-U4 tramo equivocado; los 4 fijos)",
+          "c4": "T(10) = 0, borde: 10 ≤ 10",
+          "c5": "T(51) = 4,3, borde: 51 > 50"
+        }
       },
       {
         "id": "c1-fun-a07-simetria",
@@ -1070,7 +1193,7 @@ export const PAQUETES = {
         "nombre": "Simetría: funciones pares e impares",
         "concepto": "calculo-1/simetria",
         "subtema": "leer",
-        "orden": 7,
+        "orden": 12,
         "bases": [
           "calculo-1/notacion-funcional"
         ],
@@ -1085,12 +1208,71 @@ export const PAQUETES = {
         "nombre": "Funciones crecientes y decrecientes",
         "concepto": "calculo-1/creciente-decreciente",
         "subtema": "leer",
-        "orden": 8,
+        "orden": 13,
         "bases": [
           "calculo-1/representaciones"
         ],
         "casoDelDia": false,
         "sala": false
+      },
+      {
+        "id": "c1-fun-h06-lee-grafica",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h06-lee-grafica.jsx",
+        "nombre": "Lee la gráfica",
+        "concepto": "calculo-1/creciente-decreciente",
+        "subtema": "leer",
+        "orden": 14,
+        "bases": [
+          "calculo-1/creciente-decreciente",
+          "calculo-1/simetria"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "e1": "A crece en (0, 6): el intervalo va en t, no en A",
+          "e2": "A decrece en (6, 10) aunque esté arriba del eje",
+          "e3": "g(t) = 50 − t² es par: espejo en el eje vertical",
+          "e4": "x³ + 1 no es par ni impar (E-U5)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de datos de la campaña. La aprobación A sube sin parar de 30 % en la semana 0 a 48 % en la semana 6, y luego baja hasta la semana 10. ¿En qué intervalo de semanas crece A?",
+            "opciones": [
+              "(0, 6)",
+              "(30, 48)",
+              "(6, 10)",
+              "(0, 10)"
+            ],
+            "correcta": 0,
+            "retro": "El intervalo se da en la entrada, las semanas: de 0 a 6."
+          },
+          {
+            "consigna": "Eres analista de datos de la campaña. Con t = semanas desde el debate, la aprobación es g(t) = 50 − t². ¿Qué simetría tiene g?",
+            "opciones": [
+              "Par: g(−t) = g(t)",
+              "Impar: g(−t) = −g(t)",
+              "Ninguna simetría",
+              "Espejo en el eje t"
+            ],
+            "correcta": 0,
+            "retro": "g(−2) = g(2) = 46: la gráfica se refleja en el eje vertical."
+          },
+          {
+            "consigna": "Eres analista de datos de la campaña. El pasante dice que f(x) = x³ + 1 es impar porque tiene x³. ¿Qué simetría tiene f?",
+            "opciones": [
+              "Ninguna: f(−1) ≠ ±f(1)",
+              "Impar, por el x³",
+              "Par: f(−x) = f(x)",
+              "Impar: pasa por el origen"
+            ],
+            "correcta": 0,
+            "retro": "f(−1) = 0, f(1) = 2 y −f(1) = −2: ni par ni impar."
+          }
+        ]
       },
       {
         "id": "c1-fun-a09-catalogo",
@@ -1100,7 +1282,7 @@ export const PAQUETES = {
         "nombre": "Catálogo de funciones esenciales",
         "concepto": "calculo-1/catalogo-funciones",
         "subtema": "tipos",
-        "orden": 9,
+        "orden": 15,
         "bases": [
           "calculo-1/representaciones"
         ],
@@ -1115,13 +1297,34 @@ export const PAQUETES = {
         "nombre": "El modelo matemático: escoger la función",
         "concepto": "calculo-1/modelo-matematico",
         "subtema": "tipos",
-        "orden": 10,
+        "orden": 16,
         "bases": [
           "calculo-1/catalogo-funciones",
           "calculo-1/modelo-lineal"
         ],
         "casoDelDia": false,
         "sala": false
+      },
+      {
+        "id": "c1-fun-h07-que-funcion",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h07-que-funcion.jsx",
+        "nombre": "¿Qué función es?",
+        "concepto": "calculo-1/catalogo-funciones",
+        "subtema": "tipos",
+        "orden": 17,
+        "bases": [
+          "calculo-1/catalogo-funciones"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "r1": "unir 2x + 1, x³, √x y 1/x con su gráfica (lineal, potencia, raíz, racional)",
+          "r2": "unir x³, 3ˣ, x² − 4 y 1/(x − 2) (E-U6: potencia vs exponencial)"
+        }
       }
     ]
   },
@@ -2555,6 +2758,23 @@ export const PAQUETES = {
         "casoDelDia": false,
         "sala": false,
         "archivo": "piezas/n10-producto-fracciones.jsx"
+      },
+      {
+        "id": "pc-nre-a11-fracciones-combinadas",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Operaciones combinadas con fracciones",
+        "concepto": "precalculo/fracciones-combinadas",
+        "subtema": "fracciones-combinadas",
+        "orden": 11,
+        "bases": [
+          "precalculo/jerarquia-operaciones",
+          "precalculo/suma-fracciones",
+          "precalculo/producto-fracciones"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/n11-fracciones-combinadas.jsx"
       },
       {
         "id": "pc-num-h01-ordena-saldos",
@@ -6944,14 +7164,21 @@ export const COMPONENTES = {
   "c1-rec-h05-lee-recta": () => import("../../temas/calculo-1/rectas/piezas/h05-lee-recta.jsx"),
   "c1-fun-a01-funcion": () => import("../../temas/calculo-1/funciones/piezas/u1-funcion.jsx"),
   "c1-fun-a02-representaciones": () => import("../../temas/calculo-1/funciones/piezas/u2-representaciones.jsx"),
+  "c1-fun-h02-tabla-grafica": () => import("../../temas/calculo-1/funciones/piezas/h02-tabla-grafica.jsx"),
   "c1-fun-a03-dominio-rango": () => import("../../temas/calculo-1/funciones/piezas/u3-dominio-rango.jsx"),
+  "c1-fun-h03-dominio-rango": () => import("../../temas/calculo-1/funciones/piezas/h03-dominio-rango.jsx"),
   "c1-fun-a04-notacion": () => import("../../temas/calculo-1/funciones/piezas/u4-notacion.jsx"),
+  "c1-fun-h04-libreta": () => import("../../temas/calculo-1/funciones/piezas/h04-libreta.jsx"),
   "c1-fun-a05-recta-vertical": () => import("../../temas/calculo-1/funciones/piezas/u5-recta-vertical.jsx"),
+  "c1-fun-h01-es-funcion": () => import("../../temas/calculo-1/funciones/piezas/h01-es-funcion.jsx"),
   "c1-fun-a06-por-secciones": () => import("../../temas/calculo-1/funciones/piezas/u6-por-secciones.jsx"),
+  "c1-fun-h05-impuesto": () => import("../../temas/calculo-1/funciones/piezas/h05-impuesto.jsx"),
   "c1-fun-a07-simetria": () => import("../../temas/calculo-1/funciones/piezas/u7-simetria.jsx"),
   "c1-fun-a08-creciente": () => import("../../temas/calculo-1/funciones/piezas/u8-creciente.jsx"),
+  "c1-fun-h06-lee-grafica": () => import("../../temas/calculo-1/funciones/piezas/h06-lee-grafica.jsx"),
   "c1-fun-a09-catalogo": () => import("../../temas/calculo-1/funciones/piezas/u9-catalogo.jsx"),
   "c1-fun-a10-modelo": () => import("../../temas/calculo-1/funciones/piezas/u10-modelo.jsx"),
+  "c1-fun-h07-que-funcion": () => import("../../temas/calculo-1/funciones/piezas/h07-que-funcion.jsx"),
   "c1-tra-a01-vertical": () => import("../../temas/calculo-1/transformaciones/piezas/x1-vertical.jsx"),
   "c1-tra-a02-horizontal": () => import("../../temas/calculo-1/transformaciones/piezas/x2-horizontal.jsx"),
   "c1-tra-a03-reflexiones": () => import("../../temas/calculo-1/transformaciones/piezas/x3-reflexiones.jsx"),
@@ -7021,6 +7248,7 @@ export const COMPONENTES = {
   "pc-nre-a08-racionales": () => import("../../temas/precalculo/numeros-reales/piezas/n8-racionales.jsx"),
   "pc-nre-a09-suma-fracciones": () => import("../../temas/precalculo/numeros-reales/piezas/n9-suma-fracciones.jsx"),
   "pc-nre-a10-producto-fracciones": () => import("../../temas/precalculo/numeros-reales/piezas/n10-producto-fracciones.jsx"),
+  "pc-nre-a11-fracciones-combinadas": () => import("../../temas/precalculo/numeros-reales/piezas/n11-fracciones-combinadas.jsx"),
   "pc-num-h01-ordena-saldos": () => import("../../temas/precalculo/numeros-reales/piezas/h01-ordena-saldos.jsx"),
   "pc-num-h02-saldo-final": () => import("../../temas/precalculo/numeros-reales/piezas/h02-saldo-final.jsx"),
   "pc-num-h03-tira-sumadora": () => import("../../temas/precalculo/numeros-reales/piezas/h03-tira-sumadora.jsx"),
