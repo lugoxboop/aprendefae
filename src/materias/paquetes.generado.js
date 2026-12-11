@@ -4977,6 +4977,813 @@ export const PAQUETES = {
         }
       }
     ]
+  },
+  "precalculo/funciones-lineales": {
+    "materia": "precalculo",
+    "tema": "funciones-lineales",
+    "estado": "preparacion",
+    "subtemas": [
+      {
+        "id": "funciones",
+        "nombre": "Funciones"
+      },
+      {
+        "id": "recta-y-funcion-lineal",
+        "nombre": "Recta y función lineal"
+      },
+      {
+        "id": "sistemas-y-rectas",
+        "nombre": "Sistemas 2 × 2, paralelismo y ortogonalidad"
+      },
+      {
+        "id": "elegir",
+        "nombre": "Elegir el camino"
+      },
+      {
+        "id": "repaso",
+        "nombre": "Repaso mezclado"
+      }
+    ],
+    "piezas": [
+      {
+        "id": "pc-fl-h01-funcion-o-no",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "¿Función o no?",
+        "concepto": "precalculo/funcion",
+        "subtema": "funciones",
+        "orden": 1,
+        "bases": [
+          "precalculo/conjuntos-numericos"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h01-funcion-o-no.jsx",
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "t1": "ejemplares → costo: sí es función",
+          "t2": "día → temperatura, salida 18 repetida: sí (E-L1)",
+          "t3": "edad → estatura, 24 con dos estaturas: no, tocar la fila",
+          "t4": "vuelo → hora, dos vuelos a las 6:00: sí (E-L1)",
+          "t5": "y² = x, x = 4 da 2 y −2: no, tocar la fila"
+        }
+      },
+      {
+        "id": "pc-fl-h02-evalua",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "Evalúa la función",
+        "concepto": "precalculo/evaluar-funcion",
+        "subtema": "funciones",
+        "orden": 2,
+        "bases": [
+          "precalculo/funcion",
+          "precalculo/evaluar-expresion"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h02-evalua.jsx",
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "e1": "C(q) = 12 + 2q, C(5) = 22",
+          "e2": "f(x) = x² − 3x, f(−2) = 10 (E-L2)",
+          "e3": "g(x) = 4x + 3, g(1/2) = 5",
+          "e4": "D(p) = p/4000 − 2, D(200 000) = 48",
+          "e5": "f(x) = 2x + 5, f(a + 1) = 2a + 7 (E-L3)"
+        }
+      },
+      {
+        "id": "pc-fl-h03-que-entradas",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "¿Qué entradas se pueden echar?",
+        "concepto": "precalculo/dominio-rango",
+        "subtema": "funciones",
+        "orden": 3,
+        "bases": [
+          "precalculo/funcion",
+          "precalculo/intervalos",
+          "precalculo/irracionales"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h03-que-entradas.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "d1": "f(x) = 3x + 1 → (−∞, ∞)",
+          "d2": "g(x) = 1/(x − 2) → (−∞, 2) ∪ (2, ∞) (E-L4)",
+          "d3": "h(x) = √(x − 3) → [3, ∞)",
+          "d4": "T(t) = 18 + 0,5t con 0 ≤ t ≤ 12 → [0, 12]",
+          "d5": "k(x) = √(6 − 2x) → (−∞, 3]"
+        }
+      },
+      {
+        "id": "pc-fl-h04-recta-vertical",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "La prueba de la recta vertical",
+        "concepto": "precalculo/grafica-funcion",
+        "subtema": "funciones",
+        "orden": 4,
+        "bases": [
+          "precalculo/funcion",
+          "precalculo/rectas-horizontal-vertical"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h04-recta-vertical.jsx",
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "v1": "y = 2x − 1: sí",
+          "v2": "y = x² − 2: sí",
+          "v3": "x² + y² = 9: no (x = 0 da 3 y −3)",
+          "v4": "x = 3: no, infinitas salidas y sin pendiente (E-L8)",
+          "v5": "x = y² − 2: no (x = 2 da 2 y −2)",
+          "v6": "y = 2: sí, pendiente 0"
+        }
+      },
+      {
+        "id": "pc-fl-h05-pendiente",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "Calcula la pendiente",
+        "concepto": "precalculo/pendiente",
+        "subtema": "recta-y-funcion-lineal",
+        "orden": 5,
+        "bases": [
+          "precalculo/racionales",
+          "precalculo/operaciones-con-signos"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h05-pendiente.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "s1": "y = 2x − 1 con puntos que se mueven → m = 2",
+          "s2": "(2, 5) y (6, 1) → m = −1 (E-L6)",
+          "s3": "recta con m = 2/3, puntos cada 3 → 2/3 (E-L5)",
+          "s4": "recta con m = −1/2 → −1/2",
+          "s5": "y = 3 → m = 0"
+        }
+      },
+      {
+        "id": "pc-fl-h06-dos-puntos",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "De dos puntos a y = mx + b",
+        "concepto": "precalculo/ecuacion-recta",
+        "subtema": "recta-y-funcion-lineal",
+        "orden": 6,
+        "bases": [
+          "precalculo/pendiente",
+          "precalculo/ecuacion-lineal",
+          "precalculo/despejar-formula"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h06-dos-puntos.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "r1": "(0, 3) y (2, 7) → y = 2x + 3",
+          "r2": "(1, 5) y (3, 1) → y = −2x + 7",
+          "r3": "(−2, 1) y (4, 4) → y = x/2 + 2",
+          "r4": "(10, 40) y (25, 70) → y = 2x + 20 (costo fijo)",
+          "r5": "(−3, 2) y (1, 2) → y = 2"
+        }
+      },
+      {
+        "id": "pc-fl-h07-libreta-rectas",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "La libreta de las rectas",
+        "concepto": "precalculo/ecuacion-recta",
+        "subtema": "recta-y-funcion-lineal",
+        "orden": 7,
+        "bases": [
+          "precalculo/evaluar-funcion",
+          "precalculo/pendiente",
+          "precalculo/funcion-lineal",
+          "precalculo/rectas-horizontal-vertical"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h07-libreta-rectas.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "p1": "f(−2) sin paréntesis (E-L2) → 10",
+          "p2": "avance sobre subida (E-L5) → 3",
+          "p3": "restar en distinto orden (E-L6) → −1",
+          "p4": "y = 2x − 6, sin error",
+          "p5": "corte con el eje x tomado como b (E-L7) → 4/3",
+          "p6": "4/0 tomado como 0 (E-L8) → x = 3"
+        }
+      },
+      {
+        "id": "pc-fl-h08-memorias",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "¿Cuánto cuestan 300 memorias?",
+        "concepto": "precalculo/modelo-lineal",
+        "subtema": "recta-y-funcion-lineal",
+        "orden": 8,
+        "bases": [
+          "precalculo/funcion-lineal",
+          "precalculo/plantear-ecuacion",
+          "precalculo/ecuacion-lineal"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h08-memorias.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "m1": "C(x) = 3x + 120",
+          "m2": "C(300) = 1020",
+          "m3": "120 = lo que se paga aunque x = 0 (b)",
+          "m4": "3 = cada memoria suma 3 mil (m)",
+          "m5": "3x + 120 = 1500 → 460 memorias"
+        }
+      },
+      {
+        "id": "pc-fl-h09-paralelas",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "¿Paralelas, perpendiculares o ninguna?",
+        "concepto": "precalculo/paralelas-perpendiculares",
+        "subtema": "sistemas-y-rectas",
+        "orden": 9,
+        "bases": [
+          "precalculo/pendiente",
+          "precalculo/rectas-horizontal-vertical",
+          "precalculo/operaciones-con-signos"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "archivo": "piezas/h09-paralelas.jsx",
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "a1": "y = 2x + 1 y y = 2x − 3 → paralelas",
+          "a2": "y = 2x y y = −x/2 + 1 → perpendiculares",
+          "a3": "y = 2x + 1 y y = −2x + 1 → ninguna (E-L9)",
+          "a4": "2x + y = 4 y y = −2x + 7 → paralelas",
+          "a5": "x = 3 y y = −1 → perpendiculares",
+          "a6": "y = 2x/3 y y = 3x/2 − 2 → ninguna"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres coordinador de logística de la cumbre. En el plano de la sede, un pasillo sigue y = 2x + 1 y otro y = 2x − 3. ¿Cómo son?",
+            "opciones": [
+              "Paralelas",
+              "Perpendiculares",
+              "Ninguna de las dos"
+            ],
+            "correcta": 0,
+            "retro": "Misma pendiente, 2: paralelas, aunque b cambie."
+          },
+          {
+            "consigna": "Eres coordinador de logística de la cumbre. Una cinta sigue y = 2x + 1 y un muro y = −2x + 1. ¿Cómo son?",
+            "opciones": [
+              "Ninguna de las dos",
+              "Perpendiculares",
+              "Paralelas"
+            ],
+            "correcta": 0,
+            "retro": "2 · (−2) = −4, no −1: se cruzan sin ángulo recto."
+          },
+          {
+            "consigna": "Eres coordinador de logística de la cumbre. Un pasillo sigue y = 2x y una rampa y = −½x + 1. ¿Cómo son?",
+            "opciones": [
+              "Perpendiculares",
+              "Paralelas",
+              "Ninguna de las dos"
+            ],
+            "correcta": 0,
+            "retro": "2 · (−½) = −1: perpendiculares."
+          }
+        ]
+      },
+      {
+        "id": "pc-fl-h10-perpendicular",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "La perpendicular por el punto",
+        "concepto": "precalculo/recta-por-punto",
+        "subtema": "sistemas-y-rectas",
+        "orden": 10,
+        "bases": [
+          "precalculo/ecuacion-recta",
+          "precalculo/paralelas-perpendiculares"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h10-perpendicular.jsx",
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "q1": "paralela a y = 3x − 2 por (1, 4) → y = 3x + 1",
+          "q2": "perpendicular a y = 2x + 1 por (4, 1) → y = −x/2 + 3 (E-L9)",
+          "q3": "perpendicular a 3x − 2y = 6 por (3, −1) → y = −2x/3 + 1",
+          "q4": "perpendicular a y = 4 por (2, −3) → x = 2"
+        }
+      },
+      {
+        "id": "pc-fl-h11-resuelve",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "Resuelve el sistema",
+        "concepto": "precalculo/sistema-2x2",
+        "subtema": "sistemas-y-rectas",
+        "orden": 11,
+        "bases": [
+          "precalculo/funcion-lineal",
+          "precalculo/ecuacion-lineal",
+          "precalculo/casos-especiales-ecuacion"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h11-resuelve.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "s1": "x + y = 3, x − y = 1 → (2, 1); (3, 0) cumple solo una",
+          "s2": "sustitución: y = 2x − 1, 3x + y = 9 → (2, 3)",
+          "s3": "eliminación: 2x + 3y = 12, 2x − y = 4 → (3, 2)",
+          "s4": "igualación: y = x + 4, y = −2x + 1 → (−1, 3)",
+          "s5": "eliminación multiplicando: 3x + 2y = 7, x − 4y = −7 → (1, 2)",
+          "s6": "x + y = 3, 2x + 2y = 8 → ninguna solución"
+        }
+      },
+      {
+        "id": "pc-fl-h12-libreta-sistemas",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "La libreta de los sistemas",
+        "concepto": "precalculo/sistema-eliminacion",
+        "subtema": "sistemas-y-rectas",
+        "orden": 12,
+        "bases": [
+          "precalculo/sistema-2x2",
+          "precalculo/sistema-sustitucion"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h12-libreta-sistemas.jsx",
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "p1": "sustituir en la misma ecuación (E-L10) → (1, 2)",
+          "p2": "multiplicar un solo término (E-L11) → (2, 1)",
+          "p3": "responder solo x (E-L12) → (4, 3)",
+          "p4": "sustitución bien hecha, sin error",
+          "p5": "sumar en vez de restar → (2, 3)",
+          "p6": "0 = −5 leído como error de cuentas → 0 soluciones"
+        }
+      },
+      {
+        "id": "pc-fl-h13-transporte",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "¿Desde cuántos delegados conviene el otro transporte?",
+        "concepto": "precalculo/plantear-sistema",
+        "subtema": "sistemas-y-rectas",
+        "orden": 13,
+        "bases": [
+          "precalculo/modelo-lineal",
+          "precalculo/sistema-sustitucion",
+          "precalculo/plantear-ecuacion"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h13-transporte.jsx",
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "t1": "T(x) = 15x + 200",
+          "t2": "F(x) = 25x + 80",
+          "t3": "15x + 200 = 25x + 80 → x = 12",
+          "t4": "cruce (12, 380)",
+          "t5": "con más de 12 delegados conviene el tranvía"
+        }
+      },
+      {
+        "id": "pc-fl-h14-saber-pro",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "Problema tipo Saber Pro",
+        "concepto": "precalculo/elegir-funciones-lineales",
+        "subtema": "elegir",
+        "orden": 14,
+        "bases": [
+          "precalculo/evaluar-funcion",
+          "precalculo/ecuacion-recta",
+          "precalculo/sistema-sustitucion",
+          "precalculo/sistema-eliminacion",
+          "precalculo/recta-por-punto"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h14-saber-pro.jsx",
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "k1": "igualación: y = 3x + 50, y = 5x + 10 → (20, 110)",
+          "k3": "punto-pendiente: m = 4 y (3, 20) → y = 4x + 8",
+          "k2": "eliminación: 2x + 3y = 12, 4x − 3y = 6 → (3, 2)",
+          "k4": "evaluar: S(6) = 500 − 40 · 6 = 260",
+          "k5": "perpendicular a y = −3x + 1 por (3, 2) → y = x/3 + 1"
+        }
+      },
+      {
+        "id": "pc-fl-h15-repaso-mezclado",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "Repaso mezclado T7–T9",
+        "concepto": "precalculo/elegir-funciones-lineales",
+        "subtema": "repaso",
+        "orden": 15,
+        "bases": [
+          "precalculo/porcentaje",
+          "precalculo/proporcion",
+          "precalculo/desigualdad-lineal",
+          "precalculo/pendiente",
+          "precalculo/sistema-2x2",
+          "precalculo/dominio-rango",
+          "precalculo/ecuacion-recta"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h15-repaso-mezclado.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "r1": "pendiente entre (1, 3) y (4, 9) → 2",
+          "r2": "400 con aumento de 15 % → 460",
+          "r3": "30 + 12d ≤ 150 → (−∞, 10]",
+          "r4": "x + y = 10, x − y = 4 → (7, 3)",
+          "r5": "3 gastan 450, 8 gastan → 1200",
+          "r6": "dominio de √(x + 4) → [−4, ∞)",
+          "r7": "m = 3, b = −2 → y = 3x − 2"
+        }
+      }
+    ]
+  },
+  "precalculo/funcion-cuadratica": {
+    "materia": "precalculo",
+    "tema": "funcion-cuadratica",
+    "estado": "preparacion",
+    "subtemas": [
+      {
+        "id": "grafica-cuadratica",
+        "nombre": "La gráfica de la cuadrática"
+      },
+      {
+        "id": "maximo-y-aplicaciones",
+        "nombre": "Máximo, mínimo y aplicaciones"
+      },
+      {
+        "id": "elegir",
+        "nombre": "Elegir el camino"
+      },
+      {
+        "id": "repaso",
+        "nombre": "Repaso mezclado"
+      }
+    ],
+    "piezas": [
+      {
+        "id": "pc-fc-h01-lineal-o-cuadratica",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "¿Lineal o cuadrática?",
+        "concepto": "precalculo/funcion-cuadratica",
+        "subtema": "grafica-cuadratica",
+        "orden": 1,
+        "bases": [
+          "precalculo/evaluar-expresion",
+          "precalculo/operaciones-con-signos"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h01-lineal-o-cuadratica.jsx",
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "t1": "10, 13, 16, 19, 22 → lineal; sigue 25",
+          "t2": "0, 9, 16, 21, 24 → cuadrática; sigue 25",
+          "t3": "1, 2, 5, 10, 17 → cuadrática; sigue 26",
+          "t4": "20, 17, 14, 11, 8 → lineal; sigue 5",
+          "t5": "0x² + 3x + 1 → lineal (E-C1); sigue 16"
+        }
+      },
+      {
+        "id": "pc-fc-h02-empareja-parabola",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "Empareja la parábola",
+        "concepto": "precalculo/coeficientes-parabola",
+        "subtema": "grafica-cuadratica",
+        "orden": 2,
+        "bases": [
+          "precalculo/evaluar-expresion",
+          "precalculo/operaciones-con-signos"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h02-empareja-parabola.jsx",
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "r1": "x² + 2, −x² + 3, x² − 2: signo de a y corte c",
+          "r2": "3x², ⅓x², x²: tamaño de |a|",
+          "r3": "x² + 1, x² − 4x + 1, x² + 4x + 1: b corre el vértice, c fijo (E-C2)"
+        }
+      },
+      {
+        "id": "pc-fc-h03-encuentra-vertice",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "Encuentra el vértice",
+        "concepto": "precalculo/vertice",
+        "subtema": "grafica-cuadratica",
+        "orden": 3,
+        "bases": [
+          "precalculo/completar-cuadrado",
+          "precalculo/evaluar-expresion",
+          "precalculo/operaciones-con-signos",
+          "precalculo/suma-fracciones"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h03-encuentra-vertice.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "v1": "(x − 3)² + 2 → (3, 2) (E-C4)",
+          "v2": "2(x + 1)² − 5 → (−1, −5) (E-C4)",
+          "v3": "x² − 6x + 1 → (3, −8) (E-C3)",
+          "v4": "−x² + 4x + 1 → (2, 5)",
+          "v5": "2x² + 6x − 1 → (−3/2, −11/2)"
+        }
+      },
+      {
+        "id": "pc-fc-h04-libreta-vertice",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "La libreta del vértice",
+        "concepto": "precalculo/forma-canonica",
+        "subtema": "grafica-cuadratica",
+        "orden": 4,
+        "bases": [
+          "precalculo/completar-cuadrado",
+          "precalculo/evaluar-expresion",
+          "precalculo/operaciones-con-signos"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h04-libreta-vertice.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "p1": "x² − 6x + 1: h = −3 → 3 (E-C3)",
+          "p2": "2(x − 3)² + 1: h = −3 → 3 (E-C4)",
+          "p3": "−x² + 4x + 1: sin error, (2, 5)",
+          "p4": "x² + 4x + 3: −2² → k = −1",
+          "p5": "(x − 2)² + 3: vértice (2, −3) → k = 3 (E-C4)"
+        }
+      },
+      {
+        "id": "pc-fc-h05-cuantos-cortes",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "¿Cuántos cortes con el eje x?",
+        "concepto": "precalculo/cortes-parabola",
+        "subtema": "grafica-cuadratica",
+        "orden": 5,
+        "bases": [
+          "precalculo/discriminante",
+          "precalculo/formula-cuadratica",
+          "precalculo/desigualdad-sin-raices"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "archivo": "piezas/h05-cuantos-cortes.jsx",
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "c1": "x² − 4 → 2 cortes (Δ = 16)",
+          "c2": "x² + 4 → ninguno (E-C5)",
+          "c3": "x² − 6x + 9 → 1 corte (Δ = 0)",
+          "c4": "−x² + 2x + 3 → 2 cortes",
+          "c5": "2x² + x + 5 → ninguno (Δ = −39)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres coordinador de logística de la cumbre. La utilidad de un puesto es U(x) = x² − 4. ¿Cuántas veces corta el eje x?",
+            "opciones": [
+              "2 veces",
+              "1 vez",
+              "Ninguna"
+            ],
+            "correcta": 0,
+            "retro": "b² − 4ac = 16 > 0: corta en −2 y en 2."
+          },
+          {
+            "consigna": "Eres coordinador de logística de la cumbre. La utilidad de un puesto es U(x) = x² + 4. ¿Cuántas veces corta el eje x?",
+            "opciones": [
+              "Ninguna",
+              "2 veces, en −2 y en 2",
+              "1 vez, en (0, 4)"
+            ],
+            "correcta": 0,
+            "retro": "b² − 4ac = −16 < 0: x² + 4 nunca vale 0."
+          },
+          {
+            "consigna": "Eres coordinador de logística de la cumbre. La utilidad de un puesto es U(x) = x² − 6x + 9. ¿Cuántas veces corta el eje x?",
+            "opciones": [
+              "1 vez",
+              "2 veces",
+              "Ninguna"
+            ],
+            "correcta": 0,
+            "retro": "b² − 4ac = 0: el vértice toca el eje en x = 3."
+          }
+        ]
+      },
+      {
+        "id": "pc-fc-h06-grafica-cinco-puntos",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "Grafica con cinco puntos",
+        "concepto": "precalculo/graficar-cuadratica",
+        "subtema": "grafica-cuadratica",
+        "orden": 6,
+        "bases": [
+          "precalculo/trinomio-x2-bx-c",
+          "precalculo/evaluar-expresion",
+          "precalculo/desigualdad-cuadratica-grafica"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h06-grafica-cinco-puntos.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "f-v": "x² − 4x + 3: vértice (2, −1)",
+          "f-y": "corte con y (0, 3)",
+          "f-e": "espejo (4, 3)",
+          "f-x1": "corte (1, 0) o (3, 0)",
+          "f-x2": "el otro corte",
+          "g-v": "−x² + 2x + 3: vértice (1, 4)",
+          "g-y": "corte con y (0, 3)",
+          "g-e": "espejo (2, 3)",
+          "g-x1": "corte (−1, 0) o (3, 0)",
+          "g-x2": "el otro corte"
+        }
+      },
+      {
+        "id": "pc-fc-h07-maximo-rango",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "Máximo, mínimo y rango",
+        "concepto": "precalculo/maximo-minimo",
+        "subtema": "maximo-y-aplicaciones",
+        "orden": 7,
+        "bases": [
+          "precalculo/intervalos",
+          "precalculo/evaluar-expresion",
+          "precalculo/operaciones-con-signos"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h07-maximo-rango.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "m1": "(x − 1)² + 2: mínimo 2 (E-C6)",
+          "m2": "rango [2, ∞) (E-C7)",
+          "m3": "−x² + 6x: máximo 9 (E-C6)",
+          "m4": "rango (−∞, 9]",
+          "m5": "2x² − 8x + 5: mínimo −3"
+        }
+      },
+      {
+        "id": "pc-fc-h08-libreta-maximo",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "La libreta del máximo",
+        "concepto": "precalculo/dominio-rango-cuadratica",
+        "subtema": "maximo-y-aplicaciones",
+        "orden": 8,
+        "bases": [
+          "precalculo/intervalos",
+          "precalculo/evaluar-expresion",
+          "precalculo/operaciones-con-signos"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h08-libreta-maximo.jsx",
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "p1": "−x² + 6x: «máximo 3» → 9 (E-C6)",
+          "p2": "(x − 1)² + 2: rango [1, ∞) → empieza en 2 (E-C7)",
+          "p3": "x² + 2x − 3: sin error, mínimo −4",
+          "p4": "−x² + 4x − 1: −(2)² = 4 → máximo 3",
+          "p5": "−3(x + 2)² + 4: rango (−∞, −2] → llega a 4 (E-C7)"
+        }
+      },
+      {
+        "id": "pc-fc-h09-precio-memorias",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "¿A qué precio vender las memorias?",
+        "concepto": "precalculo/optimizar-cuadratica",
+        "subtema": "maximo-y-aplicaciones",
+        "orden": 9,
+        "bases": [
+          "precalculo/evaluar-expresion",
+          "precalculo/distributiva",
+          "precalculo/plantear-ecuacion"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h09-precio-memorias.jsx",
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "m1": "a 10 mil se venden 200 − 40 = 160",
+          "m2": "I(10) = 1600",
+          "m3": "precio del máximo: 25 (E-C8)",
+          "m4": "ingreso máximo: 2500 (E-C8)",
+          "m5": "para el comité: 25 mil, 100 memorias, 2,5 millones"
+        }
+      },
+      {
+        "id": "pc-fc-h10-saber-pro",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "Problema tipo Saber Pro",
+        "concepto": "precalculo/elegir-cuadratica",
+        "subtema": "elegir",
+        "orden": 10,
+        "bases": [
+          "precalculo/discriminante",
+          "precalculo/completar-cuadrado",
+          "precalculo/evaluar-expresion",
+          "precalculo/elegir-metodo-cuadratica"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h10-saber-pro.jsx",
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "k1": "3(x − 4)² + 7: leer → mínimo 7 (E-C6)",
+          "k2": "−2x² + 12x: −b/(2a) → 3 (E-C8)",
+          "k4": "2x² − 3x + 10 en x = 4: evaluar → 30",
+          "k3": "x² − 2x + 5: discriminante → 0 cortes",
+          "k5": "(x + 2)² − 9: leer → (−2, −9) (E-C4)"
+        }
+      },
+      {
+        "id": "pc-fc-h11-repaso-mezclado",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "Repaso mezclado T8–T10",
+        "concepto": "precalculo/elegir-cuadratica",
+        "subtema": "repaso",
+        "orden": 11,
+        "bases": [
+          "precalculo/desigualdad-cuadratica",
+          "precalculo/discriminante",
+          "precalculo/evaluar-expresion",
+          "precalculo/intervalos",
+          "precalculo/completar-cuadrado"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h11-repaso-mezclado.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "r1": "x² − 8x + 20 → vértice (4, 4) (E-C3)",
+          "r2": "x² − 4x < 0 → (0, 4)",
+          "r3": "120 fijo + 3 por memoria → y = 3x + 120",
+          "r4": "−x² + 10x → máximo 25 (E-C6)",
+          "r5": "2x² − x en −3 → 21",
+          "r6": "x² + 2x + 1 → 1 corte",
+          "r7": "2(x + 1)² + 3 → rango [3, ∞) (E-C7)"
+        }
+      }
+    ]
   }
 };
 
@@ -5173,4 +5980,30 @@ export const COMPONENTES = {
   "pc-de-h10-memorias": () => import("../../temas/precalculo/desigualdades/piezas/h10-memorias.jsx"),
   "pc-de-h11-saber-pro": () => import("../../temas/precalculo/desigualdades/piezas/h11-saber-pro.jsx"),
   "pc-de-h12-repaso-mezclado": () => import("../../temas/precalculo/desigualdades/piezas/h12-repaso-mezclado.jsx"),
+  "pc-fl-h01-funcion-o-no": () => import("../../temas/precalculo/funciones-lineales/piezas/h01-funcion-o-no.jsx"),
+  "pc-fl-h02-evalua": () => import("../../temas/precalculo/funciones-lineales/piezas/h02-evalua.jsx"),
+  "pc-fl-h03-que-entradas": () => import("../../temas/precalculo/funciones-lineales/piezas/h03-que-entradas.jsx"),
+  "pc-fl-h04-recta-vertical": () => import("../../temas/precalculo/funciones-lineales/piezas/h04-recta-vertical.jsx"),
+  "pc-fl-h05-pendiente": () => import("../../temas/precalculo/funciones-lineales/piezas/h05-pendiente.jsx"),
+  "pc-fl-h06-dos-puntos": () => import("../../temas/precalculo/funciones-lineales/piezas/h06-dos-puntos.jsx"),
+  "pc-fl-h07-libreta-rectas": () => import("../../temas/precalculo/funciones-lineales/piezas/h07-libreta-rectas.jsx"),
+  "pc-fl-h08-memorias": () => import("../../temas/precalculo/funciones-lineales/piezas/h08-memorias.jsx"),
+  "pc-fl-h09-paralelas": () => import("../../temas/precalculo/funciones-lineales/piezas/h09-paralelas.jsx"),
+  "pc-fl-h10-perpendicular": () => import("../../temas/precalculo/funciones-lineales/piezas/h10-perpendicular.jsx"),
+  "pc-fl-h11-resuelve": () => import("../../temas/precalculo/funciones-lineales/piezas/h11-resuelve.jsx"),
+  "pc-fl-h12-libreta-sistemas": () => import("../../temas/precalculo/funciones-lineales/piezas/h12-libreta-sistemas.jsx"),
+  "pc-fl-h13-transporte": () => import("../../temas/precalculo/funciones-lineales/piezas/h13-transporte.jsx"),
+  "pc-fl-h14-saber-pro": () => import("../../temas/precalculo/funciones-lineales/piezas/h14-saber-pro.jsx"),
+  "pc-fl-h15-repaso-mezclado": () => import("../../temas/precalculo/funciones-lineales/piezas/h15-repaso-mezclado.jsx"),
+  "pc-fc-h01-lineal-o-cuadratica": () => import("../../temas/precalculo/funcion-cuadratica/piezas/h01-lineal-o-cuadratica.jsx"),
+  "pc-fc-h02-empareja-parabola": () => import("../../temas/precalculo/funcion-cuadratica/piezas/h02-empareja-parabola.jsx"),
+  "pc-fc-h03-encuentra-vertice": () => import("../../temas/precalculo/funcion-cuadratica/piezas/h03-encuentra-vertice.jsx"),
+  "pc-fc-h04-libreta-vertice": () => import("../../temas/precalculo/funcion-cuadratica/piezas/h04-libreta-vertice.jsx"),
+  "pc-fc-h05-cuantos-cortes": () => import("../../temas/precalculo/funcion-cuadratica/piezas/h05-cuantos-cortes.jsx"),
+  "pc-fc-h06-grafica-cinco-puntos": () => import("../../temas/precalculo/funcion-cuadratica/piezas/h06-grafica-cinco-puntos.jsx"),
+  "pc-fc-h07-maximo-rango": () => import("../../temas/precalculo/funcion-cuadratica/piezas/h07-maximo-rango.jsx"),
+  "pc-fc-h08-libreta-maximo": () => import("../../temas/precalculo/funcion-cuadratica/piezas/h08-libreta-maximo.jsx"),
+  "pc-fc-h09-precio-memorias": () => import("../../temas/precalculo/funcion-cuadratica/piezas/h09-precio-memorias.jsx"),
+  "pc-fc-h10-saber-pro": () => import("../../temas/precalculo/funcion-cuadratica/piezas/h10-saber-pro.jsx"),
+  "pc-fc-h11-repaso-mezclado": () => import("../../temas/precalculo/funcion-cuadratica/piezas/h11-repaso-mezclado.jsx"),
 };
