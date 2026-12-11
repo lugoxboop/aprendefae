@@ -53,8 +53,8 @@
     {
       "id": "h09",
       "titulo": "Repaso mezclado",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-giul4u@a15fc329"
     }
   ],
   "decisiones": [
@@ -72,5 +72,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T12:27:45.888Z"
+  "actualizado": "2026-12-11T12:29:15.848Z"
 }
