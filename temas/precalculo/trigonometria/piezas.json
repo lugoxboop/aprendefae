@@ -304,6 +304,31 @@
         "i4": "tan²θ + 1 = sec²θ → dos fichas; pitagórica",
         "i5": "cos θ · tan θ · csc θ = 1 → dos fichas; tan y recíproca"
       }
+    },
+    {
+      "id": "pc-tr-h11-saber-pro",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Problema tipo Saber Pro",
+      "concepto": "precalculo/elegir-trigonometria",
+      "subtema": "elegir",
+      "orden": 11,
+      "bases": [
+        "precalculo/despejar-formula",
+        "precalculo/potencias-y-raices"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h11-saber-pro.jsx",
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "k1": "60 km este + 80 km norte → Pitágoras → 100 km",
+        "k2": "mirador 30 m, depresión 20° → razón → ≈ 82,42 m",
+        "k3": "cable sube 12, anclado a 5 → inversa → ≈ 67,38°",
+        "k4": "escalera 6,5, base 2,5 → Pitágoras → 6 m",
+        "k5": "rampa 10 m a 8° → razón → ≈ 1,39 m"
+      }
     }
   ]
 }
