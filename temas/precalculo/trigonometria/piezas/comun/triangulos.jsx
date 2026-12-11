@@ -216,8 +216,8 @@ export function Triangulo({ alfa = 37, en = "A", tam = 220, espejo = false, rotu
     if (cuadrados) pts.push(sq[k][2], sq[k][3]);
   }
   const xs = pts.map((p) => p[0]), ys = pts.map((p) => p[1]);
-  const M = cuadrados ? 26 : 40;
-  const vb = [Math.min(...xs) - M, Math.min(...ys) - M, Math.max(...xs) - Math.min(...xs) + 2 * M, Math.max(...ys) - Math.min(...ys) + 2 * M];
+  const M = cuadrados ? 26 : 34, Mx = cuadrados ? 26 : 62;
+  const vb = [Math.min(...xs) - Mx, Math.min(...ys) - M, Math.max(...xs) - Math.min(...xs) + 2 * Mx, Math.max(...ys) - Math.min(...ys) + 2 * M];
   const k9 = 12;
   const recto = `M${C[0] - sx * k9} ${C[1]} V${C[1] - k9} H${C[0]}`;
   const vertTheta = en === "B" ? B : A;

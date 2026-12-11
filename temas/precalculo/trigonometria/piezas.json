@@ -73,6 +73,31 @@
         "h5": "catetos 1 y 1 → √2 ≈ 1,41",
         "h6": "hipotenusa 2,6, cateto 2,4 → 1"
       }
+    },
+    {
+      "id": "pc-tr-h03-lados",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Opuesto, adyacente, hipotenusa",
+      "concepto": "precalculo/razones-trigonometricas",
+      "subtema": "trigonometria",
+      "orden": 3,
+      "bases": [
+        "precalculo/razon"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h03-lados.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "l1": "θ abajo → tocar el opuesto",
+        "l2": "θ abajo → tocar el adyacente",
+        "l3": "θ abajo → tocar la hipotenusa",
+        "l4": "θ arriba → tocar el opuesto (E-R3)",
+        "l5": "θ arriba → tocar el adyacente (E-R3)",
+        "l6": "triángulo volteado, θ arriba → tocar el opuesto"
+      }
     }
   ]
 }
