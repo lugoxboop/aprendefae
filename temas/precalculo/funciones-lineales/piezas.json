@@ -392,6 +392,34 @@
         "t4": "cruce (12, 380)",
         "t5": "con más de 12 delegados conviene el tranvía"
       }
+    },
+    {
+      "id": "pc-fl-h14-saber-pro",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Problema tipo Saber Pro",
+      "concepto": "precalculo/elegir-funciones-lineales",
+      "subtema": "elegir",
+      "orden": 14,
+      "bases": [
+        "precalculo/evaluar-funcion",
+        "precalculo/ecuacion-recta",
+        "precalculo/sistema-sustitucion",
+        "precalculo/sistema-eliminacion",
+        "precalculo/recta-por-punto"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h14-saber-pro.jsx",
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "k1": "igualación: y = 3x + 50, y = 5x + 10 → (20, 110)",
+        "k3": "punto-pendiente: m = 4 y (3, 20) → y = 4x + 8",
+        "k2": "eliminación: 2x + 3y = 12, 4x − 3y = 6 → (3, 2)",
+        "k4": "evaluar: S(6) = 500 − 40 · 6 = 260",
+        "k5": "perpendicular a y = −3x + 1 por (3, 2) → y = x/3 + 1"
+      }
     }
   ]
 }
