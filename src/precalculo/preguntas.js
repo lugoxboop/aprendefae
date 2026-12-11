@@ -18,6 +18,7 @@ const OFICINA = "Llevas las cuentas de una oficina de cooperación (cifras inven
 const RUMOR = "Analizas cómo se difunde un rumor en un grupo de chat (cifras inventadas).";
 const TALLER_N = "Resuelves el taller de números reales de Precálculo.";
 const EJEMPLO = "Sigues un ejemplo resuelto del taller de Precálculo.";
+const CUMBRE = "Organizas la cumbre de la oficina de cooperación.";
 
 const o = (texto, bien, devolucion) => ({ texto, bien, devolucion });
 
@@ -264,6 +265,27 @@ export const PREGUNTAS = {
     pregunta: "¿Cómo queda 72 escrito con potencias?" },
   "n6-q7": { pieza: "pc-nre-a06-factores-primos", subtema: "precalculo/factores-primos", rol: TALLER_N, situacion: "Ya sin ejemplo: descompón el número en factores primos y junta en potencias los que se repiten.", datos: "150",
     pregunta: "¿Cuál es la descomposición de 150 en factores primos?" },
+  "n7-q1": { pieza: "pc-nre-a07-mcd-mcm", subtema: "precalculo/mcd-mcm", rol: CUMBRE, situacion: "Un panel de 18 cm por 24 cm se cubre con cuadros iguales, enteros, sin que sobre espacio. Antes de probar, predice.",
+    pregunta: "¿Cuánto mide el lado del cuadro más grande posible?",
+    opciones: [o("4 cm", false, "Prueba con 4: a lo ancho cabe justo (24 ÷ 4 = 6), pero a lo alto 18 ÷ 4 deja 2 cm."), o("6 cm", true, "Compruébalo con el control: 6 cabe justo en 18 y en 24."), o("8 cm", false, "Prueba con 8: 24 ÷ 8 = 3 justo, pero 18 ÷ 8 deja 2 cm.")] },
+  "n7-q2": { pieza: "pc-nre-a07-mcd-mcm", subtema: "precalculo/mcd-mcm", rol: CUMBRE, situacion: "El comité A se reúne cada 4 meses y el comité B, cada 6. Hoy se reunieron los dos.",
+    pregunta: "¿En cuántos meses vuelven a reunirse el mismo mes?",
+    opciones: [o("En 10 meses", false, "En el mes 10 no se reúne ninguno: 10 no es múltiplo de 4 ni de 6. Pasa los meses y mira."), o("En 12 meses", true, "Compruébalo: pasa los meses y mira dónde caen juntos."), o("En 24 meses", false, "En el mes 24 sí coinciden, pero antes ya coincidieron. Pasa los meses y mira.")] },
+  "n7-q3": { pieza: "pc-nre-a07-mcd-mcm", subtema: "precalculo/mcd-mcm", rol: CUMBRE, situacion: "Dos cintas, de 40 cm y 56 cm, se cortan en trozos iguales, lo más largos posible, sin que sobre cinta.",
+    pregunta: "¿Qué se calcula para hallar el largo de cada trozo?",
+    opciones: [o("El m. c. m. de 40 y 56", false, "El m. c. m. no baja de 56: un trozo así no sale de la cinta de 40. Partir en partes iguales, lo más grandes posible, es M. C. D."), o("El M. C. D. de 40 y 56", true, "Eso: el largo debe dividir a 40 y a 56, y ser el mayor. M. C. D.(40, 56) = 8 cm."), o("La resta 56 − 40", false, "56 − 40 = 16, y 16 no divide a 40: sobra cinta. El largo debe dividir a los dos: M. C. D.")] },
+  "n7-q4": { pieza: "pc-nre-a07-mcd-mcm", subtema: "precalculo/mcd-mcm", rol: CUMBRE, situacion: "Hacia la sede sale un bus cada 12 minutos y otro cada 18 minutos. Acaban de salir juntos.",
+    pregunta: "¿Qué se calcula para saber cuándo vuelven a salir juntos?",
+    opciones: [o("La resta 18 − 12", false, "En el minuto 6 no sale ningún bus. Salen juntos en un múltiplo de 12 y de 18: el menor es el m. c. m."), o("El M. C. D. de 12 y 18", false, "El M. C. D. es 6: en el minuto 6 no sale ningún bus. Dos ciclos que coinciden piden m. c. m."), o("El m. c. m. de 12 y 18", true, "Eso: el primer minuto que es múltiplo de 12 y de 18. m. c. m.(12, 18) = 36 minutos.")] },
+  "n7-q5": { pieza: "pc-nre-a07-mcd-mcm", subtema: "precalculo/mcd-mcm", rol: EJEMPLO, situacion: "Con 18 = 2 · 3² y 24 = 2³ · 3, el ejemplo escribió M. C. D. = 2 · 3, aunque 24 tiene 2³.",
+    pregunta: "¿Por qué el 2 va una sola vez?",
+    opciones: [o("Porque 18 tiene un solo 2: 2³ = 8 no divide a 18.", true, "Eso. Un divisor de 18 no puede tener más doses que 18. Por eso va el menor exponente."), o("Porque en el M. C. D. cada primo se escribe una sola vez.", false, "No siempre: M. C. D.(8, 24) = 8 = 2³. Va el menor exponente: aquí es 1 porque 18 tiene un solo 2."), o("Porque el 3 es primo y no puede ser exponente.", false, "Un exponente puede ser cualquier número. La razón es otra: 18 tiene un solo 2, y 2³ = 8 no lo divide.")] },
+  "n7-q6": { pieza: "pc-nre-a07-mcd-mcm", subtema: "precalculo/mcd-mcm", rol: EJEMPLO, situacion: "Ya está 20 = 2² · 5 y 30 = 2 · 3 · 5. Este paso es tuyo: primos comunes, cada uno con su menor exponente.",
+    pregunta: "¿Cuál es el M. C. D. de 20 y 30?" },
+  "n7-q7": { pieza: "pc-nre-a07-mcd-mcm", subtema: "precalculo/mcd-mcm", rol: TALLER_N, situacion: "Ya sin ejemplo: descompón los dos números en factores primos y toma los primos comunes, cada uno con su menor exponente.", datos: "28 \\quad \\text{y} \\quad 42",
+    pregunta: "¿Cuál es el M. C. D. de 28 y 42?" },
+  "n7-q8": { pieza: "pc-nre-a07-mcd-mcm", subtema: "precalculo/mcd-mcm", rol: TALLER_N, situacion: "Con los mismos 28 y 42: ahora todos los primos que aparecen, cada uno con su mayor exponente.",
+    pregunta: "¿Cuál es el m. c. m. de 28 y 42?" },
 };
 
 export const palabras = (s) => (s || "").replace(/[−+·=()]/g, " ").split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length;
