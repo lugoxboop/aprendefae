@@ -35,8 +35,8 @@
     {
       "id": "h06",
       "titulo": "¿Lo incluyo o no?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-vzceh3@94e8c41b"
     },
     {
       "id": "h07",
@@ -53,5 +53,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T16:25:14.645Z"
+  "actualizado": "2026-12-11T16:31:05.970Z"
 }
