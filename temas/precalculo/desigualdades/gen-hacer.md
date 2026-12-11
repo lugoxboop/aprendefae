@@ -41,7 +41,7 @@
 |---|---|---|---|---|---|
 | [x] | pc-de-h01-tres-formas | D1 | Tres formas, un conjunto | Arrastrar los extremos (● ○ ∞) y escribir el intervalo | fácil |
 | [x] | pc-de-h02-union-interseccion | D2 | ¿Unión o intersección? | Tocar los tramos del resultado en la recta y escribirlo | medio |
-| [ ] | pc-de-h03-se-voltea | D3–D4 | ¿Se voltea o no? | Tocar el signo tras cada operación; el espejo en 0 lo muestra | fácil |
+| [x] | pc-de-h03-se-voltea | D3–D4 | ¿Se voltea o no? | Tocar el signo tras cada operación; el espejo en 0 lo muestra | fácil |
 | [ ] | pc-de-h04-despeja | D5 | Despeja la desigualdad | Escribir el conjunto (revisor por conjunto) | medio |
 | [ ] | pc-de-h05-libreta-lineales | D4–D6 | La libreta de las desigualdades | Tocar la línea mala (E-D5, E-D6, E-D7) y corregir | medio |
 | [ ] | pc-de-h06-cuantos-delegados | D7 | ¿Cuántos delegados caben? | Elegir el signo de la frase, plantear y escribir el entero | medio |

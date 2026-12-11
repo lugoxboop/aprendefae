@@ -343,3 +343,30 @@ function diagnostico(dada, meta) {
   if (dada.length < meta.length) return "Falta un pedazo: la solución tiene más de un tramo.";
   return "Sobra un pedazo: la solución tiene menos tramos.";
 }
+
+/*
+ * Recta con dos marcas (lado izquierdo ● y lado derecho ■ de una desigualdad) que se
+ * mueven con cada operación. espejo: dibuja el espejo en 0 (x ↦ −x refleja la recta,
+ * plan §1: exacto). Las marcas viajan con transición CSS (Baseline).
+ */
+export function RectaEspejo({ izq, der, min = -12, max = 12, espejo = false, rotIzq = "izq.", rotDer = "der." }) {
+  const W = 340, M = 18, Y = 58, H = 96;
+  const X = (v) => M + ((Math.max(min, Math.min(max, v)) - min) / (max - min)) * (W - 2 * M);
+  const ticks = []; for (let v = min; v <= max; v++) ticks.push(v);
+  const marca = (v, forma, color, rot, arriba) => (
+    <g style={{ transform: `translateX(${X(v)}px)`, transition: "transform 700ms cubic-bezier(.3,.9,.4,1)" }}>
+      {forma === "c" ? <circle cx="0" cy={Y} r="9" fill={color} stroke="#0d1220" strokeWidth="2" /> : <rect x="-8.5" y={Y - 8.5} width="17" height="17" rx="2" fill={color} stroke="#0d1220" strokeWidth="2" />}
+      <text x="0" y={arriba ? Y - 34 : Y - 18} textAnchor="middle" fill={color} style={{ font: "700 13px Geist Mono, monospace" }}>{rot}</text>
+    </g>
+  );
+  return (
+    <svg viewBox={`0 0 ${W} ${H}`} style={{ display: "block", width: "100%", height: "auto" }} role="img" aria-label={`Recta: lado izquierdo en ${num(izq)}, lado derecho en ${num(der)}${espejo ? ", con el espejo en 0" : ""}`}>
+      {espejo && <g className="of-cae"><rect x={X(0) - 3} y="6" width="6" height={H - 18} rx="2" fill="#F592CF" opacity=".25" /><line x1={X(0)} x2={X(0)} y1="4" y2={H - 10} stroke="#F592CF" strokeWidth="2.5" strokeDasharray="5 4" /><text x={X(0) + 6} y="14" fill="#F592CF" style={{ font: "700 11px Geist Mono, monospace" }}>espejo</text></g>}
+      <line x1={M - 8} x2={W - M + 8} y1={Y} y2={Y} stroke="#8E94A0" strokeWidth="1.6" />
+      {ticks.map((v) => <line key={v} x1={X(v)} x2={X(v)} y1={Y - (v === 0 ? 7 : 3.5)} y2={Y + (v === 0 ? 7 : 3.5)} stroke="#8E94A0" strokeWidth={v === 0 ? 2 : 1} />)}
+      {ticks.filter((v) => v % 4 === 0).map((v) => <text key={"r" + v} x={X(v)} y={Y + 22} textAnchor="middle" fill="#B6BBC5" style={{ font: "500 12px Geist Mono, monospace" }}>{num(v)}</text>)}
+      {marca(izq, "c", T.sol, rotIzq, Math.abs(izq - der) < 2.5 && izq > der)}
+      {marca(der, "r", T.dos, rotDer, Math.abs(izq - der) < 2.5 && der >= izq)}
+    </svg>
+  );
+}
