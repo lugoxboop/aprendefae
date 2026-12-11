@@ -95,6 +95,32 @@
         "v4": "−x² + 4x + 1 → (2, 5)",
         "v5": "2x² + 6x − 1 → (−3/2, −11/2)"
       }
+    },
+    {
+      "id": "pc-fc-h04-libreta-vertice",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "La libreta del vértice",
+      "concepto": "precalculo/forma-canonica",
+      "subtema": "grafica-cuadratica",
+      "orden": 4,
+      "bases": [
+        "precalculo/completar-cuadrado",
+        "precalculo/evaluar-expresion",
+        "precalculo/operaciones-con-signos"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h04-libreta-vertice.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "p1": "x² − 6x + 1: h = −3 → 3 (E-C3)",
+        "p2": "2(x − 3)² + 1: h = −3 → 3 (E-C4)",
+        "p3": "−x² + 4x + 1: sin error, (2, 5)",
+        "p4": "x² + 4x + 3: −2² → k = −1",
+        "p5": "(x − 2)² + 3: vértice (2, −3) → k = 3 (E-C4)"
+      }
     }
   ]
 }
