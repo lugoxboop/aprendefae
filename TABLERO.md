@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-11T12:12:50.323Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-11T12:12:52.733Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -43,7 +43,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 - proporciones.videos (jane): Sin cupo de voz: ElevenLabs (plan creator) tiene 366 de 122 261 créditos libres (10-dic 18:09 UTC) y un video gasta ~950. El cupo se renueva el 26-dic 11:12 a. m. Bogotá. Se retoma entonces, o antes si Mateo amplía el plan.
 - trigonometria.videos (jane): Sin cupo de voz: ElevenLabs (plan creator) tiene 366 de 122 261 créditos libres (10-dic 18:09 UTC) y un video gasta ~950. El cupo se renueva el 26-dic 11:12 a. m. Bogotá. Se retoma entonces, o antes si Mateo amplía el plan.
 
-<details><summary>Decisiones tomadas por los agentes (65)</summary>
+<details><summary>Decisiones tomadas por los agentes (66)</summary>
 
 - **erwin** · orden: Precálculo no tiene sílabo del profesor: la lista de temas sale del canon de la casa (Stewart, Precálculo 7.ª ed., referencia que ya usa el piloto). Si Mateo sube el sílabo a la carpeta, Erwin ajusta la lista (solo agrega o reordena temas sin trabajo).
 - **erwin** · orden: Tema 1 (factorización) ya tiene plan y 19 Aprender de Noether en el PR #853 (src/precalculo/ y temas/precalculo/factorizacion/plan.md). Noether, en su primer turno, registra factorizacion.plan y factorizacion.aprender como hechas con --ref '#853' en vez de rehacerlas; Erwin migra esas piezas al formato de paquete en la integración.
@@ -92,6 +92,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 - **gen** · funciones-lineales.actividades: Gen: el par (x, y) se escribe con coma; por eso todos los sistemas tienen solución entera o fraccionaria. También acepta «x = 2, y = 1» y punto y coma.
 - **gen** · funciones-lineales.actividades: Gen: rama apilada sobre #916 (que lleva #911): fusionar #911 y #916 antes. Arreglo en el Elige del común de T7: tras dos fallos ya no se puede tocar otra opción (se anotaba dos veces).
 - **noether** · funciones-lineales.plan: Sistemas: sustitución, igualación y eliminación (Cramer no entra). Funciones: definición, notación, dominio y rango, gráfica y recta vertical (composición, inversa y transformaciones no entran). Distancia y punto medio no entran. PR #893.
+- **gen** · geometria.actividades: Hilo: la misma delegación de T7–T10 prepara la cumbre; el «termo» del plan es un frasco cilíndrico de café (es el ilustrado revisado que hay; también es cilindro y su etiqueta se desenrolla).
 - **noether** · geometria.plan: Solo las figuras del sílabo (conos y pirámides no entran); área de superficie solo de cilindro y esfera; la fórmula de la esfera se da con el porqué de Arquímedes, sin deducirla. PR #893.
 - **gen** · numeros-reales.actividades: Hilo: oficina de cooperación (Teo tesorero, estudiante analista financiero). Lo común es propio del tema (oficina.jsx, numeros.js), sin depender de #850. Paso 6 con ilustrados de Gemini ya revisados; recta, barras y árboles a mano (modelos exactos). Solo h10 con A-B-C-D. Conceptos precalculo/* esperan el mapa de bases de Erwin (#880). Rama claude/project-thread-wcbssw.
 - **gen** · numeros-reales.actividades: Para integrar: plan.md en #885 (fusionar antes de #889); conceptos precalculo/* esperan el mapa de bases (#880); h06 es candidata a caso del día y sala pero queda en false hasta escribirle su bloque preguntas; h12 pide repaso espaciado a los 2 y 7 días; revisor y teclado propios hasta #849.

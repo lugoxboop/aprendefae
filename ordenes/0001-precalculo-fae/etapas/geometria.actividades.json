@@ -57,7 +57,12 @@
       "ref": null
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-11T12:12:52.731Z",
+      "texto": "Hilo: la misma delegación de T7–T10 prepara la cumbre; el «termo» del plan es un frasco cilíndrico de café (es el ilustrado revisado que hay; también es cilindro y su etiqueta se desenrolla)."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T12:12:50.321Z"
+  "actualizado": "2026-12-11T12:12:52.731Z"
 }
