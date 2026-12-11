@@ -41,8 +41,8 @@
     {
       "id": "h07",
       "titulo": "El margen de error",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-vzceh3@e238cc05"
     },
     {
       "id": "h08",
@@ -53,5 +53,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T16:31:05.970Z"
+  "actualizado": "2026-12-11T16:34:30.560Z"
 }
