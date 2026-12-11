@@ -329,6 +329,36 @@
         "k4": "escalera 6,5, base 2,5 → Pitágoras → 6 m",
         "k5": "rampa 10 m a 8° → razón → ≈ 1,39 m"
       }
+    },
+    {
+      "id": "pc-tr-h12-repaso",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Repaso de la materia",
+      "concepto": "precalculo/elegir-trigonometria",
+      "subtema": "repaso",
+      "orden": 12,
+      "bases": [
+        "precalculo/porcentaje",
+        "precalculo/ecuacion-lineal",
+        "precalculo/leyes-exponentes",
+        "precalculo/completar-cuadrado"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h12-repaso.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "m1": "T12: sen θ = 2/10 = 0,2",
+        "m2": "T7: de 400 a 460 → 15 %",
+        "m3": "T6: 120n + 50 = 770 → 6",
+        "m4": "T12: 270° → 3π/2 rad",
+        "m5": "T10: h(t) = −5t² + 20t → máx 20 m",
+        "m6": "T11: círculo r = 1 → π m²",
+        "m7": "T1: 2⁵ · 2³ = 256",
+        "m8": "T12: 1,2 y 0,9 → diagonal 1,5 m"
+      }
     }
   ]
 }
