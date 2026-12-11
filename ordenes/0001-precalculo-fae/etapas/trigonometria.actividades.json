@@ -11,8 +11,8 @@
     {
       "id": "h02",
       "titulo": "¿Cuánto mide la hipotenusa?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-918u6o@1f202f8b"
     },
     {
       "id": "h03",
@@ -77,5 +77,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T14:13:55.353Z"
+  "actualizado": "2026-12-11T14:16:25.260Z"
 }
