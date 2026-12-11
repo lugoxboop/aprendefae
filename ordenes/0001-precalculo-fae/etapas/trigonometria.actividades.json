@@ -75,7 +75,12 @@
       "ref": "claude/project-thread-918u6o@37f44d28"
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-11T14:48:31.330Z",
+      "texto": "Mascota y plan §6: el triángulo y la circunferencia van en la lámina sin mascota; Teo/gato/conejo traen el encargo en la escena (regla maestra + plan)."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T14:36:19.766Z"
+  "actualizado": "2026-12-11T14:48:31.330Z"
 }

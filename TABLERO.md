@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-11T14:36:19.768Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-11T14:48:31.331Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -43,7 +43,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 - proporciones.videos (jane): Sin cupo de voz: ElevenLabs (plan creator) tiene 366 de 122 261 créditos libres (10-dic 18:09 UTC) y un video gasta ~950. El cupo se renueva el 26-dic 11:12 a. m. Bogotá. Se retoma entonces, o antes si Mateo amplía el plan.
 - trigonometria.videos (jane): Sin cupo de voz: ElevenLabs (plan creator) tiene 366 de 122 261 créditos libres (10-dic 18:09 UTC) y un video gasta ~950. El cupo se renueva el 26-dic 11:12 a. m. Bogotá. Se retoma entonces, o antes si Mateo amplía el plan.
 
-<details><summary>Decisiones tomadas por los agentes (68)</summary>
+<details><summary>Decisiones tomadas por los agentes (69)</summary>
 
 - **erwin** · orden: Precálculo no tiene sílabo del profesor: la lista de temas sale del canon de la casa (Stewart, Precálculo 7.ª ed., referencia que ya usa el piloto). Si Mateo sube el sílabo a la carpeta, Erwin ajusta la lista (solo agrega o reordena temas sin trabajo).
 - **erwin** · orden: Tema 1 (factorización) ya tiene plan y 19 Aprender de Noether en el PR #853 (src/precalculo/ y temas/precalculo/factorizacion/plan.md). Noether, en su primer turno, registra factorizacion.plan y factorizacion.aprender como hechas con --ref '#853' en vez de rehacerlas; Erwin migra esas piezas al formato de paquete en la integración.
@@ -112,6 +112,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 - **gen** · proporciones.actividades: Lo común no se copia (#909): los Hacer de T7 importan personajes, campo de número y ronda de temas/precalculo/ecuaciones/piezas/comun (PR #908); la rama sale de #908 y su PR apunta a ella. Erwin: subir ese común a la casa de matemáticas. Lo nuevo de T7 (cintas, tabla de razones, área fija) va en proporciones/piezas/comun/delegacion.jsx, sin cuento dentro.
 - **gen** · proporciones.actividades: Un Hacer por fila del plan §4 (12). A-B-C-D solo en h09. Los conceptos y bases nuevos del plan (precalculo/razon, proporcion, regla-de-tres-*, porcentaje, etc.) faltan en el mapa de bases: indexar solo avisa por eso (pedido en #880).
 - **noether** · proporciones.plan: Regla de tres compuesta, puntos porcentuales y porcentaje al revés (IVA) entran; variación con potencias no (el sílabo no la nombra). Inversa con rectángulo de área fija, no con tabla de razones.
+- **gen** · trigonometria.actividades: Mascota y plan §6: el triángulo y la circunferencia van en la lámina sin mascota; Teo/gato/conejo traen el encargo en la escena (regla maestra + plan).
 - **noether** · trigonometria.plan: Triángulo rectángulo + circunferencia unitaria; gráficas de seno/coseno y leyes de senos y cosenos no entran; identidades = pitagórica, tan = sen/cos y recíprocas; radianes sí entran. PR #893.
 
 </details>
