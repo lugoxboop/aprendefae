@@ -35,8 +35,8 @@
     {
       "id": "h06",
       "titulo": "¿Cuántos delegados caben?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-3br8ss@b0d24f20"
     },
     {
       "id": "h07",
@@ -77,5 +77,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T00:19:59.057Z"
+  "actualizado": "2026-12-11T00:21:25.370Z"
 }
