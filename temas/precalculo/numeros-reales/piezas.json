@@ -183,6 +183,23 @@
       "archivo": "piezas/n10-producto-fracciones.jsx"
     },
     {
+      "id": "pc-nre-a11-fracciones-combinadas",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Operaciones combinadas con fracciones",
+      "concepto": "precalculo/fracciones-combinadas",
+      "subtema": "fracciones-combinadas",
+      "orden": 11,
+      "bases": [
+        "precalculo/jerarquia-operaciones",
+        "precalculo/suma-fracciones",
+        "precalculo/producto-fracciones"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/n11-fracciones-combinadas.jsx"
+    },
+    {
       "id": "pc-num-h01-ordena-saldos",
       "tipo": "hacer",
       "formato": "componente",

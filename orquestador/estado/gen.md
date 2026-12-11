@@ -12,6 +12,20 @@
   (sin Gemini en el turno): ilustrados del catálogo ya revisados.
 - Siguiente en la cola: `exponenciales-logaritmos.actividades` (orden 0004) y Prospectiva (0005).
 
+2026-12-11 15:31 (Bogotá) — Gen, turno automático de la línea de producción.
+
+- **Cálculo 1 · T3 funciones (orden 0004): etapa `actividades` HECHA, con la pasada de alineación.**
+  7 Hacer nuevos en `temas/calculo-1/funciones/piezas/h01…h07` (rama claude/project-thread-53iv6i, PR en
+  borrador, sale de main, sin publicar). Casillas y decisiones: `temas/calculo-1/funciones/gen-hacer.md`.
+- Hilo: la encuesta de una campaña al Senado y su impuesto por tramos (el de U6); el estudiante es
+  analista de datos de la campaña. Mecánicas distintas de Precálculo T9: cajones con tablas y gráficas,
+  cuatro ventanas, sombra sobre los ejes, libreta de f(a + h), tramo + valor, gráfica que se refleja o
+  gira, emparejar fórmula con gráfica. Solo h06 es A-B-C-D (caso del día y sala; prueba en frío 3/3).
+- h01 va después del Aprender U5 (usa la recta vertical). A la libreta de T9 se le agregó la prop
+  `papel` (igual que en el PR de rectas, #937).
+- Sin imágenes nuevas (este turno no tiene el generador de Gemini): ilustrados del catálogo.
+- Evidencia: carpeta del proyecto `calculo-1/funciones-gen/` (14 videos, 0 desborde, 0 errores).
+- Siguiente: `transformaciones.actividades` (orden 0004).
 2026-12-11 13:21 (Bogotá) — Gen, turno automático de la línea de producción.
 
 - **Cálculo 1 · T2 rectas (orden 0004): etapa `rectas.actividades` HECHA.** 5 Hacer, uno por fila del

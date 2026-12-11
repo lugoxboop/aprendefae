@@ -222,3 +222,10 @@
 .pc .nr-area-borde { fill: none; stroke: var(--pc-ink); stroke-width: 2; }
 .pc .nr-n10-controles { display: grid; gap: 4px; }
 .pc .nr-sin-corte { white-space: nowrap; }
+
+/* ── N11 · el reparto entre sedes (la raya divide todo lo de arriba) ── */
+.pc .nr-sedes { max-width: 340px; margin-inline: auto; }
+.pc .nr-sede { fill: color-mix(in srgb, var(--pc-ink) 5%, var(--pc-bg)); stroke: var(--pc-borde); stroke-width: 1.5; }
+.pc .nr-sede-rot { fill: var(--pc-ink2); font-size: 11px; }
+.pc .nr-ficha-formula { display: block; text-align: center; margin: 8px 0; white-space: nowrap; }
+.pc .nr-pred-tope { scroll-margin-top: 12px; }
