@@ -210,6 +210,32 @@
         "g-x1": "corte (−1, 0) o (3, 0)",
         "g-x2": "el otro corte"
       }
+    },
+    {
+      "id": "pc-fc-h07-maximo-rango",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Máximo, mínimo y rango",
+      "concepto": "precalculo/maximo-minimo",
+      "subtema": "maximo-y-aplicaciones",
+      "orden": 7,
+      "bases": [
+        "precalculo/intervalos",
+        "precalculo/evaluar-expresion",
+        "precalculo/operaciones-con-signos"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h07-maximo-rango.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "m1": "(x − 1)² + 2: mínimo 2 (E-C6)",
+        "m2": "rango [2, ∞) (E-C7)",
+        "m3": "−x² + 6x: máximo 9 (E-C6)",
+        "m4": "rango (−∞, 9]",
+        "m5": "2x² − 8x + 5: mínimo −3"
+      }
     }
   ]
 }
