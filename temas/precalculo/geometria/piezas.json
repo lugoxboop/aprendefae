@@ -126,6 +126,30 @@
         "c5": "etiqueta del frasco → 100π ≈ 314,16 cm²",
         "c6": "frasco forrado con dos tapas → 150π ≈ 471,24 cm² (E-G5: 125π)"
       }
+    },
+    {
+      "id": "pc-ge-h05-que-formula",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Qué fórmula es?",
+      "concepto": "precalculo/esfera",
+      "subtema": "volumenes",
+      "orden": 5,
+      "bases": [
+        "precalculo/potencias-y-raices"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "archivo": "piezas/h05-que-formula.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "f1": "mantel de la mesa redonda → πr²",
+        "f2": "café que cabe en el frasco → πr²h (E-G4: 2πrh)",
+        "f3": "etiqueta del frasco → 2πrh",
+        "f4": "aire dentro del globo → 4/3 πr³",
+        "f5": "papel que forra el globo → 4πr²"
+      }
     }
   ]
 }
