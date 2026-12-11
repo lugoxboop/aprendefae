@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-11T16:18:34.741Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-11T16:18:37.177Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -188,7 +188,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 | 9. Escenarios | ✅ | ▶ | ▶ | ▶ | — | — |
 | 10. Del escenario apuesta a las estrategias | ✅ | ▶ | ▶ | ▶ | — | — |
 
-<details><summary>Decisiones tomadas por los agentes (11)</summary>
+<details><summary>Decisiones tomadas por los agentes (12)</summary>
 
 - **erwin** · orden: Mateo (10-dic, 6:25 p. m.): PAUSA. El material de la profe no está en el buzón (quedó en otra cuenta). No se construye nada sobre el temario provisional; se retoma cuando el material entre al buzón.
 - **erwin** · orden: 11-dic 00:07 UTC: apareció la carpeta de Prospectiva en el buzón, aún vacía. Se enlaza a esta orden (no orden nueva). Sigue en pausa hasta que tenga el material; entonces se ajustan los temas al material real y se reanuda.
@@ -197,6 +197,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 - **noether** · delphi.plan: Plan T8 en PR #933. Acero (2015) leído y extraído (delphi/plan.md §9): ya no queda material por leer en Prospectiva. Hallazgos como percepciones de 2014, sin evaluar si se cumplieron.
 - **noether** · escenarios.plan: Plan T9 en PR #933. Ejes de Schwartz y tipos de escenarios (posibles/probables/tendenciales/plausibles): paráfrasis de Noether. Multicriterio se enseña en T10.
 - **noether** · estado-del-arte.plan: Plan T4 en PR #931: definiciones de los cinco análisis y de megatendencia son paráfrasis de Noether (la presentación solo los nombra); cifras de Bitar (2014) con su año, sin actualizar.
+- **noether** · estrategias.plan: Plan T10 en PR #933. Objetivo/meta/acción y plan vigía como tablero de señales: paráfrasis de Noether. Todos los planes de Prospectiva listos.
 - **noether** · factores-de-cambio.plan: Plan T5 en PR #933 (rama claude/project-thread-g9obxo). IGO y nombres de cuadrantes: paráfrasis de Noether (Godet no lo trae). Godet extraído completo en plan-curso §6: T6–T10 no reabren el PDF.
 - **noether** · juego-de-actores.plan: Plan T7 en PR #933. Grados de poder = plano de actores de Godet; fases 4 y 6 de MACTOR en un solo simulador; actores de Altomira inventados.
 - **noether** · pensar-el-futuro.plan: Caso guía del curso: cooperativa cafetera inventada «Altomira» que piensa su 2035; Godet entra a T1 solo por cap. 1–2; videos PF7 y PF11 especificados para Jane (en pausa). Detalle en #928.

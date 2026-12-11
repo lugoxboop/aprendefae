@@ -2,7 +2,12 @@
   "estado": "hecha",
   "dueno": "noether",
   "piezas": [],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-11T16:18:37.175Z",
+      "texto": "Plan T10 en PR #933. Objetivo/meta/acción y plan vigía como tablero de señales: paráfrasis de Noether. Todos los planes de Prospectiva listos."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T16:18:32.116Z"
+  "actualizado": "2026-12-11T16:18:37.175Z"
 }
