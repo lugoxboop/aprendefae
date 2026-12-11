@@ -263,6 +263,65 @@
       "sala": false
     },
     {
+      "id": "c1-fun-h06-lee-grafica",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h06-lee-grafica.jsx",
+      "nombre": "Lee la gráfica",
+      "concepto": "calculo-1/creciente-decreciente",
+      "subtema": "leer",
+      "orden": 14,
+      "bases": [
+        "calculo-1/creciente-decreciente",
+        "calculo-1/simetria"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "e1": "A crece en (0, 6): el intervalo va en t, no en A",
+        "e2": "A decrece en (6, 10) aunque esté arriba del eje",
+        "e3": "g(t) = 50 − t² es par: espejo en el eje vertical",
+        "e4": "x³ + 1 no es par ni impar (E-U5)"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de datos de la campaña. La aprobación A sube de 30 % en la semana 0 a 48 % en la semana 6, y luego baja hasta la semana 10. ¿En qué intervalo de semanas crece A?",
+          "opciones": [
+            "(0, 6)",
+            "(30, 48)",
+            "(6, 10)",
+            "(0, 10)"
+          ],
+          "correcta": 0,
+          "retro": "El intervalo se da en la entrada, las semanas: de 0 a 6."
+        },
+        {
+          "consigna": "Eres analista de datos de la campaña. Con t = semanas desde el debate, la aprobación es g(t) = 50 − t². ¿Qué simetría tiene g?",
+          "opciones": [
+            "Par: g(−t) = g(t)",
+            "Impar: g(−t) = −g(t)",
+            "Ninguna simetría",
+            "Espejo en el eje t"
+          ],
+          "correcta": 0,
+          "retro": "g(−2) = g(2) = 46: la gráfica se refleja en el eje vertical."
+        },
+        {
+          "consigna": "Eres analista de datos de la campaña. El pasante dice que f(x) = x³ + 1 es impar porque tiene x³. ¿Qué simetría tiene f?",
+          "opciones": [
+            "Ninguna: f(−1) ≠ ±f(1)",
+            "Impar, por el x³",
+            "Par: f(−x) = f(x)",
+            "Impar: pasa por el origen"
+          ],
+          "correcta": 0,
+          "retro": "f(−1) = 0, f(1) = 2 y −f(1) = −2: ni par ni impar."
+        }
+      ]
+    },
+    {
       "id": "c1-fun-a09-catalogo",
       "tipo": "aprender",
       "formato": "componente",

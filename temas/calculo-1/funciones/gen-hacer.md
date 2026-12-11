@@ -43,7 +43,7 @@
 | [x] | c1-fun-h03-dominio-rango | U3 | Dominio y rango | Escribir el intervalo; la sombra lo pinta sobre el eje | medio |
 | [x] | c1-fun-h04-libreta | U4 | La libreta de f(a + h) | Tocar la línea mala (E-U1) y corregir | medio |
 | [x] | c1-fun-h05-impuesto | U6 | ¿Cuánto impuesto pagas? | Ubicar el tramo y escribir T(i) | medio |
-| [ ] | c1-fun-h06-lee-grafica | U7, U8 | Lee la gráfica | A-B-C-D (la única) con la gráfica animada | medio |
+| [x] | c1-fun-h06-lee-grafica | U7, U8 | Lee la gráfica | A-B-C-D (la única) con la gráfica animada | medio |
 | [ ] | c1-fun-h07-que-funcion | U9 | ¿Qué función es? | Unir cada fórmula con su gráfica | fácil |
 
 ## Pasada de alineación con los Aprender (funciones.alinear)
