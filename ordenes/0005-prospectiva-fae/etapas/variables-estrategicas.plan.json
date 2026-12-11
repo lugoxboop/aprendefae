@@ -2,7 +2,12 @@
   "estado": "hecha",
   "dueno": "noether",
   "piezas": [],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-11T16:14:42.575Z",
+      "texto": "Plan T6 en PR #933. Variables estratégicas = zonas de entrada y enlace, retos y direccionadores: paráfrasis de Noether (la fuente solo los nombra). Potencias del MICMAC como conteo de caminos, sin álgebra."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T16:14:40.042Z"
+  "actualizado": "2026-12-11T16:14:42.575Z"
 }
