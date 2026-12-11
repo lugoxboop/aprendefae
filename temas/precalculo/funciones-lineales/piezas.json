@@ -340,6 +340,32 @@
         "s5": "eliminación multiplicando: 3x + 2y = 7, x − 4y = −7 → (1, 2)",
         "s6": "x + y = 3, 2x + 2y = 8 → ninguna solución"
       }
+    },
+    {
+      "id": "pc-fl-h12-libreta-sistemas",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "La libreta de los sistemas",
+      "concepto": "precalculo/sistema-eliminacion",
+      "subtema": "sistemas-y-rectas",
+      "orden": 12,
+      "bases": [
+        "precalculo/sistema-2x2",
+        "precalculo/sistema-sustitucion"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h12-libreta-sistemas.jsx",
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "p1": "sustituir en la misma ecuación (E-L10) → (1, 2)",
+        "p2": "multiplicar un solo término (E-L11) → (2, 1)",
+        "p3": "responder solo x (E-L12) → (4, 3)",
+        "p4": "sustitución bien hecha, sin error",
+        "p5": "sumar en vez de restar → (2, 3)",
+        "p6": "0 = −5 leído como error de cuentas → 0 soluciones"
+      }
     }
   ]
 }
