@@ -127,6 +127,30 @@
       "sala": false
     },
     {
+      "id": "c1-fun-h04-libreta",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h04-libreta.jsx",
+      "nombre": "La libreta de f(a + h)",
+      "concepto": "calculo-1/notacion-funcional",
+      "subtema": "leer",
+      "orden": 7,
+      "bases": [
+        "calculo-1/notacion-funcional"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "p1": "R(3 + 1) con R = t²: 16, no R(3) + 1 (E-U1)",
+        "p2": "A(2 + 5) con A = 30 + 3t: sin error",
+        "p3": "R(2 + 3): 25, no 2² + 3²",
+        "p4": "f(5) − f(2) con f = 2x + 1: f(2) es la salida de 2",
+        "p5": "A(4 + 2) − A(4) = 6 (E-U1; base de la derivada)"
+      }
+    },
+    {
       "id": "c1-fun-a05-recta-vertical",
       "tipo": "aprender",
       "formato": "componente",
