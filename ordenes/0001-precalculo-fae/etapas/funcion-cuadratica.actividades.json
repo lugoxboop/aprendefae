@@ -77,8 +77,12 @@
     {
       "fecha": "2026-12-11T04:11:12.834Z",
       "texto": "A-B-C-D solo en h05 «¿Cuántos cortes?» (1 de 11), con caso del día y sala. Las mascotas van en la escena; en las gráficas no (plan §6)."
+    },
+    {
+      "fecha": "2026-12-11T04:11:15.116Z",
+      "texto": "Los 10 conceptos nuevos del plan (precalculo/funcion-cuadratica … elegir-cuadratica) aún no están en src/bases/mapa.js: indexar avisa hasta que Erwin los agregue (#880)."
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T04:11:12.834Z"
+  "actualizado": "2026-12-11T04:11:15.116Z"
 }
