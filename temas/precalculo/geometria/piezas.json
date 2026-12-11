@@ -149,7 +149,39 @@
         "f3": "etiqueta del frasco → 2πrh",
         "f4": "aire dentro del globo → 4/3 πr³",
         "f5": "papel que forra el globo → 4πr²"
-      }
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres coordinador de logística de la cumbre. Hay que comprar el café que cabe en un frasco cilíndrico de radio r y altura h. ¿Qué fórmula da lo que cabe?",
+          "opciones": [
+            "π · r² · h",
+            "2 · π · r · h",
+            "π · r²"
+          ],
+          "correcta": 0,
+          "retro": "Lo que cabe es volumen: la base πr² apilada h veces."
+        },
+        {
+          "consigna": "Eres coordinador de logística de la cumbre. Hay que forrar con papel todo un globo terráqueo (una esfera) de radio r. ¿Qué fórmula da el papel?",
+          "opciones": [
+            "4 · π · r²",
+            "4/3 · π · r³",
+            "π · r²"
+          ],
+          "correcta": 0,
+          "retro": "El papel cubre la superficie de la esfera: 4πr², en cm²."
+        },
+        {
+          "consigna": "Eres coordinador de logística de la cumbre. Hay que comprar cinta para el borde de una mesa redonda de radio r. ¿Qué fórmula da los metros de cinta?",
+          "opciones": [
+            "2 · π · r",
+            "π · r²",
+            "4 · π · r²"
+          ],
+          "correcta": 0,
+          "retro": "La cinta va por el borde: la longitud de la circunferencia, 2πr."
+        }
+      ]
     },
     {
       "id": "pc-ge-h06-si-se-duplica",
