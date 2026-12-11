@@ -230,6 +230,30 @@
         "r2": "tabla 4 que sube 0,6 → sen⁻¹ → 8,63°: no cumple",
         "a3": "a 15 m, elevación 30° → 8,66 m: la cuerda de 9 m alcanza"
       }
+    },
+    {
+      "id": "pc-tr-h08-noria",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "La noria y los signos",
+      "concepto": "precalculo/circunferencia-unitaria",
+      "subtema": "trigonometria",
+      "orden": 8,
+      "bases": [
+        "precalculo/operaciones-con-signos"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h08-noria.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "n1": "arrastrar a 60° → (+, +)",
+        "n2": "arrastrar a 150° → (−, +)",
+        "n3": "arrastrar a 210° → (−, −)",
+        "n4": "arrastrar a 300° → (+, −)",
+        "n5": "tocar los cuadrantes con sen θ < 0 → III y IV"
+      }
     }
   ]
 }

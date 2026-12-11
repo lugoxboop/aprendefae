@@ -1,5 +1,5 @@
 /*
- * pc-tr-h07 · ¿CUMPLE LA RAMPA? (Gen) — R6 aplicaciones. Difícil, 50 FP (por etapas: 3).
+ * pc-tr-h07 · ¿CUMPLE LA RAMPA? (Gen) — R6 aplicaciones. Difícil, 50 FP.
  *
  * Ingenio: la sede de la cumbre tiene una norma (inventada, y se dice): ninguna rampa puede
  * pasar de 6° de inclinación. Teo trae dos rampas y, al final, el asta de las banderas. Cada
