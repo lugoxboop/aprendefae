@@ -191,6 +191,32 @@
       "sala": false
     },
     {
+      "id": "c1-tra-h04-orden",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h04-orden.jsx",
+      "nombre": "El orden de los pasos",
+      "concepto": "calculo-1/combinar-transformaciones",
+      "subtema": "combinar",
+      "orden": 10,
+      "bases": [
+        "calculo-1/desplazamiento-vertical",
+        "calculo-1/desplazamiento-horizontal",
+        "calculo-1/reflexiones",
+        "calculo-1/alargamiento-vertical"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "o1": "3√x − 2: × 3 antes de − 2",
+        "o2": "−√x + 1: espejo antes de + 1",
+        "o3": "2√(x + 3) − 1, con tarjeta trampa «3 a la derecha» (E-X1)",
+        "o4": "−2√(x − 1) + 4: cuatro pasos y tarjeta trampa"
+      }
+    },
+    {
       "id": "c1-tra-a07-composicion",
       "tipo": "aprender",
       "formato": "componente",

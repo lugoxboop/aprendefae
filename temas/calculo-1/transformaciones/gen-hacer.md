@@ -35,7 +35,7 @@
 | [x] | c1-tra-h01-mueve-curva | X1, X2 | Mueve la curva | Arrastrar el arranque; la curva lo sigue en vivo | fácil |
 | [x] | c1-tra-h02-boceto | X2 (E-X1) | El boceto del pasante | Juzgar el dibujo y corregirlo arrastrando | medio |
 | [x] | c1-tra-h03-escribe-formula | X3–X5 | Escribe la fórmula | Escribir la fórmula de la gráfica (teclado) | medio |
-| [ ] | c1-tra-h04-orden | X6 | El orden de los pasos | Ordenar los pasos y ver la curva aplicarlos | medio |
+| [x] | c1-tra-h04-orden | X6 | El orden de los pasos | Ordenar los pasos y ver la curva aplicarlos | medio |
 | [ ] | c1-tra-h05-cadena | X7 | Máquinas en cadena | Escribir f(g(2)) y (f ∘ g)(x) | medio |
 | [ ] | c1-tra-h06-que-paso | Repaso | ¿Qué le pasó a la curva? | A-B-C-D (la única) con los puntos viajando | difícil |
 
