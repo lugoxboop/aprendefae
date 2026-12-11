@@ -23,8 +23,8 @@
     {
       "id": "h04",
       "titulo": "¿Cuántas cajas caben?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-giul4u@3a55b25f"
     },
     {
       "id": "h05",
@@ -72,5 +72,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T12:16:43.422Z"
+  "actualizado": "2026-12-11T12:18:58.245Z"
 }
