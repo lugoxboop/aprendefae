@@ -74,6 +74,31 @@
       }
     },
     {
+      "id": "c1-tra-h02-boceto",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h02-boceto.jsx",
+      "nombre": "El boceto del pasante",
+      "concepto": "calculo-1/desplazamiento-horizontal",
+      "subtema": "mover",
+      "orden": 4,
+      "bases": [
+        "calculo-1/desplazamiento-vertical",
+        "calculo-1/desplazamiento-horizontal"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "b1": "√(x − 2) dibujada a la izquierda (E-X1): juzgar y corregir",
+        "b2": "√x + 3 bien dibujada",
+        "b3": "√(x + 4) dibujada a la derecha (E-X1)",
+        "b4": "R(t) = A(t − 3) dibujada hacia abajo (adentro leído como vertical)",
+        "b5": "√(x + 1) − 2 bien dibujada"
+      }
+    },
+    {
       "id": "c1-tra-a03-reflexiones",
       "tipo": "aprender",
       "formato": "componente",
