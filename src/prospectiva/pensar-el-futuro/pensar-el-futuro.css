@@ -1,0 +1,29 @@
+/* Prospectiva · T1 Pensar el futuro (Noether). Sobre precalculo.css: mismos tokens y clases. */
+.pc .pf-col { display: grid; gap: 12px; }
+.pc .pf-cierre { display: grid; gap: 10px; }
+.pc .pf-abanico { margin: 0; display: grid; gap: 4px; }
+.pc .pf-abanico svg { width: 100%; height: auto; max-height: 240px; display: block; background: var(--pc-s1); border: 1px solid var(--pc-borde); border-radius: 12px; }
+.pc .pf-eje { stroke: var(--pc-ink2); stroke-width: 1; opacity: .6; }
+.pc .pf-hoy { stroke: var(--pc-ink2); stroke-width: 1; stroke-dasharray: 3 4; opacity: .6; }
+.pc .pf-rot { fill: var(--pc-ink2); font: 500 11px var(--pc-sans); }
+.pc .pf-pasado { fill: none; stroke: var(--pc-ink); stroke-width: 2.5; stroke-linecap: round; }
+.pc .pf-rama { fill: none; stroke: var(--t-lin); stroke-width: 2.5; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 0; opacity: .75; }
+.pc .pf-rama-g[data-tuya] .pf-rama { stroke: var(--t-cte); stroke-width: 4; opacity: 1; }
+.pc .pf-nodo { fill: var(--pc-s2); stroke: var(--t-lin); stroke-width: 2; }
+.pc .pf-rama-g[data-tuya] .pf-nodo { stroke: var(--t-cte); }
+.pc .pf-letra { fill: var(--pc-ink); font: 700 11px var(--pc-sans); }
+.pc .pf-tuya { stroke: var(--t-cte); stroke-width: 3; stroke-dasharray: 6 5; fill: none; }
+.pc .pf-punta { fill: var(--t-cte); }
+.pc .pf-ramas { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.pc .pf-ramas li { display: grid; grid-template-columns: 26px 1fr; gap: 8px; align-items: center; font-size: 15px; padding: 6px 10px; border: 1px solid var(--pc-borde); border-radius: 8px; }
+.pc .pf-ramas li b { display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; border: 2px solid var(--t-lin); font-size: 12px; }
+.pc .pf-ramas li[data-tuya] { border-color: var(--t-cte); }
+.pc .pf-ramas li[data-tuya] b { border-color: var(--t-cte); }
+.pc .pf-col .pc-opcion[aria-pressed="true"]:not([data-bien]) { border-color: var(--t-cte); background: var(--pc-s2); }
+.pc .pf-frase { display: grid; gap: 6px; }
+@media (prefers-reduced-motion: no-preference) {
+  .pc .pf-rama { stroke-dashoffset: 1; animation: pf-trazo 700ms ease-out forwards; }
+  .pc .pf-nodo, .pc .pf-letra { opacity: 0; animation: pf-aparece 250ms ease-out forwards; }
+}
+@keyframes pf-trazo { to { stroke-dashoffset: 0; } }
+@keyframes pf-aparece { to { opacity: 1; } }
