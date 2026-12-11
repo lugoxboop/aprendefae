@@ -221,3 +221,4 @@
 .pc .nr-area { max-width: 340px; margin-inline: auto; }
 .pc .nr-area-borde { fill: none; stroke: var(--pc-ink); stroke-width: 2; }
 .pc .nr-n10-controles { display: grid; gap: 4px; }
+.pc .nr-sin-corte { white-space: nowrap; }

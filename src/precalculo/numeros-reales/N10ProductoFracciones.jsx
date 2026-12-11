@@ -179,8 +179,8 @@ function P4Caben({ listo }) {
       {predijo && (
         <AlaVista>
           <div className="pc-pizarra nr-escena nr-barras">
-            <p className="nr-barra-rot"><span><span className="nr-leyenda-1" aria-hidden="true" />Lo que queda, <M t={`${T(3, 5)} = ${T(6, 10)}`} /></span></p>
-            <Tira n={3} d={5} sub={2} recta={false} alto={28} rotulo="3/5 del fondo partido en décimos: 6 pedazos de 1/10" />
+            <p className="nr-barra-rot"><span><span className="nr-leyenda-1" aria-hidden="true" />Sin usar, <M t={`${T(3, 5)} = ${T(6, 10)}`} /></span></p>
+            <Tira n={3} d={5} sub={2} recta={false} alto={28} rotulo="3/5 del fondo de viajes partido en décimos: 6 pedazos de 1/10" />
             <p className="nr-barra-rot"><span>Cada viaje, <M t={T(1, 10)} />: caben <strong>6</strong></span></p>
           </div>
           <Banda tipo="bien">Dividir es contar cuántas veces cabe: 3/5 ÷ 1/10 = 6. Da más que 3/5 porque cada viaje es pequeño. Es lo mismo que 3/5 · 10: en 1 entero caben 10.</Banda>
@@ -276,7 +276,7 @@ function P7Solo({ listo }) {
       {vio && (
         <AlaVista>
           <Ficha titulo="Multiplicación y división de fracciones"
-            definicion={<>Para multiplicar, arriba por arriba y abajo por abajo: <M t="\\tfrac{a}{b} \\cdot \\tfrac{c}{d} = \\tfrac{a \\cdot c}{b \\cdot d}" />. Para dividir, se multiplica por el recíproco de la que divide: <M t="\\tfrac{a}{b} \\div \\tfrac{c}{d} = \\tfrac{a}{b} \\cdot \\tfrac{d}{c}" />, con <M t="c \\neq 0" />. Al final, se simplifica.</>}
+            definicion={<>Para multiplicar, arriba por arriba y abajo por abajo: <span className="nr-sin-corte"><M t={"\\tfrac{a}{b} \\cdot \\tfrac{c}{d} = \\tfrac{a \\cdot c}{b \\cdot d}"} /></span>. Para dividir, se multiplica por el recíproco de la que divide: <span className="nr-sin-corte"><M t={"\\tfrac{a}{b} \\div \\tfrac{c}{d} = \\tfrac{a}{b} \\cdot \\tfrac{d}{c}"} /></span>, con <M t={"c \\neq 0"} />. Al final, se simplifica.</>}
             ejemplos={[
               { tex: `${Tf(2, 3)} \\cdot ${Tf(4, 5)} = ${Tf(8, 15)}`, nota: "2/3 de 4/5: 8 de 15 cuadritos." },
               { tex: `${Tf(3, 5)} \\div ${Tf(1, 10)} = ${Tf(3, 5)} \\cdot 10 = 6`, nota: "Caben 6 viajes de 1/10." },
