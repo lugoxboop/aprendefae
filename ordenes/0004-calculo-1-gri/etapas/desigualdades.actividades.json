@@ -23,8 +23,8 @@
     {
       "id": "h04",
       "titulo": "Entre dos topes",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-vzceh3@bcdbb170"
     },
     {
       "id": "h05",
@@ -53,5 +53,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T16:18:21.379Z"
+  "actualizado": "2026-12-11T16:22:41.922Z"
 }
