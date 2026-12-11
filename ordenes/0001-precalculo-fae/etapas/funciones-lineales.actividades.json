@@ -101,8 +101,12 @@
     {
       "fecha": "2026-12-11T03:01:54.738Z",
       "texto": "Gen: común nuevo sin cuento en temas/precalculo/funciones-lineales/piezas/comun/ (rectas.jsx: Sumadora, Pizarra, PreguntaRecta, PreguntaPar; libreta.jsx: LibretaFL). Usa el plano y el revisor de rectas de Cálculo 1; Cálculo 1 puede importarlo para rectas/funciones.actividades."
+    },
+    {
+      "fecha": "2026-12-11T03:01:57.093Z",
+      "texto": "Gen: A-B-C-D solo en h09 (1 de 15); h09 va al caso del día y a la sala con 3 preguntas."
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T03:01:54.738Z"
+  "actualizado": "2026-12-11T03:01:57.093Z"
 }
