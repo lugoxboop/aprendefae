@@ -73,8 +73,12 @@
     {
       "fecha": "2026-12-11T04:11:10.524Z",
       "texto": "Rama de Gen para T10 sale de la de T9 (#918, que lleva #916 y #911): importa su común. Fusionar #911 → #916 → #918 → T10."
+    },
+    {
+      "fecha": "2026-12-11T04:11:12.834Z",
+      "texto": "A-B-C-D solo en h05 «¿Cuántos cortes?» (1 de 11), con caso del día y sala. Las mascotas van en la escena; en las gráficas no (plan §6)."
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T04:11:10.524Z"
+  "actualizado": "2026-12-11T04:11:12.834Z"
 }
