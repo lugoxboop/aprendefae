@@ -1,3 +1,11 @@
+2026-12-11 07:16 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Prospectiva (FAE) · orden 0005-prospectiva-fae · PR #928, sin publicar
+- Material de la profesora leído una vez y extraído a `temas/prospectiva/plan-curso.md` (modelo de Mojica, tabla de herramientas, a qué tema va cada lectura). Pendientes de extraer con su plan: tendencias de América Latina (T4) y Delphi (T8).
+- Planes listos y marcados: **T1 Pensar el futuro** (PF1–PF11), **T2 Estrategia y prospectiva** (ES1–ES10), **T3 El modelo voluntarista** (MV1–MV6). Etapas «aprender» abiertas con sus casillas. Jane y Gen pueden arrancar T1–T3.
+- Siguiente turno: plan de T4 estado del arte (lectura de tendencias); luego Aprender PF1. Precálculo sigue en N10 (orden 0001).
+
+---
 2026-12-10 23:33 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
 
 ## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · PR #924 apilado sobre #920 (N8), sin publicar
