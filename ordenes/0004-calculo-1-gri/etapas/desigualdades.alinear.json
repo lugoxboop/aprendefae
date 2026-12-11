@@ -9,7 +9,12 @@
       "ref": "#935"
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-11T16:39:56.532Z",
+      "texto": "Pasada corta: los Hacer usan los términos de los Aprender de Noether (voltea, puntos críticos, tabla de signos, numerador/denominador, distancia, personería). Cifras de los Hacer distintas a propósito (no repetir los ejemplos resueltos). Sin cambios de texto."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T16:39:54.095Z"
+  "actualizado": "2026-12-11T16:39:56.532Z"
 }
