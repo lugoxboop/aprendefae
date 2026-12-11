@@ -23,8 +23,8 @@
     {
       "id": "h04",
       "titulo": "La libreta de las rectas",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-eqec33@feabfa52"
     },
     {
       "id": "h05",
@@ -35,5 +35,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T18:16:30.581Z"
+  "actualizado": "2026-12-11T18:19:01.777Z"
 }
