@@ -69,7 +69,12 @@
       "ref": null
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-11T04:11:10.524Z",
+      "texto": "Rama de Gen para T10 sale de la de T9 (#918, que lleva #916 y #911): importa su común. Fusionar #911 → #916 → #918 → T10."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T04:11:04.296Z"
+  "actualizado": "2026-12-11T04:11:10.524Z"
 }
