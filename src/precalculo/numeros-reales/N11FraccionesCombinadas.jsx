@@ -199,7 +199,7 @@ const PASOS_5_6 = [
       { expresion: "4/7", mensaje: "Sumaste arriba y abajo. Multiplica: 1 · 3 arriba y 3 · 4 abajo." },
       { expresion: "4/9", mensaje: "Multiplicaste en cruz: 1 · 4 y 3 · 3. Es arriba por arriba y abajo por abajo." },
     ], "Bien: 1 · 3 = 3 y 3 · 4 = 12; 3/12 entre 3 da 1/4.", "No da. Arriba por arriba y abajo por abajo, y simplifica.") },
-    porque: "3/12 entre 3 es 1/4. Ahora la resta, que pide el mismo denominador: m. c. m.⁠(6, 4) = 12." },
+    porque: "3/12 entre 3 es 1/4. Ahora la resta, que pide el mismo denominador: m. c. m.⁠(6, 4) = 12." },
   { lectura: "10 doceavos menos 3 doceavos",
     partes: [t("a2", `${T(10, 12)} - ${T(3, 12)}`, { marca: 1, desde: "p", hacia: "r" })],
     porque: "5/6 = 10/12 y 1/4 = 3/12: el mismo valor, en partes del mismo tamaño." },
