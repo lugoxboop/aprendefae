@@ -73,6 +73,32 @@
         "e4": "D(p) = p/4000 − 2, D(200 000) = 48",
         "e5": "f(x) = 2x + 5, f(a + 1) = 2a + 7 (E-L3)"
       }
+    },
+    {
+      "id": "pc-fl-h03-que-entradas",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Qué entradas se pueden echar?",
+      "concepto": "precalculo/dominio-rango",
+      "subtema": "funciones",
+      "orden": 3,
+      "bases": [
+        "precalculo/funcion",
+        "precalculo/intervalos",
+        "precalculo/irracionales"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h03-que-entradas.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "d1": "f(x) = 3x + 1 → (−∞, ∞)",
+        "d2": "g(x) = 1/(x − 2) → (−∞, 2) ∪ (2, ∞) (E-L4)",
+        "d3": "h(x) = √(x − 3) → [3, ∞)",
+        "d4": "T(t) = 18 + 0,5t con 0 ≤ t ≤ 12 → [0, 12]",
+        "d5": "k(x) = √(6 − 2x) → (−∞, 3]"
+      }
     }
   ]
 }
