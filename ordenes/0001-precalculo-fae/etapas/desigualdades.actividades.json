@@ -5,8 +5,8 @@
     {
       "id": "h01",
       "titulo": "Tres formas, un conjunto",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-3br8ss@ad69dbb1"
     },
     {
       "id": "h02",
@@ -77,5 +77,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T00:07:11.637Z"
+  "actualizado": "2026-12-11T00:12:13.892Z"
 }
