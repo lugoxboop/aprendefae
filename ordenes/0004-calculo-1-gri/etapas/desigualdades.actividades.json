@@ -17,8 +17,8 @@
     {
       "id": "h03",
       "titulo": "La libreta del escrutinio",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-vzceh3@c6e1e8de"
     },
     {
       "id": "h04",
@@ -53,5 +53,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T16:15:46.189Z"
+  "actualizado": "2026-12-11T16:18:21.379Z"
 }
