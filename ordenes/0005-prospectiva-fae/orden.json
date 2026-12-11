@@ -45,13 +45,17 @@
     {
       "fecha": "2026-12-10T23:26:01.788Z",
       "texto": "Mateo (10-dic, 6:25 p. m.): PAUSA. El material de la profe no está en el buzón (quedó en otra cuenta). No se construye nada sobre el temario provisional; se retoma cuando el material entre al buzón."
+    },
+    {
+      "fecha": "2026-12-11T00:08:04.552Z",
+      "texto": "11-dic 00:07 UTC: apareció la carpeta de Prospectiva en el buzón, aún vacía. Se enlaza a esta orden (no orden nueva). Sigue en pausa hasta que tenga el material; entonces se ajustan los temas al material real y se reanuda."
     }
   ],
   "origen": {
-    "tipo": "canon",
-    "carpeta": null,
-    "titulo": null,
-    "url": null
+    "tipo": "drive",
+    "carpeta": "1AD0IYZWkCTBR1QvPDFkDj6XLV9wM4Scs",
+    "titulo": "Prospectiva Facultad de administración de empresas",
+    "url": "https://drive.google.com/drive/folders/1AD0IYZWkCTBR1QvPDFkDj6XLV9wM4Scs"
   },
   "paralela": false,
   "pausa": [
