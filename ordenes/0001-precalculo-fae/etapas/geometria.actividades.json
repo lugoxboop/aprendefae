@@ -65,8 +65,12 @@
     {
       "fecha": "2026-12-11T12:12:55.057Z",
       "texto": "Respuestas con π: se acepta 25π o el decimal con π ≈ 3,14 (tolerancia 0,6 %); π = 3 se rechaza con retro propia. Toda medida lleva su unidad tocada; número bien y unidad mal cuenta como error."
+    },
+    {
+      "fecha": "2026-12-11T12:12:57.394Z",
+      "texto": "Rama sale de la de T10 (#922): fusionar #911 → #916 → #918 → #922 → la de T11."
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T12:12:55.057Z"
+  "actualizado": "2026-12-11T12:12:57.394Z"
 }
