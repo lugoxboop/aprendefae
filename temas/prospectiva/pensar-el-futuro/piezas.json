@@ -2,15 +2,23 @@
   "materia": "prospectiva",
   "tema": "pensar-el-futuro",
   "estado": "preparacion",
-  "nota": "Borrador: los nodos prospectiva/* aún no existen en src/bases/mapa.js (pedido a Erwin). Cuando existan, estas filas pasan a piezas.json.",
   "subtemas": [
-    { "id": "prospectiva-y-futuro", "nombre": "Prospectiva y futuro (Godet)" },
-    { "id": "largo-plazo", "nombre": "Pensamiento de largo plazo (Barnett)" },
-    { "id": "pensamiento-sistemico", "nombre": "Pensamiento sistémico (Liévano)" }
+    {
+      "id": "prospectiva-y-futuro",
+      "nombre": "Prospectiva y futuro (Godet)"
+    },
+    {
+      "id": "largo-plazo",
+      "nombre": "Pensamiento de largo plazo (Barnett)"
+    },
+    {
+      "id": "pensamiento-sistemico",
+      "nombre": "Pensamiento sistémico (Liévano)"
+    }
   ],
   "piezas": [
     {
-      "id": "pr-pfu-a01-prospectiva",
+      "id": "pro-pfu-a01-prospectiva",
       "tipo": "aprender",
       "formato": "componente",
       "nombre": "Prospectiva no es predicción",

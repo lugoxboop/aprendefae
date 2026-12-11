@@ -9,7 +9,7 @@ const { chromium } = require('playwright');
   const errs = [];
   p.on('console', m => { if (m.type() === 'error') errs.push(m.text()); });
   p.on('pageerror', e => errs.push(String(e)));
-  await p.goto('http://localhost:5199/piloto-prospectiva/#pr-pfu-a01-prospectiva'); await p.waitForTimeout(1500);
+  await p.goto('http://localhost:5199/piloto-prospectiva/#pro-pfu-a01-prospectiva'); await p.waitForTimeout(1500);
   let k = 0; const s = async (n) => { const o = await p.evaluate(() => document.documentElement.scrollWidth > innerWidth); if (o) errs.push(`desborde en ${n}`); await p.screenshot({ path: `/tmp/pf1/${w}-${String(k++).padStart(2,'0')}-${n}.png`, fullPage: true }); await p.screenshot({ path: `/tmp/pf1/${w}-${String(k-1).padStart(2,'0')}-${n}-ventana.png` }); };
   const sig = async () => { await p.getByRole('button', { name: 'Siguiente', exact: true }).click(); await p.waitForTimeout(800); };
   const boton = async (n, t = 700) => { await p.getByRole('button', { name: n, exact: typeof n === 'string' }).first().click(); await p.waitForTimeout(t); };

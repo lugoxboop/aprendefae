@@ -5,7 +5,7 @@ import FichaTexto from "../comun/FichaTexto.jsx";
 import "./pensar-el-futuro.css";
 
 /*
- * PF1 · Prospectiva ≠ predicción   concepto: prospectiva/prospectiva   id: pr-pfu-a01-prospectiva
+ * PF1 · Prospectiva ≠ predicción   concepto: prospectiva/prospectiva   id: pro-pfu-a01-prospectiva
  * Plan: temas/prospectiva/pensar-el-futuro/plan.md (PF1). Subtema: prospectiva-y-futuro.
  * Lo que confunde: creer que la prospectiva pronostica «lo que va a pasar» (un número, una fecha).
  * Formato: PREDICE Y REVELA (problema antes de la explicación): el estudiante responde a la
@@ -28,7 +28,7 @@ import "./pensar-el-futuro.css";
  */
 
 export const PF1 = {
-  id: "pr-pfu-a01-prospectiva",
+  id: "pro-pfu-a01-prospectiva",
   titulo: "Prospectiva no es predicción",
   etiqueta: "prospectiva/prospectiva",
 };
