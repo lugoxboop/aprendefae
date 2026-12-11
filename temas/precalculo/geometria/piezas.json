@@ -231,6 +231,35 @@
         "q4": "papel del globo r 15 cm → área 900π ≈ 2.827,43 cm²",
         "q5": "barril r 0,3 m, h 1 m → volumen 90π ≈ 282,74 L"
       }
+    },
+    {
+      "id": "pc-ge-h09-repaso-mezclado",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Repaso mezclado T7, T9–T11",
+      "concepto": "precalculo/elegir-geometria",
+      "subtema": "repaso",
+      "orden": 9,
+      "bases": [
+        "precalculo/porcentaje",
+        "precalculo/conversion-area-volumen",
+        "precalculo/evaluar-expresion",
+        "precalculo/completar-cuadrado"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h09-repaso-mezclado.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "r1": "mesa d 4 → 4π ≈ 12,57 m² (E-G2)",
+        "r2": "800 mil con 15 % de descuento → 680",
+        "r3": "50 fijos + 30 por m² → y = 30x + 50",
+        "r4": "cubo de 3 dm → 27 L",
+        "r5": "A(x) = x(10 − x) → máximo 25 m²",
+        "r6": "0,3 m² → 3.000 cm²",
+        "r7": "radio × 3 → aire × 27 (E-G6)"
+      }
     }
   ]
 }

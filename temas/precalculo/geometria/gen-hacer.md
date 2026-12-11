@@ -47,4 +47,4 @@
 | [x] | pc-ge-h06-si-se-duplica | G7 | Si se duplica el radio | Predecir el factor y verlo crecer en cubitos | medio |
 | [x] | pc-ge-h07-cuantos-litros | G8 | ¿Cuántos litros caben? | Escribir con conversión, paso a paso | difícil |
 | [x] | pc-ge-h08-saber-pro | G9 | Problema tipo Saber Pro | Elegir la magnitud y escribir la medida | difícil |
-| [ ] | pc-ge-h09-repaso-mezclado | T7, T9–T11 | Repaso mezclado | Escribir, tipos mezclados | medio |
+| [x] | pc-ge-h09-repaso-mezclado | T7, T9–T11 | Repaso mezclado | Escribir, tipos mezclados | medio |
