@@ -1,0 +1,53 @@
+{
+  "materia": "precalculo",
+  "tema": "desigualdades",
+  "estado": "preparacion",
+  "subtemas": [
+    {
+      "id": "intervalos",
+      "nombre": "Intervalos"
+    },
+    {
+      "id": "desigualdades-lineales",
+      "nombre": "Desigualdades lineales"
+    },
+    {
+      "id": "desigualdades-cuadraticas",
+      "nombre": "Desigualdades cuadráticas"
+    },
+    {
+      "id": "elegir",
+      "nombre": "Elegir el camino"
+    },
+    {
+      "id": "repaso",
+      "nombre": "Repaso mezclado"
+    }
+  ],
+  "piezas": [
+    {
+      "id": "pc-de-h01-tres-formas",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Tres formas, un conjunto",
+      "concepto": "precalculo/intervalos",
+      "subtema": "intervalos",
+      "orden": 1,
+      "bases": [
+        "precalculo/enteros",
+        "precalculo/conjuntos-numericos"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h01-tres-formas.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "r1": "18 ≤ t ≤ 24 (temperatura del salón) → [18, 24]",
+        "r2": "5 < m ≤ 12 (duración del discurso) → (5, 12]",
+        "r3": "v ≥ 12 (votos para aprobar) → [12, ∞)",
+        "r4": "t < −2 (alerta de hielo) → (−∞, −2)"
+      }
+    }
+  ]
+}
