@@ -37,6 +37,29 @@
       "sala": false
     },
     {
+      "id": "c1-des-h01-umbral",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h01-umbral.jsx",
+      "nombre": "El umbral en la recta",
+      "concepto": "calculo-1/intervalos",
+      "subtema": "intervalos",
+      "orden": 2,
+      "bases": [
+        "fundamentos/leer-grafica"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "r1": "al menos 3 % de los votos → [3, 100]",
+        "r2": "18 años o más → [18, ∞) (E-D6)",
+        "r3": "desde las 8:00, a las 16:00 ya cerró → [8, 16)",
+        "r4": "saldo menor que −2 millones → (−∞, −2)"
+      }
+    },
+    {
       "id": "c1-des-a02-desigualdad-lineal",
       "tipo": "aprender",
       "formato": "componente",
@@ -44,7 +67,7 @@
       "nombre": "Desigualdad lineal: el tope de gastos",
       "concepto": "calculo-1/desigualdad-lineal",
       "subtema": "lineales",
-      "orden": 2,
+      "orden": 3,
       "bases": [
         "fundamentos/ecuacion",
         "calculo-1/intervalos"
@@ -60,7 +83,7 @@
       "nombre": "El signo se voltea con un negativo",
       "concepto": "calculo-1/desigualdad-signo",
       "subtema": "lineales",
-      "orden": 3,
+      "orden": 4,
       "bases": [
         "calculo-1/desigualdad-lineal"
       ],
@@ -75,7 +98,7 @@
       "nombre": "Desigualdad doble: entre dos topes",
       "concepto": "calculo-1/desigualdad-doble",
       "subtema": "lineales",
-      "orden": 4,
+      "orden": 7,
       "bases": [
         "calculo-1/desigualdad-lineal",
         "calculo-1/desigualdad-signo"
@@ -91,7 +114,7 @@
       "nombre": "Desigualdad polinomial: la tabla de signos",
       "concepto": "calculo-1/desigualdad-polinomial",
       "subtema": "no-lineales",
-      "orden": 5,
+      "orden": 9,
       "bases": [
         "calculo-1/intervalos",
         "precalculo/factorizar"
@@ -107,7 +130,7 @@
       "nombre": "Desigualdad racional: el denominador manda",
       "concepto": "calculo-1/desigualdad-racional",
       "subtema": "no-lineales",
-      "orden": 6,
+      "orden": 11,
       "bases": [
         "calculo-1/desigualdad-polinomial"
       ],
@@ -122,7 +145,7 @@
       "nombre": "Valor absoluto: una distancia",
       "concepto": "calculo-1/valor-absoluto",
       "subtema": "valor-absoluto",
-      "orden": 7,
+      "orden": 13,
       "bases": [
         "calculo-1/intervalos"
       ],
@@ -137,7 +160,7 @@
       "nombre": "Valor absoluto: cerca y lejos",
       "concepto": "calculo-1/desigualdad-valor-absoluto",
       "subtema": "valor-absoluto",
-      "orden": 8,
+      "orden": 14,
       "bases": [
         "calculo-1/desigualdad-doble",
         "calculo-1/valor-absoluto"
@@ -153,7 +176,7 @@
       "nombre": "¿Qué hago primero? Estrategia",
       "concepto": "calculo-1/desigualdades",
       "subtema": "no-lineales",
-      "orden": 9,
+      "orden": 16,
       "bases": [
         "calculo-1/desigualdad-lineal",
         "calculo-1/desigualdad-polinomial",
