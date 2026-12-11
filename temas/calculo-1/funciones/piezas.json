@@ -48,6 +48,30 @@
       "sala": false
     },
     {
+      "id": "c1-fun-h02-tabla-grafica",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h02-tabla-grafica.jsx",
+      "nombre": "De la tabla a la gráfica",
+      "concepto": "calculo-1/representaciones",
+      "subtema": "idea",
+      "orden": 3,
+      "bases": [
+        "calculo-1/funcion",
+        "calculo-1/representaciones"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "s1": "tabla → gráfica: ubicar 3 puntos (sin invertir (t, V))",
+        "s2": "frase → gráfica: «4 abajo y recupera 2 por semana», con negativos",
+        "s3": "fórmula V(t) = t² − 2 → gráfica",
+        "s4": "gráfica → tabla: V(3) = 4 (E-U3: leer la salida en el eje horizontal)"
+      }
+    },
+    {
       "id": "c1-fun-a03-dominio-rango",
       "tipo": "aprender",
       "formato": "componente",

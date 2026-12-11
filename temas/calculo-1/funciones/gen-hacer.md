@@ -39,7 +39,7 @@
 | | Id | Idea | Nombre | Mecánica | Dific. |
 |---|---|---|---|---|---|
 | [x] | c1-fun-h01-es-funcion | U1, U5 | ¿Es función? | Mandar tablas y gráficas a su cajón; la vertical lo prueba | fácil |
-| [ ] | c1-fun-h02-tabla-grafica | U2 | De la tabla a la gráfica | Arrastrar los puntos desde la tabla y desde la frase; leer la gráfica | fácil |
+| [x] | c1-fun-h02-tabla-grafica | U2 | De la tabla a la gráfica | Arrastrar los puntos desde la tabla y desde la frase; leer la gráfica | fácil |
 | [ ] | c1-fun-h03-dominio-rango | U3 | Dominio y rango | Escribir el intervalo; la sombra lo pinta sobre el eje | medio |
 | [ ] | c1-fun-h04-libreta | U4 | La libreta de f(a + h) | Tocar la línea mala (E-U1) y corregir | medio |
 | [ ] | c1-fun-h05-impuesto | U6 | ¿Cuánto impuesto pagas? | Ubicar el tramo y escribir T(i) | medio |
