@@ -148,6 +148,32 @@
       "sala": false
     },
     {
+      "id": "c1-rec-h03-clasifica",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h03-clasifica.jsx",
+      "nombre": "¿Paralelas, perpendiculares o ninguna?",
+      "concepto": "calculo-1/paralelas-perpendiculares",
+      "subtema": "ecuacion-recta",
+      "orden": 8,
+      "bases": [
+        "calculo-1/recta-pendiente-interseccion"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "c1": "y = 2x + 1 y y = 2x − 3 → paralelas",
+        "c2": "y = 2x y y = −x/2 + 3 → perpendiculares",
+        "c3": "y = 2x + 1 y y = −2x + 1 → ninguna (E-R3)",
+        "c4": "y = 3x − 1 y 2y = 6x + 4 → paralelas (despejar)",
+        "c5": "y = x/2 + 2 y y = 2x − 1 → ninguna (recíproca sin signo)",
+        "c6": "x = 2 y y = −1 → perpendiculares",
+        "c7": "y = −2x/3 + 1 y y = 3x/2 − 2 → perpendiculares"
+      }
+    },
+    {
       "id": "c1-rec-a06-modelo-lineal",
       "tipo": "aprender",
       "formato": "componente",
