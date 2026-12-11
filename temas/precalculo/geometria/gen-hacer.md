@@ -42,7 +42,7 @@
 | [x] | pc-ge-h01-area-o-perimetro | G1 | ¿Área o perímetro? | Seis encargos a dos bandejas; la figura se llena de cuadritos o se recorre el borde; cierra con predice y revela (mismo borde, distinta área) | fácil |
 | [x] | pc-ge-h02-calcula-area | G2–G3 | Calcula el área | Escribir la medida con su unidad; el paralelogramo se recorta y se vuelve rectángulo | medio |
 | [x] | pc-ge-h03-libreta-areas | G2–G3 | La libreta de las áreas | Tocar la línea mala (E-G1, E-G2, E-G3) y corregir | medio |
-| [ ] | pc-ge-h04-cuantas-cajas | G4–G5 | ¿Cuántas cajas caben? | Microdesafíos: capa, capas, volumen; el frasco y su etiqueta | medio |
+| [x] | pc-ge-h04-cuantas-cajas | G4–G5 | ¿Cuántas cajas caben? | Microdesafíos: capa, capas, volumen; el frasco y su etiqueta | medio |
 | [ ] | pc-ge-h05-que-formula | G5–G6 | ¿Qué fórmula es? | A-B-C-D con el objeto animado (la única) | fácil |
 | [ ] | pc-ge-h06-si-se-duplica | G7 | Si se duplica el radio | Predecir el factor y verlo crecer en cubitos | medio |
 | [ ] | pc-ge-h07-cuantos-litros | G8 | ¿Cuántos litros caben? | Escribir con conversión, paso a paso | difícil |

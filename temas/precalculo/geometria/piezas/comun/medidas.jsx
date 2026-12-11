@@ -269,34 +269,40 @@ export function Caja3D({ l, a, h, capas = h, soloBase = false, ancho = 300, alto
 }
 
 /*
- * Cilindro de radio r y altura h (en las unidades dadas). desenrolla: la etiqueta sale
- * hacia la derecha como un rectángulo de base 2πr y altura h. llenar: 0..1 del volumen
- * pintado en violeta (los círculos apilados). capas: rayas de los círculos apilados.
+ * Cilindro de radio r y altura h (en las unidades dadas). conEtiqueta: deja espacio debajo
+ * para la etiqueta desenrollada, A ESCALA (base 2πr, altura h); desenrolla: la etiqueta
+ * sale de izquierda a derecha. llenar: 0..1 del volumen pintado en violeta; capas: rayas
+ * de los círculos apilados.
  */
-export function Cilindro({ r, h, unidad = "cm", desenrolla = false, llenar = 0, capas = 0, ancho = 300, alto = 190 }) {
-  const escala = Math.min(70 / r, (alto - 50) / h, 95 / r);
+export function Cilindro({ r, h, unidad = "cm", conEtiqueta = false, desenrolla = false, llenar = 0, capas = 0, ancho = 300, alto = 190 }) {
+  const escala = conEtiqueta ? Math.min(270 / (2 * PI * r), 70 / h, 95 / r) : Math.min(70 / r, (alto - 50) / h, 95 / r);
   const R = r * escala, H = h * escala, e = R * 0.32;
-  const cx = desenrolla ? 20 + R : ancho / 2, yT = (alto - H) / 2 + 4, yB = yT + H;
+  const cx = ancho / 2, yT = conEtiqueta ? e + 22 : (alto - H) / 2 + 4, yB = yT + H;
+  const yE = yB + e + 18, anchoEt = 2 * PI * R, xE = (ancho - anchoEt) / 2;
+  const altoT = conEtiqueta ? yE + H + 34 : alto;
   const lleno = H * llenar;
   const rayas = []; for (let q = 1; q < capas; q++) rayas.push(yB - (H * q) / capas);
-  const anchoEt = Math.min(2 * PI * R, ancho - (cx + R) - 18);
   return (
-    <svg viewBox={`0 0 ${ancho} ${alto}`} aria-hidden="true">
+    <svg viewBox={`0 0 ${ancho} ${altoT}`} aria-hidden="true">
       <path d={`M${cx - R},${yT} V${yB} A${R},${e} 0 0 0 ${cx + R},${yB} V${yT}`} fill="#fff" stroke={GH.tinta} strokeWidth={2} />
-      {llenar > 0 && <path d={`M${cx - R},${yB - lleno} V${yB} A${R},${e} 0 0 0 ${cx + R},${yB} V${yB - lleno} A${R},${e} 0 0 1 ${cx - R},${yB - lleno}`} fill={GH.cuadFondo} stroke={GH.cuad} strokeWidth={1.5} style={{ transition: "all 900ms" }} />}
+      {conEtiqueta && <path d={`M${cx - R},${yT} V${yB} A${R},${e} 0 0 0 ${cx + R},${yB} V${yT} A${R},${e} 0 0 1 ${cx - R},${yT}`} fill={desenrolla ? "#fff" : "rgba(185,164,255,.4)"} stroke={GH.tinta} strokeWidth={2} style={{ transition: "fill 700ms" }} />}
+      {llenar > 0 && <path d={`M${cx - R},${yB - lleno} V${yB} A${R},${e} 0 0 0 ${cx + R},${yB} V${yB - lleno} A${R},${e} 0 0 1 ${cx - R},${yB - lleno}`} fill={GH.cuadFondo} stroke={GH.cuad} strokeWidth={1.5} />}
       {rayas.map((y, n) => <path key={n} d={`M${cx - R},${y} A${R},${e} 0 0 0 ${cx + R},${y}`} fill="none" stroke={GH.cuad} strokeWidth={1.2} className="gm-capa" style={{ animationDelay: `${n * 120}ms` }} />)}
       <ellipse cx={cx} cy={yT} rx={R} ry={e} fill="#eef1fb" stroke={GH.tinta} strokeWidth={2} />
       <line x1={cx} y1={yT} x2={cx + R} y2={yT} stroke={GH.lin} strokeWidth={3} />
       <circle cx={cx} cy={yT} r={3} fill={GH.tinta} />
-      <Rotulo x={cx + R / 2} y={yT - e - 9} color={GH.lin}>{`r = ${fmt(r)}`}</Rotulo>
+      <Rotulo x={cx + R + 6} y={yT - 2} color={GH.lin} ancla="start" tam={13}>{`r = ${fmt(r)} ${unidad}`}</Rotulo>
       <line x1={cx - R - 10} y1={yT} x2={cx - R - 10} y2={yB} stroke={GH.h} strokeWidth={2} strokeDasharray="5 4" />
-      <Rotulo x={cx - R - 14} y={(yT + yB) / 2} color={GH.h} ancla="end">{`h = ${fmt(h)}`}</Rotulo>
-      <Rotulo x={cx} y={yB + e + 12} color={GH.tenue} tam={12}>{unidad}</Rotulo>
-      <g className="gm-desenrolla" style={{ transform: desenrolla ? "scaleX(1)" : "scaleX(0)", opacity: desenrolla ? 1 : 0 }}>
-        <rect x={cx + R + 12} y={yT} width={anchoEt} height={H} fill="rgba(185,164,255,.4)" stroke={GH.cuad} strokeWidth={2} />
-        <Rotulo x={cx + R + 12 + anchoEt / 2} y={yB + 13} color={GH.lin} tam={13}>{`2πr = ${fmt(2 * r)}π`}</Rotulo>
-        <Rotulo x={cx + R + 12 + anchoEt / 2} y={(yT + yB) / 2} color={GH.cuad} tam={13}>etiqueta</Rotulo>
-      </g>
+      <Rotulo x={cx - R - 14} y={(yT + yB) / 2} color={GH.h} ancla="end" tam={13}>{`h = ${fmt(h)} ${unidad}`}</Rotulo>
+      {conEtiqueta && (
+        <g className="gm-desenrolla" style={{ transform: desenrolla ? "scaleX(1)" : "scaleX(0.02)", opacity: desenrolla ? 1 : 0 }}>
+          <rect x={xE} y={yE} width={anchoEt} height={H} fill="rgba(185,164,255,.4)" stroke={GH.cuad} strokeWidth={2} />
+          <line x1={xE} y1={yE + H + 9} x2={xE + anchoEt} y2={yE + H + 9} stroke={GH.lin} strokeWidth={2.5} />
+          <Rotulo x={xE + anchoEt / 2} y={yE + H + 23} color={GH.lin} tam={13}>{`2πr = ${fmt(2 * r)}π ${unidad}`}</Rotulo>
+          <Rotulo x={xE + anchoEt / 2} y={yE + H / 2} color={GH.cuad} tam={13}>etiqueta desenrollada</Rotulo>
+          <line x1={xE - 7} y1={yE} x2={xE - 7} y2={yE + H} stroke={GH.h} strokeWidth={2} strokeDasharray="5 4" />
+        </g>
+      )}
     </svg>
   );
 }

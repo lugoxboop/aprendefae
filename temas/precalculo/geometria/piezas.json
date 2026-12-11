@@ -99,6 +99,33 @@
         "p4": "mantel r 2 = 4π: sin error",
         "p5": "reja 10 × 4 con 10 · 4 → 28 m (área por perímetro)"
       }
+    },
+    {
+      "id": "pc-ge-h04-cuantas-cajas",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Cuántas cajas caben?",
+      "concepto": "precalculo/paralelepipedo",
+      "subtema": "volumenes",
+      "orden": 4,
+      "bases": [
+        "precalculo/potencias-y-raices",
+        "precalculo/conversion-area-volumen",
+        "precalculo/irracionales"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h04-cuantas-cajas.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "c1": "caja 4 × 3 × 2 cajitas: primera capa → 12",
+        "c2": "caja 4 × 3 × 2: total → 24 (52 es la superficie)",
+        "c3": "bodega 5 × 4 × 3 m → 60 m³ (94 m² es la superficie)",
+        "c4": "frasco r 5, h 10 → 250π ≈ 785,4 cm³ (E-G4: 100π)",
+        "c5": "etiqueta del frasco → 100π ≈ 314,16 cm²",
+        "c6": "frasco forrado con dos tapas → 150π ≈ 471,24 cm² (E-G5: 125π)"
+      }
     }
   ]
 }
