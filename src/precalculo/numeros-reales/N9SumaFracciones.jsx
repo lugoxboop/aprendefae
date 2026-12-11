@@ -33,6 +33,7 @@ import "./numeros-reales.css";
  */
 
 const T = (n, d) => `\\dfrac{\\htmlClass{t-lin}{${n}}}{\\htmlClass{t-cte}{${d}}}`;
+const Tf = (n, d) => `\\tfrac{\\htmlClass{t-lin}{${n}}}{\\htmlClass{t-cte}{${d}}}`;
 const X = (n, d, k) => `\\dfrac{\\htmlClass{t-lin}{${n}} \\cdot \\htmlClass{t-fac}{${k}}}{\\htmlClass{t-cte}{${d}} \\cdot \\htmlClass{t-fac}{${k}}}`;
 const suave = () => window.matchMedia?.("(prefers-reduced-motion: no-preference)").matches;
 
@@ -43,7 +44,7 @@ function Barras({ filas }) {
       {filas.map((f, i) => (
         <div key={i}>
           <p className="nr-barra-rot"><span>{f.color && <span className={f.color === 2 ? "nr-leyenda-2" : "nr-leyenda-1"} aria-hidden="true" />}{f.etq}</span>{f.tex && <M t={f.tex} />}</p>
-          <Tira n={f.n} d={f.d} sub={f.sub ?? 1} extra={f.extra ?? 0} quitar={f.quitar ?? 0} recta={false} alto={f.alto ?? 28} rotulo={f.rotulo ?? `${f.etq}: ${f.n}/${f.d}`} />
+          <Tira n={f.n} d={f.d} sub={f.sub ?? 1} extra={f.extra ?? 0} quitar={f.quitar ?? 0} recta={Boolean(f.recta)} alto={f.alto ?? 28} rotulo={f.rotulo ?? `${f.etq}: ${f.n}/${f.d}`} />
         </div>
       ))}
     </div>
@@ -63,7 +64,7 @@ function P1Pasante({ listo }) {
         <AlaVista>
           <Barras filas={[
             { etq: "Salud", color: 1, n: 1, d: 3, tex: `${T(1, 3)} \\approx 0{,}33` },
-            { etq: "Educación", color: 1, n: 1, d: 4, tex: `${T(1, 4)} = 0{,}25` },
+            { etq: "Educación", color: 2, n: 0, d: 4, extra: 1, tex: `${T(1, 4)} = 0{,}25` },
             { etq: "La suma del compañero", color: 1, n: 2, d: 7, tex: `${T(2, 7)} \\approx 0{,}29`, rotulo: "La suma del compañero, 2/7: más corta que 1/3 sola" },
           ]} />
           <Banda tipo="bien">Juntar salud y educación debe dar más que salud sola, y 2/7 es menos que 1/3. Tercios y cuartos son partes de distinto tamaño: no se cuentan juntas.</Banda>
@@ -99,24 +100,23 @@ function P2Regla({ listo }) {
   return (
     <>
       <Enunciado q={q2} datos={false} />
-      <p className="pc-texto-2 nr-chips" aria-live="polite">
-        <span data-ok={vio.tres ? "1" : undefined}>{vio.tres ? "✓" : "○"} 1/3 cae justo</span>
-        <span data-ok={vio.cuatro ? "1" : undefined}>{vio.cuatro ? "✓" : "○"} 1/4 cae justo</span>
-        <span data-ok={vio.dos ? "1" : undefined}>{vio.dos ? "✓" : "○"} Los dos a la vez</span>
-      </p>
       <div className="pc-pizarra nr-escena nr-barras">
-        <p className="nr-barra-rot"><span><span className="nr-leyenda-1" aria-hidden="true" />Salud</span><M t={T(1, 3)} /></p>
-        <Tira n={1} d={3} recta={false} alto={26} rotulo="Salud: 1/3 del fondo" />
-        <p className="nr-barra-rot"><span><span className="nr-leyenda-2" aria-hidden="true" />Educación</span><M t={T(1, 4)} /></p>
-        <Tira n={0} d={4} extra={1} recta={false} alto={26} rotulo="Educación: 1/4 del fondo" />
+        <p className="nr-barra-rot"><span><span className="nr-leyenda-1" aria-hidden="true" />Salud, <M t={T(1, 3)} /></span><span><span className="nr-leyenda-2" aria-hidden="true" />Educación, <M t={T(1, 4)} /></span></p>
+        <Tira n={1} d={3} recta={false} alto={20} rotulo="Salud: 1/3 del fondo" />
+        <Tira n={0} d={4} extra={1} recta={false} alto={20} rotulo="Educación: 1/4 del fondo" />
         <p className="nr-barra-rot"><span>La regla, en <strong className="t-cte">{k}</strong> partes iguales</span></p>
         <Tira n={0} d={k} recta={false} alto={20} rotulo={`Una regla partida en ${k} partes iguales`} />
-        <div aria-live="polite">{linea(1, 3)}{linea(1, 4)}</div>
       </div>
       {!hecho && <div ref={ctl} className="nr-hojas">
         <Stepper etiqueta={<>Partes de la regla (<span className="t-cte">denominador</span>)</>} nombre="las partes de la regla" valor={k} min={1} max={12}
           onCambio={(v) => { mover(v); setCambios((c) => c + 1); }} />
       </div>}
+      <div aria-live="polite">{linea(1, 3)}{linea(1, 4)}</div>
+      <p className="pc-texto-2 nr-chips">
+        <span data-ok={vio.tres ? "1" : undefined}>{vio.tres ? "✓" : "○"} 1/3 cae justo</span>
+        <span data-ok={vio.cuatro ? "1" : undefined}>{vio.cuatro ? "✓" : "○"} 1/4 cae justo</span>
+        <span data-ok={vio.dos ? "1" : undefined}>{vio.dos ? "✓" : "○"} Los dos a la vez</span>
+      </p>
       {hecho && (
         <AlaVista>
           <Barras filas={[
@@ -140,12 +140,19 @@ const op = (k, o) => ({ k, op: o });
 function ConBarras({ pasos, onFin, titulo }) {
   const [e, setE] = useState({ i: 0, hueco: false });
   const paso = e.hueco ? pasos[e.i - 1] : pasos[e.i];
+  /* El campo del paso que te toca no se queda bajo la barra fija (lección de N2): se trae a la vista. */
+  const caja = useRef(null);
+  useEffect(() => {
+    if (!e.hueco) return undefined;
+    const t = setTimeout(() => caja.current?.querySelector(".pc-teclas, .pc-campo-fila")?.scrollIntoView({ block: "nearest", behavior: suave() ? "smooth" : "auto" }), 250);
+    return () => clearTimeout(t);
+  }, [e.hueco, e.i]);
   return (
-    <>
+    <div ref={caja} className="nr-n9-pasos">
       {titulo && <p className="pc-contexto">{titulo}</p>}
       <Barras filas={paso.barras} />
       <PasoAPaso pasos={pasos} onEstado={setE} onFin={onFin} />
-    </>
+    </div>
   );
 }
 
@@ -160,13 +167,10 @@ const PASOS_5_6 = [
     partes: [t("a2", X(5, 6, 2), { desde: "a" }), op("m", "+"), t("b2", X(1, 4, 3), { desde: "b" })],
     porque: "Cada sexto se parte en 2 y cada cuarto en 3: arriba y abajo por el mismo número, como en las fracciones equivalentes. Todo queda en doceavos.",
     pregunta: Q("n9-q4") },
-  { barras: [B_5_6(2, T(10, 12)), B_1_4(3, T(3, 12))], lectura: "10 doceavos más 3 doceavos",
-    partes: [t("a3", T(10, 12), { desde: "a2" }), op("m", "+"), t("b3", T(3, 12), { desde: "b2" })],
-    porque: "5 · 2 = 10 y 1 · 3 = 3. Ahora las dos fracciones están en doceavos." },
-  { barras: [{ etq: "La suma", n: 10, d: 12, extra: 3, tex: T(13, 12), rotulo: "La suma: 13 doceavos, un entero y un doceavo" }],
+  { barras: [{ etq: "La suma", recta: true, n: 10, d: 12, extra: 3, tex: T(13, 12), rotulo: "La suma: 13 doceavos, un entero y un doceavo" }],
     lectura: "10 doceavos más 3 doceavos igual a 13 doceavos",
-    partes: [t("a3", T(10, 12)), op("m", "+"), t("b3", T(3, 12)), op("e", "="), t("r", T(13, 12))],
-    porque: "Doceavos con doceavos: 10 + 3 = 13. El 12 se queda: dice el tamaño de la parte. 13/12 pasa de un entero." },
+    partes: [t("a3", T(10, 12), { desde: "a2" }), op("m", "+"), t("b3", T(3, 12), { desde: "b2" }), op("e", "="), t("r", T(13, 12))],
+    porque: "5 · 2 = 10 y 1 · 3 = 3. Doceavos con doceavos: 10 + 3 = 13. El 12 se queda: es el tamaño de la parte. 13/12 pasa del 1." },
 ];
 
 function P3Ejemplo({ listo }) {
@@ -194,7 +198,7 @@ const PASOS_7_10 = [
     lectura: "14 veinteavos menos 5 veinteavos igual a 9 veinteavos",
     partes: [t("a3", T(14, 20), { desde: "a2" }), op("m", "−"), t("b3", T(5, 20), { desde: "b2" }), op("e", "="), t("r", T(9, 20))],
     hueco: { q: Q("n9-q5"), teclas: TECLAS_FRAC, fraccion: true, placeholder: "Ej.: 5/7", ejercicio: FRACCION("9/20", [
-      { expresion: "6/6", codigo: "E-N8", mensaje: "Restaste arriba con arriba y abajo con abajo: (7 − 1)/(10 − 4). Con veinteavos, solo se restan los numeradores." },
+      { expresion: "6/6", codigo: "E-N8", mensaje: "Restaste arriba con arriba y abajo con abajo. Con veinteavos, solo se restan los numeradores: el 20 se queda." },
       { expresion: "6/20", mensaje: "Restaste 7 − 1 de antes. Ya están en veinteavos: 14 − 5." },
       { expresion: "9/40", mensaje: "El denominador no se suma: 20 dice el tamaño de la parte y se queda." },
       { expresion: "19/20", mensaje: "Sumaste: 14 + 5. Aquí se resta." },
@@ -203,7 +207,7 @@ const PASOS_7_10 = [
 ];
 
 function P4UnPaso({ listo }) {
-  return <ConBarras pasos={PASOS_7_10} onFin={listo} />;
+  return <ConBarras titulo="Ejemplo resuelto, con un paso que te toca a ti: restar 7/10 − 1/4." pasos={PASOS_7_10} onFin={listo} />;
 }
 
 /* ── P5 · Te faltan dos pasos: 2/9 + 5/6 ───────────────────────────────── */
@@ -225,7 +229,7 @@ const PASOS_2_9 = [
       ],
       mensajes: { error: "Ese número no es múltiplo de 9 y de 6 a la vez. Prueba con los múltiplos de 9: 9, 18, 27…", ilegible: "Escribe solo el número." } } },
     porque: "m. c. m.⁠(9, 6) = 18: cada noveno en 2 y cada sexto en 3." },
-  { barras: [{ etq: "La suma", n: 4, d: 18, extra: 15, tex: T(19, 18), rotulo: "La suma: 19 dieciochoavos, un entero y un dieciochoavo" }],
+  { barras: [{ etq: "La suma", recta: true, n: 4, d: 18, extra: 15, tex: T(19, 18), rotulo: "La suma: 19 dieciochoavos, un entero y un dieciochoavo" }],
     lectura: "4 dieciochoavos más 15 dieciochoavos igual a 19 dieciochoavos",
     partes: [t("a3", T(4, 18), { desde: "a2" }), op("m", "+"), t("b3", T(15, 18), { desde: "b2" }), op("e", "="), t("r", T(19, 18))],
     hueco: { q: Q("n9-q7"), teclas: TECLAS_FRAC, fraccion: true, placeholder: "Ej.: 5/7", ejercicio: FRACCION("19/18", [
@@ -233,11 +237,11 @@ const PASOS_2_9 = [
       { expresion: "19/36", mensaje: "El denominador no se suma: 18 dice el tamaño de la parte y se queda." },
       { expresion: "7/18", mensaje: "Sumaste 2 + 5 de antes. Ya están en dieciochoavos: 4 + 15." },
     ], "Bien: 4 + 15 = 19, y el 18 se queda. 19/18.") },
-    porque: "4 + 15 = 19 dieciochoavos: 19/18 pasa de un entero y ya no se simplifica." },
+    porque: "4 + 15 = 19 dieciochoavos: 19/18 pasa del 1 y ya no se simplifica." },
 ];
 
 function P5DosPasos({ listo }) {
-  return <ConBarras pasos={PASOS_2_9} onFin={listo} />;
+  return <ConBarras titulo="Ejemplo resuelto, con dos pasos que te tocan a ti: sumar 2/9 + 5/6." pasos={PASOS_2_9} onFin={listo} />;
 }
 
 /* ── P6 · Ahora tú solo: 5/6 − 3/8 ─────────────────────────────────────── */
@@ -266,15 +270,15 @@ function P6Solo({ listo }) {
       {vio && (
         <AlaVista>
           <Ficha titulo="Suma y resta de fracciones"
-            definicion={<>Con el mismo denominador, se suman o restan los numeradores y el denominador se queda: a/b + c/b = (a + c)/b. Con distinto denominador, primero se pasan a fracciones equivalentes con un denominador común; el más cómodo es el m. c. m. de los denominadores. Al final, se simplifica si se puede.</>}
+            definicion={<>Con el mismo denominador, se suman o restan los numeradores y el denominador se queda: a/b + c/b = (a + c)/b. Con distinto denominador, primero se pasan a un denominador común; el más cómodo es el m. c. m. Al final, se simplifica.</>}
             ejemplos={[
-              { tex: `${T(1, 3)} + ${T(1, 4)} = ${T(4, 12)} + ${T(3, 12)} = ${T(7, 12)}`, nota: "m. c. m.⁠(3, 4) = 12." },
-              { tex: `${T(7, 10)} - ${T(1, 4)} = ${T(14, 20)} - ${T(5, 20)} = ${T(9, 20)}`, nota: "Restar, igual: partes del mismo tamaño." },
-              { tex: `${T(5, 6)} - ${T(3, 8)} = ${T(22, 48)} = ${T(11, 24)}`, nota: "Con 48 también sale; luego se simplifica." },
+              { tex: `${Tf(1, 3)} + ${Tf(1, 4)} = ${Tf(4, 12)} + ${Tf(3, 12)} = ${Tf(7, 12)}`, nota: "m. c. m.⁠(3, 4) = 12." },
+              { tex: `${Tf(7, 10)} - ${Tf(1, 4)} = ${Tf(14, 20)} - ${Tf(5, 20)} = ${Tf(9, 20)}`, nota: "Restar, igual: partes del mismo tamaño." },
+              { tex: `${Tf(5, 6)} - ${Tf(3, 8)} = ${Tf(22, 48)} = ${Tf(11, 24)}`, nota: "Con 48 también sale; luego se simplifica." },
             ]}
             contraejemplos={[
-              { tex: `${T(1, 3)} + ${T(1, 4)} = ${T(2, 7)}`, nota: "Falso: 2/7 es menos que 1/3 sola." },
-              { tex: `${T(4, 12)} + ${T(3, 12)} = ${T(7, 24)}`, nota: "Falso: el denominador no se suma; se queda en 12." },
+              { tex: `${Tf(1, 3)} + ${Tf(1, 4)} = ${Tf(2, 7)}`, nota: "Falso: 2/7 es menos que 1/3 sola." },
+              { tex: `${Tf(4, 12)} + ${Tf(3, 12)} = ${Tf(7, 24)}`, nota: "Falso: el denominador no se suma; se queda en 12." },
             ]} />
         </AlaVista>
       )}
@@ -290,8 +294,8 @@ export const N9 = {
     { C: P1Pasante, titulo: "¿Cuánto suman juntos?" },
     { C: P2Regla, titulo: "Partes del mismo tamaño" },
     { C: P3Ejemplo, titulo: "Sumar con el m. c. m." },
-    { C: P4UnPaso, titulo: "Te falta un paso" },
-    { C: P5DosPasos, titulo: "Te faltan dos pasos" },
+    { C: P4UnPaso, titulo: "Un paso es tuyo" },
+    { C: P5DosPasos, titulo: "Dos pasos son tuyos" },
     { C: P6Solo, titulo: "Ahora tú solo" },
   ],
 };
