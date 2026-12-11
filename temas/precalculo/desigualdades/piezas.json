@@ -259,6 +259,32 @@
         "t4": "x² < 9 → (−3, 3) (E-D10)",
         "t5": "(2 − x)(x + 4) ≤ 0 → (−∞, −4] ∪ [2, ∞)"
       }
+    },
+    {
+      "id": "pc-de-h09-libreta-cuadraticas",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "La libreta de las cuadráticas",
+      "concepto": "precalculo/desigualdad-cuadratica",
+      "subtema": "desigualdades-cuadraticas",
+      "orden": 9,
+      "bases": [
+        "precalculo/desigualdad-cuadrado",
+        "precalculo/desigualdad-sin-raices",
+        "precalculo/discriminante"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h09-libreta-cuadraticas.jsx",
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "q1": "(x − 2)(x − 3) > 0; solo «los dos +» (E-D9) → (−∞, 2) ∪ (3, ∞)",
+        "q2": "x² < 16; x < ±4 (E-D10) → (−4, 4)",
+        "q3": "x² + 1 > 0; «no tiene solución» (E-D11) → ℝ",
+        "q4": "x² − 4x ≤ 0 → [0, 4], sin error",
+        "q5": "x² + 2x + 5 < 0; «sin cortes = ℝ» → ∅"
+      }
     }
   ]
 }

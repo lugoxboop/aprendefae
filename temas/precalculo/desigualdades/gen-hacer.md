@@ -47,7 +47,7 @@
 | [x] | pc-de-h06-cuantos-delegados | D7 | ¿Cuántos delegados caben? | Elegir el signo de la frase, plantear y escribir el entero | medio |
 | [x] | pc-de-h07-al-menos-a-lo-sumo | D7 | ¿Al menos o a lo sumo? | A-B-C-D con la recta animada (la única) | fácil |
 | [x] | pc-de-h08-tabla-signos | D8–D9 | La tabla de signos | Tocar + / − en cada casilla y luego los tramos | medio |
-| [ ] | pc-de-h09-libreta-cuadraticas | D8–D11 | La libreta de las cuadráticas | Tocar la línea mala (E-D9, E-D10, E-D11) y corregir | difícil |
+| [x] | pc-de-h09-libreta-cuadraticas | D8–D11 | La libreta de las cuadráticas | Tocar la línea mala (E-D9, E-D10, E-D11) y corregir | difícil |
 | [ ] | pc-de-h10-memorias | D12 | ¿Cuántas memorias sin perder? | Escribir el intervalo sobre la parábola y decirlo en palabras | difícil |
 | [ ] | pc-de-h11-saber-pro | D13 | Problema tipo Saber Pro | Elegir el camino y escribir | difícil |
 | [ ] | pc-de-h12-repaso-mezclado | T6–T8 | Repaso mezclado | Escribir, tipos mezclados | medio |
