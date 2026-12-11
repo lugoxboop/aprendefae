@@ -1,0 +1,75 @@
+{
+  "estado": "en-curso",
+  "dueno": "noether",
+  "piezas": [
+    {
+      "id": "PF1",
+      "titulo": "Prospectiva no es predicción",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "PF2",
+      "titulo": "El futuro se construye",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "PF3",
+      "titulo": "Las cuatro actitudes",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "PF4",
+      "titulo": "Las tres columnas",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "PF5",
+      "titulo": "Prospectiva y estrategia",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "PF6",
+      "titulo": "Cinco ideas clave",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "PF7",
+      "titulo": "Largo plazo",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "PF8",
+      "titulo": "Barreras al largo plazo",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "PF9",
+      "titulo": "Pensamiento sistémico",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "PF10",
+      "titulo": "Diagramas causales",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "PF11",
+      "titulo": "Arquetipos",
+      "hecha": false,
+      "ref": null
+    }
+  ],
+  "decisiones": [],
+  "bloqueo": null,
+  "actualizado": "2026-12-11T12:14:11.321Z"
+}
