@@ -29,8 +29,8 @@
     {
       "id": "h05",
       "titulo": "Resuelve el triángulo",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-918u6o@8eed61ae"
     },
     {
       "id": "h06",
@@ -77,5 +77,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T14:20:15.259Z"
+  "actualizado": "2026-12-11T14:23:01.020Z"
 }
