@@ -38,7 +38,7 @@ const T = (n, d) => `\\dfrac{\\htmlClass{t-lin}{${n}}}{\\htmlClass{t-cte}{${d}}}
 const Tf = (n, d) => `\\tfrac{\\htmlClass{t-lin}{${n}}}{\\htmlClass{t-cte}{${d}}}`;
 const P = (a, b, c, d) => `\\dfrac{\\htmlClass{t-lin}{${a} \\cdot ${c}}}{\\htmlClass{t-cte}{${b} \\cdot ${d}}}`;
 /* Fracción de fracciones: la raya grande, con las fracciones chicas arriba y abajo. */
-const FF = (arriba, abajo) => `\\dfrac{${arriba}}{${abajo}}`;
+const FF = (arriba, abajo) => `\\dfrac{\\;${arriba}\\;}{\\;${abajo}\\;}`;
 const SUMA_KITS = `\\dfrac{\\htmlClass{t-lin}{10} + \\htmlClass{t-cuad}{5}}{\\htmlClass{t-cte}{5}}`;
 const SOLO_NUMERO = "[+*/^()]|.-";
 
@@ -125,7 +125,7 @@ const PASOS_1_2 = [
     partes: [t("a", T(1, 2)), op("s", "+"), t("p", `${P(2, 3, 9, 4)} = ${T(18, 12)}`, { marca: 1, desde: "g", hacia: "q" })],
     porque: "Arriba por arriba (2 · 9 = 18) y abajo por abajo (3 · 4 = 12)." },
   { lectura: "1 medio más 3 medios",
-    partes: [t("a", T(1, 2), { hacia: "r" }), op("s", "+"), t("q", T(3, 2), { marca: 1, desde: "p", hacia: "r" })],
+    partes: [t("q", `${T(1, 2)} + ${T(3, 2)}`, { marca: 1, desde: "p", hacia: "r" })],
     porque: "18/12 entre 6 es 3/2. Ahora sí la suma: mismo denominador, se suman los numeradores." },
   { lectura: "4 medios igual a 2",
     partes: [t("r", T(4, 2), { desde: "q" }), op("e", "="), t("f", "2")],
@@ -156,13 +156,13 @@ const PASOS_FF = [
     partes: [t("p", `\\left(${T(3, 4)} - ${T(1, 2)}\\right)`, { marca: 1, desde: "g", hacia: "d" }), op("m", "÷"), t("c", T(5, 8))],
     porque: "Primero el paréntesis: 1/2 son 2/4, y 3/4 − 2/4 = 1/4." },
   { lectura: "1 cuarto dividido entre 5 octavos",
-    partes: [t("d", T(1, 4), { desde: "p" }), op("m", "÷"), t("c", T(5, 8), { marca: 1, hacia: "c2" })],
+    partes: [t("c", `${T(1, 4)} \\div ${T(5, 8)}`, { marca: 1, desde: "p", hacia: "c2" })],
     porque: "Ahora la división: se multiplica por el recíproco de la que divide." },
   { lectura: "1 cuarto por 8 quintos",
-    partes: [t("d", T(1, 4)), op("m", "·"), t("c2", T(8, 5), { desde: "c" })],
+    partes: [t("c2", `${T(1, 4)} \\cdot ${T(8, 5)}`, { desde: "c", hacia: "p2" })],
     porque: "Se invierte solo 5/8, la que divide. El paso que sigue te toca." },
   { lectura: "1 por 8 sobre 4 por 5, igual a 2 quintos",
-    partes: [t("p2", P(1, 4, 8, 5), { desde: "d" }), op("e", "="), t("r", T(8, 20)), op("e2", "="), t("s", T(2, 5))],
+    partes: [t("p2", P(1, 4, 8, 5), { desde: "c2" }), op("e", "="), t("r", T(8, 20)), op("e2", "="), t("s", T(2, 5))],
     hueco: { q: Q("n11-q6"), teclas: TECLAS_FRAC, fraccion: true, placeholder: "Ej.: 5/7", ejercicio: FRAC("2/5", [
       { expresion: "5/32", mensaje: "Multiplicaste 1/4 · 5/8, sin invertir. Ya está escrito con 8/5: 1 · 8 arriba y 4 · 5 abajo." },
       { expresion: "5/2", mensaje: "Invertiste la primera: 4 · 5/8. Se invierte solo la que divide: 1/4 · 8/5." },
@@ -193,7 +193,7 @@ const PASOS_5_6 = [
     ], "Bien: 1 · 3 = 3 y 3 · 4 = 12; 3/12 entre 3 da 1/4.", "No da. Arriba por arriba y abajo por abajo, y simplifica.") },
     porque: "3/12 entre 3 es 1/4. Ahora la resta, que pide el mismo denominador: m. c. m.⁠(6, 4) = 12." },
   { lectura: "10 doceavos menos 3 doceavos",
-    partes: [t("a2", T(10, 12), { desde: "a", hacia: "r" }), op("m", "−"), t("p2", T(3, 12), { desde: "p", hacia: "r" })],
+    partes: [t("a2", `${T(10, 12)} - ${T(3, 12)}`, { marca: 1, desde: "a", hacia: "r" })],
     porque: "5/6 = 10/12 y 1/4 = 3/12: el mismo valor, en partes del mismo tamaño." },
   { lectura: "7 doceavos",
     partes: [t("r", T(7, 12), { desde: "a2" })],
@@ -239,15 +239,15 @@ function P6Solo({ listo }) {
       {vio && (
         <AlaVista>
           <Ficha titulo="Operaciones combinadas con fracciones"
-            definicion={<>Con fracciones manda la misma jerarquía: paréntesis, potencias, multiplicación y división, y al final suma y resta. Una fracción de fracciones es una división:<span className="nr-ficha-formula"><M t={`${FF(T("a", "b"), T("c", "d"))} = ${T("a", "b")} \\div ${T("c", "d")}`} /></span> La raya divide todo lo de arriba (con <M t={"c \\neq 0"} />):<span className="nr-ficha-formula"><M t={`\\dfrac{\\htmlClass{t-lin}{a + b}}{\\htmlClass{t-cte}{c}} = ${T("a", "c")} + ${T("b", "c")}`} /></span></>}
+            definicion={<>Con fracciones manda la misma jerarquía: paréntesis, potencias, multiplicación y división, y al final suma y resta. Una fracción de fracciones es una división:<span className="nr-ficha-formula"><M t={`${FF(T("a", "b"), T("c", "d"))} = ${T("a", "b")} \\div ${T("c", "d")}`} /></span> La raya divide todo lo de arriba (con <span className="nr-sin-corte"><M t={"c \\neq 0"} /></span>):<span className="nr-ficha-formula"><M t={`\\dfrac{\\htmlClass{t-lin}{a + b}}{\\htmlClass{t-cte}{c}} = ${T("a", "c")} + ${T("b", "c")}`} /></span></>}
             ejemplos={[
-              { tex: `\\tfrac{\\htmlClass{t-lin}{10} + \\htmlClass{t-cuad}{5}}{\\htmlClass{t-cte}{5}} = 2 + 1 = 3`, nota: "Se reparte todo lo de arriba." },
-              { tex: `${Tf(1, 2)} + ${Tf(2, 3)} \\cdot ${Tf(9, 4)} = ${Tf(1, 2)} + ${Tf(3, 2)} = 2`, nota: "Primero la multiplicación." },
-              { tex: `${FF(T(1, 4), T(5, 8))} = ${Tf(1, 4)} \\cdot ${Tf(8, 5)} = ${Tf(2, 5)}`, nota: "La raya grande divide." },
+              { tex: `\\dfrac{\\htmlClass{t-lin}{10} + \\htmlClass{t-cuad}{5}}{\\htmlClass{t-cte}{5}} = 2 + 1 = 3`, nota: "Se reparte todo lo de arriba." },
+              { tex: `${T(1, 2)} + ${T(2, 3)} \\cdot ${T(9, 4)} = ${T(1, 2)} + ${T(3, 2)} = 2`, nota: "Primero la multiplicación." },
+              { tex: `${FF(T(1, 4), T(5, 8))} = ${T(1, 4)} \\cdot ${T(8, 5)} = ${T(2, 5)}`, nota: "La raya grande divide." },
             ]}
             contraejemplos={[
-              { tex: `\\tfrac{\\htmlClass{t-lin}{12} + \\htmlClass{t-cuad}{8}}{\\htmlClass{t-cte}{4}} = 12 + 2`, nota: "Falso: se tachó en una suma; es 3 + 2 = 5." },
-              { tex: `${Tf(3, 4)} + ${Tf(1, 4)} \\cdot 2 = 1 \\cdot 2`, nota: "Falso: se sumó primero; es 3/4 + 1/2 = 5/4." },
+              { tex: `\\dfrac{\\htmlClass{t-lin}{12 + 8}}{\\htmlClass{t-cte}{4}} = 12 + 2`, nota: "Falso: se tachó en una suma; es 3 + 2 = 5." },
+              { tex: `${T(3, 4)} + ${T(1, 4)} \\cdot 2 = 1 \\cdot 2`, nota: "Falso: se sumó primero; es 3/4 + 1/2 = 5/4." },
             ]} />
         </AlaVista>
       )}
