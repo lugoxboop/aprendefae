@@ -29,8 +29,8 @@
     {
       "id": "h05",
       "titulo": "La tabla de signos viva",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-vzceh3@25111cf7"
     },
     {
       "id": "h06",
@@ -53,5 +53,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T16:22:41.922Z"
+  "actualizado": "2026-12-11T16:25:14.645Z"
 }
