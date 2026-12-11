@@ -8,3 +8,4 @@ dist
 supabase/functions/.env
 supabase/functions/**/.env
 .cola-trabajo/
+plugin-planck/dist/
