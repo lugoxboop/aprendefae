@@ -150,6 +150,33 @@
         "f4": "aire dentro del globo → 4/3 πr³",
         "f5": "papel que forra el globo → 4πr²"
       }
+    },
+    {
+      "id": "pc-ge-h06-si-se-duplica",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Si se duplica el radio",
+      "concepto": "precalculo/escala-area-volumen",
+      "subtema": "volumenes",
+      "orden": 6,
+      "bases": [
+        "precalculo/potencias-y-raices",
+        "precalculo/leyes-exponentes",
+        "precalculo/conversion-area-volumen"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h06-si-se-duplica.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "e1": "cubo lado × 2: una cara × 4",
+        "e2": "cubo lado × 2: volumen × 8",
+        "e3": "cubo lado × 3: volumen × 27",
+        "e4": "globo radio × 2: volumen × 8 (E-G6: 2)",
+        "e5": "globo radio × 2: superficie × 4",
+        "e6": "mesa radio × 3: área × 9"
+      }
     }
   ]
 }
