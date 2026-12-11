@@ -112,11 +112,6 @@ function P2Regla({ listo }) {
           onCambio={(v) => { mover(v); setCambios((c) => c + 1); }} />
       </div>}
       <div aria-live="polite">{linea(1, 3)}{linea(1, 4)}</div>
-      <p className="pc-texto-2 nr-chips">
-        <span data-ok={vio.tres ? "1" : undefined}>{vio.tres ? "✓" : "○"} 1/3 cae justo</span>
-        <span data-ok={vio.cuatro ? "1" : undefined}>{vio.cuatro ? "✓" : "○"} 1/4 cae justo</span>
-        <span data-ok={vio.dos ? "1" : undefined}>{vio.dos ? "✓" : "○"} Los dos a la vez</span>
-      </p>
       {hecho && (
         <AlaVista>
           <Barras filas={[
@@ -124,7 +119,7 @@ function P2Regla({ listo }) {
             { etq: "Educación", color: 2, n: 0, d: 4, sub: 3, extra: 1, tex: `${T(1, 4)} = ${T(3, 12)}` },
             { etq: "Juntos", n: 4, d: 12, extra: 3, tex: `${T(4, 12)} + ${T(3, 12)} = ${T(7, 12)}`, rotulo: "Juntos: 4 doceavos más 3 doceavos, 7/12" },
           ]} />
-          <Banda tipo="bien">12 es el m. c. m. de 3 y 4: la menor regla donde caben tercios y cuartos. Ya del mismo tamaño, se cuentan: 4 + 3 = 7 doceavos.</Banda>
+          <Banda tipo="bien">12 es el m. c. m. de 3 y 4: la menor regla donde caben tercios y cuartos. En doceavos, 4/12 + 3/12 = 7/12.</Banda>
           <Autoexplicacion q={q3} onBien={() => setEntendio(true)} />
         </AlaVista>
       )}
@@ -165,7 +160,7 @@ const PASOS_5_6 = [
     porque: "Sextos y cuartos son partes de distinto tamaño. Primero, el denominador común: m. c. m.⁠(6, 4) = 12." },
   { barras: [B_5_6(2, T(10, 12)), B_1_4(3, T(3, 12))], lectura: "5 por 2 sobre 6 por 2, más 1 por 3 sobre 4 por 3",
     partes: [t("a2", X(5, 6, 2), { desde: "a" }), op("m", "+"), t("b2", X(1, 4, 3), { desde: "b" })],
-    porque: "Cada sexto se parte en 2 y cada cuarto en 3: arriba y abajo por el mismo número, como en las fracciones equivalentes. Todo queda en doceavos.",
+    porque: "Cada sexto se parte en 2 y cada cuarto en 3. Todo queda en doceavos.",
     pregunta: Q("n9-q4") },
   { barras: [{ etq: "La suma", recta: true, n: 10, d: 12, extra: 3, tex: T(13, 12), rotulo: "La suma: 13 doceavos, un entero y un doceavo" }],
     lectura: "10 doceavos más 3 doceavos igual a 13 doceavos",
