@@ -119,7 +119,7 @@ export default function H01MidePendiente({ pieza, terminar, onFallo }) {
           : [{ id: "A", ...pts.A, color: "k", etiqueta: "A", nombre: "Punto A" }, { id: "B", ...pts.B, color: "k", etiqueta: "B", nombre: "Punto B" }]}
         arrastrables={ubicados ? [] : ["A", "B"]} onMover={mover}
         rectas={recta} segmentos={ubicados ? escalon(d.A, d.B) : []}
-        leyenda={ubicados ? [{ texto: "Δx avance", color: "#4FC9E0" }, { texto: "Δy subida", color: "#B9A4FF", guion: true }, { texto: "la recta", color: "#F592CF" }] : null}>
+        leyenda={ubicados ? [{ texto: "Δx", color: "#4FC9E0" }, { texto: "Δy", color: "#B9A4FF", guion: true }, { texto: "la recta", color: "#F592CF" }] : null}>
         {ubicados && (
           <p className="h01r-formula of-cae" aria-hidden="true">
             <Formula tex={`m = \\dfrac{\\color{#B9A4FF}{\\Delta y}}{\\color{#4FC9E0}{\\Delta x}} = \\dfrac{${Q.y} - ${P.y}}{${Q.x} - ${P.x}}`.replace(/- -/g, "+ ")} />

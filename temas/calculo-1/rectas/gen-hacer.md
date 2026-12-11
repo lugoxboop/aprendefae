@@ -39,3 +39,7 @@
 | [x] | c1-rec-h03-clasifica | R5 | ¿Paralelas, perpendiculares o ninguna? | Deslizar cada par a su cajón; el plano lo revela | medio |
 | [x] | c1-rec-h04-libreta | R2–R5 | La libreta de las rectas | Tocar la línea mala (E-R1 a E-R4) y corregir | medio |
 | [x] | c1-rec-h05-lee-recta | R6 | Lee la recta | A-B-C-D: qué dicen m y b, con la recta animada | fácil |
+
+## Pasada de alineación con los Aprender (rectas.alinear)
+
+- [x] Vocabulario igual al de R1–R6: Δx y Δy (sin «avance/subida» en la leyenda de h01), «recíproca opuesta» (h03, h04), «la pendiente no existe» para x = c (h04), P en miles de millones y t = años desde 2020 (h05). Lo demás ya coincidía (escalón, punto-pendiente).
