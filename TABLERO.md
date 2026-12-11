@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-11T02:43:55.616Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-11T02:46:25.456Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -10,7 +10,7 @@ Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su d
 | 1 | Precálculo | gri | en curso ← en la línea | 2026-12-10 |
 | 2 | Pensamiento crítico 2 | gri | nueva (esperando a Erwin) | 2026-12-10 |
 | 3 | Pensamiento crítico 1 | gri | nueva (esperando a Erwin) | 2026-12-10 |
-| 4 | Cálculo 1 | gri | en curso | 2026-12-10 |
+| 4 | Cálculo 1 | gri | en curso ← en paralelo | 2026-12-10 |
 | 5 | Prospectiva | fae | en curso | 2026-12-10 |
 
 ## 1. Precálculo — gri
@@ -29,7 +29,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 | 6. Ecuaciones | ✅ | ▶ | ⛔ | ✅ | — | — |
 | 7. Razones, proporciones y porcentajes | ✅ | ▶ | ⛔ | ✅ | — | — |
 | 8. Intervalos y desigualdades | ✅ | ▶ | ⛔ | ✅ | — | — |
-| 9. Rectas y función lineal | ✅ | ▶ | ⛔ | 🔧 11/15 | — | — |
+| 9. Rectas y función lineal | ✅ | ▶ | ⛔ | 🔧 12/15 | — | — |
 | 10. Función cuadrática | ✅ | ▶ | ⛔ | ▶ | — | — |
 | 11. Objetos geométricos | ✅ | ▶ | ⛔ | ▶ | — | — |
 | 12. Trigonometría | ✅ | ▶ | ⛔ | ▶ | — | — |
