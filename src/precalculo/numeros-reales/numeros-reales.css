@@ -171,3 +171,30 @@
 @media (prefers-reduced-motion: no-preference) {
   .pc .nr-ladrillo rect { transition: fill .35s, stroke .35s; }
 }
+
+/* ── N8 · números racionales: la barra partida y la recta ─────────────── */
+.pc .nr-tira { max-width: 360px; margin: 0 auto; }
+.pc .nr-celda { fill: var(--pc-bg); }
+.pc .nr-celda[data-pintada="1"] { fill: color-mix(in srgb, var(--t-lin) 55%, var(--pc-bg)); }
+.pc .nr-raya { stroke: var(--t-cte); stroke-width: 1.5; }
+.pc .nr-raya[data-sub="1"] { stroke-dasharray: 3 2; }
+.pc .nr-raya-entero { stroke: var(--pc-ink); stroke-width: 2.5; }
+.pc .nr-raya-grupo { stroke: var(--t-fac); stroke-width: 4; stroke-linecap: round; }
+.pc .nr-tira-nada { fill: var(--pc-ink2); font: 700 22px var(--pc-mono); }
+.pc .nr-guia { stroke: var(--t-lin); stroke-width: 1.5; stroke-dasharray: 3 3; }
+.pc .nr-marca-cte { stroke: var(--t-cte); stroke-width: 1.5; }
+.pc .nr-tira .nr-punto { transition: transform .35s var(--pc-ease); }
+@media (prefers-reduced-motion: no-preference) {
+  .pc .nr-tira .nr-celda { animation: nr-aparece .3s var(--pc-ease) backwards; }
+}
+@media (prefers-reduced-motion: reduce) { .pc .nr-tira .nr-punto { transition: none; } }
+.pc .nr-cuenta-grande { display: grid; gap: 2px; }
+.pc .nr-cuenta-grande .katex { font-size: 1.2em; }
+.pc .nr-cuenta-grande small { font-size: 14px; color: var(--pc-ink2); }
+.pc .nr-no-existe { color: var(--t-cte); font-family: var(--pc-sans); }
+.pc .nr-chips { display: flex; flex-wrap: wrap; gap: 6px 12px; justify-content: center; margin: 4px 0 0; }
+.pc .nr-chips span { white-space: nowrap; }
+.pc .nr-chips span[data-ok="1"] { color: var(--pc-ink); font-weight: 600; }
+.pc .nr-dos-controles { display: grid; gap: 8px; }
+.pc .nr-division { margin: 0 auto; }
+.pc .nr-division td, .pc .nr-division th { text-align: center; padding: 2px 10px; }
