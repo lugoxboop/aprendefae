@@ -146,6 +146,32 @@
       "sala": false
     },
     {
+      "id": "c1-tra-h03-escribe-formula",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h03-escribe-formula.jsx",
+      "nombre": "Escribe la fórmula",
+      "concepto": "calculo-1/alargamiento-horizontal",
+      "subtema": "estirar",
+      "orden": 8,
+      "bases": [
+        "calculo-1/reflexiones",
+        "calculo-1/alargamiento-vertical",
+        "calculo-1/alargamiento-horizontal"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "t1": "−√x: espejo en el eje x (E-X2)",
+        "t2": "√(−x): espejo en el eje y (E-X2)",
+        "t3": "2√x: alarga en vertical",
+        "t4": "√x / 2: contrae en vertical",
+        "t5": "√(2x): contrae a lo ancho (E-X3)"
+      }
+    },
+    {
       "id": "c1-tra-a06-combinar",
       "tipo": "aprender",
       "formato": "componente",
