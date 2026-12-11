@@ -29,8 +29,8 @@
     {
       "id": "h05",
       "titulo": "¿Qué fórmula es?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-giul4u@894763b1"
     },
     {
       "id": "h06",
@@ -72,5 +72,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T12:18:58.245Z"
+  "actualizado": "2026-12-11T12:20:55.064Z"
 }
