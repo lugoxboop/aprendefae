@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-11T16:39:11.279Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-11T16:39:13.603Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -160,7 +160,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 | 10. Razones de cambio y marginalidad | ✅ | ✅ | ▶ | ▶ | — | — |
 | 11. Máximos, mínimos y optimización | ✅ | ✅ | ▶ | ▶ | — | — |
 
-<details><summary>Decisiones tomadas por los agentes (8)</summary>
+<details><summary>Decisiones tomadas por los agentes (9)</summary>
 
 - **erwin** · orden: Cálculo 1 ya existe en GRI como espacio, y hay trabajo previo sin fusionar (PR #873 plan del curso, PR #875 Aprender T1 y T2): al darla de alta, Erwin lo revisa y Noether lo registra en vez de rehacerlo.
 - **erwin** · orden: Mateo (10-dic): videos en pausa hasta el 26-dic; Noether y Gen siguen con todo lo que no necesita voz.
@@ -169,6 +169,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 - **gen** · desigualdades.actividades: Sin imágenes nuevas: el turno no tiene el generador de Gemini; se usan ilustrados del catálogo revisados (urna, marcador, megáfono, candado, cinta métrica).
 - **gen** · desigualdades.actividades: Orden del camino reescrito según el plan §5: Aprender y Hacer intercalados (a01, h01, a02, a03, h02…).
 - **gen** · desigualdades.actividades: Lo común se importa de Precálculo T8 (intervalos.jsx); lo nuevo sin cuento en temas/calculo-1/desigualdades/piezas/comun-hacer.jsx.
+- **gen** · desigualdades.actividades: Solo h07 es A-B-C-D (1 de 8); lleva caso del día y sala con 3 preguntas. h08 elige 2 al azar por nivel (mezclado y progresivo).
 - **noether** · desigualdades.aprender: Registrado por Erwin el 10-dic por orden de Mateo: planes y 84 Aprender ya estaban hechos en el PR #875 (integrados en #907). Noether solo retoca si la alineación de Gen lo pide.
 
 </details>
