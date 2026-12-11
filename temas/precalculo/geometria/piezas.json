@@ -74,6 +74,31 @@
         "a5": "círculo d 4 → 4π ≈ 12,57 m² (E-G2: 16π)",
         "a6": "borde del círculo r 1,5 → 3π ≈ 9,42 m (E-G3: 2,25π)"
       }
+    },
+    {
+      "id": "pc-ge-h03-libreta-areas",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "La libreta de las áreas",
+      "concepto": "precalculo/circulo",
+      "subtema": "areas",
+      "orden": 3,
+      "bases": [
+        "precalculo/potencias-y-raices",
+        "precalculo/jerarquia-operaciones"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h03-libreta-areas.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "p1": "paralelogramo lados 6 y 4, h 3: usó el lado → 18 m² (E-G1)",
+        "p2": "círculo d 10: π · 10² → 25π (E-G2)",
+        "p3": "borde con πr², r 3 → 6π (E-G3)",
+        "p4": "mantel r 2 = 4π: sin error",
+        "p5": "reja 10 × 4 con 10 · 4 → 28 m (área por perímetro)"
+      }
     }
   ]
 }
