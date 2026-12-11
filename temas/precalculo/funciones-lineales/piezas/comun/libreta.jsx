@@ -21,7 +21,7 @@ const CSS_LF = `
 .h07-tarea { margin: 0 0 2px; font: 600 14px/1.3 Geist, Inter, sans-serif; color: #565C66; }
 `;
 
-export function LibretaFL({ id, paginas, portada, pistaNoError, terminar, onFallo }) {
+export function LibretaFL({ id, paginas, portada, pistaNoError, terminar, onFallo, papel = "coordinador de logística de la delegación" }) {
   const [empezado, setEmpezado] = useState(false);
   const [orden] = useState(() => [paginas[0], ...barajar(paginas.slice(1, -1)), paginas[paginas.length - 1]]);
   const ronda = useRonda(orden.length, terminar);
@@ -35,7 +35,7 @@ export function LibretaFL({ id, paginas, portada, pistaNoError, terminar, onFall
     return (
       <Portada id={id} css={css} onEmpezar={() => setEmpezado(true)}
         escena={<Escena izq={{ id: portada.objetos[0], alto: 84 }} mascota={<Conejo tamano={160} style={{ flex: "none", margin: "0 -4px" }} />} der={{ id: portada.objetos[1], alto: 88 }} alto={210} />}
-        papel="coordinador de logística de la delegación" contexto={portada.contexto} reto={portada.reto} />
+        papel={papel} contexto={portada.contexto} reto={portada.reto} />
     );
   }
   const pg = orden[ronda.paso];
