@@ -1,0 +1,52 @@
+{
+  "materia": "precalculo",
+  "tema": "geometria",
+  "estado": "preparacion",
+  "subtemas": [
+    {
+      "id": "areas",
+      "nombre": "Áreas y perímetros"
+    },
+    {
+      "id": "volumenes",
+      "nombre": "Volúmenes"
+    },
+    {
+      "id": "elegir",
+      "nombre": "Elegir la fórmula"
+    },
+    {
+      "id": "repaso",
+      "nombre": "Repaso mezclado"
+    }
+  ],
+  "piezas": [
+    {
+      "id": "pc-ge-h01-area-o-perimetro",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Área o perímetro?",
+      "concepto": "precalculo/area-perimetro",
+      "subtema": "areas",
+      "orden": 1,
+      "bases": [
+        "precalculo/conversion-area-volumen",
+        "precalculo/jerarquia-operaciones"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h01-area-o-perimetro.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "s1": "alfombra del piso 8 × 5 → área (40 m²)",
+        "s2": "cinta del borde de la mesa redonda → perímetro",
+        "s3": "pintura de la pared 6 × 3 → área (18 m²)",
+        "s4": "reja del patio 10 × 4 → perímetro (28 m)",
+        "s5": "papel para forrar la mesa 2 × 1 → área (2 m²)",
+        "s6": "listón del marco 3 × 2 → perímetro (10 m)",
+        "s7": "mismo borde 20 m: 5 × 5 cubre más que 9 × 1 (PyR)"
+      }
+    }
+  ]
+}
