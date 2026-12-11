@@ -59,8 +59,8 @@
     {
       "id": "h10",
       "titulo": "Problema tipo Saber Pro",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-q9anab@6144be30"
     },
     {
       "id": "h11",
@@ -84,5 +84,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T04:26:02.565Z"
+  "actualizado": "2026-12-11T04:28:09.471Z"
 }
