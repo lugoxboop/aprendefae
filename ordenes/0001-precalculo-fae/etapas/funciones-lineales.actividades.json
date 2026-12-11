@@ -77,8 +77,8 @@
     {
       "id": "h13",
       "titulo": "¿Desde cuántos delegados conviene el otro transporte?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-dp2z5s@caa27e3d"
     },
     {
       "id": "h14",
@@ -95,5 +95,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T02:46:25.455Z"
+  "actualizado": "2026-12-11T02:48:06.704Z"
 }
