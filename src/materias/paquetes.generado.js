@@ -2976,6 +2976,22 @@ export const PAQUETES = {
         "archivo": "piezas/n11-fracciones-combinadas.jsx"
       },
       {
+        "id": "pc-nre-a12-irracionales",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Números irracionales",
+        "concepto": "precalculo/irracionales",
+        "subtema": "irracionales-y-reales",
+        "orden": 12,
+        "bases": [
+          "precalculo/racionales",
+          "precalculo/potencias-y-raices"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/n12-irracionales.jsx"
+      },
+      {
         "id": "pc-num-h01-ordena-saldos",
         "tipo": "hacer",
         "formato": "componente",
@@ -7454,6 +7470,7 @@ export const COMPONENTES = {
   "pc-nre-a09-suma-fracciones": () => import("../../temas/precalculo/numeros-reales/piezas/n9-suma-fracciones.jsx"),
   "pc-nre-a10-producto-fracciones": () => import("../../temas/precalculo/numeros-reales/piezas/n10-producto-fracciones.jsx"),
   "pc-nre-a11-fracciones-combinadas": () => import("../../temas/precalculo/numeros-reales/piezas/n11-fracciones-combinadas.jsx"),
+  "pc-nre-a12-irracionales": () => import("../../temas/precalculo/numeros-reales/piezas/n12-irracionales.jsx"),
   "pc-num-h01-ordena-saldos": () => import("../../temas/precalculo/numeros-reales/piezas/h01-ordena-saldos.jsx"),
   "pc-num-h02-saldo-final": () => import("../../temas/precalculo/numeros-reales/piezas/h02-saldo-final.jsx"),
   "pc-num-h03-tira-sumadora": () => import("../../temas/precalculo/numeros-reales/piezas/h03-tira-sumadora.jsx"),

@@ -385,6 +385,24 @@ export const PREGUNTAS = {
   "n11-q10": { pieza: "pc-nre-a11-fracciones-combinadas", subtema: "precalculo/fracciones-combinadas", rol: MONITOR_N, situacion: "Teo escribió: 3/4 + 1/4 · 2 = 1 · 2 = 2.",
     pregunta: "¿En qué se equivocó Teo?",
     opciones: [o("Multiplicó sin pasar el 2 a cuartos.", false, "Para multiplicar no hace falta denominador común. El error es el orden: sumó antes de multiplicar."), o("Sumó antes de multiplicar.", true, "Eso. Primero 1/4 · 2 = 1/2, y luego 3/4 + 1/2 = 5/4."), o("Multiplicó por 2 sin invertirlo.", false, "Solo se invierte al dividir. El error es el orden: sumó antes de multiplicar; da 3/4 + 1/2 = 5/4.")] },
+  /* ── N12 · números irracionales ── (sin mascota: el patio de la oficina y la recta. Números distintos de los del Hacer h10 de Gen: √9, 0,333…, 1,0100100010…, −2/3) */
+  "n12-q1": { pieza: "pc-nre-a12-irracionales", subtema: "precalculo/irracionales", rol: OFICINA, situacion: "El patio es un cuadrado de 1 m de lado. El sendero va en diagonal. Sobre el sendero se dibuja el cuadrado inclinado del dibujo.", largo: "el patio, el sendero y el cuadrado sobre él son los datos de la pregunta",
+    pregunta: "¿Cuál es el área del cuadrado inclinado?",
+    opciones: [o("1 m², como un cuadrito", false, "Es más grande que un cuadrito: toma la mitad de cada uno de los 4. Mira los triángulos."), o("4 m², los cuatro cuadritos", false, "No los cubre enteros: de cada cuadrito toma solo la mitad. Mira los triángulos."), o("2 m², medio de cada cuadrito", true, "Eso. Cuatro mitades de 1 m² hacen 2 m².")] },
+  "n12-q2": { pieza: "pc-nre-a12-irracionales", subtema: "precalculo/irracionales", rol: "Buscas una fracción a/b cuyo cuadrado sea exactamente 2.", situacion: "Eso pasa si a · a es igual a 2 · b · b: las dos barras empatan. Cada casilla se marca sola. Prueba con los botones; no se escribe nada.", largo: "dice qué se busca, cuándo empatan las barras y que no se escribe",
+    pregunta: "¿Logras que las dos barras empaten?" },
+  "n12-q3": { pieza: "pc-nre-a12-irracionales", subtema: "precalculo/irracionales", rol: "Sigues con la búsqueda de arriba.", situacion: "Al descomponer en primos, a · a siempre tiene un número par de doses, y 2 · b · b, uno impar.",
+    pregunta: "¿Por qué a · a nunca es igual a 2 · b · b?",
+    opciones: [o("Ningún número tiene a la vez una cantidad par e impar de doses.", true, "Eso. Un número se descompone en primos de una sola forma: no puede tener las dos cantidades de doses."), o("Porque a · a es siempre impar y 2 · b · b es siempre par.", false, "a · a puede ser par: 6 · 6 = 36. Lo que no cuadra es cuántos doses tiene cada lado: par contra impar."), o("Porque aún no se han probado números bastante grandes.", false, "Con números grandes pasa lo mismo: los doses de a · a son pares y los de 2 · b · b, impares. Nunca empatan.")] },
+  "n12-q4": { pieza: "pc-nre-a12-irracionales", subtema: "precalculo/irracionales", rol: MONITOR_N, situacion: "Un compañero dice que estos tres decimales sin fin son irracionales porque no terminan. Antes de ver los bloques, elige.",
+    pregunta: "¿Cuál de los tres es irracional?",
+    opciones: [o("0,272727…", false, "Se repite el bloque 27 sin fin: es periódico, así que es una fracción (3/11). Mira los bloques."), o("0,428571428571…", false, "Su bloque es largo, 428571, pero se repite: es 3/7, racional. Mira los bloques."), o("0,505005000500005…", true, "Eso. Entre cada 5 hay un 0 más cada vez: ningún bloque se repite igual. Míralo.")] },
+  "n12-q5": { pieza: "pc-nre-a12-irracionales", subtema: "precalculo/irracionales", rol: MONITOR_N, situacion: "En el taller de un compañero dice: «π = 22/7». Antes de ver las cifras, elige.",
+    pregunta: "¿Es cierto que π = 22/7?",
+    opciones: [o("Sí: 22/7 es π escrito como fracción", false, "22/7 = 3,142857… y π = 3,141592…: se separan en la tercera cifra decimal. Mira las cifras."), o("No: 22/7 es una fracción cercana", true, "Eso. 22/7 se le acerca, pero π no es ninguna fracción. Mira dónde se separan."), o("Sí, igual que π = 3,14 exacto", false, "3,14 es π redondeado, no π: también se separa enseguida. Mira las cifras.")] },
+  "n12-q6": { pieza: "pc-nre-a12-irracionales", subtema: "precalculo/irracionales", rol: TALLER_N, situacion: "Hay nueve raíces cuadradas. Toca las que son números racionales y luego pulsa «Comprobar».",
+    pregunta: "¿Cuáles de estas raíces son racionales?" },
+
 };
 
 export const palabras = (s) => (s || "").replace(/[−+·=()]/g, " ").split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length;
