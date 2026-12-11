@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-11T20:32:16.818Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-11T20:32:19.128Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -43,7 +43,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 - proporciones.videos (jane): Sin cupo de voz: ElevenLabs (plan creator) tiene 366 de 122 261 créditos libres (10-dic 18:09 UTC) y un video gasta ~950. El cupo se renueva el 26-dic 11:12 a. m. Bogotá. Se retoma entonces, o antes si Mateo amplía el plan.
 - trigonometria.videos (jane): Sin cupo de voz: ElevenLabs (plan creator) tiene 366 de 122 261 créditos libres (10-dic 18:09 UTC) y un video gasta ~950. El cupo se renueva el 26-dic 11:12 a. m. Bogotá. Se retoma entonces, o antes si Mateo amplía el plan.
 
-<details><summary>Decisiones tomadas por los agentes (73)</summary>
+<details><summary>Decisiones tomadas por los agentes (74)</summary>
 
 - **erwin** · orden: Precálculo no tiene sílabo del profesor: la lista de temas sale del canon de la casa (Stewart, Precálculo 7.ª ed., referencia que ya usa el piloto). Si Mateo sube el sílabo a la carpeta, Erwin ajusta la lista (solo agrega o reordena temas sin trabajo).
 - **erwin** · orden: Tema 1 (factorización) ya tiene plan y 19 Aprender de Noether en el PR #853 (src/precalculo/ y temas/precalculo/factorizacion/plan.md). Noether, en su primer turno, registra factorizacion.plan y factorizacion.aprender como hechas con --ref '#853' en vez de rehacerlas; Erwin migra esas piezas al formato de paquete en la integración.
@@ -105,6 +105,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 - **noether** · numeros-reales.aprender: N7 usa 18 × 24 y comités de 4 y 6 meses (no 24 × 36 ni 6 y 8 del plan) para no adelantar las respuestas del Hacer h06 de Gen; sin mascota: panel, línea de meses y torres de primos bastan.
 - **noether** · numeros-reales.aprender: N8: números distintos de los del Hacer h07 de Gen; simplificar reutiliza 18/24 y 20/30 de N7 y cierra con 16/40 = 2/5 (decimal que termina).
 - **noether** · numeros-reales.aprender: N10: la retirada de la división va en tres escalones (completo, un paso tuyo, solo); el simulador de área usa 2/3 de 4/5, distinto del ⅔ · ¾ del Hacer h08.
+- **noether** · numeros-reales.aprender: N11: el error de tachar en una suma (E-N9) se ataca con un reparto concreto (15 kits en 5 sedes) antes de la regla; la fracción de fracciones entra como división con paréntesis explícitos. PasoAPaso (común del piloto) ahora oculta «Siguiente paso» hasta resolver la autoexplicación del paso.
 - **noether** · numeros-reales.plan: Divisibilidad, primos, M. C. D. y m. c. m. se rastrean a Gobran (Stewart no los trae); leyes de los exponentes quedan para el tema 2; la división sintética (sesión 21) es un Aprender nuevo de factorización (F12), sin rehacer el piloto.
 - **jane** · numeros-reales.videos: N4 sin el error −3² (queda para Gen/Noether): video corto, una idea. N12 con Teo cortando y juntando baldosas aunque el plan dice «sin mascota»: el acto físico es la misma estructura que la matemática (regla 5); los decimales van solos en la pizarra. Que ninguna fracción da 2 al cuadrado se afirma (Stewart §1.1), no se demuestra con decimales.
 - **gen** · polinomios.actividades: Hilo: el evento de la oficina (plan §1); analista de presupuestos como en T2. Lo común copiado del T2 + evento.jsx (tabla de productos: área solo con términos positivos, con signos tabla sin áreas). Única A-B-C-D: h09. Teclado/revisor propios hasta #849. Paquete en PR #895, fusionar después de #885.
