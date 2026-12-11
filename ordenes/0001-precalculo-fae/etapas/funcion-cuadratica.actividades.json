@@ -29,8 +29,8 @@
     {
       "id": "h05",
       "titulo": "¿Cuántos cortes con el eje x?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-q9anab@1d3c3f5f"
     },
     {
       "id": "h06",
@@ -84,5 +84,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T04:17:02.444Z"
+  "actualizado": "2026-12-11T04:18:50.834Z"
 }
