@@ -1,3 +1,10 @@
+2026-12-11 15:31 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · PR nuevo apilado sobre #938 (N10), sin publicar
+- Aprender: **N11 Operaciones combinadas con fracciones** (`src/precalculo/numeros-reales/N11FraccionesCombinadas.jsx`): ¿se puede tachar en (10 + 5)/5? (reparto en 5 sedes) → (12 + 8)/4 → 1/2 + 2/3 · 9/4 completo → fracción de fracciones con un paso tuyo → 5/6 − 1/3 · 3/4 con dos → (2/3 + 1/6)/(5/4) solo. Verificador PASA a 320 y 375 en la 4.ª ronda; prueba en frío en 2 rondas. Videos en precalculo/n11-fracciones-combinadas-*.mp4.
+- Siguiente turno: N12 números irracionales.
+
+---
 2026-12-11 13:35 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
 
 ## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · PR #938 apilado sobre #924 (N9), sin publicar

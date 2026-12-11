@@ -167,10 +167,10 @@ const PASOS_FF = [
     partes: [t("c", `${T(1, 4)} \\div ${T(5, 8)}`, { marca: 1, desde: "p", hacia: "c2" })],
     porque: "Ahora la división: se multiplica por el recíproco de la que divide." },
   { lectura: "1 cuarto por 8 quintos",
-    partes: [t("c2", `${T(1, 4)} \\cdot ${T(8, 5)}`, { desde: "c", hacia: "p2" })],
+    partes: [t("c2", `${T(1, 4)} \\cdot ${T(8, 5)}`, { marca: 1, desde: "c", hacia: "p2" })],
     porque: "Se invierte solo 5/8, la que divide. El paso que sigue te toca." },
   { lectura: "1 por 8 sobre 4 por 5, igual a 2 quintos",
-    partes: [t("p2", P(1, 4, 8, 5), { desde: "c2" }), op("e", "="), t("r", T(8, 20)), op("e2", "="), t("s", T(2, 5))],
+    partes: [t("p2", P(1, 4, 8, 5), { marca: 1, desde: "c2" }), op("e", "="), t("r", T(8, 20)), op("e2", "="), t("s", T(2, 5))],
     hueco: { q: Q("n11-q6"), teclas: TECLAS_FRAC, fraccion: true, placeholder: "Ej.: 5/7", ejercicio: FRAC("2/5", [
       { expresion: "5/32", mensaje: "Multiplicaste 1/4 · 5/8, sin invertir. Ya está escrito con 8/5: 1 · 8 arriba y 4 · 5 abajo." },
       { expresion: "5/2", mensaje: "Invertiste la primera: 4 · 5/8. Se invierte solo la que divide: 1/4 · 8/5." },
