@@ -97,8 +97,12 @@
     {
       "fecha": "2026-12-11T03:01:52.366Z",
       "texto": "Gen: la máquina de L1 es la sumadora ilustrada (paso 6): entra x cian, sale f(x) violeta, se traba con dos salidas. Gráficas sin mascota (plan §6)."
+    },
+    {
+      "fecha": "2026-12-11T03:01:54.738Z",
+      "texto": "Gen: común nuevo sin cuento en temas/precalculo/funciones-lineales/piezas/comun/ (rectas.jsx: Sumadora, Pizarra, PreguntaRecta, PreguntaPar; libreta.jsx: LibretaFL). Usa el plano y el revisor de rectas de Cálculo 1; Cálculo 1 puede importarlo para rectas/funciones.actividades."
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T03:01:52.366Z"
+  "actualizado": "2026-12-11T03:01:54.738Z"
 }
