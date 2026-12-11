@@ -91,8 +91,12 @@
     {
       "fecha": "2026-12-11T00:37:47.565Z",
       "texto": "A-B-C-D solo h07 (1 de 12); h07 lleva caso del día y sala con 3 preguntas."
+    },
+    {
+      "fecha": "2026-12-11T00:37:50.196Z",
+      "texto": "El revisor acepta intervalo, desigualdad o unión; ∅ y ℝ con teclas propias."
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T00:37:47.565Z"
+  "actualizado": "2026-12-11T00:37:50.196Z"
 }
