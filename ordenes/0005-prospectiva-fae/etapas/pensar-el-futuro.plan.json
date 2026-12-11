@@ -2,7 +2,12 @@
   "estado": "en-curso",
   "dueno": "noether",
   "piezas": [],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-11T12:14:02.934Z",
+      "texto": "Caso guía del curso: cooperativa cafetera inventada «Altomira» que piensa su 2035; Godet entra a T1 solo por cap. 1–2; videos PF7 y PF11 especificados para Jane (en pausa). Detalle en #928."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T12:11:54.710Z"
+  "actualizado": "2026-12-11T12:14:02.936Z"
 }
