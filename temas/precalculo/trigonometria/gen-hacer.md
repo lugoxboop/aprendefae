@@ -46,7 +46,7 @@
 | [x] | pc-tr-h01-grados-radianes | R1 | Grados ↔ radianes | Escribir el giro y tocar la unidad; el arco se barre sobre las marcas de cada radián | fácil |
 | [x] | pc-tr-h02-hipotenusa | R2 | ¿Cuánto mide la hipotenusa? | Escribir el lado; aparecen los cuadrados sobre los lados | fácil |
 | [x] | pc-tr-h03-lados | R3 | Opuesto, adyacente, hipotenusa | Tocar cada lado según dónde está θ | fácil |
-| [ ] | pc-tr-h04-que-razon | R3–R4 | ¿Qué razón es? | A-B-C-D con el triángulo animado (la única) | fácil |
+| [x] | pc-tr-h04-que-razon | R3–R4 | ¿Qué razón es? | A-B-C-D con el triángulo animado (la única) | fácil |
 | [ ] | pc-tr-h05-resuelve | R5 | Resuelve el triángulo | Elegir la razón y escribir el lado o el ángulo | medio |
 | [ ] | pc-tr-h06-libreta-razones | R3–R5 | La libreta de las razones | Tocar la línea mala (E-R3, E-R4, E-R5) y corregir | medio |
 | [ ] | pc-tr-h07-rampa | R6 | ¿Cumple la rampa? | Marcar el ángulo, elegir la razón, calcular y decidir | difícil |

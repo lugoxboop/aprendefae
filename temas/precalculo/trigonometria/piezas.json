@@ -98,6 +98,64 @@
         "l5": "θ arriba → tocar el adyacente (E-R3)",
         "l6": "triángulo volteado, θ arriba → tocar el opuesto"
       }
+    },
+    {
+      "id": "pc-tr-h04-que-razon",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Qué razón es?",
+      "concepto": "precalculo/razones-trigonometricas",
+      "subtema": "trigonometria",
+      "orden": 4,
+      "bases": [
+        "precalculo/razon",
+        "precalculo/irracionales"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "archivo": "piezas/h04-que-razon.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "r1": "3-4-5 → sen θ = 3/5 (E-R3: 4/5)",
+        "r2": "3-4-5 → cos θ = 4/5",
+        "r3": "3-4-5 → tan θ = 3/4",
+        "r4": "6-8-10, mismo θ → sen θ = 3/5 (E-R4: 6/5)",
+        "r5": "medio cuadrado → tan 45° = 1",
+        "r6": "medio equilátero → sen 30° = 1/2"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres coordinador de logística de la cumbre. El marco de la rampa es un triángulo rectángulo: 3 m de alto, 4 m de piso y 5 m de tabla inclinada. θ está en el piso. ¿Cuánto vale sen θ?",
+          "opciones": [
+            "3/5",
+            "4/5",
+            "3/4"
+          ],
+          "correcta": 0,
+          "retro": "Seno = opuesto / hipotenusa: el alto (3) sobre la tabla inclinada (5)."
+        },
+        {
+          "consigna": "Eres coordinador de logística de la cumbre. Una rampa de 3-4-5 m tiene sen θ = 3/5. Construyen otra del doble, 6-8-10 m, con el mismo ángulo θ. ¿Cuánto vale su sen θ?",
+          "opciones": [
+            "3/5",
+            "6/5",
+            "3/10"
+          ],
+          "correcta": 0,
+          "retro": "Con el mismo ángulo la razón no cambia: 6/10 = 3/5."
+        },
+        {
+          "consigna": "Eres coordinador de logística de la cumbre. Un marco es medio cuadrado: dos catetos de 1 m y un ángulo de 45°. ¿Cuánto vale tan 45°?",
+          "opciones": [
+            "1",
+            "√2",
+            "1/√2"
+          ],
+          "correcta": 0,
+          "retro": "Opuesto sobre adyacente: 1/1 = 1."
+        }
+      ]
     }
   ]
 }
