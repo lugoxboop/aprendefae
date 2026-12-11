@@ -234,7 +234,10 @@ export function Triangulo({ alfa = 37, en = "A", tam = 220, espejo = false, rotu
   const dTheta = en === "B" ? dirB : dirA;
   const rArco = Math.min(34, hip * 0.2);
   const mitad = (dTheta[0] + dTheta[1]) / 2;
-  const rotT = [vertTheta[0] + (rArco + 16) * Math.cos(mitad), vertTheta[1] - (rArco + 16) * Math.sin(mitad)];
+  const enA = en !== "B";
+  const dT = enA ? rArco + 7 : rArco + 18;
+  const rotT = [vertTheta[0] + dT * Math.cos(mitad), vertTheta[1] - dT * Math.sin(mitad) + (enA ? -4 : 0)];
+  const anclaT = enA ? (espejo ? "end" : "start") : "middle";
   const otro = en === "B" ? A : B, dOtro = en === "B" ? dirA : dirB, mOtro = (dOtro[0] + dOtro[1]) / 2;
   return (
     <svg viewBox={vb.join(" ")} role="img" aria-label={etiqueta} className="tr-tri">
@@ -270,7 +273,7 @@ export function Triangulo({ alfa = 37, en = "A", tam = 220, espejo = false, rotu
       {en && (
         <g data-angulo>
           <path d={arco(vertTheta, Math.min(...dTheta), Math.max(...dTheta), rArco)} fill="rgba(245,146,207,.25)" stroke={TH.ang} strokeWidth={2.5} />
-          <Rot x={rotT[0]} y={rotT[1]} color={TH.ang} tam={16}>{rotuloAngulo}</Rot>
+          <Rot x={rotT[0]} y={rotT[1]} color={TH.ang} tam={16} ancla={anclaT}>{rotuloAngulo}</Rot>
         </g>
       )}
       {rotuloOtro && <Rot x={otro[0] + (rArco + 14) * Math.cos(mOtro)} y={otro[1] - (rArco + 14) * Math.sin(mOtro)} color={TH.tenue} tam={14}>{rotuloOtro}</Rot>}

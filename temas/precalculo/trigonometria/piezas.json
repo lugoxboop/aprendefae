@@ -156,6 +156,32 @@
           "retro": "Opuesto sobre adyacente: 1/1 = 1."
         }
       ]
+    },
+    {
+      "id": "pc-tr-h05-resuelve",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Resuelve el triángulo",
+      "concepto": "precalculo/resolver-triangulo",
+      "subtema": "trigonometria",
+      "orden": 5,
+      "bases": [
+        "precalculo/despejar-formula",
+        "precalculo/razon"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h05-resuelve.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "s1": "hip 10, 30° → op = 5 m (sen; E-R5: −9,88)",
+        "s2": "ady 8, 40° → op ≈ 6,71 m (tan)",
+        "s3": "hip 12, 60° → ady = 6 m (cos)",
+        "s4": "op 3, ady 4 → θ ≈ 36,87° (tan⁻¹; sin inversa: 0,75)",
+        "s5": "op 2, hip 4 → θ = 30° (sen⁻¹)",
+        "s6": "op 4, 35° → hip ≈ 6,97 m (se despeja dividiendo)"
+      }
     }
   ]
 }
