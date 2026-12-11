@@ -49,6 +49,31 @@
       "sala": false
     },
     {
+      "id": "c1-tra-h01-mueve-curva",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h01-mueve-curva.jsx",
+      "nombre": "Mueve la curva",
+      "concepto": "calculo-1/desplazamiento-horizontal",
+      "subtema": "mover",
+      "orden": 3,
+      "bases": [
+        "calculo-1/desplazamiento-vertical",
+        "calculo-1/desplazamiento-horizontal"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "m1": "√x + 2: sube 2 (afuera → vertical)",
+        "m2": "√x − 1: baja 1",
+        "m3": "√(x − 3): 3 a la derecha (E-X1)",
+        "m4": "√(x + 2): 2 a la izquierda",
+        "m5": "√(x − 1) + 2: las dos a la vez"
+      }
+    },
+    {
       "id": "c1-tra-a03-reflexiones",
       "tipo": "aprender",
       "formato": "componente",
@@ -56,7 +81,7 @@
       "nombre": "Reflexiones: −f(x) y f(−x)",
       "concepto": "calculo-1/reflexiones",
       "subtema": "mover",
-      "orden": 3,
+      "orden": 5,
       "bases": [
         "calculo-1/desplazamiento-vertical",
         "calculo-1/simetria"
@@ -72,7 +97,7 @@
       "nombre": "Alargamientos y contracciones verticales: c·f(x)",
       "concepto": "calculo-1/alargamiento-vertical",
       "subtema": "estirar",
-      "orden": 4,
+      "orden": 6,
       "bases": [
         "calculo-1/desplazamiento-vertical"
       ],
@@ -87,7 +112,7 @@
       "nombre": "Alargamientos y contracciones horizontales: f(cx)",
       "concepto": "calculo-1/alargamiento-horizontal",
       "subtema": "estirar",
-      "orden": 5,
+      "orden": 7,
       "bases": [
         "calculo-1/desplazamiento-horizontal",
         "calculo-1/alargamiento-vertical"
@@ -103,7 +128,7 @@
       "nombre": "Combinar transformaciones: el orden importa",
       "concepto": "calculo-1/combinar-transformaciones",
       "subtema": "combinar",
-      "orden": 6,
+      "orden": 9,
       "bases": [
         "calculo-1/desplazamiento-vertical",
         "calculo-1/desplazamiento-horizontal",
@@ -122,7 +147,7 @@
       "nombre": "Composición de funciones: máquinas en cadena",
       "concepto": "calculo-1/composicion",
       "subtema": "combinar",
-      "orden": 7,
+      "orden": 11,
       "bases": [
         "calculo-1/funcion"
       ],
