@@ -254,6 +254,31 @@
         "n4": "arrastrar a 300° → (+, −)",
         "n5": "tocar los cuadrantes con sen θ < 0 → III y IV"
       }
+    },
+    {
+      "id": "pc-tr-h09-libreta-identidades",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "La libreta de las identidades",
+      "concepto": "precalculo/comprobar-identidad",
+      "subtema": "identidades",
+      "orden": 9,
+      "bases": [
+        "precalculo/potencias-y-raices",
+        "precalculo/simplificar-racional"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h09-libreta-identidades.jsx",
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "p1": "E-R6: cos θ = 1 − sen θ → 4/5",
+        "p2": "(√3/2)² = 3/2 → 3/4",
+        "p3": "E-R7: demostrada con θ = 45° → elegir la transformación",
+        "p4": "sin error: tan θ = (3/5)/(4/5) = 3/4",
+        "p5": "E-R7 con dos ángulos: sen 45° + cos 45° = √2 ≠ 1"
+      }
     }
   ]
 }
