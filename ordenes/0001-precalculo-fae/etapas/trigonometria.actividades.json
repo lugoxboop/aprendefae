@@ -87,8 +87,12 @@
     {
       "fecha": "2026-12-11T14:48:36.851Z",
       "texto": "h10 arma las identidades con fichas tocables: el teclado de expresiones y el revisor simbólico (#849) no existen aún."
+    },
+    {
+      "fecha": "2026-12-11T14:48:40.281Z",
+      "texto": "Rampas de pocos grados se dibujan más empinadas y lo dicen; el ángulo de depresión (h11) se trae al pie con la nota de ángulos alternos."
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T14:48:36.852Z"
+  "actualizado": "2026-12-11T14:48:40.282Z"
 }
