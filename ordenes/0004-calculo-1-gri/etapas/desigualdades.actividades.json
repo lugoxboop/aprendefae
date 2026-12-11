@@ -11,8 +11,8 @@
     {
       "id": "h02",
       "titulo": "Despeja el tope",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-vzceh3@af0a438a"
     },
     {
       "id": "h03",
@@ -53,5 +53,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T16:12:15.193Z"
+  "actualizado": "2026-12-11T16:15:46.189Z"
 }
