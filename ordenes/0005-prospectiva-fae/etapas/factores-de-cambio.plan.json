@@ -2,7 +2,12 @@
   "estado": "hecha",
   "dueno": "noether",
   "piezas": [],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-11T16:13:34.266Z",
+      "texto": "Plan T5 en PR #933 (rama claude/project-thread-g9obxo). IGO y nombres de cuadrantes: paráfrasis de Noether (Godet no lo trae). Godet extraído completo en plan-curso §6: T6–T10 no reabren el PDF."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T16:13:28.802Z"
+  "actualizado": "2026-12-11T16:13:34.266Z"
 }

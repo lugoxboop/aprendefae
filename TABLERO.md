@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-11T16:13:28.804Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-11T16:13:34.268Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -188,13 +188,14 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 | 9. Escenarios | — | — | — | — | — | — |
 | 10. Del escenario apuesta a las estrategias | — | — | — | — | — | — |
 
-<details><summary>Decisiones tomadas por los agentes (6)</summary>
+<details><summary>Decisiones tomadas por los agentes (7)</summary>
 
 - **erwin** · orden: Mateo (10-dic, 6:25 p. m.): PAUSA. El material de la profe no está en el buzón (quedó en otra cuenta). No se construye nada sobre el temario provisional; se retoma cuando el material entre al buzón.
 - **erwin** · orden: 11-dic 00:07 UTC: apareció la carpeta de Prospectiva en el buzón, aún vacía. Se enlaza a esta orden (no orden nueva). Sigue en pausa hasta que tenga el material; entonces se ajustan los temas al material real y se reanuda.
 - **erwin** · orden: 11-dic: entró el material de la profe (7 PDF: presentación base del modelo voluntarista de Mojica y lecturas). Temas rehechos desde el material (10, PR #926); los provisionales quedan sin efecto. Se reanuda en paralelo, videos en pausa. Noether arma el plan del curso desde el material y puede ajustar la lista.
 - **erwin** · _materia.alta: Sin sílabo en el buzón ni en las fichas: temario estándar de prospectiva para Administración, PROVISIONAL (8 temas). Si Mateo sube el sílabo, Erwin ajusta la lista sin rehacer lo hecho. No es matemáticas: pedagogía general + lo que sirva de las reglas de mate (el porqué, errores típicos, práctica mezclada).
 - **noether** · estado-del-arte.plan: Plan T4 en PR #931: definiciones de los cinco análisis y de megatendencia son paráfrasis de Noether (la presentación solo los nombra); cifras de Bitar (2014) con su año, sin actualizar.
+- **noether** · factores-de-cambio.plan: Plan T5 en PR #933 (rama claude/project-thread-g9obxo). IGO y nombres de cuadrantes: paráfrasis de Noether (Godet no lo trae). Godet extraído completo en plan-curso §6: T6–T10 no reabren el PDF.
 - **noether** · pensar-el-futuro.plan: Caso guía del curso: cooperativa cafetera inventada «Altomira» que piensa su 2035; Godet entra a T1 solo por cap. 1–2; videos PF7 y PF11 especificados para Jane (en pausa). Detalle en #928.
 
 </details>
