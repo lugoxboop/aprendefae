@@ -121,6 +121,64 @@
         "p4": "x² + 4x + 3: −2² → k = −1",
         "p5": "(x − 2)² + 3: vértice (2, −3) → k = 3 (E-C4)"
       }
+    },
+    {
+      "id": "pc-fc-h05-cuantos-cortes",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Cuántos cortes con el eje x?",
+      "concepto": "precalculo/cortes-parabola",
+      "subtema": "grafica-cuadratica",
+      "orden": 5,
+      "bases": [
+        "precalculo/discriminante",
+        "precalculo/formula-cuadratica",
+        "precalculo/desigualdad-sin-raices"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "archivo": "piezas/h05-cuantos-cortes.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "c1": "x² − 4 → 2 cortes (Δ = 16)",
+        "c2": "x² + 4 → ninguno (E-C5)",
+        "c3": "x² − 6x + 9 → 1 corte (Δ = 0)",
+        "c4": "−x² + 2x + 3 → 2 cortes",
+        "c5": "2x² + x + 5 → ninguno (Δ = −39)"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres coordinador de logística de la cumbre. La utilidad de un puesto es U(x) = x² − 4. ¿Cuántas veces corta el eje x?",
+          "opciones": [
+            "2 veces",
+            "1 vez",
+            "Ninguna"
+          ],
+          "correcta": 0,
+          "retro": "b² − 4ac = 16 > 0: corta en −2 y en 2."
+        },
+        {
+          "consigna": "Eres coordinador de logística de la cumbre. La utilidad de un puesto es U(x) = x² + 4. ¿Cuántas veces corta el eje x?",
+          "opciones": [
+            "Ninguna",
+            "2 veces, en −2 y en 2",
+            "1 vez, en (0, 4)"
+          ],
+          "correcta": 0,
+          "retro": "b² − 4ac = −16 < 0: x² + 4 nunca vale 0."
+        },
+        {
+          "consigna": "Eres coordinador de logística de la cumbre. La utilidad de un puesto es U(x) = x² − 6x + 9. ¿Cuántas veces corta el eje x?",
+          "opciones": [
+            "1 vez",
+            "2 veces",
+            "Ninguna"
+          ],
+          "correcta": 0,
+          "retro": "b² − 4ac = 0: el vértice toca el eje en x = 3."
+        }
+      ]
     }
   ]
 }

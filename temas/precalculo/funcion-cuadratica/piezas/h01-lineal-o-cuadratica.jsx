@@ -56,6 +56,7 @@ const CSS = `
 .h01-sello { display: table; margin: 8px 0 0 auto; padding: 3px 7px; border-radius: 6px; font: 800 11.5px/1.2 "Geist Mono", monospace; text-transform: uppercase; letter-spacing: .05em; border: 2px solid; transform: rotate(4deg); animation: h01-sale 380ms both; }
 .h01-bandejas .pr-elige { grid-template-columns: 1fr 1fr; }
 .h01-bandejas .pr-elige button { font-size: 15px; min-height: 64px; }
+.h01-bandejas .pr-elige > [role="status"] { grid-column: 1 / -1; }
 @media (prefers-reduced-motion: reduce) { .h01-tabla .h01-d, .h01-sello { animation: none; } }
 `;
 

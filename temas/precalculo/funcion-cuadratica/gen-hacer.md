@@ -36,7 +36,7 @@
 | [x] | pc-fc-h02-empareja-parabola | C2 | Empareja la parábola | Unir cada f(x) con su curva en una sola pizarra | fácil |
 | [x] | pc-fc-h03-encuentra-vertice | C3–C4 | Encuentra el vértice | Escribir (h, k); la parábola se dibuja al acertar | medio |
 | [x] | pc-fc-h04-libreta-vertice | C3–C4 | La libreta del vértice | Tocar la línea mala (E-C3, E-C4) y corregir | medio |
-| [ ] | pc-fc-h05-cuantos-cortes | C5 | ¿Cuántos cortes con el eje x? | A-B-C-D con la parábola animada (la única) | fácil |
+| [x] | pc-fc-h05-cuantos-cortes | C5 | ¿Cuántos cortes con el eje x? | A-B-C-D con la parábola animada (la única) | fácil |
 | [ ] | pc-fc-h06-grafica-cinco-puntos | C6 | Grafica con cinco puntos | Arrastrar vértice, corte y, punto espejo y cortes x | medio |
 | [ ] | pc-fc-h07-maximo-rango | C7–C8 | Máximo, mínimo y rango | Escribir el valor y el rango en intervalo | medio |
 | [ ] | pc-fc-h08-libreta-maximo | C6–C8 | La libreta del máximo | Tocar la línea mala (E-C6, E-C7) y corregir | difícil |
