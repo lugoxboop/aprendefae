@@ -1,0 +1,53 @@
+{
+  "materia": "precalculo",
+  "tema": "funciones-lineales",
+  "estado": "preparacion",
+  "subtemas": [
+    {
+      "id": "funciones",
+      "nombre": "Funciones"
+    },
+    {
+      "id": "recta-y-funcion-lineal",
+      "nombre": "Recta y función lineal"
+    },
+    {
+      "id": "sistemas-y-rectas",
+      "nombre": "Sistemas 2 × 2, paralelismo y ortogonalidad"
+    },
+    {
+      "id": "elegir",
+      "nombre": "Elegir el camino"
+    },
+    {
+      "id": "repaso",
+      "nombre": "Repaso mezclado"
+    }
+  ],
+  "piezas": [
+    {
+      "id": "pc-fl-h01-funcion-o-no",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Función o no?",
+      "concepto": "precalculo/funcion",
+      "subtema": "funciones",
+      "orden": 1,
+      "bases": [
+        "precalculo/conjuntos-numericos"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h01-funcion-o-no.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "t1": "ejemplares → costo: sí es función",
+        "t2": "día → temperatura, salida 18 repetida: sí (E-L1)",
+        "t3": "edad → estatura, 24 con dos estaturas: no, tocar la fila",
+        "t4": "vuelo → hora, dos vuelos a las 6:00: sí (E-L1)",
+        "t5": "y² = x, x = 4 da 2 y −2: no, tocar la fila"
+      }
+    }
+  ]
+}
