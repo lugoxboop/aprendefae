@@ -65,8 +65,8 @@
     {
       "id": "h11",
       "titulo": "Resuelve el sistema",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-dp2z5s@ae142967"
     },
     {
       "id": "h12",
@@ -95,5 +95,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T02:36:38.066Z"
+  "actualizado": "2026-12-11T02:38:36.877Z"
 }
