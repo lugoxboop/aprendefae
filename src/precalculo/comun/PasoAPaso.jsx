@@ -52,7 +52,7 @@ export default function PasoAPaso({ pasos, onFin, onPaso, onEstado }) {
       {hueco ? (
         <>
           {!paso.hueco.q && <p className="pc-porque"><strong>Te toca:</strong> {paso.hueco.pide}</p>}
-          <EntradaMate q={paso.hueco.q} datos={false} ejercicio={paso.hueco.ejercicio} etiqueta={paso.hueco.q ? "Tu respuesta" : (paso.hueco.etiqueta || "Escribe el paso")} teclas={paso.hueco.teclas ?? true} onBien={() => setTimeout(marcar, 700)} />
+          <EntradaMate q={paso.hueco.q} datos={false} ejercicio={paso.hueco.ejercicio} etiqueta={paso.hueco.q ? "Tu respuesta" : (paso.hueco.etiqueta || "Escribe el paso")} teclas={paso.hueco.teclas ?? true} onBien={() => setTimeout(marcar, 1400)} />
         </>
       ) : (
         <>

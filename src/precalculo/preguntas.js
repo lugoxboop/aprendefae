@@ -18,6 +18,7 @@ const OFICINA = "Llevas las cuentas de una oficina de cooperación (cifras inven
 const RUMOR = "Analizas cómo se difunde un rumor en un grupo de chat (cifras inventadas).";
 const TALLER_N = "Resuelves el taller de números reales de Precálculo.";
 const EJEMPLO = "Sigues un ejemplo resuelto del taller de Precálculo.";
+const CUMBRE = "Organizas la cumbre de la oficina de cooperación.";
 
 const o = (texto, bien, devolucion) => ({ texto, bien, devolucion });
 
@@ -246,6 +247,45 @@ export const PREGUNTAS = {
     pregunta: "¿Cuántos amarillos hay en total, antes de agruparlos de 3 en 3?" },
   "n5-q7": { pieza: "pc-nre-a05-divisibilidad", subtema: "precalculo/divisibilidad", rol: TALLER_N, situacion: "Quieres saber si 87 es primo. Usa los criterios del 2, del 3 y del 5 para probar divisores.", datos: "87",
     pregunta: "¿Cuál es el menor divisor de 87 mayor que 1?" },
+  /* ── N6 · descomposición en factores primos ── */
+  "n6-q1": { pieza: "pc-nre-a06-factores-primos", subtema: "precalculo/factores-primos", rol: MONITOR, situacion: "Le pidieron descomponer 60 en factores primos y escribió 60 = 4 · 15.",
+    pregunta: "¿Terminó la descomposición?",
+    opciones: [o("Sí: 4 · 15 da 60, así que ya terminó.", false, "4 · 15 sí da 60, pero «factores primos» pide que cada factor sea primo, y ni el 4 ni el 15 lo son."), o("No: el 4 y el 15 todavía se pueden partir.", true, "Eso: 4 = 2 · 2 y 15 = 3 · 5. Mira cómo se abre el árbol."), o("No: tenía que empezar con 6 · 10.", false, "Se puede empezar con cualquier par que dé 60. Lo que falta es que el 4 y el 15 no son primos.")] },
+  "n6-q2": { pieza: "pc-nre-a06-factores-primos", subtema: "precalculo/factores-primos", rol: EJEMPLO, situacion: "El árbol de 60 quedó con las hojas 2, 3, 2 y 5. Un compañero propone partir también el 5, como 5 = 1 · 5.", largo: "la pregunta anterior se regalaba con el color y la pantalla 1; ahora pide el porqué de detenerse (prueba en frío, 2.ª ronda)",
+    pregunta: "¿Sirve partir el 5 así?",
+    opciones: [o("Sí: 1 · 5 también da 5.", false, "Da 5, pero no aporta nada: el 1 no es primo y el 5 sigue igual. Por eso un primo es una hoja."), o("No: el 1 no es primo y no aporta nada.", true, "Eso. Un primo solo se escribe como 1 · él mismo: partirlo no da nada nuevo, así que el árbol para ahí."), o("Sí: así el árbol queda más completo.", false, "Un árbol con 1 no es más completo: el 1 no es primo y no se escribe en la descomposición.")] },
+  "n6-q3": { pieza: "pc-nre-a06-factores-primos", subtema: "precalculo/factores-primos", rol: TALLER_N, situacion: "El árbol de 60 se puede empezar con 2 · 30, 3 · 20, 4 · 15, 5 · 12 o 6 · 10. Antes de probar, predice.", largo: "nombra los cinco pares para que la predicción tenga datos (prueba en frío, 2.ª ronda)",
+    pregunta: "¿Cambian las hojas finales según el par?",
+    opciones: [o("Sí: cada par da hojas distintas.", false, "Pruébalo con los botones: mira las hojas de cada camino."), o("No: siempre salen las mismas hojas.", true, "Compruébalo con los botones: mira las hojas de cada camino."), o("Depende: cambian si el par tiene un primo.", false, "Pruébalo con los botones: 2 · 30 y 4 · 15 tienen pares distintos; mira sus hojas.")] },
+  "n6-q4": { pieza: "pc-nre-a06-factores-primos", subtema: "precalculo/factores-primos", rol: EJEMPLO, situacion: "El ejemplo empezó con 90 = 9 · 10; este paso lo haces tú. Parte el 9 y el 10 hasta que solo queden primos, en cualquier orden y sin potencias.", largo: "aclara quién hace el paso y que aún no van potencias (prueba en frío, 1.ª ronda)",
+    pregunta: "¿Qué producto de primos da 90?" },
+  "n6-q5": { pieza: "pc-nre-a06-factores-primos", subtema: "precalculo/factores-primos", rol: EJEMPLO, situacion: "El ejemplo empezó con 72 = 8 · 9; los dos pasos que faltan los haces tú. Primero, parte el 8 y el 9 hasta que solo queden primos, sin potencias.", largo: "aclara quién hace los pasos y que las potencias van después (prueba en frío, 1.ª ronda)",
+    pregunta: "¿Qué producto de primos da 72?" },
+  "n6-q6": { pieza: "pc-nre-a06-factores-primos", subtema: "precalculo/factores-primos", rol: EJEMPLO, situacion: "Quedó 72 = 2 · 2 · 2 · 3 · 3. Un factor que se repite se escribe como potencia: 5 · 5 · 5 = 5³. Las teclas a², a³ y aⁿ elevan el número escrito antes.", largo: "explica la tecla del exponente (prueba en frío, 2.ª ronda)",
+    pregunta: "¿Cómo queda 72 escrito con potencias?" },
+  "n6-q7": { pieza: "pc-nre-a06-factores-primos", subtema: "precalculo/factores-primos", rol: TALLER_N, situacion: "Ya sin ejemplo: descompón el número en factores primos y junta en potencias los que se repiten.", datos: "150",
+    pregunta: "¿Cuál es la descomposición de 150 en factores primos?" },
+  "n7-q1": { pieza: "pc-nre-a07-mcd-mcm", subtema: "precalculo/mcd-mcm", rol: CUMBRE, situacion: "Un panel de 18 cm por 24 cm se cubre con cuadrados iguales, sin cortarlos ni dejar espacio. Antes de probar, predice.",
+    pregunta: "¿Cuánto mide el lado del cuadrado más grande posible?",
+    opciones: [o("3 cm", false, "3 sí sirve: cabe justo en 18 y en 24. Pero hay uno más grande; búscalo con el control."), o("6 cm", true, "Compruébalo con el control: 6 cabe justo en 18 y en 24."), o("8 cm", false, "Prueba con 8: 24 ÷ 8 = 3 justo, pero 18 ÷ 8 deja 2 cm.")] },
+  "n7-q2": { pieza: "pc-nre-a07-mcd-mcm", subtema: "precalculo/mcd-mcm", rol: CUMBRE, situacion: "El comité A se reúne cada 4 meses y el comité B, cada 6. Hoy se reunieron los dos.",
+    pregunta: "¿En cuántos meses vuelven a coincidir por primera vez?",
+    opciones: [o("En 10 meses", false, "En el mes 10 no se reúne ninguno: 10 no es múltiplo de 4 ni de 6. Pasa los meses y mira."), o("En 12 meses", true, "Compruébalo: pasa los meses y mira dónde caen juntos."), o("En 24 meses", false, "En el mes 24 sí coinciden, pero antes ya coincidieron. Pasa los meses y mira.")] },
+  "n7-q3": { pieza: "pc-nre-a07-mcd-mcm", subtema: "precalculo/mcd-mcm", rol: CUMBRE, situacion: "Dos cintas, de 40 cm y 56 cm, se cortan en trozos todos del mismo largo, lo más largos posible, sin sobrantes.",
+    pregunta: "¿Qué se calcula para hallar el largo de cada trozo?",
+    opciones: [o("El m. c. m. de 40 y 56", false, "El m. c. m. no baja de 56: un trozo así no sale de la cinta de 40. Partir en partes iguales, lo más grandes posible, es M. C. D."), o("El M. C. D. de 40 y 56", true, "Eso: el largo debe dividir a 40 y a 56, y ser el mayor. M. C. D.⁠(40, 56) = 8 cm."), o("La resta 56 − 40", false, "56 − 40 = 16, y 16 no divide a 40: sobra cinta. El largo debe dividir a los dos: M. C. D.")] },
+  "n7-q4": { pieza: "pc-nre-a07-mcd-mcm", subtema: "precalculo/mcd-mcm", rol: CUMBRE, situacion: "Hacia la sede sale un bus cada 12 minutos y otro cada 18 minutos. Acaban de salir juntos.",
+    pregunta: "¿Qué se calcula para saber cuándo vuelven a salir juntos?",
+    opciones: [o("La resta 18 − 12", false, "En el minuto 6 no sale ningún bus. Salen juntos en un múltiplo de 12 y de 18: el menor es el m. c. m."), o("El M. C. D. de 12 y 18", false, "El M. C. D. es 6: en el minuto 6 no sale ningún bus. Dos ciclos que coinciden piden m. c. m."), o("El m. c. m. de 12 y 18", true, "Eso: el primer minuto que es múltiplo de 12 y de 18. m. c. m.⁠(12, 18) = 36 minutos.")] },
+  "n7-q5": { pieza: "pc-nre-a07-mcd-mcm", subtema: "precalculo/mcd-mcm", rol: EJEMPLO, situacion: "Con 18 = 2 · 3² y 24 = 2³ · 3, el ejemplo escribió M. C. D. = 2¹ · 3¹ = 6.",
+    pregunta: "¿Por qué el 2 lleva exponente 1, si 24 tiene 2³?",
+    opciones: [o("Porque 18 tiene un solo 2, y 2³ = 8 no divide a 18.", true, "Eso. Un divisor de 18 no puede tener más doses que 18. Por eso va el menor exponente."), o("Porque el M. C. D. lleva cada primo una sola vez, sin exponente.", false, "No siempre: M. C. D.⁠(8, 24) = 8 = 2³. Va el menor exponente, y aquí es 1 porque 18 tiene un solo 2."), o("Porque se restan los exponentes: 24 tiene 2³ y 18 tiene 2¹.", false, "Restar daría 3 − 1 = 2, y 2² = 4 no divide a 18. Va el menor exponente: 18 tiene un solo 2.")] },
+  "n7-q6": { pieza: "pc-nre-a07-mcd-mcm", subtema: "precalculo/mcd-mcm", rol: EJEMPLO, situacion: "Ya está 20 = 2² · 5 y 30 = 2 · 3 · 5. Este paso es tuyo: primos comunes, cada uno con su menor exponente.",
+    pregunta: "¿Cuál es el M. C. D. de 20 y 30?" },
+  "n7-q7": { pieza: "pc-nre-a07-mcd-mcm", subtema: "precalculo/mcd-mcm", rol: TALLER_N, situacion: "Ya sin ejemplo: descompón los dos números en factores primos y toma los primos comunes, cada uno con su menor exponente.", datos: "\\htmlClass{t-lin}{28} \\quad \\text{y} \\quad \\htmlClass{t-cte}{42}",
+    pregunta: "¿Cuál es el M. C. D. de 28 y 42?" },
+  "n7-q8": { pieza: "pc-nre-a07-mcd-mcm", subtema: "precalculo/mcd-mcm", rol: TALLER_N, situacion: "Con los mismos 28 y 42: ahora todos los primos que aparecen, cada uno con su mayor exponente.",
+    pregunta: "¿Cuál es el m. c. m. de 28 y 42?" },
 };
 
 export const palabras = (s) => (s || "").replace(/[−+·=()]/g, " ").split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length;
