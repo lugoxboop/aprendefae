@@ -486,6 +486,22 @@ export const PAQUETES = {
         "archivo": "piezas/n8-racionales.jsx"
       },
       {
+        "id": "pc-nre-a09-suma-fracciones",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Suma y resta de fracciones",
+        "concepto": "precalculo/suma-fracciones",
+        "subtema": "racionales",
+        "orden": 9,
+        "bases": [
+          "precalculo/mcd-mcm",
+          "precalculo/racionales"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/n9-suma-fracciones.jsx"
+      },
+      {
         "id": "pc-num-h01-ordena-saldos",
         "tipo": "hacer",
         "formato": "componente",
@@ -2162,6 +2178,7 @@ export const COMPONENTES = {
   "pc-nre-a06-factores-primos": () => import("../../temas/precalculo/numeros-reales/piezas/n6-factores-primos.jsx"),
   "pc-nre-a07-mcd-mcm": () => import("../../temas/precalculo/numeros-reales/piezas/n7-mcd-mcm.jsx"),
   "pc-nre-a08-racionales": () => import("../../temas/precalculo/numeros-reales/piezas/n8-racionales.jsx"),
+  "pc-nre-a09-suma-fracciones": () => import("../../temas/precalculo/numeros-reales/piezas/n9-suma-fracciones.jsx"),
   "pc-num-h01-ordena-saldos": () => import("../../temas/precalculo/numeros-reales/piezas/h01-ordena-saldos.jsx"),
   "pc-num-h02-saldo-final": () => import("../../temas/precalculo/numeros-reales/piezas/h02-saldo-final.jsx"),
   "pc-num-h03-tira-sumadora": () => import("../../temas/precalculo/numeros-reales/piezas/h03-tira-sumadora.jsx"),
