@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Aprender from "../comun/Aprender.jsx";
 import PasoAPaso from "../comun/PasoAPaso.jsx";
 import { Autoexplicacion, EntradaMate, Enunciado, Ficha, M, Q, TECLAS_FRAC } from "../comun/piezas.jsx";
@@ -35,7 +35,6 @@ import "./numeros-reales.css";
  */
 
 const T = (n, d) => `\\dfrac{\\htmlClass{t-lin}{${n}}}{\\htmlClass{t-cte}{${d}}}`;
-const Tf = (n, d) => `\\tfrac{\\htmlClass{t-lin}{${n}}}{\\htmlClass{t-cte}{${d}}}`;
 const P = (a, b, c, d) => `\\dfrac{\\htmlClass{t-lin}{${a} \\cdot ${c}}}{\\htmlClass{t-cte}{${b} \\cdot ${d}}}`;
 /* Fracción de fracciones: la raya grande, con las fracciones chicas arriba y abajo. */
 const FF = (arriba, abajo) => `\\dfrac{\\;${arriba}\\;}{\\;${abajo}\\;}`;
@@ -72,14 +71,23 @@ function P1Tachar({ listo }) {
   const [predijo, setPredijo] = useState(false);
   const [entendio, setEntendio] = useState(false);
   useEffect(() => { if (entendio) listo(); }, [entendio]); // eslint-disable-line react-hooks/exhaustive-deps
+  /* Al predecir, la pregunta y su banda suben al tope: la devolución (también la de un error) queda a la
+     vista y el reparto aparece debajo. Si fuera al revés, el porqué del error se iría por arriba. */
+  const pred = useRef(null);
+  useEffect(() => {
+    if (!predijo) return undefined;
+    const suave = window.matchMedia?.("(prefers-reduced-motion: no-preference)").matches;
+    const t = setTimeout(() => pred.current?.scrollIntoView({ block: "start", behavior: suave ? "smooth" : "auto" }), 80);
+    return () => clearTimeout(t);
+  }, [predijo]);
   return (
     <>
       <Enunciado q={q1}>
         <div className="pc-pizarra pc-datos"><div className="pc-expr"><M t={`${SUMA_KITS} \\;\\overset{?}{=}\\; 11`} /></div></div>
       </Enunciado>
-      <Prediccion q={q1} onElegir={() => setPredijo(true)} />
+      <div ref={pred} className="nr-pred-tope"><Prediccion q={q1} onElegir={() => setPredijo(true)} /></div>
       {predijo && (
-        <AlaVista>
+        <div className="nr-banda nr-cierre">
           <div className="pc-pizarra nr-escena nr-barras">
             <p className="nr-barra-rot">
               <span><span className="nr-leyenda-1" aria-hidden="true" />Salud, <span className="t-lin">10</span></span>
@@ -91,7 +99,7 @@ function P1Tachar({ listo }) {
           </div>
           <Banda tipo="bien">Cada sede recibe 2 de salud y 1 de agua: 3 kits, no 11. La raya reparte todo lo de arriba; al tachar, Sofía repartió solo los de agua.</Banda>
           <Autoexplicacion q={q2} onBien={() => setEntendio(true)} />
-        </AlaVista>
+        </div>
       )}
     </>
   );
@@ -149,7 +157,7 @@ const FRAC = (respuesta, errores, alAcertar, error) => ({
 
 const PASOS_FF = [
   { lectura: "3 cuartos menos 1 medio, todo sobre 5 octavos",
-    partes: [t("g", FF(`${T(3, 4)} - ${T(1, 2)}`, T(5, 8)), { hacia: "p" })],
+    partes: [t("g", FF(`${T(3, 4)} - ${T(1, 2)}`, T(5, 8)), { marca: 1, hacia: "p" })],
     porque: "Una fracción de fracciones es una división: la raya grande divide todo lo de arriba entre todo lo de abajo.",
     pregunta: Q("n11-q5") },
   { lectura: "abre paréntesis 3 cuartos menos 1 medio cierra paréntesis, dividido entre 5 octavos",
@@ -186,14 +194,14 @@ const PASOS_5_6 = [
     partes: [t("a", T(5, 6)), op("m", "−"), t("g", `${T(1, 3)} \\cdot ${T(3, 4)}`, { marca: 1, hacia: "p" })],
     porque: "Primero la multiplicación; la resta espera. Los dos pasos que siguen te tocan." },
   { lectura: "5 sextos menos 1 cuarto",
-    partes: [t("a", T(5, 6)), op("m", "−"), t("p", T(1, 4), { desde: "g" })],
+    partes: [t("p", `${T(5, 6)} - ${T(1, 4)}`, { marca: 1, desde: "g", hacia: "a2" })],
     hueco: { q: Q("n11-q7"), teclas: TECLAS_FRAC, fraccion: true, placeholder: "Ej.: 5/7", ejercicio: FRAC("1/4", [
       { expresion: "4/7", mensaje: "Sumaste arriba y abajo. Multiplica: 1 · 3 arriba y 3 · 4 abajo." },
       { expresion: "4/9", mensaje: "Multiplicaste en cruz: 1 · 4 y 3 · 3. Es arriba por arriba y abajo por abajo." },
     ], "Bien: 1 · 3 = 3 y 3 · 4 = 12; 3/12 entre 3 da 1/4.", "No da. Arriba por arriba y abajo por abajo, y simplifica.") },
     porque: "3/12 entre 3 es 1/4. Ahora la resta, que pide el mismo denominador: m. c. m.⁠(6, 4) = 12." },
   { lectura: "10 doceavos menos 3 doceavos",
-    partes: [t("a2", `${T(10, 12)} - ${T(3, 12)}`, { marca: 1, desde: "a", hacia: "r" })],
+    partes: [t("a2", `${T(10, 12)} - ${T(3, 12)}`, { marca: 1, desde: "p", hacia: "r" })],
     porque: "5/6 = 10/12 y 1/4 = 3/12: el mismo valor, en partes del mismo tamaño." },
   { lectura: "7 doceavos",
     partes: [t("r", T(7, 12), { desde: "a2" })],
@@ -231,7 +239,7 @@ function P6Solo({ listo }) {
       <EntradaMate q={q9} ejercicio={DOS_TERCIOS} teclas={TECLAS_FRAC} fraccion etiqueta="Tu respuesta" placeholder="Ej.: 5/7" onBien={() => setS(true)} />
       {s && (
         <AlaVista>
-          <div className="pc-pizarra pc-datos"><div className="pc-expr"><M t={`${FF(`${Tf(2, 3)} + ${Tf(1, 6)}`, Tf(5, 4))} = ${T(5, 6)} \\cdot ${T(4, 5)} = ${T(2, 3)}`} /></div></div>
+          <div className="pc-pizarra pc-datos"><div className="pc-expr"><M t={`${FF(`${T(2, 3)} + ${T(1, 6)}`, T(5, 4))} = ${T(5, 6)} \\cdot ${T(4, 5)} = ${T(2, 3)}`} /></div></div>
           <Enunciado q={q10} datos={false} />
           <Prediccion q={q10} onElegir={(o) => { if (o.bien) setVio(true); }} />
         </AlaVista>
