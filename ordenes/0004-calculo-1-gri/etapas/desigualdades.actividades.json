@@ -63,8 +63,12 @@
     {
       "fecha": "2026-12-11T16:39:08.939Z",
       "texto": "Orden del camino reescrito según el plan §5: Aprender y Hacer intercalados (a01, h01, a02, a03, h02…)."
+    },
+    {
+      "fecha": "2026-12-11T16:39:11.277Z",
+      "texto": "Lo común se importa de Precálculo T8 (intervalos.jsx); lo nuevo sin cuento en temas/calculo-1/desigualdades/piezas/comun-hacer.jsx."
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T16:39:08.939Z"
+  "actualizado": "2026-12-11T16:39:11.277Z"
 }
