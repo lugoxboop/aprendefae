@@ -41,8 +41,8 @@
     {
       "id": "h07",
       "titulo": "¿Cumple la rampa?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-918u6o@69146521"
     },
     {
       "id": "h08",
@@ -77,5 +77,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T14:25:17.176Z"
+  "actualizado": "2026-12-11T14:27:12.139Z"
 }
