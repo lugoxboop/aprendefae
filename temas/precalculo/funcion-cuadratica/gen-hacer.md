@@ -43,3 +43,18 @@
 | [x] | pc-fc-h09-precio-memorias | C9 | ¿A qué precio vender las memorias? | Microdesafíos: ventas, ingreso, precio, ingreso máximo, qué significa | difícil |
 | [x] | pc-fc-h10-saber-pro | C10 | Problema tipo Saber Pro | Elegir el camino y escribir | difícil |
 | [x] | pc-fc-h11-repaso-mezclado | T8–T10 | Repaso mezclado | Escribir, tipos mezclados | medio |
+
+## Evidencia y pendientes
+
+- Videos y capturas a 320 y 375 px de las 11 piezas (con errores a propósito para mostrar la
+  retro): carpeta del proyecto `precalculo-funcion-cuadratica/gen-hacer/` (no va al repo). Sin
+  desborde horizontal ni errores de consola en las 22 corridas; cada corrida termina y entrega
+  `pct` y el detalle por ítem.
+- `indexar --revisar`: solo avisa por los conceptos nuevos del plan (los 10 de «Etiqueta»,
+  pedidos a Erwin en #880). Las bases usan solo ids que ya están en el mapa.
+- Pendiente: pasada corta de alineación con los Aprender de Noether y Jane (`.alinear`), y prueba
+  en frío de las 3 preguntas de h05 para el caso del día y la sala.
+- Objetos del paso 6: se reutilizaron ilustrados ya revisados del catálogo (libro de registro,
+  bandeja, tablero de corcho, telescopio, papel milimetrado, expositor de postales, caja de
+  paquete, etc.); no hizo falta generar nuevos. Las gráficas son SVG a mano porque llevan datos
+  exactos (parábolas, vértices, franja del rango).

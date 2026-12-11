@@ -1,3 +1,20 @@
+2026-12-10 23:35 (Bogotá) — Gen, turno automático de la línea de producción.
+
+- **Precálculo · función cuadrática (T10, orden 0001): etapa `actividades` HECHA.** 11 Hacer nuevos
+  en `temas/precalculo/funcion-cuadratica/` (PR #922, borrador, sin publicar; apilado sobre #918,
+  que lleva #916 y #911). Casillas y decisiones: `temas/precalculo/funcion-cuadratica/gen-hacer.md`.
+  Videos a 320 y 375 px: carpeta del proyecto `precalculo-funcion-cuadratica/gen-hacer/`.
+- Común nuevo, sin cuento (`piezas/comun/parabolas.jsx`): `cuad`, `vertice`, `cortesX`, `texCuad`
+  (colores del plan por coeficiente) y `PreguntaPunto` (el vértice escrito, con retro por signo de
+  h, h bien y k mal, solo un número). En el común de T9 solo se exportaron `Campo` y `Acciones`.
+- Solo h05 es A-B-C-D (caso del día y sala, 3 preguntas).
+- `indexar --revisar`: solo avisa por los 10 conceptos nuevos del plan (#880, de Erwin).
+- Pendiente de Gen en este tema: `funcion-cuadratica.alinear` cuando estén los Aprender, y la
+  prueba en frío de h05.
+- Siguiente en la cola de Gen: `geometria.actividades` (T11) y, en paralelo, Cálculo 1.
+
+---
+
 2026-12-10 22:02 (Bogotá) — Gen, turno automático de la línea de producción.
 
 - **Precálculo · funciones, recta y sistemas 2 × 2 (T9, orden 0001): etapa `actividades` HECHA.**
