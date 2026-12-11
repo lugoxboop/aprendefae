@@ -2,7 +2,12 @@
   "estado": "hecha",
   "dueno": "noether",
   "piezas": [],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-11T14:12:41.041Z",
+      "texto": "Plan T4 en PR #931: definiciones de los cinco análisis y de megatendencia son paráfrasis de Noether (la presentación solo los nombra); cifras de Bitar (2014) con su año, sin actualizar."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T14:12:33.596Z"
+  "actualizado": "2026-12-11T14:12:41.041Z"
 }
