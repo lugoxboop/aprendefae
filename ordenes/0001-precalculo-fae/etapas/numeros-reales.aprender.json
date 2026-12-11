@@ -41,8 +41,8 @@
     {
       "id": "N7",
       "titulo": "M. C. D. y m. c. m.",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#917"
     },
     {
       "id": "N8",
@@ -106,5 +106,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-10T22:31:04.237Z"
+  "actualizado": "2026-12-11T00:33:50.807Z"
 }
