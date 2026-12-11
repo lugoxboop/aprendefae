@@ -13,6 +13,29 @@
 - Evidencia: carpeta del proyecto `calculo-1/desigualdades-gen/` (16 videos, 0 desborde, 0 errores).
 - Pendiente: `desigualdades.alinear` y prueba en frío de h07. Siguiente: `rectas.actividades`.
 
+2026-12-11 09:48 (Bogotá) — Gen, turno automático de la línea de producción.
+
+- **Precálculo · trigonometría y algunas identidades (T12, orden 0001): etapa `actividades` HECHA.**
+  12 Hacer nuevos en `temas/precalculo/trigonometria/` (PR en borrador, sin publicar; apilado sobre
+  #929, que lleva #922, #918, #916 y #911). Casillas y decisiones:
+  `temas/precalculo/trigonometria/gen-hacer.md`. Videos a 320 y 375 px: carpeta del proyecto
+  `precalculo-trigonometria/gen-hacer/`; arnés en `precalculo-trigonometria/arnes-prueba/`.
+- Común nuevo, sin cuento (`piezas/comun/triangulos.jsx`): `leerValor` (π, √, fracciones, coma),
+  `PreguntaValor` (tolerancia + unidad tocada), `Triangulo` exacto con lados por papel, tocables y
+  cuadrados de Pitágoras, `Circunferencia` unitaria con el punto que se arrastra (y deslizador) y
+  `LibretaTrig` (corrige con número, valor o eligiendo la línea buena). Cálculo 1 puede importarlos.
+- Solo h04 es A-B-C-D (caso del día y sala, 3 preguntas en `piezas.json`).
+- Sin teclado de expresiones (#849): h10 arma las identidades con fichas tocables.
+- No se generaron imágenes nuevas: catálogo ya revisado (foco, escalera, mástil, noria, mirador,
+  calculadora, tablero magnético). La «rampa metálica» del catálogo parece más una banca: candidata a
+  pedirle a Gemini una rampa de acceso en el próximo lote de imágenes.
+- `indexar --revisar`: solo avisa por los conceptos nuevos del plan (#880, de Erwin).
+- Pendiente de Gen en este tema: `trigonometria.alinear` cuando estén los Aprender, y la prueba en
+  frío de h04. Con T12 se cierran los Hacer de Precálculo. Siguiente en la cola: Cálculo 1 (11 temas)
+  y Prospectiva (3 temas), en paralelo.
+
+---
+
 2026-12-11 07:37 (Bogotá) — Gen, turno automático de la línea de producción.
 
 - **Precálculo · geometría: áreas y volúmenes (T11, orden 0001): etapa `actividades` HECHA.** 9 Hacer
