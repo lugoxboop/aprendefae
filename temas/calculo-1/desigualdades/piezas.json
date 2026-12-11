@@ -199,6 +199,31 @@
       "sala": false
     },
     {
+      "id": "c1-des-h05-tabla-viva",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h05-tabla-viva.jsx",
+      "nombre": "La tabla de signos viva",
+      "concepto": "calculo-1/desigualdad-polinomial",
+      "subtema": "no-lineales",
+      "orden": 10,
+      "bases": [
+        "calculo-1/intervalos",
+        "precalculo/factorizar"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "t1": "(x+1)(x−3) < 0 → (−1, 3)",
+        "t2": "x² < 9 → (−3, 3) (E-D2)",
+        "t3": "x(x−2)(x+3) ≥ 0 → [−3, 0] ∪ [2, ∞)",
+        "t4": "x² > 5x → (−∞, 0) ∪ (5, ∞) (no dividir entre x)",
+        "t5": "x³ − 4x > 0 → (−2, 0) ∪ (2, ∞)"
+      }
+    },
+    {
       "id": "c1-des-a06-racional",
       "tipo": "aprender",
       "formato": "componente",
