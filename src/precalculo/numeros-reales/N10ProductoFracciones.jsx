@@ -276,7 +276,7 @@ function P7Solo({ listo }) {
       {vio && (
         <AlaVista>
           <Ficha titulo="Multiplicación y división de fracciones"
-            definicion={<>Para multiplicar, arriba por arriba y abajo por abajo: <span className="nr-sin-corte"><M t={"\\tfrac{a}{b} \\cdot \\tfrac{c}{d} = \\tfrac{a \\cdot c}{b \\cdot d}"} /></span>. Para dividir, se multiplica por el recíproco de la que divide: <span className="nr-sin-corte"><M t={"\\tfrac{a}{b} \\div \\tfrac{c}{d} = \\tfrac{a}{b} \\cdot \\tfrac{d}{c}"} /></span>, con <M t={"c \\neq 0"} />. Al final, se simplifica.</>}
+            definicion={<>Para multiplicar, arriba por arriba y abajo por abajo: <span className="nr-sin-corte"><M t={`${T("a", "b")} \\cdot ${T("c", "d")} = ${P("a", "b", "c", "d")}`} /></span>. Para dividir, se multiplica por el recíproco de la que divide: <span className="nr-sin-corte"><M t={`${T("a", "b")} \\div ${T("c", "d")} = ${T("a", "b")} \\cdot ${T("d", "c")}`} /></span>, con <M t={"c \\neq 0"} />. Al final, se simplifica.</>}
             ejemplos={[
               { tex: `${Tf(2, 3)} \\cdot ${Tf(4, 5)} = ${Tf(8, 15)}`, nota: "2/3 de 4/5: 8 de 15 cuadritos." },
               { tex: `${Tf(3, 5)} \\div ${Tf(1, 10)} = ${Tf(3, 5)} \\cdot 10 = 6`, nota: "Caben 6 viajes de 1/10." },
@@ -284,7 +284,7 @@ function P7Solo({ listo }) {
             ]}
             contraejemplos={[
               { tex: `${Tf(2, 5)} \\div ${Tf(3, 10)} = ${Tf(5, 2)} \\cdot ${Tf(3, 10)}`, nota: "Falso: se invirtió la primera." },
-              { tex: `${Tf(3, 4)} \\cdot ${Tf(2, 7)} = ${Tf(21, 28)} \\cdot ${Tf(8, 28)}`, nota: "Sobra: multiplicar no pide denominador común." },
+              { tex: `${Tf(3, 4)} \\cdot ${Tf(2, 7)} = ${Tf(21, 8)}`, nota: "Falso: se multiplicó en cruz; es 6/28 = 3/14." },
             ]} />
         </AlaVista>
       )}
