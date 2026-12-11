@@ -173,6 +173,66 @@
         "c3": "«más de»: 18 + 4n > 60 → desde 11 delegaciones",
         "c4": "«menos de»: 140 + 23m < 500 → máximo 15 maletas"
       }
+    },
+    {
+      "id": "pc-de-h07-al-menos-a-lo-sumo",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Al menos o a lo sumo?",
+      "concepto": "precalculo/plantear-desigualdad",
+      "subtema": "desigualdades-lineales",
+      "orden": 7,
+      "bases": [
+        "precalculo/intervalos",
+        "precalculo/solucion-desigualdad"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "archivo": "piezas/h07-al-menos-a-lo-sumo.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "a1": "«a lo sumo 80 personas» → p ≤ 80",
+        "a2": "«al menos 12 votos» → v ≥ 12 (E-D8)",
+        "a3": "«más de 3 horas» → r > 3",
+        "a4": "«no menos de 18 años» → e ≥ 18",
+        "a5": "«no más de 10 kg» → m ≤ 10"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres coordinador de logística de la cumbre. El reglamento dice: una propuesta se aprueba con al menos 12 votos. Si v son los votos, ¿qué desigualdad lo dice?",
+          "opciones": [
+            "v ≥ 12",
+            "v ≤ 12",
+            "v > 12",
+            "v < 12"
+          ],
+          "correcta": 0,
+          "retro": "«Al menos 12» es un piso: 12 votos alcanzan."
+        },
+        {
+          "consigna": "Eres coordinador de logística de la cumbre. El salón admite a lo sumo 80 personas. Si p son las personas, ¿qué desigualdad lo dice?",
+          "opciones": [
+            "p ≤ 80",
+            "p < 80",
+            "p ≥ 80",
+            "p > 80"
+          ],
+          "correcta": 0,
+          "retro": "«A lo sumo 80» es un techo que incluye el 80."
+        },
+        {
+          "consigna": "Eres coordinador de logística de la cumbre. La maleta de mano debe pesar no más de 10 kg. Si m es el peso, ¿qué desigualdad lo dice?",
+          "opciones": [
+            "m ≤ 10",
+            "m < 10",
+            "m ≥ 10",
+            "m > 10"
+          ],
+          "correcta": 0,
+          "retro": "«No más de 10» = 10 o menos: m ≤ 10."
+        }
+      ]
     }
   ]
 }
