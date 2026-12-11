@@ -29,8 +29,8 @@
     {
       "id": "h05",
       "titulo": "¿Cuánto impuesto pagas?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-53iv6i@5897f689"
     },
     {
       "id": "h06",
@@ -47,5 +47,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T20:22:14.210Z"
+  "actualizado": "2026-12-11T20:25:27.865Z"
 }
