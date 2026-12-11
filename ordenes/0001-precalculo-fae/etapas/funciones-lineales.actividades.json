@@ -105,8 +105,12 @@
     {
       "fecha": "2026-12-11T03:01:57.093Z",
       "texto": "Gen: A-B-C-D solo en h09 (1 de 15); h09 va al caso del día y a la sala con 3 preguntas."
+    },
+    {
+      "fecha": "2026-12-11T03:01:59.521Z",
+      "texto": "Gen: el par (x, y) se escribe con coma; por eso todos los sistemas tienen solución entera o fraccionaria. También acepta «x = 2, y = 1» y punto y coma."
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T03:01:57.093Z"
+  "actualizado": "2026-12-11T03:01:59.521Z"
 }
