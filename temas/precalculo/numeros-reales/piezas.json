@@ -137,6 +137,21 @@
       "archivo": "piezas/n7-mcd-mcm.jsx"
     },
     {
+      "id": "pc-nre-a08-racionales",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Números racionales",
+      "concepto": "precalculo/racionales",
+      "subtema": "racionales",
+      "orden": 8,
+      "bases": [
+        "precalculo/mcd-mcm"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/n8-racionales.jsx"
+    },
+    {
       "id": "pc-num-h01-ordena-saldos",
       "tipo": "hacer",
       "formato": "componente",

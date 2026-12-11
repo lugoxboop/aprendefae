@@ -81,7 +81,7 @@ export function Autoexplicacion({ q, pregunta = q?.pregunta, opciones = q?.opcio
           {pegar(o.texto)}
         </button>
       ))}
-      {op && <ALaVista activo={elegida}><Banda tipo={op.bien ? "bien" : "error"}>{op.devolucion}</Banda></ALaVista>}
+      {op && <ALaVista activo={elegida + 1}><Banda tipo={op.bien ? "bien" : "error"}>{op.devolucion}</Banda></ALaVista>}
     </div>
   );
 }
@@ -94,6 +94,9 @@ export function Autoexplicacion({ q, pregunta = q?.pregunta, opciones = q?.opcio
  * Versión mínima: la Célula A entrega el teclado matemático común.
  */
 /* Teclas de aritmética (T1, jerarquía): con ellas el campo abre el teclado numérico. */
+/* Teclas de fracciones (N8–N11): la raya de fracción y borrar; los dígitos, del teclado numérico. */
+export const TECLAS_FRAC = [{ v: "/", l: "a/b", a: "Raya de fracción" }, { v: "⌫", l: "⌫", a: "Borrar" }];
+
 export const TECLAS_ARIT = [
   { v: "·", l: "·", a: "Por" }, { v: "÷", l: "÷", a: "Entre" }, { v: "+", l: "+" }, { v: "−", l: "−" },
   { v: "(", l: "(" }, { v: ")", l: ")" }, { v: "⌫", l: "⌫", a: "Borrar" },
@@ -104,9 +107,11 @@ const TECLAS = [
   { v: ")", l: ")" }, { v: "+", l: "+" }, { v: "−", l: "−" }, { v: "⌫", l: "⌫", a: "Borrar" },
 ];
 
-function aTex(s, div = false) {
+function aTex(s, div = false, fraccion = false) {
   try {
-    const t = normalizar(s).replace(/\^(\d+)/g, "^{$1}").replace(/\*/g, "\\cdot ");
+    let t = normalizar(s).replace(/\^(\d+)/g, "^{$1}").replace(/\*/g, "\\cdot ");
+    /* Fracciones (T1 · N8 en adelante): «2/3» se ve como fracción, no como división. */
+    if (fraccion) t = t.replace(/(\d+)\/(\d+)/g, "\\frac{$1}{$2}");
     return div ? t.replace(/\//g, "\\div ") : t;
   } catch {
     return s;
@@ -121,7 +126,7 @@ const MENSAJES = {
   error: "No es equivalente: multiplica tu respuesta y compárala con la original.",
 };
 
-export function EntradaMate({ q, datos = true, ejercicio, etiqueta = "Tu respuesta", onBien, onIntento, placeholder = "Escribe aquí", bloqueada = false, teclas = true }) {
+export function EntradaMate({ q, datos = true, ejercicio, etiqueta = "Tu respuesta", onBien, onIntento, placeholder = "Escribe aquí", bloqueada = false, teclas = true, fraccion = false }) {
   const [texto, setTexto] = useState("");
   const [res, setRes] = useState(null);
   const ref = useRef(null);
@@ -158,7 +163,7 @@ export function EntradaMate({ q, datos = true, ejercicio, etiqueta = "Tu respues
         ))}
       </div>}
       {teclas && <div className="pc-vista" aria-hidden="true">
-        {texto ? <span dangerouslySetInnerHTML={{ __html: texAHtml(aTex(texto, Array.isArray(teclas))) }} /> : <span className="pc-vista-vacia">Aquí ves lo que escribes</span>}
+        {texto ? <span dangerouslySetInnerHTML={{ __html: texAHtml(aTex(texto, Array.isArray(teclas), fraccion)) }} /> : <span className="pc-vista-vacia">Aquí ves lo que escribes</span>}
       </div>}
       {res && <ALaVista activo={res}><Banda tipo={tipo}>{mensaje}</Banda></ALaVista>}
     </div>

@@ -70,3 +70,15 @@ test("revisa la descomposición en factores primos (N6)", async () => {
   assert.match(revisarPrimos("2·2·2·3·3", 72, { conPotencias: true }).mensaje, /2³/);
   assert.equal(revisar("2·3²·5", { primos: 90, conPotencias: true }).estado, "bien");
 });
+
+import { decimal, decimalTex, decimalTexto } from "../comun/algebra.js";
+test("decimal de una fracción: termina o se repite (N8)", () => {
+  assert.deepEqual(decimal(3, 4), { entero: 0, cifras: "75", desde: -1 });
+  assert.deepEqual(decimal(5, 9), { entero: 0, cifras: "5", desde: 0 });
+  assert.equal(decimalTex(5, 6), "0{,}8\\overline{3}");
+  assert.equal(decimalTex(1, 7), "0{,}\\overline{142857}");
+  assert.equal(decimalTex(8, 4), "2");
+  assert.equal(decimalTexto(5, 9), "0,5555…");
+  assert.equal(decimalTexto(5, 6), "0,8333…");
+  assert.equal(decimalTexto(2, 5), "0,4");
+});

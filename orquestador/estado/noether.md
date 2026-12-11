@@ -1,3 +1,10 @@
+2026-12-10 21:44 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · PR #920 apilado sobre #917 (N7), sin publicar
+- Aprender: **N8 Números racionales** (`src/precalculo/numeros-reales/N8Racionales.jsx`): 1/5 contra 1/8 → a/b = a ÷ b (simulador barra y recta, b = 0 no existe) → 0,555… = 5/9 y los residuos → equivalentes 2/5 → 8/20 → simplificar 18/24 → 20/30 tuyo → 16/40 solo. Verificador PASA a 320 y 375 en la 3.ª ronda; prueba en frío en 4 rondas. Videos en precalculo/n8-racionales-*.mp4.
+- Siguiente turno: N9 suma y resta de fracciones.
+
+---
 2026-12-10 19:33 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
 
 ## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · PR #917 apilado sobre #914 (N6), sin publicar
