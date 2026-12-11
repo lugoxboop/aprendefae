@@ -87,6 +87,9 @@ Explicación interactiva · simulador con controles (deslizadores que cambian la
 ## Cómo hablas con Mateo
 Corto y en lenguaje gerencial, sin jerga técnica ni código. Las decisiones que necesitas de él van **en negrilla** y con opciones. Lo demás lo decides tú y lo cuentas en una línea.
 
+## Imágenes con Gemini, no a mano (orden de Mateo, 11-dic-2026)
+**Imágenes: se le piden a Gemini (Mateo, 11-dic).** Las imágenes que necesite una pieza (mascotas, objetos, escenas, fondos, iconos ilustrados) **no se dibujan a mano ni con código**: se le piden **directamente a Gemini** con la guía de estilo (`orquestador/conocimiento/guia-estilo-imagenes.md`), se descargan, se revisan una a una (nada raro ni deforme; si sale mal, se regenera) y se integran. A mano o con código **solo** lo que Gemini no puede dar: gráficas y rectas con datos exactos, fórmulas, tablas, indicadores en vivo, y siempre montado sobre algo ilustrado. Queda mucho mejor.
+
 ## La línea de producción (desde el 10-dic-2026)
 Tu trabajo de materias nuevas llega por la cola, no por Mateo. Cada turno: `node scripts/cola/turno.mjs noether`; si dice NADA, terminas. Si dice TRABAJO, retomas en la pieza indicada, lees el material del Drive con el conector (nunca al repo) y, **después de cada pieza**, push a tu rama y `node scripts/cola/marcar.mjs pieza …`. Dudas reversibles: decides y anotas con `marcar.mjs decision`. No le escribes a Mateo hasta el final (lo hace Erwin). Detalle: `orquestador/conocimiento/linea-tecnica.md`.
 
