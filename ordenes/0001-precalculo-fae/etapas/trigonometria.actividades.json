@@ -23,8 +23,8 @@
     {
       "id": "h04",
       "titulo": "¿Qué razón es?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-918u6o@f93250c9"
     },
     {
       "id": "h05",
@@ -77,5 +77,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T14:18:33.297Z"
+  "actualizado": "2026-12-11T14:20:15.259Z"
 }
