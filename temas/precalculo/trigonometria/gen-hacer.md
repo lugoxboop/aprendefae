@@ -49,7 +49,7 @@
 | [x] | pc-tr-h04-que-razon | R3–R4 | ¿Qué razón es? | A-B-C-D con el triángulo animado (la única) | fácil |
 | [x] | pc-tr-h05-resuelve | R5 | Resuelve el triángulo | Elegir la razón y escribir el lado o el ángulo | medio |
 | [x] | pc-tr-h06-libreta-razones | R3–R5 | La libreta de las razones | Tocar la línea mala (E-R3, E-R4, E-R5) y corregir | medio |
-| [ ] | pc-tr-h07-rampa | R6 | ¿Cumple la rampa? | Marcar el ángulo, elegir la razón, calcular y decidir | difícil |
+| [x] | pc-tr-h07-rampa | R6 | ¿Cumple la rampa? | Marcar el ángulo, elegir la razón, calcular y decidir | difícil |
 | [ ] | pc-tr-h08-noria | R7 | La noria y los signos | Arrastrar el punto y marcar signos y cuadrantes | medio |
 | [ ] | pc-tr-h09-libreta-identidades | R8–R9 | La libreta de las identidades | Tocar la línea mala (E-R6, E-R7) y corregir | difícil |
 | [ ] | pc-tr-h10-completa-identidad | R9 | Completa la identidad | Armar el paso que falta con fichas | difícil |

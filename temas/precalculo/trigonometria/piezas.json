@@ -207,6 +207,29 @@
         "p4": "sin error: tan θ = 3/4",
         "p5": "despeje al revés: ady = 8/cos 60° → 4 m"
       }
+    },
+    {
+      "id": "pc-tr-h07-rampa",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Cumple la rampa?",
+      "concepto": "precalculo/aplicaciones-trigonometria",
+      "subtema": "trigonometria",
+      "orden": 7,
+      "bases": [
+        "precalculo/despejar-formula",
+        "precalculo/desigualdad-lineal"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h07-rampa.jsx",
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "r1": "sube 0,5 en 6 de piso → tan⁻¹ → 4,76°: cumple (≤ 6°)",
+        "r2": "tabla 4 que sube 0,6 → sen⁻¹ → 8,63°: no cumple",
+        "a3": "a 15 m, elevación 30° → 8,66 m: la cuerda de 9 m alcanza"
+      }
     }
   ]
 }

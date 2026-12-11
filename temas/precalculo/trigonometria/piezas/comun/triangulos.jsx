@@ -191,8 +191,9 @@ const ROLES = (en) => (en === "B" ? { h: "op", v: "ad", hip: "hip" } : { h: "ad"
  * tocar(papel): si se pasa, cada lado es un botón · marcas: { papel: "bien" | "mal" }.
  * cuadrados: dibuja el cuadrado sobre cada lado, con su área en `areas` { op, ad, hip }.
  * resalta: [papeles] que se engrosan (p. ej. los dos de la razón) · rotuloOtro: texto del otro ángulo.
+ * tocarVertice(«A»|«B»): los dos ángulos agudos son botones · marcasVertice: { A: "mal" }.
  */
-export function Triangulo({ alfa = 37, en = "A", tam = 220, espejo = false, rotulos = {}, rotuloAngulo = "θ", rotuloOtro = null, colores = "roles", tocar = null, marcas = {}, cuadrados = false, areas = {}, resalta = [], etiqueta }) {
+export function Triangulo({ alfa = 37, en = "A", tam = 220, espejo = false, rotulos = {}, rotuloAngulo = "θ", rotuloOtro = null, colores = "roles", tocar = null, marcas = {}, cuadrados = false, areas = {}, resalta = [], etiqueta, tocarVertice = null, marcasVertice = {} }) {
   const hip = tam, b = hip * Math.cos(alfa * RAD), h = hip * Math.sin(alfa * RAD);
   const sx = espejo ? -1 : 1;
   const A = [0, 0], C = [sx * b, 0], B = [sx * b, -h];
@@ -276,6 +277,13 @@ export function Triangulo({ alfa = 37, en = "A", tam = 220, espejo = false, rotu
           <Rot x={rotT[0]} y={rotT[1]} color={TH.ang} tam={16} ancla={anclaT}>{rotuloAngulo}</Rot>
         </g>
       )}
+      {tocarVertice && [["A", A], ["B", B]].map(([n, V]) => (
+        <g key={n} className="tr-lado" role="button" tabIndex={0} data-vertice={n} aria-label={n === "A" ? "Ángulo de abajo" : "Ángulo de arriba"}
+          onClick={() => tocarVertice(n)} onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); tocarVertice(n); } }}>
+          <circle cx={V[0]} cy={V[1]} r={22} fill={marcasVertice[n] === "mal" ? "rgba(242,139,106,.35)" : "rgba(245,146,207,.30)"} stroke={marcasVertice[n] === "mal" ? TH.mal : TH.ang} strokeWidth={2.5} strokeDasharray="5 4" />
+          <Rot x={V[0]} y={V[1]} color={marcasVertice[n] === "mal" ? TH.mal : TH.ang} tam={14}>{marcasVertice[n] === "mal" ? "✗" : "?"}</Rot>
+        </g>
+      ))}
       {rotuloOtro && <Rot x={otro[0] + (rArco + 14) * Math.cos(mOtro)} y={otro[1] - (rArco + 14) * Math.sin(mOtro)} color={TH.tenue} tam={14}>{rotuloOtro}</Rot>}
     </svg>
   );
