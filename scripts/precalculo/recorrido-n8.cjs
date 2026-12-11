@@ -32,7 +32,7 @@ const { chromium } = require('playwright');
   await boton('Empezar a dividir', 500); await boton('Dividir otra cifra', 500); await s('p3-dos');
   await boton('Dividir otra cifra', 500); await boton('Dividir otra cifra', 900); await s('p3-fin');
   await boton(/^Porque 9 es impar/); await s('p3-q4-error');
-  await boton(/^Lo que sobra solo puede/); await s('p3-q4-bien');
+  await boton(/^Porque lo que sobra solo puede/); await s('p3-q4-bien');
   await sig(); await s('p4');
   await boton('2/15 de la barra'); await s('p4-pred-error');
   await boton('6/15 de la barra'); await s('p4-pred-bien');
