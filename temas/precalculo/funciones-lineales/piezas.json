@@ -150,6 +150,32 @@
         "s4": "recta con m = −1/2 → −1/2",
         "s5": "y = 3 → m = 0"
       }
+    },
+    {
+      "id": "pc-fl-h06-dos-puntos",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "De dos puntos a y = mx + b",
+      "concepto": "precalculo/ecuacion-recta",
+      "subtema": "recta-y-funcion-lineal",
+      "orden": 6,
+      "bases": [
+        "precalculo/pendiente",
+        "precalculo/ecuacion-lineal",
+        "precalculo/despejar-formula"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h06-dos-puntos.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "r1": "(0, 3) y (2, 7) → y = 2x + 3",
+        "r2": "(1, 5) y (3, 1) → y = −2x + 7",
+        "r3": "(−2, 1) y (4, 4) → y = x/2 + 2",
+        "r4": "(10, 40) y (25, 70) → y = 2x + 20 (costo fijo)",
+        "r5": "(−3, 2) y (1, 2) → y = 2"
+      }
     }
   ]
 }

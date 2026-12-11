@@ -155,8 +155,9 @@ const texEc = (s) => String(s).replace(/\*/g, "").replace(/-/g, "−").replace(/
  *   tipicos: [{ m?, b?, vertical?, retro }] — se reconoce la recta escrita por su pendiente
  *            y su corte (los que el típico trae); retro propia ≤ 15 palabras.
  * onResuelta({ ok, respuesta, vio }) una sola vez (ok = al primer intento).
+ * onIntento({ m, b, ok }) en cada intento que se lee como recta no vertical (para dibujarla).
  */
-export function PreguntaRecta({ m = null, b = null, vertical = null, mostrar, tipicos = [], retroBien, onResuelta, onFallo, etiqueta = "Tu ecuación" }) {
+export function PreguntaRecta({ m = null, b = null, vertical = null, mostrar, tipicos = [], retroBien, onResuelta, onFallo, onIntento, etiqueta = "Tu ecuación" }) {
   const [texto, setTexto] = useState("");
   const [fallos, setFallos] = useState(0);
   const [retro, setRetro] = useState(null);
@@ -170,6 +171,7 @@ export function PreguntaRecta({ m = null, b = null, vertical = null, mostrar, ti
     const r = mismaRecta(texto, vertical != null ? { m: 0, b: 0, vertical } : { m, b });
     if (!r.leida) { setRetro({ estado: "mal", texto: "No logro leerla. Ejemplos: y = 2x − 3   y − 1 = 2(x − 4)" }); return; }
     if (r.lineal === false) { fallar("Eso no es una recta: x e y van sin potencias ni productos."); return; }
+    onIntento?.(r.pendiente == null ? null : { m: r.pendiente, b: r.corte, ok: r.ok });
     if (r.ok) { setHecha(true); setRetro({ estado: "bien", texto: retroBien ?? "Correcto." }); onResuelta?.({ ok: fallos === 0, respuesta: texto, vio: false }); return; }
     const esVertical = r.pendiente == null;
     for (const t of tipicos) {
