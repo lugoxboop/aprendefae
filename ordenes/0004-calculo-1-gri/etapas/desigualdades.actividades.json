@@ -59,8 +59,12 @@
     {
       "fecha": "2026-12-11T16:39:06.595Z",
       "texto": "Sin imágenes nuevas: el turno no tiene el generador de Gemini; se usan ilustrados del catálogo revisados (urna, marcador, megáfono, candado, cinta métrica)."
+    },
+    {
+      "fecha": "2026-12-11T16:39:08.939Z",
+      "texto": "Orden del camino reescrito según el plan §5: Aprender y Hacer intercalados (a01, h01, a02, a03, h02…)."
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T16:39:06.595Z"
+  "actualizado": "2026-12-11T16:39:08.939Z"
 }
