@@ -10,7 +10,7 @@ import "./numeros-reales.css";
 /*
  * N8 · Números racionales   concepto: precalculo/racionales   id: pc-nre-a08-racionales
  * Plan: temas/precalculo/numeros-reales/plan.md (N8). Subtema: racionales. Bases: N7 (precalculo/mcd-mcm).
- * Ideas: a/b con b ≠ 0 es una división; fracciones equivalentes; simplificar con el M. C. D.;
+ * Ideas: a/b con b ≠ 0 es una división; fracciones equivalentes; simplificar con el M. C. D.;
  * decimal finito o periódico.
  * Lo que confunde (plan): 1/4 > 1/3 «porque 4 > 3»; 0,333… no es una fracción; dividir entre 0.
  * Formato (plan): SIMULADOR barra y recta — mueves numerador y denominador y ves el punto en la recta
@@ -22,7 +22,7 @@ import "./numeros-reales.css";
  * (.t-fac), como en N5–N7.
  * El porqué, a la vista: más partes → partes más pequeñas; partir cada parte en k multiplica arriba y
  * abajo por k y el punto no se mueve; los residuos de a ÷ b son 0…b−1, así que el decimal termina o
- * se repite; dividir entre el M. C. D. deja la fracción irreducible de una vez.
+ * se repite; dividir entre el M. C. D. deja la fracción irreducible de una vez.
  * Números distintos de los del Hacer h07 de Gen (1/4–1/3, 3/4–2/3, 3/6, 0,333…, 5/8–3/5, 1/2 = 4/8,
  * 2/3 = 8/12) para no adelantar sus respuestas; misma historia de la oficina de cooperación.
  * Respaldo: predecir y ver refutada la intuición (Kowalski y Taylor, 2009); representaciones múltiples
@@ -32,7 +32,7 @@ import "./numeros-reales.css";
  * números racionales.
  */
 
-const T = (n, d) => `\\dfrac{\\htmlClass{t-lin}{${n}}}{\\htmlClass{t-cte}{${d}}}`;
+const T = (n, d, g = "dfrac") => `\\${g}{\\htmlClass{t-lin}{${n}}}{\\htmlClass{t-cte}{${d}}}`;
 const suave = () => window.matchMedia?.("(prefers-reduced-motion: no-preference)").matches;
 
 /* ── La barra y la recta (el dibujo que se repite en todo el Aprender) ── */
@@ -145,7 +145,7 @@ function P1Torta({ listo }) {
             <p className="nr-cuenta">Mesa B: <M t={`${T(1, 8)} = 0{,}125`} /></p>
             <Tira n={1} d={8} alto={30} recta={false} rotulo="Mesa B: un octavo de la torta, más pequeño" />
           </div>
-          <Banda tipo="bien">Más partes, partes más pequeñas: 1/8 &lt; 1/5. El denominador dice en cuántas partes iguales se parte el entero; el numerador, cuántas se toman.</Banda>
+          <Banda tipo="bien">Más partes, partes más pequeñas: 1/8 &lt; 1/5. El denominador dice en cuántas partes iguales se parte el entero; el numerador, cuántas se toman.</Banda>
         </AlaVista>
       )}
     </>
@@ -165,23 +165,31 @@ function P2Division({ listo }) {
     if (desde >= 0) setVio((v) => ({ ...v, repite: true }));
   };
   const hecho = vio.termina && vio.repite && vio.cero;
+  /* A 320 px el segundo control queda bajo la barra fija: tras cada cambio se trae a la vista. */
+  const ctl = useRef(null);
+  const [cambios, setCambios] = useState(0);
+  useEffect(() => {
+    if (!cambios) return undefined;
+    const t = setTimeout(() => ctl.current?.scrollIntoView({ block: "nearest", behavior: suave() ? "smooth" : "auto" }), 120);
+    return () => clearTimeout(t);
+  }, [cambios]);
   useEffect(() => { if (hecho) listo(); }, [hecho]); // eslint-disable-line react-hooks/exhaustive-deps
   return (
     <>
       <Enunciado q={q} datos={false} />
-      <div className="pc-pizarra nr-escena">
-        <Tira n={n} d={d} />
-        <Cuenta n={n} d={d} />
-      </div>
-      <div className="nr-dos-controles">
-        <Stepper etiqueta={<span className="t-lin">Numerador</span>} nombre="el numerador" valor={n} min={0} max={9} onCambio={(v) => { setN(v); anotar(v, d); }} />
-        <Stepper etiqueta={<span className="t-cte">Denominador</span>} nombre="el denominador" valor={d} min={0} max={9} onCambio={(v) => { setD(v); anotar(n, v); }} />
-      </div>
-      <p className="pc-texto-2 nr-chips nr-hojas" aria-live="polite">
+      <p className="pc-texto-2 nr-chips" aria-live="polite">
         <span data-ok={vio.termina ? "1" : undefined}>{vio.termina ? "✓" : "○"} Un decimal que termina</span>
         <span data-ok={vio.repite ? "1" : undefined}>{vio.repite ? "✓" : "○"} Uno que se repite</span>
         <span data-ok={vio.cero ? "1" : undefined}>{vio.cero ? "✓" : "○"} Denominador 0</span>
       </p>
+      <div className="pc-pizarra nr-escena">
+        <Tira n={n} d={d} />
+        <Cuenta n={n} d={d} />
+      </div>
+      <div ref={ctl} className="nr-dos-controles nr-hojas">
+        <Stepper etiqueta={<span className="t-lin">Numerador</span>} nombre="el numerador" valor={n} min={0} max={9} onCambio={(v) => { setN(v); anotar(v, d); setCambios((c) => c + 1); }} />
+        <Stepper etiqueta={<span className="t-cte">Denominador</span>} nombre="el denominador" valor={d} min={0} max={9} onCambio={(v) => { setD(v); anotar(n, v); setCambios((c) => c + 1); }} />
+      </div>
       {hecho && (
         <AlaVista>
           <Banda tipo="bien">a/b es la división a ÷ b, con b ≠ 0: entre 0 no se puede dividir. Su decimal termina o se repite. Los números que se escriben así son los racionales.</Banda>
@@ -200,6 +208,12 @@ function P3Periodico({ listo }) {
   const [entendio, setEntendio] = useState(false);
   useEffect(() => { if (entendio) listo(); }, [entendio]); // eslint-disable-line react-hooks/exhaustive-deps
   const fin = filas >= FILAS_5_9;
+  const btn = useRef(null);
+  useEffect(() => {
+    if (!predijo || fin) return undefined;
+    const t = setTimeout(() => btn.current?.scrollIntoView({ block: "nearest", behavior: suave() ? "smooth" : "auto" }), 380);
+    return () => clearTimeout(t);
+  }, [predijo, filas, fin]);
   return (
     <>
       <Enunciado q={q3} />
@@ -215,14 +229,14 @@ function P3Periodico({ listo }) {
                   <tr key={k} data-nueva={k === filas - 1 ? "1" : undefined}>
                     <td>{k === 0 ? "5 ÷ 9" : "50 ÷ 9"}</td>
                     <td><strong>{k === 0 ? "0," : "5"}</strong></td>
-                    <td><strong className="t-fac">5</strong></td>
+                    <td><strong>5</strong></td>
                   </tr>
                 ))}
               </tbody>
             </table>
             <p className="nr-cuenta"><M t={`5 \\div 9 = ${filas <= 1 ? "0{,}" : "0{,}" + "5".repeat(filas - 1)}${fin ? "\\ldots" : "\\,?"}`} /></p>
           </div>
-          {!fin && <button type="button" className="pc-boton pc-boton-chico" onClick={() => setFilas((f) => f + 1)}>{filas ? "Dividir otra cifra" : "Empezar a dividir"}</button>}
+          {!fin && <button ref={btn} type="button" className="pc-boton pc-boton-chico nr-hojas" onClick={() => setFilas((f) => f + 1)}>{filas ? "Dividir otra cifra" : "Empezar a dividir"}</button>}
         </AlaVista>
       )}
       {fin && (
@@ -259,7 +273,7 @@ function P4Equivalentes({ listo }) {
       {predijo > 0 && (
         <div ref={ctl} className="nr-cierre nr-hojas">
           <p className="nr-cuenta" aria-live="polite"><M t={`${T(2, 5)} = \\dfrac{\\htmlClass{t-lin}{2 \\cdot ${k}}}{\\htmlClass{t-cte}{5 \\cdot ${k}}} = ${T(2 * k, 5 * k)}`} /></p>
-          <Stepper etiqueta="Partir cada quinto en" nombre="las partes de cada quinto" valor={k} min={1} max={4} onCambio={(v) => { setK(v); setMax((m) => Math.max(m, v)); }} />
+          <Stepper etiqueta="Partir cada quinto" nombre="las partes de cada quinto" valor={k} min={1} max={4} onCambio={(v) => { setK(v); setMax((m) => Math.max(m, v)); }} />
         </div>
       )}
       {hecho && (
@@ -274,20 +288,21 @@ function P4Equivalentes({ listo }) {
 
 /* Partes de una expresión (claves estables: los términos viajan, no cambian de golpe). */
 const t = (k, tex, extra = {}) => ({ k, tex, ...extra });
+const F = (n, d) => T(n, d);
 const op = (k, o) => ({ k, op: o });
 const entre = (n, d, g) => `\\dfrac{\\htmlClass{t-lin}{${n}} \\div \\htmlClass{t-fac}{${g}}}{\\htmlClass{t-cte}{${d}} \\div \\htmlClass{t-fac}{${g}}}`;
 
-/* ── P5 · Ejemplo completo: simplificar 18/24 con el M. C. D. ───────── */
+/* ── P5 · Ejemplo completo: simplificar 18/24 con el M. C. D. ───────── */
 const PASOS_18_24 = [
   { tira: [18, 24, 0], lectura: "18 veinticuatroavos",
-    partes: [t("f", T(18, 24))],
+    partes: [t("f", F(18, 24))],
     porque: "18 de 24 partes pintadas. Simplificar es juntar las partes en grupos iguales, que quepan justos arriba y abajo: un divisor común." },
   { tira: [18, 24, 6], lectura: "18 veinticuatroavos igual a 18 entre 6 sobre 24 entre 6",
-    partes: [t("f", T(18, 24)), op("e1", "="), t("g", entre(18, 24, 6))],
-    porque: "M. C. D.⁠(18, 24) = 6, como en N7. Se divide arriba y abajo entre 6: grupos de 6 partes (rayas rosas).",
+    partes: [t("f", F(18, 24)), op("e1", "="), t("g", entre(18, 24, 6))],
+    porque: "M. C. D.⁠(18, 24) = 6, como en N7. Se divide arriba y abajo entre 6: grupos de 6 partes (rayas rosas).",
     pregunta: Q("n8-q6") },
   { tira: [3, 4, 0], lectura: "18 veinticuatroavos igual a 3 cuartos",
-    partes: [t("f", T(18, 24)), op("e1", "="), t("r", T(3, 4), { desde: "g" })],
+    partes: [t("f", F(18, 24)), op("e1", "="), t("r", F(3, 4), { desde: "g" })],
     porque: "Quedan 3 grupos pintados de 4: 18/24 = 3/4. El 3 y el 4 solo comparten el 1: la fracción es irreducible." },
 ];
 
@@ -296,7 +311,7 @@ function P5Ejemplo({ listo }) {
   const [n, d, g] = PASOS_18_24[i].tira;
   return (
     <>
-      <p className="pc-contexto">Ejemplo resuelto: simplificar 18/24 con el M. C. D.</p>
+      <p className="pc-contexto">Ejemplo resuelto: simplificar 18/24 con el M. C. D.</p>
       <div className="pc-pizarra nr-escena"><Tira n={n} d={d} grupo={g} recta={false} alto={34} /></div>
       <PasoAPaso pasos={PASOS_18_24} onPaso={setI} onFin={listo} />
     </>
@@ -307,16 +322,16 @@ function P5Ejemplo({ listo }) {
 const SIMPLIFICA = (respuesta, errores, alAcertar) => ({
   respuesta, pideFactorizada: false, errores, alAcertar,
   sinOperar: `^(?!${respuesta.replace("/", "\\/")}$)`,
-  mensajeSinOperar: "Es el mismo número, pero aún no es la fracción irreducible: divide arriba y abajo entre el M. C. D.",
+  mensajeSinOperar: "Es el mismo número, pero aún no es la fracción irreducible: divide arriba y abajo entre el M. C. D.",
   mensajes: { error: "Ese no es el mismo número: divide el numerador y el denominador entre el mismo número.", ilegible: "Escribe la fracción con la raya, así: 3/4." },
 });
 const PASOS_20_30 = [
   { tira: [20, 30, 0], lectura: "20 treintavos",
-    partes: [t("f", T(20, 30))],
-    porque: "M. C. D.⁠(20, 30) = 10. El paso que sigue te toca." },
+    partes: [t("f", F(20, 30))],
+    porque: "M. C. D.⁠(20, 30) = 10. El paso que sigue te toca." },
   { tira: [20, 30, 10], lectura: "20 treintavos igual a 20 entre 10 sobre 30 entre 10 igual a 2 tercios",
-    partes: [t("f", T(20, 30)), op("e1", "="), t("g", entre(20, 30, 10)), op("e2", "="), t("r", T(2, 3), { desde: "g" })],
-    hueco: { q: Q("n8-q7"), teclas: TECLAS_FRAC, fraccion: true, placeholder: "Ej.: 3/4", ejercicio: SIMPLIFICA("2/3", [
+    partes: [t("f", F(20, 30)), op("e1", "="), t("g", entre(20, 30, 10)), op("e2", "="), t("r", F(2, 3), { desde: "g" })],
+    hueco: { q: Q("n8-q7"), teclas: TECLAS_FRAC, fraccion: true, placeholder: "Ej.: 5/7", ejercicio: SIMPLIFICA("2/3", [
       { expresion: "10/20", codigo: "E-N8a", mensaje: "Restaste 10 arriba y abajo. Restar cambia el valor (10/20 = 1/2): se divide." },
       { expresion: "2/30", mensaje: "Dividiste solo el numerador. Arriba y abajo, los dos entre 10." },
       { expresion: "20/3", mensaje: "Dividiste solo el denominador. Arriba y abajo, los dos entre 10." },
@@ -324,7 +339,7 @@ const PASOS_20_30 = [
     ], "Bien: 20 ÷ 10 = 2 y 30 ÷ 10 = 3. 20/30 = 2/3.") },
     porque: "20 ÷ 10 = 2 y 30 ÷ 10 = 3: 20/30 = 2/3, irreducible." },
   { tira: [2, 3, 0], lectura: "2 tercios igual a 0 coma 6 periódico",
-    partes: [t("r", T(2, 3)), op("e3", "="), t("dv", "0{,}\\overline{6}")],
+    partes: [t("r", F(2, 3)), op("e3", "="), t("dv", "0{,}\\overline{6}")],
     porque: "2 ÷ 3 = 0,666…: el 3 del denominador no es 2 ni 5, así que el decimal se repite." },
 ];
 
@@ -341,10 +356,10 @@ function P6UnPaso({ listo }) {
 
 /* ── P7 · Ahora tú solo: 16/40, y su decimal ───────────────────────── */
 const SOLO = SIMPLIFICA("2/5", [
-  { expresion: "4/5", mensaje: "Dividiste 16 entre 4 y 40 entre 8: arriba y abajo va el mismo número, el M. C. D." },
+  { expresion: "4/5", mensaje: "Dividiste 16 entre 4 y 40 entre 8: arriba y abajo va el mismo número, el M. C. D." },
   { expresion: "8/40", mensaje: "Dividiste solo el numerador. Arriba y abajo, entre el mismo número." },
   { expresion: "5/2", mensaje: "Quedó al revés: el 16 (arriba) da 2 y el 40 (abajo) da 5." },
-], "Bien: M. C. D.⁠(16, 40) = 8; 16 ÷ 8 = 2 y 40 ÷ 8 = 5.");
+], "Bien: M. C. D.⁠(16, 40) = 8; 16 ÷ 8 = 2 y 40 ÷ 8 = 5.");
 
 function P7Solo({ listo }) {
   const q8 = Q("n8-q8"), q9 = Q("n8-q9");
@@ -353,7 +368,7 @@ function P7Solo({ listo }) {
   useEffect(() => { if (dec) listo(); }, [dec]); // eslint-disable-line react-hooks/exhaustive-deps
   return (
     <>
-      <EntradaMate q={q8} ejercicio={SOLO} teclas={TECLAS_FRAC} fraccion etiqueta="Tu respuesta" placeholder="Ej.: 3/4" onBien={() => setS(true)} />
+      <EntradaMate q={q8} ejercicio={SOLO} teclas={TECLAS_FRAC} fraccion etiqueta="Tu respuesta" placeholder="Ej.: 5/7" onBien={() => setS(true)} />
       {s && (
         <AlaVista>
           <Enunciado q={q9} datos={false} />
@@ -367,17 +382,17 @@ function P7Solo({ listo }) {
             <Cuenta n={2} d={5} />
           </div>
           <Ficha titulo="Números racionales"
-            definicion={<>Un número racional se escribe como a/b, con a y b enteros y b ≠ 0. La fracción a/b es la división a ÷ b: su decimal termina o es periódico (se repite). Dos fracciones son equivalentes si valen lo mismo; dividiendo arriba y abajo entre el M. C. D. se llega a la irreducible.</>}
+            definicion={<>Un número racional se escribe como a/b, con a y b enteros y b ≠ 0. La fracción a/b es la división a ÷ b: su decimal termina o es periódico (se repite). Dos fracciones son equivalentes si valen lo mismo; dividiendo arriba y abajo entre el M. C. D. se llega a la irreducible.</>}
             ejemplos={[
-              { tex: `${T(3, 4)} = 0{,}75`, nota: "Decimal que termina." },
-              { tex: `${T(5, 9)} = 0{,}\\overline{5}`, nota: "Decimal periódico: 0,555… también es racional." },
-              { tex: `${T(18, 24)} = ${T(3, 4)}`, nota: "Equivalentes: se dividió arriba y abajo entre 6, el M. C. D." },
+              { tex: `${F(3, 4)} = 0{,}75`, nota: "Decimal que termina." },
+              { tex: `${F(5, 9)} = 0{,}\\overline{5}`, nota: "Decimal periódico: 0,555… también es racional." },
+              { tex: `${F(18, 24)} = ${F(3, 4)}`, nota: "Equivalentes: se dividió arriba y abajo entre 6, el M. C. D." },
               { tex: `-7 = \\dfrac{-7}{1}`, nota: "Todo entero es racional." },
             ]}
             contraejemplos={[
-              { tex: `${T(4, 0)}`, nota: "No existe: entre 0 no se divide." },
-              { tex: `${T(1, 8)} > ${T(1, 5)}`, nota: "Falso: 8 partes son más pequeñas que 5." },
-              { tex: `${T(18, 24)} = ${T(17, 23)}`, nota: "Falso: restar arriba y abajo cambia el valor." },
+              { tex: `${F(4, 0)}`, nota: "No existe: entre 0 no se divide." },
+              { tex: `${F(1, 8)} > ${F(1, 5)}`, nota: "Falso: 8 partes son más pequeñas que 5." },
+              { tex: `${F(18, 24)} = ${F(17, 23)}`, nota: "Falso: restar arriba y abajo cambia el valor." },
             ]} />
         </AlaVista>
       )}
@@ -394,7 +409,7 @@ export const N8 = {
     { C: P2Division, titulo: "Una fracción es una división" },
     { C: P3Periodico, titulo: "¿0,555… es una fracción?" },
     { C: P4Equivalentes, titulo: "Fracciones equivalentes" },
-    { C: P5Ejemplo, titulo: "Simplificar con el M. C. D." },
+    { C: P5Ejemplo, titulo: "Simplificar con el M. C. D." },
     { C: P6UnPaso, titulo: "Te falta un paso" },
     { C: P7Solo, titulo: "Ahora tú solo" },
   ],

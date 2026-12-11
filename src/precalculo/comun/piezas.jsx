@@ -81,7 +81,7 @@ export function Autoexplicacion({ q, pregunta = q?.pregunta, opciones = q?.opcio
           {pegar(o.texto)}
         </button>
       ))}
-      {op && <ALaVista activo={elegida}><Banda tipo={op.bien ? "bien" : "error"}>{op.devolucion}</Banda></ALaVista>}
+      {op && <ALaVista activo={elegida + 1}><Banda tipo={op.bien ? "bien" : "error"}>{op.devolucion}</Banda></ALaVista>}
     </div>
   );
 }
