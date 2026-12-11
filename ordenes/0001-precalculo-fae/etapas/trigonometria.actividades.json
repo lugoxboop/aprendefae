@@ -1,0 +1,81 @@
+{
+  "estado": "en-curso",
+  "dueno": "gen",
+  "piezas": [
+    {
+      "id": "h01",
+      "titulo": "Grados ↔ radianes",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h02",
+      "titulo": "¿Cuánto mide la hipotenusa?",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h03",
+      "titulo": "Opuesto, adyacente, hipotenusa",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h04",
+      "titulo": "¿Qué razón es?",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h05",
+      "titulo": "Resuelve el triángulo",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h06",
+      "titulo": "La libreta de las razones",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h07",
+      "titulo": "¿Cumple la rampa?",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h08",
+      "titulo": "La noria y los signos",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h09",
+      "titulo": "La libreta de las identidades",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h10",
+      "titulo": "Completa la identidad",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h11",
+      "titulo": "Problema tipo Saber Pro",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h12",
+      "titulo": "Repaso de la materia",
+      "hecha": false,
+      "ref": null
+    }
+  ],
+  "decisiones": [],
+  "bloqueo": null,
+  "actualizado": "2026-12-11T14:07:42.263Z"
+}
