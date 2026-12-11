@@ -1,0 +1,5 @@
+/* Comunes de Prospectiva (Noether), sobre precalculo.css. */
+.pf-ficha-cabeza { display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; background: var(--pc-s1); margin: -4px 0 0; padding-top: 4px; z-index: 1; }
+.pf-ficha-cabeza form { margin: 0; }
+.pf-x { width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--pc-borde); background: var(--pc-s2); color: var(--pc-ink); font: 600 22px/1 var(--pc-sans); cursor: pointer; }
+.pf-x:focus-visible { outline: 2px solid var(--pc-accent); outline-offset: 2px; }

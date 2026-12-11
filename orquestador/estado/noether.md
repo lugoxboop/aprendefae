@@ -1,3 +1,12 @@
+2026-12-11 09:23 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Prospectiva (FAE) · orden 0005-prospectiva-fae · PR #931 (apilado sobre #928), sin publicar
+- **Plan de T4 Estado del arte y tendencias** listo y marcado (EA1–EA8). Lectura «Tema 3» = Bitar (2014), CEPAL, leída una vez y extraída en el §9 del plan. Jane y Gen pueden arrancar T4.
+- **Aprender PF1 Prospectiva no es predicción** (`src/prospectiva/pensar-el-futuro/PF1Prospectiva.jsx`): el estudiante responde a la gerente hacia dónde irá el precio → se abre el abanico de cinco futuros → ¿qué hace la prospectiva? → por qué el abanico se ensancha + ficha. Verificador PASA a 320 y 375 (2.ª ronda); prueba en frío 3 rondas. Vista previa dev: /piloto-prospectiva/. Videos en prospectiva/pf1-prospectiva-*.mp4.
+- Nuevo común de la materia: `src/prospectiva/comun/FichaTexto.jsx` (ficha de texto con × arriba). Filas en `piezas.borrador.json` (nodos prospectiva/* aún no existen).
+- Siguiente: PF2 (Prospectiva) y N10 (Precálculo, orden 0001).
+
+---
 2026-12-11 07:16 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
 
 ## Prospectiva (FAE) · orden 0005-prospectiva-fae · PR #928, sin publicar
