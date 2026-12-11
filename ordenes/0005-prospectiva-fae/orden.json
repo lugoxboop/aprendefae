@@ -57,6 +57,10 @@
     {
       "fecha": "2026-12-11T00:08:04.552Z",
       "texto": "11-dic 00:07 UTC: apareció la carpeta de Prospectiva en el buzón, aún vacía. Se enlaza a esta orden (no orden nueva). Sigue en pausa hasta que tenga el material; entonces se ajustan los temas al material real y se reanuda."
+    },
+    {
+      "fecha": "2026-12-11T12:08:29.425Z",
+      "texto": "11-dic: entró el material de la profe (7 PDF: presentación base del modelo voluntarista de Mojica y lecturas). Temas rehechos desde el material (10, PR #926); los provisionales quedan sin efecto. Se reanuda en paralelo, videos en pausa. Noether arma el plan del curso desde el material y puede ajustar la lista."
     }
   ],
   "origen": {
@@ -65,13 +69,8 @@
     "titulo": "Prospectiva Facultad de administración de empresas",
     "url": "https://drive.google.com/drive/folders/1AD0IYZWkCTBR1QvPDFkDj6XLV9wM4Scs"
   },
-  "paralela": false,
+  "paralela": true,
   "pausa": [
-    "plan",
-    "aprender",
-    "videos",
-    "actividades",
-    "alinear",
-    "integrar"
+    "videos"
   ]
 }
