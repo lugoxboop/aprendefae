@@ -337,6 +337,35 @@
         "k4": "cuadrática: x² + 4 < 4x → ∅",
         "k5": "doble con voltear: −1 < 2 − 3t < 8 → (−2, 1)"
       }
+    },
+    {
+      "id": "pc-de-h12-repaso-mezclado",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Repaso mezclado",
+      "concepto": "precalculo/elegir-desigualdad",
+      "subtema": "repaso",
+      "orden": 12,
+      "bases": [
+        "precalculo/desigualdad-lineal",
+        "precalculo/desigualdad-cuadratica",
+        "precalculo/cuadratica-factorizacion",
+        "precalculo/proporcion",
+        "precalculo/porcentaje"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h12-repaso-mezclado.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "r1": "T8: 2x − 3 < 7 → (−∞, 5)",
+        "r2": "T6: x² − 5x + 6 = 0 → x = 2, x = 3",
+        "r3": "T7: 4 → 6 kg; 10 → 15 kg",
+        "r4": "T8: x² − 5x + 6 ≤ 0 → [2, 3] (contraste con r2)",
+        "r5": "T6: 3x − 4 = 2x + 5 → x = 9",
+        "r6": "T7: de 80 a 100 → sube 25 %"
+      }
     }
   ]
 }

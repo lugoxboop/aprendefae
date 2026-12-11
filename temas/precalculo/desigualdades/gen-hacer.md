@@ -50,4 +50,4 @@
 | [x] | pc-de-h09-libreta-cuadraticas | D8–D11 | La libreta de las cuadráticas | Tocar la línea mala (E-D9, E-D10, E-D11) y corregir | difícil |
 | [x] | pc-de-h10-memorias | D12 | ¿Cuántas memorias sin perder? | Escribir el intervalo sobre la parábola y decirlo en palabras | difícil |
 | [x] | pc-de-h11-saber-pro | D13 | Problema tipo Saber Pro | Elegir el camino y escribir | difícil |
-| [ ] | pc-de-h12-repaso-mezclado | T6–T8 | Repaso mezclado | Escribir, tipos mezclados | medio |
+| [x] | pc-de-h12-repaso-mezclado | T6–T8 | Repaso mezclado | Escribir, tipos mezclados | medio |
