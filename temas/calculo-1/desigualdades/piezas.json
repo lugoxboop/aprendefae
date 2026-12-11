@@ -116,6 +116,32 @@
       }
     },
     {
+      "id": "c1-des-h03-libreta",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h03-libreta.jsx",
+      "nombre": "La libreta del escrutinio",
+      "concepto": "calculo-1/desigualdad-signo",
+      "subtema": "lineales",
+      "orden": 6,
+      "bases": [
+        "calculo-1/desigualdad-lineal",
+        "calculo-1/intervalos"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "m1": "−2x < 6 → x < −3 (E-D1) · buena (−3, ∞)",
+        "m2": "5 − x ≥ 2: por −1 sin voltear · buena (−∞, 3]",
+        "m3": "−3(x − 1) ≤ 9: sin error · [−2, ∞)",
+        "m4": "x/(−4) > 1: por −4 sin voltear · buena (−∞, −4)",
+        "m6": "x + 5 < −1: voltea al restar · buena (−∞, −6)",
+        "m5": "2x − 7 > 5x + 2: pierde el signo · buena (−∞, −3)"
+      }
+    },
+    {
       "id": "c1-des-a04-doble",
       "tipo": "aprender",
       "formato": "componente",
