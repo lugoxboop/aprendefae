@@ -55,7 +55,7 @@
       "nombre": "Dominio y rango",
       "concepto": "calculo-1/dominio-rango",
       "subtema": "leer",
-      "orden": 3,
+      "orden": 4,
       "bases": [
         "calculo-1/funcion",
         "calculo-1/intervalos"
@@ -71,7 +71,7 @@
       "nombre": "La notación f(x) y evaluar f(a + h)",
       "concepto": "calculo-1/notacion-funcional",
       "subtema": "leer",
-      "orden": 4,
+      "orden": 6,
       "bases": [
         "calculo-1/funcion"
       ],
@@ -86,12 +86,38 @@
       "nombre": "La prueba de la recta vertical",
       "concepto": "calculo-1/recta-vertical",
       "subtema": "idea",
-      "orden": 5,
+      "orden": 8,
       "bases": [
         "calculo-1/funcion"
       ],
       "casoDelDia": false,
       "sala": false
+    },
+    {
+      "id": "c1-fun-h01-es-funcion",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h01-es-funcion.jsx",
+      "nombre": "¿Es función?",
+      "concepto": "calculo-1/recta-vertical",
+      "subtema": "idea",
+      "orden": 9,
+      "bases": [
+        "calculo-1/funcion",
+        "calculo-1/recta-vertical"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "r1": "tabla semana → aprobación: sí es función",
+        "r2": "votante → candidato con salida repetida: sí (E: dos entradas, misma salida)",
+        "r3": "candidato → votante: no, Ríos da dos salidas",
+        "r4": "curva de la encuesta: sí, la vertical la corta una vez",
+        "r5": "curva acostada del pasante: no, t = 3 da 30 y 50",
+        "r6": "recta horizontal A = 40: sí (E: probar con la horizontal)"
+      }
     },
     {
       "id": "c1-fun-a06-por-secciones",
@@ -101,7 +127,7 @@
       "nombre": "Funciones definidas por secciones",
       "concepto": "calculo-1/por-secciones",
       "subtema": "tipos",
-      "orden": 6,
+      "orden": 10,
       "bases": [
         "calculo-1/notacion-funcional",
         "calculo-1/intervalos"
@@ -117,7 +143,7 @@
       "nombre": "Simetría: funciones pares e impares",
       "concepto": "calculo-1/simetria",
       "subtema": "leer",
-      "orden": 7,
+      "orden": 12,
       "bases": [
         "calculo-1/notacion-funcional"
       ],
@@ -132,7 +158,7 @@
       "nombre": "Funciones crecientes y decrecientes",
       "concepto": "calculo-1/creciente-decreciente",
       "subtema": "leer",
-      "orden": 8,
+      "orden": 13,
       "bases": [
         "calculo-1/representaciones"
       ],
@@ -147,7 +173,7 @@
       "nombre": "Catálogo de funciones esenciales",
       "concepto": "calculo-1/catalogo-funciones",
       "subtema": "tipos",
-      "orden": 9,
+      "orden": 15,
       "bases": [
         "calculo-1/representaciones"
       ],
@@ -162,7 +188,7 @@
       "nombre": "El modelo matemático: escoger la función",
       "concepto": "calculo-1/modelo-matematico",
       "subtema": "tipos",
-      "orden": 10,
+      "orden": 16,
       "bases": [
         "calculo-1/catalogo-funciones",
         "calculo-1/modelo-lineal"
