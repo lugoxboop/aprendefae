@@ -312,3 +312,40 @@ export function revisarPrimos(escrito, n, { conPotencias = false } = {}) {
   }
   return { estado: "bien" };
 }
+
+/* ─── Decimal de una fracción (T1 · N8): termina o se repite ──────────────────────
+ * decimal(a, b) con a ≥ 0 y b > 0 enteros → { entero, cifras, desde }
+ *   cifras: las cifras después de la coma; desde: dónde empieza el período (−1 si termina).
+ * Es la división larga: cada residuo es 0…b−1; si sale 0, termina; si un residuo
+ * vuelve, desde ahí todo se repite (el porqué de «finito o periódico»).
+ */
+export function decimal(a, b) {
+  const entero = Math.floor(a / b);
+  let r = a % b;
+  const cifras = [];
+  const visto = new Map();
+  while (r !== 0 && !visto.has(r)) {
+    visto.set(r, cifras.length);
+    r *= 10;
+    cifras.push(Math.floor(r / b));
+    r %= b;
+  }
+  return { entero, cifras: cifras.join(""), desde: r === 0 ? -1 : visto.get(r) };
+}
+/* En TeX con coma decimal y barra sobre el período: 5/6 → 0{,}8\overline{3}. */
+export function decimalTex(a, b) {
+  const { entero, cifras, desde } = decimal(a, b);
+  if (!cifras) return `${entero}`;
+  if (desde < 0) return `${entero}{,}${cifras}`;
+  return `${entero}{,}${cifras.slice(0, desde)}\\overline{${cifras.slice(desde)}}`;
+}
+/* En texto, con el período escrito dos veces y puntos suspensivos: 5/6 → 0,8333… */
+export function decimalTexto(a, b) {
+  const { entero, cifras, desde } = decimal(a, b);
+  if (!cifras) return `${entero}`;
+  if (desde < 0) return `${entero},${cifras}`;
+  /* el período se repite hasta tener al menos 4 cifras tras la coma */
+  let t = cifras;
+  while (t.length < 4) t += cifras.slice(desde);
+  return `${entero},${t}…`;
+}

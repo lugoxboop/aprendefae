@@ -52,7 +52,7 @@ export default function PasoAPaso({ pasos, onFin, onPaso, onEstado }) {
       {hueco ? (
         <>
           {!paso.hueco.q && <p className="pc-porque"><strong>Te toca:</strong> {paso.hueco.pide}</p>}
-          <EntradaMate q={paso.hueco.q} datos={false} ejercicio={paso.hueco.ejercicio} etiqueta={paso.hueco.q ? "Tu respuesta" : (paso.hueco.etiqueta || "Escribe el paso")} teclas={paso.hueco.teclas ?? true} onBien={() => setTimeout(marcar, 1400)} />
+          <EntradaMate q={paso.hueco.q} datos={false} ejercicio={paso.hueco.ejercicio} etiqueta={paso.hueco.q ? "Tu respuesta" : (paso.hueco.etiqueta || "Escribe el paso")} teclas={paso.hueco.teclas ?? true} fraccion={paso.hueco.fraccion} placeholder={paso.hueco.placeholder} onBien={() => setTimeout(marcar, 1400)} />
         </>
       ) : (
         <>
@@ -61,7 +61,7 @@ export default function PasoAPaso({ pasos, onFin, onPaso, onEstado }) {
         </>
       )}
       <button ref={boton} type="button" className="pc-boton pc-a-la-vista" style={{ flex: "0 0 auto" }} disabled={!resuelto[i] || (ultimo && false)}
-        onClick={() => (ultimo ? onFin?.() : (setI(i + 1), onPaso?.(i + 1)))} hidden={ultimo && !onFin}>
+        onClick={() => (ultimo ? onFin?.() : (setI(i + 1), onPaso?.(i + 1)))} hidden={(ultimo && !onFin) || hueco}>
         {ultimo ? "Listo" : "Siguiente paso"}
       </button>
     </div>

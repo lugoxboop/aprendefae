@@ -18,6 +18,7 @@ const OFICINA = "Llevas las cuentas de una oficina de cooperación (cifras inven
 const RUMOR = "Analizas cómo se difunde un rumor en un grupo de chat (cifras inventadas).";
 const TALLER_N = "Resuelves el taller de números reales de Precálculo.";
 const EJEMPLO = "Sigues un ejemplo resuelto del taller de Precálculo.";
+const MONITOR_N = "Eres monitor del taller de números reales de Precálculo.";
 const CUMBRE = "Organizas la cumbre de la oficina de cooperación.";
 
 const o = (texto, bien, devolucion) => ({ texto, bien, devolucion });
@@ -286,6 +287,31 @@ export const PREGUNTAS = {
     pregunta: "¿Cuál es el M. C. D. de 28 y 42?" },
   "n7-q8": { pieza: "pc-nre-a07-mcd-mcm", subtema: "precalculo/mcd-mcm", rol: TALLER_N, situacion: "Con los mismos 28 y 42: ahora todos los primos que aparecen, cada uno con su mayor exponente.",
     pregunta: "¿Cuál es el m. c. m. de 28 y 42?" },
+/* ── N8 · números racionales ── (números distintos de los del Hacer h07 de Gen: 1/4–1/3, 3/4–2/3, 3/6, 0,333…, 5/8–3/5, 1/2 = 4/8, 2/3 = 8/12) */
+  "n8-q1": { pieza: "pc-nre-a08-racionales", subtema: "precalculo/racionales", rol: CUMBRE, situacion: "En el almuerzo hay dos tortas iguales. La de la mesa A se parte en partes iguales entre 5 delegados; la de la mesa B, entre 8. Antes de probar con el control, predice.", largo: "las dos mesas y «partes iguales» son los datos de la predicción",
+    pregunta: "¿En qué mesa le toca más torta a cada delegado?",
+    opciones: [o("En la B: 8 es mayor que 5", false, "8 es mayor, pero parte la torta en pedazos más pequeños. Compruébalo con el control."), o("En la A, la de 5 delegados", true, "Compruébalo con el control: mira el tamaño de 1/5 y de 1/8."), o("Igual: las tortas son iguales", false, "Las tortas sí, los pedazos no: una se parte en 5 y otra en 8. Míralo con el control.")] },
+  "n8-q2": { pieza: "pc-nre-a08-racionales", subtema: "precalculo/racionales", rol: "Exploras fracciones con el simulador.", situacion: "Cada casilla de la lista se marca sola y queda marcada; para cada una sirve cualquier fracción que encaje. Prueba con los botones; no se escribe nada.", largo: "aclara que las casillas no se desmarcan y que sirve cualquier fracción (prueba en frío, 4 rondas)",
+    pregunta: "¿Logras marcar las tres casillas?" },
+  "n8-q3": { pieza: "pc-nre-a08-racionales", subtema: "precalculo/racionales", rol: MONITOR_N, situacion: "Tu compañero escribió que 0,555… (el 5 sin fin) no es racional: nunca termina. Antes de ver la cuenta, predice.",
+    pregunta: "¿0,555… es un número racional?",
+    opciones: [o("No: un decimal sin fin no es fracción", false, "Mira la división 5 ÷ 9: el decimal sin fin sale de una fracción."), o("Solo si se redondea a 0,56", false, "Redondear cambia el número: 0,56 = 56/100 es otro. Mira la división 5 ÷ 9."), o("Sí: es igual a una fracción de enteros", true, "Eso. Míralo: divide 5 entre 9, cifra por cifra.")] },
+  "n8-q4": { pieza: "pc-nre-a08-racionales", subtema: "precalculo/racionales", rol: "Sigues con la división de arriba.", situacion: "Al dividir cualquier número entre 9 cifra por cifra, en cada paso anotas lo que sobra, como con 5 ÷ 9.",
+    pregunta: "¿Por qué toda división entre 9 termina o se repite?",
+    opciones: [o("Porque lo que sobra solo puede ser de 0 a 8: si no es 0, se repite.", true, "Eso. Lo que sobra se llama residuo: con 9 posibles, a lo sumo en 9 pasos uno vuelve y desde ahí todo se repite. Pasa con cualquier denominador."), o("Porque 9 es impar, y al dividir entre un impar las cifras se repiten.", false, "No depende de ser impar: 1 ÷ 5 = 0,2 termina y 1 ÷ 6 = 0,1666… se repite. Depende de los residuos."), o("Porque al dividir entre 9 siempre sobra 1, y ese 1 se repite.", false, "No siempre sobra 1: en 5 ÷ 9 sobra 5. Lo que importa es que lo que sobra solo puede ser de 0 a 8.")] },
+  "n8-q5": { pieza: "pc-nre-a08-racionales", subtema: "precalculo/racionales", rol: CUMBRE, situacion: "La barra muestra los 2/5 del fondo que van a viajes. Partirás cada quinto en 3 partes iguales. Antes de probar, predice.",
+    pregunta: "¿Qué fracción de la barra queda pintada?",
+    opciones: [o("2/15 de la barra", false, "Hay 15 partes, sí, pero las pintadas ya no son 2: cada quinto pintado dio 3. Pruébalo."), o("6/5 de la barra", false, "6/5 es más que la barra entera, y lo pintado no creció. Pruébalo con el control."), o("6/15 de la barra", true, "Compruébalo con el control: cuenta las partes pintadas y las totales.")] },
+  "n8-q6": { pieza: "pc-nre-a08-racionales", subtema: "precalculo/racionales", rol: EJEMPLO, situacion: "Para simplificar 18/24, se dividió arriba y abajo entre 6, el M. C. D. de 18 y 24. También servía el 2.",
+    pregunta: "¿Por qué conviene el M. C. D. en lugar del 2?",
+    opciones: [o("Entre 2 cambia el valor: 9/12 ya no es igual a 18/24.", false, "Entre 2 no cambia el valor: 9/12 = 18/24. El problema es que 9/12 aún se simplifica (entre 3)."), o("Entre 2 queda 9/12, que aún se simplifica: falta otro paso.", true, "Eso. El M. C. D. es el mayor divisor común: tras dividir entre él, no queda nada común y se llega de una vez."), o("Entre 2 no se puede: el 2 no divide a 18 ni a 24.", false, "Sí se puede: 18 y 24 son pares, y 9/12 = 18/24. Pero 9/12 aún se simplifica; con el M. C. D. se llega de una vez.")] },
+  "n8-q7": { pieza: "pc-nre-a08-racionales", subtema: "precalculo/racionales", rol: EJEMPLO, situacion: "Ya se sabe que M. C. D.⁠(20, 30) = 10. Este paso es tuyo: divide el 20 y el 30 entre 10. Escribe la fracción con la raya, así: 5/7.", largo: "dice quién hace el paso y cómo se escribe una fracción en el campo",
+    pregunta: "¿Cuánto es 20/30 simplificada?" },
+  "n8-q8": { pieza: "pc-nre-a08-racionales", subtema: "precalculo/racionales", rol: TALLER_N, situacion: "Ya sin ejemplo: simplifica la fracción hasta que sea irreducible. Escríbela con la raya, así: 5/7.", datos: "\\frac{\\htmlClass{t-lin}{16}}{\\htmlClass{t-cte}{40}}",
+    pregunta: "¿Cuánto es 16/40 simplificada?" },
+  "n8-q9": { pieza: "pc-nre-a08-racionales", subtema: "precalculo/racionales", rol: "", situacion: "16/40 simplificada es 2/5. Antes de dividir 2 entre 5, predice.",
+    pregunta: "¿Cómo es el decimal de 2/5?",
+    opciones: [o("Se repite: 0,4444…", false, "Divide 2 entre 5: 20 ÷ 5 = 4 y sobra 0. Con residuo 0, la división termina."), o("Termina: 0,4", true, "Eso: 2 ÷ 5 = 0,4. Cuando el denominador simplificado solo tiene los primos 2 y 5, el decimal termina."), o("Termina: 2,5", false, "2,5 es 5 ÷ 2, la división al revés. 2/5 es 2 ÷ 5 = 0,4.")] },
 };
 
 export const palabras = (s) => (s || "").replace(/[−+·=()]/g, " ").split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length;
