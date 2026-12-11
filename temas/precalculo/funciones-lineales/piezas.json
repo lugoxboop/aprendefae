@@ -48,6 +48,31 @@
         "t4": "vuelo → hora, dos vuelos a las 6:00: sí (E-L1)",
         "t5": "y² = x, x = 4 da 2 y −2: no, tocar la fila"
       }
+    },
+    {
+      "id": "pc-fl-h02-evalua",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Evalúa la función",
+      "concepto": "precalculo/evaluar-funcion",
+      "subtema": "funciones",
+      "orden": 2,
+      "bases": [
+        "precalculo/funcion",
+        "precalculo/evaluar-expresiones"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h02-evalua.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "e1": "C(q) = 12 + 2q, C(5) = 22",
+        "e2": "f(x) = x² − 3x, f(−2) = 10 (E-L2)",
+        "e3": "g(x) = 4x + 3, g(1/2) = 5",
+        "e4": "D(p) = p/4000 − 2, D(200 000) = 48",
+        "e5": "f(x) = 2x + 5, f(a + 1) = 2a + 7 (E-L3)"
+      }
     }
   ]
 }

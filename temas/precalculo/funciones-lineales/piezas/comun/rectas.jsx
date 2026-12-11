@@ -83,19 +83,19 @@ export function Pizarra({ leyenda = null, children = null, ...plano }) {
  * La máquina de entrada y salida (plan L1): una entrada da UNA salida; si la tabla obliga
  * a sacar dos, la máquina se traba (las dos salidas salen rayadas en coral).
  */
-export function Sumadora({ regla = null, nombre = "f", entrada, salidas = [], fase = "quieta", alto = 120 }) {
+export function Sumadora({ regla = null, nombre = "f", variable = "x", entrada, salidas = [], fase = "quieta", alto = 120 }) {
   const fmt = (v) => (typeof v === "number" ? String(v).replace(".", ",").replace("-", "−") : String(v ?? ""));
   return (
     <div className="fl-maquina" data-fase={fase} role="img"
       aria-label={`Máquina ${nombre}: entra ${fmt(entrada)}${fase === "fuera" ? `, sale ${salidas.map(fmt).join(" y ")}` : fase === "trabada" ? `, pide dos salidas (${salidas.map(fmt).join(" y ")}) y se traba` : ""}`}>
       {regla && <span className="fl-regla"><Formula tex={regla} /></span>}
       <div style={{ display: "grid", gap: 4, justifyItems: "center", paddingTop: 30 }}>
-        <span className="fl-rot" style={{ color: "#4FC9E0" }}>entrada x</span>
+        <span className="fl-rot" style={{ color: "#4FC9E0" }}>entrada {variable}</span>
         <span className="fl-bola fl-bola--x">{fmt(entrada)}</span>
       </div>
       <Ilustrado id="sumadora" alto={alto} style={{ marginTop: 26 }} />
       <div style={{ display: "grid", gap: 4, justifyItems: "center", paddingTop: 30 }}>
-        <span className="fl-rot" style={{ color: "#B9A4FF" }}>salida {nombre}(x)</span>
+        <span className="fl-rot" style={{ color: "#B9A4FF" }}>salida {nombre}({variable})</span>
         <div className="fl-salidas">
           {salidas.map((s, k) => <span key={k} className="fl-bola fl-bola--y" data-mal={fase === "trabada" ? "1" : undefined}>{fmt(s)}</span>)}
         </div>

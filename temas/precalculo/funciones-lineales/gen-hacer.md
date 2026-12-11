@@ -36,7 +36,7 @@
 | | Id | Idea | Nombre | Mecánica | Dific. |
 |---|---|---|---|---|---|
 | [x] | pc-fl-h01-funcion-o-no | L1 | ¿Función o no? | Decidir y tocar la entrada con dos salidas; la sumadora se traba | fácil |
-| [ ] | pc-fl-h02-evalua | L2 | Evalúa la función | Escribir f(a); la entrada viaja entre paréntesis | fácil |
+| [x] | pc-fl-h02-evalua | L2 | Evalúa la función | Escribir f(a); la entrada viaja entre paréntesis | fácil |
 | [ ] | pc-fl-h03-que-entradas | L3 | ¿Qué entradas se pueden echar? | Escribir el dominio en intervalo | medio |
 | [ ] | pc-fl-h04-recta-vertical | L4, L8 | La prueba de la recta vertical | Arrastrar la recta vertical y decidir | fácil |
 | [ ] | pc-fl-h05-pendiente | L5 | Calcula la pendiente | Tocar dos puntos y escribir m | medio |
