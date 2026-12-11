@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-11T04:13:35.851Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-11T04:15:45.994Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -30,7 +30,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 | 7. Razones, proporciones y porcentajes | ✅ | ▶ | ⛔ | ✅ | — | — |
 | 8. Intervalos y desigualdades | ✅ | ▶ | ⛔ | ✅ | — | — |
 | 9. Rectas y función lineal | ✅ | ▶ | ⛔ | ✅ | — | — |
-| 10. Función cuadrática | ✅ | ▶ | ⛔ | 🔧 2/11 | — | — |
+| 10. Función cuadrática | ✅ | ▶ | ⛔ | 🔧 3/11 | — | — |
 | 11. Objetos geométricos | ✅ | ▶ | ⛔ | ▶ | — | — |
 | 12. Trigonometría | ✅ | ▶ | ⛔ | ▶ | — | — |
 

@@ -17,8 +17,8 @@
     {
       "id": "h03",
       "titulo": "Encuentra el vértice",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-q9anab@93424b0b"
     },
     {
       "id": "h04",
@@ -84,5 +84,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T04:13:35.848Z"
+  "actualizado": "2026-12-11T04:15:45.992Z"
 }
