@@ -230,6 +230,31 @@
       ],
       "casoDelDia": false,
       "sala": false
+    },
+    {
+      "id": "c1-tra-h05-cadena",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h05-cadena.jsx",
+      "nombre": "Máquinas en cadena",
+      "concepto": "calculo-1/composicion",
+      "subtema": "combinar",
+      "orden": 12,
+      "bases": [
+        "calculo-1/notacion-funcional",
+        "calculo-1/composicion"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "c1": "f(g(3)) con f = x², g = x + 2 (E-X4)",
+        "c2": "g(f(3)) con las mismas: otro número (E-X5)",
+        "c3": "f(g(4)) con f = √x, g = 2x + 1",
+        "c4": "escribir f(g(x)) = (x − 4)² (E-X4, E-X5)",
+        "c5": "escribir √(x + 5): la composición es un desplazamiento"
+      }
     }
   ]
 }

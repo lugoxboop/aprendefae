@@ -91,7 +91,7 @@ export function texFormula(s) {
   return out.replace(/·/g, "\\cdot ").replace(/-/g, "−").replace(/,/g, "{,}");
 }
 
-const TECLAS_FORMULA = [["√", "√(", "Raíz cuadrada"], ["x", "x"], ["(", "(", "Abre paréntesis"], [")", ")", "Cierra paréntesis"], ["+", "+"], ["−", "-", "Menos"], ["·", "*", "Por"], ["/", "/", "Dividido"], ["⌫", null, "Borrar"]];
+const TECLAS_FORMULA = [["√", "√(", "Raíz cuadrada"], ["x", "x"], ["(", "(", "Abre paréntesis"], [")", ")", "Cierra paréntesis"], ["+", "+"], ["−", "-", "Menos"], ["·", "*", "Por"], ["/", "/", "Dividido"], ["x²", "^2", "Al cuadrado"], ["⌫", null, "Borrar"]];
 
 /**
  * Una fórmula escrita (M1, respuesta abierta). Se corrige por FUNCIÓN, no por texto:
@@ -142,7 +142,7 @@ export function Cadena({ f, g, entrada, medio = null, salida = null, fase = "qui
   const ver = (x) => (x == null ? "?" : typeof x === "number" ? v(x) : x);
   const etapa = { quieta: 0, g: 1, f: 2, fin: 3 }[fase] ?? 0;
   return (
-    <div className="tr-cadena" data-fase={fase} role="img"
+    <div className="tr-cadena" data-fase={fase} data-v={typeof entrada === "string" ? "1" : undefined} role="img"
       aria-label={`Entra ${ver(entrada)} a ${p.n}${etapa >= 2 ? `, sale ${ver(medio)} y entra a ${s.n}` : ""}${etapa >= 3 ? `, sale ${ver(salida)}` : ""}`}>
       <span className="tr-bola tr-bola--x" data-en={etapa}>{ver(entrada)}</span>
       <div className="tr-maq">
@@ -169,19 +169,19 @@ export const CSS_TR = `
 .tr-dato p { margin: 0; }
 .tr-frase { font-size: 15.5px; line-height: 1.4; color: #F4F5F7; }
 .tr-chip { display: inline-flex; align-items: center; gap: 6px; padding: 3px 9px; border-radius: 10px; font: 700 14px/1.3 "Geist Mono", monospace; border: 1.5px solid #3A3F49; color: #F4F5F7; background: #1B1E24; }
-.tr-cadena { display: grid; grid-template-columns: auto 1fr 22px 1fr auto; align-items: end; gap: 3px; padding: 8px 4px 6px; border-radius: 16px;
+.tr-cadena { display: grid; grid-template-columns: auto minmax(0,1fr) minmax(22px,auto) minmax(0,1fr) auto; align-items: end; gap: 3px; padding: 8px 4px 6px; border-radius: 16px;
   background: radial-gradient(120% 90% at 50% 0%, #24304a, #141824); border: 1px solid #3A3F49; }
 .tr-maq { display: grid; justify-items: center; gap: 2px; min-width: 0; }
 .tr-maq img { max-width: 100%; height: auto !important; }
 .tr-regla { display: inline-flex; align-items: center; gap: 5px; padding: 2px 7px; border-radius: 9px; background: #F6F1E7; color: #1c2a5c; font-size: 14px; white-space: nowrap; }
 .tr-regla b { font: 700 13px/1 "Geist Mono", monospace; color: #8a5a00; }
-.tr-tubo { align-self: center; height: 12px; border-radius: 6px; background: linear-gradient(180deg, #8E94A0, #5a6070); position: relative; margin-bottom: 26px; }
-.tr-bola { display: inline-grid; place-items: center; min-width: 34px; height: 34px; padding: 0 5px; border-radius: 17px; font: 700 15px/1 "Geist Mono", monospace; align-self: center; margin-bottom: 22px;
+.tr-tubo { align-self: center; display: grid; place-items: center; min-height: 12px; margin-bottom: 22px; background: linear-gradient(180deg, transparent 42%, #8E94A0 42%, #5a6070 58%, transparent 58%); }
+.tr-bola { display: inline-grid; place-items: center; white-space: nowrap; min-width: 34px; height: 34px; padding: 0 5px; border-radius: 17px; font: 700 15px/1 "Geist Mono", monospace; align-self: center; margin-bottom: 22px;
   transition: transform 600ms cubic-bezier(.3,.9,.4,1), opacity 400ms; }
 .tr-bola--x { background: #0e3a44; color: #4FC9E0; border: 2px solid #4FC9E0; }
 .tr-bola--x[data-en="1"], .tr-bola--x[data-en="2"], .tr-bola--x[data-en="3"] { opacity: .45; transform: translateX(6px) scale(.85); }
-.tr-bola--m { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%) scale(.2); opacity: 0; background: #3a2f10; color: #F2C14E; border: 2px solid #F2C14E; margin: 0; }
-.tr-bola--m[data-ve="1"] { transform: translate(-50%, -50%) scale(1); opacity: 1; }
+.tr-bola--m { position: relative; left: auto; top: auto; transform: scale(.2); opacity: 0; background: #3a2f10; color: #F2C14E; border: 2px solid #F2C14E; margin: 0; }
+.tr-bola--m[data-ve="1"] { transform: none; opacity: 1; }
 .tr-bola--y { background: #2a2147; color: #B9A4FF; border: 2px solid #B9A4FF; opacity: .25; }
 .tr-bola--y[data-ve="1"] { opacity: 1; animation: tr-sale 520ms cubic-bezier(.3,.9,.4,1); }
 @keyframes tr-sale { from { transform: translateX(-14px) scale(.6); } to { transform: none; } }
@@ -195,5 +195,10 @@ export const CSS_TR = `
 .tr-paso:focus-visible { outline: 3px solid #F2C14E; outline-offset: 2px; }
 .tr-num { display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; border: 2px dashed #5a6378; font: 700 14px/1 "Geist Mono", monospace; color: #8E94A0; }
 .tr-paso[data-lugar] .tr-num { border: 2px solid #F2C14E; color: #F2C14E; }
+.tr-cadena[data-v="1"] { grid-template-columns: 1fr; justify-items: center; gap: 2px; padding: 10px 8px; }
+.tr-cadena[data-v="1"] .tr-maq { grid-template-columns: auto auto; align-items: center; gap: 10px; }
+.tr-cadena[data-v="1"] .tr-bola { margin: 0; }
+.tr-cadena[data-v="1"] .tr-tubo { margin: 0; min-height: 40px; width: 100%; background: linear-gradient(90deg, transparent calc(50% - 5px), #8E94A0 calc(50% - 5px), #5a6070 calc(50% + 5px), transparent calc(50% + 5px)); }
+.tr-cadena[data-v="1"] .tr-bola--x[data-en] { transform: none; }
 @media (prefers-reduced-motion: reduce) { .tr-bola, .tr-bola--y[data-ve="1"] { transition: none; animation: none; } }
 `;
