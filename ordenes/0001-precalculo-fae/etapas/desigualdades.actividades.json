@@ -75,7 +75,12 @@
       "ref": "claude/project-thread-3br8ss@ab8af532"
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-11T00:37:40.212Z",
+      "texto": "Hilo: la misma delegación de T7; estudiante = coordinador de logística; Teo problemas, conejo pasante (libretas), gato prueba."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T00:29:44.874Z"
+  "actualizado": "2026-12-11T00:37:40.212Z"
 }
