@@ -47,8 +47,8 @@
     {
       "id": "N8",
       "titulo": "Racionales",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#920"
     },
     {
       "id": "N9",
@@ -110,5 +110,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T00:33:54.563Z"
+  "actualizado": "2026-12-11T02:43:53.289Z"
 }
