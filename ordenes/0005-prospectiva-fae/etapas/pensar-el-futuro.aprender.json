@@ -5,8 +5,8 @@
     {
       "id": "PF1",
       "titulo": "Prospectiva no es predicción",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#931"
     },
     {
       "id": "PF2",
@@ -71,5 +71,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T12:14:11.321Z"
+  "actualizado": "2026-12-11T14:23:17.012Z"
 }
