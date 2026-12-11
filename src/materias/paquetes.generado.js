@@ -208,44 +208,54 @@ export const MATERIAS_PLANTILLA = [
     ],
     "temas": [
       {
-        "id": "que-es-prospectiva",
-        "nombre": "¿Qué es la prospectiva?",
-        "resumen": "Futuro y futuros posibles: previsión, pronóstico y prospectiva; las escuelas francesa y anglosajona."
+        "id": "pensar-el-futuro",
+        "nombre": "Pensar el futuro",
+        "resumen": "Prospectiva, pensamiento de largo plazo y pensamiento sistémico: por qué el futuro se construye."
       },
       {
-        "id": "tendencias",
-        "nombre": "Tendencias y señales de cambio",
-        "resumen": "Megatendencias, tendencias, hechos portadores de futuro, señales débiles y rupturas."
+        "id": "estrategia",
+        "nombre": "Estrategia y prospectiva",
+        "resumen": "Las 5 P de la estrategia de Mintzberg y cómo la prospectiva la alimenta."
       },
       {
-        "id": "variables-clave",
-        "nombre": "Variables clave",
-        "resumen": "Análisis estructural: qué variables mueven el sistema y cuáles dependen de las demás."
+        "id": "modelo-voluntarista",
+        "nombre": "El modelo prospectivo voluntarista",
+        "resumen": "El modelo latinoamericano de Mojica: sus siete pasos, del estado del arte a las estrategias."
       },
       {
-        "id": "actores",
+        "id": "estado-del-arte",
+        "nombre": "Estado del arte y tendencias",
+        "resumen": "Análisis conceptual, contextual y de competitividad; tendencias y megatendencias de América Latina."
+      },
+      {
+        "id": "factores-de-cambio",
+        "nombre": "Factores de cambio",
+        "resumen": "Puntos críticos con árbol de competencias, matriz del cambio, DOFA, Ábaco de Régnier e IGO."
+      },
+      {
+        "id": "variables-estrategicas",
+        "nombre": "Variables estratégicas",
+        "resumen": "Análisis estructural con MICMAC: qué variables mueven el sistema y cuáles son los retos."
+      },
+      {
+        "id": "juego-de-actores",
         "nombre": "Juego de actores",
-        "resumen": "Quién puede cambiar el futuro: poder, objetivos, alianzas y conflictos entre actores."
+        "resumen": "Actores, retos por actor y grados de poder con MACTOR."
       },
       {
         "id": "delphi",
-        "nombre": "Método Delphi y consulta a expertos",
-        "resumen": "Rondas, consenso y disenso: cómo preguntarles a los expertos sin que se contagien."
+        "nombre": "Método Delphi",
+        "resumen": "Consultar expertos en rondas para calificar eventos futuros, con un caso colombiano."
       },
       {
         "id": "escenarios",
-        "nombre": "Construcción de escenarios",
-        "resumen": "Ejes de incertidumbre, análisis morfológico y escenarios probables, deseables y de ruptura."
+        "nombre": "Escenarios",
+        "resumen": "Análisis morfológico, ejes de Peter Schwartz, SMIC y el escenario apuesta."
       },
       {
-        "id": "prospectiva-estrategica",
-        "nombre": "De los escenarios a la estrategia",
-        "resumen": "Escenario apuesta, backcasting y opciones estratégicas para una organización."
-      },
-      {
-        "id": "retos-2040",
-        "nombre": "Los desafíos globales al 2040",
-        "resumen": "Los grandes problemas del milenio hacia 2040 y lo que significan para una empresa."
+        "id": "estrategias",
+        "nombre": "Del escenario apuesta a las estrategias",
+        "resumen": "Árbol de pertinencia, análisis multicriterio y plan vigía."
       }
     ]
   }
