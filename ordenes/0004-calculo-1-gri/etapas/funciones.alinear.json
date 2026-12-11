@@ -5,11 +5,11 @@
     {
       "id": "a1",
       "titulo": "Vocabulario de U1–U10",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-53iv6i@17165b7b"
     }
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T20:32:06.444Z"
+  "actualizado": "2026-12-11T20:32:09.004Z"
 }
