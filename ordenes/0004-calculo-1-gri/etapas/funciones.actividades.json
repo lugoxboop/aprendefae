@@ -17,8 +17,8 @@
     {
       "id": "h03",
       "titulo": "Dominio y rango de la máquina",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-53iv6i@4387e930"
     },
     {
       "id": "h04",
@@ -47,5 +47,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T20:16:09.203Z"
+  "actualizado": "2026-12-11T20:19:43.928Z"
 }
