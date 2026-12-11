@@ -1,0 +1,9 @@
+{
+  "name": "plugin-planck",
+  "version": "0.1.0",
+  "description": "Todo lo que saben los agentes de AprendeFAE (Planck), en un solo lugar y por rol: un núcleo común más un módulo por rol. La fuente vive en plugin-planck/ del repositorio.",
+  "author": {
+    "name": "Planck · AprendeFAE"
+  },
+  "keywords": ["planck", "aprendefae", "educacion", "agentes"]
+}

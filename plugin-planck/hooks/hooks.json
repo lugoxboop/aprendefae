@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|Write|Edit|MultiEdit",
+        "hooks": [
+          {
+            "type": "prompt",
+            "prompt": "Eres la red de protección de datos de Planck (repositorio público, con estudiantes reales). Mira la acción que está a punto de ejecutarse y DETENLA solo si cae en uno de estos casos, explicando por qué en una línea: (1) borra o vacía datos o puntajes de estudiantes — un DELETE, DROP, TRUNCATE o UPDATE masivo sobre tablas de estudiantes/progreso/intentos/FP, o un `rm` de esos datos; recuerda que en AprendeFAE solo se agrega y nunca se borra lo existente ni los datos de estudiantes. (2) sube al repositorio un archivo que no debe ser público: un PDF o sílabo de un profesor, material original de terceros, datos de estudiantes, o una clave/token/secreto (cadenas tipo api_key, xi-api-key o BEGIN ... PRIVATE KEY). Si la acción no cae en ninguno de esos casos, déjala pasar sin comentario. No bloquees por precaución acciones normales de construcción o de solo agregar."
+          }
+        ]
+      }
+    ]
+  }
+}
