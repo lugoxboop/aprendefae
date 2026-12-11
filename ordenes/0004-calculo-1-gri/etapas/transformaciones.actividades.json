@@ -39,7 +39,12 @@
       "ref": "claude/project-thread-u1k7yi@fe3faf1c"
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-11T22:26:12.291Z",
+      "texto": "Hilo: curva de aprobación (√x) y papel de analista de datos de la campaña, como T3. h02 'Encuentra el error' sobre el boceto del pasante (juzgar y corregir arrastrando) en vez de libreta. Solo h06 A-B-C-D (caso del día y sala, 4 preguntas, prueba en frío 4/4). Sin Gemini en el turno: ilustrados del catálogo. Sin migración de FP: se genera al integrar."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T22:19:45.642Z"
+  "actualizado": "2026-12-11T22:26:12.292Z"
 }

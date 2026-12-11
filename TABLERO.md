@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-11T22:19:45.644Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-11T22:26:12.293Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -162,7 +162,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 | 10. Razones de cambio y marginalidad | ✅ | ✅ | ▶ | ▶ | — | — |
 | 11. Máximos, mínimos y optimización | ✅ | ✅ | ▶ | ▶ | — | — |
 
-<details><summary>Decisiones tomadas por los agentes (12)</summary>
+<details><summary>Decisiones tomadas por los agentes (13)</summary>
 
 - **erwin** · orden: Cálculo 1 ya existe en GRI como espacio, y hay trabajo previo sin fusionar (PR #873 plan del curso, PR #875 Aprender T1 y T2): al darla de alta, Erwin lo revisa y Noether lo registra en vez de rehacerlo.
 - **erwin** · orden: Mateo (10-dic): videos en pausa hasta el 26-dic; Noether y Gen siguen con todo lo que no necesita voz.
@@ -176,6 +176,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 - **noether** · desigualdades.aprender: Registrado por Erwin el 10-dic por orden de Mateo: planes y 84 Aprender ya estaban hechos en el PR #875 (integrados en #907). Noether solo retoca si la alineación de Gen lo pide.
 - **gen** · funciones.actividades: Hilo: encuesta de campaña al Senado e impuesto por tramos de U6; h01 tras el Aprender U5; sin Gemini en el turno (ilustrados del catálogo); sin migración de FP (choca con #937, al integrar)
 - **gen** · rectas.actividades: Hilo: presupuesto del ministerio (plan §1); común importado de Precálculo T9; solo h05 A-B-C-D; sin imágenes nuevas (sin Gemini en el turno). PR #937.
+- **gen** · transformaciones.actividades: Hilo: curva de aprobación (√x) y papel de analista de datos de la campaña, como T3. h02 'Encuentra el error' sobre el boceto del pasante (juzgar y corregir arrastrando) en vez de libreta. Solo h06 A-B-C-D (caso del día y sala, 4 preguntas, prueba en frío 4/4). Sin Gemini en el turno: ilustrados del catálogo. Sin migración de FP: se genera al integrar.
 
 </details>
 
