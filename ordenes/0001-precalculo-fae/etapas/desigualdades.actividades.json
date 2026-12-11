@@ -59,8 +59,8 @@
     {
       "id": "h10",
       "titulo": "¿Cuántas memorias sin perder?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-3br8ss@6e09b875"
     },
     {
       "id": "h11",
@@ -77,5 +77,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T00:24:39.695Z"
+  "actualizado": "2026-12-11T00:26:37.748Z"
 }
