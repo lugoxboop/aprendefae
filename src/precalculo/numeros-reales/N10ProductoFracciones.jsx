@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Aprender from "../comun/Aprender.jsx";
 import PasoAPaso from "../comun/PasoAPaso.jsx";
 import { Autoexplicacion, EntradaMate, Enunciado, Ficha, M, Q, Stepper, TECLAS_FRAC } from "../comun/piezas.jsx";
@@ -72,7 +72,7 @@ function Leyenda({ a, b, c, d, cuenta = true }) {
         <span><span className="nr-leyenda-1" aria-hidden="true" />Educación, <M t={T(c, d)} /></span>
         <span><span className="nr-leyenda-2" aria-hidden="true" />Becas, <M t={T(a, b)} /> de eso</span>
       </p>
-      {cuenta && <p className="nr-barra-rot" aria-live="polite"><span>Becas: <strong>{a * c}</strong> de <strong className="t-cte">{b * d}</strong> cuadritos de todo el fondo</span></p>}
+      {cuenta && <p className="nr-barra-rot" aria-live="polite"><span>Todo el fondo: <strong className="t-cte">{b * d}</strong> cuadritos iguales</span></p>}
     </div>
   );
 }
@@ -113,7 +113,17 @@ function P2Area({ listo }) {
   const [acerto, setAcerto] = useState(false);
   const [entendio, setEntendio] = useState(false);
   useEffect(() => { if (entendio) listo(); }, [entendio]); // eslint-disable-line react-hooks/exhaustive-deps
-  const cambiarB = (v) => { setB(v); if (a > v) setA(v); };
+  const cambiarB = (v) => { setB(v); if (a > v) setA(v); setCambios((n) => n + 1); };
+  const cambiarA = (v) => { setA(v); setCambios((n) => n + 1); };
+  /* Tras tocar un botón, los botones y el campo quedan a la vista, no bajo la barra fija (lección de N2). */
+  const ctl = useRef(null);
+  const [cambios, setCambios] = useState(0);
+  useEffect(() => {
+    if (!cambios) return undefined;
+    const suave = window.matchMedia?.("(prefers-reduced-motion: no-preference)").matches;
+    const t = setTimeout(() => ctl.current?.scrollIntoView({ block: "nearest", behavior: suave ? "smooth" : "auto" }), 120);
+    return () => clearTimeout(t);
+  }, [cambios]);
   return (
     <>
       <Enunciado q={q2} datos={false} />
@@ -121,14 +131,16 @@ function P2Area({ listo }) {
         <Leyenda a={a} b={b} c={4} d={5} />
         <Area a={a} b={b} c={4} d={5} />
       </div>
+      <div ref={ctl} className="nr-hojas nr-n10-bloque">
       {!acerto && (
-        <div className="nr-hojas nr-n10-controles">
-          <Stepper etiqueta={<>Becas: <span className="t-lin">numerador</span></>} nombre="el numerador de becas" valor={a} min={1} max={b} onCambio={setA} />
+        <div className="nr-n10-controles">
+          <Stepper etiqueta={<>Becas: <span className="t-lin">numerador</span></>} nombre="el numerador de becas" valor={a} min={1} max={b} onCambio={cambiarA} />
           <Stepper etiqueta={<>Becas: <span className="t-cte">denominador</span></>} nombre="el denominador de becas" valor={b} min={1} max={6} onCambio={cambiarB} />
         </div>
       )}
       <EntradaMate q={null} ejercicio={{ ...OCHO_QUINCE, mensajes: { error: "Pon 2/3 con los botones y cuenta: cuadritos violeta sobre cuadritos de todo el fondo.", ilegible: "Escribe la fracción con la raya, así: 5/7." } }}
         teclas={TECLAS_FRAC} fraccion etiqueta="Becas, en fracción de todo el fondo" placeholder="Ej.: 5/7" onBien={() => { setA(2); setB(3); setAcerto(true); }} />
+      </div>
       {acerto && (
         <AlaVista>
           <div className="pc-pizarra pc-datos"><div className="pc-expr"><M t={`${T(2, 3)} \\cdot ${T(4, 5)} = ${P(2, 3, 4, 5)} = ${T(8, 15)}`} /></div></div>
@@ -188,7 +200,7 @@ const PASOS_5_6 = [
     porque: "Dividir es preguntar cuántas veces cabe 2/9 en 5/6. Primero: ¿cuántas caben en 1 entero?" },
   { lectura: "5 sextos por 9 medios",
     partes: [t("a", T(5, 6)), op("m", "·"), t("b2", T(9, 2), { desde: "b" })],
-    porque: "En 1 entero hay 9 novenos: caben 9/2 porciones de 2/9, cuatro y media. El ejemplo cambió ÷ 2/9 por · 9/2.",
+    porque: "Primero, en 1 entero: 9 novenos entre 2 novenos da 9/2, cuatro porciones y media. Con eso, ÷ 2/9 se vuelve · 9/2.",
     pregunta: Q("n10-q6") },
   { lectura: "5 por 9 sobre 6 por 2, igual a 45 doceavos",
     partes: [t("p", P(5, 6, 9, 2), { desde: "a" }), op("e", "="), t("r", T(45, 12))],
@@ -264,7 +276,7 @@ function P7Solo({ listo }) {
       {vio && (
         <AlaVista>
           <Ficha titulo="Multiplicación y división de fracciones"
-            definicion={<>Para multiplicar, arriba por arriba y abajo por abajo: a/b · c/d = (a · c)/(b · d). Para dividir, se multiplica por el recíproco de la que divide: a/b ÷ c/d = a/b · d/c, con c ≠ 0. Al final, se simplifica.</>}
+            definicion={<>Para multiplicar, arriba por arriba y abajo por abajo: <M t="\\tfrac{a}{b} \\cdot \\tfrac{c}{d} = \\tfrac{a \\cdot c}{b \\cdot d}" />. Para dividir, se multiplica por el recíproco de la que divide: <M t="\\tfrac{a}{b} \\div \\tfrac{c}{d} = \\tfrac{a}{b} \\cdot \\tfrac{d}{c}" />, con <M t="c \\neq 0" />. Al final, se simplifica.</>}
             ejemplos={[
               { tex: `${Tf(2, 3)} \\cdot ${Tf(4, 5)} = ${Tf(8, 15)}`, nota: "2/3 de 4/5: 8 de 15 cuadritos." },
               { tex: `${Tf(3, 5)} \\div ${Tf(1, 10)} = ${Tf(3, 5)} \\cdot 10 = 6`, nota: "Caben 6 viajes de 1/10." },
@@ -285,7 +297,7 @@ export const N10 = {
   etiqueta: "precalculo/producto-fracciones",
   titulo: "Multiplicación y división de fracciones",
   pantallas: [
-    { C: P1Parte, titulo: "Una parte de una parte" },
+    { C: P1Parte, titulo: "¿Crece o se achica?" },
     { C: P2Area, titulo: "Cuenta los cuadritos" },
     { C: P3Solo, titulo: "Multiplica sin dibujo" },
     { C: P4Caben, titulo: "¿Cuántas veces cabe?" },
