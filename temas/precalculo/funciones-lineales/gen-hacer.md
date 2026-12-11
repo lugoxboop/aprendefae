@@ -43,7 +43,7 @@
 | [x] | pc-fl-h06-dos-puntos | L6–L7 | De dos puntos a y = mx + b | Escribir la ecuación (revisor por recta) | medio |
 | [x] | pc-fl-h07-libreta-rectas | L2–L8 | La libreta de las rectas | Tocar la línea mala (E-L2, E-L5, E-L6, E-L7, E-L8) y corregir | medio |
 | [x] | pc-fl-h08-memorias | L9 | ¿Cuánto cuestan 300 memorias? | Leer m y b, escribir C(q) y el valor | medio |
-| [ ] | pc-fl-h09-paralelas | L10 | ¿Paralelas, perpendiculares o ninguna? | A-B-C-D con las rectas animadas (la única) | fácil |
+| [x] | pc-fl-h09-paralelas | L10 | ¿Paralelas, perpendiculares o ninguna? | A-B-C-D con las rectas animadas (la única) | fácil |
 | [ ] | pc-fl-h10-perpendicular | L11 | La perpendicular por el punto | Escribir la ecuación | difícil |
 | [ ] | pc-fl-h11-resuelve | L12–L14 | Resuelve el sistema | Escribir el par (x, y) | medio |
 | [ ] | pc-fl-h12-libreta-sistemas | L13–L14 | La libreta de los sistemas | Tocar la línea mala (E-L10, E-L11, E-L12) y corregir | difícil |

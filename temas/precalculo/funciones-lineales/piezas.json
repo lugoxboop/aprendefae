@@ -230,6 +230,65 @@
         "m4": "3 = cada memoria suma 3 mil (m)",
         "m5": "3x + 120 = 1500 → 460 memorias"
       }
+    },
+    {
+      "id": "pc-fl-h09-paralelas",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Paralelas, perpendiculares o ninguna?",
+      "concepto": "precalculo/paralelas-perpendiculares",
+      "subtema": "sistemas-y-rectas",
+      "orden": 9,
+      "bases": [
+        "precalculo/pendiente",
+        "precalculo/rectas-horizontal-vertical",
+        "precalculo/operaciones-con-signos"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "archivo": "piezas/h09-paralelas.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "a1": "y = 2x + 1 y y = 2x − 3 → paralelas",
+        "a2": "y = 2x y y = −x/2 + 1 → perpendiculares",
+        "a3": "y = 2x + 1 y y = −2x + 1 → ninguna (E-L9)",
+        "a4": "2x + y = 4 y y = −2x + 7 → paralelas",
+        "a5": "x = 3 y y = −1 → perpendiculares",
+        "a6": "y = 2x/3 y y = 3x/2 − 2 → ninguna"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres coordinador de logística de la cumbre. En el plano de la sede, un pasillo sigue y = 2x + 1 y otro y = 2x − 3. ¿Cómo son?",
+          "opciones": [
+            "Paralelas",
+            "Perpendiculares",
+            "Ninguna de las dos"
+          ],
+          "correcta": 0,
+          "retro": "Misma pendiente, 2: paralelas, aunque b cambie."
+        },
+        {
+          "consigna": "Eres coordinador de logística de la cumbre. Una cinta sigue y = 2x + 1 y un muro y = −2x + 1. ¿Cómo son?",
+          "opciones": [
+            "Ninguna de las dos",
+            "Perpendiculares",
+            "Paralelas"
+          ],
+          "correcta": 0,
+          "retro": "2 · (−2) = −4, no −1: se cruzan sin ángulo recto."
+        },
+        {
+          "consigna": "Eres coordinador de logística de la cumbre. Un pasillo sigue y = 2x y una rampa y = −½x + 1. ¿Cómo son?",
+          "opciones": [
+            "Perpendiculares",
+            "Paralelas",
+            "Ninguna de las dos"
+          ],
+          "correcta": 0,
+          "retro": "2 · (−½) = −1: perpendiculares."
+        }
+      ]
     }
   ]
 }
