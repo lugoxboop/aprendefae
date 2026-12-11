@@ -59,8 +59,8 @@
     {
       "id": "h10",
       "titulo": "La perpendicular por el punto",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-dp2z5s@407cc725"
     },
     {
       "id": "h11",
@@ -95,5 +95,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T02:33:45.039Z"
+  "actualizado": "2026-12-11T02:36:38.066Z"
 }
