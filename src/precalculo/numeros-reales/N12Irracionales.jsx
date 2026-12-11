@@ -138,7 +138,7 @@ function P2Busca({ listo }) {
         <span data-ok={vio.casi ? "1" : undefined}>{vio.casi ? "✓" : "○"} a·a y 2·b·b difieren en 1</span>
       </p>
       <div className="pc-pizarra nr-escena">
-        <p className="nr-cuenta"><M t={`\\left(\\dfrac{\\htmlClass{t-lin}{${a}}}{\\htmlClass{t-cte}{${b}}}\\right)^{2} = \\dfrac{\\htmlClass{t-lin}{${a}} \\cdot \\htmlClass{t-lin}{${a}}}{\\htmlClass{t-cte}{${b}} \\cdot \\htmlClass{t-cte}{${b}}} ${Number.isInteger(cuad) ? "=" : "\\approx"} ${Number.isInteger(cuad) ? cuad : cuad.toFixed(3).replace(".", "{,}")}`} /></p>
+        <p className="nr-cuenta"><M t={`\\left(\\dfrac{\\htmlClass{t-lin}{${a}}}{\\htmlClass{t-cte}{${b}}}\\right)^{2} = \\dfrac{\\htmlClass{t-lin}{${a}} \\cdot \\htmlClass{t-lin}{${a}}}{\\htmlClass{t-cte}{${b}} \\cdot \\htmlClass{t-cte}{${b}}} ${Math.round(cuad * 1000) / 1000 === cuad ? "=" : "\\approx"} ${String(Math.round(cuad * 1000) / 1000).replace(".", "{,}")}`} /></p>
         <Barras2 a={a} b={b} />
         <p className="nr-cuenta" aria-live="polite"><strong>{v < 0 ? "a·a < 2·b·b: se queda corta" : v > 0 ? "a·a > 2·b·b: se pasa" : "¡Empatan!"}</strong></p>
       </div>
@@ -232,18 +232,25 @@ function Decimal({ d, ver }) {
 function P4Bloques({ listo }) {
   const q = Q("n12-q4");
   const [ver, setVer] = useState(false);
-  useEffect(() => { if (ver) listo(); }, [ver]); // eslint-disable-line react-hooks/exhaustive-deps
+  const [cierre, setCierre] = useState(false);
+  /* Los bloques se subrayan en ~1,4 s; el √2 (y el desplazamiento) llega después, para no bajar la
+     página mientras se pintan. */
+  useEffect(() => {
+    if (!ver) return undefined;
+    const t = setTimeout(() => { setCierre(true); listo(); }, suave() ? 1600 : 0);
+    return () => clearTimeout(t);
+  }, [ver]); // eslint-disable-line react-hooks/exhaustive-deps
   return (
     <>
       <Enunciado q={q}>
         <div className="pc-pizarra nr-escena">{DECIMALES.map((d, k) => <Decimal key={k} d={d} ver={ver} />)}</div>
       </Enunciado>
       <Prediccion q={q} onElegir={() => setVer(true)} />
-      {ver && (
+      {cierre && (
         <AlaVista>
           <div className="pc-pizarra nr-escena">
-            <p className="nr-dec" aria-label="raíz de 2 igual a 1,41421356237309 y sigue sin bloque que se repita"><span className="t-cuad">√2</span> = 1,41421356237309…</p>
-            <small className="pc-texto-2">Billones de cifras calculadas y ningún bloque se repite sin fin.</small>
+            <p className="nr-dec" aria-label="raíz de 2 igual a 1,41421356237309 y sigue sin bloque que se repita sin fin"><span className="t-cuad">√2</span> = 1,41421356237309…</p>
+            <small className="pc-texto-2">Billones de cifras calculadas, sin bloque fijo; la cuenta de los doses asegura que nunca se repetirá uno sin fin.</small>
           </div>
           <Banda tipo="bien">Sin fin no basta: si un bloque se repite sin fin, es una fracción. Irracional es infinito y sin bloque que se repita sin fin, como √2.</Banda>
         </AlaVista>
@@ -255,7 +262,7 @@ function P4Bloques({ listo }) {
 /* ── P5 · ¿π = 22/7? (predice y revela con la recta ampliada) ───── */
 const CIFRAS = [
   { n: "π", tex: "\\pi", v: "3,14159265", irr: true },
-  { n: "22/7", tex: "\\tfrac{22}{7}", v: "3,14285714" },
+  { n: "22/7", tex: "22/7", v: "3,14285714" },
   { n: "3,14", tex: "3{,}14", v: "3,14000000" },
 ];
 function Zoom() {
@@ -359,8 +366,8 @@ function P6Raices({ listo }) {
             ]}
             contraejemplos={[
               { tex: "\\sqrt{49} = 7", nota: "Raíz exacta: es entero, y todo entero es racional." },
-              { tex: "\\tfrac{22}{7} = 3{,}\\overline{142857}", nota: "Es una fracción: racional. Se repite el bloque 142857." },
-              { tex: "0{,}\\overline{27} = \\tfrac{3}{11}", nota: "Infinito, pero periódico: racional." },
+              { tex: "\\dfrac{22}{7} = 3{,}\\overline{142857}", nota: "Es una fracción: racional. Se repite el bloque 142857 sin fin." },
+              { tex: "0{,}\\overline{27} = \\dfrac{3}{11}", nota: "Infinito, pero periódico: racional." },
             ]} />
         </AlaVista>
       )}
