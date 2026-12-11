@@ -47,11 +47,11 @@
     {
       "id": "h08",
       "titulo": "Mezclado: ¿qué tipo es?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-vzceh3@7b23534c"
     }
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T16:34:30.560Z"
+  "actualizado": "2026-12-11T16:38:41.185Z"
 }
