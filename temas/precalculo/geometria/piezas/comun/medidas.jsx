@@ -168,9 +168,9 @@ export function FiguraRect({ b, h, cuadritos = false, borde = false, unidad = "m
 export function FiguraPara({ b, h, lado, desliza = false, marcaLado = false, unidad = "m", ancho = 300, alto = 170 }) {
   const s = Math.sqrt(Math.max(lado * lado - h * h, 0));
   const M = 28;
-  const u = Math.min((ancho - 2 * M) / (b + s), (alto - 2 * M) / h);
+  const u = Math.min((ancho - 2 * M - 56) / (b + s), (alto - 2 * M) / h);
   const W = (b + s) * u;
-  const x0 = (ancho - W) / 2, yB = (alto + h * u) / 2 + 2, yT = yB - h * u;
+  const x0 = (ancho - W) / 2 + 26, yB = (alto + h * u) / 2 + 2, yT = yB - h * u;
   const P = (x, y) => `${(x0 + x * u).toFixed(1)},${y.toFixed(1)}`;
   const tri = `${P(0, yB)} ${P(s, yB)} ${P(s, yT)}`;
   const resto = `${P(s, yB)} ${P(b, yB)} ${P(b + s, yT)} ${P(s, yT)}`;
@@ -207,7 +207,7 @@ export function FiguraCirc({ r, medida = "r", area = false, borde = false, unida
       {medida === "r" ? (
         <>
           <line x1={cx} y1={cy} x2={cx + R} y2={cy} stroke={GH.lin} strokeWidth={3} />
-          <Rotulo x={cx + R * 0.42} y={cy + 15} color={GH.lin} tam={14}>{`r = ${fmt(r)} ${unidad}`}</Rotulo>
+          <Rotulo x={cx + R / 2} y={cy + 14} color={GH.lin} tam={12}>{`r = ${fmt(r)} ${unidad}`}</Rotulo>
         </>
       ) : (
         <>
