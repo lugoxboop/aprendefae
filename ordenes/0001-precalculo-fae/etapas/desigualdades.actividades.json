@@ -41,8 +41,8 @@
     {
       "id": "h07",
       "titulo": "¿Al menos o a lo sumo?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-3br8ss@e7ac0089"
     },
     {
       "id": "h08",
@@ -77,5 +77,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T00:21:25.370Z"
+  "actualizado": "2026-12-11T00:22:31.206Z"
 }
