@@ -41,8 +41,8 @@
     {
       "id": "h07",
       "titulo": "Máximo, mínimo y rango",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-q9anab@bced90c9"
     },
     {
       "id": "h08",
@@ -84,5 +84,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T04:21:30.025Z"
+  "actualizado": "2026-12-11T04:23:13.559Z"
 }
