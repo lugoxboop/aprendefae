@@ -296,6 +296,66 @@
       "sala": false
     },
     {
+      "id": "c1-des-h07-margen",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h07-margen.jsx",
+      "nombre": "El margen de error",
+      "concepto": "calculo-1/desigualdad-valor-absoluto",
+      "subtema": "valor-absoluto",
+      "orden": 15,
+      "bases": [
+        "calculo-1/valor-absoluto",
+        "calculo-1/desigualdad-doble"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "e1": "|p − 46| ≤ 4 → [42, 50]",
+        "e2": "«a lo sumo a 2 de 38» → |p − 38| ≤ 2",
+        "e3": "|v| > 3 → (−∞, −3) ∪ (3, ∞) (E-D5)",
+        "e4": "|2x − 1| < 5 → (−2, 3)",
+        "e5": "|p − 50| ≥ 5 → (−∞, 45] ∪ [55, ∞)"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista del observatorio electoral. Una encuesta da a la candidata A 46 %, con margen de error de 4 puntos: |p − 46| ≤ 4. ¿Entre qué valores está p?",
+          "opciones": [
+            "[42, 50]",
+            "[46, 50]",
+            "[42, 50)",
+            "[−4, 4]"
+          ],
+          "correcta": 0,
+          "retro": "El margen va 4 puntos hacia abajo y 4 hacia arriba de 46."
+        },
+        {
+          "consigna": "Eres analista del observatorio electoral. Hay alerta si la variación diaria v de un partido está a más de 3 puntos del 0: |v| > 3. ¿Qué valores de v disparan la alerta?",
+          "opciones": [
+            "(−∞, −3) ∪ (3, ∞)",
+            "(−3, 3)",
+            "(3, ∞)",
+            "(−∞, −3] ∪ [3, ∞)"
+          ],
+          "correcta": 0,
+          "retro": "Lejos del 0 son dos pedazos, y > 3 deja fuera el 3 y el −3."
+        },
+        {
+          "consigna": "Eres analista del observatorio electoral. El partido B está a lo sumo a 2 puntos del 38 %. Si p es su porcentaje, ¿qué desigualdad lo dice?",
+          "opciones": [
+            "|p − 38| ≤ 2",
+            "|p + 38| ≤ 2",
+            "|p − 2| ≤ 38",
+            "p − 38 ≤ 2"
+          ],
+          "correcta": 0,
+          "retro": "|p − 38| es la distancia de p a 38; «a lo sumo 2» es ≤ 2."
+        }
+      ]
+    },
+    {
       "id": "c1-des-a09-estrategia",
       "tipo": "aprender",
       "formato": "componente",

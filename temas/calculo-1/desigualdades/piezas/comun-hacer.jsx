@@ -55,3 +55,39 @@ export function Escrutinio({ min, max, marcas = 1, partes, casos, unidad = "" })
     </div>
   );
 }
+
+/*
+ * Banda de distancia (D7–D8): |x − a| comparado con r. El centro a (ámbar), dos flechas de
+ * largo r hacia cada lado y, al revelar, la franja: CERCA de a (un pedazo, < o ≤) o LEJOS
+ * de a (dos pedazos, > o ≥). Lleno = incluye el borde, hueco = no. Exacto: se dibuja a mano.
+ */
+export function BandaDistancia({ min, max, a, r, lejos = false, incluye = true, revelar = false, marcas = 1, rotulos, unidad = "" }) {
+  const W = 320, M = 16, Y = 54, H = 104;
+  const X = (v) => M + ((Math.max(min, Math.min(max, v)) - min) / (max - min)) * (W - 2 * M);
+  const ticks = []; for (let v = Math.ceil(min / marcas) * marcas; v <= max + 1e-9; v += marcas) ticks.push(Math.round(v * 1000) / 1000);
+  const rot = revelar ? (rotulos ?? [a - r, a, a + r]) : [a];
+  const cian = "#4FC9E0", amb = "#F2C14E";
+  const borde = (v) => <circle cx={X(v)} cy={Y} r="7" fill={incluye ? cian : "#151a26"} stroke={cian} strokeWidth="3" />;
+  return (
+    <svg viewBox={`0 0 ${W} ${H}`} style={{ display: "block", width: "100%", height: "auto" }} role="img"
+      aria-label={`Recta: centro ${num(a)}, distancia ${num(r)} a cada lado${revelar ? (lejos ? `; solución lejos del centro, dos pedazos` : `; solución cerca del centro, de ${num(a - r)} a ${num(a + r)}`) : ""}`}>
+      <defs><marker id="c1h-fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill={amb} /></marker></defs>
+      <line x1={M - 8} x2={W - M + 8} y1={Y} y2={Y} stroke="#8E94A0" strokeWidth="1.6" />
+      {ticks.map((v) => <line key={v} x1={X(v)} x2={X(v)} y1={Y - 4} y2={Y + 4} stroke="#8E94A0" strokeWidth="1" />)}
+      {revelar && (
+        <g className="of-cae">
+          {lejos
+            ? (<><line x1={M - 8} x2={X(a - r)} y1={Y} y2={Y} stroke={cian} strokeWidth="7" strokeLinecap="round" /><line x1={X(a + r)} x2={W - M + 8} y1={Y} y2={Y} stroke={cian} strokeWidth="7" strokeLinecap="round" /></>)
+            : <line x1={X(a - r)} x2={X(a + r)} y1={Y} y2={Y} stroke={cian} strokeWidth="7" strokeLinecap="round" />}
+          {borde(a - r)}{borde(a + r)}
+        </g>
+      )}
+      <line x1={X(a)} x2={X(a - r) + 3} y1={Y - 22} y2={Y - 22} stroke={amb} strokeWidth="2.2" markerEnd="url(#c1h-fl)" />
+      <line x1={X(a)} x2={X(a + r) - 3} y1={Y - 22} y2={Y - 22} stroke={amb} strokeWidth="2.2" markerEnd="url(#c1h-fl)" />
+      <text x={(X(a) + X(a - r)) / 2} y={Y - 28} textAnchor="middle" fill={amb} style={{ font: "700 13px Geist Mono, monospace" }}>{num(r)}</text>
+      <text x={(X(a) + X(a + r)) / 2} y={Y - 28} textAnchor="middle" fill={amb} style={{ font: "700 13px Geist Mono, monospace" }}>{num(r)}</text>
+      <rect x={X(a) - 6} y={Y - 6} width="12" height="12" rx="2" fill={amb} transform={`rotate(45 ${X(a)} ${Y})`} />
+      {rot.map((v) => <text key={"r" + v} x={X(v)} y={Y + 24} textAnchor="middle" fill={v === a ? amb : "#B6BBC5"} style={{ font: `${v === a ? 700 : 500} 13px Geist Mono, monospace` }}>{num(v)}{v === a ? unidad : ""}</text>)}
+    </svg>
+  );
+}
