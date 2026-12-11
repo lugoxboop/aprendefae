@@ -35,8 +35,8 @@
     {
       "id": "h06",
       "titulo": "Lee la gráfica",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-53iv6i@04555a21"
     },
     {
       "id": "h07",
@@ -47,5 +47,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T20:25:27.865Z"
+  "actualizado": "2026-12-11T20:27:25.155Z"
 }
