@@ -216,3 +216,8 @@
 .pc .nr-n9-pasos .pc-paso-prev { padding: 6px 0; }
 .pc .nr-n9-pasos .pc-paso-prev + .pc-paso-prev { border-top: 1px solid var(--pc-borde); }
 .pc .nr-n9-pasos .pc-campo-fila, .pc .nr-n9-pasos .pc-teclas { scroll-margin-bottom: 96px; }
+
+/* ── N10 · el fondo como un cuadrado (parte de una parte) ── */
+.pc .nr-area { max-width: 340px; margin-inline: auto; }
+.pc .nr-area-borde { fill: none; stroke: var(--pc-ink); stroke-width: 2; }
+.pc .nr-n10-controles { display: grid; gap: 4px; }

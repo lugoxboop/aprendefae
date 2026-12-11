@@ -38,7 +38,7 @@ const X = (n, d, k) => `\\dfrac{\\htmlClass{t-lin}{${n}} \\cdot \\htmlClass{t-fa
 const suave = () => window.matchMedia?.("(prefers-reduced-motion: no-preference)").matches;
 
 /* Barras del mismo ancho, una debajo de otra: el ojo compara tamaños sin leer. */
-function Barras({ filas }) {
+export function Barras({ filas }) {
   return (
     <div className="pc-pizarra nr-escena nr-barras">
       {filas.map((f, i) => (
@@ -173,7 +173,7 @@ function P3Ejemplo({ listo }) {
 }
 
 /* Revisor de una fracción final: equivalente no basta si no es la irreducible. */
-const FRACCION = (respuesta, errores, alAcertar) => ({
+export const FRACCION = (respuesta, errores, alAcertar) => ({
   respuesta, pideFactorizada: false, errores, alAcertar,
   sinOperar: `^(?!${respuesta.replace("/", "\\/")}$)`,
   mensajeSinOperar: "Es el mismo número, pero aún se simplifica: divide arriba y abajo entre el M. C. D.",
