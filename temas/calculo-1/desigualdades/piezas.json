@@ -158,6 +158,31 @@
       "sala": false
     },
     {
+      "id": "c1-des-h04-dos-topes",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h04-dos-topes.jsx",
+      "nombre": "Entre dos topes",
+      "concepto": "calculo-1/desigualdad-doble",
+      "subtema": "lineales",
+      "orden": 8,
+      "bases": [
+        "calculo-1/desigualdad-lineal",
+        "calculo-1/desigualdad-signo"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "d1": "2 < x + 3 ≤ 9 → (−1, 6]",
+        "d2": "−1 < 2x + 3 ≤ 5 → (−2, 1]",
+        "d3": "4 ≤ 3x − 2 < 13 → [2, 5)",
+        "d4": "−5 < 1 − 2x ≤ 7 → [−3, 3) (giran los dos signos)",
+        "d5": "0 ≤ (4 − x)/2 < 3 → (−2, 4]"
+      }
+    },
+    {
       "id": "c1-des-a05-polinomial",
       "tipo": "aprender",
       "formato": "componente",
