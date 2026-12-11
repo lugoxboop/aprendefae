@@ -272,3 +272,4 @@
 .pc .nr-raiz { display: grid; gap: 0; justify-items: center; min-height: 52px; }
 .pc .nr-raiz small { font: 500 12px var(--pc-sans); color: var(--pc-ink2); }
 .pc .nr-raiz[data-revela="i"] { color: var(--t-cuad); }
+.pc .nr-dec-fila small.t-cuad { color: var(--t-cuad); }
