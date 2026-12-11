@@ -11,8 +11,8 @@
     {
       "id": "h02",
       "titulo": "¿Unión o intersección?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-3br8ss@f9acfde4"
     },
     {
       "id": "h03",
@@ -77,5 +77,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T00:12:13.892Z"
+  "actualizado": "2026-12-11T00:14:03.201Z"
 }
