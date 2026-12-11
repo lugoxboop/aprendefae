@@ -5,8 +5,8 @@
     {
       "id": "h01",
       "titulo": "¿Lineal o cuadrática?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-q9anab@0904d7d0"
     },
     {
       "id": "h02",
@@ -71,5 +71,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T04:11:01.863Z"
+  "actualizado": "2026-12-11T04:11:04.296Z"
 }
