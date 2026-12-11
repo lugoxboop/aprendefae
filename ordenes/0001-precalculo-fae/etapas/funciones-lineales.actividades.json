@@ -5,8 +5,8 @@
     {
       "id": "h01",
       "titulo": "¿Función o no?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-dp2z5s@e0ecddee"
     },
     {
       "id": "h02",
@@ -95,5 +95,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T02:06:44.392Z"
+  "actualizado": "2026-12-11T02:10:51.632Z"
 }
