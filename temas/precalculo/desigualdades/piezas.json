@@ -245,7 +245,7 @@
       "bases": [
         "precalculo/operaciones-intervalos",
         "precalculo/solucion-desigualdad",
-        "precalculo/cuadratica-factorizacion"
+        "precalculo/producto-cero"
       ],
       "casoDelDia": false,
       "sala": false,
@@ -349,7 +349,7 @@
       "bases": [
         "precalculo/desigualdad-lineal",
         "precalculo/desigualdad-cuadratica",
-        "precalculo/cuadratica-factorizacion",
+        "precalculo/producto-cero",
         "precalculo/proporcion",
         "precalculo/porcentaje"
       ],

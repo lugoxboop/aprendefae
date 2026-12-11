@@ -17,7 +17,7 @@ import Formula from "../../../../src/mate/Formula.jsx";
 import { BotonSeguir, CSS_DG, CSS_EA, CSS_OF, CSS_PR, Elige, Escena, Portada, PreguntaNumero, Progreso, RetroOF, T, Teo, barajar, useRonda } from "./comun/intervalos.jsx";
 
 export const TOPES = [
-  { id: "c1", objeto: "tranvia", titulo: "El transporte de la delegación", frase: "a lo sumo", texto: "El transporte cobra 40 fijos más 15 por delegado. El presupuesto es a lo sumo 260.",
+  { id: "c1", objeto: "tranvia", titulo: "El transporte", frase: "a lo sumo", texto: "El transporte cobra 40 fijos más 15 por delegado. El presupuesto es a lo sumo 260.",
     izq: "40 + 15d", der: "260", signo: "≤", v: "d", f: (d) => 40 + 15 * d, tope: 260, pide: "¿Cuántos delegados, como máximo?", pedida: 14, sig: 15,
     retro: { "≥": "«A lo sumo 260» es un techo: no se puede pasar de 260.", "<": "«A lo sumo» deja llegar justo a 260: incluye el igual.", ">": "Al revés: el costo debe quedar por debajo del tope." },
     tipicos: [{ resp: "15", retro: "Con 15: 40 + 225 = 265, se pasa de 260." }, { resp: "14,67", retro: "Son personas: el mayor entero que cumple es 14." }],
@@ -32,7 +32,7 @@ export const TOPES = [
     retro: { "≥": "Con 60 justos no hay recargo: «más de» no incluye el 60.", "<": "Al revés: hay recargo cuando se PASA de 60.", "≤": "Al revés, y además «más de» no incluye el igual." },
     tipicos: [{ resp: "10", retro: "Con 10: 18 + 40 = 58, no pasa de 60." }, { resp: "10,5", retro: "Son delegaciones enteras: la primera que pasa de 60 es 11." }],
     bien: "n > 10,5: la primera delegación entera es la 11." },
-  { id: "c4", objeto: "maleta", titulo: "Maletas en el transporte", frase: "menos de", texto: "El maletero del transporte carga menos de 500 kg. El equipo pesa 140 y cada maleta 23.",
+  { id: "c4", objeto: "maleta", titulo: "Las maletas", frase: "menos de", texto: "El maletero del transporte carga menos de 500 kg. El equipo pesa 140 y cada maleta 23.",
     izq: "140 + 23m", der: "500", signo: "<", v: "m", f: (m) => 140 + 23 * m, tope: 500, pide: "¿Cuántas maletas, como máximo?", pedida: 15, sig: 16,
     retro: { "≤": "«Menos de 500» no deja llegar a 500: sin igual.", ">": "Al revés: el peso debe quedar por debajo de 500.", "≥": "Al revés: es un techo, no un piso." },
     tipicos: [{ resp: "16", retro: "Con 16: 140 + 368 = 508, se pasa." }, { resp: "15,65", retro: "Son maletas: la mayor cantidad entera es 15." }],
@@ -105,8 +105,8 @@ export default function H06CuantosDelegados({ pieza, terminar, onFallo }) {
     <div className="of" data-pieza={id}>
       <style>{CSS_OF}{CSS_EA}{CSS_PR}{CSS_DG}{CSS}</style>
       <Progreso total={TOPES.length} resultados={ronda.resultados} />
-      <Escena mascota={<Teo tamano={100} animo={ronda.resuelto ? "feliz" : "tranquila"} style={{ flex: "none" }} />} der={{ id: t.objeto, alto: 66, abajo: 24 }} alto={122} style={{ justifyContent: "flex-start" }}>
-        <div style={{ paddingBottom: 30, flex: 1 }}><p className="of-rotulo">Tope {ronda.paso + 1} · {t.titulo}</p><p className="of-texto" style={{ fontSize: 14.5, marginTop: 4 }}>En miles y kg (cifras inventadas).</p></div>
+      <Escena mascota={<Teo tamano={100} animo={ronda.resuelto ? "feliz" : "tranquila"} style={{ flex: "none" }} />} der={{ id: t.objeto, alto: 56, abajo: 26 }} alto={122} style={{ justifyContent: "flex-start" }}>
+        <div style={{ paddingBottom: 30, flex: 1 }}><p className="of-rotulo">Tope {ronda.paso + 1} · {t.titulo}</p><p className="of-texto" style={{ fontSize: 14.5, marginTop: 4 }}>Cifras inventadas.</p></div>
       </Escena>
       <div className="dg-pizarra of-cae" key={t.id} data-escena style={{ display: "grid", gap: 8, padding: 12 }}>
         <p className="h06-frase">{partes[0]}<mark>{t.frase}</mark>{partes[1]}</p>

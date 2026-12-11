@@ -51,3 +51,14 @@
 | [x] | pc-de-h10-memorias | D12 | ¿Cuántas memorias sin perder? | Escribir el intervalo sobre la parábola y decirlo en palabras | difícil |
 | [x] | pc-de-h11-saber-pro | D13 | Problema tipo Saber Pro | Elegir el camino y escribir | difícil |
 | [x] | pc-de-h12-repaso-mezclado | T6–T8 | Repaso mezclado | Escribir, tipos mezclados | medio |
+
+## Evidencia y pendientes
+
+- Videos y capturas a 320 y 375 px de las 12 piezas (con errores a propósito para mostrar la
+  retro): carpeta del proyecto `precalculo-desigualdades/gen-hacer/` (no va al repo).
+- `indexar --revisar`: solo avisa por los conceptos nuevos del plan (los 13 de «Etiqueta»,
+  pedidos a Erwin en #880).
+- Pendiente de Gen: `desigualdades.alinear` cuando estén los Aprender de Noether, y la
+  prueba en frío de las preguntas de h07 (caso del día y sala).
+- Para Cálculo 1 (`desigualdades.actividades` de la orden 0004): `piezas/comun/intervalos.jsx`
+  no tiene cuento dentro; se puede importar tal cual.
