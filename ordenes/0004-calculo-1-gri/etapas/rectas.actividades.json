@@ -5,8 +5,8 @@
     {
       "id": "h01",
       "titulo": "Mide la pendiente",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-eqec33@f3ca1748"
     },
     {
       "id": "h02",
@@ -35,5 +35,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T18:06:29.712Z"
+  "actualizado": "2026-12-11T18:10:54.428Z"
 }
