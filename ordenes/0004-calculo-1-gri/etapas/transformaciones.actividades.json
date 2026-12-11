@@ -35,11 +35,11 @@
     {
       "id": "h06",
       "titulo": "¿Qué le pasó a la curva?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-u1k7yi@fe3faf1c"
     }
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T22:18:22.760Z"
+  "actualizado": "2026-12-11T22:19:45.642Z"
 }
