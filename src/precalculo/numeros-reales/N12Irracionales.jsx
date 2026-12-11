@@ -63,14 +63,21 @@ export function Patio({ revelar = false }) {
 function P1Sendero({ listo }) {
   const q = Q("n12-q1");
   const [bien, setBien] = useState(false);
-  useEffect(() => { if (bien) listo(); }, [bien]); // eslint-disable-line react-hooks/exhaustive-deps
+  const [cuenta, setCuenta] = useState(false);
+  /* Las cuatro mitades se pintan en ~1,3 s; la cuenta aparece (y desplaza) solo después, para que el
+     estudiante vea el dibujo relleno antes de bajar. */
+  useEffect(() => {
+    if (!bien) return undefined;
+    const t = setTimeout(() => { setCuenta(true); listo(); }, suave() ? 1700 : 0);
+    return () => clearTimeout(t);
+  }, [bien]); // eslint-disable-line react-hooks/exhaustive-deps
   return (
     <>
       <Enunciado q={q}>
         <div className="pc-pizarra nr-escena"><Patio revelar={bien} /></div>
       </Enunciado>
       <Prediccion q={q} onElegir={(o) => { if (o.bien) setBien(true); }} />
-      {bien && (
+      {cuenta && (
         <AlaVista>
           <div className="pc-pizarra nr-escena">
             <p className="nr-cuenta nr-cuenta-grande"><M t={"\\htmlClass{t-cuad}{d} \\cdot \\htmlClass{t-cuad}{d} = 2"} /><M t={"\\htmlClass{t-cuad}{d} = \\sqrt{2}\\ \\text{m} \\approx 1{,}41\\ \\text{m}"} /></p>
@@ -104,12 +111,12 @@ const veredicto = (a, b) => Math.sign(a * a - 2 * b * b);
 
 function P2Busca({ listo }) {
   const q = Q("n12-q2");
-  const [a, setA] = useState(1);
-  const [b, setB] = useState(1);
+  const [a, setA] = useState(2);
+  const [b, setB] = useState(3);
   const [vio, setVio] = useState({ corta: true, pasa: false, casi: false });
   const anotar = (x, y) => {
     const d = x * x - 2 * y * y;
-    setVio((v) => ({ corta: v.corta || d < 0, pasa: v.pasa || d > 0, casi: v.casi || (Math.abs(d) === 1 && y > 1) }));
+    setVio((v) => ({ corta: v.corta || d < 0, pasa: v.pasa || d > 0, casi: v.casi || Math.abs(d) === 1 }));
   };
   const hecho = vio.corta && vio.pasa && vio.casi;
   useEffect(() => { if (hecho) listo(); }, [hecho]); // eslint-disable-line react-hooks/exhaustive-deps
@@ -128,10 +135,10 @@ function P2Busca({ listo }) {
       <p className="pc-texto-2 nr-chips" aria-live="polite">
         <span data-ok={vio.corta ? "1" : undefined}>{vio.corta ? "✓" : "○"} Una que se queda corta</span>
         <span data-ok={vio.pasa ? "1" : undefined}>{vio.pasa ? "✓" : "○"} Una que se pasa</span>
-        <span data-ok={vio.casi ? "1" : undefined}>{vio.casi ? "✓" : "○"} Una que falla por solo 1 (b > 1)</span>
+        <span data-ok={vio.casi ? "1" : undefined}>{vio.casi ? "✓" : "○"} a·a y 2·b·b difieren en 1</span>
       </p>
       <div className="pc-pizarra nr-escena">
-        <p className="nr-cuenta"><M t={`\\left(\\dfrac{\\htmlClass{t-lin}{${a}}}{\\htmlClass{t-cte}{${b}}}\\right)^{2} = \\dfrac{\\htmlClass{t-lin}{${a}} \\cdot \\htmlClass{t-lin}{${a}}}{\\htmlClass{t-cte}{${b}} \\cdot \\htmlClass{t-cte}{${b}}} \\approx ${cuad.toFixed(3).replace(".", "{,}")}`} /></p>
+        <p className="nr-cuenta"><M t={`\\left(\\dfrac{\\htmlClass{t-lin}{${a}}}{\\htmlClass{t-cte}{${b}}}\\right)^{2} = \\dfrac{\\htmlClass{t-lin}{${a}} \\cdot \\htmlClass{t-lin}{${a}}}{\\htmlClass{t-cte}{${b}} \\cdot \\htmlClass{t-cte}{${b}}} ${Number.isInteger(cuad) ? "=" : "\\approx"} ${Number.isInteger(cuad) ? cuad : cuad.toFixed(3).replace(".", "{,}")}`} /></p>
         <Barras2 a={a} b={b} />
         <p className="nr-cuenta" aria-live="polite"><strong>{v < 0 ? "a·a < 2·b·b: se queda corta" : v > 0 ? "a·a > 2·b·b: se pasa" : "¡Empatan!"}</strong></p>
       </div>
@@ -153,12 +160,12 @@ const lista = (n) => [...primos(n)].flatMap(([p, k]) => Array(k).fill(p));
 const enTex = (fs) => fs.map((p) => (p === 2 ? "\\htmlClass{t-fac}{\\mathbf{2}}" : `${p}`)).join(" \\cdot ");
 const doses = (fs) => fs.filter((p) => p === 2).length;
 
-function Lado({ titulo, clase, fs }) {
+function Lado({ titulo, clase, fs, paridad }) {
   const n = doses(fs);
   return (
     <div className="nr-lado">
       <p className="nr-cuenta"><span className={clase}>{titulo}</span> <M t={`= ${fs.length ? enTex(fs) : "1"}`} /></p>
-      <p className="nr-cuenta nr-doses"><span className="t-fac">{n} {n === 1 ? "dos" : "doses"}</span>: <strong>{n % 2 ? "impar" : "par"}</strong></p>
+      <p className="nr-cuenta nr-doses"><span className="t-fac">{n} {n === 1 ? "dos" : "doses"}</span>{paridad && <>: <strong>{n % 2 ? "impar" : "par"}</strong></>}</p>
     </div>
   );
 }
@@ -182,8 +189,8 @@ function P3Doses({ listo }) {
     <>
       <p className="pc-contexto">Para empatar, a · a y 2 · b · b tendrían que ser el mismo número. Descompón los dos en factores primos y cuenta los doses (en rosa).</p>
       <div className="pc-pizarra nr-escena" aria-live="polite">
-        <Lado titulo={`${a} · ${a}`} clase="t-lin" fs={fa} />
-        <Lado titulo={`2 · ${b} · ${b}`} clase="t-cte" fs={fb} />
+        <Lado titulo={`${a} · ${a}`} clase="t-lin" fs={fa} paridad={entendio} />
+        <Lado titulo={`2 · ${b} · ${b}`} clase="t-cte" fs={fb} paridad={entendio} />
       </div>
       <div ref={ctl} className="nr-dos-controles nr-hojas">
         <Stepper etiqueta={<span className="t-lin">a</span>} nombre="a" valor={a} min={2} max={12} onCambio={(x) => { setA(x); setCambios((c) => c + 1); }} />
@@ -205,7 +212,7 @@ function P3Doses({ listo }) {
 
 /* ── P4 · ¿Todo decimal sin fin es irracional? (predice y revela) ── */
 const DECIMALES = [
-  { ent: "0,", bloques: ["27", "27", "27", "27"], nota: "bloque 27 → 3/11, racional" },
+  { ent: "0,", bloques: ["27", "27", "27", "27", "27", "27"], nota: "bloque 27 → 3/11, racional" },
   { ent: "0,", bloques: ["428571", "428571"], nota: "bloque 428571 → 3/7, racional" },
   { ent: "0,", bloques: ["5", "0", "5", "00", "5", "000", "5", "0000", "5"], nota: "los ceros crecen: ningún bloque se repite sin fin", irr: true },
 ];
@@ -238,7 +245,7 @@ function P4Bloques({ listo }) {
             <p className="nr-dec" aria-label="raíz de 2 igual a 1,41421356237309 y sigue sin bloque que se repita"><span className="t-cuad">√2</span> = 1,41421356237309…</p>
             <small className="pc-texto-2">Billones de cifras calculadas y ningún bloque se repite sin fin.</small>
           </div>
-          <Banda tipo="bien">Sin fin no basta: si un bloque se repite, es una fracción. Irracional es infinito y sin bloque que se repita sin fin, como √2.</Banda>
+          <Banda tipo="bien">Sin fin no basta: si un bloque se repite sin fin, es una fracción. Irracional es infinito y sin bloque que se repita sin fin, como √2.</Banda>
         </AlaVista>
       )}
     </>
@@ -366,7 +373,7 @@ export const N12 = {
   etiqueta: "precalculo/irracionales",
   titulo: "Números irracionales",
   pantallas: [
-    { C: P1Sendero, titulo: "¿Cuánto mide el sendero?" },
+    { C: P1Sendero, titulo: "El sendero y el cuadrado inclinado" },
     { C: P2Busca, titulo: "Busca la fracción de √2" },
     { C: P3Doses, titulo: "¿Por qué nunca empatan?" },
     { C: P4Bloques, titulo: "¿Todo decimal sin fin es irracional?" },
