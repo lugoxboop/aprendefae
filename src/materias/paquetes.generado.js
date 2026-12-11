@@ -5794,6 +5794,303 @@ export const PAQUETES = {
         }
       }
     ]
+  },
+  "precalculo/geometria": {
+    "materia": "precalculo",
+    "tema": "geometria",
+    "estado": "preparacion",
+    "subtemas": [
+      {
+        "id": "areas",
+        "nombre": "Áreas y perímetros"
+      },
+      {
+        "id": "volumenes",
+        "nombre": "Volúmenes"
+      },
+      {
+        "id": "elegir",
+        "nombre": "Elegir la fórmula"
+      },
+      {
+        "id": "repaso",
+        "nombre": "Repaso mezclado"
+      }
+    ],
+    "piezas": [
+      {
+        "id": "pc-ge-h01-area-o-perimetro",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "¿Área o perímetro?",
+        "concepto": "precalculo/area-perimetro",
+        "subtema": "areas",
+        "orden": 1,
+        "bases": [
+          "precalculo/conversion-area-volumen",
+          "precalculo/jerarquia-operaciones"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h01-area-o-perimetro.jsx",
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "s1": "alfombra del piso 8 × 5 → área (40 m²)",
+          "s2": "cinta del borde de la mesa redonda → perímetro",
+          "s3": "pintura de la pared 6 × 3 → área (18 m²)",
+          "s4": "reja del patio 10 × 4 → perímetro (28 m)",
+          "s5": "papel para forrar la mesa 2 × 1 → área (2 m²)",
+          "s6": "listón del marco 3 × 2 → perímetro (10 m)",
+          "s7": "mismo borde 20 m: 5 × 5 cubre más que 9 × 1 (PyR)"
+        }
+      },
+      {
+        "id": "pc-ge-h02-calcula-area",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "Calcula el área",
+        "concepto": "precalculo/paralelogramo",
+        "subtema": "areas",
+        "orden": 2,
+        "bases": [
+          "precalculo/potencias-y-raices",
+          "precalculo/irracionales",
+          "precalculo/conversion-area-volumen"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h02-calcula-area.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "a1": "rectángulo 8 × 5 → 40 m²",
+          "a2": "paralelogramo b 10, lado 6, h 4 → 40 m² (E-G1: 60)",
+          "a3": "paralelogramo b 7, lado 5, h 3 → 21 m² (E-G1: 35)",
+          "a4": "círculo r 1,5 → 2,25π ≈ 7,07 m² (E-G3: 3π)",
+          "a5": "círculo d 4 → 4π ≈ 12,57 m² (E-G2: 16π)",
+          "a6": "borde del círculo r 1,5 → 3π ≈ 9,42 m (E-G3: 2,25π)"
+        }
+      },
+      {
+        "id": "pc-ge-h03-libreta-areas",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "La libreta de las áreas",
+        "concepto": "precalculo/circulo",
+        "subtema": "areas",
+        "orden": 3,
+        "bases": [
+          "precalculo/potencias-y-raices",
+          "precalculo/jerarquia-operaciones"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h03-libreta-areas.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "p1": "paralelogramo lados 6 y 4, h 3: usó el lado → 18 m² (E-G1)",
+          "p2": "círculo d 10: π · 10² → 25π (E-G2)",
+          "p3": "borde con πr², r 3 → 6π (E-G3)",
+          "p4": "mantel r 2 = 4π: sin error",
+          "p5": "reja 10 × 4 con 10 · 4 → 28 m (área por perímetro)"
+        }
+      },
+      {
+        "id": "pc-ge-h04-cuantas-cajas",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "¿Cuántas cajas caben?",
+        "concepto": "precalculo/paralelepipedo",
+        "subtema": "volumenes",
+        "orden": 4,
+        "bases": [
+          "precalculo/potencias-y-raices",
+          "precalculo/conversion-area-volumen",
+          "precalculo/irracionales"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h04-cuantas-cajas.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "c1": "caja 4 × 3 × 2 cajitas: primera capa → 12",
+          "c2": "caja 4 × 3 × 2: total → 24 (52 es la superficie)",
+          "c3": "bodega 5 × 4 × 3 m → 60 m³ (94 m² es la superficie)",
+          "c4": "frasco r 5, h 10 → 250π ≈ 785,4 cm³ (E-G4: 100π)",
+          "c5": "etiqueta del frasco → 100π ≈ 314,16 cm²",
+          "c6": "frasco forrado con dos tapas → 150π ≈ 471,24 cm² (E-G5: 125π)"
+        }
+      },
+      {
+        "id": "pc-ge-h05-que-formula",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "¿Qué fórmula es?",
+        "concepto": "precalculo/esfera",
+        "subtema": "volumenes",
+        "orden": 5,
+        "bases": [
+          "precalculo/potencias-y-raices"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "archivo": "piezas/h05-que-formula.jsx",
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "f1": "mantel de la mesa redonda → πr²",
+          "f2": "café que cabe en el frasco → πr²h (E-G4: 2πrh)",
+          "f3": "etiqueta del frasco → 2πrh",
+          "f4": "aire dentro del globo → 4/3 πr³",
+          "f5": "papel que forra el globo → 4πr²"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres coordinador de logística de la cumbre. Hay que comprar el café que cabe en un frasco cilíndrico de radio r y altura h. ¿Qué fórmula da lo que cabe?",
+            "opciones": [
+              "π · r² · h",
+              "2 · π · r · h",
+              "π · r²"
+            ],
+            "correcta": 0,
+            "retro": "Lo que cabe es volumen: la base πr² apilada h veces."
+          },
+          {
+            "consigna": "Eres coordinador de logística de la cumbre. Hay que forrar con papel todo un globo terráqueo (una esfera) de radio r. ¿Qué fórmula da el papel?",
+            "opciones": [
+              "4 · π · r²",
+              "4/3 · π · r³",
+              "π · r²"
+            ],
+            "correcta": 0,
+            "retro": "El papel cubre la superficie de la esfera: 4πr², en cm²."
+          },
+          {
+            "consigna": "Eres coordinador de logística de la cumbre. Hay que comprar cinta para el borde de una mesa redonda de radio r. ¿Qué fórmula da los metros de cinta?",
+            "opciones": [
+              "2 · π · r",
+              "π · r²",
+              "4 · π · r²"
+            ],
+            "correcta": 0,
+            "retro": "La cinta va por el borde: la longitud de la circunferencia, 2πr."
+          }
+        ]
+      },
+      {
+        "id": "pc-ge-h06-si-se-duplica",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "Si se duplica el radio",
+        "concepto": "precalculo/escala-area-volumen",
+        "subtema": "volumenes",
+        "orden": 6,
+        "bases": [
+          "precalculo/potencias-y-raices",
+          "precalculo/leyes-exponentes",
+          "precalculo/conversion-area-volumen"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h06-si-se-duplica.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "e1": "cubo lado × 2: una cara × 4",
+          "e2": "cubo lado × 2: volumen × 8",
+          "e3": "cubo lado × 3: volumen × 27",
+          "e4": "globo radio × 2: volumen × 8 (E-G6: 2)",
+          "e5": "globo radio × 2: superficie × 4",
+          "e6": "mesa radio × 3: área × 9"
+        }
+      },
+      {
+        "id": "pc-ge-h07-cuantos-litros",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "¿Cuántos litros caben?",
+        "concepto": "precalculo/problemas-geometria",
+        "subtema": "volumenes",
+        "orden": 7,
+        "bases": [
+          "precalculo/conversion-unidades",
+          "precalculo/conversion-area-volumen",
+          "precalculo/despejar-formula",
+          "precalculo/irracionales"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h07-cuantos-litros.jsx",
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "l1": "tanque 2 × 1 × 1 m → 2 m³",
+          "l2": "2 m³ a litros → 2.000 L (E-G7: 200)",
+          "l3": "frasco r 10, h 20 → 2.000π ≈ 6.283,19 cm³",
+          "l4": "frasco a litros → 2π ≈ 6,28 L",
+          "l5": "2.000 L en frascos de 6,28 L → 318 llenos",
+          "l6": "r 5 y 1.000 cm³ → h = 40/π ≈ 12,73 cm (despeje)"
+        }
+      },
+      {
+        "id": "pc-ge-h08-saber-pro",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "Problema tipo Saber Pro",
+        "concepto": "precalculo/elegir-geometria",
+        "subtema": "elegir",
+        "orden": 8,
+        "bases": [
+          "precalculo/conversion-unidades",
+          "precalculo/conversion-area-volumen",
+          "precalculo/potencias-y-raices"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h08-saber-pro.jsx",
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "q1": "cinta del borde, mesa d 3 m → perímetro, 3π ≈ 9,42 m",
+          "q2": "alfombra paralelogramo b 12, lado 8, h 6 → área 72 m²",
+          "q3": "relleno de caja 2 × 0,5 × 0,4 m → volumen 0,4 m³",
+          "q4": "papel del globo r 15 cm → área 900π ≈ 2.827,43 cm²",
+          "q5": "barril r 0,3 m, h 1 m → volumen 90π ≈ 282,74 L"
+        }
+      },
+      {
+        "id": "pc-ge-h09-repaso-mezclado",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "Repaso mezclado T7, T9–T11",
+        "concepto": "precalculo/elegir-geometria",
+        "subtema": "repaso",
+        "orden": 9,
+        "bases": [
+          "precalculo/porcentaje",
+          "precalculo/conversion-area-volumen",
+          "precalculo/evaluar-expresion",
+          "precalculo/completar-cuadrado"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h09-repaso-mezclado.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "r1": "mesa d 4 → 4π ≈ 12,57 m² (E-G2)",
+          "r2": "800 mil con 15 % de descuento → 680",
+          "r3": "50 fijos + 30 por m² → y = 30x + 50",
+          "r4": "cubo de 3 dm → 27 L",
+          "r5": "A(x) = x(10 − x) → máximo 25 m²",
+          "r6": "0,3 m² → 3.000 cm²",
+          "r7": "radio × 3 → aire × 27 (E-G6)"
+        }
+      }
+    ]
   }
 };
 
@@ -6016,4 +6313,13 @@ export const COMPONENTES = {
   "pc-fc-h09-precio-memorias": () => import("../../temas/precalculo/funcion-cuadratica/piezas/h09-precio-memorias.jsx"),
   "pc-fc-h10-saber-pro": () => import("../../temas/precalculo/funcion-cuadratica/piezas/h10-saber-pro.jsx"),
   "pc-fc-h11-repaso-mezclado": () => import("../../temas/precalculo/funcion-cuadratica/piezas/h11-repaso-mezclado.jsx"),
+  "pc-ge-h01-area-o-perimetro": () => import("../../temas/precalculo/geometria/piezas/h01-area-o-perimetro.jsx"),
+  "pc-ge-h02-calcula-area": () => import("../../temas/precalculo/geometria/piezas/h02-calcula-area.jsx"),
+  "pc-ge-h03-libreta-areas": () => import("../../temas/precalculo/geometria/piezas/h03-libreta-areas.jsx"),
+  "pc-ge-h04-cuantas-cajas": () => import("../../temas/precalculo/geometria/piezas/h04-cuantas-cajas.jsx"),
+  "pc-ge-h05-que-formula": () => import("../../temas/precalculo/geometria/piezas/h05-que-formula.jsx"),
+  "pc-ge-h06-si-se-duplica": () => import("../../temas/precalculo/geometria/piezas/h06-si-se-duplica.jsx"),
+  "pc-ge-h07-cuantos-litros": () => import("../../temas/precalculo/geometria/piezas/h07-cuantos-litros.jsx"),
+  "pc-ge-h08-saber-pro": () => import("../../temas/precalculo/geometria/piezas/h08-saber-pro.jsx"),
+  "pc-ge-h09-repaso-mezclado": () => import("../../temas/precalculo/geometria/piezas/h09-repaso-mezclado.jsx"),
 };
