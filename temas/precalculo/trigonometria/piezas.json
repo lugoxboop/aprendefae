@@ -1,0 +1,52 @@
+{
+  "materia": "precalculo",
+  "tema": "trigonometria",
+  "estado": "preparacion",
+  "subtemas": [
+    {
+      "id": "trigonometria",
+      "nombre": "Trigonometría del triángulo rectángulo"
+    },
+    {
+      "id": "identidades",
+      "nombre": "Algunas identidades"
+    },
+    {
+      "id": "elegir",
+      "nombre": "Elegir el camino"
+    },
+    {
+      "id": "repaso",
+      "nombre": "Repaso de la materia"
+    }
+  ],
+  "piezas": [
+    {
+      "id": "pc-tr-h01-grados-radianes",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Grados ↔ radianes",
+      "concepto": "precalculo/grados-radianes",
+      "subtema": "trigonometria",
+      "orden": 1,
+      "bases": [
+        "precalculo/irracionales",
+        "precalculo/conversion-unidades"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h01-grados-radianes.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "g1": "180° → π rad",
+        "g2": "90° → π/2 rad (E-R1: 90π)",
+        "g3": "60° → π/3 rad",
+        "g4": "45° → π/4 rad",
+        "g5": "π/6 rad → 30°",
+        "g6": "2π/3 rad → 120°",
+        "g7": "1 rad → ≈ 57,3°"
+      }
+    }
+  ]
+}
