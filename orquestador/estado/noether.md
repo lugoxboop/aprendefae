@@ -1,3 +1,10 @@
+2026-12-10 19:33 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · PR #917 apilado sobre #914 (N6), sin publicar
+- Aprender: **N7 M. C. D. y m. c. m.** (`src/precalculo/numeros-reales/N7McdMcm.jsx`): panel 18 × 24 → comités cada 4 y 6 meses → ¿cuál uso? → ejemplo con torres de primos (18 y 24) → 20 y 30 con el M. C. D. tuyo → 28 y 42 solo. Verificador PASA a 320 y 375 en la 3.ª ronda; prueba en frío en 3 rondas. Videos en precalculo/n7-mcd-mcm-*.mp4.
+- Siguiente turno: N8 números racionales.
+
+---
 2026-12-10 17:31 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
 
 ## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · PR #914 apilado sobre #910 (N5), sin publicar
