@@ -17,8 +17,8 @@
     {
       "id": "h03",
       "titulo": "¿Qué entradas se pueden echar?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-dp2z5s@d13e03f2"
     },
     {
       "id": "h04",
@@ -95,5 +95,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T02:15:19.039Z"
+  "actualizado": "2026-12-11T02:17:11.434Z"
 }
