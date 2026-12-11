@@ -1,3 +1,10 @@
+2026-12-11 13:35 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · PR #938 apilado sobre #924 (N9), sin publicar
+- Aprender: **N10 Multiplicación y división de fracciones** (`src/precalculo/numeros-reales/N10ProductoFracciones.jsx`): ¿2/3 de 4/5 crece o se achica? → simulador de área (8 de 15 cuadritos) → 3/4 · 2/7 sin dibujo → ¿cuántos viajes de 1/10 caben en 3/5? → 5/6 ÷ 2/9 completo con el porqué del recíproco → 4/5 ÷ 2/3 con un paso tuyo → 7/8 ÷ 3/4 solo. Verificador PASA a 320 y 375 en la 3.ª ronda; prueba en frío en 4 rondas. Videos en precalculo/n10-producto-fracciones-*.mp4.
+- Siguiente turno: N11 operaciones combinadas con fracciones.
+
+---
 2026-12-10 23:33 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
 
 ## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · PR #924 apilado sobre #920 (N8), sin publicar
