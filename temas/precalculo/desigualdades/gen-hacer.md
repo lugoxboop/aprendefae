@@ -44,7 +44,7 @@
 | [x] | pc-de-h03-se-voltea | D3–D4 | ¿Se voltea o no? | Tocar el signo tras cada operación; el espejo en 0 lo muestra | fácil |
 | [x] | pc-de-h04-despeja | D5 | Despeja la desigualdad | Escribir el conjunto (revisor por conjunto) | medio |
 | [x] | pc-de-h05-libreta-lineales | D4–D6 | La libreta de las desigualdades | Tocar la línea mala (E-D5, E-D6, E-D7) y corregir | medio |
-| [ ] | pc-de-h06-cuantos-delegados | D7 | ¿Cuántos delegados caben? | Elegir el signo de la frase, plantear y escribir el entero | medio |
+| [x] | pc-de-h06-cuantos-delegados | D7 | ¿Cuántos delegados caben? | Elegir el signo de la frase, plantear y escribir el entero | medio |
 | [ ] | pc-de-h07-al-menos-a-lo-sumo | D7 | ¿Al menos o a lo sumo? | A-B-C-D con la recta animada (la única) | fácil |
 | [ ] | pc-de-h08-tabla-signos | D8–D9 | La tabla de signos | Tocar + / − en cada casilla y luego los tramos | medio |
 | [ ] | pc-de-h09-libreta-cuadraticas | D8–D11 | La libreta de las cuadráticas | Tocar la línea mala (E-D9, E-D10, E-D11) y corregir | difícil |

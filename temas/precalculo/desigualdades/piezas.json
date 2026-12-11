@@ -149,6 +149,30 @@
         "p4": "2x − 5 ≥ 3x − 1 → x ≤ −4, sin error",
         "p5": "−4 ≤ 2 − 3x < 5; no voltea la doble → (−1, 2]"
       }
+    },
+    {
+      "id": "pc-de-h06-cuantos-delegados",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Cuántos delegados caben?",
+      "concepto": "precalculo/plantear-desigualdad",
+      "subtema": "desigualdades-lineales",
+      "orden": 6,
+      "bases": [
+        "precalculo/desigualdad-lineal",
+        "precalculo/plantear-ecuacion"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h06-cuantos-delegados.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "c1": "«a lo sumo»: 40 + 15d ≤ 260 → máximo 14 delegados",
+        "c2": "«al menos»: 35e + 80 ≥ 520 → mínimo 13 entradas (E-D8)",
+        "c3": "«más de»: 18 + 4n > 60 → desde 11 delegaciones",
+        "c4": "«menos de»: 140 + 23m < 500 → máximo 15 maletas"
+      }
     }
   ]
 }
