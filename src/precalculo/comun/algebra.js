@@ -238,6 +238,7 @@ export function seSigueFactorizando(n) {
  *   "ilegible"    no se pudo leer
  */
 export function revisar(escrito, ejercicio) {
+  if (ejercicio.primos) return revisarPrimos(escrito, ejercicio.primos, ejercicio);
   const { errores = [], pideFactorizada = true } = ejercicio;
   const respuestas = ejercicio.respuestas || [ejercicio.respuesta];
   let arbol;
@@ -264,4 +265,50 @@ export function revisar(escrito, ejercicio) {
     if (equivalentes(arbol, e.expresion)) return { estado: "error", codigo: e.codigo, mensaje: e.mensaje };
   }
   return { estado: "error" };
+}
+
+/* ─── Descomposición en factores primos (T1 · N6, y lo que la use: M. C. D., m. c. m.) ── */
+
+const esPrimo = (n) => { if (n < 2) return false; for (let d = 2; d * d <= n; d++) if (n % d === 0) return false; return true; };
+
+/*
+ * revisar(escrito, { primos: 60, conPotencias? }) → mismo contrato que revisar.
+ * Lee un producto de enteros y potencias («2·2·3·5», «2²·3·5», «2^2*3*5», «2x3x5»).
+ *   "bien"         da el número y todos los factores son primos (y, con conPotencias, sin repetir base)
+ *   "a-medias"     da el número, pero queda un factor que no es primo, un 1, o una base repetida
+ *   "desarrollada" escribió el mismo número, sin partir
+ *   "error"        el producto no da el número, o hay sumas, restas o divisiones
+ *   "ilegible"     no se pudo leer
+ */
+export function revisarPrimos(escrito, n, { conPotencias = false } = {}) {
+  let s;
+  try { s = normalizar(escrito).replace(/(\d)x(?=\d)/g, "$1*"); } catch { return { estado: "ilegible" }; }
+  if (!s) return { estado: "ilegible" };
+  if (/[+\-/()]/.test(s)) return { estado: "error", mensaje: "Escribe solo factores multiplicados: números con · y, si quieres, potencias." };
+  const trozos = s.split("*");
+  const fac = [];
+  for (const t of trozos) {
+    const m = /^(\d+)(?:\^(\d+))?$/.exec(t);
+    if (!m) return { estado: "ilegible", mensaje: "No alcanzo a leerlo. Escribe factores separados por ·, como 2 · 3 · 5." };
+    fac.push({ b: +m[1], e: m[2] ? +m[2] : 1 });
+  }
+  const prod = fac.reduce((p, f) => p * f.b ** f.e, 1);
+  if (prod !== n) return { estado: "error", mensaje: `Esos factores dan ${prod}, no ${n}. Revisa cada rama del árbol.` };
+  if (fac.length === 1 && fac[0].e === 1 && !esPrimo(n)) return { estado: "desarrollada", mensaje: `Ese es el mismo ${n}, sin partir. Escríbelo como producto de primos.` };
+  if (fac.some((f) => f.b === 1)) return { estado: "a-medias", mensaje: "El 1 no es primo: no se escribe en la descomposición." };
+  const compuestos = [...new Set(fac.filter((f) => !esPrimo(f.b)).map((f) => f.b))];
+  if (compuestos.length) {
+    const c = compuestos[0];
+    const d = [2, 3, 5, 7, 11, 13].find((p) => c % p === 0) || 2;
+    return { estado: "a-medias", codigo: "E-N6a", mensaje: `Da ${n}, pero el ${c} no es primo: todavía se parte (${c} = ${d} · ${c / d}).` };
+  }
+  if (conPotencias) {
+    const bases = fac.map((f) => f.b);
+    const rep = bases.find((b, i) => bases.indexOf(b) !== i);
+    if (rep != null) {
+      const k = fac.filter((f) => f.b === rep).reduce((a, f) => a + f.e, 0);
+      return { estado: "a-medias", mensaje: `Son primos y dan ${n}. Falta juntar el ${rep} que se repite: ${rep}^${k}.`.replace(/\^(\d)/, (_, d) => "⁰¹²³⁴⁵⁶⁷⁸⁹"[d]) };
+    }
+  }
+  return { estado: "bien" };
 }
