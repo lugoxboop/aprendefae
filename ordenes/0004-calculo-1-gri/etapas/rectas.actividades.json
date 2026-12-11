@@ -11,8 +11,8 @@
     {
       "id": "h02",
       "titulo": "Escribe la recta del presupuesto",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-eqec33@c0bb6067"
     },
     {
       "id": "h03",
@@ -35,5 +35,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T18:10:54.428Z"
+  "actualizado": "2026-12-11T18:13:01.934Z"
 }
