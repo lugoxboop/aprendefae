@@ -1,0 +1,81 @@
+{
+  "estado": "en-curso",
+  "dueno": "gen",
+  "piezas": [
+    {
+      "id": "h01",
+      "titulo": "Tres formas, un conjunto",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h02",
+      "titulo": "¿Unión o intersección?",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h03",
+      "titulo": "¿Se voltea o no?",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h04",
+      "titulo": "Despeja la desigualdad",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h05",
+      "titulo": "La libreta de las desigualdades",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h06",
+      "titulo": "¿Cuántos delegados caben?",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h07",
+      "titulo": "¿Al menos o a lo sumo?",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h08",
+      "titulo": "La tabla de signos",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h09",
+      "titulo": "La libreta de las cuadráticas",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h10",
+      "titulo": "¿Cuántas memorias sin perder?",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h11",
+      "titulo": "Problema tipo Saber Pro",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h12",
+      "titulo": "Repaso mezclado",
+      "hecha": false,
+      "ref": null
+    }
+  ],
+  "decisiones": [],
+  "bloqueo": null,
+  "actualizado": "2026-12-11T00:07:11.637Z"
+}
