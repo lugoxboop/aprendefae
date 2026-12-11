@@ -179,6 +179,37 @@
           "retro": "b² − 4ac = 0: el vértice toca el eje en x = 3."
         }
       ]
+    },
+    {
+      "id": "pc-fc-h06-grafica-cinco-puntos",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Grafica con cinco puntos",
+      "concepto": "precalculo/graficar-cuadratica",
+      "subtema": "grafica-cuadratica",
+      "orden": 6,
+      "bases": [
+        "precalculo/trinomio-x2-bx-c",
+        "precalculo/evaluar-expresion",
+        "precalculo/desigualdad-cuadratica-grafica"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h06-grafica-cinco-puntos.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "f-v": "x² − 4x + 3: vértice (2, −1)",
+        "f-y": "corte con y (0, 3)",
+        "f-e": "espejo (4, 3)",
+        "f-x1": "corte (1, 0) o (3, 0)",
+        "f-x2": "el otro corte",
+        "g-v": "−x² + 2x + 3: vértice (1, 4)",
+        "g-y": "corte con y (0, 3)",
+        "g-e": "espejo (2, 3)",
+        "g-x1": "corte (−1, 0) o (3, 0)",
+        "g-x2": "el otro corte"
+      }
     }
   ]
 }
