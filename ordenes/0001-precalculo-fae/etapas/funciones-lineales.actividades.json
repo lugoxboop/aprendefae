@@ -93,7 +93,12 @@
       "ref": "claude/project-thread-dp2z5s@7a669c4e"
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-11T03:01:52.366Z",
+      "texto": "Gen: la máquina de L1 es la sumadora ilustrada (paso 6): entra x cian, sale f(x) violeta, se traba con dos salidas. Gráficas sin mascota (plan §6)."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T02:52:19.880Z"
+  "actualizado": "2026-12-11T03:01:52.366Z"
 }
