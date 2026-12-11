@@ -208,6 +208,31 @@
       "sala": false
     },
     {
+      "id": "c1-fun-h05-impuesto",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h05-impuesto.jsx",
+      "nombre": "¿Cuánto impuesto pagas?",
+      "concepto": "calculo-1/por-secciones",
+      "subtema": "tipos",
+      "orden": 11,
+      "bases": [
+        "calculo-1/por-secciones",
+        "calculo-1/notacion-funcional"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "c1": "T(25) = 1,5 (el % es de lo que pasa de 10)",
+        "c2": "T(8) = 0, primer tramo",
+        "c3": "T(80) = 13 (E-U4 tramo equivocado; los 4 fijos)",
+        "c4": "T(10) = 0, borde: 10 ≤ 10",
+        "c5": "T(51) = 4,3, borde: 51 > 50"
+      }
+    },
+    {
       "id": "c1-fun-a07-simetria",
       "tipo": "aprender",
       "formato": "componente",
