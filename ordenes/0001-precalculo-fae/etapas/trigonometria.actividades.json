@@ -53,8 +53,8 @@
     {
       "id": "h09",
       "titulo": "La libreta de las identidades",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-918u6o@a93a6eab"
     },
     {
       "id": "h10",
@@ -77,5 +77,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T14:29:12.270Z"
+  "actualizado": "2026-12-11T14:30:27.002Z"
 }
