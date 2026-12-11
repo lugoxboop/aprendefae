@@ -41,7 +41,8 @@ export function cortesX({ a, b = 0, c = 0 }) {
 const coef = (v, primero, letra) => {
   const s = v < 0 ? "-" : primero ? "" : "+";
   const m = Math.abs(v);
-  const n = letra && m === 1 ? "" : Number.isInteger(m) ? String(m) : `\\tfrac{${Math.round(m * 2)}}{2}`;
+  const d = [1, 2, 3, 4, 5, 6, 8, 10, 12].find((q) => Math.abs(m * q - Math.round(m * q)) < 1e-9) ?? 1;
+  const n = letra && m === 1 ? "" : d === 1 ? String(Math.round(m)) : `\\tfrac{${Math.round(m * d)}}{${d}}`;
   return { s, n };
 };
 /** TeX de ax² + bx + c, cada término con su color del plan. */

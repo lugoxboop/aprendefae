@@ -45,6 +45,29 @@
         "t4": "20, 17, 14, 11, 8 → lineal; sigue 5",
         "t5": "0x² + 3x + 1 → lineal (E-C1); sigue 16"
       }
+    },
+    {
+      "id": "pc-fc-h02-empareja-parabola",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Empareja la parábola",
+      "concepto": "precalculo/coeficientes-parabola",
+      "subtema": "grafica-cuadratica",
+      "orden": 2,
+      "bases": [
+        "precalculo/evaluar-expresion",
+        "precalculo/operaciones-con-signos"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h02-empareja-parabola.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "r1": "x² + 2, −x² + 3, x² − 2: signo de a y corte c",
+        "r2": "3x², ⅓x², x²: tamaño de |a|",
+        "r3": "x² + 1, x² − 4x + 1, x² + 4x + 1: b corre el vértice, c fijo (E-C2)"
+      }
     }
   ]
 }
