@@ -59,8 +59,8 @@
     {
       "id": "N10",
       "titulo": "Producto y cociente de fracciones",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#938"
     },
     {
       "id": "N11",
@@ -114,5 +114,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T04:33:52.019Z"
+  "actualizado": "2026-12-11T18:34:49.809Z"
 }
