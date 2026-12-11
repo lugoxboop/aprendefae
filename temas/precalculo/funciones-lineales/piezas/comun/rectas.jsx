@@ -105,7 +105,7 @@ export function Sumadora({ regla = null, nombre = "f", variable = "x", entrada, 
 }
 
 /* ─── Campo con teclas (lo comparten la recta y el par) ─── */
-function Campo({ texto, setTexto, hecha, retro, etiqueta, placeholder, teclas, onEnter, refCampo }) {
+export function Campo({ texto, setTexto, hecha, retro, etiqueta, placeholder, teclas, onEnter, refCampo }) {
   function tecla(ins) {
     const el = refCampo.current; if (!el || hecha) return;
     const a = el.selectionStart ?? texto.length, b = el.selectionEnd ?? texto.length;
@@ -131,7 +131,7 @@ function Campo({ texto, setTexto, hecha, retro, etiqueta, placeholder, teclas, o
   );
 }
 
-function Acciones({ hecha, fallos, comprobar, ver }) {
+export function Acciones({ hecha, fallos, comprobar, ver }) {
   if (hecha) return null;
   return (
     <BarraAccion>

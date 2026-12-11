@@ -1,0 +1,50 @@
+{
+  "materia": "precalculo",
+  "tema": "funcion-cuadratica",
+  "estado": "preparacion",
+  "subtemas": [
+    {
+      "id": "grafica-cuadratica",
+      "nombre": "La gráfica de la cuadrática"
+    },
+    {
+      "id": "maximo-y-aplicaciones",
+      "nombre": "Máximo, mínimo y aplicaciones"
+    },
+    {
+      "id": "elegir",
+      "nombre": "Elegir el camino"
+    },
+    {
+      "id": "repaso",
+      "nombre": "Repaso mezclado"
+    }
+  ],
+  "piezas": [
+    {
+      "id": "pc-fc-h01-lineal-o-cuadratica",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Lineal o cuadrática?",
+      "concepto": "precalculo/funcion-cuadratica",
+      "subtema": "grafica-cuadratica",
+      "orden": 1,
+      "bases": [
+        "precalculo/evaluar-expresion",
+        "precalculo/operaciones-con-signos"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h01-lineal-o-cuadratica.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "t1": "10, 13, 16, 19, 22 → lineal; sigue 25",
+        "t2": "0, 9, 16, 21, 24 → cuadrática; sigue 25",
+        "t3": "1, 2, 5, 10, 17 → cuadrática; sigue 26",
+        "t4": "20, 17, 14, 11, 8 → lineal; sigue 5",
+        "t5": "0x² + 3x + 1 → lineal (E-C1); sigue 16"
+      }
+    }
+  ]
+}
