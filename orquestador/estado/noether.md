@@ -1,3 +1,10 @@
+2026-12-10 23:33 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · PR #924 apilado sobre #920 (N8), sin publicar
+- Aprender: **N9 Suma y resta de fracciones** (`src/precalculo/numeros-reales/N9SumaFracciones.jsx`): 1/3 + 1/4 = 2/7 imposible (predice y revela) → regla común en 12 (m. c. m.) → 5/6 + 1/4 completo → 7/10 − 1/4 con un paso tuyo → 2/9 + 5/6 con dos → 5/6 − 3/8 solo. Verificador PASA a 320 y 375 en la 2.ª ronda; prueba en frío en 4 rondas. Videos en precalculo/n9-suma-fracciones-*.mp4.
+- Siguiente turno: N10 multiplicación y división de fracciones.
+
+---
 2026-12-10 21:44 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
 
 ## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · PR #920 apilado sobre #917 (N7), sin publicar

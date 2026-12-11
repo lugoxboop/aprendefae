@@ -169,7 +169,7 @@ export function Elige({ opciones, correcta, onResuelta, onFallo, etiqueta, retro
   const [hecha, setHecha] = useState(false);
   const [fallos, setFallos] = useState(0);
   function tocar(o) {
-    if (hecha || deshabilitado) return;
+    if (hecha || deshabilitado || fallos >= 2) return; // tras 2 fallos se está revelando: un toque más resolvería dos veces
     if (o.id === correcta) {
       setMarcas((m) => ({ ...m, [o.id]: "bien" })); setHecha(true); setRetro({ estado: "bien", texto: o.retro ?? retroBien ?? "Correcto." });
       onResuelta?.({ ok: fallos === 0, eleccion: o.id }); return;
@@ -184,7 +184,7 @@ export function Elige({ opciones, correcta, onResuelta, onFallo, etiqueta, retro
   return (
     <div className="pr-elige" role="group" aria-label={etiqueta}>
       {opciones.map((o) => (
-        <button key={o.id} type="button" className="of-boton" data-opcion={o.id} data-marca={marcas[o.id]} disabled={hecha || deshabilitado} onClick={() => tocar(o)}>{o.texto}</button>
+        <button key={o.id} type="button" className="of-boton" data-opcion={o.id} data-marca={marcas[o.id]} disabled={hecha || deshabilitado || fallos >= 2} onClick={() => tocar(o)}>{o.texto}</button>
       ))}
       <RetroOF estado={retro?.estado}>{retro?.texto}</RetroOF>
     </div>
