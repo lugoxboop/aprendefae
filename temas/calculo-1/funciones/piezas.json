@@ -351,6 +351,27 @@
       ],
       "casoDelDia": false,
       "sala": false
+    },
+    {
+      "id": "c1-fun-h07-que-funcion",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h07-que-funcion.jsx",
+      "nombre": "¿Qué función es?",
+      "concepto": "calculo-1/catalogo-funciones",
+      "subtema": "tipos",
+      "orden": 17,
+      "bases": [
+        "calculo-1/catalogo-funciones"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "r1": "unir 2x + 1, x³, √x y 1/x con su gráfica (lineal, potencia, raíz, racional)",
+        "r2": "unir x³, 3ˣ, x² − 4 y 1/(x − 2) (E-U6: potencia vs exponencial)"
+      }
     }
   ]
 }
