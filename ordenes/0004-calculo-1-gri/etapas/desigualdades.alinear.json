@@ -5,11 +5,11 @@
     {
       "id": "terminos",
       "titulo": "Términos y ejemplos contra los Aprender D1–D9",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#935"
     }
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T16:39:51.485Z"
+  "actualizado": "2026-12-11T16:39:54.095Z"
 }
