@@ -142,6 +142,7 @@
 @media (prefers-reduced-motion: no-preference) {
   .pc .nr-cuadro { animation: nr-aparece .35s var(--pc-ease) backwards; transform-box: fill-box; transform-origin: center; }
 }
+.pc .nr-nocorta { white-space: nowrap; }
 .pc .nr-lista { text-align: left; font-size: 15px; }
 .pc .nr-lista > span:first-child { font-weight: 600; margin-right: 4px; }
 .pc .nr-reunion { transition: opacity .25s; }
@@ -164,6 +165,7 @@
 .pc .nr-ladrillo[data-enc="mcm"][data-rol="lin"] rect { fill: color-mix(in srgb, var(--t-lin) 30%, var(--pc-bg)); stroke-width: 3; }
 .pc .nr-ladrillo[data-enc="mcm"][data-rol="cte"] rect { fill: color-mix(in srgb, var(--t-cte) 30%, var(--pc-bg)); stroke-width: 3; }
 .pc .nr-elegido[data-modo="mcm"] { fill: var(--pc-ink); }
+.pc .nr-elegido[data-cero="1"] { fill: var(--pc-ink2); font-weight: 500; }
 .pc .nr-elegido { font: 700 15px var(--pc-mono); fill: var(--t-fac); transition: opacity .3s .3s; }
 .pc .nr-elegido[data-ver="0"] { opacity: 0; }
 @media (prefers-reduced-motion: no-preference) {

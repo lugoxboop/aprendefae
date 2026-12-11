@@ -2081,6 +2081,21 @@ export const PAQUETES = {
         "archivo": "piezas/n6-factores-primos.jsx"
       },
       {
+        "id": "pc-nre-a07-mcd-mcm",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "M. C. D. y m. c. m.",
+        "concepto": "precalculo/mcd-mcm",
+        "subtema": "divisibilidad",
+        "orden": 7,
+        "bases": [
+          "precalculo/factores-primos"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/n7-mcd-mcm.jsx"
+      },
+      {
         "id": "pc-num-h01-ordena-saldos",
         "tipo": "hacer",
         "formato": "componente",
@@ -4215,6 +4230,7 @@ export const COMPONENTES = {
   "pc-nre-a04-jerarquia": () => import("../../temas/precalculo/numeros-reales/piezas/n4-jerarquia.jsx"),
   "pc-nre-a05-divisibilidad": () => import("../../temas/precalculo/numeros-reales/piezas/n5-divisibilidad.jsx"),
   "pc-nre-a06-factores-primos": () => import("../../temas/precalculo/numeros-reales/piezas/n6-factores-primos.jsx"),
+  "pc-nre-a07-mcd-mcm": () => import("../../temas/precalculo/numeros-reales/piezas/n7-mcd-mcm.jsx"),
   "pc-num-h01-ordena-saldos": () => import("../../temas/precalculo/numeros-reales/piezas/h01-ordena-saldos.jsx"),
   "pc-num-h02-saldo-final": () => import("../../temas/precalculo/numeros-reales/piezas/h02-saldo-final.jsx"),
   "pc-num-h03-tira-sumadora": () => import("../../temas/precalculo/numeros-reales/piezas/h03-tira-sumadora.jsx"),
