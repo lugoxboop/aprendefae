@@ -17,7 +17,7 @@
 | Liévano y Londoño (2012), *El pensamiento sistémico como herramienta metodológica…*, Rev. EIA 8 | Pensamiento sistémico: sistema, variables, diagramas causales, ciclos R y B, arquetipos | T1 (y base de T6) | sí (en `pensar-el-futuro/plan.md`) |
 | «Tema 2. Caja de herramientas» — Godet (2000), *La caja de herramientas de la prospectiva estratégica*, Cuaderno LIPS 5 | Actitudes frente al futuro, cinco ideas clave, triángulo griego, prospectiva y estrategia, tipos de escenarios y las herramientas (MICMAC, MACTOR, morfológico, SMIC, multicriterio) | T1 (cap. 1–2), T2 (prospectiva y estrategia), T5–T10 (herramientas) | **sí, completo** (11-dic, con el plan de T5): cap. 1–2 en los planes de T1 y T2; tipos de escenarios en §4; las 13 fichas técnicas en §6. No se reabre |
 | Mintzberg, *Las cinco P de la estrategia* | Estrategia como plan, pauta de acción, patrón, posición y perspectiva | T2 | sí (en `estrategia/plan.md`) |
-| «Tema 2. Un estudio Delphi…» — Acero (2015), Revista Criminalidad 57(2) | Delphi sobre la seguridad pública colombiana del posconflicto al 2032 (hechos portadores de futuro) | T8 | pendiente (con el plan de T8) |
+| «Tema 2. Un estudio Delphi…» — Acero (2015), Revista Criminalidad 57(2) | Delphi sobre la seguridad pública colombiana del posconflicto al 2032 (hechos portadores de futuro) | T8 | sí (en `delphi/plan.md` §9) |
 | «Tema 3. Las tendencias mundiales y el futuro de América Latina» — Bitar (2014), CEPAL, Serie Gestión Pública 78 | Seis tendencias mundiales, acontecimientos inesperados y desafíos de América Latina | T4 (y ejemplos en T9) | sí (en `estado-del-arte/plan.md` §9) |
 
 Regla: cada lectura pendiente se abre **una sola vez**, cuando toque el plan de su tema, y se extrae
