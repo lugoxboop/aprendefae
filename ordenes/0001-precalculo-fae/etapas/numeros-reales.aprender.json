@@ -53,8 +53,8 @@
     {
       "id": "N9",
       "titulo": "Suma y resta de fracciones",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#924"
     },
     {
       "id": "N10",
@@ -114,5 +114,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T02:43:55.614Z"
+  "actualizado": "2026-12-11T04:33:52.019Z"
 }

@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-11T04:29:33.234Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-11T04:33:52.020Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -10,7 +10,7 @@ Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su d
 | 1 | Precálculo | gri | en curso ← en la línea | 2026-12-10 |
 | 2 | Pensamiento crítico 2 | gri | nueva (esperando a Erwin) | 2026-12-10 |
 | 3 | Pensamiento crítico 1 | gri | nueva (esperando a Erwin) | 2026-12-10 |
-| 4 | Cálculo 1 | gri | en curso ← en paralelo | 2026-12-10 |
+| 4 | Cálculo 1 | gri | en curso | 2026-12-10 |
 | 5 | Prospectiva | fae | en curso | 2026-12-10 |
 
 ## 1. Precálculo — gri
@@ -21,7 +21,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 
 | Tema | Plan | Aprender | Videos | Actividades | Alinear | Integrar |
 |---|---|---|---|---|---|---|
-| 1. Números reales | ✅ | 🔧 8/14 | ✅ | ✅ | — | — |
+| 1. Números reales | ✅ | 🔧 9/14 | ✅ | ✅ | — | — |
 | 2. Expresiones algebraicas | ✅ | ▶ | ✅ | ✅ | — | — |
 | 3. Operaciones con polinomios | ✅ | ▶ | ✅ | ✅ | — | — |
 | 4. Factorización | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
