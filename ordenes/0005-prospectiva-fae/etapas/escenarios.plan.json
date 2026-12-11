@@ -2,7 +2,12 @@
   "estado": "hecha",
   "dueno": "noether",
   "piezas": [],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-11T16:18:34.739Z",
+      "texto": "Plan T9 en PR #933. Ejes de Schwartz y tipos de escenarios (posibles/probables/tendenciales/plausibles): paráfrasis de Noether. Multicriterio se enseña en T10."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T16:18:26.709Z"
+  "actualizado": "2026-12-11T16:18:34.739Z"
 }
