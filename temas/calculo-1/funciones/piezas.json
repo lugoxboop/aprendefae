@@ -88,6 +88,30 @@
       "sala": false
     },
     {
+      "id": "c1-fun-h03-dominio-rango",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h03-dominio-rango.jsx",
+      "nombre": "Dominio y rango: la sombra",
+      "concepto": "calculo-1/dominio-rango",
+      "subtema": "leer",
+      "orden": 5,
+      "bases": [
+        "calculo-1/dominio-rango",
+        "calculo-1/intervalos"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "d1": "dominio leído en la gráfica: [0, 8]",
+        "d2": "rango en la misma gráfica: [30, 54] (E-U3: rango en el eje x)",
+        "d3": "dominio de √(x − 2): [2, ∞) (el borde sí entra)",
+        "d4": "dominio de 1/(x − 3): (−∞, 3) ∪ (3, ∞) (E-U2)"
+      }
+    },
+    {
       "id": "c1-fun-a04-notacion",
       "tipo": "aprender",
       "formato": "componente",
