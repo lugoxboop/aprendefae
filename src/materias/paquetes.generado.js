@@ -4135,6 +4135,817 @@ export const PAQUETES = {
         }
       }
     ]
+  },
+  "precalculo/proporciones": {
+    "materia": "precalculo",
+    "tema": "proporciones",
+    "estado": "preparacion",
+    "subtemas": [
+      {
+        "id": "razones-y-proporciones",
+        "nombre": "Razones y proporciones"
+      },
+      {
+        "id": "regla-de-tres",
+        "nombre": "Regla de tres"
+      },
+      {
+        "id": "porcentajes",
+        "nombre": "Porcentajes"
+      },
+      {
+        "id": "conversion-de-unidades",
+        "nombre": "Conversión de unidades"
+      },
+      {
+        "id": "repaso",
+        "nombre": "Repaso mezclado"
+      }
+    ],
+    "piezas": [
+      {
+        "id": "pc-pr-h01-arma-delegacion",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "Arma la delegación",
+        "concepto": "precalculo/razon",
+        "subtema": "razones-y-proporciones",
+        "orden": 1,
+        "bases": [
+          "precalculo/racionales",
+          "precalculo/mcd-mcm",
+          "fundamentos/fracciones"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h01-arma-delegacion.jsx",
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "r1": "hombres : mujeres = 3 : 2 → mujeres = 2/5 del total (típico 2/3)",
+          "r2": "grandes : pequeñas = 4 : 1 → pequeñas = 1/5",
+          "r3": "periodistas : diplomáticos = 2 : 5 → diplomáticos : periodistas = 5/2 (el orden importa)",
+          "r4": "30 personas, 3 : 2 → 12 mujeres (cinta = 6)",
+          "r5": "8 mujeres, 3 : 2 → 20 en total (cinta = 4)"
+        }
+      },
+      {
+        "id": "pc-pr-h02-tabla-razones",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "Completa la tabla de razones",
+        "concepto": "precalculo/proporcion",
+        "subtema": "razones-y-proporciones",
+        "orden": 2,
+        "bases": [
+          "precalculo/razon",
+          "precalculo/producto-fracciones",
+          "precalculo/ecuacion-lineal"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h02-tabla-razones.jsx",
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "t1": "2 mesas → 6 delegados; 6 mesas → 18 (× 3; típico aditivo 10)",
+          "t2": "4 → 12; 10 mesas → 30 (× 2,5; típico 18)",
+          "t3": "3 cajas → 45; 1 caja → 15 (÷ 3); 7 cajas → 105 (× 7)",
+          "t4": "4 delegados → 6 maletas; 15 maletas → 10 delegados (típico 13 y cruce malo 22,5)"
+        }
+      },
+      {
+        "id": "pc-pr-h03-directa-inversa",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "¿Directa, inversa o ninguna?",
+        "concepto": "precalculo/proporcionalidad-directa",
+        "subtema": "razones-y-proporciones",
+        "orden": 3,
+        "bases": [
+          "precalculo/proporcion",
+          "precalculo/proporcionalidad-inversa"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "archivo": "piezas/h03-directa-inversa.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "c1": "delegados → kg de arroz (2,6)(4,12)(8,24): directa",
+          "c2": "delegados → días de comida (10,12)(20,6)(30,4): inversa",
+          "c3": "taxi km → miles de pesos (2,10)(4,16)(6,22): ninguna (banderazo, E-P3)",
+          "c4": "km/h → horas (40,3)(60,2)(120,1): inversa",
+          "c5": "litros → km (5,60)(10,120)(15,180): directa",
+          "c6": "noches → hotel con aseo (1,150)(2,250)(3,350): ninguna (E-P3)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres coordinador de la delegación. Con 10 delegados la comida alcanza 12 días; con 20, 6 días; con 30, 4 días. ¿Cómo son delegados y días?",
+            "opciones": [
+              "Inversamente proporcionales",
+              "Directamente proporcionales",
+              "Ni lo uno ni lo otro"
+            ],
+            "correcta": 0,
+            "retro": "x · y = 120 en las tres filas: inversa."
+          },
+          {
+            "consigna": "Eres coordinador de la delegación. El taxi cobra 10 mil por 2 km, 16 mil por 4 km y 22 mil por 6 km. ¿Cómo son km y precio?",
+            "opciones": [
+              "Ni lo uno ni lo otro",
+              "Directamente proporcionales",
+              "Inversamente proporcionales"
+            ],
+            "correcta": 0,
+            "retro": "Hay banderazo: 10 ÷ 2 = 5 pero 16 ÷ 4 = 4."
+          },
+          {
+            "consigna": "Eres coordinador de la delegación. El bus recorre 60 km con 5 litros, 120 km con 10 y 180 km con 15. ¿Cómo son litros y km?",
+            "opciones": [
+              "Directamente proporcionales",
+              "Inversamente proporcionales",
+              "Ni lo uno ni lo otro"
+            ],
+            "correcta": 0,
+            "retro": "km ÷ litros = 12 siempre: directa."
+          }
+        ]
+      },
+      {
+        "id": "pc-pr-h04-cuantos-dias",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "¿Cuántos días alcanza?",
+        "concepto": "precalculo/regla-de-tres-inversa",
+        "subtema": "regla-de-tres",
+        "orden": 4,
+        "bases": [
+          "precalculo/regla-de-tres-directa",
+          "precalculo/proporcionalidad-directa",
+          "precalculo/proporcionalidad-inversa"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h04-cuantos-dias.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "d1": "directa: 12 delegados 30 kg; 20 delegados → 50 kg",
+          "d2": "inversa (gemela de d1): 12 delegados 10 días; 20 → 6 días (típico directa 50/3)",
+          "d3": "directa: 3 traductores 45 páginas/día; 5 → 75",
+          "d4": "inversa (gemela de d3): 3 traductores 10 días; 5 → 6 días",
+          "d5": "inversa: 60 km/h 4 h; 80 km/h → 3 h"
+        }
+      },
+      {
+        "id": "pc-pr-h05-libreta-proporciones",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "La libreta de las proporciones",
+        "concepto": "precalculo/regla-de-tres-directa",
+        "subtema": "regla-de-tres",
+        "orden": 5,
+        "bases": [
+          "precalculo/proporcion",
+          "precalculo/regla-de-tres-inversa",
+          "precalculo/proporcionalidad-inversa"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h05-libreta-proporciones.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "p1": "E-P2 aditivo: 2 mesas 6 delegados, 5 mesas → 15 (libreta 9)",
+          "p2": "E-P4: 8 delegados 15 días, 12 → 10 días (libreta 22,5 como directa)",
+          "p3": "E-P5 cruzado: 4 maletas 60 kg, 10 → 150 kg (libreta 4·10÷60)",
+          "p4": "sin error: 3 noches 450 mil, 5 → 750 mil",
+          "p5": "E-P4 escondido: dice inversa y calcula directa; 6 técnicos 4 h, 8 → 3 h"
+        }
+      },
+      {
+        "id": "pc-pr-h06-comision-crece",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "La comisión que crece",
+        "concepto": "precalculo/regla-de-tres-compuesta",
+        "subtema": "regla-de-tres",
+        "orden": 6,
+        "bases": [
+          "precalculo/regla-de-tres-directa",
+          "precalculo/regla-de-tres-inversa",
+          "precalculo/producto-fracciones"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h06-comision-crece.jsx",
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "k1": "6 delegados 4 días 480 mil; 8 delegados 5 días → 800 (D, D)",
+          "k2": "4 traductores 120 páginas 3 días; 5 traductores 200 páginas → 4 días (I, D)",
+          "k3": "5 buses 200 delegados 4 viajes; 2 buses 160 delegados → 8 viajes (I, D)",
+          "k4": "3 técnicos 8 h/día 6 cabinas 4 días; 4 técnicos 6 h 12 cabinas → 8 días (I, I, D)"
+        }
+      },
+      {
+        "id": "pc-pr-h07-tres-preguntas",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "Las tres preguntas del porcentaje",
+        "concepto": "precalculo/porcentaje",
+        "subtema": "porcentajes",
+        "orden": 7,
+        "bases": [
+          "precalculo/proporcion",
+          "fundamentos/porcentajes",
+          "precalculo/racionales"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "archivo": "piezas/h07-tres-preguntas.jsx",
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "q1": "19 % de 200 mil (IVA) → 38",
+          "q2": "45 de 180 delegados → 25 %",
+          "q3": "30 es el 15 % de → 200 (típico 4,5: confundir la base)",
+          "q4": "54 dólares es el 30 % de → 180",
+          "q5": "12,5 % de 64 dólares → 8"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres coordinador de la delegación. La noche de hotel vale 200 mil pesos antes de IVA, y el IVA es 19 %. ¿Cuánto es el IVA?",
+            "opciones": [
+              "38 mil pesos",
+              "19 mil pesos",
+              "238 mil pesos"
+            ],
+            "correcta": 0,
+            "retro": "19/100 · 200 = 38 mil."
+          },
+          {
+            "consigna": "Eres coordinador de la delegación. De 180 delegados, 45 hablan francés. ¿Qué porcentaje habla francés?",
+            "opciones": [
+              "25 %",
+              "45 %",
+              "4 %"
+            ],
+            "correcta": 0,
+            "retro": "45 ÷ 180 = 0,25 = 25 %."
+          },
+          {
+            "consigna": "Eres coordinador de la delegación. 30 delegados tienen visa y son el 15 % de toda la delegación. ¿Cuántos delegados hay?",
+            "opciones": [
+              "200",
+              "4,5",
+              "45"
+            ],
+            "correcta": 0,
+            "retro": "Si 15 % son 30, 100 % son 200."
+          }
+        ]
+      },
+      {
+        "id": "pc-pr-h08-libreta-porcentajes",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "La libreta de los porcentajes",
+        "concepto": "precalculo/aumento-descuento",
+        "subtema": "porcentajes",
+        "orden": 8,
+        "bases": [
+          "precalculo/porcentaje",
+          "precalculo/porcentaje-inverso"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h08-libreta-porcentajes.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "s1": "E-P6: 500 +20 % −20 % → 480 (libreta 500)",
+          "s2": "E-P7: 200 −10 % −10 % → 162 (libreta 160)",
+          "s3": "E-P9: 595 con IVA → 500 (libreta 481,95)",
+          "s4": "sin error: 30 +10 % → 33",
+          "s5": "44 con propina 10 % → 40 (libreta 44 · 0,9 = 39,6)"
+        }
+      },
+      {
+        "id": "pc-pr-h09-puntos-o-porciento",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "¿Puntos o por ciento?",
+        "concepto": "precalculo/cambio-porcentual",
+        "subtema": "porcentajes",
+        "orden": 9,
+        "bases": [
+          "precalculo/porcentaje",
+          "precalculo/racionales"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "archivo": "piezas/h09-puntos-o-porciento.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "a1": "desempleo 10 % → 12 %: subió 2 puntos porcentuales (E-P8)",
+          "a2": "mismo: subió 20 % (típico 16,7 % dividiendo entre el nuevo)",
+          "a3": "inflación 5 % → 4 %: bajó 1 punto, un 20 %",
+          "a4": "inscritos 40 → 50: +25 % (típico 20 %)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres coordinador de la delegación. El desempleo del país sede pasó de 10 % a 12 % (cifras inventadas). ¿Cómo se dice bien?",
+            "opciones": [
+              "Subió 2 puntos porcentuales",
+              "Subió 2 %",
+              "Subió 12 %"
+            ],
+            "correcta": 0,
+            "retro": "La resta, 12 − 10, son 2 puntos porcentuales."
+          },
+          {
+            "consigna": "Eres coordinador de la delegación. El desempleo pasó de 10 % a 12 %. ¿En qué porcentaje subió?",
+            "opciones": [
+              "20 %",
+              "2 %",
+              "16,7 %"
+            ],
+            "correcta": 0,
+            "retro": "(12 − 10) ÷ 10 = 0,2 = 20 %."
+          },
+          {
+            "consigna": "Eres coordinador de la delegación. Los inscritos a la cumbre pasaron de 40 a 50. ¿Cuál fue el cambio porcentual?",
+            "opciones": [
+              "+25 %",
+              "+20 %",
+              "+10 %"
+            ],
+            "correcta": 0,
+            "retro": "(50 − 40) ÷ 40 = 0,25 = 25 %."
+          }
+        ]
+      },
+      {
+        "id": "pc-pr-h10-cambia-unidad",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "Cambia la unidad",
+        "concepto": "precalculo/conversion-unidades",
+        "subtema": "conversion-de-unidades",
+        "orden": 10,
+        "bases": [
+          "precalculo/producto-fracciones",
+          "precalculo/racionales",
+          "precalculo/conversion-area-volumen"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h10-cambia-unidad.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "u1": "2,5 km → 2500 m (factor 1000 m / 1 km)",
+          "u2": "600 mil pesos a 4 mil por dólar → 150 dólares (E-P10: típico 2400)",
+          "u3": "72 km/h → 20 m/s (dos factores)",
+          "u4": "3 m² → 30 000 cm² (E-P11: típico 300; cuadrado 100 × 100)",
+          "u5": "0,5 m³ → 500 litros (1 m³ = 1000 L)"
+        }
+      },
+      {
+        "id": "pc-pr-h11-saber-pro",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "Problema tipo Saber Pro",
+        "concepto": "precalculo/elegir-herramienta-proporcion",
+        "subtema": "repaso",
+        "orden": 11,
+        "bases": [
+          "precalculo/razon",
+          "precalculo/regla-de-tres-directa",
+          "precalculo/regla-de-tres-inversa",
+          "precalculo/porcentaje",
+          "precalculo/conversion-unidades"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h11-saber-pro.jsx",
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "s1": "inversa: 6 traductores 8 días; 4 → 12",
+          "s2": "porcentaje: 15 % de 2400 dólares → 360",
+          "s3": "conversión: 150 dólares a 4 mil pesos → 600 mil",
+          "s4": "directa: 5 L 60 km; 180 km → 15 L",
+          "s5": "razón: 18 delegados 2 : 1 → 6 de universidades",
+          "s6": "porcentaje al revés: 238 con IVA → 200"
+        }
+      },
+      {
+        "id": "pc-pr-h12-repaso-mezclado",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "Repaso mezclado",
+        "concepto": "precalculo/elegir-herramienta-proporcion",
+        "subtema": "repaso",
+        "orden": 12,
+        "bases": [
+          "precalculo/ecuacion-lineal",
+          "precalculo/proporcion",
+          "precalculo/porcentaje",
+          "precalculo/regla-de-tres-inversa",
+          "precalculo/conversion-unidades",
+          "precalculo/cambio-porcentual"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h12-repaso-mezclado.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "r1": "T6: 8x + 6 = 70 → 8",
+          "r2": "proporción 5/4 = x/12 → 15",
+          "r3": "300 + IVA 19 % → 357",
+          "r4": "inversa: 4 buses 9 viajes; 6 → 6",
+          "r5": "1,8 km → 1800 m",
+          "r6": "50 → 60 cafés: +20 %",
+          "r7": "T6: 2(x − 3) = x + 4 → 10"
+        }
+      }
+    ]
+  },
+  "precalculo/desigualdades": {
+    "materia": "precalculo",
+    "tema": "desigualdades",
+    "estado": "preparacion",
+    "subtemas": [
+      {
+        "id": "intervalos",
+        "nombre": "Intervalos"
+      },
+      {
+        "id": "desigualdades-lineales",
+        "nombre": "Desigualdades lineales"
+      },
+      {
+        "id": "desigualdades-cuadraticas",
+        "nombre": "Desigualdades cuadráticas"
+      },
+      {
+        "id": "elegir",
+        "nombre": "Elegir el camino"
+      },
+      {
+        "id": "repaso",
+        "nombre": "Repaso mezclado"
+      }
+    ],
+    "piezas": [
+      {
+        "id": "pc-de-h01-tres-formas",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "Tres formas, un conjunto",
+        "concepto": "precalculo/intervalos",
+        "subtema": "intervalos",
+        "orden": 1,
+        "bases": [
+          "precalculo/enteros",
+          "precalculo/conjuntos-numericos"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h01-tres-formas.jsx",
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "r1": "18 ≤ t ≤ 24 (temperatura del salón) → [18, 24]",
+          "r2": "5 < m ≤ 12 (duración del discurso) → (5, 12]",
+          "r3": "v ≥ 12 (votos para aprobar) → [12, ∞)",
+          "r4": "t < −2 (alerta de hielo) → (−∞, −2)"
+        }
+      },
+      {
+        "id": "pc-de-h02-union-interseccion",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "¿Unión o intersección?",
+        "concepto": "precalculo/operaciones-intervalos",
+        "subtema": "intervalos",
+        "orden": 2,
+        "bases": [
+          "precalculo/intervalos",
+          "precalculo/conjuntos-numericos"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h02-union-interseccion.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "i1": "[2, 8] ∩ [5, 11] = [5, 8]",
+          "i2": "(−∞, 2] ∪ [4, ∞): dos pedazos (E-D3)",
+          "i3": "(2, 6] ∩ [4, 9) = [4, 6] (extremos mezclados)",
+          "i4": "[1, 3] ∩ (5, 8] = ∅",
+          "i5": "[−2, 3) ∪ [1, 6] = [−2, 6] (se unen)"
+        }
+      },
+      {
+        "id": "pc-de-h03-se-voltea",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "¿Se voltea o no?",
+        "concepto": "precalculo/propiedades-desigualdad",
+        "subtema": "desigualdades-lineales",
+        "orden": 3,
+        "bases": [
+          "precalculo/solucion-desigualdad",
+          "precalculo/enteros",
+          "precalculo/operaciones-con-signos"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h03-se-voltea.jsx",
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "s1": "−2 < 5: +3 (se queda), ×(−1) (se voltea)",
+          "s2": "4 > 1: −6, ×2 (se quedan), ÷(−2) (se voltea)",
+          "s3": "3 < 9: +(−5) no voltea (E-D6), ×(−2) sí",
+          "s4": "−2x < 6 ÷ (−2) → x > −3 (E-D5)"
+        }
+      },
+      {
+        "id": "pc-de-h04-despeja",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "Despeja la desigualdad",
+        "concepto": "precalculo/desigualdad-lineal",
+        "subtema": "desigualdades-lineales",
+        "orden": 4,
+        "bases": [
+          "precalculo/propiedades-desigualdad",
+          "precalculo/ecuacion-lineal",
+          "precalculo/intervalos"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h04-despeja.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "d1": "3x − 4 ≤ 11 → (−∞, 5] (E-D1)",
+          "d2": "7 − 2x > 1 → (−∞, 3) (voltear, E-D5)",
+          "d3": "5x + 2 < 3x + 10 → (−∞, 4)",
+          "d4": "x/3 − 1 ≥ 2 → [9, ∞)",
+          "d5": "4 − 3x ≥ 2x − 6 → (−∞, 2] (voltear, E-D5)"
+        }
+      },
+      {
+        "id": "pc-de-h05-libreta-lineales",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "La libreta de las desigualdades",
+        "concepto": "precalculo/desigualdad-lineal",
+        "subtema": "desigualdades-lineales",
+        "orden": 5,
+        "bases": [
+          "precalculo/propiedades-desigualdad",
+          "precalculo/desigualdad-doble"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h05-libreta-lineales.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "p1": "−3x + 2 < 11; no voltea al ÷(−3) (E-D5) → (−3, ∞)",
+          "p2": "x − 4 > −1; voltea al sumar (E-D6) → (3, ∞)",
+          "p3": "−1 < 2x + 3 ≤ 5; resta solo en el centro (E-D7) → (−2, 1]",
+          "p4": "2x − 5 ≥ 3x − 1 → x ≤ −4, sin error",
+          "p5": "−4 ≤ 2 − 3x < 5; no voltea la doble → (−1, 2]"
+        }
+      },
+      {
+        "id": "pc-de-h06-cuantos-delegados",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "¿Cuántos delegados caben?",
+        "concepto": "precalculo/plantear-desigualdad",
+        "subtema": "desigualdades-lineales",
+        "orden": 6,
+        "bases": [
+          "precalculo/desigualdad-lineal",
+          "precalculo/plantear-ecuacion"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h06-cuantos-delegados.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "c1": "«a lo sumo»: 40 + 15d ≤ 260 → máximo 14 delegados",
+          "c2": "«al menos»: 35e + 80 ≥ 520 → mínimo 13 entradas (E-D8)",
+          "c3": "«más de»: 18 + 4n > 60 → desde 11 delegaciones",
+          "c4": "«menos de»: 140 + 23m < 500 → máximo 15 maletas"
+        }
+      },
+      {
+        "id": "pc-de-h07-al-menos-a-lo-sumo",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "¿Al menos o a lo sumo?",
+        "concepto": "precalculo/plantear-desigualdad",
+        "subtema": "desigualdades-lineales",
+        "orden": 7,
+        "bases": [
+          "precalculo/intervalos",
+          "precalculo/solucion-desigualdad"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "archivo": "piezas/h07-al-menos-a-lo-sumo.jsx",
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "a1": "«a lo sumo 80 personas» → p ≤ 80",
+          "a2": "«al menos 12 votos» → v ≥ 12 (E-D8)",
+          "a3": "«más de 3 horas» → r > 3",
+          "a4": "«no menos de 18 años» → e ≥ 18",
+          "a5": "«no más de 10 kg» → m ≤ 10"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres coordinador de logística de la cumbre. El reglamento dice: una propuesta se aprueba con al menos 12 votos. Si v son los votos, ¿qué desigualdad lo dice?",
+            "opciones": [
+              "v ≥ 12",
+              "v ≤ 12",
+              "v > 12",
+              "v < 12"
+            ],
+            "correcta": 0,
+            "retro": "«Al menos 12» es un piso: 12 votos alcanzan."
+          },
+          {
+            "consigna": "Eres coordinador de logística de la cumbre. El salón admite a lo sumo 80 personas. Si p son las personas, ¿qué desigualdad lo dice?",
+            "opciones": [
+              "p ≤ 80",
+              "p < 80",
+              "p ≥ 80",
+              "p > 80"
+            ],
+            "correcta": 0,
+            "retro": "«A lo sumo 80» es un techo que incluye el 80."
+          },
+          {
+            "consigna": "Eres coordinador de logística de la cumbre. La maleta de mano debe pesar no más de 10 kg. Si m es el peso, ¿qué desigualdad lo dice?",
+            "opciones": [
+              "m ≤ 10",
+              "m < 10",
+              "m ≥ 10",
+              "m > 10"
+            ],
+            "correcta": 0,
+            "retro": "«No más de 10» = 10 o menos: m ≤ 10."
+          }
+        ]
+      },
+      {
+        "id": "pc-de-h08-tabla-signos",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "La tabla de signos",
+        "concepto": "precalculo/desigualdad-cuadratica",
+        "subtema": "desigualdades-cuadraticas",
+        "orden": 8,
+        "bases": [
+          "precalculo/operaciones-intervalos",
+          "precalculo/solucion-desigualdad",
+          "precalculo/producto-cero"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h08-tabla-signos.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "t1": "(x − 2)(x − 5) < 0 → (2, 5)",
+          "t2": "(x + 1)(x − 3) ≥ 0 → (−∞, −1] ∪ [3, ∞) (E-D9)",
+          "t3": "x² − x − 6 > 0 → (−∞, −2) ∪ (3, ∞)",
+          "t4": "x² < 9 → (−3, 3) (E-D10)",
+          "t5": "(2 − x)(x + 4) ≤ 0 → (−∞, −4] ∪ [2, ∞)"
+        }
+      },
+      {
+        "id": "pc-de-h09-libreta-cuadraticas",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "La libreta de las cuadráticas",
+        "concepto": "precalculo/desigualdad-cuadratica",
+        "subtema": "desigualdades-cuadraticas",
+        "orden": 9,
+        "bases": [
+          "precalculo/desigualdad-cuadrado",
+          "precalculo/desigualdad-sin-raices",
+          "precalculo/discriminante"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h09-libreta-cuadraticas.jsx",
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "q1": "(x − 2)(x − 3) > 0; solo «los dos +» (E-D9) → (−∞, 2) ∪ (3, ∞)",
+          "q2": "x² < 16; x < ±4 (E-D10) → (−4, 4)",
+          "q3": "x² + 1 > 0; «no tiene solución» (E-D11) → ℝ",
+          "q4": "x² − 4x ≤ 0 → [0, 4], sin error",
+          "q5": "x² + 2x + 5 < 0; «sin cortes = ℝ» → ∅"
+        }
+      },
+      {
+        "id": "pc-de-h10-memorias",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "¿Cuántas memorias sin perder?",
+        "concepto": "precalculo/aplicacion-desigualdad-cuadratica",
+        "subtema": "desigualdades-cuadraticas",
+        "orden": 10,
+        "bases": [
+          "precalculo/desigualdad-cuadratica",
+          "precalculo/desigualdad-cuadratica-grafica",
+          "precalculo/plantear-ecuacion"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h10-memorias.jsx",
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "m1": "U = I − C = −x² + 30x − 200 (pasar a un lado)",
+          "m2": "U ≥ 0 → [10, 20]",
+          "m3": "en palabras: entre 1000 y 2000 memorias no se pierde",
+          "m4": "tazas: −x² + 14x − 40 > 0 → (4, 10)",
+          "m5": "en palabras: más de 400 y menos de 1000 tazas"
+        }
+      },
+      {
+        "id": "pc-de-h11-saber-pro",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "Problema tipo Saber Pro",
+        "concepto": "precalculo/elegir-desigualdad",
+        "subtema": "elegir",
+        "orden": 11,
+        "bases": [
+          "precalculo/desigualdad-lineal",
+          "precalculo/desigualdad-doble",
+          "precalculo/desigualdad-cuadratica"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h11-saber-pro.jsx",
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "k1": "doble: 15 ≤ 5 + 2k ≤ 25 → [5, 10]",
+          "k2": "cuadrática: x² − 6x + 8 < 0 → (2, 4)",
+          "k3": "lineal: −3(x − 2) ≥ 2x + 1 → (−∞, 1]",
+          "k4": "cuadrática: x² + 4 < 4x → ∅",
+          "k5": "doble con voltear: −1 < 2 − 3t < 8 → (−2, 1)"
+        }
+      },
+      {
+        "id": "pc-de-h12-repaso-mezclado",
+        "tipo": "hacer",
+        "formato": "componente",
+        "nombre": "Repaso mezclado",
+        "concepto": "precalculo/elegir-desigualdad",
+        "subtema": "repaso",
+        "orden": 12,
+        "bases": [
+          "precalculo/desigualdad-lineal",
+          "precalculo/desigualdad-cuadratica",
+          "precalculo/producto-cero",
+          "precalculo/proporcion",
+          "precalculo/porcentaje"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/h12-repaso-mezclado.jsx",
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "r1": "T8: 2x − 3 < 7 → (−∞, 5)",
+          "r2": "T6: x² − 5x + 6 = 0 → x = 2, x = 3",
+          "r3": "T7: 4 → 6 kg; 10 → 15 kg",
+          "r4": "T8: x² − 5x + 6 ≤ 0 → [2, 3] (contraste con r2)",
+          "r5": "T6: 3x − 4 = 2x + 5 → x = 9",
+          "r6": "T7: de 80 a 100 → sube 25 %"
+        }
+      }
+    ]
   }
 };
 
@@ -4305,4 +5116,28 @@ export const COMPONENTES = {
   "pc-ec-h09-sirve-solucion": () => import("../../temas/precalculo/ecuaciones/piezas/h09-sirve-solucion.jsx"),
   "pc-ec-h10-plantea-resuelve": () => import("../../temas/precalculo/ecuaciones/piezas/h10-plantea-resuelve.jsx"),
   "pc-ec-h11-repaso-salon": () => import("../../temas/precalculo/ecuaciones/piezas/h11-repaso-salon.jsx"),
+  "pc-pr-h01-arma-delegacion": () => import("../../temas/precalculo/proporciones/piezas/h01-arma-delegacion.jsx"),
+  "pc-pr-h02-tabla-razones": () => import("../../temas/precalculo/proporciones/piezas/h02-tabla-razones.jsx"),
+  "pc-pr-h03-directa-inversa": () => import("../../temas/precalculo/proporciones/piezas/h03-directa-inversa.jsx"),
+  "pc-pr-h04-cuantos-dias": () => import("../../temas/precalculo/proporciones/piezas/h04-cuantos-dias.jsx"),
+  "pc-pr-h05-libreta-proporciones": () => import("../../temas/precalculo/proporciones/piezas/h05-libreta-proporciones.jsx"),
+  "pc-pr-h06-comision-crece": () => import("../../temas/precalculo/proporciones/piezas/h06-comision-crece.jsx"),
+  "pc-pr-h07-tres-preguntas": () => import("../../temas/precalculo/proporciones/piezas/h07-tres-preguntas.jsx"),
+  "pc-pr-h08-libreta-porcentajes": () => import("../../temas/precalculo/proporciones/piezas/h08-libreta-porcentajes.jsx"),
+  "pc-pr-h09-puntos-o-porciento": () => import("../../temas/precalculo/proporciones/piezas/h09-puntos-o-porciento.jsx"),
+  "pc-pr-h10-cambia-unidad": () => import("../../temas/precalculo/proporciones/piezas/h10-cambia-unidad.jsx"),
+  "pc-pr-h11-saber-pro": () => import("../../temas/precalculo/proporciones/piezas/h11-saber-pro.jsx"),
+  "pc-pr-h12-repaso-mezclado": () => import("../../temas/precalculo/proporciones/piezas/h12-repaso-mezclado.jsx"),
+  "pc-de-h01-tres-formas": () => import("../../temas/precalculo/desigualdades/piezas/h01-tres-formas.jsx"),
+  "pc-de-h02-union-interseccion": () => import("../../temas/precalculo/desigualdades/piezas/h02-union-interseccion.jsx"),
+  "pc-de-h03-se-voltea": () => import("../../temas/precalculo/desigualdades/piezas/h03-se-voltea.jsx"),
+  "pc-de-h04-despeja": () => import("../../temas/precalculo/desigualdades/piezas/h04-despeja.jsx"),
+  "pc-de-h05-libreta-lineales": () => import("../../temas/precalculo/desigualdades/piezas/h05-libreta-lineales.jsx"),
+  "pc-de-h06-cuantos-delegados": () => import("../../temas/precalculo/desigualdades/piezas/h06-cuantos-delegados.jsx"),
+  "pc-de-h07-al-menos-a-lo-sumo": () => import("../../temas/precalculo/desigualdades/piezas/h07-al-menos-a-lo-sumo.jsx"),
+  "pc-de-h08-tabla-signos": () => import("../../temas/precalculo/desigualdades/piezas/h08-tabla-signos.jsx"),
+  "pc-de-h09-libreta-cuadraticas": () => import("../../temas/precalculo/desigualdades/piezas/h09-libreta-cuadraticas.jsx"),
+  "pc-de-h10-memorias": () => import("../../temas/precalculo/desigualdades/piezas/h10-memorias.jsx"),
+  "pc-de-h11-saber-pro": () => import("../../temas/precalculo/desigualdades/piezas/h11-saber-pro.jsx"),
+  "pc-de-h12-repaso-mezclado": () => import("../../temas/precalculo/desigualdades/piezas/h12-repaso-mezclado.jsx"),
 };
