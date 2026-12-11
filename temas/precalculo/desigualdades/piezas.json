@@ -285,6 +285,32 @@
         "q4": "x² − 4x ≤ 0 → [0, 4], sin error",
         "q5": "x² + 2x + 5 < 0; «sin cortes = ℝ» → ∅"
       }
+    },
+    {
+      "id": "pc-de-h10-memorias",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Cuántas memorias sin perder?",
+      "concepto": "precalculo/aplicacion-desigualdad-cuadratica",
+      "subtema": "desigualdades-cuadraticas",
+      "orden": 10,
+      "bases": [
+        "precalculo/desigualdad-cuadratica",
+        "precalculo/desigualdad-cuadratica-grafica",
+        "precalculo/plantear-ecuacion"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h10-memorias.jsx",
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "m1": "U = I − C = −x² + 30x − 200 (pasar a un lado)",
+        "m2": "U ≥ 0 → [10, 20]",
+        "m3": "en palabras: entre 1000 y 2000 memorias no se pierde",
+        "m4": "tazas: −x² + 14x − 40 > 0 → (4, 10)",
+        "m5": "en palabras: más de 400 y menos de 1000 tazas"
+      }
     }
   ]
 }
