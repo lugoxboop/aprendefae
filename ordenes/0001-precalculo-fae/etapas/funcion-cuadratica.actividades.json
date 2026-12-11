@@ -35,8 +35,8 @@
     {
       "id": "h06",
       "titulo": "Grafica con cinco puntos",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-q9anab@e91f0f7b"
     },
     {
       "id": "h07",
@@ -84,5 +84,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T04:18:50.834Z"
+  "actualizado": "2026-12-11T04:21:30.025Z"
 }
