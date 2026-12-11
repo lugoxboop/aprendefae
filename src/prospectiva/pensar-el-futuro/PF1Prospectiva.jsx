@@ -48,13 +48,13 @@ const DIRS = [
   { id: "baja", texto: "Va a bajar" },
 ];
 
-function ALaVista({ children }) {
+function ALaVista({ children, espera = 60 }) {
   const ref = useRef(null);
   useEffect(() => {
     const suave = window.matchMedia?.("(prefers-reduced-motion: no-preference)").matches;
-    const t = setTimeout(() => ref.current?.scrollIntoView({ block: "nearest", behavior: suave ? "smooth" : "auto" }), 60);
+    const t = setTimeout(() => ref.current?.scrollIntoView({ block: "nearest", behavior: suave ? "smooth" : "auto" }), suave ? espera : 60);
     return () => clearTimeout(t);
-  }, []);
+  }, [espera]);
   return <div ref={ref} className="pc-a-la-vista pf-cierre">{children}</div>;
 }
 
@@ -104,16 +104,16 @@ function P1({ listo }) {
   const [d, setD] = useState(null);
   return (
     <div className="pf-col">
-      <p className="pc-contexto">Eres analista de la Cooperativa Cafetera Altomira (inventada). La gerente te pide un dato para el plan de 2035.</p>
-      <Abanico eleccion={d} abierto={false} />
+      <p className="pc-contexto">Eres analista de la Cooperativa Cafetera Altomira (inventada). La gerente te pide un dato para el plan de 2035: el precio que recibe el caficultor, sin contar la inflación.</p>
       <p className="pc-pregunta">«¿Qué va a pasar con el precio del café de aquí a 2035?»</p>
+      <p className="pc-texto-2">Responde con tu intuición: aquí no se califica.</p>
       <div className="pc-opciones" role="group" aria-label="Tu respuesta a la gerente">
         {DIRS.map((o) => (
           <button key={o.id} type="button" className="pc-opcion" aria-pressed={d === o.id}
             onClick={() => { setD(o.id); sessionStorage.setItem("pf1-dir", o.id); listo(); }}>{o.texto}</button>
         ))}
       </div>
-      {d && <ALaVista><p className="pc-texto-2">Anotado: tu flecha está en el dibujo. Pulsa «Siguiente» para comprobarla.</p></ALaVista>}
+      {d && <ALaVista><Abanico eleccion={d} abierto={false} /><p className="pc-texto-2">Esta es tu flecha desde hoy. Pulsa «Siguiente» para comprobarla.</p></ALaVista>}
     </div>
   );
 }
@@ -130,7 +130,7 @@ function P2({ listo }) {
         <button type="button" className="pc-boton" onClick={() => { setAbierto(true); listo(); }}>Abrir el abanico de 2035</button>
       )}
       {abierto && (
-        <ALaVista>
+        <ALaVista espera={1500}>
           <ul className="pf-ramas" aria-label="Los cinco caminos del dibujo">
             {RAMAS.map((r) => (
               <li key={r.k} data-tuya={r.dir === d ? "1" : undefined}><b>{r.k}</b><span>{r.texto}</span></li>
@@ -145,9 +145,9 @@ function P2({ listo }) {
 
 /* P3 · Entonces, ¿qué hace la prospectiva? */
 const OPC_P3 = [
-  { texto: "Calcula el precio más probable prolongando la línea de los últimos años.", devolucion: "Eso es una proyección: supone que 2035 continúa el pasado. No ve los caminos A, D ni E." },
-  { texto: "Explora los caminos posibles y prepara a la cooperativa para actuar en cada uno.", bien: true, devolucion: "Exacto. La prospectiva no adivina el número: anticipa los futuros posibles para decidir hoy qué hacer." },
-  { texto: "Reúne a expertos para que acuerden cuál será el precio exacto en 2035.", devolucion: "Los expertos ayudan a ver caminos, pero ninguno puede dar el número exacto: el futuro es múltiple." },
+  { texto: "Calcula con los datos de los últimos años el precio de 2035 y planea con esa cifra.", devolucion: "Eso es una proyección: supone que 2035 copia el pasado. Si pasa A, D o E, la cooperativa queda desarmada." },
+  { texto: "Imagina distintos futuros del precio y prepara qué haría la cooperativa ante cada uno.", bien: true, devolucion: "Exacto. La prospectiva no adivina el número: anticipa los futuros posibles para decidir hoy qué hacer." },
+  { texto: "Pregunta a varios expertos y promedia sus cifras para tener un precio confiable.", devolucion: "Los expertos ayudan a ver futuros posibles, pero su promedio sigue siendo un solo número: el futuro es múltiple." },
 ];
 function P3({ listo }) {
   return (
@@ -160,9 +160,9 @@ function P3({ listo }) {
 
 /* P4 · La idea en una frase + autoexplicación + ficha. */
 const OPC_P4 = [
-  { texto: "Con más años se suman más cambios y decisiones que todavía no han ocurrido.", bien: true, devolucion: "Eso es. Por eso la prospectiva prepara opciones en vez de apostar a un solo número." },
-  { texto: "Los precios de 2035 todavía no se han medido con suficiente cuidado.", devolucion: "No es un problema de medir mejor: el futuro aún no existe y depende de lo que pase y se decida." },
-  { texto: "El precio del café siempre se vuelve más inestable con el paso de los años.", devolucion: "No hay tal regla. El abanico se abre por lo que aún no ha pasado, no por el café en sí." },
+  { texto: "Hasta 2035 pueden pasar más sucesos y decisiones que cambien el rumbo del precio.", bien: true, devolucion: "Eso es. Por eso la prospectiva prepara opciones en vez de apostar a un solo número." },
+  { texto: "Sobre 2035 hay menos datos históricos que sobre el año próximo.", devolucion: "No hay datos de ningún año futuro, tampoco del próximo. La diferencia es cuánto puede pasar en el camino." },
+  { texto: "En 2035 el café será un producto más inestable que hoy.", devolucion: "Nada dice eso: el abanico mide lo que no sabemos de hoy a 2035, no cómo se comportará el café entonces." },
 ];
 function P4({ listo }) {
   return (

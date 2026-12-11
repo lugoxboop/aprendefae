@@ -1,5 +1,6 @@
 import { useEffect, useId, useRef } from "react";
 import { pegar } from "../../precalculo/comun/piezas.jsx";
+import "./prospectiva.css";
 
 /*
  * Ficha de definición para materias de texto (Prospectiva y otras sin fórmulas).
@@ -39,7 +40,10 @@ export default function FichaTexto({ titulo, definicion, fuente, ejemplos = [], 
       <button type="button" className="pc-enlace" onClick={abrir}>{boton}</button>
       <dialog ref={ref} className="pc-ficha" aria-labelledby={tituloId}>
         <div className="pc-ficha-cuerpo">
-          <span className="pc-rotulo">Ficha</span>
+          <div className="pf-ficha-cabeza">
+            <span className="pc-rotulo">Ficha</span>
+            <form method="dialog"><button className="pf-x" aria-label="Cerrar la ficha">×</button></form>
+          </div>
           <h2 id={tituloId} tabIndex={-1} style={{ outline: "none" }}>{titulo}</h2>
           <p className="pc-ficha-def">{definicion}</p>
           {fuente && <p className="pc-texto-2" style={{ fontSize: 13 }}>{fuente}</p>}
