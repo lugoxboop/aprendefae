@@ -42,4 +42,4 @@
 | [x] | pc-fc-h08-libreta-maximo | C6–C8 | La libreta del máximo | Tocar la línea mala (E-C6, E-C7) y corregir | difícil |
 | [x] | pc-fc-h09-precio-memorias | C9 | ¿A qué precio vender las memorias? | Microdesafíos: ventas, ingreso, precio, ingreso máximo, qué significa | difícil |
 | [x] | pc-fc-h10-saber-pro | C10 | Problema tipo Saber Pro | Elegir el camino y escribir | difícil |
-| [ ] | pc-fc-h11-repaso-mezclado | T8–T10 | Repaso mezclado | Escribir, tipos mezclados | medio |
+| [x] | pc-fc-h11-repaso-mezclado | T8–T10 | Repaso mezclado | Escribir, tipos mezclados | medio |

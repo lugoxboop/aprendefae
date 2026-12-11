@@ -315,6 +315,36 @@
         "k3": "x² − 2x + 5: discriminante → 0 cortes",
         "k5": "(x + 2)² − 9: leer → (−2, −9) (E-C4)"
       }
+    },
+    {
+      "id": "pc-fc-h11-repaso-mezclado",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Repaso mezclado T8–T10",
+      "concepto": "precalculo/elegir-cuadratica",
+      "subtema": "repaso",
+      "orden": 11,
+      "bases": [
+        "precalculo/desigualdad-cuadratica",
+        "precalculo/discriminante",
+        "precalculo/evaluar-expresion",
+        "precalculo/intervalos",
+        "precalculo/completar-cuadrado"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h11-repaso-mezclado.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "r1": "x² − 8x + 20 → vértice (4, 4) (E-C3)",
+        "r2": "x² − 4x < 0 → (0, 4)",
+        "r3": "120 fijo + 3 por memoria → y = 3x + 120",
+        "r4": "−x² + 10x → máximo 25 (E-C6)",
+        "r5": "2x² − x en −3 → 21",
+        "r6": "x² + 2x + 1 → 1 corte",
+        "r7": "2(x + 1)² + 3 → rango [3, ∞) (E-C7)"
+      }
     }
   ]
 }
