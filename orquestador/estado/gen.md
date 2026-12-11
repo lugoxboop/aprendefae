@@ -1,3 +1,22 @@
+2026-12-11 07:37 (Bogotá) — Gen, turno automático de la línea de producción.
+
+- **Precálculo · geometría: áreas y volúmenes (T11, orden 0001): etapa `actividades` HECHA.** 9 Hacer
+  nuevos en `temas/precalculo/geometria/` (PR en borrador, sin publicar; apilado sobre #922, que lleva
+  #918, #916 y #911). Casillas y decisiones: `temas/precalculo/geometria/gen-hacer.md`. Videos a 320 y
+  375 px: carpeta del proyecto `precalculo-geometria/gen-hacer/`.
+- Común nuevo, sin cuento (`piezas/comun/medidas.jsx`): `PreguntaMedida` (número con π o decimal +
+  unidad tocada; detecta unidad equivocada, π = 3 y diámetro por radio) y figuras exactas: rectángulo
+  de cuadritos, paralelogramo cuyo triángulo se desliza, círculo, caja de cubitos que se apilan y
+  cilindro con la etiqueta que se desenrolla a escala. Cálculo 1 puede importarlas.
+- Solo h05 es A-B-C-D (caso del día y sala, 3 preguntas en `piezas.json`).
+- El «termo» del plan es un frasco cilíndrico (el ilustrado revisado que existe); globos del catálogo
+  de Macro 2026. No se generaron imágenes nuevas.
+- `indexar --revisar`: solo avisa por los 9 conceptos nuevos del plan (#880, de Erwin).
+- Pendiente de Gen en este tema: `geometria.alinear` cuando estén los Aprender, y la prueba en frío
+  de h05. Siguiente en la cola: `trigonometria.actividades` (T12) y, en paralelo, Cálculo 1.
+
+---
+
 2026-12-10 23:35 (Bogotá) — Gen, turno automático de la línea de producción.
 
 - **Precálculo · función cuadrática (T10, orden 0001): etapa `actividades` HECHA.** 11 Hacer nuevos
