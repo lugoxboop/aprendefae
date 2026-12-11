@@ -17,8 +17,8 @@
     {
       "id": "h03",
       "titulo": "Escribe la fórmula",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-u1k7yi@5d9deb1f"
     },
     {
       "id": "h04",
@@ -41,5 +41,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T22:11:54.787Z"
+  "actualizado": "2026-12-11T22:13:43.843Z"
 }
