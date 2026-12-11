@@ -201,3 +201,14 @@
 .pc .nr-cuenta .nr-no-existe { font-family: var(--pc-sans); font-size: 16px; }
 .pc [data-etiqueta="precalculo/racionales"] .pc-paso-prev { padding-block: 5px; }
 .pc [data-etiqueta="precalculo/racionales"] .pc-ficha-item .katex { display: inline-block; margin-bottom: 4px; }
+/* N9 · suma y resta de fracciones: segundo sumando en violeta; lo restado, atenuado y rayado */
+.pc .nr-celda[data-pintada="2"] { fill: color-mix(in srgb, var(--t-cuad) 55%, var(--pc-bg)); }
+.pc .nr-celda[data-pintada="q"] { fill: color-mix(in srgb, var(--t-lin) 14%, var(--pc-bg)); stroke: var(--pc-ink3); stroke-width: 1; stroke-dasharray: 2 2; }
+.pc .nr-barras { display: grid; gap: 4px; }
+.pc .nr-barras .nr-barra-rot { margin: 0; font-size: 14px; color: var(--pc-ink2); display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
+.pc .nr-barras .nr-barra-rot .katex { font-size: 1.05em; color: var(--pc-ink); }
+.pc .nr-leyenda-2 { display: inline-block; width: 12px; height: 12px; border-radius: 3px; vertical-align: -1px; margin-right: 4px; background: color-mix(in srgb, var(--t-cuad) 55%, var(--pc-bg)); }
+.pc .nr-leyenda-1 { display: inline-block; width: 12px; height: 12px; border-radius: 3px; vertical-align: -1px; margin-right: 4px; background: color-mix(in srgb, var(--t-lin) 55%, var(--pc-bg)); }
+.pc .nr-cae { margin: 0; font-size: 15px; }
+.pc .nr-cae[data-ok="1"] { color: var(--pc-ink); font-weight: 600; }
+.pc .nr-cae[data-ok="0"] { color: var(--pc-ink2); }

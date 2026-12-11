@@ -25,6 +25,7 @@ import N5Divisibilidad, { N5 } from "./numeros-reales/N5Divisibilidad.jsx";
 import N6FactoresPrimos, { N6 } from "./numeros-reales/N6FactoresPrimos.jsx";
 import N7McdMcm, { N7 } from "./numeros-reales/N7McdMcm.jsx";
 import N8Racionales, { N8 } from "./numeros-reales/N8Racionales.jsx";
+import N9SumaFracciones, { N9 } from "./numeros-reales/N9SumaFracciones.jsx";
 
 export const PIEZAS = [
   { grupo: "Bases", def: B0, C: B0Igualdad, requiere: [] },
@@ -54,4 +55,5 @@ export const PIEZAS = [
   { grupo: "Números reales", def: N6, C: N6FactoresPrimos, requiere: ["precalculo/divisibilidad"] },
   { grupo: "Números reales", def: N7, C: N7McdMcm, requiere: ["precalculo/factores-primos"] },
   { grupo: "Números reales", def: N8, C: N8Racionales, requiere: ["precalculo/mcd-mcm"] },
+  { grupo: "Números reales", def: N9, C: N9SumaFracciones, requiere: ["precalculo/racionales"] },
 ];

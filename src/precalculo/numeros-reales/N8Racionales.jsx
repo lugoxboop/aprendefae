@@ -42,26 +42,29 @@ const suave = () => window.matchMedia?.("(prefers-reduced-motion: no-preference)
  * Debajo, la recta de 0 a U con el punto en n/d, unido al final de lo pintado (mismo x).
  * d = 0: la barra queda sin partir, con «?», y no hay punto.
  */
-export function Tira({ n, d, sub = 1, grupo = 0, alto = 40, recta = true, rotulo }) {
+/* N9 · `extra`: partes de un segundo sumando, pintadas en violeta a continuación; `quitar`: las
+   últimas partes de lo pintado se marcan como restadas (atenuadas). Las dos cuentan en `sub`. */
+export function Tira({ n, d, sub = 1, grupo = 0, alto = 40, recta = true, rotulo, extra = 0, quitar = 0 }) {
   const W = 300, x0 = 12, ancho = W - 2 * x0;
-  const U = d > 0 ? Math.max(1, Math.ceil(n / d)) : 1;
+  const U = d > 0 ? Math.max(1, Math.ceil((n + extra) / d)) : 1;
   const uw = ancho / U;
   const partes = d > 0 ? d * sub : 0;
   const pw = partes ? uw / partes : uw;
   const pintadas = d > 0 ? n * sub : 0;
   const yR = alto + 26, H = recta ? yR + 22 : alto + 6;
-  const xp = d > 0 ? x0 + (n / d) * uw : null;
+  const xp = d > 0 ? x0 + ((n + extra - quitar) / d) * uw : null;
   const celdas = [];
   for (let u = 0; u < U; u++) for (let k = 0; k < Math.max(partes, 1); k++) {
     const idx = u * partes + k;
-    celdas.push({ x: x0 + u * uw + k * pw, pintada: partes && idx < pintadas, idx });
+    const p = !partes ? "0" : idx < (n - quitar) * sub ? "1" : idx < pintadas ? "q" : idx < (n + extra) * sub ? "2" : "0";
+    celdas.push({ x: x0 + u * uw + k * pw, pintada: p, idx });
   }
   const etiq = rotulo ?? (d > 0 ? `${n} de cada ${d} partes iguales, ${n}/${d}` : `${n} entre 0 partes: no existe`);
   return (
     <svg className="nr-recta nr-tira" viewBox={`0 0 ${W} ${H}`} role="img" aria-label={etiq}>
       <g key={`${d}-${sub}-${U}`} className="nr-tira-celdas">
         {celdas.map((c) => (
-          <rect key={c.idx} x={c.x} y={4} width={pw} height={alto} className="nr-celda" data-pintada={c.pintada ? "1" : "0"}
+          <rect key={c.idx} x={c.x} y={4} width={pw} height={alto} className="nr-celda" data-pintada={c.pintada}
             style={{ animationDelay: `${Math.min(c.idx * 18, 260)}ms` }} />
         ))}
       </g>
