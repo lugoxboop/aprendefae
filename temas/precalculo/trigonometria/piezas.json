@@ -47,6 +47,32 @@
         "g6": "2π/3 rad → 120°",
         "g7": "1 rad → ≈ 57,3°"
       }
+    },
+    {
+      "id": "pc-tr-h02-hipotenusa",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Cuánto mide la hipotenusa?",
+      "concepto": "precalculo/pitagoras",
+      "subtema": "trigonometria",
+      "orden": 2,
+      "bases": [
+        "precalculo/potencias-y-raices",
+        "precalculo/irracionales"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h02-hipotenusa.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "h1": "catetos 3 y 4 → 5 (E-R2: 7)",
+        "h2": "catetos 6 y 8 → 10",
+        "h3": "catetos 12 y 5 → 13",
+        "h4": "hipotenusa 10, cateto 6 → 8 (c es la escalera)",
+        "h5": "catetos 1 y 1 → √2 ≈ 1,41",
+        "h6": "hipotenusa 2,6, cateto 2,4 → 1"
+      }
     }
   ]
 }

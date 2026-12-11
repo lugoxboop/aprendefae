@@ -94,6 +94,7 @@ export const atanG = (x) => Math.atan(x) / RAD;
 export const TECLAS_TRIG = [["π", "π", "Pi"], ["√", "√", "Raíz"], ["/", "/", "Dividido"], [",", ",", "Coma"], ["−", "-", "Menos"], ["(", "(", "Abre paréntesis"], [")", ")", "Cierra paréntesis"], ["⌫", null, "Borrar"]];
 
 export const CSS_TR = `
+.gm-lamina .katex svg { height: inherit; overflow: hidden; display: block; }
 .tr-lamina svg text { font-family: "Geist Mono", ui-monospace, monospace; font-weight: 700; }
 .tr-lado { cursor: pointer; touch-action: manipulation; outline: none; }
 .tr-lado:focus-visible .tr-foco { stroke: #6F86FF; stroke-opacity: .5; }
