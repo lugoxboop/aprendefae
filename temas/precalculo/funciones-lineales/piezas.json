@@ -99,6 +99,32 @@
         "d4": "T(t) = 18 + 0,5t con 0 ≤ t ≤ 12 → [0, 12]",
         "d5": "k(x) = √(6 − 2x) → (−∞, 3]"
       }
+    },
+    {
+      "id": "pc-fl-h04-recta-vertical",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "La prueba de la recta vertical",
+      "concepto": "precalculo/grafica-funcion",
+      "subtema": "funciones",
+      "orden": 4,
+      "bases": [
+        "precalculo/funcion",
+        "precalculo/rectas-horizontal-vertical"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h04-recta-vertical.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "v1": "y = 2x − 1: sí",
+        "v2": "y = x² − 2: sí",
+        "v3": "x² + y² = 9: no (x = 0 da 3 y −3)",
+        "v4": "x = 3: no, infinitas salidas y sin pendiente (E-L8)",
+        "v5": "x = y² − 2: no (x = 2 da 2 y −2)",
+        "v6": "y = 2: sí, pendiente 0"
+      }
     }
   ]
 }
