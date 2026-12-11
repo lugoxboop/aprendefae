@@ -51,7 +51,12 @@
       "ref": "claude/project-thread-vzceh3@7b23534c"
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-11T16:39:04.291Z",
+      "texto": "Hilo del plan §1: elecciones de Concejo inventadas; el estudiante es analista del observatorio electoral (Teo datos, conejo pasante, gato prueba). Cifras de ejemplo."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T16:38:41.185Z"
+  "actualizado": "2026-12-11T16:39:04.291Z"
 }
