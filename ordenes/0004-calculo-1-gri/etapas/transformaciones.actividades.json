@@ -11,8 +11,8 @@
     {
       "id": "h02",
       "titulo": "El boceto del pasante",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-u1k7yi@6161be69"
     },
     {
       "id": "h03",
@@ -41,5 +41,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T22:10:25.936Z"
+  "actualizado": "2026-12-11T22:11:54.787Z"
 }
