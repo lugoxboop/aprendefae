@@ -233,6 +233,32 @@
           "retro": "«No más de 10» = 10 o menos: m ≤ 10."
         }
       ]
+    },
+    {
+      "id": "pc-de-h08-tabla-signos",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "La tabla de signos",
+      "concepto": "precalculo/desigualdad-cuadratica",
+      "subtema": "desigualdades-cuadraticas",
+      "orden": 8,
+      "bases": [
+        "precalculo/operaciones-intervalos",
+        "precalculo/solucion-desigualdad",
+        "precalculo/cuadratica-factorizacion"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h08-tabla-signos.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "t1": "(x − 2)(x − 5) < 0 → (2, 5)",
+        "t2": "(x + 1)(x − 3) ≥ 0 → (−∞, −1] ∪ [3, ∞) (E-D9)",
+        "t3": "x² − x − 6 > 0 → (−∞, −2) ∪ (3, ∞)",
+        "t4": "x² < 9 → (−3, 3) (E-D10)",
+        "t5": "(2 − x)(x + 4) ≤ 0 → (−∞, −4] ∪ [2, ∞)"
+      }
     }
   ]
 }
