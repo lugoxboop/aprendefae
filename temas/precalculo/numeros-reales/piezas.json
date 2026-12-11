@@ -200,6 +200,22 @@
       "archivo": "piezas/n11-fracciones-combinadas.jsx"
     },
     {
+      "id": "pc-nre-a12-irracionales",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Números irracionales",
+      "concepto": "precalculo/irracionales",
+      "subtema": "irracionales-y-reales",
+      "orden": 12,
+      "bases": [
+        "precalculo/racionales",
+        "precalculo/potencias-y-raices"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/n12-irracionales.jsx"
+    },
+    {
       "id": "pc-num-h01-ordena-saldos",
       "tipo": "hacer",
       "formato": "componente",
