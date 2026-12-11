@@ -274,10 +274,10 @@ export function Caja3D({ l, a, h, capas = h, soloBase = false, ancho = 300, alto
  * sale de izquierda a derecha. llenar: 0..1 del volumen pintado en violeta; capas: rayas
  * de los círculos apilados.
  */
-export function Cilindro({ r, h, unidad = "cm", conEtiqueta = false, desenrolla = false, llenar = 0, capas = 0, ancho = 300, alto = 190 }) {
+export function Cilindro({ r, h, unidad = "cm", rotuloH = null, conEtiqueta = false, desenrolla = false, llenar = 0, capas = 0, ancho = 300, alto = 190 }) {
   const escala = conEtiqueta ? Math.min(270 / (2 * PI * r), 70 / h, 95 / r) : Math.min(70 / r, (alto - 50) / h, 95 / r);
   const R = r * escala, H = h * escala, e = R * 0.32;
-  const cx = ancho / 2, yT = conEtiqueta ? e + 22 : (alto - H) / 2 + 4, yB = yT + H;
+  const cx = ancho / 2 + (conEtiqueta ? 0 : 24), yT = conEtiqueta ? e + 22 : (alto - H) / 2 + 4, yB = yT + H;
   const yE = yB + e + 18, anchoEt = 2 * PI * R, xE = (ancho - anchoEt) / 2;
   const altoT = conEtiqueta ? yE + H + 34 : alto;
   const lleno = H * llenar;
@@ -293,7 +293,7 @@ export function Cilindro({ r, h, unidad = "cm", conEtiqueta = false, desenrolla 
       <circle cx={cx} cy={yT} r={3} fill={GH.tinta} />
       <Rotulo x={cx + R + 6} y={yT - 2} color={GH.lin} ancla="start" tam={13}>{`r = ${fmt(r)} ${unidad}`}</Rotulo>
       <line x1={cx - R - 10} y1={yT} x2={cx - R - 10} y2={yB} stroke={GH.h} strokeWidth={2} strokeDasharray="5 4" />
-      <Rotulo x={cx - R - 14} y={(yT + yB) / 2} color={GH.h} ancla="end" tam={13}>{`h = ${fmt(h)} ${unidad}`}</Rotulo>
+      <Rotulo x={cx - R - 14} y={(yT + yB) / 2} color={GH.h} ancla="end" tam={13}>{rotuloH ?? `h = ${fmt(h)} ${unidad}`}</Rotulo>
       {conEtiqueta && (
         <g className="gm-desenrolla" style={{ transform: desenrolla ? "scaleX(1)" : "scaleX(0.02)", opacity: desenrolla ? 1 : 0 }}>
           <rect x={xE} y={yE} width={anchoEt} height={H} fill="rgba(185,164,255,.4)" stroke={GH.cuad} strokeWidth={2} />

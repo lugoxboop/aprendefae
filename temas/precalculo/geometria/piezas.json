@@ -177,6 +177,34 @@
         "e5": "globo radio × 2: superficie × 4",
         "e6": "mesa radio × 3: área × 9"
       }
+    },
+    {
+      "id": "pc-ge-h07-cuantos-litros",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Cuántos litros caben?",
+      "concepto": "precalculo/problemas-geometria",
+      "subtema": "volumenes",
+      "orden": 7,
+      "bases": [
+        "precalculo/conversion-unidades",
+        "precalculo/conversion-area-volumen",
+        "precalculo/despejar-formula",
+        "precalculo/irracionales"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h07-cuantos-litros.jsx",
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "l1": "tanque 2 × 1 × 1 m → 2 m³",
+        "l2": "2 m³ a litros → 2.000 L (E-G7: 200)",
+        "l3": "frasco r 10, h 20 → 2.000π ≈ 6.283,19 cm³",
+        "l4": "frasco a litros → 2π ≈ 6,28 L",
+        "l5": "2.000 L en frascos de 6,28 L → 318 llenos",
+        "l6": "r 5 y 1.000 cm³ → h = 40/π ≈ 12,73 cm (despeje)"
+      }
     }
   ]
 }
