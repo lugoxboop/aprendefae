@@ -215,6 +215,66 @@
       ],
       "casoDelDia": false,
       "sala": false
+    },
+    {
+      "id": "c1-rec-h05-lee-recta",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h05-lee-recta.jsx",
+      "nombre": "Lee la recta",
+      "concepto": "calculo-1/modelo-lineal",
+      "subtema": "modelo",
+      "orden": 11,
+      "bases": [
+        "calculo-1/recta-punto-pendiente",
+        "calculo-1/recta-pendiente-interseccion"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "e1": "P = 5t + 60: el 5 es lo que crece por año (no %)",
+        "e2": "el 60 es el valor en 2020, t = 0 (no el final)",
+        "e3": "P en 2026: t = 6 → 90 (no t = 2026)",
+        "e4": "C = 2q + 500: el 2 en miles de pesos por cartilla",
+        "e5": "B = −150t + 2400: 150 becarios menos cada año"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de presupuesto del ministerio. El presupuesto de cultura es P = 5t + 60, en miles de millones, con t = años desde 2020. ¿Qué dice el 5?",
+          "opciones": [
+            "Crece 5 mil millones por año.",
+            "Es el presupuesto en 2025.",
+            "Crece 5 % por año.",
+            "El presupuesto empieza en 5."
+          ],
+          "correcta": 0,
+          "retro": "La pendiente es lo que se suma cada año: 5 mil millones por año."
+        },
+        {
+          "consigna": "Eres analista de presupuesto del ministerio. El presupuesto de cultura es P = 5t + 60, en miles de millones, con t = años desde 2020. ¿Cuánto será en 2026?",
+          "opciones": [
+            "90 mil millones",
+            "30 mil millones",
+            "10 190 mil millones",
+            "65 mil millones"
+          ],
+          "correcta": 0,
+          "retro": "2026 es t = 6: 5 · 6 + 60 = 90."
+        },
+        {
+          "consigna": "Eres analista de presupuesto del ministerio. Imprimir q cartillas cuesta C = 2q + 500, en miles de pesos. ¿En qué unidades está el 2?",
+          "opciones": [
+            "Miles de pesos por cartilla",
+            "Cartillas por mil pesos",
+            "Miles de pesos",
+            "Cartillas"
+          ],
+          "correcta": 0,
+          "retro": "La pendiente es ΔC/Δq: miles de pesos por cada cartilla."
+        }
+      ]
     }
   ]
 }
