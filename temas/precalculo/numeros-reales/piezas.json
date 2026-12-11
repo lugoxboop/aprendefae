@@ -152,6 +152,22 @@
       "archivo": "piezas/n8-racionales.jsx"
     },
     {
+      "id": "pc-nre-a09-suma-fracciones",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Suma y resta de fracciones",
+      "concepto": "precalculo/suma-fracciones",
+      "subtema": "racionales",
+      "orden": 9,
+      "bases": [
+        "precalculo/mcd-mcm",
+        "precalculo/racionales"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/n9-suma-fracciones.jsx"
+    },
+    {
       "id": "pc-num-h01-ordena-saldos",
       "tipo": "hacer",
       "formato": "componente",
