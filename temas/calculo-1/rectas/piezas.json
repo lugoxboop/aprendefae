@@ -107,6 +107,32 @@
       "sala": false
     },
     {
+      "id": "c1-rec-h02-escribe-recta",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h02-escribe-recta.jsx",
+      "nombre": "Escribe la recta del presupuesto",
+      "concepto": "calculo-1/recta-punto-pendiente",
+      "subtema": "ecuacion-recta",
+      "orden": 6,
+      "bases": [
+        "calculo-1/pendiente",
+        "calculo-1/recta-pendiente-interseccion"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "q1": "5 en 2020, crece 2 → y = 2x + 5",
+        "q2": "9 en 2022, crece 3 → y − 9 = 3(x − 2) (E-R2)",
+        "q3": "10 en 2021, baja 2 → y = −2x + 12 (E-R2, signo)",
+        "q4": "7 en 2021 y 13 en 2024 → y = 2x + 5 (E-R1)",
+        "q5": "congelado en 8 → y = 8 (horizontal)",
+        "q6": "línea del año 2023 → x = 3 (vertical, E-R4)"
+      }
+    },
+    {
       "id": "c1-rec-a05-paralelas-perpendiculares",
       "tipo": "aprender",
       "formato": "componente",

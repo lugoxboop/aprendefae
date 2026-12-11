@@ -35,7 +35,7 @@
 | | Id | Idea | Nombre | Mecánica | Dific. |
 |---|---|---|---|---|---|
 | [x] | c1-rec-h01-mide-pendiente | R2 (R1) | Mide la pendiente | Arrastrar A y B a su lugar; aparece el escalón; escribir m | fácil |
-| [ ] | c1-rec-h02-escribe-recta | R3–R4 | Escribe la recta del presupuesto | Escribir la ecuación; cada intento se dibuja sobre los datos | medio |
+| [x] | c1-rec-h02-escribe-recta | R3–R4 | Escribe la recta del presupuesto | Escribir la ecuación; cada intento se dibuja sobre los datos | medio |
 | [ ] | c1-rec-h03-clasifica | R5 | ¿Paralelas, perpendiculares o ninguna? | Deslizar cada par a su cajón; el plano lo revela | medio |
 | [ ] | c1-rec-h04-libreta | R2–R5 | La libreta de las rectas | Tocar la línea mala (E-R1 a E-R4) y corregir | medio |
 | [ ] | c1-rec-h05-lee-recta | R6 | Lee la recta | A-B-C-D: qué dicen m y b, con la recta animada | fácil |
