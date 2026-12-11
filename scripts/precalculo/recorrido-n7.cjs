@@ -33,7 +33,7 @@ const { chromium } = require('playwright');
   await boton(/^El m\.\sc\.\sm\.\sde 12/); await s('p3-clave');
   await sig(); await s('p4');
   await paso(1400); await s('p4-mcd');
-  await boton(/^Porque en el M\.\sC\.\sD\.\slos primos/); await s('p4-q5-error');
+  await boton(/^Porque el M\.\sC\.\sD\.\slleva/); await s('p4-q5-error');
   await boton(/^Porque 18 tiene un solo 2/); await s('p4-q5-bien');
   await paso(1400); await s('p4-mcm');
   await boton('Listo', 600);
