@@ -65,8 +65,8 @@
     {
       "id": "h11",
       "titulo": "Repaso mezclado T8–T10",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-q9anab@2474de99"
     }
   ],
   "decisiones": [
@@ -84,5 +84,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T04:28:09.471Z"
+  "actualizado": "2026-12-11T04:29:33.232Z"
 }
