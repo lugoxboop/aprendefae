@@ -2,7 +2,12 @@
   "estado": "hecha",
   "dueno": "noether",
   "piezas": [],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-11T16:16:55.447Z",
+      "texto": "Plan T8 en PR #933. Acero (2015) leído y extraído (delphi/plan.md §9): ya no queda material por leer en Prospectiva. Hallazgos como percepciones de 2014, sin evaluar si se cumplieron."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T16:16:52.413Z"
+  "actualizado": "2026-12-11T16:16:55.447Z"
 }
