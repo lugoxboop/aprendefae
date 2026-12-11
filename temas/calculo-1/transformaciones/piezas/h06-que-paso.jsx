@@ -39,8 +39,8 @@ export const CURVAS = [
       { id: "izq", texto: "Se corrió a la izquierda", retro: "Nada cambió adentro: x entra igual. Cambió la salida." }] },
   { id: "e3", tex: "y = \\sqrt{3x}", pasos: [{ tipo: "cx", v: 3 }], x: [-1, 5], y: [-1, 4],
     opciones: [
-      { id: "ok", texto: "Se contrajo a lo ancho", retro: "Exacto: llega a cada altura 3 veces antes." },
-      { id: "ancha", texto: "Se estiró a lo ancho", retro: "f(3x) llega antes, no después: se contrae a lo ancho." },
+      { id: "ok", texto: "Se contrajo en horizontal", retro: "Exacto: llega a cada altura 3 veces antes." },
+      { id: "ancha", texto: "Se estiró en horizontal", retro: "f(3x) llega antes, no después: se contrae en horizontal." },
       { id: "vert", texto: "Se estiró en vertical × 3", retro: "El 3 está adentro: cambia la entrada, horizontal." },
       { id: "der", texto: "Se corrió 3 a la derecha", retro: "3x no es x − 3: multiplica la entrada, no la resta." }] },
   { id: "e4", tex: "y = 2\\sqrt{x - 1} - 3", pasos: [{ tipo: "h", v: 1 }, { tipo: "c", v: 2 }, { tipo: "k", v: -3 }], x: [-1, 6], y: [-4, 3],
@@ -48,7 +48,7 @@ export const CURVAS = [
       { id: "ok", texto: "1 a la derecha, × 2 en vertical y 3 abajo", retro: "Exacto: adentro primero, luego × 2, y al final − 3." },
       { id: "izq", texto: "1 a la izquierda, × 2 en vertical y 3 abajo", retro: "x − 1 recibe 0 en x = 1: va a la derecha." },
       { id: "orden", texto: "1 a la derecha, 3 abajo y después × 2", retro: "Bajar antes de × 2 duplica la bajada: quedaría − 6." },
-      { id: "ancho", texto: "1 a la derecha, × 2 a lo ancho y 3 abajo", retro: "El 2 está afuera: alarga en vertical, no a lo ancho." }] },
+      { id: "ancho", texto: "1 a la derecha, × 2 en horizontal y 3 abajo", retro: "El 2 está afuera: alarga en vertical, no en horizontal." }] },
 ];
 
 function useViaje(activo, clave) {

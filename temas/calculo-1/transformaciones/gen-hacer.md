@@ -41,4 +41,19 @@
 
 ## Pasada de alineación con los Aprender (transformaciones.alinear)
 
-- [ ] Vocabulario igual al de X1–X7.
+- [x] Vocabulario igual al de X1–X7: «adentro / afuera» y «arranca» (X2, X6), «refleja» y
+  «espejo» en el eje x / eje y (X3), «alarga / contrae» en vertical y en horizontal (X4, X5;
+  se cambió «a lo ancho» por «en horizontal», como dicen los Aprender), «máquina» y «la salida
+  de g entra a f» (X7). Cifras de los Hacer distintas de las de X6 y X7 (recuperación, no copia).
+
+## Prueba en frío (preguntas de h06 para caso del día y sala, 11-dic)
+
+Un agente nuevo que solo conocía la teoría respondió las 4: **4/4 bien**. P1 sin dudar. P2, P3 y
+P4: dudas por los distractores (que es lo que evalúan), no por la redacción. En P3 notó que √(3x)
+= √3·√x; la opción «× 3 en vertical» sigue siendo falsa y la retro no dice nada falso. Se dejan.
+
+## Evidencia
+
+Videos a 320 y 375 px de las 6 piezas (12/12 terminan, 0 errores de consola, 0 desborde) y
+capturas de los errores típicos en `/mnt/project-files/calculo-1/transformaciones-gen/`, con el
+arnés de prueba en `arnes-prueba/`.

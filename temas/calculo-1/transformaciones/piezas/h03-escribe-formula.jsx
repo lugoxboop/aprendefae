@@ -30,11 +30,11 @@ export const TABLERO = [
     tipicos: [{ g: (x) => q(x) + 2, retro: "√x + 2 sube 2. Aquí arranca en (0, 0) y cada altura se duplica." }, { g: (x) => q(2 * x), retro: "√(2x) es horizontal. En x = 4 daría 2,8, no 4." }],
     bien: "Cada altura × 2: lo de afuera alarga en vertical." },
   { id: "t4", titulo: "Aprobación en la mitad del país", pedida: (x) => 0.5 * q(x), mostrar: "y = √x / 2", pts: [[1, 0.5], [4, 1]],
-    tipicos: [{ g: (x) => 2 * q(x), retro: "2√x duplica. Aquí cada altura quedó en la mitad." }, { g: (x) => q(x / 2), retro: "√(x/2) estira a lo ancho. En x = 4 daría 1,4, no 1." }],
+    tipicos: [{ g: (x) => 2 * q(x), retro: "2√x duplica. Aquí cada altura quedó en la mitad." }, { g: (x) => q(x / 2), retro: "√(x/2) estira en horizontal. En x = 4 daría 1,4, no 1." }],
     bien: "Cada altura × ½: c entre 0 y 1 contrae en vertical." },
   { id: "t5", titulo: "Una campaña que va al doble de ritmo", pedida: (x) => q(2 * x), mostrar: "y = √(2x)", pts: [[0.5, 1, 12, 20], [2, 2]],
     tipicos: [{ g: (x) => q(x / 2), retro: "√(x/2) se ve más ancha. Esta llega antes: en x = 2 ya da 2." }, { g: (x) => 2 * q(x), retro: "2√x en x = 2 da 2,8. Aquí da 2: el 2 va adentro." }],
-    bien: "f(2x) llega al doble de rápido: la curva se contrae a lo ancho." },
+    bien: "f(2x) llega al doble de rápido: la curva se contrae en horizontal." },
 ];
 
 export default function H03EscribeFormula({ pieza, terminar, onFallo }) {
