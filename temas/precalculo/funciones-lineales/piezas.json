@@ -366,6 +366,32 @@
         "p5": "sumar en vez de restar → (2, 3)",
         "p6": "0 = −5 leído como error de cuentas → 0 soluciones"
       }
+    },
+    {
+      "id": "pc-fl-h13-transporte",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Desde cuántos delegados conviene el otro transporte?",
+      "concepto": "precalculo/plantear-sistema",
+      "subtema": "sistemas-y-rectas",
+      "orden": 13,
+      "bases": [
+        "precalculo/modelo-lineal",
+        "precalculo/sistema-sustitucion",
+        "precalculo/plantear-ecuacion"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h13-transporte.jsx",
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "t1": "T(x) = 15x + 200",
+        "t2": "F(x) = 25x + 80",
+        "t3": "15x + 200 = 25x + 80 → x = 12",
+        "t4": "cruce (12, 380)",
+        "t5": "con más de 12 delegados conviene el tranvía"
+      }
     }
   ]
 }
