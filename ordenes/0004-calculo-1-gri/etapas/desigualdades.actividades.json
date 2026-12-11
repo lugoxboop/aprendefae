@@ -5,8 +5,8 @@
     {
       "id": "h01",
       "titulo": "El umbral en la recta",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-vzceh3@24074ad2"
     },
     {
       "id": "h02",
@@ -53,5 +53,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T16:06:51.687Z"
+  "actualizado": "2026-12-11T16:12:15.193Z"
 }
