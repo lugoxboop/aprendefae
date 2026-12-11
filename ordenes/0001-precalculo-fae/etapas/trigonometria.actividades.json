@@ -83,8 +83,12 @@
     {
       "fecha": "2026-12-11T14:48:33.861Z",
       "texto": "Sin imágenes nuevas: catálogo ya revisado (foco, escalera, mástil, noria, mirador, calculadora, tablero). La rampa metálica parece banca: pedir rampa a Gemini en el próximo lote."
+    },
+    {
+      "fecha": "2026-12-11T14:48:36.851Z",
+      "texto": "h10 arma las identidades con fichas tocables: el teclado de expresiones y el revisor simbólico (#849) no existen aún."
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T14:48:33.861Z"
+  "actualizado": "2026-12-11T14:48:36.852Z"
 }
