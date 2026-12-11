@@ -36,6 +36,8 @@ vez, como piezas de Lego, para enchufarlas después sin rehacerlas:
 4. **Sin números de la materia dentro del componente** (fechas del curso,
    sesión del profesor, nombre de la facultad): van en `piezas.json` o en el
    texto del tema.
+5. **Imágenes de Gemini, no a mano** (Mateo, 11-dic): mascotas, objetos y escenas se le piden a Gemini con
+   `guia-estilo-imagenes.md` y se descargan; a mano o con código solo gráficas con datos exactos, fórmulas y tablas.
 
 ## 1. La materia: `temas/<materia>/materia.json`
 

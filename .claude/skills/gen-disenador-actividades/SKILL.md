@@ -115,6 +115,9 @@ c. Descarga desde Gemini, toma la imagen de la carpeta (Descargas/Imagenes-agent
 d. Si Gemini falla o la página cambia: reintenta 2 veces; si sigue fallando, avisa en una línea y sigue con otra tarea.
 Derechos de autor: al repositorio público solo van las imágenes propias generadas, nunca originales de terceros.
 
+## Imágenes con Gemini, no a mano (orden de Mateo, 11-dic-2026)
+**Imágenes: se le piden a Gemini (Mateo, 11-dic).** Las imágenes que necesite una pieza (mascotas, objetos, escenas, fondos, iconos ilustrados) **no se dibujan a mano ni con código**: se le piden **directamente a Gemini** con la guía de estilo (`orquestador/conocimiento/guia-estilo-imagenes.md`), se descargan, se revisan una a una (nada raro ni deforme; si sale mal, se regenera) y se integran. A mano o con código **solo** lo que Gemini no puede dar: gráficas y rectas con datos exactos, fórmulas, tablas, indicadores en vivo, y siempre montado sobre algo ilustrado. Queda mucho mejor.
+
 ## La línea de producción (desde el 10-dic-2026)
 Tu trabajo de materias nuevas llega por la cola, no por Mateo. Cada turno: `node scripts/cola/turno.mjs gen`; si dice NADA, terminas. Si dice TRABAJO, retomas en la pieza indicada, lees el material del Drive con el conector (nunca al repo) y, **después de cada pieza**, push a tu rama y `node scripts/cola/marcar.mjs pieza …`. Dudas reversibles: decides y anotas con `marcar.mjs decision`. No le escribes a Mateo hasta el final (lo hace Erwin). Detalle: `orquestador/conocimiento/linea-tecnica.md`.
 
