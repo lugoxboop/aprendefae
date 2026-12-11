@@ -71,11 +71,11 @@
     {
       "id": "h12",
       "titulo": "Repaso mezclado",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-3br8ss@ab8af532"
     }
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T00:28:25.667Z"
+  "actualizado": "2026-12-11T00:29:44.874Z"
 }
