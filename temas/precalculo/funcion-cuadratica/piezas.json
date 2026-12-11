@@ -68,6 +68,33 @@
         "r2": "3x², ⅓x², x²: tamaño de |a|",
         "r3": "x² + 1, x² − 4x + 1, x² + 4x + 1: b corre el vértice, c fijo (E-C2)"
       }
+    },
+    {
+      "id": "pc-fc-h03-encuentra-vertice",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Encuentra el vértice",
+      "concepto": "precalculo/vertice",
+      "subtema": "grafica-cuadratica",
+      "orden": 3,
+      "bases": [
+        "precalculo/completar-cuadrado",
+        "precalculo/evaluar-expresion",
+        "precalculo/operaciones-con-signos",
+        "precalculo/suma-fracciones"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h03-encuentra-vertice.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "v1": "(x − 3)² + 2 → (3, 2) (E-C4)",
+        "v2": "2(x + 1)² − 5 → (−1, −5) (E-C4)",
+        "v3": "x² − 6x + 1 → (3, −8) (E-C3)",
+        "v4": "−x² + 4x + 1 → (2, 5)",
+        "v5": "2x² + 6x − 1 → (−3/2, −11/2)"
+      }
     }
   ]
 }
