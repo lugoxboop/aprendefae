@@ -41,11 +41,11 @@
     {
       "id": "h07",
       "titulo": "¿Qué función es?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-53iv6i@f345fdbc"
     }
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T20:27:25.155Z"
+  "actualizado": "2026-12-11T20:30:49.360Z"
 }
