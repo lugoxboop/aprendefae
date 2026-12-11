@@ -44,7 +44,7 @@ export function Patio({ revelar = false }) {
   ];
   return (
     <svg className="nr-patio" viewBox="0 0 240 236" role="img"
-      aria-label={revelar ? "El cuadrado inclinado está hecho de cuatro mitades de cuadrito: área 2" : "Cuatro cuadritos de 1 metro; sobre la diagonal de uno se dibuja un cuadrado inclinado"}>
+      aria-label={revelar ? "El cuadrado inclinado está hecho de cuatro mitades de cuadro: área 2" : "Cuatro cuadros de 1 metro; el sendero cruza uno en diagonal y cuatro senderos forman un cuadrado inclinado"}>
       {[0, 1].map((i) => [0, 1].map((j) => (
         <rect key={`${i}${j}`} x={x0 + i * u} y={y0 + j * u} width={u} height={u} className="nr-patio-cuadrito" data-patio={i === 0 && j === 0 ? "1" : undefined} />
       )))}
@@ -89,7 +89,7 @@ function Barras2({ a, b }) {
   const fila = (y, v, clase, rot) => (
     <g>
       <rect x={x0} y={y} width={Math.max(2, (v / max) * ancho)} height={24} rx={5} className={clase} />
-      <text x={x0 + Math.max(2, (v / max) * ancho) + 6} y={y + 18} className="nr-num nr-barra-num">{rot}</text>
+      <text x={x0 + ancho + 8} y={y + 18} className="nr-num nr-barra-num">{rot}</text>
     </g>
   );
   return (
@@ -128,12 +128,12 @@ function P2Busca({ listo }) {
       <p className="pc-texto-2 nr-chips" aria-live="polite">
         <span data-ok={vio.corta ? "1" : undefined}>{vio.corta ? "✓" : "○"} Una que se queda corta</span>
         <span data-ok={vio.pasa ? "1" : undefined}>{vio.pasa ? "✓" : "○"} Una que se pasa</span>
-        <span data-ok={vio.casi ? "1" : undefined}>{vio.casi ? "✓" : "○"} Una a 1 de empatar (b mayor que 1)</span>
+        <span data-ok={vio.casi ? "1" : undefined}>{vio.casi ? "✓" : "○"} Una que falla por solo 1 (b > 1)</span>
       </p>
       <div className="pc-pizarra nr-escena">
         <p className="nr-cuenta"><M t={`\\left(\\dfrac{\\htmlClass{t-lin}{${a}}}{\\htmlClass{t-cte}{${b}}}\\right)^{2} = \\dfrac{\\htmlClass{t-lin}{${a}} \\cdot \\htmlClass{t-lin}{${a}}}{\\htmlClass{t-cte}{${b}} \\cdot \\htmlClass{t-cte}{${b}}} \\approx ${cuad.toFixed(3).replace(".", "{,}")}`} /></p>
         <Barras2 a={a} b={b} />
-        <p className="nr-cuenta" aria-live="polite"><strong>{v < 0 ? "Se queda corta: a · a es menor" : v > 0 ? "Se pasa: a · a es mayor" : "¡Empatan!"}</strong></p>
+        <p className="nr-cuenta" aria-live="polite"><strong>{v < 0 ? "a·a < 2·b·b: se queda corta" : v > 0 ? "a·a > 2·b·b: se pasa" : "¡Empatan!"}</strong></p>
       </div>
       <div ref={ctl} className="nr-dos-controles nr-hojas">
         <Stepper etiqueta={<span className="t-lin">a (numerador)</span>} nombre="a" valor={a} min={1} max={24} onCambio={(x) => { setA(x); anotar(x, b); setCambios((c) => c + 1); }} />
@@ -207,7 +207,7 @@ function P3Doses({ listo }) {
 const DECIMALES = [
   { ent: "0,", bloques: ["27", "27", "27", "27"], nota: "bloque 27 → 3/11, racional" },
   { ent: "0,", bloques: ["428571", "428571"], nota: "bloque 428571 → 3/7, racional" },
-  { ent: "0,", bloques: ["5", "0", "5", "00", "5", "000", "5", "0000", "5"], nota: "los ceros crecen: ningún bloque se repite", irr: true },
+  { ent: "0,", bloques: ["5", "0", "5", "00", "5", "000", "5", "0000", "5"], nota: "los ceros crecen: ningún bloque se repite sin fin", irr: true },
 ];
 function Decimal({ d, ver }) {
   return (
@@ -236,9 +236,9 @@ function P4Bloques({ listo }) {
         <AlaVista>
           <div className="pc-pizarra nr-escena">
             <p className="nr-dec" aria-label="raíz de 2 igual a 1,41421356237309 y sigue sin bloque que se repita"><span className="t-cuad">√2</span> = 1,41421356237309…</p>
-            <small className="pc-texto-2">Billones de cifras calculadas y ningún bloque se repite.</small>
+            <small className="pc-texto-2">Billones de cifras calculadas y ningún bloque se repite sin fin.</small>
           </div>
-          <Banda tipo="bien">Sin fin no basta: si un bloque se repite, es una fracción. Irracional es infinito y sin bloque que se repita, como √2.</Banda>
+          <Banda tipo="bien">Sin fin no basta: si un bloque se repite, es una fracción. Irracional es infinito y sin bloque que se repita sin fin, como √2.</Banda>
         </AlaVista>
       )}
     </>
@@ -301,7 +301,7 @@ function P5Pi({ listo }) {
             </table>
             <Zoom />
           </div>
-          <Banda tipo="bien">22/7 y 3,14 son racionales que se acercan a π; el marco muestra dónde se separan. π es irracional: por eso se escribe π.</Banda>
+          <Banda tipo="bien">22/7 y 3,14 son racionales que se acercan a π; el marco muestra dónde se separan. π es irracional: ninguna fracción lo da exacto.</Banda>
         </AlaVista>
       )}
     </>
@@ -341,14 +341,14 @@ function P6Raices({ listo }) {
       {res && !res.ok && <Banda tipo="casi">{res.msg}</Banda>}
       {res?.ok && (
         <AlaVista>
-          <Banda tipo="bien">Con n entero, √n es racional solo si n es un cuadrado perfecto (36 = 6 · 6). Si no, √n es irracional: la misma cuenta de primos de √2 lo impide.</Banda>
+          <Banda tipo="bien">Con n natural, √n es racional solo si n es un cuadrado perfecto (36 = 6 · 6). Si no, √n es irracional: la misma cuenta de primos de √2 lo impide.</Banda>
           <Ficha titulo="Números irracionales"
-            definicion={<>Un número irracional no se puede escribir como a/b con a y b enteros y b ≠ 0. Su decimal es infinito y no periódico: ningún bloque de cifras se repite. Racionales e irracionales juntos forman los números reales.</>}
+            definicion={<>Un número irracional no se puede escribir como a/b con a y b enteros y b ≠ 0. Su decimal es infinito y no periódico: ningún bloque de cifras se repite sin fin. Racionales e irracionales juntos forman los números reales.</>}
             ejemplos={[
               { tex: "\\sqrt{2} = 1{,}414213\\ldots", nota: "Ninguna fracción al cuadrado da 2: los doses no cuadran." },
               { tex: "\\pi = 3{,}141592\\ldots", nota: "No es 3,14 ni 22/7: esos solo se le acercan." },
-              { tex: "\\sqrt{20}", nota: "20 no es cuadrado perfecto: queda entre 4 y 5." },
-              { tex: "0{,}505005000500005\\ldots", nota: "Infinito y sin bloque que se repita." },
+              { tex: "\\sqrt{20}", nota: "20 no es cuadrado perfecto: queda entre 4\u00A0y\u00A05." },
+              { tex: "0{,}505005000500005\\ldots", nota: "Infinito y sin bloque que se repita sin fin." },
             ]}
             contraejemplos={[
               { tex: "\\sqrt{49} = 7", nota: "Raíz exacta: es entero, y todo entero es racional." },

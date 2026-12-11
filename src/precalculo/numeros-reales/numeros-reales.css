@@ -268,7 +268,7 @@
 .pc .nr-zoom-punto text { fill: var(--pc-ink); font: 600 14px var(--pc-mono); }
 .pc .nr-zoom-punto[data-irr="1"] circle { fill: var(--t-cuad); }
 .pc .nr-zoom-punto[data-irr="1"] text { fill: var(--t-cuad); font-size: 17px; }
-.pc .nr-num-chico { font-size: 12px; }
+.pc .nr-num-chico { font-size: 14px; }
 .pc .nr-raiz { display: grid; gap: 0; justify-items: center; min-height: 52px; }
 .pc .nr-raiz small { font: 500 12px var(--pc-sans); color: var(--pc-ink2); }
 .pc .nr-raiz[data-revela="i"] { color: var(--t-cuad); }
