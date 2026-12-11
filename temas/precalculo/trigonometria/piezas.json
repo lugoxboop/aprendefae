@@ -279,6 +279,31 @@
         "p4": "sin error: tan θ = (3/5)/(4/5) = 3/4",
         "p5": "E-R7 con dos ángulos: sen 45° + cos 45° = √2 ≠ 1"
       }
+    },
+    {
+      "id": "pc-tr-h10-completa-identidad",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Completa la identidad",
+      "concepto": "precalculo/comprobar-identidad",
+      "subtema": "identidades",
+      "orden": 10,
+      "bases": [
+        "precalculo/simplificar-racional",
+        "precalculo/suma-racional"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h10-completa-identidad.jsx",
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "i1": "tan θ · cos θ = sen θ → ficha sen θ/cos θ; usó tan = sen/cos",
+        "i2": "sen θ · csc θ = 1 → ficha 1/sen θ; recíproca",
+        "i3": "1 − cos²θ = sen²θ → ficha sen²θ (E-R6: 1 − sen θ); pitagórica",
+        "i4": "tan²θ + 1 = sec²θ → dos fichas; pitagórica",
+        "i5": "cos θ · tan θ · csc θ = 1 → dos fichas; tan y recíproca"
+      }
     }
   ]
 }

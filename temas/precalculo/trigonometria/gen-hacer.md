@@ -52,6 +52,6 @@
 | [x] | pc-tr-h07-rampa | R6 | ¿Cumple la rampa? | Marcar el ángulo, elegir la razón, calcular y decidir | difícil |
 | [x] | pc-tr-h08-noria | R7 | La noria y los signos | Arrastrar el punto y marcar signos y cuadrantes | medio |
 | [x] | pc-tr-h09-libreta-identidades | R8–R9 | La libreta de las identidades | Tocar la línea mala (E-R6, E-R7) y corregir | difícil |
-| [ ] | pc-tr-h10-completa-identidad | R9 | Completa la identidad | Armar el paso que falta con fichas | difícil |
+| [x] | pc-tr-h10-completa-identidad | R9 | Completa la identidad | Armar el paso que falta con fichas | difícil |
 | [ ] | pc-tr-h11-saber-pro | R10 | Problema tipo Saber Pro | Elegir el camino y escribir | difícil |
 | [ ] | pc-tr-h12-repaso | T7, T9–T12 | Repaso de la materia | Escribir, tipos mezclados | medio |
