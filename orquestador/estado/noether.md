@@ -1,6 +1,6 @@
 2026-12-11 11:19 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
 
-## Prospectiva (FAE) · orden 0005-prospectiva-fae · PR #933 (apilado sobre #931), sin publicar
+## Prospectiva (FAE) · orden 0005-prospectiva-fae · PR #933 (base main; #931 ya integrado por Erwin en #934), sin publicar
 - **Todos los planes de la materia listos y marcados**: T5 Factores de cambio (FC1–FC8), T6 Variables estratégicas (VE1–VE7), T7 Juego de actores (JA1–JA6), T8 Delphi (DE1–DE6), T9 Escenarios (EC1–EC6), T10 Estrategias y plan vigía (ET1–ET6). Jane y Gen pueden arrancar T5–T10.
 - Material: Godet extraído completo (13 fichas, `plan-curso.md` §6) y Acero (2015) en `delphi/plan.md` §9. **Ya no queda material por leer** en Prospectiva.
 - Paráfrasis de Noether marcadas en cada plan (IGO, ejes de Schwartz, tipos de escenarios, retos, plan vigía): la fuente solo los nombra.
