@@ -370,3 +370,33 @@ export function RectaEspejo({ izq, der, min = -12, max = 12, espejo = false, rot
     </svg>
   );
 }
+
+/* ─── El gato prueba un número en la desigualdad ORIGINAL (D3: comprobar sustituyendo) ─── */
+import { evaluar } from "../../../../calculo-1/comun/revisar.js";
+const OPS = { "<": (a, b) => a < b, "≤": (a, b) => a <= b, ">": (a, b) => a > b, "≥": (a, b) => a >= b };
+const OPTEX = { "<": "<", "≤": "\\le", ">": ">", "≥": "\\ge" };
+/** des = { izq: "3x-4", op: "≤", der: "11" } · ¿k la cumple? */
+export function cumple(des, k, v = "x") { return OPS[des.op](evaluar(des.izq, { [v]: k }), evaluar(des.der, { [v]: k })); }
+/** Un entero que esté en `dada` y no en `meta` (o al revés): el contraejemplo que muestra el gato. */
+export function contraejemplo(dada, meta) {
+  const esta = (partes, x) => partes.some((p) => (x > p.a || (x === p.a && p.ac)) && (x < p.b || (x === p.b && p.bc)));
+  const orden = []; for (let i = 0; i <= 40; i++) { orden.push(i); if (i) orden.push(-i); }
+  for (const x of orden) if (esta(dada, x) !== esta(meta, x)) return { x, enTuya: esta(dada, x) };
+  return null;
+}
+export function PruebaGato({ des, k, v = "x", titulo, nota }) {
+  const a = evaluar(des.izq, { [v]: k }), b = evaluar(des.der, { [v]: k }), ok = OPS[des.op](a, b);
+  const t = (e) => e.replace(/\*/g, "\\cdot ").replace(new RegExp(`(\\d)${v}`, "g"), `$1\\cdot(${num(k)})`).replace(new RegExp(`(^|[^\\w])${v}`, "g"), `$1(${num(k)})`).replace(/−/g, "-");
+  return (
+    <div className="ea-comprueba of-cae" data-comprueba>
+      <GatoProbador ok={ok} />
+      <div>
+        <p className="of-rotulo" style={{ marginBottom: 4 }}>{titulo ?? `El gato prueba con ${v} = ${num(k)}${nota ? `, que ${nota}` : ""}`}</p>
+        <div style={{ fontSize: 17 }}><Formula tex={`${t(des.izq)} ${OPTEX[des.op]} ${t(des.der)}`} /></div>
+        <p className="of-texto" style={{ fontSize: 15, marginTop: 2, color: ok ? T.bien : T.mal }}>{num(a)} {des.op} {num(b)}: {ok ? "sí cumple ✓" : "no cumple ✗"}</p>
+      </div>
+    </div>
+  );
+}
+import { Gato as GatoBase } from "../../../proporciones/piezas/comun/delegacion.jsx";
+function GatoProbador({ ok }) { return <GatoBase tamano={74} animo={ok ? "feliz" : "quieta"} />; }
