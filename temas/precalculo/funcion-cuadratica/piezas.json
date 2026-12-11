@@ -288,6 +288,33 @@
         "m4": "ingreso máximo: 2500 (E-C8)",
         "m5": "para el comité: 25 mil, 100 memorias, 2,5 millones"
       }
+    },
+    {
+      "id": "pc-fc-h10-saber-pro",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Problema tipo Saber Pro",
+      "concepto": "precalculo/elegir-cuadratica",
+      "subtema": "elegir",
+      "orden": 10,
+      "bases": [
+        "precalculo/discriminante",
+        "precalculo/completar-cuadrado",
+        "precalculo/evaluar-expresion",
+        "precalculo/elegir-metodo-cuadratica"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h10-saber-pro.jsx",
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "k1": "3(x − 4)² + 7: leer → mínimo 7 (E-C6)",
+        "k2": "−2x² + 12x: −b/(2a) → 3 (E-C8)",
+        "k4": "2x² − 3x + 10 en x = 4: evaluar → 30",
+        "k3": "x² − 2x + 5: discriminante → 0 cortes",
+        "k5": "(x + 2)² − 9: leer → (−2, −9) (E-C4)"
+      }
     }
   ]
 }
