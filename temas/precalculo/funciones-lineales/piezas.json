@@ -59,7 +59,7 @@
       "orden": 2,
       "bases": [
         "precalculo/funcion",
-        "precalculo/evaluar-expresiones"
+        "precalculo/evaluar-expresion"
       ],
       "casoDelDia": false,
       "sala": false,
@@ -430,9 +430,9 @@
       "subtema": "repaso",
       "orden": 15,
       "bases": [
-        "precalculo/porcentajes",
+        "precalculo/porcentaje",
         "precalculo/proporcion",
-        "precalculo/solucion-desigualdad",
+        "precalculo/desigualdad-lineal",
         "precalculo/pendiente",
         "precalculo/sistema-2x2",
         "precalculo/dominio-rango",
