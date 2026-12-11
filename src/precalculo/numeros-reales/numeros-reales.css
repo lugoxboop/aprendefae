@@ -209,6 +209,10 @@
 .pc .nr-barras .nr-barra-rot .katex { font-size: 1.05em; color: var(--pc-ink); }
 .pc .nr-leyenda-2 { display: inline-block; width: 12px; height: 12px; border-radius: 3px; vertical-align: -1px; margin-right: 4px; background: color-mix(in srgb, var(--t-cuad) 55%, var(--pc-bg)); }
 .pc .nr-leyenda-1 { display: inline-block; width: 12px; height: 12px; border-radius: 3px; vertical-align: -1px; margin-right: 4px; background: color-mix(in srgb, var(--t-lin) 55%, var(--pc-bg)); }
-.pc .nr-cae { margin: 0; font-size: 15px; }
+.pc .nr-cae { margin: 0; font-size: 15px; display: flex; align-items: center; gap: 6px; min-height: 44px; }
 .pc .nr-cae[data-ok="1"] { color: var(--pc-ink); font-weight: 600; }
 .pc .nr-cae[data-ok="0"] { color: var(--pc-ink2); }
+/* N9 · las filas con fracciones dobles (5 · 2 / 6 · 2) piden aire entre sí */
+.pc .nr-n9-pasos .pc-paso-prev { padding: 6px 0; }
+.pc .nr-n9-pasos .pc-paso-prev + .pc-paso-prev { border-top: 1px solid var(--pc-borde); }
+.pc .nr-n9-pasos .pc-campo-fila, .pc .nr-n9-pasos .pc-teclas { scroll-margin-bottom: 96px; }

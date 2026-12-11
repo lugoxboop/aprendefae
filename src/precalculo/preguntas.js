@@ -316,8 +316,8 @@ export const PREGUNTAS = {
   "n9-q1": { pieza: "pc-nre-a09-suma-fracciones", subtema: "precalculo/suma-fracciones", rol: OFICINA, situacion: "1/3 del fondo va a salud y 1/4 a educación. Un compañero sumó 1/3 + 1/4 = 2/7. Antes de ver las barras, predice.", largo: "la predicción necesita las dos partes y la suma del compañero",
     pregunta: "¿Puede ser 2/7 lo que reciben las dos juntas?",
     opciones: [o("Sí: 1 + 1 = 2 arriba y 3 + 4 = 7 abajo", false, "Así se suman arriba y abajo por separado. Mira las barras: 2/7 es menos que 1/3 sola."), o("No: 2/7 es menos que lo de salud sola", true, "Compruébalo en las barras: 2/7 queda más corta que 1/3."), o("Sí, pero solo después de simplificar 2/7", false, "2/7 ya no se simplifica, y no es el problema. Mira las barras: 2/7 es menos que 1/3 sola.")] },
-  "n9-q2": { pieza: "pc-nre-a09-suma-fracciones", subtema: "precalculo/suma-fracciones", rol: "Exploras con el simulador.", situacion: "Con los botones partes la regla en partes iguales. Busca en cuántas cae justo en una raya el final de 1/3 y el de 1/4.",
-    pregunta: "¿En cuántas partes caen justo los dos a la vez?" },
+  "n9-q2": { pieza: "pc-nre-a09-suma-fracciones", subtema: "precalculo/suma-fracciones", rol: "Exploras con el simulador.", situacion: "Con los botones partes la regla en partes iguales. Busca el menor número de partes en que 1/3 y 1/4 terminan justo en una raya.",
+    pregunta: "¿Cuál es ese menor número de partes?" },
   "n9-q3": { pieza: "pc-nre-a09-suma-fracciones", subtema: "precalculo/suma-fracciones", rol: "Sigues con la regla de arriba.", situacion: "Ya en doceavos: 4/12 + 3/12 = 7/12. Los numeradores se sumaron (4 + 3); el denominador 12, no.",
     pregunta: "¿Por qué el 12 se queda igual en la suma?",
     opciones: [o("Porque dice el tamaño de cada parte, y juntar no lo cambia.", true, "Eso. 4 doceavos y 3 doceavos son 7 doceavos, como 4 sillas y 3 sillas son 7 sillas: la parte sigue siendo un doceavo."), o("Porque 24 no sería múltiplo de 3 ni de 4.", false, "24 sí es múltiplo de 3 y de 4. La razón es otra: el 12 dice el tamaño de la parte, y juntar no lo cambia."), o("Porque los denominadores solo se suman cuando son distintos.", false, "Nunca se suman: con distintos, 1/3 + 1/4 daría 2/7, que es imposible. El 12 dice el tamaño de la parte.")] },
@@ -328,13 +328,13 @@ export const PREGUNTAS = {
     pregunta: "¿Cuánto es 14/20 − 5/20?" },
   "n9-q6": { pieza: "pc-nre-a09-suma-fracciones", subtema: "precalculo/suma-fracciones", rol: EJEMPLO, situacion: "Para sumar 2/9 + 5/6 hace falta un denominador común. Este paso es tuyo: el menor múltiplo de 9 y de 6.",
     pregunta: "¿Cuál es el m. c. m. de 9 y 6?" },
-  "n9-q7": { pieza: "pc-nre-a09-suma-fracciones", subtema: "precalculo/suma-fracciones", rol: EJEMPLO, situacion: "Ya está 2/9 + 5/6 = 4/18 + 15/18. Este paso también es tuyo: suma. Escribe la fracción con la raya, así: 5/7.", largo: "dice quién hace el paso y cómo se escribe una fracción en el campo",
+  "n9-q7": { pieza: "pc-nre-a09-suma-fracciones", subtema: "precalculo/suma-fracciones", rol: EJEMPLO, situacion: "Ya está 2/9 + 5/6 = 4/18 + 15/18. Este paso también es tuyo: suma. Déjala como fracción, con la raya, así: 5/7.", largo: "dice quién hace el paso y cómo se escribe una fracción en el campo",
     pregunta: "¿Cuánto es 4/18 + 15/18?" },
   "n9-q8": { pieza: "pc-nre-a09-suma-fracciones", subtema: "precalculo/suma-fracciones", rol: TALLER_N, situacion: "Ya sin ejemplo: resta con el m. c. m. de los denominadores y simplifica si se puede. Escribe la fracción con la raya, así: 5/7.", largo: "dice cómo se escribe una fracción en el campo", datos: "\\frac{\\htmlClass{t-lin}{5}}{\\htmlClass{t-cte}{6}} - \\frac{\\htmlClass{t-lin}{3}}{\\htmlClass{t-cte}{8}}",
     pregunta: "¿Cuánto es 5/6 − 3/8?" },
-  "n9-q9": { pieza: "pc-nre-a09-suma-fracciones", subtema: "precalculo/suma-fracciones", rol: MONITOR_N, situacion: "Para 5/6 − 3/8, un compañero no buscó el m. c. m.: usó 6 · 8 = 48 de denominador y le dio 22/48.",
-    pregunta: "¿Está bien su resultado?",
-    opciones: [o("No: el denominador común debe ser el m. c. m.", false, "Sirve cualquier denominador común: 22/48 = 11/24. El m. c. m. solo ahorra simplificar al final."), o("Sí: 22/48 = 11/24, solo le falta simplificar.", true, "Eso. 48 también es múltiplo de 6 y de 8. Con el m. c. m. se llega sin simplificar."), o("No: 48 no es múltiplo de 6 ni de 8.", false, "48 sí es múltiplo de los dos: 6 · 8 = 48. Y 22/48 = 11/24: solo falta simplificar.")] },
+  "n9-q9": { pieza: "pc-nre-a09-suma-fracciones", subtema: "precalculo/suma-fracciones", rol: MONITOR_N, situacion: "En 5/6 − 3/8, Ana usó 24, el m. c. m., y le dio 11/24. Luis usó 48 y le dio 22/48.",
+    pregunta: "¿Qué pasa con los dos resultados?",
+    opciones: [o("Solo el de Ana sirve: con 48 cambia el valor.", false, "Con 48 el valor no cambia: 22/48, dividida entre 2, da 11/24. Sirve cualquier denominador común; el m. c. m. ahorra simplificar."), o("Son el mismo número, escrito de dos formas.", true, "Eso: 22/48 = 11/24 (entre 2). Sirve cualquier denominador común; con el m. c. m. se llega sin simplificar."), o("Solo el de Luis sirve: 6 · 8 es el denominador exacto.", false, "Los dos valen lo mismo: 22/48 = 11/24. Ningún denominador común es «el exacto»; el m. c. m. solo es el más cómodo.")] },
 };
 
 export const palabras = (s) => (s || "").replace(/[−+·=()]/g, " ").split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length;
