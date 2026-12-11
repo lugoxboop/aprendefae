@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-11T12:15:23.458Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-11T12:15:25.810Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -174,7 +174,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 | Tema | Plan | Aprender | Videos | Actividades | Alinear | Integrar |
 |---|---|---|---|---|---|---|
 | 1. Pensar el futuro | ✅ | 🔧 0/11 | ▶ | ▶ | — | — |
-| 2. Estrategia y prospectiva | ✅ | — | ▶ | ▶ | — | — |
+| 2. Estrategia y prospectiva | ✅ | 🔧 0/10 | ▶ | ▶ | — | — |
 | 3. El modelo prospectivo voluntarista | ▶ | — | — | — | — | — |
 | 4. Estado del arte y tendencias | — | — | — | — | — | — |
 | 5. Factores de cambio | — | — | — | — | — | — |

@@ -1,0 +1,69 @@
+{
+  "estado": "en-curso",
+  "dueno": "noether",
+  "piezas": [
+    {
+      "id": "ES1",
+      "titulo": "Estrategia como plan",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "ES2",
+      "titulo": "Pauta de acción",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "ES3",
+      "titulo": "Patrón",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "ES4",
+      "titulo": "Deliberada y emergente",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "ES5",
+      "titulo": "Posición",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "ES6",
+      "titulo": "Perspectiva",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "ES7",
+      "titulo": "Las cinco P",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "ES8",
+      "titulo": "Cuestiones Q0–Q4",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "ES9",
+      "titulo": "Exploratoria y normativa",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "ES10",
+      "titulo": "Estrategia e incertidumbre",
+      "hecha": false,
+      "ref": null
+    }
+  ],
+  "decisiones": [],
+  "bloqueo": null,
+  "actualizado": "2026-12-11T12:15:25.809Z"
+}
