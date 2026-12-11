@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-11T18:20:59.382Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-11T18:22:01.456Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -160,7 +160,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 | 10. Razones de cambio y marginalidad | ✅ | ✅ | ▶ | ▶ | — | — |
 | 11. Máximos, mínimos y optimización | ✅ | ✅ | ▶ | ▶ | — | — |
 
-<details><summary>Decisiones tomadas por los agentes (10)</summary>
+<details><summary>Decisiones tomadas por los agentes (11)</summary>
 
 - **erwin** · orden: Cálculo 1 ya existe en GRI como espacio, y hay trabajo previo sin fusionar (PR #873 plan del curso, PR #875 Aprender T1 y T2): al darla de alta, Erwin lo revisa y Noether lo registra en vez de rehacerlo.
 - **erwin** · orden: Mateo (10-dic): videos en pausa hasta el 26-dic; Noether y Gen siguen con todo lo que no necesita voz.
@@ -172,6 +172,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 - **gen** · desigualdades.actividades: Solo h07 es A-B-C-D (1 de 8); lleva caso del día y sala con 3 preguntas. h08 elige 2 al azar por nivel (mezclado y progresivo).
 - **gen** · desigualdades.alinear: Pasada corta: los Hacer usan los términos de los Aprender de Noether (voltea, puntos críticos, tabla de signos, numerador/denominador, distancia, personería). Cifras de los Hacer distintas a propósito (no repetir los ejemplos resueltos). Sin cambios de texto.
 - **noether** · desigualdades.aprender: Registrado por Erwin el 10-dic por orden de Mateo: planes y 84 Aprender ya estaban hechos en el PR #875 (integrados en #907). Noether solo retoca si la alineación de Gen lo pide.
+- **gen** · rectas.actividades: Hilo: presupuesto del ministerio (plan §1); común importado de Precálculo T9; solo h05 A-B-C-D; sin imágenes nuevas (sin Gemini en el turno). PR #937.
 
 </details>
 

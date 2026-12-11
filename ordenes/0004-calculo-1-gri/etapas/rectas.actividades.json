@@ -33,7 +33,12 @@
       "ref": "claude/project-thread-eqec33@5c3cd7c9"
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-11T18:22:01.455Z",
+      "texto": "Hilo: presupuesto del ministerio (plan §1); común importado de Precálculo T9; solo h05 A-B-C-D; sin imágenes nuevas (sin Gemini en el turno). PR #937."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T18:20:59.380Z"
+  "actualizado": "2026-12-11T18:22:01.455Z"
 }
