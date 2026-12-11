@@ -17,8 +17,8 @@
     {
       "id": "h03",
       "titulo": "¿Paralelas, perpendiculares o ninguna?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-eqec33@eed623d6"
     },
     {
       "id": "h04",
@@ -35,5 +35,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T18:13:01.934Z"
+  "actualizado": "2026-12-11T18:16:30.581Z"
 }
