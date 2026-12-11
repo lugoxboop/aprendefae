@@ -23,8 +23,8 @@
     {
       "id": "h04",
       "titulo": "La prueba de la recta vertical",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-dp2z5s@08a3dd8c"
     },
     {
       "id": "h05",
@@ -95,5 +95,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T02:17:11.434Z"
+  "actualizado": "2026-12-11T02:19:19.608Z"
 }
