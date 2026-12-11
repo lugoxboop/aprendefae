@@ -47,8 +47,8 @@
     {
       "id": "h08",
       "titulo": "¿Cuánto cuestan 300 memorias?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-dp2z5s@8fb6ee82"
     },
     {
       "id": "h09",
@@ -95,5 +95,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T02:26:43.531Z"
+  "actualizado": "2026-12-11T02:30:29.011Z"
 }
