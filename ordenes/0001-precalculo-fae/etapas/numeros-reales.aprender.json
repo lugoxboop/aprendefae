@@ -103,8 +103,12 @@
     {
       "fecha": "2026-12-10T14:32:14.485Z",
       "texto": "N2: el producto se explica con el patrón de la tabla (no con «el enemigo de mi enemigo», que no es fiel); la deducción algebraica queda en B5 del piloto. Recta de N1 exportada con flecha opcional, sin cambiar N1."
+    },
+    {
+      "fecha": "2026-12-11T00:33:54.563Z",
+      "texto": "N7 usa 18 × 24 y comités de 4 y 6 meses (no 24 × 36 ni 6 y 8 del plan) para no adelantar las respuestas del Hacer h06 de Gen; sin mascota: panel, línea de meses y torres de primos bastan."
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T00:33:50.807Z"
+  "actualizado": "2026-12-11T00:33:54.563Z"
 }
