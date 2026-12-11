@@ -204,6 +204,32 @@
         "p5": "corte con el eje x tomado como b (E-L7) → 4/3",
         "p6": "4/0 tomado como 0 (E-L8) → x = 3"
       }
+    },
+    {
+      "id": "pc-fl-h08-memorias",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Cuánto cuestan 300 memorias?",
+      "concepto": "precalculo/modelo-lineal",
+      "subtema": "recta-y-funcion-lineal",
+      "orden": 8,
+      "bases": [
+        "precalculo/funcion-lineal",
+        "precalculo/plantear-ecuacion",
+        "precalculo/ecuacion-lineal"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h08-memorias.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "m1": "C(x) = 3x + 120",
+        "m2": "C(300) = 1020",
+        "m3": "120 = lo que se paga aunque x = 0 (b)",
+        "m4": "3 = cada memoria suma 3 mil (m)",
+        "m5": "3x + 120 = 1500 → 460 memorias"
+      }
     }
   ]
 }
