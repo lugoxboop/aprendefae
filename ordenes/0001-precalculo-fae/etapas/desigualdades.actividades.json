@@ -83,8 +83,12 @@
     {
       "fecha": "2026-12-11T00:37:42.696Z",
       "texto": "Común sin cuento en temas/precalculo/desigualdades/piezas/comun/intervalos.jsx; lee/compara conjuntos con temas/calculo-1/comun/revisar.js (no se copió). Cálculo 1 lo puede importar."
+    },
+    {
+      "fecha": "2026-12-11T00:37:45.219Z",
+      "texto": "PR #916 sale de main con #911 dentro (importa su común). Fusionar #911 primero."
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T00:37:42.696Z"
+  "actualizado": "2026-12-11T00:37:45.219Z"
 }
