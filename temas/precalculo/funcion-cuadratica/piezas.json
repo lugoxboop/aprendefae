@@ -236,6 +236,32 @@
         "m4": "rango (−∞, 9]",
         "m5": "2x² − 8x + 5: mínimo −3"
       }
+    },
+    {
+      "id": "pc-fc-h08-libreta-maximo",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "La libreta del máximo",
+      "concepto": "precalculo/dominio-rango-cuadratica",
+      "subtema": "maximo-y-aplicaciones",
+      "orden": 8,
+      "bases": [
+        "precalculo/intervalos",
+        "precalculo/evaluar-expresion",
+        "precalculo/operaciones-con-signos"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h08-libreta-maximo.jsx",
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "p1": "−x² + 6x: «máximo 3» → 9 (E-C6)",
+        "p2": "(x − 1)² + 2: rango [1, ∞) → empieza en 2 (E-C7)",
+        "p3": "x² + 2x − 3: sin error, mínimo −4",
+        "p4": "−x² + 4x − 1: −(2)² = 4 → máximo 3",
+        "p5": "−3(x + 2)² + 4: rango (−∞, −2] → llega a 4 (E-C7)"
+      }
     }
   ]
 }

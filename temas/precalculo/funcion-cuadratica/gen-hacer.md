@@ -39,7 +39,7 @@
 | [x] | pc-fc-h05-cuantos-cortes | C5 | ¿Cuántos cortes con el eje x? | A-B-C-D con la parábola animada (la única) | fácil |
 | [x] | pc-fc-h06-grafica-cinco-puntos | C6 | Grafica con cinco puntos | Arrastrar vértice, corte y, punto espejo y cortes x | medio |
 | [x] | pc-fc-h07-maximo-rango | C7–C8 | Máximo, mínimo y rango | Escribir el valor y el rango en intervalo | medio |
-| [ ] | pc-fc-h08-libreta-maximo | C6–C8 | La libreta del máximo | Tocar la línea mala (E-C6, E-C7) y corregir | difícil |
+| [x] | pc-fc-h08-libreta-maximo | C6–C8 | La libreta del máximo | Tocar la línea mala (E-C6, E-C7) y corregir | difícil |
 | [ ] | pc-fc-h09-precio-memorias | C9 | ¿A qué precio vender las memorias? | Microdesafíos: ventas, ingreso, precio, ingreso máximo, qué significa | difícil |
 | [ ] | pc-fc-h10-saber-pro | C10 | Problema tipo Saber Pro | Elegir el camino y escribir | difícil |
 | [ ] | pc-fc-h11-repaso-mezclado | T8–T10 | Repaso mezclado | Escribir, tipos mezclados | medio |
