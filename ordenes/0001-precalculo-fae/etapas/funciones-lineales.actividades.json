@@ -109,8 +109,12 @@
     {
       "fecha": "2026-12-11T03:01:59.521Z",
       "texto": "Gen: el par (x, y) se escribe con coma; por eso todos los sistemas tienen solución entera o fraccionaria. También acepta «x = 2, y = 1» y punto y coma."
+    },
+    {
+      "fecha": "2026-12-11T03:02:02.186Z",
+      "texto": "Gen: rama apilada sobre #916 (que lleva #911): fusionar #911 y #916 antes. Arreglo en el Elige del común de T7: tras dos fallos ya no se puede tocar otra opción (se anotaba dos veces)."
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T03:01:59.521Z"
+  "actualizado": "2026-12-11T03:02:02.187Z"
 }
