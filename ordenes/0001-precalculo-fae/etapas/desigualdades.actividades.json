@@ -17,8 +17,8 @@
     {
       "id": "h03",
       "titulo": "¿Se voltea o no?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-3br8ss@c0e4e3f6"
     },
     {
       "id": "h04",
@@ -77,5 +77,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T00:14:03.201Z"
+  "actualizado": "2026-12-11T00:17:06.027Z"
 }
