@@ -11,8 +11,8 @@
     {
       "id": "h02",
       "titulo": "Empareja la parábola",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-q9anab@161faa33"
     },
     {
       "id": "h03",
@@ -84,5 +84,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T04:11:15.116Z"
+  "actualizado": "2026-12-11T04:13:35.848Z"
 }
