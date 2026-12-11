@@ -71,11 +71,11 @@
     {
       "id": "h12",
       "titulo": "Repaso de la materia",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-918u6o@37f44d28"
     }
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T14:34:21.111Z"
+  "actualizado": "2026-12-11T14:36:19.766Z"
 }
