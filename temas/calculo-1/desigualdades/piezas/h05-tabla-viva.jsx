@@ -27,7 +27,7 @@ export const CASOS = [
   { id: "t1", titulo: "Ventaja del candidato A", tex: "(x+1)(x-3) < 0", pasos: [], cortes: [-1, 3], factores: [{ tex: "x+1", f: (x) => x + 1 }, { tex: "x-3", f: (x) => x - 3 }], op: "<",
     pedida: "(-1,3)", rx: [-3, 5], ry: [-5, 6], tipicos: [{ resp: "(-∞,-1)∪(3,∞)", retro: "Esos son los tramos +. Se pide < 0: el tramo −." }, { resp: "[-1,3]", retro: "< 0 estricto: en −1 y 3 vale 0, no entran." }] },
   { id: "t2", titulo: "El cuadrado del error", tex: "x^2 < 9", pasos: ["x^2 - 9 < 0", "(x+3)(x-3) < 0"], cortes: [-3, 3], factores: [{ tex: "x+3", f: (x) => x + 3 }, { tex: "x-3", f: (x) => x - 3 }], op: "<",
-    pedida: "(-3,3)", rx: [-5, 5], ry: [-10, 8], tipicos: [{ resp: "(-∞,3)", retro: "x < 3 incluye −5, y (−5)² = 25 no es menor que 9 (E-D2)." }, { resp: "(-∞,-3)∪(3,∞)", retro: "Esos dan x² > 9. Aquí se pide menor." }] },
+    pedida: "(-3,3)", rx: [-5, 5], ry: [-10, 8], tipicos: [{ resp: "(-∞,3)", retro: "x < 3 incluye −5, y (−5)² = 25 no es menor que 9." }, { resp: "(-∞,-3)∪(3,∞)", retro: "Esos dan x² > 9. Aquí se pide menor." }] },
   { id: "t3", titulo: "Tres encuestadoras", tex: "x(x-2)(x+3) \\ge 0", pasos: [], cortes: [-3, 0, 2], factores: [{ tex: "x+3", f: (x) => x + 3 }, { tex: "x", f: (x) => x }, { tex: "x-2", f: (x) => x - 2 }], op: "≥",
     pedida: "[-3,0]∪[2,∞)", rx: [-4, 3], ry: [-8, 10], tipicos: [{ resp: "(-3,0)∪(2,∞)", retro: "≥ 0 incluye donde vale 0: −3, 0 y 2 van con corchete." }, { resp: "[2,∞)", retro: "Falta un tramo +: entre −3 y 0 también es positivo." }] },
   { id: "t4", titulo: "Votos contra gasto", tex: "x^2 > 5x", pasos: ["x^2 - 5x > 0", "x(x-5) > 0"], cortes: [0, 5], factores: [{ tex: "x", f: (x) => x }, { tex: "x-5", f: (x) => x - 5 }], op: ">",

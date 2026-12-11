@@ -40,6 +40,6 @@
 | [x] | c1-des-h03-libreta | D3 | La libreta del escrutinio | Tocar la línea mala (E-D1) y corregir | medio |
 | [x] | c1-des-h04-dos-topes | D4 | Entre dos topes | Elegir la operación para las tres partes y escribir | medio |
 | [x] | c1-des-h05-tabla-viva | D5 | La tabla de signos viva | Tocar + / − por casilla, la curva confirma, escribir | medio |
-| [ ] | c1-des-h06-incluyo | D6 | ¿Lo incluyo o no? | Clasificar puntos críticos (● / candado) y tocar tramos | medio |
+| [x] | c1-des-h06-incluyo | D6 | ¿Lo incluyo o no? | Clasificar puntos críticos (● / candado) y tocar tramos | medio |
 | [ ] | c1-des-h07-margen | D7–D8 | El margen de error | A-B-C-D con la banda de distancia (la única) | medio |
 | [ ] | c1-des-h08-mezclado | D9 | Mezclado: ¿qué tipo es? | Elegir el tipo en el diagrama y escribir, 6 al azar | difícil |

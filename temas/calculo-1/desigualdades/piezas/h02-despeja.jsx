@@ -37,7 +37,7 @@ export const CUENTAS = [
     tipicos: [{ resp: "(-∞,3/2]", retro: "Para x grandes 8 − 3x queda debajo: cumplen hacia la derecha." }, { resp: "[2/3,∞)", retro: "6 ≤ 4x: se divide 6 entre 4, no 4 entre 6." }] },
   { voltea: true, id: "s5", titulo: "Deuda de la sede", nota: "Una cuenta da −4x − 1; debe ser al menos 7.", des: { izq: "-4x-1", op: "≥", der: "7" }, tex: "-4x - 1 \\ge 7",
     pedida: "(-∞,-2]", min: -6, max: 4, inicio: 0, rango: [-20, 24],
-    tipicos: [{ resp: "[-2,∞)", retro: "Al dividir entre −4 se voltea: x ≤ −2 (E-D1)." }, { resp: "(-∞,2]", retro: "−4x ≥ 8 da x ≤ −2: el 2 conserva el menos." }] },
+    tipicos: [{ resp: "[-2,∞)", retro: "Al dividir entre −4 se voltea: x ≤ −2." }, { resp: "(-∞,2]", retro: "−4x ≥ 8 da x ≤ −2: el 2 conserva el menos." }] },
 ];
 
 const OPT = { "<": "<", "≤": "\\le", ">": ">", "≥": "\\ge" };

@@ -8,7 +8,7 @@
  * Paso 2: escribe la regla en notación de intervalo. Al final, el escrutinio: el conjunto
  * pintado y cada caso con ✓ o ✗ encima.
  * Idea del plan (D1): la respuesta no es un número, es un pedazo de recta; punto lleno ↔
- * corchete, hueco ↔ paréntesis, ∞ siempre abierto (E-D6).
+ * corchete, hueco ↔ paréntesis, ∞ siempre abierto.
  * Distinto de Precálculo h01 (allí se arrastran los extremos): aquí se decide caso por caso
  * y el borde se descubre tocando, antes de escribir.
  * Progresión: un tope a la izquierda → hasta ∞ → dos topes (uno abierto) → hacia −∞.
