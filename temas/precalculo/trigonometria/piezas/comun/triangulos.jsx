@@ -390,7 +390,8 @@ export function Circunferencia({ angulo = 0, onCambio = null, paso = 15, proyecc
 
 /* ─── La libreta del pasante (M2), con tres formas de corregir ─── */
 const CSS_LT = `
-.tr-enun { margin: 0 0 6px; font-size: 18px; color: #1c2a5c; }
+.tr-enun { margin: 0 0 6px; font-size: 18px; color: #1c2a5c; overflow-x: auto; overflow-y: hidden; max-width: 100%; }
+.tr-libreta { min-width: 0; }
 .tr-libreta .katex { color: #1c2a5c; }
 .tr-libreta .h05-linea { font-size: 17px; overflow-x: auto; }
 .tr-tarea { margin: 0 0 2px; font: 600 14px/1.3 Geist, Inter, sans-serif; color: #565C66; }

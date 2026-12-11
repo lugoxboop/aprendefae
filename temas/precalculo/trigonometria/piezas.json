@@ -182,6 +182,31 @@
         "s5": "op 2, hip 4 → θ = 30° (sen⁻¹)",
         "s6": "op 4, 35° → hip ≈ 6,97 m (se despeja dividiendo)"
       }
+    },
+    {
+      "id": "pc-tr-h06-libreta-razones",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "La libreta de las razones",
+      "concepto": "precalculo/resolver-triangulo",
+      "subtema": "trigonometria",
+      "orden": 6,
+      "bases": [
+        "precalculo/despejar-formula",
+        "precalculo/razon"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h06-libreta-razones.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "p1": "E-R3: sen θ = ady/hip → 3/5",
+        "p2": "E-R4: el doble duplica el seno → 3/5",
+        "p3": "E-R5: sen 30° = −0,988 (radianes) → 5 m",
+        "p4": "sin error: tan θ = 3/4",
+        "p5": "despeje al revés: ady = 8/cos 60° → 4 m"
+      }
     }
   ]
 }
