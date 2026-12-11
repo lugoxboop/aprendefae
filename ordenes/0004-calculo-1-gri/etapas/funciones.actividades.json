@@ -45,7 +45,12 @@
       "ref": "claude/project-thread-53iv6i@f345fdbc"
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-11T20:31:56.098Z",
+      "texto": "Hilo: encuesta de campaña al Senado e impuesto por tramos de U6; h01 tras el Aprender U5; sin Gemini en el turno (ilustrados del catálogo); sin migración de FP (choca con #937, al integrar)"
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T20:30:49.360Z"
+  "actualizado": "2026-12-11T20:31:56.099Z"
 }
