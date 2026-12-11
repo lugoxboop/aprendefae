@@ -50,3 +50,14 @@
 | [x] | pc-fl-h13-transporte | L15 | ¿Desde cuántos delegados conviene el otro transporte? | Plantear, resolver y responder en palabras | difícil |
 | [x] | pc-fl-h14-saber-pro | L16 | Problema tipo Saber Pro | Elegir el camino y escribir | difícil |
 | [x] | pc-fl-h15-repaso-mezclado | T7–T9 | Repaso mezclado | Escribir, tipos mezclados | medio |
+
+## Evidencia y pendientes
+
+- Videos y capturas a 320 y 375 px de las 15 piezas (con errores a propósito para mostrar la
+  retro): carpeta del proyecto `precalculo-funciones-lineales/gen-hacer/` (no va al repo). Sin
+  desborde horizontal ni errores de consola en las 30 corridas; camino correcto probado en h02,
+  h06, h08, h10, h11 y h13 (100 %).
+- `indexar --revisar`: solo avisa por los conceptos nuevos del plan (los 16 de «Etiqueta»,
+  pedidos a Erwin en #880) y los de T7–T8 que siguen pendientes.
+- Pendiente de Gen: `funciones-lineales.alinear` cuando estén los Aprender de Noether, y la
+  prueba en frío de las preguntas de h09 (caso del día y sala).
