@@ -29,9 +29,9 @@ import "./numeros-reales.css";
  */
 
 /* ── Utilidades ────────────────────────────────────────────────────── */
-const gcd = (a, b) => (b ? gcd(b, a % b) : a);
-export const mcd = (a, b) => gcd(a, b);
-export const mcm = (a, b) => (a / gcd(a, b)) * b;
+const gcd = (a, b) => (b ? gcd(b, a % b) : a);
+export const mcd = (a, b) => gcd(a, b);
+export const mcm = (a, b) => (a / gcd(a, b)) * b;
 export function primos(n) {
   const f = new Map();
   for (let p = 2; n > 1; p++) while (n % p === 0) { f.set(p, (f.get(p) || 0) + 1); n /= p; }
@@ -56,9 +56,9 @@ function Panel({ lado }) {
   const W = x0 + ANCHO * s + 6, H = y0 + ALTO * s + 6;
   return (
     <svg className="nr-recta nr-panel" viewBox={`0 0 ${W} ${H}`} role="img"
-      aria-label={`Panel de 24 por 18 con cuadros de lado ${lado}: ${sx || sy ? "sobra espacio" : "queda cubierto justo"}`}>
-      <text x={x0 + (ANCHO * s) / 2} y={14} textAnchor="middle" className="nr-panel-rot t-lin">24 cm</text>
-      <text x={8} y={y0 + (ALTO * s) / 2} textAnchor="middle" className="nr-panel-rot t-cte" transform={`rotate(-90 8 ${y0 + (ALTO * s) / 2})`}>18 cm</text>
+      aria-label={`Panel de 24 por 18 con cuadrados de lado ${lado}: ${sx || sy ? "sobra espacio" : "queda cubierto justo"}`}>
+      <text x={x0 + (ANCHO * s) / 2} y={14} textAnchor="middle" className="nr-panel-rot t-cte">24 cm</text>
+      <text x={8} y={y0 + (ALTO * s) / 2} textAnchor="middle" className="nr-panel-rot t-lin" transform={`rotate(-90 8 ${y0 + (ALTO * s) / 2})`}>18 cm</text>
       <rect x={x0} y={y0} width={ANCHO * s} height={ALTO * s} className="nr-panel-fondo" />
       {sx > 0 && <rect x={x0 + nx * lado * s} y={y0} width={sx * s} height={ALTO * s} className="nr-sobra" />}
       {sy > 0 && <rect x={x0} y={y0 + ny * lado * s} width={ANCHO * s} height={sy * s} className="nr-sobra" />}
@@ -72,7 +72,7 @@ function Panel({ lado }) {
   );
 }
 
-const cabe = (n, l) => (n % l === 0 ? <><strong>{n} ÷ {l} = {n / l}</strong> justo</> : <><strong>{n} ÷ {l} = {Math.floor(n / l)}</strong> y sobran {n % l} cm</>);
+const cabe = (n, l) => (n % l === 0 ? <><strong>{n} ÷ {l} = {n / l}</strong> justo</> : <><strong>{n} ÷ {l} = {Math.floor(n / l)}</strong> y sobran {n % l} cm</>);
 
 function P1Panel({ listo }) {
   const q = Q("n7-q1");
@@ -80,7 +80,7 @@ function P1Panel({ listo }) {
   const [lado, setLado] = useState(1);
   const [probados, setProbados] = useState(() => new Set([1]));
   const sirve = (l) => ANCHO % l === 0 && ALTO % l === 0;
-  const sirven = [...probados].filter(sirve).sort((a, b) => a - b);
+  const sirven = [...probados].filter(sirve).sort((a, b) => a - b);
   const hecho = probados.has(6) && [...probados].some((l) => !sirve(l));
   useEffect(() => { if (hecho) listo(); }, [hecho]); // eslint-disable-line react-hooks/exhaustive-deps
   const cambiar = (l) => { setLado(l); setProbados((p) => new Set(p).add(l)); };
@@ -94,14 +94,14 @@ function P1Panel({ listo }) {
           <p className="nr-cuenta">A lo ancho: {cabe(ANCHO, lado)}</p>
           <p className="nr-cuenta">A lo alto: {cabe(ALTO, lado)}</p>
         </div>
-        <Stepper etiqueta="Lado del cuadro" nombre="el lado del cuadro" valor={lado} min={1} max={9} onCambio={cambiar} formato={(v) => `${v} cm`} />
+        <Stepper etiqueta="Lado del cuadrado" nombre="el lado del cuadrado" valor={lado} min={1} max={9} onCambio={cambiar} formato={(v) => `${v} cm`} />
         <p className="pc-texto-2 pc-dato">Sirven: <strong className="t-fac">{sirven.join(", ")}</strong></p>
       </AlaVista>}
       {hecho && (
         <AlaVista>
           <div className="pc-pizarra nr-escena">
-            <Lista titulo="Divisores de 24:" rol="lin" nums={[1, 2, 3, 4, 6, 8, 12, 24]} comunes={[1, 2, 3, 6]} />
-            <Lista titulo="Divisores de 18:" rol="cte" nums={[1, 2, 3, 6, 9, 18]} comunes={[1, 2, 3, 6]} />
+            <Lista titulo="Divisores de 18:" rol="lin" nums={[1, 2, 3, 6, 9, 18]} comunes={[1, 2, 3, 6]} />
+            <Lista titulo="Divisores de 24:" rol="cte" nums={[1, 2, 3, 4, 6, 8, 12, 24]} comunes={[1, 2, 3, 6]} />
           </div>
           <Banda tipo="bien">Sirven 1, 2, 3 y 6: los divisores comunes de 18 y 24. El mayor, 6, es el máximo común divisor: M. C. D.(18, 24) = 6.</Banda>
         </AlaVista>
@@ -113,13 +113,13 @@ function P1Panel({ listo }) {
 /* ── P2 · Los comités: la primera vez que coinciden (m. c. m.) ─────── */
 const CA = 4, CB = 6, MESES = 24;
 function Linea({ mes }) {
-  const x = (m) => 22 + m * 11.2, yA = 34, yB = 92;
+  const x = (m) => 22 + m * 11.2, yA = 44, yB = 102;
   const meses = Array.from({ length: MESES + 1 }, (_, m) => m);
   return (
-    <svg className="nr-recta nr-linea" viewBox="0 0 300 128" role="img"
+    <svg className="nr-recta nr-linea" viewBox="0 0 300 142" role="img"
       aria-label={`Meses 0 a ${mes}. Comité A en ${meses.filter((m) => m && m <= mes && m % CA === 0).join(", ") || "ninguno"}; comité B en ${meses.filter((m) => m && m <= mes && m % CB === 0).join(", ") || "ninguno"}`}>
-      <text x="2" y="12" className="nr-panel-rot t-lin">Comité A · cada 4</text>
-      <text x="2" y="124" className="nr-panel-rot t-cte">Comité B · cada 6</text>
+      <text x="2" y="13" className="nr-panel-rot t-lin">Comité A · cada 4</text>
+      <text x="2" y="140" className="nr-panel-rot t-cte">Comité B · cada 6</text>
       {meses.filter((m) => m && m % CA === 0 && m % CB === 0).map((m) => (
         <line key={"c" + m} x1={x(m)} x2={x(m)} y1={yA - 12} y2={yB + 12} className="nr-coincide" data-ver={m <= mes ? "1" : "0"} />
       ))}
@@ -264,8 +264,8 @@ export function Torres({ a, b, modo = null }) {
         })}
       </svg>
       <figcaption className="nr-cuenta" aria-live="polite">
-        {modo === "mcd" && <>Lo que tienen los dos: {resultado.map(([p, e]) => `${p}${e > 1 ? sup(e) : ""}`).join(" · ")} = <strong className="t-fac">{mcd(a, b)}</strong></>}
-        {modo === "mcm" && <>Lo justo para contener a los dos: {resultado.map(([p, e]) => `${p}${e > 1 ? sup(e) : ""}`).join(" · ")} = <strong>{mcm(a, b)}</strong></>}
+        {modo === "mcd" && <>Lo que tienen los dos: {resultado.map(([p, e]) => `${p}${e > 1 ? sup(e) : ""}`).join(" · ")} = <strong className="t-fac">{mcd(a, b)}</strong></>}
+        {modo === "mcm" && <>Lo justo para contener a los dos: {resultado.map(([p, e]) => `${p}${e > 1 ? sup(e) : ""}`).join(" · ")} = <strong>{mcm(a, b)}</strong></>}
         {!modo && "Cada columna, un primo; cada ladrillo, una vez que aparece."}
       </figcaption>
     </figure>
@@ -287,7 +287,7 @@ const PASOS_18_24 = [
     porque: "M. C. D.: los primos comunes, cada uno con su menor exponente. Del 2, 18 tiene uno y 24 tres: va uno. Del 3: va uno.",
     pregunta: Q("n7-q5") },
   { modo: "mcm", lectura: "m. c. m. de 18 y 24 igual a 2 al cubo por 3 al cuadrado igual a 72",
-    partes: [t("m", "\\text{m. c. m.}"), op("e5", "="), t("m2", "2^{3}", { rol: "cte" }), op("x4", "·"), t("m3", "3^{2}", { rol: "lin" }), op("e6", "="), t("mv", "72")],
+    partes: [t("m", "\\text{m. c. m.}"), op("e5", "="), t("m2", "2^{3}", { rol: "cte" }), op("x4", "·"), t("m3", "3^{2}", { rol: "lin" }), br("r2"), op("e6", "="), t("mv", "72")],
     porque: "m. c. m.: todos los primos que aparecen, cada uno con su mayor exponente. 2³ · 3² = 8 · 9 = 72: ahí caben enteros el 18 y el 24." },
 ];
 
@@ -319,7 +319,7 @@ const PASOS_20_30 = [
     ], "Bien: 2 y 5 son comunes, cada uno con exponente 1. M. C. D. = 10.") },
     porque: "Comunes: el 2 y el 5. Del 2, el menor exponente es 1 (30 tiene uno solo). El 3 no va: 20 no lo tiene." },
   { modo: "mcm", lectura: "m. c. m. de 20 y 30 igual a 2 al cuadrado por 3 por 5 igual a 60",
-    partes: [t("m", "\\text{m. c. m.}"), op("e5", "="), t("m2", "2^{2}", { rol: "lin" }), op("x5", "·"), t("m3", "3", { rol: "cte" }), op("x6", "·"), t("m5", "5"), op("e6", "="), t("mv", "60")],
+    partes: [t("m", "\\text{m. c. m.}"), op("e5", "="), t("m2", "2^{2}", { rol: "lin" }), op("x5", "·"), t("m3", "3", { rol: "cte" }), op("x6", "·"), t("m5", "5"), br("r2"), op("e6", "="), t("mv", "60")],
     porque: "m. c. m.: todos los primos, con el mayor exponente: 2² · 3 · 5 = 60. Ahora sí entra el 3." },
 ];
 
@@ -365,9 +365,9 @@ function P6Solo({ listo }) {
         <AlaVista>
           <div className="pc-pizarra nr-escena"><Torres a={28} b={42} modo="mcm" /></div>
           <Ficha titulo="M. C. D. y m. c. m."
-            definicion={<>M. C. D.(a, b): el mayor divisor común de a y de b. m. c. m.(a, b): el menor múltiplo positivo común de a y de b. Con factores primos, el M. C. D. toma los primos comunes con su menor exponente; el m. c. m., todos con su mayor exponente.</>}
+            definicion={<>M. C. D.(a, b): el mayor divisor común de a y de b.<br />m. c. m.(a, b): el menor múltiplo positivo común de a y de b.<br />Con factores primos, el M. C. D. toma los primos comunes con su menor exponente; el m. c. m., todos con su mayor exponente.</>}
             ejemplos={[
-              { tex: "\\text{M. C. D.}(18, 24) = \\htmlClass{t-fac}{6}", nota: "Cuadros de 6 cm cubren justo el panel de 18 × 24." },
+              { tex: "\\text{M. C. D.}(18, 24) = \\htmlClass{t-fac}{6}", nota: "Cuadrados de 6 cm cubren justo el panel de 18 × 24." },
               { tex: "\\text{m. c. m.}(4, 6) = 12", nota: "Los comités vuelven a coincidir a los 12 meses." },
               { tex: "\\text{M. C. D.}(7, 10) = \\htmlClass{t-fac}{1}", nota: "Sin primos comunes, solo el 1 divide a los dos." },
             ]}
