@@ -17,8 +17,8 @@
     {
       "id": "h03",
       "titulo": "Opuesto, adyacente, hipotenusa",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-918u6o@d535ae06"
     },
     {
       "id": "h04",
@@ -77,5 +77,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T14:16:25.260Z"
+  "actualizado": "2026-12-11T14:18:33.297Z"
 }
