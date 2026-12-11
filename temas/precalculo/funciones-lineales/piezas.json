@@ -176,6 +176,34 @@
         "r4": "(10, 40) y (25, 70) → y = 2x + 20 (costo fijo)",
         "r5": "(−3, 2) y (1, 2) → y = 2"
       }
+    },
+    {
+      "id": "pc-fl-h07-libreta-rectas",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "La libreta de las rectas",
+      "concepto": "precalculo/ecuacion-recta",
+      "subtema": "recta-y-funcion-lineal",
+      "orden": 7,
+      "bases": [
+        "precalculo/evaluar-funcion",
+        "precalculo/pendiente",
+        "precalculo/funcion-lineal",
+        "precalculo/rectas-horizontal-vertical"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h07-libreta-rectas.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "p1": "f(−2) sin paréntesis (E-L2) → 10",
+        "p2": "avance sobre subida (E-L5) → 3",
+        "p3": "restar en distinto orden (E-L6) → −1",
+        "p4": "y = 2x − 6, sin error",
+        "p5": "corte con el eje x tomado como b (E-L7) → 4/3",
+        "p6": "4/0 tomado como 0 (E-L8) → x = 3"
+      }
     }
   ]
 }
