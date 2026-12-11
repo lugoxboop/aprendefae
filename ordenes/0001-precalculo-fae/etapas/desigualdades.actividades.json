@@ -23,8 +23,8 @@
     {
       "id": "h04",
       "titulo": "Despeja la desigualdad",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-3br8ss@d624eb0f"
     },
     {
       "id": "h05",
@@ -77,5 +77,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T00:17:06.027Z"
+  "actualizado": "2026-12-11T00:18:39.914Z"
 }
