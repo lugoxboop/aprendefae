@@ -55,8 +55,12 @@
     {
       "fecha": "2026-12-11T16:39:04.291Z",
       "texto": "Hilo del plan §1: elecciones de Concejo inventadas; el estudiante es analista del observatorio electoral (Teo datos, conejo pasante, gato prueba). Cifras de ejemplo."
+    },
+    {
+      "fecha": "2026-12-11T16:39:06.595Z",
+      "texto": "Sin imágenes nuevas: el turno no tiene el generador de Gemini; se usan ilustrados del catálogo revisados (urna, marcador, megáfono, candado, cinta métrica)."
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T16:39:04.291Z"
+  "actualizado": "2026-12-11T16:39:06.595Z"
 }
