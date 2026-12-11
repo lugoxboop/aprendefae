@@ -91,6 +91,31 @@
       "sala": false
     },
     {
+      "id": "c1-des-h02-despeja",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h02-despeja.jsx",
+      "nombre": "Despeja el tope",
+      "concepto": "calculo-1/desigualdad-lineal",
+      "subtema": "lineales",
+      "orden": 5,
+      "bases": [
+        "fundamentos/ecuacion",
+        "calculo-1/intervalos"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "s1": "3x + 12 ≤ 30 → (−∞, 6]",
+        "s2": "5x − 4 > 2x + 11 → (5, ∞)",
+        "s3": "−2x + 10 > 4 → (−∞, 3) (E-D1)",
+        "s4": "8 − 3x ≤ 2 + x → [3/2, ∞)",
+        "s5": "−4x − 1 ≥ 7 → (−∞, −2] (E-D1)"
+      }
+    },
+    {
       "id": "c1-des-a04-doble",
       "tipo": "aprender",
       "formato": "componente",

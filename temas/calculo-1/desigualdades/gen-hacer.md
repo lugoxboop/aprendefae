@@ -36,7 +36,7 @@
 | | Id | Idea | Nombre | Mecánica | Dific. |
 |---|---|---|---|---|---|
 | [x] | c1-des-h01-umbral | D1 | El umbral en la recta | Arrastrar extremos (● ○ ∞), escribir el intervalo y ver el escrutinio | fácil |
-| [ ] | c1-des-h02-despeja | D2–D3 | Despeja el tope | Escribir el conjunto; el gato prueba un número | fácil |
+| [x] | c1-des-h02-despeja | D2–D3 | Despeja el tope | Escribir el conjunto; el gato prueba un número | fácil |
 | [ ] | c1-des-h03-libreta | D3 | La libreta del escrutinio | Tocar la línea mala (E-D1) y corregir | medio |
 | [ ] | c1-des-h04-dos-topes | D4 | Entre dos topes | Elegir la operación para las tres partes y escribir | medio |
 | [ ] | c1-des-h05-tabla-viva | D5 | La tabla de signos viva | Tocar + / − por casilla, la curva confirma, escribir | medio |
