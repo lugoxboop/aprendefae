@@ -125,6 +125,31 @@
         "v5": "x = y² − 2: no (x = 2 da 2 y −2)",
         "v6": "y = 2: sí, pendiente 0"
       }
+    },
+    {
+      "id": "pc-fl-h05-pendiente",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Calcula la pendiente",
+      "concepto": "precalculo/pendiente",
+      "subtema": "recta-y-funcion-lineal",
+      "orden": 5,
+      "bases": [
+        "precalculo/racionales",
+        "precalculo/operaciones-con-signos"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h05-pendiente.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "s1": "y = 2x − 1 con puntos que se mueven → m = 2",
+        "s2": "(2, 5) y (6, 1) → m = −1 (E-L6)",
+        "s3": "recta con m = 2/3, puntos cada 3 → 2/3 (E-L5)",
+        "s4": "recta con m = −1/2 → −1/2",
+        "s5": "y = 3 → m = 0"
+      }
     }
   ]
 }
