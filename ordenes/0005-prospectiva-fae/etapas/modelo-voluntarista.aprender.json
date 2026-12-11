@@ -1,0 +1,45 @@
+{
+  "estado": "en-curso",
+  "dueno": "noether",
+  "piezas": [
+    {
+      "id": "MV1",
+      "titulo": "Qué es el modelo",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "MV2",
+      "titulo": "Los siete pasos",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "MV3",
+      "titulo": "El embudo",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "MV4",
+      "titulo": "Antes y después",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "MV5",
+      "titulo": "Herramientas por paso",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "MV6",
+      "titulo": "Escenario apuesta",
+      "hecha": false,
+      "ref": null
+    }
+  ],
+  "decisiones": [],
+  "bloqueo": null,
+  "actualizado": "2026-12-11T12:16:18.119Z"
+}
