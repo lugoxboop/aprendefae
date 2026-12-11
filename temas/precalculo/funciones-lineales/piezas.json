@@ -1,0 +1,457 @@
+{
+  "materia": "precalculo",
+  "tema": "funciones-lineales",
+  "estado": "preparacion",
+  "subtemas": [
+    {
+      "id": "funciones",
+      "nombre": "Funciones"
+    },
+    {
+      "id": "recta-y-funcion-lineal",
+      "nombre": "Recta y función lineal"
+    },
+    {
+      "id": "sistemas-y-rectas",
+      "nombre": "Sistemas 2 × 2, paralelismo y ortogonalidad"
+    },
+    {
+      "id": "elegir",
+      "nombre": "Elegir el camino"
+    },
+    {
+      "id": "repaso",
+      "nombre": "Repaso mezclado"
+    }
+  ],
+  "piezas": [
+    {
+      "id": "pc-fl-h01-funcion-o-no",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Función o no?",
+      "concepto": "precalculo/funcion",
+      "subtema": "funciones",
+      "orden": 1,
+      "bases": [
+        "precalculo/conjuntos-numericos"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h01-funcion-o-no.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "t1": "ejemplares → costo: sí es función",
+        "t2": "día → temperatura, salida 18 repetida: sí (E-L1)",
+        "t3": "edad → estatura, 24 con dos estaturas: no, tocar la fila",
+        "t4": "vuelo → hora, dos vuelos a las 6:00: sí (E-L1)",
+        "t5": "y² = x, x = 4 da 2 y −2: no, tocar la fila"
+      }
+    },
+    {
+      "id": "pc-fl-h02-evalua",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Evalúa la función",
+      "concepto": "precalculo/evaluar-funcion",
+      "subtema": "funciones",
+      "orden": 2,
+      "bases": [
+        "precalculo/funcion",
+        "precalculo/evaluar-expresion"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h02-evalua.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "e1": "C(q) = 12 + 2q, C(5) = 22",
+        "e2": "f(x) = x² − 3x, f(−2) = 10 (E-L2)",
+        "e3": "g(x) = 4x + 3, g(1/2) = 5",
+        "e4": "D(p) = p/4000 − 2, D(200 000) = 48",
+        "e5": "f(x) = 2x + 5, f(a + 1) = 2a + 7 (E-L3)"
+      }
+    },
+    {
+      "id": "pc-fl-h03-que-entradas",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Qué entradas se pueden echar?",
+      "concepto": "precalculo/dominio-rango",
+      "subtema": "funciones",
+      "orden": 3,
+      "bases": [
+        "precalculo/funcion",
+        "precalculo/intervalos",
+        "precalculo/irracionales"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h03-que-entradas.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "d1": "f(x) = 3x + 1 → (−∞, ∞)",
+        "d2": "g(x) = 1/(x − 2) → (−∞, 2) ∪ (2, ∞) (E-L4)",
+        "d3": "h(x) = √(x − 3) → [3, ∞)",
+        "d4": "T(t) = 18 + 0,5t con 0 ≤ t ≤ 12 → [0, 12]",
+        "d5": "k(x) = √(6 − 2x) → (−∞, 3]"
+      }
+    },
+    {
+      "id": "pc-fl-h04-recta-vertical",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "La prueba de la recta vertical",
+      "concepto": "precalculo/grafica-funcion",
+      "subtema": "funciones",
+      "orden": 4,
+      "bases": [
+        "precalculo/funcion",
+        "precalculo/rectas-horizontal-vertical"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h04-recta-vertical.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "v1": "y = 2x − 1: sí",
+        "v2": "y = x² − 2: sí",
+        "v3": "x² + y² = 9: no (x = 0 da 3 y −3)",
+        "v4": "x = 3: no, infinitas salidas y sin pendiente (E-L8)",
+        "v5": "x = y² − 2: no (x = 2 da 2 y −2)",
+        "v6": "y = 2: sí, pendiente 0"
+      }
+    },
+    {
+      "id": "pc-fl-h05-pendiente",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Calcula la pendiente",
+      "concepto": "precalculo/pendiente",
+      "subtema": "recta-y-funcion-lineal",
+      "orden": 5,
+      "bases": [
+        "precalculo/racionales",
+        "precalculo/operaciones-con-signos"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h05-pendiente.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "s1": "y = 2x − 1 con puntos que se mueven → m = 2",
+        "s2": "(2, 5) y (6, 1) → m = −1 (E-L6)",
+        "s3": "recta con m = 2/3, puntos cada 3 → 2/3 (E-L5)",
+        "s4": "recta con m = −1/2 → −1/2",
+        "s5": "y = 3 → m = 0"
+      }
+    },
+    {
+      "id": "pc-fl-h06-dos-puntos",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "De dos puntos a y = mx + b",
+      "concepto": "precalculo/ecuacion-recta",
+      "subtema": "recta-y-funcion-lineal",
+      "orden": 6,
+      "bases": [
+        "precalculo/pendiente",
+        "precalculo/ecuacion-lineal",
+        "precalculo/despejar-formula"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h06-dos-puntos.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "r1": "(0, 3) y (2, 7) → y = 2x + 3",
+        "r2": "(1, 5) y (3, 1) → y = −2x + 7",
+        "r3": "(−2, 1) y (4, 4) → y = x/2 + 2",
+        "r4": "(10, 40) y (25, 70) → y = 2x + 20 (costo fijo)",
+        "r5": "(−3, 2) y (1, 2) → y = 2"
+      }
+    },
+    {
+      "id": "pc-fl-h07-libreta-rectas",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "La libreta de las rectas",
+      "concepto": "precalculo/ecuacion-recta",
+      "subtema": "recta-y-funcion-lineal",
+      "orden": 7,
+      "bases": [
+        "precalculo/evaluar-funcion",
+        "precalculo/pendiente",
+        "precalculo/funcion-lineal",
+        "precalculo/rectas-horizontal-vertical"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h07-libreta-rectas.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "p1": "f(−2) sin paréntesis (E-L2) → 10",
+        "p2": "avance sobre subida (E-L5) → 3",
+        "p3": "restar en distinto orden (E-L6) → −1",
+        "p4": "y = 2x − 6, sin error",
+        "p5": "corte con el eje x tomado como b (E-L7) → 4/3",
+        "p6": "4/0 tomado como 0 (E-L8) → x = 3"
+      }
+    },
+    {
+      "id": "pc-fl-h08-memorias",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Cuánto cuestan 300 memorias?",
+      "concepto": "precalculo/modelo-lineal",
+      "subtema": "recta-y-funcion-lineal",
+      "orden": 8,
+      "bases": [
+        "precalculo/funcion-lineal",
+        "precalculo/plantear-ecuacion",
+        "precalculo/ecuacion-lineal"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h08-memorias.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "m1": "C(x) = 3x + 120",
+        "m2": "C(300) = 1020",
+        "m3": "120 = lo que se paga aunque x = 0 (b)",
+        "m4": "3 = cada memoria suma 3 mil (m)",
+        "m5": "3x + 120 = 1500 → 460 memorias"
+      }
+    },
+    {
+      "id": "pc-fl-h09-paralelas",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Paralelas, perpendiculares o ninguna?",
+      "concepto": "precalculo/paralelas-perpendiculares",
+      "subtema": "sistemas-y-rectas",
+      "orden": 9,
+      "bases": [
+        "precalculo/pendiente",
+        "precalculo/rectas-horizontal-vertical",
+        "precalculo/operaciones-con-signos"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "archivo": "piezas/h09-paralelas.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "a1": "y = 2x + 1 y y = 2x − 3 → paralelas",
+        "a2": "y = 2x y y = −x/2 + 1 → perpendiculares",
+        "a3": "y = 2x + 1 y y = −2x + 1 → ninguna (E-L9)",
+        "a4": "2x + y = 4 y y = −2x + 7 → paralelas",
+        "a5": "x = 3 y y = −1 → perpendiculares",
+        "a6": "y = 2x/3 y y = 3x/2 − 2 → ninguna"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres coordinador de logística de la cumbre. En el plano de la sede, un pasillo sigue y = 2x + 1 y otro y = 2x − 3. ¿Cómo son?",
+          "opciones": [
+            "Paralelas",
+            "Perpendiculares",
+            "Ninguna de las dos"
+          ],
+          "correcta": 0,
+          "retro": "Misma pendiente, 2: paralelas, aunque b cambie."
+        },
+        {
+          "consigna": "Eres coordinador de logística de la cumbre. Una cinta sigue y = 2x + 1 y un muro y = −2x + 1. ¿Cómo son?",
+          "opciones": [
+            "Ninguna de las dos",
+            "Perpendiculares",
+            "Paralelas"
+          ],
+          "correcta": 0,
+          "retro": "2 · (−2) = −4, no −1: se cruzan sin ángulo recto."
+        },
+        {
+          "consigna": "Eres coordinador de logística de la cumbre. Un pasillo sigue y = 2x y una rampa y = −½x + 1. ¿Cómo son?",
+          "opciones": [
+            "Perpendiculares",
+            "Paralelas",
+            "Ninguna de las dos"
+          ],
+          "correcta": 0,
+          "retro": "2 · (−½) = −1: perpendiculares."
+        }
+      ]
+    },
+    {
+      "id": "pc-fl-h10-perpendicular",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "La perpendicular por el punto",
+      "concepto": "precalculo/recta-por-punto",
+      "subtema": "sistemas-y-rectas",
+      "orden": 10,
+      "bases": [
+        "precalculo/ecuacion-recta",
+        "precalculo/paralelas-perpendiculares"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h10-perpendicular.jsx",
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "q1": "paralela a y = 3x − 2 por (1, 4) → y = 3x + 1",
+        "q2": "perpendicular a y = 2x + 1 por (4, 1) → y = −x/2 + 3 (E-L9)",
+        "q3": "perpendicular a 3x − 2y = 6 por (3, −1) → y = −2x/3 + 1",
+        "q4": "perpendicular a y = 4 por (2, −3) → x = 2"
+      }
+    },
+    {
+      "id": "pc-fl-h11-resuelve",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Resuelve el sistema",
+      "concepto": "precalculo/sistema-2x2",
+      "subtema": "sistemas-y-rectas",
+      "orden": 11,
+      "bases": [
+        "precalculo/funcion-lineal",
+        "precalculo/ecuacion-lineal",
+        "precalculo/casos-especiales-ecuacion"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h11-resuelve.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "s1": "x + y = 3, x − y = 1 → (2, 1); (3, 0) cumple solo una",
+        "s2": "sustitución: y = 2x − 1, 3x + y = 9 → (2, 3)",
+        "s3": "eliminación: 2x + 3y = 12, 2x − y = 4 → (3, 2)",
+        "s4": "igualación: y = x + 4, y = −2x + 1 → (−1, 3)",
+        "s5": "eliminación multiplicando: 3x + 2y = 7, x − 4y = −7 → (1, 2)",
+        "s6": "x + y = 3, 2x + 2y = 8 → ninguna solución"
+      }
+    },
+    {
+      "id": "pc-fl-h12-libreta-sistemas",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "La libreta de los sistemas",
+      "concepto": "precalculo/sistema-eliminacion",
+      "subtema": "sistemas-y-rectas",
+      "orden": 12,
+      "bases": [
+        "precalculo/sistema-2x2",
+        "precalculo/sistema-sustitucion"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h12-libreta-sistemas.jsx",
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "p1": "sustituir en la misma ecuación (E-L10) → (1, 2)",
+        "p2": "multiplicar un solo término (E-L11) → (2, 1)",
+        "p3": "responder solo x (E-L12) → (4, 3)",
+        "p4": "sustitución bien hecha, sin error",
+        "p5": "sumar en vez de restar → (2, 3)",
+        "p6": "0 = −5 leído como error de cuentas → 0 soluciones"
+      }
+    },
+    {
+      "id": "pc-fl-h13-transporte",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Desde cuántos delegados conviene el otro transporte?",
+      "concepto": "precalculo/plantear-sistema",
+      "subtema": "sistemas-y-rectas",
+      "orden": 13,
+      "bases": [
+        "precalculo/modelo-lineal",
+        "precalculo/sistema-sustitucion",
+        "precalculo/plantear-ecuacion"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h13-transporte.jsx",
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "t1": "T(x) = 15x + 200",
+        "t2": "F(x) = 25x + 80",
+        "t3": "15x + 200 = 25x + 80 → x = 12",
+        "t4": "cruce (12, 380)",
+        "t5": "con más de 12 delegados conviene el tranvía"
+      }
+    },
+    {
+      "id": "pc-fl-h14-saber-pro",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Problema tipo Saber Pro",
+      "concepto": "precalculo/elegir-funciones-lineales",
+      "subtema": "elegir",
+      "orden": 14,
+      "bases": [
+        "precalculo/evaluar-funcion",
+        "precalculo/ecuacion-recta",
+        "precalculo/sistema-sustitucion",
+        "precalculo/sistema-eliminacion",
+        "precalculo/recta-por-punto"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h14-saber-pro.jsx",
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "k1": "igualación: y = 3x + 50, y = 5x + 10 → (20, 110)",
+        "k3": "punto-pendiente: m = 4 y (3, 20) → y = 4x + 8",
+        "k2": "eliminación: 2x + 3y = 12, 4x − 3y = 6 → (3, 2)",
+        "k4": "evaluar: S(6) = 500 − 40 · 6 = 260",
+        "k5": "perpendicular a y = −3x + 1 por (3, 2) → y = x/3 + 1"
+      }
+    },
+    {
+      "id": "pc-fl-h15-repaso-mezclado",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Repaso mezclado T7–T9",
+      "concepto": "precalculo/elegir-funciones-lineales",
+      "subtema": "repaso",
+      "orden": 15,
+      "bases": [
+        "precalculo/porcentaje",
+        "precalculo/proporcion",
+        "precalculo/desigualdad-lineal",
+        "precalculo/pendiente",
+        "precalculo/sistema-2x2",
+        "precalculo/dominio-rango",
+        "precalculo/ecuacion-recta"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h15-repaso-mezclado.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "r1": "pendiente entre (1, 3) y (4, 9) → 2",
+        "r2": "400 con aumento de 15 % → 460",
+        "r3": "30 + 12d ≤ 150 → (−∞, 10]",
+        "r4": "x + y = 10, x − y = 4 → (7, 3)",
+        "r5": "3 gastan 450, 8 gastan → 1200",
+        "r6": "dominio de √(x + 4) → [−4, ∞)",
+        "r7": "m = 3, b = −2 → y = 3x − 2"
+      }
+    }
+  ]
+}
