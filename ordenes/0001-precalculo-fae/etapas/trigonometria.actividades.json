@@ -47,8 +47,8 @@
     {
       "id": "h08",
       "titulo": "La noria y los signos",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-918u6o@0a5e24eb"
     },
     {
       "id": "h09",
@@ -77,5 +77,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T14:27:12.139Z"
+  "actualizado": "2026-12-11T14:29:12.270Z"
 }
