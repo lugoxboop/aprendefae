@@ -2,7 +2,12 @@
   "estado": "hecha",
   "dueno": "noether",
   "piezas": [],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-11T16:15:36.340Z",
+      "texto": "Plan T7 en PR #933. Grados de poder = plano de actores de Godet; fases 4 y 6 de MACTOR en un solo simulador; actores de Altomira inventados."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T16:15:33.042Z"
+  "actualizado": "2026-12-11T16:15:36.340Z"
 }
