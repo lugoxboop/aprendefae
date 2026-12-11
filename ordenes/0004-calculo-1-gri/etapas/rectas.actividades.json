@@ -29,11 +29,11 @@
     {
       "id": "h05",
       "titulo": "Lee la recta",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-eqec33@5c3cd7c9"
     }
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-11T18:19:01.777Z"
+  "actualizado": "2026-12-11T18:20:59.380Z"
 }
