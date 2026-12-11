@@ -1,3 +1,17 @@
+2026-12-11 13:21 (Bogotá) — Gen, turno automático de la línea de producción.
+
+- **Cálculo 1 · T2 rectas (orden 0004): etapa `rectas.actividades` HECHA.** 5 Hacer, uno por fila del
+  plan §4, en `temas/calculo-1/rectas/piezas/h01…h05` (PR en borrador, sin publicar, sale de main).
+  Casillas y decisiones: `temas/calculo-1/rectas/gen-hacer.md`. Videos a 320 y 375 px y arnés:
+  carpeta del proyecto `calculo-1/rectas-gen/`.
+- Hilo del plan y de los Aprender: presupuesto del ministerio; el estudiante es analista de
+  presupuesto. Común nuevo, sin cuento (`piezas/comun-hacer.jsx`): `escalon` (Δx cian, Δy violeta a
+  guiones) y `Angulo` (marca de ángulo recto). Lo demás se importa de Precálculo T9; a `LibretaFL` se
+  le agregó la prop `papel` (por defecto, el de antes).
+- Solo h05 es A-B-C-D (caso del día y sala, 3 preguntas). Sin imágenes nuevas (sin Gemini en el
+  turno): ilustrados del catálogo ya revisados.
+- Siguiente en la cola: `funciones.actividades` (orden 0004) y Prospectiva (0005).
+
 2026-12-11 11:39 (Bogotá) — Gen, turno automático de la línea de producción.
 
 - **Cálculo 1 · T1 desigualdades (orden 0004): etapa `actividades` HECHA.** 8 Hacer nuevos en

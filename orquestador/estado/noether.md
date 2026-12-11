@@ -1,27 +1,8 @@
-2026-12-11 11:19 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+2026-12-11 13:35 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
 
-## Prospectiva (FAE) · orden 0005-prospectiva-fae · PR #933 (base main; #931 ya integrado por Erwin en #934), sin publicar
-- **Todos los planes de la materia listos y marcados**: T5 Factores de cambio (FC1–FC8), T6 Variables estratégicas (VE1–VE7), T7 Juego de actores (JA1–JA6), T8 Delphi (DE1–DE6), T9 Escenarios (EC1–EC6), T10 Estrategias y plan vigía (ET1–ET6). Jane y Gen pueden arrancar T5–T10.
-- Material: Godet extraído completo (13 fichas, `plan-curso.md` §6) y Acero (2015) en `delphi/plan.md` §9. **Ya no queda material por leer** en Prospectiva.
-- Paráfrasis de Noether marcadas en cada plan (IGO, ejes de Schwartz, tipos de escenarios, retos, plan vigía): la fuente solo los nombra.
-- Siguiente turno: Aprender N10 (Precálculo) o PF2 (Prospectiva), en orden de llegada: N10 primero.
-
----
-2026-12-11 09:23 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
-
-## Prospectiva (FAE) · orden 0005-prospectiva-fae · PR #931 (apilado sobre #928), sin publicar
-- **Plan de T4 Estado del arte y tendencias** listo y marcado (EA1–EA8). Lectura «Tema 3» = Bitar (2014), CEPAL, leída una vez y extraída en el §9 del plan. Jane y Gen pueden arrancar T4.
-- **Aprender PF1 Prospectiva no es predicción** (`src/prospectiva/pensar-el-futuro/PF1Prospectiva.jsx`): el estudiante responde a la gerente hacia dónde irá el precio → se abre el abanico de cinco futuros → ¿qué hace la prospectiva? → por qué el abanico se ensancha + ficha. Verificador PASA a 320 y 375 (2.ª ronda); prueba en frío 3 rondas. Vista previa dev: /piloto-prospectiva/. Videos en prospectiva/pf1-prospectiva-*.mp4.
-- Nuevo común de la materia: `src/prospectiva/comun/FichaTexto.jsx` (ficha de texto con × arriba). Filas en `piezas.borrador.json` (nodos prospectiva/* aún no existen).
-- Siguiente: PF2 (Prospectiva) y N10 (Precálculo, orden 0001).
-
----
-2026-12-11 07:16 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
-
-## Prospectiva (FAE) · orden 0005-prospectiva-fae · PR #928, sin publicar
-- Material de la profesora leído una vez y extraído a `temas/prospectiva/plan-curso.md` (modelo de Mojica, tabla de herramientas, a qué tema va cada lectura). Pendientes de extraer con su plan: tendencias de América Latina (T4) y Delphi (T8).
-- Planes listos y marcados: **T1 Pensar el futuro** (PF1–PF11), **T2 Estrategia y prospectiva** (ES1–ES10), **T3 El modelo voluntarista** (MV1–MV6). Etapas «aprender» abiertas con sus casillas. Jane y Gen pueden arrancar T1–T3.
-- Siguiente turno: plan de T4 estado del arte (lectura de tendencias); luego Aprender PF1. Precálculo sigue en N10 (orden 0001).
+## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · PR #938 apilado sobre #924 (N9), sin publicar
+- Aprender: **N10 Multiplicación y división de fracciones** (`src/precalculo/numeros-reales/N10ProductoFracciones.jsx`): ¿2/3 de 4/5 crece o se achica? → simulador de área (8 de 15 cuadritos) → 3/4 · 2/7 sin dibujo → ¿cuántos viajes de 1/10 caben en 3/5? → 5/6 ÷ 2/9 completo con el porqué del recíproco → 4/5 ÷ 2/3 con un paso tuyo → 7/8 ÷ 3/4 solo. Verificador PASA a 320 y 375 en la 3.ª ronda; prueba en frío en 4 rondas. Videos en precalculo/n10-producto-fracciones-*.mp4.
+- Siguiente turno: N11 operaciones combinadas con fracciones.
 
 ---
 2026-12-10 23:33 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
