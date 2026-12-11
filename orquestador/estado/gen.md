@@ -12,6 +12,21 @@
   turno): ilustrados del catálogo ya revisados.
 - Siguiente en la cola: `funciones.actividades` (orden 0004) y Prospectiva (0005).
 
+2026-12-11 11:39 (Bogotá) — Gen, turno automático de la línea de producción.
+
+- **Cálculo 1 · T1 desigualdades (orden 0004): etapa `actividades` HECHA.** 8 Hacer nuevos en
+  `temas/calculo-1/desigualdades/piezas/h01…h08` (rama claude/project-thread-vzceh3, PR en borrador, sale de
+  main, sin publicar). Casillas y decisiones: `temas/calculo-1/desigualdades/gen-hacer.md`.
+- Hilo: elecciones de Concejo inventadas; el estudiante es analista del observatorio electoral.
+  Mecánicas distintas de Precálculo T8: casos del escrutinio que se tocan, deslizador con huellas,
+  tres cajas con signos que giran, sonda + curva que confirma la tabla, puntos críticos con candado,
+  banda de distancia, diagrama de decisión mezclado. Solo h07 es A-B-C-D (caso del día y sala).
+- Común nuevo sin cuento: `piezas/comun-hacer.jsx` (Escrutinio, BandaDistancia); lo demás se
+  importa de Precálculo T8. Orden del camino según el plan §5 (Aprender y Hacer intercalados).
+- Sin imágenes nuevas (este turno no tiene el generador de Gemini): ilustrados del catálogo.
+- Evidencia: carpeta del proyecto `calculo-1/desigualdades-gen/` (16 videos, 0 desborde, 0 errores).
+- Pendiente: `desigualdades.alinear` y prueba en frío de h07. Siguiente: `rectas.actividades`.
+
 2026-12-11 09:48 (Bogotá) — Gen, turno automático de la línea de producción.
 
 - **Precálculo · trigonometría y algunas identidades (T12, orden 0001): etapa `actividades` HECHA.**

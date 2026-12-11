@@ -37,6 +37,29 @@
       "sala": false
     },
     {
+      "id": "c1-des-h01-umbral",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h01-umbral.jsx",
+      "nombre": "El umbral en la recta",
+      "concepto": "calculo-1/intervalos",
+      "subtema": "intervalos",
+      "orden": 2,
+      "bases": [
+        "fundamentos/leer-grafica"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "r1": "al menos 3 % de los votos → [3, 100]",
+        "r2": "18 años o más → [18, ∞) (E-D6)",
+        "r3": "desde las 8:00, a las 16:00 ya cerró → [8, 16)",
+        "r4": "saldo menor que −2 millones → (−∞, −2)"
+      }
+    },
+    {
       "id": "c1-des-a02-desigualdad-lineal",
       "tipo": "aprender",
       "formato": "componente",
@@ -44,7 +67,7 @@
       "nombre": "Desigualdad lineal: el tope de gastos",
       "concepto": "calculo-1/desigualdad-lineal",
       "subtema": "lineales",
-      "orden": 2,
+      "orden": 3,
       "bases": [
         "fundamentos/ecuacion",
         "calculo-1/intervalos"
@@ -60,12 +83,63 @@
       "nombre": "El signo se voltea con un negativo",
       "concepto": "calculo-1/desigualdad-signo",
       "subtema": "lineales",
-      "orden": 3,
+      "orden": 4,
       "bases": [
         "calculo-1/desigualdad-lineal"
       ],
       "casoDelDia": false,
       "sala": false
+    },
+    {
+      "id": "c1-des-h02-despeja",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h02-despeja.jsx",
+      "nombre": "Despeja el tope",
+      "concepto": "calculo-1/desigualdad-lineal",
+      "subtema": "lineales",
+      "orden": 5,
+      "bases": [
+        "fundamentos/ecuacion",
+        "calculo-1/intervalos"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "s1": "3x + 12 ≤ 30 → (−∞, 6]",
+        "s2": "5x − 4 > 2x + 11 → (5, ∞)",
+        "s3": "−2x + 10 > 4 → (−∞, 3) (E-D1)",
+        "s4": "8 − 3x ≤ 2 + x → [3/2, ∞)",
+        "s5": "−4x − 1 ≥ 7 → (−∞, −2] (E-D1)"
+      }
+    },
+    {
+      "id": "c1-des-h03-libreta",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h03-libreta.jsx",
+      "nombre": "La libreta del escrutinio",
+      "concepto": "calculo-1/desigualdad-signo",
+      "subtema": "lineales",
+      "orden": 6,
+      "bases": [
+        "calculo-1/desigualdad-lineal",
+        "calculo-1/intervalos"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "m1": "−2x < 6 → x < −3 (E-D1) · buena (−3, ∞)",
+        "m2": "5 − x ≥ 2: por −1 sin voltear · buena (−∞, 3]",
+        "m3": "−3(x − 1) ≤ 9: sin error · [−2, ∞)",
+        "m4": "x/(−4) > 1: por −4 sin voltear · buena (−∞, −4)",
+        "m6": "x + 5 < −1: voltea al restar · buena (−∞, −6)",
+        "m5": "2x − 7 > 5x + 2: pierde el signo · buena (−∞, −3)"
+      }
     },
     {
       "id": "c1-des-a04-doble",
@@ -75,13 +149,38 @@
       "nombre": "Desigualdad doble: entre dos topes",
       "concepto": "calculo-1/desigualdad-doble",
       "subtema": "lineales",
-      "orden": 4,
+      "orden": 7,
       "bases": [
         "calculo-1/desigualdad-lineal",
         "calculo-1/desigualdad-signo"
       ],
       "casoDelDia": false,
       "sala": false
+    },
+    {
+      "id": "c1-des-h04-dos-topes",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h04-dos-topes.jsx",
+      "nombre": "Entre dos topes",
+      "concepto": "calculo-1/desigualdad-doble",
+      "subtema": "lineales",
+      "orden": 8,
+      "bases": [
+        "calculo-1/desigualdad-lineal",
+        "calculo-1/desigualdad-signo"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "d1": "2 < x + 3 ≤ 9 → (−1, 6]",
+        "d2": "−1 < 2x + 3 ≤ 5 → (−2, 1]",
+        "d3": "4 ≤ 3x − 2 < 13 → [2, 5)",
+        "d4": "−5 < 1 − 2x ≤ 7 → [−3, 3) (giran los dos signos)",
+        "d5": "0 ≤ (4 − x)/2 < 3 → (−2, 4]"
+      }
     },
     {
       "id": "c1-des-a05-polinomial",
@@ -91,13 +190,38 @@
       "nombre": "Desigualdad polinomial: la tabla de signos",
       "concepto": "calculo-1/desigualdad-polinomial",
       "subtema": "no-lineales",
-      "orden": 5,
+      "orden": 9,
       "bases": [
         "calculo-1/intervalos",
         "precalculo/factorizar"
       ],
       "casoDelDia": false,
       "sala": false
+    },
+    {
+      "id": "c1-des-h05-tabla-viva",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h05-tabla-viva.jsx",
+      "nombre": "La tabla de signos viva",
+      "concepto": "calculo-1/desigualdad-polinomial",
+      "subtema": "no-lineales",
+      "orden": 10,
+      "bases": [
+        "calculo-1/intervalos",
+        "precalculo/factorizar"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "t1": "(x+1)(x−3) < 0 → (−1, 3)",
+        "t2": "x² < 9 → (−3, 3) (E-D2)",
+        "t3": "x(x−2)(x+3) ≥ 0 → [−3, 0] ∪ [2, ∞)",
+        "t4": "x² > 5x → (−∞, 0) ∪ (5, ∞) (no dividir entre x)",
+        "t5": "x³ − 4x > 0 → (−2, 0) ∪ (2, ∞)"
+      }
     },
     {
       "id": "c1-des-a06-racional",
@@ -107,12 +231,38 @@
       "nombre": "Desigualdad racional: el denominador manda",
       "concepto": "calculo-1/desigualdad-racional",
       "subtema": "no-lineales",
-      "orden": 6,
+      "orden": 11,
       "bases": [
         "calculo-1/desigualdad-polinomial"
       ],
       "casoDelDia": false,
       "sala": false
+    },
+    {
+      "id": "c1-des-h06-incluyo",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h06-incluyo.jsx",
+      "nombre": "¿Lo incluyo o no?",
+      "concepto": "calculo-1/desigualdad-racional",
+      "subtema": "no-lineales",
+      "orden": 12,
+      "bases": [
+        "calculo-1/desigualdad-polinomial",
+        "precalculo/expresion-racional"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "apuesta": "¿Se puede multiplicar por x − 1? No: no se sabe su signo (E-D3)",
+        "q1": "(x+1)/(x−1) ≥ 0 → (−∞, −1] ∪ (1, ∞) (E-D4)",
+        "q2": "(x−2)/(x+3) < 0 → (−3, 2)",
+        "q3": "x/(x−4) ≤ 0 → [0, 4)",
+        "q4": "(3−x)/(x+1) > 0 → (−1, 3)",
+        "q5": "(x+2)/((x−1)(x−5)) ≥ 0 → [−2, 1) ∪ (5, ∞)"
+      }
     },
     {
       "id": "c1-des-a07-valor-absoluto",
@@ -122,7 +272,7 @@
       "nombre": "Valor absoluto: una distancia",
       "concepto": "calculo-1/valor-absoluto",
       "subtema": "valor-absoluto",
-      "orden": 7,
+      "orden": 13,
       "bases": [
         "calculo-1/intervalos"
       ],
@@ -137,13 +287,73 @@
       "nombre": "Valor absoluto: cerca y lejos",
       "concepto": "calculo-1/desigualdad-valor-absoluto",
       "subtema": "valor-absoluto",
-      "orden": 8,
+      "orden": 14,
       "bases": [
         "calculo-1/desigualdad-doble",
         "calculo-1/valor-absoluto"
       ],
       "casoDelDia": false,
       "sala": false
+    },
+    {
+      "id": "c1-des-h07-margen",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h07-margen.jsx",
+      "nombre": "El margen de error",
+      "concepto": "calculo-1/desigualdad-valor-absoluto",
+      "subtema": "valor-absoluto",
+      "orden": 15,
+      "bases": [
+        "calculo-1/valor-absoluto",
+        "calculo-1/desigualdad-doble"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "e1": "|p − 46| ≤ 4 → [42, 50]",
+        "e2": "«a lo sumo a 2 de 38» → |p − 38| ≤ 2",
+        "e3": "|v| > 3 → (−∞, −3) ∪ (3, ∞) (E-D5)",
+        "e4": "|2x − 1| < 5 → (−2, 3)",
+        "e5": "|p − 50| ≥ 5 → (−∞, 45] ∪ [55, ∞)"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista del observatorio electoral. Una encuesta da a la candidata A 46 %, con margen de error de 4 puntos: |p − 46| ≤ 4. ¿Entre qué valores está p?",
+          "opciones": [
+            "[42, 50]",
+            "[46, 50]",
+            "[42, 50)",
+            "[−4, 4]"
+          ],
+          "correcta": 0,
+          "retro": "El margen va 4 puntos hacia abajo y 4 hacia arriba de 46."
+        },
+        {
+          "consigna": "Eres analista del observatorio electoral. Hay alerta si la variación diaria v de un partido está a más de 3 puntos del 0: |v| > 3. ¿Qué valores de v disparan la alerta?",
+          "opciones": [
+            "(−∞, −3) ∪ (3, ∞)",
+            "(−3, 3)",
+            "(3, ∞)",
+            "(−∞, −3] ∪ [3, ∞)"
+          ],
+          "correcta": 0,
+          "retro": "Lejos del 0 son dos pedazos, y > 3 deja fuera el 3 y el −3."
+        },
+        {
+          "consigna": "Eres analista del observatorio electoral. El partido B está a lo sumo a 2 puntos del 38 %. Si p es su porcentaje, ¿qué desigualdad lo dice?",
+          "opciones": [
+            "|p − 38| ≤ 2",
+            "|p + 38| ≤ 2",
+            "|p − 2| ≤ 38",
+            "p − 38 ≤ 2"
+          ],
+          "correcta": 0,
+          "retro": "|p − 38| es la distancia de p a 38; «a lo sumo 2» es ≤ 2."
+        }
+      ]
     },
     {
       "id": "c1-des-a09-estrategia",
@@ -153,7 +363,7 @@
       "nombre": "¿Qué hago primero? Estrategia",
       "concepto": "calculo-1/desigualdades",
       "subtema": "no-lineales",
-      "orden": 9,
+      "orden": 16,
       "bases": [
         "calculo-1/desigualdad-lineal",
         "calculo-1/desigualdad-polinomial",
@@ -162,6 +372,38 @@
       ],
       "casoDelDia": false,
       "sala": false
+    },
+    {
+      "id": "c1-des-h08-mezclado",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h08-mezclado.jsx",
+      "nombre": "Mezclado: ¿qué tipo es?",
+      "concepto": "calculo-1/desigualdades",
+      "subtema": "no-lineales",
+      "orden": 17,
+      "bases": [
+        "calculo-1/desigualdad-lineal",
+        "calculo-1/desigualdad-polinomial",
+        "calculo-1/desigualdad-racional",
+        "calculo-1/desigualdad-valor-absoluto"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "l1": "7 − 2x ≥ 1 → (−∞, 3]",
+        "a1": "|x + 1| ≤ 2 → [−3, 1]",
+        "p1": "x² − 4 > 0 → (−∞, −2) ∪ (2, ∞)",
+        "r1": "(x−3)/(x+2) ≤ 0 → (−2, 3]",
+        "d1": "−3 ≤ 1 − 2x < 5 → (−2, 2]",
+        "a2": "|3 − x| > 1 → (−∞, 2) ∪ (4, ∞)",
+        "p2": "x² + 1 > 0 → ℝ",
+        "a3": "|x − 2| < −1 → ∅",
+        "r2": "2/(x − 1) < 1 → (−∞, 1) ∪ (3, ∞) (E-D3)",
+        "p3": "x³ > x → (−1, 0) ∪ (1, ∞)"
+      }
     }
   ]
 }
