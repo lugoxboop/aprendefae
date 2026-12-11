@@ -116,7 +116,7 @@ los procedimientos (R5, R9); VID para la historia del asta (R6); FI para las def
 que se retira (Renkl y Atkinson, 2003); representaciones enlazadas (Ainsworth, 2006); práctica
 intercalada (Rohrer y Taylor, 2007). Dificultades con las razones trigonométricas documentadas en
 Weber (2005).
-**Jane.** _(pendiente: R6, el asta y su sombra, 20–30 s)_ · **Gen.** _(pendiente)_
+**Jane.** _(pendiente: R6, el asta y su sombra, 20–30 s)_ · **Gen.** 12 Hacer en `gen-hacer.md`. Mecánicas: escribir con unidad tocada (R1, R2, R5), tocar lados y vértices en el triángulo exacto (R3, R6), arrastrar el punto de la noria (R7), libretas del pasante (E-R3 a E-R7), fichas para las identidades (R9, sin teclado aún: #849) y práctica mezclada (R10, repaso). Solo h04 es A-B-C-D. Respaldo en la cabecera de cada pieza.
 
 ## 8. Decisiones (reversibles, anotadas en la orden)
 

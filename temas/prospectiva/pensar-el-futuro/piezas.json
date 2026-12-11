@@ -1,0 +1,34 @@
+{
+  "materia": "prospectiva",
+  "tema": "pensar-el-futuro",
+  "estado": "preparacion",
+  "subtemas": [
+    {
+      "id": "prospectiva-y-futuro",
+      "nombre": "Prospectiva y futuro (Godet)"
+    },
+    {
+      "id": "largo-plazo",
+      "nombre": "Pensamiento de largo plazo (Barnett)"
+    },
+    {
+      "id": "pensamiento-sistemico",
+      "nombre": "Pensamiento sistémico (Liévano)"
+    }
+  ],
+  "piezas": [
+    {
+      "id": "pro-pfu-a01-prospectiva",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Prospectiva no es predicción",
+      "concepto": "prospectiva/prospectiva",
+      "subtema": "prospectiva-y-futuro",
+      "orden": 1,
+      "bases": [],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/pf1-prospectiva.jsx"
+    }
+  ]
+}

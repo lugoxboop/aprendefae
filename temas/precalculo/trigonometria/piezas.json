@@ -1,0 +1,364 @@
+{
+  "materia": "precalculo",
+  "tema": "trigonometria",
+  "estado": "preparacion",
+  "subtemas": [
+    {
+      "id": "trigonometria",
+      "nombre": "Trigonometría del triángulo rectángulo"
+    },
+    {
+      "id": "identidades",
+      "nombre": "Algunas identidades"
+    },
+    {
+      "id": "elegir",
+      "nombre": "Elegir el camino"
+    },
+    {
+      "id": "repaso",
+      "nombre": "Repaso de la materia"
+    }
+  ],
+  "piezas": [
+    {
+      "id": "pc-tr-h01-grados-radianes",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Grados ↔ radianes",
+      "concepto": "precalculo/grados-radianes",
+      "subtema": "trigonometria",
+      "orden": 1,
+      "bases": [
+        "precalculo/irracionales",
+        "precalculo/conversion-unidades"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h01-grados-radianes.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "g1": "180° → π rad",
+        "g2": "90° → π/2 rad (E-R1: 90π)",
+        "g3": "60° → π/3 rad",
+        "g4": "45° → π/4 rad",
+        "g5": "π/6 rad → 30°",
+        "g6": "2π/3 rad → 120°",
+        "g7": "1 rad → ≈ 57,3°"
+      }
+    },
+    {
+      "id": "pc-tr-h02-hipotenusa",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Cuánto mide la hipotenusa?",
+      "concepto": "precalculo/pitagoras",
+      "subtema": "trigonometria",
+      "orden": 2,
+      "bases": [
+        "precalculo/potencias-y-raices",
+        "precalculo/irracionales"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h02-hipotenusa.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "h1": "catetos 3 y 4 → 5 (E-R2: 7)",
+        "h2": "catetos 6 y 8 → 10",
+        "h3": "catetos 12 y 5 → 13",
+        "h4": "hipotenusa 10, cateto 6 → 8 (c es la escalera)",
+        "h5": "catetos 1 y 1 → √2 ≈ 1,41",
+        "h6": "hipotenusa 2,6, cateto 2,4 → 1"
+      }
+    },
+    {
+      "id": "pc-tr-h03-lados",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Opuesto, adyacente, hipotenusa",
+      "concepto": "precalculo/razones-trigonometricas",
+      "subtema": "trigonometria",
+      "orden": 3,
+      "bases": [
+        "precalculo/razon"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h03-lados.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "l1": "θ abajo → tocar el opuesto",
+        "l2": "θ abajo → tocar el adyacente",
+        "l3": "θ abajo → tocar la hipotenusa",
+        "l4": "θ arriba → tocar el opuesto (E-R3)",
+        "l5": "θ arriba → tocar el adyacente (E-R3)",
+        "l6": "triángulo volteado, θ arriba → tocar el opuesto"
+      }
+    },
+    {
+      "id": "pc-tr-h04-que-razon",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Qué razón es?",
+      "concepto": "precalculo/razones-trigonometricas",
+      "subtema": "trigonometria",
+      "orden": 4,
+      "bases": [
+        "precalculo/razon",
+        "precalculo/irracionales"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "archivo": "piezas/h04-que-razon.jsx",
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "r1": "3-4-5 → sen θ = 3/5 (E-R3: 4/5)",
+        "r2": "3-4-5 → cos θ = 4/5",
+        "r3": "3-4-5 → tan θ = 3/4",
+        "r4": "6-8-10, mismo θ → sen θ = 3/5 (E-R4: 6/5)",
+        "r5": "medio cuadrado → tan 45° = 1",
+        "r6": "medio equilátero → sen 30° = 1/2"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres coordinador de logística de la cumbre. El marco de la rampa es un triángulo rectángulo: 3 m de alto, 4 m de piso y 5 m de tabla inclinada. θ está en el piso. ¿Cuánto vale sen θ?",
+          "opciones": [
+            "3/5",
+            "4/5",
+            "3/4"
+          ],
+          "correcta": 0,
+          "retro": "Seno = opuesto / hipotenusa: el alto (3) sobre la tabla inclinada (5)."
+        },
+        {
+          "consigna": "Eres coordinador de logística de la cumbre. Una rampa de 3-4-5 m tiene sen θ = 3/5. Construyen otra del doble, 6-8-10 m, con el mismo ángulo θ. ¿Cuánto vale su sen θ?",
+          "opciones": [
+            "3/5",
+            "6/5",
+            "3/10"
+          ],
+          "correcta": 0,
+          "retro": "Con el mismo ángulo la razón no cambia: 6/10 = 3/5."
+        },
+        {
+          "consigna": "Eres coordinador de logística de la cumbre. Un marco es medio cuadrado: dos catetos de 1 m y un ángulo de 45°. ¿Cuánto vale tan 45°?",
+          "opciones": [
+            "1",
+            "√2",
+            "1/√2"
+          ],
+          "correcta": 0,
+          "retro": "Opuesto sobre adyacente: 1/1 = 1."
+        }
+      ]
+    },
+    {
+      "id": "pc-tr-h05-resuelve",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Resuelve el triángulo",
+      "concepto": "precalculo/resolver-triangulo",
+      "subtema": "trigonometria",
+      "orden": 5,
+      "bases": [
+        "precalculo/despejar-formula",
+        "precalculo/razon"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h05-resuelve.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "s1": "hip 10, 30° → op = 5 m (sen; E-R5: −9,88)",
+        "s2": "ady 8, 40° → op ≈ 6,71 m (tan)",
+        "s3": "hip 12, 60° → ady = 6 m (cos)",
+        "s4": "op 3, ady 4 → θ ≈ 36,87° (tan⁻¹; sin inversa: 0,75)",
+        "s5": "op 2, hip 4 → θ = 30° (sen⁻¹)",
+        "s6": "op 4, 35° → hip ≈ 6,97 m (se despeja dividiendo)"
+      }
+    },
+    {
+      "id": "pc-tr-h06-libreta-razones",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "La libreta de las razones",
+      "concepto": "precalculo/resolver-triangulo",
+      "subtema": "trigonometria",
+      "orden": 6,
+      "bases": [
+        "precalculo/despejar-formula",
+        "precalculo/razon"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h06-libreta-razones.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "p1": "E-R3: sen θ = ady/hip → 3/5",
+        "p2": "E-R4: el doble duplica el seno → 3/5",
+        "p3": "E-R5: sen 30° = −0,988 (radianes) → 5 m",
+        "p4": "sin error: tan θ = 3/4",
+        "p5": "despeje al revés: ady = 8/cos 60° → 4 m"
+      }
+    },
+    {
+      "id": "pc-tr-h07-rampa",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "¿Cumple la rampa?",
+      "concepto": "precalculo/aplicaciones-trigonometria",
+      "subtema": "trigonometria",
+      "orden": 7,
+      "bases": [
+        "precalculo/despejar-formula",
+        "precalculo/desigualdad-lineal"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h07-rampa.jsx",
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "r1": "sube 0,5 en 6 de piso → tan⁻¹ → 4,76°: cumple (≤ 6°)",
+        "r2": "tabla 4 que sube 0,6 → sen⁻¹ → 8,63°: no cumple",
+        "a3": "a 15 m, elevación 30° → 8,66 m: la cuerda de 9 m alcanza"
+      }
+    },
+    {
+      "id": "pc-tr-h08-noria",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "La noria y los signos",
+      "concepto": "precalculo/circunferencia-unitaria",
+      "subtema": "trigonometria",
+      "orden": 8,
+      "bases": [
+        "precalculo/operaciones-con-signos"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h08-noria.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "n1": "arrastrar a 60° → (+, +)",
+        "n2": "arrastrar a 150° → (−, +)",
+        "n3": "arrastrar a 210° → (−, −)",
+        "n4": "arrastrar a 300° → (+, −)",
+        "n5": "tocar los cuadrantes con sen θ < 0 → III y IV"
+      }
+    },
+    {
+      "id": "pc-tr-h09-libreta-identidades",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "La libreta de las identidades",
+      "concepto": "precalculo/comprobar-identidad",
+      "subtema": "identidades",
+      "orden": 9,
+      "bases": [
+        "precalculo/potencias-y-raices",
+        "precalculo/simplificar-racional"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h09-libreta-identidades.jsx",
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "p1": "E-R6: cos θ = 1 − sen θ → 4/5",
+        "p2": "(√3/2)² = 3/2 → 3/4",
+        "p3": "E-R7: demostrada con θ = 45° → elegir la transformación",
+        "p4": "sin error: tan θ = (3/5)/(4/5) = 3/4",
+        "p5": "E-R7 con dos ángulos: sen 45° + cos 45° = √2 ≠ 1"
+      }
+    },
+    {
+      "id": "pc-tr-h10-completa-identidad",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Completa la identidad",
+      "concepto": "precalculo/comprobar-identidad",
+      "subtema": "identidades",
+      "orden": 10,
+      "bases": [
+        "precalculo/simplificar-racional",
+        "precalculo/suma-racional"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h10-completa-identidad.jsx",
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "i1": "tan θ · cos θ = sen θ → ficha sen θ/cos θ; usó tan = sen/cos",
+        "i2": "sen θ · csc θ = 1 → ficha 1/sen θ; recíproca",
+        "i3": "1 − cos²θ = sen²θ → ficha sen²θ (E-R6: 1 − sen θ); pitagórica",
+        "i4": "tan²θ + 1 = sec²θ → dos fichas; pitagórica",
+        "i5": "cos θ · tan θ · csc θ = 1 → dos fichas; tan y recíproca"
+      }
+    },
+    {
+      "id": "pc-tr-h11-saber-pro",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Problema tipo Saber Pro",
+      "concepto": "precalculo/elegir-trigonometria",
+      "subtema": "elegir",
+      "orden": 11,
+      "bases": [
+        "precalculo/despejar-formula",
+        "precalculo/potencias-y-raices"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h11-saber-pro.jsx",
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "k1": "60 km este + 80 km norte → Pitágoras → 100 km",
+        "k2": "mirador 30 m, depresión 20° → razón → ≈ 82,42 m",
+        "k3": "cable sube 12, anclado a 5 → inversa → ≈ 67,38°",
+        "k4": "escalera 6,5, base 2,5 → Pitágoras → 6 m",
+        "k5": "rampa 10 m a 8° → razón → ≈ 1,39 m"
+      }
+    },
+    {
+      "id": "pc-tr-h12-repaso",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "Repaso de la materia",
+      "concepto": "precalculo/elegir-trigonometria",
+      "subtema": "repaso",
+      "orden": 12,
+      "bases": [
+        "precalculo/porcentaje",
+        "precalculo/ecuacion-lineal",
+        "precalculo/leyes-exponentes",
+        "precalculo/completar-cuadrado"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h12-repaso.jsx",
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "m1": "T12: sen θ = 2/10 = 0,2",
+        "m2": "T7: de 400 a 460 → 15 %",
+        "m3": "T6: 120n + 50 = 770 → 6",
+        "m4": "T12: 270° → 3π/2 rad",
+        "m5": "T10: h(t) = −5t² + 20t → máx 20 m",
+        "m6": "T11: círculo r = 1 → π m²",
+        "m7": "T1: 2⁵ · 2³ = 256",
+        "m8": "T12: 1,2 y 0,9 → diagonal 1,5 m"
+      }
+    }
+  ]
+}

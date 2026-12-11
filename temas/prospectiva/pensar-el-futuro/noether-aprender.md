@@ -4,7 +4,7 @@
 > y en la cola con `node scripts/cola/marcar.mjs pieza noether 0005-prospectiva-fae pensar-el-futuro.aprender <id>`.
 > Imágenes (las cuatro figuras de PF3, la cooperativa): Gemini por Browser 1, guía `guia-estilo-imagenes.md`.
 
-- [ ] PF1 Prospectiva ≠ predicción (PyR del abanico + ficha)
+- [x] PF1 Prospectiva ≠ predicción (PyR del abanico + ficha) — PR #931; verificador PASA 2.ª ronda; frío 3 rondas
 - [ ] PF2 El futuro se construye (SIM tendencia + decisiones)
 - [ ] PF3 Las cuatro actitudes (ficha de clasificación)
 - [ ] PF4 Las tres columnas (SIM crisis / crecimiento)
