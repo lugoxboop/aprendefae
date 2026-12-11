@@ -171,13 +171,15 @@ export function PreguntaRecta({ m = null, b = null, vertical = null, mostrar, ti
     const r = mismaRecta(texto, vertical != null ? { m: 0, b: 0, vertical } : { m, b });
     if (!r.leida) { setRetro({ estado: "mal", texto: "No logro leerla. Ejemplos: y = 2x − 3   y − 1 = 2(x − 4)" }); return; }
     if (r.lineal === false) { fallar("Eso no es una recta: x e y van sin potencias ni productos."); return; }
-    onIntento?.(r.pendiente == null ? null : { m: r.pendiente, b: r.corte, ok: r.ok });
+    /* con vertical pedida, el revisor no da el corte: se vuelve a leer como recta cualquiera */
+    const lr = vertical != null ? mismaRecta(texto, { m: 0, b: 0 }) : r;
+    onIntento?.(lr.pendiente == null ? null : { m: lr.pendiente, b: lr.corte, ok: r.ok });
     if (r.ok) { setHecha(true); setRetro({ estado: "bien", texto: retroBien ?? "Correcto." }); onResuelta?.({ ok: fallos === 0, respuesta: texto, vio: false }); return; }
-    const esVertical = r.pendiente == null;
+    const esVertical = lr.pendiente == null;
     for (const t of tipicos) {
       if (t.vertical != null) { if (esVertical && mismaRecta(texto, { m: 0, b: 0, vertical: t.vertical }).ok) { fallar(t.retro); return; } continue; }
       if (esVertical) continue;
-      if ((t.m == null || cerca(r.pendiente, t.m)) && (t.b == null || cerca(r.corte, t.b))) { fallar(t.retro); return; }
+      if ((t.m == null || cerca(lr.pendiente, t.m)) && (t.b == null || cerca(lr.corte, t.b))) { fallar(t.retro); return; }
     }
     if (vertical != null) { fallar(esVertical ? "Es vertical, pero en otro x. Mira dónde corta el eje x." : "Esa recta tiene pendiente: aquí la recta es vertical, x = c."); return; }
     if (esVertical) { fallar("Esa es vertical (x = c). Aquí la recta tiene pendiente: falta y."); return; }

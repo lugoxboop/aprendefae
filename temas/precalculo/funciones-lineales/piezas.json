@@ -289,6 +289,30 @@
           "retro": "2 · (−½) = −1: perpendiculares."
         }
       ]
+    },
+    {
+      "id": "pc-fl-h10-perpendicular",
+      "tipo": "hacer",
+      "formato": "componente",
+      "nombre": "La perpendicular por el punto",
+      "concepto": "precalculo/recta-por-punto",
+      "subtema": "sistemas-y-rectas",
+      "orden": 10,
+      "bases": [
+        "precalculo/ecuacion-recta",
+        "precalculo/paralelas-perpendiculares"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/h10-perpendicular.jsx",
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "q1": "paralela a y = 3x − 2 por (1, 4) → y = 3x + 1",
+        "q2": "perpendicular a y = 2x + 1 por (4, 1) → y = −x/2 + 3 (E-L9)",
+        "q3": "perpendicular a 3x − 2y = 6 por (3, −1) → y = −2x/3 + 1",
+        "q4": "perpendicular a y = 4 por (2, −3) → x = 2"
+      }
     }
   ]
 }
