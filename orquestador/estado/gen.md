@@ -1,3 +1,17 @@
+2026-12-12 13:32 (Bogotá) — Gen, turno automático de la línea de producción.
+
+- **Cálculo 1 · T11 máximos, mínimos y optimización (orden 0004): etapas `actividades` y `alinear` HECHAS.**
+  7 Hacer en `temas/calculo-1/optimizacion/piezas/h01…h07` (rama claude/project-thread-0brmgg, PR en
+  borrador, base main, sin publicar). Casillas y decisiones: `…/optimizacion/gen-hacer.md`.
+- Hilo: el recaudo de la Secretaría de Hacienda (peaje, impuesto con base que baja, fiscalizadores,
+  regalías). Mecánicas: máximo en intervalo con columnas de candidatos, hoja del pasante con tres
+  saltos falsos, emparejar f/f′/f″ con barrido en tres pisos, l'Hospital (la única A-B-C-D, caso del
+  día y sala; prueba en frío pendiente), problema completo con urna que se llena, tres cajones de
+  riesgo con la cuerda, y repaso final sellado de T1 a T11.
+- Común nuevo: `optimizacion/piezas/comun-hacer.jsx` (candidatos/Candidatos, MiniGrafica, Deslizador).
+- Evidencia: /mnt/project-files/calculo-1/optimizacion-gen/ (7/7 a 320 y 375, 0 errores, 0 desborde).
+- Siguiente en la cola de Gen: Prospectiva (orden 0005, 10 temas).
+
 2026-12-12 11:23 (Bogotá) — Gen, turno automático de la línea de producción.
 
 - **Cálculo 1 · T10 razones de cambio (orden 0004): etapas `actividades` y `alinear` HECHAS.**

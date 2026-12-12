@@ -86,6 +86,22 @@
       "archivo": "piezas/a04-semejantes.jsx"
     },
     {
+      "id": "pc-ea-a05-suma-resta",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Suma y resta de polinomios",
+      "concepto": "precalculo/suma-resta-polinomios",
+      "subtema": "suma-resta-polinomios",
+      "orden": 5,
+      "bases": [
+        "precalculo/terminos-semejantes",
+        "precalculo/propiedades-reales"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a05-suma-resta.jsx"
+    },
+    {
       "id": "pc-ea-h01-cuanto-cuesta",
       "tipo": "hacer",
       "formato": "componente",
