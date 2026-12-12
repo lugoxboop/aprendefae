@@ -179,6 +179,76 @@
       "sala": false
     },
     {
+      "id": "c1-opt-h04-lhospital",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h04-lhospital.jsx",
+      "nombre": "¿Se puede usar l'Hospital?",
+      "concepto": "calculo-1/lhospital",
+      "subtema": "forma",
+      "orden": 10,
+      "bases": [
+        "calculo-1/lhospital",
+        "calculo-1/limite-factorizar"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "l1": "(x² − 4)/(x − 2), x → 2: 0/0, sí → 4",
+        "l2": "(x² + 3)/(x + 1), x → 1: 4/2, no (E-O4: aplicarla sin indeterminación)",
+        "l3": "(3x² + 1)/(x² + 5), x → ∞: ∞/∞, sí → 3",
+        "l4": "(x + 1)/x², x → 0: 1/0, no es indeterminada → +∞"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de la Secretaría de Hacienda. El pasante quiere aplicar la regla de l'Hospital a lím (x² − 4)/(x − 2) cuando x → 2. ¿Sirve l'Hospital?",
+          "opciones": [
+            "Sí: al sustituir da 0/0",
+            "Sí: da ∞/∞",
+            "No: al sustituir da un número",
+            "No: da número/0, no es indeterminada"
+          ],
+          "correcta": 0,
+          "retro": "Arriba 4 − 4 = 0 y abajo 2 − 2 = 0: es 0/0, sí aplica."
+        },
+        {
+          "consigna": "Eres analista de la Secretaría de Hacienda. El pasante quiere aplicar la regla de l'Hospital a lím (x² + 3)/(x + 1) cuando x → 1. ¿Sirve l'Hospital?",
+          "opciones": [
+            "Sí: al sustituir da 0/0",
+            "Sí: da ∞/∞",
+            "No: al sustituir da un número",
+            "No: da número/0, no es indeterminada"
+          ],
+          "correcta": 2,
+          "retro": "Al sustituir da 4/2 = 2: no es indeterminado."
+        },
+        {
+          "consigna": "Eres analista de la Secretaría de Hacienda. El pasante quiere aplicar la regla de l'Hospital a lím (3x² + 1)/(x² + 5) cuando x → ∞. ¿Sirve l'Hospital?",
+          "opciones": [
+            "Sí: al sustituir da 0/0",
+            "Sí: da ∞/∞",
+            "No: al sustituir da un número",
+            "No: da número/0, no es indeterminada"
+          ],
+          "correcta": 1,
+          "retro": "Arriba y abajo crecen sin fin: ∞/∞, sí aplica."
+        },
+        {
+          "consigna": "Eres analista de la Secretaría de Hacienda. El pasante quiere aplicar la regla de l'Hospital a lím (x + 1)/x² cuando x → 0. ¿Sirve l'Hospital?",
+          "opciones": [
+            "Sí: al sustituir da 0/0",
+            "Sí: da ∞/∞",
+            "No: al sustituir da un número",
+            "No: da número/0, no es indeterminada"
+          ],
+          "correcta": 3,
+          "retro": "Da 1/0: no es indeterminada; el cociente crece sin fin."
+        }
+      ]
+    },
+    {
       "id": "c1-opt-a07-trazado",
       "tipo": "aprender",
       "formato": "componente",
