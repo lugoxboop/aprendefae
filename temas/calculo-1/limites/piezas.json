@@ -257,6 +257,80 @@
       ],
       "casoDelDia": false,
       "sala": false
+    },
+    {
+      "id": "c1-lim-h05-que-tecnica",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h05-que-tecnica.jsx",
+      "nombre": "¿Qué técnica?",
+      "concepto": "calculo-1/limites",
+      "subtema": "infinito",
+      "orden": 14,
+      "bases": [
+        "calculo-1/leyes-limites",
+        "calculo-1/limite-factorizar",
+        "calculo-1/limite-racionalizar",
+        "calculo-1/limite-infinito",
+        "calculo-1/limite-al-infinito"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "t1": "x² + 2x, x → 3: sustitución directa",
+        "t2": "(x² − 1)/(x + 1), x → −1: 0/0, factorizar",
+        "t3": "3/(x − 2), x → 2: k/0, mirar el signo por lado",
+        "t4": "(5x³ − x)/(2x³ + 7), x → ∞: dividir por x³",
+        "t5": "(√(x + 25) − 5)/x, x → 0: 0/0 con raíz, conjugado"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de datos de la campaña. Te piden el límite de (x² − 1)/(x + 1) cuando x → −1. Al sustituir da 0/0. ¿Con qué técnica sigues?",
+          "opciones": [
+            "Factorizar y cancelar",
+            "Multiplicar por el conjugado",
+            "Mirar el signo por cada lado",
+            "Dividir por la mayor potencia"
+          ],
+          "correcta": 0,
+          "retro": "0/0 con polinomios: (x − 1)(x + 1)/(x + 1) = x − 1 → −2."
+        },
+        {
+          "consigna": "Eres analista de datos de la campaña. Te piden el límite de 3/(x − 2) cuando x → 2. Al sustituir da 3/0. ¿Con qué técnica sigues?",
+          "opciones": [
+            "Mirar el signo por cada lado",
+            "Factorizar y cancelar",
+            "Multiplicar por el conjugado",
+            "Dividir por la mayor potencia"
+          ],
+          "correcta": 0,
+          "retro": "k/0 es un límite infinito: por la derecha +∞, por la izquierda −∞."
+        },
+        {
+          "consigna": "Eres analista de datos de la campaña. Te piden el límite de (5x³ − x)/(2x³ + 7) cuando x → ∞. ¿Con qué técnica empiezas?",
+          "opciones": [
+            "Dividir por la mayor potencia",
+            "Sustitución directa",
+            "Factorizar y cancelar",
+            "Multiplicar por el conjugado"
+          ],
+          "correcta": 0,
+          "retro": "Con x → ∞ se divide entre x³: queda 5/2."
+        },
+        {
+          "consigna": "Eres analista de datos de la campaña. Te piden el límite de (√(x + 25) − 5)/x cuando x → 0. Al sustituir da 0/0. ¿Con qué técnica sigues?",
+          "opciones": [
+            "Multiplicar por el conjugado",
+            "Factorizar y cancelar",
+            "Mirar el signo por cada lado",
+            "Sustitución directa"
+          ],
+          "correcta": 0,
+          "retro": "0/0 con una raíz: por √(x + 25) + 5 queda 1/10."
+        }
+      ]
     }
   ]
 }
