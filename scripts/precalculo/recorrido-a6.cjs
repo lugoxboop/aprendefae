@@ -1,0 +1,47 @@
+// Recorrido de A6 (producto y cociente de igual base) a un ancho dado: capturas + video. Uso: node scripts/precalculo/recorrido-a6.cjs 320
+const { chromium } = require('playwright');
+(async () => {
+  const w = +process.argv[2];
+  const dir = `/tmp/a6/v${w}`;
+  const b = await chromium.launch();
+  const ctx = await b.newContext({ viewport: { width: w, height: 700 }, deviceScaleFactor: 1, recordVideo: { dir, size: { width: w, height: 700 } } });
+  const p = await ctx.newPage();
+  const errs = [];
+  p.on('console', m => { if (m.type() === 'error') errs.push(m.text()); });
+  p.on('pageerror', e => errs.push(String(e)));
+  await p.goto('http://localhost:5199/piloto-precalculo/#pc-ea-a06-igual-base'); await p.waitForTimeout(1500);
+  let k = 0; const s = async (n) => { const o = await p.evaluate(() => document.documentElement.scrollWidth > innerWidth); if (o) errs.push(`desborde en ${n}`); await p.screenshot({ path: `/tmp/a6/${w}-${String(k++).padStart(2,'0')}-${n}.png`, fullPage: true }); await p.screenshot({ path: `/tmp/a6/${w}-${String(k-1).padStart(2,'0')}-${n}-ventana.png` }); };
+  const sig = async () => { await p.getByRole('button', { name: 'Siguiente', exact: true }).click(); await p.waitForTimeout(700); };
+  const boton = async (n, t = 600) => { await p.getByRole('button', { name: n, exact: typeof n === 'string' }).first().click(); await p.waitForTimeout(t); };
+  const escribir = async (etq, v, t = 1000) => { const c = p.getByLabel(etq).last(); await c.fill(v); await c.press('Enter'); await p.waitForTimeout(t); };
+  // P1
+  await s('p1');
+  await boton('x⁸', 1500); await s('p1-error-desplegando');
+  await p.waitForTimeout(1300); await s('p1-junta');
+  await p.waitForTimeout(1300); await s('p1-contada');
+  await p.waitForTimeout(1800); await s('p1-plegada');
+  await boton('Subir x', 500); await boton('Bajar x', 300); await boton('Bajar x', 300); await boton('Bajar x', 900); await s('p1-prueba');
+  await sig(); await s('p2');
+  await boton('Subir el primer exponente', 400); await s('p2-3-2');
+  await boton('Subir el segundo exponente', 400); await boton('Subir el segundo exponente', 1200); await s('p2-armo');
+  await boton(/^Porque x³ y x⁴ no son/, 900); await s('p2-error');
+  await boton(/^Porque x¹² tendría/, 1000); await s('p2-bien');
+  await sig(); await s('p3');
+  await boton('9⁵', 1500); await s('p3-error');
+  await p.waitForTimeout(5000); await s('p3-plegada');
+  await sig(); await s('p4');
+  await boton('Tachar los pares', 1300); await s('p4-tachando');
+  await p.waitForTimeout(2600); await s('p4-tachados');
+  await boton(/^Porque x − x/, 900); await s('p4-error');
+  await boton(/^Porque x ÷ x/, 1700); await s('p4-bien');
+  await sig(); await s('p5');
+  await escribir('Una sola potencia de x', 'x^14'); await s('p5-error');
+  await escribir('Una sola potencia de x', 'x^9/x^4'); await s('p5-sin-terminar');
+  await escribir('Una sola potencia de x', 'x^5', 1300); await s('p5-bien');
+  await boton('Ver la ficha: producto y cociente de igual base', 900); await s('p5-ficha');
+  await p.evaluate(() => { const d = document.querySelector('dialog[open]'); if (d) d.scrollTop = d.scrollHeight; }); await p.waitForTimeout(500); await s('p5-ficha-abajo');
+  await boton('Cerrar', 600);
+  await p.getByRole('button', { name: 'Terminar', exact: true }).click(); await p.waitForTimeout(600); await s('fin');
+  await ctx.close(); await b.close();
+  console.log(errs.length ? errs.join('\n') : 'sin errores');
+})();
