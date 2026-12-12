@@ -2356,6 +2356,33 @@ export const PAQUETES = {
         "sala": false
       },
       {
+        "id": "c1-lim-h04-asintotas",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h04-asintotas.jsx",
+        "nombre": "Asíntotas del costo promedio",
+        "concepto": "calculo-1/limite-al-infinito",
+        "subtema": "infinito",
+        "orden": 12,
+        "bases": [
+          "calculo-1/limite-infinito",
+          "calculo-1/limite-al-infinito",
+          "calculo-1/limite-grados"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "a1": "(3q + 200)/q, q → ∞: 3 (E-M3)",
+          "a2": "6/(x − 10), x → 10⁺: +∞ (E-M5)",
+          "a3": "6/(x − 10), x → 10⁻: −∞ (E-M5)",
+          "a4": "(6x² + x)/(2x² + 5), x → ∞: 3 (E-M3)",
+          "a5": "la curva cruza y = 3 en x = 15 (E-M4)",
+          "a6": "(4x + 1)/(x² + 3), x → ∞: 0 (grado mayor abajo)"
+        }
+      },
+      {
         "id": "c1-lim-a09-estrategia",
         "tipo": "aprender",
         "formato": "componente",
@@ -7753,6 +7780,7 @@ export const COMPONENTES = {
   "c1-lim-h03-destapa": () => import("../../temas/calculo-1/limites/piezas/h03-destapa.jsx"),
   "c1-lim-a07-al-infinito": () => import("../../temas/calculo-1/limites/piezas/m7-al-infinito.jsx"),
   "c1-lim-a08-grados": () => import("../../temas/calculo-1/limites/piezas/m8-grados.jsx"),
+  "c1-lim-h04-asintotas": () => import("../../temas/calculo-1/limites/piezas/h04-asintotas.jsx"),
   "c1-lim-a09-estrategia": () => import("../../temas/calculo-1/limites/piezas/m9-estrategia.jsx"),
   "c1-der-a01-tasa-promedio": () => import("../../temas/calculo-1/derivada/piezas/v1-tasa-promedio.jsx"),
   "c1-der-a02-tangente": () => import("../../temas/calculo-1/derivada/piezas/v2-tangente.jsx"),
