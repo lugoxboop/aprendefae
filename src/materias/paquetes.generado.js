@@ -3136,6 +3136,30 @@ export const PAQUETES = {
         "sala": false
       },
       {
+        "id": "c1-raz-h01-ritmo",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h01-ritmo.jsx",
+        "nombre": "¿A qué ritmo crece?",
+        "concepto": "calculo-1/razon-de-cambio",
+        "subtema": "contexto",
+        "orden": 2,
+        "bases": [
+          "calculo-1/razon-de-cambio",
+          "calculo-1/razon-instantanea"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "r1": "inscritos N′(3) = 12 miles de beneficiarios por semana (N(3), exponente)",
+          "r2": "gasto G′(4) = 44 millones por semana (G(4), falta el 20)",
+          "r3": "aprobación S′(6) = −2 puntos por mes (signo)",
+          "r4": "tiempo de viaje T′(3) = −8 minutos por ruta (potencia negativa, signo)"
+        }
+      },
+      {
         "id": "c1-raz-a02-costo-marginal",
         "tipo": "aprender",
         "formato": "componente",
@@ -3143,7 +3167,7 @@ export const PAQUETES = {
         "nombre": "Costo marginal",
         "concepto": "calculo-1/costo-marginal",
         "subtema": "marginal",
-        "orden": 2,
+        "orden": 3,
         "bases": [
           "calculo-1/razon-de-cambio"
         ],
@@ -3158,7 +3182,7 @@ export const PAQUETES = {
         "nombre": "Ingreso y utilidad marginal",
         "concepto": "calculo-1/ingreso-utilidad-marginal",
         "subtema": "marginal",
-        "orden": 3,
+        "orden": 5,
         "bases": [
           "calculo-1/costo-marginal"
         ],
@@ -3173,7 +3197,7 @@ export const PAQUETES = {
         "nombre": "Costo promedio y marginal",
         "concepto": "calculo-1/costo-promedio",
         "subtema": "marginal",
-        "orden": 4,
+        "orden": 6,
         "bases": [
           "calculo-1/costo-marginal"
         ],
@@ -3188,7 +3212,7 @@ export const PAQUETES = {
         "nombre": "Leer la tasa en una frase",
         "concepto": "calculo-1/interpretar-derivada",
         "subtema": "contexto",
-        "orden": 5,
+        "orden": 8,
         "bases": [
           "calculo-1/razon-de-cambio",
           "calculo-1/costo-marginal"
@@ -8286,6 +8310,7 @@ export const COMPONENTES = {
   "c1-reg-a08-logaritmo": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g8-logaritmo.jsx"),
   "c1-reg-a09-estrategia": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g9-estrategia.jsx"),
   "c1-raz-a01-razon": () => import("../../temas/calculo-1/razones-de-cambio/piezas/z1-razon.jsx"),
+  "c1-raz-h01-ritmo": () => import("../../temas/calculo-1/razones-de-cambio/piezas/h01-ritmo.jsx"),
   "c1-raz-a02-costo-marginal": () => import("../../temas/calculo-1/razones-de-cambio/piezas/z2-costo-marginal.jsx"),
   "c1-raz-a03-utilidad-marginal": () => import("../../temas/calculo-1/razones-de-cambio/piezas/z3-utilidad-marginal.jsx"),
   "c1-raz-a04-promedio": () => import("../../temas/calculo-1/razones-de-cambio/piezas/z4-promedio.jsx"),

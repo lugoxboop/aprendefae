@@ -29,6 +29,30 @@
       "sala": false
     },
     {
+      "id": "c1-raz-h01-ritmo",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h01-ritmo.jsx",
+      "nombre": "¿A qué ritmo crece?",
+      "concepto": "calculo-1/razon-de-cambio",
+      "subtema": "contexto",
+      "orden": 2,
+      "bases": [
+        "calculo-1/razon-de-cambio",
+        "calculo-1/razon-instantanea"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "r1": "inscritos N′(3) = 12 miles de beneficiarios por semana (N(3), exponente)",
+        "r2": "gasto G′(4) = 44 millones por semana (G(4), falta el 20)",
+        "r3": "aprobación S′(6) = −2 puntos por mes (signo)",
+        "r4": "tiempo de viaje T′(3) = −8 minutos por ruta (potencia negativa, signo)"
+      }
+    },
+    {
       "id": "c1-raz-a02-costo-marginal",
       "tipo": "aprender",
       "formato": "componente",
@@ -36,7 +60,7 @@
       "nombre": "Costo marginal",
       "concepto": "calculo-1/costo-marginal",
       "subtema": "marginal",
-      "orden": 2,
+      "orden": 3,
       "bases": [
         "calculo-1/razon-de-cambio"
       ],
@@ -51,7 +75,7 @@
       "nombre": "Ingreso y utilidad marginal",
       "concepto": "calculo-1/ingreso-utilidad-marginal",
       "subtema": "marginal",
-      "orden": 3,
+      "orden": 5,
       "bases": [
         "calculo-1/costo-marginal"
       ],
@@ -66,7 +90,7 @@
       "nombre": "Costo promedio y marginal",
       "concepto": "calculo-1/costo-promedio",
       "subtema": "marginal",
-      "orden": 4,
+      "orden": 6,
       "bases": [
         "calculo-1/costo-marginal"
       ],
@@ -81,7 +105,7 @@
       "nombre": "Leer la tasa en una frase",
       "concepto": "calculo-1/interpretar-derivada",
       "subtema": "contexto",
-      "orden": 5,
+      "orden": 8,
       "bases": [
         "calculo-1/razon-de-cambio",
         "calculo-1/costo-marginal"
