@@ -33,7 +33,12 @@
       "ref": "claude/project-thread-rwvdvb@7dcd5144"
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-12T16:22:57.635Z",
+      "texto": "Costo de los Hacer K(q) = 72 + 6q + 0,5q² con q en miles de beneficiarios (otro que el C de los Aprender); h02 se llama «Mil beneficiarios más». A-B-C-D solo h05. Prueba en frío de h05 pendiente (sin subagentes en el turno)."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-12T16:22:40.932Z"
+  "actualizado": "2026-12-12T16:22:57.635Z"
 }
