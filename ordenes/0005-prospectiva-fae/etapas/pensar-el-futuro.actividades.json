@@ -23,8 +23,8 @@
     {
       "id": "pro-pfu-h04-encuentra-error",
       "titulo": "Encuentra el error",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-7eqat9@02f9e802"
     },
     {
       "id": "pro-pfu-h05-que-barrera",
@@ -65,5 +65,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-12T20:19:49.488Z"
+  "actualizado": "2026-12-12T20:22:59.561Z"
 }
