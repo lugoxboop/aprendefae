@@ -486,6 +486,62 @@
           "retro": "Una sube y la otra baja: van en sentido contrario, polaridad «−»."
         }
       ]
+    },
+    {
+      "id": "pro-pfu-h09-sintoma-o-fundamental",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h09-sintoma-o-fundamental.jsx",
+      "nombre": "Síntoma o fundamental",
+      "concepto": "prospectiva/arquetipos",
+      "subtema": "pensamiento-sistemico",
+      "orden": 20,
+      "bases": [
+        "prospectiva/diagrama-causal",
+        "prospectiva/arquetipos"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "s1": "crédito para cubrir la pérdida → sintomática (E-PF10)",
+        "s2": "renovar cafetales viejos → fundamental",
+        "s3": "bajar el precio a los socios → sintomática",
+        "s4": "capacitar en roya → fundamental",
+        "s5": "predicción: solo crédito → la productividad baja cosecha tras cosecha"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de prospectiva de una cooperativa cafetera que pierde plata cada cosecha. La junta propone pedir un crédito para cubrir la pérdida. ¿Qué tipo de solución es?",
+          "opciones": [
+            "Sintomática: alivia hoy, no toca la causa",
+            "Fundamental: ataca la causa"
+          ],
+          "correcta": 0,
+          "retro": "Tapa la pérdida del año; la causa sigue ahí. Es la solución sintomática."
+        },
+        {
+          "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Cada cosecha se presta para tapar pérdidas y nunca se renuevan cafetales. ¿Qué pasa con la productividad?",
+          "opciones": [
+            "Baja cosecha tras cosecha",
+            "Se mantiene igual",
+            "Sube poco a poco"
+          ],
+          "correcta": 0,
+          "retro": "Desplazamiento de la carga: el síntoma se alivia y la solución fundamental se debilita."
+        },
+        {
+          "consigna": "Eres analista de prospectiva de una cooperativa cafetera con baja productividad. ¿Cuál de estas es una solución fundamental?",
+          "opciones": [
+            "Renovar los cafetales viejos",
+            "Pedir un crédito cada cosecha",
+            "Bajar el precio a los socios"
+          ],
+          "correcta": 0,
+          "retro": "Renovar ataca la causa: los cafetales viejos producen poco."
+        }
+      ]
     }
   ]
 }
