@@ -37,8 +37,12 @@
     {
       "fecha": "2026-12-12T12:31:48.452Z",
       "texto": "Unidad de h01: fichas de unidad (puntos por mes, %, meses, meses por punto) mientras no exista el teclado de unidades de Erwin (#849)."
+    },
+    {
+      "fecha": "2026-12-12T12:31:50.902Z",
+      "texto": "Hilo: otra encuesta, B(t) = 30 + 10t − t², distinta de la A(t) de los Aprender, para que los Hacer sean recuperación."
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-12T12:31:48.452Z"
+  "actualizado": "2026-12-12T12:31:50.902Z"
 }
