@@ -48,6 +48,31 @@
       "sala": false
     },
     {
+      "id": "c1-lim-h01-lee-limite",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h01-lee-limite.jsx",
+      "nombre": "Lee el límite",
+      "concepto": "calculo-1/limites-laterales",
+      "subtema": "idea",
+      "orden": 3,
+      "bases": [
+        "calculo-1/limite",
+        "calculo-1/limites-laterales"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "l1": "hueco en t = 2: el límite es 40 aunque no haya A(2)",
+        "l2": "A(6) = 60 registrado, la curva va a 48 (E-M1)",
+        "l3": "salto en t = 5: por la izquierda 53",
+        "l4": "salto en t = 5: por la derecha 41",
+        "l5": "salto en t = 5: el límite no existe (ni un lado ni el promedio)"
+      }
+    },
+    {
       "id": "c1-lim-a03-infinito",
       "tipo": "aprender",
       "formato": "componente",
@@ -55,7 +80,7 @@
       "nombre": "Límites infinitos y asíntotas verticales",
       "concepto": "calculo-1/limite-infinito",
       "subtema": "infinito",
-      "orden": 3,
+      "orden": 5,
       "bases": [
         "calculo-1/limites-laterales",
         "calculo-1/desigualdad-racional"
@@ -71,7 +96,7 @@
       "nombre": "Leyes de los límites",
       "concepto": "calculo-1/leyes-limites",
       "subtema": "calcular",
-      "orden": 4,
+      "orden": 6,
       "bases": [
         "calculo-1/limite"
       ],
@@ -86,7 +111,7 @@
       "nombre": "Forma 0/0: factorizar",
       "concepto": "calculo-1/limite-factorizar",
       "subtema": "calcular",
-      "orden": 5,
+      "orden": 7,
       "bases": [
         "calculo-1/leyes-limites"
       ],
@@ -101,7 +126,7 @@
       "nombre": "Forma 0/0 con raíces: racionalizar",
       "concepto": "calculo-1/limite-racionalizar",
       "subtema": "calcular",
-      "orden": 6,
+      "orden": 8,
       "bases": [
         "calculo-1/limite-factorizar"
       ],
@@ -116,7 +141,7 @@
       "nombre": "Límites al infinito",
       "concepto": "calculo-1/limite-al-infinito",
       "subtema": "infinito",
-      "orden": 7,
+      "orden": 10,
       "bases": [
         "calculo-1/leyes-limites"
       ],
@@ -131,7 +156,7 @@
       "nombre": "Comparar grados",
       "concepto": "calculo-1/limite-grados",
       "subtema": "infinito",
-      "orden": 8,
+      "orden": 11,
       "bases": [
         "calculo-1/limite-al-infinito"
       ],
@@ -146,7 +171,7 @@
       "nombre": "¿Qué hago con este límite?",
       "concepto": "calculo-1/limites",
       "subtema": "infinito",
-      "orden": 9,
+      "orden": 13,
       "bases": [
         "calculo-1/limite-infinito",
         "calculo-1/limite-factorizar",

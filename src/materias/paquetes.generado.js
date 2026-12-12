@@ -2190,6 +2190,31 @@ export const PAQUETES = {
         "sala": false
       },
       {
+        "id": "c1-lim-h01-lee-limite",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h01-lee-limite.jsx",
+        "nombre": "Lee el límite",
+        "concepto": "calculo-1/limites-laterales",
+        "subtema": "idea",
+        "orden": 3,
+        "bases": [
+          "calculo-1/limite",
+          "calculo-1/limites-laterales"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "l1": "hueco en t = 2: el límite es 40 aunque no haya A(2)",
+          "l2": "A(6) = 60 registrado, la curva va a 48 (E-M1)",
+          "l3": "salto en t = 5: por la izquierda 53",
+          "l4": "salto en t = 5: por la derecha 41",
+          "l5": "salto en t = 5: el límite no existe (ni un lado ni el promedio)"
+        }
+      },
+      {
         "id": "c1-lim-a03-infinito",
         "tipo": "aprender",
         "formato": "componente",
@@ -2197,7 +2222,7 @@ export const PAQUETES = {
         "nombre": "Límites infinitos y asíntotas verticales",
         "concepto": "calculo-1/limite-infinito",
         "subtema": "infinito",
-        "orden": 3,
+        "orden": 5,
         "bases": [
           "calculo-1/limites-laterales",
           "calculo-1/desigualdad-racional"
@@ -2213,7 +2238,7 @@ export const PAQUETES = {
         "nombre": "Leyes de los límites",
         "concepto": "calculo-1/leyes-limites",
         "subtema": "calcular",
-        "orden": 4,
+        "orden": 6,
         "bases": [
           "calculo-1/limite"
         ],
@@ -2228,7 +2253,7 @@ export const PAQUETES = {
         "nombre": "Forma 0/0: factorizar",
         "concepto": "calculo-1/limite-factorizar",
         "subtema": "calcular",
-        "orden": 5,
+        "orden": 7,
         "bases": [
           "calculo-1/leyes-limites"
         ],
@@ -2243,7 +2268,7 @@ export const PAQUETES = {
         "nombre": "Forma 0/0 con raíces: racionalizar",
         "concepto": "calculo-1/limite-racionalizar",
         "subtema": "calcular",
-        "orden": 6,
+        "orden": 8,
         "bases": [
           "calculo-1/limite-factorizar"
         ],
@@ -2258,7 +2283,7 @@ export const PAQUETES = {
         "nombre": "Límites al infinito",
         "concepto": "calculo-1/limite-al-infinito",
         "subtema": "infinito",
-        "orden": 7,
+        "orden": 10,
         "bases": [
           "calculo-1/leyes-limites"
         ],
@@ -2273,7 +2298,7 @@ export const PAQUETES = {
         "nombre": "Comparar grados",
         "concepto": "calculo-1/limite-grados",
         "subtema": "infinito",
-        "orden": 8,
+        "orden": 11,
         "bases": [
           "calculo-1/limite-al-infinito"
         ],
@@ -2288,7 +2313,7 @@ export const PAQUETES = {
         "nombre": "¿Qué hago con este límite?",
         "concepto": "calculo-1/limites",
         "subtema": "infinito",
-        "orden": 9,
+        "orden": 13,
         "bases": [
           "calculo-1/limite-infinito",
           "calculo-1/limite-factorizar",
@@ -7669,6 +7694,7 @@ export const COMPONENTES = {
   "c1-int-a05-tasa-efectiva": () => import("../../temas/calculo-1/interes-compuesto/piezas/i5-tasa-efectiva.jsx"),
   "c1-lim-a01-limite": () => import("../../temas/calculo-1/limites/piezas/m1-limite.jsx"),
   "c1-lim-a02-laterales": () => import("../../temas/calculo-1/limites/piezas/m2-laterales.jsx"),
+  "c1-lim-h01-lee-limite": () => import("../../temas/calculo-1/limites/piezas/h01-lee-limite.jsx"),
   "c1-lim-a03-infinito": () => import("../../temas/calculo-1/limites/piezas/m3-infinito.jsx"),
   "c1-lim-a04-leyes": () => import("../../temas/calculo-1/limites/piezas/m4-leyes.jsx"),
   "c1-lim-a05-factorizar": () => import("../../temas/calculo-1/limites/piezas/m5-factorizar.jsx"),
