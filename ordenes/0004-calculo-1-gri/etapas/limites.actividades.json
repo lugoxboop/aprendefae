@@ -17,8 +17,8 @@
     {
       "id": "h03",
       "titulo": "Destapa el 0/0",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-ad3bep@4315c024"
     },
     {
       "id": "h04",
@@ -41,5 +41,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-12T04:18:15.905Z"
+  "actualizado": "2026-12-12T04:20:28.043Z"
 }
