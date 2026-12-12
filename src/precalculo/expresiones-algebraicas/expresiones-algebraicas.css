@@ -100,3 +100,27 @@
   .pc .ea-arma-nombre, .pc .ea-grados-res .t-fac { animation: ea-aparece 420ms var(--pc-ease) both; }
 }
 .pc .ea-interruptor.t-cuad { color: var(--t-cuad); } .pc .ea-interruptor.t-lin { color: var(--t-lin); } .pc .ea-interruptor.t-cte { color: var(--t-cte); }
+
+/* ── A4 · Términos semejantes ── */
+.pc .ea-mesa { display: grid; gap: 8px; }
+.pc .ea-fichas { width: 100%; max-width: 340px; height: auto; display: block; margin: 0 auto; overflow: visible; }
+.pc .ea-fichas-rot { font: italic 700 24px "KaTeX_Math", serif; fill: currentColor; transition: opacity 400ms ease 700ms; }
+.pc .ea-fichas-rot.t-cuad { fill: var(--t-cuad); } .pc .ea-fichas-rot.t-lin { fill: var(--t-lin); } .pc .ea-fichas-rot.t-cte { fill: var(--t-cte); font-style: normal; }
+.pc .ea-col { font-size: 20px; gap: 2px 6px; }
+.pc .ea-col-t { display: inline-flex; align-items: baseline; gap: 6px; white-space: nowrap; }
+.pc .ea-junto { font-size: 24px; gap: 4px 8px; }
+.pc .ea-prueba { display: grid; gap: 6px; }
+.pc .ea-prueba-fila { display: grid; grid-template-columns: 1fr auto 86px; align-items: center; gap: 8px; padding: 6px 10px; border-radius: 10px; border: 1px solid var(--pc-borde); font-size: 18px; }
+.pc .ea-prueba-fila strong { font: 700 18px var(--pc-mono); text-align: right; }
+.pc .ea-prueba-fila small { font: 600 13px var(--pc-sans); text-align: right; }
+.pc .ea-prueba-fila[data-base="1"] { grid-template-columns: 1fr auto 86px; background: var(--pc-s1); }
+.pc .ea-prueba-fila[data-igual="1"] small { color: var(--pc-ok); }
+.pc .ea-prueba-fila[data-igual="0"] { border-color: var(--pc-err); }
+.pc .ea-prueba-fila[data-igual="0"] small { color: var(--pc-err); }
+.pc .ea-dist { font-size: 18px; gap: 4px 6px; }
+.pc .ea-signado { display: inline-flex; align-items: baseline; gap: 4px; font-size: 20px; white-space: nowrap; }
+.pc .ea-signo { color: var(--pc-ink2); }
+.pc .ea-grupo-ini { margin-left: 6px; }
+@media (prefers-reduced-motion: no-preference) {
+  .pc .ea-junto, .pc .ea-dist { animation: ea-aparece 420ms var(--pc-ease) both; }
+}

@@ -34,6 +34,7 @@ import N14Propiedades, { N14 } from "./numeros-reales/N14Propiedades.jsx";
 import A1Expresion, { A1 } from "./expresiones-algebraicas/A1Expresion.jsx";
 import A2Evaluar, { A2 } from "./expresiones-algebraicas/A2Evaluar.jsx";
 import A3Polinomios, { A3 } from "./expresiones-algebraicas/A3Polinomios.jsx";
+import A4Semejantes, { A4 } from "./expresiones-algebraicas/A4Semejantes.jsx";
 
 export const PIEZAS = [
   { grupo: "Bases", def: B0, C: B0Igualdad, requiere: [] },
@@ -72,4 +73,5 @@ export const PIEZAS = [
   { grupo: "Expresiones algebraicas", def: A1, C: A1Expresion, requiere: ["precalculo/jerarquia-operaciones"] },
   { grupo: "Expresiones algebraicas", def: A2, C: A2Evaluar, requiere: ["precalculo/expresion-algebraica", "precalculo/operaciones-con-signos"] },
   { grupo: "Expresiones algebraicas", def: A3, C: A3Polinomios, requiere: ["precalculo/expresion-algebraica"] },
+  { grupo: "Expresiones algebraicas", def: A4, C: A4Semejantes, requiere: ["precalculo/polinomio"] },
 ];
