@@ -89,6 +89,30 @@
       "sala": false
     },
     {
+      "id": "c1-exp-h02-deshaz-maquina",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h02-deshaz-maquina.jsx",
+      "nombre": "Deshaz la máquina",
+      "concepto": "calculo-1/funcion-inversa",
+      "subtema": "logaritmo",
+      "orden": 5,
+      "bases": [
+        "calculo-1/funcion-inversa"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "m1": "f(x) = x + 4: f⁻¹(10) = 6 (E-L1)",
+        "m2": "f(x) = 3x: f⁻¹(12) = 4 (E-L1)",
+        "m3": "escribir f⁻¹ de 2x + 5 (E-L1, orden al revés)",
+        "m4": "escribir f⁻¹ de (x − 1)/4 (E-L1)",
+        "m5": "f(x) = 2^x: f⁻¹(8) = 3, puente al logaritmo"
+      }
+    },
+    {
       "id": "c1-exp-a04-logaritmo",
       "tipo": "aprender",
       "formato": "componente",
