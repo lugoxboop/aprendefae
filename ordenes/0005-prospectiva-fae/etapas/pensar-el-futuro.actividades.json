@@ -29,8 +29,8 @@
     {
       "id": "pro-pfu-h05-que-barrera",
       "titulo": "¿Qué barrera es?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-7eqat9@3f49bf8d"
     },
     {
       "id": "pro-pfu-h06-corto-o-largo",
@@ -65,5 +65,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-12T20:22:59.561Z"
+  "actualizado": "2026-12-12T20:26:19.137Z"
 }
