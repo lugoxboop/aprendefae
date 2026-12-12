@@ -29,8 +29,8 @@
     {
       "id": "h05",
       "titulo": "¿Cuándo se duplica?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-hpypt5@d0dedd2a"
     },
     {
       "id": "h06",
@@ -47,5 +47,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-12T00:15:02.848Z"
+  "actualizado": "2026-12-12T00:17:07.822Z"
 }
