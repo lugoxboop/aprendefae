@@ -5,11 +5,11 @@
     {
       "id": "alinear",
       "titulo": "Pasada de alineación con M1–M9",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-ad3bep@860db0f5"
     }
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-12T04:31:28.202Z"
+  "actualizado": "2026-12-12T04:31:30.608Z"
 }
