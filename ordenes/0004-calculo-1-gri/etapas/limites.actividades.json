@@ -39,7 +39,12 @@
       "ref": "claude/project-thread-ad3bep@6659cac0"
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-12T04:31:35.129Z",
+      "texto": "6 Hacer en temas/calculo-1/limites/piezas (rama claude/project-thread-ad3bep, sale de main). A-B-C-D solo h05 (caso del día y sala). Orden en el camino: h01 y h02 después de M2 (h01 usa laterales), h03 tras M6, h04 tras M8, h05 tras M9, h06 al final. Común nuevo: PreguntaLimite (número, fracción, No existe, ±∞) y el acercamiento por los dos lados; T8 derivada lo puede importar. Sin Gemini en este turno: ilustrados del catálogo. Prueba en frío de h05 pendiente."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-12T04:31:25.784Z"
+  "actualizado": "2026-12-12T04:31:35.130Z"
 }
