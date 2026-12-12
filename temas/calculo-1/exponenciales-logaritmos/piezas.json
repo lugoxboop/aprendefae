@@ -33,6 +33,31 @@
       "sala": false
     },
     {
+      "id": "c1-exp-h01-crece-decrece",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h01-crece-decrece.jsx",
+      "nombre": "¿Crece o se apaga?",
+      "concepto": "calculo-1/funcion-exponencial",
+      "subtema": "exponencial",
+      "orden": 2,
+      "bases": [
+        "calculo-1/funcion-exponencial"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "e1": "2^x: crece",
+        "e2": "(1/2)^x: se apaga",
+        "e3": "x²: no es exponencial (E-L6)",
+        "e4": "0,8^x: se apaga",
+        "e5": "1,05^x: crece poco, pero crece",
+        "e6": "2^(−x): se apaga (E-L6)"
+      }
+    },
+    {
       "id": "c1-exp-a02-numero-e",
       "tipo": "aprender",
       "formato": "componente",
@@ -40,7 +65,7 @@
       "nombre": "El número e",
       "concepto": "calculo-1/numero-e",
       "subtema": "exponencial",
-      "orden": 2,
+      "orden": 3,
       "bases": [
         "calculo-1/funcion-exponencial"
       ],
@@ -55,7 +80,7 @@
       "nombre": "Funciones inversas",
       "concepto": "calculo-1/funcion-inversa",
       "subtema": "logaritmo",
-      "orden": 3,
+      "orden": 4,
       "bases": [
         "calculo-1/funcion",
         "calculo-1/reflexiones"
@@ -71,7 +96,7 @@
       "nombre": "El logaritmo",
       "concepto": "calculo-1/logaritmo",
       "subtema": "logaritmo",
-      "orden": 4,
+      "orden": 6,
       "bases": [
         "calculo-1/funcion-exponencial",
         "calculo-1/funcion-inversa"
@@ -87,7 +112,7 @@
       "nombre": "Leyes de los logaritmos",
       "concepto": "calculo-1/leyes-logaritmos",
       "subtema": "logaritmo",
-      "orden": 5,
+      "orden": 8,
       "bases": [
         "calculo-1/logaritmo",
         "fundamentos/potencias"
@@ -103,7 +128,7 @@
       "nombre": "Logaritmo natural y cambio de base",
       "concepto": "calculo-1/logaritmo-natural",
       "subtema": "logaritmo",
-      "orden": 6,
+      "orden": 10,
       "bases": [
         "calculo-1/logaritmo",
         "calculo-1/numero-e"
@@ -119,7 +144,7 @@
       "nombre": "Ecuaciones exponenciales",
       "concepto": "calculo-1/ecuacion-exponencial",
       "subtema": "ecuaciones",
-      "orden": 7,
+      "orden": 11,
       "bases": [
         "calculo-1/leyes-logaritmos",
         "calculo-1/logaritmo-natural"
@@ -135,7 +160,7 @@
       "nombre": "Ecuaciones logarítmicas",
       "concepto": "calculo-1/ecuacion-logaritmica",
       "subtema": "ecuaciones",
-      "orden": 8,
+      "orden": 13,
       "bases": [
         "calculo-1/leyes-logaritmos",
         "calculo-1/dominio-rango"
@@ -151,7 +176,7 @@
       "nombre": "Crecimiento y decaimiento exponencial",
       "concepto": "calculo-1/crecimiento-exponencial",
       "subtema": "ecuaciones",
-      "orden": 9,
+      "orden": 15,
       "bases": [
         "calculo-1/ecuacion-exponencial"
       ],
