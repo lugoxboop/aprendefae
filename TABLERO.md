@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-12T14:32:42.779Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-12T14:33:08.648Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -164,7 +164,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 | 10. Razones de cambio y marginalidad | ✅ | ✅ | ▶ | ▶ | — | — |
 | 11. Máximos, mínimos y optimización | ✅ | ✅ | ▶ | ▶ | — | — |
 
-<details><summary>Decisiones tomadas por los agentes (22)</summary>
+<details><summary>Decisiones tomadas por los agentes (23)</summary>
 
 - **erwin** · orden: Cálculo 1 ya existe en GRI como espacio, y hay trabajo previo sin fusionar (PR #873 plan del curso, PR #875 Aprender T1 y T2): al darla de alta, Erwin lo revisa y Noether lo registra en vez de rehacerlo.
 - **erwin** · orden: Mateo (10-dic): videos en pausa hasta el 26-dic; Noether y Gen siguen con todo lo que no necesita voz.
@@ -187,6 +187,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 - **gen** · interes-compuesto.actividades: PR #950 (borrador, apilado sobre #947).
 - **gen** · limites.actividades: 6 Hacer en temas/calculo-1/limites/piezas (rama claude/project-thread-ad3bep, sale de main). A-B-C-D solo h05 (caso del día y sala). Orden en el camino: h01 y h02 después de M2 (h01 usa laterales), h03 tras M6, h04 tras M8, h05 tras M9, h06 al final. Común nuevo: PreguntaLimite (número, fracción, No existe, ±∞) y el acercamiento por los dos lados; T8 derivada lo puede importar. Sin Gemini en este turno: ilustrados del catálogo. Prueba en frío de h05 pendiente.
 - **gen** · rectas.actividades: Hilo: presupuesto del ministerio (plan §1); común importado de Precálculo T9; solo h05 A-B-C-D; sin imágenes nuevas (sin Gemini en el turno). PR #937.
+- **gen** · reglas-derivacion.actividades: Hilo: tablero de velocímetros de la campaña (analista de datos). Rama apilada sobre la de T8 (PR #957) para reusar velocímetro y tangente. Sin Gemini en este turno: ilustrados del catálogo. A-B-C-D solo h07 (1 de 8). sen/cos y ln entran en el mezclado (h08). Mapa de h08 pregunta primero por el exponente variable.
 - **gen** · transformaciones.actividades: Hilo: curva de aprobación (√x) y papel de analista de datos de la campaña, como T3. h02 'Encuentra el error' sobre el boceto del pasante (juzgar y corregir arrastrando) en vez de libreta. Solo h06 A-B-C-D (caso del día y sala, 4 preguntas, prueba en frío 4/4). Sin Gemini en el turno: ilustrados del catálogo. Sin migración de FP: se genera al integrar.
 
 </details>

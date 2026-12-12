@@ -51,7 +51,12 @@
       "ref": "claude/project-thread-2iqc48@8258f406"
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-12T14:33:08.647Z",
+      "texto": "Hilo: tablero de velocímetros de la campaña (analista de datos). Rama apilada sobre la de T8 (PR #957) para reusar velocímetro y tangente. Sin Gemini en este turno: ilustrados del catálogo. A-B-C-D solo h07 (1 de 8). sen/cos y ln entran en el mezclado (h08). Mapa de h08 pregunta primero por el exponente variable."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-12T14:32:42.776Z"
+  "actualizado": "2026-12-12T14:33:08.647Z"
 }
