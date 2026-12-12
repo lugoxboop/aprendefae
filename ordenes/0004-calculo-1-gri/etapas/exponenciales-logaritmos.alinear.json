@@ -5,11 +5,11 @@
     {
       "id": "vocabulario",
       "titulo": "Vocabulario y conceptos de L1–L9",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-hpypt5@eb6b95a6"
     }
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-12T00:29:09.821Z"
+  "actualizado": "2026-12-12T00:29:12.099Z"
 }
