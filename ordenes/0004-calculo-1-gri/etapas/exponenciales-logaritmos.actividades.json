@@ -41,11 +41,11 @@
     {
       "id": "h07",
       "titulo": "Repaso mezclado",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-hpypt5@2f7ae1d8"
     }
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-12T00:18:32.759Z"
+  "actualizado": "2026-12-12T00:19:59.808Z"
 }
