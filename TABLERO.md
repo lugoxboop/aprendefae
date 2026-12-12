@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-12T12:31:53.251Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-12T12:31:55.690Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -164,7 +164,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 | 10. Razones de cambio y marginalidad | ✅ | ✅ | ▶ | ▶ | — | — |
 | 11. Máximos, mínimos y optimización | ✅ | ✅ | ▶ | ▶ | — | — |
 
-<details><summary>Decisiones tomadas por los agentes (21)</summary>
+<details><summary>Decisiones tomadas por los agentes (22)</summary>
 
 - **erwin** · orden: Cálculo 1 ya existe en GRI como espacio, y hay trabajo previo sin fusionar (PR #873 plan del curso, PR #875 Aprender T1 y T2): al darla de alta, Erwin lo revisa y Noether lo registra en vez de rehacerlo.
 - **erwin** · orden: Mateo (10-dic): videos en pausa hasta el 26-dic; Noether y Gen siguen con todo lo que no necesita voz.
@@ -172,6 +172,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 - **gen** · derivada.actividades: Unidad de h01: fichas de unidad (puntos por mes, %, meses, meses por punto) mientras no exista el teclado de unidades de Erwin (#849).
 - **gen** · derivada.actividades: Hilo: otra encuesta, B(t) = 30 + 10t − t², distinta de la A(t) de los Aprender, para que los Hacer sean recuperación.
 - **gen** · derivada.actividades: Sin Gemini en el turno: ilustrados del catálogo; a mano solo curvas, tangentes, escalón y la aguja del velocímetro.
+- **gen** · derivada.actividades: A PreguntaFuncion y PreguntaAprox de T5 se les agregaron props opcionales (variable, retroOtro, placeholder, antes) sin cambiar su comportamiento.
 - **gen** · desigualdades.actividades: Hilo del plan §1: elecciones de Concejo inventadas; el estudiante es analista del observatorio electoral (Teo datos, conejo pasante, gato prueba). Cifras de ejemplo.
 - **gen** · desigualdades.actividades: Sin imágenes nuevas: el turno no tiene el generador de Gemini; se usan ilustrados del catálogo revisados (urna, marcador, megáfono, candado, cinta métrica).
 - **gen** · desigualdades.actividades: Orden del camino reescrito según el plan §5: Aprender y Hacer intercalados (a01, h01, a02, a03, h02…).

@@ -45,8 +45,12 @@
     {
       "fecha": "2026-12-12T12:31:53.249Z",
       "texto": "Sin Gemini en el turno: ilustrados del catálogo; a mano solo curvas, tangentes, escalón y la aguja del velocímetro."
+    },
+    {
+      "fecha": "2026-12-12T12:31:55.685Z",
+      "texto": "A PreguntaFuncion y PreguntaAprox de T5 se les agregaron props opcionales (variable, retroOtro, placeholder, antes) sin cambiar su comportamiento."
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-12T12:31:53.249Z"
+  "actualizado": "2026-12-12T12:31:55.685Z"
 }
