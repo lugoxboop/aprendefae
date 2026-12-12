@@ -3249,6 +3249,80 @@ export const PAQUETES = {
         ],
         "casoDelDia": false,
         "sala": false
+      },
+      {
+        "id": "c1-reg-h07-que-regla",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h07-que-regla.jsx",
+        "nombre": "¿Qué regla uso?",
+        "concepto": "calculo-1/reglas-derivacion",
+        "subtema": "especiales",
+        "orden": 16,
+        "bases": [
+          "calculo-1/reglas-derivacion",
+          "calculo-1/regla-producto",
+          "calculo-1/regla-cociente",
+          "calculo-1/regla-cadena",
+          "calculo-1/derivada-logaritmo"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "q1": "eˣ + x⁵: básicas, término a término",
+          "q2": "(x² + 1)⁷: cadena (no la potencia sola)",
+          "q3": "x³ ln x: producto",
+          "q4": "sen x / x: cociente",
+          "q5": "x^(3x): derivación logarítmica (E-G6)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de datos de la campaña y debes derivar f(x) = (x² + 1)⁷. ¿Qué regla usas primero?",
+            "opciones": [
+              "La regla de la cadena.",
+              "La regla de la potencia sola: 7(x² + 1)⁶.",
+              "La regla del producto.",
+              "La regla del cociente."
+            ],
+            "correcta": 0,
+            "retro": "«A la 7» va por fuera y x² + 1 por dentro: cadena, y luego ·2x."
+          },
+          {
+            "consigna": "Eres analista de datos de la campaña y debes derivar h(x) = x³·ln x. ¿Qué regla usas primero?",
+            "opciones": [
+              "La regla del producto.",
+              "La regla de la cadena.",
+              "La regla del cociente.",
+              "Derivar término a término."
+            ],
+            "correcta": 0,
+            "retro": "x³ y ln x son dos factores que cambian con x: producto."
+          },
+          {
+            "consigna": "Eres analista de datos de la campaña y debes derivar k(x) = sen x / x. ¿Qué regla usas primero?",
+            "opciones": [
+              "La regla del cociente.",
+              "La regla de la cadena.",
+              "Derivar arriba y abajo por separado.",
+              "La derivación logarítmica."
+            ],
+            "correcta": 0,
+            "retro": "Arriba sen x, abajo x: se dividen, así que cociente."
+          },
+          {
+            "consigna": "Eres analista de datos de la campaña y debes derivar m(x) = x^(3x), con x > 0. ¿Qué regla usas primero?",
+            "opciones": [
+              "La derivación logarítmica.",
+              "La regla de la potencia: 3x·x^(3x − 1).",
+              "La regla de la exponencial: x^(3x) tal cual.",
+              "La regla del producto."
+            ],
+            "correcta": 0,
+            "retro": "La x está en la base y en el exponente: se saca ln primero."
+          }
+        ]
       }
     ]
   },
@@ -8421,6 +8495,7 @@ export const COMPONENTES = {
   "c1-reg-h06-y-escondida": () => import("../../temas/calculo-1/reglas-derivacion/piezas/h06-y-escondida.jsx"),
   "c1-reg-a08-logaritmo": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g8-logaritmo.jsx"),
   "c1-reg-a09-estrategia": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g9-estrategia.jsx"),
+  "c1-reg-h07-que-regla": () => import("../../temas/calculo-1/reglas-derivacion/piezas/h07-que-regla.jsx"),
   "c1-raz-a01-razon": () => import("../../temas/calculo-1/razones-de-cambio/piezas/z1-razon.jsx"),
   "c1-raz-a02-costo-marginal": () => import("../../temas/calculo-1/razones-de-cambio/piezas/z2-costo-marginal.jsx"),
   "c1-raz-a03-utilidad-marginal": () => import("../../temas/calculo-1/razones-de-cambio/piezas/z3-utilidad-marginal.jsx"),
