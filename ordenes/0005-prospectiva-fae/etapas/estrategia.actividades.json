@@ -23,8 +23,8 @@
     {
       "id": "pro-est-h04-posicion-o-perspectiva",
       "titulo": "¿Posición o perspectiva?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-9n96v6@a5541168"
     },
     {
       "id": "pro-est-h05-que-p-es",
@@ -64,5 +64,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-12T22:18:19.111Z"
+  "actualizado": "2026-12-12T22:21:33.485Z"
 }
