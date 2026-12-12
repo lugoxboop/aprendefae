@@ -36,6 +36,15 @@ export default function PasoAPaso({ pasos, onFin, onPaso, onEstado }) {
     const t = setTimeout(() => boton.current?.scrollIntoView({ block: "nearest", behavior: suave ? "smooth" : "auto" }), 120);
     return () => clearTimeout(t);
   }, [i, listoPaso]);
+  /* Con una autoexplicación abierta el botón está oculto: lo que se trae a la vista es la pregunta. */
+  const preg = useRef(null);
+  const conPregunta = Boolean(paso.pregunta && !listoPaso);
+  useEffect(() => {
+    if (!conPregunta) return undefined;
+    const suave = window.matchMedia?.("(prefers-reduced-motion: no-preference)").matches;
+    const t = setTimeout(() => preg.current?.scrollIntoView({ block: "nearest", behavior: suave ? "smooth" : "auto" }), 700);
+    return () => clearTimeout(t);
+  }, [i, conPregunta]);
   const firma = (p) => p.partes.map((q) => q.tex || q.op || "").join("");
   /* El historial no repite un paso que se ve igual al siguiente (solo cambió la explicación). */
   const previos = pasos.slice(Math.max(0, i - 2), i).map((p, k) => ({ p, n: Math.max(0, i - 2) + k + 1 }))
@@ -57,7 +66,7 @@ export default function PasoAPaso({ pasos, onFin, onPaso, onEstado }) {
       ) : (
         <>
           {paso.porque && <p className="pc-porque">{pegar(paso.porque)}</p>}
-          {paso.pregunta && <Autoexplicacion key={i} q={paso.pregunta.pregunta ? paso.pregunta : undefined} pregunta={paso.pregunta.texto ?? paso.pregunta.pregunta} opciones={paso.pregunta.opciones} onBien={marcar} />}
+          {paso.pregunta && <div ref={preg} style={{ scrollMarginBottom: 96 }}><Autoexplicacion key={i} q={paso.pregunta.pregunta ? paso.pregunta : undefined} pregunta={paso.pregunta.texto ?? paso.pregunta.pregunta} opciones={paso.pregunta.opciones} onBien={marcar} /></div>}
         </>
       )}
       <button ref={boton} type="button" className="pc-boton pc-a-la-vista" style={{ flex: "0 0 auto" }} disabled={!resuelto[i] || (ultimo && false)}

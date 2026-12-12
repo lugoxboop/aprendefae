@@ -386,7 +386,7 @@ function Rejillas() {
   return (
     <svg className="nr-recta nr14-dib" viewBox="0 0 300 140" role="img"
       aria-label="Izquierda: 2 · (4 · 5) son dos bloques de 4 por 5, 40 cuadritos. Derecha: 8 · 10 son cuatro bloques de 4 por 5, 80 cuadritos.">
-      <text x="60" y="12" textAnchor="middle" className="nr14-rot">2 · (4 · 5)</text>
+      <text x="60" y="12" textAnchor="middle" className="nr14-rot"><tspan className="nr14-fac">2</tspan> · (4 · 5)</text>
       <g className="nr14-aparece">{bloque(2, 22, 4, 5, "nr14-b-lin", 0)}{bloque(63, 22, 4, 5, "nr14-b-lin", 100)}</g>
       <text x="60" y="88" textAnchor="middle" className="nr14-total">40</text>
       <text x="238" y="12" textAnchor="middle" className="nr14-rot">8 · 10</text>

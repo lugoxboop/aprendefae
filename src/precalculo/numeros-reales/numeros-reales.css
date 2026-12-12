@@ -368,3 +368,5 @@
 .pc .nr14-def { display: grid; gap: 6px; }
 .pc .nr14-def > span { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 8px; row-gap: 2px; }
 .pc .nr14-def .katex { white-space: nowrap; }
+.pc .nr14-fac { fill: var(--t-fac); }
+.pc .nr14-ops .katex { font-size: 1.25em; font-weight: 700; }
