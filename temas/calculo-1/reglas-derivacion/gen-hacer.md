@@ -40,3 +40,31 @@
 | [x] | c1-reg-h06-y-escondida | G7 (E-G5) | La y escondida | Escribir y′ en x e y; la tangente se apoya en la curva | difícil |
 | [x] | c1-reg-h07-que-regla | G9 | ¿Qué regla uso? | A-B-C-D (la única); la caja de herramientas muestra el primer paso | medio |
 | [x] | c1-reg-h08-mezclado | G1–G9 | Mezclado de reglas | 6 derivadas mezcladas; el mapa de decisión se ilumina con la regla usada | difícil |
+
+## Pasada de alineación con los Aprender (reglas-derivacion.alinear)
+
+Los Aprender G1–G9 de Noether ya estaban en main, así que la pasada se hizo en el mismo turno.
+
+- [x] Vocabulario igual al de G1–G9: «regla del producto» y sus dos **franjas** (G3), «abajo por
+  la derivada de arriba, menos arriba por la derivada de abajo, sobre abajo al cuadrado» (G4),
+  **afuera / adentro** (G6), la **y escondida** que pide su y′ (G7), «derivación logarítmica» y
+  el diagrama «¿qué regla uso?» (G9).
+- [x] Fidelidad del plan: el rectángulo del producto se dibuja solo con f, g > 0 (en h02-b3,
+  g(1) = 0, se dice y no se dibuja); ningún Hacer usa una regla antes de su Aprender en el orden
+  del camino (sen/cos y ln solo en h07 y h08, que van después de G5 y G8).
+- [x] Fórmulas distintas de las de los Aprender (recuperación, no copia); cada cabecera dice con
+  cuáles no choca.
+- [x] Mapa de decisión de h08: el exponente variable se pregunta PRIMERO (si no, xˣ parecería
+  «algo dentro de algo»); es el mismo mapa de G9 con ese orden, y se anota aquí.
+
+## Prueba en frío (preguntas de h07 para caso del día y sala)
+
+Las 4 preguntas de `piezas.json` siguen la plantilla de preguntas claras (rol → situación con
+todos los datos → una sola pregunta). Pendiente la prueba con un agente nuevo: este turno no usa
+subagentes (regla del proyecto); la hace Erwin al integrar, o el próximo turno de Gen.
+
+## Evidencia
+
+Videos a 320 y 375 px de las 8 piezas y el arnés de prueba en la carpeta del proyecto
+`calculo-1/reglas-derivacion-gen/` (no en el repo). Recorridos: 8/8 terminan, 0 errores de
+consola, 0 desborde horizontal a 320 y 375.
