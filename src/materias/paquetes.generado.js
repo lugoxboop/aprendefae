@@ -3175,6 +3175,30 @@ export const PAQUETES = {
         "sala": false
       },
       {
+        "id": "c1-raz-h02-uno-mas",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h02-uno-mas.jsx",
+        "nombre": "Mil beneficiarios más",
+        "concepto": "calculo-1/costo-marginal",
+        "subtema": "marginal",
+        "orden": 4,
+        "bases": [
+          "calculo-1/costo-marginal",
+          "calculo-1/razon-de-cambio"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "m1": "K′(10) = 16 (E-Z2: no es K(10) = 182; no es el exacto 16,5)",
+          "m2": "K′(20) = 26 (no es el promedio 19,6)",
+          "m3": "de 30 a 31 mil ≈ K′(30) = 36 (no K′(31))",
+          "m4": "K′(q) = 30 → q = 24 (problema inverso)"
+        }
+      },
+      {
         "id": "c1-raz-a03-utilidad-marginal",
         "tipo": "aprender",
         "formato": "componente",
@@ -8312,6 +8336,7 @@ export const COMPONENTES = {
   "c1-raz-a01-razon": () => import("../../temas/calculo-1/razones-de-cambio/piezas/z1-razon.jsx"),
   "c1-raz-h01-ritmo": () => import("../../temas/calculo-1/razones-de-cambio/piezas/h01-ritmo.jsx"),
   "c1-raz-a02-costo-marginal": () => import("../../temas/calculo-1/razones-de-cambio/piezas/z2-costo-marginal.jsx"),
+  "c1-raz-h02-uno-mas": () => import("../../temas/calculo-1/razones-de-cambio/piezas/h02-uno-mas.jsx"),
   "c1-raz-a03-utilidad-marginal": () => import("../../temas/calculo-1/razones-de-cambio/piezas/z3-utilidad-marginal.jsx"),
   "c1-raz-a04-promedio": () => import("../../temas/calculo-1/razones-de-cambio/piezas/z4-promedio.jsx"),
   "c1-raz-a05-leer-tasa": () => import("../../temas/calculo-1/razones-de-cambio/piezas/z5-leer-tasa.jsx"),
