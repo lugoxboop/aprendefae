@@ -38,3 +38,30 @@
 | [x] | c1-raz-h03-encuentra-error | Z4 (E-Z1) | Encuentra el error | Tocar el renglón malo del informe y elegir el arreglo; el gato compara promedio y marginal | medio |
 | [x] | c1-raz-h04-frase | Z5 (E-Z3) | Escribe la frase | Llenar las cinco casillas de la frase con fichas | medio |
 | [x] | c1-raz-h05-cual-costo | repaso | ¿Marginal, promedio o total? | A-B-C-D (la única); la pizarra lo muestra como altura, recta desde el origen o tangente | fácil |
+
+## Pasada de alineación con los Aprender
+
+Los Aprender Z1–Z5 de Noether ya estaban en main, así que la pasada se hizo en el mismo turno.
+
+- [x] Vocabulario igual al de Z1–Z5: «razón de cambio», «costo marginal», «costo promedio»,
+  «costo total», «ingreso marginal», «aumenta / disminuye a razón de …», «salida por entrada».
+  El promedio se escribe con minúscula (k(q) = K(q)/q), como c(q) = C(q)/q en Z4.
+- [x] La frase de h04 usa las mismas cinco piezas y preguntas de Z5 (¿dónde?, ¿qué cambia?,
+  ¿sube o baja?, ¿qué tan rápido?, ¿en qué unidades?) y el mismo caso del signo doble.
+- [x] h02 muestra la misma diferencia de 0,5 entre el costo exacto y el marginal que Z2, y lo dice.
+- [x] h03 cierra con la nota del curso de Z4 (sacar 3,0 con promedio 4,0).
+- [x] Cifras distintas de las de los Aprender (recuperación, no copia); cada cabecera anota con
+  qué números de Z1–Z5 no choca. Ningún Hacer usa un concepto fuera del plan (las derivadas de
+  h01 usan reglas de T9, que el plan pone como base).
+
+## Prueba en frío (preguntas de h05 para caso del día y sala)
+
+Las 4 preguntas de `piezas.json` siguen la plantilla de preguntas claras (rol → situación con
+todos los datos → una sola pregunta, ≤ 240 caracteres). Pendiente la prueba con un agente nuevo:
+este turno no usa subagentes (regla del proyecto); la hace Erwin al integrar, o el próximo turno.
+
+## Evidencia
+
+Videos a 320 y 375 px de las 5 piezas y el arnés de prueba en la carpeta del proyecto
+`calculo-1/razones-de-cambio-gen/` (no en el repo). Recorridos: 5/5 terminan, 0 errores de
+consola, 0 desborde horizontal a 320 y 375.
