@@ -69,7 +69,12 @@
       "ref": null
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-12T22:29:33.827Z",
+      "texto": "A7: exponente de afuera (cuenta copias) en violeta t-cuad, libre en A6–A11 según plan §6"
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-12T22:29:31.607Z"
+  "actualizado": "2026-12-12T22:29:33.827Z"
 }
