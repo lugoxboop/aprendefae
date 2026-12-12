@@ -30,7 +30,7 @@
 | | Id | Idea | Nombre | Mecánica | Dific. |
 |---|---|---|---|---|---|
 | [x] | c1-opt-h01-encuentra-maximo | O1–O2 (E-O1, E-O2) | Encuentra el máximo | Escribir x y el valor; el gato levanta los candidatos como columnas | medio |
-| [ ] | c1-opt-h02-encuentra-error | O1 (E-O1, E-O2) | Encuentra el error | Tocar el renglón malo y elegir el arreglo; el gato lo muestra en la curva | medio |
+| [x] | c1-opt-h02-encuentra-error | O1 (E-O1, E-O2) | Encuentra el error | Tocar el renglón malo y elegir el arreglo; el gato lo muestra en la curva | medio |
 | [ ] | c1-opt-h03-empareja | O3–O4 (E-O3) | Empareja f, f′ y f″ | Tocar la gráfica de f′ y luego la de f″; barrido sincronizado de las tres | dificil |
 | [ ] | c1-opt-h04-lhospital | O6 (E-O4) | ¿Se puede usar l'Hospital? | A-B-C-D (la única); la fracción se acerca en una tabla | medio |
 | [ ] | c1-opt-h05-tasa-recaudo | O8 (E-O5) | La tasa que más recauda | Escribir (problema completo con un paso dado); urna que se llena con R(t) | dificil |

@@ -3522,6 +3522,29 @@ export const PAQUETES = {
         }
       },
       {
+        "id": "c1-opt-h02-encuentra-error",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h02-encuentra-error.jsx",
+        "nombre": "Encuentra el error",
+        "concepto": "calculo-1/maximos-minimos",
+        "subtema": "extremos",
+        "orden": 4,
+        "bases": [
+          "calculo-1/maximos-minimos",
+          "calculo-1/intervalo-cerrado"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "t1": "E-O1: T′(1) = 0 ⇒ máximo; T′ = 3(m − 1)² ≥ 0, no hay extremo",
+          "t2": "E-O2: crítico p = 6 fuera de [0, 4]; máximo en el borde I(4) = 32",
+          "t3": "crítico donde f′ no existe: E(x) = |x − 3| + 1, mínimo E(3) = 1"
+        }
+      },
+      {
         "id": "c1-opt-a03-crece-decrece",
         "tipo": "aprender",
         "formato": "componente",
@@ -8591,6 +8614,7 @@ export const COMPONENTES = {
   "c1-opt-a01-extremos": () => import("../../temas/calculo-1/optimizacion/piezas/o1-extremos.jsx"),
   "c1-opt-a02-intervalo-cerrado": () => import("../../temas/calculo-1/optimizacion/piezas/o2-intervalo-cerrado.jsx"),
   "c1-opt-h01-encuentra-maximo": () => import("../../temas/calculo-1/optimizacion/piezas/h01-encuentra-maximo.jsx"),
+  "c1-opt-h02-encuentra-error": () => import("../../temas/calculo-1/optimizacion/piezas/h02-encuentra-error.jsx"),
   "c1-opt-a03-crece-decrece": () => import("../../temas/calculo-1/optimizacion/piezas/o3-crece-decrece.jsx"),
   "c1-opt-a04-concavidad": () => import("../../temas/calculo-1/optimizacion/piezas/o4-concavidad.jsx"),
   "c1-opt-a05-segunda-derivada": () => import("../../temas/calculo-1/optimizacion/piezas/o5-segunda-derivada.jsx"),
