@@ -2590,6 +2590,76 @@ export const PAQUETES = {
         "sala": false
       },
       {
+        "id": "c1-der-h03-que-dice",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h03-que-dice.jsx",
+        "nombre": "¿Qué dice B′?",
+        "concepto": "calculo-1/razon-instantanea",
+        "subtema": "derivada",
+        "orden": 7,
+        "bases": [
+          "calculo-1/razon-instantanea",
+          "calculo-1/definicion-derivada"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "q1": "B′(3) = 4: sube a 4 puntos por mes (E-V1: no es B(3))",
+          "q2": "B′(7) = −4: baja a 4 puntos por mes (signo)",
+          "q3": "B′(5) = 0: ni sube ni baja (no es «0 %» ni «sin dato»)",
+          "q4": "C′(2) = 5: millones por valla con 2 vallas (no es C(2) ni la tasa promedio)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de datos de la campaña. B(t) es la aprobación en %, con t en meses, y el informe dice B′(3) = 4. ¿Qué dice ese dato?",
+            "opciones": [
+              "En el mes 3, la aprobación sube a 4 puntos por mes.",
+              "En el mes 3, la aprobación es del 4 %.",
+              "Del mes 0 al mes 3, la aprobación subió 4 puntos.",
+              "En el mes 4, la aprobación es del 3 %."
+            ],
+            "correcta": 0,
+            "retro": "B′ es qué tan rápido cambia, no el valor: 4 puntos por mes en el mes 3."
+          },
+          {
+            "consigna": "Eres analista de datos de la campaña. B(t) es la aprobación en %, con t en meses, y el informe dice B′(7) = −4. ¿Qué dice ese dato?",
+            "opciones": [
+              "En el mes 7, la aprobación baja a 4 puntos por mes.",
+              "En el mes 7, la aprobación es del −4 %.",
+              "En el mes 7, la aprobación sube a 4 puntos por mes.",
+              "Del mes 7 al mes 11, la aprobación bajó 4 puntos."
+            ],
+            "correcta": 0,
+            "retro": "El signo menos dice que baja: 4 puntos por mes, justo en el mes 7."
+          },
+          {
+            "consigna": "Eres analista de datos de la campaña. B(t) es la aprobación en %, con t en meses; B(5) = 55 y B′(5) = 0. ¿Qué dice B′(5) = 0?",
+            "opciones": [
+              "En el mes 5, la aprobación ni sube ni baja.",
+              "En el mes 5, la aprobación es del 0 %.",
+              "Del mes 0 al mes 5, la aprobación no cambió.",
+              "En el mes 5, la encuesta no tiene ningún dato."
+            ],
+            "correcta": 0,
+            "retro": "La aprobación es 55 %; B′(5) = 0 dice que en ese mes está quieta."
+          },
+          {
+            "consigna": "Eres analista de datos de la campaña. C(x) es el costo en millones de x vallas, y el informe dice C′(2) = 5. ¿Qué dice ese dato?",
+            "opciones": [
+              "Con 2 vallas, el costo crece a 5 millones por valla.",
+              "Con 2 vallas, el costo total es de 5 millones.",
+              "Con 5 vallas, el costo crece a 2 millones por valla.",
+              "La segunda valla cuesta 5 millones más que la primera."
+            ],
+            "correcta": 0,
+            "retro": "C′(2) se lee en millones por valla, justo con 2 vallas."
+          }
+        ]
+      },
+      {
         "id": "c1-der-a05-derivada-funcion",
         "tipo": "aprender",
         "formato": "componente",
@@ -7913,6 +7983,7 @@ export const COMPONENTES = {
   "c1-der-a03-definicion": () => import("../../temas/calculo-1/derivada/piezas/v3-definicion.jsx"),
   "c1-der-h02-deriva-definicion": () => import("../../temas/calculo-1/derivada/piezas/h02-deriva-definicion.jsx"),
   "c1-der-a04-interpretacion": () => import("../../temas/calculo-1/derivada/piezas/v4-interpretacion.jsx"),
+  "c1-der-h03-que-dice": () => import("../../temas/calculo-1/derivada/piezas/h03-que-dice.jsx"),
   "c1-der-a05-derivada-funcion": () => import("../../temas/calculo-1/derivada/piezas/v5-derivada-funcion.jsx"),
   "c1-der-a06-derivabilidad": () => import("../../temas/calculo-1/derivada/piezas/v6-derivabilidad.jsx"),
   "c1-reg-a01-potencia": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g1-potencia.jsx"),

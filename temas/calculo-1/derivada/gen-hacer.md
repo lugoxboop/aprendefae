@@ -35,7 +35,7 @@
 |---|---|---|---|---|---|
 | [x] | c1-der-h01-tasa-promedio | V1 | Tasa promedio de la encuesta | Escribir el número y tocar su unidad; se dibuja el escalón y la secante | fácil |
 | [x] | c1-der-h02-deriva-definicion | V3 (E-V2) | Deriva con la definición | Escribir f′(x); ejemplos que se retiran (2 pasos, 1, ninguno); la regla del gato muestra la tangente | difícil |
-| [ ] | c1-der-h03-que-dice | V4 (E-V1) | ¿Qué dice B′? | A-B-C-D (la única); el velocímetro marca la lectura | medio |
+| [x] | c1-der-h03-que-dice | V4 (E-V1) | ¿Qué dice B′? | A-B-C-D (la única); el velocímetro marca la lectura | medio |
 | [ ] | c1-der-h04-empareja | V5 | Empareja f con f′ | Unir cada gráfica con la de sus pendientes; un punto recorre f y dibuja f′ | medio |
 | [ ] | c1-der-h05-derivable | V6 (E-V3, E-V4) | ¿Derivable aquí? | Tocar los puntos sin derivada; la regla del gato no se asienta en picos ni saltos | medio |
 
