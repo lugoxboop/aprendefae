@@ -233,6 +233,21 @@
       "archivo": "piezas/n13-conjuntos.jsx"
     },
     {
+      "id": "pc-nre-a14-propiedades",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Propiedades de los reales",
+      "concepto": "precalculo/propiedades-reales",
+      "subtema": "irracionales-y-reales",
+      "orden": 14,
+      "bases": [
+        "precalculo/operaciones-con-signos"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/n14-propiedades.jsx"
+    },
+    {
       "id": "pc-num-h01-ordena-saldos",
       "tipo": "hacer",
       "formato": "componente",
