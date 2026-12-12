@@ -37,8 +37,12 @@
     {
       "fecha": "2026-12-12T02:25:16.849Z",
       "texto": "5 Hacer y no 4: se agregó h03 (capitalización continua, simulador) para que la única A-B-C-D (h05) quede en 1 de 5. Rol: analista de la deuda pública. Rama apilada sobre la de T5 (#947), cuyo común reutiliza."
+    },
+    {
+      "fecha": "2026-12-12T02:25:19.236Z",
+      "texto": "Sin acceso a Gemini en este turno: ilustrados del catálogo ya revisado (Macro y GP). Prueba en frío de las 4 preguntas de h05 pendiente (sin subagentes)."
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-12T02:25:16.849Z"
+  "actualizado": "2026-12-12T02:25:19.236Z"
 }
