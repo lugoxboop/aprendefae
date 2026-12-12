@@ -244,6 +244,73 @@
           "retro": "Cooperar con posibles competidores para ubicarse ante el mercado: posición colectiva."
         }
       ]
+    },
+    {
+      "id": "pro-est-h05-que-p-es",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h05-que-p-es.jsx",
+      "nombre": "¿Qué P es?",
+      "concepto": "prospectiva/cinco-p",
+      "subtema": "cinco-p",
+      "orden": 12,
+      "bases": [
+        "prospectiva/estrategia-plan",
+        "prospectiva/estrategia-pauta",
+        "prospectiva/estrategia-patron",
+        "prospectiva/estrategia-posicion",
+        "prospectiva/estrategia-perspectiva",
+        "prospectiva/cinco-p"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "q1": "tienda aprobada por escrito para 2027 → plan",
+        "q2": "trilladora anunciada para frenar a Cafexport → pauta",
+        "q3": "Ford modelo T en negro (real) → patrón",
+        "q4": "«el café especial de la montaña» ante exportadores → posición",
+        "q5": "calidad antes que volumen, creencia compartida → perspectiva",
+        "q6": "Picasso en azul (real) → patrón",
+        "q7": "dos secadoras decididas antes de la cosecha → plan",
+        "q8": "ampliar la planta para disuadir (real) → pauta",
+        "q9": "descafeinado para hospitales, nicho libre → posición",
+        "q10": "la manera HP (real) → perspectiva",
+        "c1": "la tienda del pueblo es plan, patrón y posición a la vez → se complementan (E-ES5)"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. Recuerdas que Ford vendió durante años su modelo T solo en negro. Según Mintzberg, ¿qué P de la estrategia ilustra?",
+          "opciones": [
+            "Patrón",
+            "Plan",
+            "Pauta de acción"
+          ],
+          "correcta": 0,
+          "retro": "Patrón: una consistencia en el comportamiento, intencional o no."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. Todos los socios creen que la calidad va antes que el volumen, y así deciden todo. ¿Qué P es?",
+          "opciones": [
+            "Perspectiva",
+            "Posición",
+            "Plan"
+          ],
+          "correcta": 0,
+          "retro": "Perspectiva: la manera compartida de ver el mundo, como una personalidad."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. Su tienda del pueblo se planeó, abre cada fin de semana y le da un lugar entre turistas. ¿Qué P la describen?",
+          "opciones": [
+            "Varias a la vez: se complementan",
+            "Solo plan",
+            "Solo posición"
+          ],
+          "correcta": 0,
+          "retro": "Plan, patrón y posición a la vez: las cinco P no se excluyen."
+        }
+      ]
     }
   ]
 }

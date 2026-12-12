@@ -39,7 +39,7 @@
 | [x] | pro-est-h02-deliberada-o-emergente | ES3–ES4 (E-ES1, E-ES3) | ¿Deliberada o emergente? | Llevar cada caso a su salida en el diagrama de Mintzberg | medio |
 | [x] | pro-est-h03-ocho-tipos | ES4 | Los ocho tipos | Unir situación con tipo (líneas) y verlos en el espectro | dificil |
 | [x] | pro-est-h04-posicion-o-perspectiva | ES5–ES6 (E-ES4) | ¿Posición o perspectiva? | Dos cajas; la ficha se mueve en el mapa de mercado o cambian las gafas | medio |
-| [ ] | pro-est-h05-que-p-es | ES1–ES7 | ¿Qué P es? | Clasificar 10 situaciones en las cinco lentes | medio |
+| [x] | pro-est-h05-que-p-es | ES1–ES7 | ¿Qué P es? | Clasificar 10 situaciones en las cinco lentes | medio |
 | [ ] | pro-est-h06-encuentra-error | ES1–ES7 (E-ES1, E-ES3, E-ES5) | Encuentra el error | Tocar el renglón malo del borrador y elegir el arreglo | medio |
 | [ ] | pro-est-h07-ordena-q0-q4 | ES8 (E-ES6) | Ordena Q0–Q4 | Subir la escalera de preguntas en orden; luego hallar la que falta | facil |
 | [ ] | pro-est-h08-que-estrategia | ES9–ES10 (E-ES7, E-ES8) | ¿Arriesgada, robusta o flexible? | A-B-C-D (la única) con el medidor de incertidumbre | medio |
