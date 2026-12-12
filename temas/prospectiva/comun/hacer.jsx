@@ -111,7 +111,7 @@ export const CSS_PH = `
 /*
  * CLASIFICADOR — una tarjeta por ítem y N cajones ilustrados.
  * items: [{ id, texto, corto, va, retro: { [cajon]: "≤15 palabras" }, bien, img? , rotulo? }]
- * cajones: [{ id, nombre, sub?, img, alto? }] · ronda: useRonda(items.length, terminar).
+ * cajones: [{ id, nombre, sub?, img, alto?, extra? }] (extra: un nodo propio, p. ej. una barra con su cifra) · ronda: useRonda(items.length, terminar).
  * Dos fallos: la tarjeta cae sola en su cajón y se anota como no acertada.
  * cabeza(it): lo que va encima de la tarjeta (contexto del ítem, opcional).
  */
@@ -139,7 +139,7 @@ export function Clasificador({ items, cajones, ronda, onFallo, columnas, pregunt
   }
   return (
     <div style={{ display: "grid", gap: 10 }}>
-      {cabeza && cabeza(it)}
+      {cabeza && <div style={{ display: "contents" }}>{cabeza(it)}</div>}
       <div className="ph-tarjeta ph-cae" key={it.id} data-tarjeta data-sin-img={it.img ? undefined : "1"}>
         {it.img && <Img id={it.img} alto={54} />}
         <div><small>{rotulo} {ronda.paso + 1} de {items.length}</small>{it.texto}</div>
@@ -150,6 +150,7 @@ export function Clasificador({ items, cajones, ronda, onFallo, columnas, pregunt
           <button key={c.id} type="button" className="ph-cajon" data-cajon={c.id} data-marca={marcas[c.id]} disabled={ronda.resuelto || fallos >= 2} onClick={() => tocar(c)}>
             <Img id={c.img} alto={c.alto ?? 52} />
             <span><span className="ph-cajon-nombre">{c.nombre}</span>{c.sub && <span className="ph-cajon-sub" style={{ display: "block" }}>{c.sub}</span>}</span>
+            {c.extra}
             <span className="ph-chips" aria-label={`En ${c.nombre}: ${puestos.filter((p) => p.cajon === c.id).map((p) => p.corto).join(", ") || "nada aún"}`}>
               {puestos.filter((p) => p.cajon === c.id).map((p) => <span key={p.id} className="ph-chip" data-ok={p.ok ? "1" : "0"}>{p.corto}</span>)}
             </span>

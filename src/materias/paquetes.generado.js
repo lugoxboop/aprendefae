@@ -8842,6 +8842,65 @@ export const PAQUETES = {
             "retro": "Es el mito del tamaño crítico: una idea recibida que hay que comprobar."
           }
         ]
+      },
+      {
+        "id": "pro-pfu-h05-que-barrera",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h05-que-barrera.jsx",
+        "nombre": "¿Qué barrera es?",
+        "concepto": "prospectiva/barreras-largo-plazo",
+        "subtema": "largo-plazo",
+        "orden": 13,
+        "bases": [
+          "prospectiva/largo-plazo",
+          "prospectiva/barreras-largo-plazo"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "b1": "«sin utilidades este año nos sacan» → cortoplacismo",
+          "b2": "«la gerencia cambiaba de rumbo» → liderazgo inadecuado",
+          "b3": "«nadie sabe hacer escenarios, no hay plata» → estructura, habilidades y recursos",
+          "b4": "«el precio de bolsa cambia cada semana» → condiciones externas del mercado",
+          "b5": "«mi bono es por la cosecha de este año» → cortoplacismo (incentivos)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Un socio dice: «Si este año no repartimos utilidades, nos sacan; lo de 2035, después». ¿Qué barrera de Barnett es?",
+            "opciones": [
+              "Cortoplacismo",
+              "Liderazgo inadecuado",
+              "Condiciones externas del mercado",
+              "Estructura, habilidades y recursos"
+            ],
+            "correcta": 0,
+            "retro": "La presión por el resultado de hoy es cortoplacismo, la barrera más citada (25 %)."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. El contador dice: «No tenemos quien sepa hacer escenarios ni plata para contratarlo». ¿Qué barrera de Barnett es?",
+            "opciones": [
+              "Estructura, habilidades y recursos",
+              "Cortoplacismo",
+              "Liderazgo inadecuado",
+              "Condiciones externas del mercado"
+            ],
+            "correcta": 0,
+            "retro": "Faltan capacidades y dinero adentro: estructura, habilidades y recursos."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Según Barnett, ¿cuál es la barrera al pensamiento de largo plazo que más citan los directivos?",
+            "opciones": [
+              "El cortoplacismo",
+              "El liderazgo inadecuado",
+              "La falta de recursos"
+            ],
+            "correcta": 0,
+            "retro": "El cortoplacismo: 25 % de las respuestas, por delante de las demás."
+          }
+        ]
       }
     ]
   }
@@ -9163,4 +9222,5 @@ export const COMPONENTES = {
   "pro-pfu-h02-que-actitud": () => import("../../temas/prospectiva/pensar-el-futuro/piezas/h02-que-actitud.jsx"),
   "pro-pfu-h03-tres-columnas": () => import("../../temas/prospectiva/pensar-el-futuro/piezas/h03-tres-columnas.jsx"),
   "pro-pfu-h04-encuentra-error": () => import("../../temas/prospectiva/pensar-el-futuro/piezas/h04-encuentra-error.jsx"),
+  "pro-pfu-h05-que-barrera": () => import("../../temas/prospectiva/pensar-el-futuro/piezas/h05-que-barrera.jsx"),
 };

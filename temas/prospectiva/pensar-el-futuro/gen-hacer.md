@@ -38,7 +38,7 @@
 | [x] | pro-pfu-h02-que-actitud | PF3 (E-PF3) | ¿Qué actitud es? | Clasificar 8 decisiones en las cuatro figuras de Godet | medio |
 | [x] | pro-pfu-h03-tres-columnas | PF4 (E-PF4) | Arma el plan en tres columnas | Repartir acciones en tres columnas que se llenan; luego crisis o crecimiento | medio |
 | [x] | pro-pfu-h04-encuentra-error | PF5–PF6 (E-PF5, E-PF6) | Encuentra el error | Tocar el renglón malo del borrador del pasante y elegir el arreglo | medio |
-| [ ] | pro-pfu-h05-que-barrera | PF8 | ¿Qué barrera es? | Unir la frase de cada socio con su barrera, sobre las barras de Barnett | facil |
+| [x] | pro-pfu-h05-que-barrera | PF8 | ¿Qué barrera es? | Unir la frase de cada socio con su barrera, sobre las barras de Barnett | facil |
 | [ ] | pro-pfu-h06-corto-o-largo | PF7 (E-PF7) | ¿Corto o largo plazo? | A-B-C-D (la única); las cosechas de diez años muestran el efecto | medio |
 | [ ] | pro-pfu-h07-variables | PF9 (E-PF8) | Endógena, exógena o de estado | Clasificar variables dentro, fuera o en el tanque de la cooperativa | medio |
 | [ ] | pro-pfu-h08-r-o-b | PF10 (E-PF9) | ¿R o B? | Leer ciclos signo por signo; poner el signo que falta | dificil |
