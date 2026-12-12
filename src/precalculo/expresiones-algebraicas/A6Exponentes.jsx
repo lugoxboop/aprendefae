@@ -3,7 +3,7 @@ import Aprender from "../comun/Aprender.jsx";
 import Mascota from "../../components/Mascota.jsx";
 import { Autoexplicacion, EntradaMate, Enunciado, Ficha, M, Q, Stepper } from "../comun/piezas.jsx";
 import { AlaVista } from "../numeros-reales/N4Jerarquia.jsx";
-import { Prediccion } from "./A1Expresion.jsx";
+import { Banda, pegar } from "../comun/piezas.jsx";
 import "../numeros-reales/numeros-reales.css";
 import "./expresiones-algebraicas.css";
 
@@ -154,6 +154,26 @@ function useFases(hasta, { pausa = 1300 } = {}) {
 }
 const ROTULO_FASE = ["Las dos potencias", "Cada potencia se despliega en sus factores", "Los factores se juntan en una fila", "Se cuentan los factores", "Se vuelven a plegar en una potencia"];
 
+/*
+ * Predicción con las opciones en KaTeX (base cian, exponente rosa): con superíndices de texto el
+ * exponente mide ~6 px a 320 y es justo lo que separa una opción de otra (verificador, 1.ª ronda).
+ */
+function PrediccionTex({ q, tex, onElegir }) {
+  const [elegida, setElegida] = useState(null);
+  const op = elegida != null ? q.opciones[elegida] : null;
+  return (
+    <>
+      <div className="pc-opciones ea6-opciones" role="group" aria-label={q.pregunta}>
+        {q.opciones.map((o, i) => (
+          <button key={i} type="button" className="pc-opcion" aria-label={o.texto} aria-pressed={elegida === i} data-bien={o.bien ? "1" : "0"}
+            onClick={() => { setElegida(i); onElegir?.(o); }}><M t={tex[i]} /></button>
+        ))}
+      </div>
+      {op && <Banda tipo={op.bien ? "bien" : "error"}>{pegar(op.devolucion)}</Banda>}
+    </>
+  );
+}
+
 /* ── P1 · x⁴ · x² (predice y revela, problema antes) ─────────────────── */
 const P1_FILAS = [
   { tex: pot("x", 6), f: (x) => x ** 6 },
@@ -177,7 +197,7 @@ function P1Cuenta({ listo }) {
         <p className="pc-globo">Aún no lo vimos: predice.</p>
       </div>
       <Enunciado q={q} datos={false} />
-      <Prediccion q={q} onElegir={setOp} />
+      <PrediccionTex q={q} tex={[pot("x", 6), pot("x", 8), `2${pot("x", 6)}`]} onElegir={setOp} />
       {op && (
         <AlaVista>
           <div className="pc-pizarra ea6-pizarra" aria-live="polite">
@@ -215,7 +235,7 @@ function P2Simulador({ listo }) {
   const [m, setM] = useState(2);
   const [n, setN] = useState(2);
   const [armo, setArmo] = useState(null);
-  useEffect(() => { if (m + n === 7 && !armo) setArmo([m, n]); }, [m, n]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { if (m === 3 && n === 4 && !armo) setArmo([m, n]); }, [m, n]); // eslint-disable-line react-hooks/exhaustive-deps
   return (
     <>
       <p className="pc-texto">Cambia los dos exponentes. La fila muestra los factores y debajo se pliegan en una sola potencia.</p>
@@ -227,10 +247,10 @@ function P2Simulador({ listo }) {
         <Stepper nombre="el primer exponente" etiqueta={<>Primer exponente</>} valor={m} min={1} max={5} onCambio={setM} />
         <Stepper nombre="el segundo exponente" etiqueta={<>Segundo exponente</>} valor={n} min={1} max={5} onCambio={setN} />
       </div>
-      {!armo && <p className="pc-texto-2">Tarea: arma con los botones un producto que dé <M t={pot("x", 7)} />.</p>}
+      {!armo && <p className="pc-texto-2">Tarea: arma con los botones <M t={`${pot("x", 3)} \\cdot ${pot("x", 4)}`} />.</p>}
       {armo && (
         <AlaVista>
-          <p className="pc-texto-2">Lo armaste: <M t={`${pot("x", armo[0])} \\cdot ${pot("x", armo[1])} = ${pot("x", 7)}`} />.</p>
+          <p className="pc-texto-2">Lo armaste: mira la fila de arriba.</p>
           <Autoexplicacion q={Q("ea6-q2")} onBien={listo} />
         </AlaVista>
       )}
@@ -253,7 +273,7 @@ function P3Base({ listo }) {
   return (
     <>
       <Enunciado q={q} datos={false} />
-      <Prediccion q={q} onElegir={setOp} />
+      <PrediccionTex q={q} tex={[pot("3", 5), pot("9", 5), pot("3", 6)]} onElegir={setOp} />
       {op && (
         <AlaVista>
           <div className="pc-pizarra ea6-pizarra" aria-live="polite">
@@ -283,7 +303,7 @@ function P3Base({ listo }) {
 
 /* ── P4 · Cociente: x⁷ ÷ x³ como fracción (ejemplo resuelto) ──────────── */
 /* Fracción de factores: cada x de abajo sube a su pareja de arriba y el par queda en 1. */
-function Cociente({ arriba, abajo, tachados, titulo }) {
+function Cociente({ arriba, abajo, tachados, unos = true, titulo }) {
   const caja = useRef(null);
   const ult = useRef(tachados);
   useLayoutEffect(() => {
@@ -300,7 +320,7 @@ function Cociente({ arriba, abajo, tachados, titulo }) {
     <span key={j} className="ea6-factor" {...{ [`data-${lado}`]: j }} data-tachado={j < tachados ? "1" : "0"} style={{ "--ea6-retardo": suave() ? "520ms" : "0ms" }}>
       {j > 0 && <span className="ea6-punto" aria-hidden="true">·</span>}
       <span className="ea6-base"><M t="\htmlClass{t-lin}{x}" /></span>
-      {j < tachados && <small className="ea6-uno t-fac" aria-hidden="true">1</small>}
+      {unos && j < tachados && <small className="ea6-uno t-fac" aria-hidden="true">1</small>}
     </span>
   ));
   return (
@@ -327,7 +347,7 @@ function P4Cociente({ listo }) {
       <p className="pc-texto">Ahora una división: <span className="nr-sin-corte"><M t={`${pot("x", 7)} \\div ${pot("x", 3)}`} /></span>. Escrita como fracción, son 7 factores <M t="x" /> arriba y 3 abajo (con <M t="x \ne 0" />).</p>
       <div className="pc-pizarra ea6-pizarra" aria-live="polite">
         <span className="pc-rotulo">{listos ? "Tres pares tachados: quedan 4 factores arriba" : tachados ? "Cada x de abajo sube a su pareja" : "Arriba 7 factores, abajo 3"}</span>
-        <Cociente arriba={7} abajo={3} tachados={tachados} titulo={listos ? "Tres pares x sobre x tachados; quedan x⁴" : "x⁷ sobre x³ desplegados en factores"} />
+        <Cociente arriba={7} abajo={3} tachados={tachados} unos={entendio} titulo={listos ? "Tres pares x sobre x tachados; quedan x⁴" : "x⁷ sobre x³ desplegados en factores"} />
       </div>
       {!corre && <button type="button" className="pc-boton pc-boton-chico" onClick={() => setCorre(true)}>Tachar los pares</button>}
       {listos && (
