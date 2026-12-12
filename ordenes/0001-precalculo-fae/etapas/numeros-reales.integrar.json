@@ -2,7 +2,12 @@
   "estado": "en-curso",
   "dueno": "erwin",
   "piezas": [],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-12T12:28:46.450Z",
+      "texto": "Verificador PASA. Pendiente aparte (no bloquea): progreso de piezas de Precálculo no sobrevive a recargar (SecuenciaAprender sí lo hace) y el botón flotante de la mascota roza tarjetas de respuesta en h05/h10 a 320/375."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-12T12:28:44.123Z"
+  "actualizado": "2026-12-12T12:28:46.450Z"
 }
