@@ -207,36 +207,50 @@ function Pertenencia({ n }) {
 function P3Suelta({ listo }) {
   const q = Q("n13-q3");
   const [sueltos, setSueltos] = useState([]);
+  const [pregunta, setPregunta] = useState(false);
   const [entendio, setEntendio] = useState(false);
   const fila = useRef(null);
+  const dib = useRef(null);
   useEffect(() => { if (entendio) listo(); }, [entendio]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => {
     if (!sueltos.length) return undefined;
     const t = setTimeout(() => traer(fila.current), 120);
     return () => clearTimeout(t);
   }, [sueltos.length]);
-  const ultimo = sueltos.length ? NUMEROS[sueltos[sueltos.length - 1]] : null;
   const todos = sueltos.length === NUMEROS.length;
+  /* Con el octavo, la última pertenencia se ve ~1,6 s; luego las fichas se retiran y la pregunta queda
+     justo bajo el diagrama lleno, que sube al borde: diagrama y opciones a la vista a la vez. */
+  useEffect(() => {
+    if (!todos) return undefined;
+    const t = setTimeout(() => setPregunta(true), suave() ? 1600 : 0);
+    return () => clearTimeout(t);
+  }, [todos]);
+  useEffect(() => {
+    if (!pregunta) return undefined;
+    const t = setTimeout(() => traer(dib.current, "start"), 60);
+    return () => clearTimeout(t);
+  }, [pregunta]);
+  const ultimo = sueltos.length ? NUMEROS[sueltos[sueltos.length - 1]] : null;
   return (
     <>
       <Enunciado q={Q("n13-q3a")} datos={false} />
-      <div className="pc-pizarra nr-escena nr-cj-marco">
+      <div ref={dib} className="pc-pizarra nr-escena nr-cj-marco">
         <Diagrama numeros={sueltos.map((i, k) => ({ t: NUMEROS[i].t, en: NUMEROS[i].en, ultimo: k === sueltos.length - 1 }))} />
       </div>
-      <div className="nr-fichas nr-cj-fichas" role="group" aria-label="Números por soltar">
-        {NUMEROS.map((n, i) => (
-          <button key={n.t} type="button" className="pc-opcion nr-ficha" disabled={sueltos.includes(i)} aria-label={`Soltar ${n.t}`}
-            onClick={() => setSueltos((s) => [...s, i])}><M t={n.tex} /></button>
-        ))}
-      </div>
-      <div ref={fila} className="nr-cj-ultimo" aria-live="polite">
-        {ultimo && (<><p className="nr-cuenta"><strong>{ultimo.t}</strong> · {ultimo.nota}</p><Pertenencia n={ultimo} /></>)}
-      </div>
-      {todos && (
-        <AlaVista>
-          <Autoexplicacion q={q} onBien={() => setEntendio(true)} />
-        </AlaVista>
+      {!pregunta && (
+        <>
+          <div className="nr-fichas nr-cj-fichas" role="group" aria-label="Números por soltar">
+            {NUMEROS.map((n, i) => (
+              <button key={n.t} type="button" className="pc-opcion nr-ficha" disabled={sueltos.includes(i)} aria-label={`Soltar ${n.t}`}
+                data-ultimo={ultimo === n ? "1" : undefined} onClick={() => setSueltos((s) => [...s, i])}><M t={n.tex} /></button>
+            ))}
+          </div>
+          <div ref={fila} className="nr-cj-ultimo" aria-live="polite">
+            {ultimo && (<><p className="nr-cuenta"><M t={ultimo.tex} />: {ultimo.nota}</p><Pertenencia n={ultimo} /></>)}
+          </div>
+        </>
       )}
+      {pregunta && <Autoexplicacion q={q} onBien={() => setEntendio(true)} />}
     </>
   );
 }
@@ -253,9 +267,19 @@ function P4Operaciones({ listo }) {
   const [vistas, setVistas] = useState(() => new Set());
   const [vacio, setVacio] = useState(false);
   const dib = useRef(null);
+  const ops = useRef(null);
   const pred = useRef(null);
   const rev = useRef(null);
-  const tocar = (o) => { setOp(o); setVistas((s) => new Set(s).add(o.id)); traer(dib.current, "start"); };
+  const tocar = (o) => { setOp(o); setVistas((s) => new Set(s).add(o.id)); setTimeout(() => traer(ops.current), 80); };
+  /* Vistas las dos operaciones, la pregunta llega tras ~1,2 s y el diagrama sube al borde: diagrama y
+     pregunta a la vista juntos (para responder hay que ver que ℚ e I no se tocan). */
+  const [pregunta, setPregunta] = useState(false);
+  const ambas = vistas.size === OPS.length;
+  useEffect(() => {
+    if (!ambas) return undefined;
+    const t = setTimeout(() => { setPregunta(true); setTimeout(() => traer(dib.current, "start"), 60); }, suave() ? 1200 : 0);
+    return () => clearTimeout(t);
+  }, [ambas]);
   /* Al acertar, la pregunta sube al borde y el diagrama con ∅ se dibuja debajo de la devolución. */
   useEffect(() => {
     if (!vacio) return undefined;
@@ -273,18 +297,16 @@ function P4Operaciones({ listo }) {
         </p>
         {op && <small className="pc-texto-2">{op.lee}</small>}
       </div>
-      <div className="nr-cj-ops" role="group" aria-label="Operaciones">
+      <div ref={ops} className="nr-cj-ops nr-hojas" role="group" aria-label="Operaciones">
         {OPS.map((o) => (
           <button key={o.id} type="button" className="pc-opcion nr-ficha" aria-pressed={op?.id === o.id} aria-label={o.nombre} onClick={() => tocar(o)}><M t={o.tex} /></button>
         ))}
       </div>
-      {vistas.size === OPS.length && (
-        <AlaVista>
-          <div ref={pred} className="nr-cj-marco">
-            <Enunciado q={q} datos={false} />
-            <Prediccion q={q} onElegir={(o) => { if (o.bien) setVacio(true); }} />
-          </div>
-        </AlaVista>
+      {pregunta && (
+        <div ref={pred} className="nr-cj-marco">
+          <Enunciado q={q} datos={false} />
+          <Prediccion q={q} onElegir={(o) => { if (o.bien) setVacio(true); }} />
+        </div>
       )}
       {vacio && (
         <div ref={rev} className="pc-pizarra nr-escena nr-cj-revela">
@@ -336,9 +358,9 @@ function P5Notacion({ listo }) {
       {res && !res.ok && <Banda tipo="casi">{`Revisa la afirmación ${res.i + 1}. ${AFIRMACIONES[res.i].por}`}</Banda>}
       {res?.ok && (
         <AlaVista>
-          <Banda tipo="bien"><M t={`${conj("N")} \\subset ${conj("Z")} \\subset ${conj("Q")} \\subset \\mathbb{R}`} /> e <M t={`${conj("I")} \\subset \\mathbb{R}`} /> aparte. Cada número está en su conjunto más pequeño y en todos los que lo envuelven.</Banda>
+          <Banda tipo="bien"><M t={`${conj("N")} \\subset ${conj("Z")} \\subset ${conj("Q")} \\subset \\mathbb{R}`} />; aparte, <M t={`${conj("I")} \\subset \\mathbb{R}`} />. Cada número está en su conjunto más pequeño y en todos los que lo envuelven.</Banda>
           <Ficha titulo="Los números reales y sus conjuntos" boton="Ver la ficha de la notación"
-            definicion={<>ℕ = {"{"}1, 2, 3, …{"}"} naturales; ℤ enteros (naturales, 0 y negativos); ℚ racionales (a/b con a, b enteros, b ≠ 0); I irracionales; ℝ = ℚ ∪ I. Notación: x ∈ A, «x pertenece a A»; A ⊂ B, «A está contenido en B»; A ∪ B, en A o en B; A ∩ B, en A y en B; <M t="\\varnothing" />, el conjunto vacío.</>}
+            definicion={<>ℕ = {"{"}1, 2, 3, …{"}"} naturales; ℤ enteros (naturales, 0 y negativos); ℚ racionales (a/b con a, b enteros, b ≠ 0); I irracionales; ℝ = ℚ ∪ I. Notación: x ∈ A, «x pertenece a A»; A ⊂ B, «A está contenido en B»; A ∪ B, en A o en B; A ∩ B, en A y en B; <M t={"\\varnothing"} />, el conjunto vacío.</>}
             ejemplos={[
               { tex: `-6 \\in ${conj("Z")},\\; -6 \\in ${conj("Q")}`, nota: "Todo entero es racional: −6 = −6/1." },
               { tex: `${conj("N")} \\subset ${conj("Z")} \\subset ${conj("Q")} \\subset \\mathbb{R}`, nota: "Cada conjunto cabe en el siguiente." },
