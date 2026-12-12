@@ -23,8 +23,8 @@
     {
       "id": "c1-raz-h04-frase",
       "titulo": "Escribe la frase",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-rwvdvb@e4f37aeb"
     },
     {
       "id": "c1-raz-h05-cual-costo",
@@ -35,5 +35,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-12T16:17:03.744Z"
+  "actualizado": "2026-12-12T16:18:51.863Z"
 }
