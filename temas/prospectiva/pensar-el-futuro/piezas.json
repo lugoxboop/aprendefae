@@ -207,6 +207,61 @@
           "retro": "Se prepara para un cambio previsible: preactividad."
         }
       ]
+    },
+    {
+      "id": "pro-pfu-h04-encuentra-error",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h04-encuentra-error.jsx",
+      "nombre": "Encuentra el error",
+      "concepto": "prospectiva/prospectiva-estrategia",
+      "subtema": "prospectiva-y-futuro",
+      "orden": 10,
+      "bases": [
+        "prospectiva/prospectiva-estrategia",
+        "prospectiva/ideas-clave"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "e1": "escenario deseable tomado por estrategia (E-PF5): renglón y arreglo",
+        "e2": "estudio solo de la gerencia, sin apropiación (E-PF6): renglón y arreglo",
+        "e3": "idea recibida del tamaño crítico (PF6): renglón y arreglo"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de prospectiva de una cooperativa cafetera. El informe dice: «El escenario deseable ya es nuestra estrategia: va desde enero». Según Godet, ¿qué falla?",
+          "opciones": [
+            "Toma el deseo por realidad: falta elegir las opciones estratégicas",
+            "Falta poner una fecha más lejana",
+            "El escenario deseable sobra en el informe"
+          ],
+          "correcta": 0,
+          "retro": "Primero se anticipa el futuro deseable; después se preparan las opciones para llegar."
+        },
+        {
+          "consigna": "Eres analista de prospectiva de una cooperativa cafetera. La gerencia hizo un estudio brillante y nadie lo aplicó. Según el triángulo griego de Godet, ¿qué faltó?",
+          "opciones": [
+            "Apropiación",
+            "Anticipación",
+            "Más datos"
+          ],
+          "correcta": 0,
+          "retro": "Anticipación + apropiación → acción. Sin que otros lo hagan suyo, no hay acción."
+        },
+        {
+          "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Un socio dice: «Para crecer hay que ser más grandes; fusionémonos ya». ¿Qué idea clave de Godet aplica?",
+          "opciones": [
+            "Desconfiar de las ideas recibidas",
+            "Los problemas cambian con cada época",
+            "La reactividad siempre es un error"
+          ],
+          "correcta": 0,
+          "retro": "Es el mito del tamaño crítico: una idea recibida que hay que comprobar."
+        }
+      ]
     }
   ]
 }

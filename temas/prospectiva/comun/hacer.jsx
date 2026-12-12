@@ -26,7 +26,7 @@ import { useEffect, useState } from "react";
 import Mascota from "../../../src/components/Mascota.jsx";
 import { ILUSTRADOS_GP, rutaIlustradoGP } from "../../../src/gestion-proyectos/comun/ilustrados.js";
 import { ILUSTRADOS, rutaIlustrado } from "../../../src/macro2026/comun/ilustrados.jsx";
-import { COLOR, CSS_OF, RetroOF } from "../../precalculo/proporciones/piezas/comun/delegacion.jsx";
+import { COLOR, CSS_OF, CSS_PR, RetroOF } from "../../precalculo/proporciones/piezas/comun/delegacion.jsx";
 
 export { BotonSeguir, COLOR, CSS_OF, CSS_PR, Elige, Escena, Portada, Progreso, RetroOF, barajar, useRonda } from "../../precalculo/proporciones/piezas/comun/delegacion.jsx";
 
@@ -279,5 +279,5 @@ export function Curva({ forma, color = TONO.ant, rotulo, ancho = 140, alto = 74,
   );
 }
 
-/* Todo el estilo de una pieza: el de la oficina (botones, retro, progreso) + el de Prospectiva. */
-export const CSS_PF = CSS_OF + CSS_PH;
+/* Todo el estilo de una pieza: el de la oficina (botones, retro, progreso, Elige) + el de Prospectiva. */
+export const CSS_PF = CSS_OF + CSS_PR + CSS_PH;
