@@ -27,6 +27,8 @@ if (existsSync(skillsDir)) {
     const t = readFileSync(sm, "utf8");
     if (!/^---[\s\S]*?\nname:\s*\S+/.test(t)) errores.push(`skills/${d.name}: falta name en el frontmatter`);
     if (!/\ndescription:\s*\S+/.test(t)) errores.push(`skills/${d.name}: falta description`);
+    const mDesc = t.match(/\ndescription:\s*(.+)/);
+    if (mDesc && /[<>]/.test(mDesc[1])) errores.push(`skills/${d.name}: la descripción no puede llevar signos < o > (el validador los lee como etiquetas XML)`);
     const body = t.replace(/^---[\s\S]*?---/, "").trim();
     if (body.split(/\s+/).length > 3000) avisos.push(`skills/${d.name}: cuerpo largo (>3000 palabras); considera mover detalle a references/`);
   }
