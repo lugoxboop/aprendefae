@@ -188,3 +188,23 @@
 .pc .ea6-opciones .pc-opcion { font-size: 22px; }
 .pc .ea6-cociente .ea6-factor[data-tachado="1"] .ea6-base { position: relative; }
 .pc .ea6-cociente .ea6-factor[data-tachado="1"] .ea6-base::after { content: ""; position: absolute; left: -3px; right: -3px; top: 50%; height: 3px; border-radius: 2px; background: var(--t-fac); transform: rotate(-35deg); }
+
+/* ── A7 · potencia de una potencia, de un producto y de un cociente ── */
+.pc .ea7-origen { font-size: 26px; }
+.pc .ea7-copias .ea6-fila { gap: 10px 0; }
+.pc .ea7-corchete { border-top-color: var(--t-cuad); }
+.pc .ea7-f { display: inline-block; will-change: transform; }
+.pc .ea7-producto { font-size: 28px; align-items: center; gap: 6px 4px; }
+.pc .ea7-producto .ea6-punto { font-size: 22px; }
+.pc .ea7-llaves { margin: 0; display: flex; gap: 18px; justify-content: center; font: 600 13px var(--pc-sans); }
+.pc .ea7-cociente { align-items: center; font-size: 26px; gap: 4px; }
+.pc .ea7-copia-frac { display: inline-flex; align-items: center; }
+.pc .ea7-punto-frac { font-size: 22px; padding: 0 6px; }
+.pc .ea7-frac { display: inline-grid; justify-items: center; gap: 4px; }
+.pc .ea7-frac-fila { display: inline-flex; align-items: baseline; }
+.pc .ea7-raya-chica { width: 100%; min-width: 26px; height: 2px; background: var(--pc-ink2); border-radius: 1px; }
+.pc .ea7-frac-grande .ea7-raya-chica { min-width: 120px; }
+@media (prefers-reduced-motion: no-preference) {
+  .pc .ea7-copia { animation: ea-aparece 380ms var(--pc-ease) both; }
+  .pc .ea7-llaves { animation: ea-aparece 420ms var(--pc-ease) both; }
+}

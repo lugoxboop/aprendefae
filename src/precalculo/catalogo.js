@@ -37,6 +37,7 @@ import A3Polinomios, { A3 } from "./expresiones-algebraicas/A3Polinomios.jsx";
 import A4Semejantes, { A4 } from "./expresiones-algebraicas/A4Semejantes.jsx";
 import A5SumaResta, { A5 } from "./expresiones-algebraicas/A5SumaResta.jsx";
 import A6Exponentes, { A6 } from "./expresiones-algebraicas/A6Exponentes.jsx";
+import A7Potencias, { A7 } from "./expresiones-algebraicas/A7Potencias.jsx";
 
 export const PIEZAS = [
   { grupo: "Bases", def: B0, C: B0Igualdad, requiere: [] },
@@ -78,4 +79,5 @@ export const PIEZAS = [
   { grupo: "Expresiones algebraicas", def: A4, C: A4Semejantes, requiere: ["precalculo/polinomio"] },
   { grupo: "Expresiones algebraicas", def: A5, C: A5SumaResta, requiere: ["precalculo/terminos-semejantes"] },
   { grupo: "Expresiones algebraicas", def: A6, C: A6Exponentes, requiere: ["precalculo/potencias-y-raices"] },
+  { grupo: "Expresiones algebraicas", def: A7, C: A7Potencias, requiere: ["precalculo/leyes-exponentes"] },
 ];
