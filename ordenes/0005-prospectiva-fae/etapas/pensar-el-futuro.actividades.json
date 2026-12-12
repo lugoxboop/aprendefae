@@ -41,8 +41,8 @@
     {
       "id": "pro-pfu-h07-variables",
       "titulo": "Endógena, exógena o de estado",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-7eqat9@f6db368a"
     },
     {
       "id": "pro-pfu-h08-r-o-b",
@@ -65,5 +65,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-12T20:30:12.816Z"
+  "actualizado": "2026-12-12T20:32:54.675Z"
 }
