@@ -41,8 +41,8 @@
     {
       "id": "h07",
       "titulo": "¿Qué regla uso?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-2iqc48@7f5e23a4"
     },
     {
       "id": "h08",
@@ -53,5 +53,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-12T14:27:26.867Z"
+  "actualizado": "2026-12-12T14:30:22.206Z"
 }
