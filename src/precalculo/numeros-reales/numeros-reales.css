@@ -279,7 +279,7 @@
 .pc .nr-cj-marco { scroll-margin-top: 12px; }
 .pc .nr-cj-anillo rect { fill: transparent; stroke-width: 2.2; transform-box: fill-box; transform-origin: center; animation: nr-cj-nace .7s cubic-bezier(.3, 1.2, .5, 1) both; transition: fill .35s; }
 .pc .nr-cj-anillo text { font: 800 16px var(--pc-sans); }
-.pc .nr-cj-anillo .nr-cj-nombre, .pc .nr-cj-nombre { font: 600 12px var(--pc-sans); }
+.pc .nr-cj-anillo .nr-cj-nombre, .pc .nr-cj-nombre { font: 600 13px var(--pc-sans); }
 .pc .nr-cj-R rect { stroke: var(--pc-ink); animation: none; } .pc .nr-cj-R text, .pc .nr-cj-nombre-R { fill: var(--pc-ink); }
 .pc .nr-cj-Q rect { stroke: var(--t-lin); } .pc .nr-cj-Q text { fill: var(--t-lin); }
 .pc .nr-cj-Z rect { stroke: var(--t-cte); stroke-dasharray: 7 4; } .pc .nr-cj-Z text { fill: var(--t-cte); }
@@ -292,8 +292,8 @@
 .pc .nr-cj-num.t-fac { fill: var(--t-fac); } .pc .nr-cj-num.t-cte { fill: var(--t-cte); }
 .pc .nr-cj-num.t-lin { fill: var(--t-lin); } .pc .nr-cj-num.t-cuad { fill: var(--t-cuad); }
 .pc .nr-cj-num[data-ultimo="1"] { font-size: 17px; text-decoration: underline; text-underline-offset: 3px; }
-.pc .nr-cj-vacio line { stroke: var(--pc-ink); stroke-width: 2; }
-.pc .nr-cj-vacio text { fill: var(--pc-ink); font: 800 20px var(--pc-sans); animation: nr-cj-cae .6s ease-out both; }
+.pc .nr-cj-vacio circle { fill: var(--pc-bg); stroke: var(--pc-ink); stroke-width: 1.5; }
+.pc .nr-cj-vacio text { fill: var(--pc-ink); font: 800 17px var(--pc-sans); animation: nr-cj-cae .6s ease-out both; }
 .pc .nr-cj-cadena { min-height: 1.6em; font-size: 17px; }
 .pc .nr-cj-fichas { margin-top: 8px; }
 .pc .nr-cj-fichas .nr-ficha { font-size: 15px; padding: 8px 2px; min-height: 48px; }
@@ -313,3 +313,5 @@
 @keyframes nr-cj-cae { from { opacity: 0; transform: translateY(-26px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .pc .nr-cj-anillo rect, .pc .nr-cj-num, .pc .nr-cj-vacio text { animation: none; } }
 .pc .nr-cj-vf-b[aria-pressed="true"], .pc .nr-cj-ops .nr-ficha[aria-pressed="true"] { border-color: var(--pc-accent); box-shadow: inset 0 0 0 1px var(--pc-accent); background: var(--pc-s2); }
+.pc .nr-cj-revela { scroll-margin-bottom: 96px; }
+.pc .nr-cj-revela .nr-cj { max-width: 270px; }

@@ -21,13 +21,13 @@ const { chromium } = require('playwright');
   await sig(); await s('p3');
   for (const n of ['8', '−6', '1,25', '√5', '√16', '−3/8', '0,1616…', '−√3']) { await boton(`Soltar ${n}`, 500); if (n === '√5' || n === '0,1616…') await s(`p3-${n}`); }
   await p.waitForTimeout(800); await s('p3-q3');
-  await boton(/^3: solo/); await s('p3-q3-error');
-  await boton(/^6: todos/, 1000); await s('p3-q3-bien');
+  await boton('3 números'); await s('p3-q3-error');
+  await boton('6 números', 1000); await s('p3-q3-bien');
   await sig(); await s('p4');
   await boton('ℤ intersección ℚ', 900); await s('p4-zq');
   await boton('ℚ unión I', 1200); await s('p4-qi');
   await boton(/^Todos los reales/, 900); await s('p4-error');
-  await boton(/^El conjunto vacío/, 1200); await s('p4-bien');
+  await boton(/^Ninguno: es el conjunto/, 1200); await s('p4-bien');
   await sig(); await s('p5');
   const resp = ['Falso', 'Verdadero', 'Falso', 'Verdadero', 'Verdadero', 'Falso'];
   const mal = ['Verdadero', 'Verdadero', 'Falso', 'Verdadero', 'Verdadero', 'Falso'];
