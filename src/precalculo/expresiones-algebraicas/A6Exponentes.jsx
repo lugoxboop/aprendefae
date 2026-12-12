@@ -131,10 +131,10 @@ export function Cadena({ base = "x", grupos, fase, titulo, suma = true }) {
           ) : Array.from({ length: n }, (_, j) => ficha(i, j))
         ))}
       </p>
-      {fase >= 4 && (
+      {fase >= 4 && suma && (
         <p className="ea6-res" aria-live="polite">
           <M t={`= ${pot(base, total)}`} />
-          {suma && <small>{grupos.map((n) => n).join(" + ")} = {total} factores</small>}
+          <small>{grupos.map((n) => n).join(" + ")} = {total} factores</small>
         </p>
       )}
     </div>
@@ -240,7 +240,7 @@ function P2Simulador({ listo }) {
   useEffect(() => { if (m === 3 && n === 4 && !armo) setArmo([m, n]); }, [m, n]); // eslint-disable-line react-hooks/exhaustive-deps
   return (
     <>
-      <p className="pc-texto">Cambia los dos exponentes. La fila muestra los factores y debajo se pliegan en una sola potencia.</p>
+      <p className="pc-texto">Cambia los dos exponentes y mira cómo cambia la fila de factores.</p>
       <div className="pc-pizarra ea6-pizarra" aria-live="polite">
         <span className="pc-rotulo"><span className="ea-simb"><M t={`${pot("x", m)} \\cdot ${pot("x", n)}`} /></span></span>
         <Cadena key={`${m}-${n}`} grupos={[m, n]} fase={4} suma={respondio} titulo={`x${sup(m)} · x${sup(n)} son ${m + n} factores x: x${sup(m + n)}`} />
@@ -252,7 +252,7 @@ function P2Simulador({ listo }) {
       {!armo && <p className="pc-texto-2">Tarea: arma con los botones <M t={`${pot("x", 3)} \\cdot ${pot("x", 4)}`} />.</p>}
       {armo && (
         <AlaVista>
-          <p className="pc-texto-2">Ya está armado: cuenta la fila de arriba.</p>
+          <p className="pc-texto-2">Ya está armado. Cuenta los factores de la fila.</p>
           <Autoexplicacion q={Q("ea6-q2")} onBien={() => { setRespondio(true); listo(); }} />
         </AlaVista>
       )}
