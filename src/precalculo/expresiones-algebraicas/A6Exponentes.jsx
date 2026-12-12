@@ -90,7 +90,7 @@ function useViaje(caja, fase) {
  *   3 contada            cada factor con su número rosa 1, 2, 3…
  *   4 plegada            debajo baja «= x⁶»
  */
-export function Cadena({ base = "x", grupos, fase, titulo }) {
+export function Cadena({ base = "x", grupos, fase, titulo, suma = true }) {
   const caja = useRef(null);
   useViaje(caja, Math.min(fase, 2));
   const total = grupos.reduce((s, n) => s + n, 0);
@@ -134,7 +134,7 @@ export function Cadena({ base = "x", grupos, fase, titulo }) {
       {fase >= 4 && (
         <p className="ea6-res" aria-live="polite">
           <M t={`= ${pot(base, total)}`} />
-          <small>{grupos.map((n) => n).join(" + ")} = {total} factores</small>
+          {suma && <small>{grupos.map((n) => n).join(" + ")} = {total} factores</small>}
         </p>
       )}
     </div>
@@ -186,6 +186,7 @@ function P1Cuenta({ listo }) {
   const [fase, correr, plegada] = useFases(4);
   const [x, setX] = useState(2);
   const [vistos, setVistos] = useState(() => new Set([2]));
+  /* Solo x = 2, 3, 4: con x = 0 o 1 hasta x⁸ «coincide» (frío, 2.ª ronda). */
   const ya = plegada && vistos.size >= 3;
   useEffect(() => { if (op) { const t = setTimeout(correr, suave() ? 700 : 50); return () => clearTimeout(t); } return undefined; }, [op]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => { if (ya) listo(); }, [ya]); // eslint-disable-line react-hooks/exhaustive-deps
@@ -219,7 +220,7 @@ function P1Cuenta({ listo }) {
                   );
                 })}
               </div>
-              <Stepper nombre="x" etiqueta={<>Valor de <M t="x" /></>} valor={x} min={-2} max={3} formato={num} onCambio={(v) => { setX(v); setVistos((s) => new Set(s).add(v)); }} />
+              <Stepper nombre="x" etiqueta={<>Valor de <M t="x" /></>} valor={x} min={2} max={4} formato={num} onCambio={(v) => { setX(v); setVistos((s) => new Set(s).add(v)); }} />
               {!ya && <p className="pc-texto-2">Cambia <M t="x" /> con los botones: ¿cuál coincide siempre?</p>}
               {ya && <AlaVista><p className="pc-porque">Cada exponente cuenta factores: <M t={pot("x", 4)} /> trae 4 y <M t={pot("x", 2)} /> trae 2. Juntos son 4 + 2 = 6. Por eso, con la <strong>misma base</strong>, al multiplicar <strong>se suman los exponentes</strong>.</p></AlaVista>}
             </AlaVista>
@@ -235,13 +236,14 @@ function P2Simulador({ listo }) {
   const [m, setM] = useState(2);
   const [n, setN] = useState(2);
   const [armo, setArmo] = useState(null);
+  const [respondio, setRespondio] = useState(false);
   useEffect(() => { if (m === 3 && n === 4 && !armo) setArmo([m, n]); }, [m, n]); // eslint-disable-line react-hooks/exhaustive-deps
   return (
     <>
       <p className="pc-texto">Cambia los dos exponentes. La fila muestra los factores y debajo se pliegan en una sola potencia.</p>
       <div className="pc-pizarra ea6-pizarra" aria-live="polite">
         <span className="pc-rotulo"><span className="ea-simb"><M t={`${pot("x", m)} \\cdot ${pot("x", n)}`} /></span></span>
-        <Cadena key={`${m}-${n}`} grupos={[m, n]} fase={4} titulo={`x${sup(m)} · x${sup(n)} son ${m + n} factores x: x${sup(m + n)}`} />
+        <Cadena key={`${m}-${n}`} grupos={[m, n]} fase={4} suma={respondio} titulo={`x${sup(m)} · x${sup(n)} son ${m + n} factores x: x${sup(m + n)}`} />
       </div>
       <div className="ea6-controles">
         <Stepper nombre="el primer exponente" etiqueta={<>Primer exponente</>} valor={m} min={1} max={5} onCambio={setM} />
@@ -250,8 +252,8 @@ function P2Simulador({ listo }) {
       {!armo && <p className="pc-texto-2">Tarea: arma con los botones <M t={`${pot("x", 3)} \\cdot ${pot("x", 4)}`} />.</p>}
       {armo && (
         <AlaVista>
-          <p className="pc-texto-2">Lo armaste: mira la fila de arriba.</p>
-          <Autoexplicacion q={Q("ea6-q2")} onBien={listo} />
+          <p className="pc-texto-2">Ya está armado: cuenta la fila de arriba.</p>
+          <Autoexplicacion q={Q("ea6-q2")} onBien={() => { setRespondio(true); listo(); }} />
         </AlaVista>
       )}
     </>
