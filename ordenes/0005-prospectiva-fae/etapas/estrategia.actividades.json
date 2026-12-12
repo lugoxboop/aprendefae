@@ -29,8 +29,8 @@
     {
       "id": "pro-est-h05-que-p-es",
       "titulo": "¿Qué P es?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-9n96v6@c26ebc6a"
     },
     {
       "id": "pro-est-h06-encuentra-error",
@@ -64,5 +64,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-12T22:21:33.485Z"
+  "actualizado": "2026-12-12T22:25:38.871Z"
 }
