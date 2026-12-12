@@ -19,7 +19,7 @@ import "./expresiones-algebraicas.css";
  *      Autoexplicación: ¿por qué cada término va a la columna de su forma?
  *   P2 predice y revela de E-A5: −(2x² − 3x + 4). El −1 viaja a cada término y voltea su signo; prueba de
  *      equivalencia en vivo con las tres opciones.
- *   P3 ejemplo completo: (7x² + 4x − 2) − (3x² − 5x + 6) en columnas; autoexplicación del −5x → +5x.
+ *   P3 ejemplo completo: (7x² + 4x − 2) − (3x² − 5x + 6) en columnas; autoexplicación del +6 → −6 (el término positivo separa las reglas falsas).
  *   P4 falta el último paso: (5x² − x + 3) − (x² + 2x − 7) con los signos ya cambiados; escribe el resultado.
  *   P5 solo: (2x² + 6x − 1) − (4x² − 3x − 5); escribe el resultado + la ficha.
  * Concreto (Teo resta las fórmulas de costo de dos sedes) → dibujo (columnas x², x, número, con el color de
@@ -296,10 +296,10 @@ function P3Ejemplo({ listo }) {
         <Columnas arriba={P3_A} abajo={P3_B} op="−" enColumnas volteados={volteados} sumadas={sumadas} rotuloRes="Resta"
           titulo={todas ? "Resultado: 4x² + 9x − 8" : volteado ? "Abajo quedó −3x² + 5x − 6" : "Arriba 7x² + 4x − 2; abajo, menos (3x² − 5x + 6)"} />
       </div>
-      {volteados === 0 && <button type="button" className="pc-boton pc-boton-chico" onClick={voltear}>Cambiar el signo de cada término de abajo</button>}
-      {volteado && !entendio && (
+      {volteados === 0 && <button type="button" className="pc-boton pc-boton-chico" onClick={voltear}>Cambiar los signos de abajo</button>}
+      {volteado && (
         <AlaVista>
-          <Autoexplicacion q={Q("ea5-q3")} onBien={() => setEntendio(true)} />
+          <Autoexplicacion q={Q("ea5-q3")} onBien={() => setTimeout(() => setEntendio(true), 900)} />
         </AlaVista>
       )}
       {entendio && sumadas === 0 && <AlaVista><button type="button" className="pc-boton pc-boton-chico" onClick={sumar}>Sumar columna por columna</button></AlaVista>}
@@ -322,7 +322,7 @@ const P4_RES = {
   mensajeSinOperar: "Es equivalente, pero aún quedan columnas por juntar: deja un solo término de cada forma.",
   alAcertar: "Eso: 5 − 1 = 4, −1 − 2 = −3 y 3 + 7 = 10. Queda 4x² − 3x + 10.",
   errores: [
-    { expresion: "4x^2+x-4", codigo: "E-A5", mensaje: "Así se sumó sin cambiar los signos de abajo. Usa la fila de abajo tal como quedó: −x², −2x, +7." },
+    { expresion: "4x^2+x-4", codigo: "E-A5", mensaje: "Así se usó −x², +2x y −7: solo cambió el primero. Usa la fila de abajo tal como quedó: −x², −2x, +7." },
     { expresion: "4x^2-3x-4", codigo: "E-A5b", mensaje: "El número de abajo ya es +7: 3 + 7 = 10, no 3 − 7." },
     { expresion: "4x^2+x+10", codigo: "E-A5c", mensaje: "En la columna de x: −x − 2x. Ya debes 1 y debes 2 más: −3x." },
     { expresion: "6x^2-3x+10", codigo: "E-A5d", mensaje: "El x² de abajo ya es −x²: 5x² − x² = 4x²." },
@@ -331,7 +331,7 @@ const P4_RES = {
 function P4Falta({ listo }) {
   return (
     <>
-      <p className="pc-texto">Otra resta: <span className="nr-sin-corte"><M t={`(${texPoli(P4_A)})`} /></span> <M t="-" /> <span className="nr-sin-corte"><M t={`(${texPoli(P4_B)})`} /></span>. El paso 1 ya está hecho.</p>
+      <p className="pc-texto">Otra resta: <span className="nr-sin-corte"><M t={`(${texPoli(P4_A)})`} /></span> <M t="-" /> <span className="nr-sin-corte"><M t={`(${texPoli(P4_B)})`} /></span>.</p>
       <div className="pc-pizarra ea5-pizarra">
         <span className="pc-rotulo">Paso 1 hecho · falta el paso 2</span>
         <Columnas arriba={P4_A} abajo={P4_B} op="−" enColumnas volteados={3} titulo="Arriba 5x² − x + 3; abajo, con los signos ya cambiados, −x² − 2x + 7" />
@@ -350,9 +350,9 @@ const P5_RES = {
   mensajeSinOperar: "Es equivalente, pero aún quedan semejantes por juntar: deja un solo término de cada forma.",
   alAcertar: "Eso: abajo queda −4x² + 3x + 5. Luego 2 − 4 = −2, 6 + 3 = 9 y −1 + 5 = 4.",
   errores: [
-    { expresion: "-2x^2+3x-6", codigo: "E-A5", mensaje: "Solo cambió el primer término. El menos cambia los tres: −(−3x) = +3x y −(−5) = +5." },
-    { expresion: "-2x^2+9x-6", codigo: "E-A5b", mensaje: "Falta el número: −(−5) = +5, así que −1 + 5 = 4." },
-    { expresion: "-2x^2+3x+4", codigo: "E-A5c", mensaje: "Falta la x: −(−3x) = +3x, así que 6x + 3x = 9x." },
+    { expresion: "-2x^2+3x-6", codigo: "E-A5", mensaje: "Solo cambió el primer término. El menos cambia los tres: −⁠(⁠−⁠3⁠x⁠) = +3x y −⁠(⁠−⁠5⁠) = +5." },
+    { expresion: "-2x^2+9x-6", codigo: "E-A5b", mensaje: "Falta el número: −⁠(⁠−⁠5⁠) = +5, así que −1 + 5 = 4." },
+    { expresion: "-2x^2+3x+4", codigo: "E-A5c", mensaje: "Falta la x: −⁠(⁠−⁠3⁠x⁠) = +3x, así que 6x + 3x = 9x." },
     { expresion: "6x^2+9x+4", codigo: "E-A5d", mensaje: "El 4x² también cambia de signo: 2x² − 4x² = −2x²." },
     { expresion: "2x^2-9x-4", codigo: "E-A5e", mensaje: "Así se restó al revés: es la primera menos la segunda, no la segunda menos la primera." },
   ],
@@ -377,7 +377,7 @@ function P5Solo({ listo }) {
             ]}
             contraejemplos={[
               { tex: "-(x^2 - 4x + 1)", nota: "No da −x² − 4x + 1: así solo cambió el primero." },
-              { tex: "(3x - 2) - (x - 5)", nota: "No da 2x − 7: −(−5) es +5, no −5." },
+              { tex: "(3x - 2) - (x - 5)", nota: "No da 2x − 7: −⁠(⁠−⁠5⁠) es +5, no −5." },
             ]} />
         </AlaVista>
       )}
