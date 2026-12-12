@@ -2712,6 +2712,28 @@ export const PAQUETES = {
         ],
         "casoDelDia": false,
         "sala": false
+      },
+      {
+        "id": "c1-der-h05-derivable",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h05-derivable.jsx",
+        "nombre": "¿Derivable aquí?",
+        "concepto": "calculo-1/derivabilidad",
+        "subtema": "derivada",
+        "orden": 11,
+        "bases": [
+          "calculo-1/derivabilidad",
+          "calculo-1/limites-laterales"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "c1": "aprobación del año: pico (debate) y salto (escándalo) sin derivada; arranque y fondo suaves con derivada",
+          "c2": "g(x) = 2∛(x − 1) + |x + 1|: pico continuo (E-V4) y tangente vertical sin derivada; dos puntos suaves"
+        }
       }
     ]
   },
@@ -8009,6 +8031,7 @@ export const COMPONENTES = {
   "c1-der-a05-derivada-funcion": () => import("../../temas/calculo-1/derivada/piezas/v5-derivada-funcion.jsx"),
   "c1-der-h04-empareja": () => import("../../temas/calculo-1/derivada/piezas/h04-empareja.jsx"),
   "c1-der-a06-derivabilidad": () => import("../../temas/calculo-1/derivada/piezas/v6-derivabilidad.jsx"),
+  "c1-der-h05-derivable": () => import("../../temas/calculo-1/derivada/piezas/h05-derivable.jsx"),
   "c1-reg-a01-potencia": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g1-potencia.jsx"),
   "c1-reg-a02-exponencial": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g2-exponencial.jsx"),
   "c1-reg-a03-producto": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g3-producto.jsx"),
