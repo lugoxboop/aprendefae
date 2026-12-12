@@ -27,7 +27,7 @@ const { chromium } = require('playwright');
   await sig(); await s('p3');
   await boton(/^Da 16/, 2600); await s('p3-revela');
   await boton(/^El cuadrado de un/, 900); await s('p3-error');
-  await boton(/^La potencia va antes/, 1200); await s('p3-bien');
+  await boton(/^Primero se eleva x/, 1200); await s('p3-bien');
   await sig(); await s('p4');
   await escribir('El valor', '0'); await s('p4-error2');
   await escribir('El valor', '6', 2200); await s('p4-fila3');

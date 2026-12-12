@@ -79,7 +79,7 @@ function P1Salida({ listo }) {
       {preguntar && (
         <AlaVista>
           <p className="pc-porque"><strong>Evaluar</strong> es poner cada número en el hueco de su letra, entre paréntesis, y hacer la cuenta: primero los productos, después las sumas.</p>
-          <EntradaMate q={Q("ea2-q1")} datos={false} teclas={false} etiqueta="El costo, en miles" placeholder="Escribe el número" ejercicio={COSTO} onBien={listo} />
+          <EntradaMate q={Q("ea2-q1")} datos={false} teclas={false} etiqueta="El costo, en miles" placeholder="Número" ejercicio={COSTO} onBien={listo} />
         </AlaVista>
       )}
     </>
@@ -114,11 +114,11 @@ function P2Parentesis({ listo }) {
         <AlaVista>
           <div className="pc-pizarra ea-compara" aria-live="polite">
             <div className="ea-fila-comp ea-fila-mal">
-              <span className="pc-rotulo">Sin paréntesis ni ·</span>
+              <span className="pc-rotulo">Pegado y sin paréntesis</span>
               <span className="ea-linea"><M t={mal.tex} /> <span className="ea-igual">=</span> <strong>{txt(mal.val)}</strong> <span className="ea-tache" aria-label="mal">✗</span></span>
             </div>
             <div className="ea-fila-comp" data-cumple="1">
-              <span className="pc-rotulo">Con paréntesis y ·</span>
+              <span className="pc-rotulo">Con paréntesis y por</span>
               <span className="ea-linea"><span className="t-lin">4·<Hueco valor={txt(x)} rol="lin" letra="x" /></span> − <span className="t-cte">1</span> <span className="ea-igual">=</span> <strong>{txt(bien)}</strong> <span className="ea-veredicto">✓</span></span>
             </div>
           </div>
@@ -175,14 +175,13 @@ const FILA1 = [
 ];
 const FILA2 = [
   "\\htmlClass{t-cuad}{2\\cdot(-1)^2} - \\htmlClass{t-lin}{3\\cdot(-1)} + \\htmlClass{t-cte}{1}",
-  "= \\htmlClass{t-cuad}{2\\cdot 1} - \\htmlClass{t-lin}{(-3)} + \\htmlClass{t-cte}{1}",
-  "= \\htmlClass{t-cuad}{2} + \\htmlClass{t-lin}{3} + \\htmlClass{t-cte}{1} = \\;?",
+  "= \\htmlClass{t-cuad}{2\\cdot 1} - \\htmlClass{t-lin}{(-3)} + \\htmlClass{t-cte}{1} = \\;?",
 ];
 const SEGUNDO = {
   respuesta: "6", pideFactorizada: false, sinOperar: "[+*/^()x]|.-",
-  alAcertar: "Eso: 2 + 3 + 1 = 6. Restar −3 es sumar 3.",
+  alAcertar: "Eso. Restar −3 es sumar 3: 2 + 3 + 1 = 6.",
   errores: [
-    { expresion: "0", codigo: "E-A2f", mensaje: "−3 · (−1) es menos por menos: +3. Mira la segunda línea: 2 − (−3) + 1 = 2 + 3 + 1." },
+    { expresion: "0", codigo: "E-A2f", mensaje: "Restar −3 es sumar 3: 2 − (−3) + 1 = 2 + 3 + 1." },
     { expresion: "2", codigo: "E-A2", mensaje: "(−1)² = (−1)(−1) = 1, positivo: el primer término vale 2 · 1 = 2, no −2." },
   ],
 };
@@ -208,13 +207,13 @@ function P4Retira({ listo }) {
       <div className="pc-pizarra ea-ejemplo">
         <span className="pc-rotulo">2 · Falta el último paso, con <span className="ea-simb"><M t="x = -1" /></span></span>
         {FILA2.map((t, i) => <div key={i} className="ea-ej-linea"><M t={t} /></div>)}
-        <EntradaMate q={Q("ea2-q5")} datos={false} teclas={false} etiqueta="El valor" placeholder="Escribe el número" ejercicio={SEGUNDO} onBien={() => setTimeout(() => setPaso((p) => Math.max(p, 1)), 900)} />
+        <EntradaMate q={Q("ea2-q5")} datos={false} teclas={false} etiqueta="El valor" placeholder="Número" ejercicio={SEGUNDO} onBien={() => setTimeout(() => setPaso((p) => Math.max(p, 1)), 900)} />
       </div>
       {paso >= 1 && (
         <AlaVista>
           <div className="pc-pizarra ea-ejemplo">
             <span className="pc-rotulo">3 · Tú solo, con <span className="ea-simb"><M t="x = -2" /></span></span>
-            <EntradaMate q={Q("ea2-q6")} datos={false} teclas={false} etiqueta="El valor" placeholder="Escribe el número" ejercicio={TERCERO} onBien={() => setTimeout(() => setPaso(2), 900)} />
+            <EntradaMate q={Q("ea2-q6")} datos={false} teclas={false} etiqueta="El valor" placeholder="Número" ejercicio={TERCERO} onBien={() => setTimeout(() => setPaso(2), 900)} />
           </div>
         </AlaVista>
       )}
@@ -223,13 +222,13 @@ function P4Retira({ listo }) {
           <Ficha titulo="Evaluar una expresión" boton="Ver la ficha: evaluar una expresión"
             definicion={<>El <strong>valor</strong> de una expresión algebraica para un número es lo que da la cuenta al <strong>sustituir</strong> la variable por ese número. Se sustituye entre paréntesis y se opera con la jerarquía: potencias, luego productos y cocientes, luego sumas y restas.</>}
             ejemplos={[
-              { tex: "60d + 90p + 200,\\; d = 3,\\; p = 2", nota: "60 · (3) + 90 · (2) + 200 = 560." },
-              { tex: "-x^2,\\; x = -4", nota: "−(−4)² = −16: la potencia va antes que el menos de afuera." },
-              { tex: "(-x)^2,\\; x = -4", nota: "(4)² = 16: aquí el menos está dentro del paréntesis." },
+              { tex: "60d + 90p + 200", nota: "Con d = 3 y p = 2: 60 · (3) + 90 · (2) + 200 = 560." },
+              { tex: "-x^2", nota: "Con x = −4: −(−4)² = −16. La potencia va antes que el menos de afuera." },
+              { tex: "(-x)^2", nota: "Con x = −4: (4)² = 16. Aquí el menos está dentro del paréntesis." },
             ]}
             contraejemplos={[
-              { tex: "4x - 1,\\; x = -2 \\;\\to\\; 4 - 2 - 1", nota: "Sin paréntesis, el menos se lee como resta. Es 4 · (−2) − 1 = −9." },
-              { tex: "2x,\\; x = 5 \\;\\to\\; 25", nota: "Pegado, el 5 se lee como cifra. Es 2 · (5) = 10." },
+              { tex: "4 - 2 - 1", nota: "Es 4x − 1 con x = −2 sin paréntesis: el menos se lee como resta. Va 4 · (−2) − 1 = −9." },
+              { tex: "25", nota: "Es 2x con x = 5, pegado: el 5 se lee como cifra. Va 2 · (5) = 10." },
             ]} />
         </AlaVista>
       )}
