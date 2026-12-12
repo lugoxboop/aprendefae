@@ -17,8 +17,8 @@
     {
       "id": "c1-opt-h03-empareja",
       "titulo": "Empareja f, f′ y f″",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-0brmgg@abd5c587"
     },
     {
       "id": "c1-opt-h04-lhospital",
@@ -47,5 +47,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-12T18:15:22.927Z"
+  "actualizado": "2026-12-12T18:18:23.648Z"
 }
