@@ -39,3 +39,22 @@
 | [x] | c1-int-h03-techo | I3 | El techo de la capitalización | Simulador: mover n y escribir el techo P·eʳᵗ | medio |
 | [x] | c1-int-h04-cuando-duplica | I4 (E-I3) | ¿Cuándo se duplica? | Escribir t; las barras año a año cruzan la meta | difícil |
 | [x] | c1-int-h05-que-prestamo | I5 (E-I4) | ¿Qué préstamo conviene? | A-B-C-D (la única) y la carrera de un año de los préstamos | medio |
+
+## Pasada de alineación con los Aprender (interes-compuesto.alinear)
+
+Los Aprender I1–I5 de Noether ya estaban en main, así que la pasada se hizo en el mismo turno.
+
+- [x] Vocabulario igual al de I1–I5: «monto» (A), «capital inicial» (P), «tasa anual, en
+  decimal» (r), «capitalizable cada mes/trimestre…», «capitalización continua» y su «techo»
+  (I3), «tasa efectiva» y «nominal» (I5), «duplicar» y «tiempo» (I4). Los colores de las letras
+  son los de los Aprender (A violeta, P ámbar, r rosa, t cian), siempre con la letra escrita.
+- [x] Cifras distintas de las de los Aprender (recuperación, no copia): se cambió h05 q1 de
+  12 % (el ejemplo de I5) a 18 %; h04 usa 8 % y no el 6 % de I4; h03 no usa el 100 al 10 % de I3.
+- [x] Ningún Hacer usa un concepto fuera del plan: no aparecen «valor presente», «anualidad»
+  ni la regla del 72.
+
+## Prueba en frío (preguntas de h05 para caso del día y sala)
+
+Las 4 preguntas de `piezas.json` siguen la plantilla de preguntas claras (rol → situación con
+todos los datos → una sola pregunta). Pendiente la prueba con un agente nuevo: este turno no usa
+subagentes (regla del proyecto); la hace Erwin al integrar, o el próximo turno de Gen.
