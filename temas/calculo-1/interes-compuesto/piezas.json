@@ -185,6 +185,76 @@
       ],
       "casoDelDia": false,
       "sala": false
+    },
+    {
+      "id": "c1-int-h05-que-prestamo",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h05-que-prestamo.jsx",
+      "nombre": "¿Qué préstamo conviene?",
+      "concepto": "calculo-1/tasa-efectiva",
+      "subtema": "decidir",
+      "orden": 10,
+      "bases": [
+        "calculo-1/tasa-efectiva",
+        "calculo-1/capitalizacion-continua"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "q1": "18 % mensual contra 18 % anual: B (efectiva 18 % contra 19,56 %) (E-I4)",
+        "q2": "10 % mensual contra 10,3 % anual: B (10,3 % contra 10,47 %)",
+        "q3": "9 % continua contra 9,4 % trimestral: A (9,42 % contra 9,74 %)",
+        "q4": "8 % diaria, 8,2 % semestral, 8,3 % anual: C (8,30 %)"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de la deuda pública. El país pide 100 prestados por un año. Banco A: 18 % anual capitalizable cada mes. Banco B: 18 % anual capitalizable cada año. ¿Qué préstamo le cuesta menos al país?",
+          "opciones": [
+            "El del banco B",
+            "El del banco A",
+            "Cuestan lo mismo",
+            "Depende del monto"
+          ],
+          "correcta": 0,
+          "retro": "Misma nominal, pero A capitaliza 12 veces: efectiva 19,56 % contra 18 %."
+        },
+        {
+          "consigna": "Eres analista de la deuda pública. El país pide 100 prestados por un año. Banco A: 10 % anual capitalizable cada mes. Banco B: 10,3 % anual capitalizable cada año. ¿Qué préstamo le cuesta menos al país?",
+          "opciones": [
+            "El del banco B",
+            "El del banco A",
+            "Cuestan lo mismo",
+            "Depende del monto"
+          ],
+          "correcta": 0,
+          "retro": "A tiene tasa efectiva de 10,47 %; B, de 10,3 %. B es más barato."
+        },
+        {
+          "consigna": "Eres analista de la deuda pública. El país pide 100 prestados por un año. Banco A: 9 % anual con capitalización continua. Banco B: 9,4 % anual capitalizable cada trimestre. ¿Qué préstamo le cuesta menos al país?",
+          "opciones": [
+            "El del banco A",
+            "El del banco B",
+            "Cuestan lo mismo",
+            "Depende del monto"
+          ],
+          "correcta": 0,
+          "retro": "A: e^0,09 − 1 ≈ 9,42 % efectivo. B: (1 + 0,094/4)⁴ − 1 ≈ 9,74 %."
+        },
+        {
+          "consigna": "Eres analista de la deuda pública. El país pide 100 prestados por un año. A: 8 % anual capitalizable cada día. B: 8,2 % anual cada semestre. C: 8,3 % anual cada año. ¿Cuál cuesta menos?",
+          "opciones": [
+            "El C",
+            "El A",
+            "El B",
+            "Cuestan lo mismo"
+          ],
+          "correcta": 0,
+          "retro": "Efectivas: A 8,33 %, B 8,37 %, C 8,30 %. C es el más barato."
+        }
+      ]
     }
   ]
 }
