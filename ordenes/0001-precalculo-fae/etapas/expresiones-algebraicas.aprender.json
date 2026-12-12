@@ -41,8 +41,8 @@
     {
       "id": "A7",
       "titulo": "Potencia de una potencia y de un producto",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#975"
     },
     {
       "id": "A8",
@@ -71,5 +71,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-12T20:35:48.315Z"
+  "actualizado": "2026-12-12T22:29:31.607Z"
 }
