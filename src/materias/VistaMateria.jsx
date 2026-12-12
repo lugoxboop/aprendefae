@@ -53,8 +53,11 @@ const CSS = `
 .mp-hoja--pieza { padding-bottom: calc(112px + env(safe-area-inset-bottom, 0px)); }
 .mp-cab { display: flex; align-items: center; gap: 10px; min-height: 48px; }
 .mp-cab h1 { margin: 0; flex: 1; min-width: 0; font: 700 17px/1.2 Sora, Inter, sans-serif; letter-spacing: -0.02em; overflow-wrap: anywhere; }
-.mp-volver { display: inline-flex; align-items: center; gap: 4px; min-height: 44px; padding: 0 14px 0 8px; border-radius: 999px; cursor: pointer; flex: none;
+.mp-volver { display: inline-flex; align-items: center; gap: 4px; min-height: 44px; padding: 0 14px 0 8px; border-radius: 999px; cursor: pointer; flex: 0 1 auto; min-width: 0; max-width: 100%;
   font: 600 14px/1 Sora, Inter, sans-serif; color: ${FAE.text}; background: rgba(248,249,250,0.08); border: 1px solid rgba(248,249,250,0.18); }
+.mp-volver > svg { flex: none; }
+/* Nombres largos de tema («Nuevas funciones a partir de funciones viejas») no desbordan a 320. */
+.mp-volver-t { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .mp-volver:focus-visible, .mp-tema:focus-visible, .mp-ap:focus-visible { outline: 3px solid var(--mp-base); outline-offset: 3px; }
 .mp-portada { position: relative; margin-top: 18px; padding: clamp(20px, 4vw, 30px); border-radius: 24px; overflow: hidden;
   background: linear-gradient(155deg, rgba(var(--mp-rgb),0.26), rgba(29,53,87,0.55) 55%, rgba(14,27,46,0.7));
@@ -99,7 +102,7 @@ function estiloTono(m) {
 function Cabecera({ volver, texto, titulo, derecha = null }) {
   return (
     <header className="mp-cab">
-      <button type="button" className="mp-volver" onClick={volver}><ChevronLeft size={20} aria-hidden="true" />{texto}</button>
+      <button type="button" className="mp-volver" onClick={volver}><ChevronLeft size={20} aria-hidden="true" /><span className="mp-volver-t">{texto}</span></button>
       <h1>{titulo}</h1>
       {derecha}
     </header>
