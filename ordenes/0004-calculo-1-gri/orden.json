@@ -4,7 +4,7 @@
   "materia": "calculo-1",
   "nombre": "Cálculo 1",
   "facultad": "gri",
-  "estado": "en-curso",
+  "estado": "esperando-visto-bueno",
   "llegada": "2026-12-10T01:46:15Z",
   "issue": null,
   "temas": [
