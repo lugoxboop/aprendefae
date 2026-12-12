@@ -266,6 +266,76 @@
       "sala": false
     },
     {
+      "id": "c1-exp-h06-sirve-solucion",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h06-sirve-solucion.jsx",
+      "nombre": "¿Sirve esta solución?",
+      "concepto": "calculo-1/ecuacion-logaritmica",
+      "subtema": "ecuaciones",
+      "orden": 14,
+      "bases": [
+        "calculo-1/ecuacion-logaritmica",
+        "calculo-1/leyes-logaritmos"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "s1": "log₃ x + log₃(x − 8) = 2: solo x = 9 (E-L5)",
+        "s2": "log(x + 3) + log x = 1: solo x = 2 (E-L5)",
+        "s3": "log₂(x + 5) + log₂(x + 3) = 3: solo x = −1, un negativo que sirve",
+        "s4": "log₂(x²) = 4: sirven las dos"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de datos de la campaña. El pasante resolvió log₃ x + log₃(x − 8) = 2 y obtuvo x = 9 o x = −1. ¿Cuáles sirven en la ecuación original?",
+          "opciones": [
+            "Solo x = 9",
+            "Solo x = −1",
+            "Las dos",
+            "Ninguna"
+          ],
+          "correcta": 0,
+          "retro": "Con x = −1 queda log₃(−1), que no existe. x = 9 da 2 + 0 = 2."
+        },
+        {
+          "consigna": "Eres analista de datos de la campaña. El pasante resolvió log(x + 3) + log x = 1 y obtuvo x = 2 o x = −5. ¿Cuáles sirven en la ecuación original?",
+          "opciones": [
+            "Solo x = 2",
+            "Solo x = −5",
+            "Las dos",
+            "Ninguna"
+          ],
+          "correcta": 0,
+          "retro": "x = −5 deja log(−2): no existe. x = 2 da log 5 + log 2 = 1."
+        },
+        {
+          "consigna": "Eres analista de datos de la campaña. El pasante resolvió log₂(x + 5) + log₂(x + 3) = 3 y obtuvo x = −1 o x = −7. ¿Cuáles sirven en la ecuación original?",
+          "opciones": [
+            "Solo x = −1",
+            "Solo x = −7",
+            "Las dos",
+            "Ninguna"
+          ],
+          "correcta": 0,
+          "retro": "x = −1 deja argumentos 4 y 2, positivos: sirve. x = −7 deja negativos."
+        },
+        {
+          "consigna": "Eres analista de datos de la campaña. El pasante resolvió log₂(x²) = 4 y obtuvo x = 4 o x = −4. ¿Cuáles sirven en la ecuación original?",
+          "opciones": [
+            "Las dos",
+            "Solo x = 4",
+            "Solo x = −4",
+            "Ninguna"
+          ],
+          "correcta": 0,
+          "retro": "Las dos dejan x² = 16 adentro, positivo: log₂ 16 = 4."
+        }
+      ]
+    },
+    {
       "id": "c1-exp-a09-crecimiento",
       "tipo": "aprender",
       "formato": "componente",
