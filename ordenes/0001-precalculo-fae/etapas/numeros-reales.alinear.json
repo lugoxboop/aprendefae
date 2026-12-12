@@ -9,7 +9,12 @@
       "ref": "claude/project-thread-wcbssw@2c1ed820 (#889)"
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-12T04:08:21.481Z",
+      "texto": "Alineación: 'denominador común' (h08), 'conjunto más pequeño' en vez de 'cajón' (h10) y 'restar es sumar el opuesto' (h02), como en N2, N9 y N13. Choque de personaje para Noether (antes de integrar): en los Hacer Teo es el TESORERO (zorro, 10 de 12 piezas) y el pasante que se equivoca es el conejo sin nombre; N14 y las preguntas n10-q9 y n11-q10 (PR #951) dicen 'Teo, el pasante'. Arreglo, solo texto: 'Teo' -> 'el pasante' en esas piezas del Aprender."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-12T04:08:18.924Z"
+  "actualizado": "2026-12-12T04:08:21.481Z"
 }
