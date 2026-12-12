@@ -1,3 +1,17 @@
+2026-12-12 15:44 (Bogotá) — Gen, turno automático de la línea de producción.
+
+- **Prospectiva · T1 Pensar el futuro (orden 0005): etapa `actividades` HECHA.** 10 Hacer en
+  `temas/prospectiva/pensar-el-futuro/piezas/h01…h10` (rama claude/project-thread-7eqat9, PR en
+  borrador, sale de main, sin publicar). Casillas y decisiones: `…/pensar-el-futuro/gen-hacer.md`.
+- Hilo: la Cooperativa Altomira (inventada) piensa su 2035; el estudiante es analista de prospectiva.
+  Mecánicas: frases a mapa o calculadora, archivador de las 4 figuras de Godet, tablero de tres
+  columnas con crisis y crecimiento, borradores del pasante con el triángulo griego, entrevistas
+  sobre las barras de Barnett, A-B-C-D con cosechas a 10 años (la única), zonas del sistema,
+  ciclos causales con su cuenta de signos, síntoma o fundamental con predicción y la asamblea (repaso).
+- Común nuevo para T2–T10: `temas/prospectiva/comun/hacer.jsx`.
+- Pendiente: figuras de Godet con Gemini (hoy objeto + nombre); prueba en frío de las preguntas de
+  caso del día y sala; pasada `alinear` cuando estén los Aprender de Noether (solo PF1 existe).
+- Siguiente en la cola de Gen: `estrategia.actividades` (Prospectiva T2).
 2026-12-12 13:32 (Bogotá) — Gen, turno automático de la línea de producción.
 
 - **Cálculo 1 · T11 máximos, mínimos y optimización (orden 0004): etapas `actividades` y `alinear` HECHAS.**
