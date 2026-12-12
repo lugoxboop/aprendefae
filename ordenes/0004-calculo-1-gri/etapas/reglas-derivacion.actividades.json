@@ -11,8 +11,8 @@
     {
       "id": "h02",
       "titulo": "Encuentra el error del producto",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-2iqc48@aa2ba96f"
     },
     {
       "id": "h03",
@@ -53,5 +53,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-12T14:12:59.024Z"
+  "actualizado": "2026-12-12T14:16:29.455Z"
 }
