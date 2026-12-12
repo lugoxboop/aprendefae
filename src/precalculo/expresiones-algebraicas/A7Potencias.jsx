@@ -111,9 +111,10 @@ function Copias({ m, n, mostrar, titulo }) {
                 cuenta += 1;
                 return (
                   <span key={j} className="ea6-factor">
-                    {(i > 0 || j > 0) && <span className="ea6-punto" aria-hidden="true">·</span>}
+                    {j > 0 && <span className="ea6-punto" aria-hidden="true">·</span>}
                     <span className="ea6-base"><M t={X} /></span>
                     <small className="ea6-n t-fac">{cuenta}</small>
+                    {j === m - 1 && i < n - 1 && <span className="ea6-punto ea7-punto-fin" aria-hidden="true">·</span>}
                   </span>
                 );
               })}
@@ -150,9 +151,9 @@ function P2Simulador({ listo }) {
       </div>
       {!armo && <p className="pc-texto-2">Tarea: arma con los botones <M t={potPot(2, 4)} />.</p>}
       {armo && (
-        <AlaVista>
+        <AlaVista bloque="end">
           <p className="pc-texto-2">Ya está armado. Cuenta los factores de la fila.</p>
-          <Autoexplicacion q={Q("ea7-q2")} onBien={() => { setRespondio(true); listo(); }} />
+          <Autoexplicacion q={Q("ea7-q2")} datos={false} onBien={() => { setRespondio(true); listo(); }} />
         </AlaVista>
       )}
     </>
@@ -278,7 +279,7 @@ function P4Cociente({ listo }) {
   useEffect(() => { if (entendio) listo(); }, [entendio]); // eslint-disable-line react-hooks/exhaustive-deps
   return (
     <>
-      <p className="pc-texto">Ahora un cociente: <span className="nr-sin-corte"><M t={`\\left(\\dfrac{${X}}{${cte(2)}}\\right)^{${fuera(3)}}`} /></span>. El 3 de afuera dice que hay tres copias de la fracción.</p>
+      <p className="pc-texto">Ahora un cociente: <span className="nr-sin-corte"><M t={`\\left(\\dfrac{${X}}{${cte(2)}}\\right)^{${fuera(3)}}`} /></span>. Se despliega igual que el producto.</p>
       <div className="pc-pizarra ea6-pizarra" aria-live="polite">
         <span className="pc-rotulo">{ROTULO_P4[fase]}</span>
         <Fraccion fase={fase} titulo={fase >= 2 ? "(x/2)³ = (x · x · x) / (2 · 2 · 2)" : "(x/2)³"} />
