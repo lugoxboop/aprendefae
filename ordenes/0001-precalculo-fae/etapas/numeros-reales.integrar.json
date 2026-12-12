@@ -1,5 +1,5 @@
 {
-  "estado": "en-curso",
+  "estado": "hecha",
   "dueno": "erwin",
   "piezas": [],
   "decisiones": [
@@ -9,5 +9,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-12T12:28:46.450Z"
+  "actualizado": "2026-12-12T12:31:28.311Z"
 }
