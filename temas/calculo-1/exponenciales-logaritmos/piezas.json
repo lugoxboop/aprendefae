@@ -37,7 +37,7 @@
       "tipo": "hacer",
       "formato": "componente",
       "archivo": "piezas/h01-crece-decrece.jsx",
-      "nombre": "¿Crece o se apaga?",
+      "nombre": "¿Crece o decrece?",
       "concepto": "calculo-1/funcion-exponencial",
       "subtema": "exponencial",
       "orden": 2,
@@ -49,12 +49,12 @@
       "dificultad": "facil",
       "fp": 10,
       "items": {
-        "e1": "2^x: crece",
-        "e2": "(1/2)^x: se apaga",
+        "e1": "2^x: crecimiento",
+        "e2": "(1/2)^x: decaimiento",
         "e3": "x²: no es exponencial (E-L6)",
-        "e4": "0,8^x: se apaga",
-        "e5": "1,05^x: crece poco, pero crece",
-        "e6": "2^(−x): se apaga (E-L6)"
+        "e4": "0,8^x: decaimiento",
+        "e5": "1,05^x: crecimiento lento, pero crecimiento",
+        "e6": "2^(−x): decaimiento (E-L6)"
       }
     },
     {

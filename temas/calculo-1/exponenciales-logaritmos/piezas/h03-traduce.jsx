@@ -108,9 +108,9 @@ export default function H03Traduce({ pieza, terminar, onFallo }) {
         </div>
       </div>
       <div className="eo-traductor" data-traductor>
-        <p className="eo-flecha" style={{ margin: 0 }}>{f.de === "exp" ? "llega como potencia" : "llega como logaritmo"}</p>
+        <p className="eo-flecha" style={{ margin: 0 }}>{f.de === "exp" ? "llega en forma exponencial" : "llega como logaritmo"}</p>
         <div className="eo-forma"><FormaTex forma={f.de} vals={f.vals} nat={f.nat} diez={f.diez} /></div>
-        <p className="eo-flecha" style={{ margin: 0 }}>↓ {a === "exp" ? "escríbela como potencia" : "escríbela como logaritmo"}</p>
+        <p className="eo-flecha" style={{ margin: 0 }}>↓ {a === "exp" ? "escríbela en forma exponencial" : "escríbela como logaritmo"}</p>
         <div className="eo-forma" key={f.id + (listo ? "ok" : "")}>
           <FormaTex forma={a} vals={vals} activa={listo ? null : activa} nat={f.nat} diez={f.diez} />
         </div>

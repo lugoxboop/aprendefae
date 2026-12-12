@@ -31,10 +31,27 @@
 
 | | Id | Idea | Nombre | Mecánica | Dific. |
 |---|---|---|---|---|---|
-| [x] | c1-exp-h01-crece-decrece | L1 (E-L6) | ¿Crece o se apaga? | Llevar cada tarjeta a su cajón; la curva muestra el salto × a | fácil |
+| [x] | c1-exp-h01-crece-decrece | L1 (E-L6) | ¿Crece o decrece? | Llevar cada tarjeta a su cajón; la curva muestra el salto × a | fácil |
 | [x] | c1-exp-h02-deshaz-maquina | L3 (E-L1) | Deshaz la máquina | Escribir f⁻¹(número) y f⁻¹(x); la máquina corre al revés | medio |
 | [x] | c1-exp-h03-traduce | L4 | Traduce | Llenar las casillas de la otra forma tocando fichas | fácil |
 | [x] | c1-exp-h04-encuentra-error | L5 (E-L2, E-L3) | Encuentra el error | Tocar el renglón malo de la libreta y elegir el arreglo | medio |
 | [x] | c1-exp-h05-cuando-duplica | L7 (E-L4) | ¿Cuándo se duplica? | Escribir el tiempo; el punto corre por la curva hasta la meta | medio |
 | [x] | c1-exp-h06-sirve-solucion | L8 (E-L5) | ¿Sirve esta solución? | A-B-C-D (la única) con el gato probando los argumentos | medio |
 | [x] | c1-exp-h07-mezclado | Repaso | El tablero del día | 6 retos mezclados (M3) | difícil |
+
+## Pasada de alineación con los Aprender (exponenciales-logaritmos.alinear)
+
+Los Aprender L1–L9 de Noether ya estaban en main, así que la pasada se hizo en el mismo turno.
+
+- [x] Vocabulario igual al de L1–L9: «crecimiento» y «decaimiento» (L1, L9; los cajones de h01 y
+  h07 decían «crece / se apaga»), «forma exponencial» (L4; h03 decía «como potencia»),
+  «argumento» y «solución extraña» (L8, en h06), «la pregunta al revés» y «¿cuántas veces
+  multiplico?» (L4, en h02 m5 y h03), «tiempo de duplicación» (L9, en h05). Contextos del plan
+  §1 (noticia falsa, población); las cifras de los Hacer son distintas de las de los Aprender
+  (recuperación, no copia). Ningún Hacer usa un concepto fuera del plan (se quitó «vida media»).
+
+## Prueba en frío (preguntas de h06 para caso del día y sala)
+
+Las 4 preguntas se escribieron con la plantilla de preguntas claras (rol → situación con todos
+los datos → una sola pregunta). Pendiente la prueba con un agente nuevo: este turno no usa
+subagentes (regla del proyecto); la hace Erwin al integrar, o el próximo turno de Gen.

@@ -1,9 +1,9 @@
 /*
- * c1-exp-h01 · ¿CRECE O SE APAGA? (Gen) — L1 función exponencial aˣ. Fácil, 10 FP.
+ * c1-exp-h01 · ¿CRECE O DECRECE? (Gen) — L1 función exponencial aˣ. Fácil, 10 FP.
  *
  * Ingenio: el analista recibe cantidades de la campaña (la noticia falsa, la tinta de un cartel,
  * el padrón…). Cada una llega como TARJETA con su fórmula y su tabla de 0 a 3. El estudiante la
- * lleva a uno de tres cajones: «crece» (a > 1), «se apaga» (0 < a < 1) o «no es exponencial»
+ * lleva a uno de tres cajones: «crecimiento» (a > 1), «decaimiento» (0 < a < 1) o «no es exponencial»
  * (la x en la base: E-L6, 2ˣ vs x²). Al acertar, la pizarra dibuja la curva y en cada punto
  * aparece el salto «× a»: el mismo multiplicador en cada paso es lo que la hace exponencial; en
  * x² los saltos cambian. Nunca solo color: cada cajón tiene flecha y texto.
@@ -18,8 +18,8 @@ import Formula from "../../../../src/mate/Formula.jsx";
 import { BotonSeguir, CSS_C1F, CSS_DG, CSS_EA, CSS_EO, CSS_FL, CSS_OF, CSS_PR, Cajones, Escena, Ilustrado, PAPEL, Pizarra, Portada, Progreso, RetroOF, TablaFn, Teo, d, useRonda } from "./comun-hacer.jsx";
 
 const CAJONES = [
-  { id: "crece", texto: "Crece: a > 1", icono: "↗" },
-  { id: "apaga", texto: "Se apaga: 0 < a < 1", icono: "↘" },
+  { id: "crece", texto: "Crecimiento: a > 1", icono: "↗" },
+  { id: "apaga", texto: "Decaimiento: 0 < a < 1", icono: "↘" },
   { id: "no", texto: "No es exponencial", icono: "≠" },
 ];
 
@@ -29,19 +29,19 @@ export const TARJETAS = [
     bien: "Base 2 > 1: cada hora × 2. Crece." },
   { id: "e2", ilustrado: "pancarta", dato: "La lluvia borra cada semana la mitad de la tinta que le queda al cartel.", tex: "T(x) = \\left(\\tfrac{1}{2}\\right)^{x}", f: (x) => 0.5 ** x, va: "apaga", salto: "×½",
     retro: { crece: "Mira la tabla: 1, 0,5, 0,25… Multiplicar por ½ achica.", no: "La x está en el exponente: es exponencial, con base ½." },
-    bien: "Base ½, entre 0 y 1: cada semana × ½. Se apaga, sin llegar a 0." },
+    bien: "Base ½, entre 0 y 1: cada semana × ½. Decrece, sin llegar a 0." },
   { id: "e3", ilustrado: "tarima-plaza", dato: "La plaza del mitin es un cuadrado de lado x metros. Su área:", tex: "A(x) = x^{2}", f: (x) => x * x, va: "no", salto: null,
     retro: { crece: "Crece, sí, pero la x está en la base: es potencia, no exponencial.", apaga: "Crece, y además la x está en la base: no es exponencial." },
     bien: "x² tiene la x en la base: sus saltos cambian (×4, ×2,25…). No es exponencial." },
   { id: "e4", ilustrado: "pendon", dato: "Cada año, una valla de la campaña vale 0,8 de lo que valía.", tex: "V(x) = 0{,}8^{x}", f: (x) => 0.8 ** x, va: "apaga", salto: "×0,8",
     retro: { crece: "0,8 es menor que 1: multiplicar por 0,8 achica.", no: "La x está en el exponente: es exponencial, con base 0,8." },
-    bien: "Base 0,8, entre 0 y 1: cada año pierde 20 %. Se apaga." },
+    bien: "Base 0,8, entre 0 y 1: cada año pierde 20 %. Decrece." },
   { id: "e5", ilustrado: "urna-vidrio", dato: "El padrón electoral crece 5 % cada año (en veces el padrón de hoy).", tex: "P(x) = 1{,}05^{x}", f: (x) => 1.05 ** x, va: "crece", salto: "×1,05",
     retro: { apaga: "Crece poco por paso, pero 1,05 > 1: siempre sube.", no: "La x está en el exponente: es exponencial, con base 1,05." },
     bien: "Base 1,05 > 1: crece despacio, pero crece, y cada vez más." },
   { id: "e6", ilustrado: "celular", dato: "La atención a un video de la campaña, hora tras hora:", tex: "M(x) = 2^{-x}", f: (x) => 2 ** -x, va: "apaga", salto: "×½",
     retro: { crece: "2⁻ˣ = (½)ˣ: 1, 0,5, 0,25… El menos voltea la base.", no: "Sí es exponencial: 2⁻ˣ = (½)ˣ, con x en el exponente." },
-    bien: "2⁻ˣ = (½)ˣ: base ½. Se apaga, y nunca es negativa." },
+    bien: "2⁻ˣ = (½)ˣ: base ½. Decrece, y nunca es negativa." },
 ];
 
 export default function H01CreceDecrece({ pieza, terminar, onFallo }) {
@@ -94,7 +94,7 @@ export default function H01CreceDecrece({ pieza, terminar, onFallo }) {
         <TablaFn rotX="x" rotY="valor" filas={filas} titulo={`Tabla de ${t.tex}`} />
       </div>
       {!listo && <h2 className="of-consigna">¿A qué cajón va esta tarjeta?</h2>}
-      <Cajones opciones={CAJONES} elegido={elegido} marca={listo ? "bien" : "mal"} onElegir={elegir} deshabilitado={listo} etiqueta="Cajones: crece, se apaga, no es exponencial" />
+      <Cajones opciones={CAJONES} elegido={elegido} marca={listo ? "bien" : "mal"} onElegir={elegir} deshabilitado={listo} etiqueta="Cajones: crecimiento, decaimiento, no es exponencial" />
       <RetroOF estado={retro?.estado}>{retro?.texto}</RetroOF>
       {listo && (
         <Pizarra x={[-0.5, 3.6]} y={[0, yMax]} marcas={1} marcasY={yMax > 5 ? 2 : yMax > 2 ? 1 : 0.25} alto={220} rotuloX="x" rotuloY="valor"

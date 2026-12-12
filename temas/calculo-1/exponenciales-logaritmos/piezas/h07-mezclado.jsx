@@ -16,8 +16,8 @@ import Formula from "../../../../src/mate/Formula.jsx";
 import { BotonSeguir, CSS_C1F, CSS_DG, CSS_EA, CSS_EO, CSS_FL, CSS_OF, CSS_PR, Cajones, Elige, Escena, Ilustrado, PAPEL, Portada, PreguntaAprox, PreguntaNumero, Progreso, RetroOF, Teo, barajar, useRonda } from "./comun-hacer.jsx";
 
 const CAJONES = [
-  { id: "crece", texto: "Crece: a > 1", icono: "↗" },
-  { id: "apaga", texto: "Se apaga: 0 < a < 1", icono: "↘" },
+  { id: "crece", texto: "Crecimiento: a > 1", icono: "↗" },
+  { id: "apaga", texto: "Decaimiento: 0 < a < 1", icono: "↘" },
   { id: "no", texto: "No es exponencial", icono: "≠" },
 ];
 
@@ -65,7 +65,7 @@ export default function H07Mezclado({ pieza, terminar, onFallo }) {
     setElegido(op);
     if (op === n.va) { setRetro({ estado: "bien", texto: n.bien }); ronda.anotar(n.id, fallos === 0, op); return; }
     const f = fallos + 1; setFallos(f); fallo();
-    if (f >= 2) { setElegido(n.va); setRetro({ estado: "bien", texto: `Va en «Crece». ${n.bien}` }); ronda.anotar(n.id, false, op); return; }
+    if (f >= 2) { setElegido(n.va); setRetro({ estado: "bien", texto: `Va en «Crecimiento». ${n.bien}` }); ronda.anotar(n.id, false, op); return; }
     setRetro({ estado: "mal", texto: n.retro[op] });
   }
   function seguir() { setElegido(null); setFallos(0); setRetro(null); ronda.seguir(); }

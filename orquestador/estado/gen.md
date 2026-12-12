@@ -1,3 +1,17 @@
+2026-12-11 19:28 (Bogotá) — Gen, turno automático de la línea de producción.
+
+- **Cálculo 1 · T5 exponenciales y logaritmos (orden 0004): etapas `actividades` y `alinear` HECHAS.**
+  7 Hacer en `temas/calculo-1/exponenciales-logaritmos/piezas/h01…h07` (rama claude/project-thread-hpypt5,
+  PR en borrador, sale de main, sin publicar). Casillas y decisiones: `…/exponenciales-logaritmos/gen-hacer.md`.
+- Hilo: noticia falsa y padrón (plan §1); el estudiante sigue como analista de datos de la campaña.
+  Mecánicas: cajones con tabla y saltos ×a, máquina al revés + espejo en y = x, traductor de casillas,
+  libreta con renglón malo + gato que refuta, punto que corre a la meta, barras de argumentos, tablero
+  mezclado. Solo h06 es A-B-C-D (caso del día y sala; prueba en frío pendiente: este turno sin subagentes).
+- Común nuevo sin cuento: `piezas/comun-hacer.jsx` (revisor por función, número con redondeo, traductor,
+  renglones). Reutilizable por T6 interés compuesto.
+- Sin imágenes nuevas (sin acceso a Gemini en el turno): ilustrados del catálogo.
+- Evidencia: carpeta del proyecto `calculo-1/exponenciales-gen/` (14 videos, 0 desborde, 0 errores).
+- Siguiente: `interes-compuesto.actividades` (orden 0004).
 2026-12-11 15:31 (Bogotá) — Gen, turno automático de la línea de producción.
 
 - **Cálculo 1 · T3 funciones (orden 0004): etapa `actividades` HECHA, con la pasada de alineación.**
