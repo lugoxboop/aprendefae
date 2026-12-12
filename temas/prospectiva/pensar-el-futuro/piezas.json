@@ -85,6 +85,68 @@
           "retro": "Godet: el futuro depende menos de las tendencias que de lo que decidan los actores."
         }
       ]
+    },
+    {
+      "id": "pro-pfu-h02-que-actitud",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h02-que-actitud.jsx",
+      "nombre": "¿Qué actitud es?",
+      "concepto": "prospectiva/actitudes-futuro",
+      "subtema": "prospectiva-y-futuro",
+      "orden": 5,
+      "bases": [
+        "prospectiva/actitudes-futuro"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "d1": "roya y no cambia nada → avestruz, pasivo",
+        "d2": "fungicida cuando ya hay daño → bombero, reactivo",
+        "d3": "riego antes de años secos → asegurador, preactivo",
+        "d4": "marca para un mercado que no existe → conspirador, proactivo",
+        "d5": "buscar comprador tras perderlo → bombero, reactivo (E-PF4)",
+        "d6": "seguro antes de las lluvias → asegurador, preactivo",
+        "d7": "el precio baja y nadie lo mira → avestruz, pasivo",
+        "d8": "cambiar la norma de exportación → conspirador, proactivo (E-PF3)"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Se anuncian años secos y la cooperativa instala riego antes. Según Godet, ¿qué actitud es?",
+          "opciones": [
+            "Preactiva (el asegurador)",
+            "Reactiva (el bombero)",
+            "Proactiva (el conspirador)",
+            "Pasiva (el avestruz)"
+          ],
+          "correcta": 0,
+          "retro": "Se prepara para un cambio previsible antes de que llegue: preactiva."
+        },
+        {
+          "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Se une con otras para cambiar a su favor la norma de exportación. Según Godet, ¿qué actitud es?",
+          "opciones": [
+            "Proactiva (el conspirador)",
+            "Preactiva (el asegurador)",
+            "Reactiva (el bombero)",
+            "Pasiva (el avestruz)"
+          ],
+          "correcta": 0,
+          "retro": "No se prepara para la norma: la cambia. Provocar el cambio deseado es proactivo."
+        },
+        {
+          "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Cuando la roya ya dañó la cosecha, compra fungicida de urgencia. Según Godet, ¿qué actitud es?",
+          "opciones": [
+            "Reactiva (el bombero)",
+            "Preactiva (el asegurador)",
+            "Pasiva (el avestruz)",
+            "Proactiva (el conspirador)"
+          ],
+          "correcta": 0,
+          "retro": "Actúa cuando el fuego ya se declaró: reactiva."
+        }
+      ]
     }
   ]
 }
