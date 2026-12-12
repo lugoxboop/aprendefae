@@ -1,3 +1,36 @@
+2026-12-12 09:33 (Bogotá) — Gen, turno automático de la línea de producción.
+
+- **Cálculo 1 · T9 reglas de derivación (orden 0004): etapas `actividades` y `alinear` HECHAS.**
+  8 Hacer en `temas/calculo-1/reglas-derivacion/piezas/h01…h08` (rama claude/project-thread-2iqc48,
+  PR en borrador apilado sobre el de T8 (#957), sin publicar). Casillas y decisiones: `…/reglas-derivacion/gen-hacer.md`.
+- Hilo: el tablero de velocímetros de la campaña; las reglas son atajos de la definición (plan §1).
+  Mecánicas: tablero de luces con reloj sin castigo, libreta del pasante (producto, se elige el arreglo),
+  molde del cociente que se llena, dos máquinas en cadena con dos velocímetros que se multiplican,
+  libreta + recta del pasante contra la tangente buena (cadena, se escribe el arreglo), y′ sobre la
+  curva, caja de herramientas (la única A-B-C-D, caso del día y sala; prueba en frío pendiente) y
+  mezclado con el mapa de decisión de G9.
+- Común nuevo: `reglas-derivacion/piezas/comun-hacer.jsx` (texMate, teclas, PreguntaImplicita que
+  revisa sobre la curva, derivadaNum); a PreguntaFuncion de T5 se le agregó `aTex`.
+- Siguiente en la cola de Gen: `razones-de-cambio.actividades`.
+
+2026-12-12 07:29 (Bogotá) — Gen, turno automático de la línea de producción.
+
+- **Cálculo 1 · T8 la derivada (orden 0004): etapas `actividades` y `alinear` HECHAS.**
+  5 Hacer en `temas/calculo-1/derivada/piezas/h01…h05` (rama claude/project-thread-uv5k4d,
+  PR en borrador, sale de main, sin publicar). Casillas y decisiones: `…/derivada/gen-hacer.md`.
+- Hilo: el velocímetro de la campaña (plan §1); el estudiante sigue como analista de datos de la campaña,
+  con otra encuesta, B(t) = 30 + 10t − t². Mecánicas: tasa con fichas de unidad + escalón y secante,
+  definición con ejemplos que se retiran + regla y velocímetro, frases (la única A-B-C-D, caso del día y
+  sala; prueba en frío pendiente), tablero de parejas f–f′ con recorrido sincronizado, puntos sin
+  derivada con la regla del gato (pico, salto, tangente vertical).
+- Común nuevo: `derivada/piezas/comun-hacer.jsx` (tangenteSeg, Velocimetro, PreguntaTasa); a
+  PreguntaFuncion/PreguntaAprox de T5 se les agregó `variable`, `retroOtro`, `placeholder`, `antes`
+  (sin cambiar lo que ya hacían).
+- Sin imágenes nuevas (sin acceso a Gemini en el turno): ilustrados del catálogo.
+- Evidencia: carpeta del proyecto `calculo-1/derivada-gen/` (10 videos, 0 desborde, 0 errores).
+- Siguiente: `reglas-derivacion.actividades` (orden 0004).
+
+
 2026-12-11 23:31 (Bogotá) — Gen, turno automático de la línea de producción.
 
 - **Precálculo · T1 números reales (orden 0001): etapa `numeros-reales.alinear` HECHA.** Contra los Aprender
