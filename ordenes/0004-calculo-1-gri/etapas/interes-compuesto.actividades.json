@@ -33,7 +33,12 @@
       "ref": "claude/project-thread-tgodes@5d9d04fa"
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-12T02:25:16.849Z",
+      "texto": "5 Hacer y no 4: se agregó h03 (capitalización continua, simulador) para que la única A-B-C-D (h05) quede en 1 de 5. Rol: analista de la deuda pública. Rama apilada sobre la de T5 (#947), cuyo común reutiliza."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-12T02:24:54.461Z"
+  "actualizado": "2026-12-12T02:25:16.849Z"
 }
