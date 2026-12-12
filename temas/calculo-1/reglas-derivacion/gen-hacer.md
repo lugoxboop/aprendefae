@@ -39,4 +39,4 @@
 | [x] | c1-reg-h05-error-cadena | G6 (E-G3) | Encuentra el error de la cadena | Tocar el renglón malo y escribir el arreglo; la recta del pasante corta, la buena toca | medio |
 | [x] | c1-reg-h06-y-escondida | G7 (E-G5) | La y escondida | Escribir y′ en x e y; la tangente se apoya en la curva | difícil |
 | [x] | c1-reg-h07-que-regla | G9 | ¿Qué regla uso? | A-B-C-D (la única); la caja de herramientas muestra el primer paso | medio |
-| [ ] | c1-reg-h08-mezclado | G1–G9 | Mezclado de reglas | 6 derivadas mezcladas; el mapa de decisión se ilumina con la regla usada | difícil |
+| [x] | c1-reg-h08-mezclado | G1–G9 | Mezclado de reglas | 6 derivadas mezcladas; el mapa de decisión se ilumina con la regla usada | difícil |

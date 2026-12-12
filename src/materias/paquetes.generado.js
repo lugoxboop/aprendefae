@@ -3323,6 +3323,36 @@ export const PAQUETES = {
             "retro": "La x está en la base y en el exponente: se saca ln primero."
           }
         ]
+      },
+      {
+        "id": "c1-reg-h08-mezclado",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h08-mezclado.jsx",
+        "nombre": "Mezclado de reglas",
+        "concepto": "calculo-1/reglas-derivacion",
+        "subtema": "especiales",
+        "orden": 17,
+        "bases": [
+          "calculo-1/reglas-derivacion",
+          "calculo-1/derivada-trigonometrica",
+          "calculo-1/derivada-logaritmo",
+          "calculo-1/regla-cadena",
+          "calculo-1/regla-producto",
+          "calculo-1/regla-cociente"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "m1": "3x⁴ − 5x + 2 → 12x³ − 5 (básicas)",
+          "m2": "cos(3x) → −3 sen(3x) (cadena y signo)",
+          "m3": "x² sen x → 2x sen x + x² cos x (producto)",
+          "m4": "x/eˣ → (1 − x)/eˣ (cociente)",
+          "m5": "ln(5x) → 1/x (cadena con ln)",
+          "m6": "x^(2x) → x^(2x)(2 ln x + 2) (logarítmica, E-G6)"
+        }
       }
     ]
   },
@@ -8496,6 +8526,7 @@ export const COMPONENTES = {
   "c1-reg-a08-logaritmo": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g8-logaritmo.jsx"),
   "c1-reg-a09-estrategia": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g9-estrategia.jsx"),
   "c1-reg-h07-que-regla": () => import("../../temas/calculo-1/reglas-derivacion/piezas/h07-que-regla.jsx"),
+  "c1-reg-h08-mezclado": () => import("../../temas/calculo-1/reglas-derivacion/piezas/h08-mezclado.jsx"),
   "c1-raz-a01-razon": () => import("../../temas/calculo-1/razones-de-cambio/piezas/z1-razon.jsx"),
   "c1-raz-a02-costo-marginal": () => import("../../temas/calculo-1/razones-de-cambio/piezas/z2-costo-marginal.jsx"),
   "c1-raz-a03-utilidad-marginal": () => import("../../temas/calculo-1/razones-de-cambio/piezas/z3-utilidad-marginal.jsx"),
