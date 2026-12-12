@@ -3034,6 +3034,30 @@ export const PAQUETES = {
         "sala": false
       },
       {
+        "id": "c1-reg-h02-error-producto",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h02-error-producto.jsx",
+        "nombre": "Encuentra el error del producto",
+        "concepto": "calculo-1/regla-producto",
+        "subtema": "combinar",
+        "orden": 5,
+        "bases": [
+          "calculo-1/regla-producto",
+          "calculo-1/regla-potencia",
+          "calculo-1/derivada-exponencial"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "b1": "x²·eˣ: (fg)′ = f′g′ (E-G1), error al final",
+          "b2": "x³(2x + 1): E-G1, se comprueba distribuyendo (11 en x = 1)",
+          "b3": "(x² + 1)(x² − 1): solo una franja, f′g; da 4x³"
+        }
+      },
+      {
         "id": "c1-reg-a04-cociente",
         "tipo": "aprender",
         "formato": "componente",
@@ -8288,6 +8312,7 @@ export const COMPONENTES = {
   "c1-reg-a02-exponencial": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g2-exponencial.jsx"),
   "c1-reg-h01-deriva-rapido": () => import("../../temas/calculo-1/reglas-derivacion/piezas/h01-deriva-rapido.jsx"),
   "c1-reg-a03-producto": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g3-producto.jsx"),
+  "c1-reg-h02-error-producto": () => import("../../temas/calculo-1/reglas-derivacion/piezas/h02-error-producto.jsx"),
   "c1-reg-a04-cociente": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g4-cociente.jsx"),
   "c1-reg-a05-trigonometricas": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g5-trigonometricas.jsx"),
   "c1-reg-a06-cadena": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g6-cadena.jsx"),

@@ -89,6 +89,30 @@
       "sala": false
     },
     {
+      "id": "c1-reg-h02-error-producto",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h02-error-producto.jsx",
+      "nombre": "Encuentra el error del producto",
+      "concepto": "calculo-1/regla-producto",
+      "subtema": "combinar",
+      "orden": 5,
+      "bases": [
+        "calculo-1/regla-producto",
+        "calculo-1/regla-potencia",
+        "calculo-1/derivada-exponencial"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "b1": "x²·eˣ: (fg)′ = f′g′ (E-G1), error al final",
+        "b2": "x³(2x + 1): E-G1, se comprueba distribuyendo (11 en x = 1)",
+        "b3": "(x² + 1)(x² − 1): solo una franja, f′g; da 4x³"
+      }
+    },
+    {
       "id": "c1-reg-a04-cociente",
       "tipo": "aprender",
       "formato": "componente",
