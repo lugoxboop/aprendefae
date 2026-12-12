@@ -47,8 +47,8 @@
     {
       "id": "pro-est-h08-que-estrategia",
       "titulo": "¿Arriesgada, robusta o flexible?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-9n96v6@16e8c6f4"
     },
     {
       "id": "pro-est-h09-repaso",
@@ -64,5 +64,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-12T22:32:23.231Z"
+  "actualizado": "2026-12-12T22:35:21.492Z"
 }
