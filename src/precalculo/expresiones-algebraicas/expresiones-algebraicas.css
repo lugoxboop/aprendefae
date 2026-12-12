@@ -185,3 +185,6 @@
 }
 .pc .ea6-prueba .ea-prueba-fila { grid-template-columns: 1fr auto 72px; gap: 6px; padding: 6px 8px; }
 .pc .ea6-prueba .ea-prueba-fila strong { white-space: nowrap; font-size: 16px; }
+.pc .ea6-opciones .pc-opcion { font-size: 22px; }
+.pc .ea6-cociente .ea6-factor[data-tachado="1"] .ea6-base { position: relative; }
+.pc .ea6-cociente .ea6-factor[data-tachado="1"] .ea6-base::after { content: ""; position: absolute; left: -3px; right: -3px; top: 50%; height: 3px; border-radius: 2px; background: var(--t-fac); transform: rotate(-35deg); }
