@@ -53,8 +53,8 @@
     {
       "id": "pro-pfu-h09-sintoma-o-fundamental",
       "titulo": "Síntoma o fundamental",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-7eqat9@df024d55"
     },
     {
       "id": "pro-pfu-h10-repaso",
@@ -65,5 +65,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-12T20:35:41.332Z"
+  "actualizado": "2026-12-12T20:38:04.584Z"
 }
