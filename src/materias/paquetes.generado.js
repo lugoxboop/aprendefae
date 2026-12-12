@@ -3591,6 +3591,29 @@ export const PAQUETES = {
         "sala": false
       },
       {
+        "id": "c1-opt-h03-empareja",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h03-empareja.jsx",
+        "nombre": "Empareja f, f′ y f″",
+        "concepto": "calculo-1/concavidad",
+        "subtema": "forma",
+        "orden": 8,
+        "bases": [
+          "calculo-1/primera-derivada",
+          "calculo-1/concavidad"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "g1": "−x² + 4x: f′ = −2x + 4 (no f otra vez), f″ = −2",
+          "g2": "x³/3 − 4x: f′ = x² − 4, f″ = 2x (E-O3: cóncava hacia arriba no es creciente)",
+          "g3": "6/(1 + x²): f′ cambia de + a −, f″ con dos inflexiones"
+        }
+      },
+      {
         "id": "c1-opt-a06-lhospital",
         "tipo": "aprender",
         "formato": "componente",
@@ -8618,6 +8641,7 @@ export const COMPONENTES = {
   "c1-opt-a03-crece-decrece": () => import("../../temas/calculo-1/optimizacion/piezas/o3-crece-decrece.jsx"),
   "c1-opt-a04-concavidad": () => import("../../temas/calculo-1/optimizacion/piezas/o4-concavidad.jsx"),
   "c1-opt-a05-segunda-derivada": () => import("../../temas/calculo-1/optimizacion/piezas/o5-segunda-derivada.jsx"),
+  "c1-opt-h03-empareja": () => import("../../temas/calculo-1/optimizacion/piezas/h03-empareja.jsx"),
   "c1-opt-a06-lhospital": () => import("../../temas/calculo-1/optimizacion/piezas/o6-lhospital.jsx"),
   "c1-opt-a07-trazado": () => import("../../temas/calculo-1/optimizacion/piezas/o7-trazado.jsx"),
   "c1-opt-a08-optimizacion": () => import("../../temas/calculo-1/optimizacion/piezas/o8-optimizacion.jsx"),

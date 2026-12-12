@@ -107,7 +107,7 @@ export const CSS_OT = `
 .ot-fuera { margin: 0; font: 600 13px/1.3 Geist, sans-serif; color: #555c6b; }
 .ot-fuera s { margin: 0 4px; color: #b23a1e; }
 .ot-minis { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
-.ot-mini { display: grid; gap: 2px; padding: 4px; border-radius: 12px; border: 2px solid #3a4560; background: #141925; color: #F4F5F7; cursor: pointer; touch-action: manipulation; min-width: 0; }
+.ot-mini { display: grid; gap: 2px; padding: 3px; border-radius: 12px; border: 2px solid #3a4560; background: #141925; color: #F4F5F7; cursor: pointer; touch-action: manipulation; min-width: 0; }
 .ot-mini .c1-svg { width: 100%; height: auto; display: block; }
 .ot-mini-rot { font: 700 13px/1.2 "Geist Mono", monospace; text-align: center; padding: 2px 0; }
 .ot-mini[data-marca="bien"] { border-color: #4FC2B2; box-shadow: 0 0 0 3px #4FC2B244; }
