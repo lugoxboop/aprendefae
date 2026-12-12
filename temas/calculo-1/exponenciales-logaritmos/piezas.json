@@ -129,6 +129,31 @@
       "sala": false
     },
     {
+      "id": "c1-exp-h03-traduce",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h03-traduce.jsx",
+      "nombre": "Traduce",
+      "concepto": "calculo-1/logaritmo",
+      "subtema": "logaritmo",
+      "orden": 7,
+      "bases": [
+        "calculo-1/logaritmo",
+        "calculo-1/funcion-exponencial"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "t1": "2^5 = 32 → log₂ 32 = 5 (base y número cambiados)",
+        "t2": "10^3 = 1000 → log 1000 = 3 (base 10 sin escribir)",
+        "t3": "log₃ 81 = 4 → 3^4 = 81",
+        "t4": "e^0 = 1 → ln 1 = 0",
+        "t5": "log₂(1/8) = −3 → 2^(−3) = 1/8 (exponente negativo)"
+      }
+    },
+    {
       "id": "c1-exp-a05-leyes",
       "tipo": "aprender",
       "formato": "componente",

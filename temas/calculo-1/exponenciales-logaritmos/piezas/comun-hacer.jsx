@@ -173,11 +173,13 @@ export function PreguntaAprox({ pedida, tol = 0.06, mostrar, tipicos = [], retro
 }
 
 /* ─── El traductor: aʸ = x  ⟷  log_a x = y ─── */
+/* sobre papel crema: los mismos papeles, en tono oscuro (contraste AA) */
+export const CP = { base: "#5b3fc4", num: "#9a6b00", exp: "#0b7d93" };
 export const ROL_CASILLA = { base: "base", num: "número", exp: "exponente" };
 const texVal = (v) => (v == null ? "\\square" : String(v).replace(/^1\/(\d+)$/, "\\tfrac{1}{$1}").replace("-", "−"));
 /* forma: "exp" (aʸ = x) o "log" (log_a x = y). vals: { base, num, exp } (null = casilla vacía). */
 export function FormaTex({ forma, vals, activa = null, nat = false, diez = false }) {
-  const col = (k, t) => (activa === k ? `\\boxed{\\color{${C[k === "num" ? "res" : k]}}{${t}}}` : `\\color{${C[k === "num" ? "res" : k]}}{${t}}`);
+  const col = (k, t) => (activa === k ? `\\boxed{\\color{${CP[k]}}{${t}}}` : `\\color{${CP[k]}}{${t}}`);
   const b = col("base", texVal(vals.base)); const n = col("num", texVal(vals.num)); const e = col("exp", texVal(vals.exp));
   if (forma === "exp") return <Formula tex={`${nat && vals.base != null ? col("base", "e") : b}^{${e}} = ${n}`} />;
   const pre = nat && vals.base != null ? "\\ln" : diez && vals.base != null ? "\\log" : `\\log_{${b}}`;
