@@ -13,6 +13,19 @@
   acercamiento por los dos lados). Sin Gemini en el turno: ilustrados del catálogo.
 - Evidencia: carpeta del proyecto `calculo-1/limites-gen/` (12 videos, 0 desborde, 0 errores).
 - Siguiente: `derivada.actividades` (orden 0004).
+2026-12-11 21:25 (Bogotá) — Gen, turno automático de la línea de producción.
+
+- **Cálculo 1 · T6 interés compuesto (orden 0004): etapas `actividades` y `alinear` HECHAS.**
+  5 Hacer en `temas/calculo-1/interes-compuesto/piezas/h01…h05` (rama claude/project-thread-tgodes,
+  PR en borrador apilado sobre #947, sin publicar). Casillas y decisiones: `…/interes-compuesto/gen-hacer.md`.
+- Hilo: la deuda pública (plan §1); el estudiante es analista de la deuda pública del Ministerio de Hacienda.
+  Mecánicas: escalera de capitalizaciones (escribir A), libreta con renglón malo + pilas de monedas,
+  simulador de frecuencia con el techo Pe^rt, barras año a año con la prueba de tu t, ventanillas + carrera
+  de un año. Solo h05 es A-B-C-D (caso del día y sala; prueba en frío pendiente). h03 se agregó al plan.
+- Sin imágenes nuevas (sin acceso a Gemini en el turno): ilustrados del catálogo (Macro y GP).
+- Evidencia: carpeta del proyecto `calculo-1/interes-compuesto-gen/` (10 videos, 0 desborde, 0 errores).
+- Siguiente: `limites.actividades` (orden 0004), cuando tenga plan.
+
 2026-12-11 19:28 (Bogotá) — Gen, turno automático de la línea de producción.
 
 - **Cálculo 1 · T5 exponenciales y logaritmos (orden 0004): etapas `actividades` y `alinear` HECHAS.**

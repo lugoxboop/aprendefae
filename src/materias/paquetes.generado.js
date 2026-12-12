@@ -2092,6 +2092,53 @@ export const PAQUETES = {
         "sala": false
       },
       {
+        "id": "c1-int-h01-cuanto-se-debe",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h01-cuanto-se-debe.jsx",
+        "nombre": "¿Cuánto se debe en 10 años?",
+        "concepto": "calculo-1/interes-compuesto",
+        "subtema": "compuesto",
+        "orden": 3,
+        "bases": [
+          "calculo-1/interes-compuesto",
+          "fundamentos/porcentajes"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "c1": "100 al 8 % anual, 10 años: A ≈ 215,9 (E-I1 r = 8; simple)",
+          "c2": "100 al 6 % semestral: A ≈ 180,6 (E-I2; n·t)",
+          "c3": "250 al 9 % mensual: A ≈ 612,8 (n·t; anual)",
+          "c4": "80 al 5 % trimestral: A ≈ 131,5 (n·t; E-I2)"
+        }
+      },
+      {
+        "id": "c1-int-h02-encuentra-error",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h02-encuentra-error.jsx",
+        "nombre": "Encuentra el error",
+        "concepto": "calculo-1/interes-compuesto",
+        "subtema": "compuesto",
+        "orden": 4,
+        "bases": [
+          "calculo-1/interes-compuesto"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "b1": "r = 5 en vez de 0,05 (E-I1)",
+          "b2": "(1 + r)/n en vez de 1 + r/n (E-I2)",
+          "b3": "n·t sumado en vez de multiplicado",
+          "b4": "interés simple disfrazado: P(1 + r/n · nt)"
+        }
+      },
+      {
         "id": "c1-int-a03-continua",
         "tipo": "aprender",
         "formato": "componente",
@@ -2099,13 +2146,36 @@ export const PAQUETES = {
         "nombre": "Capitalización continua",
         "concepto": "calculo-1/capitalizacion-continua",
         "subtema": "compuesto",
-        "orden": 3,
+        "orden": 5,
         "bases": [
           "calculo-1/interes-compuesto",
           "calculo-1/numero-e"
         ],
         "casoDelDia": false,
         "sala": false
+      },
+      {
+        "id": "c1-int-h03-techo",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h03-techo.jsx",
+        "nombre": "El techo de la capitalización",
+        "concepto": "calculo-1/capitalizacion-continua",
+        "subtema": "compuesto",
+        "orden": 6,
+        "bases": [
+          "calculo-1/capitalizacion-continua",
+          "calculo-1/numero-e"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "c1": "50 al 12 %, 5 años: techo 50e^0,6 ≈ 91,1 (anual; e^t; sin P)",
+          "c2": "120 al 7 %, 8 años: techo ≈ 210,1",
+          "c3": "400 al 4,5 %, 12 años: techo ≈ 686,4"
+        }
       },
       {
         "id": "c1-int-a04-despejar",
@@ -2115,13 +2185,37 @@ export const PAQUETES = {
         "nombre": "Despejar el tiempo o la tasa",
         "concepto": "calculo-1/despejar-interes",
         "subtema": "decidir",
-        "orden": 4,
+        "orden": 7,
         "bases": [
           "calculo-1/interes-compuesto",
           "calculo-1/ecuacion-exponencial"
         ],
         "casoDelDia": false,
         "sala": false
+      },
+      {
+        "id": "c1-int-h04-cuando-duplica",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h04-cuando-duplica.jsx",
+        "nombre": "¿Cuándo se duplica?",
+        "concepto": "calculo-1/despejar-interes",
+        "subtema": "decidir",
+        "orden": 8,
+        "bases": [
+          "calculo-1/despejar-interes",
+          "calculo-1/ecuacion-exponencial"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "c1": "150 al 8 % anual se duplica: t ≈ 9,0 (E-I3 ln2/0,08)",
+          "c2": "80 al 10 % semestral se duplica: t ≈ 7,1 (contar semestres)",
+          "c3": "60 al 5 % continua se triplica: t ≈ 22,0 (ln 2 en vez de ln 3)",
+          "c4": "200 al 7 % anual llega a 500: t ≈ 13,5 (aislar antes de ln)"
+        }
       },
       {
         "id": "c1-int-a05-tasa-efectiva",
@@ -2131,12 +2225,82 @@ export const PAQUETES = {
         "nombre": "Comparar opciones: la tasa efectiva",
         "concepto": "calculo-1/tasa-efectiva",
         "subtema": "decidir",
-        "orden": 5,
+        "orden": 9,
         "bases": [
           "calculo-1/capitalizacion-continua"
         ],
         "casoDelDia": false,
         "sala": false
+      },
+      {
+        "id": "c1-int-h05-que-prestamo",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h05-que-prestamo.jsx",
+        "nombre": "¿Qué préstamo conviene?",
+        "concepto": "calculo-1/tasa-efectiva",
+        "subtema": "decidir",
+        "orden": 10,
+        "bases": [
+          "calculo-1/tasa-efectiva",
+          "calculo-1/capitalizacion-continua"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "q1": "18 % mensual contra 18 % anual: B (efectiva 18 % contra 19,56 %) (E-I4)",
+          "q2": "10 % mensual contra 10,3 % anual: B (10,3 % contra 10,47 %)",
+          "q3": "9 % continua contra 9,4 % trimestral: A (9,42 % contra 9,74 %)",
+          "q4": "8 % diaria, 8,2 % semestral, 8,3 % anual: C (8,30 %)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de la deuda pública. El país pide 100 prestados por un año. Banco A: 18 % anual capitalizable cada mes. Banco B: 18 % anual capitalizable cada año. ¿Qué préstamo le cuesta menos al país?",
+            "opciones": [
+              "El del banco B",
+              "El del banco A",
+              "Cuestan lo mismo",
+              "Depende del monto"
+            ],
+            "correcta": 0,
+            "retro": "Misma nominal, pero A capitaliza 12 veces: efectiva 19,56 % contra 18 %."
+          },
+          {
+            "consigna": "Eres analista de la deuda pública. El país pide 100 prestados por un año. Banco A: 10 % anual capitalizable cada mes. Banco B: 10,3 % anual capitalizable cada año. ¿Qué préstamo le cuesta menos al país?",
+            "opciones": [
+              "El del banco B",
+              "El del banco A",
+              "Cuestan lo mismo",
+              "Depende del monto"
+            ],
+            "correcta": 0,
+            "retro": "A tiene tasa efectiva de 10,47 %; B, de 10,3 %. B es más barato."
+          },
+          {
+            "consigna": "Eres analista de la deuda pública. El país pide 100 prestados por un año. Banco A: 9 % anual con capitalización continua. Banco B: 9,4 % anual capitalizable cada trimestre. ¿Qué préstamo le cuesta menos al país?",
+            "opciones": [
+              "El del banco A",
+              "El del banco B",
+              "Cuestan lo mismo",
+              "Depende del monto"
+            ],
+            "correcta": 0,
+            "retro": "A: e^0,09 − 1 ≈ 9,42 % efectivo. B: (1 + 0,094/4)⁴ − 1 ≈ 9,74 %."
+          },
+          {
+            "consigna": "Eres analista de la deuda pública. El país pide 100 prestados por un año. A: 8 % anual capitalizable cada día. B: 8,2 % anual cada semestre. C: 8,3 % anual cada año. ¿Cuál cuesta menos?",
+            "opciones": [
+              "El C",
+              "El A",
+              "El B",
+              "Cuestan lo mismo"
+            ],
+            "correcta": 0,
+            "retro": "Efectivas: A 8,33 %, B 8,37 %, C 8,30 %. C es el más barato."
+          }
+        ]
       }
     ]
   },
@@ -3435,6 +3599,21 @@ export const PAQUETES = {
         "casoDelDia": false,
         "sala": false,
         "archivo": "piezas/n13-conjuntos.jsx"
+      },
+      {
+        "id": "pc-nre-a14-propiedades",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Propiedades de los reales",
+        "concepto": "precalculo/propiedades-reales",
+        "subtema": "irracionales-y-reales",
+        "orden": 14,
+        "bases": [
+          "precalculo/operaciones-con-signos"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/n14-propiedades.jsx"
       },
       {
         "id": "pc-num-h01-ordena-saldos",
@@ -7870,9 +8049,14 @@ export const COMPONENTES = {
   "c1-exp-h07-mezclado": () => import("../../temas/calculo-1/exponenciales-logaritmos/piezas/h07-mezclado.jsx"),
   "c1-int-a01-simple-compuesto": () => import("../../temas/calculo-1/interes-compuesto/piezas/i1-simple-compuesto.jsx"),
   "c1-int-a02-formula": () => import("../../temas/calculo-1/interes-compuesto/piezas/i2-formula.jsx"),
+  "c1-int-h01-cuanto-se-debe": () => import("../../temas/calculo-1/interes-compuesto/piezas/h01-cuanto-se-debe.jsx"),
+  "c1-int-h02-encuentra-error": () => import("../../temas/calculo-1/interes-compuesto/piezas/h02-encuentra-error.jsx"),
   "c1-int-a03-continua": () => import("../../temas/calculo-1/interes-compuesto/piezas/i3-continua.jsx"),
+  "c1-int-h03-techo": () => import("../../temas/calculo-1/interes-compuesto/piezas/h03-techo.jsx"),
   "c1-int-a04-despejar": () => import("../../temas/calculo-1/interes-compuesto/piezas/i4-despejar.jsx"),
+  "c1-int-h04-cuando-duplica": () => import("../../temas/calculo-1/interes-compuesto/piezas/h04-cuando-duplica.jsx"),
   "c1-int-a05-tasa-efectiva": () => import("../../temas/calculo-1/interes-compuesto/piezas/i5-tasa-efectiva.jsx"),
+  "c1-int-h05-que-prestamo": () => import("../../temas/calculo-1/interes-compuesto/piezas/h05-que-prestamo.jsx"),
   "c1-lim-a01-limite": () => import("../../temas/calculo-1/limites/piezas/m1-limite.jsx"),
   "c1-lim-a02-laterales": () => import("../../temas/calculo-1/limites/piezas/m2-laterales.jsx"),
   "c1-lim-h01-lee-limite": () => import("../../temas/calculo-1/limites/piezas/h01-lee-limite.jsx"),
@@ -7930,6 +8114,7 @@ export const COMPONENTES = {
   "pc-nre-a11-fracciones-combinadas": () => import("../../temas/precalculo/numeros-reales/piezas/n11-fracciones-combinadas.jsx"),
   "pc-nre-a12-irracionales": () => import("../../temas/precalculo/numeros-reales/piezas/n12-irracionales.jsx"),
   "pc-nre-a13-conjuntos": () => import("../../temas/precalculo/numeros-reales/piezas/n13-conjuntos.jsx"),
+  "pc-nre-a14-propiedades": () => import("../../temas/precalculo/numeros-reales/piezas/n14-propiedades.jsx"),
   "pc-num-h01-ordena-saldos": () => import("../../temas/precalculo/numeros-reales/piezas/h01-ordena-saldos.jsx"),
   "pc-num-h02-saldo-final": () => import("../../temas/precalculo/numeros-reales/piezas/h02-saldo-final.jsx"),
   "pc-num-h03-tira-sumadora": () => import("../../temas/precalculo/numeros-reales/piezas/h03-tira-sumadora.jsx"),
