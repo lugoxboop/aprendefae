@@ -29,11 +29,11 @@
     {
       "id": "c1-raz-h05-cual-costo",
       "titulo": "¿Marginal, promedio o total?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-rwvdvb@7dcd5144"
     }
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-12T16:18:51.863Z"
+  "actualizado": "2026-12-12T16:22:18.295Z"
 }
