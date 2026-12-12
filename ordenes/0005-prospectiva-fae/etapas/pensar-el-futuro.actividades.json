@@ -17,8 +17,8 @@
     {
       "id": "pro-pfu-h03-tres-columnas",
       "titulo": "Arma el plan en tres columnas",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-7eqat9@258c043a"
     },
     {
       "id": "pro-pfu-h04-encuentra-error",
@@ -65,5 +65,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-12T20:15:48.420Z"
+  "actualizado": "2026-12-12T20:19:49.488Z"
 }
