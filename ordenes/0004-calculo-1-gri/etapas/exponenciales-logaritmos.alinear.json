@@ -1,0 +1,15 @@
+{
+  "estado": "en-curso",
+  "dueno": "gen",
+  "piezas": [
+    {
+      "id": "vocabulario",
+      "titulo": "Vocabulario y conceptos de L1–L9",
+      "hecha": false,
+      "ref": null
+    }
+  ],
+  "decisiones": [],
+  "bloqueo": null,
+  "actualizado": "2026-12-12T00:29:09.821Z"
+}
