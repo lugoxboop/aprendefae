@@ -23,8 +23,8 @@
     {
       "id": "A4",
       "titulo": "Términos semejantes",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#965"
     },
     {
       "id": "A5",
@@ -71,5 +71,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-12T14:26:09.321Z"
+  "actualizado": "2026-12-12T16:36:54.439Z"
 }
