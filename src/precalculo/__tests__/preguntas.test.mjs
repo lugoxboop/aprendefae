@@ -7,7 +7,7 @@ const todas = Object.entries(PREGUNTAS);
 
 test("cada pregunta es del tema y tiene su subtema", () => {
   for (const [id, q] of todas) {
-    assert.match(q.pieza, /^(pc26-fac|fu26-b|pc-nre-)/, id);
+    assert.match(q.pieza, /^(pc26-fac|fu26-b|pc-nre-|pc-ea-a)/, id);
     assert.match(q.subtema, /^(pc-fac-|fu-|precalculo\/)/, id);
     /* «antes» solo en las del piloto, que se reescribieron; las de T1 nacen nuevas */
     if (/^(pc26|fu26)/.test(q.pieza)) assert.ok(q.antes, `${id}: falta el texto de antes`);
