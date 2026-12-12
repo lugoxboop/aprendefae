@@ -469,10 +469,10 @@ export const PREGUNTAS = {
     opciones: [o("Da 16", false, "(−4)² = 16 va bien, pero el menos de afuera se queda: −16. El exponente es solo de x."), o("Da −8", false, "El cuadrado es (−4)(−4) = 16, no (−4) · 2. Y el menos de afuera se queda: −16."), o("Da −16", true, "Eso: primero (−4)² = 16 y después el menos de afuera: −16.")] },
   "ea2-q4": { pieza: "pc-ea-a02-evaluar", subtema: "precalculo/evaluar-expresion", rol: TALLER_EA, situacion: "Al evaluar −x² con x = −4, el resultado fue −16.",
     pregunta: "¿Por qué el resultado es negativo?",
-    opciones: [o("La potencia va antes que el menos de afuera", true, "Eso: (−4)² = 16 se hace primero; el menos de afuera llega después y deja −16."), o("El cuadrado de un número negativo es negativo", false, "(−4)² = (−4)(−4) = 16: menos por menos da más. El negativo viene del menos de afuera."), o("Los dos menos se multiplican y dan menos", false, "Menos por menos da más. Aquí el menos de afuera no entra al cuadrado: va después.")] },
-  "ea2-q5": { pieza: "pc-ea-a02-evaluar", subtema: "precalculo/evaluar-expresion", rol: EJEMPLO, situacion: "En el ejemplo 2 se evalúa 2x² − 3x + 1 con x = −1. Ya va en 2 + 3 + 1.",
+    opciones: [o("El signo de x = −4 pasa tal cual al resultado", false, "Al elevar, el signo de x se pierde: (−4)² = 16, positivo. El negativo viene del menos que está fuera del cuadrado."), o("Primero se eleva x y luego se cambia el signo", true, "Eso: el cuadrado toca solo a x y da 16. El menos que queda fuera se aplica después: −16."), o("El cuadrado de un número negativo es negativo", false, "(−4)² = (−4)(−4) = 16: menos por menos da más. El negativo viene del menos de afuera.")] },
+  "ea2-q5": { pieza: "pc-ea-a02-evaluar", subtema: "precalculo/evaluar-expresion", rol: EJEMPLO, situacion: "En el ejemplo 2 se evalúa 2x² − 3x + 1 con x = −1. Falta el último paso.",
     pregunta: "¿Cuánto vale la expresión con x = −1?" },
-  "ea2-q6": { pieza: "pc-ea-a02-evaluar", subtema: "precalculo/evaluar-expresion", rol: TALLER_EA, situacion: "Evalúa 2x² − 3x + 1 con x = −2. Responde con un número.",
+  "ea2-q6": { pieza: "pc-ea-a02-evaluar", subtema: "precalculo/evaluar-expresion", rol: TALLER_EA, situacion: "La misma expresión, 2x² − 3x + 1, ahora con x = −2. Responde con un número.",
     pregunta: "¿Cuánto vale la expresión con x = −2?" },
 };
 
