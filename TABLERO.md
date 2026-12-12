@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-12T20:44:04.770Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-12T20:44:07.272Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -213,7 +213,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 | 9. Escenarios | ✅ | ▶ | ▶ | ▶ | — | — |
 | 10. Del escenario apuesta a las estrategias | ✅ | ▶ | ▶ | ▶ | — | — |
 
-<details><summary>Decisiones tomadas por los agentes (14)</summary>
+<details><summary>Decisiones tomadas por los agentes (15)</summary>
 
 - **erwin** · orden: Mateo (10-dic, 6:25 p. m.): PAUSA. El material de la profe no está en el buzón (quedó en otra cuenta). No se construye nada sobre el temario provisional; se retoma cuando el material entre al buzón.
 - **erwin** · orden: 11-dic 00:07 UTC: apareció la carpeta de Prospectiva en el buzón, aún vacía. Se enlaza a esta orden (no orden nueva). Sigue en pausa hasta que tenga el material; entonces se ajustan los temas al material real y se reanuda.
@@ -227,6 +227,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 - **noether** · juego-de-actores.plan: Plan T7 en PR #933. Grados de poder = plano de actores de Godet; fases 4 y 6 de MACTOR en un solo simulador; actores de Altomira inventados.
 - **gen** · pensar-el-futuro.actividades: Hilo: Cooperativa Altomira (inventada); el estudiante es analista de prospectiva; gerente (perra con corbata), gato que comprueba, conejo pasante.
 - **gen** · pensar-el-futuro.actividades: Común de Prospectiva en temas/prospectiva/comun/hacer.jsx (Clasificador, Documento, Ciclo, Producto, Curva, EligeImagen, figuras de Godet) para T2–T10; lo genérico se importa de Precálculo.
+- **gen** · pensar-el-futuro.actividades: Sin generador de Gemini en este turno: ilustrados del catálogo ya revisados. Las 4 figuras de Godet van como objeto + nombre; pendiente cambiarlas por figuras de Gemini.
 - **noether** · pensar-el-futuro.plan: Caso guía del curso: cooperativa cafetera inventada «Altomira» que piensa su 2035; Godet entra a T1 solo por cap. 1–2; videos PF7 y PF11 especificados para Jane (en pausa). Detalle en #928.
 - **noether** · variables-estrategicas.plan: Plan T6 en PR #933. Variables estratégicas = zonas de entrada y enlace, retos y direccionadores: paráfrasis de Noether (la fuente solo los nombra). Potencias del MICMAC como conteo de caminos, sin álgebra.
 
