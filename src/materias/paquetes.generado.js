@@ -9392,6 +9392,79 @@ export const PAQUETES = {
         }
       }
     ]
+  },
+  "prospectiva/estrategia": {
+    "materia": "prospectiva",
+    "tema": "estrategia",
+    "estado": "preparacion",
+    "subtemas": [
+      {
+        "id": "cinco-p",
+        "nombre": "Las cinco P de la estrategia (Mintzberg)"
+      },
+      {
+        "id": "prospectiva-estrategica",
+        "nombre": "Prospectiva y estrategia (Godet)"
+      }
+    ],
+    "piezas": [
+      {
+        "id": "pro-est-h01-plan-o-pauta",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h01-plan-o-pauta.jsx",
+        "nombre": "¿Plan o pauta?",
+        "concepto": "prospectiva/estrategia-pauta",
+        "subtema": "cinco-p",
+        "orden": 3,
+        "bases": [
+          "prospectiva/estrategia-plan",
+          "prospectiva/estrategia-pauta"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "a1": "trilladora con presupuesto y fecha → plan",
+          "a2": "anunciar trilladora para que Cafexport pague mejor → pauta (E-ES2)",
+          "a3": "ampliar la bodega para disuadir a la compradora → pauta (la planta de Mintzberg)",
+          "a4": "40 fincas orgánicas por trimestres → plan",
+          "a5": "correr la voz de Japón para retener al comprador → pauta",
+          "a6": "empaque nuevo con fecha para supermercados → plan"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. La gerente aprueba comprar una trilladora en 2027, con presupuesto y fecha de obra. Según Mintzberg, ¿qué estrategia es?",
+            "opciones": [
+              "Un plan: acción pensada para cumplirse",
+              "Una pauta: maniobra ante un rival"
+            ],
+            "correcta": 0,
+            "retro": "Es un curso de acción decidido antes y con propósito: un plan."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. La gerente le dice a la trilladora rival que tendrá trilladora propia, solo para que le pague mejor. ¿Qué estrategia es?",
+            "opciones": [
+              "Una pauta de acción: la amenaza es la estrategia",
+              "Un plan para tener trilladora"
+            ],
+            "correcta": 0,
+            "retro": "El fin no es la trilladora: es mover al rival. Eso es una pauta (maniobra)."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Amplía su bodega al doble para que una compradora nueva no llegue a la zona. ¿Cuál es la intención real?",
+            "opciones": [
+              "Disuadir a la compradora nueva",
+              "Guardar más café",
+              "Bajar los costos de la bodega"
+            ],
+            "correcta": 0,
+            "retro": "Como la planta de Mintzberg: ampliar es la maniobra; disuadir es la intención."
+          }
+        ]
+      }
+    ]
   }
 };
 
@@ -9725,4 +9798,5 @@ export const COMPONENTES = {
   "pro-pfu-h08-r-o-b": () => import("../../temas/prospectiva/pensar-el-futuro/piezas/h08-r-o-b.jsx"),
   "pro-pfu-h09-sintoma-o-fundamental": () => import("../../temas/prospectiva/pensar-el-futuro/piezas/h09-sintoma-o-fundamental.jsx"),
   "pro-pfu-h10-repaso": () => import("../../temas/prospectiva/pensar-el-futuro/piezas/h10-repaso.jsx"),
+  "pro-est-h01-plan-o-pauta": () => import("../../temas/prospectiva/estrategia/piezas/h01-plan-o-pauta.jsx"),
 };
