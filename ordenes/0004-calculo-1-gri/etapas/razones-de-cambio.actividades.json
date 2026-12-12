@@ -17,8 +17,8 @@
     {
       "id": "c1-raz-h03-encuentra-error",
       "titulo": "Encuentra el error",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-rwvdvb@d8c40349"
     },
     {
       "id": "c1-raz-h04-frase",
@@ -35,5 +35,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-12T16:15:20.247Z"
+  "actualizado": "2026-12-12T16:17:03.744Z"
 }
