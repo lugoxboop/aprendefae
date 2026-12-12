@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-12T21:12:24.258Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-12T21:15:13.320Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -148,7 +148,7 @@ Alta: ▶ · Cierre: — · Aviso a Mateo: —
 
 [carpeta del buzón](https://drive.google.com/drive/folders/1paPoO5HCGpVsAW5YsBsXq3CPLACwvZQ3) (privada)
 
-Alta: ✅ · Cierre: 🔧 0/0 · Aviso a Mateo: —
+Alta: ✅ · Cierre: ✅ · Aviso a Mateo: ▶
 
 | Tema | Plan | Aprender | Videos | Actividades | Alinear | Integrar |
 |---|---|---|---|---|---|---|
