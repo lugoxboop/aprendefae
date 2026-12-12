@@ -1,0 +1,15 @@
+{
+  "estado": "en-curso",
+  "dueno": "gen",
+  "piezas": [
+    {
+      "id": "pasada",
+      "titulo": "Vocabulario y fidelidad con G1–G9",
+      "hecha": false,
+      "ref": null
+    }
+  ],
+  "decisiones": [],
+  "bloqueo": null,
+  "actualizado": "2026-12-12T14:33:18.256Z"
+}
