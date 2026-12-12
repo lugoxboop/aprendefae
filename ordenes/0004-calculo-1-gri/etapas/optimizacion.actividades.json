@@ -41,11 +41,11 @@
     {
       "id": "c1-opt-h07-repaso-final",
       "titulo": "Repaso final",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-0brmgg@4123dd79"
     }
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-12T18:25:07.591Z"
+  "actualizado": "2026-12-12T18:30:06.189Z"
 }
