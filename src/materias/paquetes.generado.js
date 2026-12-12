@@ -9880,6 +9880,36 @@ export const PAQUETES = {
             "retro": "Godet: no tomar los deseos por realidades. Primero explorar, luego elegir."
           }
         ]
+      },
+      {
+        "id": "pro-est-h09-repaso",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h09-repaso.jsx",
+        "nombre": "Repaso: la junta directiva",
+        "concepto": "prospectiva/cinco-p",
+        "subtema": "prospectiva-estrategica",
+        "orden": 21,
+        "bases": [
+          "prospectiva/prospectiva",
+          "prospectiva/actitudes-futuro",
+          "prospectiva/estrategia-pauta",
+          "prospectiva/deliberada-emergente",
+          "prospectiva/cuestiones-q0-q4",
+          "prospectiva/estrategia-incertidumbre"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "r1": "ES2: trilladora para que Cafexport pague mejor → pauta",
+          "r2": "PF1 (T1): precio exacto para 2035 → pronóstico",
+          "r3": "ES4: la feria que nadie planeó → emergente",
+          "r4": "PF3 (T1): buscar compradores cuando el precio ya cayó → bombero, reactivo",
+          "r5": "ES8: la prospectiva responde Q1",
+          "r6": "ES10: incertidumbre alta → flexible"
+        }
       }
     ]
   }
@@ -10223,4 +10253,5 @@ export const COMPONENTES = {
   "pro-est-h06-encuentra-error": () => import("../../temas/prospectiva/estrategia/piezas/h06-encuentra-error.jsx"),
   "pro-est-h07-ordena-q0-q4": () => import("../../temas/prospectiva/estrategia/piezas/h07-ordena-q0-q4.jsx"),
   "pro-est-h08-que-estrategia": () => import("../../temas/prospectiva/estrategia/piezas/h08-que-estrategia.jsx"),
+  "pro-est-h09-repaso": () => import("../../temas/prospectiva/estrategia/piezas/h09-repaso.jsx"),
 };

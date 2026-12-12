@@ -43,7 +43,7 @@
 | [x] | pro-est-h06-encuentra-error | ES1–ES7 (E-ES1, E-ES3, E-ES5) | Encuentra el error | Tocar el renglón malo del borrador y elegir el arreglo | medio |
 | [x] | pro-est-h07-ordena-q0-q4 | ES8 (E-ES6) | Ordena Q0–Q4 | Subir la escalera de preguntas en orden; luego hallar la que falta | facil |
 | [x] | pro-est-h08-que-estrategia | ES9–ES10 (E-ES7, E-ES8) | ¿Arriesgada, robusta o flexible? | A-B-C-D (la única) con el medidor de incertidumbre | medio |
-| [ ] | pro-est-h09-repaso | T1 + T2 | Repaso mezclado T1–T2 | 6 microdesafíos mezclados | medio |
+| [x] | pro-est-h09-repaso | T1 + T2 | Repaso mezclado T1–T2 | 6 microdesafíos mezclados | medio |
 
 ## Pasada de alineación con los Aprender
 
