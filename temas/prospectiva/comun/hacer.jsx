@@ -318,3 +318,63 @@ export function EligeImagen({ opciones, correcta, columnas = 2, etiqueta, onResu
     </div>
   );
 }
+
+/* ═══════════════ T2 · Estrategia (Mintzberg y Godet) ═══════════════ */
+
+/*
+ * LAS CINCO P (Mintzberg, 1987) como cinco LENTES sobre la misma cooperativa (plan T2 §1 y §6):
+ * no son etapas ni tipos excluyentes. Cada una con su objeto ilustrado y su nombre (nunca solo color).
+ */
+export const LENTES = {
+  plan: { nombre: "Plan", sub: "acción pensada antes", img: "plano-enrollado" },
+  pauta: { nombre: "Pauta de acción", sub: "maniobra ante un rival", img: "megafono" },
+  patron: { nombre: "Patrón", sub: "lo que se repite al actuar", img: "calendario-pared" },
+  posicion: { nombre: "Posición", sub: "su lugar en el entorno", img: "mapa-plegable" },
+  perspectiva: { nombre: "Perspectiva", sub: "su manera de ver el mundo", img: "espejo-pie" },
+};
+export const cajonesLentes = (ids = Object.keys(LENTES)) => ids.map((id) => ({ id, ...LENTES[id], alto: 48 }));
+
+/*
+ * MINTZBERG — el diagrama de estrategias deliberadas y emergentes (Mintzberg, 1987).
+ * Intencional (plano, borde rosa) → deliberada → realizada (libro de lo hecho);
+ * intencional → no realizada (caneca); emergente (cafeto que brota) → realizada.
+ * resalta: "deliberada" | "emergente" | "no-realizada" | null. Cada camino lleva su nombre escrito.
+ * Las flechas son exactas (a mano, paso 6) y van sobre objetos ilustrados.
+ */
+export function Mintzberg({ resalta = null, rotulo = null }) {
+  const ruta = (k) => ({ stroke: resalta === k ? "#F2C14E" : "#8E94A0", strokeWidth: resalta === k ? 4 : 2, className: resalta === k ? "ph-mz-viva" : undefined, opacity: resalta && resalta !== k ? 0.45 : 1 });
+  const im = (k, x, y, h) => { const [w0, h0] = ILUSTRADOS_GP[k] ?? [100, 100]; const w = (w0 * h) / h0; return <image href={rutaIlustradoGP(k)} x={x - w / 2} y={y - h / 2} width={w} height={h} />; };
+  const txt = (x, y, t, c = "#F4F5F7", peso = 700, tam = 13) => <text x={x} y={y} textAnchor="middle" fill={c} style={{ font: `${peso} ${tam}px Geist, Inter, sans-serif` }}>{t}</text>;
+  const nombres = { deliberada: "deliberada", emergente: "emergente", "no-realizada": "no realizada" };
+  return (
+    <figure className="ph-mz" style={{ margin: 0 }} role="img" data-mintzberg={resalta ?? ""}
+      aria-label={`Diagrama de Mintzberg: la estrategia intencional se vuelve deliberada o no realizada; la emergente llega a realizada sin intención previa.${resalta ? ` Resaltado: ${nombres[resalta]}.` : ""}${rotulo ? ` ${rotulo}` : ""}`}>
+      <svg viewBox="0 0 320 236" aria-hidden="true">
+        <defs><marker id="ph-mz-punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#D7DAE0" /></marker></defs>
+        <rect x="8" y="22" width="96" height="88" rx="12" fill="rgba(245,146,207,.08)" stroke={TONO.neg} strokeWidth="2" strokeDasharray="6 4" />
+        {im("plano-enrollado", 56, 60, 50)}
+        {txt(56, 102, "Intencional", TONO.neg)}
+        <rect x="216" y="22" width="96" height="88" rx="12" fill="rgba(244,245,247,.06)" stroke="#F4F5F7" strokeWidth="2" />
+        {im("libro-registro", 264, 60, 42)}
+        {txt(264, 102, "Realizada")}
+        <path d="M106 52 L212 52" fill="none" markerEnd="url(#ph-mz-punta)" {...ruta("deliberada")} />
+        {txt(160, 44, "Deliberada", resalta === "deliberada" ? "#F2C14E" : "#D7DAE0")}
+        <path d="M44 112 Q40 150 52 172" fill="none" markerEnd="url(#ph-mz-punta)" {...ruta("no-realizada")} />
+        {im("caneca", 62, 200, 46)}
+        {txt(118, 206, "No realizada", resalta === "no-realizada" ? "#F2C14E" : "#D7DAE0", 700, 12.5)}
+        {im("rama-cafeto", 214, 196, 58)}
+        <path d="M232 168 Q252 140 258 114" fill="none" markerEnd="url(#ph-mz-punta)" {...ruta("emergente")} />
+        {txt(278, 206, "Emergente", resalta === "emergente" ? "#F2C14E" : "#D7DAE0", 700, 12.5)}
+      </svg>
+      {rotulo && <figcaption className="ph-mz-rotulo">{rotulo}</figcaption>}
+    </figure>
+  );
+}
+
+export const CSS_PH2 = `
+.ph-mz svg { display: block; width: 100%; height: auto; max-height: 300px; }
+.ph-mz-viva { stroke-dasharray: 8 6; animation: ph-mz-fluye 900ms linear infinite; }
+@keyframes ph-mz-fluye { to { stroke-dashoffset: -28; } }
+.ph-mz-rotulo { margin: 2px 0 0; text-align: center; font: 600 14px/1.3 Geist, Inter, sans-serif; color: #F2C14E; }
+@media (prefers-reduced-motion: reduce) { .ph-mz-viva { animation: none; } }
+`;

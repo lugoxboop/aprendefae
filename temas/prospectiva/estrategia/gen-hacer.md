@@ -36,7 +36,7 @@
 | | Id | Idea | Nombre | Mecánica | Dific. |
 |---|---|---|---|---|---|
 | [x] | pro-est-h01-plan-o-pauta | ES1–ES2 (E-ES2) | ¿Plan o pauta? | Clasificar anuncios: plan o maniobra; se levanta la intención real | facil |
-| [ ] | pro-est-h02-deliberada-o-emergente | ES3–ES4 (E-ES1, E-ES3) | ¿Deliberada o emergente? | Llevar cada caso a su salida en el diagrama de Mintzberg | medio |
+| [x] | pro-est-h02-deliberada-o-emergente | ES3–ES4 (E-ES1, E-ES3) | ¿Deliberada o emergente? | Llevar cada caso a su salida en el diagrama de Mintzberg | medio |
 | [ ] | pro-est-h03-ocho-tipos | ES4 | Los ocho tipos | Unir situación con tipo (líneas) y verlos en el espectro | dificil |
 | [ ] | pro-est-h04-posicion-o-perspectiva | ES5–ES6 (E-ES4) | ¿Posición o perspectiva? | Dos cajas; la ficha se mueve en el mapa de mercado o cambian las gafas | medio |
 | [ ] | pro-est-h05-que-p-es | ES1–ES7 | ¿Qué P es? | Clasificar 10 situaciones en las cinco lentes | medio |
