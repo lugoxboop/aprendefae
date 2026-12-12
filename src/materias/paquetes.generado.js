@@ -8955,6 +8955,63 @@ export const PAQUETES = {
             "retro": "Senge: corto y largo plazo no se oponen; son componentes de lo mismo."
           }
         ]
+      },
+      {
+        "id": "pro-pfu-h07-variables",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h07-variables.jsx",
+        "nombre": "Endógena, exógena o de estado",
+        "concepto": "prospectiva/pensamiento-sistemico",
+        "subtema": "pensamiento-sistemico",
+        "orden": 16,
+        "bases": [
+          "prospectiva/pensamiento-sistemico"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "v1": "lluvia del año → exógena (E-PF8)",
+          "v2": "precio que la cooperativa paga a sus socios → endógena",
+          "v3": "café en bodega hoy → de estado",
+          "v4": "precio de bolsa en Nueva York → exógena",
+          "v5": "horas de capacitación que decide dar → endógena",
+          "v6": "hectáreas sembradas con cafetales jóvenes → de estado"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera y la modelas como un sistema. ¿Qué tipo de variable es la lluvia del año en la región?",
+            "opciones": [
+              "Exógena",
+              "Endógena",
+              "De estado"
+            ],
+            "correcta": 0,
+            "retro": "Afecta a la cooperativa desde afuera y ella no la controla: exógena."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera y la modelas como un sistema. ¿Qué tipo de variable es el precio que la cooperativa paga a sus socios?",
+            "opciones": [
+              "Endógena",
+              "Exógena",
+              "De estado"
+            ],
+            "correcta": 0,
+            "retro": "Lo determina la propia cooperativa: endógena."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera y la modelas como un sistema. ¿Qué tipo de variable son los kilos de café guardados hoy en la bodega?",
+            "opciones": [
+              "De estado",
+              "Endógena",
+              "Exógena"
+            ],
+            "correcta": 0,
+            "retro": "Describe lo acumulado en un momento: variable de estado."
+          }
+        ]
       }
     ]
   }
@@ -9278,4 +9335,5 @@ export const COMPONENTES = {
   "pro-pfu-h04-encuentra-error": () => import("../../temas/prospectiva/pensar-el-futuro/piezas/h04-encuentra-error.jsx"),
   "pro-pfu-h05-que-barrera": () => import("../../temas/prospectiva/pensar-el-futuro/piezas/h05-que-barrera.jsx"),
   "pro-pfu-h06-corto-o-largo": () => import("../../temas/prospectiva/pensar-el-futuro/piezas/h06-corto-o-largo.jsx"),
+  "pro-pfu-h07-variables": () => import("../../temas/prospectiva/pensar-el-futuro/piezas/h07-variables.jsx"),
 };
