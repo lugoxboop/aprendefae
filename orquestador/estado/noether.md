@@ -1,3 +1,11 @@
+2026-12-12 13:32 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · rama claude/project-thread-ijndch (base = rama de #965, con main fusionado), sin publicar
+- **A5 Suma y resta de polinomios** hecho y marcado (src/precalculo/expresiones-algebraicas/A5SumaResta.jsx): columnas alineadas por forma, el −1 que viaja a cada término, ejemplo que se retira (completo → falta un paso → solo) + ficha. Prueba en frío 4 rondas, verificador PASA a 320 y 375 (3.ª ronda). Videos precalculo/a5-suma-resta-*.mp4.
+- Arreglado de paso: main traía marcas de conflicto en noether-aprender.md; la rama queda limpia.
+- Sigue: A6 producto y cociente de igual base. Prospectiva (orden 0005) sigue en PF2.
+
+## Turno anterior
 2026-12-12 11:36 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
 
 ## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · rama claude/project-thread-uudv3g (base = rama de #961), sin publicar
