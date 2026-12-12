@@ -5,11 +5,11 @@
     {
       "id": "pasada",
       "titulo": "Vocabulario y fidelidad con G1–G9",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-2iqc48@9b14fba8"
     }
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-12T14:33:18.256Z"
+  "actualizado": "2026-12-12T14:33:20.622Z"
 }
