@@ -1,0 +1,39 @@
+{
+  "estado": "en-curso",
+  "dueno": "gen",
+  "piezas": [
+    {
+      "id": "c1-raz-h01-ritmo",
+      "titulo": "¿A qué ritmo crece?",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "c1-raz-h02-uno-mas",
+      "titulo": "Un beneficiario más",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "c1-raz-h03-encuentra-error",
+      "titulo": "Encuentra el error",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "c1-raz-h04-frase",
+      "titulo": "Escribe la frase",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "c1-raz-h05-cual-costo",
+      "titulo": "¿Marginal, promedio o total?",
+      "hecha": false,
+      "ref": null
+    }
+  ],
+  "decisiones": [],
+  "bloqueo": null,
+  "actualizado": "2026-12-12T16:06:40.212Z"
+}
