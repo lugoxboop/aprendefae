@@ -30,6 +30,7 @@ import N10ProductoFracciones, { N10 } from "./numeros-reales/N10ProductoFraccion
 import N11FraccionesCombinadas, { N11 } from "./numeros-reales/N11FraccionesCombinadas.jsx";
 import N12Irracionales, { N12 } from "./numeros-reales/N12Irracionales.jsx";
 import N13Conjuntos, { N13 } from "./numeros-reales/N13Conjuntos.jsx";
+import N14Propiedades, { N14 } from "./numeros-reales/N14Propiedades.jsx";
 import A1Expresion, { A1 } from "./expresiones-algebraicas/A1Expresion.jsx";
 
 export const PIEZAS = [
@@ -65,5 +66,6 @@ export const PIEZAS = [
   { grupo: "Números reales", def: N11, C: N11FraccionesCombinadas, requiere: ["precalculo/producto-fracciones"] },
   { grupo: "Números reales", def: N12, C: N12Irracionales, requiere: ["precalculo/racionales", "precalculo/potencias-y-raices"] },
   { grupo: "Números reales", def: N13, C: N13Conjuntos, requiere: ["precalculo/enteros", "precalculo/racionales", "precalculo/irracionales"] },
+  { grupo: "Números reales", def: N14, C: N14Propiedades, requiere: ["precalculo/operaciones-con-signos"] },
   { grupo: "Expresiones algebraicas", def: A1, C: A1Expresion, requiere: ["precalculo/jerarquia-operaciones"] },
 ];
