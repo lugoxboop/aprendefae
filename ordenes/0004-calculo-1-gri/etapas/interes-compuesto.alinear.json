@@ -5,11 +5,11 @@
     {
       "id": "vocabulario",
       "titulo": "Vocabulario y cifras con los Aprender I1–I5",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-tgodes@e3e8293e"
     }
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-12T02:25:23.862Z"
+  "actualizado": "2026-12-12T02:25:26.164Z"
 }
