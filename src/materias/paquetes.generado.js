@@ -2702,6 +2702,30 @@ export const PAQUETES = {
         "sala": false
       },
       {
+        "id": "c1-der-h01-tasa-promedio",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h01-tasa-promedio.jsx",
+        "nombre": "Tasa promedio de la encuesta",
+        "concepto": "calculo-1/tasa-promedio",
+        "subtema": "tangente",
+        "orden": 2,
+        "bases": [
+          "calculo-1/tasa-promedio",
+          "calculo-1/pendiente"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "p1": "mes 1 a 3: 6 puntos por mes (sin dividir, al revés, en desorden)",
+          "p2": "mes 2 a 6: 2 puntos por mes",
+          "p3": "mes 5 a 8: −3 puntos por mes (signo)",
+          "p4": "mes 3 a 7: 0 puntos por mes (sube y baja)"
+        }
+      },
+      {
         "id": "c1-der-a02-tangente",
         "tipo": "aprender",
         "formato": "componente",
@@ -2709,7 +2733,7 @@ export const PAQUETES = {
         "nombre": "De la secante a la tangente",
         "concepto": "calculo-1/recta-tangente",
         "subtema": "tangente",
-        "orden": 2,
+        "orden": 3,
         "bases": [
           "calculo-1/tasa-promedio",
           "calculo-1/limite"
@@ -2725,13 +2749,36 @@ export const PAQUETES = {
         "nombre": "Definición de derivada",
         "concepto": "calculo-1/definicion-derivada",
         "subtema": "derivada",
-        "orden": 3,
+        "orden": 4,
         "bases": [
           "calculo-1/recta-tangente",
           "calculo-1/limite-factorizar"
         ],
         "casoDelDia": false,
         "sala": false
+      },
+      {
+        "id": "c1-der-h02-deriva-definicion",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h02-deriva-definicion.jsx",
+        "nombre": "Deriva con la definición",
+        "concepto": "calculo-1/definicion-derivada",
+        "subtema": "derivada",
+        "orden": 5,
+        "bases": [
+          "calculo-1/definicion-derivada",
+          "calculo-1/notacion-funcional"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "d1": "f(x) = x² + 4x con tres pasos dados: 2x + 4 (quedó una h, se borró 4h/h)",
+          "d2": "B(t) = 30 + 10t − t² con el primer paso: 10 − 2t (constante, 2th, E-V2)",
+          "d3": "C(x) = 2x² − 3x + 5 sin pasos: 4x − 3 ((x + h)² = x² + h²)"
+        }
       },
       {
         "id": "c1-der-a04-interpretacion",
@@ -2741,12 +2788,82 @@ export const PAQUETES = {
         "nombre": "La derivada como razón de cambio",
         "concepto": "calculo-1/razon-instantanea",
         "subtema": "derivada",
-        "orden": 4,
+        "orden": 6,
         "bases": [
           "calculo-1/definicion-derivada"
         ],
         "casoDelDia": false,
         "sala": false
+      },
+      {
+        "id": "c1-der-h03-que-dice",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h03-que-dice.jsx",
+        "nombre": "¿Qué dice B′?",
+        "concepto": "calculo-1/razon-instantanea",
+        "subtema": "derivada",
+        "orden": 7,
+        "bases": [
+          "calculo-1/razon-instantanea",
+          "calculo-1/definicion-derivada"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "q1": "B′(3) = 4: sube a 4 puntos por mes (E-V1: no es B(3))",
+          "q2": "B′(7) = −4: baja a 4 puntos por mes (signo)",
+          "q3": "B′(5) = 0: ni sube ni baja (no es «0 %» ni «sin dato»)",
+          "q4": "C′(2) = 5: millones por valla con 2 vallas (no es C(2) ni la tasa promedio)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de datos de la campaña. B(t) es la aprobación en %, con t en meses, y el informe dice B′(3) = 4. ¿Qué dice ese dato?",
+            "opciones": [
+              "En el mes 3, la aprobación sube a 4 puntos por mes.",
+              "En el mes 3, la aprobación es del 4 %.",
+              "Del mes 0 al mes 3, la aprobación subió 4 puntos.",
+              "En el mes 4, la aprobación es del 3 %."
+            ],
+            "correcta": 0,
+            "retro": "B′ es qué tan rápido cambia, no el valor: 4 puntos por mes en el mes 3."
+          },
+          {
+            "consigna": "Eres analista de datos de la campaña. B(t) es la aprobación en %, con t en meses, y el informe dice B′(7) = −4. ¿Qué dice ese dato?",
+            "opciones": [
+              "En el mes 7, la aprobación baja a 4 puntos por mes.",
+              "En el mes 7, la aprobación es del −4 %.",
+              "En el mes 7, la aprobación sube a 4 puntos por mes.",
+              "Del mes 7 al mes 11, la aprobación bajó 4 puntos."
+            ],
+            "correcta": 0,
+            "retro": "El signo menos dice que baja: 4 puntos por mes, justo en el mes 7."
+          },
+          {
+            "consigna": "Eres analista de datos de la campaña. B(t) es la aprobación en %, con t en meses; B(5) = 55 y B′(5) = 0. ¿Qué dice B′(5) = 0?",
+            "opciones": [
+              "En el mes 5, la aprobación ni sube ni baja.",
+              "En el mes 5, la aprobación es del 0 %.",
+              "Del mes 0 al mes 5, la aprobación no cambió.",
+              "En el mes 5, la encuesta no tiene ningún dato."
+            ],
+            "correcta": 0,
+            "retro": "La aprobación es 55 %; B′(5) = 0 dice que en ese mes está quieta."
+          },
+          {
+            "consigna": "Eres analista de datos de la campaña. C(x) es el costo en millones de x vallas, y el informe dice C′(2) = 5. ¿Qué dice ese dato?",
+            "opciones": [
+              "Con 2 vallas, el costo crece a 5 millones por valla.",
+              "Con 2 vallas, el costo total es de 5 millones.",
+              "Con 5 vallas, el costo crece a 2 millones por valla.",
+              "La segunda valla cuesta 5 millones más que la primera."
+            ],
+            "correcta": 0,
+            "retro": "C′(2) se lee en millones por valla, justo con 2 vallas."
+          }
+        ]
       },
       {
         "id": "c1-der-a05-derivada-funcion",
@@ -2756,13 +2873,35 @@ export const PAQUETES = {
         "nombre": "La derivada como función",
         "concepto": "calculo-1/derivada-funcion",
         "subtema": "derivada",
-        "orden": 5,
+        "orden": 8,
         "bases": [
           "calculo-1/razon-instantanea",
           "calculo-1/creciente-decreciente"
         ],
         "casoDelDia": false,
         "sala": false
+      },
+      {
+        "id": "c1-der-h04-empareja",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h04-empareja.jsx",
+        "nombre": "Empareja f con f′",
+        "concepto": "calculo-1/derivada-funcion",
+        "subtema": "derivada",
+        "orden": 9,
+        "bases": [
+          "calculo-1/derivada-funcion",
+          "calculo-1/creciente-decreciente"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "t1": "campaña: B con cima → recta que baja; gasto recto → constante; costo con fondo → recta que sube",
+          "t2": "sin cuento: cúbica → parábola; parábola con cima → recta (f′ no se parece a f); constante → 0"
+        }
       },
       {
         "id": "c1-der-a06-derivabilidad",
@@ -2772,13 +2911,35 @@ export const PAQUETES = {
         "nombre": "Dónde no hay derivada",
         "concepto": "calculo-1/derivabilidad",
         "subtema": "derivada",
-        "orden": 6,
+        "orden": 10,
         "bases": [
           "calculo-1/derivada-funcion",
           "calculo-1/limites-laterales"
         ],
         "casoDelDia": false,
         "sala": false
+      },
+      {
+        "id": "c1-der-h05-derivable",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h05-derivable.jsx",
+        "nombre": "¿Derivable aquí?",
+        "concepto": "calculo-1/derivabilidad",
+        "subtema": "derivada",
+        "orden": 11,
+        "bases": [
+          "calculo-1/derivabilidad",
+          "calculo-1/limites-laterales"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "c1": "aprobación del año: pico (debate) y salto (escándalo) sin derivada; arranque y fondo suaves con derivada",
+          "c2": "g(x) = 2∛(x − 1) + |x + 1|: pico continuo (E-V4) y tangente vertical sin derivada; dos puntos suaves"
+        }
       }
     ]
   },
@@ -3979,6 +4140,23 @@ export const PAQUETES = {
         "casoDelDia": false,
         "sala": false,
         "archivo": "piezas/a01-expresion.jsx"
+      },
+      {
+        "id": "pc-ea-a02-evaluar",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Evaluar una expresión",
+        "concepto": "precalculo/evaluar-expresion",
+        "subtema": "expresiones",
+        "orden": 2,
+        "bases": [
+          "precalculo/expresion-algebraica",
+          "precalculo/operaciones-con-signos",
+          "precalculo/jerarquia-operaciones"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/a02-evaluar.jsx"
       },
       {
         "id": "pc-ea-h01-cuanto-cuesta",
@@ -8088,11 +8266,16 @@ export const COMPONENTES = {
   "c1-lim-h05-que-tecnica": () => import("../../temas/calculo-1/limites/piezas/h05-que-tecnica.jsx"),
   "c1-lim-h06-cierre": () => import("../../temas/calculo-1/limites/piezas/h06-cierre.jsx"),
   "c1-der-a01-tasa-promedio": () => import("../../temas/calculo-1/derivada/piezas/v1-tasa-promedio.jsx"),
+  "c1-der-h01-tasa-promedio": () => import("../../temas/calculo-1/derivada/piezas/h01-tasa-promedio.jsx"),
   "c1-der-a02-tangente": () => import("../../temas/calculo-1/derivada/piezas/v2-tangente.jsx"),
   "c1-der-a03-definicion": () => import("../../temas/calculo-1/derivada/piezas/v3-definicion.jsx"),
+  "c1-der-h02-deriva-definicion": () => import("../../temas/calculo-1/derivada/piezas/h02-deriva-definicion.jsx"),
   "c1-der-a04-interpretacion": () => import("../../temas/calculo-1/derivada/piezas/v4-interpretacion.jsx"),
+  "c1-der-h03-que-dice": () => import("../../temas/calculo-1/derivada/piezas/h03-que-dice.jsx"),
   "c1-der-a05-derivada-funcion": () => import("../../temas/calculo-1/derivada/piezas/v5-derivada-funcion.jsx"),
+  "c1-der-h04-empareja": () => import("../../temas/calculo-1/derivada/piezas/h04-empareja.jsx"),
   "c1-der-a06-derivabilidad": () => import("../../temas/calculo-1/derivada/piezas/v6-derivabilidad.jsx"),
+  "c1-der-h05-derivable": () => import("../../temas/calculo-1/derivada/piezas/h05-derivable.jsx"),
   "c1-reg-a01-potencia": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g1-potencia.jsx"),
   "c1-reg-a02-exponencial": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g2-exponencial.jsx"),
   "c1-reg-a03-producto": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g3-producto.jsx"),
@@ -8143,6 +8326,7 @@ export const COMPONENTES = {
   "pc-num-h11-sello": () => import("../../temas/precalculo/numeros-reales/piezas/h11-sello.jsx"),
   "pc-num-h12-repaso": () => import("../../temas/precalculo/numeros-reales/piezas/h12-repaso.jsx"),
   "pc-ea-a01-expresion": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a01-expresion.jsx"),
+  "pc-ea-a02-evaluar": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a02-evaluar.jsx"),
   "pc-ea-h01-cuanto-cuesta": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h01-cuanto-cuesta.jsx"),
   "pc-ea-h02-receta": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h02-receta.jsx"),
   "pc-ea-h03-semejantes": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h03-semejantes.jsx"),

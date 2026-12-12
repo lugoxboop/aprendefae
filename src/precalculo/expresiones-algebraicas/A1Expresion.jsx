@@ -108,7 +108,7 @@ function Tiras({ x }) {
 }
 
 /* Predicción con devolución: el error va en coral (✕), no en ámbar, que es el color de la constante (plan §6). */
-function Prediccion({ q, onElegir }) {
+export function Prediccion({ q, onElegir }) {
   const [elegida, setElegida] = useState(null);
   const op = elegida != null ? q.opciones[elegida] : null;
   return (

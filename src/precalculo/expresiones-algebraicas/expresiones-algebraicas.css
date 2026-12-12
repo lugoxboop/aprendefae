@@ -48,3 +48,29 @@
 .pc .ea-clasif[data-mal="1"] { border-color: var(--pc-err); }
 .pc .ea-partes .ea-grande { font-size: 34px; }
 .pc .ea-simb { text-transform: none; letter-spacing: 0; color: var(--pc-ink); font-size: 14px; }
+
+/* ── A2 · Evaluar una expresión ── */
+.pc .ea-receta { font-size: 22px; }
+.pc .ea-x-p, .pc .ea-hueco-num[data-rol="cuad"] { border-color: var(--t-cuad); background: color-mix(in srgb, var(--t-cuad) 14%, transparent); }
+.pc .ea-hueco-num { min-width: 40px; height: 32px; padding: 0 4px; font-weight: 700; }
+.pc .ea-res { font-size: 18px; }
+.pc .ea-res strong { font-size: 22px; }
+@media (prefers-reduced-motion: no-preference) {
+  .pc .ea-res { animation: ea-aparece 520ms 260ms var(--pc-ease) both; }
+  .pc .ea-escalon { animation: ea-baja 480ms var(--pc-ease) both; }
+}
+@keyframes ea-aparece { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
+@keyframes ea-baja { from { opacity: 0; transform: translateY(-14px); } to { opacity: 1; transform: none; } }
+.pc .ea-dos-controles { display: grid; gap: 6px; }
+.pc .ea-fila-mal { border-color: var(--pc-err); }
+.pc .ea-tache { color: var(--pc-err); font-weight: 700; }
+.pc .ea-veredicto { color: var(--pc-ok); font-weight: 700; }
+.pc .ea-escalera { display: grid; gap: 8px; }
+.pc .ea-escalon { display: grid; grid-template-columns: 92px 1fr; align-items: center; gap: 8px; }
+.pc .ea-escalon-tex { font-size: 20px; }
+.pc .ea-escalon small { color: var(--pc-ink2); font-size: 14px; line-height: 1.35; }
+.pc .ea-contraste { grid-template-columns: 1fr; border-top: 1px dashed var(--pc-borde); padding-top: 8px; }
+.pc .ea-contraste .ea-escalon-tex { font-size: 17px; }
+.pc .ea-ejemplo { display: grid; gap: 4px; }
+.pc .ea-ej-linea { font-size: 16px; overflow-x: auto; }
+.pc .ea-ejemplo .pc-entrada { margin-top: 6px; }

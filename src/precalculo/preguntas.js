@@ -458,6 +458,22 @@ export const PREGUNTAS = {
     opciones: [o("Solo para x = 30", true, "Eso. Solo con 30 asistentes da 1 050: 25 · 30 + 300 = 1 050. Con otro x, la ecuación es falsa."), o("Para cualquier valor de x", false, "Eso pasa con la expresión: da un valor para cada x. La ecuación solo se cumple con x = 30, cuando da 1 050."), o("Para ningún valor de x", false, "Con x = 30 da 25 · 30 + 300 = 1 050: se cumple. Con los demás valores, no.")] },
   "ea1-q5": { pieza: "pc-ea-a01-expresion", subtema: "precalculo/expresion-algebraica", rol: "Revisas la libreta de Teo, el de las cuentas de la oficina.", situacion: "Dejó cinco notas. Marca cada una como expresión o como ecuación y pulsa «Comprobar».",
     pregunta: "¿Cuáles notas son expresiones y cuáles son ecuaciones?" },
+  /* ── T2 · A2 Evaluar una expresión (pc-ea-a02-evaluar) ── */
+  "ea2-q1": { pieza: "pc-ea-a02-evaluar", subtema: "precalculo/evaluar-expresion", rol: OFICINA, situacion: "Una salida cuesta 60d + 90p + 200 mil pesos (d días, p personas). La próxima: 8 días y 10 personas.",
+    pregunta: "¿Cuánto cuesta la próxima salida, en miles de pesos?" },
+  "ea2-q2": { pieza: "pc-ea-a02-evaluar", subtema: "precalculo/evaluar-expresion", rol: TALLER_EA, situacion: "Teo evaluó 4x − 1 con x = −2. Escribió 4 − 2 − 1 = 1.",
+    pregunta: "¿Cuánto vale 4x − 1 con x = −2?",
+    opciones: [o("1", false, "Así se lee sin paréntesis: el menos del −2 pasa a ser resta. Pero 4x es 4 · x: 4 · (−2) − 1 = −9."), o("−9", true, "Eso: 4 · (−2) = −8, y −8 − 1 = −9. El −2 entra con su paréntesis."), o("−7", false, "4 · (−2) = −8 va bien, pero después se resta 1: −8 − 1 = −9.")] },
+  "ea2-q3": { pieza: "pc-ea-a02-evaluar", subtema: "precalculo/evaluar-expresion", rol: TALLER_EA, situacion: "Te piden evaluar −x² con x = −4.",
+    pregunta: "¿Cuánto vale −x² con x = −4?",
+    opciones: [o("Da 16", false, "(−4)² = 16 va bien, pero el menos de afuera se queda: −16. El exponente es solo de x."), o("Da −8", false, "El cuadrado es (−4)(−4) = 16, no (−4) · 2. Y el menos de afuera se queda: −16."), o("Da −16", true, "Eso: primero (−4)² = 16 y después el menos de afuera: −16.")] },
+  "ea2-q4": { pieza: "pc-ea-a02-evaluar", subtema: "precalculo/evaluar-expresion", rol: TALLER_EA, situacion: "Al evaluar −x² con x = −4, el resultado fue −16.",
+    pregunta: "¿Por qué el resultado es negativo?",
+    opciones: [o("El signo de x = −4 pasa tal cual al resultado", false, "Al elevar, el signo de x se pierde: (−4)² = 16, positivo. El negativo viene del menos que está fuera del cuadrado."), o("Primero se eleva x y luego se cambia el signo", true, "Eso: el cuadrado toca solo a x y da 16. El menos que queda fuera se aplica después: −16."), o("El cuadrado de un número negativo es negativo", false, "(−4)² = (−4)(−4) = 16: menos por menos da más. El negativo viene del menos de afuera.")] },
+  "ea2-q5": { pieza: "pc-ea-a02-evaluar", subtema: "precalculo/evaluar-expresion", rol: EJEMPLO, situacion: "En el ejemplo 2 se evalúa 2x² − 3x + 1 con x = −1. Falta el último paso.",
+    pregunta: "¿Cuánto vale la expresión con x = −1?" },
+  "ea2-q6": { pieza: "pc-ea-a02-evaluar", subtema: "precalculo/evaluar-expresion", rol: TALLER_EA, situacion: "La misma expresión, 2x² − 3x + 1, ahora con x = −2. Responde con un número.",
+    pregunta: "¿Cuánto vale la expresión con x = −2?" },
 };
 
 export const palabras = (s) => (s || "").replace(/[−+·=()]/g, " ").split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length;
