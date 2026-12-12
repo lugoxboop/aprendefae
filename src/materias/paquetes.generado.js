@@ -2155,6 +2155,29 @@ export const PAQUETES = {
         "sala": false
       },
       {
+        "id": "c1-int-h03-techo",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h03-techo.jsx",
+        "nombre": "El techo de la capitalización",
+        "concepto": "calculo-1/capitalizacion-continua",
+        "subtema": "compuesto",
+        "orden": 6,
+        "bases": [
+          "calculo-1/capitalizacion-continua",
+          "calculo-1/numero-e"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "c1": "50 al 12 %, 5 años: techo 50e^0,6 ≈ 91,1 (anual; e^t; sin P)",
+          "c2": "120 al 7 %, 8 años: techo ≈ 210,1",
+          "c3": "400 al 4,5 %, 12 años: techo ≈ 686,4"
+        }
+      },
+      {
         "id": "c1-int-a04-despejar",
         "tipo": "aprender",
         "formato": "componente",
@@ -7697,6 +7720,7 @@ export const COMPONENTES = {
   "c1-int-h01-cuanto-se-debe": () => import("../../temas/calculo-1/interes-compuesto/piezas/h01-cuanto-se-debe.jsx"),
   "c1-int-h02-encuentra-error": () => import("../../temas/calculo-1/interes-compuesto/piezas/h02-encuentra-error.jsx"),
   "c1-int-a03-continua": () => import("../../temas/calculo-1/interes-compuesto/piezas/i3-continua.jsx"),
+  "c1-int-h03-techo": () => import("../../temas/calculo-1/interes-compuesto/piezas/h03-techo.jsx"),
   "c1-int-a04-despejar": () => import("../../temas/calculo-1/interes-compuesto/piezas/i4-despejar.jsx"),
   "c1-int-a05-tasa-efectiva": () => import("../../temas/calculo-1/interes-compuesto/piezas/i5-tasa-efectiva.jsx"),
   "c1-lim-a01-limite": () => import("../../temas/calculo-1/limites/piezas/m1-limite.jsx"),

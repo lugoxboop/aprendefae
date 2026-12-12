@@ -36,6 +36,6 @@
 |---|---|---|---|---|---|
 | [x] | c1-int-h01-cuanto-se-debe | I2 (E-I1, E-I2) | ¿Cuánto se debe en 10 años? | Escribir el monto; el fajo sube por la escalera de capitalizaciones | medio |
 | [x] | c1-int-h02-encuentra-error | I2 (E-I1, E-I2) | Encuentra el error | Tocar el renglón malo de la libreta y elegir el arreglo | medio |
-| [ ] | c1-int-h03-techo | I3 | El techo de la capitalización | Simulador: mover n y escribir el techo P·eʳᵗ | medio |
+| [x] | c1-int-h03-techo | I3 | El techo de la capitalización | Simulador: mover n y escribir el techo P·eʳᵗ | medio |
 | [ ] | c1-int-h04-cuando-duplica | I4 (E-I3) | ¿Cuándo se duplica? | Escribir t; las barras año a año cruzan la meta | difícil |
 | [ ] | c1-int-h05-que-prestamo | I5 (E-I4) | ¿Qué préstamo conviene? | A-B-C-D (la única) y la carrera de un año de los préstamos | medio |

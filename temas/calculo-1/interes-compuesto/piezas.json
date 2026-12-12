@@ -109,6 +109,29 @@
       "sala": false
     },
     {
+      "id": "c1-int-h03-techo",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h03-techo.jsx",
+      "nombre": "El techo de la capitalización",
+      "concepto": "calculo-1/capitalizacion-continua",
+      "subtema": "compuesto",
+      "orden": 6,
+      "bases": [
+        "calculo-1/capitalizacion-continua",
+        "calculo-1/numero-e"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "c1": "50 al 12 %, 5 años: techo 50e^0,6 ≈ 91,1 (anual; e^t; sin P)",
+        "c2": "120 al 7 %, 8 años: techo ≈ 210,1",
+        "c3": "400 al 4,5 %, 12 años: techo ≈ 686,4"
+      }
+    },
+    {
       "id": "c1-int-a04-despejar",
       "tipo": "aprender",
       "formato": "componente",
