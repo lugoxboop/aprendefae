@@ -39,6 +39,14 @@ import "./expresiones-algebraicas.css";
  */
 
 const suave = () => window.matchMedia?.("(prefers-reduced-motion: no-preference)").matches;
+/* La pizarra crece en cada fase: se trae a la vista para que lo nuevo no quede bajo la barra fija (verificador). */
+function useSigue(ref, fase) {
+  useEffect(() => {
+    if (!fase || !ref.current) return undefined;
+    const t = setTimeout(() => ref.current?.scrollIntoView({ block: "nearest", behavior: suave() ? "smooth" : "auto" }), 950);
+    return () => clearTimeout(t);
+  }, [fase]); // eslint-disable-line react-hooks/exhaustive-deps
+}
 const X = "\\htmlClass{t-lin}{x}";
 const cte = (c) => `\\htmlClass{t-cte}{${c}}`;
 const fuera = (n) => `\\htmlClass{t-cuad}{${n}}`;
@@ -61,6 +69,8 @@ function P1Copias({ listo }) {
   useEffect(() => { if (!op) return undefined; const t = setTimeout(() => setPaso(1), suave() ? 600 : 40); return () => clearTimeout(t); }, [op]);
   useEffect(() => { if (paso !== 1) return undefined; const t = setTimeout(correr, suave() ? 1500 : 60); return () => clearTimeout(t); }, [paso]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => { if (plegada) { const t = setTimeout(listo, 1600); return () => clearTimeout(t); } return undefined; }, [plegada]); // eslint-disable-line react-hooks/exhaustive-deps
+  const pizarra = useRef(null);
+  useSigue(pizarra, paso >= 1 ? fase + 1 : 0);
   const rotulo = fase === 0 ? <>El <M t={fuera(2)} /> de afuera: <M t={pot("x", 3)} /> dos veces</> : ROTULO_FASE[fase];
   return (
     <>
@@ -72,7 +82,7 @@ function P1Copias({ listo }) {
       <PrediccionTex q={q} tex={[pot("x", 5), pot("x", 6), pot("x", 9)]} onElegir={setOp} />
       {paso >= 1 && (
         <AlaVista>
-          <div className="pc-pizarra ea6-pizarra" aria-live="polite">
+          <div className="pc-pizarra ea6-pizarra ea7-sigue" ref={pizarra} aria-live="polite">
             <span className="pc-rotulo">{rotulo}</span>
             <p className="ea-linea ea7-origen"><M t={potPot(3, 2)} /></p>
             <Cadena grupos={[3, 3]} fase={fase} titulo={plegada ? "(x³)² son dos copias de x³: 6 factores x, x⁶" : "(x³)² escrito como x³ · x³"} />
@@ -142,7 +152,7 @@ function P2Simulador({ listo }) {
     <>
       <p className="pc-texto">El exponente de afuera dice cuántas copias hay. Cambia los dos y mira la fila.</p>
       <div className="pc-pizarra ea6-pizarra" aria-live="polite">
-        <span className="pc-rotulo"><span className="ea-simb"><M t={potPot(m, n)} /></span></span>
+        <span className="pc-rotulo"><span className="ea-simb ea7-simb"><M t={potPot(m, n)} /></span></span>
         <Copias key={`${m}-${n}`} m={m} n={n} mostrar={respondio} titulo={`(x${sup(m)})${sup(n)}: ${n} copias de x${sup(m)}, ${m * n} factores x`} />
       </div>
       <div className="ea6-controles">
@@ -153,7 +163,7 @@ function P2Simulador({ listo }) {
       {armo && (
         <AlaVista bloque="end">
           <p className="pc-texto-2">Ya está armado. Cuenta los factores de la fila.</p>
-          <Autoexplicacion q={Q("ea7-q2")} datos={false} onBien={() => { setRespondio(true); listo(); }} />
+          <Autoexplicacion pregunta={Q("ea7-q2").pregunta} opciones={Q("ea7-q2").opciones} onBien={() => { setRespondio(true); listo(); }} />
         </AlaVista>
       )}
     </>
@@ -200,6 +210,8 @@ function P3Producto({ listo }) {
   const q = Q("ea7-q3");
   const [op, setOp] = useState(null);
   const [fase, correr, plegada] = useFases(4, { pausa: 1500 });
+  const pizarra = useRef(null);
+  useSigue(pizarra, fase);
   useEffect(() => { if (op) { const t = setTimeout(correr, suave() ? 700 : 50); return () => clearTimeout(t); } return undefined; }, [op]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => { if (plegada) { const t = setTimeout(listo, 1600); return () => clearTimeout(t); } return undefined; }, [plegada]); // eslint-disable-line react-hooks/exhaustive-deps
   return (
@@ -208,7 +220,7 @@ function P3Producto({ listo }) {
       <PrediccionTex q={q} tex={P3_FILAS.map((f) => f.tex)} onElegir={setOp} />
       {op && (
         <AlaVista>
-          <div className="pc-pizarra ea6-pizarra" aria-live="polite">
+          <div className="pc-pizarra ea6-pizarra ea7-sigue" ref={pizarra} aria-live="polite">
             <span className="pc-rotulo">{ROTULO_P3[fase]}</span>
             <Producto fase={fase} titulo={plegada ? "(3x)² = 3 · 3 · x · x = 9x²" : "(3x)² desplegado en factores"} />
           </div>

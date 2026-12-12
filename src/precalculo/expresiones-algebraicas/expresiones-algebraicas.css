@@ -210,3 +210,11 @@
 }
 .pc .ea7-copias .ea7-punto-fin { grid-column: 3; grid-row: 1; }
 .pc .ea7-copias .ea6-factor { grid-template-columns: auto auto auto; }
+.pc .ea7-sigue { scroll-margin-bottom: 96px; }
+.pc .ea7-copias .ea6-corchete { font-size: 17px; }
+.pc .ea7-simb { font-size: 20px; }
+@media (max-width: 359px) {
+  .pc .ea7-copias .ea6-fila { font-size: 19px; }
+  .pc .ea7-copias .ea6-grupo { margin: 0 3px; }
+  .pc .ea7-copias .ea6-punto { padding: 0 2px; }
+}
