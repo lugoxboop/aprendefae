@@ -1695,6 +1695,31 @@ export const PAQUETES = {
         "sala": false
       },
       {
+        "id": "c1-exp-h01-crece-decrece",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h01-crece-decrece.jsx",
+        "nombre": "¿Crece o decrece?",
+        "concepto": "calculo-1/funcion-exponencial",
+        "subtema": "exponencial",
+        "orden": 2,
+        "bases": [
+          "calculo-1/funcion-exponencial"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "e1": "2^x: crecimiento",
+          "e2": "(1/2)^x: decaimiento",
+          "e3": "x²: no es exponencial (E-L6)",
+          "e4": "0,8^x: decaimiento",
+          "e5": "1,05^x: crecimiento lento, pero crecimiento",
+          "e6": "2^(−x): decaimiento (E-L6)"
+        }
+      },
+      {
         "id": "c1-exp-a02-numero-e",
         "tipo": "aprender",
         "formato": "componente",
@@ -1702,7 +1727,7 @@ export const PAQUETES = {
         "nombre": "El número e",
         "concepto": "calculo-1/numero-e",
         "subtema": "exponencial",
-        "orden": 2,
+        "orden": 3,
         "bases": [
           "calculo-1/funcion-exponencial"
         ],
@@ -1717,13 +1742,37 @@ export const PAQUETES = {
         "nombre": "Funciones inversas",
         "concepto": "calculo-1/funcion-inversa",
         "subtema": "logaritmo",
-        "orden": 3,
+        "orden": 4,
         "bases": [
           "calculo-1/funcion",
           "calculo-1/reflexiones"
         ],
         "casoDelDia": false,
         "sala": false
+      },
+      {
+        "id": "c1-exp-h02-deshaz-maquina",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h02-deshaz-maquina.jsx",
+        "nombre": "Deshaz la máquina",
+        "concepto": "calculo-1/funcion-inversa",
+        "subtema": "logaritmo",
+        "orden": 5,
+        "bases": [
+          "calculo-1/funcion-inversa"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "m1": "f(x) = x + 4: f⁻¹(10) = 6 (E-L1)",
+          "m2": "f(x) = 3x: f⁻¹(12) = 4 (E-L1)",
+          "m3": "escribir f⁻¹ de 2x + 5 (E-L1, orden al revés)",
+          "m4": "escribir f⁻¹ de (x − 1)/4 (E-L1)",
+          "m5": "f(x) = 2^x: f⁻¹(8) = 3, puente al logaritmo"
+        }
       },
       {
         "id": "c1-exp-a04-logaritmo",
@@ -1733,13 +1782,38 @@ export const PAQUETES = {
         "nombre": "El logaritmo",
         "concepto": "calculo-1/logaritmo",
         "subtema": "logaritmo",
-        "orden": 4,
+        "orden": 6,
         "bases": [
           "calculo-1/funcion-exponencial",
           "calculo-1/funcion-inversa"
         ],
         "casoDelDia": false,
         "sala": false
+      },
+      {
+        "id": "c1-exp-h03-traduce",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h03-traduce.jsx",
+        "nombre": "Traduce",
+        "concepto": "calculo-1/logaritmo",
+        "subtema": "logaritmo",
+        "orden": 7,
+        "bases": [
+          "calculo-1/logaritmo",
+          "calculo-1/funcion-exponencial"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "t1": "2^5 = 32 → log₂ 32 = 5 (base y número cambiados)",
+          "t2": "10^3 = 1000 → log 1000 = 3 (base 10 sin escribir)",
+          "t3": "log₃ 81 = 4 → 3^4 = 81",
+          "t4": "e^0 = 1 → ln 1 = 0",
+          "t5": "log₂(1/8) = −3 → 2^(−3) = 1/8 (exponente negativo)"
+        }
       },
       {
         "id": "c1-exp-a05-leyes",
@@ -1749,13 +1823,37 @@ export const PAQUETES = {
         "nombre": "Leyes de los logaritmos",
         "concepto": "calculo-1/leyes-logaritmos",
         "subtema": "logaritmo",
-        "orden": 5,
+        "orden": 8,
         "bases": [
           "calculo-1/logaritmo",
           "fundamentos/potencias"
         ],
         "casoDelDia": false,
         "sala": false
+      },
+      {
+        "id": "c1-exp-h04-encuentra-error",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h04-encuentra-error.jsx",
+        "nombre": "Encuentra el error",
+        "concepto": "calculo-1/leyes-logaritmos",
+        "subtema": "logaritmo",
+        "orden": 9,
+        "bases": [
+          "calculo-1/leyes-logaritmos",
+          "calculo-1/logaritmo"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "b1": "log 100 + log 10 = log 110 (E-L2)",
+          "b2": "log 100 / log 10 = log 90 (E-L3)",
+          "b3": "log 10³ = (log 10)³ (ley de la potencia al revés)",
+          "b4": "log₂ 32 − log₂ 4 = log₂ 28, error en el renglón del medio (E-L3)"
+        }
       },
       {
         "id": "c1-exp-a06-ln",
@@ -1765,7 +1863,7 @@ export const PAQUETES = {
         "nombre": "Logaritmo natural y cambio de base",
         "concepto": "calculo-1/logaritmo-natural",
         "subtema": "logaritmo",
-        "orden": 6,
+        "orden": 10,
         "bases": [
           "calculo-1/logaritmo",
           "calculo-1/numero-e"
@@ -1781,13 +1879,37 @@ export const PAQUETES = {
         "nombre": "Ecuaciones exponenciales",
         "concepto": "calculo-1/ecuacion-exponencial",
         "subtema": "ecuaciones",
-        "orden": 7,
+        "orden": 11,
         "bases": [
           "calculo-1/leyes-logaritmos",
           "calculo-1/logaritmo-natural"
         ],
         "casoDelDia": false,
         "sala": false
+      },
+      {
+        "id": "c1-exp-h05-cuando-duplica",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h05-cuando-duplica.jsx",
+        "nombre": "¿Cuándo se duplica?",
+        "concepto": "calculo-1/ecuacion-exponencial",
+        "subtema": "ecuaciones",
+        "orden": 12,
+        "bases": [
+          "calculo-1/ecuacion-exponencial",
+          "calculo-1/logaritmo-natural"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "c1": "e^h = 5: h = ln 5 ≈ 1,6 (E-L4)",
+          "c2": "30e^(0,02t) = 60: t ≈ 34,7 (bajar el exponente sin ln)",
+          "c3": "30e^(0,02t) = 45: t ≈ 20,3 (aislar antes de ln)",
+          "c4": "100e^(−0,1t) = 50: t ≈ 6,9 (signo de k)"
+        }
       },
       {
         "id": "c1-exp-a08-ecuacion-logaritmica",
@@ -1797,13 +1919,83 @@ export const PAQUETES = {
         "nombre": "Ecuaciones logarítmicas",
         "concepto": "calculo-1/ecuacion-logaritmica",
         "subtema": "ecuaciones",
-        "orden": 8,
+        "orden": 13,
         "bases": [
           "calculo-1/leyes-logaritmos",
           "calculo-1/dominio-rango"
         ],
         "casoDelDia": false,
         "sala": false
+      },
+      {
+        "id": "c1-exp-h06-sirve-solucion",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h06-sirve-solucion.jsx",
+        "nombre": "¿Sirve esta solución?",
+        "concepto": "calculo-1/ecuacion-logaritmica",
+        "subtema": "ecuaciones",
+        "orden": 14,
+        "bases": [
+          "calculo-1/ecuacion-logaritmica",
+          "calculo-1/leyes-logaritmos"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "s1": "log₃ x + log₃(x − 8) = 2: solo x = 9 (E-L5)",
+          "s2": "log(x + 3) + log x = 1: solo x = 2 (E-L5)",
+          "s3": "log₂(x + 5) + log₂(x + 3) = 3: solo x = −1, un negativo que sirve",
+          "s4": "log₂(x²) = 4: sirven las dos"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de datos de la campaña. El pasante resolvió log₃ x + log₃(x − 8) = 2 y obtuvo x = 9 o x = −1. ¿Cuáles sirven en la ecuación original?",
+            "opciones": [
+              "Solo x = 9",
+              "Solo x = −1",
+              "Las dos",
+              "Ninguna"
+            ],
+            "correcta": 0,
+            "retro": "Con x = −1 queda log₃(−1), que no existe. x = 9 da 2 + 0 = 2."
+          },
+          {
+            "consigna": "Eres analista de datos de la campaña. El pasante resolvió log(x + 3) + log x = 1 y obtuvo x = 2 o x = −5. ¿Cuáles sirven en la ecuación original?",
+            "opciones": [
+              "Solo x = 2",
+              "Solo x = −5",
+              "Las dos",
+              "Ninguna"
+            ],
+            "correcta": 0,
+            "retro": "x = −5 deja log(−2): no existe. x = 2 da log 5 + log 2 = 1."
+          },
+          {
+            "consigna": "Eres analista de datos de la campaña. El pasante resolvió log₂(x + 5) + log₂(x + 3) = 3 y obtuvo x = −1 o x = −7. ¿Cuáles sirven en la ecuación original?",
+            "opciones": [
+              "Solo x = −1",
+              "Solo x = −7",
+              "Las dos",
+              "Ninguna"
+            ],
+            "correcta": 0,
+            "retro": "x = −1 deja argumentos 4 y 2, positivos: sirve. x = −7 deja negativos."
+          },
+          {
+            "consigna": "Eres analista de datos de la campaña. El pasante resolvió log₂(x²) = 4 y obtuvo x = 4 o x = −4. ¿Cuáles sirven en la ecuación original?",
+            "opciones": [
+              "Las dos",
+              "Solo x = 4",
+              "Solo x = −4",
+              "Ninguna"
+            ],
+            "correcta": 0,
+            "retro": "Las dos dejan x² = 16 adentro, positivo: log₂ 16 = 4."
+          }
+        ]
       },
       {
         "id": "c1-exp-a09-crecimiento",
@@ -1813,12 +2005,42 @@ export const PAQUETES = {
         "nombre": "Crecimiento y decaimiento exponencial",
         "concepto": "calculo-1/crecimiento-exponencial",
         "subtema": "ecuaciones",
-        "orden": 9,
+        "orden": 15,
         "bases": [
           "calculo-1/ecuacion-exponencial"
         ],
         "casoDelDia": false,
         "sala": false
+      },
+      {
+        "id": "c1-exp-h07-mezclado",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h07-mezclado.jsx",
+        "nombre": "El tablero del día",
+        "concepto": "calculo-1/ecuacion-logaritmica",
+        "subtema": "ecuaciones",
+        "orden": 16,
+        "bases": [
+          "calculo-1/funcion-exponencial",
+          "calculo-1/funcion-inversa",
+          "calculo-1/logaritmo",
+          "calculo-1/leyes-logaritmos",
+          "calculo-1/ecuacion-exponencial",
+          "calculo-1/ecuacion-logaritmica"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "r1": "(5/4)^x: crece (E-L6)",
+          "r2": "f(x) = 2x + 1: f⁻¹(7) = 3 (E-L1)",
+          "r3": "log₅ 125 = 3",
+          "r4": "log 50 + log 2 = log 100 = 2 (E-L2)",
+          "r5": "12e^(0,05t) = 24: t ≈ 13,9 (E-L4)",
+          "r6": "ln(x − 3) + ln(x − 1) = ln 3: solo x = 4 (E-L5)"
+        }
       }
     ]
   },
@@ -2990,6 +3212,23 @@ export const PAQUETES = {
         "casoDelDia": false,
         "sala": false,
         "archivo": "piezas/n12-irracionales.jsx"
+      },
+      {
+        "id": "pc-nre-a13-conjuntos",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Los reales y sus conjuntos",
+        "concepto": "precalculo/conjuntos-numericos",
+        "subtema": "irracionales-y-reales",
+        "orden": 13,
+        "bases": [
+          "precalculo/enteros",
+          "precalculo/racionales",
+          "precalculo/irracionales"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/n13-conjuntos.jsx"
       },
       {
         "id": "pc-num-h01-ordena-saldos",
@@ -7408,14 +7647,21 @@ export const COMPONENTES = {
   "c1-tra-h05-cadena": () => import("../../temas/calculo-1/transformaciones/piezas/h05-cadena.jsx"),
   "c1-tra-h06-que-paso": () => import("../../temas/calculo-1/transformaciones/piezas/h06-que-paso.jsx"),
   "c1-exp-a01-exponencial": () => import("../../temas/calculo-1/exponenciales-logaritmos/piezas/l1-exponencial.jsx"),
+  "c1-exp-h01-crece-decrece": () => import("../../temas/calculo-1/exponenciales-logaritmos/piezas/h01-crece-decrece.jsx"),
   "c1-exp-a02-numero-e": () => import("../../temas/calculo-1/exponenciales-logaritmos/piezas/l2-numero-e.jsx"),
   "c1-exp-a03-inversa": () => import("../../temas/calculo-1/exponenciales-logaritmos/piezas/l3-inversa.jsx"),
+  "c1-exp-h02-deshaz-maquina": () => import("../../temas/calculo-1/exponenciales-logaritmos/piezas/h02-deshaz-maquina.jsx"),
   "c1-exp-a04-logaritmo": () => import("../../temas/calculo-1/exponenciales-logaritmos/piezas/l4-logaritmo.jsx"),
+  "c1-exp-h03-traduce": () => import("../../temas/calculo-1/exponenciales-logaritmos/piezas/h03-traduce.jsx"),
   "c1-exp-a05-leyes": () => import("../../temas/calculo-1/exponenciales-logaritmos/piezas/l5-leyes.jsx"),
+  "c1-exp-h04-encuentra-error": () => import("../../temas/calculo-1/exponenciales-logaritmos/piezas/h04-encuentra-error.jsx"),
   "c1-exp-a06-ln": () => import("../../temas/calculo-1/exponenciales-logaritmos/piezas/l6-ln.jsx"),
   "c1-exp-a07-ecuacion-exponencial": () => import("../../temas/calculo-1/exponenciales-logaritmos/piezas/l7-ecuacion-exponencial.jsx"),
+  "c1-exp-h05-cuando-duplica": () => import("../../temas/calculo-1/exponenciales-logaritmos/piezas/h05-cuando-duplica.jsx"),
   "c1-exp-a08-ecuacion-logaritmica": () => import("../../temas/calculo-1/exponenciales-logaritmos/piezas/l8-ecuacion-logaritmica.jsx"),
+  "c1-exp-h06-sirve-solucion": () => import("../../temas/calculo-1/exponenciales-logaritmos/piezas/h06-sirve-solucion.jsx"),
   "c1-exp-a09-crecimiento": () => import("../../temas/calculo-1/exponenciales-logaritmos/piezas/l9-crecimiento.jsx"),
+  "c1-exp-h07-mezclado": () => import("../../temas/calculo-1/exponenciales-logaritmos/piezas/h07-mezclado.jsx"),
   "c1-int-a01-simple-compuesto": () => import("../../temas/calculo-1/interes-compuesto/piezas/i1-simple-compuesto.jsx"),
   "c1-int-a02-formula": () => import("../../temas/calculo-1/interes-compuesto/piezas/i2-formula.jsx"),
   "c1-int-a03-continua": () => import("../../temas/calculo-1/interes-compuesto/piezas/i3-continua.jsx"),
@@ -7471,6 +7717,7 @@ export const COMPONENTES = {
   "pc-nre-a10-producto-fracciones": () => import("../../temas/precalculo/numeros-reales/piezas/n10-producto-fracciones.jsx"),
   "pc-nre-a11-fracciones-combinadas": () => import("../../temas/precalculo/numeros-reales/piezas/n11-fracciones-combinadas.jsx"),
   "pc-nre-a12-irracionales": () => import("../../temas/precalculo/numeros-reales/piezas/n12-irracionales.jsx"),
+  "pc-nre-a13-conjuntos": () => import("../../temas/precalculo/numeros-reales/piezas/n13-conjuntos.jsx"),
   "pc-num-h01-ordena-saldos": () => import("../../temas/precalculo/numeros-reales/piezas/h01-ordena-saldos.jsx"),
   "pc-num-h02-saldo-final": () => import("../../temas/precalculo/numeros-reales/piezas/h02-saldo-final.jsx"),
   "pc-num-h03-tira-sumadora": () => import("../../temas/precalculo/numeros-reales/piezas/h03-tira-sumadora.jsx"),

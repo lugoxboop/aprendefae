@@ -216,6 +216,23 @@
       "archivo": "piezas/n12-irracionales.jsx"
     },
     {
+      "id": "pc-nre-a13-conjuntos",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Los reales y sus conjuntos",
+      "concepto": "precalculo/conjuntos-numericos",
+      "subtema": "irracionales-y-reales",
+      "orden": 13,
+      "bases": [
+        "precalculo/enteros",
+        "precalculo/racionales",
+        "precalculo/irracionales"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/n13-conjuntos.jsx"
+    },
+    {
       "id": "pc-num-h01-ordena-saldos",
       "tipo": "hacer",
       "formato": "componente",

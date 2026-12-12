@@ -403,6 +403,23 @@ export const PREGUNTAS = {
   "n12-q6": { pieza: "pc-nre-a12-irracionales", subtema: "precalculo/irracionales", rol: TALLER_N, situacion: "Hay nueve raíces cuadradas. Toca las que son números racionales y luego pulsa «Comprobar».",
     pregunta: "¿Cuáles de estas raíces son racionales?" },
 
+  /* ── N13 · los reales y sus conjuntos ── (sin mascota: el diagrama solo. ℕ rosa, ℤ ámbar, ℚ cian, I violeta, como el Hacer h10 de Gen; números distintos de los suyos: 8, −6, 1,25, −3/8, √5, √16, 0,1616…, −√3) */
+  "n13-q1": { pieza: "pc-nre-a13-conjuntos", subtema: "precalculo/conjuntos-numericos", rol: "Dibujas el diagrama de los conjuntos de números.", situacion: "Ahora calculas 3 ÷ 4 = 3/4, que no es entero. Nace ℚ, los racionales: los números a/b con a y b enteros y b ≠ 0, como 3/4 o −3/1.", largo: "la cuenta que no se podía y la definición de ℚ son los datos para decidir dónde va",
+    pregunta: "¿Dónde dibujas el anillo de ℚ?",
+    opciones: [o("Al lado de ℤ, sin tocarlo", false, "Cada entero también es una fracción: −3 = −3/1 y 7 = 7/1. Así que ℤ queda dentro de ℚ."), o("Alrededor de ℤ, con ℤ adentro", true, "Eso. Todo entero n es la fracción n/1: −3 = −3/1. ℚ envuelve a ℤ, y ℤ a ℕ."), o("Dentro de ℤ, junto a ℕ", false, "3/4 no es entero: ℚ tiene números que ℤ no tiene. Es el más grande y envuelve a ℤ.")] },
+  "n13-q2": { pieza: "pc-nre-a13-conjuntos", subtema: "precalculo/conjuntos-numericos", rol: "Sigues armando el diagrama.", situacion: "Toda fracción, en decimal, termina (3/4 = 0,75) o repite un bloque (1/3 = 0,333…). Un sendero mide √2\u00A0m = 1,41421…\u00A0m: sus decimales no terminan ni repiten un bloque.", largo: "la regla de los decimales de una fracción y los de √2 son los datos para decidir",
+    pregunta: "¿Dónde va √2 en el diagrama?",
+    opciones: [o("Dentro de ℚ, fuera de ℤ", false, "En ℚ solo van las fracciones a/b, y √2 no lo es. Va en su propio conjunto, I, aparte de ℚ."), o("En ℤ, por ser raíz de 2", false, "√2 ≈ 1,41 no es entero, ni siquiera fracción. Va en I, aparte de ℚ."), o("Fuera de los tres anillos", true, "Eso. √2 no es fracción: es irracional y va en I, que no toca a ℚ. Los dos juntos forman ℝ.")] },
+  "n13-q3a": { pieza: "pc-nre-a13-conjuntos", subtema: "precalculo/conjuntos-numericos", rol: "Clasificas números.", situacion: "Toca los ocho números: cada uno cae en el conjunto más pequeño que lo contiene. Abajo ves a cuáles pertenece (∈) y a cuáles no (∉).",
+    pregunta: "¿En qué conjunto cae cada número?" },
+  "n13-q3": { pieza: "pc-nre-a13-conjuntos", subtema: "precalculo/conjuntos-numericos", rol: "Sigues con el diagrama de conjuntos.", situacion: "Ya tocaste los ocho números. Mira en qué anillo quedó cada uno.",
+    pregunta: "¿Cuántos de los ocho números son racionales?",
+    opciones: [o("6 números", true, "Eso. Los de ℕ y ℤ también están dentro de ℚ: 8 = 8/1 y −6 = −6/1. Solo √5 y −√3 quedan fuera."), o("3 números", false, "Los anillos de ℕ y ℤ están dentro de ℚ: 8 = 8/1 también es racional. Son 6, todos menos √5 y −√3."), o("4 números", false, "No solo cuentan los que tienen coma o raya: 8 = 8/1 es racional. Son 6, todos menos √5 y −√3.")] },
+  "n13-q4": { pieza: "pc-nre-a13-conjuntos", subtema: "precalculo/conjuntos-numericos", rol: "Sigues con ∪ e ∩.", situacion: "Ya viste ℤ\u00A0∩\u00A0ℚ y ℚ\u00A0∪\u00A0I. Falta ℚ\u00A0∩\u00A0I: los números que están en ℚ y también en\u00A0I.",
+    pregunta: "¿Qué números hay en ℚ\u00A0∩\u00A0I?",
+    opciones: [o("Los de decimales infinitos, como 0,1616…", false, "0,1616… = 16/99 es una fracción: está en ℚ, no en I. Ningún número está en los dos."), o("Ninguno: es el conjunto vacío", true, "Eso. Un número es fracción o no lo es: ninguno está en los dos. ℚ\u00A0∩\u00A0I es el conjunto vacío."), o("Todos los reales, ℝ", false, "Eso es ℚ ∪ I, la unión. La intersección pide estar en los dos a la vez, y ninguno lo está.")] },
+  "n13-q5": { pieza: "pc-nre-a13-conjuntos", subtema: "precalculo/conjuntos-numericos", rol: MONITOR_N, situacion: "Un compañero escribió seis afirmaciones con la notación de conjuntos (A\u00A0⊂\u00A0B: todo A está dentro de B). Marca V o F en cada una y pulsa «Comprobar».", largo: "define ⊂ y dice cómo se responde",
+    pregunta: "¿Cuáles son verdaderas y cuáles falsas?" },
 };
 
 export const palabras = (s) => (s || "").replace(/[−+·=()]/g, " ").split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length;
