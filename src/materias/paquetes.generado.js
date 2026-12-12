@@ -3129,6 +3129,31 @@ export const PAQUETES = {
         "sala": false
       },
       {
+        "id": "c1-reg-h04-afuera-adentro",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h04-afuera-adentro.jsx",
+        "nombre": "Afuera y adentro",
+        "concepto": "calculo-1/regla-cadena",
+        "subtema": "combinar",
+        "orden": 10,
+        "bases": [
+          "calculo-1/regla-cadena",
+          "calculo-1/composicion",
+          "calculo-1/regla-potencia"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "c1": "(2x + 5)³ → 6(2x + 5)², afuera dado (E-G3)",
+          "c2": "e^(4x) → 4e^(4x), afuera dado (E-G3, E-G4)",
+          "c3": "√(x² + 9) → x/√(x² + 9), solo nombres (a la vez)",
+          "c4": "(x² − 3x)⁵ → 5(x² − 3x)⁴(2x − 3), sin pistas"
+        }
+      },
+      {
         "id": "c1-reg-a07-implicita",
         "tipo": "aprender",
         "formato": "componente",
@@ -8342,6 +8367,7 @@ export const COMPONENTES = {
   "c1-reg-h03-producto-cociente": () => import("../../temas/calculo-1/reglas-derivacion/piezas/h03-producto-cociente.jsx"),
   "c1-reg-a05-trigonometricas": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g5-trigonometricas.jsx"),
   "c1-reg-a06-cadena": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g6-cadena.jsx"),
+  "c1-reg-h04-afuera-adentro": () => import("../../temas/calculo-1/reglas-derivacion/piezas/h04-afuera-adentro.jsx"),
   "c1-reg-a07-implicita": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g7-implicita.jsx"),
   "c1-reg-a08-logaritmo": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g8-logaritmo.jsx"),
   "c1-reg-a09-estrategia": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g9-estrategia.jsx"),
