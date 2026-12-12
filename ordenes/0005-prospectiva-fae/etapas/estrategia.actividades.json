@@ -11,8 +11,8 @@
     {
       "id": "pro-est-h02-deliberada-o-emergente",
       "titulo": "¿Deliberada o emergente?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-9n96v6@ffe7ff5d"
     },
     {
       "id": "pro-est-h03-ocho-tipos",
@@ -64,5 +64,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-12T22:10:57.099Z"
+  "actualizado": "2026-12-12T22:13:44.224Z"
 }
