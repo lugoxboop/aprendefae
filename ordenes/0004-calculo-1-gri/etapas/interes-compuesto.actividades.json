@@ -17,8 +17,8 @@
     {
       "id": "h03",
       "titulo": "El techo de la capitalización",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-tgodes@53d22b78"
     },
     {
       "id": "h04",
@@ -35,5 +35,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-12T02:13:13.148Z"
+  "actualizado": "2026-12-12T02:16:53.827Z"
 }
