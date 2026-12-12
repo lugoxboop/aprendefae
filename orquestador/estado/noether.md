@@ -1,3 +1,11 @@
+2026-12-12 07:33 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · rama claude/project-thread-r469ec (base = rama de #954), sin publicar · PR #958
+- **A2 Evaluar una expresión** hecho y marcado (src/precalculo/expresiones-algebraicas/A2Evaluar.jsx): simulador 60d + 90p + 200 con el número cayendo al hueco, predice y revela del paréntesis (4x − 1 con x = −2 / x = 5), predice y revela −x² con x = −4, ejemplo que se retira con 2x² − 3x + 1 + ficha. Prueba en frío 2 rondas (6/6), verificador: ficha corregida a 320. Videos precalculo/a2-evaluar-*.mp4.
+- Pedido a Erwin #959 (miku): notas de la ficha a 13 px y el marco Aprender pierde lo resuelto al ir Atrás.
+- Sigue: A3 polinomios (clasificación y grado).
+
+## Turno anterior
 2026-12-11 23:27 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
 
 ## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · rama claude/project-thread-go16eo (base main), sin publicar · PR #954
