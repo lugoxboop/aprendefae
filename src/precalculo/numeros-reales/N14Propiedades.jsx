@@ -113,15 +113,17 @@ function DibResta({ inv }) {
 
 /* División: una barra del largo del primero, partida en tantas partes como dice el segundo. */
 function DibDivision({ inv }) {
-  const E = 34, X = 31, Y = 28, H = 30;
+  const X = 31, Y = 28, H = 30;
   const largo = inv ? 2 : 7, partes = inv ? 7 : 2;
+  const E = inv ? 112 : 34;
   const w = largo * E, p = w / partes;
   return (
     <svg className="nr-recta nr14-dib" viewBox="0 0 300 100" role="img" aria-label={inv ? "Barra de 2 partida en 7: cada parte mide 0,285…" : "Barra de 7 partida en 2: cada parte mide 3,5"}>
       <g key={inv ? "i" : "d"} className="nr14-aparece">
         <rect x={X} y={Y} width={w} height={H} rx="5" className={inv ? "nr14-b-cuad" : "nr14-b-lin"} opacity=".45" />
         <rect x={X} y={Y} width={p} height={H} rx="5" className={inv ? "nr14-b-cuad" : "nr14-b-lin"} />
-        {Array.from({ length: partes - 1 }, (_, k) => <line key={k} x1={X + (k + 1) * p} x2={X + (k + 1) * p} y1={Y - 4} y2={Y + H + 4} className="nr14-corte" />)}
+        {Array.from({ length: partes - 1 }, (_, k) => <line key={k} x1={X + (k + 1) * p} x2={X + (k + 1) * p} y1={Y} y2={Y + H} className="nr14-corte" />)}
+        <text x={X} y={Y - 8} className="nr14-rot">{inv ? "una barra de 2, en 7 partes" : "una barra de 7, en 2 partes"}</text>
         <text x={X} y={Y + H + 24} className="nr14-total">{inv ? "cada parte: 0,285…" : "cada parte: 3,5"}</text>
       </g>
     </svg>
@@ -139,6 +141,8 @@ function P1Orden({ listo }) {
   const tabla = useRef(null);
   useEffect(() => { if (predijo) { const k = setTimeout(() => traer(sim.current, "start"), 900); return () => clearTimeout(k); } return undefined; }, [predijo]);
   const todas = vistas.size === OPS.length;
+  /* La fila nueva del registro aparece bajo el botón: se trae a la vista, que no quede bajo la barra fija. */
+  useEffect(() => { if (vistas.size) { const k = setTimeout(() => traer(tabla.current), 700); return () => clearTimeout(k); } return undefined; }, [vistas.size]);
   useEffect(() => { if (todas) { listo(); const k = setTimeout(() => traer(tabla.current), 700); return () => clearTimeout(k); } return undefined; }, [todas]); // eslint-disable-line react-hooks/exhaustive-deps
   const elegir = (x) => { setO(x); setInv(false); };
   const cambiar = () => { setInv((v) => !v); setVistas((s) => new Set(s).add(o.id)); };
@@ -152,11 +156,11 @@ function P1Orden({ listo }) {
       <Prediccion q={q} onElegir={() => setPredijo(true)} />
       {predijo && (
         <div ref={sim} className="nr14-sim nr-hojas">
-          <Enunciado q={Q("n14-q1a")} datos={false} />
+          <p className="pc-contexto">Compruébalo: elige una operación y pulsa «Cambiar el orden». Para seguir, prueba las cuatro.</p>
           <div className="nr14-ops" role="group" aria-label="Operación">
             {OPS.map((x) => (
               <button key={x.id} type="button" className="pc-opcion nr-ficha" aria-pressed={o.id === x.id} aria-label={x.nombre} onClick={() => elegir(x)}>
-                {x.id}{vistas.has(x.id) && <span className="nr14-visto" aria-hidden="true"> ✓</span>}
+                <M t={x.s} />{vistas.has(x.id) && <span className="nr14-visto" aria-hidden="true"> ✓</span>}
               </button>
             ))}
           </div>
@@ -177,7 +181,7 @@ function P1Orden({ listo }) {
           )}
           {todas && (
             <AlaVista>
-              <Banda tipo="bien">Conmutativa: a + b = b + a y a · b = b · a. Juntar 7 y 2 o girar la rejilla no cambia cuánto hay. Restar y dividir no la cumplen: 2 − 7 cae al otro lado del 0.</Banda>
+              <Banda tipo="bien">Conmutativa: <span className="nr-sin-corte">a + b = b + a</span> y <span className="nr-sin-corte">a · b = b · a</span>. Juntar 7 y 2 o girar la rejilla no cambia cuánto hay. Restar y dividir no la cumplen: <span className="nr-sin-corte">2 − 7</span> cae al otro lado del 0.</Banda>
             </AlaVista>
           )}
         </div>
@@ -301,8 +305,10 @@ function P3Repartir({ listo }) {
   const [movio, setMovio] = useState(false);
   const sim = useRef(null);
   useEffect(() => { if (entendio) { const k = setTimeout(() => traer(sim.current, "start"), 1600); return () => clearTimeout(k); } return undefined; }, [entendio]);
+  const meta = v.a === 4 && v.c === 3;
+  useEffect(() => { if (meta) setMovio(true); }, [meta]);
   useEffect(() => { if (movio) listo(); }, [movio]); // eslint-disable-line react-hooks/exhaustive-deps
-  const poner = (k, x) => { setV((y) => ({ ...y, [k]: x })); setMovio(true); };
+  const poner = (k, x) => setV((y) => ({ ...y, [k]: x }));
   return (
     <>
       <div className="pc-pizarra nr-escena">
@@ -311,7 +317,7 @@ function P3Repartir({ listo }) {
       <Autoexplicacion q={q} onBien={() => setEntendio(true)} />
       {entendio && (
         <div ref={sim} className="nr14-sim nr-hojas">
-          <Enunciado q={Q("n14-q3a")} datos={false} />
+          <p className="pc-contexto">Ahora tú: con los botones, pon <strong className="t-fac">4 filas</strong> y <strong className="t-cuad">3 sillas de prensa</strong> por fila. Mira las dos cuentas debajo del dibujo.</p>
           <div className="pc-pizarra nr-escena">
             <Sillas {...v} />
             <Cuentas {...v} />
@@ -323,7 +329,7 @@ function P3Repartir({ listo }) {
           </div>
           {movio && (
             <AlaVista>
-              <Banda tipo="bien">Siempre: contar el rectángulo entero o contar sus dos partes da lo mismo. Es la distributiva, a · (b + c) = a · b + a · c: el de afuera multiplica a cada término de adentro.</Banda>
+              <Banda tipo="bien">Con 4 filas también coinciden, y con cualquier número: contar el rectángulo entero o sus dos partes da lo mismo. Es la distributiva, <span className="nr-sin-corte">a · (b + c) = a · b + a · c</span>: el de afuera multiplica a cada término.</Banda>
             </AlaVista>
           )}
         </div>
@@ -344,7 +350,7 @@ const PASOS_MENOS = [
     partes: [t("m1", "(-1)", { rol: "fac" }), op("x", "·"), t("d", "10", { rol: "lin", desde: "p" }), op("s", "+"), t("m2", "(-1)", { rol: "fac", desde: "m1" }), op("x2", "·"), t("e", "(-3)", { rol: "cuad", desde: "p" })],
     porque: "El −1 viaja a los dos términos.", pregunta: Q("n14-q5") },
   { lectura: "menos 10 más 3",
-    partes: [t("r1", "-10", { desde: "d" }), op("s", "+"), t("r2", "3", { desde: "e" })],
+    partes: [t("r1", "-10", { rol: "lin", desde: "d" }), op("s", "+"), t("r2", "3", { rol: "cuad", desde: "e" })],
     porque: "(−1) · 10 = −10 y (−1) · (−3) = +3." },
   { lectura: "menos 7",
     partes: [t("f", "-7", { desde: "r1" })],
@@ -364,7 +370,7 @@ function P4Menos({ listo }) {
       {ver && <AlaVista bloque="start"><PasoAPaso pasos={PASOS_MENOS} onFin={() => { setFin(true); listo(); }} /></AlaVista>}
       {fin && (
         <AlaVista>
-          <Banda tipo="bien">{"El menos de afuera cambia el signo de cada término de adentro: −(a − b) = −a + b. Lo correcto es −(10 − 3) = −10 + 3 = −7."}</Banda>
+          <Banda tipo="bien">El menos de afuera cambia el signo de cada término de adentro: <span className="nr-sin-corte">−(a − b) = −a + b</span>. Lo correcto es <span className="nr-sin-corte">−(10 − 3) = −10 + 3 = −7</span>.</Banda>
         </AlaVista>
       )}
     </>
@@ -385,8 +391,8 @@ function Rejillas() {
       <text x="60" y="88" textAnchor="middle" className="nr14-total">40</text>
       <text x="238" y="12" textAnchor="middle" className="nr14-rot">8 · 10</text>
       <g className="nr14-aparece nr14-tarde">
-        {bloque(183, 22, 4, 5, "nr14-b-lin", 200)}{bloque(183 + 5 * s, 22, 4, 5, "nr14-b-cuad", 300)}
-        {bloque(183, 22 + 4 * s, 4, 5, "nr14-b-cuad", 400)}{bloque(183 + 5 * s, 22 + 4 * s, 4, 5, "nr14-b-cuad", 500)}
+        {bloque(180, 22, 4, 5, "nr14-b-lin", 200)}{bloque(184 + 5 * s, 22, 4, 5, "nr14-b-lin", 300)}
+        {bloque(180, 26 + 4 * s, 4, 5, "nr14-b-cuad", 400)}{bloque(184 + 5 * s, 26 + 4 * s, 4, 5, "nr14-b-cuad", 500)}
       </g>
       <text x="238" y="132" textAnchor="middle" className="nr14-total nr14-tarde">80</text>
     </svg>
@@ -411,9 +417,9 @@ function P5Producto({ listo }) {
         <div ref={rev} className="nr-cj-revela">
           <div className="pc-pizarra nr-escena">
             <Rejillas />
-            <p className="nr-cuenta">Doblar 4 · 5 son dos bloques (cian). Doblar los dos lados son cuatro.</p>
+            <p className="nr-cuenta">Doblar 4 · 5 son dos bloques (cian). Doblar los dos lados son cuatro: dos más (violeta).</p>
           </div>
-          <Banda tipo="bien">{"La distributiva reparte sobre una suma, no sobre una multiplicación. En un producto el 2 entra en un solo factor: 2 · (4 · 5) = (2 · 4) · 5 = 8 · 5 = 40 (asociativa)."}</Banda>
+          <Banda tipo="bien">La distributiva reparte sobre una suma, no sobre una multiplicación. En un producto el 2 entra en un solo factor: <span className="nr-sin-corte">2 · (4 · 5) = (2 · 4) · 5</span> <span className="nr-sin-corte">= 8 · 5 = 40</span> (asociativa).</Banda>
         </div>
       )}
     </>
@@ -446,8 +452,8 @@ function P6Usar({ listo }) {
           </div>
           <Ficha titulo="Propiedades de los números reales" boton="Ver la ficha de las propiedades"
             definicion={<span className="nr14-def">Para todos los reales a, b y c:
-              <span><strong>Conmutativa</strong> <M t="a + b = b + a" />, <M t={"a \\cdot b = b \\cdot a"} /></span>
-              <span><strong>Asociativa</strong> <M t="(a + b) + c = a + (b + c)" />, <M t={"(a \\cdot b) \\cdot c = a \\cdot (b \\cdot c)"} /></span>
+              <span><strong>Conmutativa</strong> <M t="a + b = b + a" /> y <M t={"a \\cdot b = b \\cdot a"} /></span>
+              <span><strong>Asociativa</strong> <M t="(a + b) + c = a + (b + c)" /> y <M t={"(a \\cdot b) \\cdot c = a \\cdot (b \\cdot c)"} /></span>
               <span><strong>Distributiva</strong> <M t={"a \\cdot (b + c) = a \\cdot b + a \\cdot c"} /></span>
               <span><strong>De los negativos</strong> <M t="-(a - b) = -a + b = b - a" /></span></span>}
             ejemplos={[
