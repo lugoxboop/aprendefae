@@ -5,8 +5,8 @@
     {
       "id": "h01",
       "titulo": "¿Cuánto se debe en 10 años?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-tgodes@f29ddb1e"
     },
     {
       "id": "h02",
@@ -35,5 +35,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-12T02:06:40.279Z"
+  "actualizado": "2026-12-12T02:11:18.562Z"
 }
