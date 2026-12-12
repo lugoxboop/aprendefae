@@ -54,6 +54,22 @@
       "archivo": "piezas/a02-evaluar.jsx"
     },
     {
+      "id": "pc-ea-a03-polinomios",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Polinomios: monomio, binomio, trinomio y grado",
+      "concepto": "precalculo/polinomio",
+      "subtema": "expresiones",
+      "orden": 3,
+      "bases": [
+        "precalculo/expresion-algebraica",
+        "precalculo/evaluar-expresion"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a03-polinomios.jsx"
+    },
+    {
       "id": "pc-ea-h01-cuanto-cuesta",
       "tipo": "hacer",
       "formato": "componente",

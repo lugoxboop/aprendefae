@@ -1,3 +1,10 @@
+2026-12-12 09:25 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · rama claude/project-thread-xmd4dy (base = rama de #958, con main fusionado), sin publicar
+- **A3 Polinomios: monomio, binomio, trinomio y grado** hecho y marcado (src/precalculo/expresiones-algebraicas/A3Polinomios.jsx): arma la fórmula, predice el grado (x⁴ + 6), ordenar con términos que se mueven, por qué x + 2/x no es polinomio, clasificar + ficha. Prueba en frío 3 rondas (5/5), verificador PASA a 320 y 375. Videos precalculo/a3-polinomios-*.mp4.
+- Sigue: A4 términos semejantes. Prospectiva (orden 0005) sigue en PF2.
+
+## Turno anterior
 2026-12-12 07:33 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
 
 ## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · rama claude/project-thread-r469ec (base = rama de #954), sin publicar · PR #958

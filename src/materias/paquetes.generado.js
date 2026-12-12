@@ -2994,6 +2994,31 @@ export const PAQUETES = {
         "sala": false
       },
       {
+        "id": "c1-reg-h01-deriva-rapido",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h01-deriva-rapido.jsx",
+        "nombre": "Deriva rápido",
+        "concepto": "calculo-1/regla-potencia",
+        "subtema": "basicas",
+        "orden": 3,
+        "bases": [
+          "calculo-1/regla-potencia",
+          "calculo-1/derivada-exponencial"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "r1": "x⁴ → 4x³ (E: 4x⁴)",
+          "r2": "5x³ − 2x + 8 → 15x² − 2 (constante como 1 o dejarla)",
+          "r3": "√x → 1/(2√x) (exponente ½)",
+          "r4": "eˣ + x² → eˣ + 2x (E-G4)",
+          "r5": "4eˣ − 3/x → 4eˣ + 3/x² (signo del exponente negativo)"
+        }
+      },
+      {
         "id": "c1-reg-a03-producto",
         "tipo": "aprender",
         "formato": "componente",
@@ -3001,12 +3026,36 @@ export const PAQUETES = {
         "nombre": "Regla del producto",
         "concepto": "calculo-1/regla-producto",
         "subtema": "combinar",
-        "orden": 3,
+        "orden": 4,
         "bases": [
           "calculo-1/regla-potencia"
         ],
         "casoDelDia": false,
         "sala": false
+      },
+      {
+        "id": "c1-reg-h02-error-producto",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h02-error-producto.jsx",
+        "nombre": "Encuentra el error del producto",
+        "concepto": "calculo-1/regla-producto",
+        "subtema": "combinar",
+        "orden": 5,
+        "bases": [
+          "calculo-1/regla-producto",
+          "calculo-1/regla-potencia",
+          "calculo-1/derivada-exponencial"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "b1": "x²·eˣ: (fg)′ = f′g′ (E-G1), error al final",
+          "b2": "x³(2x + 1): E-G1, se comprueba distribuyendo (11 en x = 1)",
+          "b3": "(x² + 1)(x² − 1): solo una franja, f′g; da 4x³"
+        }
       },
       {
         "id": "c1-reg-a04-cociente",
@@ -3016,12 +3065,37 @@ export const PAQUETES = {
         "nombre": "Regla del cociente",
         "concepto": "calculo-1/regla-cociente",
         "subtema": "combinar",
-        "orden": 4,
+        "orden": 6,
         "bases": [
           "calculo-1/regla-producto"
         ],
         "casoDelDia": false,
         "sala": false
+      },
+      {
+        "id": "c1-reg-h03-producto-cociente",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h03-producto-cociente.jsx",
+        "nombre": "Producto y cociente",
+        "concepto": "calculo-1/regla-cociente",
+        "subtema": "combinar",
+        "orden": 7,
+        "bases": [
+          "calculo-1/regla-producto",
+          "calculo-1/regla-cociente",
+          "calculo-1/derivada-exponencial"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "p1": "x·eˣ → eˣ + x·eˣ (E-G1: eˣ)",
+          "p2": "x²/(x + 1) → (x² + 2x)/(x + 1)² (E-G2: 2x; orden; sin g²)",
+          "p3": "eˣ/x → (x·eˣ − eˣ)/x² (E-G2: eˣ)",
+          "p4": "(x + 1)/(x − 1) → −2/(x − 1)², sin molde"
+        }
       },
       {
         "id": "c1-reg-a05-trigonometricas",
@@ -3031,7 +3105,7 @@ export const PAQUETES = {
         "nombre": "Derivadas de seno y coseno",
         "concepto": "calculo-1/derivada-trigonometrica",
         "subtema": "basicas",
-        "orden": 5,
+        "orden": 8,
         "bases": [
           "calculo-1/derivada-funcion"
         ],
@@ -3046,13 +3120,61 @@ export const PAQUETES = {
         "nombre": "Regla de la cadena",
         "concepto": "calculo-1/regla-cadena",
         "subtema": "combinar",
-        "orden": 6,
+        "orden": 9,
         "bases": [
           "calculo-1/regla-potencia",
           "calculo-1/composicion"
         ],
         "casoDelDia": false,
         "sala": false
+      },
+      {
+        "id": "c1-reg-h04-afuera-adentro",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h04-afuera-adentro.jsx",
+        "nombre": "Afuera y adentro",
+        "concepto": "calculo-1/regla-cadena",
+        "subtema": "combinar",
+        "orden": 10,
+        "bases": [
+          "calculo-1/regla-cadena",
+          "calculo-1/composicion",
+          "calculo-1/regla-potencia"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "c1": "(2x + 5)³ → 6(2x + 5)², afuera dado (E-G3)",
+          "c2": "e^(4x) → 4e^(4x), afuera dado (E-G3, E-G4)",
+          "c3": "√(x² + 9) → x/√(x² + 9), solo nombres (a la vez)",
+          "c4": "(x² − 3x)⁵ → 5(x² − 3x)⁴(2x − 3), sin pistas"
+        }
+      },
+      {
+        "id": "c1-reg-h05-error-cadena",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h05-error-cadena.jsx",
+        "nombre": "Encuentra el error de la cadena",
+        "concepto": "calculo-1/regla-cadena",
+        "subtema": "combinar",
+        "orden": 11,
+        "bases": [
+          "calculo-1/regla-cadena",
+          "calculo-1/derivada-exponencial"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "e1": "(4x − 3)³: olvidó ·4 (E-G3); 12 y no 3 en x = 1",
+          "e2": "e^(x²): multiplicó por u y no por u′",
+          "e3": "√(1 + 4x): derivó adentro y afuera a la vez (error arriba)"
+        }
       },
       {
         "id": "c1-reg-a07-implicita",
@@ -3062,12 +3184,37 @@ export const PAQUETES = {
         "nombre": "Derivación implícita",
         "concepto": "calculo-1/derivacion-implicita",
         "subtema": "especiales",
-        "orden": 7,
+        "orden": 12,
         "bases": [
           "calculo-1/regla-cadena"
         ],
         "casoDelDia": false,
         "sala": false
+      },
+      {
+        "id": "c1-reg-h06-y-escondida",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h06-y-escondida.jsx",
+        "nombre": "La y escondida",
+        "concepto": "calculo-1/derivacion-implicita",
+        "subtema": "especiales",
+        "orden": 13,
+        "bases": [
+          "calculo-1/derivacion-implicita",
+          "calculo-1/regla-cadena",
+          "calculo-1/regla-producto"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "y1": "x² + y² = 100 → −x/y (E-G5: −1)",
+          "y2": "xy = 12 → −y/x (producto; E-G1: 0)",
+          "y3": "x³ + y³ = 9 → −x²/y²",
+          "y4": "x² + xy + y² = 7 → −(2x + y)/(x + 2y) (olvidar el producto xy)"
+        }
       },
       {
         "id": "c1-reg-a08-logaritmo",
@@ -3077,7 +3224,7 @@ export const PAQUETES = {
         "nombre": "Derivada del logaritmo",
         "concepto": "calculo-1/derivada-logaritmo",
         "subtema": "especiales",
-        "orden": 8,
+        "orden": 14,
         "bases": [
           "calculo-1/regla-cadena",
           "calculo-1/leyes-logaritmos"
@@ -3093,7 +3240,7 @@ export const PAQUETES = {
         "nombre": "¿Qué regla uso?",
         "concepto": "calculo-1/reglas-derivacion",
         "subtema": "especiales",
-        "orden": 9,
+        "orden": 15,
         "bases": [
           "calculo-1/regla-producto",
           "calculo-1/regla-cociente",
@@ -3102,6 +3249,110 @@ export const PAQUETES = {
         ],
         "casoDelDia": false,
         "sala": false
+      },
+      {
+        "id": "c1-reg-h07-que-regla",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h07-que-regla.jsx",
+        "nombre": "¿Qué regla uso?",
+        "concepto": "calculo-1/reglas-derivacion",
+        "subtema": "especiales",
+        "orden": 16,
+        "bases": [
+          "calculo-1/reglas-derivacion",
+          "calculo-1/regla-producto",
+          "calculo-1/regla-cociente",
+          "calculo-1/regla-cadena",
+          "calculo-1/derivada-logaritmo"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "q1": "eˣ + x⁵: básicas, término a término",
+          "q2": "(x² + 1)⁷: cadena (no la potencia sola)",
+          "q3": "x³ ln x: producto",
+          "q4": "sen x / x: cociente",
+          "q5": "x^(3x): derivación logarítmica (E-G6)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de datos de la campaña y debes derivar f(x) = (x² + 1)⁷. ¿Qué regla usas primero?",
+            "opciones": [
+              "La regla de la cadena.",
+              "La regla de la potencia sola: 7(x² + 1)⁶.",
+              "La regla del producto.",
+              "La regla del cociente."
+            ],
+            "correcta": 0,
+            "retro": "«A la 7» va por fuera y x² + 1 por dentro: cadena, y luego ·2x."
+          },
+          {
+            "consigna": "Eres analista de datos de la campaña y debes derivar h(x) = x³·ln x. ¿Qué regla usas primero?",
+            "opciones": [
+              "La regla del producto.",
+              "La regla de la cadena.",
+              "La regla del cociente.",
+              "Derivar término a término."
+            ],
+            "correcta": 0,
+            "retro": "x³ y ln x son dos factores que cambian con x: producto."
+          },
+          {
+            "consigna": "Eres analista de datos de la campaña y debes derivar k(x) = sen x / x. ¿Qué regla usas primero?",
+            "opciones": [
+              "La regla del cociente.",
+              "La regla de la cadena.",
+              "Derivar arriba y abajo por separado.",
+              "La derivación logarítmica."
+            ],
+            "correcta": 0,
+            "retro": "Arriba sen x, abajo x: se dividen, así que cociente."
+          },
+          {
+            "consigna": "Eres analista de datos de la campaña y debes derivar m(x) = x^(3x), con x > 0. ¿Qué regla usas primero?",
+            "opciones": [
+              "La derivación logarítmica.",
+              "La regla de la potencia: 3x·x^(3x − 1).",
+              "La regla de la exponencial: x^(3x) tal cual.",
+              "La regla del producto."
+            ],
+            "correcta": 0,
+            "retro": "La x está en la base y en el exponente: se saca ln primero."
+          }
+        ]
+      },
+      {
+        "id": "c1-reg-h08-mezclado",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h08-mezclado.jsx",
+        "nombre": "Mezclado de reglas",
+        "concepto": "calculo-1/reglas-derivacion",
+        "subtema": "especiales",
+        "orden": 17,
+        "bases": [
+          "calculo-1/reglas-derivacion",
+          "calculo-1/derivada-trigonometrica",
+          "calculo-1/derivada-logaritmo",
+          "calculo-1/regla-cadena",
+          "calculo-1/regla-producto",
+          "calculo-1/regla-cociente"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "m1": "3x⁴ − 5x + 2 → 12x³ − 5 (básicas)",
+          "m2": "cos(3x) → −3 sen(3x) (cadena y signo)",
+          "m3": "x² sen x → 2x sen x + x² cos x (producto)",
+          "m4": "x/eˣ → (1 − x)/eˣ (cociente)",
+          "m5": "ln(5x) → 1/x (cadena con ln)",
+          "m6": "x^(2x) → x^(2x)(2 ln x + 2) (logarítmica, E-G6)"
+        }
       }
     ]
   },
@@ -4324,6 +4575,22 @@ export const PAQUETES = {
         "casoDelDia": false,
         "sala": false,
         "archivo": "piezas/a02-evaluar.jsx"
+      },
+      {
+        "id": "pc-ea-a03-polinomios",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Polinomios: monomio, binomio, trinomio y grado",
+        "concepto": "precalculo/polinomio",
+        "subtema": "expresiones",
+        "orden": 3,
+        "bases": [
+          "precalculo/expresion-algebraica",
+          "precalculo/evaluar-expresion"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/a03-polinomios.jsx"
       },
       {
         "id": "pc-ea-h01-cuanto-cuesta",
@@ -8445,13 +8712,21 @@ export const COMPONENTES = {
   "c1-der-h05-derivable": () => import("../../temas/calculo-1/derivada/piezas/h05-derivable.jsx"),
   "c1-reg-a01-potencia": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g1-potencia.jsx"),
   "c1-reg-a02-exponencial": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g2-exponencial.jsx"),
+  "c1-reg-h01-deriva-rapido": () => import("../../temas/calculo-1/reglas-derivacion/piezas/h01-deriva-rapido.jsx"),
   "c1-reg-a03-producto": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g3-producto.jsx"),
+  "c1-reg-h02-error-producto": () => import("../../temas/calculo-1/reglas-derivacion/piezas/h02-error-producto.jsx"),
   "c1-reg-a04-cociente": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g4-cociente.jsx"),
+  "c1-reg-h03-producto-cociente": () => import("../../temas/calculo-1/reglas-derivacion/piezas/h03-producto-cociente.jsx"),
   "c1-reg-a05-trigonometricas": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g5-trigonometricas.jsx"),
   "c1-reg-a06-cadena": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g6-cadena.jsx"),
+  "c1-reg-h04-afuera-adentro": () => import("../../temas/calculo-1/reglas-derivacion/piezas/h04-afuera-adentro.jsx"),
+  "c1-reg-h05-error-cadena": () => import("../../temas/calculo-1/reglas-derivacion/piezas/h05-error-cadena.jsx"),
   "c1-reg-a07-implicita": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g7-implicita.jsx"),
+  "c1-reg-h06-y-escondida": () => import("../../temas/calculo-1/reglas-derivacion/piezas/h06-y-escondida.jsx"),
   "c1-reg-a08-logaritmo": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g8-logaritmo.jsx"),
   "c1-reg-a09-estrategia": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g9-estrategia.jsx"),
+  "c1-reg-h07-que-regla": () => import("../../temas/calculo-1/reglas-derivacion/piezas/h07-que-regla.jsx"),
+  "c1-reg-h08-mezclado": () => import("../../temas/calculo-1/reglas-derivacion/piezas/h08-mezclado.jsx"),
   "c1-raz-a01-razon": () => import("../../temas/calculo-1/razones-de-cambio/piezas/z1-razon.jsx"),
   "c1-raz-h01-ritmo": () => import("../../temas/calculo-1/razones-de-cambio/piezas/h01-ritmo.jsx"),
   "c1-raz-a02-costo-marginal": () => import("../../temas/calculo-1/razones-de-cambio/piezas/z2-costo-marginal.jsx"),
@@ -8499,6 +8774,7 @@ export const COMPONENTES = {
   "pc-num-h12-repaso": () => import("../../temas/precalculo/numeros-reales/piezas/h12-repaso.jsx"),
   "pc-ea-a01-expresion": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a01-expresion.jsx"),
   "pc-ea-a02-evaluar": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a02-evaluar.jsx"),
+  "pc-ea-a03-polinomios": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a03-polinomios.jsx"),
   "pc-ea-h01-cuanto-cuesta": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h01-cuanto-cuesta.jsx"),
   "pc-ea-h02-receta": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h02-receta.jsx"),
   "pc-ea-h03-semejantes": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h03-semejantes.jsx"),
