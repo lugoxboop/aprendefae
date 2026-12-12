@@ -487,6 +487,19 @@ export const PREGUNTAS = {
     opciones: [o("Porque tiene una fracción", false, "x/2 + 2 también tiene fracción y sí es polinomio: ahí se divide entre un número. En 2/x se divide entre x."), o("Porque 2/x no se simplifica", false, "Que no se simplifique no importa: x/2 tampoco y sí es polinomio. Lo que lo saca es que 2/x divide entre x."), o("Porque la x queda abajo", true, "Eso: 2/x = 2x⁻¹. Un polinomio solo multiplica la x por sí misma y por números.")] },
   "ea3-q5": { pieza: "pc-ea-a03-polinomios", subtema: "precalculo/polinomio", rol: OFICINA, situacion: "Teo revisa cinco fórmulas antes de guardarlas en la carpeta «Polinomios». Marca cada una.",
     pregunta: "¿Cuáles de estas fórmulas son polinomios?" },
+  "ea4-q1": { pieza: "pc-ea-a04-semejantes", subtema: "precalculo/terminos-semejantes", rol: OFICINA, situacion: "En la fórmula de Teo están 2x² y 2x. Los dos tienen un 2, pero quedaron en grupos distintos.",
+    pregunta: "¿Por qué 2x² y 2x quedaron en grupos distintos?",
+    opciones: [o("Porque el 2 vale distinto en cada uno", false, "El 2 vale lo mismo en los dos: dos piezas. Lo que cambia es la pieza: x² es un cuadrado; x, una tira."), o("Porque x² y x son piezas distintas", true, "Eso: dos cuadrados x² y dos tiras x se cuentan aparte, como cajas y sobres."), o("Porque 2x² va antes en la fórmula", false, "El orden no cuenta: el 2x² del medio se juntó con el del principio. Cuenta la pieza: x² contra x.")] },
+  "ea4-q2": { pieza: "pc-ea-a04-semejantes", subtema: "precalculo/terminos-semejantes", rol: OFICINA, situacion: "Un pasante quiere escribir 3x + 2x² como un solo término.",
+    pregunta: "¿Cómo queda 3x + 2x² al juntar los semejantes?",
+    opciones: [o("5x³, un solo término", false, "Sumaste los números (3 + 2) y los exponentes (1 + 2). Pero x y x² son piezas distintas: prueba abajo con números."), o("5x², un solo término", false, "Juntaste tiras con cuadrados como si todas fueran x². Prueba abajo con números: se separan."), o("2x² + 3x, dos términos", true, "Eso: x y x² no son semejantes; solo se reordenan. Mira la prueba abajo.")] },
+  "ea4-q3": { pieza: "pc-ea-a04-semejantes", subtema: "precalculo/terminos-semejantes", rol: OFICINA, situacion: "Teo sumó 5x² + 2x² y escribió 7x², con el mismo exponente 2.",
+    pregunta: "¿Por qué el exponente se quedó en 2?",
+    opciones: [o("Porque hay siete x², y x² no cambia", true, "Eso: 5 piezas x² y 2 piezas x² son 7 piezas x². Se suman los coeficientes; la pieza se copia."), o("Porque 2 es el exponente más alto", false, "El grado no tiene que ver aquí. Son 5 piezas x² y 2 piezas x²: 7 piezas, cada una sigue siendo x²."), o("Porque x² + x² siempre da x²", false, "x² + x² da 2x², no x². Lo que se queda igual es la pieza x²; el número de piezas sí cambia.")] },
+  "ea4-q4": { pieza: "pc-ea-a04-semejantes", subtema: "precalculo/terminos-semejantes", rol: OFICINA, situacion: "Teo quiere juntar con 6x² los términos semejantes. Marca cada término.",
+    pregunta: "¿Cuáles de estos términos son semejantes a 6x²?" },
+  "ea4-q5": { pieza: "pc-ea-a04-semejantes", subtema: "precalculo/terminos-semejantes", rol: OFICINA, situacion: "Simplifica la fórmula 5x² − 2x + 7 − 3x² + 6x: un solo término con x², uno con x y la constante.",
+    pregunta: "¿Cómo queda la fórmula simplificada?" },
 };
 
 export const palabras = (s) => (s || "").replace(/[−+·=()]/g, " ").split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length;
