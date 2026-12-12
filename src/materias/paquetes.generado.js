@@ -9822,6 +9822,64 @@ export const PAQUETES = {
             "retro": "Q2 abre las opciones posibles; Q3 elige entre ellas."
           }
         ]
+      },
+      {
+        "id": "pro-est-h08-que-estrategia",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h08-que-estrategia.jsx",
+        "nombre": "¿Arriesgada, robusta o flexible?",
+        "concepto": "prospectiva/estrategia-incertidumbre",
+        "subtema": "prospectiva-estrategica",
+        "orden": 19,
+        "bases": [
+          "prospectiva/exploratoria-normativa",
+          "prospectiva/estrategia-incertidumbre"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "i1": "incertidumbre baja, todo a un escenario → arriesgada",
+          "i2": "acción que sirve en los tres escenarios probables → robusta",
+          "i3": "incertidumbre alta, alquilar y contratos cortos → flexible",
+          "i4": "incertidumbre alta, todo a Japón → recomendar flexible (E-ES8)",
+          "i5": "deseable aprobado como estrategia → faltó la fase exploratoria (E-ES7)",
+          "i6": "trilladora de 20 años → decisión estratégica (irreversibilidad, Lesourne)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Sus seis escenarios a 2035 son casi igual de probables. El pasante propone invertirlo todo en exportar a Japón. ¿Qué recomiendas?",
+            "opciones": [
+              "Una estrategia flexible, con pasos reversibles",
+              "Apostar todo a Japón",
+              "No hacer nada hasta saber más"
+            ],
+            "correcta": 0,
+            "retro": "Con incertidumbre alta conviene lo flexible; y no hacer nada también es riesgo."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Tres escenarios suman casi todo lo probable, y la gerente mejora la calidad de la taza, que sirve en los tres. ¿Qué estrategia es?",
+            "opciones": [
+              "Robusta",
+              "Arriesgada",
+              "Flexible"
+            ],
+            "correcta": 0,
+            "retro": "Rinde bien en varios escenarios probables sin apostar a uno: robusta."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. La asamblea aprobó exportar café especial solo porque era el escenario más deseable. ¿Qué faltó?",
+            "opciones": [
+              "La fase exploratoria: ver qué puede ocurrir",
+              "Más presupuesto",
+              "La firma de la gerente"
+            ],
+            "correcta": 0,
+            "retro": "Godet: no tomar los deseos por realidades. Primero explorar, luego elegir."
+          }
+        ]
       }
     ]
   }
@@ -10164,4 +10222,5 @@ export const COMPONENTES = {
   "pro-est-h05-que-p-es": () => import("../../temas/prospectiva/estrategia/piezas/h05-que-p-es.jsx"),
   "pro-est-h06-encuentra-error": () => import("../../temas/prospectiva/estrategia/piezas/h06-encuentra-error.jsx"),
   "pro-est-h07-ordena-q0-q4": () => import("../../temas/prospectiva/estrategia/piezas/h07-ordena-q0-q4.jsx"),
+  "pro-est-h08-que-estrategia": () => import("../../temas/prospectiva/estrategia/piezas/h08-que-estrategia.jsx"),
 };
