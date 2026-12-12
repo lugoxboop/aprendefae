@@ -1,3 +1,17 @@
+2026-12-11 17:26 (Bogotá) — Gen, turno automático de la línea de producción.
+
+- **Cálculo 1 · T4 transformaciones (orden 0004): etapa `transformaciones.actividades` HECHA.** 6 Hacer,
+  uno por fila del plan §4, en `temas/calculo-1/transformaciones/piezas/h01…h06` (rama
+  claude/project-thread-u1k7yi, PR en borrador, sin publicar, sale de main). Casillas y decisiones:
+  `temas/calculo-1/transformaciones/gen-hacer.md`. Videos a 320 y 375 px y arnés: carpeta del
+  proyecto `calculo-1/transformaciones-gen/`.
+- Hilo: la curva de aprobación de la campaña (√x, como los Aprender); el estudiante sigue siendo
+  analista de datos de la campaña. Común nuevo, sin cuento (`piezas/comun-hacer.jsx`): pasos de
+  transformación como datos, revisor de fórmulas por función (con √) y `Cadena` (dos máquinas).
+- Solo h06 es A-B-C-D (caso del día y sala, 4 preguntas; prueba en frío 4/4). Sin imágenes nuevas
+  (sin Gemini en el turno): ilustrados del catálogo ya revisados.
+- Siguiente en la cola: `exponenciales-logaritmos.actividades` (orden 0004) y Prospectiva (0005).
+
 2026-12-11 15:31 (Bogotá) — Gen, turno automático de la línea de producción.
 
 - **Cálculo 1 · T3 funciones (orden 0004): etapa `actividades` HECHA, con la pasada de alineación.**
