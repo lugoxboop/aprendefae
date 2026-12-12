@@ -2194,6 +2194,30 @@ export const PAQUETES = {
         "sala": false
       },
       {
+        "id": "c1-int-h04-cuando-duplica",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h04-cuando-duplica.jsx",
+        "nombre": "¿Cuándo se duplica?",
+        "concepto": "calculo-1/despejar-interes",
+        "subtema": "decidir",
+        "orden": 8,
+        "bases": [
+          "calculo-1/despejar-interes",
+          "calculo-1/ecuacion-exponencial"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "c1": "150 al 8 % anual se duplica: t ≈ 9,0 (E-I3 ln2/0,08)",
+          "c2": "80 al 10 % semestral se duplica: t ≈ 7,1 (contar semestres)",
+          "c3": "60 al 5 % continua se triplica: t ≈ 22,0 (ln 2 en vez de ln 3)",
+          "c4": "200 al 7 % anual llega a 500: t ≈ 13,5 (aislar antes de ln)"
+        }
+      },
+      {
         "id": "c1-int-a05-tasa-efectiva",
         "tipo": "aprender",
         "formato": "componente",
@@ -7722,6 +7746,7 @@ export const COMPONENTES = {
   "c1-int-a03-continua": () => import("../../temas/calculo-1/interes-compuesto/piezas/i3-continua.jsx"),
   "c1-int-h03-techo": () => import("../../temas/calculo-1/interes-compuesto/piezas/h03-techo.jsx"),
   "c1-int-a04-despejar": () => import("../../temas/calculo-1/interes-compuesto/piezas/i4-despejar.jsx"),
+  "c1-int-h04-cuando-duplica": () => import("../../temas/calculo-1/interes-compuesto/piezas/h04-cuando-duplica.jsx"),
   "c1-int-a05-tasa-efectiva": () => import("../../temas/calculo-1/interes-compuesto/piezas/i5-tasa-efectiva.jsx"),
   "c1-lim-a01-limite": () => import("../../temas/calculo-1/limites/piezas/m1-limite.jsx"),
   "c1-lim-a02-laterales": () => import("../../temas/calculo-1/limites/piezas/m2-laterales.jsx"),
