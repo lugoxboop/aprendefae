@@ -1,8 +1,75 @@
 {
   "estado": "en-curso",
   "dueno": "noether",
-  "piezas": [],
+  "piezas": [
+    {
+      "id": "A1",
+      "titulo": "Qué es una expresión algebraica",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "A2",
+      "titulo": "Evaluar una expresión",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "A3",
+      "titulo": "Polinomios y grado",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "A4",
+      "titulo": "Términos semejantes",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "A5",
+      "titulo": "Suma y resta de polinomios",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "A6",
+      "titulo": "Producto y cociente de igual base",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "A7",
+      "titulo": "Potencia de una potencia y de un producto",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "A8",
+      "titulo": "Exponente cero y negativo",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "A9",
+      "titulo": "La potencia no reparte sobre una suma",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "A10",
+      "titulo": "Simplificar con varias leyes",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "A11",
+      "titulo": "Exponentes fraccionarios",
+      "hecha": false,
+      "ref": null
+    }
+  ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-12T04:29:29.982Z"
+  "actualizado": "2026-12-12T04:29:37.551Z"
 }
