@@ -17,8 +17,8 @@
     {
       "id": "h03",
       "titulo": "Traduce",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-hpypt5@c4c0bc6f"
     },
     {
       "id": "h04",
@@ -47,5 +47,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-12T00:11:58.403Z"
+  "actualizado": "2026-12-12T00:13:39.347Z"
 }
