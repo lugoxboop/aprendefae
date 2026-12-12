@@ -1,0 +1,15 @@
+{
+  "estado": "en-curso",
+  "dueno": "gen",
+  "piezas": [
+    {
+      "id": "vocabulario",
+      "titulo": "Vocabulario y cifras con los Aprender I1–I5",
+      "hecha": false,
+      "ref": null
+    }
+  ],
+  "decisiones": [],
+  "bloqueo": null,
+  "actualizado": "2026-12-12T02:25:23.862Z"
+}
