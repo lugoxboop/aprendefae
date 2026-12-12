@@ -5,8 +5,8 @@
     {
       "id": "h01",
       "titulo": "¿Crece o decrece?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-hpypt5@c8fca3cb"
     },
     {
       "id": "h02",
@@ -47,5 +47,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-12T00:05:59.358Z"
+  "actualizado": "2026-12-12T00:10:02.228Z"
 }
