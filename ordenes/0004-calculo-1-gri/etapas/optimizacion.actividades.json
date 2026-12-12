@@ -23,8 +23,8 @@
     {
       "id": "c1-opt-h04-lhospital",
       "titulo": "¿Se puede usar l'Hospital?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-0brmgg@9bd3a1f7"
     },
     {
       "id": "c1-opt-h05-tasa-recaudo",
@@ -47,5 +47,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-12T18:18:23.648Z"
+  "actualizado": "2026-12-12T18:20:56.948Z"
 }
