@@ -1,0 +1,69 @@
+{
+  "estado": "en-curso",
+  "dueno": "gen",
+  "piezas": [
+    {
+      "id": "pro-pfu-h01-prospectiva-o-pronostico",
+      "titulo": "¿Prospectiva o pronóstico?",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "pro-pfu-h02-que-actitud",
+      "titulo": "¿Qué actitud es?",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "pro-pfu-h03-tres-columnas",
+      "titulo": "Arma el plan en tres columnas",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "pro-pfu-h04-encuentra-error",
+      "titulo": "Encuentra el error",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "pro-pfu-h05-que-barrera",
+      "titulo": "¿Qué barrera es?",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "pro-pfu-h06-corto-o-largo",
+      "titulo": "¿Corto o largo plazo?",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "pro-pfu-h07-variables",
+      "titulo": "Endógena, exógena o de estado",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "pro-pfu-h08-r-o-b",
+      "titulo": "¿R o B?",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "pro-pfu-h09-sintoma-o-fundamental",
+      "titulo": "Síntoma o fundamental",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "pro-pfu-h10-repaso",
+      "titulo": "Repaso mezclado",
+      "hecha": false,
+      "ref": null
+    }
+  ],
+  "decisiones": [],
+  "bloqueo": null,
+  "actualizado": "2026-12-12T20:07:32.537Z"
+}
