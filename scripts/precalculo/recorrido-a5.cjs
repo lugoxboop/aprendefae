@@ -1,0 +1,47 @@
+// Recorrido de A5 (suma y resta de polinomios) a un ancho dado: capturas + video. Uso: node scripts/precalculo/recorrido-a5.cjs 320
+const { chromium } = require('playwright');
+(async () => {
+  const w = +process.argv[2];
+  const dir = `/tmp/a5/v${w}`;
+  const b = await chromium.launch();
+  const ctx = await b.newContext({ viewport: { width: w, height: 700 }, deviceScaleFactor: 1, recordVideo: { dir, size: { width: w, height: 700 } } });
+  const p = await ctx.newPage();
+  const errs = [];
+  p.on('console', m => { if (m.type() === 'error') errs.push(m.text()); });
+  p.on('pageerror', e => errs.push(String(e)));
+  await p.goto('http://localhost:5199/piloto-precalculo/#pc-ea-a05-suma-resta'); await p.waitForTimeout(1500);
+  let k = 0; const s = async (n) => { const o = await p.evaluate(() => document.documentElement.scrollWidth > innerWidth); if (o) errs.push(`desborde en ${n}`); await p.screenshot({ path: `/tmp/a5/${w}-${String(k++).padStart(2,'0')}-${n}.png`, fullPage: true }); await p.screenshot({ path: `/tmp/a5/${w}-${String(k-1).padStart(2,'0')}-${n}-ventana.png` }); };
+  const sig = async () => { await p.getByRole('button', { name: 'Siguiente', exact: true }).click(); await p.waitForTimeout(700); };
+  const boton = async (n, t = 600) => { await p.getByRole('button', { name: n, exact: typeof n === 'string' }).first().click(); await p.waitForTimeout(t); };
+  const escribir = async (etq, v, t = 1000) => { const c = p.getByLabel(etq).last(); await c.fill(v); await c.press('Enter'); await p.waitForTimeout(t); };
+  // P1
+  await s('p1');
+  await boton('Poner cada término en su columna', 500); await s('p1-viajando');
+  await p.waitForTimeout(1200); await s('p1-columnas');
+  await boton('Sumar columna por columna', 2200); await s('p1-sumado');
+  await boton(/^Porque en cada columna/, 900); await s('p1-error');
+  await boton(/^Porque solo se suman/, 1000); await s('p1-bien');
+  await sig(); await s('p2');
+  await boton('−2x² − 3x + 4', 1300); await s('p2-volteando');
+  await p.waitForTimeout(2400); await s('p2-volteado');
+  await boton('Subir x', 500); await boton('Subir x', 900); await s('p2-x3');
+  await sig(); await s('p3');
+  await boton('Cambiar el signo de cada término de abajo', 900); await s('p3-volteando');
+  await p.waitForTimeout(2000); await s('p3-volteado');
+  await boton(/^Porque pasó al otro lado/, 900); await s('p3-error');
+  await boton(/^Porque \(−1\)/, 1000); await s('p3-bien');
+  await boton('Sumar columna por columna', 2400); await s('p3-resta');
+  await sig(); await s('p4');
+  await escribir('El resultado de la resta', '4x^2+x-4'); await s('p4-error');
+  await escribir('El resultado de la resta', '4x^2-3x+10', 1300); await s('p4-bien');
+  await sig(); await s('p5');
+  await escribir('El resultado de la resta', '-2x^2+3x-6'); await s('p5-error');
+  await escribir('El resultado de la resta', '2x^2-4x^2+9x+4'); await s('p5-sin-terminar');
+  await escribir('El resultado de la resta', '-2x^2+9x+4', 1300); await s('p5-bien');
+  await boton('Ver la ficha: suma y resta de polinomios', 900); await s('p5-ficha');
+  await p.evaluate(() => { const d = document.querySelector('dialog[open]'); if (d) d.scrollTop = d.scrollHeight; }); await p.waitForTimeout(500); await s('p5-ficha-abajo');
+  await boton('Cerrar', 600);
+  await p.getByRole('button', { name: 'Terminar', exact: true }).click(); await p.waitForTimeout(600); await s('fin');
+  await ctx.close(); await b.close();
+  console.log(errs.length ? errs.join('\n') : 'sin errores');
+})();
