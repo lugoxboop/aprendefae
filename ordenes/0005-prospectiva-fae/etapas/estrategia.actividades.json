@@ -1,0 +1,63 @@
+{
+  "estado": "en-curso",
+  "dueno": "gen",
+  "piezas": [
+    {
+      "id": "pro-est-h01-plan-o-pauta",
+      "titulo": "¿Plan o pauta?",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "pro-est-h02-deliberada-o-emergente",
+      "titulo": "¿Deliberada o emergente?",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "pro-est-h03-ocho-tipos",
+      "titulo": "Los ocho tipos",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "pro-est-h04-posicion-o-perspectiva",
+      "titulo": "¿Posición o perspectiva?",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "pro-est-h05-que-p-es",
+      "titulo": "¿Qué P es?",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "pro-est-h06-encuentra-error",
+      "titulo": "Encuentra el error",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "pro-est-h07-ordena-q0-q4",
+      "titulo": "Ordena Q0–Q4",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "pro-est-h08-que-estrategia",
+      "titulo": "¿Arriesgada, robusta o flexible?",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "pro-est-h09-repaso",
+      "titulo": "Repaso mezclado T1–T2",
+      "hecha": false,
+      "ref": null
+    }
+  ],
+  "decisiones": [],
+  "bloqueo": null,
+  "actualizado": "2026-12-12T22:07:41.702Z"
+}
