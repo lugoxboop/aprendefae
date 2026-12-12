@@ -8727,6 +8727,66 @@ export const PAQUETES = {
             "retro": "Actúa cuando el fuego ya se declaró: reactiva."
           }
         ]
+      },
+      {
+        "id": "pro-pfu-h03-tres-columnas",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h03-tres-columnas.jsx",
+        "nombre": "Arma el plan en tres columnas",
+        "concepto": "prospectiva/tres-columnas",
+        "subtema": "prospectiva-y-futuro",
+        "orden": 7,
+        "bases": [
+          "prospectiva/actitudes-futuro",
+          "prospectiva/tres-columnas"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "a1": "reparar el tanque tras el aguacero → reactividad",
+          "a2": "fondo por si cae el precio → preactividad",
+          "a3": "tienda en línea para clientes nuevos → proactividad",
+          "a4": "atender la queja de un comprador → reactividad (E-PF4)",
+          "a5": "capacitar en roya antes de las lluvias → preactividad",
+          "a6": "proponer ruta de turismo → proactividad",
+          "c1": "en crisis pesa más la reactividad",
+          "c2": "en crecimiento crece la proactividad"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Este año el precio cayó a la mitad y faltan pagos. Según Godet, ¿qué columna del plan debe pesar más?",
+            "opciones": [
+              "Reactividad",
+              "Preactividad",
+              "Proactividad"
+            ],
+            "correcta": 0,
+            "retro": "En crisis prevalece la reactividad; las otras dos columnas no se vacían."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Un socio propone pasar todo el plan a la columna proactiva. Según Godet, ¿qué responde?",
+            "opciones": [
+              "Ninguna columna debe quedar vacía ni repleta",
+              "Tiene razón: lo ideal es 100 % proactivo",
+              "Mejor todo reactivo: es lo más seguro"
+            ],
+            "correcta": 0,
+            "retro": "Godet: el plan reparte reactividad, preactividad y proactividad, sin vaciar ninguna."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. La cooperativa ahorra un fondo por si el precio cae el próximo año. ¿En qué columna del plan va?",
+            "opciones": [
+              "Preactividad",
+              "Reactividad",
+              "Proactividad"
+            ],
+            "correcta": 0,
+            "retro": "Se prepara para un cambio previsible: preactividad."
+          }
+        ]
       }
     ]
   }
@@ -9046,4 +9106,5 @@ export const COMPONENTES = {
   "pro-pfu-a01-prospectiva": () => import("../../temas/prospectiva/pensar-el-futuro/piezas/pf1-prospectiva.jsx"),
   "pro-pfu-h01-prospectiva-o-pronostico": () => import("../../temas/prospectiva/pensar-el-futuro/piezas/h01-prospectiva-o-pronostico.jsx"),
   "pro-pfu-h02-que-actitud": () => import("../../temas/prospectiva/pensar-el-futuro/piezas/h02-que-actitud.jsx"),
+  "pro-pfu-h03-tres-columnas": () => import("../../temas/prospectiva/pensar-el-futuro/piezas/h03-tres-columnas.jsx"),
 };

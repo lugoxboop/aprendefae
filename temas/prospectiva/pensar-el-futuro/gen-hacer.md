@@ -36,7 +36,7 @@
 |---|---|---|---|---|---|
 | [x] | pro-pfu-h01-prospectiva-o-pronostico | PF1–PF2 (E-PF1, E-PF2) | ¿Prospectiva o pronóstico? | Clasificar frases de la asamblea: mapa de caminos o calculadora | facil |
 | [x] | pro-pfu-h02-que-actitud | PF3 (E-PF3) | ¿Qué actitud es? | Clasificar 8 decisiones en las cuatro figuras de Godet | medio |
-| [ ] | pro-pfu-h03-tres-columnas | PF4 (E-PF4) | Arma el plan en tres columnas | Repartir acciones en tres columnas que se llenan; luego crisis o crecimiento | medio |
+| [x] | pro-pfu-h03-tres-columnas | PF4 (E-PF4) | Arma el plan en tres columnas | Repartir acciones en tres columnas que se llenan; luego crisis o crecimiento | medio |
 | [ ] | pro-pfu-h04-encuentra-error | PF5–PF6 (E-PF5, E-PF6) | Encuentra el error | Tocar el renglón malo del borrador del pasante y elegir el arreglo | medio |
 | [ ] | pro-pfu-h05-que-barrera | PF8 | ¿Qué barrera es? | Unir la frase de cada socio con su barrera, sobre las barras de Barnett | facil |
 | [ ] | pro-pfu-h06-corto-o-largo | PF7 (E-PF7) | ¿Corto o largo plazo? | A-B-C-D (la única); las cosechas de diez años muestran el efecto | medio |
