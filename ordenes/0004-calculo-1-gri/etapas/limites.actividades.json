@@ -35,11 +35,11 @@
     {
       "id": "h06",
       "titulo": "El cierre de la noche",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-ad3bep@6659cac0"
     }
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-12T04:26:57.916Z"
+  "actualizado": "2026-12-12T04:30:25.780Z"
 }
