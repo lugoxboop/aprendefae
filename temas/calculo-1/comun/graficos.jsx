@@ -139,8 +139,8 @@ export function Plano({ x: [x0, x1], y: [y0, y1], marcas = 1, marcasY, cadaY, pu
       <line className="eje-y" x1={X(ejeY)} x2={X(ejeY)} y1={H - M} y2={M - 6} />
       <text x={W - M + 4} y={Y(ejeX) - 8} textAnchor="end" fontSize="15" fontStyle="italic" style={{ fill: "var(--t-lin)" }}>{rotuloX}</text>
       <text x={X(ejeY) + 8} y={M + 6} fontSize="15" fontStyle="italic" style={{ fill: "var(--t-cuad)" }}>{rotuloY}</text>
-      {rx.filter((v, k) => v !== ejeY && k % cada === 0).map((v) => <text key={"lx" + v} x={X(v)} y={Y(ejeX) + 16} textAnchor="middle" fontSize="11">{fmt(v)}</text>)}
-      {ry.filter((v, k) => v !== ejeX && k % (cadaY ?? Math.max(1, Math.ceil(ry.length / 8))) === 0).map((v) => <text key={"ly" + v} x={X(ejeY) - 5} y={Y(v) + 4} textAnchor="end" fontSize="11">{fmt(v)}</text>)}
+      {rx.filter((v, k) => v !== ejeY && k % cada === 0).map((v) => <text key={"lx" + v} x={X(v)} y={Y(ejeX) + 16} textAnchor="middle" fontSize="13">{fmt(v)}</text>)}
+      {ry.filter((v, k) => v !== ejeX && k % (cadaY ?? Math.max(1, Math.ceil(ry.length / 8))) === 0).map((v) => <text key={"ly" + v} x={X(ejeY) - 5} y={Y(v) + 4} textAnchor="end" fontSize="13">{fmt(v)}</text>)}
       <g clipPath="url(#c1-marco)">
         {rectas.map((r, k) => { const [a, b, c, d] = recta(r); return <line key={"r" + k} x1={a} y1={b} x2={c} y2={d} stroke={colorDe(r.color ?? "s")} strokeWidth={r.ancho ?? 3} strokeDasharray={r.guion ? "6 6" : undefined} strokeLinecap="round" style={{ transition: "all 300ms var(--c1-ease)" }} />; })}
         {segmentos.map((s, k) => (
@@ -163,7 +163,7 @@ export function Plano({ x: [x0, x1], y: [y0, y1], marcas = 1, marcasY, cadaY, pu
             {arr && <circle className="asa-aro" cx={X(p.x)} cy={Y(p.y)} r="22" />}
             {arr && <circle className="asa-foco" cx={X(p.x)} cy={Y(p.y)} r="13" fill="none" stroke="transparent" />}
             <circle cx={X(p.x)} cy={Y(p.y)} r={arr ? 9 : 6} fill={c} stroke="var(--c1-s1)" strokeWidth="2" />
-            {p.etiqueta && <text x={X(p.x) + (p.dx ?? 12)} y={Y(p.y) + (p.dy ?? -12)} fontSize="14" fontWeight="600" style={{ fill: c, paintOrder: "stroke", stroke: "var(--c1-s1)", strokeWidth: 4 }}>{p.etiqueta}</text>}
+            {p.etiqueta && <text x={Math.min(W - M - String(p.etiqueta).length * 8, Math.max(MI + 2, X(p.x) + (p.dx ?? 12)))} y={Y(p.y) + (p.dy ?? -12)} fontSize="14" fontWeight="600" style={{ fill: c, paintOrder: "stroke", stroke: "var(--c1-s1)", strokeWidth: 4 }}>{p.etiqueta}</text>}
           </g>
         );
       })}

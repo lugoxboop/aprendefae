@@ -26,7 +26,7 @@ function P1({ listo }) {
         <Plano x={[-4, 4]} y={[-4, 4]} igual curvas={[{ f, color: "s" }, ...(g ? [{ f: g, color: "p", guion: true }] : [])]} />
         <p className="c1-estado" style={{ color: !g ? "var(--c1-ink2)" : coincide ? "var(--c1-ok)" : "var(--c1-err)" }}>{!g ? <>f(x) = <F t={escala[k]} /></> : coincide ? "Coincide con la original" : "No coincide"}</p>
       </div>
-      <div className="c1-nav">
+      <div className="c1-fila">
         <button type="button" className="c1-boton c1-boton-2" aria-pressed={op === "espejo"} onClick={() => hacer("espejo")}>Espejo en el eje y</button>
         <button type="button" className="c1-boton c1-boton-2" aria-pressed={op === "giro"} onClick={() => hacer("giro")}>Girar 180°</button>
       </div>

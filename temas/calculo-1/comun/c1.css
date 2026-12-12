@@ -101,7 +101,8 @@
 
 /* ── Entrada matemática ─────────────────────────────────────────── */
 .c1-entrada { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
-.c1-campo-fila { display: flex; gap: 8px; }
+.c1-campo-fila { display: flex; flex-wrap: wrap; gap: 8px; }
+.c1-campo-fila > .c1-campo { flex: 1 1 170px; }
 .c1-campo { flex: 1; min-width: 0; min-height: 48px; border-radius: 10px; border: 1px solid var(--c1-borde-fuerte, #6b7280); background: var(--c1-s2); color: var(--c1-ink); font: 500 18px var(--c1-mono); padding: 0 12px; }
 .c1-teclas { display: grid; grid-template-columns: repeat(8, 1fr); gap: 4px; }
 .c1-tecla { min-height: 44px; border-radius: 8px; border: 1px solid var(--c1-borde); background: var(--c1-s1); color: var(--c1-ink); font: 500 17px var(--c1-mono); cursor: pointer; padding: 0; }
