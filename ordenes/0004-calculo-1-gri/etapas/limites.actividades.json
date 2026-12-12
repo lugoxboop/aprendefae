@@ -5,8 +5,8 @@
     {
       "id": "h01",
       "titulo": "Lee el límite",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-ad3bep@d0b437fd"
     },
     {
       "id": "h02",
@@ -41,5 +41,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-12T04:15:08.791Z"
+  "actualizado": "2026-12-12T04:16:05.736Z"
 }
