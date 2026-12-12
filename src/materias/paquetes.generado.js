@@ -2994,6 +2994,31 @@ export const PAQUETES = {
         "sala": false
       },
       {
+        "id": "c1-reg-h01-deriva-rapido",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h01-deriva-rapido.jsx",
+        "nombre": "Deriva rápido",
+        "concepto": "calculo-1/regla-potencia",
+        "subtema": "basicas",
+        "orden": 3,
+        "bases": [
+          "calculo-1/regla-potencia",
+          "calculo-1/derivada-exponencial"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "r1": "x⁴ → 4x³ (E: 4x⁴)",
+          "r2": "5x³ − 2x + 8 → 15x² − 2 (constante como 1 o dejarla)",
+          "r3": "√x → 1/(2√x) (exponente ½)",
+          "r4": "eˣ + x² → eˣ + 2x (E-G4)",
+          "r5": "4eˣ − 3/x → 4eˣ + 3/x² (signo del exponente negativo)"
+        }
+      },
+      {
         "id": "c1-reg-a03-producto",
         "tipo": "aprender",
         "formato": "componente",
@@ -3001,7 +3026,7 @@ export const PAQUETES = {
         "nombre": "Regla del producto",
         "concepto": "calculo-1/regla-producto",
         "subtema": "combinar",
-        "orden": 3,
+        "orden": 4,
         "bases": [
           "calculo-1/regla-potencia"
         ],
@@ -3016,7 +3041,7 @@ export const PAQUETES = {
         "nombre": "Regla del cociente",
         "concepto": "calculo-1/regla-cociente",
         "subtema": "combinar",
-        "orden": 4,
+        "orden": 6,
         "bases": [
           "calculo-1/regla-producto"
         ],
@@ -3031,7 +3056,7 @@ export const PAQUETES = {
         "nombre": "Derivadas de seno y coseno",
         "concepto": "calculo-1/derivada-trigonometrica",
         "subtema": "basicas",
-        "orden": 5,
+        "orden": 8,
         "bases": [
           "calculo-1/derivada-funcion"
         ],
@@ -3046,7 +3071,7 @@ export const PAQUETES = {
         "nombre": "Regla de la cadena",
         "concepto": "calculo-1/regla-cadena",
         "subtema": "combinar",
-        "orden": 6,
+        "orden": 9,
         "bases": [
           "calculo-1/regla-potencia",
           "calculo-1/composicion"
@@ -3062,7 +3087,7 @@ export const PAQUETES = {
         "nombre": "Derivación implícita",
         "concepto": "calculo-1/derivacion-implicita",
         "subtema": "especiales",
-        "orden": 7,
+        "orden": 12,
         "bases": [
           "calculo-1/regla-cadena"
         ],
@@ -3077,7 +3102,7 @@ export const PAQUETES = {
         "nombre": "Derivada del logaritmo",
         "concepto": "calculo-1/derivada-logaritmo",
         "subtema": "especiales",
-        "orden": 8,
+        "orden": 14,
         "bases": [
           "calculo-1/regla-cadena",
           "calculo-1/leyes-logaritmos"
@@ -3093,7 +3118,7 @@ export const PAQUETES = {
         "nombre": "¿Qué regla uso?",
         "concepto": "calculo-1/reglas-derivacion",
         "subtema": "especiales",
-        "orden": 9,
+        "orden": 15,
         "bases": [
           "calculo-1/regla-producto",
           "calculo-1/regla-cociente",
@@ -8261,6 +8286,7 @@ export const COMPONENTES = {
   "c1-der-h05-derivable": () => import("../../temas/calculo-1/derivada/piezas/h05-derivable.jsx"),
   "c1-reg-a01-potencia": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g1-potencia.jsx"),
   "c1-reg-a02-exponencial": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g2-exponencial.jsx"),
+  "c1-reg-h01-deriva-rapido": () => import("../../temas/calculo-1/reglas-derivacion/piezas/h01-deriva-rapido.jsx"),
   "c1-reg-a03-producto": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g3-producto.jsx"),
   "c1-reg-a04-cociente": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g4-cociente.jsx"),
   "c1-reg-a05-trigonometricas": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g5-trigonometricas.jsx"),
