@@ -5,11 +5,11 @@
     {
       "id": "alinear",
       "titulo": "Pasada de alineación con O1–O9",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-0brmgg@ea1f6b61"
     }
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-12T18:32:57.014Z"
+  "actualizado": "2026-12-12T18:32:59.540Z"
 }
