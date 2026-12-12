@@ -3291,6 +3291,77 @@ export const PAQUETES = {
           "f3": "T′(3) = −8: el tiempo disminuye a razón de 8 minutos por ruta",
           "f4": "G′(4) = 44: el gasto aumenta a razón de 44 millones por semana (E-Z3)"
         }
+      },
+      {
+        "id": "c1-raz-h05-cual-costo",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h05-cual-costo.jsx",
+        "nombre": "¿Marginal, promedio o total?",
+        "concepto": "calculo-1/costo-promedio",
+        "subtema": "marginal",
+        "orden": 10,
+        "bases": [
+          "calculo-1/costo-marginal",
+          "calculo-1/costo-promedio",
+          "calculo-1/ingreso-utilidad-marginal"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "k1": "182 millones por los 10 mil: costo total (altura)",
+          "k2": "18,2 por cada mil de los 10 mil: costo promedio (recta desde el origen)",
+          "k3": "de 10 a 11 mil ≈ 16: costo marginal (tangente)",
+          "k4": "con 20 mil crece a razón de 26 por mil: costo marginal"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista del subsidio de transporte. Atender q miles de beneficiarios cuesta K(q) = 72 + 6q + 0,5q² millones. El informe dice: «Atender a los 10 mil beneficiarios cuesta 182 millones». ¿Qué costo es?",
+            "opciones": [
+              "Costo total K(q)",
+              "Costo promedio k(q)",
+              "Costo marginal K′(q)",
+              "Ingreso marginal I′(q)"
+            ],
+            "correcta": 0,
+            "retro": "Es lo que cuestan todos juntos: K(10) = 182."
+          },
+          {
+            "consigna": "Eres analista del subsidio de transporte. Atender q miles de beneficiarios cuesta K(q) = 72 + 6q + 0,5q² millones. El informe dice: «Repartido entre los 10 mil, cada mil salió en 18,2 millones». ¿Qué costo es?",
+            "opciones": [
+              "Costo total K(q)",
+              "Costo promedio k(q)",
+              "Costo marginal K′(q)",
+              "Ingreso marginal I′(q)"
+            ],
+            "correcta": 1,
+            "retro": "Reparte el total entre q: k(10) = 182 ÷ 10 = 18,2."
+          },
+          {
+            "consigna": "Eres analista del subsidio de transporte. Atender q miles de beneficiarios cuesta K(q) = 72 + 6q + 0,5q² millones. El informe dice: «Pasar de 10 mil a 11 mil sumará cerca de 16 millones». ¿Qué costo es?",
+            "opciones": [
+              "Costo total K(q)",
+              "Costo promedio k(q)",
+              "Costo marginal K′(q)",
+              "Ingreso marginal I′(q)"
+            ],
+            "correcta": 2,
+            "retro": "Es el costo aproximado del mil siguiente: K′(10) = 16."
+          },
+          {
+            "consigna": "Eres analista del subsidio de transporte. Atender q miles de beneficiarios cuesta K(q) = 72 + 6q + 0,5q² millones. El informe dice: «Con 20 mil, el costo crece a razón de 26 millones por cada mil más». ¿Qué costo es?",
+            "opciones": [
+              "Costo total K(q)",
+              "Costo promedio k(q)",
+              "Costo marginal K′(q)",
+              "Ingreso marginal I′(q)"
+            ],
+            "correcta": 2,
+            "retro": "«A razón de… por cada mil más» es la derivada: K′(20) = 26."
+          }
+        ]
       }
     ]
   },
@@ -8390,6 +8461,7 @@ export const COMPONENTES = {
   "c1-raz-h03-encuentra-error": () => import("../../temas/calculo-1/razones-de-cambio/piezas/h03-encuentra-error.jsx"),
   "c1-raz-a05-leer-tasa": () => import("../../temas/calculo-1/razones-de-cambio/piezas/z5-leer-tasa.jsx"),
   "c1-raz-h04-frase": () => import("../../temas/calculo-1/razones-de-cambio/piezas/h04-frase.jsx"),
+  "c1-raz-h05-cual-costo": () => import("../../temas/calculo-1/razones-de-cambio/piezas/h05-cual-costo.jsx"),
   "c1-opt-a01-extremos": () => import("../../temas/calculo-1/optimizacion/piezas/o1-extremos.jsx"),
   "c1-opt-a02-intervalo-cerrado": () => import("../../temas/calculo-1/optimizacion/piezas/o2-intervalo-cerrado.jsx"),
   "c1-opt-a03-crece-decrece": () => import("../../temas/calculo-1/optimizacion/piezas/o3-crece-decrece.jsx"),

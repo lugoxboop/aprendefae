@@ -37,4 +37,4 @@
 | [x] | c1-raz-h02-uno-mas | Z2 (E-Z2) | Mil beneficiarios más | Escribir K′(q); dos barras comparan el costo exacto del mil siguiente con K′(q) | medio |
 | [x] | c1-raz-h03-encuentra-error | Z4 (E-Z1) | Encuentra el error | Tocar el renglón malo del informe y elegir el arreglo; el gato compara promedio y marginal | medio |
 | [x] | c1-raz-h04-frase | Z5 (E-Z3) | Escribe la frase | Llenar las cinco casillas de la frase con fichas | medio |
-| [ ] | c1-raz-h05-cual-costo | repaso | ¿Marginal, promedio o total? | A-B-C-D (la única); la pizarra lo muestra como altura, recta desde el origen o tangente | fácil |
+| [x] | c1-raz-h05-cual-costo | repaso | ¿Marginal, promedio o total? | A-B-C-D (la única); la pizarra lo muestra como altura, recta desde el origen o tangente | fácil |
