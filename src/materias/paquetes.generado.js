@@ -3666,6 +3666,52 @@ export const PAQUETES = {
         "sala": false
       },
       {
+        "id": "c1-opt-h01-encuentra-maximo",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h01-encuentra-maximo.jsx",
+        "nombre": "Encuentra el máximo",
+        "concepto": "calculo-1/intervalo-cerrado",
+        "subtema": "extremos",
+        "orden": 3,
+        "bases": [
+          "calculo-1/maximos-minimos",
+          "calculo-1/intervalo-cerrado"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "m1": "I(p) = 12p − p² en [0, 10]: crítico adentro, p = 6, I = 36",
+          "m2": "mismo I en [0, 4]: crítico 6 fuera, máximo en el borde p = 4, I = 32 (E-O2)",
+          "m3": "g(m) = m³ − 6m² + 9m + 2 en [0, 5]: pico local en 1, absoluto en el borde m = 5, g = 22 (E-O1)"
+        }
+      },
+      {
+        "id": "c1-opt-h02-encuentra-error",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h02-encuentra-error.jsx",
+        "nombre": "Encuentra el error",
+        "concepto": "calculo-1/maximos-minimos",
+        "subtema": "extremos",
+        "orden": 4,
+        "bases": [
+          "calculo-1/maximos-minimos",
+          "calculo-1/intervalo-cerrado"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "t1": "E-O1: T′(1) = 0 ⇒ máximo; T′ = 3(m − 1)² ≥ 0, no hay extremo",
+          "t2": "E-O2: crítico p = 6 fuera de [0, 4]; máximo en el borde I(4) = 32",
+          "t3": "crítico donde f′ no existe: E(x) = |x − 3| + 1, mínimo E(3) = 1"
+        }
+      },
+      {
         "id": "c1-opt-a03-crece-decrece",
         "tipo": "aprender",
         "formato": "componente",
@@ -3673,7 +3719,7 @@ export const PAQUETES = {
         "nombre": "Crece y decrece con f′",
         "concepto": "calculo-1/primera-derivada",
         "subtema": "forma",
-        "orden": 3,
+        "orden": 5,
         "bases": [
           "calculo-1/maximos-minimos",
           "calculo-1/desigualdad-signo"
@@ -3689,7 +3735,7 @@ export const PAQUETES = {
         "nombre": "Concavidad y puntos de inflexión",
         "concepto": "calculo-1/concavidad",
         "subtema": "forma",
-        "orden": 4,
+        "orden": 6,
         "bases": [
           "calculo-1/primera-derivada"
         ],
@@ -3704,12 +3750,35 @@ export const PAQUETES = {
         "nombre": "Prueba de la segunda derivada",
         "concepto": "calculo-1/segunda-derivada",
         "subtema": "forma",
-        "orden": 5,
+        "orden": 7,
         "bases": [
           "calculo-1/concavidad"
         ],
         "casoDelDia": false,
         "sala": false
+      },
+      {
+        "id": "c1-opt-h03-empareja",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h03-empareja.jsx",
+        "nombre": "Empareja f, f′ y f″",
+        "concepto": "calculo-1/concavidad",
+        "subtema": "forma",
+        "orden": 8,
+        "bases": [
+          "calculo-1/primera-derivada",
+          "calculo-1/concavidad"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "g1": "−x² + 4x: f′ = −2x + 4 (no f otra vez), f″ = −2",
+          "g2": "x³/3 − 4x: f′ = x² − 4, f″ = 2x (E-O3: cóncava hacia arriba no es creciente)",
+          "g3": "6/(1 + x²): f′ cambia de + a −, f″ con dos inflexiones"
+        }
       },
       {
         "id": "c1-opt-a06-lhospital",
@@ -3719,13 +3788,83 @@ export const PAQUETES = {
         "nombre": "Formas indeterminadas y l'Hospital",
         "concepto": "calculo-1/lhospital",
         "subtema": "forma",
-        "orden": 6,
+        "orden": 9,
         "bases": [
           "calculo-1/limite-factorizar",
           "calculo-1/regla-cociente"
         ],
         "casoDelDia": false,
         "sala": false
+      },
+      {
+        "id": "c1-opt-h04-lhospital",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h04-lhospital.jsx",
+        "nombre": "¿Se puede usar l'Hospital?",
+        "concepto": "calculo-1/lhospital",
+        "subtema": "forma",
+        "orden": 10,
+        "bases": [
+          "calculo-1/lhospital",
+          "calculo-1/limite-factorizar"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "l1": "(x² − 4)/(x − 2), x → 2: 0/0, sí → 4",
+          "l2": "(x² + 3)/(x + 1), x → 1: 4/2, no (E-O4: aplicarla sin indeterminación)",
+          "l3": "(3x² + 1)/(x² + 5), x → ∞: ∞/∞, sí → 3",
+          "l4": "(x + 1)/x², x → 0: 1/0, no es indeterminada → +∞"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de la Secretaría de Hacienda. El pasante quiere aplicar la regla de l'Hospital a lím (x² − 4)/(x − 2) cuando x → 2. ¿Sirve l'Hospital?",
+            "opciones": [
+              "Sí: al sustituir da 0/0",
+              "Sí: da ∞/∞",
+              "No: al sustituir da un número",
+              "No: da número/0, no es indeterminada"
+            ],
+            "correcta": 0,
+            "retro": "Arriba 4 − 4 = 0 y abajo 2 − 2 = 0: es 0/0, sí aplica."
+          },
+          {
+            "consigna": "Eres analista de la Secretaría de Hacienda. El pasante quiere aplicar la regla de l'Hospital a lím (x² + 3)/(x + 1) cuando x → 1. ¿Sirve l'Hospital?",
+            "opciones": [
+              "Sí: al sustituir da 0/0",
+              "Sí: da ∞/∞",
+              "No: al sustituir da un número",
+              "No: da número/0, no es indeterminada"
+            ],
+            "correcta": 2,
+            "retro": "Al sustituir da 4/2 = 2: no es indeterminado."
+          },
+          {
+            "consigna": "Eres analista de la Secretaría de Hacienda. El pasante quiere aplicar la regla de l'Hospital a lím (3x² + 1)/(x² + 5) cuando x → ∞. ¿Sirve l'Hospital?",
+            "opciones": [
+              "Sí: al sustituir da 0/0",
+              "Sí: da ∞/∞",
+              "No: al sustituir da un número",
+              "No: da número/0, no es indeterminada"
+            ],
+            "correcta": 1,
+            "retro": "Arriba y abajo crecen sin fin: ∞/∞, sí aplica."
+          },
+          {
+            "consigna": "Eres analista de la Secretaría de Hacienda. El pasante quiere aplicar la regla de l'Hospital a lím (x + 1)/x² cuando x → 0. ¿Sirve l'Hospital?",
+            "opciones": [
+              "Sí: al sustituir da 0/0",
+              "Sí: da ∞/∞",
+              "No: al sustituir da un número",
+              "No: da número/0, no es indeterminada"
+            ],
+            "correcta": 3,
+            "retro": "Da 1/0: no es indeterminada; el cociente crece sin fin."
+          }
+        ]
       },
       {
         "id": "c1-opt-a07-trazado",
@@ -3735,7 +3874,7 @@ export const PAQUETES = {
         "nombre": "Trazado de curvas",
         "concepto": "calculo-1/trazado-curvas",
         "subtema": "forma",
-        "orden": 7,
+        "orden": 11,
         "bases": [
           "calculo-1/primera-derivada",
           "calculo-1/concavidad",
@@ -3753,7 +3892,7 @@ export const PAQUETES = {
         "nombre": "Optimización en gobierno y economía",
         "concepto": "calculo-1/optimizacion",
         "subtema": "aplicaciones",
-        "orden": 8,
+        "orden": 12,
         "bases": [
           "calculo-1/intervalo-cerrado",
           "calculo-1/segunda-derivada",
@@ -3763,6 +3902,30 @@ export const PAQUETES = {
         "sala": false
       },
       {
+        "id": "c1-opt-h05-tasa-recaudo",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h05-tasa-recaudo.jsx",
+        "nombre": "La tasa que más recauda",
+        "concepto": "calculo-1/optimizacion",
+        "subtema": "aplicaciones",
+        "orden": 13,
+        "bases": [
+          "calculo-1/intervalo-cerrado",
+          "calculo-1/segunda-derivada"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "s1": "R(t) = 8t − 0,2t² (paso dado): R′ = 0 en t = 20",
+          "s2": "R(20) = 80 (no la tasa ni la base B(20) = 400)",
+          "s3": "E-O5: verificar con R″ = −0,4 < 0, máximo",
+          "s4": "C(f) = 2f + 200/f: mínimo en f = 10 (raíz positiva)"
+        }
+      },
+      {
         "id": "c1-opt-a09-aversion-riesgo",
         "tipo": "aprender",
         "formato": "componente",
@@ -3770,12 +3933,71 @@ export const PAQUETES = {
         "nombre": "Aversión al riesgo con la derivada",
         "concepto": "calculo-1/aversion-riesgo",
         "subtema": "aplicaciones",
-        "orden": 9,
+        "orden": 14,
         "bases": [
           "calculo-1/concavidad"
         ],
         "casoDelDia": false,
         "sala": false
+      },
+      {
+        "id": "c1-opt-h06-averso",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h06-averso.jsx",
+        "nombre": "¿Averso, neutral o amante?",
+        "concepto": "calculo-1/aversion-riesgo",
+        "subtema": "aplicaciones",
+        "orden": 15,
+        "bases": [
+          "calculo-1/aversion-riesgo",
+          "calculo-1/concavidad"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "u1": "10√x: u″ < 0, averso",
+          "u2": "3x + 20: u″ = 0, neutral",
+          "u3": "x²/100: u″ > 0, amante",
+          "u4": "80 + x²/200: nivel alto pero convexa, amante (forma vs nivel)",
+          "u5": "20 ln(x + 1): u″ < 0, averso"
+        }
+      },
+      {
+        "id": "c1-opt-h07-repaso-final",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h07-repaso-final.jsx",
+        "nombre": "Repaso final",
+        "concepto": "calculo-1/optimizacion",
+        "subtema": "aplicaciones",
+        "orden": 16,
+        "bases": [
+          "calculo-1/pendiente",
+          "calculo-1/desigualdad-valor-absoluto",
+          "calculo-1/ecuacion-exponencial",
+          "calculo-1/interes-compuesto",
+          "calculo-1/limite-factorizar",
+          "calculo-1/regla-potencia",
+          "calculo-1/costo-marginal",
+          "calculo-1/optimizacion"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "v1": "T2 pendiente entre (2, 10) y (6, 30) = 5",
+          "v2": "T1 |P − 50| ≤ 8: el más alto, 58",
+          "v3": "T5 2ⁿ = 32: n = 5",
+          "v4": "T6 1000 · 1,1² = 1210",
+          "v5": "T7 lím (x² − 9)/(x − 3), x → 3 = 6",
+          "v6": "T8–T9 D(t) = t³: D′(2) = 12",
+          "v7": "T10 C(q) = 50 + 4q + q²: C′(5) = 14",
+          "v8": "T11 S(t) = 6t − t²: máximo en t = 3"
+        }
       }
     ]
   },
@@ -4607,6 +4829,22 @@ export const PAQUETES = {
         "casoDelDia": false,
         "sala": false,
         "archivo": "piezas/a04-semejantes.jsx"
+      },
+      {
+        "id": "pc-ea-a05-suma-resta",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Suma y resta de polinomios",
+        "concepto": "precalculo/suma-resta-polinomios",
+        "subtema": "suma-resta-polinomios",
+        "orden": 5,
+        "bases": [
+          "precalculo/terminos-semejantes",
+          "precalculo/propiedades-reales"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/a05-suma-resta.jsx"
       },
       {
         "id": "pc-ea-h01-cuanto-cuesta",
@@ -9298,13 +9536,20 @@ export const COMPONENTES = {
   "c1-raz-h05-cual-costo": () => import("../../temas/calculo-1/razones-de-cambio/piezas/h05-cual-costo.jsx"),
   "c1-opt-a01-extremos": () => import("../../temas/calculo-1/optimizacion/piezas/o1-extremos.jsx"),
   "c1-opt-a02-intervalo-cerrado": () => import("../../temas/calculo-1/optimizacion/piezas/o2-intervalo-cerrado.jsx"),
+  "c1-opt-h01-encuentra-maximo": () => import("../../temas/calculo-1/optimizacion/piezas/h01-encuentra-maximo.jsx"),
+  "c1-opt-h02-encuentra-error": () => import("../../temas/calculo-1/optimizacion/piezas/h02-encuentra-error.jsx"),
   "c1-opt-a03-crece-decrece": () => import("../../temas/calculo-1/optimizacion/piezas/o3-crece-decrece.jsx"),
   "c1-opt-a04-concavidad": () => import("../../temas/calculo-1/optimizacion/piezas/o4-concavidad.jsx"),
   "c1-opt-a05-segunda-derivada": () => import("../../temas/calculo-1/optimizacion/piezas/o5-segunda-derivada.jsx"),
+  "c1-opt-h03-empareja": () => import("../../temas/calculo-1/optimizacion/piezas/h03-empareja.jsx"),
   "c1-opt-a06-lhospital": () => import("../../temas/calculo-1/optimizacion/piezas/o6-lhospital.jsx"),
+  "c1-opt-h04-lhospital": () => import("../../temas/calculo-1/optimizacion/piezas/h04-lhospital.jsx"),
   "c1-opt-a07-trazado": () => import("../../temas/calculo-1/optimizacion/piezas/o7-trazado.jsx"),
   "c1-opt-a08-optimizacion": () => import("../../temas/calculo-1/optimizacion/piezas/o8-optimizacion.jsx"),
+  "c1-opt-h05-tasa-recaudo": () => import("../../temas/calculo-1/optimizacion/piezas/h05-tasa-recaudo.jsx"),
   "c1-opt-a09-aversion-riesgo": () => import("../../temas/calculo-1/optimizacion/piezas/o9-aversion-riesgo.jsx"),
+  "c1-opt-h06-averso": () => import("../../temas/calculo-1/optimizacion/piezas/h06-averso.jsx"),
+  "c1-opt-h07-repaso-final": () => import("../../temas/calculo-1/optimizacion/piezas/h07-repaso-final.jsx"),
   "pc-nre-a01-enteros": () => import("../../temas/precalculo/numeros-reales/piezas/n1-enteros.jsx"),
   "pc-nre-a02-signos": () => import("../../temas/precalculo/numeros-reales/piezas/n2-signos.jsx"),
   "pc-nre-a03-potencias": () => import("../../temas/precalculo/numeros-reales/piezas/n3-potencias.jsx"),
@@ -9335,6 +9580,7 @@ export const COMPONENTES = {
   "pc-ea-a02-evaluar": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a02-evaluar.jsx"),
   "pc-ea-a03-polinomios": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a03-polinomios.jsx"),
   "pc-ea-a04-semejantes": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a04-semejantes.jsx"),
+  "pc-ea-a05-suma-resta": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a05-suma-resta.jsx"),
   "pc-ea-h01-cuanto-cuesta": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h01-cuanto-cuesta.jsx"),
   "pc-ea-h02-receta": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h02-receta.jsx"),
   "pc-ea-h03-semejantes": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h03-semejantes.jsx"),

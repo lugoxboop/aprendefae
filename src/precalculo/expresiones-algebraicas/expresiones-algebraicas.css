@@ -124,3 +124,32 @@
 @media (prefers-reduced-motion: no-preference) {
   .pc .ea-junto, .pc .ea-dist { animation: ea-aparece 420ms var(--pc-ease) both; }
 }
+
+/* ── A5 · Suma y resta de polinomios (columnas alineadas por forma) ── */
+.pc .ea5-pizarra { display: grid; gap: 8px; }
+.pc .ea5-linea { font-size: 19px; gap: 2px 5px; }
+.pc .ea5-term { display: inline-flex; align-items: baseline; gap: 3px; white-space: nowrap; will-change: transform; }
+.pc .ea5-signo { display: inline-block; min-width: 0.6em; text-align: center; }
+.pc .ea5-par, .pc .ea5-op { color: var(--pc-ink2); font: 600 20px var(--pc-mono); }
+.pc .ea5-col { position: relative; display: grid; grid-template-columns: 50px repeat(3, minmax(0, 1fr)); align-items: center; row-gap: 6px; font: 600 20px/1.4 var(--pc-mono); }
+.pc .ea5-cab { font: 600 13px var(--pc-sans); text-align: center; padding-bottom: 2px; border-bottom: 1px solid var(--pc-borde); }
+.pc .ea5-cab.t-cte { color: var(--t-cte); }
+.pc .ea5-cel { display: flex; justify-content: center; align-items: baseline; gap: 1px; min-height: 34px; }
+.pc .ea5-izq { display: flex; justify-content: center; align-items: center; min-height: 34px; }
+.pc .ea5-izq .ea5-op { font-size: 24px; }
+.pc .ea5-raya { grid-column: 1 / -1; height: 2px; background: var(--pc-ink2); border-radius: 1px; }
+.pc .ea5-rot-res { font: 600 12px var(--pc-sans); color: var(--pc-ink2); }
+.pc .ea5-cero { color: var(--pc-ink2); }
+.pc .ea5-vuelo { position: absolute; left: 0; top: 0; opacity: 0; pointer-events: none; font: 700 15px var(--pc-mono); color: var(--pc-ink); background: var(--pc-s1); border: 1px solid var(--pc-borde); border-radius: 8px; padding: 1px 5px; white-space: nowrap; }
+.pc .ea5-term[data-volteado="1"] { outline: 2px solid color-mix(in srgb, currentColor 45%, transparent); outline-offset: 3px; border-radius: 6px; }
+@media (prefers-reduced-motion: no-preference) {
+  .pc .ea5-term[data-volteado="1"] .ea5-signo { animation: ea5-gira 520ms var(--pc-ease) both; }
+  .pc .ea5-izq .ea5-op { animation: ea5-gira 520ms var(--pc-ease) both; }
+  .pc .ea5-res .ea5-term, .pc .ea5-res .ea5-cero { animation: ea5-baja 560ms var(--pc-ease) both; }
+}
+@keyframes ea5-gira { from { transform: rotateX(90deg) scale(1.4); opacity: 0.2; } to { transform: none; opacity: 1; } }
+@keyframes ea5-baja { from { transform: translateY(-58px); opacity: 0; } 60% { opacity: 1; } to { transform: none; opacity: 1; } }
+.pc .ea5-grupo { display: inline-flex; align-items: baseline; gap: 5px; white-space: nowrap; }
+.pc .ea5-prueba .ea-prueba-fila { grid-template-columns: 1fr auto 72px; gap: 6px; padding: 6px 8px; font-size: 16px; }
+.pc .ea5-prueba .ea-prueba-fila > span:first-child { white-space: nowrap; }
+.pc .ea5-prueba .ea-prueba-fila strong { font-size: 16px; }
