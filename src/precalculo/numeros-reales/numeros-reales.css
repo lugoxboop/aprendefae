@@ -317,3 +317,54 @@
 .pc .nr-cj-revela .nr-cj { max-width: 270px; }
 .pc .nr-cj-fichas .nr-ficha:disabled { opacity: .7; }
 .pc .nr-cj-fichas .nr-ficha[data-ultimo="1"] { opacity: 1; border-color: var(--pc-accent); box-shadow: inset 0 0 0 1px var(--pc-accent); }
+
+/* ── N14 · propiedades de los reales ─────────────────────────────────── */
+/* Factor de afuera rosa (.t-fac), primer término cian, segundo violeta. Solo transform y opacity se animan. */
+.pc .nr14-dib { max-width: 420px; margin-inline: auto; }
+.pc .nr14-b-lin { fill: color-mix(in srgb, var(--t-lin) 60%, var(--pc-bg)); }
+.pc .nr14-b-cuad { fill: color-mix(in srgb, var(--t-cuad) 60%, var(--pc-bg)); }
+.pc .nr14-b-txt { fill: var(--pc-ink); font: 800 16px var(--pc-mono); }
+.pc .nr14-celda { fill: color-mix(in srgb, var(--t-lin) 45%, var(--pc-bg)); stroke: var(--t-lin); stroke-width: 1; }
+.pc .nr14-total { fill: var(--pc-ink); font: 800 16px var(--pc-mono); }
+.pc .nr14-rot { fill: var(--pc-ink2); font: 700 14px var(--pc-mono); }
+.pc .nr14-rot.t-lin { fill: var(--t-lin); } .pc .nr14-rot.t-cuad { fill: var(--t-cuad); } .pc .nr14-rot.t-fac { fill: var(--t-fac); }
+.pc .nr14-llave { stroke: var(--pc-ink2); stroke-width: 2; stroke-linecap: round; }
+.pc .nr14-llave-lin { stroke: var(--t-lin); } .pc .nr14-llave-cuad { stroke: var(--t-cuad); } .pc .nr14-llave-fac { stroke: var(--t-fac); }
+.pc .nr14-punto { fill: var(--pc-ink); stroke: var(--pc-bg); stroke-width: 2.5; }
+.pc .nr14-corte { stroke: var(--pc-ink); stroke-width: 2; }
+.pc .nr14-gira { transform-box: fill-box; transform-origin: center; }
+.pc .nr14-ops { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.pc .nr14-ops .nr-ficha { min-height: 48px; font-size: 20px; }
+.pc .nr14-ops .nr-ficha[aria-pressed="true"] { border-color: var(--pc-accent); box-shadow: inset 0 0 0 1px var(--pc-accent); background: color-mix(in srgb, var(--pc-accent) 30%, var(--pc-s1)); }
+.pc .nr14-visto { font-size: 14px; color: var(--pc-ok); }
+.pc .nr14-expr { font-size: 22px; min-height: 1.6em; }
+.pc .nr14-sim { display: grid; gap: 10px; margin-top: 12px; scroll-margin-top: 12px; }
+.pc .nr14-tabla { display: grid; gap: 4px; }
+.pc .nr14-fila { margin: 0; display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 4px 10px; border-radius: 10px; border: 1px solid var(--pc-borde); font-size: 16px; }
+.pc .nr14-veredicto { font: 700 14px var(--pc-sans); color: var(--pc-ok); }
+.pc .nr14-fila[data-igual="0"] { border-color: var(--pc-warn); }
+.pc .nr14-fila[data-igual="0"] .nr14-veredicto { color: var(--pc-warn); }
+.pc .nr14-pares { display: grid; gap: 6px; justify-items: center; font-size: 17px; }
+.pc .nr14-arco { fill: none; stroke-width: 2.6; stroke-linecap: round; }
+.pc .nr14-arco-lin { stroke: var(--t-lin); } .pc .nr14-arco-cuad { stroke: var(--t-cuad); }
+.pc .nr14-punto-lin { fill: var(--t-lin); stroke: var(--pc-bg); stroke-width: 2; }
+.pc .nr14-punto-cuad { fill: var(--t-cuad); stroke: var(--pc-bg); stroke-width: 2; }
+.pc .nr14-silla[data-falta="1"] { fill: transparent; stroke: var(--t-cuad); stroke-width: 2; stroke-dasharray: 3 2; }
+.pc .nr14-controles { display: grid; gap: 6px; }
+@media (prefers-reduced-motion: no-preference) {
+  .pc .nr14-viaja, .pc .nr14-gira { transition: transform .6s cubic-bezier(.3, .9, .4, 1); }
+  .pc .nr14-aparece { animation: nr-aparece .4s ease-out both; }
+  .pc .nr14-tarde { animation: nr-aparece .4s ease-out .7s both; }
+  .pc .nr14-silla { animation: nr-aparece .3s ease-out backwards; }
+  .pc .nr14-arco { stroke-dasharray: 300; animation: nr14-traza .6s ease-out both; }
+  .pc .nr14-arco-2 { animation-delay: .6s; }
+  .pc .nr14-arco-3 { animation-delay: 1.2s; }
+  .pc .nr14-rot-2 { animation: nr-aparece .3s ease-out .9s both; }
+  .pc .nr14-rot-3 { animation: nr-aparece .3s ease-out 1.6s both; }
+}
+@keyframes nr14-traza { from { stroke-dashoffset: 300; } to { stroke-dashoffset: 0; } }
+.pc .nr14-rel { font: 700 18px var(--pc-sans); padding: 0 2px; }
+.pc .nr14-rot-txt { font: 600 13px var(--pc-sans); color: var(--pc-ink2); justify-self: start; }
+.pc .nr14-def { display: grid; gap: 6px; }
+.pc .nr14-def > span { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 8px; row-gap: 2px; }
+.pc .nr14-def .katex { white-space: nowrap; }

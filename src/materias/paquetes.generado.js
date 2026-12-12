@@ -567,6 +567,21 @@ export const PAQUETES = {
         "archivo": "piezas/n13-conjuntos.jsx"
       },
       {
+        "id": "pc-nre-a14-propiedades",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Propiedades de los reales",
+        "concepto": "precalculo/propiedades-reales",
+        "subtema": "irracionales-y-reales",
+        "orden": 14,
+        "bases": [
+          "precalculo/operaciones-con-signos"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/n14-propiedades.jsx"
+      },
+      {
         "id": "pc-num-h01-ordena-saldos",
         "tipo": "hacer",
         "formato": "componente",
@@ -2248,6 +2263,7 @@ export const COMPONENTES = {
   "pc-nre-a11-fracciones-combinadas": () => import("../../temas/precalculo/numeros-reales/piezas/n11-fracciones-combinadas.jsx"),
   "pc-nre-a12-irracionales": () => import("../../temas/precalculo/numeros-reales/piezas/n12-irracionales.jsx"),
   "pc-nre-a13-conjuntos": () => import("../../temas/precalculo/numeros-reales/piezas/n13-conjuntos.jsx"),
+  "pc-nre-a14-propiedades": () => import("../../temas/precalculo/numeros-reales/piezas/n14-propiedades.jsx"),
   "pc-num-h01-ordena-saldos": () => import("../../temas/precalculo/numeros-reales/piezas/h01-ordena-saldos.jsx"),
   "pc-num-h02-saldo-final": () => import("../../temas/precalculo/numeros-reales/piezas/h02-saldo-final.jsx"),
   "pc-num-h03-tira-sumadora": () => import("../../temas/precalculo/numeros-reales/piezas/h03-tira-sumadora.jsx"),
