@@ -35,8 +35,8 @@
     {
       "id": "h06",
       "titulo": "¿Sirve esta solución?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-hpypt5@564f2944"
     },
     {
       "id": "h07",
@@ -47,5 +47,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-12T00:17:07.822Z"
+  "actualizado": "2026-12-12T00:18:32.759Z"
 }
