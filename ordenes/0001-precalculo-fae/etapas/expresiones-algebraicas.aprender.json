@@ -35,8 +35,8 @@
     {
       "id": "A6",
       "titulo": "Producto y cociente de igual base",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#970"
     },
     {
       "id": "A7",
@@ -71,5 +71,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-12T18:36:28.823Z"
+  "actualizado": "2026-12-12T20:35:48.315Z"
 }
