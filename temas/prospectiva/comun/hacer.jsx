@@ -283,3 +283,38 @@ export function Curva({ forma, color = TONO.ant, rotulo, ancho = 140, alto = 74,
 
 /* Todo el estilo de una pieza: el de la oficina (botones, retro, progreso, Elige) + el de Prospectiva. */
 export const CSS_PF = CSS_OF + CSS_PR + CSS_PH;
+
+/*
+ * ELIGE CON IMAGEN — como Elige, pero cada opción es un cajón ilustrado (o con un dibujo propio).
+ * opciones: [{ id, texto, sub?, img?, alto?, dibujo?, retro }] · correcta: id · columnas.
+ * onResuelta({ ok, eleccion }) al acertar (ok = al primer intento) o tras 2 fallos.
+ */
+export function EligeImagen({ opciones, correcta, columnas = 2, etiqueta, onResuelta, onFallo }) {
+  const [marcas, setMarcas] = useState({});
+  const [retro, setRetro] = useState(null);
+  const [fallos, setFallos] = useState(0);
+  const [hecha, setHecha] = useState(false);
+  function tocar(o) {
+    if (hecha || fallos >= 2) return;
+    if (o.id === correcta) { setMarcas((m) => ({ ...m, [o.id]: "bien" })); setHecha(true); setRetro({ estado: "bien", texto: o.retro }); onResuelta?.({ ok: fallos === 0, eleccion: o.id }); return; }
+    const f = fallos + 1; setFallos(f); onFallo?.(o.id);
+    setMarcas((m) => ({ ...m, [o.id]: "mal" })); setRetro({ estado: "mal", texto: o.retro });
+    if (f >= 2) {
+      const c = opciones.find((x) => x.id === correcta);
+      setTimeout(() => { setMarcas((m) => ({ ...m, [correcta]: "bien" })); setHecha(true); setRetro({ estado: "bien", texto: `Era «${c.texto}». ${c.retro ?? ""}`.trim() }); onResuelta?.({ ok: false, eleccion: o.id }); }, 1100);
+    }
+  }
+  return (
+    <div style={{ display: "grid", gap: 10 }}>
+      <div className="ph-cajones" role="group" aria-label={etiqueta} style={{ gridTemplateColumns: `repeat(${columnas}, minmax(0, 1fr))` }}>
+        {opciones.map((o) => (
+          <button key={o.id} type="button" className="ph-cajon" style={{ minHeight: 0 }} data-opcion={o.id} data-marca={marcas[o.id]} disabled={hecha || fallos >= 2} onClick={() => tocar(o)}>
+            {o.img ? <Img id={o.img} alto={o.alto ?? 48} /> : (o.dibujo ?? <span />)}
+            <span><span className="ph-cajon-nombre">{o.texto}</span>{o.sub && <span className="ph-cajon-sub" style={{ display: "block" }}>{o.sub}</span>}</span>
+          </button>
+        ))}
+      </div>
+      <RetroOF estado={retro?.estado}>{retro?.texto}</RetroOF>
+    </div>
+  );
+}

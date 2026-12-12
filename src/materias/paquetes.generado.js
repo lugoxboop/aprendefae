@@ -9122,6 +9122,36 @@ export const PAQUETES = {
             "retro": "Renovar ataca la causa: los cafetales viejos producen poco."
           }
         ]
+      },
+      {
+        "id": "pro-pfu-h10-repaso",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h10-repaso.jsx",
+        "nombre": "Repaso: la asamblea",
+        "concepto": "prospectiva/prospectiva",
+        "subtema": "prospectiva-y-futuro",
+        "orden": 21,
+        "bases": [
+          "prospectiva/prospectiva",
+          "prospectiva/actitudes-futuro",
+          "prospectiva/prospectiva-estrategia",
+          "prospectiva/barreras-largo-plazo",
+          "prospectiva/pensamiento-sistemico",
+          "prospectiva/diagrama-causal"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "r1": "PF1: el precio que dé el modelo para 2035 → pronóstico",
+          "r2": "PF3: tanques antes de la sequía → asegurador, preactivo",
+          "r3": "PF5: los socios hacen suyo el estudio → apropiación",
+          "r4": "PF8: nadie sabe hacia dónde vamos → liderazgo inadecuado",
+          "r5": "PF9: tasa de cambio del dólar → exógena",
+          "r6": "PF10: ciclo +, −, − → R"
+        }
       }
     ]
   }
@@ -9448,4 +9478,5 @@ export const COMPONENTES = {
   "pro-pfu-h07-variables": () => import("../../temas/prospectiva/pensar-el-futuro/piezas/h07-variables.jsx"),
   "pro-pfu-h08-r-o-b": () => import("../../temas/prospectiva/pensar-el-futuro/piezas/h08-r-o-b.jsx"),
   "pro-pfu-h09-sintoma-o-fundamental": () => import("../../temas/prospectiva/pensar-el-futuro/piezas/h09-sintoma-o-fundamental.jsx"),
+  "pro-pfu-h10-repaso": () => import("../../temas/prospectiva/pensar-el-futuro/piezas/h10-repaso.jsx"),
 };
