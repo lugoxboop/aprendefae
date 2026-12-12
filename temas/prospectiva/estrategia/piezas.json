@@ -311,6 +311,62 @@
           "retro": "Plan, patrón y posición a la vez: las cinco P no se excluyen."
         }
       ]
+    },
+    {
+      "id": "pro-est-h06-encuentra-error",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h06-encuentra-error.jsx",
+      "nombre": "Encuentra el error",
+      "concepto": "prospectiva/cinco-p",
+      "subtema": "cinco-p",
+      "orden": 13,
+      "bases": [
+        "prospectiva/estrategia-patron",
+        "prospectiva/deliberada-emergente",
+        "prospectiva/cinco-p"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "e1": "«como no está escrito, no hay estrategia» → lo que se repite es un patrón (E-ES1)",
+        "e2": "«por ser emergente es mala» → emergente puede ser aprendizaje (E-ES3)",
+        "e3": "«hay que escoger plan o posición» → las cinco P se complementan (E-ES5)"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. Hace 15 años compra solo café de altura, pero nadie lo escribió. El pasante dice que no hay estrategia. ¿Qué falla?",
+          "opciones": [
+            "Lo que se repite también es estrategia: un patrón",
+            "Tiene razón: sin documento no hay estrategia",
+            "Falta un plan a 2030"
+          ],
+          "correcta": 0,
+          "retro": "Mintzberg: un patrón es estrategia aunque nadie lo haya escrito."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. Secar bajo techo nació sin plan tras una sequía y hoy los compradores pagan más. El pasante dice que es mala por emergente. ¿Qué falla?",
+          "opciones": [
+            "Emergente no quiere decir mala",
+            "Tiene razón: hay que cambiarla",
+            "En realidad es deliberada"
+          ],
+          "correcta": 0,
+          "retro": "Lo emergente nace actuando y puede ser aprendizaje valioso."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. Su tienda es un plan y también una posición. El pasante pide escoger cuál es «la de verdad». ¿Qué le respondes?",
+          "opciones": [
+            "No hay que escoger: se complementan",
+            "La de verdad es el plan",
+            "La de verdad es la posición"
+          ],
+          "correcta": 0,
+          "retro": "Ninguna de las cinco P predomina: se complementan."
+        }
+      ]
     }
   ]
 }

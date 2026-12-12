@@ -483,3 +483,25 @@ export const CSS_PH3 = `
 .ph-esp-marca::after { content: ""; position: absolute; left: calc(var(--x, 50%) - 1px); top: 100%; width: 2px; height: var(--palo, 8px); background: #F6EFD9; }
 .ph-esp-ejes { display: flex; justify-content: space-between; font: 600 12px/1.2 Geist, Inter, sans-serif; color: #D7DAE0; }
 `;
+
+/* Las cinco lentes, con las que aplican encendidas (✓ y borde, no solo color). */
+export function LentesEncendidas({ encendidas }) {
+  return (
+    <div className="ph-lentes of-cae" role="img" aria-label={`Lentes encendidas: ${encendidas.map((k) => LENTES[k].nombre).join(", ")}.`}>
+      {Object.entries(LENTES).map(([k, l]) => (
+        <span key={k} className="ph-lente" data-on={encendidas.includes(k) ? "1" : "0"} aria-hidden="true">
+          <Img id={l.img} alto={40} />
+          <span>{encendidas.includes(k) ? "✓ " : ""}{l.nombre}</span>
+        </span>
+      ))}
+    </div>
+  );
+}
+
+export const CSS_LENTES = `
+.ph-lentes { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; }
+.ph-lente { display: grid; justify-items: center; gap: 2px; padding: 6px 2px; border-radius: 10px; border: 2px dashed #3A3F49; text-align: center; font: 700 10.5px/1.15 Geist, Inter, sans-serif; color: #8E94A0; min-width: 0; }
+@media (max-width: 359px) { .ph-lentes { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.ph-lente[data-on="0"] img { opacity: .3; filter: grayscale(1); }
+.ph-lente[data-on="1"] { border-style: solid; border-color: #F2C14E; color: #F4F5F7; background: rgba(242,193,78,.10); }
+`;

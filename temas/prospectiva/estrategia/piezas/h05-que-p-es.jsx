@@ -18,7 +18,7 @@
  * Palabras: contexto 24, reto 10; retros ≤ 15.
  */
 import { useState } from "react";
-import { BotonSeguir, CSS_PF, CSS_PH, Clasificador, Elige, Escena, Gato, Img, LENTES, PAPEL_PF, Portada, Progreso, TONO, barajar, cajonesLentes, useRonda } from "../../comun/hacer.jsx";
+import { BotonSeguir, CSS_PF, CSS_PH, Clasificador, Elige, Escena, Gato, CSS_LENTES, Img, LentesEncendidas, PAPEL_PF, Portada, Progreso, TONO, barajar, cajonesLentes, useRonda } from "../../comun/hacer.jsx";
 
 export const CAJONES = cajonesLentes();
 
@@ -67,19 +67,6 @@ export const CIERRE = {
   ],
 };
 
-function LentesEncendidas({ encendidas }) {
-  return (
-    <div className="h05-lentes of-cae" role="img" aria-label={`Lentes encendidas: ${encendidas.map((k) => LENTES[k].nombre).join(", ")}.`}>
-      {Object.entries(LENTES).map(([k, l]) => (
-        <span key={k} className="h05-lente" data-on={encendidas.includes(k) ? "1" : "0"} aria-hidden="true">
-          <Img id={l.img} alto={40} />
-          <span>{encendidas.includes(k) ? "✓ " : ""}{l.nombre}</span>
-        </span>
-      ))}
-    </div>
-  );
-}
-
 export default function H05QueP({ pieza, terminar, onFallo }) {
   const id = pieza?.id ?? "pro-est-h05-que-p-es";
   const [empezado, setEmpezado] = useState(false);
@@ -98,7 +85,7 @@ export default function H05QueP({ pieza, terminar, onFallo }) {
   const it = ITEMS[ronda.paso];
   return (
     <div className="of" data-pieza={id}>
-      <style>{CSS_PF + CSS_H05}</style>
+      <style>{CSS_PF + CSS_LENTES + CSS_H05}</style>
       <Progreso total={ITEMS.length + 1} resultados={ronda.resultados} />
       <div className="ph-escena h05-escena">
         <Gato tamano={104} animo={ronda.resuelto ? "feliz" : "quieta"} />
@@ -131,9 +118,4 @@ const CSS_H05 = `
 .h05-real { position: absolute; top: 10px; right: 10px; margin: 0; padding: 3px 8px; border-radius: 8px; background: ${TONO.per}; color: #1c1a16; font: 700 12px/1.2 Geist, Inter, sans-serif; }
 .h05 .ph-cajon { min-height: 0; padding-bottom: 6px; }
 .h05 .ph-cajones > :last-child { grid-column: 1 / -1; }
-.h05-lentes { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; }
-.h05-lente { display: grid; justify-items: center; gap: 2px; padding: 6px 2px; border-radius: 10px; border: 2px dashed #3A3F49; text-align: center; font: 700 10.5px/1.15 Geist, Inter, sans-serif; color: #8E94A0; min-width: 0; }
-@media (max-width: 359px) { .h05-lentes { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-.h05-lente[data-on="0"] img { opacity: .3; filter: grayscale(1); }
-.h05-lente[data-on="1"] { border-style: solid; border-color: #F2C14E; color: #F4F5F7; background: rgba(242,193,78,.10); }
 `;
