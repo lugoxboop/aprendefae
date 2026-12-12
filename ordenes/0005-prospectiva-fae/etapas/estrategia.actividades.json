@@ -57,7 +57,12 @@
       "ref": null
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-12T22:10:57.098Z",
+      "texto": "Gen: 9 Hacer (no 8): la parte 1 de ¿Qué P es? se vuelve h01 ¿Plan o pauta?, que además cubre ES2. A-B-C-D solo h08. Rama apilada sobre el PR #971 (común de Prospectiva). Los 10 nodos de T2 del plan van al mapa de bases como provisionales (aditivo; Erwin los revisa al integrar). Sin generador de Gemini: ilustrados del catálogo; lentes propias pendientes. Las mascotas son personas de la cooperativa, ningún animal representa una P (plan §6)."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-12T22:10:48.682Z"
+  "actualizado": "2026-12-12T22:10:57.099Z"
 }
