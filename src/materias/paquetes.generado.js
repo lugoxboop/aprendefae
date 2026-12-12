@@ -3797,6 +3797,40 @@ export const PAQUETES = {
           "u4": "80 + x²/200: nivel alto pero convexa, amante (forma vs nivel)",
           "u5": "20 ln(x + 1): u″ < 0, averso"
         }
+      },
+      {
+        "id": "c1-opt-h07-repaso-final",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h07-repaso-final.jsx",
+        "nombre": "Repaso final",
+        "concepto": "calculo-1/optimizacion",
+        "subtema": "aplicaciones",
+        "orden": 16,
+        "bases": [
+          "calculo-1/pendiente",
+          "calculo-1/desigualdad-valor-absoluto",
+          "calculo-1/ecuacion-exponencial",
+          "calculo-1/interes-compuesto",
+          "calculo-1/limite-factorizar",
+          "calculo-1/regla-potencia",
+          "calculo-1/costo-marginal",
+          "calculo-1/optimizacion"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "v1": "T2 pendiente entre (2, 10) y (6, 30) = 5",
+          "v2": "T1 |P − 50| ≤ 8: el más alto, 58",
+          "v3": "T5 2ⁿ = 32: n = 5",
+          "v4": "T6 1000 · 1,1² = 1210",
+          "v5": "T7 lím (x² − 9)/(x − 3), x → 3 = 6",
+          "v6": "T8–T9 D(t) = t³: D′(2) = 12",
+          "v7": "T10 C(q) = 50 + 4q + q²: C′(5) = 14",
+          "v8": "T11 S(t) = 6t − t²: máximo en t = 3"
+        }
       }
     ]
   },
@@ -8768,6 +8802,7 @@ export const COMPONENTES = {
   "c1-opt-h05-tasa-recaudo": () => import("../../temas/calculo-1/optimizacion/piezas/h05-tasa-recaudo.jsx"),
   "c1-opt-a09-aversion-riesgo": () => import("../../temas/calculo-1/optimizacion/piezas/o9-aversion-riesgo.jsx"),
   "c1-opt-h06-averso": () => import("../../temas/calculo-1/optimizacion/piezas/h06-averso.jsx"),
+  "c1-opt-h07-repaso-final": () => import("../../temas/calculo-1/optimizacion/piezas/h07-repaso-final.jsx"),
   "pc-nre-a01-enteros": () => import("../../temas/precalculo/numeros-reales/piezas/n1-enteros.jsx"),
   "pc-nre-a02-signos": () => import("../../temas/precalculo/numeros-reales/piezas/n2-signos.jsx"),
   "pc-nre-a03-potencias": () => import("../../temas/precalculo/numeros-reales/piezas/n3-potencias.jsx"),
