@@ -33,6 +33,6 @@
 | [x] | c1-opt-h02-encuentra-error | O1 (E-O1, E-O2) | Encuentra el error | Tocar el renglón malo y elegir el arreglo; el gato lo muestra en la curva | medio |
 | [x] | c1-opt-h03-empareja | O3–O4 (E-O3) | Empareja f, f′ y f″ | Tocar la gráfica de f′ y luego la de f″; barrido sincronizado de las tres | dificil |
 | [x] | c1-opt-h04-lhospital | O6 (E-O4) | ¿Se puede usar l'Hospital? | A-B-C-D (la única); la fracción se acerca en una tabla | medio |
-| [ ] | c1-opt-h05-tasa-recaudo | O8 (E-O5) | La tasa que más recauda | Escribir (problema completo con un paso dado); urna que se llena con R(t) | dificil |
+| [x] | c1-opt-h05-tasa-recaudo | O8 (E-O5) | La tasa que más recauda | Escribir (problema completo con un paso dado); urna que se llena con R(t) | dificil |
 | [ ] | c1-opt-h06-averso | O9 | ¿Averso, neutral o amante? | Clasificar en tres cajones; la cuerda contra la curva | medio |
 | [ ] | c1-opt-h07-repaso-final | repaso | Repaso final | 8 microdesafíos mezclados de todo el curso | dificil |

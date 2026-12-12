@@ -3735,6 +3735,30 @@ export const PAQUETES = {
         "sala": false
       },
       {
+        "id": "c1-opt-h05-tasa-recaudo",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h05-tasa-recaudo.jsx",
+        "nombre": "La tasa que más recauda",
+        "concepto": "calculo-1/optimizacion",
+        "subtema": "aplicaciones",
+        "orden": 13,
+        "bases": [
+          "calculo-1/intervalo-cerrado",
+          "calculo-1/segunda-derivada"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "s1": "R(t) = 8t − 0,2t² (paso dado): R′ = 0 en t = 20",
+          "s2": "R(20) = 80 (no la tasa ni la base B(20) = 400)",
+          "s3": "E-O5: verificar con R″ = −0,4 < 0, máximo",
+          "s4": "C(f) = 2f + 200/f: mínimo en f = 10 (raíz positiva)"
+        }
+      },
+      {
         "id": "c1-opt-a09-aversion-riesgo",
         "tipo": "aprender",
         "formato": "componente",
@@ -8716,6 +8740,7 @@ export const COMPONENTES = {
   "c1-opt-h04-lhospital": () => import("../../temas/calculo-1/optimizacion/piezas/h04-lhospital.jsx"),
   "c1-opt-a07-trazado": () => import("../../temas/calculo-1/optimizacion/piezas/o7-trazado.jsx"),
   "c1-opt-a08-optimizacion": () => import("../../temas/calculo-1/optimizacion/piezas/o8-optimizacion.jsx"),
+  "c1-opt-h05-tasa-recaudo": () => import("../../temas/calculo-1/optimizacion/piezas/h05-tasa-recaudo.jsx"),
   "c1-opt-a09-aversion-riesgo": () => import("../../temas/calculo-1/optimizacion/piezas/o9-aversion-riesgo.jsx"),
   "pc-nre-a01-enteros": () => import("../../temas/precalculo/numeros-reales/piezas/n1-enteros.jsx"),
   "pc-nre-a02-signos": () => import("../../temas/precalculo/numeros-reales/piezas/n2-signos.jsx"),

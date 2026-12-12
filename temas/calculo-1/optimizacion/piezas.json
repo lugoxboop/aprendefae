@@ -284,6 +284,30 @@
       "sala": false
     },
     {
+      "id": "c1-opt-h05-tasa-recaudo",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h05-tasa-recaudo.jsx",
+      "nombre": "La tasa que más recauda",
+      "concepto": "calculo-1/optimizacion",
+      "subtema": "aplicaciones",
+      "orden": 13,
+      "bases": [
+        "calculo-1/intervalo-cerrado",
+        "calculo-1/segunda-derivada"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "s1": "R(t) = 8t − 0,2t² (paso dado): R′ = 0 en t = 20",
+        "s2": "R(20) = 80 (no la tasa ni la base B(20) = 400)",
+        "s3": "E-O5: verificar con R″ = −0,4 < 0, máximo",
+        "s4": "C(f) = 2f + 200/f: mínimo en f = 10 (raíz positiva)"
+      }
+    },
+    {
       "id": "c1-opt-a09-aversion-riesgo",
       "tipo": "aprender",
       "formato": "componente",
