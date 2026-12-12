@@ -29,6 +29,7 @@ import N9SumaFracciones, { N9 } from "./numeros-reales/N9SumaFracciones.jsx";
 import N10ProductoFracciones, { N10 } from "./numeros-reales/N10ProductoFracciones.jsx";
 import N11FraccionesCombinadas, { N11 } from "./numeros-reales/N11FraccionesCombinadas.jsx";
 import N12Irracionales, { N12 } from "./numeros-reales/N12Irracionales.jsx";
+import N13Conjuntos, { N13 } from "./numeros-reales/N13Conjuntos.jsx";
 
 export const PIEZAS = [
   { grupo: "Bases", def: B0, C: B0Igualdad, requiere: [] },
@@ -62,4 +63,5 @@ export const PIEZAS = [
   { grupo: "Números reales", def: N10, C: N10ProductoFracciones, requiere: ["precalculo/racionales"] },
   { grupo: "Números reales", def: N11, C: N11FraccionesCombinadas, requiere: ["precalculo/producto-fracciones"] },
   { grupo: "Números reales", def: N12, C: N12Irracionales, requiere: ["precalculo/racionales", "precalculo/potencias-y-raices"] },
+  { grupo: "Números reales", def: N13, C: N13Conjuntos, requiere: ["precalculo/enteros", "precalculo/racionales", "precalculo/irracionales"] },
 ];
