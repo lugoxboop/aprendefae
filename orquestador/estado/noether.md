@@ -1,3 +1,11 @@
+2026-12-12 11:36 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · rama claude/project-thread-uudv3g (base = rama de #961), sin publicar
+- **A4 Términos semejantes** hecho y marcado (src/precalculo/expresiones-algebraicas/A4Semejantes.jsx): fichas que viajan a su grupo, predice y revela 3x + 2x² con prueba de equivalencia, porqué con la distributiva, clasificar semejantes a 6x², simplificar con signos + ficha. Prueba en frío 4 rondas, verificador PASA a 320 y 375. Videos precalculo/a4-semejantes-*.mp4.
+- Arreglado de paso: marcas de conflicto de fusión que quedaron en noether-aprender.md (línea de A2).
+- Sigue: A5 suma y resta de polinomios. Prospectiva (orden 0005) sigue en PF2.
+
+## Turno anterior
 2026-12-12 09:25 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
 
 ## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · rama claude/project-thread-xmd4dy (base = rama de #958, con main fusionado), sin publicar
