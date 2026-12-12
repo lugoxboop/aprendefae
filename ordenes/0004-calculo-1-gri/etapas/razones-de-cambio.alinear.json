@@ -1,0 +1,21 @@
+{
+  "estado": "en-curso",
+  "dueno": "gen",
+  "piezas": [
+    {
+      "id": "vocabulario",
+      "titulo": "Vocabulario y frase igual a Z1–Z5",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "cifras",
+      "titulo": "Cifras distintas y conceptos del plan",
+      "hecha": false,
+      "ref": null
+    }
+  ],
+  "decisiones": [],
+  "bloqueo": null,
+  "actualizado": "2026-12-12T16:22:50.248Z"
+}
