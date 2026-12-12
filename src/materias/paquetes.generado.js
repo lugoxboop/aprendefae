@@ -2676,6 +2676,28 @@ export const PAQUETES = {
         "sala": false
       },
       {
+        "id": "c1-der-h04-empareja",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h04-empareja.jsx",
+        "nombre": "Empareja f con f′",
+        "concepto": "calculo-1/derivada-funcion",
+        "subtema": "derivada",
+        "orden": 9,
+        "bases": [
+          "calculo-1/derivada-funcion",
+          "calculo-1/creciente-decreciente"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "t1": "campaña: B con cima → recta que baja; gasto recto → constante; costo con fondo → recta que sube",
+          "t2": "sin cuento: cúbica → parábola; parábola con cima → recta (f′ no se parece a f); constante → 0"
+        }
+      },
+      {
         "id": "c1-der-a06-derivabilidad",
         "tipo": "aprender",
         "formato": "componente",
@@ -7985,6 +8007,7 @@ export const COMPONENTES = {
   "c1-der-a04-interpretacion": () => import("../../temas/calculo-1/derivada/piezas/v4-interpretacion.jsx"),
   "c1-der-h03-que-dice": () => import("../../temas/calculo-1/derivada/piezas/h03-que-dice.jsx"),
   "c1-der-a05-derivada-funcion": () => import("../../temas/calculo-1/derivada/piezas/v5-derivada-funcion.jsx"),
+  "c1-der-h04-empareja": () => import("../../temas/calculo-1/derivada/piezas/h04-empareja.jsx"),
   "c1-der-a06-derivabilidad": () => import("../../temas/calculo-1/derivada/piezas/v6-derivabilidad.jsx"),
   "c1-reg-a01-potencia": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g1-potencia.jsx"),
   "c1-reg-a02-exponencial": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g2-exponencial.jsx"),

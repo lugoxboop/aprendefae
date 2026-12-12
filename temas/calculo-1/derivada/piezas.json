@@ -210,6 +210,28 @@
       "sala": false
     },
     {
+      "id": "c1-der-h04-empareja",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h04-empareja.jsx",
+      "nombre": "Empareja f con f′",
+      "concepto": "calculo-1/derivada-funcion",
+      "subtema": "derivada",
+      "orden": 9,
+      "bases": [
+        "calculo-1/derivada-funcion",
+        "calculo-1/creciente-decreciente"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "t1": "campaña: B con cima → recta que baja; gasto recto → constante; costo con fondo → recta que sube",
+        "t2": "sin cuento: cúbica → parábola; parábola con cima → recta (f′ no se parece a f); constante → 0"
+      }
+    },
+    {
       "id": "c1-der-a06-derivabilidad",
       "tipo": "aprender",
       "formato": "componente",
