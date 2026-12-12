@@ -2215,6 +2215,30 @@ export const PAQUETES = {
         }
       },
       {
+        "id": "c1-lim-h02-encuentra-error",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h02-encuentra-error.jsx",
+        "nombre": "Encuentra el error",
+        "concepto": "calculo-1/limite",
+        "subtema": "idea",
+        "orden": 4,
+        "bases": [
+          "calculo-1/limite",
+          "calculo-1/limites-laterales"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "b1": "tabla: lím = R(3) = 10 en vez de 7 (E-M1)",
+          "b2": "«sin C(1) no hay límite»: el límite es 4",
+          "b3": "«el límite nunca se alcanza»: lím = V(3) = 35",
+          "b4": "«con un lado basta»: el límite no existe (30 y 22)"
+        }
+      },
+      {
         "id": "c1-lim-a03-infinito",
         "tipo": "aprender",
         "formato": "componente",
@@ -7695,6 +7719,7 @@ export const COMPONENTES = {
   "c1-lim-a01-limite": () => import("../../temas/calculo-1/limites/piezas/m1-limite.jsx"),
   "c1-lim-a02-laterales": () => import("../../temas/calculo-1/limites/piezas/m2-laterales.jsx"),
   "c1-lim-h01-lee-limite": () => import("../../temas/calculo-1/limites/piezas/h01-lee-limite.jsx"),
+  "c1-lim-h02-encuentra-error": () => import("../../temas/calculo-1/limites/piezas/h02-encuentra-error.jsx"),
   "c1-lim-a03-infinito": () => import("../../temas/calculo-1/limites/piezas/m3-infinito.jsx"),
   "c1-lim-a04-leyes": () => import("../../temas/calculo-1/limites/piezas/m4-leyes.jsx"),
   "c1-lim-a05-factorizar": () => import("../../temas/calculo-1/limites/piezas/m5-factorizar.jsx"),
