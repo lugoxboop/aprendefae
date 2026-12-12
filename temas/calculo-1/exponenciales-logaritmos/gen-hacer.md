@@ -34,7 +34,7 @@
 | [x] | c1-exp-h01-crece-decrece | L1 (E-L6) | ¿Crece o se apaga? | Llevar cada tarjeta a su cajón; la curva muestra el salto × a | fácil |
 | [x] | c1-exp-h02-deshaz-maquina | L3 (E-L1) | Deshaz la máquina | Escribir f⁻¹(número) y f⁻¹(x); la máquina corre al revés | medio |
 | [x] | c1-exp-h03-traduce | L4 | Traduce | Llenar las casillas de la otra forma tocando fichas | fácil |
-| [ ] | c1-exp-h04-encuentra-error | L5 (E-L2, E-L3) | Encuentra el error | Tocar el renglón malo de la libreta y elegir el arreglo | medio |
+| [x] | c1-exp-h04-encuentra-error | L5 (E-L2, E-L3) | Encuentra el error | Tocar el renglón malo de la libreta y elegir el arreglo | medio |
 | [ ] | c1-exp-h05-cuando-duplica | L7 (E-L4) | ¿Cuándo se duplica? | Escribir el tiempo; el punto corre por la curva hasta la meta | medio |
 | [ ] | c1-exp-h06-sirve-solucion | L8 (E-L5) | ¿Sirve esta solución? | A-B-C-D (la única) con el gato probando los argumentos | medio |
 | [ ] | c1-exp-h07-mezclado | Repaso | El tablero del día | 6 retos mezclados (M3) | difícil |

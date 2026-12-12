@@ -170,6 +170,30 @@
       "sala": false
     },
     {
+      "id": "c1-exp-h04-encuentra-error",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h04-encuentra-error.jsx",
+      "nombre": "Encuentra el error",
+      "concepto": "calculo-1/leyes-logaritmos",
+      "subtema": "logaritmo",
+      "orden": 9,
+      "bases": [
+        "calculo-1/leyes-logaritmos",
+        "calculo-1/logaritmo"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "b1": "log 100 + log 10 = log 110 (E-L2)",
+        "b2": "log 100 / log 10 = log 90 (E-L3)",
+        "b3": "log 10³ = (log 10)³ (ley de la potencia al revés)",
+        "b4": "log₂ 32 − log₂ 4 = log₂ 28, error en el renglón del medio (E-L3)"
+      }
+    },
+    {
       "id": "c1-exp-a06-ln",
       "tipo": "aprender",
       "formato": "componente",
