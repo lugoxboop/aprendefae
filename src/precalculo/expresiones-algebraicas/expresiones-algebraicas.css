@@ -1,0 +1,47 @@
+/*
+ * T2 Expresiones algebraicas (Noether). Tokens de temas/sistema-visual.md (plan §6):
+ * término con x = --t-lin (cian), constante = --t-cte (ámbar), x² = --t-cuad (violeta).
+ * Coral (--pc-err) solo para error. Todo bajo .pc.
+ */
+.pc .ea-cuenta { display: grid; gap: 6px; }
+.pc .ea-linea { margin: 0; font: 600 20px/1.5 var(--pc-mono); display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 4px 6px; }
+.pc .ea-grande { font-size: 26px; }
+.pc .ea-hueco { display: inline-grid; place-items: center; min-width: 46px; height: 36px; padding: 0 6px; border-radius: 8px;
+  border: 2px solid var(--t-lin); background: color-mix(in srgb, var(--t-lin) 14%, transparent); }
+.pc .ea-x { border-style: dashed; font-style: italic; }
+@media (prefers-reduced-motion: no-preference) {
+  .pc .ea-hueco { animation: ea-entra 420ms var(--pc-ease) both; }
+  .pc .ea-pieza { transition: transform .35s var(--pc-ease); }
+}
+@keyframes ea-entra { from { transform: translateY(-18px) scale(.85); opacity: 0; } to { transform: none; opacity: 1; } }
+
+.pc .ea-dibujo { display: grid; gap: 8px; }
+.pc .ea-tiras { width: 100%; height: auto; display: block; }
+.pc .ea-tira { fill: color-mix(in srgb, var(--t-lin) 30%, var(--pc-s1)); stroke: var(--t-lin); stroke-width: 1.5; }
+.pc .ea-cuadrito { fill: color-mix(in srgb, var(--t-cte) 35%, var(--pc-s1)); stroke: var(--t-cte); stroke-width: 1.5; }
+.pc .ea-tira-txt { fill: var(--pc-ink); font: italic 600 13px var(--pc-sans); }
+.pc .ea-fila-txt { fill: var(--pc-ink2); font: 600 14px var(--pc-mono); }
+.pc .ea-valores { margin: 0; display: grid; gap: 2px; font-size: 16px; }
+.pc .ea-valores strong { font: 700 18px var(--pc-mono); }
+
+.pc .ea-partes .ea-term { padding: 2px 6px; border-radius: 8px; border: 2px solid transparent; }
+.pc .ea-partes .ea-term[data-marca="1"] { border-color: currentColor; }
+.pc .ea-partes .ea-coef { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 5px; }
+.pc .ea-op { color: var(--pc-ink2); }
+.pc .ea-pestanas { display: flex; gap: 6px; flex-wrap: wrap; }
+.pc .ea-pestanas .pc-boton[aria-pressed="true"] { border-color: var(--pc-accent); box-shadow: inset 0 0 0 1px var(--pc-accent); }
+
+.pc .ea-compara { display: grid; gap: 10px; }
+.pc .ea-fila-comp { display: grid; gap: 2px; padding: 8px 10px; border-radius: 10px; border: 1px solid var(--pc-borde); }
+.pc .ea-fila-comp .ea-linea { justify-content: flex-start; font-size: 17px; }
+.pc .ea-fila-comp small { color: var(--pc-ink2); font-size: 14px; }
+.pc .ea-fila-comp[data-cumple="1"] { border-color: var(--pc-ok); }
+.pc .ea-fila-comp[data-cumple="1"] .ea-veredicto { color: var(--pc-ok); font-weight: 600; }
+.pc .ea-igual { color: var(--pc-ink2); }
+
+.pc .ea-clasif { flex-wrap: nowrap; padding: 4px 6px; }
+.pc .ea-clasif .nr-cj-vf-expr { font-size: 16px; white-space: nowrap; }
+.pc .ea-clasif .nr-cj-vf-botones { gap: 4px; }
+.pc .ea-clasif .nr-cj-vf-expr { min-width: 0; }
+.pc .ea-clasif-b { width: auto; min-height: 44px; padding: 0 8px; font: 600 13px var(--pc-sans); text-align: center; }
+.pc .ea-clasif-b[aria-pressed="true"] { border-color: var(--pc-accent); box-shadow: inset 0 0 0 1px var(--pc-accent); background: color-mix(in srgb, var(--pc-accent) 30%, var(--pc-s1)); }

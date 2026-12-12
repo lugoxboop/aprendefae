@@ -20,6 +20,7 @@ const TALLER_N = "Resuelves el taller de números reales de Precálculo.";
 const EJEMPLO = "Sigues un ejemplo resuelto del taller de Precálculo.";
 const MONITOR_N = "Eres monitor del taller de números reales de Precálculo.";
 const CUMBRE = "Organizas la cumbre de la oficina de cooperación.";
+const TALLER_EA = "Resuelves el taller de expresiones algebraicas de Precálculo.";
 
 const o = (texto, bien, devolucion) => ({ texto, bien, devolucion });
 
@@ -420,6 +421,20 @@ export const PREGUNTAS = {
     opciones: [o("Los de decimales infinitos, como 0,1616…", false, "0,1616… = 16/99 es una fracción: está en ℚ, no en I. Ningún número está en los dos."), o("Ninguno: es el conjunto vacío", true, "Eso. Un número es fracción o no lo es: ninguno está en los dos. ℚ\u00A0∩\u00A0I es el conjunto vacío."), o("Todos los reales, ℝ", false, "Eso es ℚ ∪ I, la unión. La intersección pide estar en los dos a la vez, y ninguno lo está.")] },
   "n13-q5": { pieza: "pc-nre-a13-conjuntos", subtema: "precalculo/conjuntos-numericos", rol: MONITOR_N, situacion: "Un compañero escribió seis afirmaciones con la notación de conjuntos (A\u00A0⊂\u00A0B: todo A está dentro de B). Marca V o F en cada una y pulsa «Comprobar».", largo: "define ⊂ y dice cómo se responde",
     pregunta: "¿Cuáles son verdaderas y cuáles falsas?" },
+  /* ── T2 · A1 Qué es una expresión algebraica (pc-ea-a01-expresion) ── */
+  "ea1-q1": { pieza: "pc-ea-a01-expresion", subtema: "precalculo/expresion-algebraica", rol: OFICINA, situacion: "Un taller cuesta 25 mil por asistente más 300 mil del salón. Ya cambiaste los asistentes y viste la cuenta.",
+    pregunta: "¿Qué número de la cuenta cambia de un taller a otro?",
+    opciones: [o("El 25, el refrigerio de cada uno", false, "El 25 es igual en todos los talleres: cada asistente cuesta 25 mil. Lo que cambia es cuántos asistentes van."), o("El 300, el alquiler del salón", false, "El salón cuesta 300 mil vaya quien vaya. Lo que cambia es el número de asistentes."), o("El número de asistentes", true, "Eso. El 25 y el 300 quedan fijos; los asistentes cambian de un taller a otro.")] },
+  "ea1-q2": { pieza: "pc-ea-a01-expresion", subtema: "precalculo/expresion-algebraica", rol: OFICINA, situacion: "Cada camiseta del taller cuesta x mil pesos. Teo anota el costo de 3 camisetas: 3x. Esta semana, x = 5.",
+    pregunta: "¿Cuánto vale 3x esta semana?",
+    opciones: [o("8 mil pesos", false, "Eso sería 3 + x. Pegados, el 3 y la x se multiplican: 3x = 3 · 5 = 15."), o("15 mil pesos", true, "Eso. Pegados, el 3 y la x se multiplican: 3x = 3 · 5 = 15. Tres camisetas de 5 mil."), o("35 mil pesos", false, "Pusiste el 5 al lado del 3, como cifras. 3x no es un número de dos cifras: es 3 · 5 = 15.")] },
+  "ea1-q3": { pieza: "pc-ea-a01-expresion", subtema: "precalculo/expresion-algebraica", rol: TALLER_EA, situacion: "En 5x² + x − 8, el coeficiente de un término es el número que multiplica a su variable. Escribe solo el número.",
+    pregunta: "¿Cuál es el coeficiente del término x?" },
+  "ea1-q4": { pieza: "pc-ea-a01-expresion", subtema: "precalculo/expresion-algebraica", rol: OFICINA, situacion: "Teo anotó la expresión 25x + 300 y la ecuación 25x + 300 = 1 050. Ya probaste varios valores de x.",
+    pregunta: "¿Para qué valores de x se cumple la ecuación?",
+    opciones: [o("Solo para x = 30", true, "Eso. Solo con 30 asistentes da 1 050: 25 · 30 + 300 = 1 050. Con otro x, la ecuación es falsa."), o("Para cualquier valor de x", false, "Eso pasa con la expresión: da un valor para cada x. La ecuación solo se cumple con x = 30, cuando da 1 050."), o("Para ningún valor de x", false, "Con x = 30 da 25 · 30 + 300 = 1 050: se cumple. Con los demás valores, no.")] },
+  "ea1-q5": { pieza: "pc-ea-a01-expresion", subtema: "precalculo/expresion-algebraica", rol: TALLER_EA, situacion: "Teo dejó cinco notas. Marca cada una como expresión o como ecuación con sus botones y pulsa «Comprobar».",
+    pregunta: "¿Cuáles notas son expresiones y cuáles son ecuaciones?" },
 };
 
 export const palabras = (s) => (s || "").replace(/[−+·=()]/g, " ").split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length;

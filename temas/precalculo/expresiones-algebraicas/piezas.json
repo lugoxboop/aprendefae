@@ -22,6 +22,21 @@
   ],
   "piezas": [
     {
+      "id": "pc-ea-a01-expresion",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Qué es una expresión algebraica",
+      "concepto": "precalculo/expresion-algebraica",
+      "subtema": "expresiones",
+      "orden": 1,
+      "bases": [
+        "precalculo/jerarquia-operaciones"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a01-expresion.jsx"
+    },
+    {
       "id": "pc-ea-h01-cuanto-cuesta",
       "tipo": "hacer",
       "formato": "componente",

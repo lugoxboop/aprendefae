@@ -3581,6 +3581,21 @@ export const PAQUETES = {
     ],
     "piezas": [
       {
+        "id": "pc-ea-a01-expresion",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Qué es una expresión algebraica",
+        "concepto": "precalculo/expresion-algebraica",
+        "subtema": "expresiones",
+        "orden": 1,
+        "bases": [
+          "precalculo/jerarquia-operaciones"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/a01-expresion.jsx"
+      },
+      {
         "id": "pc-ea-h01-cuanto-cuesta",
         "tipo": "hacer",
         "formato": "componente",
@@ -7730,6 +7745,7 @@ export const COMPONENTES = {
   "pc-num-h10-conjunto": () => import("../../temas/precalculo/numeros-reales/piezas/h10-conjunto.jsx"),
   "pc-num-h11-sello": () => import("../../temas/precalculo/numeros-reales/piezas/h11-sello.jsx"),
   "pc-num-h12-repaso": () => import("../../temas/precalculo/numeros-reales/piezas/h12-repaso.jsx"),
+  "pc-ea-a01-expresion": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a01-expresion.jsx"),
   "pc-ea-h01-cuanto-cuesta": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h01-cuanto-cuesta.jsx"),
   "pc-ea-h02-receta": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h02-receta.jsx"),
   "pc-ea-h03-semejantes": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h03-semejantes.jsx"),
