@@ -45,7 +45,12 @@
       "ref": "claude/project-thread-hpypt5@2f7ae1d8"
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-12T00:29:05.103Z",
+      "texto": "Hilo noticia falsa + padrón; analista de datos de la campaña. Solo h06 A-B-C-D (sala y caso del día). Sin Gemini en el turno: ilustrados del catálogo. Revisor por función propio (el de T4, PR #944, aún no está en main)."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-12T00:19:59.808Z"
+  "actualizado": "2026-12-12T00:29:05.103Z"
 }
