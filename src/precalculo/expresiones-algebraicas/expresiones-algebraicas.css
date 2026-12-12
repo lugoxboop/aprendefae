@@ -74,3 +74,29 @@
 .pc .ea-ejemplo { display: grid; gap: 4px; }
 .pc .ea-ej-linea { font-size: 16px; overflow-x: auto; }
 .pc .ea-ejemplo .pc-entrada { margin-top: 6px; }
+
+/* ── A3 · Polinomios ── */
+.pc .ea-term-ficha { display: inline-grid; justify-items: center; gap: 2px; }
+.pc .ea-term-tex { display: inline-flex; align-items: baseline; gap: 4px; font-size: 22px; }
+.pc .ea-term-signo { color: var(--pc-ink2); }
+.pc .ea-grado { font: 600 13px/1.2 var(--pc-sans); padding: 1px 6px; border-radius: 999px; border: 1px solid currentColor; white-space: nowrap; }
+.pc .ea-arma { display: grid; gap: 8px; justify-items: center; }
+.pc .ea-arma-expr { min-height: 44px; gap: 4px 10px; }
+.pc .ea-arma-nombre { margin: 0; display: grid; justify-items: center; gap: 2px; }
+.pc .ea-arma-nombre strong { font-size: 22px; color: var(--pc-accent); }
+.pc .ea-arma-cuenta { color: var(--pc-ink2); font-size: 14px; }
+.pc .ea-interruptores { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+.pc .ea-interruptor { width: auto; min-height: 56px; padding: 4px; display: grid; justify-items: center; gap: 0; text-align: center; font-size: 18px; }
+.pc .ea-interruptor-txt { font: 600 13px var(--pc-sans); color: var(--pc-ink2); }
+.pc .ea-interruptor[aria-pressed="true"] { border-color: currentColor; background: color-mix(in srgb, currentColor 12%, var(--pc-s1)); }
+.pc .ea-grados { display: grid; gap: 8px; }
+.pc .ea-grados .ea-linea { gap: 4px 14px; }
+.pc .ea-grados-res { margin: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 18px; font-size: 16px; }
+.pc .ea-grados-res strong { font-size: 20px; }
+.pc .ea-ordena { display: grid; gap: 8px; }
+.pc .ea-ordena .ea-linea { gap: 4px 12px; min-height: 64px; }
+.pc .ea-term-mueve { display: inline-block; will-change: transform; }
+@media (prefers-reduced-motion: no-preference) {
+  .pc .ea-arma-nombre, .pc .ea-grados-res .t-fac { animation: ea-aparece 420ms var(--pc-ease) both; }
+}
+.pc .ea-interruptor.t-cuad { color: var(--t-cuad); } .pc .ea-interruptor.t-lin { color: var(--t-lin); } .pc .ea-interruptor.t-cte { color: var(--t-cte); }

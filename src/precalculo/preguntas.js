@@ -474,6 +474,19 @@ export const PREGUNTAS = {
     pregunta: "¿Cuánto vale la expresión con x = −1?" },
   "ea2-q6": { pieza: "pc-ea-a02-evaluar", subtema: "precalculo/evaluar-expresion", rol: TALLER_EA, situacion: "La misma expresión, 2x² − 3x + 1, ahora con x = −2. Responde con un número.",
     pregunta: "¿Cuánto vale la expresión con x = −2?" },
+  "ea3-q1": { pieza: "pc-ea-a03-polinomios", subtema: "precalculo/polinomio", rol: OFICINA, situacion: "Teo anota el costo, en miles de pesos, de imprimir x folletos: 0,4x + 150.",
+    pregunta: "¿Cómo se llama 0,4x + 150 por su número de términos?",
+    opciones: [o("Trinomio", false, "0,4 no es un término aparte: es el número que multiplica a x. Los términos son 0,4x y 150: dos."), o("Binomio", true, "Eso: dos términos, 0,4x y 150, separados por el +."), o("Monomio", false, "El + separa dos términos: 0,4x y 150. Un monomio tiene uno solo.")] },
+  "ea3-q2": { pieza: "pc-ea-a03-polinomios", subtema: "precalculo/polinomio", rol: OFICINA, situacion: "Teo debe anotar el grado de x⁴ + 6. Aún no lo vimos: predice.",
+    pregunta: "¿Cuál crees que es el grado de x⁴ + 6?",
+    opciones: [o("Grado 2", false, "Dos es su número de términos: por eso es binomio. El grado es el exponente más alto de x: 4."), o("Grado 6", false, "6 es la constante, no un exponente. El grado es el exponente más alto de x: 4."), o("Grado 4", true, "Eso: el exponente más alto de x es 4. La constante 6 no tiene x: grado 0.")] },
+  "ea3-q3": { pieza: "pc-ea-a03-polinomios", subtema: "precalculo/polinomio", rol: OFICINA, situacion: "Teo anotó 4x² − 9 + x⁵ − 3x en desorden. Responde con un número.",
+    pregunta: "¿Cuál es el grado de ese polinomio?" },
+  "ea3-q4": { pieza: "pc-ea-a03-polinomios", subtema: "precalculo/polinomio", rol: OFICINA, situacion: "Teo dejó la fórmula x + 2/x fuera de la carpeta «Polinomios».",
+    pregunta: "¿Por qué x + 2/x queda fuera de los polinomios?",
+    opciones: [o("Porque tiene una fracción", false, "x/2 + 2 también tiene fracción y sí es polinomio: ahí se divide entre un número. En 2/x se divide entre x."), o("Porque 2/x no se simplifica", false, "Que no se simplifique no importa: x/2 tampoco y sí es polinomio. Lo que lo saca es que 2/x divide entre x."), o("Porque la x queda abajo", true, "Eso: 2/x = 2x⁻¹. Un polinomio solo multiplica la x por sí misma y por números.")] },
+  "ea3-q5": { pieza: "pc-ea-a03-polinomios", subtema: "precalculo/polinomio", rol: OFICINA, situacion: "Teo revisa cinco fórmulas antes de guardarlas en la carpeta «Polinomios». Marca cada una.",
+    pregunta: "¿Cuáles de estas fórmulas son polinomios?" },
 };
 
 export const palabras = (s) => (s || "").replace(/[−+·=()]/g, " ").split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length;
