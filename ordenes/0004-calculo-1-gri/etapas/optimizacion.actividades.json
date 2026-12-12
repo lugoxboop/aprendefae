@@ -35,8 +35,8 @@
     {
       "id": "c1-opt-h06-averso",
       "titulo": "¿Averso, neutral o amante?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-0brmgg@f7a7dfeb"
     },
     {
       "id": "c1-opt-h07-repaso-final",
@@ -47,5 +47,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-12T18:23:30.166Z"
+  "actualizado": "2026-12-12T18:25:07.591Z"
 }
