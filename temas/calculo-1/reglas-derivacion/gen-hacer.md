@@ -34,7 +34,7 @@
 |---|---|---|---|---|---|
 | [x] | c1-reg-h01-deriva-rapido | G1–G2 | Deriva rápido | Escribir f′(x) con reloj sin castigo; se enciende el tablero, la tangente y el velocímetro | fácil |
 | [x] | c1-reg-h02-error-producto | G3 (E-G1) | Encuentra el error del producto | Tocar el renglón malo y elegir el arreglo; el gato refuta con números | medio |
-| [ ] | c1-reg-h03-producto-cociente | G3–G4 (E-G2) | Producto y cociente | Escribir; el rectángulo que crece / el cociente se arma por partes | medio |
+| [x] | c1-reg-h03-producto-cociente | G3–G4 (E-G2) | Producto y cociente | Escribir; el rectángulo que crece / el cociente se arma por partes | medio |
 | [ ] | c1-reg-h04-afuera-adentro | G6 | Afuera y adentro | Escribir con un paso dado (que se retira); dos velocímetros se multiplican | medio |
 | [ ] | c1-reg-h05-error-cadena | G6 (E-G3) | Encuentra el error de la cadena | Tocar el renglón malo y escribir el arreglo; la recta del pasante corta, la buena toca | medio |
 | [ ] | c1-reg-h06-y-escondida | G7 (E-G5) | La y escondida | Escribir y′ en x e y; la tangente se apoya en la curva | difícil |

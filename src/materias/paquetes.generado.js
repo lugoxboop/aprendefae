@@ -3073,6 +3073,31 @@ export const PAQUETES = {
         "sala": false
       },
       {
+        "id": "c1-reg-h03-producto-cociente",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h03-producto-cociente.jsx",
+        "nombre": "Producto y cociente",
+        "concepto": "calculo-1/regla-cociente",
+        "subtema": "combinar",
+        "orden": 7,
+        "bases": [
+          "calculo-1/regla-producto",
+          "calculo-1/regla-cociente",
+          "calculo-1/derivada-exponencial"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "p1": "x·eˣ → eˣ + x·eˣ (E-G1: eˣ)",
+          "p2": "x²/(x + 1) → (x² + 2x)/(x + 1)² (E-G2: 2x; orden; sin g²)",
+          "p3": "eˣ/x → (x·eˣ − eˣ)/x² (E-G2: eˣ)",
+          "p4": "(x + 1)/(x − 1) → −2/(x − 1)², sin molde"
+        }
+      },
+      {
         "id": "c1-reg-a05-trigonometricas",
         "tipo": "aprender",
         "formato": "componente",
@@ -8314,6 +8339,7 @@ export const COMPONENTES = {
   "c1-reg-a03-producto": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g3-producto.jsx"),
   "c1-reg-h02-error-producto": () => import("../../temas/calculo-1/reglas-derivacion/piezas/h02-error-producto.jsx"),
   "c1-reg-a04-cociente": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g4-cociente.jsx"),
+  "c1-reg-h03-producto-cociente": () => import("../../temas/calculo-1/reglas-derivacion/piezas/h03-producto-cociente.jsx"),
   "c1-reg-a05-trigonometricas": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g5-trigonometricas.jsx"),
   "c1-reg-a06-cadena": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g6-cadena.jsx"),
   "c1-reg-a07-implicita": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g7-implicita.jsx"),
