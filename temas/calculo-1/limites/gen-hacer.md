@@ -35,4 +35,4 @@
 | [x] | c1-lim-h03-destapa | M5–M6 (E-M2) | Destapa el 0/0 | Sustituir, ver el 0/0, simplificar y escribir el límite (ejemplos que se retiran) | medio |
 | [x] | c1-lim-h04-asintotas | M3, M7–M8 (E-M3, E-M4, E-M5) | Asíntotas del costo promedio | Escribir asíntotas y lados; zoom que aleja la gráfica | medio |
 | [x] | c1-lim-h05-que-tecnica | M9 | ¿Qué técnica? | A-B-C-D (la única); el gato sustituye y muestra qué da | medio |
-| [ ] | c1-lim-h06-cierre | Repaso M1–M9 | El cierre de la noche | 6 límites mezclados (M3 de la skill) | difícil |
+| [x] | c1-lim-h06-cierre | Repaso M1–M9 | El cierre de la noche | 6 límites mezclados (M3 de la skill) | difícil |

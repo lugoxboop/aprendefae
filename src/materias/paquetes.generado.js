@@ -2473,6 +2473,36 @@ export const PAQUETES = {
             "retro": "0/0 con una raíz: por √(x + 25) + 5 queda 1/10."
           }
         ]
+      },
+      {
+        "id": "c1-lim-h06-cierre",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h06-cierre.jsx",
+        "nombre": "El cierre de la noche",
+        "concepto": "calculo-1/limites",
+        "subtema": "infinito",
+        "orden": 15,
+        "bases": [
+          "calculo-1/limite",
+          "calculo-1/limite-factorizar",
+          "calculo-1/limite-racionalizar",
+          "calculo-1/limite-infinito",
+          "calculo-1/limite-al-infinito",
+          "calculo-1/limite-grados"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "r1": "G(3) = 20 anotado, la recta va a 12 (E-M1)",
+          "r2": "(x² + 3x − 10)/(x − 2), x → 2: 7 (E-M2)",
+          "r3": "(√(x + 16) − 4)/x, x → 0: 1/8 (conjugado)",
+          "r4": "5/(x + 1)², x → −1: +∞ por los dos lados (E-M5)",
+          "r5": "(2x² − 7)/(5x² + x), x → ∞: 2/5 (E-M3)",
+          "r6": "(x³ + 1)/(x² + 4), x → ∞: +∞ (grado mayor arriba)"
+        }
       }
     ]
   },
@@ -7857,6 +7887,7 @@ export const COMPONENTES = {
   "c1-lim-h04-asintotas": () => import("../../temas/calculo-1/limites/piezas/h04-asintotas.jsx"),
   "c1-lim-a09-estrategia": () => import("../../temas/calculo-1/limites/piezas/m9-estrategia.jsx"),
   "c1-lim-h05-que-tecnica": () => import("../../temas/calculo-1/limites/piezas/h05-que-tecnica.jsx"),
+  "c1-lim-h06-cierre": () => import("../../temas/calculo-1/limites/piezas/h06-cierre.jsx"),
   "c1-der-a01-tasa-promedio": () => import("../../temas/calculo-1/derivada/piezas/v1-tasa-promedio.jsx"),
   "c1-der-a02-tangente": () => import("../../temas/calculo-1/derivada/piezas/v2-tangente.jsx"),
   "c1-der-a03-definicion": () => import("../../temas/calculo-1/derivada/piezas/v3-definicion.jsx"),
