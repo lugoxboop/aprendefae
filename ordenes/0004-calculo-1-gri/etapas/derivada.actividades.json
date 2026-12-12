@@ -23,8 +23,8 @@
     {
       "id": "h04",
       "titulo": "Empareja f con f′",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-uv5k4d@95bab2da"
     },
     {
       "id": "h05",
@@ -35,5 +35,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-12T12:21:16.495Z"
+  "actualizado": "2026-12-12T12:24:43.104Z"
 }
