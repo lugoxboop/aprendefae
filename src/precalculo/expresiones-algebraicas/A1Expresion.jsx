@@ -3,7 +3,8 @@ import Aprender from "../comun/Aprender.jsx";
 import Mascota from "../../components/Mascota.jsx";
 import { Autoexplicacion, EntradaMate, Enunciado, Ficha, M, Q, Stepper } from "../comun/piezas.jsx";
 import { Banda } from "../numeros-reales/N1Enteros.jsx";
-import { AlaVista, Prediccion } from "../numeros-reales/N4Jerarquia.jsx";
+import { AlaVista } from "../numeros-reales/N4Jerarquia.jsx";
+import { pegar } from "../comun/piezas.jsx";
 import "../numeros-reales/numeros-reales.css";
 import "./expresiones-algebraicas.css";
 
@@ -34,6 +35,7 @@ import "./expresiones-algebraicas.css";
  * representar cualquier número de un conjunto dado»; términos, coeficientes); sílabo FIGO201I, sesión 7.
  */
 
+const miles = (n) => (n >= 1000 ? `${Math.floor(n / 1000)}\u00A0${String(n % 1000).padStart(3, "0")}` : String(n));
 const suave = () => window.matchMedia?.("(prefers-reduced-motion: no-preference)").matches;
 
 /* ── P1 · La cuenta con un hueco ──────────────────────────────────── */
@@ -55,7 +57,7 @@ function P1Hueco({ listo }) {
           <p className="ea-linea">
             <span className="t-lin">25 · <span key={n} className="ea-hueco" data-rol="lin">{n}</span></span>
             <span> + </span><span className="t-cte">300</span>
-            <span> = </span><strong>{25 * n + 300}</strong>
+            <span> = </span><strong>{miles(25 * n + 300)}</strong>
           </p>
         ) : (
           <p className="ea-linea ea-grande">
@@ -80,7 +82,7 @@ function P1Hueco({ listo }) {
 /* ── P2 · 3x no es 3 + x (E-A1) ───────────────────────────────────── */
 /* Dibujo fiel: x es el largo de una tira; 3x son tres tiras puestas una tras otra; 3 + x es una tira y tres cuadritos de 1. */
 function Tiras({ x }) {
-  const u = 9, h = 24, gap = 3, x0 = 58;
+  const u = 9, h = 30, gap = 3, x0 = 58;
   const fila = (y, piezas) => {
     let cx = x0;
     return piezas.map((p, i) => {
@@ -88,7 +90,7 @@ function Tiras({ x }) {
       const el = (
         <g key={i} className="ea-pieza" style={{ transform: `translateX(${cx}px)` }}>
           <rect x={0} y={y} width={w} height={h} rx={3} className={p.rol === "lin" ? "ea-tira" : "ea-cuadrito"} />
-          {p.rol === "lin" && <text x={w / 2} y={y + h / 2 + 5} textAnchor="middle" className="ea-tira-txt">x</text>}
+          {p.rol === "lin" && w >= 14 && <text x={w / 2} y={y + h / 2 + 5} textAnchor="middle" className="ea-tira-txt">x</text>}
         </g>
       );
       cx += w + gap;
@@ -96,12 +98,29 @@ function Tiras({ x }) {
     });
   };
   return (
-    <svg className="ea-tiras" viewBox="0 0 290 100" role="img" aria-label={`Con x = ${x}: 3x son tres tiras de largo ${x}, en total ${3 * x}; 3 + x es una tira de ${x} y tres cuadritos, en total ${3 + x}.`}>
-      <text x={0} y={27} className="ea-fila-txt">3x</text>
+    <svg className="ea-tiras" viewBox="0 0 290 112" role="img" aria-label={`Con x = ${x}: 3x son tres tiras de largo ${x}, en total ${3 * x}; 3 + x es una tira de ${x} y tres cuadritos, en total ${3 + x}.`}>
+      <text x={0} y={30} className="ea-fila-txt">3x</text>
       {fila(10, [{ l: x, rol: "lin" }, { l: x, rol: "lin" }, { l: x, rol: "lin" }])}
-      <text x={0} y={79} className="ea-fila-txt">3 + x</text>
-      {fila(62, [{ l: 1, rol: "cte" }, { l: 1, rol: "cte" }, { l: 1, rol: "cte" }, { l: x, rol: "lin" }])}
+      <text x={0} y={89} className="ea-fila-txt">3 + x</text>
+      {fila(70, [{ l: 1, rol: "cte" }, { l: 1, rol: "cte" }, { l: 1, rol: "cte" }, { l: x, rol: "lin" }])}
     </svg>
+  );
+}
+
+/* Predicción con devolución: el error va en coral (✕), no en ámbar, que es el color de la constante (plan §6). */
+function Prediccion({ q, onElegir }) {
+  const [elegida, setElegida] = useState(null);
+  const op = elegida != null ? q.opciones[elegida] : null;
+  return (
+    <>
+      <div className="pc-opciones" role="group" aria-label={q.pregunta}>
+        {q.opciones.map((o, i) => (
+          <button key={i} type="button" className="pc-opcion" aria-pressed={elegida === i} data-bien={o.bien ? "1" : "0"}
+            onClick={() => { setElegida(i); onElegir?.(o); }}>{pegar(o.texto)}</button>
+        ))}
+      </div>
+      {op && <Banda tipo={op.bien ? "bien" : "error"}>{pegar(op.devolucion)}</Banda>}
+    </>
   );
 }
 
@@ -120,8 +139,8 @@ function P2TresX({ listo }) {
           <div className="pc-pizarra ea-dibujo">
             <Tiras x={x} />
             <p className="ea-valores">
-              <span><M t={`3x = 3\\cdot ${x} =`} /> <strong className="t-lin">{3 * x}</strong></span>
-              <span><M t={`3 + x = 3 + ${x} =`} /> <strong className="t-cte">{3 + x}</strong></span>
+              <span><M t={`3x = 3\\cdot ${x} =`} /> <strong>{3 * x}</strong></span>
+              <span><M t={`3 + x = 3 + ${x} =`} /> <strong>{3 + x}</strong></span>
             </p>
           </div>
           <Stepper nombre="x" etiqueta={<>Valor de <M t="x" /></>} valor={x} min={1} max={8} onCambio={(v) => { setX(v); setMovio(true); }} />
@@ -136,7 +155,7 @@ function P2TresX({ listo }) {
 const PARTES = { terminos: "Términos", coef: "Coeficientes", constante: "Constante" };
 const TXT_P3 = {
   terminos: "Términos: las partes que se suman o restan. El signo de adelante va con su término: aquí son 5x², x y −8.",
-  coef: "Coeficiente: el número que multiplica a la variable. En 5x² es 5.",
+  coef: "Coeficiente: el número que multiplica a la variable. En 5x² es 5. Si la letra va sola, el 1 no se escribe: x = 1 · x.",
   constante: "Constante: el término sin variable, con su signo. Aquí es −8: siempre vale lo mismo.",
 };
 function P3Partes({ listo }) {
@@ -192,14 +211,14 @@ function P4Ecuacion({ listo }) {
       <p className="pc-texto">Teo tiene 1 050 mil para el taller y anota dos líneas. Mueve <M t="x" /> y compáralas.</p>
       <div className="pc-pizarra ea-compara" aria-live="polite">
         <div className="ea-fila-comp">
-          <span className="pc-rotulo">Expresión</span>
-          <span className="ea-linea"><M t={`25\\cdot ${x} + 300`} /> <span className="ea-igual">=</span> <strong>{valor}</strong></span>
+          <span className="pc-rotulo">Expresión · <span className="ea-simb"><M t="25x + 300" /></span></span>
+          <span className="ea-linea"><span className="t-lin"><M t={`25\\cdot ${x}`} /></span> + <span className="t-cte"><M t="300" /></span> <span className="ea-igual">=</span> <strong>{miles(valor)}</strong></span>
           <small>Da un valor para cada <M t="x" />.</small>
         </div>
         <div className="ea-fila-comp" data-cumple={cumple ? "1" : "0"}>
-          <span className="pc-rotulo">Ecuación</span>
-          <span className="ea-linea"><M t={`25\\cdot ${x} + 300 = 1\\,050`} /></span>
-          <small className="ea-veredicto">{cumple ? "✓ Se cumple" : `✗ No se cumple: da ${valor}`}</small>
+          <span className="pc-rotulo">Ecuación · <span className="ea-simb"><M t="25x + 300 = 1\,050" /></span></span>
+          <span className="ea-linea"><span className="t-lin"><M t={`25\\cdot ${x}`} /></span> + <span className="t-cte"><M t="300" /></span> <M t="= 1\,050" /></span>
+          <small className="ea-veredicto">{cumple ? "✓ Se cumple" : `✗ No se cumple: da ${miles(valor)}`}</small>
         </div>
       </div>
       <Stepper nombre="x" etiqueta={<>Asistentes, <M t="x" /></>} valor={k} min={1} max={6} formato={(v) => 10 * v}
@@ -208,7 +227,7 @@ function P4Ecuacion({ listo }) {
       {preguntar && (
         <AlaVista>
           <Autoexplicacion q={Q("ea1-q4")} onBien={() => { setBien(true); listo(); }} />
-          {bien && <AlaVista><p className="pc-porque">La expresión es la <strong>receta</strong>: sirve para cualquier <M t="x" />. La ecuación <strong>afirma</strong> algo con un <M t="=" />, y resolverla es buscar la <M t="x" /> que la cumple.</p></AlaVista>}
+          {bien && <AlaVista><p className="pc-porque">La expresión es la <strong>receta</strong>: sirve para cualquier <M t="x" />. La ecuación <strong>afirma</strong> algo con un <M t="=" />, y resolverla es buscar la <M t="x" /> que la cumple. La ecuación tiene signo <M t="=" />; la expresión, no.</p></AlaVista>}
         </AlaVista>
       )}
     </>
@@ -220,7 +239,7 @@ const NOTAS = [
   { tex: "7x - 2", ec: false, por: "No tiene =: es una receta que da un valor para cada x." },
   { tex: "4x = 20", ec: true, por: "Tiene = y afirma algo: solo se cumple con x = 5." },
   { tex: "x^2 + 3x", ec: false, por: "Dos términos y ningún =: es una expresión." },
-  { tex: "9", ec: false, por: "Un número solo también es una expresión: la constante 9." },
+  { tex: "2x + 9", ec: false, por: "No tiene =: es una receta que da un valor para cada x." },
   { tex: "x + 4 = 10", ec: true, por: "Tiene =: afirma que x + 4 vale 10, y solo se cumple con x = 6. Es una ecuación." },
 ];
 function P5Clasifica({ listo }) {
@@ -254,7 +273,7 @@ function P5Clasifica({ listo }) {
         ))}
       </div>
       {!res?.ok && <button ref={boton} type="button" className="pc-boton pc-boton-chico nr-hojas" disabled={r.some((x) => x === null)} onClick={comprobar}>Comprobar</button>}
-      {res && !res.ok && <Banda tipo="casi">{`Revisa la nota ${res.i + 1}. ${NOTAS[res.i].por}`}</Banda>}
+      {res && !res.ok && <Banda tipo="error">{`Revisa la nota ${res.i + 1}. ${NOTAS[res.i].por}`}</Banda>}
       {res?.ok && (
         <AlaVista>
           <Banda tipo="bien">Eso. El signo = separa las dos cosas: la expresión es la cuenta; la ecuación afirma que dos cuentas valen lo mismo.</Banda>
@@ -263,11 +282,11 @@ function P5Clasifica({ listo }) {
             ejemplos={[
               { tex: "25x + 300", nota: "Coeficiente 25; constante 300. Vale para cualquier x." },
               { tex: "5x^2 + x - 8", nota: "Tres términos; el de x tiene coeficiente 1; constante −8." },
-              { tex: "3x = 3\\cdot x", nota: "Número y letra pegados se multiplican." },
+              { tex: "3x", nota: "Es 3 · x: número y letra pegados se multiplican." },
+              { tex: "3 + x", nota: "Suma, no producto: con x = 5 vale 8, y 3x vale 15." },
             ]}
             contraejemplos={[
-              { tex: "3x = 3 + x", nota: "Falso: con x = 5, 3x = 15 y 3 + x = 8." },
-              { tex: "3x + 2 = 11", nota: "No es una expresión: es una ecuación (tiene =; se cumple solo con x = 3)." },
+                            { tex: "3x + 2 = 11", nota: "No es una expresión: es una ecuación (tiene =; se cumple solo con x = 3)." },
             ]} />
         </AlaVista>
       )}

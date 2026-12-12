@@ -18,7 +18,7 @@ const { chromium } = require('playwright');
   await boton('Subir asistentes', 700); await s('p1-20');
   await boton('Subir asistentes', 700); await boton('Subir asistentes', 900); await s('p1-pregunta');
   await boton(/^El 25/, 900); await s('p1-error');
-  await boton(/^El número de asistentes/, 1300); await s('p1-bien');
+  await boton(/^El del recuadro/, 1300); await s('p1-bien');
   await sig(); await s('p2');
   await boton(/^8 mil/, 1400); await s('p2-revela');
   await boton('Subir x', 600); await boton('Subir x', 600); await boton('Subir x', 900); await s('p2-x8');

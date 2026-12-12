@@ -45,3 +45,6 @@
 .pc .ea-clasif .nr-cj-vf-expr { min-width: 0; }
 .pc .ea-clasif-b { width: auto; min-height: 44px; padding: 0 8px; font: 600 13px var(--pc-sans); text-align: center; }
 .pc .ea-clasif-b[aria-pressed="true"] { border-color: var(--pc-accent); box-shadow: inset 0 0 0 1px var(--pc-accent); background: color-mix(in srgb, var(--pc-accent) 30%, var(--pc-s1)); }
+.pc .ea-clasif[data-mal="1"] { border-color: var(--pc-err); }
+.pc .ea-partes .ea-grande { font-size: 34px; }
+.pc .ea-simb { text-transform: none; letter-spacing: 0; color: var(--pc-ink); font-size: 14px; }
