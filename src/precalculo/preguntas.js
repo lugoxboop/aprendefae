@@ -537,8 +537,8 @@ export const PREGUNTAS = {
     pregunta: "¿Cuánto da (3x)²?",
     opciones: [o("3x²", false, "Así el 2 solo llegó a la x. Mira abajo: cada copia de 3x trae también su 3."), o("6x²", false, "6 sería 3 · 2. Mira abajo: hay dos factores 3, y 3 · 3 = 9."), o("9x²", true, "Eso: (3x)(3x) = 3 · 3 · x · x = 9x². Mira abajo cómo viajan.")] },
   "ea7-q4": { pieza: "pc-ea-a07-potencia-potencia", subtema: "precalculo/leyes-exponentes", rol: OFICINA, situacion: "Teo escribió (x/2)³ = x³/2³. Una compañera dice que da x³/2, con el 2 de abajo sin elevar.",
-    pregunta: "¿Por qué el 2 de abajo también queda elevado al cubo?",
-    opciones: [o("Porque al elevar, el exponente se copia en cada número", false, "No en cualquier caso: en (x + 2)³ eso falla. Aquí llega abajo porque se multiplican tres fracciones."), o("Porque se multiplican tres fracciones x/2 completas", true, "Eso: cada una trae su 2 abajo, y 2 · 2 · 2 = 2³ = 8. Así (x/2)³ = x³/8."), o("Porque al dividir se restan los exponentes", false, "Esa ley es para la misma base, como x⁷ ÷ x³. Aquí arriba hay x y abajo 2.")] },
+    pregunta: "¿Quién tiene razón?",
+    opciones: [o("La compañera: el exponente solo llega a la x de arriba", false, "Mira la fracción de arriba: son tres copias de x/2, y cada una trae su 2 abajo."), o("Teo: son tres fracciones x/2, y abajo queda 2 · 2 · 2", true, "Eso: cada copia trae su 2 abajo, y 2 · 2 · 2 = 2³ = 8. Así (x/2)³ = x³/8."), o("Ninguno: da x³/6, porque abajo queda 2 · 3", false, "Abajo hay tres factores 2 que se multiplican: 2 · 2 · 2 = 8, no 2 · 3.")] },
   "ea7-q5": { pieza: "pc-ea-a07-potencia-potencia", subtema: "precalculo/leyes-exponentes", rol: OFICINA, situacion: "Teo debe simplificar (2x³)² y dejar un número multiplicado por una sola potencia de x.",
     pregunta: "¿Cuánto da (2x³)²?" },
 };

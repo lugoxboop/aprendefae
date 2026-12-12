@@ -1,3 +1,11 @@
+2026-12-12 17:27 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · rama claude/project-thread-r0oydu (base = linea/integrar-pro-a6 de Erwin #973, que ya trae A6), sin publicar
+- **A7 Potencia de una potencia, de un producto y de un cociente** hecho y marcado (src/precalculo/expresiones-algebraicas/A7Potencias.jsx): (x³)² con la cadena de A6 (dos copias); simulador (xᵐ)ⁿ de copias con corchete; predice y revela de (3x)² (E-A8) con los factores que viajan a juntarse; ejemplo resuelto de (x/2)³; tú solo (2x³)² + ficha. Prueba en frío 2 rondas, verificador PASA a 320 y 375. Videos precalculo/a7-potencias-*.mp4.
+- Decisión: el exponente de afuera (cuenta copias) va en violeta (t-cuad), que en A6–A11 está libre según el plan §6. `useViaje`, `useFases`, `PrediccionTex` y `ROTULO_FASE` ahora se exportan de A6.
+- Sigue: A8 exponente cero y exponentes negativos. Prospectiva (orden 0005) sigue en PF2.
+
+## Turno anterior
 2026-12-12 15:35 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
 
 ## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · rama claude/project-thread-8jbb9t (base = linea/integrar-c1-optim de Erwin #969, que ya trae A5), sin publicar
