@@ -36,3 +36,24 @@
 | [x] | c1-lim-h04-asintotas | M3, M7–M8 (E-M3, E-M4, E-M5) | Asíntotas del costo promedio | Escribir asíntotas y lados; zoom que aleja la gráfica | medio |
 | [x] | c1-lim-h05-que-tecnica | M9 | ¿Qué técnica? | A-B-C-D (la única); el gato sustituye y muestra qué da | medio |
 | [x] | c1-lim-h06-cierre | Repaso M1–M9 | El cierre de la noche | 6 límites mezclados (M3 de la skill) | difícil |
+
+## Pasada de alineación con los Aprender (limites.alinear)
+
+Los Aprender M1–M9 de Noether ya estaban en main, así que la pasada se hizo en el mismo turno.
+
+- [x] Vocabulario igual al de M1–M9: «por la izquierda / por la derecha», «no existe»,
+  «sustitución directa», «conjugado», «dividir arriba y abajo entre la mayor potencia»,
+  «asíntota vertical / horizontal», «límite infinito», «grado de arriba / de abajo». h03 decía
+  «Indeterminado»; M5 dice «forma indeterminada» → cambiado, y el rótulo «con una raíz» ahora
+  dice también «racionalizar» (título de M6).
+- [x] Fidelidad del plan §1: ningún Hacer dice «se acerca sin llegar nunca»; h02 b3 refuta ese
+  mito (el límite puede coincidir con f(a)), como M1.
+- [x] Cifras distintas de las de los Aprender (recuperación, no copia): cada cabecera de pieza
+  anota con qué números de M1–M9 no choca.
+- [x] Ningún Hacer usa un concepto fuera del plan (no aparecen continuidad, ε-δ ni L'Hôpital).
+
+## Prueba en frío (preguntas de h05 para caso del día y sala)
+
+Las 4 preguntas de `piezas.json` siguen la plantilla de preguntas claras (rol → situación con
+todos los datos → una sola pregunta). Pendiente la prueba con un agente nuevo: este turno no usa
+subagentes (regla del proyecto); la hace Erwin al integrar, o el próximo turno de Gen.

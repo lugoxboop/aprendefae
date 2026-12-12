@@ -68,11 +68,11 @@ export default function H03Destapa({ pieza, terminar, onFallo }) {
       <div className="lm-tablero of-cae" key={c.id}>
         <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
           <Ilustrado id={c.ilustrado} alto={46} style={{ flex: "none" }} />
-          <p className="of-rotulo" style={{ margin: 0 }}>Fórmula {ronda.paso + 1} de {CASOS.length} · {c.tipo === "factorizar" ? "con polinomios" : "con una raíz"}</p>
+          <p className="of-rotulo" style={{ margin: 0 }}>Fórmula {ronda.paso + 1} de {CASOS.length} · {c.tipo === "factorizar" ? "con polinomios" : "con una raíz (racionalizar)"}</p>
         </div>
         <div className="h03-tapa" data-abierta={sustituido ? "1" : undefined}>
           <Formula tex={c.tex} />
-          {sustituido && <div className="h03-sello of-cae" aria-live="polite"><Formula tex={`${c.sust} = \\dfrac{0}{0}`} /><small>Indeterminado: hay que simplificar.</small></div>}
+          {sustituido && <div className="h03-sello of-cae" aria-live="polite"><Formula tex={`${c.sust} = \\dfrac{0}{0}`} /><small>Forma indeterminada: hay que simplificar.</small></div>}
         </div>
       </div>
       {!sustituido ? (
