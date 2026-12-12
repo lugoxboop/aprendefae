@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-12T20:07:32.540Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-12T20:10:16.389Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -162,7 +162,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 | 8. La derivada | ✅ | ✅ | ▶ | ✅ | ✅ | ✅ |
 | 9. Reglas de derivación | ✅ | ✅ | ▶ | ✅ | ✅ | ✅ |
 | 10. Razones de cambio y marginalidad | ✅ | ✅ | ▶ | ✅ | ✅ | ✅ |
-| 11. Máximos, mínimos y optimización | ✅ | ✅ | ▶ | ✅ | ✅ | — |
+| 11. Máximos, mínimos y optimización | ✅ | ✅ | ▶ | ✅ | ✅ | 🔧 0/0 |
 
 <details><summary>Decisiones tomadas por los agentes (25)</summary>
 
