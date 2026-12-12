@@ -513,6 +513,20 @@ export const PREGUNTAS = {
     pregunta: "¿Cuánto da la resta?" },
   "ea5-q5": { pieza: "pc-ea-a05-suma-resta", subtema: "precalculo/suma-resta-polinomios", rol: OFICINA, situacion: "Teo debe restar (2x² + 6x − 1) − (4x² − 3x − 5) y dejar un término de cada forma.",
     pregunta: "¿Cuánto da la resta?" },
+  "ea6-q1": { pieza: "pc-ea-a06-igual-base", subtema: "precalculo/leyes-exponentes", rol: OFICINA, situacion: "Teo simplifica una fórmula de costos y llega al producto x⁴ · x².",
+    pregunta: "¿Cuánto da x⁴ · x²?",
+    opciones: [o("x⁶", true, "Eso: 4 factores x y 2 factores x son 6. Mira abajo cómo se cuentan."), o("x⁸", false, "x⁸ serían 8 factores x. Mira abajo cuántos hay: x⁴ trae 4 y x² trae 2."), o("2x⁶", false, "Las x se multiplican, no se suman: x · x es x², no 2x. Mira abajo.")] },
+  "ea6-q2": { pieza: "pc-ea-a06-igual-base", subtema: "precalculo/leyes-exponentes", rol: OFICINA, situacion: "En el simulador, Teo armó x³ · x⁴ y la fila quedó con 7 factores x.",
+    pregunta: "¿Por qué x³ · x⁴ da x⁷ en lugar de x¹²?",
+    opciones: [o("Porque x¹² tendría 12 factores x y la fila tiene 7", true, "Eso: el exponente cuenta factores. 3 + 4 = 7; para 12 harían falta 5 más."), o("Porque los exponentes se multiplican solo si son iguales", false, "Ni así: x³ · x³ son 3 + 3 = 6 factores, x⁶, no x⁹."), o("Porque x³ y x⁴ no son semejantes y por eso no se juntan", false, "Semejantes importa al sumar. Al multiplicar sí se juntan: se cuentan sus factores.")] },
+  "ea6-q3": { pieza: "pc-ea-a06-igual-base", subtema: "precalculo/leyes-exponentes", rol: OFICINA, situacion: "Teo multiplica dos potencias de base 3: 3² · 3³.",
+    pregunta: "¿Cuánto da 3² · 3³?",
+    opciones: [o("3⁵", true, "Eso: cinco factores 3. Mira abajo: la base se copia y los exponentes se suman."), o("9⁵", false, "9⁵ serían cinco factores 9. Mira abajo: los factores siguen siendo 3."), o("3⁶", false, "3⁶ sería multiplicar los exponentes, 2 · 3. Mira abajo: hay 2 + 3 factores.")] },
+  "ea6-q4": { pieza: "pc-ea-a06-igual-base", subtema: "precalculo/leyes-exponentes", rol: OFICINA, situacion: "Teo escribió x⁷ ÷ x³ como fracción, con x distinto de 0, y tachó tres pares de x.",
+    pregunta: "¿Por qué puede tachar cada par de x?",
+    opciones: [o("Porque x ÷ x da 1, y multiplicar por 1 deja todo igual", true, "Eso: cada par vale 1. Quedan los 4 factores de arriba: x⁴."), o("Porque x − x da 0, y un cero se puede quitar", false, "Arriba y abajo hay productos, no restas: x ÷ x = 1, no 0."), o("Porque abajo hay menos factores x que arriba", false, "Eso dice cuántos quedan, no por qué se tachan: cada par se va porque x ÷ x = 1.")] },
+  "ea6-q5": { pieza: "pc-ea-a06-igual-base", subtema: "precalculo/leyes-exponentes", rol: OFICINA, situacion: "Teo debe simplificar x⁶ · x³ ÷ x⁴ y dejar una sola potencia de x.",
+    pregunta: "¿Cuánto da x⁶ · x³ ÷ x⁴?" },
 };
 
 export const palabras = (s) => (s || "").replace(/[−+·=()]/g, " ").split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length;
