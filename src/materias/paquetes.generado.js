@@ -3192,6 +3192,31 @@ export const PAQUETES = {
         "sala": false
       },
       {
+        "id": "c1-reg-h06-y-escondida",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h06-y-escondida.jsx",
+        "nombre": "La y escondida",
+        "concepto": "calculo-1/derivacion-implicita",
+        "subtema": "especiales",
+        "orden": 13,
+        "bases": [
+          "calculo-1/derivacion-implicita",
+          "calculo-1/regla-cadena",
+          "calculo-1/regla-producto"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "y1": "x² + y² = 100 → −x/y (E-G5: −1)",
+          "y2": "xy = 12 → −y/x (producto; E-G1: 0)",
+          "y3": "x³ + y³ = 9 → −x²/y²",
+          "y4": "x² + xy + y² = 7 → −(2x + y)/(x + 2y) (olvidar el producto xy)"
+        }
+      },
+      {
         "id": "c1-reg-a08-logaritmo",
         "tipo": "aprender",
         "formato": "componente",
@@ -8393,6 +8418,7 @@ export const COMPONENTES = {
   "c1-reg-h04-afuera-adentro": () => import("../../temas/calculo-1/reglas-derivacion/piezas/h04-afuera-adentro.jsx"),
   "c1-reg-h05-error-cadena": () => import("../../temas/calculo-1/reglas-derivacion/piezas/h05-error-cadena.jsx"),
   "c1-reg-a07-implicita": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g7-implicita.jsx"),
+  "c1-reg-h06-y-escondida": () => import("../../temas/calculo-1/reglas-derivacion/piezas/h06-y-escondida.jsx"),
   "c1-reg-a08-logaritmo": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g8-logaritmo.jsx"),
   "c1-reg-a09-estrategia": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g9-estrategia.jsx"),
   "c1-raz-a01-razon": () => import("../../temas/calculo-1/razones-de-cambio/piezas/z1-razon.jsx"),
