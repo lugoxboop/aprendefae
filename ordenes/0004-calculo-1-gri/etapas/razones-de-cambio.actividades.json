@@ -11,8 +11,8 @@
     {
       "id": "c1-raz-h02-uno-mas",
       "titulo": "Un beneficiario más",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-rwvdvb@9b517ab2"
     },
     {
       "id": "c1-raz-h03-encuentra-error",
@@ -35,5 +35,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-12T16:11:49.848Z"
+  "actualizado": "2026-12-12T16:15:20.247Z"
 }
