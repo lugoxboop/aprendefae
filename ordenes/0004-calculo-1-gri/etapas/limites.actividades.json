@@ -29,8 +29,8 @@
     {
       "id": "h05",
       "titulo": "¿Qué técnica?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-ad3bep@9c4c2156"
     },
     {
       "id": "h06",
@@ -41,5 +41,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-12T04:23:58.556Z"
+  "actualizado": "2026-12-12T04:26:57.916Z"
 }
