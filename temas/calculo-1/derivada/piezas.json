@@ -86,6 +86,29 @@
       "sala": false
     },
     {
+      "id": "c1-der-h02-deriva-definicion",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h02-deriva-definicion.jsx",
+      "nombre": "Deriva con la definición",
+      "concepto": "calculo-1/definicion-derivada",
+      "subtema": "derivada",
+      "orden": 5,
+      "bases": [
+        "calculo-1/definicion-derivada",
+        "calculo-1/notacion-funcional"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "d1": "f(x) = x² + 4x con tres pasos dados: 2x + 4 (quedó una h, se borró 4h/h)",
+        "d2": "B(t) = 30 + 10t − t² con el primer paso: 10 − 2t (constante, 2th, E-V2)",
+        "d3": "C(x) = 2x² − 3x + 5 sin pasos: 4x − 3 ((x + h)² = x² + h²)"
+      }
+    },
+    {
       "id": "c1-der-a04-interpretacion",
       "tipo": "aprender",
       "formato": "componente",

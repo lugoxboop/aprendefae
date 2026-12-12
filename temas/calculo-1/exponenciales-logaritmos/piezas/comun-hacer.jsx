@@ -69,7 +69,7 @@ const TECLAS_FN = [["x", "x"], ["+", "+"], ["−", "-", "Menos"], ["·", "*", "P
  * onResuelta({ ok, respuesta, vio }) una sola vez (ok = al primer intento).
  */
 export function PreguntaFuncion({ g, mostrar, tipicos = [], retroBien, onResuelta, onFallo, etiqueta = "Tu fórmula", prefijo = "f⁻¹(x) =", teclas = TECLAS_FN,
-  variable = "x", retroOtro = "Esa no deshace a f. Prueba: mete f(1) y debe salir 1.", placeholder = "(x − 5)/2" }) {
+  variable = "x", retroOtro = "Esa no deshace a f. Prueba: mete f(1) y debe salir 1.", placeholder = "(x − 5)/2", antes = null }) {
   /* variable: otra letra (t) se lee como x; ² y ³ se leen como ^2 y ^3 (T8 derivada). */
   const aX = (s) => (variable === "x" ? s : String(s).split(variable).join("x")).replace(/²/g, "^2").replace(/³/g, "^3");
   const [texto, setTexto] = useState("");
@@ -80,6 +80,8 @@ export function PreguntaFuncion({ g, mostrar, tipicos = [], retroBien, onResuelt
   function comprobar() {
     if (hecha) return;
     if (!texto.trim()) { setRetro({ estado: "mal", texto: `Escribe la fórmula con ${variable}.` }); return; }
+    const previa = antes?.(texto); /* antes(texto): retro propia antes de leer (p. ej. «quedó una h») */
+    if (previa) { setFallos((f) => f + 1); onFallo?.(); setRetro({ estado: "mal", texto: previa }); return; }
     const h = leerFuncion(aX(texto));
     if (!h) { setRetro({ estado: "mal", texto: "No la puedo leer. Revisa los paréntesis." }); return; }
     if (igualesFn(h, g)) { setHecha(true); setRetro({ estado: "bien", texto: retroBien }); onResuelta?.({ ok: fallos === 0, respuesta: texto, vio: false }); return; }

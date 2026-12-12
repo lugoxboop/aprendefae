@@ -2552,6 +2552,29 @@ export const PAQUETES = {
         "sala": false
       },
       {
+        "id": "c1-der-h02-deriva-definicion",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h02-deriva-definicion.jsx",
+        "nombre": "Deriva con la definición",
+        "concepto": "calculo-1/definicion-derivada",
+        "subtema": "derivada",
+        "orden": 5,
+        "bases": [
+          "calculo-1/definicion-derivada",
+          "calculo-1/notacion-funcional"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "d1": "f(x) = x² + 4x con tres pasos dados: 2x + 4 (quedó una h, se borró 4h/h)",
+          "d2": "B(t) = 30 + 10t − t² con el primer paso: 10 − 2t (constante, 2th, E-V2)",
+          "d3": "C(x) = 2x² − 3x + 5 sin pasos: 4x − 3 ((x + h)² = x² + h²)"
+        }
+      },
+      {
         "id": "c1-der-a04-interpretacion",
         "tipo": "aprender",
         "formato": "componente",
@@ -7888,6 +7911,7 @@ export const COMPONENTES = {
   "c1-der-h01-tasa-promedio": () => import("../../temas/calculo-1/derivada/piezas/h01-tasa-promedio.jsx"),
   "c1-der-a02-tangente": () => import("../../temas/calculo-1/derivada/piezas/v2-tangente.jsx"),
   "c1-der-a03-definicion": () => import("../../temas/calculo-1/derivada/piezas/v3-definicion.jsx"),
+  "c1-der-h02-deriva-definicion": () => import("../../temas/calculo-1/derivada/piezas/h02-deriva-definicion.jsx"),
   "c1-der-a04-interpretacion": () => import("../../temas/calculo-1/derivada/piezas/v4-interpretacion.jsx"),
   "c1-der-a05-derivada-funcion": () => import("../../temas/calculo-1/derivada/piezas/v5-derivada-funcion.jsx"),
   "c1-der-a06-derivabilidad": () => import("../../temas/calculo-1/derivada/piezas/v6-derivabilidad.jsx"),
