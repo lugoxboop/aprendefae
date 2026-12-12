@@ -1,0 +1,43 @@
+// Recorrido de N12 (números irracionales) a un ancho dado: capturas + video. Uso: node scripts/precalculo/recorrido-n12.cjs 320
+const { chromium } = require('playwright');
+(async () => {
+  const w = +process.argv[2];
+  const b = await chromium.launch();
+  const ctx = await b.newContext({ viewport: { width: w, height: 700 }, deviceScaleFactor: 1, recordVideo: { dir: `/tmp/n12/v${w}`, size: { width: w, height: 700 } } });
+  const p = await ctx.newPage();
+  const errs = [];
+  p.on('console', m => { if (m.type() === 'error') errs.push(m.text()); });
+  p.on('pageerror', e => errs.push(String(e)));
+  await p.goto('http://localhost:5199/piloto-precalculo/#pc-nre-a12-irracionales'); await p.waitForTimeout(1500);
+  let k = 0; const s = async (n) => { const o = await p.evaluate(() => document.documentElement.scrollWidth > innerWidth); if (o) errs.push(`desborde en ${n}`); await p.screenshot({ path: `/tmp/n12/${w}-${String(k++).padStart(2,'0')}-${n}.png`, fullPage: true }); await p.screenshot({ path: `/tmp/n12/${w}-${String(k-1).padStart(2,'0')}-${n}-ventana.png` }); };
+  const sig = async () => { await p.getByRole('button', { name: 'Siguiente', exact: true }).click(); await p.waitForTimeout(700); };
+  const boton = async (n, t = 600) => { await p.getByRole('button', { name: n, exact: typeof n === 'string' }).first().click(); await p.waitForTimeout(t); };
+  // P1
+  await s('p1');
+  await boton(/^4.m²/); await s('p1-error');
+  await boton(/^2.m²/, 2600); await s('p1-bien');
+  await sig(); await s('p2');
+  await boton('Bajar b', 300); await boton('Bajar b', 500); await s('p2-pasa');
+  await boton('Subir a', 300); await boton('Subir b', 700); await s('p2-casi');
+  for (let i = 0; i < 4; i++) await boton('Subir a', 250);
+  for (let i = 0; i < 3; i++) await boton('Subir b', 250);
+  await p.waitForTimeout(1200); await s('p2-fin');
+  await sig(); await s('p3');
+  await boton('Subir a', 400); await boton('Subir b', 400); await boton('Bajar b', 1000); await s('p3-q3');
+  await boton(/^Nada/); await s('p3-q3-error');
+  await boton(/número par de doses/, 1200); await s('p3-q3-bien');
+  await sig(); await s('p4');
+  await boton(/^0,428571/, 2400); await s('p4-revela');
+  await sig(); await s('p5');
+  await boton(/^Sí: son el mismo/, 1400); await s('p5-revela');
+  await sig(); await s('p6');
+  for (const n of ['raíz de 16', 'raíz de 20', 'raíz de 25']) await boton(n, 200);
+  await boton('Comprobar', 700); await s('p6-sobra');
+  await boton('raíz de 20', 200); await boton('Comprobar', 700); await s('p6-falta');
+  await boton('raíz de 36', 200); await boton('raíz de 49', 200); await boton('Comprobar', 1400); await s('p6-bien');
+  await p.getByRole('button', { name: 'Ver la definición' }).click(); await p.waitForTimeout(500); await s('p6-ficha'); await p.evaluate(() => { const d = document.querySelector('dialog[open]'); if (d) { d.scrollTop = d.scrollHeight; d.querySelectorAll('*').forEach((e) => { e.scrollTop = e.scrollHeight; }); } }); await p.waitForTimeout(300); await s('p6-ficha-fin');
+  await p.getByRole('button', { name: 'Cerrar' }).click(); await p.waitForTimeout(500);
+  const fin = await p.getByRole('button', { name: 'Terminar' }).isEnabled().catch(() => false); if (!fin) errs.push('Terminar no se activa');
+  await ctx.close(); await b.close();
+  console.log(w, errs.length ? errs.join('\n') : 'sin errores');
+})();

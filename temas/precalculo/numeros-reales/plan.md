@@ -112,6 +112,7 @@ Aprender → práctica corta → siguiente idea (nunca todos los Aprender juntos
 | Factor primo / divisor común | `.t-fac` | rosa #F592CF | N5–N7, simplificar en N8: el mismo rosa que «factor común» en factorización, a propósito |
 | Base / lado del cuadrado | `.t-lin` | cian | N3: la base de la potencia y el lado (la raíz) |
 | Exponente | `.t-cte` | ámbar | N3: cuenta los factores; el menos de −3 sigue en violeta |
+| Número irracional | `.t-cuad` | violeta #B9A4FF | N12: √2, π y el sendero d (no hay signos en pantalla que choquen) |
 | La operación que toca ahora (jerarquía) | marco `--border` grueso + se mueve | — | N4, N11: posición y movimiento, no color (el azul de acción no colorea términos) |
 
 Máximo 4 colores de término por pantalla. Mascotas: el zorro del piloto lleva la cuenta de la oficina en

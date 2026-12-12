@@ -1379,6 +1379,56 @@ export const PAQUETES = {
         "sala": false
       },
       {
+        "id": "c1-tra-h01-mueve-curva",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h01-mueve-curva.jsx",
+        "nombre": "Mueve la curva",
+        "concepto": "calculo-1/desplazamiento-horizontal",
+        "subtema": "mover",
+        "orden": 3,
+        "bases": [
+          "calculo-1/desplazamiento-vertical",
+          "calculo-1/desplazamiento-horizontal"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "m1": "√x + 2: sube 2 (afuera → vertical)",
+          "m2": "√x − 1: baja 1",
+          "m3": "√(x − 3): 3 a la derecha (E-X1)",
+          "m4": "√(x + 2): 2 a la izquierda",
+          "m5": "√(x − 1) + 2: las dos a la vez"
+        }
+      },
+      {
+        "id": "c1-tra-h02-boceto",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h02-boceto.jsx",
+        "nombre": "El boceto del pasante",
+        "concepto": "calculo-1/desplazamiento-horizontal",
+        "subtema": "mover",
+        "orden": 4,
+        "bases": [
+          "calculo-1/desplazamiento-vertical",
+          "calculo-1/desplazamiento-horizontal"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "b1": "√(x − 2) dibujada a la izquierda (E-X1): juzgar y corregir",
+          "b2": "√x + 3 bien dibujada",
+          "b3": "√(x + 4) dibujada a la derecha (E-X1)",
+          "b4": "R(t) = A(t − 3) dibujada hacia abajo (adentro leído como vertical)",
+          "b5": "√(x + 1) − 2 bien dibujada"
+        }
+      },
+      {
         "id": "c1-tra-a03-reflexiones",
         "tipo": "aprender",
         "formato": "componente",
@@ -1386,7 +1436,7 @@ export const PAQUETES = {
         "nombre": "Reflexiones: −f(x) y f(−x)",
         "concepto": "calculo-1/reflexiones",
         "subtema": "mover",
-        "orden": 3,
+        "orden": 5,
         "bases": [
           "calculo-1/desplazamiento-vertical",
           "calculo-1/simetria"
@@ -1402,7 +1452,7 @@ export const PAQUETES = {
         "nombre": "Alargamientos y contracciones verticales: c·f(x)",
         "concepto": "calculo-1/alargamiento-vertical",
         "subtema": "estirar",
-        "orden": 4,
+        "orden": 6,
         "bases": [
           "calculo-1/desplazamiento-vertical"
         ],
@@ -1417,13 +1467,39 @@ export const PAQUETES = {
         "nombre": "Alargamientos y contracciones horizontales: f(cx)",
         "concepto": "calculo-1/alargamiento-horizontal",
         "subtema": "estirar",
-        "orden": 5,
+        "orden": 7,
         "bases": [
           "calculo-1/desplazamiento-horizontal",
           "calculo-1/alargamiento-vertical"
         ],
         "casoDelDia": false,
         "sala": false
+      },
+      {
+        "id": "c1-tra-h03-escribe-formula",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h03-escribe-formula.jsx",
+        "nombre": "Escribe la fórmula",
+        "concepto": "calculo-1/alargamiento-horizontal",
+        "subtema": "estirar",
+        "orden": 8,
+        "bases": [
+          "calculo-1/reflexiones",
+          "calculo-1/alargamiento-vertical",
+          "calculo-1/alargamiento-horizontal"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "t1": "−√x: espejo en el eje x (E-X2)",
+          "t2": "√(−x): espejo en el eje y (E-X2)",
+          "t3": "2√x: alarga en vertical",
+          "t4": "√x / 2: contrae en vertical",
+          "t5": "√(2x): contrae en horizontal (E-X3)"
+        }
       },
       {
         "id": "c1-tra-a06-combinar",
@@ -1433,7 +1509,7 @@ export const PAQUETES = {
         "nombre": "Combinar transformaciones: el orden importa",
         "concepto": "calculo-1/combinar-transformaciones",
         "subtema": "combinar",
-        "orden": 6,
+        "orden": 9,
         "bases": [
           "calculo-1/desplazamiento-vertical",
           "calculo-1/desplazamiento-horizontal",
@@ -1445,6 +1521,32 @@ export const PAQUETES = {
         "sala": false
       },
       {
+        "id": "c1-tra-h04-orden",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h04-orden.jsx",
+        "nombre": "El orden de los pasos",
+        "concepto": "calculo-1/combinar-transformaciones",
+        "subtema": "combinar",
+        "orden": 10,
+        "bases": [
+          "calculo-1/desplazamiento-vertical",
+          "calculo-1/desplazamiento-horizontal",
+          "calculo-1/reflexiones",
+          "calculo-1/alargamiento-vertical"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "o1": "3√x − 2: × 3 antes de − 2",
+          "o2": "−√x + 1: espejo antes de + 1",
+          "o3": "2√(x + 3) − 1, con tarjeta trampa «3 a la derecha» (E-X1)",
+          "o4": "−2√(x − 1) + 4: cuatro pasos y tarjeta trampa"
+        }
+      },
+      {
         "id": "c1-tra-a07-composicion",
         "tipo": "aprender",
         "formato": "componente",
@@ -1452,12 +1554,109 @@ export const PAQUETES = {
         "nombre": "Composición de funciones: máquinas en cadena",
         "concepto": "calculo-1/composicion",
         "subtema": "combinar",
-        "orden": 7,
+        "orden": 11,
         "bases": [
           "calculo-1/funcion"
         ],
         "casoDelDia": false,
         "sala": false
+      },
+      {
+        "id": "c1-tra-h05-cadena",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h05-cadena.jsx",
+        "nombre": "Máquinas en cadena",
+        "concepto": "calculo-1/composicion",
+        "subtema": "combinar",
+        "orden": 12,
+        "bases": [
+          "calculo-1/notacion-funcional",
+          "calculo-1/composicion"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "c1": "f(g(3)) con f = x², g = x + 2 (E-X4)",
+          "c2": "g(f(3)) con las mismas: otro número (E-X5)",
+          "c3": "f(g(4)) con f = √x, g = 2x + 1",
+          "c4": "escribir f(g(x)) = (x − 4)² (E-X4, E-X5)",
+          "c5": "escribir √(x + 5): la composición es un desplazamiento"
+        }
+      },
+      {
+        "id": "c1-tra-h06-que-paso",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h06-que-paso.jsx",
+        "nombre": "¿Qué le pasó a la curva?",
+        "concepto": "calculo-1/combinar-transformaciones",
+        "subtema": "combinar",
+        "orden": 13,
+        "bases": [
+          "calculo-1/desplazamiento-horizontal",
+          "calculo-1/reflexiones",
+          "calculo-1/alargamiento-horizontal",
+          "calculo-1/combinar-transformaciones"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "e1": "√(x + 3): 3 a la izquierda (E-X1)",
+          "e2": "−√x: espejo en el eje x (E-X2)",
+          "e3": "√(3x): se contrae en horizontal (E-X3)",
+          "e4": "2√(x − 1) − 3: tres pasos y su orden"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de datos de la campaña. La aprobación sigue la curva y = √x (x en semanas). Teo la cambia por y = √(x + 3). ¿Qué le pasó a la curva?",
+            "opciones": [
+              "Se corrió 3 a la izquierda",
+              "Se corrió 3 a la derecha",
+              "Subió 3",
+              "Bajó 3"
+            ],
+            "correcta": 0,
+            "retro": "x + 3 recibe 0 en x = −3: la curva arranca 3 a la izquierda."
+          },
+          {
+            "consigna": "Eres analista de datos de la campaña. La aprobación sigue la curva y = √x (x en semanas). Teo la cambia por y = −√x. ¿Qué le pasó a la curva?",
+            "opciones": [
+              "Se reflejó en el eje x",
+              "Se reflejó en el eje y",
+              "Bajó 1",
+              "Se corrió a la izquierda"
+            ],
+            "correcta": 0,
+            "retro": "El menos está afuera: voltea la salida, espejo en el eje x."
+          },
+          {
+            "consigna": "Eres analista de datos de la campaña. La aprobación sigue la curva y = √x (x en semanas). Teo la cambia por y = √(3x). ¿Qué le pasó a la curva?",
+            "opciones": [
+              "Se contrajo en horizontal",
+              "Se estiró en horizontal",
+              "Se estiró en vertical × 3",
+              "Se corrió 3 a la derecha"
+            ],
+            "correcta": 0,
+            "retro": "f(3x) llega a cada altura 3 veces antes: se contrae en horizontal."
+          },
+          {
+            "consigna": "Eres analista de datos de la campaña. La aprobación sigue la curva y = √x (x en semanas). Teo la cambia por y = 2√(x − 1) − 3. ¿Qué le pasó a la curva?",
+            "opciones": [
+              "1 a la derecha, × 2 en vertical y 3 abajo",
+              "1 a la izquierda, × 2 en vertical y 3 abajo",
+              "1 a la derecha, 3 abajo y después × 2",
+              "1 a la derecha, × 2 en horizontal y 3 abajo"
+            ],
+            "correcta": 0,
+            "retro": "Adentro primero (1 a la derecha), luego × 2 y al final − 3."
+          }
+        ]
       }
     ]
   },
@@ -2997,6 +3196,22 @@ export const PAQUETES = {
         "casoDelDia": false,
         "sala": false,
         "archivo": "piezas/n11-fracciones-combinadas.jsx"
+      },
+      {
+        "id": "pc-nre-a12-irracionales",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Números irracionales",
+        "concepto": "precalculo/irracionales",
+        "subtema": "irracionales-y-reales",
+        "orden": 12,
+        "bases": [
+          "precalculo/racionales",
+          "precalculo/potencias-y-raices"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/n12-irracionales.jsx"
       },
       {
         "id": "pc-num-h01-ordena-saldos",
@@ -7403,11 +7618,17 @@ export const COMPONENTES = {
   "c1-fun-h07-que-funcion": () => import("../../temas/calculo-1/funciones/piezas/h07-que-funcion.jsx"),
   "c1-tra-a01-vertical": () => import("../../temas/calculo-1/transformaciones/piezas/x1-vertical.jsx"),
   "c1-tra-a02-horizontal": () => import("../../temas/calculo-1/transformaciones/piezas/x2-horizontal.jsx"),
+  "c1-tra-h01-mueve-curva": () => import("../../temas/calculo-1/transformaciones/piezas/h01-mueve-curva.jsx"),
+  "c1-tra-h02-boceto": () => import("../../temas/calculo-1/transformaciones/piezas/h02-boceto.jsx"),
   "c1-tra-a03-reflexiones": () => import("../../temas/calculo-1/transformaciones/piezas/x3-reflexiones.jsx"),
   "c1-tra-a04-alargamiento-vertical": () => import("../../temas/calculo-1/transformaciones/piezas/x4-alargamiento-vertical.jsx"),
   "c1-tra-a05-alargamiento-horizontal": () => import("../../temas/calculo-1/transformaciones/piezas/x5-alargamiento-horizontal.jsx"),
+  "c1-tra-h03-escribe-formula": () => import("../../temas/calculo-1/transformaciones/piezas/h03-escribe-formula.jsx"),
   "c1-tra-a06-combinar": () => import("../../temas/calculo-1/transformaciones/piezas/x6-combinar.jsx"),
+  "c1-tra-h04-orden": () => import("../../temas/calculo-1/transformaciones/piezas/h04-orden.jsx"),
   "c1-tra-a07-composicion": () => import("../../temas/calculo-1/transformaciones/piezas/x7-composicion.jsx"),
+  "c1-tra-h05-cadena": () => import("../../temas/calculo-1/transformaciones/piezas/h05-cadena.jsx"),
+  "c1-tra-h06-que-paso": () => import("../../temas/calculo-1/transformaciones/piezas/h06-que-paso.jsx"),
   "c1-exp-a01-exponencial": () => import("../../temas/calculo-1/exponenciales-logaritmos/piezas/l1-exponencial.jsx"),
   "c1-exp-h01-crece-decrece": () => import("../../temas/calculo-1/exponenciales-logaritmos/piezas/h01-crece-decrece.jsx"),
   "c1-exp-a02-numero-e": () => import("../../temas/calculo-1/exponenciales-logaritmos/piezas/l2-numero-e.jsx"),
@@ -7478,6 +7699,7 @@ export const COMPONENTES = {
   "pc-nre-a09-suma-fracciones": () => import("../../temas/precalculo/numeros-reales/piezas/n9-suma-fracciones.jsx"),
   "pc-nre-a10-producto-fracciones": () => import("../../temas/precalculo/numeros-reales/piezas/n10-producto-fracciones.jsx"),
   "pc-nre-a11-fracciones-combinadas": () => import("../../temas/precalculo/numeros-reales/piezas/n11-fracciones-combinadas.jsx"),
+  "pc-nre-a12-irracionales": () => import("../../temas/precalculo/numeros-reales/piezas/n12-irracionales.jsx"),
   "pc-num-h01-ordena-saldos": () => import("../../temas/precalculo/numeros-reales/piezas/h01-ordena-saldos.jsx"),
   "pc-num-h02-saldo-final": () => import("../../temas/precalculo/numeros-reales/piezas/h02-saldo-final.jsx"),
   "pc-num-h03-tira-sumadora": () => import("../../temas/precalculo/numeros-reales/piezas/h03-tira-sumadora.jsx"),
