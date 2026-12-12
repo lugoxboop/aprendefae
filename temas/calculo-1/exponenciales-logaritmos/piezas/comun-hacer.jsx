@@ -69,7 +69,8 @@ const TECLAS_FN = [["x", "x"], ["+", "+"], ["−", "-", "Menos"], ["·", "*", "P
  * onResuelta({ ok, respuesta, vio }) una sola vez (ok = al primer intento).
  */
 export function PreguntaFuncion({ g, mostrar, tipicos = [], retroBien, onResuelta, onFallo, etiqueta = "Tu fórmula", prefijo = "f⁻¹(x) =", teclas = TECLAS_FN,
-  variable = "x", retroOtro = "Esa no deshace a f. Prueba: mete f(1) y debe salir 1.", placeholder = "(x − 5)/2", antes = null }) {
+  variable = "x", retroOtro = "Esa no deshace a f. Prueba: mete f(1) y debe salir 1.", placeholder = "(x − 5)/2", antes = null, aTex = null }) {
+  /* aTex: cómo se dibuja lo escrito (T9 lo usa para e^(…), √(…), sen); por defecto texFuncion. */
   /* variable: otra letra (t) se lee como x; ² y ³ se leen como ^2 y ^3 (T8 derivada). */
   const aX = (s) => (variable === "x" ? s : String(s).split(variable).join("x")).replace(/²/g, "^2").replace(/³/g, "^3");
   const [texto, setTexto] = useState("");
@@ -103,7 +104,7 @@ export function PreguntaFuncion({ g, mostrar, tipicos = [], retroBien, onResuelt
         </div>
       </div>
       {!hecha && <TeclasSueltas teclas={teclas} texto={texto} setTexto={setTexto} refCampo={ref} />}
-      {texto.trim() && <div className="of-previa" aria-hidden="true"><Formula tex={texFuncion(texto.replace(/²/g, "^2").replace(/³/g, "^3"))} /></div>}
+      {texto.trim() && <div className="of-previa" aria-hidden="true"><Formula tex={(aTex ?? texFuncion)(texto.replace(/²/g, "^2").replace(/³/g, "^3"))} /></div>}
       <RetroOF estado={retro?.estado}>{retro?.texto}</RetroOF>
       <Acciones hecha={hecha} fallos={fallos} comprobar={comprobar} ver={ver} />
     </div>
