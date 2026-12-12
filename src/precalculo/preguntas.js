@@ -403,6 +403,23 @@ export const PREGUNTAS = {
   "n12-q6": { pieza: "pc-nre-a12-irracionales", subtema: "precalculo/irracionales", rol: TALLER_N, situacion: "Hay nueve raíces cuadradas. Toca las que son números racionales y luego pulsa «Comprobar».",
     pregunta: "¿Cuáles de estas raíces son racionales?" },
 
+  /* ── N13 · los reales y sus conjuntos ── (sin mascota: el diagrama solo. ℕ rosa, ℤ ámbar, ℚ cian, I violeta, como el Hacer h10 de Gen; números distintos de los suyos: 8, −6, 1,25, −3/8, √5, √16, 0,1616…, −√3) */
+  "n13-q1": { pieza: "pc-nre-a13-conjuntos", subtema: "precalculo/conjuntos-numericos", rol: "Dibujas el diagrama de los conjuntos de números.", situacion: "Ahora calculas 3 ÷ 4 = 3/4, que no es entero. Nace ℚ, los racionales: los números a/b con a y b enteros y b ≠ 0.", largo: "la cuenta que no se podía y la definición de ℚ son los datos para decidir dónde va",
+    pregunta: "¿Dónde dibujas el anillo de ℚ?",
+    opciones: [o("Al lado de ℤ, sin tocarlo", false, "Cada entero también es una fracción: −3 = −3/1 y 7 = 7/1. Así que ℤ queda dentro de ℚ."), o("Envolviendo a ℤ y a ℕ", true, "Eso. Todo entero n es la fracción n/1: −3 = −3/1. ℚ envuelve a ℤ, y ℤ a ℕ."), o("Dentro de ℤ, junto a ℕ", false, "3/4 no es entero: ℚ tiene números que ℤ no tiene. Es el más grande y envuelve a ℤ.")] },
+  "n13-q2": { pieza: "pc-nre-a13-conjuntos", subtema: "precalculo/conjuntos-numericos", rol: "Sigues armando el diagrama.", situacion: "Un sendero mide √2\u00A0m, y √2 no se puede escribir como a/b con a y b enteros.",
+    pregunta: "¿Dónde va √2 en el diagrama?",
+    opciones: [o("Dentro de ℚ, fuera de ℤ", false, "En ℚ solo van las fracciones a/b, y √2 no lo es. Va en su propio conjunto, I, aparte de ℚ."), o("En ℤ, por ser raíz de 2", false, "√2 ≈ 1,41 no es entero, ni siquiera fracción. Va en I, aparte de ℚ."), o("Fuera de ℚ, en otro conjunto", true, "Eso. √2 es irracional: va en I, que no toca a ℚ. Los dos juntos forman ℝ.")] },
+  "n13-q3a": { pieza: "pc-nre-a13-conjuntos", subtema: "precalculo/conjuntos-numericos", rol: "Clasificas números en el diagrama.", situacion: "Toca un número: cae en el conjunto más pequeño que lo contiene. Abajo ves a cuáles pertenece (∈) y a cuáles no (∉).",
+    pregunta: "¿Dónde cae cada uno de los ocho números?" },
+  "n13-q3": { pieza: "pc-nre-a13-conjuntos", subtema: "precalculo/conjuntos-numericos", rol: "Sigues con el diagrama de conjuntos.", situacion: "Ya soltaste los ocho números. Mira en qué franja quedó cada uno.",
+    pregunta: "¿Cuántos de los ocho números son racionales?",
+    opciones: [o("6: todos menos los dos de I", true, "Eso. Los de ℕ y ℤ también están dentro de ℚ: 8 = 8/1 y −6 = −6/1. Solo √5 y −√3 quedan fuera."), o("3: solo los de la franja de ℚ", false, "Las franjas de ℕ y ℤ están dentro de ℚ: 8 = 8/1 también es racional. Son 6, todos menos √5 y −√3."), o("4: los que tienen coma o raya", false, "La coma o la raya no deciden: 8 = 8/1 es racional. Son 6, todos menos √5 y −√3.")] },
+  "n13-q4": { pieza: "pc-nre-a13-conjuntos", subtema: "precalculo/conjuntos-numericos", rol: "Sigues con ∪ e ∩.", situacion: "Ya viste ℤ ∩ ℚ y ℚ ∪ I. Falta ℚ ∩ I: los números que son racionales e irracionales a la vez.",
+    pregunta: "¿Qué es ℚ ∩ I?",
+    opciones: [o("√2 y π, que se parecen a fracciones", false, "Parecerse no basta: √2 y π no son fracciones, así que no están en ℚ. Ninguno está en los dos."), o("El conjunto vacío, ∅", true, "Eso. Un número es fracción o no lo es: ninguno está en los dos. ℚ ∩ I = ∅."), o("Todos los reales, ℝ", false, "Eso es ℚ ∪ I, la unión. La intersección pide estar en los dos a la vez, y ninguno lo está.")] },
+  "n13-q5": { pieza: "pc-nre-a13-conjuntos", subtema: "precalculo/conjuntos-numericos", rol: MONITOR_N, situacion: "Un compañero escribió seis afirmaciones con la notación de conjuntos. Marca V o F en cada una y pulsa «Comprobar».",
+    pregunta: "¿Cuáles son verdaderas y cuáles falsas?" },
 };
 
 export const palabras = (s) => (s || "").replace(/[−+·=()]/g, " ").split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length;

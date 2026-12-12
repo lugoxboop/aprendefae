@@ -273,3 +273,43 @@
 .pc .nr-raiz small { font: 500 12px var(--pc-sans); color: var(--pc-ink2); }
 .pc .nr-raiz[data-revela="i"] { color: var(--t-cuad); }
 .pc .nr-dec-fila small.t-cuad { color: var(--t-cuad); }
+
+/* N13 · conjuntos (los mismos colores que el Hacer h10 de Gen: ℕ rosa, ℤ ámbar, ℚ cian, I violeta, ℝ tinta) */
+.pc .nr-cj { display: block; width: 100%; max-width: 420px; height: auto; margin: 0 auto; }
+.pc .nr-cj-marco { scroll-margin-top: 12px; }
+.pc .nr-cj-anillo rect { fill: transparent; stroke-width: 2.2; transform-box: fill-box; transform-origin: center; animation: nr-cj-nace .7s cubic-bezier(.3, 1.2, .5, 1) both; transition: fill .35s; }
+.pc .nr-cj-anillo text { font: 800 16px var(--pc-sans); }
+.pc .nr-cj-anillo .nr-cj-nombre, .pc .nr-cj-nombre { font: 600 12px var(--pc-sans); }
+.pc .nr-cj-R rect { stroke: var(--pc-ink); animation: none; } .pc .nr-cj-R text, .pc .nr-cj-nombre-R { fill: var(--pc-ink); }
+.pc .nr-cj-Q rect { stroke: var(--t-lin); } .pc .nr-cj-Q text { fill: var(--t-lin); }
+.pc .nr-cj-Z rect { stroke: var(--t-cte); stroke-dasharray: 7 4; } .pc .nr-cj-Z text { fill: var(--t-cte); }
+.pc .nr-cj-N rect { stroke: var(--t-fac); stroke-dasharray: 2 3; } .pc .nr-cj-N text { fill: var(--t-fac); }
+.pc .nr-cj-I rect { stroke: var(--t-cuad); } .pc .nr-cj-I text { fill: var(--t-cuad); }
+.pc .nr-cj-Q[data-relleno="1"] rect { fill: color-mix(in srgb, var(--t-lin) 22%, transparent); }
+.pc .nr-cj-Z[data-relleno="1"] rect { fill: color-mix(in srgb, var(--t-cte) 26%, transparent); }
+.pc .nr-cj-I[data-relleno="1"] rect { fill: color-mix(in srgb, var(--t-cuad) 24%, transparent); }
+.pc .nr-cj-num { font: 700 15px var(--pc-mono); animation: nr-cj-cae .6s cubic-bezier(.3, 1.2, .5, 1) both; }
+.pc .nr-cj-num.t-fac { fill: var(--t-fac); } .pc .nr-cj-num.t-cte { fill: var(--t-cte); }
+.pc .nr-cj-num.t-lin { fill: var(--t-lin); } .pc .nr-cj-num.t-cuad { fill: var(--t-cuad); }
+.pc .nr-cj-num[data-ultimo="1"] { font-size: 17px; text-decoration: underline; text-underline-offset: 3px; }
+.pc .nr-cj-vacio line { stroke: var(--pc-ink); stroke-width: 2; }
+.pc .nr-cj-vacio text { fill: var(--pc-ink); font: 800 20px var(--pc-sans); animation: nr-cj-cae .6s ease-out both; }
+.pc .nr-cj-cadena { min-height: 1.6em; font-size: 17px; }
+.pc .nr-cj-fichas { margin-top: 8px; }
+.pc .nr-cj-fichas .nr-ficha { font-size: 15px; padding: 8px 2px; min-height: 48px; }
+.pc .nr-cj-ultimo { display: grid; gap: 4px; margin-top: 8px; min-height: 64px; scroll-margin-bottom: 96px; }
+.pc .nr-cj-fila { display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; }
+.pc .nr-cj-celda { text-align: center; padding: 4px 0; border-radius: 8px; border: 1px dashed var(--pc-borde); font-size: 15px; color: var(--pc-ink3); }
+.pc .nr-cj-celda[data-si="1"] { border-style: solid; border-color: var(--pc-ink2); color: var(--pc-ink); background: var(--pc-s2); }
+.pc .nr-cj-ops { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
+.pc .nr-cj-ops .nr-ficha { font-size: 18px; min-height: 48px; }
+.pc .nr-cj-vf { display: grid; gap: 6px; }
+.pc .nr-cj-vf-fila { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 4px 8px; border-radius: 12px; border: 1px solid transparent; }
+.pc .nr-cj-vf-fila[data-mal="1"] { border-color: var(--pc-warn); }
+.pc .nr-cj-vf-expr { font-size: 17px; }
+.pc .nr-cj-vf-botones { display: flex; gap: 6px; flex: none; }
+.pc .nr-cj-vf-b { width: 48px; min-height: 44px; padding: 0; text-align: center; font: 800 17px var(--pc-sans); }
+@keyframes nr-cj-nace { from { opacity: 0; transform: scale(.82); } to { opacity: 1; transform: none; } }
+@keyframes nr-cj-cae { from { opacity: 0; transform: translateY(-26px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .pc .nr-cj-anillo rect, .pc .nr-cj-num, .pc .nr-cj-vacio text { animation: none; } }
+.pc .nr-cj-vf-b[aria-pressed="true"], .pc .nr-cj-ops .nr-ficha[aria-pressed="true"] { border-color: var(--pc-accent); box-shadow: inset 0 0 0 1px var(--pc-accent); background: var(--pc-s2); }
