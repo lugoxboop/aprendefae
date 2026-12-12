@@ -5,8 +5,8 @@
     {
       "id": "c1-opt-h01-encuentra-maximo",
       "titulo": "Encuentra el máximo",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-0brmgg@422bfe30"
     },
     {
       "id": "c1-opt-h02-encuentra-error",
@@ -47,5 +47,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-12T18:11:39.423Z"
+  "actualizado": "2026-12-12T18:12:45.660Z"
 }
