@@ -35,8 +35,8 @@
     {
       "id": "pro-pfu-h06-corto-o-largo",
       "titulo": "¿Corto o largo plazo?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-7eqat9@1eabf1e8"
     },
     {
       "id": "pro-pfu-h07-variables",
@@ -65,5 +65,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-12T20:26:19.137Z"
+  "actualizado": "2026-12-12T20:30:12.816Z"
 }
