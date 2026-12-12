@@ -5,8 +5,8 @@
     {
       "id": "A1",
       "titulo": "Qué es una expresión algebraica",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#954"
     },
     {
       "id": "A2",
@@ -71,5 +71,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-12T04:29:37.551Z"
+  "actualizado": "2026-12-12T04:29:39.806Z"
 }
