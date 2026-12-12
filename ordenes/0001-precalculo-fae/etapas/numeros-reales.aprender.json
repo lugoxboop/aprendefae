@@ -83,8 +83,8 @@
     {
       "id": "N14",
       "titulo": "Propiedades de los reales",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#951"
     }
   ],
   "decisiones": [
@@ -122,5 +122,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-12T00:46:12.031Z"
+  "actualizado": "2026-12-12T02:32:24.325Z"
 }
