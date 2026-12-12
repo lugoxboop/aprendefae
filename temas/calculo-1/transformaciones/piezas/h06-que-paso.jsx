@@ -87,7 +87,10 @@ export default function H06QuePaso({ pieza, terminar, onFallo }) {
   const destinos = BASE.map((p) => imagen(p, e.pasos));
   const puntos = BASE.map(([a, b], k) => {
     const [c, d] = destinos[k];
-    return { id: "p" + k, x: a + (c - a) * s, y: b + (d - b) * s, color: rev ? "#F2C14E" : "tenue", etiqueta: rev && s === 1 ? `(${v(c)}, ${v(d)})` : `(${a}, ${b})`, dx: k === 0 ? -58 : 8, dy: k === 0 ? 18 : -12 };
+    const x = a + (c - a) * s; const etiqueta = rev && s === 1 ? `(${v(c)}, ${v(d)})` : `(${a}, ${b})`;
+    /* La etiqueta va a la izquierda del punto si a la derecha chocaría con el eje y (x entre −3 y 0). */
+    const izq = k === 0 || (x < 0 && x > -3);
+    return { id: "p" + k, x, y: b + (d - b) * s, color: rev ? "#F2C14E" : "tenue", etiqueta, dx: izq ? -(etiqueta.length * 8 + 4) : 8, dy: -12 };
   });
   const rastros = rev ? BASE.map(([a, b], k) => ({ x1: a, y1: b, x2: a + (destinos[k][0] - a) * s, y2: b + (destinos[k][1] - b) * s, color: "#F2C14E", guion: true, ancho: 2 })) : [];
   const curvas = [{ f: raiz, color: "tenue", guion: !rev, ancho: 2.5, opacidad: rev ? 0.5 : 1 }, ...(rev && s === 1 ? [{ f: transformar(raiz, e.pasos), color: "s", ancho: 3.5 }] : [])];

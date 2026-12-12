@@ -32,11 +32,11 @@ export function texAHtml(tex, bloque = false) {
   return html;
 }
 
-/** Fórmula. `bloque`: centrada a 22 px. `lectura`: cómo se lee en voz alta. */
+/** Fórmula. `bloque`: centrada a 22 px (encoge con la pantalla para que no se corte a 320). `lectura`: cómo se lee en voz alta. */
 export function F({ t, bloque = false, lectura, chica = false }) {
   return (
     <span className="c1-formula" role={lectura ? "math" : undefined} aria-label={lectura}
-      style={{ display: bloque ? "block" : "inline", textAlign: bloque ? "center" : undefined, fontSize: bloque ? (chica ? 18 : 22) : undefined, overflowX: bloque ? "auto" : undefined, overflowY: "hidden" }}
+      style={{ display: bloque ? "block" : "inline", textAlign: bloque ? "center" : undefined, fontSize: bloque ? (chica ? "min(18px, 4.8vw)" : "min(22px, 5.6vw)") : undefined, overflowX: bloque ? "auto" : undefined, overflowY: "hidden" }}
       dangerouslySetInnerHTML={{ __html: texAHtml(t, bloque) }} />
   );
 }
