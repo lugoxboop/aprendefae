@@ -35,8 +35,8 @@
     {
       "id": "pro-est-h06-encuentra-error",
       "titulo": "Encuentra el error",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-9n96v6@a6286e3b"
     },
     {
       "id": "pro-est-h07-ordena-q0-q4",
@@ -64,5 +64,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-12T22:25:38.871Z"
+  "actualizado": "2026-12-12T22:28:33.058Z"
 }
