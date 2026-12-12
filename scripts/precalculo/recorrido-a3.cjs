@@ -1,0 +1,46 @@
+// Recorrido de A3 (polinomios) a un ancho dado: capturas + video. Uso: node scripts/precalculo/recorrido-a3.cjs 320
+const { chromium } = require('playwright');
+(async () => {
+  const w = +process.argv[2];
+  const dir = `/tmp/a3/v${w}`;
+  const b = await chromium.launch();
+  const ctx = await b.newContext({ viewport: { width: w, height: 700 }, deviceScaleFactor: 1, recordVideo: { dir, size: { width: w, height: 700 } } });
+  const p = await ctx.newPage();
+  const errs = [];
+  p.on('console', m => { if (m.type() === 'error') errs.push(m.text()); });
+  p.on('pageerror', e => errs.push(String(e)));
+  await p.goto('http://localhost:5199/piloto-precalculo/#pc-ea-a03-polinomios'); await p.waitForTimeout(1500);
+  let k = 0; const s = async (n) => { const o = await p.evaluate(() => document.documentElement.scrollWidth > innerWidth); if (o) errs.push(`desborde en ${n}`); await p.screenshot({ path: `/tmp/a3/${w}-${String(k++).padStart(2,'0')}-${n}.png`, fullPage: true }); await p.screenshot({ path: `/tmp/a3/${w}-${String(k-1).padStart(2,'0')}-${n}-ventana.png` }); };
+  const sig = async () => { await p.getByRole('button', { name: 'Siguiente', exact: true }).click(); await p.waitForTimeout(700); };
+  const boton = async (n, t = 600) => { await p.getByRole('button', { name: n, exact: typeof n === 'string' }).first().click(); await p.waitForTimeout(t); };
+  const escribir = async (etq, v, t = 1000) => { const c = p.getByLabel(etq).last(); await c.fill(v); await c.press('Enter'); await p.waitForTimeout(t); };
+  // P1
+  await s('p1');
+  await boton('Poner 9', 800); await s('p1-trinomio');
+  await boton('Quitar 3x²', 800); await boton('Quitar −5x', 1000); await s('p1-monomio');
+  await boton(/^Trinomio/, 900); await s('p1-error');
+  await boton(/^Binomio/, 1000); await s('p1-bien');
+  await sig(); await s('p2');
+  await boton(/^Grado 2/, 1400); await s('p2-revela');
+  await boton('Subir exponente', 500); await boton('Subir exponente', 900); await s('p2-x6');
+  await sig(); await s('p3');
+  await boton('Ordenar de mayor a menor grado', 400); await s('p3-moviendo');
+  await p.waitForTimeout(1500); await s('p3-ordenado');
+  await escribir('El grado', '4'); await s('p3-error');
+  await escribir('El grado', '5', 1300); await s('p3-bien');
+  await sig(); await s('p4');
+  await boton('Bajar x', 500); await boton('Bajar x', 1200); await s('p4-cero');
+  await boton(/^Porque tiene una fracción/, 900); await s('p4-error');
+  await boton(/^Porque la x/, 1100); await s('p4-bien');
+  await sig(); await s('p5');
+  const fil = ['Sí es polinomio, nota 1', 'Sí es polinomio, nota 2', 'Sí es polinomio, nota 3', 'Sí es polinomio, nota 4', 'No es polinomio, nota 5'];
+  for (const f of fil) await boton(f, 250);
+  await boton('Comprobar', 900); await s('p5-error');
+  await boton('No es polinomio, nota 2', 300); await boton('Comprobar', 1200); await s('p5-bien');
+  await boton('Ver la ficha: polinomio', 900); await s('p5-ficha');
+  await p.evaluate(() => { const d = document.querySelector('dialog[open]'); if (d) d.scrollTop = d.scrollHeight; }); await p.waitForTimeout(500); await s('p5-ficha-abajo');
+  await boton('Cerrar', 600);
+  await p.getByRole('button', { name: 'Terminar', exact: true }).click(); await p.waitForTimeout(600); await s('fin');
+  await ctx.close(); await b.close();
+  console.log(errs.length ? errs.join('\n') : 'sin errores');
+})();
