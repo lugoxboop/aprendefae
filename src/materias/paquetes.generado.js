@@ -4593,6 +4593,22 @@ export const PAQUETES = {
         "archivo": "piezas/a03-polinomios.jsx"
       },
       {
+        "id": "pc-ea-a04-semejantes",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Términos semejantes",
+        "concepto": "precalculo/terminos-semejantes",
+        "subtema": "suma-resta-polinomios",
+        "orden": 4,
+        "bases": [
+          "precalculo/polinomio",
+          "precalculo/propiedades-reales"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/a04-semejantes.jsx"
+      },
+      {
         "id": "pc-ea-h01-cuanto-cuesta",
         "tipo": "hacer",
         "formato": "componente",
@@ -8775,6 +8791,7 @@ export const COMPONENTES = {
   "pc-ea-a01-expresion": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a01-expresion.jsx"),
   "pc-ea-a02-evaluar": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a02-evaluar.jsx"),
   "pc-ea-a03-polinomios": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a03-polinomios.jsx"),
+  "pc-ea-a04-semejantes": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a04-semejantes.jsx"),
   "pc-ea-h01-cuanto-cuesta": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h01-cuanto-cuesta.jsx"),
   "pc-ea-h02-receta": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h02-receta.jsx"),
   "pc-ea-h03-semejantes": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h03-semejantes.jsx"),

@@ -1,0 +1,48 @@
+// Recorrido de A4 (términos semejantes) a un ancho dado: capturas + video. Uso: node scripts/precalculo/recorrido-a4.cjs 320
+const { chromium } = require('playwright');
+(async () => {
+  const w = +process.argv[2];
+  const dir = `/tmp/a4/v${w}`;
+  const b = await chromium.launch();
+  const ctx = await b.newContext({ viewport: { width: w, height: 700 }, deviceScaleFactor: 1, recordVideo: { dir, size: { width: w, height: 700 } } });
+  const p = await ctx.newPage();
+  const errs = [];
+  p.on('console', m => { if (m.type() === 'error') errs.push(m.text()); });
+  p.on('pageerror', e => errs.push(String(e)));
+  await p.goto('http://localhost:5199/piloto-precalculo/#pc-ea-a04-semejantes'); await p.waitForTimeout(1500);
+  let k = 0; const s = async (n) => { const o = await p.evaluate(() => document.documentElement.scrollWidth > innerWidth); if (o) errs.push(`desborde en ${n}`); await p.screenshot({ path: `/tmp/a4/${w}-${String(k++).padStart(2,'0')}-${n}.png`, fullPage: true }); await p.screenshot({ path: `/tmp/a4/${w}-${String(k-1).padStart(2,'0')}-${n}-ventana.png` }); };
+  const sig = async () => { await p.getByRole('button', { name: 'Siguiente', exact: true }).click(); await p.waitForTimeout(700); };
+  const boton = async (n, t = 600) => { await p.getByRole('button', { name: n, exact: typeof n === 'string' }).first().click(); await p.waitForTimeout(t); };
+  const escribir = async (etq, v, t = 1000) => { const c = p.getByLabel(etq).last(); await c.fill(v); await c.press('Enter'); await p.waitForTimeout(t); };
+  // P1
+  await s('p1');
+  await boton('Juntar las fichas iguales', 500); await s('p1-viajando');
+  await p.waitForTimeout(1500); await s('p1-juntas');
+  await boton(/^Porque el 2 vale/, 900); await s('p1-error');
+  await boton(/^Porque x² y x/, 1000); await s('p1-bien');
+  await sig(); await s('p2');
+  await boton(/^5x³/, 1400); await s('p2-revela');
+  await boton('Subir x', 500); await boton('Subir x', 900); await s('p2-x3');
+  await sig(); await s('p3');
+  await boton('Juntar las piezas', 1500); await s('p3-juntas');
+  await boton('Subir x', 900); await s('p3-x3');
+  await boton(/^Porque x² \+ x²/, 900); await s('p3-error');
+  await boton(/^Porque hay siete/, 1100); await s('p3-bien');
+  await sig(); await s('p4');
+  const fil = ['Sí es semejante, término 1', 'No es semejante, término 2', 'No es semejante, término 3', 'No es semejante, término 4', 'No es semejante, término 5'];
+  for (const f of fil) await boton(f, 250);
+  await boton('Comprobar', 900); await s('p4-error');
+  await boton('Sí es semejante, término 3', 300); await boton('Comprobar', 1200); await s('p4-bien');
+  await sig(); await s('p5');
+  await boton('Agrupar los semejantes', 400); await s('p5-moviendo');
+  await p.waitForTimeout(1500); await s('p5-agrupado');
+  await escribir('La fórmula simplificada', '8x^2+4x+7'); await s('p5-error');
+  await escribir('La fórmula simplificada', '5x^2-3x^2+4x+7'); await s('p5-sin-terminar');
+  await escribir('La fórmula simplificada', '2x^2+4x+7', 1300); await s('p5-bien');
+  await boton('Ver la ficha: términos semejantes', 900); await s('p5-ficha');
+  await p.evaluate(() => { const d = document.querySelector('dialog[open]'); if (d) d.scrollTop = d.scrollHeight; }); await p.waitForTimeout(500); await s('p5-ficha-abajo');
+  await boton('Cerrar', 600);
+  await p.getByRole('button', { name: 'Terminar', exact: true }).click(); await p.waitForTimeout(600); await s('fin');
+  await ctx.close(); await b.close();
+  console.log(errs.length ? errs.join('\n') : 'sin errores');
+})();
