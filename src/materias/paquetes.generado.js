@@ -2092,6 +2092,30 @@ export const PAQUETES = {
         "sala": false
       },
       {
+        "id": "c1-int-h01-cuanto-se-debe",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h01-cuanto-se-debe.jsx",
+        "nombre": "¿Cuánto se debe en 10 años?",
+        "concepto": "calculo-1/interes-compuesto",
+        "subtema": "compuesto",
+        "orden": 3,
+        "bases": [
+          "calculo-1/interes-compuesto",
+          "fundamentos/porcentajes"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "c1": "100 al 8 % anual, 10 años: A ≈ 215,9 (E-I1 r = 8; simple)",
+          "c2": "100 al 6 % semestral: A ≈ 180,6 (E-I2; n·t)",
+          "c3": "250 al 9 % mensual: A ≈ 612,8 (n·t; anual)",
+          "c4": "80 al 5 % trimestral: A ≈ 131,5 (n·t; E-I2)"
+        }
+      },
+      {
         "id": "c1-int-a03-continua",
         "tipo": "aprender",
         "formato": "componente",
@@ -2099,7 +2123,7 @@ export const PAQUETES = {
         "nombre": "Capitalización continua",
         "concepto": "calculo-1/capitalizacion-continua",
         "subtema": "compuesto",
-        "orden": 3,
+        "orden": 5,
         "bases": [
           "calculo-1/interes-compuesto",
           "calculo-1/numero-e"
@@ -2115,7 +2139,7 @@ export const PAQUETES = {
         "nombre": "Despejar el tiempo o la tasa",
         "concepto": "calculo-1/despejar-interes",
         "subtema": "decidir",
-        "orden": 4,
+        "orden": 7,
         "bases": [
           "calculo-1/interes-compuesto",
           "calculo-1/ecuacion-exponencial"
@@ -2131,7 +2155,7 @@ export const PAQUETES = {
         "nombre": "Comparar opciones: la tasa efectiva",
         "concepto": "calculo-1/tasa-efectiva",
         "subtema": "decidir",
-        "orden": 5,
+        "orden": 9,
         "bases": [
           "calculo-1/capitalizacion-continua"
         ],
@@ -7647,6 +7671,7 @@ export const COMPONENTES = {
   "c1-exp-h07-mezclado": () => import("../../temas/calculo-1/exponenciales-logaritmos/piezas/h07-mezclado.jsx"),
   "c1-int-a01-simple-compuesto": () => import("../../temas/calculo-1/interes-compuesto/piezas/i1-simple-compuesto.jsx"),
   "c1-int-a02-formula": () => import("../../temas/calculo-1/interes-compuesto/piezas/i2-formula.jsx"),
+  "c1-int-h01-cuanto-se-debe": () => import("../../temas/calculo-1/interes-compuesto/piezas/h01-cuanto-se-debe.jsx"),
   "c1-int-a03-continua": () => import("../../temas/calculo-1/interes-compuesto/piezas/i3-continua.jsx"),
   "c1-int-a04-despejar": () => import("../../temas/calculo-1/interes-compuesto/piezas/i4-despejar.jsx"),
   "c1-int-a05-tasa-efectiva": () => import("../../temas/calculo-1/interes-compuesto/piezas/i5-tasa-efectiva.jsx"),
