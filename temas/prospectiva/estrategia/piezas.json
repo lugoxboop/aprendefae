@@ -367,6 +367,66 @@
           "retro": "Ninguna de las cinco P predomina: se complementan."
         }
       ]
+    },
+    {
+      "id": "pro-est-h07-ordena-q0-q4",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h07-ordena-q0-q4.jsx",
+      "nombre": "Ordena Q0–Q4",
+      "concepto": "prospectiva/cuestiones-q0-q4",
+      "subtema": "prospectiva-estrategica",
+      "orden": 15,
+      "bases": [
+        "prospectiva/prospectiva-estrategia",
+        "prospectiva/cuestiones-q0-q4"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "q0": "peldaño 1: ¿quiénes somos? (Q0)",
+        "q1": "peldaño 2: ¿qué puede ocurrir? (Q1)",
+        "q2": "peldaño 3: ¿qué podríamos hacer? (Q2)",
+        "q3": "peldaño 4: ¿qué vamos a hacer? (Q3)",
+        "q4": "peldaño 5: ¿cómo? (Q4)",
+        "r2": "hueco entre Q0 y Q2 → Q1",
+        "r3": "agenda que empieza en Q3 → empezar por Q0 (E-ES6)",
+        "r4": "Q2 antes de Q3: primero lo posible, luego se elige"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. La gerente quiere empezar el plan 2035 por «¿qué vamos a hacer?» (Q3). Según Godet, ¿con qué pregunta se empieza?",
+          "opciones": [
+            "Q0: ¿quiénes somos?",
+            "Q2: ¿qué podríamos hacer?",
+            "Q4: ¿cómo lo haremos?"
+          ],
+          "correcta": 0,
+          "retro": "Godet: primero «conócete a ti mismo» (Q0), luego Q1 y Q2, y solo después Q3."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. La agenda tiene Q0, un hueco, Q2, Q3 y Q4. ¿Qué pregunta falta en el hueco?",
+          "opciones": [
+            "¿Qué puede ocurrir? (Q1)",
+            "¿Qué vamos a hacer? (Q3)",
+            "¿Cómo lo haremos? (Q4)"
+          ],
+          "correcta": 0,
+          "retro": "Falta Q1: la prospectiva mira qué puede ocurrir antes de pensar en acciones."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. El comité pregunta por qué «¿qué podríamos hacer?» (Q2) va antes de «¿qué vamos a hacer?» (Q3). ¿Qué respondes?",
+          "opciones": [
+            "Para elegir, antes hay que ver las opciones",
+            "Porque Q2 es más fácil",
+            "Da igual el orden"
+          ],
+          "correcta": 0,
+          "retro": "Q2 abre las opciones posibles; Q3 elige entre ellas."
+        }
+      ]
     }
   ]
 }
