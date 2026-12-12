@@ -41,8 +41,12 @@
     {
       "fecha": "2026-12-12T02:25:19.236Z",
       "texto": "Sin acceso a Gemini en este turno: ilustrados del catálogo ya revisado (Macro y GP). Prueba en frío de las 4 preguntas de h05 pendiente (sin subagentes)."
+    },
+    {
+      "fecha": "2026-12-12T02:26:08.544Z",
+      "texto": "PR #950 (borrador, apilado sobre #947)."
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-12T02:25:21.556Z"
+  "actualizado": "2026-12-12T02:26:08.544Z"
 }
