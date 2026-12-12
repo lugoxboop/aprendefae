@@ -3772,6 +3772,31 @@ export const PAQUETES = {
         ],
         "casoDelDia": false,
         "sala": false
+      },
+      {
+        "id": "c1-opt-h06-averso",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h06-averso.jsx",
+        "nombre": "¿Averso, neutral o amante?",
+        "concepto": "calculo-1/aversion-riesgo",
+        "subtema": "aplicaciones",
+        "orden": 15,
+        "bases": [
+          "calculo-1/aversion-riesgo",
+          "calculo-1/concavidad"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "u1": "10√x: u″ < 0, averso",
+          "u2": "3x + 20: u″ = 0, neutral",
+          "u3": "x²/100: u″ > 0, amante",
+          "u4": "80 + x²/200: nivel alto pero convexa, amante (forma vs nivel)",
+          "u5": "20 ln(x + 1): u″ < 0, averso"
+        }
       }
     ]
   },
@@ -8742,6 +8767,7 @@ export const COMPONENTES = {
   "c1-opt-a08-optimizacion": () => import("../../temas/calculo-1/optimizacion/piezas/o8-optimizacion.jsx"),
   "c1-opt-h05-tasa-recaudo": () => import("../../temas/calculo-1/optimizacion/piezas/h05-tasa-recaudo.jsx"),
   "c1-opt-a09-aversion-riesgo": () => import("../../temas/calculo-1/optimizacion/piezas/o9-aversion-riesgo.jsx"),
+  "c1-opt-h06-averso": () => import("../../temas/calculo-1/optimizacion/piezas/h06-averso.jsx"),
   "pc-nre-a01-enteros": () => import("../../temas/precalculo/numeros-reales/piezas/n1-enteros.jsx"),
   "pc-nre-a02-signos": () => import("../../temas/precalculo/numeros-reales/piezas/n2-signos.jsx"),
   "pc-nre-a03-potencias": () => import("../../temas/precalculo/numeros-reales/piezas/n3-potencias.jsx"),

@@ -321,6 +321,31 @@
       ],
       "casoDelDia": false,
       "sala": false
+    },
+    {
+      "id": "c1-opt-h06-averso",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h06-averso.jsx",
+      "nombre": "¿Averso, neutral o amante?",
+      "concepto": "calculo-1/aversion-riesgo",
+      "subtema": "aplicaciones",
+      "orden": 15,
+      "bases": [
+        "calculo-1/aversion-riesgo",
+        "calculo-1/concavidad"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "u1": "10√x: u″ < 0, averso",
+        "u2": "3x + 20: u″ = 0, neutral",
+        "u3": "x²/100: u″ > 0, amante",
+        "u4": "80 + x²/200: nivel alto pero convexa, amante (forma vs nivel)",
+        "u5": "20 ln(x + 1): u″ < 0, averso"
+      }
     }
   ]
 }
