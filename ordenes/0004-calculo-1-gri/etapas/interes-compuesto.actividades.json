@@ -29,11 +29,11 @@
     {
       "id": "h05",
       "titulo": "¿Qué préstamo conviene?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-tgodes@5d9d04fa"
     }
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-12T02:20:11.485Z"
+  "actualizado": "2026-12-12T02:24:54.461Z"
 }
