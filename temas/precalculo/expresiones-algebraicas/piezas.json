@@ -70,6 +70,22 @@
       "archivo": "piezas/a03-polinomios.jsx"
     },
     {
+      "id": "pc-ea-a04-semejantes",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Términos semejantes",
+      "concepto": "precalculo/terminos-semejantes",
+      "subtema": "suma-resta-polinomios",
+      "orden": 4,
+      "bases": [
+        "precalculo/polinomio",
+        "precalculo/propiedades-reales"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a04-semejantes.jsx"
+    },
+    {
       "id": "pc-ea-h01-cuanto-cuesta",
       "tipo": "hacer",
       "formato": "componente",

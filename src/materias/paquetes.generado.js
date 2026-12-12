@@ -3387,6 +3387,30 @@ export const PAQUETES = {
         "sala": false
       },
       {
+        "id": "c1-raz-h01-ritmo",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h01-ritmo.jsx",
+        "nombre": "¿A qué ritmo crece?",
+        "concepto": "calculo-1/razon-de-cambio",
+        "subtema": "contexto",
+        "orden": 2,
+        "bases": [
+          "calculo-1/razon-de-cambio",
+          "calculo-1/razon-instantanea"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "r1": "inscritos N′(3) = 12 miles de beneficiarios por semana (N(3), exponente)",
+          "r2": "gasto G′(4) = 44 millones por semana (G(4), falta el 20)",
+          "r3": "aprobación S′(6) = −2 puntos por mes (signo)",
+          "r4": "tiempo de viaje T′(3) = −8 minutos por ruta (potencia negativa, signo)"
+        }
+      },
+      {
         "id": "c1-raz-a02-costo-marginal",
         "tipo": "aprender",
         "formato": "componente",
@@ -3394,12 +3418,36 @@ export const PAQUETES = {
         "nombre": "Costo marginal",
         "concepto": "calculo-1/costo-marginal",
         "subtema": "marginal",
-        "orden": 2,
+        "orden": 3,
         "bases": [
           "calculo-1/razon-de-cambio"
         ],
         "casoDelDia": false,
         "sala": false
+      },
+      {
+        "id": "c1-raz-h02-uno-mas",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h02-uno-mas.jsx",
+        "nombre": "Mil beneficiarios más",
+        "concepto": "calculo-1/costo-marginal",
+        "subtema": "marginal",
+        "orden": 4,
+        "bases": [
+          "calculo-1/costo-marginal",
+          "calculo-1/razon-de-cambio"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "m1": "K′(10) = 16 (E-Z2: no es K(10) = 182; no es el exacto 16,5)",
+          "m2": "K′(20) = 26 (no es el promedio 19,6)",
+          "m3": "de 30 a 31 mil ≈ K′(30) = 36 (no K′(31))",
+          "m4": "K′(q) = 30 → q = 24 (problema inverso)"
+        }
       },
       {
         "id": "c1-raz-a03-utilidad-marginal",
@@ -3409,7 +3457,7 @@ export const PAQUETES = {
         "nombre": "Ingreso y utilidad marginal",
         "concepto": "calculo-1/ingreso-utilidad-marginal",
         "subtema": "marginal",
-        "orden": 3,
+        "orden": 5,
         "bases": [
           "calculo-1/costo-marginal"
         ],
@@ -3424,12 +3472,36 @@ export const PAQUETES = {
         "nombre": "Costo promedio y marginal",
         "concepto": "calculo-1/costo-promedio",
         "subtema": "marginal",
-        "orden": 4,
+        "orden": 6,
         "bases": [
           "calculo-1/costo-marginal"
         ],
         "casoDelDia": false,
         "sala": false
+      },
+      {
+        "id": "c1-raz-h03-encuentra-error",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h03-encuentra-error.jsx",
+        "nombre": "Encuentra el error",
+        "concepto": "calculo-1/costo-promedio",
+        "subtema": "marginal",
+        "orden": 7,
+        "bases": [
+          "calculo-1/costo-promedio",
+          "calculo-1/costo-marginal"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "b1": "E-Z1: K′(10) = k(10) → K′(10) = 16",
+          "b2": "E-Z2: K′(20) = 26 como costo de los 20 mil → el mil 21",
+          "b3": "marginal 14 < promedio 19 → el promedio baja",
+          "b4": "E-Z1: promedio con el marginal → k(16) = 296/16 = 18,5 (error en el renglón del medio)"
+        }
       },
       {
         "id": "c1-raz-a05-leer-tasa",
@@ -3439,13 +3511,108 @@ export const PAQUETES = {
         "nombre": "Leer la tasa en una frase",
         "concepto": "calculo-1/interpretar-derivada",
         "subtema": "contexto",
-        "orden": 5,
+        "orden": 8,
         "bases": [
           "calculo-1/razon-de-cambio",
           "calculo-1/costo-marginal"
         ],
         "casoDelDia": false,
         "sala": false
+      },
+      {
+        "id": "c1-raz-h04-frase",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h04-frase.jsx",
+        "nombre": "Escribe la frase",
+        "concepto": "calculo-1/interpretar-derivada",
+        "subtema": "contexto",
+        "orden": 9,
+        "bases": [
+          "calculo-1/interpretar-derivada",
+          "calculo-1/razon-de-cambio"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "f1": "K′(10) = 16: con 10 mil, el costo aumenta a razón de 16 millones por cada mil (no 182, unidades)",
+          "f2": "S′(6) = −2: disminuye a razón de 2 puntos por mes (signo doble)",
+          "f3": "T′(3) = −8: el tiempo disminuye a razón de 8 minutos por ruta",
+          "f4": "G′(4) = 44: el gasto aumenta a razón de 44 millones por semana (E-Z3)"
+        }
+      },
+      {
+        "id": "c1-raz-h05-cual-costo",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h05-cual-costo.jsx",
+        "nombre": "¿Marginal, promedio o total?",
+        "concepto": "calculo-1/costo-promedio",
+        "subtema": "marginal",
+        "orden": 10,
+        "bases": [
+          "calculo-1/costo-marginal",
+          "calculo-1/costo-promedio",
+          "calculo-1/ingreso-utilidad-marginal"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "k1": "182 millones por los 10 mil: costo total (altura)",
+          "k2": "18,2 por cada mil de los 10 mil: costo promedio (recta desde el origen)",
+          "k3": "de 10 a 11 mil ≈ 16: costo marginal (tangente)",
+          "k4": "con 20 mil crece a razón de 26 por mil: costo marginal"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista del subsidio de transporte. Atender q miles de beneficiarios cuesta K(q) = 72 + 6q + 0,5q² millones. El informe dice: «Atender a los 10 mil beneficiarios cuesta 182 millones». ¿Qué costo es?",
+            "opciones": [
+              "Costo total K(q)",
+              "Costo promedio k(q)",
+              "Costo marginal K′(q)",
+              "Ingreso marginal I′(q)"
+            ],
+            "correcta": 0,
+            "retro": "Es lo que cuestan todos juntos: K(10) = 182."
+          },
+          {
+            "consigna": "Eres analista del subsidio de transporte. Atender q miles de beneficiarios cuesta K(q) = 72 + 6q + 0,5q² millones. El informe dice: «Repartido entre los 10 mil, cada mil salió en 18,2 millones». ¿Qué costo es?",
+            "opciones": [
+              "Costo total K(q)",
+              "Costo promedio k(q)",
+              "Costo marginal K′(q)",
+              "Ingreso marginal I′(q)"
+            ],
+            "correcta": 1,
+            "retro": "Reparte el total entre q: k(10) = 182 ÷ 10 = 18,2."
+          },
+          {
+            "consigna": "Eres analista del subsidio de transporte. Atender q miles de beneficiarios cuesta K(q) = 72 + 6q + 0,5q² millones. El informe dice: «Pasar de 10 mil a 11 mil sumará cerca de 16 millones». ¿Qué costo es?",
+            "opciones": [
+              "Costo total K(q)",
+              "Costo promedio k(q)",
+              "Costo marginal K′(q)",
+              "Ingreso marginal I′(q)"
+            ],
+            "correcta": 2,
+            "retro": "Es el costo aproximado del mil siguiente: K′(10) = 16."
+          },
+          {
+            "consigna": "Eres analista del subsidio de transporte. Atender q miles de beneficiarios cuesta K(q) = 72 + 6q + 0,5q² millones. El informe dice: «Con 20 mil, el costo crece a razón de 26 millones por cada mil más». ¿Qué costo es?",
+            "opciones": [
+              "Costo total K(q)",
+              "Costo promedio k(q)",
+              "Costo marginal K′(q)",
+              "Ingreso marginal I′(q)"
+            ],
+            "correcta": 2,
+            "retro": "«A razón de… por cada mil más» es la derivada: K′(20) = 26."
+          }
+        ]
       }
     ]
   },
@@ -4424,6 +4591,22 @@ export const PAQUETES = {
         "casoDelDia": false,
         "sala": false,
         "archivo": "piezas/a03-polinomios.jsx"
+      },
+      {
+        "id": "pc-ea-a04-semejantes",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Términos semejantes",
+        "concepto": "precalculo/terminos-semejantes",
+        "subtema": "suma-resta-polinomios",
+        "orden": 4,
+        "bases": [
+          "precalculo/polinomio",
+          "precalculo/propiedades-reales"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/a04-semejantes.jsx"
       },
       {
         "id": "pc-ea-h01-cuanto-cuesta",
@@ -8561,10 +8744,15 @@ export const COMPONENTES = {
   "c1-reg-h07-que-regla": () => import("../../temas/calculo-1/reglas-derivacion/piezas/h07-que-regla.jsx"),
   "c1-reg-h08-mezclado": () => import("../../temas/calculo-1/reglas-derivacion/piezas/h08-mezclado.jsx"),
   "c1-raz-a01-razon": () => import("../../temas/calculo-1/razones-de-cambio/piezas/z1-razon.jsx"),
+  "c1-raz-h01-ritmo": () => import("../../temas/calculo-1/razones-de-cambio/piezas/h01-ritmo.jsx"),
   "c1-raz-a02-costo-marginal": () => import("../../temas/calculo-1/razones-de-cambio/piezas/z2-costo-marginal.jsx"),
+  "c1-raz-h02-uno-mas": () => import("../../temas/calculo-1/razones-de-cambio/piezas/h02-uno-mas.jsx"),
   "c1-raz-a03-utilidad-marginal": () => import("../../temas/calculo-1/razones-de-cambio/piezas/z3-utilidad-marginal.jsx"),
   "c1-raz-a04-promedio": () => import("../../temas/calculo-1/razones-de-cambio/piezas/z4-promedio.jsx"),
+  "c1-raz-h03-encuentra-error": () => import("../../temas/calculo-1/razones-de-cambio/piezas/h03-encuentra-error.jsx"),
   "c1-raz-a05-leer-tasa": () => import("../../temas/calculo-1/razones-de-cambio/piezas/z5-leer-tasa.jsx"),
+  "c1-raz-h04-frase": () => import("../../temas/calculo-1/razones-de-cambio/piezas/h04-frase.jsx"),
+  "c1-raz-h05-cual-costo": () => import("../../temas/calculo-1/razones-de-cambio/piezas/h05-cual-costo.jsx"),
   "c1-opt-a01-extremos": () => import("../../temas/calculo-1/optimizacion/piezas/o1-extremos.jsx"),
   "c1-opt-a02-intervalo-cerrado": () => import("../../temas/calculo-1/optimizacion/piezas/o2-intervalo-cerrado.jsx"),
   "c1-opt-a03-crece-decrece": () => import("../../temas/calculo-1/optimizacion/piezas/o3-crece-decrece.jsx"),
@@ -8603,6 +8791,7 @@ export const COMPONENTES = {
   "pc-ea-a01-expresion": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a01-expresion.jsx"),
   "pc-ea-a02-evaluar": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a02-evaluar.jsx"),
   "pc-ea-a03-polinomios": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a03-polinomios.jsx"),
+  "pc-ea-a04-semejantes": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a04-semejantes.jsx"),
   "pc-ea-h01-cuanto-cuesta": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h01-cuanto-cuesta.jsx"),
   "pc-ea-h02-receta": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h02-receta.jsx"),
   "pc-ea-h03-semejantes": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h03-semejantes.jsx"),
