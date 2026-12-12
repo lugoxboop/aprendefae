@@ -52,7 +52,7 @@ const ORDEN = ["R", "Q", "Z", "N", "I"];
 
 /* El conjunto más pequeño de cada número y los conjuntos a los que pertenece. */
 export const CONTIENE = { N: ["N", "Z", "Q", "R"], Z: ["Z", "Q", "R"], Q: ["Q", "R"], I: ["I", "R"] };
-const SIM_TEX = { N: "\\mathbb{N}", Z: "\\mathbb{Z}", Q: "\\mathbb{Q}", I: "\\mathbb{I}", R: "\\mathbb{R}" };
+const SIM_TEX = { N: "\\mathbb{N}", Z: "\\mathbb{Z}", Q: "\\mathbb{Q}", I: "\\mathrm{I}", R: "\\mathbb{R}" };
 const CLASE_T = { N: "t-fac", Z: "t-cte", Q: "t-lin", I: "t-cuad", R: "" };
 export const conj = (k) => (CLASE_T[k] ? `\\htmlClass{${CLASE_T[k]}}{${SIM_TEX[k]}}` : SIM_TEX[k]);
 
@@ -85,8 +85,8 @@ export function Diagrama({ hasta = "R", numeros = [], relleno = [], vacio = fals
       {visibles.has("R") && <text x={40} y={22} className="nr-cj-nombre nr-cj-nombre-R">reales</text>}
       {vacio && (
         <g className="nr-cj-vacio">
-          <line x1={198} x2={206} y1={160} y2={160} />
-          <text x={202} y={150} textAnchor="middle">∅</text>
+          <circle cx={202} cy={160} r={11} />
+          <text x={202} y={167} textAnchor="middle">∅</text>
         </g>
       )}
       {puestos.map((n, k) => (
@@ -104,6 +104,7 @@ function P1Anillos({ listo }) {
   const q = Q("n13-q1");
   const [paso, setPaso] = useState(0); /* 0: solo ℕ · 1: nació ℤ · 2: pregunta a la vista · 3: nació ℚ */
   const pred = useRef(null);
+  const rev = useRef(null);
   useEffect(() => {
     if (paso !== 1) return undefined;
     const t = setTimeout(() => setPaso(2), suave() ? 1500 : 0); /* ℤ se ve nacer antes de bajar */
@@ -111,7 +112,7 @@ function P1Anillos({ listo }) {
   }, [paso]);
   useEffect(() => {
     if (paso !== 3) return undefined;
-    const t = setTimeout(() => traer(pred.current, "start"), 60);
+    const t = setTimeout(() => traer(rev.current, "end"), 60);
     listo();
     return () => clearTimeout(t);
   }, [paso]); // eslint-disable-line react-hooks/exhaustive-deps
@@ -128,7 +129,7 @@ function P1Anillos({ listo }) {
       {paso === 0 && <button type="button" className="pc-boton pc-boton-chico nr-hojas" onClick={() => setPaso(1)}>Calcular 2 − 5</button>}
       {paso >= 2 && (
         <AlaVista>
-          <Banda tipo="bien">−3 no es natural. Nacen los enteros, ℤ: los naturales, el 0 y los negativos. ℤ envuelve a ℕ.</Banda>
+          <Banda tipo="bien">−3 no es natural. Nacen los enteros, ℤ: los naturales, el 0 y los negativos.</Banda>
           <div ref={pred} className="nr-cj-marco">
             <Enunciado q={q} datos={false} />
             <Prediccion q={q} onElegir={() => setPaso(3)} />
@@ -136,7 +137,7 @@ function P1Anillos({ listo }) {
         </AlaVista>
       )}
       {paso === 3 && (
-        <div className="pc-pizarra nr-escena">
+        <div ref={rev} className="pc-pizarra nr-escena nr-cj-revela">
           <Diagrama hasta="Q" numeros={[...base, { t: "3/4", en: "Q", ultimo: true }]} />
           <p className="nr-cuenta nr-cj-cadena"><M t={`${conj("N")} \\subset ${conj("Z")} \\subset ${conj("Q")}`} /></p>
         </div>
@@ -150,9 +151,10 @@ function P2Reales({ listo }) {
   const q = Q("n13-q2");
   const [ver, setVer] = useState(false);
   const pred = useRef(null);
+  const rev = useRef(null);
   useEffect(() => {
     if (!ver) return undefined;
-    const t = setTimeout(() => traer(pred.current, "start"), 60);
+    const t = setTimeout(() => traer(rev.current, "end"), 60);
     listo();
     return () => clearTimeout(t);
   }, [ver]); // eslint-disable-line react-hooks/exhaustive-deps
@@ -167,7 +169,7 @@ function P2Reales({ listo }) {
         <Prediccion q={q} onElegir={() => setVer(true)} />
       </div>
       {ver && (
-        <div className="pc-pizarra nr-escena">
+        <div ref={rev} className="pc-pizarra nr-escena nr-cj-revela">
           <Diagrama hasta="R" numeros={[...base, { t: "√2", en: "I", ultimo: true }]} />
           <p className="nr-cuenta nr-cj-cadena"><M t={`${conj("Q")} \\cup ${conj("I")} = \\mathbb{R}`} /></p>
           <small className="pc-texto-2">ℚ e I no se cruzan: un número es fracción o no lo es. Juntos forman ℝ, todos los puntos de la recta.</small>
@@ -185,7 +187,7 @@ export const NUMEROS = [
   { t: "√5", tex: "\\sqrt{5}", en: "I", nota: "5 no es cuadrado perfecto" },
   { t: "√16", tex: "\\sqrt{16}", en: "N", nota: "√16 = 4" },
   { t: "−3/8", tex: "-3/8", en: "Q", nota: "fracción, no entero" },
-  { t: "0,1616…", tex: "0{,}1616\\text{…}", en: "Q", nota: "0,1616… = 16/99" },
+  { t: "0,1616…", tex: "0{,}\\overline{16}", en: "Q", nota: "0,1616… = 16/99" },
   { t: "−√3", tex: "-\\sqrt{3}", en: "I", nota: "√3 no es fracción" },
 ];
 
@@ -251,27 +253,44 @@ function P4Operaciones({ listo }) {
   const [vistas, setVistas] = useState(() => new Set());
   const [vacio, setVacio] = useState(false);
   const dib = useRef(null);
+  const pred = useRef(null);
+  const rev = useRef(null);
   const tocar = (o) => { setOp(o); setVistas((s) => new Set(s).add(o.id)); traer(dib.current, "start"); };
+  /* Al acertar, la pregunta sube al borde y el diagrama con ∅ se dibuja debajo de la devolución. */
+  useEffect(() => {
+    if (!vacio) return undefined;
+    const t = setTimeout(() => traer(rev.current, "end"), 60);
+    listo();
+    return () => clearTimeout(t);
+  }, [vacio]); // eslint-disable-line react-hooks/exhaustive-deps
   return (
     <>
-      <p className="pc-contexto">∩ (intersección): los números que están en los dos conjuntos. ∪ (unión): los que están en uno o en el otro. Toca cada operación.</p>
+      <p className="pc-contexto">A ∩ B (intersección): los números que están en A y en B. A ∪ B (unión): los que están en A o en B. Toca cada operación.</p>
       <div ref={dib} className="pc-pizarra nr-escena nr-cj-marco">
-        <Diagrama relleno={vacio ? [] : op?.relleno ?? []} vacio={vacio} />
+        <Diagrama relleno={op?.relleno ?? []} />
         <p className="nr-cuenta nr-cj-cadena" aria-live="polite">
-          {vacio ? <M t={`${conj("Q")} \\cap ${conj("I")} = \\varnothing`} /> : op ? <M t={`${op.tex} = ${op.res}`} /> : "Toca una operación"}
+          {op ? <M t={`${op.tex} = ${op.res}`} /> : "Toca una operación"}
         </p>
-        {op && !vacio && <small className="pc-texto-2">{op.lee}</small>}
+        {op && <small className="pc-texto-2">{op.lee}</small>}
       </div>
       <div className="nr-cj-ops" role="group" aria-label="Operaciones">
         {OPS.map((o) => (
-          <button key={o.id} type="button" className="pc-opcion nr-ficha" aria-pressed={op?.id === o.id && !vacio} aria-label={o.nombre} disabled={vacio} onClick={() => tocar(o)}><M t={o.tex} /></button>
+          <button key={o.id} type="button" className="pc-opcion nr-ficha" aria-pressed={op?.id === o.id} aria-label={o.nombre} onClick={() => tocar(o)}><M t={o.tex} /></button>
         ))}
       </div>
       {vistas.size === OPS.length && (
         <AlaVista>
-          <Enunciado q={q} datos={false} />
-          <Prediccion q={q} onElegir={(o) => { if (o.bien) { setVacio(true); setOp(null); traer(dib.current, "start"); listo(); } }} />
+          <div ref={pred} className="nr-cj-marco">
+            <Enunciado q={q} datos={false} />
+            <Prediccion q={q} onElegir={(o) => { if (o.bien) setVacio(true); }} />
+          </div>
         </AlaVista>
+      )}
+      {vacio && (
+        <div ref={rev} className="pc-pizarra nr-escena nr-cj-revela">
+          <Diagrama vacio />
+          <p className="nr-cuenta nr-cj-cadena"><M t={`${conj("Q")} \\cap ${conj("I")} = \\varnothing`} /></p>
+        </div>
       )}
     </>
   );
@@ -284,7 +303,7 @@ export const AFIRMACIONES = [
   { tex: `\\sqrt{5} \\in ${conj("Q")}`, v: false, por: "5 no es cuadrado perfecto: √5 es irracional, está en I." },
   { tex: `${conj("Z")} \\subset ${conj("Q")}`, v: true, por: "Cada entero n es la fracción n/1: ℤ cabe en ℚ." },
   { tex: `${conj("N")} \\cup ${conj("Z")} = ${conj("Z")}`, v: true, por: "ℕ ya está dentro de ℤ: unirlos no agrega nada." },
-  { tex: `0{,}1616\\text{…} \\in ${conj("I")}`, v: false, por: "Repite el bloque 16 sin fin: es 16/99, racional." },
+  { tex: `0{,}\\overline{16} \\in ${conj("I")}`, v: false, por: "Repite el bloque 16 sin fin: es 16/99, racional." },
 ];
 
 function P5Notacion({ listo }) {
@@ -317,17 +336,18 @@ function P5Notacion({ listo }) {
       {res && !res.ok && <Banda tipo="casi">{`Revisa la afirmación ${res.i + 1}. ${AFIRMACIONES[res.i].por}`}</Banda>}
       {res?.ok && (
         <AlaVista>
-          <Banda tipo="bien">ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ, e I ⊂ ℝ aparte: ℚ ∩ I = ∅. Cada número está en su conjunto más pequeño y en todos los que lo envuelven.</Banda>
+          <Banda tipo="bien"><M t={`${conj("N")} \\subset ${conj("Z")} \\subset ${conj("Q")} \\subset \\mathbb{R}`} /> e <M t={`${conj("I")} \\subset \\mathbb{R}`} /> aparte. Cada número está en su conjunto más pequeño y en todos los que lo envuelven.</Banda>
           <Ficha titulo="Los números reales y sus conjuntos" boton="Ver la ficha de la notación"
-            definicion={<>ℕ = {"{"}1, 2, 3, …{"}"} naturales; ℤ enteros (naturales, 0 y negativos); ℚ racionales (a/b con a, b enteros, b ≠ 0); I irracionales; ℝ = ℚ ∪ I. Notación: x ∈ A, «x pertenece a A»; A ⊂ B, «A está contenido en B»; A ∪ B, en A o en B; A ∩ B, en A y en B; ∅, el conjunto vacío.</>}
+            definicion={<>ℕ = {"{"}1, 2, 3, …{"}"} naturales; ℤ enteros (naturales, 0 y negativos); ℚ racionales (a/b con a, b enteros, b ≠ 0); I irracionales; ℝ = ℚ ∪ I. Notación: x ∈ A, «x pertenece a A»; A ⊂ B, «A está contenido en B»; A ∪ B, en A o en B; A ∩ B, en A y en B; <M t="\\varnothing" />, el conjunto vacío.</>}
             ejemplos={[
               { tex: `-6 \\in ${conj("Z")},\\; -6 \\in ${conj("Q")}`, nota: "Todo entero es racional: −6 = −6/1." },
               { tex: `${conj("N")} \\subset ${conj("Z")} \\subset ${conj("Q")} \\subset \\mathbb{R}`, nota: "Cada conjunto cabe en el siguiente." },
               { tex: `${conj("Q")} \\cup ${conj("I")} = \\mathbb{R}`, nota: "Racionales e irracionales juntos: todos los reales." },
               { tex: `\\sqrt{16} = 4 \\in ${conj("N")}`, nota: "Raíz exacta: natural, no irracional." },
+              { tex: `-6 \\notin ${conj("N")}`, nota: "Los naturales empiezan en 1 y no tienen negativos." },
             ]}
             contraejemplos={[
-              { tex: `-6 \\notin ${conj("N")}`, nota: "Los naturales empiezan en 1 y no tienen negativos." },
+              { tex: `-6 \\in ${conj("N")}`, nota: "Falso: los naturales empiezan en 1 y no tienen negativos." },
               { tex: `${conj("Q")} \\cap ${conj("I")} \\neq \\varnothing`, nota: "Falso: ningún número es fracción e irracional a la vez." },
               { tex: `${conj("Q")} \\subset ${conj("Z")}`, nota: "Falso: 1,25 = 5/4 es racional y no es entero." },
             ]} />
@@ -344,7 +364,7 @@ export const N13 = {
   pantallas: [
     { C: P1Anillos, titulo: "Cada conjunto nace de una cuenta" },
     { C: P2Reales, titulo: "¿Dónde va √2?" },
-    { C: P3Suelta, titulo: "Suelta un número" },
+    { C: P3Suelta, titulo: "¿Dónde cae cada número?" },
     { C: P4Operaciones, titulo: "Unión e intersección" },
     { C: P5Notacion, titulo: "¿Verdadero o falso?" },
   ],
