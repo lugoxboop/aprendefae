@@ -70,6 +70,29 @@
       }
     },
     {
+      "id": "c1-int-h02-encuentra-error",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h02-encuentra-error.jsx",
+      "nombre": "Encuentra el error",
+      "concepto": "calculo-1/interes-compuesto",
+      "subtema": "compuesto",
+      "orden": 4,
+      "bases": [
+        "calculo-1/interes-compuesto"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "b1": "r = 5 en vez de 0,05 (E-I1)",
+        "b2": "(1 + r)/n en vez de 1 + r/n (E-I2)",
+        "b3": "n·t sumado en vez de multiplicado",
+        "b4": "interés simple disfrazado: P(1 + r/n · nt)"
+      }
+    },
+    {
       "id": "c1-int-a03-continua",
       "tipo": "aprender",
       "formato": "componente",

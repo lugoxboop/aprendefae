@@ -2116,6 +2116,29 @@ export const PAQUETES = {
         }
       },
       {
+        "id": "c1-int-h02-encuentra-error",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h02-encuentra-error.jsx",
+        "nombre": "Encuentra el error",
+        "concepto": "calculo-1/interes-compuesto",
+        "subtema": "compuesto",
+        "orden": 4,
+        "bases": [
+          "calculo-1/interes-compuesto"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "b1": "r = 5 en vez de 0,05 (E-I1)",
+          "b2": "(1 + r)/n en vez de 1 + r/n (E-I2)",
+          "b3": "n·t sumado en vez de multiplicado",
+          "b4": "interés simple disfrazado: P(1 + r/n · nt)"
+        }
+      },
+      {
         "id": "c1-int-a03-continua",
         "tipo": "aprender",
         "formato": "componente",
@@ -7672,6 +7695,7 @@ export const COMPONENTES = {
   "c1-int-a01-simple-compuesto": () => import("../../temas/calculo-1/interes-compuesto/piezas/i1-simple-compuesto.jsx"),
   "c1-int-a02-formula": () => import("../../temas/calculo-1/interes-compuesto/piezas/i2-formula.jsx"),
   "c1-int-h01-cuanto-se-debe": () => import("../../temas/calculo-1/interes-compuesto/piezas/h01-cuanto-se-debe.jsx"),
+  "c1-int-h02-encuentra-error": () => import("../../temas/calculo-1/interes-compuesto/piezas/h02-encuentra-error.jsx"),
   "c1-int-a03-continua": () => import("../../temas/calculo-1/interes-compuesto/piezas/i3-continua.jsx"),
   "c1-int-a04-despejar": () => import("../../temas/calculo-1/interes-compuesto/piezas/i4-despejar.jsx"),
   "c1-int-a05-tasa-efectiva": () => import("../../temas/calculo-1/interes-compuesto/piezas/i5-tasa-efectiva.jsx"),
