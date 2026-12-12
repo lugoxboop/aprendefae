@@ -349,6 +349,36 @@
       ],
       "casoDelDia": false,
       "sala": false
+    },
+    {
+      "id": "c1-exp-h07-mezclado",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h07-mezclado.jsx",
+      "nombre": "El tablero del día",
+      "concepto": "calculo-1/ecuacion-logaritmica",
+      "subtema": "ecuaciones",
+      "orden": 16,
+      "bases": [
+        "calculo-1/funcion-exponencial",
+        "calculo-1/funcion-inversa",
+        "calculo-1/logaritmo",
+        "calculo-1/leyes-logaritmos",
+        "calculo-1/ecuacion-exponencial",
+        "calculo-1/ecuacion-logaritmica"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "r1": "(5/4)^x: crece (E-L6)",
+        "r2": "f(x) = 2x + 1: f⁻¹(7) = 3 (E-L1)",
+        "r3": "log₅ 125 = 3",
+        "r4": "log 50 + log 2 = log 100 = 2 (E-L2)",
+        "r5": "12e^(0,05t) = 24: t ≈ 13,9 (E-L4)",
+        "r6": "ln(x − 3) + ln(x − 1) = ln 3: solo x = 4 (E-L5)"
+      }
     }
   ]
 }

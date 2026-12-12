@@ -37,4 +37,4 @@
 | [x] | c1-exp-h04-encuentra-error | L5 (E-L2, E-L3) | Encuentra el error | Tocar el renglón malo de la libreta y elegir el arreglo | medio |
 | [x] | c1-exp-h05-cuando-duplica | L7 (E-L4) | ¿Cuándo se duplica? | Escribir el tiempo; el punto corre por la curva hasta la meta | medio |
 | [x] | c1-exp-h06-sirve-solucion | L8 (E-L5) | ¿Sirve esta solución? | A-B-C-D (la única) con el gato probando los argumentos | medio |
-| [ ] | c1-exp-h07-mezclado | Repaso | El tablero del día | 6 retos mezclados (M3) | difícil |
+| [x] | c1-exp-h07-mezclado | Repaso | El tablero del día | 6 retos mezclados (M3) | difícil |
