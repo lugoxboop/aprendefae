@@ -260,3 +260,27 @@
 - **Ítems:** 9 páginas, una por idea N1–N13 (ver `items` en piezas.json); retro propia por
   error típico (2–3 por página).
 - **Puntaje:** medio, 25 FP × % de páginas al primer intento.
+
+## Pasada de alineación con los Aprender (numeros-reales.alinear)
+
+Hecha el 11-dic noche contra los Aprender N1–N14 de Noether (todos en la rama del PR #951,
+apilados). Solo cambia texto; ids, puntajes y mecánicas intactos.
+
+- [x] **Nombres del profesor, como en el Aprender:** h08 decía «común denominador»; N9–N11
+  dicen «denominador común» (17 veces) → cambiado. h10 decía «cajón» como si fuera el
+  concepto; N13 dice «conjunto» → el cajón queda como imagen del archivador, pero contexto,
+  reto, consigna y retro dicen «conjunto más pequeño». h02 (5 − (−3)) ahora usa la regla de
+  N2: «restar es sumar el opuesto».
+- [x] **Cifras distintas (recuperación, no copia):** Noether ya eligió números distintos de
+  los de cada Hacer (lo anota pieza por pieza en `noether-aprender.md`); revisado, ningún
+  Hacer repite un ejemplo resuelto del Aprender.
+- [x] **Colores iguales:** N13 usa ℕ rosa, ℤ ámbar, ℚ cian, I violeta, los de h10; N14 usa el
+  factor de afuera rosa como h11. Sin cambios.
+- [x] **Ningún concepto fuera del plan** en los Hacer.
+- [ ] **Choque de personaje (lo arregla Noether, anotado en la orden):** en los Hacer, Teo
+  (zorro con gorra) es el **tesorero** en 10 de 12 piezas y el **pasante** que se equivoca es
+  el conejo, sin nombre. N14 (y las preguntas n10-q9 y n11-q10) llaman «Teo, el pasante» al
+  que se equivoca, creyendo que así era en h11. Arreglo propuesto, solo texto en el Aprender:
+  «Teo» → «el pasante» en N14 y en esas preguntas (el pasante no tiene nombre). No se cambia
+  en los Hacer porque Teo-tesorero está en diez piezas y en N1–N2 el zorro ya «lleva las
+  cuentas de la oficina».

@@ -40,8 +40,8 @@ const negativo = (c) => c.tex.startsWith("-");
 function retroOpcion(c, op) {
   if (op === c.clase) return c.bien;
   if (op === "N") return negativo(c) ? "Los naturales no son negativos: 1, 2, 3…" : "Los naturales no tienen parte decimal: 1, 2, 3…";
-  if (op === "Z") return c.clase === "N" ? "Es entero, sí, pero cabe en un cajón más pequeño: ℕ." : "Un entero no tiene parte decimal.";
-  if (op === "Q") return c.clase === "I" ? "Su decimal no termina ni se repite: no es una fracción." : `Es racional, sí, pero cabe en un cajón más pequeño: ${c.clase === "N" ? "ℕ" : "ℤ"}.`;
+  if (op === "Z") return c.clase === "N" ? "Es entero, sí, pero está en un conjunto más pequeño: ℕ." : "Un entero no tiene parte decimal.";
+  if (op === "Q") return c.clase === "I" ? "Su decimal no termina ni se repite: no es una fracción." : `Es racional, sí, pero está en un conjunto más pequeño: ${c.clase === "N" ? "ℕ" : "ℤ"}.`;
   return c.siIrr ?? (c.clase === "I" ? c.bien : "Se escribe como fracción de enteros: no es irracional.");
 }
 
@@ -106,8 +106,8 @@ export default function H10Conjunto({ pieza, terminar, onFallo }) {
           </div>
         }
         papel="analista de la oficina de cooperación"
-        contexto="Teo archiva cada cifra del informe por tipo de número. Los cajones van uno dentro de otro; cada cifra va al más pequeño que le sirve."
-        reto="Elige el cajón más pequeño para cada cifra." />
+        contexto="Teo archiva cada cifra del informe por tipo de número. Cada cajón es un conjunto, uno dentro de otro; cada cifra va al más pequeño que la contiene."
+        reto="Elige el conjunto más pequeño para cada cifra." />
     );
   }
 
@@ -135,7 +135,7 @@ export default function H10Conjunto({ pieza, terminar, onFallo }) {
         <div className="h10-cifra" key={c.id} style={c.tex.length > 16 ? { fontSize: 22 } : null}><span className="of-rotulo" style={{ color: "#565C66" }}>Cifra {i + 1}</span><Formula tex={c.tex} /></div>
       </div>
       <div data-escena><Diagrama cae={!!elegida} clase={c.clase} tex={c.corto ?? c.tex} /></div>
-      <h2 className="of-consigna">¿En qué cajón va, el más pequeño?</h2>
+      <h2 className="of-consigna">¿En qué conjunto va, el más pequeño?</h2>
       <div className="h10-ops" role="group" aria-label="Conjuntos">
         {orden.map((k) => (
           <button key={k} type="button" className="h10-op" data-op={k} disabled={!!elegida && elegida !== k && k !== c.clase} onClick={() => elegir(k)}

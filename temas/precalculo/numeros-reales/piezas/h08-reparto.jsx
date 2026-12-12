@@ -5,8 +5,8 @@
  * Hilo: el pasante (conejo) armó el reparto de los aportes de dos donantes.
  *  1. Predice y revela (E-N8): escribió ½ + ⅓ = 2/5. ¿Cuadra? Las barras muestran
  *     que 2/5 es MENOS que ½ sola: imposible. Luego el analista escribe 5/6, y las
- *     dos barras se recortan en sextos (común denominador = m. c. m.).
- *  2. Resta con común denominador: 3/4 − 1/6.
+ *     dos barras se recortan en sextos (denominador común = m. c. m.).
+ *  2. Resta con denominador común: 3/4 − 1/6.
  *  3. Multiplicar = «parte de una parte» (área): 2/3 de 3/4, el rectángulo.
  *  4. Dividir = «cuántas caben»: 3/4 ÷ 1/8 y 2 ÷ 2/5; la barra se llena de porciones.
  * Respaldo: refutación (Kowalski y Taylor, 2009) + modelos de área y de medida
@@ -48,7 +48,7 @@ const CSS = `
 .h08-pyr { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 `;
 
-/* Barras del mismo ancho: cada fila [n, d]; corte = común denominador (si revela). */
+/* Barras del mismo ancho: cada fila [n, d]; corte = denominador común (si revela). */
 function Barras({ filas, rotulos, comun = null, colores }) {
   const W = 320, h = 28, gap = 22;
   return (
@@ -194,7 +194,7 @@ export default function H08Reparto({ pieza, terminar, onFallo }) {
         <>
           <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
             <Gato tamano={80} animo="feliz" style={{ flex: "none" }} />
-            <p className="of-texto of-texto--2">{{ suma: "Sumar: primero partes del mismo tamaño (el m. c. m.).", resta: "Restar: igual que sumar, con común denominador.", area: "Multiplicar: parte de una parte, el área.", cabe: "Dividir: cuántas porciones caben, por el recíproco." }[it.tipo]}</p>
+            <p className="of-texto of-texto--2">{{ suma: "Sumar: primero partes del mismo tamaño (el m. c. m.).", resta: "Restar: igual que sumar, con denominador común.", area: "Multiplicar: parte de una parte, el área.", cabe: "Dividir: cuántas porciones caben, por el recíproco." }[it.tipo]}</p>
           </div>
           <BarraAccion><button type="button" className="of-boton of-boton--primario" onClick={seguir} data-siguiente>{i + 1 < ITEMS.length ? "Siguiente cuenta" : "Terminar"}</button></BarraAccion>
         </>

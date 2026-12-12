@@ -27,8 +27,8 @@ export const MOVIMIENTOS = [
     tipicos: [{ resp: "1", retro: "Dos deudas no se cancelan: se juntan. Muévete a la izquierda." }, { resp: "-1", retro: "Dos deudas no se cancelan: se juntan. −5 − 6 llega a −11." }, { resp: "11", retro: "El saldo sigue a la izquierda del 0: lleva signo menos." }] },
   { id: "m4", desde: -11, comprobante: "El banco anula un cargo de 4 cobrado por error", tex: "-11-(-4)", res: -7, retro: "−11 − (−4) = −11 + 4 = −7. Quitar una deuda sube el saldo.",
     tipicos: [{ resp: "-15", retro: "Anular un cargo es quitar una deuda: el saldo sube, no baja." }, { resp: "7", retro: "Subió 4 pasos, pero sigue a la izquierda del 0." }] },
-  { id: "m5", desde: 5, comprobante: "Nuevo mes: saldo 5. Se anula una deuda de 3", tex: "5-(-3)", res: 8, retro: "5 − (−3) = 5 + 3 = 8. Restar un negativo es sumar.",
-    tipicos: [{ resp: "2", retro: "Ese es el error clásico: restar −3 es sumar 3, no restar 3." }, { resp: "-8", retro: "El saldo parte en +5 y sube: queda a la derecha." }] },
+  { id: "m5", desde: 5, comprobante: "Nuevo mes: saldo 5. Se anula una deuda de 3", tex: "5-(-3)", res: 8, retro: "5 − (−3) = 5 + 3 = 8. Restar es sumar el opuesto.",
+    tipicos: [{ resp: "2", retro: "Ese es el error clásico: restar −3 es sumar su opuesto, 3." }, { resp: "-8", retro: "El saldo parte en +5 y sube: queda a la derecha." }] },
 ];
 /* El patrón del producto: filas que ya se ven y la que falta. */
 export const PATRONES = [
