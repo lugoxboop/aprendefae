@@ -122,6 +122,30 @@
       "sala": false
     },
     {
+      "id": "c1-raz-h03-encuentra-error",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h03-encuentra-error.jsx",
+      "nombre": "Encuentra el error",
+      "concepto": "calculo-1/costo-promedio",
+      "subtema": "marginal",
+      "orden": 7,
+      "bases": [
+        "calculo-1/costo-promedio",
+        "calculo-1/costo-marginal"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "b1": "E-Z1: K′(10) = k(10) → K′(10) = 16",
+        "b2": "E-Z2: K′(20) = 26 como costo de los 20 mil → el mil 21",
+        "b3": "marginal 14 < promedio 19 → el promedio baja",
+        "b4": "E-Z1: promedio con el marginal → k(16) = 296/16 = 18,5 (error en el renglón del medio)"
+      }
+    },
+    {
       "id": "c1-raz-a05-leer-tasa",
       "tipo": "aprender",
       "formato": "componente",

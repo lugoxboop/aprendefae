@@ -3229,6 +3229,30 @@ export const PAQUETES = {
         "sala": false
       },
       {
+        "id": "c1-raz-h03-encuentra-error",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h03-encuentra-error.jsx",
+        "nombre": "Encuentra el error",
+        "concepto": "calculo-1/costo-promedio",
+        "subtema": "marginal",
+        "orden": 7,
+        "bases": [
+          "calculo-1/costo-promedio",
+          "calculo-1/costo-marginal"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "b1": "E-Z1: K′(10) = k(10) → K′(10) = 16",
+          "b2": "E-Z2: K′(20) = 26 como costo de los 20 mil → el mil 21",
+          "b3": "marginal 14 < promedio 19 → el promedio baja",
+          "b4": "E-Z1: promedio con el marginal → k(16) = 296/16 = 18,5 (error en el renglón del medio)"
+        }
+      },
+      {
         "id": "c1-raz-a05-leer-tasa",
         "tipo": "aprender",
         "formato": "componente",
@@ -8339,6 +8363,7 @@ export const COMPONENTES = {
   "c1-raz-h02-uno-mas": () => import("../../temas/calculo-1/razones-de-cambio/piezas/h02-uno-mas.jsx"),
   "c1-raz-a03-utilidad-marginal": () => import("../../temas/calculo-1/razones-de-cambio/piezas/z3-utilidad-marginal.jsx"),
   "c1-raz-a04-promedio": () => import("../../temas/calculo-1/razones-de-cambio/piezas/z4-promedio.jsx"),
+  "c1-raz-h03-encuentra-error": () => import("../../temas/calculo-1/razones-de-cambio/piezas/h03-encuentra-error.jsx"),
   "c1-raz-a05-leer-tasa": () => import("../../temas/calculo-1/razones-de-cambio/piezas/z5-leer-tasa.jsx"),
   "c1-opt-a01-extremos": () => import("../../temas/calculo-1/optimizacion/piezas/o1-extremos.jsx"),
   "c1-opt-a02-intervalo-cerrado": () => import("../../temas/calculo-1/optimizacion/piezas/o2-intervalo-cerrado.jsx"),
