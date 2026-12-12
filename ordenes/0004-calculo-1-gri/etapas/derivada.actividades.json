@@ -33,7 +33,12 @@
       "ref": "claude/project-thread-uv5k4d@fdc5b009"
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-12T12:31:48.452Z",
+      "texto": "Unidad de h01: fichas de unidad (puntos por mes, %, meses, meses por punto) mientras no exista el teclado de unidades de Erwin (#849)."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-12T12:31:38.645Z"
+  "actualizado": "2026-12-12T12:31:48.452Z"
 }
