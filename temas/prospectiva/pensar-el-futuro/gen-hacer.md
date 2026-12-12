@@ -41,7 +41,7 @@
 | [x] | pro-pfu-h05-que-barrera | PF8 | ¿Qué barrera es? | Unir la frase de cada socio con su barrera, sobre las barras de Barnett | facil |
 | [x] | pro-pfu-h06-corto-o-largo | PF7 (E-PF7) | ¿Corto o largo plazo? | A-B-C-D (la única); las cosechas de diez años muestran el efecto | medio |
 | [x] | pro-pfu-h07-variables | PF9 (E-PF8) | Endógena, exógena o de estado | Clasificar variables dentro, fuera o en el tanque de la cooperativa | medio |
-| [ ] | pro-pfu-h08-r-o-b | PF10 (E-PF9) | ¿R o B? | Leer ciclos signo por signo; poner el signo que falta | dificil |
+| [x] | pro-pfu-h08-r-o-b | PF10 (E-PF9) | ¿R o B? | Leer ciclos signo por signo; poner el signo que falta | dificil |
 | [ ] | pro-pfu-h09-sintoma-o-fundamental | PF11 (E-PF10) | Síntoma o fundamental | Clasificar soluciones y predecir la quinta cosecha | dificil |
 | [ ] | pro-pfu-h10-repaso | PF1–PF11 | Repaso mezclado | 6 microdesafíos mezclados del tema | medio |
 

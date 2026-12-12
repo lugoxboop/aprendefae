@@ -432,6 +432,60 @@
           "retro": "Describe lo acumulado en un momento: variable de estado."
         }
       ]
+    },
+    {
+      "id": "pro-pfu-h08-r-o-b",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h08-r-o-b.jsx",
+      "nombre": "¿R o B?",
+      "concepto": "prospectiva/diagrama-causal",
+      "subtema": "pensamiento-sistemico",
+      "orden": 18,
+      "bases": [
+        "prospectiva/pensamiento-sistemico",
+        "prospectiva/diagrama-causal"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "c1": "calidad → precio → inversión (+, +, +) → R",
+        "c2": "café en bodega → ventas con descuento (+, −) → B",
+        "c3": "roya → fumigación (+, −) → B",
+        "c4": "deuda → renovación → productividad (−, +, −) → R (E-PF9)",
+        "c5": "ingreso → cafetales enfermos: signo − y el ciclo queda R"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Un ciclo causal tiene tres flechas con polaridades −, + y −. ¿Qué tipo de ciclo es?",
+          "opciones": [
+            "De refuerzo (R)",
+            "De balance (B)"
+          ],
+          "correcta": 0,
+          "retro": "− · + · − = +: dos «−» se cancelan y el ciclo refuerza."
+        },
+        {
+          "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Más café en bodega trae más ventas con descuento (+), y más ventas bajan el café en bodega (−). ¿Qué ciclo es?",
+          "opciones": [
+            "De balance (B)",
+            "De refuerzo (R)"
+          ],
+          "correcta": 0,
+          "retro": "+ · − = −: el ciclo se frena solo. Balance."
+        },
+        {
+          "consigna": "Eres analista de prospectiva de una cooperativa cafetera. En un diagrama causal, más fumigación trae menos roya. ¿Qué polaridad lleva esa flecha?",
+          "opciones": [
+            "− (sentido contrario)",
+            "+ (mismo sentido)"
+          ],
+          "correcta": 0,
+          "retro": "Una sube y la otra baja: van en sentido contrario, polaridad «−»."
+        }
+      ]
     }
   ]
 }

@@ -249,15 +249,16 @@ export function Ciclo({ nodos, signos, centro = "?", titulo, resalta = null, alt
 }
 
 /* La cuenta de un ciclo: los signos multiplicados, uno a uno, y el resultado. */
-export function Producto({ signos }) {
+export function Producto({ signos, resultado = true }) {
   const neg = signos.filter((s) => s === "-").length;
   const r = neg % 2 === 0 ? "+" : "-";
   return (
-    <div className="ph-producto of-cae" data-producto aria-label={`Producto de signos: ${signos.map((s) => (s === "-" ? "menos" : "más")).join(" por ")} da ${r === "+" ? "más: refuerzo, R" : "menos: balance, B"}`}>
+    <div className="ph-producto of-cae" data-producto aria-label={`Producto de signos: ${signos.map((s) => (s === "-" ? "menos" : "más")).join(" por ")}${resultado ? ` da ${r === "+" ? "más: refuerzo, R" : "menos: balance, B"}` : ", por calcular"}`}>
       {signos.map((s, k) => <span key={k} style={{ display: "contents" }}>{k > 0 && <span aria-hidden="true">·</span>}<span className="ph-signo" data-s={s}>{s === "-" ? "−" : "+"}</span></span>)}
       <span aria-hidden="true">=</span>
+      {!resultado ? <span className="ph-signo" style={{ borderStyle: "dashed", borderColor: "#F2C14E", color: "#F2C14E" }}>?</span> : <>
       <span className="ph-signo" data-s={r}>{r === "-" ? "−" : "+"}</span>
-      <span className="ph-res" style={{ borderColor: r === "+" ? TONO.ant : TONO.neg, color: r === "+" ? TONO.ant : TONO.neg }}>{r === "+" ? "R · refuerzo" : "B · balance"}</span>
+      <span className="ph-res" style={{ borderColor: r === "+" ? TONO.ant : TONO.neg, color: r === "+" ? TONO.ant : TONO.neg }}>{r === "+" ? "R · refuerzo" : "B · balance"}</span></>}
     </div>
   );
 }
