@@ -9521,6 +9521,65 @@ export const PAQUETES = {
             "retro": "Emergente es un patrón sin intención previa; puede ser aprendizaje valioso."
           }
         ]
+      },
+      {
+        "id": "pro-est-h03-ocho-tipos",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h03-ocho-tipos.jsx",
+        "nombre": "Los ocho tipos",
+        "concepto": "prospectiva/deliberada-emergente",
+        "subtema": "cinco-p",
+        "orden": 7,
+        "bases": [
+          "prospectiva/deliberada-emergente"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "s1": "metas exactas por finca y revisión mensual → planeada",
+          "s2": "el fundador y su idea, que cambia al ver oportunidades → empresarial",
+          "s3": "todos creen en el comercio justo → ideológica",
+          "s4": "límite «solo café especial», libertad adentro → sombrilla",
+          "s5": "la gerencia decide quién entra al comité y cómo vota → de proceso",
+          "s6": "una finca le vende a un cliente propio sin avisar → desarticulada",
+          "s7": "los socios coinciden poco a poco sin orden → de consenso",
+          "s8": "una norma obliga a registrar el origen → impuesta"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. La gerencia fija un límite, «solo café especial», y dentro de él cada finca escoge qué sembrar. ¿Qué tipo de estrategia es, según Mintzberg?",
+            "opciones": [
+              "Sombrilla",
+              "Planeada",
+              "Impuesta"
+            ],
+            "correcta": 0,
+            "retro": "Sombrilla: el líder pone los límites y otros deciden dentro de ellos."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Una norma nueva obliga a registrar el origen de cada lote y la cooperativa no tiene opción. ¿Qué tipo de estrategia es?",
+            "opciones": [
+              "Impuesta",
+              "De consenso",
+              "Empresarial"
+            ],
+            "correcta": 0,
+            "retro": "Impuesta: el entorno dicta el patrón, no una intención de la cooperativa."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Sin que nadie lo ordenara, los socios fueron coincidiendo en vender en ferias. ¿Qué tipo de estrategia es?",
+            "opciones": [
+              "De consenso",
+              "Planeada",
+              "Ideológica"
+            ],
+            "correcta": 0,
+            "retro": "De consenso: convergen poco a poco, sin una intención central previa."
+          }
+        ]
       }
     ]
   }
@@ -9858,4 +9917,5 @@ export const COMPONENTES = {
   "pro-pfu-h10-repaso": () => import("../../temas/prospectiva/pensar-el-futuro/piezas/h10-repaso.jsx"),
   "pro-est-h01-plan-o-pauta": () => import("../../temas/prospectiva/estrategia/piezas/h01-plan-o-pauta.jsx"),
   "pro-est-h02-deliberada-o-emergente": () => import("../../temas/prospectiva/estrategia/piezas/h02-deliberada-o-emergente.jsx"),
+  "pro-est-h03-ocho-tipos": () => import("../../temas/prospectiva/estrategia/piezas/h03-ocho-tipos.jsx"),
 };

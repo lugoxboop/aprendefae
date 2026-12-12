@@ -378,3 +378,108 @@ export const CSS_PH2 = `
 .ph-mz-rotulo { margin: 2px 0 0; text-align: center; font: 600 14px/1.3 Geist, Inter, sans-serif; color: #F2C14E; }
 @media (prefers-reduced-motion: reduce) { .ph-mz-viva { animation: none; } }
 `;
+
+/*
+ * UNIR — situaciones (tarjetas, a lo ancho) y un banco de fichas. Se toca una situación y luego una
+ * ficha: si es su pareja, la ficha vuela a la ranura de la tarjeta con su nombre (no solo color).
+ * pares: [{ id, texto, va, pista }] · fichas: [{ id, nombre, rasgo, img? }]
+ * Error: «<Ficha> es <rasgo>. Aquí: <pista>.» (retro específica de esa pareja, ≤ 15 palabras).
+ * Dos fallos en una tarjeta: la ficha correcta entra sola y se anota como no acertada.
+ * onPar({ id, ok, eleccion }) por tarjeta resuelta; onFin() cuando están todas.
+ */
+export function Unir({ pares, fichas, onPar, onFallo, onFin }) {
+  const [activa, setActiva] = useState(pares[0]?.id ?? null);
+  const [puestos, setPuestos] = useState({});
+  const [fallos, setFallos] = useState({});
+  const [retro, setRetro] = useState(null);
+  const [malFicha, setMalFicha] = useState(null);
+  const usadas = new Set(Object.values(puestos).map((p) => p.ficha));
+  const siguienteLibre = (pu) => pares.find((p) => !pu[p.id])?.id ?? null;
+  function resolver(p, ok, eleccion) {
+    const pu = { ...puestos, [p.id]: { ficha: p.va, ok } };
+    setPuestos(pu); onPar?.({ id: p.id, ok, eleccion });
+    const sig = siguienteLibre(pu); setActiva(sig);
+    if (!sig) onFin?.();
+  }
+  function tocarFicha(f) {
+    const p = pares.find((x) => x.id === activa);
+    if (!p || puestos[p.id] || (fallos[p.id] ?? 0) >= 2) return;
+    if (f.id === p.va) { setRetro({ estado: "bien", texto: `${f.nombre}: ${f.rasgo}.` }); setMalFicha(null); resolver(p, (fallos[p.id] ?? 0) === 0, f.id); return; }
+    const n = (fallos[p.id] ?? 0) + 1; setFallos((x) => ({ ...x, [p.id]: n })); onFallo?.({ item: p.id, eleccion: f.id });
+    setMalFicha(f.id); setRetro({ estado: "mal", texto: `«${f.nombre}» es ${f.rasgo}. Aquí: ${p.pista}.` });
+    if (n >= 2) setTimeout(() => { const b = fichas.find((x) => x.id === p.va); setMalFicha(null); setRetro({ estado: "bien", texto: `Era «${b.nombre}»: ${b.rasgo}.` }); resolver(p, false, f.id); }, 1200);
+  }
+  return (
+    <div style={{ display: "grid", gap: 10 }}>
+      <div style={{ display: "grid", gap: 8 }} role="group" aria-label="Situaciones">
+        {pares.map((p, k) => {
+          const pu = puestos[p.id]; const f = pu && fichas.find((x) => x.id === pu.ficha);
+          return (
+            <button key={"par-" + p.id} type="button" className="ph-par" data-par={p.id} data-activa={activa === p.id ? "1" : undefined} data-puesta={pu ? (pu.ok ? "bien" : "tarde") : undefined}
+              disabled={!!pu} onClick={() => { setActiva(p.id); setRetro(null); setMalFicha(null); }} aria-pressed={activa === p.id}>
+              <span className="ph-par-num" aria-hidden="true">{k + 1}</span>
+              <span className="ph-par-texto">{p.texto}</span>
+              <span className="ph-ranura" aria-label={f ? `Unida con ${f.nombre}` : "Sin unir"}>{f ? <span className="ph-ficha-puesta">{pu.ok ? "✓ " : ""}{f.nombre}</span> : "?"}</span>
+            </button>
+          );
+        })}
+      </div>
+      {activa ? (
+      <div className="ph-banco" role="group" aria-label="Fichas para unir">
+        <div style={{ flexBasis: "100%" }}><RetroOF estado={retro?.estado}>{retro?.texto}</RetroOF></div>
+        {fichas.map((f) => (
+          <button key={"ficha-" + f.id} type="button" className="ph-ficha" data-ficha={f.id} data-marca={malFicha === f.id ? "mal" : undefined} disabled={usadas.has(f.id) || !activa} onClick={() => tocarFicha(f)}>
+            {f.img && <Img id={f.img} alto={34} />}<span>{f.nombre}</span>
+          </button>
+        ))}
+      </div>
+      ) : <RetroOF estado={retro?.estado}>{retro?.texto}</RetroOF>}
+    </div>
+  );
+}
+
+/*
+ * ESPECTRO — de lo más deliberado a lo más emergente, sobre una regla de madera ilustrada.
+ * marcas: [{ id, nombre, pos (0..1), nuevo? }]. Las marcas se apilan en cuatro alturas para no chocar.
+ */
+export function Espectro({ marcas, izq = "Más deliberada", der = "Más emergente" }) {
+  return (
+    <figure className="ph-espectro" style={{ margin: 0 }} role="img" aria-label={`Espectro de ${izq.toLowerCase()} a ${der.toLowerCase()}: ${marcas.map((m) => m.nombre).join(", ") || "vacío"}.`}>
+      <div className="ph-esp-marcas" aria-hidden="true">
+        {marcas.map((m, k) => (
+          <span key={"m-" + m.id} className="ph-esp-marca" style={{ left: `${2 + m.pos * 96}%`, transform: `translateX(-${m.pos * 100}%)`, top: (k % 4) * 28, "--palo": `${94 - (k % 4) * 28}px`, "--x": `${m.pos * 100}%` }}><span className={m.nuevo ? "of-cae" : undefined} style={{ display: "inline-block" }}>{m.nombre}</span></span>
+        ))}
+      </div>
+      <Img id="regla-madera" alto={30} style={{ width: "100%", maxWidth: "100%", height: 30, objectFit: "fill" }} />
+      <div className="ph-esp-ejes" aria-hidden="true"><span style={{ color: TONO.neg }}>◀ {izq}</span><span>{der} ▶</span></div>
+    </figure>
+  );
+}
+
+export const CSS_PH3 = `
+.ph-par { display: grid; grid-template-columns: auto 1fr; grid-template-areas: "n t" "n r"; gap: 6px 10px; align-items: start; width: 100%; text-align: left;
+  padding: 10px 12px; border-radius: 12px; border: 2px solid #3A3F49; background: #F6EFD9; color: #1c1a16; cursor: pointer; touch-action: manipulation;
+  font: 600 15px/1.35 Geist, Inter, sans-serif; }
+.ph-par[data-activa] { border-color: #F2C14E; box-shadow: 0 0 0 3px rgba(242,193,78,.35); }
+.ph-par:disabled { cursor: default; opacity: .92; }
+.ph-par:focus-visible { outline: 3px solid #6F86FF; outline-offset: 2px; }
+.ph-par-num { grid-area: n; display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: #1c1a16; color: #F6EFD9; font: 800 13px/1 Geist, Inter, sans-serif; }
+.ph-par-texto { grid-area: t; }
+.ph-ranura { grid-area: r; justify-self: start; min-width: 92px; padding: 3px 10px; border-radius: 8px; border: 2px dashed #a89a77; color: #6b5f45; font: 700 13px/1.3 Geist, Inter, sans-serif; }
+.ph-par[data-puesta] .ph-ranura { border-style: solid; }
+.ph-par[data-puesta="bien"] .ph-ranura { border-color: #0e7f70; background: #dcf3ef; color: #0b5a50; }
+.ph-par[data-puesta="tarde"] .ph-ranura { border-color: #b0402a; background: #fbe3db; color: #7a2a1a; }
+.ph-ficha-puesta { animation: ph-entra 360ms cubic-bezier(.3,1.4,.5,1) both; display: inline-block; }
+.ph-banco { position: sticky; bottom: 88px; z-index: 2; display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; padding: 8px; border-radius: 14px; background: #141820; border: 1px solid #3A3F49; box-shadow: 0 -8px 18px rgba(0,0,0,.45); }
+.ph-ficha { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 4px 10px; border-radius: 10px; border: 2px solid #4a5262; background: #262A32; color: #F4F5F7;
+  font: 700 14px/1.2 Geist, Inter, sans-serif; cursor: pointer; touch-action: manipulation; }
+.ph-ficha:disabled { opacity: .3; cursor: default; }
+.ph-ficha[data-marca="mal"] { border-color: ${COLOR.mal}; }
+.ph-ficha[data-marca="mal"]::before { content: "✗"; color: ${COLOR.mal}; }
+.ph-ficha:focus-visible { outline: 3px solid #F2C14E; }
+.ph-espectro { display: grid; gap: 4px; }
+.ph-esp-marcas { position: relative; height: 114px; }
+.ph-esp-marca { position: absolute; padding: 3px 7px; border-radius: 7px; background: #F6EFD9; color: #1c1a16; white-space: nowrap; font: 700 11.5px/1.2 Geist, Inter, sans-serif; }
+.ph-esp-marca::after { content: ""; position: absolute; left: calc(var(--x, 50%) - 1px); top: 100%; width: 2px; height: var(--palo, 8px); background: #F6EFD9; }
+.ph-esp-ejes { display: flex; justify-content: space-between; font: 600 12px/1.2 Geist, Inter, sans-serif; color: #D7DAE0; }
+`;
