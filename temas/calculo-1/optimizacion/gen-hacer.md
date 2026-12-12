@@ -36,3 +36,29 @@
 | [x] | c1-opt-h05-tasa-recaudo | O8 (E-O5) | La tasa que más recauda | Escribir (problema completo con un paso dado); urna que se llena con R(t) | dificil |
 | [x] | c1-opt-h06-averso | O9 | ¿Averso, neutral o amante? | Clasificar en tres cajones; la cuerda contra la curva | medio |
 | [x] | c1-opt-h07-repaso-final | repaso | Repaso final | 8 microdesafíos mezclados de todo el curso | dificil |
+
+## Pasada de alineación con los Aprender
+
+Los Aprender O1–O9 de Noether ya estaban en main, así que la pasada se hizo en el mismo turno.
+
+- [x] Vocabulario igual al de O1–O9: «número crítico», «borde», «candidatos», «máximo / mínimo
+  local y absoluto», «cóncava hacia arriba / abajo», «punto de inflexión», «0/0, ∞/∞», «averso
+  al riesgo», «neutral al riesgo», «amante del riesgo», «la cuerda contra la curva».
+- [x] Las mismas pruebas que enseñan los Aprender: tabla de candidatos (O2), signo de f′ (O3),
+  tangente encima/debajo y f″ (O4–O5), sustituir antes de l'Hospital (O6), plantear-derivar-
+  verificar (O8), punto medio de la cuerda vs. curva en 50 con lotería 0/100 (O9).
+- [x] Cifras distintas de las de los Aprender (recuperación, no copia); cada cabecera anota con
+  qué números de O1–O9 no choca. Ningún Hacer usa un concepto fuera del plan (h07 repasa T1–T10,
+  que el plan pone como bases o que son temas anteriores del curso).
+
+## Prueba en frío (preguntas de h04 para caso del día y sala)
+
+Las 4 preguntas de `piezas.json` siguen la plantilla de preguntas claras (rol → situación con
+todos los datos → una sola pregunta, ≤ 240 caracteres). Pendiente la prueba con un agente nuevo:
+este turno no usa subagentes (regla del proyecto); la hace Erwin al integrar, o el próximo turno.
+
+## Evidencia
+
+Videos a 320 y 375 px de las 7 piezas y el arnés de prueba en la carpeta del proyecto
+`calculo-1/optimizacion-gen/` (no en el repo). Recorridos: 7/7 terminan, 0 errores de consola,
+0 desborde horizontal a 320 y 375.
