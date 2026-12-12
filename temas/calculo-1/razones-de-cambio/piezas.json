@@ -160,6 +160,30 @@
       ],
       "casoDelDia": false,
       "sala": false
+    },
+    {
+      "id": "c1-raz-h04-frase",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h04-frase.jsx",
+      "nombre": "Escribe la frase",
+      "concepto": "calculo-1/interpretar-derivada",
+      "subtema": "contexto",
+      "orden": 9,
+      "bases": [
+        "calculo-1/interpretar-derivada",
+        "calculo-1/razon-de-cambio"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "f1": "K′(10) = 16: con 10 mil, el costo aumenta a razón de 16 millones por cada mil (no 182, unidades)",
+        "f2": "S′(6) = −2: disminuye a razón de 2 puntos por mes (signo doble)",
+        "f3": "T′(3) = −8: el tiempo disminuye a razón de 8 minutos por ruta",
+        "f4": "G′(4) = 44: el gasto aumenta a razón de 44 millones por semana (E-Z3)"
+      }
     }
   ]
 }

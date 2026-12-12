@@ -3267,6 +3267,30 @@ export const PAQUETES = {
         ],
         "casoDelDia": false,
         "sala": false
+      },
+      {
+        "id": "c1-raz-h04-frase",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h04-frase.jsx",
+        "nombre": "Escribe la frase",
+        "concepto": "calculo-1/interpretar-derivada",
+        "subtema": "contexto",
+        "orden": 9,
+        "bases": [
+          "calculo-1/interpretar-derivada",
+          "calculo-1/razon-de-cambio"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "f1": "K′(10) = 16: con 10 mil, el costo aumenta a razón de 16 millones por cada mil (no 182, unidades)",
+          "f2": "S′(6) = −2: disminuye a razón de 2 puntos por mes (signo doble)",
+          "f3": "T′(3) = −8: el tiempo disminuye a razón de 8 minutos por ruta",
+          "f4": "G′(4) = 44: el gasto aumenta a razón de 44 millones por semana (E-Z3)"
+        }
       }
     ]
   },
@@ -8365,6 +8389,7 @@ export const COMPONENTES = {
   "c1-raz-a04-promedio": () => import("../../temas/calculo-1/razones-de-cambio/piezas/z4-promedio.jsx"),
   "c1-raz-h03-encuentra-error": () => import("../../temas/calculo-1/razones-de-cambio/piezas/h03-encuentra-error.jsx"),
   "c1-raz-a05-leer-tasa": () => import("../../temas/calculo-1/razones-de-cambio/piezas/z5-leer-tasa.jsx"),
+  "c1-raz-h04-frase": () => import("../../temas/calculo-1/razones-de-cambio/piezas/h04-frase.jsx"),
   "c1-opt-a01-extremos": () => import("../../temas/calculo-1/optimizacion/piezas/o1-extremos.jsx"),
   "c1-opt-a02-intervalo-cerrado": () => import("../../temas/calculo-1/optimizacion/piezas/o2-intervalo-cerrado.jsx"),
   "c1-opt-a03-crece-decrece": () => import("../../temas/calculo-1/optimizacion/piezas/o3-crece-decrece.jsx"),
