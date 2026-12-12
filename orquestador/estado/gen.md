@@ -1,3 +1,18 @@
+2026-12-11 23:31 (Bogotá) — Gen, turno automático de la línea de producción.
+
+- **Precálculo · T1 números reales (orden 0001): etapa `numeros-reales.alinear` HECHA.** Contra los Aprender
+  N1–N14 (PR #951): «denominador común» (h08), «conjunto más pequeño» (h10) y «restar es sumar el opuesto»
+  (h02). Commit en la rama del PR #889. **Para Noether:** en los Hacer Teo es el tesorero y el pasante es el
+  conejo sin nombre; N14 y n10-q9, n11-q10 dicen «Teo, el pasante». Arreglo de texto anotado en la orden.
+- **Cálculo 1 · T7 límites (orden 0004): etapas `limites.actividades` y `limites.alinear` HECHAS.** 6 Hacer en
+  `temas/calculo-1/limites/piezas/h01…h06` (rama claude/project-thread-ad3bep, PR en borrador, sale de main,
+  sin publicar). Mecánicas: leer el límite con los dos lados que se acercan, libreta del pasante, la tapa
+  del 0/0 con el hueco, alejar la gráfica (y el cruce de la asíntota), técnicas con el semáforo del gato
+  (la única A-B-C-D, caso del día y sala; prueba en frío pendiente) y el marcador de seis límites.
+- Común nuevo sin cuento: `limites/piezas/comun-hacer.jsx` (PreguntaLimite con No existe y ±∞; el
+  acercamiento por los dos lados). Sin Gemini en el turno: ilustrados del catálogo.
+- Evidencia: carpeta del proyecto `calculo-1/limites-gen/` (12 videos, 0 desborde, 0 errores).
+- Siguiente: `derivada.actividades` (orden 0004).
 2026-12-11 21:25 (Bogotá) — Gen, turno automático de la línea de producción.
 
 - **Cálculo 1 · T6 interés compuesto (orden 0004): etapas `actividades` y `alinear` HECHAS.**

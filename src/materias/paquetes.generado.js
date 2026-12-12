@@ -2354,6 +2354,55 @@ export const PAQUETES = {
         "sala": false
       },
       {
+        "id": "c1-lim-h01-lee-limite",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h01-lee-limite.jsx",
+        "nombre": "Lee el límite",
+        "concepto": "calculo-1/limites-laterales",
+        "subtema": "idea",
+        "orden": 3,
+        "bases": [
+          "calculo-1/limite",
+          "calculo-1/limites-laterales"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "l1": "hueco en t = 2: el límite es 40 aunque no haya A(2)",
+          "l2": "A(6) = 60 registrado, la curva va a 48 (E-M1)",
+          "l3": "salto en t = 5: por la izquierda 53",
+          "l4": "salto en t = 5: por la derecha 41",
+          "l5": "salto en t = 5: el límite no existe (ni un lado ni el promedio)"
+        }
+      },
+      {
+        "id": "c1-lim-h02-encuentra-error",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h02-encuentra-error.jsx",
+        "nombre": "Encuentra el error",
+        "concepto": "calculo-1/limite",
+        "subtema": "idea",
+        "orden": 4,
+        "bases": [
+          "calculo-1/limite",
+          "calculo-1/limites-laterales"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "b1": "tabla: lím = R(3) = 10 en vez de 7 (E-M1)",
+          "b2": "«sin C(1) no hay límite»: el límite es 4",
+          "b3": "«el límite nunca se alcanza»: lím = V(3) = 35",
+          "b4": "«con un lado basta»: el límite no existe (30 y 22)"
+        }
+      },
+      {
         "id": "c1-lim-a03-infinito",
         "tipo": "aprender",
         "formato": "componente",
@@ -2361,7 +2410,7 @@ export const PAQUETES = {
         "nombre": "Límites infinitos y asíntotas verticales",
         "concepto": "calculo-1/limite-infinito",
         "subtema": "infinito",
-        "orden": 3,
+        "orden": 5,
         "bases": [
           "calculo-1/limites-laterales",
           "calculo-1/desigualdad-racional"
@@ -2377,7 +2426,7 @@ export const PAQUETES = {
         "nombre": "Leyes de los límites",
         "concepto": "calculo-1/leyes-limites",
         "subtema": "calcular",
-        "orden": 4,
+        "orden": 6,
         "bases": [
           "calculo-1/limite"
         ],
@@ -2392,7 +2441,7 @@ export const PAQUETES = {
         "nombre": "Forma 0/0: factorizar",
         "concepto": "calculo-1/limite-factorizar",
         "subtema": "calcular",
-        "orden": 5,
+        "orden": 7,
         "bases": [
           "calculo-1/leyes-limites"
         ],
@@ -2407,12 +2456,38 @@ export const PAQUETES = {
         "nombre": "Forma 0/0 con raíces: racionalizar",
         "concepto": "calculo-1/limite-racionalizar",
         "subtema": "calcular",
-        "orden": 6,
+        "orden": 8,
         "bases": [
           "calculo-1/limite-factorizar"
         ],
         "casoDelDia": false,
         "sala": false
+      },
+      {
+        "id": "c1-lim-h03-destapa",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h03-destapa.jsx",
+        "nombre": "Destapa el 0/0",
+        "concepto": "calculo-1/limite-factorizar",
+        "subtema": "calcular",
+        "orden": 9,
+        "bases": [
+          "calculo-1/limite-factorizar",
+          "calculo-1/limite-racionalizar",
+          "calculo-1/leyes-limites"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "d1": "(x² − 25)/(x − 5), x → 5: 10 (E-M2)",
+          "d2": "(x² − x − 6)/(x − 3), x → 3: 5",
+          "d3": "(2x² − 8)/(x + 2), x → −2: −8 (signo)",
+          "d4": "(√(x + 1) − 3)/(x − 8), x → 8: 1/6 (conjugado)",
+          "d5": "(x − 16)/(√x − 4), x → 16: 8 (conjugado abajo)"
+        }
       },
       {
         "id": "c1-lim-a07-al-infinito",
@@ -2422,7 +2497,7 @@ export const PAQUETES = {
         "nombre": "Límites al infinito",
         "concepto": "calculo-1/limite-al-infinito",
         "subtema": "infinito",
-        "orden": 7,
+        "orden": 10,
         "bases": [
           "calculo-1/leyes-limites"
         ],
@@ -2437,12 +2512,39 @@ export const PAQUETES = {
         "nombre": "Comparar grados",
         "concepto": "calculo-1/limite-grados",
         "subtema": "infinito",
-        "orden": 8,
+        "orden": 11,
         "bases": [
           "calculo-1/limite-al-infinito"
         ],
         "casoDelDia": false,
         "sala": false
+      },
+      {
+        "id": "c1-lim-h04-asintotas",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h04-asintotas.jsx",
+        "nombre": "Asíntotas del costo promedio",
+        "concepto": "calculo-1/limite-al-infinito",
+        "subtema": "infinito",
+        "orden": 12,
+        "bases": [
+          "calculo-1/limite-infinito",
+          "calculo-1/limite-al-infinito",
+          "calculo-1/limite-grados"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "a1": "(3q + 200)/q, q → ∞: 3 (E-M3)",
+          "a2": "6/(x − 10), x → 10⁺: +∞ (E-M5)",
+          "a3": "6/(x − 10), x → 10⁻: −∞ (E-M5)",
+          "a4": "(6x² + x)/(2x² + 5), x → ∞: 3 (E-M3)",
+          "a5": "la curva cruza y = 3 en x = 15 (E-M4)",
+          "a6": "(4x + 1)/(x² + 3), x → ∞: 0 (grado mayor abajo)"
+        }
       },
       {
         "id": "c1-lim-a09-estrategia",
@@ -2452,7 +2554,7 @@ export const PAQUETES = {
         "nombre": "¿Qué hago con este límite?",
         "concepto": "calculo-1/limites",
         "subtema": "infinito",
-        "orden": 9,
+        "orden": 13,
         "bases": [
           "calculo-1/limite-infinito",
           "calculo-1/limite-factorizar",
@@ -2461,6 +2563,110 @@ export const PAQUETES = {
         ],
         "casoDelDia": false,
         "sala": false
+      },
+      {
+        "id": "c1-lim-h05-que-tecnica",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h05-que-tecnica.jsx",
+        "nombre": "¿Qué técnica?",
+        "concepto": "calculo-1/limites",
+        "subtema": "infinito",
+        "orden": 14,
+        "bases": [
+          "calculo-1/leyes-limites",
+          "calculo-1/limite-factorizar",
+          "calculo-1/limite-racionalizar",
+          "calculo-1/limite-infinito",
+          "calculo-1/limite-al-infinito"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "t1": "x² + 2x, x → 3: sustitución directa",
+          "t2": "(x² − 1)/(x + 1), x → −1: 0/0, factorizar",
+          "t3": "3/(x − 2), x → 2: k/0, mirar el signo por lado",
+          "t4": "(5x³ − x)/(2x³ + 7), x → ∞: dividir por x³",
+          "t5": "(√(x + 25) − 5)/x, x → 0: 0/0 con raíz, conjugado"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de datos de la campaña. Te piden el límite de (x² − 1)/(x + 1) cuando x → −1. Al sustituir da 0/0. ¿Con qué técnica sigues?",
+            "opciones": [
+              "Factorizar y cancelar",
+              "Multiplicar por el conjugado",
+              "Mirar el signo por cada lado",
+              "Dividir por la mayor potencia"
+            ],
+            "correcta": 0,
+            "retro": "0/0 con polinomios: (x − 1)(x + 1)/(x + 1) = x − 1 → −2."
+          },
+          {
+            "consigna": "Eres analista de datos de la campaña. Te piden el límite de 3/(x − 2) cuando x → 2. Al sustituir da 3/0. ¿Con qué técnica sigues?",
+            "opciones": [
+              "Mirar el signo por cada lado",
+              "Factorizar y cancelar",
+              "Multiplicar por el conjugado",
+              "Dividir por la mayor potencia"
+            ],
+            "correcta": 0,
+            "retro": "k/0 es un límite infinito: por la derecha +∞, por la izquierda −∞."
+          },
+          {
+            "consigna": "Eres analista de datos de la campaña. Te piden el límite de (5x³ − x)/(2x³ + 7) cuando x → ∞. ¿Con qué técnica empiezas?",
+            "opciones": [
+              "Dividir por la mayor potencia",
+              "Sustitución directa",
+              "Factorizar y cancelar",
+              "Multiplicar por el conjugado"
+            ],
+            "correcta": 0,
+            "retro": "Con x → ∞ se divide entre x³: queda 5/2."
+          },
+          {
+            "consigna": "Eres analista de datos de la campaña. Te piden el límite de (√(x + 25) − 5)/x cuando x → 0. Al sustituir da 0/0. ¿Con qué técnica sigues?",
+            "opciones": [
+              "Multiplicar por el conjugado",
+              "Factorizar y cancelar",
+              "Mirar el signo por cada lado",
+              "Sustitución directa"
+            ],
+            "correcta": 0,
+            "retro": "0/0 con una raíz: por √(x + 25) + 5 queda 1/10."
+          }
+        ]
+      },
+      {
+        "id": "c1-lim-h06-cierre",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h06-cierre.jsx",
+        "nombre": "El cierre de la noche",
+        "concepto": "calculo-1/limites",
+        "subtema": "infinito",
+        "orden": 15,
+        "bases": [
+          "calculo-1/limite",
+          "calculo-1/limite-factorizar",
+          "calculo-1/limite-racionalizar",
+          "calculo-1/limite-infinito",
+          "calculo-1/limite-al-infinito",
+          "calculo-1/limite-grados"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "r1": "G(3) = 20 anotado, la recta va a 12 (E-M1)",
+          "r2": "(x² + 3x − 10)/(x − 2), x → 2: 7 (E-M2)",
+          "r3": "(√(x + 16) − 4)/x, x → 0: 1/8 (conjugado)",
+          "r4": "5/(x + 1)², x → −1: +∞ por los dos lados (E-M5)",
+          "r5": "(2x² − 7)/(5x² + x), x → ∞: 2/5 (E-M3)",
+          "r6": "(x³ + 1)/(x² + 4), x → ∞: +∞ (grado mayor arriba)"
+        }
       }
     ]
   },
@@ -7853,13 +8059,19 @@ export const COMPONENTES = {
   "c1-int-h05-que-prestamo": () => import("../../temas/calculo-1/interes-compuesto/piezas/h05-que-prestamo.jsx"),
   "c1-lim-a01-limite": () => import("../../temas/calculo-1/limites/piezas/m1-limite.jsx"),
   "c1-lim-a02-laterales": () => import("../../temas/calculo-1/limites/piezas/m2-laterales.jsx"),
+  "c1-lim-h01-lee-limite": () => import("../../temas/calculo-1/limites/piezas/h01-lee-limite.jsx"),
+  "c1-lim-h02-encuentra-error": () => import("../../temas/calculo-1/limites/piezas/h02-encuentra-error.jsx"),
   "c1-lim-a03-infinito": () => import("../../temas/calculo-1/limites/piezas/m3-infinito.jsx"),
   "c1-lim-a04-leyes": () => import("../../temas/calculo-1/limites/piezas/m4-leyes.jsx"),
   "c1-lim-a05-factorizar": () => import("../../temas/calculo-1/limites/piezas/m5-factorizar.jsx"),
   "c1-lim-a06-racionalizar": () => import("../../temas/calculo-1/limites/piezas/m6-racionalizar.jsx"),
+  "c1-lim-h03-destapa": () => import("../../temas/calculo-1/limites/piezas/h03-destapa.jsx"),
   "c1-lim-a07-al-infinito": () => import("../../temas/calculo-1/limites/piezas/m7-al-infinito.jsx"),
   "c1-lim-a08-grados": () => import("../../temas/calculo-1/limites/piezas/m8-grados.jsx"),
+  "c1-lim-h04-asintotas": () => import("../../temas/calculo-1/limites/piezas/h04-asintotas.jsx"),
   "c1-lim-a09-estrategia": () => import("../../temas/calculo-1/limites/piezas/m9-estrategia.jsx"),
+  "c1-lim-h05-que-tecnica": () => import("../../temas/calculo-1/limites/piezas/h05-que-tecnica.jsx"),
+  "c1-lim-h06-cierre": () => import("../../temas/calculo-1/limites/piezas/h06-cierre.jsx"),
   "c1-der-a01-tasa-promedio": () => import("../../temas/calculo-1/derivada/piezas/v1-tasa-promedio.jsx"),
   "c1-der-a02-tangente": () => import("../../temas/calculo-1/derivada/piezas/v2-tangente.jsx"),
   "c1-der-a03-definicion": () => import("../../temas/calculo-1/derivada/piezas/v3-definicion.jsx"),
