@@ -63,7 +63,12 @@
       "ref": "claude/project-thread-7eqat9@5a301484"
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-12T20:44:02.408Z",
+      "texto": "Hilo: Cooperativa Altomira (inventada); el estudiante es analista de prospectiva; gerente (perra con corbata), gato que comprueba, conejo pasante."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-12T20:41:40.747Z"
+  "actualizado": "2026-12-12T20:44:02.408Z"
 }
