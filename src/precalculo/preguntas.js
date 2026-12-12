@@ -500,6 +500,19 @@ export const PREGUNTAS = {
     pregunta: "¿Cuáles de estos términos son semejantes a 6x²?" },
   "ea4-q5": { pieza: "pc-ea-a04-semejantes", subtema: "precalculo/terminos-semejantes", rol: OFICINA, situacion: "Teo debe dejar 5x² − 2x + 7 − 3x² + 6x con un solo término con x², uno con x y la constante.",
     pregunta: "¿Cómo queda la fórmula simplificada?" },
+  "ea5-q1": { pieza: "pc-ea-a05-suma-resta", subtema: "precalculo/suma-resta-polinomios", rol: OFICINA, situacion: "Teo puso 3x² + 2x + 5 y 4x + 1 + x² en tres columnas: x², x y número.",
+    pregunta: "¿Por qué cada término va a la columna de su forma?",
+    opciones: [o("Porque así quedan ordenados de mayor a menor grado", false, "El orden ayuda a leer, pero no decide. Decide que 2x y 4x se pueden juntar, y 2x y 1 no."), o("Porque solo se suman los términos semejantes", true, "Eso: en cada columna hay una sola forma, así que todo lo de una columna se junta."), o("Porque en cada columna se suman los exponentes", false, "En la columna de x² queda 4x², no x⁴: se suman los coeficientes y x² se copia.")] },
+  "ea5-q2": { pieza: "pc-ea-a05-suma-resta", subtema: "precalculo/suma-resta-polinomios", rol: OFICINA, situacion: "Para restar (6x² + 5x + 9) − (2x² − 3x + 4), Teo primero quita el paréntesis de −(2x² − 3x + 4).",
+    pregunta: "¿Cómo queda −(2x² − 3x + 4) sin el paréntesis?",
+    opciones: [o("−2x² − 3x + 4", false, "Así solo cambió el primer término. Mira abajo: el menos llega a los tres."), o("−2x² + 3x − 4", true, "Eso: cambió el signo de los tres términos. Mira abajo cómo llega a cada uno."), o("−2x² − 3x − 4", false, "Así todos quedaron negativos. Pero −(−3x) es +3x: el opuesto de un negativo es positivo.")] },
+  "ea5-q3": { pieza: "pc-ea-a05-suma-resta", subtema: "precalculo/suma-resta-polinomios", rol: OFICINA, situacion: "En la resta de Teo, el −5x de la fila de abajo quedó como +5x.",
+    pregunta: "¿Por qué −5x quedó como +5x?",
+    opciones: [o("Porque en una resta cambia de signo el término del medio", false, "Cambian todos, no uno: 3x² pasó a −3x² y 6 pasó a −6."), o("Porque (−1)(−5x) = 5x: menos por menos da más", true, "Eso: el −1 multiplica a cada término, y −1 por −5x da +5x."), o("Porque pasó al otro lado del igual", false, "Aquí no hay igual: es una expresión, no una ecuación. Cambia porque se multiplica por −1.")] },
+  "ea5-q4": { pieza: "pc-ea-a05-suma-resta", subtema: "precalculo/suma-resta-polinomios", rol: OFICINA, situacion: "Teo ya cambió los signos en (5x² − x + 3) − (x² + 2x − 7). Solo falta sumar cada columna.",
+    pregunta: "¿Cuánto da la resta?" },
+  "ea5-q5": { pieza: "pc-ea-a05-suma-resta", subtema: "precalculo/suma-resta-polinomios", rol: OFICINA, situacion: "Teo debe restar (2x² + 6x − 1) − (4x² − 3x − 5) y dejar un término de cada forma.",
+    pregunta: "¿Cuánto da la resta?" },
 };
 
 export const palabras = (s) => (s || "").replace(/[−+·=()]/g, " ").split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length;
