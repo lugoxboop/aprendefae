@@ -8609,6 +8609,62 @@ export const PAQUETES = {
         "casoDelDia": false,
         "sala": false,
         "archivo": "piezas/pf1-prospectiva.jsx"
+      },
+      {
+        "id": "pro-pfu-h01-prospectiva-o-pronostico",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h01-prospectiva-o-pronostico.jsx",
+        "nombre": "¿Prospectiva o pronóstico?",
+        "concepto": "prospectiva/prospectiva",
+        "subtema": "prospectiva-y-futuro",
+        "orden": 2,
+        "bases": [
+          "prospectiva/prospectiva",
+          "prospectiva/futuro-construido"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "f1": "cifra exacta para 2035 → pronóstico (E-PF1)",
+          "f2": "tres futuros y qué hacer en cada uno → prospectiva",
+          "f3": "prolongar la línea de 10 años → pronóstico (proyección)",
+          "f4": "las tendencias deciden → pronóstico (E-PF2)",
+          "f5": "futuro deseable y decisión de hoy → prospectiva",
+          "f6": "una acción por cada futuro → prospectiva"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Un socio dice: «En 2035 la libra costará lo de hoy más la inflación». ¿Qué es esa frase?",
+            "opciones": [
+              "Un pronóstico: da un solo futuro",
+              "Prospectiva: explora varios futuros"
+            ],
+            "correcta": 0,
+            "retro": "Da una sola cifra para 2035, como si el futuro ya estuviera escrito: es pronóstico."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. La gerente propone dibujar tres futuros del precio y qué haría la cooperativa en cada uno. ¿Qué es eso?",
+            "opciones": [
+              "Prospectiva: anticipa para decidir",
+              "Un pronóstico del precio"
+            ],
+            "correcta": 0,
+            "retro": "Explora varios futuros y prepara la acción para cada uno: es prospectiva."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Un socio dice: «Las tendencias del mercado deciden; solo podemos adaptarnos». Para Godet, ¿qué falla?",
+            "opciones": [
+              "El futuro depende más de las decisiones de los actores",
+              "Las tendencias no existen",
+              "La cooperativa no debe adaptarse nunca"
+            ],
+            "correcta": 0,
+            "retro": "Godet: el futuro depende menos de las tendencias que de lo que decidan los actores."
+          }
+        ]
       }
     ]
   }
@@ -8926,4 +8982,5 @@ export const COMPONENTES = {
   "pc-tr-h11-saber-pro": () => import("../../temas/precalculo/trigonometria/piezas/h11-saber-pro.jsx"),
   "pc-tr-h12-repaso": () => import("../../temas/precalculo/trigonometria/piezas/h12-repaso.jsx"),
   "pro-pfu-a01-prospectiva": () => import("../../temas/prospectiva/pensar-el-futuro/piezas/pf1-prospectiva.jsx"),
+  "pro-pfu-h01-prospectiva-o-pronostico": () => import("../../temas/prospectiva/pensar-el-futuro/piezas/h01-prospectiva-o-pronostico.jsx"),
 };
