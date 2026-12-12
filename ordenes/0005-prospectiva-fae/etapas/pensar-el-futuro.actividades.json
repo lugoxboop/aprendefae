@@ -83,8 +83,12 @@
     {
       "fecha": "2026-12-12T20:44:11.931Z",
       "texto": "Solo h06 es A-B-C-D (1 de 10). h01–h09 llevan 3 preguntas para caso del día y sala; prueba en frío pendiente."
+    },
+    {
+      "fecha": "2026-12-12T20:44:14.178Z",
+      "texto": "orden en piezas.json según plan §5 con huecos para los Aprender (PF1 = 1, h01 = 2…); Erwin lo ajusta al integrar."
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-12T20:44:11.931Z"
+  "actualizado": "2026-12-12T20:44:14.178Z"
 }
