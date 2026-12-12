@@ -17,8 +17,8 @@
     {
       "id": "h03",
       "titulo": "¿Qué dice A′?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-uv5k4d@276c2c76"
     },
     {
       "id": "h04",
@@ -35,5 +35,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-12T12:18:20.079Z"
+  "actualizado": "2026-12-12T12:21:16.495Z"
 }
