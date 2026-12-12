@@ -1,0 +1,15 @@
+{
+  "estado": "en-curso",
+  "dueno": "gen",
+  "piezas": [
+    {
+      "id": "alinear",
+      "titulo": "Pasada de alineación con V1–V6",
+      "hecha": false,
+      "ref": null
+    }
+  ],
+  "decisiones": [],
+  "bloqueo": null,
+  "actualizado": "2026-12-12T12:31:41.129Z"
+}
