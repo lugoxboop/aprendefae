@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-12T20:10:16.389Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-12T20:12:37.778Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -148,7 +148,7 @@ Alta: ▶ · Cierre: — · Aviso a Mateo: —
 
 [carpeta del buzón](https://drive.google.com/drive/folders/1paPoO5HCGpVsAW5YsBsXq3CPLACwvZQ3) (privada)
 
-Alta: ✅ · Cierre: — · Aviso a Mateo: —
+Alta: ✅ · Cierre: ▶ · Aviso a Mateo: —
 
 | Tema | Plan | Aprender | Videos | Actividades | Alinear | Integrar |
 |---|---|---|---|---|---|---|
@@ -162,7 +162,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 | 8. La derivada | ✅ | ✅ | ▶ | ✅ | ✅ | ✅ |
 | 9. Reglas de derivación | ✅ | ✅ | ▶ | ✅ | ✅ | ✅ |
 | 10. Razones de cambio y marginalidad | ✅ | ✅ | ▶ | ✅ | ✅ | ✅ |
-| 11. Máximos, mínimos y optimización | ✅ | ✅ | ▶ | ✅ | ✅ | 🔧 0/0 |
+| 11. Máximos, mínimos y optimización | ✅ | ✅ | ▶ | ✅ | ✅ | ✅ |
 
 <details><summary>Decisiones tomadas por los agentes (25)</summary>
 
