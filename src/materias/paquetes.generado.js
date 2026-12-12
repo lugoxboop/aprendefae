@@ -3499,6 +3499,29 @@ export const PAQUETES = {
         "sala": false
       },
       {
+        "id": "c1-opt-h01-encuentra-maximo",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h01-encuentra-maximo.jsx",
+        "nombre": "Encuentra el máximo",
+        "concepto": "calculo-1/intervalo-cerrado",
+        "subtema": "extremos",
+        "orden": 3,
+        "bases": [
+          "calculo-1/maximos-minimos",
+          "calculo-1/intervalo-cerrado"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "m1": "I(p) = 12p − p² en [0, 10]: crítico adentro, p = 6, I = 36",
+          "m2": "mismo I en [0, 4]: crítico 6 fuera, máximo en el borde p = 4, I = 32 (E-O2)",
+          "m3": "g(m) = m³ − 6m² + 9m + 2 en [0, 5]: pico local en 1, absoluto en el borde m = 5, g = 22 (E-O1)"
+        }
+      },
+      {
         "id": "c1-opt-a03-crece-decrece",
         "tipo": "aprender",
         "formato": "componente",
@@ -3506,7 +3529,7 @@ export const PAQUETES = {
         "nombre": "Crece y decrece con f′",
         "concepto": "calculo-1/primera-derivada",
         "subtema": "forma",
-        "orden": 3,
+        "orden": 5,
         "bases": [
           "calculo-1/maximos-minimos",
           "calculo-1/desigualdad-signo"
@@ -3522,7 +3545,7 @@ export const PAQUETES = {
         "nombre": "Concavidad y puntos de inflexión",
         "concepto": "calculo-1/concavidad",
         "subtema": "forma",
-        "orden": 4,
+        "orden": 6,
         "bases": [
           "calculo-1/primera-derivada"
         ],
@@ -3537,7 +3560,7 @@ export const PAQUETES = {
         "nombre": "Prueba de la segunda derivada",
         "concepto": "calculo-1/segunda-derivada",
         "subtema": "forma",
-        "orden": 5,
+        "orden": 7,
         "bases": [
           "calculo-1/concavidad"
         ],
@@ -3552,7 +3575,7 @@ export const PAQUETES = {
         "nombre": "Formas indeterminadas y l'Hospital",
         "concepto": "calculo-1/lhospital",
         "subtema": "forma",
-        "orden": 6,
+        "orden": 9,
         "bases": [
           "calculo-1/limite-factorizar",
           "calculo-1/regla-cociente"
@@ -3568,7 +3591,7 @@ export const PAQUETES = {
         "nombre": "Trazado de curvas",
         "concepto": "calculo-1/trazado-curvas",
         "subtema": "forma",
-        "orden": 7,
+        "orden": 11,
         "bases": [
           "calculo-1/primera-derivada",
           "calculo-1/concavidad",
@@ -3586,7 +3609,7 @@ export const PAQUETES = {
         "nombre": "Optimización en gobierno y economía",
         "concepto": "calculo-1/optimizacion",
         "subtema": "aplicaciones",
-        "orden": 8,
+        "orden": 12,
         "bases": [
           "calculo-1/intervalo-cerrado",
           "calculo-1/segunda-derivada",
@@ -3603,7 +3626,7 @@ export const PAQUETES = {
         "nombre": "Aversión al riesgo con la derivada",
         "concepto": "calculo-1/aversion-riesgo",
         "subtema": "aplicaciones",
-        "orden": 9,
+        "orden": 14,
         "bases": [
           "calculo-1/concavidad"
         ],
@@ -8567,6 +8590,7 @@ export const COMPONENTES = {
   "c1-raz-a05-leer-tasa": () => import("../../temas/calculo-1/razones-de-cambio/piezas/z5-leer-tasa.jsx"),
   "c1-opt-a01-extremos": () => import("../../temas/calculo-1/optimizacion/piezas/o1-extremos.jsx"),
   "c1-opt-a02-intervalo-cerrado": () => import("../../temas/calculo-1/optimizacion/piezas/o2-intervalo-cerrado.jsx"),
+  "c1-opt-h01-encuentra-maximo": () => import("../../temas/calculo-1/optimizacion/piezas/h01-encuentra-maximo.jsx"),
   "c1-opt-a03-crece-decrece": () => import("../../temas/calculo-1/optimizacion/piezas/o3-crece-decrece.jsx"),
   "c1-opt-a04-concavidad": () => import("../../temas/calculo-1/optimizacion/piezas/o4-concavidad.jsx"),
   "c1-opt-a05-segunda-derivada": () => import("../../temas/calculo-1/optimizacion/piezas/o5-segunda-derivada.jsx"),
