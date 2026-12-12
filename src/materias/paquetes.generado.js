@@ -9580,6 +9580,65 @@ export const PAQUETES = {
             "retro": "De consenso: convergen poco a poco, sin una intención central previa."
           }
         ]
+      },
+      {
+        "id": "pro-est-h04-posicion-o-perspectiva",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h04-posicion-o-perspectiva.jsx",
+        "nombre": "¿Posición o perspectiva?",
+        "concepto": "prospectiva/estrategia-perspectiva",
+        "subtema": "cinco-p",
+        "orden": 10,
+        "bases": [
+          "prospectiva/estrategia-posicion",
+          "prospectiva/estrategia-perspectiva"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "p1": "Egg McMuffin (real) → posición",
+          "p2": "cena con candelabros en McDonald's (real) → perspectiva",
+          "p3": "vender a Europa el mismo café → posición",
+          "p4": "alianza con dos cooperativas vecinas → posición colectiva",
+          "p5": "café en cápsulas con la misma cultura → posición (E-ES4)",
+          "p6": "medir el éxito por taza, no por kilos → perspectiva",
+          "p7": "verse como comunidad que cuida la montaña → perspectiva"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. McDonald's sumó el desayuno Egg McMuffin con su mismo estilo rápido y estandarizado. Según Mintzberg, ¿qué cambió?",
+            "opciones": [
+              "Su posición, no su perspectiva",
+              "Su perspectiva",
+              "Las dos"
+            ],
+            "correcta": 0,
+            "retro": "Entró a otro nicho (el desayuno) con la misma manera de ver el negocio."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Lanza café en cápsulas para supermercados, y los socios siguen trabajando igual que siempre. ¿Qué cambia?",
+            "opciones": [
+              "La posición",
+              "La perspectiva",
+              "Nada"
+            ],
+            "correcta": 0,
+            "retro": "Producto nuevo en la misma cultura: cambia su lugar en el mercado, no su perspectiva."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Se une con dos cooperativas vecinas, que compiten por el mismo café, para negociar juntas. ¿Qué estrategia es?",
+            "opciones": [
+              "Posición colectiva",
+              "Perspectiva",
+              "Pauta de acción"
+            ],
+            "correcta": 0,
+            "retro": "Cooperar con posibles competidores para ubicarse ante el mercado: posición colectiva."
+          }
+        ]
       }
     ]
   }
@@ -9918,4 +9977,5 @@ export const COMPONENTES = {
   "pro-est-h01-plan-o-pauta": () => import("../../temas/prospectiva/estrategia/piezas/h01-plan-o-pauta.jsx"),
   "pro-est-h02-deliberada-o-emergente": () => import("../../temas/prospectiva/estrategia/piezas/h02-deliberada-o-emergente.jsx"),
   "pro-est-h03-ocho-tipos": () => import("../../temas/prospectiva/estrategia/piezas/h03-ocho-tipos.jsx"),
+  "pro-est-h04-posicion-o-perspectiva": () => import("../../temas/prospectiva/estrategia/piezas/h04-posicion-o-perspectiva.jsx"),
 };
