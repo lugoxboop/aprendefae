@@ -3998,6 +3998,22 @@ export const PAQUETES = {
         "archivo": "piezas/a02-evaluar.jsx"
       },
       {
+        "id": "pc-ea-a03-polinomios",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Polinomios: monomio, binomio, trinomio y grado",
+        "concepto": "precalculo/polinomio",
+        "subtema": "expresiones",
+        "orden": 3,
+        "bases": [
+          "precalculo/expresion-algebraica",
+          "precalculo/evaluar-expresion"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/a03-polinomios.jsx"
+      },
+      {
         "id": "pc-ea-h01-cuanto-cuesta",
         "tipo": "hacer",
         "formato": "componente",
@@ -8161,6 +8177,7 @@ export const COMPONENTES = {
   "pc-num-h12-repaso": () => import("../../temas/precalculo/numeros-reales/piezas/h12-repaso.jsx"),
   "pc-ea-a01-expresion": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a01-expresion.jsx"),
   "pc-ea-a02-evaluar": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a02-evaluar.jsx"),
+  "pc-ea-a03-polinomios": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a03-polinomios.jsx"),
   "pc-ea-h01-cuanto-cuesta": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h01-cuanto-cuesta.jsx"),
   "pc-ea-h02-receta": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h02-receta.jsx"),
   "pc-ea-h03-semejantes": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h03-semejantes.jsx"),

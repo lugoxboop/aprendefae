@@ -11,7 +11,7 @@
 =======
 - [ ] A2 Evaluar una expresión
 >>>>>>> origin/main
-- [ ] A3 Polinomios: monomio, binomio, trinomio y grado
+- [x] A3 Polinomios: monomio, binomio, trinomio y grado — `src/precalculo/expresiones-algebraicas/A3Polinomios.jsx` · paquete `piezas/a03-polinomios.jsx` (fila en `piezas.json`; nodo `precalculo/polinomio`) · simulador «arma la fórmula» (3x², −5x, 9: el nombre sale del conteo; monociclo, bicicleta, triciclo), predice y revela del grado con x⁴ + 6 y xⁿ + 6 en vivo (siempre binomio, el grado cambia; un número solo es monomio de grado 0), ordenar 5 + 2x³ − x con los términos moviéndose (coeficiente principal) + respuesta abierta, porqué de los contraejemplos (x/2 + 2 contra x + 2/x evaluados en vivo; con x = 0 el segundo no existe; √x y √5) y clasificar cinco fórmulas + ficha (Stewart §1.3) · preguntas ea3-q1…q5 (prueba en frío en 3 rondas: q2 como predicción sin pista, q4 con distractores que compiten y sin el porqué escrito antes, q5 decidible con lo visto) · verificador PASA a 320 y 375 · videos precalculo/a3-polinomios-*.mp4 · recorrido `scripts/precalculo/recorrido-a3.cjs`
 - [ ] A4 Términos semejantes
 - [ ] A5 Suma y resta de polinomios
 - [ ] A6 Producto y cociente de igual base
