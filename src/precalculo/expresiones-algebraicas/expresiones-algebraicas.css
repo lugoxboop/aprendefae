@@ -153,3 +153,38 @@
 .pc .ea5-prueba .ea-prueba-fila { grid-template-columns: 1fr auto 72px; gap: 6px; padding: 6px 8px; font-size: 16px; }
 .pc .ea5-prueba .ea-prueba-fila > span:first-child { white-space: nowrap; }
 .pc .ea5-prueba .ea-prueba-fila strong { font-size: 16px; }
+
+/* ── A6 · Producto y cociente de igual base (cadena de factores: base cian, conteo rosa) ── */
+.pc .ea6-pizarra { display: grid; gap: 8px; }
+.pc .ea6-cociente { padding-top: 12px; padding-bottom: 6px; }
+.pc .ea6-cadena, .pc .ea6-cociente { position: relative; display: grid; gap: 6px; justify-items: center; }
+.pc .ea6-fila { margin: 0; display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: center; gap: 6px 2px; font: 600 22px/1.4 var(--pc-mono); }
+.pc .ea6-par { display: inline-flex; align-items: baseline; gap: 8px; }
+.pc .ea6-pot { display: inline-block; font-size: 28px; will-change: transform; }
+.pc .ea6-op { color: var(--pc-ink2); font-size: 26px; display: inline-block; }
+.pc .ea6-grupo { display: inline-grid; justify-items: center; gap: 2px; margin: 0 6px; }
+.pc .ea6-grupo-fila { display: inline-flex; align-items: flex-start; }
+.pc .ea6-corchete { width: 100%; text-align: center; border-top: 2px solid var(--t-fac); border-radius: 0 0 6px 6px; padding-top: 1px; font-size: 15px; }
+.pc .ea6-factor { position: relative; display: inline-grid; grid-template-columns: auto auto; grid-template-rows: auto auto; align-items: baseline; will-change: transform; }
+.pc .ea6-punto { grid-row: 1; color: var(--pc-ink2); padding: 0 3px; font-size: 18px; }
+.pc .ea6-base { grid-row: 1; grid-column: 2; display: inline-block; min-width: 0.8em; text-align: center; }
+.pc .ea6-n { grid-row: 2; grid-column: 2; text-align: center; font: 700 13px/1 var(--pc-mono); }
+.pc .ea6-res { margin: 0; display: grid; justify-items: center; gap: 2px; font: 600 26px/1.3 var(--pc-mono); }
+.pc .ea6-res small { font: 600 13px var(--pc-sans); color: var(--pc-ink2); }
+.pc .ea6-raya { width: min(100%, 300px); height: 2px; background: var(--pc-ink2); border-radius: 1px; }
+.pc .ea6-cociente .ea6-factor { grid-template-rows: auto; }
+.pc .ea6-cociente .ea6-factor[data-tachado="1"] .ea6-base { opacity: .38; text-decoration: line-through; text-decoration-color: var(--t-fac); text-decoration-thickness: 3px; transition: opacity .3s var(--ea6-retardo, 0ms); }
+.pc .ea6-uno { position: absolute; right: -2px; top: -12px; font: 700 13px/1 var(--pc-mono); }
+.pc .ea6-abajo .ea6-uno { top: auto; bottom: -12px; }
+.pc .ea6-controles { display: grid; gap: 8px; }
+.pc .ea6-prueba .ea-prueba-fila > span:first-child { white-space: nowrap; }
+@media (prefers-reduced-motion: no-preference) {
+  .pc .ea6-n { animation: ea-aparece 360ms var(--pc-ease) both; }
+  .pc .ea6-res { animation: ea5-baja 620ms var(--pc-ease) both; }
+  .pc .ea6-uno { animation: ea-aparece 360ms var(--pc-ease) both; animation-delay: var(--ea6-retardo, 0ms); }
+}
+.pc .ea6-prueba .ea-prueba-fila { grid-template-columns: 1fr auto 72px; gap: 6px; padding: 6px 8px; }
+.pc .ea6-prueba .ea-prueba-fila strong { white-space: nowrap; font-size: 16px; }
+.pc .ea6-opciones .pc-opcion { font-size: 22px; }
+.pc .ea6-cociente .ea6-factor[data-tachado="1"] .ea6-base { position: relative; }
+.pc .ea6-cociente .ea6-factor[data-tachado="1"] .ea6-base::after { content: ""; position: absolute; left: -3px; right: -3px; top: 50%; height: 3px; border-radius: 2px; background: var(--t-fac); transform: rotate(-35deg); }

@@ -1,0 +1,320 @@
+/*
+ * PROSPECTIVA · LO COMÚN DE LOS HACER DE GEN (T1 en adelante).
+ *
+ * Hilo de historia del curso (plan-curso.md §5 y plan de T1 §1): la Cooperativa Cafetera
+ * Altomira (inventada y dicha como tal) piensa su 2035. El estudiante es el ANALISTA DE
+ * PROSPECTIVA de la cooperativa. La gerente (perra con corbata) trae los encargos; el gato con
+ * gafas comprueba; el conejo es el pasante que redacta borradores con errores.
+ *
+ * Lo genérico (Portada, Escena, Progreso, useRonda, BotonSeguir, RetroOF, Elige, barajar) NO se
+ * copia: se importa del común de Precálculo (proporciones → ecuaciones), igual que Cálculo 1.
+ * Aquí solo lo de Prospectiva:
+ *   <Img id>            objeto ilustrado de Gemini ya revisado (catálogo de GP o de Macro: «m:id»).
+ *   <Gerente>, <Gato>, <Pasante>   las marionetas de la cooperativa.
+ *   <Clasificador>      una tarjeta a la vez y N cajones ilustrados; la tarjeta cae en su cajón.
+ *   <Documento>         un borrador con renglones tocables (encuentra el error).
+ *   <Ciclo>             diagrama causal con polaridades (+ en tinta, − en rosa Y en cuadrado).
+ *   <Producto>          la cuenta de signos de un ciclo, signo por signo.
+ *   <Curva>             gráfica chica de un comportamiento en el tiempo (forma, sin cifras).
+ * Colores por papel (plan T1 §6): cian anticipación, ámbar personas/apropiación, violeta acción,
+ * rosa polaridad negativa y ciclo B. Coral solo error. Ningún color va solo.
+ * Objetos: del catálogo ilustrado (Gemini, revisado uno a uno). Las cuatro figuras de Godet aún
+ * no tienen imagen propia: van como tarjeta con su objeto (arena, manguera, caja fuerte, plano)
+ * y su nombre; cuando haya generador de Gemini se cambian por las figuras (anotado en la orden).
+ */
+import { useEffect, useState } from "react";
+import Mascota from "../../../src/components/Mascota.jsx";
+import { ILUSTRADOS_GP, rutaIlustradoGP } from "../../../src/gestion-proyectos/comun/ilustrados.js";
+import { ILUSTRADOS, rutaIlustrado } from "../../../src/macro2026/comun/ilustrados.jsx";
+import { COLOR, CSS_OF, CSS_PR, RetroOF } from "../../precalculo/proporciones/piezas/comun/delegacion.jsx";
+
+export { BotonSeguir, COLOR, CSS_OF, CSS_PR, Elige, Escena, Portada, Progreso, RetroOF, barajar, useRonda } from "../../precalculo/proporciones/piezas/comun/delegacion.jsx";
+
+export const PAPEL_PF = "analista de prospectiva de la Cooperativa Altomira (inventada)";
+export const TONO = { ant: "#4FC9E0", per: "#F2C14E", acc: "#B9A4FF", neg: "#F592CF", bien: COLOR.bien, mal: COLOR.mal, tinta: "#F4F5F7", tenue: "#B6BBC5" };
+
+/* ─── Objetos ilustrados (paso 6) ─── */
+export function Img({ id, alto = 64, style = null, ...resto }) {
+  const macro = id.startsWith("m:");
+  const k = macro ? id.slice(2) : id;
+  const [w, h] = (macro ? ILUSTRADOS[k] : ILUSTRADOS_GP[k]) ?? [100, 100];
+  const src = macro ? rutaIlustrado(k) : rutaIlustradoGP(k);
+  return <img src={src} alt="" aria-hidden="true" width={Math.round((w * alto) / h)} height={alto} loading="lazy" decoding="async" style={{ display: "block", ...style }} {...resto} />;
+}
+
+/* ─── Personajes (su nombre dice qué son, nunca qué opinan) ─── */
+export function Gerente({ tamano = 150, animo = "tranquila", ...resto }) {
+  return <Mascota especie="perro" puestos={["corbata"]} tamano={tamano} animo={animo} titulo="La gerente de la cooperativa" {...resto} />;
+}
+export function Gato({ tamano = 96, animo = "quieta", ...resto }) {
+  return <Mascota especie="gato" puestos={["gafas"]} tamano={tamano} animo={animo} titulo="El gato con gafas, que comprueba" {...resto} />;
+}
+export function Pasante({ tamano = 110, animo = "quieta", ...resto }) {
+  return <Mascota especie="conejo" tamano={tamano} animo={animo} titulo="El pasante de la cooperativa" {...resto} />;
+}
+
+/* Las cuatro figuras de Godet (de Ozbekhan). Objeto + nombre; la actitud, escrita. */
+export const FIGURAS = {
+  avestruz: { nombre: "El avestruz", actitud: "pasivo", img: "saco-arena", nota: "no mira lo que viene" },
+  bombero: { nombre: "El bombero", actitud: "reactivo", img: "m:manguera", nota: "actúa cuando ya pasó" },
+  asegurador: { nombre: "El asegurador", actitud: "preactivo", img: "caja-fuerte", nota: "se prepara para lo previsible" },
+  conspirador: { nombre: "El conspirador", actitud: "proactivo", img: "plano-enrollado", nota: "provoca el cambio que desea" },
+};
+
+export const CSS_PH = `
+.ph-escena { border-radius: 16px; border: 1px solid #3A3F49; overflow: hidden; position: relative;
+  background: radial-gradient(130% 100% at 50% 0%, #22344a 0%, #141a26 70%); }
+.ph-cafetal { background: radial-gradient(120% 90% at 50% 0%, #1f3a35 0%, #121b1f 75%); }
+.ph-tarjeta { position: relative; display: grid; grid-template-columns: auto 1fr; gap: 10px; align-items: center; padding: 12px 14px; border-radius: 12px;
+  background: #F6EFD9; color: #1c1a16; box-shadow: 0 6px 0 rgba(0,0,0,.25); font: 600 16.5px/1.38 Geist, Inter, sans-serif; }
+.ph-tarjeta small { display: block; font: 600 11.5px/1.2 "Geist Mono", ui-monospace, monospace; letter-spacing: .08em; text-transform: uppercase; color: #6b5f45; margin-bottom: 3px; }
+.ph-tarjeta[data-sin-img] { grid-template-columns: 1fr; }
+.ph-cajones { display: grid; gap: 8px; }
+.ph-cajon { display: grid; grid-template-rows: auto auto 1fr; justify-items: center; gap: 2px; min-height: 120px; padding: 8px 6px 8px; border-radius: 14px;
+  border: 2px dashed #4a5262; background: #1B1E24; color: #F4F5F7; cursor: pointer; touch-action: manipulation; font: inherit; text-align: center; }
+.ph-cajon:focus-visible { outline: 3px solid #F2C14E; outline-offset: 2px; }
+.ph-cajon[data-marca="mal"] { border-style: solid; border-color: ${COLOR.mal}; background: rgba(242,139,106,.10); }
+.ph-cajon[data-marca="bien"] { border-style: solid; border-color: ${COLOR.bien}; background: rgba(79,194,178,.12); }
+.ph-cajon[data-marca="mal"] .ph-cajon-nombre::before { content: "✗ "; color: ${COLOR.mal}; }
+.ph-cajon[data-marca="bien"] .ph-cajon-nombre::before { content: "✓ "; color: ${COLOR.bien}; }
+.ph-cajon:disabled { cursor: default; }
+.ph-cajon-nombre { font: 700 15px/1.2 Geist, Inter, sans-serif; }
+.ph-cajon-sub { font: 500 12.5px/1.25 Geist, Inter, sans-serif; color: #B6BBC5; }
+.ph-chips { display: flex; flex-wrap: wrap; gap: 3px; justify-content: center; align-content: flex-start; margin-top: 4px; }
+.ph-chip { padding: 2px 6px; border-radius: 6px; background: #F6EFD9; color: #1c1a16; font: 600 11px/1.3 Geist, Inter, sans-serif; }
+.ph-chip[data-ok="0"] { outline: 2px solid ${COLOR.mal}; }
+@keyframes ph-cae { from { opacity: 0; transform: translateY(-18px) rotate(-2deg); } to { opacity: 1; transform: none; } }
+.ph-cae { animation: ph-cae 320ms cubic-bezier(.3,.9,.4,1) both; }
+@keyframes ph-entra { from { opacity: 0; transform: scale(.6); } to { opacity: 1; transform: none; } }
+.ph-chip:last-child { animation: ph-entra 360ms cubic-bezier(.3,1.4,.5,1) both; }
+.ph-doc { display: grid; gap: 0; padding: 12px 12px 14px; border-radius: 6px; background: #FBF7EC; color: #1c1a16; box-shadow: 0 8px 0 rgba(0,0,0,.25);
+  background-image: repeating-linear-gradient(#FBF7EC 0 33px, #e6dcc4 33px 34px); }
+.ph-doc h3 { margin: 0 0 6px; font: 700 15px/1.25 Geist, Inter, sans-serif; }
+.ph-doc h3 small { display: block; font: 600 11.5px/1.3 "Geist Mono", monospace; color: #6b5f45; text-transform: uppercase; letter-spacing: .06em; }
+.ph-renglon { display: block; width: 100%; text-align: left; padding: 8px 8px; margin: 2px 0; border: 2px solid transparent; border-radius: 8px; background: transparent; color: #1c1a16;
+  font: 500 15.5px/1.4 Geist, Inter, sans-serif; cursor: pointer; touch-action: manipulation; }
+.ph-renglon:hover:not(:disabled) { background: rgba(111,134,255,.10); }
+.ph-renglon:focus-visible { outline: 3px solid #6F86FF; }
+.ph-renglon[data-marca="mal"] { border-color: #b0402a; background: #fbe3db; }
+.ph-renglon[data-marca="mal"]::before { content: "✗ "; color: #b0402a; font-weight: 800; }
+.ph-renglon[data-marca="error"] { border-color: #0e7f70; background: #dcf3ef; text-decoration: line-through; text-decoration-color: #b0402a; }
+.ph-renglon[data-marca="error"]::before { content: "✎ "; color: #0e7f70; font-weight: 800; }
+.ph-renglon:disabled { cursor: default; }
+.ph-ciclo svg { display: block; width: 100%; height: auto; }
+.ph-producto { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; justify-content: center; font: 700 20px/1 "Geist Mono", monospace; }
+.ph-signo { display: inline-grid; place-items: center; width: 34px; height: 34px; border: 2px solid #F4F5F7; border-radius: 50%; }
+.ph-signo[data-s="-"] { border-color: ${TONO.neg}; color: ${TONO.neg}; border-radius: 6px; }
+.ph-res { padding: 6px 10px; border-radius: 10px; border: 2px solid; font-size: 18px; }
+@media (prefers-reduced-motion: reduce) { .ph-cae, .ph-chip:last-child { animation: none; } }
+`;
+
+/*
+ * CLASIFICADOR — una tarjeta por ítem y N cajones ilustrados.
+ * items: [{ id, texto, corto, va, retro: { [cajon]: "≤15 palabras" }, bien, img? , rotulo? }]
+ * cajones: [{ id, nombre, sub?, img, alto?, extra? }] (extra: un nodo propio, p. ej. una barra con su cifra) · ronda: useRonda(items.length, terminar).
+ * Dos fallos: la tarjeta cae sola en su cajón y se anota como no acertada.
+ * cabeza(it): lo que va encima de la tarjeta (contexto del ítem, opcional).
+ */
+export function Clasificador({ items, cajones, ronda, onFallo, columnas, pregunta, cabeza = null, rotulo = "Tarjeta" }) {
+  const it = items[ronda.paso];
+  const [fallos, setFallos] = useState(0);
+  const [marcas, setMarcas] = useState({});
+  const [retro, setRetro] = useState(null);
+  const [puestos, setPuestos] = useState([]);
+  useEffect(() => { setFallos(0); setMarcas({}); setRetro(null); }, [ronda.paso]);
+  const cols = columnas ?? Math.min(cajones.length, 2);
+  function poner(cajon, ok) { setPuestos((p) => [...p, { id: it.id, corto: it.corto, cajon, ok }]); }
+  function tocar(c) {
+    if (ronda.resuelto || fallos >= 2) return;
+    if (c.id === it.va) {
+      setMarcas((m) => ({ ...m, [c.id]: "bien" })); setRetro({ estado: "bien", texto: it.bien });
+      poner(c.id, fallos === 0); ronda.anotar(it.id, fallos === 0, c.id); return;
+    }
+    const f = fallos + 1; setFallos(f); onFallo?.({ item: it.id, eleccion: c.id });
+    setMarcas((m) => ({ ...m, [c.id]: "mal" })); setRetro({ estado: "mal", texto: it.retro?.[c.id] ?? "Ese cajón no es. Relee la tarjeta." });
+    if (f >= 2) {
+      const bueno = cajones.find((x) => x.id === it.va);
+      setTimeout(() => { setMarcas((m) => ({ ...m, [it.va]: "bien" })); setRetro({ estado: "bien", texto: `Va en «${bueno.nombre}». ${it.bien}` }); poner(it.va, false); ronda.anotar(it.id, false, c.id); }, 1100);
+    }
+  }
+  return (
+    <div style={{ display: "grid", gap: 10 }}>
+      {cabeza && <div style={{ display: "contents" }}>{cabeza(it)}</div>}
+      <div className="ph-tarjeta ph-cae" key={it.id} data-tarjeta data-sin-img={it.img ? undefined : "1"}>
+        {it.img && <Img id={it.img} alto={54} />}
+        <div><small>{rotulo} {ronda.paso + 1} de {items.length}</small>{it.texto}</div>
+      </div>
+      {pregunta && <h2 className="of-consigna">{pregunta}</h2>}
+      <div className="ph-cajones" role="group" aria-label="Cajones" style={{ gridTemplateColumns: `repeat(${cols}, minmax(0, 1fr))` }}>
+        {cajones.map((c) => (
+          <button key={c.id} type="button" className="ph-cajon" data-cajon={c.id} data-marca={marcas[c.id]} disabled={ronda.resuelto || fallos >= 2} onClick={() => tocar(c)}>
+            <Img id={c.img} alto={c.alto ?? 52} />
+            <span><span className="ph-cajon-nombre">{c.nombre}</span>{c.sub && <span className="ph-cajon-sub" style={{ display: "block" }}>{c.sub}</span>}</span>
+            {c.extra}
+            <span className="ph-chips" aria-label={`En ${c.nombre}: ${puestos.filter((p) => p.cajon === c.id).map((p) => p.corto).join(", ") || "nada aún"}`}>
+              {puestos.filter((p) => p.cajon === c.id).map((p) => <span key={p.id} className="ph-chip" data-ok={p.ok ? "1" : "0"}>{p.corto}</span>)}
+            </span>
+          </button>
+        ))}
+      </div>
+      <RetroOF estado={retro?.estado}>{retro?.texto}</RetroOF>
+    </div>
+  );
+}
+
+/*
+ * DOCUMENTO — un borrador con renglones tocables. lineas: [{ id, texto }]; error: id del renglón malo.
+ * retros: { [id]: "por qué ese renglón está bien" }. onHallado() al tocar el malo; tras 2 fallos se señala solo.
+ */
+export function Documento({ titulo, autor, lineas, error, retros = {}, onHallado, onFallo }) {
+  const [marcas, setMarcas] = useState({});
+  const [retro, setRetro] = useState(null);
+  const [fallos, setFallos] = useState(0);
+  const [hallado, setHallado] = useState(false);
+  function tocar(l) {
+    if (hallado || fallos >= 2) return;
+    if (l.id === error) { setMarcas((m) => ({ ...m, [l.id]: "error" })); setHallado(true); setRetro(null); onHallado?.(fallos === 0); return; }
+    const f = fallos + 1; setFallos(f); onFallo?.(l.id);
+    setMarcas((m) => ({ ...m, [l.id]: "mal" })); setRetro({ estado: "mal", texto: retros[l.id] ?? "Ese renglón está bien. Busca otro." });
+    if (f >= 2) setTimeout(() => { setMarcas((m) => ({ ...m, [error]: "error" })); setHallado(true); setRetro(null); onHallado?.(false); }, 1100);
+  }
+  return (
+    <div style={{ display: "grid", gap: 8 }}>
+      <div className="ph-doc ph-cae" data-documento>
+        <h3><small>{autor}</small>{titulo}</h3>
+        {lineas.map((l) => (
+          <button key={l.id} type="button" className="ph-renglon" data-renglon={l.id} data-marca={marcas[l.id]} disabled={hallado || fallos >= 2} onClick={() => tocar(l)}>{l.texto}</button>
+        ))}
+      </div>
+      <RetroOF estado={retro?.estado}>{retro?.texto}</RetroOF>
+    </div>
+  );
+}
+
+/*
+ * CICLO — diagrama causal. nodos: [{ l1, l2? }] en círculo, flechas de cada nodo al siguiente.
+ * signos: ["+" | "-" | "?"] (uno por flecha). centro: "R" | "B" | "?" | null.
+ * El «−» va en rosa y en CUADRADO; el «+» en tinta y en círculo: no depende solo del color.
+ */
+export function Ciclo({ nodos, signos, centro = "?", titulo, resalta = null, alto = 230 }) {
+  const W = 320, H = alto, cx = W / 2, cy = H / 2 - 2, rx = 104, ry = H / 2 - 40;
+  const n = nodos.length;
+  const ang = (k) => -Math.PI / 2 + (2 * Math.PI * k) / n;
+  const P = (k, f = 1) => [cx + rx * f * Math.cos(ang(k)), cy + ry * f * Math.sin(ang(k))];
+  const arcos = nodos.map((_, k) => {
+    const a0 = ang(k) + 0.42, a1 = ang(k + 1) - 0.42, am = (a0 + a1) / 2;
+    const p0 = [cx + rx * Math.cos(a0), cy + ry * Math.sin(a0)], p1 = [cx + rx * Math.cos(a1), cy + ry * Math.sin(a1)];
+    const c = [cx + rx * 1.22 * Math.cos(am), cy + ry * 1.22 * Math.sin(am)];
+    const m = [cx + rx * 1.11 * Math.cos(am), cy + ry * 1.11 * Math.sin(am)];
+    return { d: `M${p0[0].toFixed(1)} ${p0[1].toFixed(1)} Q${c[0].toFixed(1)} ${c[1].toFixed(1)} ${p1[0].toFixed(1)} ${p1[1].toFixed(1)}`, m };
+  });
+  const colorC = centro === "B" ? TONO.neg : centro === "R" ? TONO.ant : TONO.tenue;
+  return (
+    <figure className="ph-ciclo" style={{ margin: 0 }} role="img" aria-label={titulo}>
+      <svg viewBox={`0 0 ${W} ${H}`} aria-hidden="true">
+        <defs>
+          <marker id="ph-punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#D7DAE0" /></marker>
+        </defs>
+        {arcos.map((a, k) => <path key={"a" + k} d={a.d} fill="none" stroke={resalta === k ? "#F2C14E" : "#D7DAE0"} strokeWidth={resalta === k ? 3 : 2} strokeDasharray={signos[k] === "?" ? "5 5" : undefined} markerEnd="url(#ph-punta)" />)}
+        {arcos.map((a, k) => {
+          const s = signos[k]; const neg = s === "-";
+          return (
+            <g key={"s" + k} transform={`translate(${a.m[0].toFixed(1)} ${a.m[1].toFixed(1)})`}>
+              {neg ? <rect x="-12" y="-12" width="24" height="24" rx="4" fill="#2a1c28" stroke={TONO.neg} strokeWidth="2" />
+                : <circle r="12" fill="#151a26" stroke={s === "?" ? "#F2C14E" : "#F4F5F7"} strokeWidth="2" strokeDasharray={s === "?" ? "3 3" : undefined} />}
+              <text y="5.5" textAnchor="middle" fill={neg ? TONO.neg : s === "?" ? "#F2C14E" : "#F4F5F7"} style={{ font: "800 16px Geist, Inter, sans-serif" }}>{neg ? "−" : s}</text>
+            </g>
+          );
+        })}
+        {nodos.map((nd, k) => {
+          const [x, y] = P(k);
+          const w = Math.max(nd.l1.length, (nd.l2 ?? "").length) * 7.4 + 16;
+          return (
+            <g key={"n" + k} transform={`translate(${x.toFixed(1)} ${y.toFixed(1)})`}>
+              <rect x={-w / 2} y={nd.l2 ? -19 : -13} width={w} height={nd.l2 ? 38 : 26} rx="8" fill="#F6EFD9" />
+              <text y={nd.l2 ? -3 : 5} textAnchor="middle" fill="#1c1a16" style={{ font: "700 13px Geist, Inter, sans-serif" }}>{nd.l1}</text>
+              {nd.l2 && <text y="13" textAnchor="middle" fill="#1c1a16" style={{ font: "700 13px Geist, Inter, sans-serif" }}>{nd.l2}</text>}
+            </g>
+          );
+        })}
+        {centro && (
+          <g transform={`translate(${cx} ${cy})`}>
+            <path d="M -20 -8 A 22 22 0 1 1 -8 20" fill="none" stroke={colorC} strokeWidth="2.5" markerEnd="url(#ph-punta)" />
+            <text y="9" textAnchor="middle" fill={colorC} style={{ font: "800 26px Geist, Inter, sans-serif" }}>{centro}</text>
+          </g>
+        )}
+      </svg>
+    </figure>
+  );
+}
+
+/* La cuenta de un ciclo: los signos multiplicados, uno a uno, y el resultado. */
+export function Producto({ signos, resultado = true }) {
+  const neg = signos.filter((s) => s === "-").length;
+  const r = neg % 2 === 0 ? "+" : "-";
+  return (
+    <div className="ph-producto of-cae" data-producto aria-label={`Producto de signos: ${signos.map((s) => (s === "-" ? "menos" : "más")).join(" por ")}${resultado ? ` da ${r === "+" ? "más: refuerzo, R" : "menos: balance, B"}` : ", por calcular"}`}>
+      {signos.map((s, k) => <span key={k} style={{ display: "contents" }}>{k > 0 && <span aria-hidden="true">·</span>}<span className="ph-signo" data-s={s}>{s === "-" ? "−" : "+"}</span></span>)}
+      <span aria-hidden="true">=</span>
+      {!resultado ? <span className="ph-signo" style={{ borderStyle: "dashed", borderColor: "#F2C14E", color: "#F2C14E" }}>?</span> : <>
+      <span className="ph-signo" data-s={r}>{r === "-" ? "−" : "+"}</span>
+      <span className="ph-res" style={{ borderColor: r === "+" ? TONO.ant : TONO.neg, color: r === "+" ? TONO.ant : TONO.neg }}>{r === "+" ? "R · refuerzo" : "B · balance"}</span></>}
+    </div>
+  );
+}
+
+/*
+ * CURVA — un comportamiento en el tiempo, sin cifras (forma). forma: lista de alturas 0..1, una por cosecha.
+ * Dibujada a mano porque es exacta (paso 6); va sobre la tarjeta ilustrada que la contiene.
+ */
+export function Curva({ forma, color = TONO.ant, rotulo, ancho = 140, alto = 74, rotuloX = "cosechas" }) {
+  const n = forma.length, x = (k) => 10 + (k * (ancho - 20)) / (n - 1), y = (v) => alto - 14 - v * (alto - 26);
+  const d = forma.map((v, k) => `${k ? "L" : "M"}${x(k).toFixed(1)} ${y(v).toFixed(1)}`).join(" ");
+  return (
+    <svg viewBox={`0 0 ${ancho} ${alto}`} width="100%" style={{ display: "block", maxWidth: ancho * 1.6 }} role="img" aria-label={rotulo}>
+      <line x1="8" y1={alto - 12} x2={ancho - 4} y2={alto - 12} stroke="#8E94A0" strokeWidth="1" />
+      <line x1="8" y1="6" x2="8" y2={alto - 12} stroke="#8E94A0" strokeWidth="1" />
+      <path d={d} fill="none" stroke={color} strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+      {forma.map((v, k) => <circle key={k} cx={x(k)} cy={y(v)} r="2.6" fill={color} />)}
+      <text x={ancho - 4} y={alto - 1} textAnchor="end" fill="#B6BBC5" style={{ font: "500 10px Geist, Inter, sans-serif" }}>{rotuloX}</text>
+    </svg>
+  );
+}
+
+/* Todo el estilo de una pieza: el de la oficina (botones, retro, progreso, Elige) + el de Prospectiva. */
+export const CSS_PF = CSS_OF + CSS_PR + CSS_PH;
+
+/*
+ * ELIGE CON IMAGEN — como Elige, pero cada opción es un cajón ilustrado (o con un dibujo propio).
+ * opciones: [{ id, texto, sub?, img?, alto?, dibujo?, retro }] · correcta: id · columnas.
+ * onResuelta({ ok, eleccion }) al acertar (ok = al primer intento) o tras 2 fallos.
+ */
+export function EligeImagen({ opciones, correcta, columnas = 2, etiqueta, onResuelta, onFallo }) {
+  const [marcas, setMarcas] = useState({});
+  const [retro, setRetro] = useState(null);
+  const [fallos, setFallos] = useState(0);
+  const [hecha, setHecha] = useState(false);
+  function tocar(o) {
+    if (hecha || fallos >= 2) return;
+    if (o.id === correcta) { setMarcas((m) => ({ ...m, [o.id]: "bien" })); setHecha(true); setRetro({ estado: "bien", texto: o.retro }); onResuelta?.({ ok: fallos === 0, eleccion: o.id }); return; }
+    const f = fallos + 1; setFallos(f); onFallo?.(o.id);
+    setMarcas((m) => ({ ...m, [o.id]: "mal" })); setRetro({ estado: "mal", texto: o.retro });
+    if (f >= 2) {
+      const c = opciones.find((x) => x.id === correcta);
+      setTimeout(() => { setMarcas((m) => ({ ...m, [correcta]: "bien" })); setHecha(true); setRetro({ estado: "bien", texto: `Era «${c.texto}». ${c.retro ?? ""}`.trim() }); onResuelta?.({ ok: false, eleccion: o.id }); }, 1100);
+    }
+  }
+  return (
+    <div style={{ display: "grid", gap: 10 }}>
+      <div className="ph-cajones" role="group" aria-label={etiqueta} style={{ gridTemplateColumns: `repeat(${columnas}, minmax(0, 1fr))` }}>
+        {opciones.map((o) => (
+          <button key={o.id} type="button" className="ph-cajon" style={{ minHeight: 0 }} data-opcion={o.id} data-marca={marcas[o.id]} disabled={hecha || fallos >= 2} onClick={() => tocar(o)}>
+            {o.img ? <Img id={o.img} alto={o.alto ?? 48} /> : (o.dibujo ?? <span />)}
+            <span><span className="ph-cajon-nombre">{o.texto}</span>{o.sub && <span className="ph-cajon-sub" style={{ display: "block" }}>{o.sub}</span>}</span>
+          </button>
+        ))}
+      </div>
+      <RetroOF estado={retro?.estado}>{retro?.texto}</RetroOF>
+    </div>
+  );
+}

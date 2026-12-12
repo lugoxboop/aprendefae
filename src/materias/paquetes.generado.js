@@ -4847,6 +4847,21 @@ export const PAQUETES = {
         "archivo": "piezas/a05-suma-resta.jsx"
       },
       {
+        "id": "pc-ea-a06-igual-base",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Producto y cociente de igual base",
+        "concepto": "precalculo/leyes-exponentes",
+        "subtema": "leyes-exponentes",
+        "orden": 6,
+        "bases": [
+          "precalculo/potencias-y-raices"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/a06-igual-base.jsx"
+      },
+      {
         "id": "pc-ea-h01-cuanto-cuesta",
         "tipo": "hacer",
         "formato": "componente",
@@ -8847,6 +8862,549 @@ export const PAQUETES = {
         "casoDelDia": false,
         "sala": false,
         "archivo": "piezas/pf1-prospectiva.jsx"
+      },
+      {
+        "id": "pro-pfu-h01-prospectiva-o-pronostico",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h01-prospectiva-o-pronostico.jsx",
+        "nombre": "¿Prospectiva o pronóstico?",
+        "concepto": "prospectiva/prospectiva",
+        "subtema": "prospectiva-y-futuro",
+        "orden": 2,
+        "bases": [
+          "prospectiva/prospectiva",
+          "prospectiva/futuro-construido"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "f1": "cifra exacta para 2035 → pronóstico (E-PF1)",
+          "f2": "tres futuros y qué hacer en cada uno → prospectiva",
+          "f3": "prolongar la línea de 10 años → pronóstico (proyección)",
+          "f4": "las tendencias deciden → pronóstico (E-PF2)",
+          "f5": "futuro deseable y decisión de hoy → prospectiva",
+          "f6": "una acción por cada futuro → prospectiva"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Un socio dice: «En 2035 la libra costará lo de hoy más la inflación». ¿Qué es esa frase?",
+            "opciones": [
+              "Un pronóstico: da un solo futuro",
+              "Prospectiva: explora varios futuros"
+            ],
+            "correcta": 0,
+            "retro": "Da una sola cifra para 2035, como si el futuro ya estuviera escrito: es pronóstico."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. La gerente propone dibujar tres futuros del precio y qué haría la cooperativa en cada uno. ¿Qué es eso?",
+            "opciones": [
+              "Prospectiva: anticipa para decidir",
+              "Un pronóstico del precio"
+            ],
+            "correcta": 0,
+            "retro": "Explora varios futuros y prepara la acción para cada uno: es prospectiva."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Un socio dice: «Las tendencias del mercado deciden; solo podemos adaptarnos». Para Godet, ¿qué falla?",
+            "opciones": [
+              "El futuro depende más de las decisiones de los actores",
+              "Las tendencias no existen",
+              "La cooperativa no debe adaptarse nunca"
+            ],
+            "correcta": 0,
+            "retro": "Godet: el futuro depende menos de las tendencias que de lo que decidan los actores."
+          }
+        ]
+      },
+      {
+        "id": "pro-pfu-h02-que-actitud",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h02-que-actitud.jsx",
+        "nombre": "¿Qué actitud es?",
+        "concepto": "prospectiva/actitudes-futuro",
+        "subtema": "prospectiva-y-futuro",
+        "orden": 5,
+        "bases": [
+          "prospectiva/actitudes-futuro"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "d1": "roya y no cambia nada → avestruz, pasivo",
+          "d2": "fungicida cuando ya hay daño → bombero, reactivo",
+          "d3": "riego antes de años secos → asegurador, preactivo",
+          "d4": "marca para un mercado que no existe → conspirador, proactivo",
+          "d5": "buscar comprador tras perderlo → bombero, reactivo (E-PF4)",
+          "d6": "seguro antes de las lluvias → asegurador, preactivo",
+          "d7": "el precio baja y nadie lo mira → avestruz, pasivo",
+          "d8": "cambiar la norma de exportación → conspirador, proactivo (E-PF3)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Se anuncian años secos y la cooperativa instala riego antes. Según Godet, ¿qué actitud es?",
+            "opciones": [
+              "Preactiva (el asegurador)",
+              "Reactiva (el bombero)",
+              "Proactiva (el conspirador)",
+              "Pasiva (el avestruz)"
+            ],
+            "correcta": 0,
+            "retro": "Se prepara para un cambio previsible antes de que llegue: preactiva."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Se une con otras para cambiar a su favor la norma de exportación. Según Godet, ¿qué actitud es?",
+            "opciones": [
+              "Proactiva (el conspirador)",
+              "Preactiva (el asegurador)",
+              "Reactiva (el bombero)",
+              "Pasiva (el avestruz)"
+            ],
+            "correcta": 0,
+            "retro": "No se prepara para la norma: la cambia. Provocar el cambio deseado es proactivo."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Cuando la roya ya dañó la cosecha, compra fungicida de urgencia. Según Godet, ¿qué actitud es?",
+            "opciones": [
+              "Reactiva (el bombero)",
+              "Preactiva (el asegurador)",
+              "Pasiva (el avestruz)",
+              "Proactiva (el conspirador)"
+            ],
+            "correcta": 0,
+            "retro": "Actúa cuando el fuego ya se declaró: reactiva."
+          }
+        ]
+      },
+      {
+        "id": "pro-pfu-h03-tres-columnas",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h03-tres-columnas.jsx",
+        "nombre": "Arma el plan en tres columnas",
+        "concepto": "prospectiva/tres-columnas",
+        "subtema": "prospectiva-y-futuro",
+        "orden": 7,
+        "bases": [
+          "prospectiva/actitudes-futuro",
+          "prospectiva/tres-columnas"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "a1": "reparar el tanque tras el aguacero → reactividad",
+          "a2": "fondo por si cae el precio → preactividad",
+          "a3": "tienda en línea para clientes nuevos → proactividad",
+          "a4": "atender la queja de un comprador → reactividad (E-PF4)",
+          "a5": "capacitar en roya antes de las lluvias → preactividad",
+          "a6": "proponer ruta de turismo → proactividad",
+          "c1": "en crisis pesa más la reactividad",
+          "c2": "en crecimiento crece la proactividad"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Este año el precio cayó a la mitad y faltan pagos. Según Godet, ¿qué columna del plan debe pesar más?",
+            "opciones": [
+              "Reactividad",
+              "Preactividad",
+              "Proactividad"
+            ],
+            "correcta": 0,
+            "retro": "En crisis prevalece la reactividad; las otras dos columnas no se vacían."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Un socio propone pasar todo el plan a la columna proactiva. Según Godet, ¿qué responde?",
+            "opciones": [
+              "Ninguna columna debe quedar vacía ni repleta",
+              "Tiene razón: lo ideal es 100 % proactivo",
+              "Mejor todo reactivo: es lo más seguro"
+            ],
+            "correcta": 0,
+            "retro": "Godet: el plan reparte reactividad, preactividad y proactividad, sin vaciar ninguna."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. La cooperativa ahorra un fondo por si el precio cae el próximo año. ¿En qué columna del plan va?",
+            "opciones": [
+              "Preactividad",
+              "Reactividad",
+              "Proactividad"
+            ],
+            "correcta": 0,
+            "retro": "Se prepara para un cambio previsible: preactividad."
+          }
+        ]
+      },
+      {
+        "id": "pro-pfu-h04-encuentra-error",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h04-encuentra-error.jsx",
+        "nombre": "Encuentra el error",
+        "concepto": "prospectiva/prospectiva-estrategia",
+        "subtema": "prospectiva-y-futuro",
+        "orden": 10,
+        "bases": [
+          "prospectiva/prospectiva-estrategia",
+          "prospectiva/ideas-clave"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "e1": "escenario deseable tomado por estrategia (E-PF5): renglón y arreglo",
+          "e2": "estudio solo de la gerencia, sin apropiación (E-PF6): renglón y arreglo",
+          "e3": "idea recibida del tamaño crítico (PF6): renglón y arreglo"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. El informe dice: «El escenario deseable ya es nuestra estrategia: va desde enero». Según Godet, ¿qué falla?",
+            "opciones": [
+              "Toma el deseo por realidad: falta elegir las opciones estratégicas",
+              "Falta poner una fecha más lejana",
+              "El escenario deseable sobra en el informe"
+            ],
+            "correcta": 0,
+            "retro": "Primero se anticipa el futuro deseable; después se preparan las opciones para llegar."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. La gerencia hizo un estudio brillante y nadie lo aplicó. Según el triángulo griego de Godet, ¿qué faltó?",
+            "opciones": [
+              "Apropiación",
+              "Anticipación",
+              "Más datos"
+            ],
+            "correcta": 0,
+            "retro": "Anticipación + apropiación → acción. Sin que otros lo hagan suyo, no hay acción."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Un socio dice: «Para crecer hay que ser más grandes; fusionémonos ya». ¿Qué idea clave de Godet aplica?",
+            "opciones": [
+              "Desconfiar de las ideas recibidas",
+              "Los problemas cambian con cada época",
+              "La reactividad siempre es un error"
+            ],
+            "correcta": 0,
+            "retro": "Es el mito del tamaño crítico: una idea recibida que hay que comprobar."
+          }
+        ]
+      },
+      {
+        "id": "pro-pfu-h05-que-barrera",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h05-que-barrera.jsx",
+        "nombre": "¿Qué barrera es?",
+        "concepto": "prospectiva/barreras-largo-plazo",
+        "subtema": "largo-plazo",
+        "orden": 13,
+        "bases": [
+          "prospectiva/largo-plazo",
+          "prospectiva/barreras-largo-plazo"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "b1": "«sin utilidades este año nos sacan» → cortoplacismo",
+          "b2": "«la gerencia cambiaba de rumbo» → liderazgo inadecuado",
+          "b3": "«nadie sabe hacer escenarios, no hay plata» → estructura, habilidades y recursos",
+          "b4": "«el precio de bolsa cambia cada semana» → condiciones externas del mercado",
+          "b5": "«mi bono es por la cosecha de este año» → cortoplacismo (incentivos)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Un socio dice: «Si este año no repartimos utilidades, nos sacan; lo de 2035, después». ¿Qué barrera de Barnett es?",
+            "opciones": [
+              "Cortoplacismo",
+              "Liderazgo inadecuado",
+              "Condiciones externas del mercado",
+              "Estructura, habilidades y recursos"
+            ],
+            "correcta": 0,
+            "retro": "La presión por el resultado de hoy es cortoplacismo, la barrera más citada (25 %)."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. El contador dice: «No tenemos quien sepa hacer escenarios ni plata para contratarlo». ¿Qué barrera de Barnett es?",
+            "opciones": [
+              "Estructura, habilidades y recursos",
+              "Cortoplacismo",
+              "Liderazgo inadecuado",
+              "Condiciones externas del mercado"
+            ],
+            "correcta": 0,
+            "retro": "Faltan capacidades y dinero adentro: estructura, habilidades y recursos."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Según Barnett, ¿cuál es la barrera al pensamiento de largo plazo que más citan los directivos?",
+            "opciones": [
+              "El cortoplacismo",
+              "El liderazgo inadecuado",
+              "La falta de recursos"
+            ],
+            "correcta": 0,
+            "retro": "El cortoplacismo: 25 % de las respuestas, por delante de las demás."
+          }
+        ]
+      },
+      {
+        "id": "pro-pfu-h06-corto-o-largo",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h06-corto-o-largo.jsx",
+        "nombre": "¿Corto o largo plazo?",
+        "concepto": "prospectiva/largo-plazo",
+        "subtema": "largo-plazo",
+        "orden": 14,
+        "bases": [
+          "prospectiva/largo-plazo"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "p1": "el horizonte cambia por sector: el café pide un plan más largo",
+          "p2": "repartir una parte de la utilidad y guardar otra (E-PF7)",
+          "p3": "renovar un tercio de los cafetales cada año (ni exprimir hoy ni renovar todo)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Hubo una utilidad grande este año. ¿Qué decisión muestra pensamiento de largo plazo sin renunciar al hoy?",
+            "opciones": [
+              "Repartir una parte y guardar otra para renovar cafetales",
+              "Repartir toda la utilidad este año",
+              "No repartir nada y meter todo en un proyecto a 2035"
+            ],
+            "correcta": 0,
+            "retro": "Largo plazo es diferir parte del éxito de hoy, no renunciar a él (Senge)."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Una tienda de ropa planea a un año. Según Barnett, ¿la cooperativa debe usar el mismo horizonte?",
+            "opciones": [
+              "No: el horizonte cambia por sector y el café es de ciclo largo",
+              "Sí: el horizonte es igual en todo sector",
+              "No necesita horizonte: el café siempre se vende"
+            ],
+            "correcta": 0,
+            "retro": "El horizonte depende del sector: un cafeto nuevo tarda años en producir."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Un socio dice: «Pensar a largo plazo es renunciar a la utilidad de este año». ¿Qué responde Senge, citado por Barnett?",
+            "opciones": [
+              "Corto y largo plazo son dos partes de la misma unidad",
+              "Tiene razón: hay que escoger uno de los dos",
+              "El corto plazo no importa"
+            ],
+            "correcta": 0,
+            "retro": "Senge: corto y largo plazo no se oponen; son componentes de lo mismo."
+          }
+        ]
+      },
+      {
+        "id": "pro-pfu-h07-variables",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h07-variables.jsx",
+        "nombre": "Endógena, exógena o de estado",
+        "concepto": "prospectiva/pensamiento-sistemico",
+        "subtema": "pensamiento-sistemico",
+        "orden": 16,
+        "bases": [
+          "prospectiva/pensamiento-sistemico"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "v1": "lluvia del año → exógena (E-PF8)",
+          "v2": "precio que la cooperativa paga a sus socios → endógena",
+          "v3": "café en bodega hoy → de estado",
+          "v4": "precio de bolsa en Nueva York → exógena",
+          "v5": "horas de capacitación que decide dar → endógena",
+          "v6": "hectáreas sembradas con cafetales jóvenes → de estado"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera y la modelas como un sistema. ¿Qué tipo de variable es la lluvia del año en la región?",
+            "opciones": [
+              "Exógena",
+              "Endógena",
+              "De estado"
+            ],
+            "correcta": 0,
+            "retro": "Afecta a la cooperativa desde afuera y ella no la controla: exógena."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera y la modelas como un sistema. ¿Qué tipo de variable es el precio que la cooperativa paga a sus socios?",
+            "opciones": [
+              "Endógena",
+              "Exógena",
+              "De estado"
+            ],
+            "correcta": 0,
+            "retro": "Lo determina la propia cooperativa: endógena."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera y la modelas como un sistema. ¿Qué tipo de variable son los kilos de café guardados hoy en la bodega?",
+            "opciones": [
+              "De estado",
+              "Endógena",
+              "Exógena"
+            ],
+            "correcta": 0,
+            "retro": "Describe lo acumulado en un momento: variable de estado."
+          }
+        ]
+      },
+      {
+        "id": "pro-pfu-h08-r-o-b",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h08-r-o-b.jsx",
+        "nombre": "¿R o B?",
+        "concepto": "prospectiva/diagrama-causal",
+        "subtema": "pensamiento-sistemico",
+        "orden": 18,
+        "bases": [
+          "prospectiva/pensamiento-sistemico",
+          "prospectiva/diagrama-causal"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "c1": "calidad → precio → inversión (+, +, +) → R",
+          "c2": "café en bodega → ventas con descuento (+, −) → B",
+          "c3": "roya → fumigación (+, −) → B",
+          "c4": "deuda → renovación → productividad (−, +, −) → R (E-PF9)",
+          "c5": "ingreso → cafetales enfermos: signo − y el ciclo queda R"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Un ciclo causal tiene tres flechas con polaridades −, + y −. ¿Qué tipo de ciclo es?",
+            "opciones": [
+              "De refuerzo (R)",
+              "De balance (B)"
+            ],
+            "correcta": 0,
+            "retro": "− · + · − = +: dos «−» se cancelan y el ciclo refuerza."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Más café en bodega trae más ventas con descuento (+), y más ventas bajan el café en bodega (−). ¿Qué ciclo es?",
+            "opciones": [
+              "De balance (B)",
+              "De refuerzo (R)"
+            ],
+            "correcta": 0,
+            "retro": "+ · − = −: el ciclo se frena solo. Balance."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. En un diagrama causal, más fumigación trae menos roya. ¿Qué polaridad lleva esa flecha?",
+            "opciones": [
+              "− (sentido contrario)",
+              "+ (mismo sentido)"
+            ],
+            "correcta": 0,
+            "retro": "Una sube y la otra baja: van en sentido contrario, polaridad «−»."
+          }
+        ]
+      },
+      {
+        "id": "pro-pfu-h09-sintoma-o-fundamental",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h09-sintoma-o-fundamental.jsx",
+        "nombre": "Síntoma o fundamental",
+        "concepto": "prospectiva/arquetipos",
+        "subtema": "pensamiento-sistemico",
+        "orden": 20,
+        "bases": [
+          "prospectiva/diagrama-causal",
+          "prospectiva/arquetipos"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "s1": "crédito para cubrir la pérdida → sintomática (E-PF10)",
+          "s2": "renovar cafetales viejos → fundamental",
+          "s3": "bajar el precio a los socios → sintomática",
+          "s4": "capacitar en roya → fundamental",
+          "s5": "predicción: solo crédito → la productividad baja cosecha tras cosecha"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera que pierde plata cada cosecha. La junta propone pedir un crédito para cubrir la pérdida. ¿Qué tipo de solución es?",
+            "opciones": [
+              "Sintomática: alivia hoy, no toca la causa",
+              "Fundamental: ataca la causa"
+            ],
+            "correcta": 0,
+            "retro": "Tapa la pérdida del año; la causa sigue ahí. Es la solución sintomática."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Cada cosecha se presta para tapar pérdidas y nunca se renuevan cafetales. ¿Qué pasa con la productividad?",
+            "opciones": [
+              "Baja cosecha tras cosecha",
+              "Se mantiene igual",
+              "Sube poco a poco"
+            ],
+            "correcta": 0,
+            "retro": "Desplazamiento de la carga: el síntoma se alivia y la solución fundamental se debilita."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera con baja productividad. ¿Cuál de estas es una solución fundamental?",
+            "opciones": [
+              "Renovar los cafetales viejos",
+              "Pedir un crédito cada cosecha",
+              "Bajar el precio a los socios"
+            ],
+            "correcta": 0,
+            "retro": "Renovar ataca la causa: los cafetales viejos producen poco."
+          }
+        ]
+      },
+      {
+        "id": "pro-pfu-h10-repaso",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h10-repaso.jsx",
+        "nombre": "Repaso: la asamblea",
+        "concepto": "prospectiva/prospectiva",
+        "subtema": "prospectiva-y-futuro",
+        "orden": 21,
+        "bases": [
+          "prospectiva/prospectiva",
+          "prospectiva/actitudes-futuro",
+          "prospectiva/prospectiva-estrategia",
+          "prospectiva/barreras-largo-plazo",
+          "prospectiva/pensamiento-sistemico",
+          "prospectiva/diagrama-causal"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "r1": "PF1: el precio que dé el modelo para 2035 → pronóstico",
+          "r2": "PF3: tanques antes de la sequía → asegurador, preactivo",
+          "r3": "PF5: los socios hacen suyo el estudio → apropiación",
+          "r4": "PF8: nadie sabe hacia dónde vamos → liderazgo inadecuado",
+          "r5": "PF9: tasa de cambio del dólar → exógena",
+          "r6": "PF10: ciclo +, −, − → R"
+        }
       }
     ]
   }
@@ -9038,6 +9596,7 @@ export const COMPONENTES = {
   "pc-ea-a03-polinomios": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a03-polinomios.jsx"),
   "pc-ea-a04-semejantes": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a04-semejantes.jsx"),
   "pc-ea-a05-suma-resta": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a05-suma-resta.jsx"),
+  "pc-ea-a06-igual-base": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a06-igual-base.jsx"),
   "pc-ea-h01-cuanto-cuesta": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h01-cuanto-cuesta.jsx"),
   "pc-ea-h02-receta": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h02-receta.jsx"),
   "pc-ea-h03-semejantes": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h03-semejantes.jsx"),
@@ -9172,4 +9731,14 @@ export const COMPONENTES = {
   "pc-tr-h11-saber-pro": () => import("../../temas/precalculo/trigonometria/piezas/h11-saber-pro.jsx"),
   "pc-tr-h12-repaso": () => import("../../temas/precalculo/trigonometria/piezas/h12-repaso.jsx"),
   "pro-pfu-a01-prospectiva": () => import("../../temas/prospectiva/pensar-el-futuro/piezas/pf1-prospectiva.jsx"),
+  "pro-pfu-h01-prospectiva-o-pronostico": () => import("../../temas/prospectiva/pensar-el-futuro/piezas/h01-prospectiva-o-pronostico.jsx"),
+  "pro-pfu-h02-que-actitud": () => import("../../temas/prospectiva/pensar-el-futuro/piezas/h02-que-actitud.jsx"),
+  "pro-pfu-h03-tres-columnas": () => import("../../temas/prospectiva/pensar-el-futuro/piezas/h03-tres-columnas.jsx"),
+  "pro-pfu-h04-encuentra-error": () => import("../../temas/prospectiva/pensar-el-futuro/piezas/h04-encuentra-error.jsx"),
+  "pro-pfu-h05-que-barrera": () => import("../../temas/prospectiva/pensar-el-futuro/piezas/h05-que-barrera.jsx"),
+  "pro-pfu-h06-corto-o-largo": () => import("../../temas/prospectiva/pensar-el-futuro/piezas/h06-corto-o-largo.jsx"),
+  "pro-pfu-h07-variables": () => import("../../temas/prospectiva/pensar-el-futuro/piezas/h07-variables.jsx"),
+  "pro-pfu-h08-r-o-b": () => import("../../temas/prospectiva/pensar-el-futuro/piezas/h08-r-o-b.jsx"),
+  "pro-pfu-h09-sintoma-o-fundamental": () => import("../../temas/prospectiva/pensar-el-futuro/piezas/h09-sintoma-o-fundamental.jsx"),
+  "pro-pfu-h10-repaso": () => import("../../temas/prospectiva/pensar-el-futuro/piezas/h10-repaso.jsx"),
 };

@@ -102,6 +102,21 @@
       "archivo": "piezas/a05-suma-resta.jsx"
     },
     {
+      "id": "pc-ea-a06-igual-base",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Producto y cociente de igual base",
+      "concepto": "precalculo/leyes-exponentes",
+      "subtema": "leyes-exponentes",
+      "orden": 6,
+      "bases": [
+        "precalculo/potencias-y-raices"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a06-igual-base.jsx"
+    },
+    {
       "id": "pc-ea-h01-cuanto-cuesta",
       "tipo": "hacer",
       "formato": "componente",
