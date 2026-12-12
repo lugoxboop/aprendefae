@@ -1,3 +1,11 @@
+2026-12-12 15:35 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · rama claude/project-thread-8jbb9t (base = linea/integrar-c1-optim de Erwin #969, que ya trae A5), sin publicar
+- **A6 Producto y cociente de igual base** hecho y marcado (src/precalculo/expresiones-algebraicas/A6Exponentes.jsx): la cadena de factores que se despliega, se junta, se cuenta y se pliega; simulador de dos exponentes; predice y revela de 3² · 3³ (E-A7); cociente como fracción con pares tachados; tú solo + ficha. Prueba en frío 4 rondas, verificador PASA a 320 y 375 (3.ª ronda). Videos precalculo/a6-igual-base-*.mp4.
+- Observación para lo común (Erwin): a 320 las 8 teclas del teclado de EntradaMate miden ~33 px de ancho (< 44 px). Anotado en #959.
+- Sigue: A7 potencia de una potencia, de un producto y de un cociente (reutiliza `Cadena` exportada de A6). Prospectiva (orden 0005) sigue en PF2.
+
+## Turno anterior
 2026-12-12 13:32 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
 
 ## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · rama claude/project-thread-ijndch (base = rama de #965, con main fusionado), sin publicar
