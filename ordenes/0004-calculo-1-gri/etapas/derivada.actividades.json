@@ -29,11 +29,11 @@
     {
       "id": "h05",
       "titulo": "¿Derivable aquí?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-uv5k4d@fdc5b009"
     }
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-12T12:24:43.104Z"
+  "actualizado": "2026-12-12T12:28:29.670Z"
 }
