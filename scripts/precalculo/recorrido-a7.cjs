@@ -35,7 +35,7 @@ const { chromium } = require('playwright');
   await boton('Desplegar las copias', 1300); await s('p4-copias');
   await p.waitForTimeout(2600); await s('p4-fraccion');
   await boton(/^Porque al dividir/, 900); await s('p4-error');
-  await boton(/^Porque cada copia/, 1700); await s('p4-bien');
+  await boton(/^Porque se multiplican tres/, 1700); await s('p4-bien');
   await sig(); await s('p5');
   await escribir('Un número por una potencia de x', '2x^6'); await s('p5-error');
   await escribir('Un número por una potencia de x', '2^2x^6'); await s('p5-sin-terminar');

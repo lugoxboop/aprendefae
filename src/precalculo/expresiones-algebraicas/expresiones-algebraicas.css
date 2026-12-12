@@ -208,3 +208,5 @@
   .pc .ea7-copia { animation: ea-aparece 380ms var(--pc-ease) both; }
   .pc .ea7-llaves { animation: ea-aparece 420ms var(--pc-ease) both; }
 }
+.pc .ea7-copias .ea7-punto-fin { grid-column: 3; grid-row: 1; }
+.pc .ea7-copias .ea6-factor { grid-template-columns: auto auto auto; }
