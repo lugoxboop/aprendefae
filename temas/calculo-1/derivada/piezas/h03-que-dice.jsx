@@ -54,7 +54,7 @@ export const ITEMS = [
       ok: ["Con 2 vallas, el costo crece a 5 millones por valla.", "Eso: millones (arriba) por valla (abajo), justo en 2 vallas."],
       valor: ["Con 2 vallas, el costo total es de 5 millones.", "Ese sería C(2), y es 7. C′(2) es millones por valla."],
       cruce: ["Con 5 vallas, el costo crece a 2 millones por valla.", "Se cruzaron: 2 son las vallas y 5, millones por valla."],
-      total: ["La segunda valla cuesta 5 millones más que la primera.", "Eso es la tasa promedio de 1 a 2, y da 3. C′(2) es en 2."],
+      total: ["La segunda valla cuesta 5 millones más que la primera.", "Esa es la tasa de cambio promedio de 1 a 2: da 3. C′(2) es en 2."],
     } },
 ];
 

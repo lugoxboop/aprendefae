@@ -37,8 +37,31 @@
 | [x] | c1-der-h02-deriva-definicion | V3 (E-V2) | Deriva con la definición | Escribir f′(x); ejemplos que se retiran (2 pasos, 1, ninguno); la regla del gato muestra la tangente | difícil |
 | [x] | c1-der-h03-que-dice | V4 (E-V1) | ¿Qué dice B′? | A-B-C-D (la única); el velocímetro marca la lectura | medio |
 | [x] | c1-der-h04-empareja | V5 | Empareja f con f′ | Unir cada gráfica con la de sus pendientes; un punto recorre f y dibuja f′ | medio |
-| [x] | c1-der-h05-derivable | V6 (E-V3, E-V4) | ¿Derivable aquí? | Tocar los puntos sin derivada; la regla del gato no se asienta en picos ni saltos | medio |
+| [x] | c1-der-h05-derivable | V6 (E-V4) | ¿Derivable aquí? | Tocar los puntos sin derivada; la regla del gato no se asienta en picos ni saltos | medio |
 
-## Pasada de alineación con los Aprender
+## Pasada de alineación con los Aprender (derivada.alinear)
 
-Los Aprender V1–V6 de Noether ya están en main; la pasada se hace al cerrar las casillas.
+Los Aprender V1–V6 de Noether ya estaban en main, así que la pasada se hizo en el mismo turno.
+
+- [x] Vocabulario igual al de V1–V6: «tasa de cambio promedio» (h01 decía «tasa promedio» en la
+  consigna y h03 en una retro → cambiado), «secante», «tangente», «razón de cambio»,
+  «derivable», «pico», «salto», «tangente vertical», «puntos por mes». El nombre corto «Tasa
+  promedio de la encuesta» es el del plan §4 y se deja.
+- [x] Fidelidad del plan: ningún Hacer dice que la tangente toca la curva en un solo punto; h05
+  separa continua de derivable (E-V4) con el pico de g en x = −1, como V6 con |x|.
+- [x] Cifras distintas de las de los Aprender (recuperación, no copia): B(t) = 30 + 10t − t² en
+  vez de A(t) = 40 + 8t − t²; cada cabecera anota con qué números de V1–V6 no choca.
+- [x] Ningún Hacer usa un concepto fuera del plan (no aparecen reglas de derivación, que son T9:
+  en h02 la derivada sale solo con la definición).
+
+## Prueba en frío (preguntas de h03 para caso del día y sala)
+
+Las 4 preguntas de `piezas.json` siguen la plantilla de preguntas claras (rol → situación con
+todos los datos → una sola pregunta). Pendiente la prueba con un agente nuevo: este turno no usa
+subagentes (regla del proyecto); la hace Erwin al integrar, o el próximo turno de Gen.
+
+## Evidencia
+
+Videos a 320 y 375 px de las 5 piezas y el arnés de prueba en la carpeta del proyecto
+`calculo-1/derivada-gen/` (no en el repo). Recorridos: 5/5 terminan, 0 errores de consola,
+0 desborde horizontal a 320 y 375.

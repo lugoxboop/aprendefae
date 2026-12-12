@@ -1,3 +1,20 @@
+2026-12-12 07:29 (Bogotá) — Gen, turno automático de la línea de producción.
+
+- **Cálculo 1 · T8 la derivada (orden 0004): etapas `actividades` y `alinear` HECHAS.**
+  5 Hacer en `temas/calculo-1/derivada/piezas/h01…h05` (rama claude/project-thread-uv5k4d,
+  PR en borrador, sale de main, sin publicar). Casillas y decisiones: `…/derivada/gen-hacer.md`.
+- Hilo: el velocímetro de la campaña (plan §1); el estudiante sigue como analista de datos de la campaña,
+  con otra encuesta, B(t) = 30 + 10t − t². Mecánicas: tasa con fichas de unidad + escalón y secante,
+  definición con ejemplos que se retiran + regla y velocímetro, frases (la única A-B-C-D, caso del día y
+  sala; prueba en frío pendiente), tablero de parejas f–f′ con recorrido sincronizado, puntos sin
+  derivada con la regla del gato (pico, salto, tangente vertical).
+- Común nuevo: `derivada/piezas/comun-hacer.jsx` (tangenteSeg, Velocimetro, PreguntaTasa); a
+  PreguntaFuncion/PreguntaAprox de T5 se les agregó `variable`, `retroOtro`, `placeholder`, `antes`
+  (sin cambiar lo que ya hacían).
+- Sin imágenes nuevas (sin acceso a Gemini en el turno): ilustrados del catálogo.
+- Evidencia: carpeta del proyecto `calculo-1/derivada-gen/` (10 videos, 0 desborde, 0 errores).
+- Siguiente: `reglas-derivacion.actividades` (orden 0004).
+
 2026-12-11 21:25 (Bogotá) — Gen, turno automático de la línea de producción.
 
 - **Cálculo 1 · T6 interés compuesto (orden 0004): etapas `actividades` y `alinear` HECHAS.**

@@ -88,7 +88,7 @@ export default function H01TasaPromedio({ pieza, terminar, onFallo }) {
         <Formula tex={listo ? `\\dfrac{B(${it.b}) - B(${it.a})}{${it.b} - ${it.a}} = \\dfrac{${n(yb - ya)}}{${it.b - it.a}} = ${n(m)}` : `\\dfrac{B(${it.b}) - B(${it.a})}{${it.b} - ${it.a}} = \\;?`} />
         <small>la pendiente de la secante</small>
       </div>
-      {!listo && <h2 className="of-consigna">Escribe la tasa promedio y toca su unidad.</h2>}
+      {!listo && <h2 className="of-consigna">Escribe la tasa de cambio promedio y su unidad.</h2>}
       <PreguntaTasa key={it.id + "q"} pedida={m} tol={0.01} mostrar={n(m)} unidades={UNIDADES} unidad="ppm" malasUnidades={MALAS_U}
         tipicos={it.tipicos} retroBien={it.bien} etiqueta="La tasa promedio"
         onResuelta={({ ok, respuesta }) => ronda.anotar(it.id, ok, respuesta)} onFallo={() => onFallo?.({ item: it.id })} />
