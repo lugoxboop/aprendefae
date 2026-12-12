@@ -1,3 +1,13 @@
+2026-12-12 11:23 (Bogotá) — Gen, turno automático de la línea de producción.
+
+- **Cálculo 1 · T10 razones de cambio (orden 0004): etapas `actividades` y `alinear` HECHAS.**
+  5 Hacer en `temas/calculo-1/razones-de-cambio/piezas/h01…h05` (rama claude/project-thread-rwvdvb,
+  PR #964 en borrador, sale de main, sin publicar). Casillas y decisiones: `…/razones-de-cambio/gen-hacer.md`.
+- Hilo: costo de un subsidio de transporte, K(q) = 72 + 6q + 0,5q² (otro que el de los Aprender);
+  el estudiante es analista de presupuesto. Solo h05 es A-B-C-D (caso del día y sala; prueba en frío pendiente).
+- Común nuevo: `razones-de-cambio/piezas/comun-hacer.jsx` (K, dK, kProm, FraseTasa).
+- Siguiente en la cola de Gen: `optimizacion.actividades` (Cálculo 1), luego Prospectiva (orden 0005).
+
 2026-12-12 07:29 (Bogotá) — Gen, turno automático de la línea de producción.
 
 - **Cálculo 1 · T8 la derivada (orden 0004): etapas `actividades` y `alinear` HECHAS.**
