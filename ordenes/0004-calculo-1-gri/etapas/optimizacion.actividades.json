@@ -45,7 +45,12 @@
       "ref": "claude/project-thread-0brmgg@4123dd79"
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-12T18:32:47.181Z",
+      "texto": "Hilo: recaudo de la Secretaría de Hacienda (modelos de ejemplo distintos de los Aprender). A-B-C-D solo h04 (l'Hospital), va al caso del día y la sala. Sin Gemini en este turno: ilustrados del catálogo ya revisados. El 'repaso Parcial 3' del §5 del plan no tiene fila en §4: no se inventa pieza; h07 mezcla todo el curso. Prueba en frío de h04 pendiente."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-12T18:30:06.189Z"
+  "actualizado": "2026-12-12T18:32:47.182Z"
 }
