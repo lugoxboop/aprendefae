@@ -226,6 +226,30 @@
       "sala": false
     },
     {
+      "id": "c1-exp-h05-cuando-duplica",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h05-cuando-duplica.jsx",
+      "nombre": "¿Cuándo se duplica?",
+      "concepto": "calculo-1/ecuacion-exponencial",
+      "subtema": "ecuaciones",
+      "orden": 12,
+      "bases": [
+        "calculo-1/ecuacion-exponencial",
+        "calculo-1/logaritmo-natural"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "c1": "e^h = 5: h = ln 5 ≈ 1,6 (E-L4)",
+        "c2": "30e^(0,02t) = 60: t ≈ 34,7 (bajar el exponente sin ln)",
+        "c3": "30e^(0,02t) = 45: t ≈ 20,3 (aislar antes de ln)",
+        "c4": "100e^(−0,1t) = 50: t ≈ 6,9 (signo de k)"
+      }
+    },
+    {
       "id": "c1-exp-a08-ecuacion-logaritmica",
       "tipo": "aprender",
       "formato": "componente",
