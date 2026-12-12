@@ -17,8 +17,8 @@
     {
       "id": "pro-est-h03-ocho-tipos",
       "titulo": "Los ocho tipos",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-9n96v6@88e9d8d0"
     },
     {
       "id": "pro-est-h04-posicion-o-perspectiva",
@@ -64,5 +64,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-12T22:13:44.224Z"
+  "actualizado": "2026-12-12T22:18:19.111Z"
 }
