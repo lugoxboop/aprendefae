@@ -11,8 +11,8 @@
     {
       "id": "A2",
       "titulo": "Evaluar una expresión",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#958"
     },
     {
       "id": "A3",
@@ -71,5 +71,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-12T04:29:39.806Z"
+  "actualizado": "2026-12-12T12:33:28.603Z"
 }
