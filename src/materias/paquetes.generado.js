@@ -3154,6 +3154,29 @@ export const PAQUETES = {
         }
       },
       {
+        "id": "c1-reg-h05-error-cadena",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h05-error-cadena.jsx",
+        "nombre": "Encuentra el error de la cadena",
+        "concepto": "calculo-1/regla-cadena",
+        "subtema": "combinar",
+        "orden": 11,
+        "bases": [
+          "calculo-1/regla-cadena",
+          "calculo-1/derivada-exponencial"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "e1": "(4x − 3)³: olvidó ·4 (E-G3); 12 y no 3 en x = 1",
+          "e2": "e^(x²): multiplicó por u y no por u′",
+          "e3": "√(1 + 4x): derivó adentro y afuera a la vez (error arriba)"
+        }
+      },
+      {
         "id": "c1-reg-a07-implicita",
         "tipo": "aprender",
         "formato": "componente",
@@ -8368,6 +8391,7 @@ export const COMPONENTES = {
   "c1-reg-a05-trigonometricas": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g5-trigonometricas.jsx"),
   "c1-reg-a06-cadena": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g6-cadena.jsx"),
   "c1-reg-h04-afuera-adentro": () => import("../../temas/calculo-1/reglas-derivacion/piezas/h04-afuera-adentro.jsx"),
+  "c1-reg-h05-error-cadena": () => import("../../temas/calculo-1/reglas-derivacion/piezas/h05-error-cadena.jsx"),
   "c1-reg-a07-implicita": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g7-implicita.jsx"),
   "c1-reg-a08-logaritmo": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g8-logaritmo.jsx"),
   "c1-reg-a09-estrategia": () => import("../../temas/calculo-1/reglas-derivacion/piezas/g9-estrategia.jsx"),
