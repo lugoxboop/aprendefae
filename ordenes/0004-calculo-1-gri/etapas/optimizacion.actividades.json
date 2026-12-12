@@ -1,0 +1,51 @@
+{
+  "estado": "en-curso",
+  "dueno": "gen",
+  "piezas": [
+    {
+      "id": "c1-opt-h01-encuentra-maximo",
+      "titulo": "Encuentra el máximo",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "c1-opt-h02-encuentra-error",
+      "titulo": "Encuentra el error",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "c1-opt-h03-empareja",
+      "titulo": "Empareja f, f′ y f″",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "c1-opt-h04-lhospital",
+      "titulo": "¿Se puede usar l'Hospital?",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "c1-opt-h05-tasa-recaudo",
+      "titulo": "La tasa que más recauda",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "c1-opt-h06-averso",
+      "titulo": "¿Averso, neutral o amante?",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "c1-opt-h07-repaso-final",
+      "titulo": "Repaso final",
+      "hecha": false,
+      "ref": null
+    }
+  ],
+  "decisiones": [],
+  "bloqueo": null,
+  "actualizado": "2026-12-12T18:11:39.423Z"
+}
