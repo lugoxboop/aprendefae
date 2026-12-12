@@ -1,0 +1,39 @@
+{
+  "estado": "en-curso",
+  "dueno": "gen",
+  "piezas": [
+    {
+      "id": "h01",
+      "titulo": "¿Cuánto se debe en 10 años?",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h02",
+      "titulo": "Encuentra el error",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h03",
+      "titulo": "El techo de la capitalización",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h04",
+      "titulo": "¿Cuándo se duplica?",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h05",
+      "titulo": "¿Qué préstamo conviene?",
+      "hecha": false,
+      "ref": null
+    }
+  ],
+  "decisiones": [],
+  "bloqueo": null,
+  "actualizado": "2026-12-12T02:06:40.279Z"
+}

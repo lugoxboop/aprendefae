@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-12T00:46:12.032Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-12T02:06:40.284Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -10,8 +10,8 @@ Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su d
 | 1 | Precálculo | gri | en curso ← en la línea | 2026-12-10 |
 | 2 | Pensamiento crítico 2 | gri | nueva (esperando a Erwin) | 2026-12-10 |
 | 3 | Pensamiento crítico 1 | gri | nueva (esperando a Erwin) | 2026-12-10 |
-| 4 | Cálculo 1 | gri | en curso | 2026-12-10 |
-| 5 | Prospectiva | fae | en curso | 2026-12-10 |
+| 4 | Cálculo 1 | gri | en curso ← en paralelo | 2026-12-10 |
+| 5 | Prospectiva | fae | en curso ← en paralelo | 2026-12-10 |
 
 ## 1. Precálculo — gri
 
@@ -155,7 +155,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 | 3. Funciones | ✅ | ✅ | ▶ | ✅ | ✅ | ✅ |
 | 4. Nuevas funciones a partir de funciones viejas | ✅ | ✅ | ▶ | ✅ | ✅ | ✅ |
 | 5. Exponenciales, inversas y logaritmos | ✅ | ✅ | ▶ | ✅ | ✅ | — |
-| 6. Interés compuesto | ✅ | ✅ | ▶ | ▶ | — | — |
+| 6. Interés compuesto | ✅ | ✅ | ▶ | 🔧 0/5 | — | — |
 | 7. Límites | ✅ | ✅ | ▶ | ▶ | — | — |
 | 8. La derivada | ✅ | ✅ | ▶ | ▶ | — | — |
 | 9. Reglas de derivación | ✅ | ✅ | ▶ | ▶ | — | — |
