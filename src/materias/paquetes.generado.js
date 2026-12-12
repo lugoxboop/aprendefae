@@ -8901,6 +8901,60 @@ export const PAQUETES = {
             "retro": "El cortoplacismo: 25 % de las respuestas, por delante de las demás."
           }
         ]
+      },
+      {
+        "id": "pro-pfu-h06-corto-o-largo",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h06-corto-o-largo.jsx",
+        "nombre": "¿Corto o largo plazo?",
+        "concepto": "prospectiva/largo-plazo",
+        "subtema": "largo-plazo",
+        "orden": 14,
+        "bases": [
+          "prospectiva/largo-plazo"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "p1": "el horizonte cambia por sector: el café pide un plan más largo",
+          "p2": "repartir una parte de la utilidad y guardar otra (E-PF7)",
+          "p3": "renovar un tercio de los cafetales cada año (ni exprimir hoy ni renovar todo)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Hubo una utilidad grande este año. ¿Qué decisión muestra pensamiento de largo plazo sin renunciar al hoy?",
+            "opciones": [
+              "Repartir una parte y guardar otra para renovar cafetales",
+              "Repartir toda la utilidad este año",
+              "No repartir nada y meter todo en un proyecto a 2035"
+            ],
+            "correcta": 0,
+            "retro": "Largo plazo es diferir parte del éxito de hoy, no renunciar a él (Senge)."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Una tienda de ropa planea a un año. Según Barnett, ¿la cooperativa debe usar el mismo horizonte?",
+            "opciones": [
+              "No: el horizonte cambia por sector y el café es de ciclo largo",
+              "Sí: el horizonte es igual en todo sector",
+              "No necesita horizonte: el café siempre se vende"
+            ],
+            "correcta": 0,
+            "retro": "El horizonte depende del sector: un cafeto nuevo tarda años en producir."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Un socio dice: «Pensar a largo plazo es renunciar a la utilidad de este año». ¿Qué responde Senge, citado por Barnett?",
+            "opciones": [
+              "Corto y largo plazo son dos partes de la misma unidad",
+              "Tiene razón: hay que escoger uno de los dos",
+              "El corto plazo no importa"
+            ],
+            "correcta": 0,
+            "retro": "Senge: corto y largo plazo no se oponen; son componentes de lo mismo."
+          }
+        ]
       }
     ]
   }
@@ -9223,4 +9277,5 @@ export const COMPONENTES = {
   "pro-pfu-h03-tres-columnas": () => import("../../temas/prospectiva/pensar-el-futuro/piezas/h03-tres-columnas.jsx"),
   "pro-pfu-h04-encuentra-error": () => import("../../temas/prospectiva/pensar-el-futuro/piezas/h04-encuentra-error.jsx"),
   "pro-pfu-h05-que-barrera": () => import("../../temas/prospectiva/pensar-el-futuro/piezas/h05-que-barrera.jsx"),
+  "pro-pfu-h06-corto-o-largo": () => import("../../temas/prospectiva/pensar-el-futuro/piezas/h06-corto-o-largo.jsx"),
 };
