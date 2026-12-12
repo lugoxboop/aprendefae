@@ -32,6 +32,7 @@ import N12Irracionales, { N12 } from "./numeros-reales/N12Irracionales.jsx";
 import N13Conjuntos, { N13 } from "./numeros-reales/N13Conjuntos.jsx";
 import N14Propiedades, { N14 } from "./numeros-reales/N14Propiedades.jsx";
 import A1Expresion, { A1 } from "./expresiones-algebraicas/A1Expresion.jsx";
+import A2Evaluar, { A2 } from "./expresiones-algebraicas/A2Evaluar.jsx";
 
 export const PIEZAS = [
   { grupo: "Bases", def: B0, C: B0Igualdad, requiere: [] },
@@ -68,4 +69,5 @@ export const PIEZAS = [
   { grupo: "Números reales", def: N13, C: N13Conjuntos, requiere: ["precalculo/enteros", "precalculo/racionales", "precalculo/irracionales"] },
   { grupo: "Números reales", def: N14, C: N14Propiedades, requiere: ["precalculo/operaciones-con-signos"] },
   { grupo: "Expresiones algebraicas", def: A1, C: A1Expresion, requiere: ["precalculo/jerarquia-operaciones"] },
+  { grupo: "Expresiones algebraicas", def: A2, C: A2Evaluar, requiere: ["precalculo/expresion-algebraica", "precalculo/operaciones-con-signos"] },
 ];
