@@ -21,6 +21,7 @@ const EJEMPLO = "Sigues un ejemplo resuelto del taller de Precálculo.";
 const MONITOR_N = "Eres monitor del taller de números reales de Precálculo.";
 const CUMBRE = "Organizas la cumbre de la oficina de cooperación.";
 const TEO = "Revisas los atajos que Teo, el pasante, usa para hacer cuentas.";
+const TALLER_EA = "Resuelves la tarea de expresiones algebraicas de Precálculo.";
 
 const o = (texto, bien, devolucion) => ({ texto, bien, devolucion });
 
@@ -443,6 +444,20 @@ export const PREGUNTAS = {
     opciones: [o("Sí: el 2 se reparte a los dos factores", false, "Haz las dos: 2 · (4 · 5) = 2 · 20 = 40, y 8 · 10 = 80. Mira los dibujos."), o("No: 8 · 10 da la mitad que 2 · (4 · 5)", false, "Al revés: 8 · 10 = 80 es el doble de 2 · (4 · 5) = 40. Mira los dibujos."), o("No: 8 · 10 da el doble que 2 · (4 · 5)", true, "Eso: 2 · (4 · 5) = 40 y 8 · 10 = 80. Mira por qué en los dibujos.")] },
   "n14-q7": { pieza: "pc-nre-a14-propiedades", subtema: "precalculo/propiedades-reales", rol: TALLER_N, situacion: "Sin calculadora: 99 = 100 − 1, así que 6 · 99 = 6 · (100 − 1). Usa la distributiva.",
     pregunta: "¿Cuánto es 6 · 99?" },
+  /* ── T2 · A1 Qué es una expresión algebraica (pc-ea-a01-expresion) ── */
+  "ea1-q1": { pieza: "pc-ea-a01-expresion", subtema: "precalculo/expresion-algebraica", rol: OFICINA, situacion: "Teo calcula el costo de cada taller con la cuenta 25 · asistentes + 300, en miles de pesos.",
+    pregunta: "¿Qué número de la cuenta cambia de un taller a otro?",
+    opciones: [o("El 25, el refrigerio de cada uno", false, "El 25 es igual en todos los talleres: cada asistente cuesta 25 mil. Lo que cambia es cuántos asistentes van."), o("El 300, el alquiler del salón", false, "El salón cuesta 300 mil vaya quien vaya. Lo que cambia es el número de asistentes."), o("El del recuadro, los asistentes", true, "Eso. El 25 y el 300 quedan fijos; los asistentes cambian de un taller a otro.")] },
+  "ea1-q2": { pieza: "pc-ea-a01-expresion", subtema: "precalculo/expresion-algebraica", rol: OFICINA, situacion: "Cada camiseta del taller cuesta x mil pesos. Teo anota el costo de 3 camisetas: 3x. Esta semana, x = 5.",
+    pregunta: "¿Cuánto vale 3x esta semana?",
+    opciones: [o("8 mil pesos", false, "Eso sería 3 + x. Pegados, el 3 y la x se multiplican: 3x = 3 · 5 = 15."), o("15 mil pesos", true, "Eso. Pegados, el 3 y la x se multiplican: 3x = 3 · 5 = 15. Tres camisetas de 5 mil."), o("35 mil pesos", false, "Pusiste el 5 al lado del 3, como cifras. 3x no es un número de dos cifras: es 3 · 5 = 15.")] },
+  "ea1-q3": { pieza: "pc-ea-a01-expresion", subtema: "precalculo/expresion-algebraica", rol: TALLER_EA, situacion: "En 5x² + x − 8, el coeficiente de un término es el número que multiplica a su variable. Responde con un número.",
+    pregunta: "¿Cuál es el coeficiente del término x?" },
+  "ea1-q4": { pieza: "pc-ea-a01-expresion", subtema: "precalculo/expresion-algebraica", rol: OFICINA, situacion: "Teo anotó la ecuación 25x + 300 = 1 050. Al probar, marcó ✓ con x = 30 y ✗ con 10, 20, 40, 50 y 60.", largo: "los resultados de la prueba son los datos: no dependen de qué botones tocó",
+    pregunta: "¿Para qué valores de x se cumple la ecuación?",
+    opciones: [o("Solo para x = 30", true, "Eso. Solo con 30 asistentes da 1 050: 25 · 30 + 300 = 1 050. Con otro x, la ecuación es falsa."), o("Para cualquier valor de x", false, "Eso pasa con la expresión: da un valor para cada x. La ecuación solo se cumple con x = 30, cuando da 1 050."), o("Para ningún valor de x", false, "Con x = 30 da 25 · 30 + 300 = 1 050: se cumple. Con los demás valores, no.")] },
+  "ea1-q5": { pieza: "pc-ea-a01-expresion", subtema: "precalculo/expresion-algebraica", rol: "Revisas la libreta de Teo, el de las cuentas de la oficina.", situacion: "Dejó cinco notas. Marca cada una como expresión o como ecuación y pulsa «Comprobar».",
+    pregunta: "¿Cuáles notas son expresiones y cuáles son ecuaciones?" },
 };
 
 export const palabras = (s) => (s || "").replace(/[−+·=()]/g, " ").split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length;
