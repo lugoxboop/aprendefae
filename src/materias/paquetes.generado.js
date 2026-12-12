@@ -2300,6 +2300,32 @@ export const PAQUETES = {
         "sala": false
       },
       {
+        "id": "c1-lim-h03-destapa",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h03-destapa.jsx",
+        "nombre": "Destapa el 0/0",
+        "concepto": "calculo-1/limite-factorizar",
+        "subtema": "calcular",
+        "orden": 9,
+        "bases": [
+          "calculo-1/limite-factorizar",
+          "calculo-1/limite-racionalizar",
+          "calculo-1/leyes-limites"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "d1": "(x² − 25)/(x − 5), x → 5: 10 (E-M2)",
+          "d2": "(x² − x − 6)/(x − 3), x → 3: 5",
+          "d3": "(2x² − 8)/(x + 2), x → −2: −8 (signo)",
+          "d4": "(√(x + 1) − 3)/(x − 8), x → 8: 1/6 (conjugado)",
+          "d5": "(x − 16)/(√x − 4), x → 16: 8 (conjugado abajo)"
+        }
+      },
+      {
         "id": "c1-lim-a07-al-infinito",
         "tipo": "aprender",
         "formato": "componente",
@@ -7724,6 +7750,7 @@ export const COMPONENTES = {
   "c1-lim-a04-leyes": () => import("../../temas/calculo-1/limites/piezas/m4-leyes.jsx"),
   "c1-lim-a05-factorizar": () => import("../../temas/calculo-1/limites/piezas/m5-factorizar.jsx"),
   "c1-lim-a06-racionalizar": () => import("../../temas/calculo-1/limites/piezas/m6-racionalizar.jsx"),
+  "c1-lim-h03-destapa": () => import("../../temas/calculo-1/limites/piezas/h03-destapa.jsx"),
   "c1-lim-a07-al-infinito": () => import("../../temas/calculo-1/limites/piezas/m7-al-infinito.jsx"),
   "c1-lim-a08-grados": () => import("../../temas/calculo-1/limites/piezas/m8-grados.jsx"),
   "c1-lim-a09-estrategia": () => import("../../temas/calculo-1/limites/piezas/m9-estrategia.jsx"),
