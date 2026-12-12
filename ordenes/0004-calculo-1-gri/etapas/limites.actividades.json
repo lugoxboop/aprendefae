@@ -23,8 +23,8 @@
     {
       "id": "h04",
       "titulo": "Asíntotas del costo promedio",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-ad3bep@553974aa"
     },
     {
       "id": "h05",
@@ -41,5 +41,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-12T04:20:28.043Z"
+  "actualizado": "2026-12-12T04:23:58.556Z"
 }
