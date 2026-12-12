@@ -68,7 +68,10 @@ const TECLAS_FN = [["x", "x"], ["+", "+"], ["−", "-", "Menos"], ["·", "*", "P
  * Escribir una función (M1). g: la pedida, como función de x. tipicos: [{ g, retro }].
  * onResuelta({ ok, respuesta, vio }) una sola vez (ok = al primer intento).
  */
-export function PreguntaFuncion({ g, mostrar, tipicos = [], retroBien, onResuelta, onFallo, etiqueta = "Tu fórmula", prefijo = "f⁻¹(x) =", teclas = TECLAS_FN }) {
+export function PreguntaFuncion({ g, mostrar, tipicos = [], retroBien, onResuelta, onFallo, etiqueta = "Tu fórmula", prefijo = "f⁻¹(x) =", teclas = TECLAS_FN,
+  variable = "x", retroOtro = "Esa no deshace a f. Prueba: mete f(1) y debe salir 1.", placeholder = "(x − 5)/2" }) {
+  /* variable: otra letra (t) se lee como x; ² y ³ se leen como ^2 y ^3 (T8 derivada). */
+  const aX = (s) => (variable === "x" ? s : String(s).split(variable).join("x")).replace(/²/g, "^2").replace(/³/g, "^3");
   const [texto, setTexto] = useState("");
   const [fallos, setFallos] = useState(0);
   const [retro, setRetro] = useState(null);
@@ -76,13 +79,13 @@ export function PreguntaFuncion({ g, mostrar, tipicos = [], retroBien, onResuelt
   const ref = useRef(null);
   function comprobar() {
     if (hecha) return;
-    if (!texto.trim()) { setRetro({ estado: "mal", texto: "Escribe la fórmula con x." }); return; }
-    const h = leerFuncion(texto);
+    if (!texto.trim()) { setRetro({ estado: "mal", texto: `Escribe la fórmula con ${variable}.` }); return; }
+    const h = leerFuncion(aX(texto));
     if (!h) { setRetro({ estado: "mal", texto: "No la puedo leer. Revisa los paréntesis." }); return; }
     if (igualesFn(h, g)) { setHecha(true); setRetro({ estado: "bien", texto: retroBien }); onResuelta?.({ ok: fallos === 0, respuesta: texto, vio: false }); return; }
     setFallos((f) => f + 1); onFallo?.();
     const t = tipicos.find((tp) => igualesFn(h, tp.g));
-    setRetro({ estado: "mal", texto: t?.retro ?? "Esa no deshace a f. Prueba: mete f(1) y debe salir 1." });
+    setRetro({ estado: "mal", texto: t?.retro ?? retroOtro });
   }
   function ver() {
     setHecha(true); setTexto(mostrar);
@@ -94,11 +97,11 @@ export function PreguntaFuncion({ g, mostrar, tipicos = [], retroBien, onResuelt
       <div style={{ display: "flex", gap: 8, alignItems: "center" }}>
         <span className="eo-prefijo">{prefijo}</span>
         <div style={{ flex: 1, minWidth: 0 }}>
-          <Campo texto={texto} setTexto={setTexto} hecha={hecha} retro={retro} etiqueta={etiqueta} placeholder="(x − 5)/2" teclas={[]} onEnter={comprobar} refCampo={ref} />
+          <Campo texto={texto} setTexto={setTexto} hecha={hecha} retro={retro} etiqueta={etiqueta} placeholder={placeholder} teclas={[]} onEnter={comprobar} refCampo={ref} />
         </div>
       </div>
       {!hecha && <TeclasSueltas teclas={teclas} texto={texto} setTexto={setTexto} refCampo={ref} />}
-      {texto.trim() && <div className="of-previa" aria-hidden="true"><Formula tex={texFuncion(texto)} /></div>}
+      {texto.trim() && <div className="of-previa" aria-hidden="true"><Formula tex={texFuncion(texto.replace(/²/g, "^2").replace(/³/g, "^3"))} /></div>}
       <RetroOF estado={retro?.estado}>{retro?.texto}</RetroOF>
       <Acciones hecha={hecha} fallos={fallos} comprobar={comprobar} ver={ver} />
     </div>
@@ -135,7 +138,8 @@ const TECLAS_NUM = [["0", "0"], ["1", "1"], ["2", "2"], ["3", "3"], ["4", "4"], 
  * pedida: el valor exacto; tol: cuánto se acepta (p. ej. 0,06 para «redondea a una cifra decimal»).
  * tipicos: [{ valor, tol?, retro }] — si lo escrito cae cerca de un típico, su retro propia.
  */
-export function PreguntaAprox({ pedida, tol = 0.06, mostrar, tipicos = [], retroBien, onResuelta, onFallo, etiqueta = "Tu respuesta", prefijo = null, sufijo = null, conTeclas = false }) {
+export function PreguntaAprox({ pedida, tol = 0.06, mostrar, tipicos = [], retroBien, onResuelta, onFallo, etiqueta = "Tu respuesta", prefijo = null, sufijo = null, conTeclas = false,
+  retroOtro = "Ese no es. Aísla la exponencial y aplica ln a los dos lados." }) {
   const [texto, setTexto] = useState("");
   const [fallos, setFallos] = useState(0);
   const [retro, setRetro] = useState(null);
@@ -149,7 +153,7 @@ export function PreguntaAprox({ pedida, tol = 0.06, mostrar, tipicos = [], retro
     if (Math.abs(n - pedida) <= tol) { setHecha(true); setRetro({ estado: "bien", texto: retroBien }); onResuelta?.({ ok: fallos === 0, respuesta: texto, vio: false }); return; }
     setFallos((f) => f + 1); onFallo?.();
     const t = tipicos.find((tp) => Math.abs(n - tp.valor) <= (tp.tol ?? tol));
-    setRetro({ estado: "mal", texto: t?.retro ?? "Ese no es. Aísla la exponencial y aplica ln a los dos lados." });
+    setRetro({ estado: "mal", texto: t?.retro ?? retroOtro });
   }
   function ver() {
     setHecha(true); setTexto(mostrar);

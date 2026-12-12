@@ -2496,6 +2496,30 @@ export const PAQUETES = {
         "sala": false
       },
       {
+        "id": "c1-der-h01-tasa-promedio",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h01-tasa-promedio.jsx",
+        "nombre": "Tasa promedio de la encuesta",
+        "concepto": "calculo-1/tasa-promedio",
+        "subtema": "tangente",
+        "orden": 2,
+        "bases": [
+          "calculo-1/tasa-promedio",
+          "calculo-1/pendiente"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "p1": "mes 1 a 3: 6 puntos por mes (sin dividir, al revés, en desorden)",
+          "p2": "mes 2 a 6: 2 puntos por mes",
+          "p3": "mes 5 a 8: −3 puntos por mes (signo)",
+          "p4": "mes 3 a 7: 0 puntos por mes (sube y baja)"
+        }
+      },
+      {
         "id": "c1-der-a02-tangente",
         "tipo": "aprender",
         "formato": "componente",
@@ -2503,7 +2527,7 @@ export const PAQUETES = {
         "nombre": "De la secante a la tangente",
         "concepto": "calculo-1/recta-tangente",
         "subtema": "tangente",
-        "orden": 2,
+        "orden": 3,
         "bases": [
           "calculo-1/tasa-promedio",
           "calculo-1/limite"
@@ -2519,7 +2543,7 @@ export const PAQUETES = {
         "nombre": "Definición de derivada",
         "concepto": "calculo-1/definicion-derivada",
         "subtema": "derivada",
-        "orden": 3,
+        "orden": 4,
         "bases": [
           "calculo-1/recta-tangente",
           "calculo-1/limite-factorizar"
@@ -2535,7 +2559,7 @@ export const PAQUETES = {
         "nombre": "La derivada como razón de cambio",
         "concepto": "calculo-1/razon-instantanea",
         "subtema": "derivada",
-        "orden": 4,
+        "orden": 6,
         "bases": [
           "calculo-1/definicion-derivada"
         ],
@@ -2550,7 +2574,7 @@ export const PAQUETES = {
         "nombre": "La derivada como función",
         "concepto": "calculo-1/derivada-funcion",
         "subtema": "derivada",
-        "orden": 5,
+        "orden": 8,
         "bases": [
           "calculo-1/razon-instantanea",
           "calculo-1/creciente-decreciente"
@@ -2566,7 +2590,7 @@ export const PAQUETES = {
         "nombre": "Dónde no hay derivada",
         "concepto": "calculo-1/derivabilidad",
         "subtema": "derivada",
-        "orden": 6,
+        "orden": 10,
         "bases": [
           "calculo-1/derivada-funcion",
           "calculo-1/limites-laterales"
@@ -7861,6 +7885,7 @@ export const COMPONENTES = {
   "c1-lim-a08-grados": () => import("../../temas/calculo-1/limites/piezas/m8-grados.jsx"),
   "c1-lim-a09-estrategia": () => import("../../temas/calculo-1/limites/piezas/m9-estrategia.jsx"),
   "c1-der-a01-tasa-promedio": () => import("../../temas/calculo-1/derivada/piezas/v1-tasa-promedio.jsx"),
+  "c1-der-h01-tasa-promedio": () => import("../../temas/calculo-1/derivada/piezas/h01-tasa-promedio.jsx"),
   "c1-der-a02-tangente": () => import("../../temas/calculo-1/derivada/piezas/v2-tangente.jsx"),
   "c1-der-a03-definicion": () => import("../../temas/calculo-1/derivada/piezas/v3-definicion.jsx"),
   "c1-der-a04-interpretacion": () => import("../../temas/calculo-1/derivada/piezas/v4-interpretacion.jsx"),
