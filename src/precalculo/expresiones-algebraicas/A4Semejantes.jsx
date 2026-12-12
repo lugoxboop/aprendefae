@@ -23,7 +23,7 @@ import "./expresiones-algebraicas.css";
  *      casualidad; con cualquier otro x se separan.
  *   P3 el porqué: 5x² + 2x² son 7 piezas x² → (5 + 2)x² = 7x² (distributiva de T1); 7x⁴ se separa en la
  *      prueba. Autoexplicación: ¿por qué el exponente no cambia?
- *   P4 clasificar: ¿cuáles son semejantes a 6x²? (incluye 6x, 6y², x²/3, x³).
+ *   P4 clasificar: ¿cuáles son semejantes a 6x²? (−x², 6x, x²/3, −6x³, 6y²).
  *   P5 simplificar 5x² − 2x + 7 − 3x² + 6x: los términos viajan CON SU SIGNO a su grupo; respuesta abierta
  *      (el revisor acepta equivalentes ya simplificados y nombra el error de signo) + la ficha.
  * Concreto (Teo junta cajas con cajas y sobres con sobres) → dibujo (fichas x² cuadrado violeta, x tira cian,
@@ -163,7 +163,6 @@ function P1Fichas({ listo }) {
       {!juntas && <button type="button" className="pc-boton pc-boton-chico" onClick={juntar}>Juntar las fichas iguales</button>}
       {quieto && (
         <AlaVista>
-          <p className="pc-texto-2">Cuadrados con cuadrados, tiras con tiras, cuadritos con cuadritos.</p>
           <Autoexplicacion q={Q("ea4-q1")} onBien={listo} />
         </AlaVista>
       )}
@@ -182,8 +181,8 @@ function P2Mezcla({ listo }) {
   useEffect(() => { if (op && ya) listo(); }, [op, ya]); // eslint-disable-line react-hooks/exhaustive-deps
   const orig = 3 * x + 2 * x * x;
   const filas = [
-    { tex: "5x^3", v: 5 * x ** 3, rol: "cuad" },
-    { tex: "5x^2", v: 5 * x * x, rol: "cuad" },
+    { tex: "5x^3", v: 5 * x ** 3 },
+    { tex: "5x^2", v: 5 * x * x },
   ];
   return (
     <>
@@ -197,14 +196,14 @@ function P2Mezcla({ listo }) {
             <div className="ea-prueba-fila" data-base="1"><span><span className="t-lin"><M t="3x" /></span> + <span className="t-cuad"><M t="2x^2" /></span></span><strong>{num(orig)}</strong></div>
             {filas.map((f) => (
               <div key={f.tex} className="ea-prueba-fila" data-igual={f.v === orig ? "1" : "0"}>
-                <span className={`t-${f.rol}`}><M t={f.tex} /></span><strong>{num(f.v)}</strong>
+                <span><M t={f.tex} /></span><strong>{num(f.v)}</strong>
                 <small>{f.v === orig ? "coincide" : "✗ distinto"}</small>
               </div>
             ))}
           </div>
           <Stepper nombre="x" etiqueta={<>Valor de <M t="x" /></>} valor={x} min={-2} max={4} formato={num} onCambio={(v) => { setX(v); setVistos((s) => new Set(s).add(v)); }} />
           {!ya && <p className="pc-texto-2">Con <M t="x = 1" /> todo da 5. Cambia <M t="x" /> con los botones.</p>}
-          {ya && <p className="pc-porque">Dos expresiones son la misma solo si dan igual con <strong>todo</strong> <M t="x" />. Basta un <M t="x" /> donde no coinciden para descartarla. <M t="3x" /> y <M t="2x^2" /> no se juntan: <M t="2x^2 + 3x" /> ya está simplificada.</p>}
+          {ya && <AlaVista><p className="pc-porque">Dos expresiones son la misma solo si dan igual con <strong>todo</strong> <M t="x" />. Basta un <M t="x" /> donde no coinciden para descartarla. <M t="3x" /> y <M t="2x^2" /> no se juntan: <M t="2x^2 + 3x" /> ya está simplificada.</p></AlaVista>}
         </AlaVista>
       )}
     </>
@@ -240,7 +239,7 @@ function P3Porque({ listo }) {
             <span className="pc-rotulo">Prueba con <span className="ea-simb"><M t={`x = ${num(x)}`} /></span></span>
             <div className="ea-prueba-fila" data-base="1"><span className="t-cuad"><M t="5x^2 + 2x^2" /></span><strong>{num(7 * x * x)}</strong></div>
             <div className="ea-prueba-fila" data-igual="1"><span className="t-cuad"><M t="7x^2" /></span><strong>{num(7 * x * x)}</strong><small>coincide</small></div>
-            <div className="ea-prueba-fila" data-igual={7 * x ** 4 === 7 * x * x ? "1" : "0"}><span className="t-cuad"><M t="7x^4" /></span><strong>{num(7 * x ** 4)}</strong><small>{7 * x ** 4 === 7 * x * x ? "coincide" : "✗ distinto"}</small></div>
+            <div className="ea-prueba-fila" data-igual={7 * x ** 4 === 7 * x * x ? "1" : "0"}><span><M t="7x^4" /></span><strong>{num(7 * x ** 4)}</strong><small>{7 * x ** 4 === 7 * x * x ? "coincide" : "✗ distinto"}</small></div>
           </div>
           <Stepper nombre="x" etiqueta={<>Valor de <M t="x" /></>} valor={x} min={-2} max={4} formato={num} onCambio={(v) => { setX(v); setVistos((s) => new Set(s).add(v)); }} />
           {!ya && <p className="pc-texto-2">Cambia <M t="x" /> con los botones y compara las tres filas.</p>}
@@ -257,8 +256,8 @@ const CANDIDATOS = [
   { tex: "-x^2", si: true, por: "−x² es −1 · x²: la misma parte x². Sí es semejante." },
   { tex: "6x", si: false, por: "Mismo 6, pero x tiene exponente 1, no 2. No es semejante." },
   { tex: "\\dfrac{x^2}{3}", si: true, por: "x²/3 es ⅓ · x²: el número cambia, la parte x² es la misma. Sí es semejante." },
+  { tex: "-6x^3", si: false, por: "Misma letra, otro exponente: x³ no es x². No es semejante." },
   { tex: "6y^2", si: false, por: "Otra letra: y² no es x². No es semejante." },
-  { tex: "x^3", si: false, por: "Misma letra, otro exponente: x³ no es x². No es semejante." },
 ];
 function P4Clasifica({ listo }) {
   const q = Q("ea4-q4");
@@ -276,7 +275,7 @@ function P4Clasifica({ listo }) {
   }, [r]); // eslint-disable-line react-hooks/exhaustive-deps
   return (
     <>
-      <p className="pc-texto"><strong>Semejantes</strong>: la misma parte con letras, con los mismos exponentes. Solo puede cambiar el número de adelante.</p>
+      <p className="pc-texto"><strong>Semejantes</strong>: la misma parte con letras, con los mismos exponentes. Solo puede cambiar el <strong>coeficiente</strong>: el número que multiplica, como el 6 de <M t="6x^2" /> o el ½ de <M t={"\\dfrac{x}{2}"} />.</p>
       <Enunciado q={q} datos={false} />
       <div className="nr-cj-vf" role="group" aria-label="Términos para comparar con 6x²">
         {CANDIDATOS.map((a, i) => (
@@ -329,11 +328,11 @@ function P5Signos({ listo }) {
       const a = antes.current[el.dataset.term];
       if (!a || !lento) return;
       const b = el.getBoundingClientRect();
-      el.animate([{ transform: `translate(${a.left - b.left}px, ${a.top - b.top}px)` }, { transform: "translate(0, -14px)", offset: 0.5 }, { transform: "none" }],
-        { duration: 1100, easing: "cubic-bezier(.2,.7,.2,1)" });
+      el.animate([{ transform: `translate(${a.left - b.left}px, ${a.top - b.top}px)` }, { transform: "translate(0, -26px)", offset: 0.5 }, { transform: "none" }],
+        { duration: 1200, easing: "ease-in-out" });
     });
     antes.current = null;
-    const t = setTimeout(() => setQuieto(true), lento ? 1300 : 50);
+    const t = setTimeout(() => setQuieto(true), lento ? 1400 : 50);
     return () => clearTimeout(t);
   }, [agrupado]);
   return (
@@ -397,8 +396,8 @@ export const A4 = {
   titulo: "Términos semejantes",
   pantallas: [
     { C: P1Fichas, titulo: "Se juntan las fichas iguales" },
-    { C: P2Mezcla, titulo: "¿3x + 2x² da 5x³?" },
-    { C: P3Porque, titulo: "¿Por qué se suman los coeficientes?" },
+    { C: P2Mezcla, titulo: "¿Se juntan 3x y 2x²?" },
+    { C: P3Porque, titulo: "¿Por qué el exponente no cambia?" },
     { C: P4Clasifica, titulo: "¿Semejante a 6x²?" },
     { C: P5Signos, titulo: "Con signos: cada término con el suyo" },
   ],
