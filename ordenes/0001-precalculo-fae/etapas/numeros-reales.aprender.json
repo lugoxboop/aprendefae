@@ -77,8 +77,8 @@
     {
       "id": "N13",
       "titulo": "Los reales y sus conjuntos",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#948"
     },
     {
       "id": "N14",
@@ -122,5 +122,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-11T22:39:34.140Z"
+  "actualizado": "2026-12-12T00:46:12.031Z"
 }
