@@ -65,8 +65,12 @@
     {
       "fecha": "2026-12-13T12:44:49.618Z",
       "texto": "Nodos VE1–VE7 agregados a src/bases/mapa.js como provisionales."
+    },
+    {
+      "fecha": "2026-12-13T12:44:51.858Z",
+      "texto": "Imágenes del catálogo ilustrado ya revisado (sin generador de Gemini en este turno); matriz y plano con código (datos exactos)."
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-13T12:44:49.618Z"
+  "actualizado": "2026-12-13T12:44:51.858Z"
 }
