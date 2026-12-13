@@ -47,11 +47,11 @@
     {
       "id": "h08",
       "titulo": "Repaso mezclado T3–T5",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-9u33kh@fa7f6afa"
     }
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-13T04:33:20.720Z"
+  "actualizado": "2026-12-13T04:34:53.077Z"
 }
