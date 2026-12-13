@@ -51,8 +51,12 @@
     {
       "fecha": "2026-12-13T00:26:13.288Z",
       "texto": "h03 usa solo herramientas que la presentación pone en un único paso; IGO, Ábaco y multicriterio no van como ítem de respuesta única. Cifras del embudo y del plan vigía son de juguete y lo dice la pantalla."
+    },
+    {
+      "fecha": "2026-12-13T00:26:15.659Z",
+      "texto": "Sin generador de Gemini en este turno: objetos del catálogo ilustrado ya revisado; pendientes objetos propios por paso. Nodos de T3 en src/bases/mapa.js como provisionales."
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-13T00:26:13.288Z"
+  "actualizado": "2026-12-13T00:26:15.659Z"
 }
