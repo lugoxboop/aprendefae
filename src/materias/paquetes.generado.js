@@ -10875,6 +10875,61 @@ export const PAQUETES = {
             "retro": "Es una competencia técnica de su gente: raíces."
           }
         ]
+      },
+      {
+        "id": "pro-fc-h03-encuentra-error",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h03-encuentra-error.jsx",
+        "nombre": "Encuentra el error: la matriz del cambio",
+        "concepto": "prospectiva/matriz-cambio",
+        "subtema": "recoger",
+        "orden": 7,
+        "bases": [
+          "prospectiva/factores-de-cambio",
+          "prospectiva/matriz-cambio"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "marca": "marca propia en tres países: estaba en esperados → anhelados",
+          "sello": "perder el sello de comercio justo: estaba en esperados → temidos",
+          "carretera": "carretera ya contratada: estaba en anhelados → esperados (E-FC4: esperado no es bueno)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera y revisas su matriz del cambio. La carretera a la vereda, ya contratada, se entrega en 2026. ¿En qué columna va?",
+            "opciones": [
+              "Esperados",
+              "Anhelados",
+              "Temidos"
+            ],
+            "correcta": 0,
+            "retro": "Llegará de todos modos: es esperado, aunque sea bueno."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera y revisas su matriz del cambio. La cooperativa quiere tener marca propia en tres países. ¿En qué columna va?",
+            "opciones": [
+              "Anhelados",
+              "Esperados",
+              "Temidos"
+            ],
+            "correcta": 0,
+            "retro": "No llega sola: Altomira quiere lograrla. Es anhelado."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera y revisas su matriz del cambio. Nadie sabe si perderán el sello de comercio justo, pero no quieren perderlo. ¿En qué columna va?",
+            "opciones": [
+              "Temidos",
+              "Esperados",
+              "Anhelados"
+            ],
+            "correcta": 0,
+            "retro": "Se quiere evitar y no es seguro que llegue: temido."
+          }
+        ]
       }
     ]
   }
@@ -11235,4 +11290,5 @@ export const COMPONENTES = {
   "pro-ea-h08-repaso": () => import("../../temas/prospectiva/estado-del-arte/piezas/h08-repaso.jsx"),
   "pro-fc-h01-factor-actor-opinion": () => import("../../temas/prospectiva/factores-de-cambio/piezas/h01-factor-actor-opinion.jsx"),
   "pro-fc-h02-arma-el-arbol": () => import("../../temas/prospectiva/factores-de-cambio/piezas/h02-arma-el-arbol.jsx"),
+  "pro-fc-h03-encuentra-error": () => import("../../temas/prospectiva/factores-de-cambio/piezas/h03-encuentra-error.jsx"),
 };
