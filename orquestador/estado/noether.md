@@ -1,8 +1,8 @@
-2026-12-13 13:36 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+2026-12-13 15:42 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
 
-## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · rama claude/project-thread-r56u42 (sobre la de P2 #994, main fusionado), PR #998 draft, sin publicar
-- **P3 Polinomio por polinomio** hecho y marcado: predice y revela de la pista (x + 5)(x + 3) con las baldosas de B6 que se llenan producto a producto; simulador de la tabla de productos que se toca (`TablaTocar`, con signos); ejemplo (2x + 1)(x² − 3x + 4); el final es tuyo (x − 3)(x² + 2x − 5); tú solo (3x − 2)(2x + 5) + ficha. Frío 3 rondas, verificador PASA a 320 y 375 en la 2.ª. Videos precalculo/p3-polinomio-polinomio-*.mp4.
-- T3 polinomios.aprender: 3/10. Siguiente turno: P4 cuadrado de un binomio (predice y revela + ficha, usa `CuadradoSuma` de A9).
+## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · rama claude/project-thread-r6vjjz (sobre la de P3 #998), PR draft, sin publicar
+- **P4 Cuadrado de un binomio** hecho y marcado: predice y revela de la tarima (x − 6)² (el cuadrado x pierde dos franjas de 6x que salen moviéndose y la esquina quitada dos veces vuelve, +36); la tabla de P3 con el binomio por sí mismo (b positivo y negativo); ejemplo (3x − 5)² con el molde; el final es tuyo (2x + 7)²; tú solo (4x − 3)² + ficha. Frío 4 rondas, verificador PASA a 320 y 375 en la 3.ª. Videos precalculo/p4-cuadrado-binomio-*.mp4.
+- T3 polinomios.aprender: 4/10. Siguiente turno: P5 suma por diferencia (simulador de recorte; `CuadradoResta` de P4 sirve de base).
 
 ## Prospectiva (FAE) · orden 0005-prospectiva-fae
 - Pendiente desde PF2 (pensar-el-futuro), ES1 y MV1. Va después de Precálculo por orden de llegada.

@@ -5262,6 +5262,22 @@ export const PAQUETES = {
         "archivo": "piezas/a03-polinomio-por-polinomio.jsx"
       },
       {
+        "id": "pc-po-a04-cuadrado-binomio",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Cuadrado de un binomio",
+        "concepto": "precalculo/cuadrado-binomio",
+        "subtema": "productos-notables",
+        "orden": 4,
+        "bases": [
+          "precalculo/producto-polinomios",
+          "precalculo/potencia-de-suma"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/a04-cuadrado-binomio.jsx"
+      },
+      {
         "id": "pc-po-h01-reparte",
         "tipo": "hacer",
         "formato": "componente",
@@ -13054,6 +13070,371 @@ export const PAQUETES = {
         ]
       }
     ]
+  },
+  "prospectiva/estrategias": {
+    "materia": "prospectiva",
+    "tema": "estrategias",
+    "estado": "preparacion",
+    "subtemas": [
+      {
+        "id": "estrategias",
+        "nombre": "Objetivos, árbol de pertinencia y multicriterio"
+      },
+      {
+        "id": "plan-vigia",
+        "nombre": "Plan vigía"
+      },
+      {
+        "id": "cierre",
+        "nombre": "Cierre del modelo"
+      }
+    ],
+    "piezas": [
+      {
+        "id": "pro-et-h01-objetivo-meta-accion",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h01-objetivo-meta-accion.jsx",
+        "nombre": "¿Objetivo, meta o acción?",
+        "concepto": "prospectiva/objetivos-metas",
+        "subtema": "estrategias",
+        "orden": 2,
+        "bases": [
+          "prospectiva/escenario-apuesta",
+          "prospectiva/estrategia-plan"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "marca": "«vender café especial con marca propia»: objetivo",
+          "toneladas": "«40 toneladas en 2030»: meta",
+          "tostadora": "«comprar una tostadora»: acción",
+          "relevo": "«lograr el relevo»: objetivo",
+          "socios": "«30 % menores de 35 en 2032»: meta",
+          "feria": "«llevar el café a la feria»: acción",
+          "curso": "«curso a 20 jóvenes en marzo»: acción con cifras (E-ET1)",
+          "calidad": "«mejorar la calidad»: objetivo sin cifra ni fecha (E-ET1)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. La junta escribió: «Vender 40 toneladas de café con marca propia en 2030». ¿Qué es esa frase?",
+            "opciones": [
+              "Una meta",
+              "Un objetivo",
+              "Una acción"
+            ],
+            "correcta": 0,
+            "retro": "Tiene número (40 t) y fecha (2030): el objetivo se volvió medible."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. La junta escribió: «Dictar un curso de catación a 20 jóvenes en marzo». ¿Qué es esa frase?",
+            "opciones": [
+              "Una acción",
+              "Una meta",
+              "Un objetivo"
+            ],
+            "correcta": 0,
+            "retro": "Aunque tenga cifra y fecha, dictar un curso es algo que se hace."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. La junta escribió como meta: «Mejorar la calidad del café». ¿Qué le falta para ser meta?",
+            "opciones": [
+              "Un número y una fecha",
+              "Un verbo de acción",
+              "Nada: ya es una meta"
+            ],
+            "correcta": 0,
+            "retro": "Sin cuánto ni para cuándo es un objetivo, no una meta."
+          }
+        ]
+      },
+      {
+        "id": "pro-et-h02-arma-la-rama",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h02-arma-la-rama.jsx",
+        "nombre": "Arma la rama",
+        "concepto": "prospectiva/arbol-pertinencia",
+        "subtema": "estrategias",
+        "orden": 4,
+        "bases": [
+          "prospectiva/objetivos-metas",
+          "prospectiva/arbol-competencias"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "escuela": "«escuela de catación los sábados»: acción (nivel 4)",
+          "relevo": "«lograr el relevo generacional»: objetivo (nivel 2)",
+          "formar": "«formar a los jóvenes en el oficio»: medio (nivel 3)",
+          "sillas": "«dos sillas jóvenes en la junta»: acción (nivel 4)",
+          "voz": "«dar voz a los jóvenes»: medio (nivel 3)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera y armas su árbol de pertinencia: apuesta, objetivos, medios y acciones. ¿En qué nivel va «escuela de catación los sábados»?",
+            "opciones": [
+              "Acciones",
+              "Medios",
+              "Objetivos"
+            ],
+            "correcta": 0,
+            "retro": "Es algo concreto que se hace: va abajo, en acciones."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. En su árbol de pertinencia, «formar a los jóvenes en el oficio» cuelga del objetivo «lograr el relevo». ¿En qué nivel va?",
+            "opciones": [
+              "Medios",
+              "Objetivos",
+              "Finalidad"
+            ],
+            "correcta": 0,
+            "retro": "Sirve al relevo y agrupa acciones como la escuela: es un medio."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. ¿Qué va arriba del todo en su árbol de pertinencia?",
+            "opciones": [
+              "La finalidad: el escenario apuesta",
+              "Las acciones del lunes",
+              "Las competencias técnicas"
+            ],
+            "correcta": 0,
+            "retro": "Se dibuja de arriba abajo: de la finalidad a las acciones."
+          }
+        ]
+      },
+      {
+        "id": "pro-et-h03-encuentra-error",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h03-encuentra-error.jsx",
+        "nombre": "Encuentra el error",
+        "concepto": "prospectiva/arbol-pertinencia",
+        "subtema": "estrategias",
+        "orden": 5,
+        "bases": [
+          "prospectiva/objetivos-metas",
+          "prospectiva/arbol-competencias"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "subida": "«comprar una tostadora» puesto en objetivos: es acción (E-ET2)",
+          "bajada": "«que los jóvenes se queden» puesto en acciones: es objetivo (E-ET2)",
+          "nexo": "nexo entre dos medios del mismo nivel: sobra (Godet, ficha 12)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. En el árbol de pertinencia, el pasante puso «comprar una tostadora» en el nivel de objetivos. ¿Dónde va?",
+            "opciones": [
+              "En acciones, debajo de un medio",
+              "En la finalidad, arriba de todo",
+              "Se queda en objetivos"
+            ],
+            "correcta": 0,
+            "retro": "Comprar es algo que se hace: es una acción, no un objetivo."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. En el árbol de pertinencia, el pasante unió con una línea dos medios del mismo nivel. ¿Qué haces?",
+            "opciones": [
+              "Quitar la línea: cada medio cuelga de su objetivo",
+              "Dejarla: así se ve que se ayudan",
+              "Subir uno de los dos a objetivos"
+            ],
+            "correcta": 0,
+            "retro": "En el árbol de pertinencia no hay nexos entre nudos del mismo nivel."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. En el árbol de pertinencia, el pasante puso «que los jóvenes se queden en el campo» entre las acciones. ¿Dónde va?",
+            "opciones": [
+              "En objetivos: es un resultado que se quiere lograr",
+              "Se queda en acciones",
+              "En medios, junto a «formar»"
+            ],
+            "correcta": 0,
+            "retro": "Nadie «hace» que se queden el lunes: es lo que se quiere lograr."
+          }
+        ]
+      },
+      {
+        "id": "pro-et-h04-calcula-el-puntaje",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h04-calcula-el-puntaje.jsx",
+        "nombre": "Calcula el puntaje",
+        "concepto": "prospectiva/multicriterio",
+        "subtema": "estrategias",
+        "orden": 7,
+        "bases": [
+          "prospectiva/arbol-pertinencia",
+          "prospectiva/igo",
+          "precalculo/porcentaje"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "escuela-apuesta": "escuela con «Apuesta primero» (20/60/20): 4×0,2 + 5×0,6 + 3×0,2 = 4,4 (no 4, E-ET3)",
+          "escuela-caja": "escuela con «Caja corta» (50/20/30): 3,9",
+          "sillas-caja": "sillas jóvenes con «Caja corta»: 4,5; pasan al primer puesto (el orden cambia con la política)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Una acción saca 4, 5 y 3 en tres criterios que pesan 20 %, 60 % y 20 %. ¿Cuál es su puntaje?",
+            "opciones": [
+              "4,4",
+              "4",
+              "12"
+            ],
+            "correcta": 0,
+            "retro": "4 × 0,2 + 5 × 0,6 + 3 × 0,2 = 4,4. Sin pesos daría 4."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Con la política «Apuesta primero» gana la escuela; con «Caja corta» ganan las sillas jóvenes. ¿Qué cambió?",
+            "opciones": [
+              "Los pesos de los criterios",
+              "Las notas de cada acción",
+              "Los criterios"
+            ],
+            "correcta": 0,
+            "retro": "Una política es un juego de pesos: otros pesos, otro orden."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. El pasante promedió las notas de cada acción sin mirar los pesos de la política. ¿Qué falla?",
+            "opciones": [
+              "Cada nota debe multiplicarse por su peso",
+              "Nada: el promedio simple basta",
+              "Debió sumar las notas sin dividir"
+            ],
+            "correcta": 0,
+            "retro": "El multicriterio promedia con pesos: no todos los criterios valen igual."
+          }
+        ]
+      },
+      {
+        "id": "pro-et-h05-senal-util",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h05-senal-util.jsx",
+        "nombre": "¿Señal útil?",
+        "concepto": "prospectiva/plan-vigia",
+        "subtema": "plan-vigia",
+        "orden": 10,
+        "bases": [
+          "prospectiva/objetivos-metas",
+          "prospectiva/imponderables"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "util": "elegir la señal conectada a la hipótesis «los jóvenes se van»",
+          "entorno": "señal del entorno (prima internacional), no algo que Altomira controla",
+          "cronograma": "una lista de fechas de acciones es un cronograma, no un plan vigía (E-ET5)",
+          "actuar": "se encienden las señales: avisar y ajustar a tiempo, no seguir igual (E-ET6)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Su escenario alterno es «los jóvenes se van del campo». ¿Qué señal pones en el plan vigía?",
+            "opciones": [
+              "Jóvenes del municipio que se van a la ciudad cada año",
+              "La fecha del curso de catación",
+              "Las ventas de la tienda este mes"
+            ],
+            "correcta": 0,
+            "retro": "Una señal útil se conecta con una hipótesis del escenario alterno."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. El pasante entrega como plan vigía: «marzo, curso; junio, tostadora; septiembre, feria». ¿Qué entregó en realidad?",
+            "opciones": [
+              "Un cronograma de acciones",
+              "Un plan vigía",
+              "Un árbol de pertinencia"
+            ],
+            "correcta": 0,
+            "retro": "Son fechas de lo que se hace; el plan vigía mira señales del entorno."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Dos señales del plan vigía se encienden: el escenario alterno se vuelve más probable. ¿Qué haces?",
+            "opciones": [
+              "Avisar a la junta y ajustar las estrategias",
+              "Seguir el plan tal cual",
+              "Borrar la apuesta y empezar de cero"
+            ],
+            "correcta": 0,
+            "retro": "El plan vigía existe para corregir a tiempo, sin tirar todo."
+          }
+        ]
+      },
+      {
+        "id": "pro-et-h06-repaso",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h06-repaso.jsx",
+        "nombre": "Repaso final T1–T10",
+        "concepto": "prospectiva/cierre-modelo",
+        "subtema": "cierre",
+        "orden": 12,
+        "bases": [
+          "prospectiva/plan-vigia",
+          "prospectiva/priorizar-acciones",
+          "prospectiva/actitudes-futuro",
+          "prospectiva/deliberada-emergente"
+        ],
+        "casoDelDia": false,
+        "sala": true,
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "figura": "T1: el conspirador provoca el cambio que desea",
+          "triangulo": "T1/T10: anticipación → apropiación → acción",
+          "igo": "T5/ET4: acción con importancia y gobernabilidad altas = elemento de éxito (E-ET4)",
+          "morfo": "T9: 2 × 3 × 4 = 24 escenarios (no 9)",
+          "memo": "T10/ET3: promediar sin pesos (E-ET3)",
+          "sorpresa": "ET6: ante una sorpresa se ajusta, no se tira ni se sigue igual (E-ET6)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. La acción «dos sillas jóvenes en la junta» importa mucho para la apuesta y la cooperativa la decide sola. ¿Dónde cae en el IGO?",
+            "opciones": [
+              "Elementos de éxito: actuar ya",
+              "Retos: vigilar y buscar aliados",
+              "Menos urgentes: atender después"
+            ],
+            "correcta": 0,
+            "retro": "Importancia alta y gobernabilidad alta: el IGO también ordena acciones."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. ¿En qué orden se recorre el triángulo de Godet?",
+            "opciones": [
+              "Anticipación, apropiación, acción",
+              "Acción, anticipación, apropiación",
+              "Apropiación, acción, anticipación"
+            ],
+            "correcta": 0,
+            "retro": "Primero se mira el futuro, la gente lo hace suyo y luego se actúa."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. En 2031 llega una plaga que nadie previó. ¿Qué pasa con el plan estratégico?",
+            "opciones": [
+              "Se ajusta: lo emergente convive con lo deliberado",
+              "Se tira y se empieza de cero",
+              "Se sigue tal cual"
+            ],
+            "correcta": 0,
+            "retro": "La estrategia aprende sobre la marcha; el plan vigía ayuda a ajustar."
+          }
+        ]
+      }
+    ]
   }
 };
 
@@ -13262,6 +13643,7 @@ export const COMPONENTES = {
   "pc-po-a01-producto-monomios": () => import("../../temas/precalculo/polinomios/piezas/a01-producto-monomios.jsx"),
   "pc-po-a02-monomio-por-polinomio": () => import("../../temas/precalculo/polinomios/piezas/a02-monomio-por-polinomio.jsx"),
   "pc-po-a03-polinomio-por-polinomio": () => import("../../temas/precalculo/polinomios/piezas/a03-polinomio-por-polinomio.jsx"),
+  "pc-po-a04-cuadrado-binomio": () => import("../../temas/precalculo/polinomios/piezas/a04-cuadrado-binomio.jsx"),
   "pc-po-h01-reparte": () => import("../../temas/precalculo/polinomios/piezas/h01-reparte.jsx"),
   "pc-po-h02-ingreso": () => import("../../temas/precalculo/polinomios/piezas/h02-ingreso.jsx"),
   "pc-po-h03-cuentas-pasante": () => import("../../temas/precalculo/polinomios/piezas/h03-cuentas-pasante.jsx"),
@@ -13455,4 +13837,10 @@ export const COMPONENTES = {
   "pro-es-h05-elige-tus-ejes": () => import("../../temas/prospectiva/escenarios/piezas/h05-elige-tus-ejes.jsx"),
   "pro-es-h06-cual-apuestas": () => import("../../temas/prospectiva/escenarios/piezas/h06-cual-apuestas.jsx"),
   "pro-es-h07-repaso": () => import("../../temas/prospectiva/escenarios/piezas/h07-repaso.jsx"),
+  "pro-et-h01-objetivo-meta-accion": () => import("../../temas/prospectiva/estrategias/piezas/h01-objetivo-meta-accion.jsx"),
+  "pro-et-h02-arma-la-rama": () => import("../../temas/prospectiva/estrategias/piezas/h02-arma-la-rama.jsx"),
+  "pro-et-h03-encuentra-error": () => import("../../temas/prospectiva/estrategias/piezas/h03-encuentra-error.jsx"),
+  "pro-et-h04-calcula-el-puntaje": () => import("../../temas/prospectiva/estrategias/piezas/h04-calcula-el-puntaje.jsx"),
+  "pro-et-h05-senal-util": () => import("../../temas/prospectiva/estrategias/piezas/h05-senal-util.jsx"),
+  "pro-et-h06-repaso": () => import("../../temas/prospectiva/estrategias/piezas/h06-repaso.jsx"),
 };

@@ -45,6 +45,7 @@ import A11Fraccionarios, { A11 } from "./expresiones-algebraicas/A11Fraccionario
 import P1Monomios, { P1 } from "./polinomios/P1Monomios.jsx";
 import P2MonomioPolinomio, { P2 } from "./polinomios/P2MonomioPolinomio.jsx";
 import P3PolinomioPolinomio, { P3 } from "./polinomios/P3PolinomioPolinomio.jsx";
+import P4CuadradoBinomio, { P4 } from "./polinomios/P4CuadradoBinomio.jsx";
 
 export const PIEZAS = [
   { grupo: "Bases", def: B0, C: B0Igualdad, requiere: [] },
@@ -94,4 +95,5 @@ export const PIEZAS = [
   { grupo: "Operaciones con polinomios", def: P1, C: P1Monomios, requiere: ["precalculo/leyes-exponentes"] },
   { grupo: "Operaciones con polinomios", def: P2, C: P2MonomioPolinomio, requiere: ["precalculo/producto-monomios"] },
   { grupo: "Operaciones con polinomios", def: P3, C: P3PolinomioPolinomio, requiere: ["precalculo/monomio-por-polinomio"] },
+  { grupo: "Operaciones con polinomios", def: P4, C: P4CuadradoBinomio, requiere: ["precalculo/producto-polinomios"] },
 ];

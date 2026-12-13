@@ -69,3 +69,19 @@
 }
 @keyframes po3-llega { from { opacity: 0; transform: translate(-26px, -22px) scale(.7); } to { opacity: 1; transform: none; } }
 .pc .po3-juntar { flex: 0 0 auto; justify-self: center; }
+
+/* ── P4 · cuadrado de un binomio: el cuadrado al que se le van dos franjas ── */
+.pc .po4-globo { margin: 0 0 4px; }
+.pc .po4-svg { max-width: min(100%, 260px); }
+.pc .po4-fantasma { fill: none; stroke: var(--t-lin); stroke-width: 2; stroke-dasharray: 5 4; }
+.pc .po4-txt { fill: currentColor; font: 700 16px var(--pc-mono); }
+.pc .po4-molde { justify-content: center; font-size: 19px; color: var(--pc-ink2); }
+.pc .po4-sale-der, .pc .po4-sale-aba { transform-box: view-box; }
+@media (prefers-reduced-motion: no-preference) {
+  /* Las franjas SALEN del cuadrado moviéndose (regla 7). */
+  .pc .po4-sale-der { animation: po4-der 900ms var(--pc-ease) both; }
+  .pc .po4-sale-aba { animation: po4-aba 900ms var(--pc-ease) both; }
+}
+@keyframes po4-der { from { transform: translateX(-14px); } to { transform: none; } }
+@keyframes po4-aba { from { transform: translateY(-92px); } to { transform: none; } }
+.pc .po4-lado { fill: currentColor; font: 700 17px var(--pc-mono); }
