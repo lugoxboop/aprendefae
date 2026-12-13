@@ -9992,6 +9992,66 @@ export const PAQUETES = {
             "retro": "Termina en estrategias: objetivos, metas y acciones hacia el escenario apuesta."
           }
         ]
+      },
+      {
+        "id": "pro-mv-h02-que-sale",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h02-que-sale.jsx",
+        "nombre": "¿Qué sale de cada paso?",
+        "concepto": "prospectiva/embudo-modelo",
+        "subtema": "modelo",
+        "orden": 5,
+        "bases": [
+          "prospectiva/pasos-modelo",
+          "prospectiva/embudo-modelo"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "estado": "estado del arte → diagnóstico del sector",
+          "factores": "factores de cambio → listado y familias de factores",
+          "variables": "variables estratégicas → pocas variables y sus retos",
+          "actores": "juego de actores → retos y poder de cada actor",
+          "escenarios": "escenarios → escenarios y el escenario apuesta",
+          "vigia": "plan vigía → probabilidad de los escenarios",
+          "estrategias": "estrategias → objetivos, metas y acciones",
+          "c1": "de 30 factores a 6 variables: los demás influyen menos, no se botan"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera que aplica el modelo prospectivo voluntarista. ¿Qué entrega el paso «factores de cambio» al siguiente?",
+            "opciones": [
+              "El listado y las familias de factores",
+              "La probabilidad de los escenarios",
+              "Las acciones priorizadas"
+            ],
+            "correcta": 0,
+            "retro": "Factores de cambio lista todo lo que podría cambiar y lo agrupa en familias."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. El modelo partió de 30 factores de cambio y quedaron 6 variables estratégicas. ¿Qué pasó con los otros 24?",
+            "opciones": [
+              "Siguen en el listado; las 6 son las que más influyen",
+              "Se borran porque no sirven",
+              "Se agruparon en 6 familias, que son las variables"
+            ],
+            "correcta": 0,
+            "retro": "El paso de variables filtra los factores que más influyen; el resto no se declara inútil."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera que aplica el modelo voluntarista. ¿Qué paso entrega la probabilidad de cada escenario?",
+            "opciones": [
+              "Plan vigía",
+              "Juego de actores",
+              "Estado del arte"
+            ],
+            "correcta": 0,
+            "retro": "El plan vigía mide qué tan probable es cada escenario (con SMIC)."
+          }
+        ]
       }
     ]
   }
@@ -10337,4 +10397,5 @@ export const COMPONENTES = {
   "pro-est-h08-que-estrategia": () => import("../../temas/prospectiva/estrategia/piezas/h08-que-estrategia.jsx"),
   "pro-est-h09-repaso": () => import("../../temas/prospectiva/estrategia/piezas/h09-repaso.jsx"),
   "pro-mv-h01-ordena-modelo": () => import("../../temas/prospectiva/modelo-voluntarista/piezas/h01-ordena-modelo.jsx"),
+  "pro-mv-h02-que-sale": () => import("../../temas/prospectiva/modelo-voluntarista/piezas/h02-que-sale.jsx"),
 };
