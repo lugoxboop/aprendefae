@@ -15,6 +15,8 @@ const MONITOR = "Eres monitor de Precálculo y revisas el taller de un compañer
 const PISO = "Diseñas el piso de un local con baldosas de álgebra: cuadrados x², tiras x y cuadritos 1.";
 const BASE = "Repasas una base que necesitas para factorizar en Precálculo.";
 const OFICINA = "Llevas las cuentas de una oficina de cooperación (cifras inventadas).";
+const EVENTO = "Ayudas a Teo, el pasante, a organizar el evento de la oficina de cooperación.";
+const TALLER_PO = "Resuelves la tarea de operaciones con polinomios de Precálculo.";
 const RUMOR = "Analizas cómo se difunde un rumor en un grupo de chat (cifras inventadas).";
 const TALLER_N = "Resuelves el taller de números reales de Precálculo.";
 const EJEMPLO = "Sigues un ejemplo resuelto del taller de Precálculo.";
@@ -27,6 +29,20 @@ const INFORME = "Ayudas a Teo, el pasante, con las cuentas del informe.";
 const o = (texto, bien, devolucion) => ({ texto, bien, devolucion });
 
 export const PREGUNTAS = {
+  /* ── T3 · P1 multiplicación de monomios (Noether) ── */
+  "po1-q1": { pieza: "pc-po-a01-producto-monomios", subtema: "precalculo/producto-monomios", rol: EVENTO, situacion: "El stand rectangular mide 3x metros de ancho y 2x metros de fondo.",
+    pregunta: "¿Cuál es el área del stand, en metros cuadrados?",
+    opciones: [o("6x²", true, "Eso: 2 · 3 = 6 cuadrados de x por x. Mira abajo cómo se parte."), o("5x²", false, "5 sería sumar 3 + 2. Mira abajo: el área multiplica los lados."), o("6x", false, "6x es una longitud, no un área: x · x es x². Mira abajo."), o("5x", false, "5x suma los lados y es una longitud: el área multiplica 3x · 2x. Mira abajo.")] },
+  "po1-q2": { pieza: "pc-po-a01-producto-monomios", subtema: "precalculo/producto-monomios", rol: TALLER_PO, situacion: "En la tarea aparece un producto de dos monomios.",
+    pregunta: "¿Cuánto da 2x³ · 5x²?",
+    opciones: [o("7x⁵", false, "7 sería sumar 2 + 5. Mira abajo: los coeficientes se multiplican."), o("10x⁵", true, "Eso: 2 · 5 = 10 y 3 + 2 = 5 factores x. Mira abajo cómo viajan."), o("10x⁶", false, "x⁶ sería multiplicar 3 · 2. Mira abajo: las x se cuentan, 3 + 2."), o("7x⁶", false, "7x⁶ suma los coeficientes y multiplica los exponentes: los dos errores juntos. Mira abajo.")] },
+  "po1-q3": { pieza: "pc-po-a01-producto-monomios", subtema: "precalculo/producto-monomios", rol: EJEMPLO, situacion: "En el ejemplo, (−4x⁵)(3x) se reescribió como (−4 · 3)(x⁵ · x).",
+    pregunta: "¿Por qué se pueden reordenar así los factores?",
+    opciones: [o("Porque los números van siempre primero", false, "Escribirlos adelante es costumbre, no la razón. Se puede porque en un producto el orden de los factores da igual."), o("Porque los coeficientes se suman primero", false, "Los coeficientes se multiplican: −4 · 3. Se juntan porque en un producto el orden da igual."), o("Porque en un producto el orden da igual", true, "Eso: es la propiedad conmutativa (y la asociativa para agrupar). Todo es una sola multiplicación.")] },
+  "po1-q4": { pieza: "pc-po-a01-producto-monomios", subtema: "precalculo/producto-monomios", rol: EJEMPLO, situacion: "Ya se reescribió (6x²)(−x⁴) como (6 · (−1))(x² · x⁴).",
+    pregunta: "¿Cuánto da el producto, escrito como un solo monomio?" },
+  "po1-q5": { pieza: "pc-po-a01-producto-monomios", subtema: "precalculo/producto-monomios", rol: TALLER_PO, situacion: "Te piden multiplicar (−2x³)(−7x⁴) y dejar un solo monomio.",
+    pregunta: "¿Cuánto da (−2x³)(−7x⁴)?" },
   /* ── B0 · igualdad ── */
   "b0-q1": { pieza: "fu26-b0-igualdad", subtema: "fu-igualdad", rol: BASE, situacion: "En esta igualdad falta un número: el del cuadro.", datos: "2 + 3 = \\square + 1",
     pregunta: "¿Qué número va en el cuadro?", antes: "Completa la igualdad. Sin pensarlo mucho: lo primero que te salga. · ¿Qué número va en el cuadro?" },

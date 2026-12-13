@@ -16,7 +16,7 @@ import { BotonSeguir, CSS_EA, useRonda } from "./comun/presupuesto.jsx";
 export const HOJAS = [
   { id: "t1", cols: ["x^2", "x", ""], a: [5, 3, -2], b: [2, -4, 1], pasante: [3, -1, -1],
     bien: "x y la constante: −(−4x) = +4x y −(+1) = −1. Quedan 7x y −3.",
-    mal: "Revisa columna por columna con el signo volteado: −(−4x) es +4x." },
+    mal: "Revisa columna por columna con el signo cambiado: −(−4x) es +4x." },
   { id: "t2", cols: ["d", "p", ""], a: [6, 8, 40], b: [2, 3, 15], pasante: [4, 11, 55],
     bien: "Solo restó 2d; a 3p y a 15 los sumó. Eran 5p y 25.",
     mal: "El menos va a los tres términos de B: 8p − 3p y 40 − 15." },

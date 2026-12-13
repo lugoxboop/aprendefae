@@ -17,10 +17,10 @@ import { BotonSeguir, CSS_EA, Comprueba, Hoja, PreguntaExpresion, useRonda } fro
 import { evaluar, texDe } from "./comun/algebra.js";
 
 const LEYES = {
-  pot: "Potencia de una potencia (y de un producto)",
-  prod: "Producto de igual base: se suman",
-  neg: "Exponente negativo: pasa abajo",
-  coc: "Cociente de igual base: se restan",
+  pot: "Potencia de un producto",
+  prod: "Producto de igual base",
+  neg: "Exponente negativo",
+  coc: "Cociente de igual base",
 };
 export const ITEMS = [
   { id: "s1", tipo: "ejemplo", original: "(x^3y^{-2})^2\\cdot x^{-1}", pasos: [

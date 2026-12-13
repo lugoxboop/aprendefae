@@ -22,6 +22,22 @@
   ],
   "piezas": [
     {
+      "id": "pc-po-a01-producto-monomios",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Multiplicación de monomios",
+      "concepto": "precalculo/producto-monomios",
+      "subtema": "multiplicacion",
+      "orden": 1,
+      "bases": [
+        "precalculo/leyes-exponentes",
+        "precalculo/propiedades-reales"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a01-producto-monomios.jsx"
+    },
+    {
       "id": "pc-po-h01-reparte",
       "tipo": "hacer",
       "formato": "componente",
