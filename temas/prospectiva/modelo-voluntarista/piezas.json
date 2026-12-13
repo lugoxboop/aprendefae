@@ -200,6 +200,62 @@
           "retro": "El plan vigía usa SMIC para la probabilidad de los escenarios."
         }
       ]
+    },
+    {
+      "id": "pro-mv-h04-encuentra-error",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h04-encuentra-error.jsx",
+      "nombre": "Encuentra el error",
+      "concepto": "prospectiva/herramientas-modelo",
+      "subtema": "herramientas",
+      "orden": 9,
+      "bases": [
+        "prospectiva/modelo-voluntarista",
+        "prospectiva/pasos-modelo",
+        "prospectiva/herramientas-modelo"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "e1": "escenarios antes de variables → pasarlos después de variables y actores (E-MV2)",
+        "e2": "MICMAC para el poder de los actores → MACTOR (E-MV4)",
+        "e3": "«el modelo nos dirá qué va a pasar» → no adivina: se elige y se construye (E-MV1)"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. El pasante escribió: «Para medir el poder de cada actor usaremos MICMAC». ¿Cómo lo corriges?",
+          "opciones": [
+            "Usar MACTOR, que mide el poder de los actores",
+            "Usar SMIC, que mide probabilidades",
+            "Saltar el juego de actores"
+          ],
+          "correcta": 0,
+          "retro": "MICMAC es para hallar variables; el poder de los actores se mide con MACTOR."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. El plan de trabajo pone los escenarios en la semana 3 y las variables estratégicas en la semana 4. ¿Qué está mal?",
+          "opciones": [
+            "Los escenarios van después de variables y actores",
+            "Las variables sobran",
+            "Nada: el orden da igual"
+          ],
+          "correcta": 0,
+          "retro": "Los escenarios se arman con las variables estratégicas y los actores ya vistos."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. Un mensaje dice: «el modelo voluntarista nos dirá qué va a pasar con el café en 2035». ¿Qué corriges?",
+          "opciones": [
+            "El modelo no adivina: ayuda a elegir un futuro y construirlo",
+            "Falta la fecha exacta del pronóstico",
+            "Hay que cambiar 2035 por 2030"
+          ],
+          "correcta": 0,
+          "retro": "Es voluntarista: se elige un escenario apuesta y se construye; no se calcula."
+        }
+      ]
     }
   ]
 }
