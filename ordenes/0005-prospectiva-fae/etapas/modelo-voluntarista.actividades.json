@@ -17,8 +17,8 @@
     {
       "id": "pro-mv-h03-que-herramienta",
       "titulo": "¿Qué herramienta va aquí?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-tmje4q@d282c699"
     },
     {
       "id": "pro-mv-h04-encuentra-error",
@@ -41,5 +41,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-13T00:14:04.310Z"
+  "actualizado": "2026-12-13T00:16:20.069Z"
 }
