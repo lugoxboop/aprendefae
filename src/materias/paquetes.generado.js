@@ -4847,83 +4847,6 @@ export const PAQUETES = {
         "archivo": "piezas/a05-suma-resta.jsx"
       },
       {
-        "id": "pc-ea-a06-igual-base",
-        "tipo": "aprender",
-        "formato": "componente",
-        "nombre": "Producto y cociente de igual base",
-        "concepto": "precalculo/leyes-exponentes",
-        "subtema": "leyes-exponentes",
-        "orden": 6,
-        "bases": [
-          "precalculo/potencias-y-raices"
-        ],
-        "casoDelDia": false,
-        "sala": false,
-        "archivo": "piezas/a06-igual-base.jsx"
-      },
-      {
-        "id": "pc-ea-a07-potencia-potencia",
-        "tipo": "aprender",
-        "formato": "componente",
-        "nombre": "Potencia de una potencia, de un producto y de un cociente",
-        "concepto": "precalculo/leyes-exponentes",
-        "subtema": "leyes-exponentes",
-        "orden": 7,
-        "bases": [
-          "precalculo/potencias-y-raices"
-        ],
-        "casoDelDia": false,
-        "sala": false,
-        "archivo": "piezas/a07-potencia-potencia.jsx"
-      },
-      {
-        "id": "pc-ea-a08-exponente-cero-negativo",
-        "tipo": "aprender",
-        "formato": "componente",
-        "nombre": "Exponente cero y exponentes negativos",
-        "concepto": "precalculo/exponente-cero-negativo",
-        "subtema": "leyes-exponentes",
-        "orden": 8,
-        "bases": [
-          "precalculo/leyes-exponentes"
-        ],
-        "casoDelDia": false,
-        "sala": false,
-        "archivo": "piezas/a08-exponente-cero-negativo.jsx"
-      },
-      {
-        "id": "pc-ea-a09-potencia-suma",
-        "tipo": "aprender",
-        "formato": "componente",
-        "nombre": "La potencia no reparte sobre una suma",
-        "concepto": "precalculo/potencia-de-suma",
-        "subtema": "leyes-exponentes",
-        "orden": 9,
-        "bases": [
-          "precalculo/leyes-exponentes",
-          "precalculo/potencias-y-raices"
-        ],
-        "casoDelDia": false,
-        "sala": false,
-        "archivo": "piezas/a09-potencia-suma.jsx"
-      },
-      {
-        "id": "pc-ea-a10-simplificar-exponentes",
-        "tipo": "aprender",
-        "formato": "componente",
-        "nombre": "Simplificar con varias leyes",
-        "concepto": "precalculo/simplificar-exponentes",
-        "subtema": "leyes-exponentes",
-        "orden": 10,
-        "bases": [
-          "precalculo/leyes-exponentes",
-          "precalculo/exponente-cero-negativo"
-        ],
-        "casoDelDia": false,
-        "sala": false,
-        "archivo": "piezas/a10-simplificar-exponentes.jsx"
-      },
-      {
         "id": "pc-ea-h01-cuanto-cuesta",
         "tipo": "hacer",
         "formato": "componente",
@@ -11312,6 +11235,428 @@ export const PAQUETES = {
         ]
       }
     ]
+  },
+  "prospectiva/variables-estrategicas": {
+    "materia": "prospectiva",
+    "tema": "variables-estrategicas",
+    "estado": "preparacion",
+    "subtemas": [
+      {
+        "id": "matriz",
+        "nombre": "La matriz de influencias"
+      },
+      {
+        "id": "micmac",
+        "nombre": "Plano y MICMAC"
+      },
+      {
+        "id": "retos",
+        "nombre": "De variables a retos"
+      }
+    ],
+    "piezas": [
+      {
+        "id": "pro-ve-h01-directa-o-indirecta",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h01-directa-o-indirecta.jsx",
+        "nombre": "¿Directa o indirecta?",
+        "concepto": "prospectiva/matriz-influencias",
+        "subtema": "matriz",
+        "orden": 3,
+        "bases": [
+          "prospectiva/diagrama-causal"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "for-cal": "formación → calidad: directa (3)",
+          "cli-cal": "lluvias → calidad: directa (2)",
+          "cal-for": "calidad → formación: no hay (la flecha va al revés)",
+          "cal-ing": "calidad → ingreso: directa (3)",
+          "for-ing": "formación → ingreso: indirecta, pasa por la calidad (E-VE2)",
+          "cli-ing": "lluvias → ingreso: indirecta, pasa por la calidad (E-VE2)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera y llenas su matriz de influencias directas. La formación en catación sube el ingreso de los socios porque primero sube la calidad. ¿Cómo va esa relación?",
+            "opciones": [
+              "Indirecta: en la matriz directa vale 0",
+              "Directa: va con su fuerza",
+              "No hay influencia"
+            ],
+            "correcta": 0,
+            "retro": "Pasa por la calidad: es indirecta y no se marca en la matriz directa."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Ya anotaste que la formación en catación sube la calidad. ¿Eso responde también si la calidad influye en la formación?",
+            "opciones": [
+              "No: cada dirección es otra casilla",
+              "Sí: es la misma relación",
+              "Sí, con la misma fuerza"
+            ],
+            "correcta": 0,
+            "retro": "La fila influye en la columna: i→j y j→i son casillas distintas."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Las lluvias irregulares maduran el grano a destiempo y bajan la calidad del café. ¿Cómo va esa relación en la matriz?",
+            "opciones": [
+              "Directa: va con su fuerza",
+              "Indirecta: vale 0",
+              "No hay influencia"
+            ],
+            "correcta": 0,
+            "retro": "La lluvia toca la calidad sin pasar por otra variable: es directa."
+          }
+        ]
+      },
+      {
+        "id": "pro-ve-h02-suma-la-matriz",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h02-suma-la-matriz.jsx",
+        "nombre": "Suma la matriz",
+        "concepto": "prospectiva/influencia-dependencia",
+        "subtema": "matriz",
+        "orden": 5,
+        "bases": [
+          "prospectiva/matriz-influencias"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "explica": "autoexplicación: la suma de la fila mide lo que la variable hace (influencia)",
+          "for-inf": "influencia de la formación = 3 (E-VE3: el 2 de la columna)",
+          "cal-inf": "influencia de la calidad = 3 (no 6, que es su columna)",
+          "cal-dep": "dependencia de la calidad = 6",
+          "pri-inf": "matriz nueva: influencia de la prima = 3",
+          "pri-dep": "matriz nueva: dependencia de la prima = 5"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. En la matriz de influencias, la fila de la calidad suma 3 y su columna suma 6. ¿Cuál es su influencia?",
+            "opciones": [
+              "3",
+              "6",
+              "9"
+            ],
+            "correcta": 0,
+            "retro": "La influencia es la suma de la fila: lo que la variable hace."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. La columna de la prima por calidad tiene 2, 3 y 0. ¿Cuál es su dependencia?",
+            "opciones": [
+              "5",
+              "3",
+              "2"
+            ],
+            "correcta": 0,
+            "retro": "La dependencia es la suma de la columna: 2 + 3 + 0 = 5."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. En la matriz, ¿qué mide la suma de la fila de una variable?",
+            "opciones": [
+              "Cuánto influye en las demás",
+              "Cuánto la influyen las demás",
+              "Cuántas casillas no son cero"
+            ],
+            "correcta": 0,
+            "retro": "La fila es lo que la variable hace: su influencia."
+          }
+        ]
+      },
+      {
+        "id": "pro-ve-h03-en-que-zona",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h03-en-que-zona.jsx",
+        "nombre": "¿En qué zona cae?",
+        "concepto": "prospectiva/plano-micmac",
+        "subtema": "micmac",
+        "orden": 7,
+        "bases": [
+          "prospectiva/influencia-dependencia"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "pre": "precio (influencia 10, dependencia 1), predicción → entrada",
+          "ing": "ingreso (2, 10) → resultado",
+          "cal": "calidad (9, 9) → enlace",
+          "fer": "feria (2, 1) → excluidas",
+          "sec": "secado (7, 7) → pelotón",
+          "rel": "relevo (8, 10) → enlace, no resultado",
+          "descartar": "no se descarta una variable de enlace por depender mucho"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. En el plano de Godet, el precio internacional tiene influencia 10 y dependencia 1 (promedio 6). ¿En qué zona cae?",
+            "opciones": [
+              "Entrada",
+              "Enlace",
+              "Resultado",
+              "Excluidas"
+            ],
+            "correcta": 0,
+            "retro": "Mucha influencia y poca dependencia: variable de entrada."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. El relevo generacional tiene influencia 8 y dependencia 10; los cortes están en 6. ¿En qué zona cae?",
+            "opciones": [
+              "Enlace",
+              "Resultado",
+              "Entrada",
+              "Pelotón"
+            ],
+            "correcta": 0,
+            "retro": "Influye y depende mucho: enlace, no solo resultado."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. La calidad del café influye 9 y depende 9. El pasante quiere descartarla porque depende de todo. ¿Qué le respondes?",
+            "opciones": [
+              "No: es de enlace y lo que le pase rebota en todo",
+              "Sí: lo que depende no decide",
+              "Sí: es de resultado"
+            ],
+            "correcta": 0,
+            "retro": "Las de enlace son inestables y estratégicas: no se descartan."
+          }
+        ]
+      },
+      {
+        "id": "pro-ve-h04-encuentra-error",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h04-encuentra-error.jsx",
+        "nombre": "Encuentra el error",
+        "concepto": "prospectiva/plano-micmac",
+        "subtema": "micmac",
+        "orden": 8,
+        "bases": [
+          "prospectiva/influencia-dependencia",
+          "prospectiva/analisis-estructural"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "ejes": "el plano del pasante tiene los ejes cambiados (E-VE4)",
+          "zona": "con los ejes bien, el precio queda en entrada",
+          "sumas": "la influencia se sacó de la columna (E-VE3)",
+          "listado": "«El mercado» es una variable sin definir (E-VE1)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. El pasante dibujó el plano con la influencia en horizontal y la dependencia en vertical. ¿Qué está mal?",
+            "opciones": [
+              "Los ejes están cambiados",
+              "Los cortes en el promedio",
+              "Nada: da igual el eje"
+            ],
+            "correcta": 0,
+            "retro": "Godet: dependencia en horizontal, influencia en vertical."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. El borrador dice: «Influencia de la calidad: suma de su columna, 6». ¿Qué corriges?",
+            "opciones": [
+              "La influencia es la suma de la fila",
+              "La influencia es la suma de toda la matriz",
+              "Nada: está bien"
+            ],
+            "correcta": 0,
+            "retro": "La fila da la influencia; la columna, la dependencia."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. En el listado de variables, el pasante escribió solo «El mercado». ¿Qué le falta?",
+            "opciones": [
+              "Definir qué varía",
+              "Nada: es una variable",
+              "Pasarla a la columna"
+            ],
+            "correcta": 0,
+            "retro": "Cada variable se define; si no, nadie puede llenar su casilla."
+          }
+        ]
+      },
+      {
+        "id": "pro-ve-h05-quien-sube",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h05-quien-sube.jsx",
+        "nombre": "¿Quién sube?",
+        "concepto": "prospectiva/micmac-indirecto",
+        "subtema": "micmac",
+        "orden": 10,
+        "bases": [
+          "prospectiva/plano-micmac"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "sube": "predicción: con caminos de dos pasos la formación sube del 2.º al 1.er puesto (E-VE5)",
+          "prima": "con la flecha nueva ingreso → formación, de la prima sale 1 camino de dos pasos",
+          "nuclear": "caso nuclear de Godet: el MICMAC reordena lo que dijo el grupo, no lo corrige"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. La formación influye solo en la calidad, y la calidad influye en la prima y en el ingreso. Al contar caminos de dos pasos, ¿qué le pasa a la formación?",
+            "opciones": [
+              "Sube en la clasificación",
+              "Baja en la clasificación",
+              "Queda igual"
+            ],
+            "correcta": 0,
+            "retro": "Llega a dos variables a través de la calidad: sube."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. En el estudio nuclear francés que cita Godet, una variable pasó del puesto 32 al 10 con el MICMAC. ¿Qué hizo el MICMAC?",
+            "opciones": [
+              "Reordenó lo que dijo el grupo",
+              "Corrigió al grupo",
+              "Trajo datos nuevos"
+            ],
+            "correcta": 0,
+            "retro": "Usa la misma matriz del grupo y cuenta caminos indirectos."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. La prima influye en el ingreso y el ingreso en la formación. ¿Cuántos caminos de dos pasos salen de la prima?",
+            "opciones": [
+              "1",
+              "0",
+              "2"
+            ],
+            "correcta": 0,
+            "retro": "Prima → ingreso → formación: un camino de dos pasos."
+          }
+        ]
+      },
+      {
+        "id": "pro-ve-h06-escribe-el-reto",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h06-escribe-el-reto.jsx",
+        "nombre": "Escribe el reto",
+        "concepto": "prospectiva/retos",
+        "subtema": "retos",
+        "orden": 12,
+        "bases": [
+          "prospectiva/micmac-indirecto",
+          "prospectiva/abaco-regnier",
+          "prospectiva/igo"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "reconoce": "ejemplo completo: el reto lleva verbo, qué lograr y frente a qué (E-VE6)",
+          "verbo": "falta el verbo: «Garantizar» el relevo generacional",
+          "solo-verbo": "solo: «Proteger» (Altomira no fija el precio mundial)",
+          "solo-que": "solo: el ingreso de los socios ante la caída del precio internacional",
+          "direccionadores": "los direccionadores de futuro se eligen con el ábaco de Régnier y el IGO"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Tu listado dice «La calidad del café» como variable estratégica. ¿Cómo se escribe como reto?",
+            "opciones": [
+              "Asegurar la calidad del café ante las lluvias irregulares, hacia 2035",
+              "La calidad del café",
+              "Tema: la calidad"
+            ],
+            "correcta": 0,
+            "retro": "Un reto lleva un verbo, qué lograr y frente a qué."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. El precio internacional es variable estratégica, pero la cooperativa no lo fija. ¿Qué reto escribes?",
+            "opciones": [
+              "Proteger el ingreso de los socios ante la caída del precio",
+              "Fijar el precio internacional",
+              "El precio internacional"
+            ],
+            "correcta": 0,
+            "retro": "El reto es lo que la cooperativa sí puede enfrentar."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Ya tienes tus retos escritos. ¿Con qué se eligen los direccionadores de futuro?",
+            "opciones": [
+              "Con el ábaco de Régnier y el IGO",
+              "Basta con la zona del plano",
+              "Los elige la gerente sola"
+            ],
+            "correcta": 0,
+            "retro": "Los expertos votan y el IGO cruza importancia y gobernabilidad."
+          }
+        ]
+      },
+      {
+        "id": "pro-ve-h07-repaso",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h07-repaso.jsx",
+        "nombre": "Repaso mezclado T4–T6",
+        "concepto": "prospectiva/limites-micmac",
+        "subtema": "micmac",
+        "orden": 14,
+        "bases": [
+          "prospectiva/micmac-indirecto",
+          "prospectiva/igo"
+        ],
+        "casoDelDia": false,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "r1": "T6: lluvias → relevo es indirecta (pasa por el ingreso)",
+          "r2": "T6: influencia del secado = 3 + 1 + 0 = 4",
+          "r3": "T6: prima (3, 9) → resultado",
+          "r4": "T5: certificación orgánica → elemento de éxito en el IGO",
+          "r5": "T4: contar artículos científicos → análisis cienciométrico",
+          "r6": "T6: «el MICMAC demuestra el futuro» es el error (E-VE7)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. El pasante concluye: «El MICMAC demuestra cuál será el futuro de la cooperativa». ¿Qué le corriges?",
+            "opciones": [
+              "Muestra cómo percibe el grupo el sistema, no la realidad",
+              "Nada: el MICMAC es la realidad",
+              "Que el MICMAC solo sirve para el pasado"
+            ],
+            "correcta": 0,
+            "retro": "Godet: un análisis estructural no es la realidad, es un medio para verla."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. La prima por calidad tiene influencia 3 y dependencia 9; los cortes están en 6. ¿En qué zona del plano cae?",
+            "opciones": [
+              "Resultado",
+              "Entrada",
+              "Enlace",
+              "Excluidas"
+            ],
+            "correcta": 0,
+            "retro": "Poca influencia y mucha dependencia: variable de resultado."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Las lluvias irregulares hacen que los jóvenes dejen las fincas porque bajan el ingreso. ¿Cómo va lluvias → relevo en la matriz directa?",
+            "opciones": [
+              "Indirecta: vale 0",
+              "Directa: va con su fuerza",
+              "No hay ningún efecto"
+            ],
+            "correcta": 0,
+            "retro": "Pasa por el ingreso: es un camino de dos pasos."
+          }
+        ]
+      }
+    ]
   }
 };
 
@@ -11501,11 +11846,6 @@ export const COMPONENTES = {
   "pc-ea-a03-polinomios": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a03-polinomios.jsx"),
   "pc-ea-a04-semejantes": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a04-semejantes.jsx"),
   "pc-ea-a05-suma-resta": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a05-suma-resta.jsx"),
-  "pc-ea-a06-igual-base": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a06-igual-base.jsx"),
-  "pc-ea-a07-potencia-potencia": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a07-potencia-potencia.jsx"),
-  "pc-ea-a08-exponente-cero-negativo": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a08-exponente-cero-negativo.jsx"),
-  "pc-ea-a09-potencia-suma": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a09-potencia-suma.jsx"),
-  "pc-ea-a10-simplificar-exponentes": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a10-simplificar-exponentes.jsx"),
   "pc-ea-h01-cuanto-cuesta": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h01-cuanto-cuesta.jsx"),
   "pc-ea-h02-receta": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h02-receta.jsx"),
   "pc-ea-h03-semejantes": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h03-semejantes.jsx"),
@@ -11681,4 +12021,11 @@ export const COMPONENTES = {
   "pro-fc-h06-reto-o-exito": () => import("../../temas/prospectiva/factores-de-cambio/piezas/h06-reto-o-exito.jsx"),
   "pro-fc-h07-depura-el-listado": () => import("../../temas/prospectiva/factores-de-cambio/piezas/h07-depura-el-listado.jsx"),
   "pro-fc-h08-repaso": () => import("../../temas/prospectiva/factores-de-cambio/piezas/h08-repaso.jsx"),
+  "pro-ve-h01-directa-o-indirecta": () => import("../../temas/prospectiva/variables-estrategicas/piezas/h01-directa-o-indirecta.jsx"),
+  "pro-ve-h02-suma-la-matriz": () => import("../../temas/prospectiva/variables-estrategicas/piezas/h02-suma-la-matriz.jsx"),
+  "pro-ve-h03-en-que-zona": () => import("../../temas/prospectiva/variables-estrategicas/piezas/h03-en-que-zona.jsx"),
+  "pro-ve-h04-encuentra-error": () => import("../../temas/prospectiva/variables-estrategicas/piezas/h04-encuentra-error.jsx"),
+  "pro-ve-h05-quien-sube": () => import("../../temas/prospectiva/variables-estrategicas/piezas/h05-quien-sube.jsx"),
+  "pro-ve-h06-escribe-el-reto": () => import("../../temas/prospectiva/variables-estrategicas/piezas/h06-escribe-el-reto.jsx"),
+  "pro-ve-h07-repaso": () => import("../../temas/prospectiva/variables-estrategicas/piezas/h07-repaso.jsx"),
 };
