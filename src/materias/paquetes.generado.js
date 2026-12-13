@@ -11564,6 +11564,60 @@ export const PAQUETES = {
             "retro": "Poca influencia y mucha dependencia: dominados."
           }
         ]
+      },
+      {
+        "id": "pro-ja-h05-encuentra-error",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h05-encuentra-error.jsx",
+        "nombre": "Encuentra el error",
+        "concepto": "prospectiva/grados-poder",
+        "subtema": "poder",
+        "orden": 9,
+        "bases": [
+          "prospectiva/matriz-posiciones"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "entrada": "«variables de entrada» en vez de dominantes (E-JA4)",
+          "resultado": "«variables de resultado» en vez de dominados (E-JA4)",
+          "peloton": "«pelotón» para un actor: la gerencia es de enlace (E-JA4)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. En el plano de poder de los actores, el pasante llamó «variables de entrada» a la zona de mucha influencia y poca dependencia. ¿Cómo se llama?",
+            "opciones": [
+              "Dominantes",
+              "Motrices",
+              "De enlace"
+            ],
+            "correcta": 0,
+            "retro": "En el plano de actores, mucha influencia y poca dependencia: dominantes."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. En el plano de actores, el pasante llamó «resultado» a la zona de poca influencia y mucha dependencia. ¿Cómo se llama?",
+            "opciones": [
+              "Dominados",
+              "Autónomos",
+              "Excluidos"
+            ],
+            "correcta": 0,
+            "retro": "Poca influencia y mucha dependencia, en actores: dominados."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Un informe dice: «La gerencia está en el pelotón del plano de actores». ¿Qué está mal?",
+            "opciones": [
+              "«Pelotón» es una zona de variables, no de actores",
+              "Nada: la gerencia es pelotón",
+              "Que la gerencia no es actor"
+            ],
+            "correcta": 0,
+            "retro": "El pelotón está en el plano de variables; los actores tienen otras zonas."
+          }
+        ]
       }
     ]
   }
@@ -11939,4 +11993,5 @@ export const COMPONENTES = {
   "pro-ja-h02-llena-la-matriz": () => import("../../temas/prospectiva/juego-de-actores/piezas/h02-llena-la-matriz.jsx"),
   "pro-ja-h03-quienes-se-alian": () => import("../../temas/prospectiva/juego-de-actores/piezas/h03-quienes-se-alian.jsx"),
   "pro-ja-h04-dominante-o-dominado": () => import("../../temas/prospectiva/juego-de-actores/piezas/h04-dominante-o-dominado.jsx"),
+  "pro-ja-h05-encuentra-error": () => import("../../temas/prospectiva/juego-de-actores/piezas/h05-encuentra-error.jsx"),
 };
