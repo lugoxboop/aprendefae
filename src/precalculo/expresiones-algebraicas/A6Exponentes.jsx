@@ -305,7 +305,7 @@ function P3Base({ listo }) {
 
 /* ── P4 · Cociente: x⁷ ÷ x³ como fracción (ejemplo resuelto) ──────────── */
 /* Fracción de factores: cada x de abajo sube a su pareja de arriba y el par queda en 1. */
-function Cociente({ arriba, abajo, tachados, unos = true, titulo }) {
+export function Cociente({ arriba, abajo, tachados, unos = true, titulo }) {
   const caja = useRef(null);
   const ult = useRef(tachados);
   useLayoutEffect(() => {

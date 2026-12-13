@@ -541,6 +541,17 @@ export const PREGUNTAS = {
     opciones: [o("La compañera: el exponente solo llega a la x de arriba", false, "Mira la fracción de arriba: son tres copias de x/2, y cada una trae su 2 abajo."), o("Teo: son tres fracciones x/2, y abajo queda 2 · 2 · 2", true, "Eso: cada copia trae su 2 abajo, y 2 · 2 · 2 = 2³ = 8. Así (x/2)³ = x³/8."), o("Ninguno: da x³/6, porque abajo queda 2 · 3", false, "Abajo hay tres factores 2 que se multiplican: 2 · 2 · 2 = 8, no 2 · 3.")] },
   "ea7-q5": { pieza: "pc-ea-a07-potencia-potencia", subtema: "precalculo/leyes-exponentes", rol: OFICINA, situacion: "Teo debe simplificar (2x³)² y dejar un número multiplicado por una sola potencia de x.",
     pregunta: "¿Cuánto da (2x³)²?" },
+  "ea8-q1": { pieza: "pc-ea-a08-exponente-cero-negativo", subtema: "precalculo/exponente-cero-negativo", rol: OFICINA, situacion: "Teo arma una tabla de potencias de 3: ya tiene 3³ = 27, 3² = 9 y 3¹ = 3.",
+    pregunta: "¿Cuánto vale 3⁰?",
+    opciones: [o("0", false, "Un exponente 0 no deja «nada». Mira la tabla: cada fila divide entre 3, y 3 ÷ 3 = 1."), o("1", true, "Eso: cada fila divide entre 3, y 3 ÷ 3 = 1. Mira la tabla."), o("3", false, "3 es la fila de 3¹. Mira la tabla: la fila de 3⁰ divide ese 3 entre 3.")] },
+  "ea8-q2": { pieza: "pc-ea-a08-exponente-cero-negativo", subtema: "precalculo/exponente-cero-negativo", rol: OFICINA, situacion: "Teo dice que 4⁻² da −16. La escalera de base 4 hasta 4⁻² ya está armada.",
+    pregunta: "¿Tiene razón Teo al decir que 4⁻² da −16?",
+    opciones: [o("Sí: el signo menos vuelve negativo el resultado", false, "Mira la última fila: es positiva. Bajar una fila divide entre 4; nunca resta."), o("No: da 1/16, que es 1 ÷ 4 ÷ 4", true, "Eso: desde 4⁰ = 1 se divide dos veces entre 4. 4⁻² = 1/4² = 1/16."), o("No: da −8, que es 4 · (−2)", false, "El exponente no multiplica a la base: cuenta cuántas veces se divide entre 4.")] },
+  "ea8-q3": { pieza: "pc-ea-a08-exponente-cero-negativo", subtema: "precalculo/exponente-cero-negativo", rol: OFICINA, situacion: "Teo hizo x² ÷ x⁵ (x distinto de 0) de dos formas: restando exponentes le dio x⁻³; tachando pares, 1/x³.",
+    pregunta: "¿Qué concluye Teo de sus dos resultados?",
+    opciones: [o("Que los dos resultados son el mismo número", true, "Eso: es la misma división hecha de dos formas. Por eso x⁻³ = 1/x³."), o("Que la resta está mal: no hay exponentes negativos", false, "La resta 2 − 5 = −3 está bien hecha. El tachado dice qué significa x⁻³: 1/x³."), o("Que el exponente negativo vuelve negativo el número", false, "Con x = 2, el tachado da 1/8, que es positivo. x⁻³ es 1/x³, no −x³.")] },
+  "ea8-q4": { pieza: "pc-ea-a08-exponente-cero-negativo", subtema: "precalculo/exponente-cero-negativo", rol: OFICINA, situacion: "Teo debe escribir 5⁻² como una fracción sin exponentes.",
+    pregunta: "¿Cuánto vale 5⁻²?" },
 };
 
 export const palabras = (s) => (s || "").replace(/[−+·=()]/g, " ").split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length;

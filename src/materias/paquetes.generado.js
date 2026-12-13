@@ -4877,6 +4877,21 @@ export const PAQUETES = {
         "archivo": "piezas/a07-potencia-potencia.jsx"
       },
       {
+        "id": "pc-ea-a08-exponente-cero-negativo",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Exponente cero y exponentes negativos",
+        "concepto": "precalculo/exponente-cero-negativo",
+        "subtema": "leyes-exponentes",
+        "orden": 8,
+        "bases": [
+          "precalculo/leyes-exponentes"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/a08-exponente-cero-negativo.jsx"
+      },
+      {
         "id": "pc-ea-h01-cuanto-cuesta",
         "tipo": "hacer",
         "formato": "componente",
@@ -9613,6 +9628,7 @@ export const COMPONENTES = {
   "pc-ea-a05-suma-resta": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a05-suma-resta.jsx"),
   "pc-ea-a06-igual-base": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a06-igual-base.jsx"),
   "pc-ea-a07-potencia-potencia": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a07-potencia-potencia.jsx"),
+  "pc-ea-a08-exponente-cero-negativo": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a08-exponente-cero-negativo.jsx"),
   "pc-ea-h01-cuanto-cuesta": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h01-cuanto-cuesta.jsx"),
   "pc-ea-h02-receta": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h02-receta.jsx"),
   "pc-ea-h03-semejantes": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h03-semejantes.jsx"),

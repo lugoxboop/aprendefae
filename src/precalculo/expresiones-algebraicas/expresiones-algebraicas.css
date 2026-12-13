@@ -218,3 +218,29 @@
   .pc .ea7-copias .ea6-grupo { margin: 0 3px; }
   .pc .ea7-copias .ea6-punto { padding: 0 2px; }
 }
+
+/* ── A8 · exponente cero y exponentes negativos ── */
+.pc .ea8-escalera { display: grid; justify-content: center; gap: 0; }
+.pc .ea8-fila { display: grid; grid-template-columns: 64px 18px minmax(0, auto); align-items: center; gap: 6px; min-height: 40px; font: 600 22px/1.3 var(--pc-mono); scroll-margin-bottom: 96px; }
+.pc .ea8-pot { text-align: right; }
+.pc .ea8-igual { color: var(--pc-ink2); text-align: center; }
+.pc .ea8-valor { white-space: nowrap; }
+.pc .ea8-valor .katex { font-size: 1em; }
+.pc .ea8-hueco { display: inline-grid; place-items: center; min-width: 34px; height: 30px; border: 2px dashed var(--pc-borde); border-radius: 8px; color: var(--pc-ink2); font-size: 18px; }
+.pc .ea8-fila[data-cero="1"] { border-radius: 10px; background: var(--pc-s1); }
+.pc .ea8-escalon { display: grid; grid-template-columns: 64px 18px auto; gap: 6px; align-items: center; height: 20px; font: 700 13px/1 var(--pc-mono); }
+.pc .ea8-escalon > :first-child { text-align: right; }
+.pc .ea8-flecha { color: var(--pc-ink2); text-align: center; }
+.pc .ea8-div { font-size: 15px; }
+.pc .ea8-escalon[data-visible="0"] { visibility: hidden; }
+.pc .ea8-linea { font-size: 20px; }
+.pc .ea8-linea small { flex-basis: 100%; text-align: center; font: 600 13px var(--pc-sans); color: var(--pc-ink2); }
+.pc .ea8-ley { display: grid; gap: 6px; }
+.pc .ea8-res { font-size: 22px; }
+@media (prefers-reduced-motion: no-preference) {
+  .pc .ea8-escalera .ea8-fila { animation: ea8-baja 520ms var(--pc-ease) both; }
+  .pc .ea8-escalon[data-visible="1"] { animation: ea-aparece 380ms var(--pc-ease) both; }
+  .pc .ea8-valor[data-oculto="0"] { animation: ea8-baja 620ms var(--pc-ease) both; }
+}
+@keyframes ea8-baja { from { opacity: 0; transform: translateY(-26px); } to { opacity: 1; transform: none; } }
+.pc .ea8-fila[data-neg="1"] { padding: 6px 0; }
