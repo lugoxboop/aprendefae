@@ -41,8 +41,8 @@
     {
       "id": "pro-ea-h07-cual-vigilarias",
       "titulo": "¿Cuál vigilarías?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-xxsapx@93ba4fc5"
     },
     {
       "id": "pro-ea-h08-repaso",
@@ -53,5 +53,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-13T02:27:52.031Z"
+  "actualizado": "2026-12-13T02:31:30.860Z"
 }
