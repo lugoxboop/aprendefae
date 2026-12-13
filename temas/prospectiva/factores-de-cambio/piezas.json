@@ -482,6 +482,16 @@
           ],
           "correcta": 0,
           "retro": "El listado entra al paso 3, donde se buscan las variables que mandan."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. Un decreto sorpresa prohíbe exportar café durante un mes. Para el estado del arte, ¿qué es?",
+          "opciones": [
+            "Un imponderable",
+            "Una tendencia",
+            "Una moda pasajera"
+          ],
+          "correcta": 0,
+          "retro": "Improbable, de golpe y de enorme impacto: imponderable."
         }
       ]
     }

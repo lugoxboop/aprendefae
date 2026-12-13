@@ -11171,6 +11171,68 @@ export const PAQUETES = {
             "retro": "Se agrupa por lo que es: una norma de una autoridad."
           }
         ]
+      },
+      {
+        "id": "pro-fc-h08-repaso",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h08-repaso.jsx",
+        "nombre": "Repaso mezclado T3–T5",
+        "concepto": "prospectiva/listado-factores",
+        "subtema": "listado",
+        "orden": 16,
+        "bases": [
+          "prospectiva/pasos-modelo",
+          "prospectiva/imponderables",
+          "prospectiva/factores-de-cambio",
+          "prospectiva/puntos-criticos",
+          "prospectiva/arbol-competencias",
+          "prospectiva/igo"
+        ],
+        "casoDelDia": false,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "r1": "la Federación → actor (T5, E-FC1)",
+          "r2": "la planta de secado se daña hoy → punto crítico (T5, E-FC2)",
+          "r3": "decreto sorpresa → imponderable (T4)",
+          "r4": "saber catar → raíces (T5)",
+          "r5": "el listado entra al paso 3, variables estratégicas (T3)",
+          "r6": "lluvias: importante y poco gobernable → reto (T5, E-FC7)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Hoy la planta de secado se daña en cada cosecha. Para el taller de factores de cambio, ¿qué es?",
+            "opciones": [
+              "Un punto crítico",
+              "Una amenaza futura",
+              "Un cambio anhelado"
+            ],
+            "correcta": 0,
+            "retro": "Es un problema presente que frena a la cooperativa: punto crítico."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Ya tienes el listado de factores limpio y agrupado en familias. ¿A qué paso del modelo entra?",
+            "opciones": [
+              "Variables estratégicas",
+              "Escenarios",
+              "Estrategias"
+            ],
+            "correcta": 0,
+            "retro": "El listado entra al paso 3, donde se buscan las variables que mandan."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Un decreto sorpresa prohíbe exportar café durante un mes. Para el estado del arte, ¿qué es?",
+            "opciones": [
+              "Un imponderable",
+              "Una tendencia",
+              "Una moda pasajera"
+            ],
+            "correcta": 0,
+            "retro": "Improbable, de golpe y de enorme impacto: imponderable."
+          }
+        ]
       }
     ]
   }
@@ -11536,4 +11598,5 @@ export const COMPONENTES = {
   "pro-fc-h05-lee-el-mosaico": () => import("../../temas/prospectiva/factores-de-cambio/piezas/h05-lee-el-mosaico.jsx"),
   "pro-fc-h06-reto-o-exito": () => import("../../temas/prospectiva/factores-de-cambio/piezas/h06-reto-o-exito.jsx"),
   "pro-fc-h07-depura-el-listado": () => import("../../temas/prospectiva/factores-de-cambio/piezas/h07-depura-el-listado.jsx"),
+  "pro-fc-h08-repaso": () => import("../../temas/prospectiva/factores-de-cambio/piezas/h08-repaso.jsx"),
 };
