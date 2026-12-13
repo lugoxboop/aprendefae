@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-13T02:34:01.249Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-13T02:34:12.062Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -214,7 +214,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 | 9. Escenarios | ✅ | ▶ | ▶ | ▶ | — | — |
 | 10. Del escenario apuesta a las estrategias | ✅ | ▶ | ▶ | ▶ | — | — |
 
-<details><summary>Decisiones tomadas por los agentes (23)</summary>
+<details><summary>Decisiones tomadas por los agentes (24)</summary>
 
 - **erwin** · orden: Mateo (10-dic, 6:25 p. m.): PAUSA. El material de la profe no está en el buzón (quedó en otra cuenta). No se construye nada sobre el temario provisional; se retoma cuando el material entre al buzón.
 - **erwin** · orden: 11-dic 00:07 UTC: apareció la carpeta de Prospectiva en el buzón, aún vacía. Se enlaza a esta orden (no orden nueva). Sigue en pausa hasta que tenga el material; entonces se ajustan los temas al material real y se reanuda.
@@ -222,6 +222,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 - **erwin** · _materia.alta: Sin sílabo en el buzón ni en las fichas: temario estándar de prospectiva para Administración, PROVISIONAL (8 temas). Si Mateo sube el sílabo, Erwin ajusta la lista sin rehacer lo hecho. No es matemáticas: pedagogía general + lo que sirva de las reglas de mate (el porqué, errores típicos, práctica mezclada).
 - **noether** · delphi.plan: Plan T8 en PR #933. Acero (2015) leído y extraído (delphi/plan.md §9): ya no queda material por leer en Prospectiva. Hallazgos como percepciones de 2014, sin evaluar si se cumplieron.
 - **noether** · escenarios.plan: Plan T9 en PR #933. Ejes de Schwartz y tipos de escenarios (posibles/probables/tendenciales/plausibles): paráfrasis de Noether. Multicriterio se enseña en T10.
+- **gen** · estado-del-arte.actividades: Mismo hilo Altomira; tendencias y cifras reales de Bitar (2014) con año y fuente, sin actualizar.
 - **noether** · estado-del-arte.plan: Plan T4 en PR #931: definiciones de los cinco análisis y de megatendencia son paráfrasis de Noether (la presentación solo los nombra); cifras de Bitar (2014) con su año, sin actualizar.
 - **gen** · estrategia.actividades: Gen: 9 Hacer (no 8): la parte 1 de ¿Qué P es? se vuelve h01 ¿Plan o pauta?, que además cubre ES2. A-B-C-D solo h08. Rama apilada sobre el PR #971 (común de Prospectiva). Los 10 nodos de T2 del plan van al mapa de bases como provisionales (aditivo; Erwin los revisa al integrar). Sin generador de Gemini: ilustrados del catálogo; lentes propias pendientes. Las mascotas son personas de la cooperativa, ningún animal representa una P (plan §6).
 - **noether** · estrategias.plan: Plan T10 en PR #933. Objetivo/meta/acción y plan vigía como tablero de señales: paráfrasis de Noether. Todos los planes de Prospectiva listos.

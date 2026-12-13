@@ -51,7 +51,12 @@
       "ref": "claude/project-thread-xxsapx@8a82052a"
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-13T02:34:12.060Z",
+      "texto": "Mismo hilo Altomira; tendencias y cifras reales de Bitar (2014) con año y fuente, sin actualizar."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-13T02:34:01.247Z"
+  "actualizado": "2026-12-13T02:34:12.060Z"
 }
