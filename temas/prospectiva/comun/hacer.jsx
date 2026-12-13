@@ -1111,8 +1111,8 @@ th.ph-mz-suma-f { width: 48px; } .ph-mz-tabla[data-sumas] .ph-mz-esq { width: 64
 .ph-mm-zona[data-zona="peloton"] { border-radius: 50%; border: none; place-items: center; z-index: 3; }
 .ph-mm-zona[data-zona="entrada"] { place-items: start end; }
 .ph-mm-zona[data-zona="enlace"] { place-items: start end; }
-.ph-mm-zona[data-zona="excluidas"] { place-items: end end; }
-.ph-mm-zona[data-zona="resultado"] { place-items: end end; }
+.ph-mm-zona[data-zona="excluidas"] { place-items: start start; }
+.ph-mm-zona[data-zona="resultado"] { place-items: start end; }
 .ph-mm-zona:focus-visible { outline: 3px solid #F2C14E; outline-offset: -3px; }
 .ph-mm-zona:disabled { cursor: default; }
 .ph-mm-zona[data-marca="mal"] { border: 2px solid ${COLOR.mal}; background: rgba(242,139,106,.14); }

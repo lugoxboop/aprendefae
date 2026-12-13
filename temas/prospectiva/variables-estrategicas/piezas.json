@@ -190,6 +190,62 @@
           "retro": "Las de enlace son inestables y estratégicas: no se descartan."
         }
       ]
+    },
+    {
+      "id": "pro-ve-h04-encuentra-error",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h04-encuentra-error.jsx",
+      "nombre": "Encuentra el error",
+      "concepto": "prospectiva/plano-micmac",
+      "subtema": "micmac",
+      "orden": 8,
+      "bases": [
+        "prospectiva/influencia-dependencia",
+        "prospectiva/analisis-estructural"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "ejes": "el plano del pasante tiene los ejes cambiados (E-VE4)",
+        "zona": "con los ejes bien, el precio queda en entrada",
+        "sumas": "la influencia se sacó de la columna (E-VE3)",
+        "listado": "«El mercado» es una variable sin definir (E-VE1)"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. El pasante dibujó el plano con la influencia en horizontal y la dependencia en vertical. ¿Qué está mal?",
+          "opciones": [
+            "Los ejes están cambiados",
+            "Los cortes en el promedio",
+            "Nada: da igual el eje"
+          ],
+          "correcta": 0,
+          "retro": "Godet: dependencia en horizontal, influencia en vertical."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. El borrador dice: «Influencia de la calidad: suma de su columna, 6». ¿Qué corriges?",
+          "opciones": [
+            "La influencia es la suma de la fila",
+            "La influencia es la suma de toda la matriz",
+            "Nada: está bien"
+          ],
+          "correcta": 0,
+          "retro": "La fila da la influencia; la columna, la dependencia."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. En el listado de variables, el pasante escribió solo «El mercado». ¿Qué le falta?",
+          "opciones": [
+            "Definir qué varía",
+            "Nada: es una variable",
+            "Pasarla a la columna"
+          ],
+          "correcta": 0,
+          "retro": "Cada variable se define; si no, nadie puede llenar su casilla."
+        }
+      ]
     }
   ]
 }
