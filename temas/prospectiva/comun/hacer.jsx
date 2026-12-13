@@ -828,7 +828,7 @@ export const CUADRANTES = {
 export function PlanoIGO({ puestos = [], marcas = {}, onTocar = null, deshabilitado = false, revela = true }) {
   return (
     <figure className="ph-igo" style={{ margin: 0 }}>
-      <span className="ph-igo-y" aria-hidden="true">Importancia ▲</span>
+      <span className="ph-igo-y" aria-hidden="true"><b>▲</b><span>Importancia</span></span>
       <div className="ph-igo-plano" role="group" aria-label="Plano IGO: importancia arriba, gobernabilidad a la derecha">
         {Object.entries(CUADRANTES).map(([id, q]) => {
           const aqui = puestos.filter((p) => p.cuad === id);
@@ -897,7 +897,8 @@ export const CSS_PH6 = `
 .ph-mos-cuadros[data-ordenada] .ph-cuadro:nth-child(4) { animation-delay: 150ms; } .ph-mos-cuadros[data-ordenada] .ph-cuadro:nth-child(5) { animation-delay: 200ms; }
 .ph-mos-cuadros[data-ordenada] .ph-cuadro:nth-child(6) { animation-delay: 250ms; } .ph-mos-cuadros[data-ordenada] .ph-cuadro:nth-child(7) { animation-delay: 300ms; }
 .ph-igo { display: grid; grid-template-columns: 18px minmax(0, 1fr); grid-template-rows: auto auto; gap: 4px; }
-.ph-igo-y { grid-row: 1; grid-column: 1; writing-mode: vertical-rl; transform: rotate(180deg); text-align: center; font: 700 12px/1 Geist, Inter, sans-serif; color: #D7DAE0; }
+.ph-igo-y { grid-row: 1; grid-column: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font: 700 12px/1 Geist, Inter, sans-serif; color: #D7DAE0; }
+.ph-igo-y span { writing-mode: vertical-rl; transform: rotate(180deg); }
 .ph-igo-x { grid-row: 2; grid-column: 2; text-align: right; font: 700 12px/1 Geist, Inter, sans-serif; color: #D7DAE0; }
 .ph-igo-plano { grid-row: 1; grid-column: 2; display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-left: 3px solid #D7DAE0; border-bottom: 3px solid #D7DAE0; border-radius: 0 12px 0 0; overflow: hidden;
   background: linear-gradient(180deg, rgba(79,201,224,.08), rgba(79,201,224,0)); }

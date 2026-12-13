@@ -11050,6 +11050,67 @@ export const PAQUETES = {
             "retro": "Verde y rojo juntos son divergencia: ahí se debate."
           }
         ]
+      },
+      {
+        "id": "pro-fc-h06-reto-o-exito",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h06-reto-o-exito.jsx",
+        "nombre": "¿Reto o éxito?",
+        "concepto": "prospectiva/igo",
+        "subtema": "priorizar",
+        "orden": 13,
+        "bases": [
+          "prospectiva/abaco-regnier",
+          "prospectiva/igo"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "precio": "precio internacional (predicción) → reto",
+          "secado": "calidad del secado → elemento de éxito",
+          "uniformes": "color de uniformes → menos urgente",
+          "moda": "moda de sabor en país lejano → innecesario",
+          "lluvias": "lluvias irregulares → reto",
+          "catacion": "formación en catación → elemento de éxito",
+          "tachar": "no se tacha lo importante y poco gobernable: se vigila (E-FC7)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera y priorizas con el IGO. El precio internacional del café pesa muchísimo, pero lo fija el mercado mundial. ¿En qué cuadrante cae?",
+            "opciones": [
+              "Retos",
+              "Elementos de éxito",
+              "Innecesarios",
+              "Menos urgentes"
+            ],
+            "correcta": 0,
+            "retro": "Muy importante y poco gobernable: es un reto que se vigila."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. El pasante quiere quitar del listado el precio internacional porque no depende de la cooperativa. ¿Qué le respondes?",
+            "opciones": [
+              "No: es un reto, se vigila",
+              "Sí: lo que no se controla no importa",
+              "No: hay que fijarlo nosotros"
+            ],
+            "correcta": 0,
+            "retro": "Gobernabilidad no es importancia: no se descarta, se vigila."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. La calidad del secado define el precio de cada lote y la planta es de la cooperativa. ¿En qué cuadrante del IGO cae?",
+            "opciones": [
+              "Elementos de éxito",
+              "Retos",
+              "Menos urgentes",
+              "Innecesarios"
+            ],
+            "correcta": 0,
+            "retro": "Importante y gobernable: elemento de éxito, actuar ya."
+          }
+        ]
       }
     ]
   }
@@ -11413,4 +11474,5 @@ export const COMPONENTES = {
   "pro-fc-h03-encuentra-error": () => import("../../temas/prospectiva/factores-de-cambio/piezas/h03-encuentra-error.jsx"),
   "pro-fc-h04-dentro-o-fuera": () => import("../../temas/prospectiva/factores-de-cambio/piezas/h04-dentro-o-fuera.jsx"),
   "pro-fc-h05-lee-el-mosaico": () => import("../../temas/prospectiva/factores-de-cambio/piezas/h05-lee-el-mosaico.jsx"),
+  "pro-fc-h06-reto-o-exito": () => import("../../temas/prospectiva/factores-de-cambio/piezas/h06-reto-o-exito.jsx"),
 };
