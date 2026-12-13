@@ -5536,6 +5536,21 @@ export const PAQUETES = {
             "retro": "El residuo debe tener menor grado que el divisor: falta + 1 en el cociente."
           }
         ]
+      },
+      {
+        "id": "pc-po-a05-suma-por-diferencia",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Suma por diferencia",
+        "concepto": "precalculo/suma-por-diferencia",
+        "subtema": "productos-notables",
+        "orden": 5,
+        "bases": [
+          "precalculo/producto-polinomios"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/a05-suma-por-diferencia.jsx"
       }
     ]
   },
@@ -12874,6 +12889,7 @@ export const COMPONENTES = {
   "pc-po-h07-costo-promedio": () => import("../../temas/precalculo/polinomios/piezas/h07-costo-promedio.jsx"),
   "pc-po-h08-division-larga": () => import("../../temas/precalculo/polinomios/piezas/h08-division-larga.jsx"),
   "pc-po-h09-esta-bien": () => import("../../temas/precalculo/polinomios/piezas/h09-esta-bien.jsx"),
+  "pc-po-a05-suma-por-diferencia": () => import("../../temas/precalculo/polinomios/piezas/a05-suma-por-diferencia.jsx"),
   "pc-fac-a01-que-es": () => import("../../temas/precalculo/factorizacion/piezas/a01-que-es.jsx"),
   "pc-fac-a02-factor-comun": () => import("../../temas/precalculo/factorizacion/piezas/a02-factor-comun.jsx"),
   "pc-fac-a03-agrupacion": () => import("../../temas/precalculo/factorizacion/piezas/a03-agrupacion.jsx"),

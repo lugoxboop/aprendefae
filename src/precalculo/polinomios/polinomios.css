@@ -85,3 +85,18 @@
 @keyframes po4-der { from { transform: translateX(-14px); } to { transform: none; } }
 @keyframes po4-aba { from { transform: translateY(-92px); } to { transform: none; } }
 .pc .po4-lado { fill: currentColor; font: 700 17px var(--pc-mono); }
+
+/* ── P5 · suma por diferencia: la tira que se corta, gira y baja ── */
+.pc .po5-svg { max-width: min(100%, 300px); }
+.pc .po5-tira { transform-box: fill-box; transform-origin: 0 0; }
+@media (prefers-reduced-motion: no-preference) {
+  /* La tira se MUEVE de su sitio al nuevo (regla 7): se separa, gira 90° y baja. */
+  .pc .po5-tira { transition: transform 1100ms var(--pc-ease); }
+  .pc .po5-hueco { animation: ea-aparece 480ms var(--pc-ease) 900ms both; }
+}
+.pc .po5-hueco { fill: none; stroke: var(--t-cte); stroke-width: 2; stroke-dasharray: 5 4; }
+.pc .po5-hueco-lleno { fill: var(--t-cte); fill-opacity: .18; }
+.pc .po5-txt { fill: currentColor; font: 700 16px var(--pc-mono); }
+.pc .po5-lado { font-size: 16px; }
+.pc .po5-pizarra { justify-items: center; }
+.pc .po5-reserva { visibility: hidden; }
