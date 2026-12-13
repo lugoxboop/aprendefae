@@ -294,6 +294,61 @@
           "retro": "Dos ejes cruzados, cada uno con dos polos: cuatro espacios de futuro."
         }
       ]
+    },
+    {
+      "id": "pro-es-h06-cual-apuestas",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h06-cual-apuestas.jsx",
+      "nombre": "¿Cuál apuestas?",
+      "concepto": "prospectiva/escenario-apuesta-elegir",
+      "subtema": "probabilizar-elegir",
+      "orden": 12,
+      "bases": [
+        "prospectiva/smic",
+        "prospectiva/escenario-apuesta"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "apuesta": "apuesta = Relevo con prima (15 %), no Prima sin manos (40 %) (E-EC6)",
+        "smic": "«el SMIC le da 15 %: no va a pasar»: son probabilidades de expertos (E-EC5)",
+        "cond": "si el precio sube, más jóvenes vuelven: la apuesta sube de 15 % a 27 %"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de prospectiva de una cooperativa cafetera. El escenario más probable tiene 40 % pero deja la cooperativa sin relevo; el deseado y factible tiene 15 %. ¿Cuál es el escenario apuesta?",
+          "opciones": [
+            "El deseado y factible, de 15 %",
+            "El más probable, de 40 %",
+            "Ninguno hasta tener más datos"
+          ],
+          "correcta": 0,
+          "retro": "La apuesta es el futuro deseable y factible que se elige construir."
+        },
+        {
+          "consigna": "Eres analista de prospectiva de una cooperativa cafetera. La gerente dice: «el SMIC le da 15 % a nuestra apuesta, así que no va a pasar». ¿Qué le respondes?",
+          "opciones": [
+            "El SMIC da juicios de expertos; no dice qué pasará",
+            "Tiene razón: cambiemos la apuesta",
+            "Subamos el 15 %"
+          ],
+          "correcta": 0,
+          "retro": "Son probabilidades subjetivas de expertos, y la apuesta se construye con acciones."
+        },
+        {
+          "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Los expertos dicen que si el precio sube, es más probable que los jóvenes vuelvan. ¿Qué le pasa a «precio alto y jóvenes que vuelven»?",
+          "opciones": [
+            "Se vuelve más probable",
+            "No cambia",
+            "Se vuelve menos probable"
+          ],
+          "correcta": 0,
+          "retro": "Una hipótesis cambia la probabilidad de otra: es la probabilidad condicional del SMIC."
+        }
+      ]
     }
   ]
 }
