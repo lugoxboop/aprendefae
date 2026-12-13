@@ -251,3 +251,5 @@
 .pc .ea8-p3 .ea6-uno.t-fac { color: var(--t-cte); }
 .pc .ea8-p4 .ea-grande { font-size: 44px; }
 .pc .ea8-controles { scroll-margin-bottom: 96px; }
+.pc .ea8-avista { scroll-margin-bottom: 96px; }
+@media (prefers-reduced-motion: no-preference) { .pc .ea8-res { animation: ea-aparece 420ms 700ms var(--pc-ease) both; } }
