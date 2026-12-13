@@ -31,7 +31,7 @@
 | | Id | Idea | Nombre | Mecánica | Dific. |
 |---|---|---|---|---|---|
 | [x] | pro-ea-h01-que-analisis | EA2 (E-EA2) | ¿A qué análisis va? | Llevar 8 datos de Altomira al cajón de su análisis; el archivador se llena | facil |
-| [ ] | pro-ea-h02-proyectivo-prospectivo | EA3 (E-EA3) | ¿Proyectivo o prospectivo? | Clasificar seis frases de informes: regla (prolongar) o telescopio (explorar) | medio |
+| [x] | pro-ea-h02-proyectivo-prospectivo | EA3 (E-EA3) | ¿Proyectivo o prospectivo? | Clasificar seis frases de informes: regla (prolongar) o telescopio (explorar) | medio |
 | [ ] | pro-ea-h03-tendencia-o-no | EA4 (E-EA4) | Tendencia, megatendencia o imponderable | Clasificar con contraejemplos; el río muestra corriente, roca o boya | medio |
 | [ ] | pro-ea-h04-cruce-tendencias | EA5 | El cruce de tendencias | Tocar las dos tendencias que se cruzan en un efecto de Bitar | medio |
 | [ ] | pro-ea-h05-encuentra-error | EA6 (E-EA5) | Encuentra el error | Tocar el eslabón mal hecho de la cadena de impacto y elegir el arreglo | medio |

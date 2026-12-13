@@ -10367,6 +10367,62 @@ export const PAQUETES = {
             "retro": "Medir cuánto se investiga es el análisis cienciométrico."
           }
         ]
+      },
+      {
+        "id": "pro-ea-h02-proyectivo-prospectivo",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h02-proyectivo-prospectivo.jsx",
+        "nombre": "¿Proyectivo o prospectivo?",
+        "concepto": "prospectiva/proyectivo-prospectivo",
+        "subtema": "tendencias",
+        "orden": 5,
+        "bases": [
+          "prospectiva/prospectiva",
+          "prospectiva/proyectivo-prospectivo"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "p1": "10 % más cada año → el doble en 2035 → proyectivo",
+          "p2": "tres futuros (roya, marca, sequía) → prospectivo",
+          "p3": "Internet crecerá poco a poco como en los noventa → proyectivo (Bitar)",
+          "p4": "¿y si un comprador de Asia cambia el mercado? → prospectivo",
+          "p5": "el precio seguirá como los últimos dos años → proyectivo (tendencia corta)",
+          "p6": "rupturas que hoy no se ven → prospectivo"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Un informe dice: «Si vendimos 10 % más cada año, en 2035 venderemos el doble». ¿Ese informe es proyectivo o prospectivo?",
+            "opciones": [
+              "Proyectivo",
+              "Prospectivo"
+            ],
+            "correcta": 0,
+            "retro": "Alarga en línea recta el crecimiento del pasado: es proyectivo."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Un informe propone explorar tres futuros: con roya, con marca propia y con sequía. ¿Es proyectivo o prospectivo?",
+            "opciones": [
+              "Prospectivo",
+              "Proyectivo"
+            ],
+            "correcta": 0,
+            "retro": "Explora varios futuros posibles, no una sola línea: es prospectivo."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Un informe dice: «El precio del café seguirá como en los últimos dos años». ¿Qué error comete según Bitar?",
+            "opciones": [
+              "Prolonga una tendencia corta",
+              "Explora demasiados futuros",
+              "Ignora a los rivales"
+            ],
+            "correcta": 0,
+            "retro": "Se adapta a una tendencia corta y la alarga: es proyectivo."
+          }
+        ]
       }
     ]
   }
@@ -10718,4 +10774,5 @@ export const COMPONENTES = {
   "pro-mv-h05-apuesta-o-probable": () => import("../../temas/prospectiva/modelo-voluntarista/piezas/h05-apuesta-o-probable.jsx"),
   "pro-mv-h06-repaso": () => import("../../temas/prospectiva/modelo-voluntarista/piezas/h06-repaso.jsx"),
   "pro-ea-h01-que-analisis": () => import("../../temas/prospectiva/estado-del-arte/piezas/h01-que-analisis.jsx"),
+  "pro-ea-h02-proyectivo-prospectivo": () => import("../../temas/prospectiva/estado-del-arte/piezas/h02-proyectivo-prospectivo.jsx"),
 };
