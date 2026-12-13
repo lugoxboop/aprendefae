@@ -39,6 +39,7 @@ import A5SumaResta, { A5 } from "./expresiones-algebraicas/A5SumaResta.jsx";
 import A6Exponentes, { A6 } from "./expresiones-algebraicas/A6Exponentes.jsx";
 import A7Potencias, { A7 } from "./expresiones-algebraicas/A7Potencias.jsx";
 import A8Cero, { A8 } from "./expresiones-algebraicas/A8Cero.jsx";
+import A9PotenciaSuma, { A9 } from "./expresiones-algebraicas/A9PotenciaSuma.jsx";
 
 export const PIEZAS = [
   { grupo: "Bases", def: B0, C: B0Igualdad, requiere: [] },
@@ -82,4 +83,5 @@ export const PIEZAS = [
   { grupo: "Expresiones algebraicas", def: A6, C: A6Exponentes, requiere: ["precalculo/potencias-y-raices"] },
   { grupo: "Expresiones algebraicas", def: A7, C: A7Potencias, requiere: ["precalculo/leyes-exponentes"] },
   { grupo: "Expresiones algebraicas", def: A8, C: A8Cero, requiere: ["precalculo/exponente-cero-negativo"] },
+  { grupo: "Expresiones algebraicas", def: A9, C: A9PotenciaSuma, requiere: ["precalculo/potencia-de-suma"] },
 ];
