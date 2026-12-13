@@ -100,7 +100,7 @@ export function Reparto({ a, b, fase, titulo, ancho = 300 }) {
 
 /* Trae el cierre a la vista cuando la animación ya terminó (lección de P1: el scroll de la pizarra
    cortaba el de AlaVista y el porqué quedaba bajo la barra fija). */
-function AlaVistaTras({ children, ms = 700 }) {
+export function AlaVistaTras({ children, ms = 700 }) {
   const ref = useRef(null);
   useEffect(() => {
     const tt = setTimeout(() => ref.current?.scrollIntoView({ block: "end", behavior: suave() ? "smooth" : "auto" }), suave() ? ms : 40);
