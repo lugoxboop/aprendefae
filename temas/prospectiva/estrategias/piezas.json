@@ -1,0 +1,81 @@
+{
+  "materia": "prospectiva",
+  "tema": "estrategias",
+  "estado": "preparacion",
+  "subtemas": [
+    {
+      "id": "estrategias",
+      "nombre": "Objetivos, árbol de pertinencia y multicriterio"
+    },
+    {
+      "id": "plan-vigia",
+      "nombre": "Plan vigía"
+    },
+    {
+      "id": "cierre",
+      "nombre": "Cierre del modelo"
+    }
+  ],
+  "piezas": [
+    {
+      "id": "pro-et-h01-objetivo-meta-accion",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h01-objetivo-meta-accion.jsx",
+      "nombre": "¿Objetivo, meta o acción?",
+      "concepto": "prospectiva/objetivos-metas",
+      "subtema": "estrategias",
+      "orden": 2,
+      "bases": [
+        "prospectiva/escenario-apuesta",
+        "prospectiva/estrategia-plan"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "marca": "«vender café especial con marca propia»: objetivo",
+        "toneladas": "«40 toneladas en 2030»: meta",
+        "tostadora": "«comprar una tostadora»: acción",
+        "relevo": "«lograr el relevo»: objetivo",
+        "socios": "«30 % menores de 35 en 2032»: meta",
+        "feria": "«llevar el café a la feria»: acción",
+        "curso": "«curso a 20 jóvenes en marzo»: acción con cifras (E-ET1)",
+        "calidad": "«mejorar la calidad»: objetivo sin cifra ni fecha (E-ET1)"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de prospectiva de una cooperativa cafetera. La junta escribió: «Vender 40 toneladas de café con marca propia en 2030». ¿Qué es esa frase?",
+          "opciones": [
+            "Una meta",
+            "Un objetivo",
+            "Una acción"
+          ],
+          "correcta": 0,
+          "retro": "Tiene número (40 t) y fecha (2030): el objetivo se volvió medible."
+        },
+        {
+          "consigna": "Eres analista de prospectiva de una cooperativa cafetera. La junta escribió: «Dictar un curso de catación a 20 jóvenes en marzo». ¿Qué es esa frase?",
+          "opciones": [
+            "Una acción",
+            "Una meta",
+            "Un objetivo"
+          ],
+          "correcta": 0,
+          "retro": "Aunque tenga cifra y fecha, dictar un curso es algo que se hace."
+        },
+        {
+          "consigna": "Eres analista de prospectiva de una cooperativa cafetera. La junta escribió como meta: «Mejorar la calidad del café». ¿Qué le falta para ser meta?",
+          "opciones": [
+            "Un número y una fecha",
+            "Un verbo de acción",
+            "Nada: ya es una meta"
+          ],
+          "correcta": 0,
+          "retro": "Sin cuánto ni para cuándo es un objetivo, no una meta."
+        }
+      ]
+    }
+  ]
+}
