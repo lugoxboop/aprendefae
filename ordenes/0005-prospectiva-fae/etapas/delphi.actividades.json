@@ -23,8 +23,8 @@
     {
       "id": "pro-de-h04-encuentra-error",
       "titulo": "Encuentra el error",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-z7qrtx@0059fa72"
     },
     {
       "id": "pro-de-h05-delphi-o-abaco",
@@ -47,5 +47,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-13T16:22:31.809Z"
+  "actualizado": "2026-12-13T16:25:13.444Z"
 }
