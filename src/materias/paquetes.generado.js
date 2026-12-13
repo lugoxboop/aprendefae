@@ -9453,6 +9453,1350 @@ export const PAQUETES = {
         }
       }
     ]
+  },
+  "prospectiva/estrategia": {
+    "materia": "prospectiva",
+    "tema": "estrategia",
+    "estado": "preparacion",
+    "subtemas": [
+      {
+        "id": "cinco-p",
+        "nombre": "Las cinco P de la estrategia (Mintzberg)"
+      },
+      {
+        "id": "prospectiva-estrategica",
+        "nombre": "Prospectiva y estrategia (Godet)"
+      }
+    ],
+    "piezas": [
+      {
+        "id": "pro-est-h01-plan-o-pauta",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h01-plan-o-pauta.jsx",
+        "nombre": "¿Plan o pauta?",
+        "concepto": "prospectiva/estrategia-pauta",
+        "subtema": "cinco-p",
+        "orden": 3,
+        "bases": [
+          "prospectiva/estrategia-plan",
+          "prospectiva/estrategia-pauta"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "a1": "trilladora con presupuesto y fecha → plan",
+          "a2": "anunciar trilladora para que Cafexport pague mejor → pauta (E-ES2)",
+          "a3": "ampliar la bodega para disuadir a la compradora → pauta (la planta de Mintzberg)",
+          "a4": "40 fincas orgánicas por trimestres → plan",
+          "a5": "correr la voz de Japón para retener al comprador → pauta",
+          "a6": "empaque nuevo con fecha para supermercados → plan"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. La gerente aprueba comprar una trilladora en 2027, con presupuesto y fecha de obra. Según Mintzberg, ¿qué estrategia es?",
+            "opciones": [
+              "Un plan: acción pensada para cumplirse",
+              "Una pauta: maniobra ante un rival"
+            ],
+            "correcta": 0,
+            "retro": "Es un curso de acción decidido antes y con propósito: un plan."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. La gerente le dice a la trilladora rival que tendrá trilladora propia, solo para que le pague mejor. ¿Qué estrategia es?",
+            "opciones": [
+              "Una pauta de acción: la amenaza es la estrategia",
+              "Un plan para tener trilladora"
+            ],
+            "correcta": 0,
+            "retro": "El fin no es la trilladora: es mover al rival. Eso es una pauta (maniobra)."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Amplía su bodega al doble para que una compradora nueva no llegue a la zona. ¿Cuál es la intención real?",
+            "opciones": [
+              "Disuadir a la compradora nueva",
+              "Guardar más café",
+              "Bajar los costos de la bodega"
+            ],
+            "correcta": 0,
+            "retro": "Como la planta de Mintzberg: ampliar es la maniobra; disuadir es la intención."
+          }
+        ]
+      },
+      {
+        "id": "pro-est-h02-deliberada-o-emergente",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h02-deliberada-o-emergente.jsx",
+        "nombre": "¿Deliberada o emergente?",
+        "concepto": "prospectiva/deliberada-emergente",
+        "subtema": "cinco-p",
+        "orden": 6,
+        "bases": [
+          "prospectiva/estrategia-patron",
+          "prospectiva/deliberada-emergente"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "d1": "tienda abierta en la fecha del plan → deliberada",
+          "d2": "tostado en la feria que se volvió línea fija → emergente",
+          "d3": "exportar a Alemania y nunca se hizo → no realizada",
+          "d4": "regla nunca escrita, decidida desde el inicio → deliberada (E-ES1)",
+          "d5": "secado bajo techo tras la sequía, hoy sello de calidad → emergente (E-ES3)",
+          "d6": "marca en supermercados anunciada y nunca intentada → no realizada"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Nadie lo planeó, pero vender café tostado en la feria se volvió, año tras año, una línea fija. Según Mintzberg, ¿qué estrategia es?",
+            "opciones": [
+              "Emergente",
+              "Deliberada",
+              "No realizada"
+            ],
+            "correcta": 0,
+            "retro": "Un patrón realizado sin intención previa es una estrategia emergente."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. La gerente decidió desde el inicio comprar solo café de altura y así ha sido siempre, aunque nunca lo escribió. ¿Qué estrategia es?",
+            "opciones": [
+              "Deliberada: hubo intención y se realizó",
+              "Emergente, porque no estaba escrita",
+              "No es estrategia"
+            ],
+            "correcta": 0,
+            "retro": "Un plan no tiene que estar escrito: hubo intención previa y se cumplió."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Tras una sequía, secar bajo techo se volvió costumbre de todas las fincas y hoy es su sello de calidad. ¿Qué es cierto?",
+            "opciones": [
+              "Es emergente, y emergente no quiere decir mala",
+              "Es mala porque fue improvisada",
+              "Es deliberada porque funcionó"
+            ],
+            "correcta": 0,
+            "retro": "Emergente es un patrón sin intención previa; puede ser aprendizaje valioso."
+          }
+        ]
+      },
+      {
+        "id": "pro-est-h03-ocho-tipos",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h03-ocho-tipos.jsx",
+        "nombre": "Los ocho tipos",
+        "concepto": "prospectiva/deliberada-emergente",
+        "subtema": "cinco-p",
+        "orden": 7,
+        "bases": [
+          "prospectiva/deliberada-emergente"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "s1": "metas exactas por finca y revisión mensual → planeada",
+          "s2": "el fundador y su idea, que cambia al ver oportunidades → empresarial",
+          "s3": "todos creen en el comercio justo → ideológica",
+          "s4": "límite «solo café especial», libertad adentro → sombrilla",
+          "s5": "la gerencia decide quién entra al comité y cómo vota → de proceso",
+          "s6": "una finca le vende a un cliente propio sin avisar → desarticulada",
+          "s7": "los socios coinciden poco a poco sin orden → de consenso",
+          "s8": "una norma obliga a registrar el origen → impuesta"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. La gerencia fija un límite, «solo café especial», y dentro de él cada finca escoge qué sembrar. ¿Qué tipo de estrategia es, según Mintzberg?",
+            "opciones": [
+              "Sombrilla",
+              "Planeada",
+              "Impuesta"
+            ],
+            "correcta": 0,
+            "retro": "Sombrilla: el líder pone los límites y otros deciden dentro de ellos."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Una norma nueva obliga a registrar el origen de cada lote y la cooperativa no tiene opción. ¿Qué tipo de estrategia es?",
+            "opciones": [
+              "Impuesta",
+              "De consenso",
+              "Empresarial"
+            ],
+            "correcta": 0,
+            "retro": "Impuesta: el entorno dicta el patrón, no una intención de la cooperativa."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Sin que nadie lo ordenara, los socios fueron coincidiendo en vender en ferias. ¿Qué tipo de estrategia es?",
+            "opciones": [
+              "De consenso",
+              "Planeada",
+              "Ideológica"
+            ],
+            "correcta": 0,
+            "retro": "De consenso: convergen poco a poco, sin una intención central previa."
+          }
+        ]
+      },
+      {
+        "id": "pro-est-h04-posicion-o-perspectiva",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h04-posicion-o-perspectiva.jsx",
+        "nombre": "¿Posición o perspectiva?",
+        "concepto": "prospectiva/estrategia-perspectiva",
+        "subtema": "cinco-p",
+        "orden": 10,
+        "bases": [
+          "prospectiva/estrategia-posicion",
+          "prospectiva/estrategia-perspectiva"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "p1": "Egg McMuffin (real) → posición",
+          "p2": "cena con candelabros en McDonald's (real) → perspectiva",
+          "p3": "vender a Europa el mismo café → posición",
+          "p4": "alianza con dos cooperativas vecinas → posición colectiva",
+          "p5": "café en cápsulas con la misma cultura → posición (E-ES4)",
+          "p6": "medir el éxito por taza, no por kilos → perspectiva",
+          "p7": "verse como comunidad que cuida la montaña → perspectiva"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. McDonald's sumó el desayuno Egg McMuffin con su mismo estilo rápido y estandarizado. Según Mintzberg, ¿qué cambió?",
+            "opciones": [
+              "Su posición, no su perspectiva",
+              "Su perspectiva",
+              "Las dos"
+            ],
+            "correcta": 0,
+            "retro": "Entró a otro nicho (el desayuno) con la misma manera de ver el negocio."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Lanza café en cápsulas para supermercados, y los socios siguen trabajando igual que siempre. ¿Qué cambia?",
+            "opciones": [
+              "La posición",
+              "La perspectiva",
+              "Nada"
+            ],
+            "correcta": 0,
+            "retro": "Producto nuevo en la misma cultura: cambia su lugar en el mercado, no su perspectiva."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Se une con dos cooperativas vecinas, que compiten por el mismo café, para negociar juntas. ¿Qué estrategia es?",
+            "opciones": [
+              "Posición colectiva",
+              "Perspectiva",
+              "Pauta de acción"
+            ],
+            "correcta": 0,
+            "retro": "Cooperar con posibles competidores para ubicarse ante el mercado: posición colectiva."
+          }
+        ]
+      },
+      {
+        "id": "pro-est-h05-que-p-es",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h05-que-p-es.jsx",
+        "nombre": "¿Qué P es?",
+        "concepto": "prospectiva/cinco-p",
+        "subtema": "cinco-p",
+        "orden": 12,
+        "bases": [
+          "prospectiva/estrategia-plan",
+          "prospectiva/estrategia-pauta",
+          "prospectiva/estrategia-patron",
+          "prospectiva/estrategia-posicion",
+          "prospectiva/estrategia-perspectiva",
+          "prospectiva/cinco-p"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "q1": "tienda aprobada por escrito para 2027 → plan",
+          "q2": "trilladora anunciada para frenar a Cafexport → pauta",
+          "q3": "Ford modelo T en negro (real) → patrón",
+          "q4": "«el café especial de la montaña» ante exportadores → posición",
+          "q5": "calidad antes que volumen, creencia compartida → perspectiva",
+          "q6": "Picasso en azul (real) → patrón",
+          "q7": "dos secadoras decididas antes de la cosecha → plan",
+          "q8": "ampliar la planta para disuadir (real) → pauta",
+          "q9": "descafeinado para hospitales, nicho libre → posición",
+          "q10": "la manera HP (real) → perspectiva",
+          "c1": "la tienda del pueblo es plan, patrón y posición a la vez → se complementan (E-ES5)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Recuerdas que Ford vendió durante años su modelo T solo en negro. Según Mintzberg, ¿qué P de la estrategia ilustra?",
+            "opciones": [
+              "Patrón",
+              "Plan",
+              "Pauta de acción"
+            ],
+            "correcta": 0,
+            "retro": "Patrón: una consistencia en el comportamiento, intencional o no."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Todos los socios creen que la calidad va antes que el volumen, y así deciden todo. ¿Qué P es?",
+            "opciones": [
+              "Perspectiva",
+              "Posición",
+              "Plan"
+            ],
+            "correcta": 0,
+            "retro": "Perspectiva: la manera compartida de ver el mundo, como una personalidad."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Su tienda del pueblo se planeó, abre cada fin de semana y le da un lugar entre turistas. ¿Qué P la describen?",
+            "opciones": [
+              "Varias a la vez: se complementan",
+              "Solo plan",
+              "Solo posición"
+            ],
+            "correcta": 0,
+            "retro": "Plan, patrón y posición a la vez: las cinco P no se excluyen."
+          }
+        ]
+      },
+      {
+        "id": "pro-est-h06-encuentra-error",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h06-encuentra-error.jsx",
+        "nombre": "Encuentra el error",
+        "concepto": "prospectiva/cinco-p",
+        "subtema": "cinco-p",
+        "orden": 13,
+        "bases": [
+          "prospectiva/estrategia-patron",
+          "prospectiva/deliberada-emergente",
+          "prospectiva/cinco-p"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "e1": "«como no está escrito, no hay estrategia» → lo que se repite es un patrón (E-ES1)",
+          "e2": "«por ser emergente es mala» → emergente puede ser aprendizaje (E-ES3)",
+          "e3": "«hay que escoger plan o posición» → las cinco P se complementan (E-ES5)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Hace 15 años compra solo café de altura, pero nadie lo escribió. El pasante dice que no hay estrategia. ¿Qué falla?",
+            "opciones": [
+              "Lo que se repite también es estrategia: un patrón",
+              "Tiene razón: sin documento no hay estrategia",
+              "Falta un plan a 2030"
+            ],
+            "correcta": 0,
+            "retro": "Mintzberg: un patrón es estrategia aunque nadie lo haya escrito."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Secar bajo techo nació sin plan tras una sequía y hoy los compradores pagan más. El pasante dice que es mala por emergente. ¿Qué falla?",
+            "opciones": [
+              "Emergente no quiere decir mala",
+              "Tiene razón: hay que cambiarla",
+              "En realidad es deliberada"
+            ],
+            "correcta": 0,
+            "retro": "Lo emergente nace actuando y puede ser aprendizaje valioso."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Su tienda es un plan y también una posición. El pasante pide escoger cuál es «la de verdad». ¿Qué le respondes?",
+            "opciones": [
+              "No hay que escoger: se complementan",
+              "La de verdad es el plan",
+              "La de verdad es la posición"
+            ],
+            "correcta": 0,
+            "retro": "Ninguna de las cinco P predomina: se complementan."
+          }
+        ]
+      },
+      {
+        "id": "pro-est-h07-ordena-q0-q4",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h07-ordena-q0-q4.jsx",
+        "nombre": "Ordena Q0–Q4",
+        "concepto": "prospectiva/cuestiones-q0-q4",
+        "subtema": "prospectiva-estrategica",
+        "orden": 15,
+        "bases": [
+          "prospectiva/prospectiva-estrategia",
+          "prospectiva/cuestiones-q0-q4"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "q0": "peldaño 1: ¿quiénes somos? (Q0)",
+          "q1": "peldaño 2: ¿qué puede ocurrir? (Q1)",
+          "q2": "peldaño 3: ¿qué podríamos hacer? (Q2)",
+          "q3": "peldaño 4: ¿qué vamos a hacer? (Q3)",
+          "q4": "peldaño 5: ¿cómo? (Q4)",
+          "r2": "hueco entre Q0 y Q2 → Q1",
+          "r3": "agenda que empieza en Q3 → empezar por Q0 (E-ES6)",
+          "r4": "Q2 antes de Q3: primero lo posible, luego se elige"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. La gerente quiere empezar el plan 2035 por «¿qué vamos a hacer?» (Q3). Según Godet, ¿con qué pregunta se empieza?",
+            "opciones": [
+              "Q0: ¿quiénes somos?",
+              "Q2: ¿qué podríamos hacer?",
+              "Q4: ¿cómo lo haremos?"
+            ],
+            "correcta": 0,
+            "retro": "Godet: primero «conócete a ti mismo» (Q0), luego Q1 y Q2, y solo después Q3."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. La agenda tiene Q0, un hueco, Q2, Q3 y Q4. ¿Qué pregunta falta en el hueco?",
+            "opciones": [
+              "¿Qué puede ocurrir? (Q1)",
+              "¿Qué vamos a hacer? (Q3)",
+              "¿Cómo lo haremos? (Q4)"
+            ],
+            "correcta": 0,
+            "retro": "Falta Q1: la prospectiva mira qué puede ocurrir antes de pensar en acciones."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. El comité pregunta por qué «¿qué podríamos hacer?» (Q2) va antes de «¿qué vamos a hacer?» (Q3). ¿Qué respondes?",
+            "opciones": [
+              "Para elegir, antes hay que ver las opciones",
+              "Porque Q2 es más fácil",
+              "Da igual el orden"
+            ],
+            "correcta": 0,
+            "retro": "Q2 abre las opciones posibles; Q3 elige entre ellas."
+          }
+        ]
+      },
+      {
+        "id": "pro-est-h08-que-estrategia",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h08-que-estrategia.jsx",
+        "nombre": "¿Arriesgada, robusta o flexible?",
+        "concepto": "prospectiva/estrategia-incertidumbre",
+        "subtema": "prospectiva-estrategica",
+        "orden": 19,
+        "bases": [
+          "prospectiva/exploratoria-normativa",
+          "prospectiva/estrategia-incertidumbre"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "i1": "incertidumbre baja, todo a un escenario → arriesgada",
+          "i2": "acción que sirve en los tres escenarios probables → robusta",
+          "i3": "incertidumbre alta, alquilar y contratos cortos → flexible",
+          "i4": "incertidumbre alta, todo a Japón → recomendar flexible (E-ES8)",
+          "i5": "deseable aprobado como estrategia → faltó la fase exploratoria (E-ES7)",
+          "i6": "trilladora de 20 años → decisión estratégica (irreversibilidad, Lesourne)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Sus seis escenarios a 2035 son casi igual de probables. El pasante propone invertirlo todo en exportar a Japón. ¿Qué recomiendas?",
+            "opciones": [
+              "Una estrategia flexible, con pasos reversibles",
+              "Apostar todo a Japón",
+              "No hacer nada hasta saber más"
+            ],
+            "correcta": 0,
+            "retro": "Con incertidumbre alta conviene lo flexible; y no hacer nada también es riesgo."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Tres escenarios suman casi todo lo probable, y la gerente mejora la calidad de la taza, que sirve en los tres. ¿Qué estrategia es?",
+            "opciones": [
+              "Robusta",
+              "Arriesgada",
+              "Flexible"
+            ],
+            "correcta": 0,
+            "retro": "Rinde bien en varios escenarios probables sin apostar a uno: robusta."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. La asamblea aprobó exportar café especial solo porque era el escenario más deseable. ¿Qué faltó?",
+            "opciones": [
+              "La fase exploratoria: ver qué puede ocurrir",
+              "Más presupuesto",
+              "La firma de la gerente"
+            ],
+            "correcta": 0,
+            "retro": "Godet: no tomar los deseos por realidades. Primero explorar, luego elegir."
+          }
+        ]
+      },
+      {
+        "id": "pro-est-h09-repaso",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h09-repaso.jsx",
+        "nombre": "Repaso: la junta directiva",
+        "concepto": "prospectiva/cinco-p",
+        "subtema": "prospectiva-estrategica",
+        "orden": 21,
+        "bases": [
+          "prospectiva/prospectiva",
+          "prospectiva/actitudes-futuro",
+          "prospectiva/estrategia-pauta",
+          "prospectiva/deliberada-emergente",
+          "prospectiva/cuestiones-q0-q4",
+          "prospectiva/estrategia-incertidumbre"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "r1": "ES2: trilladora para que Cafexport pague mejor → pauta",
+          "r2": "PF1 (T1): precio exacto para 2035 → pronóstico",
+          "r3": "ES4: la feria que nadie planeó → emergente",
+          "r4": "PF3 (T1): buscar compradores cuando el precio ya cayó → bombero, reactivo",
+          "r5": "ES8: la prospectiva responde Q1",
+          "r6": "ES10: incertidumbre alta → flexible"
+        }
+      }
+    ]
+  },
+  "prospectiva/modelo-voluntarista": {
+    "materia": "prospectiva",
+    "tema": "modelo-voluntarista",
+    "estado": "preparacion",
+    "subtemas": [
+      {
+        "id": "modelo",
+        "nombre": "El modelo y sus pasos"
+      },
+      {
+        "id": "herramientas",
+        "nombre": "Herramientas por paso"
+      },
+      {
+        "id": "escenario-apuesta",
+        "nombre": "Escenario apuesta"
+      }
+    ],
+    "piezas": [
+      {
+        "id": "pro-mv-h01-ordena-modelo",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h01-ordena-modelo.jsx",
+        "nombre": "Ordena el modelo",
+        "concepto": "prospectiva/pasos-modelo",
+        "subtema": "modelo",
+        "orden": 3,
+        "bases": [
+          "prospectiva/modelo-voluntarista",
+          "prospectiva/pasos-modelo"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "estado": "paso 1: estado del arte",
+          "factores": "paso 2: factores de cambio",
+          "variables": "paso 3: variables estratégicas",
+          "actores": "paso 4: juego de actores",
+          "escenarios": "paso 5: escenarios (E-MV2 si va antes de variables)",
+          "vigia": "paso 6: plan vigía",
+          "estrategias": "paso 7: estrategias",
+          "r2": "hueco entre variables y escenarios → juego de actores",
+          "r3": "saltar el estado del arte → no (E-MV3)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera que aplica el modelo prospectivo voluntarista. Ya tiene sus variables estratégicas. ¿Cuál es el paso siguiente?",
+            "opciones": [
+              "Juego de actores",
+              "Escenarios",
+              "Estado del arte"
+            ],
+            "correcta": 0,
+            "retro": "Tras las variables se mira quién puede moverlas: el juego de actores."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. La gerente quiere saltarse el estado del arte porque «ya conocemos el café». En el modelo voluntarista, ¿qué respondes?",
+            "opciones": [
+              "Va primero: sin él, los factores salen a ciegas",
+              "Se puede saltar con experiencia",
+              "Se hace al final, para confirmar"
+            ],
+            "correcta": 0,
+            "retro": "El estado del arte es el primer paso y el insumo de los demás."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera que aplica el modelo voluntarista. ¿Con qué paso termina el modelo?",
+            "opciones": [
+              "Estrategias",
+              "Escenarios",
+              "Plan vigía"
+            ],
+            "correcta": 0,
+            "retro": "Termina en estrategias: objetivos, metas y acciones hacia el escenario apuesta."
+          }
+        ]
+      },
+      {
+        "id": "pro-mv-h02-que-sale",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h02-que-sale.jsx",
+        "nombre": "¿Qué sale de cada paso?",
+        "concepto": "prospectiva/embudo-modelo",
+        "subtema": "modelo",
+        "orden": 5,
+        "bases": [
+          "prospectiva/pasos-modelo",
+          "prospectiva/embudo-modelo"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "estado": "estado del arte → diagnóstico del sector",
+          "factores": "factores de cambio → listado y familias de factores",
+          "variables": "variables estratégicas → pocas variables y sus retos",
+          "actores": "juego de actores → retos y poder de cada actor",
+          "escenarios": "escenarios → escenarios y el escenario apuesta",
+          "vigia": "plan vigía → probabilidad de los escenarios",
+          "estrategias": "estrategias → objetivos, metas y acciones",
+          "c1": "de 30 factores a 6 variables: los demás influyen menos, no se botan"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera que aplica el modelo prospectivo voluntarista. ¿Qué entrega el paso «factores de cambio» al siguiente?",
+            "opciones": [
+              "El listado y las familias de factores",
+              "La probabilidad de los escenarios",
+              "Las acciones priorizadas"
+            ],
+            "correcta": 0,
+            "retro": "Factores de cambio lista todo lo que podría cambiar y lo agrupa en familias."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. El modelo partió de 30 factores de cambio y quedaron 6 variables estratégicas. ¿Qué pasó con los otros 24?",
+            "opciones": [
+              "Siguen en el listado; las 6 son las que más influyen",
+              "Se borran porque no sirven",
+              "Se agruparon en 6 familias, que son las variables"
+            ],
+            "correcta": 0,
+            "retro": "El paso de variables filtra los factores que más influyen; el resto no se declara inútil."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera que aplica el modelo voluntarista. ¿Qué paso entrega la probabilidad de cada escenario?",
+            "opciones": [
+              "Plan vigía",
+              "Juego de actores",
+              "Estado del arte"
+            ],
+            "correcta": 0,
+            "retro": "El plan vigía mide qué tan probable es cada escenario (con SMIC)."
+          }
+        ]
+      },
+      {
+        "id": "pro-mv-h03-que-herramienta",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h03-que-herramienta.jsx",
+        "nombre": "¿Qué herramienta va aquí?",
+        "concepto": "prospectiva/herramientas-modelo",
+        "subtema": "herramientas",
+        "orden": 8,
+        "bases": [
+          "prospectiva/pasos-modelo",
+          "prospectiva/herramientas-modelo"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "dofa": "DOFA → factores de cambio",
+          "matriz": "matriz del cambio → factores de cambio",
+          "micmac": "MICMAC → variables estratégicas (E-MV4 si va a actores)",
+          "mactor": "MACTOR → juego de actores",
+          "schwartz": "ejes de Schwartz → escenarios",
+          "arbol": "árbol de competencias → factores de cambio",
+          "morfo": "análisis morfológico → escenarios",
+          "smic": "SMIC → plan vigía",
+          "pertinencia": "árbol de pertinencia → estrategias",
+          "c1": "poder de la exportadora → MACTOR (E-MV4)",
+          "c2": "probabilidad de los escenarios → SMIC"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera que aplica el modelo voluntarista. La gerente quiere saber cuánto poder tiene la exportadora para mover el precio. ¿Qué herramienta usas?",
+            "opciones": [
+              "MACTOR",
+              "MICMAC",
+              "SMIC"
+            ],
+            "correcta": 0,
+            "retro": "MACTOR mide el poder y las jugadas de los actores; MICMAC es para variables."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Tienes 30 factores de cambio y debes hallar cuáles influyen más sobre los demás. ¿Qué herramienta usas?",
+            "opciones": [
+              "MICMAC",
+              "MACTOR",
+              "Ejes de Peter Schwartz"
+            ],
+            "correcta": 0,
+            "retro": "MICMAC, el análisis estructural, halla las variables estratégicas."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Ya hay cuatro escenarios y la gerente quiere saber cuál tiene más opción de ocurrir. ¿Qué herramienta usas?",
+            "opciones": [
+              "SMIC",
+              "Ejes de Peter Schwartz",
+              "DOFA"
+            ],
+            "correcta": 0,
+            "retro": "El plan vigía usa SMIC para la probabilidad de los escenarios."
+          }
+        ]
+      },
+      {
+        "id": "pro-mv-h04-encuentra-error",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h04-encuentra-error.jsx",
+        "nombre": "Encuentra el error",
+        "concepto": "prospectiva/herramientas-modelo",
+        "subtema": "herramientas",
+        "orden": 9,
+        "bases": [
+          "prospectiva/modelo-voluntarista",
+          "prospectiva/pasos-modelo",
+          "prospectiva/herramientas-modelo"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "e1": "escenarios antes de variables → pasarlos después de variables y actores (E-MV2)",
+          "e2": "MICMAC para el poder de los actores → MACTOR (E-MV4)",
+          "e3": "«el modelo nos dirá qué va a pasar» → no adivina: se elige y se construye (E-MV1)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. El pasante escribió: «Para medir el poder de cada actor usaremos MICMAC». ¿Cómo lo corriges?",
+            "opciones": [
+              "Usar MACTOR, que mide el poder de los actores",
+              "Usar SMIC, que mide probabilidades",
+              "Saltar el juego de actores"
+            ],
+            "correcta": 0,
+            "retro": "MICMAC es para hallar variables; el poder de los actores se mide con MACTOR."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. El plan de trabajo pone los escenarios en la semana 3 y las variables estratégicas en la semana 4. ¿Qué está mal?",
+            "opciones": [
+              "Los escenarios van después de variables y actores",
+              "Las variables sobran",
+              "Nada: el orden da igual"
+            ],
+            "correcta": 0,
+            "retro": "Los escenarios se arman con las variables estratégicas y los actores ya vistos."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Un mensaje dice: «el modelo voluntarista nos dirá qué va a pasar con el café en 2035». ¿Qué corriges?",
+            "opciones": [
+              "El modelo no adivina: ayuda a elegir un futuro y construirlo",
+              "Falta la fecha exacta del pronóstico",
+              "Hay que cambiar 2035 por 2030"
+            ],
+            "correcta": 0,
+            "retro": "Es voluntarista: se elige un escenario apuesta y se construye; no se calcula."
+          }
+        ]
+      },
+      {
+        "id": "pro-mv-h05-apuesta-o-probable",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h05-apuesta-o-probable.jsx",
+        "nombre": "¿Apuesta o probable?",
+        "concepto": "prospectiva/escenario-apuesta",
+        "subtema": "escenario-apuesta",
+        "orden": 11,
+        "bases": [
+          "prospectiva/embudo-modelo",
+          "prospectiva/escenario-apuesta"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "p1": "elegir la apuesta: deseable y factible (café con marca, 20 %), no el más probable (E-MV5)",
+          "p2": "plan vigía: vigila la probabilidad de cada escenario; no cambia la apuesta",
+          "p3": "las estrategias apuntan al escenario apuesta"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Hay cuatro escenarios; el más probable (50 %) es seguir vendiendo café barato sin marca. ¿Ese debe ser el escenario apuesta?",
+            "opciones": [
+              "No: la apuesta es el futuro deseable y factible que se elige construir",
+              "Sí: siempre se apuesta al más probable",
+              "Sí, para no equivocarse"
+            ],
+            "correcta": 0,
+            "retro": "El modelo es voluntarista: la apuesta se elige y se construye; no es la más probable."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Su escenario apuesta tiene hoy 20 % de probabilidad. ¿Para qué sirve el plan vigía?",
+            "opciones": [
+              "Para vigilar qué tan probable es cada escenario",
+              "Para cambiar la apuesta por la más probable",
+              "Para nada: la apuesta ya está elegida"
+            ],
+            "correcta": 0,
+            "retro": "El plan vigía mide la probabilidad de los escenarios mientras se construye la apuesta."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera que eligió su escenario apuesta. ¿Hacia dónde apuntan sus estrategias?",
+            "opciones": [
+              "Hacia el escenario apuesta",
+              "Hacia el escenario más probable",
+              "Hacia todos los escenarios a la vez"
+            ],
+            "correcta": 0,
+            "retro": "Objetivos, metas y acciones buscan construir el escenario apuesta."
+          }
+        ]
+      },
+      {
+        "id": "pro-mv-h06-repaso",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h06-repaso.jsx",
+        "nombre": "Repaso mezclado T1–T3",
+        "concepto": "prospectiva/pasos-modelo",
+        "subtema": "modelo",
+        "orden": 12,
+        "bases": [
+          "prospectiva/actitudes-futuro",
+          "prospectiva/cinco-p",
+          "prospectiva/pasos-modelo",
+          "prospectiva/herramientas-modelo",
+          "prospectiva/escenario-apuesta"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "r1": "T3: dónde se elige el futuro → escenarios (escenario apuesta)",
+          "r2": "T1: elegir el futuro y trabajar para que pase → conspirador (proactivo)",
+          "r3": "T2: un lote especial cada cosecha → patrón",
+          "r4": "T3: MICMAC → variables estratégicas",
+          "r5": "T1: precio exacto de la libra en 2035 → pronóstico (E-MV1)",
+          "r6": "T3: avisar si la apuesta se vuelve más probable → plan vigía"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Un socio pregunta en qué paso del modelo voluntarista se elige el café que quieren tener en 2035. ¿Qué paso es?",
+            "opciones": [
+              "Escenarios",
+              "Factores de cambio",
+              "Estado del arte"
+            ],
+            "correcta": 0,
+            "retro": "En el paso de escenarios se elige el escenario apuesta."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Una socia dice: «Elegimos el café con marca propia y ya trabajamos para que pase». ¿Qué figura de Godet es?",
+            "opciones": [
+              "El conspirador",
+              "El bombero",
+              "El avestruz"
+            ],
+            "correcta": 0,
+            "retro": "Proactivo: provoca el cambio que desea, como pide el modelo voluntarista."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Un socio pide que el modelo diga el precio exacto de la libra en 2035. ¿Eso es prospectiva o pronóstico?",
+            "opciones": [
+              "Pronóstico",
+              "Prospectiva"
+            ],
+            "correcta": 0,
+            "retro": "Una cifra única es pronóstico; el modelo voluntarista no adivina, construye."
+          }
+        ]
+      }
+    ]
+  },
+  "prospectiva/estado-del-arte": {
+    "materia": "prospectiva",
+    "tema": "estado-del-arte",
+    "estado": "preparacion",
+    "subtemas": [
+      {
+        "id": "estado-del-arte",
+        "nombre": "El estado del arte"
+      },
+      {
+        "id": "tendencias",
+        "nombre": "Tendencias y megatendencias"
+      },
+      {
+        "id": "imponderables",
+        "nombre": "Acontecimientos inesperados"
+      }
+    ],
+    "piezas": [
+      {
+        "id": "pro-ea-h01-que-analisis",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h01-que-analisis.jsx",
+        "nombre": "¿A qué análisis va?",
+        "concepto": "prospectiva/analisis-estado-del-arte",
+        "subtema": "estado-del-arte",
+        "orden": 3,
+        "bases": [
+          "prospectiva/estado-del-arte",
+          "prospectiva/analisis-estado-del-arte"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "d1": "café especial y microlote → conceptual",
+          "d2": "normas del país para exportar → contextual",
+          "d3": "cooperativa vecina con marca propia → competitividad",
+          "d4": "90 % de América Latina en ciudades → tendencias",
+          "d5": "artículos sobre la roya por año → cienciométrico",
+          "d6": "clase media mundial → tendencias",
+          "d7": "impuestos y créditos para el campo → contextual",
+          "d8": "planta, marca y precios de la tostadora rival → competitividad (E-EA2)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera que arma su estado del arte. Tienes este dato: la tostadora rival tiene planta propia, marca y precios bajos. ¿A qué análisis va?",
+            "opciones": [
+              "Competitividad",
+              "Contextual",
+              "Conceptual"
+            ],
+            "correcta": 0,
+            "retro": "Son capacidades de un rival: análisis de competitividad."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera que arma su estado del arte. Tienes este dato: las nuevas normas del país para exportar café. ¿A qué análisis va?",
+            "opciones": [
+              "Contextual",
+              "Competitividad",
+              "Cienciométrico"
+            ],
+            "correcta": 0,
+            "retro": "Las normas del país son el entorno: análisis contextual."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera que arma su estado del arte. Tienes este dato: cuántos artículos científicos sobre la roya salen cada año. ¿A qué análisis va?",
+            "opciones": [
+              "Cienciométrico",
+              "Conceptual",
+              "Tendencias y megatendencias"
+            ],
+            "correcta": 0,
+            "retro": "Medir cuánto se investiga es el análisis cienciométrico."
+          }
+        ]
+      },
+      {
+        "id": "pro-ea-h02-proyectivo-prospectivo",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h02-proyectivo-prospectivo.jsx",
+        "nombre": "¿Proyectivo o prospectivo?",
+        "concepto": "prospectiva/proyectivo-prospectivo",
+        "subtema": "tendencias",
+        "orden": 5,
+        "bases": [
+          "prospectiva/prospectiva",
+          "prospectiva/proyectivo-prospectivo"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "p1": "10 % más cada año → el doble en 2035 → proyectivo",
+          "p2": "tres futuros (roya, marca, sequía) → prospectivo",
+          "p3": "Internet crecerá poco a poco como en los noventa → proyectivo (Bitar)",
+          "p4": "¿y si un comprador de Asia cambia el mercado? → prospectivo",
+          "p5": "el precio seguirá como los últimos dos años → proyectivo (tendencia corta)",
+          "p6": "rupturas que hoy no se ven → prospectivo"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Un informe dice: «Si vendimos 10 % más cada año, en 2035 venderemos el doble». ¿Ese informe es proyectivo o prospectivo?",
+            "opciones": [
+              "Proyectivo",
+              "Prospectivo"
+            ],
+            "correcta": 0,
+            "retro": "Alarga en línea recta el crecimiento del pasado: es proyectivo."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Un informe propone explorar tres futuros: con roya, con marca propia y con sequía. ¿Es proyectivo o prospectivo?",
+            "opciones": [
+              "Prospectivo",
+              "Proyectivo"
+            ],
+            "correcta": 0,
+            "retro": "Explora varios futuros posibles, no una sola línea: es prospectivo."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Un informe dice: «El precio del café seguirá como en los últimos dos años». ¿Qué error comete según Bitar?",
+            "opciones": [
+              "Prolonga una tendencia corta",
+              "Explora demasiados futuros",
+              "Ignora a los rivales"
+            ],
+            "correcta": 0,
+            "retro": "Se adapta a una tendencia corta y la alarga: es proyectivo."
+          }
+        ]
+      },
+      {
+        "id": "pro-ea-h03-tendencia-o-no",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h03-tendencia-o-no.jsx",
+        "nombre": "Tendencia, megatendencia o imponderable",
+        "concepto": "prospectiva/tendencias-megatendencias",
+        "subtema": "tendencias",
+        "orden": 7,
+        "bases": [
+          "prospectiva/proyectivo-prospectivo",
+          "prospectiva/tendencias-megatendencias"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "t1": "más gente en ciudades en todo el mundo → megatendencia",
+          "t2": "precio alto este año → ni lo uno ni lo otro (E-EA4)",
+          "t3": "crisis de 2008 → imponderable",
+          "t4": "café especial crece 15 años en el país → tendencia",
+          "t5": "el planeta se calienta → megatendencia",
+          "t6": "bebida de moda un verano → ni lo uno ni lo otro (E-EA4)",
+          "t7": "pandemia que cierra puertos → imponderable",
+          "t8": "más fincas venden por internet → tendencia (sector, no mundial)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. El pasante dice que el precio del café subió mucho este año y lo anota como tendencia. ¿Tiene razón?",
+            "opciones": [
+              "No: un año no es un cambio sostenido",
+              "Sí: subió mucho",
+              "Sí: es una megatendencia"
+            ],
+            "correcta": 0,
+            "retro": "Una tendencia es un cambio sostenido; un año suelto no lo es."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. En todo el mundo, cada década más gente vive en ciudades. ¿Qué es eso?",
+            "opciones": [
+              "Megatendencia",
+              "Imponderable",
+              "Moda pasajera"
+            ],
+            "correcta": 0,
+            "retro": "Mundial, de largo plazo y toca todos los sectores: megatendencia."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Una pandemia mundial podría cerrar los puertos durante meses. ¿Qué es ese hecho?",
+            "opciones": [
+              "Imponderable",
+              "Tendencia",
+              "Megatendencia"
+            ],
+            "correcta": 0,
+            "retro": "Poco probable y de enorme impacto: un imponderable."
+          }
+        ]
+      },
+      {
+        "id": "pro-ea-h04-cruce-tendencias",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h04-cruce-tendencias.jsx",
+        "nombre": "El cruce de tendencias",
+        "concepto": "prospectiva/tendencias-mundiales",
+        "subtema": "tendencias",
+        "orden": 9,
+        "bases": [
+          "prospectiva/tendencias-megatendencias",
+          "prospectiva/tendencias-mundiales"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "x1": "9.000 millones en 2050 y tierra que cubre el 20 % → demografía × recursos naturales",
+          "x2": "lluvias que cambian y cosechas inciertas → cambio climático × recursos naturales",
+          "x3": "incongruencia clase media que consume y clima → demografía × cambio climático",
+          "x4": "clases medias exigen participación → demografía × empoderamiento ciudadano"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera y lees a Bitar (2014): en 2050 seremos 9.000 millones y la tierra nueva no alcanza para la comida. ¿Qué dos tendencias se cruzan?",
+            "opciones": [
+              "Demografía y recursos naturales",
+              "Urbanización y tecnologías",
+              "Clima y empoderamiento"
+            ],
+            "correcta": 0,
+            "retro": "Más gente (demografía) presiona los alimentos y la tierra (recursos naturales)."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Bitar ve una «incongruencia»: la clase media crece y consume más justo cuando el clima amenaza. ¿Qué tendencias se cruzan?",
+            "opciones": [
+              "Demografía y cambio climático",
+              "Tecnologías y urbanización",
+              "Recursos naturales y empoderamiento"
+            ],
+            "correcta": 0,
+            "retro": "Clases medias (demografía) frente al cambio climático."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Según Bitar, las clases medias más educadas exigen más participación a sus gobiernos. ¿Qué tendencias se cruzan?",
+            "opciones": [
+              "Demografía y empoderamiento ciudadano",
+              "Urbanización y clima",
+              "Tecnologías y recursos naturales"
+            ],
+            "correcta": 0,
+            "retro": "Clases medias (demografía) que piden participar: empoderamiento ciudadano."
+          }
+        ]
+      },
+      {
+        "id": "pro-ea-h05-encuentra-error",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h05-encuentra-error.jsx",
+        "nombre": "Encuentra el error",
+        "concepto": "prospectiva/impacto-tendencias",
+        "subtema": "tendencias",
+        "orden": 11,
+        "bases": [
+          "prospectiva/tendencias-mundiales",
+          "prospectiva/impacto-tendencias"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "e1": "cambio climático: «qué significa» copia la tendencia → cosechas de los socios más inciertas (E-EA5)",
+          "e2": "clase media en Asia: no dice oportunidad o riesgo → oportunidad: vender café especial en Asia",
+          "e3": "tecnologías disruptivas: no vigila nada → precio de los sensores y quién los usa"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. El pasante escribió: «Qué significa para la cooperativa: hay cambio climático en el mundo». ¿Qué falla?",
+            "opciones": [
+              "Copia la tendencia sin traducirla",
+              "Dice que es un riesgo",
+              "Cita a Bitar"
+            ],
+            "correcta": 0,
+            "retro": "Debe decir qué le hace a la cooperativa: cosechas más inciertas."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. La clase media de Asia crece y paga por café especial. El pasante anotó: «Es una tendencia importante». ¿Qué falta decir?",
+            "opciones": [
+              "Si es oportunidad o riesgo",
+              "Su fuente",
+              "Su año"
+            ],
+            "correcta": 0,
+            "retro": "La cadena pide decidir: aquí es oportunidad de vender en Asia."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Llegan sensores baratos para medir el suelo. El pasante escribió: «Qué vigilar: nada, siempre llega tarde». ¿Qué conviene vigilar?",
+            "opciones": [
+              "El precio de los sensores y quién los usa",
+              "Nada, como dice el pasante",
+              "Solo el clima"
+            ],
+            "correcta": 0,
+            "retro": "Vigilar avisa a tiempo si la oportunidad se acerca."
+          }
+        ]
+      },
+      {
+        "id": "pro-ea-h06-tu-tendencia",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h06-tu-tendencia.jsx",
+        "nombre": "Tu tendencia, tu impacto",
+        "concepto": "prospectiva/impacto-tendencias",
+        "subtema": "tendencias",
+        "orden": 12,
+        "bases": [
+          "prospectiva/tendencias-mundiales",
+          "prospectiva/impacto-tendencias"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "u": "urbanización: escribir qué significa (mercado → oportunidad; mano de obra → riesgo), decidir y elegir qué vigilar",
+          "a": "recursos naturales (agua): escribir qué significa (ahorro → oportunidad; costo → riesgo), decidir y elegir qué vigilar"
+        },
+        "preguntas": []
+      },
+      {
+        "id": "pro-ea-h07-cual-vigilarias",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h07-cual-vigilarias.jsx",
+        "nombre": "¿Cuál vigilarías?",
+        "concepto": "prospectiva/imponderables",
+        "subtema": "imponderables",
+        "orden": 14,
+        "bases": [
+          "prospectiva/tendencias-megatendencias",
+          "prospectiva/imponderables"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "v1": "pandemia que cierra puertos → imponderable que se vigila",
+          "v2": "comprador asiático de toda la cosecha → imponderable positivo",
+          "v3": "borrar el ataque cibernético por improbable → no: se vigila (E-EA6)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera y armas la lista de imponderables para vigilar. ¿Cuál de estos hechos va en la lista?",
+            "opciones": [
+              "Una pandemia que cierra los puertos meses",
+              "Que llueva en temporada de lluvias",
+              "Que el precio suba un centavo"
+            ],
+            "correcta": 0,
+            "retro": "Poco probable, pero de enorme impacto: un imponderable."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Un comprador asiático podría pedir toda la cosecha especial por diez años. Es improbable y sería bueno. ¿Se vigila?",
+            "opciones": [
+              "Sí: también hay imponderables positivos",
+              "No: solo se vigilan amenazas",
+              "No: es improbable"
+            ],
+            "correcta": 0,
+            "retro": "Bitar pide escrutar también los inesperados de consecuencias positivas."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. La gerente quiere borrar «ataque cibernético a los pagos» de la lista porque casi nunca pasa. ¿Qué haces?",
+            "opciones": [
+              "Dejarlo: su impacto sería enorme",
+              "Borrarlo: no pasará",
+              "Esperar a que pase"
+            ],
+            "correcta": 0,
+            "retro": "Un imponderable se vigila aunque sea improbable."
+          }
+        ]
+      },
+      {
+        "id": "pro-ea-h08-repaso",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h08-repaso.jsx",
+        "nombre": "Repaso mezclado T1–T4",
+        "concepto": "prospectiva/estado-del-arte",
+        "subtema": "estado-del-arte",
+        "orden": 16,
+        "bases": [
+          "prospectiva/actitudes-futuro",
+          "prospectiva/cinco-p",
+          "prospectiva/pasos-modelo",
+          "prospectiva/estado-del-arte",
+          "prospectiva/fuentes-prospectiva",
+          "prospectiva/proyectivo-prospectivo"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "r1": "T4: saltarse el estado del arte → no, va primero (E-EA1)",
+          "r2": "T1: «cuando llegue la roya veremos» → bombero (reactivo)",
+          "r3": "T4: opinión de quienes más saben → consulta a expertos (EA8)",
+          "r4": "T3: el estado del arte alimenta → factores de cambio",
+          "r5": "T2: «somos guardianes del café de montaña» → perspectiva",
+          "r6": "T4: 5 % cada año como siempre → proyectivo"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera que aplica el modelo voluntarista. La gerente quiere saltarse el estado del arte porque «ya conocemos el café». ¿Qué respondes?",
+            "opciones": [
+              "Hacerlo primero",
+              "Saltarlo",
+              "Hacerlo al final"
+            ],
+            "correcta": 0,
+            "retro": "Sin estado del arte, los factores de cambio salen de la intuición."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Quieren saber qué opinan del café de 2035 quienes más lo conocen. ¿Qué fuente del estado del arte usas?",
+            "opciones": [
+              "Consulta a expertos",
+              "Modelo de simulación",
+              "Una búsqueda en internet"
+            ],
+            "correcta": 0,
+            "retro": "El análisis es cualitativo y se apoya en consultas a expertos."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Terminaste el estado del arte. En el modelo voluntarista, ¿qué paso alimenta primero?",
+            "opciones": [
+              "Factores de cambio",
+              "Escenarios",
+              "Estrategias"
+            ],
+            "correcta": 0,
+            "retro": "Los factores de cambio salen del estado del arte."
+          }
+        ]
+      }
+    ]
   }
 };
 
@@ -9790,4 +11134,27 @@ export const COMPONENTES = {
   "pro-pfu-h08-r-o-b": () => import("../../temas/prospectiva/pensar-el-futuro/piezas/h08-r-o-b.jsx"),
   "pro-pfu-h09-sintoma-o-fundamental": () => import("../../temas/prospectiva/pensar-el-futuro/piezas/h09-sintoma-o-fundamental.jsx"),
   "pro-pfu-h10-repaso": () => import("../../temas/prospectiva/pensar-el-futuro/piezas/h10-repaso.jsx"),
+  "pro-est-h01-plan-o-pauta": () => import("../../temas/prospectiva/estrategia/piezas/h01-plan-o-pauta.jsx"),
+  "pro-est-h02-deliberada-o-emergente": () => import("../../temas/prospectiva/estrategia/piezas/h02-deliberada-o-emergente.jsx"),
+  "pro-est-h03-ocho-tipos": () => import("../../temas/prospectiva/estrategia/piezas/h03-ocho-tipos.jsx"),
+  "pro-est-h04-posicion-o-perspectiva": () => import("../../temas/prospectiva/estrategia/piezas/h04-posicion-o-perspectiva.jsx"),
+  "pro-est-h05-que-p-es": () => import("../../temas/prospectiva/estrategia/piezas/h05-que-p-es.jsx"),
+  "pro-est-h06-encuentra-error": () => import("../../temas/prospectiva/estrategia/piezas/h06-encuentra-error.jsx"),
+  "pro-est-h07-ordena-q0-q4": () => import("../../temas/prospectiva/estrategia/piezas/h07-ordena-q0-q4.jsx"),
+  "pro-est-h08-que-estrategia": () => import("../../temas/prospectiva/estrategia/piezas/h08-que-estrategia.jsx"),
+  "pro-est-h09-repaso": () => import("../../temas/prospectiva/estrategia/piezas/h09-repaso.jsx"),
+  "pro-mv-h01-ordena-modelo": () => import("../../temas/prospectiva/modelo-voluntarista/piezas/h01-ordena-modelo.jsx"),
+  "pro-mv-h02-que-sale": () => import("../../temas/prospectiva/modelo-voluntarista/piezas/h02-que-sale.jsx"),
+  "pro-mv-h03-que-herramienta": () => import("../../temas/prospectiva/modelo-voluntarista/piezas/h03-que-herramienta.jsx"),
+  "pro-mv-h04-encuentra-error": () => import("../../temas/prospectiva/modelo-voluntarista/piezas/h04-encuentra-error.jsx"),
+  "pro-mv-h05-apuesta-o-probable": () => import("../../temas/prospectiva/modelo-voluntarista/piezas/h05-apuesta-o-probable.jsx"),
+  "pro-mv-h06-repaso": () => import("../../temas/prospectiva/modelo-voluntarista/piezas/h06-repaso.jsx"),
+  "pro-ea-h01-que-analisis": () => import("../../temas/prospectiva/estado-del-arte/piezas/h01-que-analisis.jsx"),
+  "pro-ea-h02-proyectivo-prospectivo": () => import("../../temas/prospectiva/estado-del-arte/piezas/h02-proyectivo-prospectivo.jsx"),
+  "pro-ea-h03-tendencia-o-no": () => import("../../temas/prospectiva/estado-del-arte/piezas/h03-tendencia-o-no.jsx"),
+  "pro-ea-h04-cruce-tendencias": () => import("../../temas/prospectiva/estado-del-arte/piezas/h04-cruce-tendencias.jsx"),
+  "pro-ea-h05-encuentra-error": () => import("../../temas/prospectiva/estado-del-arte/piezas/h05-encuentra-error.jsx"),
+  "pro-ea-h06-tu-tendencia": () => import("../../temas/prospectiva/estado-del-arte/piezas/h06-tu-tendencia.jsx"),
+  "pro-ea-h07-cual-vigilarias": () => import("../../temas/prospectiva/estado-del-arte/piezas/h07-cual-vigilarias.jsx"),
+  "pro-ea-h08-repaso": () => import("../../temas/prospectiva/estado-del-arte/piezas/h08-repaso.jsx"),
 };
