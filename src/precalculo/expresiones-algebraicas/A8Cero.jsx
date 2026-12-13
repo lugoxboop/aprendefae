@@ -133,6 +133,8 @@ function P2Escalera({ listo }) {
   const [respondio, setRespondio] = useState(false);
   useEffect(() => { if (b === 4 && k === -2) setArmo(true); }, [b, k]);
   const [cierre, setCierre] = useState(false);
+  /* Mientras la predicción de 4⁻³ está abierta, los botones no avanzan: bajar una fila regalaría la respuesta. */
+  const espera = armo && !respondio;
   useEffect(() => { if (respondio) { const t = setTimeout(() => { setCierre(true); listo(); }, suave() ? 2200 : 40); return () => clearTimeout(t); } return undefined; }, [respondio]); // eslint-disable-line react-hooks/exhaustive-deps
   const pizarra = useRef(null);
   const controles = useRef(null);
@@ -143,7 +145,7 @@ function P2Escalera({ listo }) {
     if (primera.current) { primera.current = false; return undefined; }
     /* Tras la predicción, la fila 4⁻³ aparece sola: se muestra ella, no los controles. */
     const destino = respondio ? pizarra.current?.querySelector(`[data-k="${k}"]`) : controles.current;
-    const t = setTimeout(() => destino?.scrollIntoView({ block: respondio ? "center" : "nearest", behavior: suave() ? "smooth" : "auto" }), 380);
+    const t = setTimeout(() => destino?.scrollIntoView({ block: respondio ? "center" : "nearest", behavior: suave() ? "smooth" : "auto" }), respondio ? 380 : 60);
     return () => clearTimeout(t);
   }, [b, k]); // eslint-disable-line react-hooks/exhaustive-deps
   return (
@@ -153,11 +155,11 @@ function P2Escalera({ listo }) {
         <span className="pc-rotulo">Base <M t={`\\htmlClass{t-lin}{${b}}`} />, hasta <M t={pot(b, neg(k))} /></span>
         <Escalera b={b} hasta={k} titulo={`Escalera de ${b}, de ${b}³ a ${b}${sup(k)} = ${valorTexto(b, k)}`} />
       </div>
-      <div className="ea6-controles ea8-controles" ref={controles}>
-        <Stepper nombre="la base" etiqueta={<>Base</>} valor={b} min={2} max={5} onCambio={setB} />
-        <Stepper nombre="el último exponente" etiqueta={<>Hasta el exponente</>} valor={k} min={-3} max={3} onCambio={setK} formato={(v) => (v < 0 ? `−${-v}` : v)} />
-      </div>
       {!armo && <p className="pc-texto-2">Tarea: arma con los botones la escalera de base 4 hasta <M t={pot(4, -2)} />.</p>}
+      <div className="ea6-controles ea8-controles" ref={controles}>
+        <Stepper nombre="la base" etiqueta={<>Base</>} valor={b} min={espera ? 4 : 2} max={espera ? 4 : 5} onCambio={setB} />
+        <Stepper nombre="el último exponente" etiqueta={<>Hasta el exponente</>} valor={k} min={espera ? -2 : -3} max={espera ? -2 : 3} onCambio={setK} formato={(v) => (v < 0 ? `−${-v}` : v)} />
+      </div>
       {armo && (
         <AlaVista bloque="end">
           <p className="pc-texto-2">Ya está armada. Ahora predice la fila que sigue.</p>
@@ -177,11 +179,18 @@ function P2Escalera({ listo }) {
 }
 
 /* ── P3 · x² ÷ x⁵ de dos formas (ejemplo resuelto) ─────────────────────── */
-const P3_OPS = [
-  `${pot("x", "-3")} = \\dfrac{${cte(1)}}{${pot("x", 3)}}`,
-  `${pot("x", "-3")} = -${pot("x", 3)}`,
-  `${pot("x", "-3")} = -\\dfrac{${cte(1)}}{${pot("x", 3)}}`,
-];
+const P3_OPS = [`\\dfrac{${cte(1)}}{${cte(27)}}`, `${cte(-27)}`, `-\\dfrac{${cte(1)}}{${cte(27)}}`];
+/* Opciones + devolución que se traen a la vista: la refutación no puede quedar bajo la barra (verificador, 2.ª ronda). */
+function PrediccionAVista({ q, tex, onElegir }) {
+  const caja = useRef(null);
+  const [n, setN] = useState(0);
+  useEffect(() => {
+    if (!n) return undefined;
+    const t = setTimeout(() => caja.current?.scrollIntoView({ block: "end", behavior: suave() ? "smooth" : "auto" }), 80);
+    return () => clearTimeout(t);
+  }, [n]);
+  return <div ref={caja} className="ea8-avista"><PrediccionTex q={q} tex={tex} onElegir={(o) => { setN((v) => v + 1); onElegir?.(o); }} /></div>;
+}
 function P3DosFormas({ listo }) {
   const [tachados, setTachados] = useState(0);
   const [corre, setCorre] = useState(false);
@@ -209,13 +218,14 @@ function P3DosFormas({ listo }) {
       {pregunta && (
         <AlaVista>
           <Enunciado q={Q("ea8-q3")} datos={false} />
-          <PrediccionTex q={Q("ea8-q3")} tex={P3_OPS} onElegir={(o) => { if (o.bien) setTimeout(() => setEntendio(true), 900); }} />
+          <PrediccionAVista q={Q("ea8-q3")} tex={P3_OPS} onElegir={(o) => { if (o.bien) setTimeout(() => setEntendio(true), 900); }} />
         </AlaVista>
       )}
       {entendio && (
         <AlaVista>
           <p className="ea-linea ea-junto"><M t={`${pot("x", "-3")} = \\dfrac{${cte(1)}}{${pot("x", 3)}}`} /></p>
-          <p className="pc-porque">El exponente negativo <strong>manda la potencia abajo</strong> con exponente positivo. Con <M t="x = 2" /> da 1/8, no −8.</p>
+          <p className="pc-porque">El exponente negativo <strong>manda la potencia abajo</strong> con exponente positivo. No cambia el signo:</p>
+          <p className="ea-linea ea-junto"><M t={`${pot(3, "-3")} = \\dfrac{${cte(1)}}{${pot(3, 3)}} = \\dfrac{${cte(1)}}{${cte(27)}}`} /></p>
         </AlaVista>
       )}
     </>
