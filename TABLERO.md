@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-13T14:10:46.279Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-13T14:10:48.531Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -43,7 +43,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 - proporciones.videos (jane): Sin cupo de voz: ElevenLabs (plan creator) tiene 366 de 122 261 créditos libres (10-dic 18:09 UTC) y un video gasta ~950. El cupo se renueva el 26-dic 11:12 a. m. Bogotá. Se retoma entonces, o antes si Mateo amplía el plan.
 - trigonometria.videos (jane): Sin cupo de voz: ElevenLabs (plan creator) tiene 366 de 122 261 créditos libres (10-dic 18:09 UTC) y un video gasta ~950. El cupo se renueva el 26-dic 11:12 a. m. Bogotá. Se retoma entonces, o antes si Mateo amplía el plan.
 
-<details><summary>Decisiones tomadas por los agentes (79)</summary>
+<details><summary>Decisiones tomadas por los agentes (80)</summary>
 
 - **erwin** · orden: Precálculo no tiene sílabo del profesor: la lista de temas sale del canon de la casa (Stewart, Precálculo 7.ª ed., referencia que ya usa el piloto). Si Mateo sube el sílabo a la carpeta, Erwin ajusta la lista (solo agrega o reordena temas sin trabajo).
 - **erwin** · orden: Tema 1 (factorización) ya tiene plan y 19 Aprender de Noether en el PR #853 (src/precalculo/ y temas/precalculo/factorizacion/plan.md). Noether, en su primer turno, registra factorizacion.plan y factorizacion.aprender como hechas con --ref '#853' en vez de rehacerlas; Erwin migra esas piezas al formato de paquete en la integración.
@@ -68,6 +68,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 - **gen** · expresiones-algebraicas.actividades: 4^(1/2) del plan §4 pasa del Hacer «¿Cuánto vale?» al repaso h10: A11 va después en el camino
 - **gen** · expresiones-algebraicas.actividades: Revisor de expresiones propio del tema (piezas/comun/algebra.js) hasta el común de #849: equivalencia + forma (sin paréntesis, reducida, exponentes positivos)
 - **gen** · expresiones-algebraicas.actividades: Lo común copiado de T1 (#889) para que el paquete se fusione solo; A-B-C-D solo en h08 (1 de 10)
+- **gen** · expresiones-algebraicas.alinear: Pasada de texto en 3 Hacer (PR #988): h09 con los nombres de leyes del tablero de A10 ('Potencia de un producto', no 'de una potencia'); h04/h05 'el menos de afuera cambia cada signo' como A5. Teo = zorro que lleva las cuentas en ambos; h10 va después de A11 en el camino.
 - **noether** · expresiones-algebraicas.aprender: A7: exponente de afuera (cuenta copias) en violeta t-cuad, libre en A6–A11 según plan §6
 - **noether** · expresiones-algebraicas.aprender: A10: respuestas escritas solo con x (el revisor común evalúa una variable); vista previa de EntradaMate con exponente negativo y números de PasoAPaso a 12 px pedidos a Erwin en #959.
 - **noether** · expresiones-algebraicas.aprender: A11: en el tú solo se teclea solo el exponente (5/6), porque la vista previa común no pinta x^(5/6); pedido a Erwin en #959.

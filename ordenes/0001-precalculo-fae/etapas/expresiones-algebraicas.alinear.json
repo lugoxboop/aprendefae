@@ -2,7 +2,12 @@
   "estado": "en-curso",
   "dueno": "gen",
   "piezas": [],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-13T14:10:48.530Z",
+      "texto": "Pasada de texto en 3 Hacer (PR #988): h09 con los nombres de leyes del tablero de A10 ('Potencia de un producto', no 'de una potencia'); h04/h05 'el menos de afuera cambia cada signo' como A5. Teo = zorro que lleva las cuentas en ambos; h10 va después de A11 en el camino."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-13T14:10:46.277Z"
+  "actualizado": "2026-12-13T14:10:48.530Z"
 }
