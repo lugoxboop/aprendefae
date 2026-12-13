@@ -561,7 +561,7 @@ export const PREGUNTAS = {
   "ea9-q3": { pieza: "pc-ea-a09-potencia-suma", subtema: "precalculo/potencia-de-suma", rol: TEO, situacion: "Teo escribió √(x² + 64) = x + 8. Lo prueba poniendo x = 6 en los dos lados.",
     pregunta: "¿Qué da cada lado, en ese orden?",
     opciones: [o("10 y 14", true, "Eso: √(36 + 64) = √100 = 10, pero 6 + 8 = 14. La igualdad de Teo es falsa."), o("14 y 14", false, "Primero se suma adentro: √(36 + 64) = √100 = 10. La raíz no se parte en √36 + √64."), o("100 y 14", false, "100 es lo de adentro, 36 + 64. Falta sacar la raíz: √100 = 10.")] },
-  "ea9-q4": { pieza: "pc-ea-a09-potencia-suma", subtema: "precalculo/potencia-de-suma", rol: TALLER_EA, situacion: "Un cuadrado tiene lado x + 5. Escribe su área sin paréntesis, como una suma de las piezas del dibujo.",
+  "ea9-q4": { pieza: "pc-ea-a09-potencia-suma", subtema: "precalculo/potencia-de-suma", rol: TALLER_EA, situacion: "Un cuadrado tiene lado x + 5. Escribe su área como suma de las piezas del dibujo.",
     pregunta: "¿Cómo se escribe (x + 5)² sin paréntesis?" },
 };
 
