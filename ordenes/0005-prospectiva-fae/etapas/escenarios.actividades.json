@@ -49,8 +49,12 @@
     {
       "fecha": "2026-12-13T18:35:33.985Z",
       "texto": "Gen T9: tabla morfológica de Altomira 4×3 (precio, crecimiento, relevo, clima) con la exclusión del plan (precio bajo + expansión agresiva)."
+    },
+    {
+      "fecha": "2026-12-13T18:35:36.492Z",
+      "texto": "Gen T9: EC5 (SMIC) sin Hacer propio; entra en h06 (E-EC5 y condicional en palabras) y en el repaso h07."
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-13T18:35:33.985Z"
+  "actualizado": "2026-12-13T18:35:36.492Z"
 }
