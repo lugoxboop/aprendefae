@@ -1,5 +1,5 @@
 {
-  "estado": "en-curso",
+  "estado": "hecha",
   "dueno": "noether",
   "piezas": [
     {
@@ -84,5 +84,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-13T12:32:55.299Z"
+  "actualizado": "2026-12-13T12:32:57.483Z"
 }
