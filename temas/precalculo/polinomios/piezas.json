@@ -38,6 +38,22 @@
       "archivo": "piezas/a01-producto-monomios.jsx"
     },
     {
+      "id": "pc-po-a02-monomio-por-polinomio",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Monomio por polinomio",
+      "concepto": "precalculo/monomio-por-polinomio",
+      "subtema": "multiplicacion",
+      "orden": 2,
+      "bases": [
+        "precalculo/producto-monomios",
+        "precalculo/propiedades-reales"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a02-monomio-por-polinomio.jsx"
+    },
+    {
       "id": "pc-po-h01-reparte",
       "tipo": "hacer",
       "formato": "componente",
