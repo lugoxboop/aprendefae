@@ -5,8 +5,8 @@
     {
       "id": "pro-ea-h01-que-analisis",
       "titulo": "¿A qué análisis va?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-xxsapx@7eb79f0d"
     },
     {
       "id": "pro-ea-h02-proyectivo-prospectivo",
@@ -53,5 +53,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-13T02:06:47.570Z"
+  "actualizado": "2026-12-13T02:12:58.113Z"
 }
