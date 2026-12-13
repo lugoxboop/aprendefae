@@ -43,6 +43,7 @@ import A9PotenciaSuma, { A9 } from "./expresiones-algebraicas/A9PotenciaSuma.jsx
 import A10Simplificar, { A10 } from "./expresiones-algebraicas/A10Simplificar.jsx";
 import A11Fraccionarios, { A11 } from "./expresiones-algebraicas/A11Fraccionarios.jsx";
 import P1Monomios, { P1 } from "./polinomios/P1Monomios.jsx";
+import P2MonomioPolinomio, { P2 } from "./polinomios/P2MonomioPolinomio.jsx";
 
 export const PIEZAS = [
   { grupo: "Bases", def: B0, C: B0Igualdad, requiere: [] },
@@ -90,4 +91,5 @@ export const PIEZAS = [
   { grupo: "Expresiones algebraicas", def: A10, C: A10Simplificar, requiere: ["precalculo/simplificar-exponentes"] },
   { grupo: "Expresiones algebraicas", def: A11, C: A11Fraccionarios, requiere: ["precalculo/exponentes-fraccionarios"] },
   { grupo: "Operaciones con polinomios", def: P1, C: P1Monomios, requiere: ["precalculo/leyes-exponentes"] },
+  { grupo: "Operaciones con polinomios", def: P2, C: P2MonomioPolinomio, requiere: ["precalculo/producto-monomios"] },
 ];
