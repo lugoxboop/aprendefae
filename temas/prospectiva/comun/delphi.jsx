@@ -127,7 +127,7 @@ export function Dir({ dir }) {
 export function Barras({ hechos, umbral, elegidos = [], onTocar = null, revela = false, marcas = {}, deshabilitado = false }) {
   return (
     <div className="de-barras" role="group" aria-label={`Hechos y su consenso; umbral ${umbral} %`}>
-      <div className="de-escala" aria-hidden="true"><span>0 %</span><span style={{ left: `${umbral}%` }} className="de-escala-umbral">umbral {umbral} %</span><span style={{ left: "100%" }}>100 %</span></div>
+      <div className="de-fila de-escala-fila" aria-hidden="true"><div className="de-escala"><span>0 %</span><span style={{ left: "50%" }}>50 %</span><span style={{ left: "100%" }}>100 %</span></div><span /></div>
       {hechos.map((h) => {
         const dentro = elegidos.includes(h.id);
         const pasa = h.v >= umbral;
@@ -140,9 +140,11 @@ export function Barras({ hechos, umbral, elegidos = [], onTocar = null, revela =
               <span className="de-barra-nom">{h.nombre}</span>
               {h.dir ? <Dir dir={h.dir} /> : h.periodo ? <span className="de-dir de-dir--per">{h.periodo}</span> : null}
             </span>
-            <span className="de-pista">
-              <span className="de-relleno" style={{ width: `${h.v}%`, background: h.dir === "disminuye" ? DIS : AUM }} />
-              <span className="de-linea" style={{ left: `${umbral}%` }} />
+            <span className="de-fila">
+              <span className="de-pista">
+                <span className="de-relleno" style={{ width: `${h.v}%`, background: h.dir === "disminuye" ? DIS : AUM }} />
+                <span className="de-linea" style={{ left: `${umbral}%` }} />
+              </span>
               <b className="de-cifra">{pct(h.v)}</b>
             </span>
             {revela && <span className="de-veredicto">{pasa ? "dentro" : "fuera"}</span>}
@@ -197,11 +199,12 @@ export const CSS_DE = `
 .de-dir { display: inline-block; padding: 1px 5px; border: 1.5px solid; border-radius: 6px; font: 700 11px/1.2 "Geist Mono", monospace; white-space: nowrap; }
 .de-dir--per { color: #B6BBC5; border-color: #4a5262; }
 .de-barras { position: relative; display: grid; gap: 6px; }
-.de-escala { position: relative; height: 16px; margin: 0 8px 0 8px; font: 600 10.5px/1 "Geist Mono", monospace; color: #B6BBC5; }
+.de-fila { display: grid; grid-template-columns: 1fr 64px; align-items: center; gap: 6px; }
+.de-escala-fila { padding: 0 10px; }
+.de-escala { position: relative; height: 14px; font: 600 10.5px/1 "Geist Mono", monospace; color: #B6BBC5; }
 .de-escala span { position: absolute; top: 2px; transform: translateX(-50%); white-space: nowrap; }
 .de-escala span:first-child { transform: none; left: 0; }
 .de-escala span:last-child { transform: translateX(-100%); }
-.de-escala .de-escala-umbral { color: #F4F5F7; font-weight: 800; transform: translateX(-60%); }
 .de-barra { display: grid; gap: 4px; width: 100%; padding: 7px 8px 8px; border-radius: 12px; border: 2px solid #3A3F49; background: #1B1E24; color: #F4F5F7; text-align: left; font: inherit; cursor: pointer; touch-action: manipulation; }
 .de-barra:disabled { cursor: default; }
 .de-barra:focus-visible { outline: 3px solid ${EXP}; outline-offset: 2px; }
@@ -218,7 +221,7 @@ export const CSS_DE = `
 .de-relleno { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 6px; opacity: .9; transform-origin: left; animation: de-crece 700ms cubic-bezier(.3,.9,.4,1) both; }
 @keyframes de-crece { from { transform: scaleX(0); } to { transform: none; } }
 .de-linea { position: absolute; top: -4px; bottom: -4px; width: 0; border-left: 3px dashed #F4F5F7; }
-.de-cifra { position: absolute; right: 6px; top: 50%; transform: translateY(-50%); font: 800 12.5px/1 "Geist Mono", monospace; color: #F4F5F7; text-shadow: 0 1px 2px #000; }
+.de-cifra { text-align: right; font: 800 13px/1 "Geist Mono", monospace; color: #F4F5F7; white-space: nowrap; }
 .de-veredicto { justify-self: end; font: 800 11px/1 "Geist Mono", monospace; text-transform: uppercase; letter-spacing: .06em; }
 .de-barra[data-revela="dentro"] .de-veredicto { color: ${AUM}; }
 .de-barra[data-revela="fuera"] .de-veredicto { color: #B6BBC5; }

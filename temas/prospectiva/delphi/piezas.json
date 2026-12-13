@@ -134,6 +134,62 @@
           "retro": "Así converge la opinión sin que nadie se pliegue a un jefe."
         }
       ]
+    },
+    {
+      "id": "pro-de-h03-pasa-el-umbral",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h03-pasa-el-umbral.jsx",
+      "nombre": "¿Pasa el umbral?",
+      "concepto": "prospectiva/hechos-portadores",
+      "subtema": "resultados",
+      "orden": 7,
+      "bases": [
+        "prospectiva/rondas-delphi",
+        "prospectiva/tendencias-megatendencias",
+        "precalculo/porcentaje"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "t1-altomira": "umbral 75 %: entran 91, 84 y 77 (este último disminuye) — mini-Delphi inventado",
+        "t2-acero-80": "umbral 80 % (prueba): entran 87,3 y 81,2 de la figura 3 de Acero",
+        "t3-sociedad": "umbral 80 %: entra 80,25; quedan fuera 79,9 y 75,3"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. En su Delphi, el hecho «jóvenes que se quedan en las fincas» disminuye con 77 % de consenso. El umbral es 75 %. ¿Se acepta?",
+          "opciones": [
+            "Sí: 77 % pasa el umbral",
+            "No: el hecho disminuye",
+            "No: hace falta 100 %"
+          ],
+          "correcta": 0,
+          "retro": "El umbral mide acuerdo entre expertos, no si el hecho sube o baja."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. En el Delphi de Acero (2015), la corrupción disminuye con 79,3 % de consenso. Si el umbral fuera 80 %, ¿se aceptaría?",
+          "opciones": [
+            "No: 79,3 % no llega a 80 %",
+            "Sí: se redondea a 80 %",
+            "Sí: es casi seguro"
+          ],
+          "correcta": 0,
+          "retro": "Bajo el umbral queda fuera; las décimas cuentan y no se redondea."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. Acero aceptó hechos portadores con 75 % a 100 % de consenso. ¿Cuál de estos se acepta?",
+          "opciones": [
+            "Veeduría social, 80,25 %",
+            "Precio del café, 62 %",
+            "Certificación orgánica, 58 %"
+          ],
+          "correcta": 0,
+          "retro": "Solo 80,25 % está entre 75 % y 100 %."
+        }
+      ]
     }
   ]
 }
