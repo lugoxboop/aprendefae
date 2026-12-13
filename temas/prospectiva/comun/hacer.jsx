@@ -915,3 +915,213 @@ export const CSS_PH6 = `
 .ph-cuad[data-marca="bien"] .ph-cajon-nombre::before { content: "✓ "; color: ${COLOR.bien}; }
 @media (prefers-reduced-motion: reduce) { .ph-mos-cuadros[data-ordenada] .ph-cuadro { animation: none; } }
 `;
+
+/* ═══════════════ T6 · Variables estratégicas (Godet, 2000, ficha 6: análisis estructural) ═══════════════ */
+
+export { PreguntaNumero } from "../../precalculo/proporciones/piezas/comun/delegacion.jsx";
+
+/*
+ * LAS VARIABLES DE JUGUETE DE ALTOMIRA (plan T6 §1: del listado de T5, reducidas y dichas así).
+ * Colores por papel (plan T6 §6): cian = influencia (filas, eje vertical), violeta = dependencia
+ * (columnas, eje horizontal). Nunca solo color: la fila dice «influye →» y la columna «recibe ↓».
+ */
+export const INF = "#4FC9E0";
+export const DEP = "#B9A4FF";
+export const VARIABLES = {
+  for: { corto: "Forma\u00ADción", nombre: "Formación en catación", img: "hoja-catacion" },
+  cli: { corto: "Lluvias", nombre: "Lluvias irregulares", img: "m:nube-tormenta" },
+  cal: { corto: "Calidad", nombre: "Calidad del café", img: "taza-cata" },
+  ing: { corto: "Ingreso", nombre: "Ingreso de los socios", img: "m:billetera" },
+  pre: { corto: "Precio", nombre: "Precio internacional", img: "m:billete-usd" },
+  pri: { corto: "Prima", nombre: "Prima por calidad", img: "m:pila-monedas" },
+  sec: { corto: "Secado", nombre: "Planta de secado", img: "tanque-beneficio" },
+  rel: { corto: "Relevo", nombre: "Relevo generacional", img: "testigo-relevos" },
+  fer: { corto: "Feria", nombre: "Feria del pueblo", img: "recinto-ferial" },
+};
+export const sumaFila = (m, i) => m[i].reduce((s, v, j) => s + (j === i || v == null ? 0 : v), 0);
+export const sumaCol = (m, j) => m.reduce((s, f, i) => s + (i === j || f[j] == null ? 0 : f[j]), 0);
+
+/*
+ * MATRIZ DE INFLUENCIAS DIRECTAS — «¿la variable de la FILA influye directamente en la de la COLUMNA?».
+ * ids: variables en orden · m: n×n (null = casilla aún vacía, se pinta «·») · ocultas: ["i,j"] con «?».
+ * conFila / conCol: muestra la columna de influencia (suma de fila) / la fila de dependencia (suma de columna).
+ * sumasOcultas: { f: [i], c: [j] } se pintan «?» · filaVer / colVer: resaltadas · nueva: "i,j" entra con salto.
+ * viaja: { tipo: "f"|"c", i } los números de esa fila o columna saltan uno a uno hacia su suma.
+ */
+export function Matriz({ ids, m, ocultas = [], conFila = false, conCol = false, sumasOcultas = { f: [], c: [] }, filaVer = null, colVer = null, nueva = null, viaja = null, unos = false }) {
+  const n = ids.length;
+  const celda = (i, j) => {
+    if (i === j) return <td key={j} className="ph-mz-diag" aria-label="misma variable">—</td>;
+    const k = `${i},${j}`;
+    const v = m[i][j];
+    const oculta = ocultas.includes(k);
+    const enViaje = viaja && ((viaja.tipo === "f" && viaja.i === i) || (viaja.tipo === "c" && viaja.i === j));
+    const orden = enViaje ? (viaja.tipo === "f" ? j : i) : 0;
+    return (
+      <td key={j + (enViaje ? "v" : "")} className="ph-mz-celda" data-celda={k} data-vacia={v == null ? "1" : undefined} data-cero={v === 0 ? "1" : undefined}
+        data-fila={filaVer === i ? "1" : undefined} data-col={colVer === j ? "1" : undefined} data-nueva={nueva === k ? "1" : undefined}
+        data-viaja={enViaje ? viaja.tipo : undefined} style={enViaje ? { animationDelay: `${orden * 220}ms` } : undefined}
+        aria-label={`${VARIABLES[ids[i]].corto} sobre ${VARIABLES[ids[j]].corto}: ${oculta ? "por hallar" : v == null ? "vacía" : v}`}>
+        {oculta ? "?" : v == null ? "·" : v}
+      </td>
+    );
+  };
+  return (
+    <div className="ph-mz" role="group" aria-label="Matriz de influencias directas: la fila influye en la columna">
+      <table className="ph-mz-tabla" data-sumas={conFila ? "1" : undefined}>
+        <thead>
+          <tr>
+            <th className="ph-mz-esq" scope="col"><span style={{ color: INF }}>fila influye →</span><span style={{ color: DEP }}>↓ columna recibe</span></th>
+            {ids.map((v, j) => (
+              <th key={v} scope="col" className="ph-mz-col" data-col={colVer === j ? "1" : undefined}><Img id={VARIABLES[v].img} alto={22} style={{ margin: "0 auto" }} /><span>{VARIABLES[v].corto}</span></th>
+            ))}
+            {conFila && <th scope="col" className="ph-mz-suma ph-mz-suma-f"><span>Influencia</span><small>suma fila</small></th>}
+          </tr>
+        </thead>
+        <tbody>
+          {ids.map((v, i) => (
+            <tr key={v}>
+              <th scope="row" className="ph-mz-fil" data-fila={filaVer === i ? "1" : undefined}>{!conFila && <Img id={VARIABLES[v].img} alto={20} style={{ maxWidth: 24, objectFit: "contain" }} />}<span>{VARIABLES[v].corto}</span></th>
+              {ids.map((_, j) => celda(i, j))}
+              {conFila && <td className="ph-mz-suma ph-mz-suma-f" data-suma-f={i} data-fila={filaVer === i ? "1" : undefined}>{sumasOcultas.f.includes(i) ? "?" : sumaFila(m, i)}</td>}
+            </tr>
+          ))}
+          {conCol && (
+            <tr>
+              <th scope="row" className="ph-mz-suma ph-mz-suma-c"><span>Dependencia</span><small>suma columna</small></th>
+              {ids.map((_, j) => <td key={j} className="ph-mz-suma ph-mz-suma-c" data-suma-c={j} data-col={colVer === j ? "1" : undefined}>{sumasOcultas.c.includes(j) ? "?" : sumaCol(m, j)}</td>)}
+              {conFila && <td className="ph-mz-suma" aria-hidden="true" />}
+            </tr>
+          )}
+        </tbody>
+      </table>
+      <p className="ph-mz-escala">{unos ? "1 = hay influencia directa · 0 = no hay" : "0 nula · 1 débil · 2 mediana · 3 fuerte"}</p>
+    </div>
+  );
+}
+
+/*
+ * PLANO INFLUENCIA-DEPENDENCIA (Godet): DEPENDENCIA en las abscisas, INFLUENCIA en las ordenadas.
+ * Cortes en el promedio de las sumas; el pelotón es el centro. Zonas tocables; los puntos caen en su
+ * coordenada exacta (datos exactos: con código, sobre la escena ilustrada).
+ * puntos: [{ id, corto, inf, dep, ok }] · max: tope de los ejes · corte: { inf, dep } · radio: semiancho del pelotón.
+ * cambiados: el pasante puso los ejes al revés (h04): rótulos y coordenadas intercambiados.
+ */
+export const ZONAS_MICMAC = {
+  entrada: { nombre: "Entrada", sub: "mucha influencia, poca dependencia", img: "compuerta" },
+  enlace: { nombre: "Enlace", sub: "mucha y mucha: inestables", img: "apreton-manos" },
+  excluidas: { nombre: "Excluidas", sub: "poca y poca", img: "boya" },
+  resultado: { nombre: "Resultado", sub: "poca influencia, mucha dependencia", img: "embudo" },
+  peloton: { nombre: "Pelotón", sub: "en medio", img: null },
+};
+export function zonaDe({ inf, dep }, corte, radio) {
+  if (Math.abs(inf - corte.inf) <= radio && Math.abs(dep - corte.dep) <= radio) return "peloton";
+  if (inf > corte.inf) return dep > corte.dep ? "enlace" : "entrada";
+  return dep > corte.dep ? "resultado" : "excluidas";
+}
+export function PlanoMicmac({ puntos = [], max = 12, corte = { inf: 6, dep: 6 }, radio = 1.5, marcas = {}, onTocar = null, deshabilitado = false, revela = true, cambiados = false, resalta = null }) {
+  const W = 300, H = 250, x0 = 26, y0 = 12, w = W - x0 - 8, h = H - y0 - 30;
+  const X = (v) => x0 + (v / max) * w, Y = (v) => y0 + h - (v / max) * h;
+  const cx = X(corte.dep), cy = Y(corte.inf);
+  const px = (p) => (cambiados ? X(p.inf) : X(p.dep)), py = (p) => (cambiados ? Y(p.dep) : Y(p.inf));
+  const pct = (v, t) => `${(v / t) * 100}%`;
+  const caja = {
+    entrada: { left: pct(x0, W), top: pct(y0, H), width: pct(cx - x0, W), height: pct(cy - y0, H) },
+    enlace: { left: pct(cx, W), top: pct(y0, H), width: pct(x0 + w - cx, W), height: pct(cy - y0, H) },
+    excluidas: { left: pct(x0, W), top: pct(cy, H), width: pct(cx - x0, W), height: pct(y0 + h - cy, H) },
+    resultado: { left: pct(cx, W), top: pct(cy, H), width: pct(x0 + w - cx, W), height: pct(y0 + h - cy, H) },
+  };
+  const rx = (radio / max) * w, ry = (radio / max) * h;
+  caja.peloton = { left: pct(cx - rx - 6, W), top: pct(cy - ry - 6, H), width: pct(2 * rx + 12, W), height: pct(2 * ry + 12, H) };
+  const ejeX = cambiados ? "Influencia" : "Dependencia", ejeY = cambiados ? "Dependencia" : "Influencia";
+  return (
+    <figure className="ph-micmac" style={{ margin: 0 }} data-cambiados={cambiados ? "1" : undefined}>
+      <div className="ph-mm-lienzo" style={{ aspectRatio: `${W} / ${H}` }}>
+        <svg viewBox={`0 0 ${W} ${H}`} className="ph-mm-svg" aria-hidden="true">
+          <line x1={x0} y1={y0 + h} x2={x0 + w} y2={y0 + h} stroke={cambiados ? INF : DEP} strokeWidth="3" />
+          <line x1={x0} y1={y0} x2={x0} y2={y0 + h} stroke={cambiados ? DEP : INF} strokeWidth="3" />
+          <path d={`M${x0 + w} ${y0 + h} l-7 -4 v8 z`} fill={cambiados ? INF : DEP} />
+          <path d={`M${x0} ${y0} l-4 7 h8 z`} fill={cambiados ? DEP : INF} />
+          <line x1={cx} y1={y0} x2={cx} y2={y0 + h} stroke="#6b7385" strokeDasharray="5 4" />
+          <line x1={x0} y1={cy} x2={x0 + w} y2={cy} stroke="#6b7385" strokeDasharray="5 4" />
+          <ellipse cx={cx} cy={cy} rx={rx + 4} ry={ry + 4} fill="rgba(242,193,78,.10)" stroke="#F2C14E" strokeDasharray="3 3" />
+          {[0, max / 2, max].map((t) => <text key={"x" + t} x={X(t)} y={y0 + h + 13} textAnchor="middle" className="ph-mm-num">{t}</text>)}
+          {[max / 2, max].map((t) => <text key={"y" + t} x={x0 - 5} y={Y(t) + 4} textAnchor="end" className="ph-mm-num">{t}</text>)}
+          {puntos.map((p) => (
+            <g key={"p-" + p.id} className="ph-mm-punto" style={{ transform: `translate(${px(p)}px, ${py(p)}px)` }} data-punto={p.id}>
+              <circle r={resalta === p.id ? 9 : 7} fill={p.ok === false ? "#F2C14E" : "#F4F5F7"} stroke="#141a26" strokeWidth="2" />
+              {p.ok === false && <path d="M-3 -3 L3 3 M3 -3 L-3 3" stroke="#141a26" strokeWidth="1.8" />}
+              <text x="10" y="-8" className="ph-mm-et">{p.corto}</text>
+            </g>
+          ))}
+        </svg>
+        {Object.entries(caja).map(([id, st]) => {
+          const z = ZONAS_MICMAC[id];
+          return (
+            <button key={"z-" + id} type="button" className="ph-mm-zona" data-cajon={id} data-zona={id} data-marca={marcas[id]} style={st}
+              disabled={deshabilitado || !onTocar} onClick={() => onTocar?.(id)} aria-label={revela ? `${z.nombre}: ${z.sub}` : `Zona ${id === "peloton" ? "del centro" : ""}`}>
+              {id !== "peloton" && revela && <span className="ph-mm-nombre">{z.img && <Img id={z.img} alto={22} style={{ display: "inline-block", verticalAlign: "middle", marginRight: 3 }} />}{z.nombre}</span>}
+              {id === "peloton" && revela && <span className="ph-mm-nombre ph-mm-pel">Pelotón</span>}
+            </button>
+          );
+        })}
+      </div>
+      <figcaption className="ph-mm-ejes"><span style={{ color: cambiados ? DEP : INF }}>▲ {ejeY} (vertical)</span><span style={{ color: cambiados ? INF : DEP }}>{ejeX} (horizontal) ▶</span></figcaption>
+    </figure>
+  );
+}
+
+export const CSS_PH7 = `
+.ph-mz { display: grid; gap: 4px; }
+.ph-mz-tabla { width: 100%; border-collapse: separate; border-spacing: 3px; table-layout: fixed; font: 700 16px/1 "Geist Mono", ui-monospace, monospace; }
+.ph-mz-esq { width: 84px; vertical-align: bottom; text-align: left; font: 700 9.5px/1.25 Geist, Inter, sans-serif; }
+.ph-mz-esq span { display: block; }
+.ph-mz-col { padding: 2px 0 4px; border-bottom: 3px solid ${DEP}; font: 600 10px/1.1 Geist, Inter, sans-serif; letter-spacing: -.02em; color: #E7E9EE; text-align: center; overflow: hidden; }
+.ph-mz-col span { display: block; margin-top: 2px; }
+.ph-mz-fil { display: flex; align-items: center; gap: 3px; padding: 4px 3px 4px 0; border-right: 3px solid ${INF}; font: 600 11px/1.1 Geist, Inter, sans-serif; letter-spacing: -.02em; color: #E7E9EE; text-align: left; height: 36px; box-sizing: border-box; }
+.ph-mz-fil img { flex: none; }
+.ph-mz-fil span { min-width: 0; white-space: nowrap; }
+.ph-mz-celda, .ph-mz-diag { height: 36px; text-align: center; border-radius: 7px; background: #F6EFD9; color: #1c1a16; }
+.ph-mz-diag { background: #2a2f3a; color: #6b7385; }
+.ph-mz-celda[data-vacia] { background: #222733; color: #6b7385; border: 1.5px dashed #4a5262; }
+.ph-mz-celda[data-cero] { color: #8a7f68; }
+.ph-mz-celda[data-fila], .ph-mz-fil[data-fila] { box-shadow: inset 0 0 0 3px ${INF}; }
+.ph-mz-celda[data-col], .ph-mz-col[data-col] { box-shadow: inset 0 0 0 3px ${DEP}; }
+.ph-mz-celda[data-fila][data-col] { box-shadow: inset 0 0 0 3px ${INF}, 0 0 0 3px ${DEP}; }
+.ph-mz-suma { height: 36px; text-align: center; border-radius: 7px; font: 800 16px/1 "Geist Mono", monospace; }
+.ph-mz-suma-f { background: rgba(79,201,224,.16); color: ${INF}; border: 2px solid ${INF}; }
+.ph-mz-suma-c { background: rgba(185,164,255,.16); color: ${DEP}; border: 2px solid ${DEP}; }
+th.ph-mz-suma { font: 700 10px/1.15 Geist, Inter, sans-serif; padding: 2px; }
+th.ph-mz-suma span { display: block; } th.ph-mz-suma small { display: block; font-size: 9px; font-weight: 600; opacity: .85; }
+th.ph-mz-suma-f { width: 48px; } .ph-mz-tabla[data-sumas] .ph-mz-esq { width: 64px; } th.ph-mz-suma { font-size: 9.5px; letter-spacing: -.02em; } th.ph-mz-suma-c { text-align: left; }
+.ph-mz-escala { margin: 0; text-align: center; font: 600 11.5px/1.3 Geist, Inter, sans-serif; color: #B6BBC5; }
+@keyframes ph-mz-nueva { 0% { transform: scale(.4); background: #F2C14E; } 60% { transform: scale(1.15); } 100% { transform: none; } }
+.ph-mz-celda[data-nueva] { animation: ph-mz-nueva 520ms cubic-bezier(.3,1.4,.5,1) both; }
+@keyframes ph-mz-viaja-f { 0% { transform: none; } 45% { transform: translateX(14px) scale(1.18); background: ${INF}; } 100% { transform: none; } }
+@keyframes ph-mz-viaja-c { 0% { transform: none; } 45% { transform: translateY(12px) scale(1.18); background: ${DEP}; } 100% { transform: none; } }
+.ph-mz-celda[data-viaja="f"] { animation: ph-mz-viaja-f 600ms ease-in-out both; }
+.ph-mz-celda[data-viaja="c"] { animation: ph-mz-viaja-c 600ms ease-in-out both; }
+.ph-micmac { display: grid; gap: 4px; }
+.ph-mm-lienzo { position: relative; width: 100%; }
+.ph-mm-svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 2; overflow: visible; }
+.ph-mm-num { font: 600 10px "Geist Mono", monospace; fill: #8E94A0; }
+.ph-mm-et { font: 700 11.5px Geist, Inter, sans-serif; fill: #F4F5F7; paint-order: stroke; stroke: #141a26; stroke-width: 3px; }
+.ph-mm-punto { transition: transform 900ms cubic-bezier(.5,0,.3,1); }
+.ph-mm-zona { position: absolute; display: grid; place-items: start center; padding: 4px 2px; border: 1px dashed #4a5262; background: transparent; color: #F4F5F7; cursor: pointer; touch-action: manipulation; font: inherit; z-index: 1; }
+.ph-mm-zona[data-zona="peloton"] { border-radius: 50%; border: none; place-items: center; z-index: 3; }
+.ph-mm-zona[data-zona="entrada"] { place-items: start end; }
+.ph-mm-zona[data-zona="enlace"] { place-items: start end; }
+.ph-mm-zona[data-zona="excluidas"] { place-items: start start; }
+.ph-mm-zona[data-zona="resultado"] { place-items: start end; }
+.ph-mm-zona:focus-visible { outline: 3px solid #F2C14E; outline-offset: -3px; }
+.ph-mm-zona:disabled { cursor: default; }
+.ph-mm-zona[data-marca="mal"] { border: 2px solid ${COLOR.mal}; background: rgba(242,139,106,.14); }
+.ph-mm-zona[data-marca="bien"] { border: 2px solid ${COLOR.bien}; background: rgba(79,194,178,.16); }
+.ph-mm-zona[data-zona="peloton"][data-marca] { border-radius: 50%; }
+.ph-mm-zona[data-marca="mal"] .ph-mm-nombre::before { content: "✗ "; color: ${COLOR.mal}; }
+.ph-mm-zona[data-marca="bien"] .ph-mm-nombre::before { content: "✓ "; color: ${COLOR.bien}; }
+.ph-mm-nombre { font: 700 12px/1.1 Geist, Inter, sans-serif; color: #E7E9EE; background: rgba(20,26,38,.7); padding: 2px 4px; border-radius: 6px; }
+.ph-mm-pel { font-size: 10.5px; color: #F2C14E; }
+.ph-mm-ejes { display: flex; justify-content: space-between; gap: 6px; font: 700 12px/1.2 Geist, Inter, sans-serif; }
+@media (prefers-reduced-motion: reduce) { .ph-mz-celda[data-nueva], .ph-mz-celda[data-viaja] { animation: none; } .ph-mm-punto { transition: none; } }
+`;

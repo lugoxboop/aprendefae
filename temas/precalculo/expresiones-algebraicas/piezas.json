@@ -179,6 +179,22 @@
       "archivo": "piezas/a10-simplificar-exponentes.jsx"
     },
     {
+      "id": "pc-ea-a11-exponentes-fraccionarios",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Exponentes fraccionarios y radicales",
+      "concepto": "precalculo/exponentes-fraccionarios",
+      "subtema": "leyes-exponentes",
+      "orden": 11,
+      "bases": [
+        "precalculo/leyes-exponentes",
+        "precalculo/potencias-y-raices"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a11-exponentes-fraccionarios.jsx"
+    },
+    {
       "id": "pc-ea-h01-cuanto-cuesta",
       "tipo": "hacer",
       "formato": "componente",
