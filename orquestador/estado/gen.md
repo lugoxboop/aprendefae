@@ -12,7 +12,7 @@
   al mapa de bases como provisionales.
 - Pendiente: una ilustración propia por tendencia con Gemini; prueba en frío de las preguntas de caso
   del día y sala; pasada `alinear` con los Aprender de Noether. El rojo de `catalogo.test` es el esperado.
-- Siguiente en la cola de Gen: `factores-de-cambio.actividades` (Prospectiva T5), cuando tenga plan.md.
+- Siguiente en la cola de Gen: `factores-de-cambio.actividades` (Prospectiva T5; su plan.md ya está en main).
 
 2026-12-12 19:26 (Bogotá) — Gen, turno automático de la línea de producción.
 
