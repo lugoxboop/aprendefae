@@ -47,7 +47,7 @@ const sup = (n) => String(n).split("").map((d) => SUP[+d]).join("");
  * ya pintado, viaja desde donde estaba. Un elemento nuevo con data-desde sale de la posición del elemento
  * que nombra (la potencia que se despliega). Posiciones relativas a la caja: el scroll no las altera.
  */
-function useViaje(caja, fase) {
+export function useViaje(caja, fase) {
   const antes = useRef(null);
   const previo = useRef(fase);
   if (previo.current !== fase && caja.current && !antes.current) {
@@ -142,7 +142,7 @@ export function Cadena({ base = "x", grupos, fase, titulo, suma = true }) {
 }
 
 /* Avanza las fases de una cadena con pausas (para que se vea cada paso). */
-function useFases(hasta, { pausa = 1300 } = {}) {
+export function useFases(hasta, { pausa = 1300 } = {}) {
   const [fase, setFase] = useState(0);
   const [corre, setCorre] = useState(false);
   useEffect(() => {
@@ -152,13 +152,13 @@ function useFases(hasta, { pausa = 1300 } = {}) {
   }, [corre, fase, hasta, pausa]);
   return [fase, () => setCorre(true), fase >= hasta];
 }
-const ROTULO_FASE = ["Las dos potencias", "Cada potencia se despliega en sus factores", "Los factores se juntan en una fila", "Se cuentan los factores", "Se vuelven a plegar en una potencia"];
+export const ROTULO_FASE = ["Las dos potencias", "Cada potencia se despliega en sus factores", "Los factores se juntan en una fila", "Se cuentan los factores", "Se vuelven a plegar en una potencia"];
 
 /*
  * Predicción con las opciones en KaTeX (base cian, exponente rosa): con superíndices de texto el
  * exponente mide ~6 px a 320 y es justo lo que separa una opción de otra (verificador, 1.ª ronda).
  */
-function PrediccionTex({ q, tex, onElegir }) {
+export function PrediccionTex({ q, tex, onElegir }) {
   const [elegida, setElegida] = useState(null);
   const op = elegida != null ? q.opciones[elegida] : null;
   return (

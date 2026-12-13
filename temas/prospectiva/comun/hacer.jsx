@@ -318,3 +318,190 @@ export function EligeImagen({ opciones, correcta, columnas = 2, etiqueta, onResu
     </div>
   );
 }
+
+/* ═══════════════ T2 · Estrategia (Mintzberg y Godet) ═══════════════ */
+
+/*
+ * LAS CINCO P (Mintzberg, 1987) como cinco LENTES sobre la misma cooperativa (plan T2 §1 y §6):
+ * no son etapas ni tipos excluyentes. Cada una con su objeto ilustrado y su nombre (nunca solo color).
+ */
+export const LENTES = {
+  plan: { nombre: "Plan", sub: "acción pensada antes", img: "plano-enrollado" },
+  pauta: { nombre: "Pauta de acción", sub: "maniobra ante un rival", img: "megafono" },
+  patron: { nombre: "Patrón", sub: "lo que se repite al actuar", img: "calendario-pared" },
+  posicion: { nombre: "Posición", sub: "su lugar en el entorno", img: "mapa-plegable" },
+  perspectiva: { nombre: "Perspectiva", sub: "su manera de ver el mundo", img: "espejo-pie" },
+};
+export const cajonesLentes = (ids = Object.keys(LENTES)) => ids.map((id) => ({ id, ...LENTES[id], alto: 48 }));
+
+/*
+ * MINTZBERG — el diagrama de estrategias deliberadas y emergentes (Mintzberg, 1987).
+ * Intencional (plano, borde rosa) → deliberada → realizada (libro de lo hecho);
+ * intencional → no realizada (caneca); emergente (cafeto que brota) → realizada.
+ * resalta: "deliberada" | "emergente" | "no-realizada" | null. Cada camino lleva su nombre escrito.
+ * Las flechas son exactas (a mano, paso 6) y van sobre objetos ilustrados.
+ */
+export function Mintzberg({ resalta = null, rotulo = null }) {
+  const ruta = (k) => ({ stroke: resalta === k ? "#F2C14E" : "#8E94A0", strokeWidth: resalta === k ? 4 : 2, className: resalta === k ? "ph-mz-viva" : undefined, opacity: resalta && resalta !== k ? 0.45 : 1 });
+  const im = (k, x, y, h) => { const [w0, h0] = ILUSTRADOS_GP[k] ?? [100, 100]; const w = (w0 * h) / h0; return <image href={rutaIlustradoGP(k)} x={x - w / 2} y={y - h / 2} width={w} height={h} />; };
+  const txt = (x, y, t, c = "#F4F5F7", peso = 700, tam = 13) => <text x={x} y={y} textAnchor="middle" fill={c} style={{ font: `${peso} ${tam}px Geist, Inter, sans-serif` }}>{t}</text>;
+  const nombres = { deliberada: "deliberada", emergente: "emergente", "no-realizada": "no realizada" };
+  return (
+    <figure className="ph-mz" style={{ margin: 0 }} role="img" data-mintzberg={resalta ?? ""}
+      aria-label={`Diagrama de Mintzberg: la estrategia intencional se vuelve deliberada o no realizada; la emergente llega a realizada sin intención previa.${resalta ? ` Resaltado: ${nombres[resalta]}.` : ""}${rotulo ? ` ${rotulo}` : ""}`}>
+      <svg viewBox="0 0 320 236" aria-hidden="true">
+        <defs><marker id="ph-mz-punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#D7DAE0" /></marker></defs>
+        <rect x="8" y="22" width="96" height="88" rx="12" fill="rgba(245,146,207,.08)" stroke={TONO.neg} strokeWidth="2" strokeDasharray="6 4" />
+        {im("plano-enrollado", 56, 60, 50)}
+        {txt(56, 102, "Intencional", TONO.neg)}
+        <rect x="216" y="22" width="96" height="88" rx="12" fill="rgba(244,245,247,.06)" stroke="#F4F5F7" strokeWidth="2" />
+        {im("libro-registro", 264, 60, 42)}
+        {txt(264, 102, "Realizada")}
+        <path d="M106 52 L212 52" fill="none" markerEnd="url(#ph-mz-punta)" {...ruta("deliberada")} />
+        {txt(160, 44, "Deliberada", resalta === "deliberada" ? "#F2C14E" : "#D7DAE0")}
+        <path d="M44 112 Q40 150 52 172" fill="none" markerEnd="url(#ph-mz-punta)" {...ruta("no-realizada")} />
+        {im("caneca", 62, 200, 46)}
+        {txt(118, 206, "No realizada", resalta === "no-realizada" ? "#F2C14E" : "#D7DAE0", 700, 12.5)}
+        {im("rama-cafeto", 214, 196, 58)}
+        <path d="M232 168 Q252 140 258 114" fill="none" markerEnd="url(#ph-mz-punta)" {...ruta("emergente")} />
+        {txt(278, 206, "Emergente", resalta === "emergente" ? "#F2C14E" : "#D7DAE0", 700, 12.5)}
+      </svg>
+      {rotulo && <figcaption className="ph-mz-rotulo">{rotulo}</figcaption>}
+    </figure>
+  );
+}
+
+export const CSS_PH2 = `
+.ph-mz svg { display: block; width: 100%; height: auto; max-height: 300px; }
+.ph-mz-viva { stroke-dasharray: 8 6; animation: ph-mz-fluye 900ms linear infinite; }
+@keyframes ph-mz-fluye { to { stroke-dashoffset: -28; } }
+.ph-mz-rotulo { margin: 2px 0 0; text-align: center; font: 600 14px/1.3 Geist, Inter, sans-serif; color: #F2C14E; }
+@media (prefers-reduced-motion: reduce) { .ph-mz-viva { animation: none; } }
+`;
+
+/*
+ * UNIR — situaciones (tarjetas, a lo ancho) y un banco de fichas. Se toca una situación y luego una
+ * ficha: si es su pareja, la ficha vuela a la ranura de la tarjeta con su nombre (no solo color).
+ * pares: [{ id, texto, va, pista }] · fichas: [{ id, nombre, rasgo, img? }]
+ * Error: «<Ficha> es <rasgo>. Aquí: <pista>.» (retro específica de esa pareja, ≤ 15 palabras).
+ * Dos fallos en una tarjeta: la ficha correcta entra sola y se anota como no acertada.
+ * onPar({ id, ok, eleccion }) por tarjeta resuelta; onFin() cuando están todas.
+ */
+export function Unir({ pares, fichas, onPar, onFallo, onFin }) {
+  const [activa, setActiva] = useState(pares[0]?.id ?? null);
+  const [puestos, setPuestos] = useState({});
+  const [fallos, setFallos] = useState({});
+  const [retro, setRetro] = useState(null);
+  const [malFicha, setMalFicha] = useState(null);
+  const usadas = new Set(Object.values(puestos).map((p) => p.ficha));
+  const siguienteLibre = (pu) => pares.find((p) => !pu[p.id])?.id ?? null;
+  function resolver(p, ok, eleccion) {
+    const pu = { ...puestos, [p.id]: { ficha: p.va, ok } };
+    setPuestos(pu); onPar?.({ id: p.id, ok, eleccion });
+    const sig = siguienteLibre(pu); setActiva(sig);
+    if (!sig) onFin?.();
+  }
+  function tocarFicha(f) {
+    const p = pares.find((x) => x.id === activa);
+    if (!p || puestos[p.id] || (fallos[p.id] ?? 0) >= 2) return;
+    if (f.id === p.va) { setRetro({ estado: "bien", texto: `${f.nombre}: ${f.rasgo}.` }); setMalFicha(null); resolver(p, (fallos[p.id] ?? 0) === 0, f.id); return; }
+    const n = (fallos[p.id] ?? 0) + 1; setFallos((x) => ({ ...x, [p.id]: n })); onFallo?.({ item: p.id, eleccion: f.id });
+    setMalFicha(f.id); setRetro({ estado: "mal", texto: `«${f.nombre}» es ${f.rasgo}. Aquí: ${p.pista}.` });
+    if (n >= 2) setTimeout(() => { const b = fichas.find((x) => x.id === p.va); setMalFicha(null); setRetro({ estado: "bien", texto: `Era «${b.nombre}»: ${b.rasgo}.` }); resolver(p, false, f.id); }, 1200);
+  }
+  return (
+    <div style={{ display: "grid", gap: 10 }}>
+      <div style={{ display: "grid", gap: 8 }} role="group" aria-label="Situaciones">
+        {pares.map((p, k) => {
+          const pu = puestos[p.id]; const f = pu && fichas.find((x) => x.id === pu.ficha);
+          return (
+            <button key={"par-" + p.id} type="button" className="ph-par" data-par={p.id} data-activa={activa === p.id ? "1" : undefined} data-puesta={pu ? (pu.ok ? "bien" : "tarde") : undefined}
+              disabled={!!pu} onClick={() => { setActiva(p.id); setRetro(null); setMalFicha(null); }} aria-pressed={activa === p.id}>
+              <span className="ph-par-num" aria-hidden="true">{k + 1}</span>
+              <span className="ph-par-texto">{p.texto}</span>
+              <span className="ph-ranura" aria-label={f ? `Unida con ${f.nombre}` : "Sin unir"}>{f ? <span className="ph-ficha-puesta">{pu.ok ? "✓ " : ""}{f.nombre}</span> : "?"}</span>
+            </button>
+          );
+        })}
+      </div>
+      {activa ? (
+      <div className="ph-banco" role="group" aria-label="Fichas para unir">
+        <div style={{ flexBasis: "100%" }}><RetroOF estado={retro?.estado}>{retro?.texto}</RetroOF></div>
+        {fichas.map((f) => (
+          <button key={"ficha-" + f.id} type="button" className="ph-ficha" data-ficha={f.id} data-marca={malFicha === f.id ? "mal" : undefined} disabled={usadas.has(f.id) || !activa} onClick={() => tocarFicha(f)}>
+            {f.img && <Img id={f.img} alto={34} />}<span>{f.nombre}</span>
+          </button>
+        ))}
+      </div>
+      ) : <RetroOF estado={retro?.estado}>{retro?.texto}</RetroOF>}
+    </div>
+  );
+}
+
+/*
+ * ESPECTRO — de lo más deliberado a lo más emergente, sobre una regla de madera ilustrada.
+ * marcas: [{ id, nombre, pos (0..1), nuevo? }]. Las marcas se apilan en cuatro alturas para no chocar.
+ */
+export function Espectro({ marcas, izq = "Más deliberada", der = "Más emergente" }) {
+  return (
+    <figure className="ph-espectro" style={{ margin: 0 }} role="img" aria-label={`Espectro de ${izq.toLowerCase()} a ${der.toLowerCase()}: ${marcas.map((m) => m.nombre).join(", ") || "vacío"}.`}>
+      <div className="ph-esp-marcas" aria-hidden="true">
+        {marcas.map((m, k) => (
+          <span key={"m-" + m.id} className="ph-esp-marca" style={{ left: `${2 + m.pos * 96}%`, transform: `translateX(-${m.pos * 100}%)`, top: (k % 4) * 28, "--palo": `${94 - (k % 4) * 28}px`, "--x": `${m.pos * 100}%` }}><span className={m.nuevo ? "of-cae" : undefined} style={{ display: "inline-block" }}>{m.nombre}</span></span>
+        ))}
+      </div>
+      <Img id="regla-madera" alto={30} style={{ width: "100%", maxWidth: "100%", height: 30, objectFit: "fill" }} />
+      <div className="ph-esp-ejes" aria-hidden="true"><span style={{ color: TONO.neg }}>◀ {izq}</span><span>{der} ▶</span></div>
+    </figure>
+  );
+}
+
+export const CSS_PH3 = `
+.ph-par { display: grid; grid-template-columns: auto 1fr; grid-template-areas: "n t" "n r"; gap: 6px 10px; align-items: start; width: 100%; text-align: left;
+  padding: 10px 12px; border-radius: 12px; border: 2px solid #3A3F49; background: #F6EFD9; color: #1c1a16; cursor: pointer; touch-action: manipulation;
+  font: 600 15px/1.35 Geist, Inter, sans-serif; }
+.ph-par[data-activa] { border-color: #F2C14E; box-shadow: 0 0 0 3px rgba(242,193,78,.35); }
+.ph-par:disabled { cursor: default; opacity: .92; }
+.ph-par:focus-visible { outline: 3px solid #6F86FF; outline-offset: 2px; }
+.ph-par-num { grid-area: n; display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: #1c1a16; color: #F6EFD9; font: 800 13px/1 Geist, Inter, sans-serif; }
+.ph-par-texto { grid-area: t; }
+.ph-ranura { grid-area: r; justify-self: start; min-width: 92px; padding: 3px 10px; border-radius: 8px; border: 2px dashed #a89a77; color: #6b5f45; font: 700 13px/1.3 Geist, Inter, sans-serif; }
+.ph-par[data-puesta] .ph-ranura { border-style: solid; }
+.ph-par[data-puesta="bien"] .ph-ranura { border-color: #0e7f70; background: #dcf3ef; color: #0b5a50; }
+.ph-par[data-puesta="tarde"] .ph-ranura { border-color: #b0402a; background: #fbe3db; color: #7a2a1a; }
+.ph-ficha-puesta { animation: ph-entra 360ms cubic-bezier(.3,1.4,.5,1) both; display: inline-block; }
+.ph-banco { position: sticky; bottom: 88px; z-index: 2; display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; padding: 8px; border-radius: 14px; background: #141820; border: 1px solid #3A3F49; box-shadow: 0 -8px 18px rgba(0,0,0,.45); }
+.ph-ficha { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 4px 10px; border-radius: 10px; border: 2px solid #4a5262; background: #262A32; color: #F4F5F7;
+  font: 700 14px/1.2 Geist, Inter, sans-serif; cursor: pointer; touch-action: manipulation; }
+.ph-ficha:disabled { opacity: .3; cursor: default; }
+.ph-ficha[data-marca="mal"] { border-color: ${COLOR.mal}; }
+.ph-ficha[data-marca="mal"]::before { content: "✗"; color: ${COLOR.mal}; }
+.ph-ficha:focus-visible { outline: 3px solid #F2C14E; }
+.ph-espectro { display: grid; gap: 4px; }
+.ph-esp-marcas { position: relative; height: 114px; }
+.ph-esp-marca { position: absolute; padding: 3px 7px; border-radius: 7px; background: #F6EFD9; color: #1c1a16; white-space: nowrap; font: 700 11.5px/1.2 Geist, Inter, sans-serif; }
+.ph-esp-marca::after { content: ""; position: absolute; left: calc(var(--x, 50%) - 1px); top: 100%; width: 2px; height: var(--palo, 8px); background: #F6EFD9; }
+.ph-esp-ejes { display: flex; justify-content: space-between; font: 600 12px/1.2 Geist, Inter, sans-serif; color: #D7DAE0; }
+`;
+
+/* Las cinco lentes, con las que aplican encendidas (✓ y borde, no solo color). */
+export function LentesEncendidas({ encendidas }) {
+  return (
+    <div className="ph-lentes of-cae" role="img" aria-label={`Lentes encendidas: ${encendidas.map((k) => LENTES[k].nombre).join(", ")}.`}>
+      {Object.entries(LENTES).map(([k, l]) => (
+        <span key={k} className="ph-lente" data-on={encendidas.includes(k) ? "1" : "0"} aria-hidden="true">
+          <Img id={l.img} alto={40} />
+          <span>{encendidas.includes(k) ? "✓ " : ""}{l.nombre}</span>
+        </span>
+      ))}
+    </div>
+  );
+}
+
+export const CSS_LENTES = `
+.ph-lentes { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; }
+.ph-lente { display: grid; justify-items: center; gap: 2px; padding: 6px 2px; border-radius: 10px; border: 2px dashed #3A3F49; text-align: center; font: 700 10.5px/1.15 Geist, Inter, sans-serif; color: #8E94A0; min-width: 0; }
+@media (max-width: 359px) { .ph-lentes { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.ph-lente[data-on="0"] img { opacity: .3; filter: grayscale(1); }
+.ph-lente[data-on="1"] { border-style: solid; border-color: #F2C14E; color: #F4F5F7; background: rgba(242,193,78,.10); }
+`;

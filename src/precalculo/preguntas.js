@@ -527,6 +527,20 @@ export const PREGUNTAS = {
     opciones: [o("Porque x ÷ x da 1", true, "Eso: cada par vale 1, y multiplicar por 1 deja todo igual. Quedan 4 factores arriba: x⁴."), o("Porque x − x da 0", false, "Arriba y abajo hay productos, no restas: x ÷ x = 1, no 0."), o("Porque x ÷ x da x", false, "Un número entre sí mismo da 1, no el mismo número: 5 ÷ 5 = 1. Por eso x ÷ x = 1.")] },
   "ea6-q5": { pieza: "pc-ea-a06-igual-base", subtema: "precalculo/leyes-exponentes", rol: OFICINA, situacion: "Teo debe simplificar x⁶ · x³ ÷ x⁴, con x distinto de 0, y dejar una sola potencia de x.",
     pregunta: "¿Cuánto da x⁶ · x³ ÷ x⁴?" },
+  "ea7-q1": { pieza: "pc-ea-a07-potencia-potencia", subtema: "precalculo/leyes-exponentes", rol: OFICINA, situacion: "Teo simplifica una fórmula de costos y le aparece la potencia (x³)².",
+    pregunta: "¿Cuánto da (x³)²?",
+    opciones: [o("x⁵", false, "x⁵ sería sumar 3 + 2. Mira abajo: el 2 de afuera pide dos copias de x³."), o("x⁶", true, "Eso: dos copias de x³ son 6 factores x. Mira abajo cómo se cuentan."), o("x⁹", false, "x⁹ sería 3², pero el 2 de afuera cuenta copias. Mira abajo cuántos factores hay.")] },
+  "ea7-q2": { pieza: "pc-ea-a07-potencia-potencia", subtema: "precalculo/leyes-exponentes", rol: OFICINA, situacion: "Teo cree que (x²)⁴ da x⁶. Esa potencia ya está armada en el simulador.",
+    pregunta: "¿Tiene razón Teo al decir que (x²)⁴ da x⁶?",
+    opciones: [o("Sí: son 6 factores x", false, "Cuenta los números rosa de la fila: llegan a 8, no a 6. Son 4 copias de x²."), o("No: son 8 factores x", true, "Eso: 4 copias de 2 factores son 2 · 4 = 8, así que da x⁸. Sumar daría 6."), o("No: son 16 factores x", false, "Cuenta los números rosa: hay 4 copias de x², cada una con 2 factores.")] },
+  "ea7-q3": { pieza: "pc-ea-a07-potencia-potencia", subtema: "precalculo/leyes-exponentes", rol: OFICINA, situacion: "Teo debe elevar al cuadrado el producto 3x y escribe (3x)².",
+    pregunta: "¿Cuánto da (3x)²?",
+    opciones: [o("3x²", false, "Así el 2 solo llegó a la x. Mira abajo: cada copia de 3x trae también su 3."), o("6x²", false, "6 sería 3 · 2. Mira abajo: hay dos factores 3, y 3 · 3 = 9."), o("9x²", true, "Eso: (3x)(3x) = 3 · 3 · x · x = 9x². Mira abajo cómo viajan.")] },
+  "ea7-q4": { pieza: "pc-ea-a07-potencia-potencia", subtema: "precalculo/leyes-exponentes", rol: OFICINA, situacion: "Teo escribió (x/2)³ = x³/2³. Una compañera dice que da x³/2, con el 2 de abajo sin elevar.",
+    pregunta: "¿Quién tiene razón?",
+    opciones: [o("La compañera: el exponente solo llega a la x de arriba", false, "Mira la fracción de arriba: son tres copias de x/2, y cada una trae su 2 abajo."), o("Teo: son tres fracciones x/2, y abajo queda 2 · 2 · 2", true, "Eso: cada copia trae su 2 abajo, y 2 · 2 · 2 = 2³ = 8. Así (x/2)³ = x³/8."), o("Ninguno: da x³/6, porque abajo queda 2 · 3", false, "Abajo hay tres factores 2 que se multiplican: 2 · 2 · 2 = 8, no 2 · 3.")] },
+  "ea7-q5": { pieza: "pc-ea-a07-potencia-potencia", subtema: "precalculo/leyes-exponentes", rol: OFICINA, situacion: "Teo debe simplificar (2x³)² y dejar un número multiplicado por una sola potencia de x.",
+    pregunta: "¿Cuánto da (2x³)²?" },
 };
 
 export const palabras = (s) => (s || "").replace(/[−+·=()]/g, " ").split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length;

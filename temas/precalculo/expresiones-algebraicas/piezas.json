@@ -117,6 +117,21 @@
       "archivo": "piezas/a06-igual-base.jsx"
     },
     {
+      "id": "pc-ea-a07-potencia-potencia",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Potencia de una potencia, de un producto y de un cociente",
+      "concepto": "precalculo/leyes-exponentes",
+      "subtema": "leyes-exponentes",
+      "orden": 7,
+      "bases": [
+        "precalculo/potencias-y-raices"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a07-potencia-potencia.jsx"
+    },
+    {
       "id": "pc-ea-h01-cuanto-cuesta",
       "tipo": "hacer",
       "formato": "componente",
