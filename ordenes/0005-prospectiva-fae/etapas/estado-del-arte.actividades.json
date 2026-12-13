@@ -71,8 +71,12 @@
     {
       "fecha": "2026-12-13T02:34:20.849Z",
       "texto": "Sin generador de Gemini en este turno: objetos del catálogo ilustrado ya revisado; pendiente una ilustración propia por tendencia (plan §6)."
+    },
+    {
+      "fecha": "2026-12-13T02:34:23.034Z",
+      "texto": "Apilado sobre el PR de T3 (#977): usa PASOS y el común con lo de T3. Nodos de T4 en src/bases/mapa.js como provisionales."
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-13T02:34:20.850Z"
+  "actualizado": "2026-12-13T02:34:23.034Z"
 }
