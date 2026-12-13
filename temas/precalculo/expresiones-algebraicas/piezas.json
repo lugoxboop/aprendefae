@@ -163,6 +163,22 @@
       "archivo": "piezas/a09-potencia-suma.jsx"
     },
     {
+      "id": "pc-ea-a10-simplificar-exponentes",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Simplificar con varias leyes",
+      "concepto": "precalculo/simplificar-exponentes",
+      "subtema": "leyes-exponentes",
+      "orden": 10,
+      "bases": [
+        "precalculo/leyes-exponentes",
+        "precalculo/exponente-cero-negativo"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a10-simplificar-exponentes.jsx"
+    },
+    {
       "id": "pc-ea-h01-cuanto-cuesta",
       "tipo": "hacer",
       "formato": "componente",

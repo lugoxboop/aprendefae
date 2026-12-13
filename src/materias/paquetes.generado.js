@@ -4908,6 +4908,22 @@ export const PAQUETES = {
         "archivo": "piezas/a09-potencia-suma.jsx"
       },
       {
+        "id": "pc-ea-a10-simplificar-exponentes",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Simplificar con varias leyes",
+        "concepto": "precalculo/simplificar-exponentes",
+        "subtema": "leyes-exponentes",
+        "orden": 10,
+        "bases": [
+          "precalculo/leyes-exponentes",
+          "precalculo/exponente-cero-negativo"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/a10-simplificar-exponentes.jsx"
+      },
+      {
         "id": "pc-ea-h01-cuanto-cuesta",
         "tipo": "hacer",
         "formato": "componente",
@@ -9646,6 +9662,7 @@ export const COMPONENTES = {
   "pc-ea-a07-potencia-potencia": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a07-potencia-potencia.jsx"),
   "pc-ea-a08-exponente-cero-negativo": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a08-exponente-cero-negativo.jsx"),
   "pc-ea-a09-potencia-suma": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a09-potencia-suma.jsx"),
+  "pc-ea-a10-simplificar-exponentes": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a10-simplificar-exponentes.jsx"),
   "pc-ea-h01-cuanto-cuesta": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h01-cuanto-cuesta.jsx"),
   "pc-ea-h02-receta": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h02-receta.jsx"),
   "pc-ea-h03-semejantes": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h03-semejantes.jsx"),
