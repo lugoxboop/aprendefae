@@ -1,0 +1,78 @@
+{
+  "materia": "prospectiva",
+  "tema": "variables-estrategicas",
+  "estado": "preparacion",
+  "subtemas": [
+    {
+      "id": "matriz",
+      "nombre": "La matriz de influencias"
+    },
+    {
+      "id": "micmac",
+      "nombre": "Plano y MICMAC"
+    },
+    {
+      "id": "retos",
+      "nombre": "De variables a retos"
+    }
+  ],
+  "piezas": [
+    {
+      "id": "pro-ve-h01-directa-o-indirecta",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h01-directa-o-indirecta.jsx",
+      "nombre": "¿Directa o indirecta?",
+      "concepto": "prospectiva/matriz-influencias",
+      "subtema": "matriz",
+      "orden": 3,
+      "bases": [
+        "prospectiva/diagrama-causal"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "for-cal": "formación → calidad: directa (3)",
+        "cli-cal": "lluvias → calidad: directa (2)",
+        "cal-for": "calidad → formación: no hay (la flecha va al revés)",
+        "cal-ing": "calidad → ingreso: directa (3)",
+        "for-ing": "formación → ingreso: indirecta, pasa por la calidad (E-VE2)",
+        "cli-ing": "lluvias → ingreso: indirecta, pasa por la calidad (E-VE2)"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de una cooperativa cafetera y llenas su matriz de influencias directas. La formación en catación sube el ingreso de los socios porque primero sube la calidad. ¿Cómo va esa relación?",
+          "opciones": [
+            "Indirecta: en la matriz directa vale 0",
+            "Directa: va con su fuerza",
+            "No hay influencia"
+          ],
+          "correcta": 0,
+          "retro": "Pasa por la calidad: es indirecta y no se marca en la matriz directa."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. Ya anotaste que la formación en catación sube la calidad. ¿Eso responde también si la calidad influye en la formación?",
+          "opciones": [
+            "No: cada dirección es otra casilla",
+            "Sí: es la misma relación",
+            "Sí, con la misma fuerza"
+          ],
+          "correcta": 0,
+          "retro": "La fila influye en la columna: i→j y j→i son casillas distintas."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. Las lluvias irregulares maduran el grano a destiempo y bajan la calidad del café. ¿Cómo va esa relación en la matriz?",
+          "opciones": [
+            "Directa: va con su fuerza",
+            "Indirecta: vale 0",
+            "No hay influencia"
+          ],
+          "correcta": 0,
+          "retro": "La lluvia toca la calidad sin pasar por otra variable: es directa."
+        }
+      ]
+    }
+  ]
+}
