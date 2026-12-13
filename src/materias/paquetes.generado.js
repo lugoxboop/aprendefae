@@ -5246,6 +5246,22 @@ export const PAQUETES = {
         "archivo": "piezas/a02-monomio-por-polinomio.jsx"
       },
       {
+        "id": "pc-po-a03-polinomio-por-polinomio",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Polinomio por polinomio",
+        "concepto": "precalculo/producto-polinomios",
+        "subtema": "multiplicacion",
+        "orden": 3,
+        "bases": [
+          "precalculo/monomio-por-polinomio",
+          "precalculo/terminos-semejantes"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/a03-polinomio-por-polinomio.jsx"
+      },
+      {
         "id": "pc-po-h01-reparte",
         "tipo": "hacer",
         "formato": "componente",
@@ -13245,6 +13261,7 @@ export const COMPONENTES = {
   "pc-ea-h10-repaso": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h10-repaso.jsx"),
   "pc-po-a01-producto-monomios": () => import("../../temas/precalculo/polinomios/piezas/a01-producto-monomios.jsx"),
   "pc-po-a02-monomio-por-polinomio": () => import("../../temas/precalculo/polinomios/piezas/a02-monomio-por-polinomio.jsx"),
+  "pc-po-a03-polinomio-por-polinomio": () => import("../../temas/precalculo/polinomios/piezas/a03-polinomio-por-polinomio.jsx"),
   "pc-po-h01-reparte": () => import("../../temas/precalculo/polinomios/piezas/h01-reparte.jsx"),
   "pc-po-h02-ingreso": () => import("../../temas/precalculo/polinomios/piezas/h02-ingreso.jsx"),
   "pc-po-h03-cuentas-pasante": () => import("../../temas/precalculo/polinomios/piezas/h03-cuentas-pasante.jsx"),

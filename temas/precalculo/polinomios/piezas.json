@@ -54,6 +54,22 @@
       "archivo": "piezas/a02-monomio-por-polinomio.jsx"
     },
     {
+      "id": "pc-po-a03-polinomio-por-polinomio",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Polinomio por polinomio",
+      "concepto": "precalculo/producto-polinomios",
+      "subtema": "multiplicacion",
+      "orden": 3,
+      "bases": [
+        "precalculo/monomio-por-polinomio",
+        "precalculo/terminos-semejantes"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a03-polinomio-por-polinomio.jsx"
+    },
+    {
       "id": "pc-po-h01-reparte",
       "tipo": "hacer",
       "formato": "componente",
