@@ -35,11 +35,11 @@
     {
       "id": "pro-mv-h06-repaso",
       "titulo": "Repaso mezclado T1–T3",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-tmje4q@72638ec3"
     }
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-13T00:20:36.842Z"
+  "actualizado": "2026-12-13T00:23:15.019Z"
 }
