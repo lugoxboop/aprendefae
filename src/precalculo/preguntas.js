@@ -555,14 +555,14 @@ export const PREGUNTAS = {
   "ea9-q1": { pieza: "pc-ea-a09-potencia-suma", subtema: "precalculo/potencia-de-suma", rol: OFICINA, situacion: "El afiche cuadrado medía 6 dm de lado. El nuevo mide 2 dm más de lado: 6 + 2.",
     pregunta: "¿Cuántos dm² mide el afiche nuevo, (6 + 2)²?",
     opciones: [o("40", false, "40 es 6² + 2²: solo cubre los dos cuadrados. Mira el dibujo: faltan dos franjas de 6 · 2."), o("64", true, "Eso: el lado nuevo mide 8, y 8 · 8 = 64. Mira el dibujo: 36 + 12 + 12 + 4."), o("16", false, "16 es 8 · 2. Elevar al cuadrado es lado por lado: 8 · 8. Mira el dibujo.")] },
-  "ea9-q2": { pieza: "pc-ea-a09-potencia-suma", subtema: "precalculo/potencia-de-suma", rol: OFICINA, situacion: "Teo calcula (x + 3)² como x² + 9. Ahora lo hace con x = 10.",
-    pregunta: "¿Cuánto le falta a x² + 9 para llegar a (x + 3)²?",
+  "ea9-q2": { pieza: "pc-ea-a09-potencia-suma", subtema: "precalculo/potencia-de-suma", rol: TEO, situacion: "Lo de Teo: x² + 9. Área real: (x + 3)². Ahora prueba con x = 10, más allá de los botones.",
+    pregunta: "¿Cuánto le falta a lo de Teo si x = 10?",
     opciones: [o("60", true, "Eso: dos franjas de 3 · 10 = 30. Comprueba: 13² = 169 y 10² + 9 = 109; 169 − 109 = 60."), o("30", false, "30 es una sola franja de 3 · 10. Hay dos: una a la derecha y otra abajo."), o("9", false, "El cuadrito de 9 Teo sí lo sumó. Le faltan las dos franjas de 3 · 10.")] },
-  "ea9-q3": { pieza: "pc-ea-a09-potencia-suma", subtema: "precalculo/potencia-de-suma", rol: OFICINA, situacion: "Teo escribió √(x² + 64) = x + 8. Lo prueba poniendo x = 6 en los dos lados.",
+  "ea9-q3": { pieza: "pc-ea-a09-potencia-suma", subtema: "precalculo/potencia-de-suma", rol: TEO, situacion: "Teo escribió √(x² + 64) = x + 8. Lo prueba poniendo x = 6 en los dos lados.",
     pregunta: "¿Qué da cada lado, en ese orden?",
-    opciones: [o("10 y 14", true, "Eso: √(36 + 64) = √100 = 10, pero 6 + 8 = 14. La igualdad de Teo es falsa."), o("14 y 14", false, "Primero se suma adentro: √(36 + 64) = √100 = 10. La raíz no se parte en √36 + √64."), o("10 y 10", false, "La izquierda sí da 10. La derecha es 6 + 8 = 14.")] },
-  "ea9-q4": { pieza: "pc-ea-a09-potencia-suma", subtema: "precalculo/potencia-de-suma", rol: OFICINA, situacion: "Teo debe escribir el área de un cuadrado de lado x + 5 como una suma sin paréntesis.",
-    pregunta: "¿Cuánto da (x + 5)²?" },
+    opciones: [o("10 y 14", true, "Eso: √(36 + 64) = √100 = 10, pero 6 + 8 = 14. La igualdad de Teo es falsa."), o("14 y 14", false, "Primero se suma adentro: √(36 + 64) = √100 = 10. La raíz no se parte en √36 + √64."), o("100 y 14", false, "100 es lo de adentro, 36 + 64. Falta sacar la raíz: √100 = 10.")] },
+  "ea9-q4": { pieza: "pc-ea-a09-potencia-suma", subtema: "precalculo/potencia-de-suma", rol: TALLER_EA, situacion: "Un cuadrado tiene lado x + 5. Escribe su área sin paréntesis, como una suma de las piezas del dibujo.",
+    pregunta: "¿Cómo se escribe (x + 5)² sin paréntesis?" },
 };
 
 export const palabras = (s) => (s || "").replace(/[−+·=()]/g, " ").split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length;

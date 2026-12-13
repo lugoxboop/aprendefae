@@ -4,6 +4,7 @@ import Mascota from "../../components/Mascota.jsx";
 import { EntradaMate, Enunciado, Ficha, M, Q, Stepper } from "../comun/piezas.jsx";
 import { AlaVista } from "../numeros-reales/N4Jerarquia.jsx";
 import { PrediccionTex } from "./A6Exponentes.jsx";
+import { PrediccionAVista } from "./A8Cero.jsx";
 import "../numeros-reales/numeros-reales.css";
 import "./expresiones-algebraicas.css";
 
@@ -53,7 +54,7 @@ export function CuadradoSuma({ a, b, ladoA, ladoB, rotulos, fase = 2, rejilla = 
   const zona = (x, y, w, h, clase, txt, extra = "") => (
     <g className={`ea9-zona ${clase} ${extra}`}>
       <rect x={x} y={y} width={w} height={h} rx="3" />
-      <text x={x + w / 2} y={y + h / 2} dominantBaseline="central" textAnchor="middle" style={{ fontSize: Math.max(11, Math.min(17, Math.min(w, h) * 0.42)) }}>{txt}</text>
+      <text x={x + w / 2} y={y + h / 2} dominantBaseline="central" textAnchor="middle" style={{ fontSize: Math.max(16, Math.min(18, Math.min(w, h) * 0.42)) }}>{txt}</text>
     </g>
   );
   return (
@@ -168,7 +169,7 @@ function P2Franjas({ listo }) {
       {ya && (
         <AlaVista bloque="end">
           <Enunciado q={Q("ea9-q2")} datos={false} />
-          <div className="ea9-avista"><PrediccionTex q={Q("ea9-q2")} tex={[cte(60), cte(30), cte(9)]} onElegir={(o) => { if (o.bien) setTimeout(() => setBien(true), 900); }} /></div>
+          <PrediccionAVista q={Q("ea9-q2")} tex={[cte(60), cte(30), cte(9)]} onElegir={(o) => { if (o.bien) setTimeout(() => setBien(true), 900); }} />
         </AlaVista>
       )}
       {cierre && (
@@ -200,7 +201,7 @@ function P3Raiz({ listo }) {
       <p className="pc-texto">El mismo atajo, ahora con una raíz:</p>
       <p className="ea-linea ea-junto"><M t={`\\sqrt{${cuad("x^2")} + ${cte(64)}} \\overset{?}{=} ${cuad("x")} + ${cte(8)}`} /></p>
       <Enunciado q={q} datos={false} />
-      <PrediccionTex q={q} tex={["10 \\text{ y } 14", "14 \\text{ y } 14", "10 \\text{ y } 10"]} onElegir={(o) => { setOp(o); if (o.bien) setTimeout(() => setBien(true), 900); }} />
+      <PrediccionAVista q={q} tex={["10 \\text{ y } 14", "14 \\text{ y } 14", "100 \\text{ y } 14"]} onElegir={(o) => { setOp(o); if (o.bien) setTimeout(() => setBien(true), 900); }} />
       {op && fase >= 1 && (
         <div className="pc-pizarra ea6-pizarra ea9-pizarra" ref={pizarra} aria-live="polite">
           <span className="pc-rotulo">{fase < 2 ? "36 + 64 = 100: solo dos cuadrados" : "Lado 6 + 8 = 14: área 196"}</span>
@@ -220,9 +221,9 @@ function P3Raiz({ listo }) {
 /* ── P4 · Tú solo: (x + 5)² + la ficha ─────────────────────────────────── */
 const P4_RES = {
   respuesta: "x^2+10x+25", pideFactorizada: false,
-  sinOperar: "\\(|x(?!\\^).*x(?!\\^)",
-  mensajeSinOperar: "Es el mismo valor, pero escríbelo sin paréntesis y con las dos franjas juntas en un solo término.",
-  alAcertar: "Eso: x², dos franjas de 5x y el cuadrito de 25. (x + 5)² = x² + 10x + 25.",
+  sinOperar: "\\(",
+  mensajeSinOperar: "Es el mismo valor, pero escríbelo sin paréntesis: una suma con las piezas del dibujo.",
+  alAcertar: "Eso: x², dos franjas de 5x y el cuadrito de 25. Juntas las franjas: (x + 5)² = x² + 10x + 25.",
   errores: [
     { expresion: "x^2+25", codigo: "E-A10", mensaje: "Ese es el atajo de Teo: x² y 25 son solo los dos cuadrados. Faltan las dos franjas de 5x." },
     { expresion: "x^2+5x+25", codigo: "E-A10b", mensaje: "Va una franja de 5x, pero hay dos: una a la derecha y otra abajo." },
@@ -237,7 +238,7 @@ function P4Solo({ listo }) {
     <>
       <div className="pc-pizarra ea6-pizarra ea9-pizarra">
         <span className="pc-rotulo">Tú solo · lado x + 5</span>
-        <CuadradoSuma a={7} b={5} ladoA="x" ladoB="5" rotulos={bien ? ["x²", "5x", "5x", "25"] : ["?", "?", "?", "?"]}
+        <CuadradoSuma a={7} b={5} ancho={170} ladoA="x" ladoB="5" rotulos={bien ? ["x²", "5x", "5x", "25"] : ["?", "?", "?", "?"]}
           titulo={bien ? "Cuadrado de lado x + 5: x², dos franjas 5x y 25" : "Cuadrado de lado x + 5, partido en cuatro zonas sin rótulo"} />
       </div>
       <EntradaMate q={Q("ea9-q4")} datos={false} etiqueta="Sin paréntesis" placeholder="Ej.: x² + 2x + 1" ejercicio={P4_RES} onBien={() => { setBien(true); listo(); }} />
