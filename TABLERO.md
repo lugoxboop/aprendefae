@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-13T18:35:36.496Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-13T18:35:38.996Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -218,7 +218,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 | 9. Escenarios | ✅ | ▶ | ▶ | 🔧 7/7 | — | — |
 | 10. Del escenario apuesta a las estrategias | ✅ | ▶ | ▶ | ▶ | — | — |
 
-<details><summary>Decisiones tomadas por los agentes (50)</summary>
+<details><summary>Decisiones tomadas por los agentes (51)</summary>
 
 - **erwin** · orden: Mateo (10-dic, 6:25 p. m.): PAUSA. El material de la profe no está en el buzón (quedó en otra cuenta). No se construye nada sobre el temario provisional; se retoma cuando el material entre al buzón.
 - **erwin** · orden: 11-dic 00:07 UTC: apareció la carpeta de Prospectiva en el buzón, aún vacía. Se enlaza a esta orden (no orden nueva). Sigue en pausa hasta que tenga el material; entonces se ajustan los temas al material real y se reanuda.
@@ -231,6 +231,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 - **noether** · delphi.plan: Plan T8 en PR #933. Acero (2015) leído y extraído (delphi/plan.md §9): ya no queda material por leer en Prospectiva. Hallazgos como percepciones de 2014, sin evaluar si se cumplieron.
 - **gen** · escenarios.actividades: Gen T9: tabla morfológica de Altomira 4×3 (precio, crecimiento, relevo, clima) con la exclusión del plan (precio bajo + expansión agresiva).
 - **gen** · escenarios.actividades: Gen T9: EC5 (SMIC) sin Hacer propio; entra en h06 (E-EC5 y condicional en palabras) y en el repaso h07.
+- **gen** · escenarios.actividades: Gen T9: difícil = 50 FP en h05 (Kit de Puntajes), no 40 como en el plan.
 - **noether** · escenarios.plan: Plan T9 en PR #933. Ejes de Schwartz y tipos de escenarios (posibles/probables/tendenciales/plausibles): paráfrasis de Noether. Multicriterio se enseña en T10.
 - **gen** · estado-del-arte.actividades: Mismo hilo Altomira; tendencias y cifras reales de Bitar (2014) con año y fuente, sin actualizar.
 - **gen** · estado-del-arte.actividades: h03 lleva un cuarto cajón «Ni lo uno ni lo otro» (moda o hecho suelto) para los contraejemplos del plan (E-EA4).
