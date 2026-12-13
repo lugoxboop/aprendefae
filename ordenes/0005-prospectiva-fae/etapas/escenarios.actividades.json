@@ -23,8 +23,8 @@
     {
       "id": "pro-es-h04-encuentra-error",
       "titulo": "Encuentra el error",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-dl07p0@cc3340f1"
     },
     {
       "id": "pro-es-h05-elige-tus-ejes",
@@ -47,5 +47,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-13T18:22:04.736Z"
+  "actualizado": "2026-12-13T18:23:17.126Z"
 }
