@@ -1,0 +1,45 @@
+{
+  "estado": "en-curso",
+  "dueno": "gen",
+  "piezas": [
+    {
+      "id": "pro-et-h01-objetivo-meta-accion",
+      "titulo": "¿Objetivo, meta o acción?",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "pro-et-h02-arma-la-rama",
+      "titulo": "Arma la rama",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "pro-et-h03-encuentra-error",
+      "titulo": "Encuentra el error",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "pro-et-h04-calcula-el-puntaje",
+      "titulo": "Calcula el puntaje",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "pro-et-h05-senal-util",
+      "titulo": "¿Señal útil?",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "pro-et-h06-repaso",
+      "titulo": "Repaso final T1–T10",
+      "hecha": false,
+      "ref": null
+    }
+  ],
+  "decisiones": [],
+  "bloqueo": null,
+  "actualizado": "2026-12-13T20:07:04.996Z"
+}
