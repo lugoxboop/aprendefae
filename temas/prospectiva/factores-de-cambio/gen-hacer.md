@@ -36,7 +36,7 @@
 | [x] | pro-fc-h04-dentro-o-fuera | FC5 (E-FC5) | ¿Dentro o fuera? | Clasificar nueve hallazgos en la DOFA y cruzar una amenaza con su debilidad | facil |
 | [x] | pro-fc-h05-lee-el-mosaico | FC6 (E-FC6) | Lee el mosaico | Tocar en el ábaco la fila de más divergencia y de más acuerdo; leerlo sin votar | medio |
 | [x] | pro-fc-h06-reto-o-exito | FC7 (E-FC7) | ¿Reto o éxito? | Ubicar seis factores en el plano IGO; no descartar el reto | medio |
-| [ ] | pro-fc-h07-depura-el-listado | FC8 (E-FC8) | Depura el listado | Unir repetidos, nombrar lo que varía y asignar familias | dificil |
+| [x] | pro-fc-h07-depura-el-listado | FC8 (E-FC8) | Depura el listado | Unir repetidos, nombrar lo que varía y asignar familias | dificil |
 | [ ] | pro-fc-h08-repaso | T3–T5 | Repaso mezclado T3–T5 | 6 microdesafíos mezclados | medio |
 
 ## Pasada de alineación con los Aprender

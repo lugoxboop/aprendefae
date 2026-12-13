@@ -11111,6 +11111,66 @@ export const PAQUETES = {
             "retro": "Importante y gobernable: elemento de éxito, actuar ya."
           }
         ]
+      },
+      {
+        "id": "pro-fc-h07-depura-el-listado",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h07-depura-el-listado.jsx",
+        "nombre": "Depura el listado",
+        "concepto": "prospectiva/listado-factores",
+        "subtema": "listado",
+        "orden": 15,
+        "bases": [
+          "prospectiva/igo",
+          "prospectiva/listado-factores"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "unir-A": "lluvias irregulares = cambio en el régimen de lluvias (E-FC8)",
+          "unir-B": "precio internacional = precio en la bolsa de Nueva York (E-FC8)",
+          "unir-C": "secado deficiente = la planta de secado se daña (E-FC8)",
+          "nombrar": "«Los jóvenes» → interés de los jóvenes por quedarse en el campo (E-FC1)",
+          "precio1": "precio internacional → familia económica",
+          "lluvias1": "lluvias irregulares → familia ambiental",
+          "jovenes": "interés de los jóvenes → familia social",
+          "traz": "normas de trazabilidad → familia político-institucional"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera y depuras el listado de factores. Tienes «Lluvias irregulares» y «Cambio en el régimen de lluvias». ¿Qué haces con ellos?",
+            "opciones": [
+              "Unirlos: son un solo factor",
+              "Dejar los dos: vienen de fuentes distintas",
+              "Quitar los dos del listado"
+            ],
+            "correcta": 0,
+            "retro": "Los dos hablan de cómo cambian las lluvias: un solo factor."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. El pasante anotó «Los jóvenes» como factor de cambio. ¿Cómo debe quedar nombrado?",
+            "opciones": [
+              "Interés de los jóvenes por quedarse en el campo",
+              "Los jóvenes de la región",
+              "Hay que atraer a los jóvenes"
+            ],
+            "correcta": 0,
+            "retro": "Un factor se nombra como algo que varía, no como alguien."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera y agrupas factores en familias. La tesorera propuso «Normas de trazabilidad para exportar». ¿En qué familia va?",
+            "opciones": [
+              "Político-institucional",
+              "Económica",
+              "Organizacional"
+            ],
+            "correcta": 0,
+            "retro": "Se agrupa por lo que es: una norma de una autoridad."
+          }
+        ]
       }
     ]
   }
@@ -11475,4 +11535,5 @@ export const COMPONENTES = {
   "pro-fc-h04-dentro-o-fuera": () => import("../../temas/prospectiva/factores-de-cambio/piezas/h04-dentro-o-fuera.jsx"),
   "pro-fc-h05-lee-el-mosaico": () => import("../../temas/prospectiva/factores-de-cambio/piezas/h05-lee-el-mosaico.jsx"),
   "pro-fc-h06-reto-o-exito": () => import("../../temas/prospectiva/factores-de-cambio/piezas/h06-reto-o-exito.jsx"),
+  "pro-fc-h07-depura-el-listado": () => import("../../temas/prospectiva/factores-de-cambio/piezas/h07-depura-el-listado.jsx"),
 };
