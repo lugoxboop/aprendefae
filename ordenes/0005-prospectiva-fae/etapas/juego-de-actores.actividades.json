@@ -23,8 +23,8 @@
     {
       "id": "h04",
       "titulo": "¿Dominante o dominado?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-76m49t@4545559a"
     },
     {
       "id": "h05",
@@ -60,5 +60,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-13T14:25:21.933Z"
+  "actualizado": "2026-12-13T14:29:02.752Z"
 }
