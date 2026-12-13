@@ -11,8 +11,8 @@
     {
       "id": "pro-de-h02-ordena-rondas",
       "titulo": "Ordena las rondas",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-z7qrtx@330088d7"
     },
     {
       "id": "pro-de-h03-pasa-el-umbral",
@@ -47,5 +47,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-13T16:15:06.680Z"
+  "actualizado": "2026-12-13T16:19:22.412Z"
 }
