@@ -206,7 +206,7 @@ function P3DosFormas({ listo }) {
   useEffect(() => { if (entendio) listo(); }, [entendio]); // eslint-disable-line react-hooks/exhaustive-deps
   return (
     <>
-      <p className="pc-texto">Con la ley de A6, restando exponentes (<M t="x \ne 0" />):</p>
+      <p className="pc-texto">Con la ley de A6, restando exponentes <span className="nr-sin-corte">(<M t="x \ne 0" />):</span></p>
       <p className="ea-linea ea8-linea"><M t={`${pot("x", 2)} \\div ${pot("x", 5)} = ${pot("x", "2-5")} = ${pot("x", "-3")}`} /></p>
       <p className="pc-texto-2">Ahora la misma división como fracción de factores:</p>
       <div className="pc-pizarra ea6-pizarra ea8-p3" aria-live="polite">
