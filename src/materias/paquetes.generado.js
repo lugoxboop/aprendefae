@@ -5214,6 +5214,22 @@ export const PAQUETES = {
     ],
     "piezas": [
       {
+        "id": "pc-po-a01-producto-monomios",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Multiplicación de monomios",
+        "concepto": "precalculo/producto-monomios",
+        "subtema": "multiplicacion",
+        "orden": 1,
+        "bases": [
+          "precalculo/leyes-exponentes",
+          "precalculo/propiedades-reales"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/a01-producto-monomios.jsx"
+      },
+      {
         "id": "pc-po-h01-reparte",
         "tipo": "hacer",
         "formato": "componente",
@@ -12378,6 +12394,7 @@ export const COMPONENTES = {
   "pc-ea-h08-igual-o-distinto": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h08-igual-o-distinto.jsx"),
   "pc-ea-h09-simplifica": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h09-simplifica.jsx"),
   "pc-ea-h10-repaso": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h10-repaso.jsx"),
+  "pc-po-a01-producto-monomios": () => import("../../temas/precalculo/polinomios/piezas/a01-producto-monomios.jsx"),
   "pc-po-h01-reparte": () => import("../../temas/precalculo/polinomios/piezas/h01-reparte.jsx"),
   "pc-po-h02-ingreso": () => import("../../temas/precalculo/polinomios/piezas/h02-ingreso.jsx"),
   "pc-po-h03-cuentas-pasante": () => import("../../temas/precalculo/polinomios/piezas/h03-cuentas-pasante.jsx"),
