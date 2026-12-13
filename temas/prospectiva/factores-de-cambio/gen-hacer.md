@@ -33,7 +33,7 @@
 | [x] | pro-fc-h01-factor-actor-opinion | FC1 (E-FC1) | ¿Factor, actor u opinión? | Clasificar ocho frases del taller en tres cajones | facil |
 | [x] | pro-fc-h02-arma-el-arbol | FC3 (E-FC3) | Arma el árbol | Llevar ocho tarjetas de la panadería a raíces, tronco o ramas del árbol | medio |
 | [x] | pro-fc-h03-encuentra-error | FC4 (E-FC4) | Encuentra el error | Tocar la tarjeta mal puesta en la matriz del cambio y moverla a su columna | medio |
-| [ ] | pro-fc-h04-dentro-o-fuera | FC5 (E-FC5) | ¿Dentro o fuera? | Clasificar nueve hallazgos en la DOFA y cruzar una amenaza con su debilidad | facil |
+| [x] | pro-fc-h04-dentro-o-fuera | FC5 (E-FC5) | ¿Dentro o fuera? | Clasificar nueve hallazgos en la DOFA y cruzar una amenaza con su debilidad | facil |
 | [ ] | pro-fc-h05-lee-el-mosaico | FC6 (E-FC6) | Lee el mosaico | Tocar en el ábaco la fila de más divergencia y de más acuerdo; leerlo sin votar | medio |
 | [ ] | pro-fc-h06-reto-o-exito | FC7 (E-FC7) | ¿Reto o éxito? | Ubicar seis factores en el plano IGO; no descartar el reto | medio |
 | [ ] | pro-fc-h07-depura-el-listado | FC8 (E-FC8) | Depura el listado | Unir repetidos, nombrar lo que varía y asignar familias | dificil |

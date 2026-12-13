@@ -10930,6 +10930,70 @@ export const PAQUETES = {
             "retro": "Se quiere evitar y no es seguro que llegue: temido."
           }
         ]
+      },
+      {
+        "id": "pro-fc-h04-dentro-o-fuera",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h04-dentro-o-fuera.jsx",
+        "nombre": "¿Dentro o fuera?",
+        "concepto": "prospectiva/dofa",
+        "subtema": "recoger",
+        "orden": 9,
+        "bases": [
+          "prospectiva/arbol-competencias",
+          "prospectiva/dofa"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "d1": "cultivan café de altura hace 40 años → fortaleza",
+          "d2": "planta de secado se daña → debilidad",
+          "d3": "compradores de Asia buscan café especial → oportunidad",
+          "d4": "plaga nueva en la región → amenaza",
+          "d5": "sin página web ni ventas en línea → debilidad",
+          "d6": "créditos baratos del Gobierno → oportunidad",
+          "d7": "premio de catación → fortaleza",
+          "d8": "pocos cafetales con variedades resistentes → debilidad",
+          "d9": "clima cambiante, lluvias irregulares → amenaza (E-FC5)",
+          "cruce": "la plaga enciende la debilidad «cafetales viejos»"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera y armas su DOFA. Hallazgo: el clima cambia y las lluvias son irregulares. ¿Dónde va en la DOFA?",
+            "opciones": [
+              "Amenaza",
+              "Debilidad",
+              "Oportunidad",
+              "Fortaleza"
+            ],
+            "correcta": 0,
+            "retro": "El clima no es de la cooperativa: viene de fuera. Es amenaza."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera y armas su DOFA. Hallazgo: la cooperativa no tiene página web ni ventas en línea. ¿Dónde va en la DOFA?",
+            "opciones": [
+              "Debilidad",
+              "Amenaza",
+              "Oportunidad",
+              "Fortaleza"
+            ],
+            "correcta": 0,
+            "retro": "Es una carencia propia, interna: debilidad."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Llega una plaga nueva a la región. ¿Qué debilidad pesa más ahora: cafetales sin variedades resistentes, planta de secado dañada o no vender en línea?",
+            "opciones": [
+              "Cafetales sin variedades resistentes",
+              "Planta de secado dañada",
+              "No vender en línea"
+            ],
+            "correcta": 0,
+            "retro": "La plaga ataca la mata: pesa la debilidad de los cafetales."
+          }
+        ]
       }
     ]
   }
@@ -11291,4 +11355,5 @@ export const COMPONENTES = {
   "pro-fc-h01-factor-actor-opinion": () => import("../../temas/prospectiva/factores-de-cambio/piezas/h01-factor-actor-opinion.jsx"),
   "pro-fc-h02-arma-el-arbol": () => import("../../temas/prospectiva/factores-de-cambio/piezas/h02-arma-el-arbol.jsx"),
   "pro-fc-h03-encuentra-error": () => import("../../temas/prospectiva/factores-de-cambio/piezas/h03-encuentra-error.jsx"),
+  "pro-fc-h04-dentro-o-fuera": () => import("../../temas/prospectiva/factores-de-cambio/piezas/h04-dentro-o-fuera.jsx"),
 };
