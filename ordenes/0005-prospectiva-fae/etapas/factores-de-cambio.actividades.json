@@ -5,8 +5,8 @@
     {
       "id": "h01",
       "titulo": "¿Factor, actor u opinión?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-9u33kh@e0a72829"
     },
     {
       "id": "h02",
@@ -53,5 +53,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-13T04:06:40.649Z"
+  "actualizado": "2026-12-13T04:13:19.245Z"
 }
