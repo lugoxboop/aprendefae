@@ -29,8 +29,8 @@
     {
       "id": "h05",
       "titulo": "Lee el mosaico",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-9u33kh@d06e8c25"
     },
     {
       "id": "h06",
@@ -53,5 +53,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-13T04:24:22.081Z"
+  "actualizado": "2026-12-13T04:26:48.209Z"
 }
