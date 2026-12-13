@@ -1,0 +1,419 @@
+{
+  "materia": "prospectiva",
+  "tema": "delphi",
+  "estado": "preparacion",
+  "subtemas": [
+    {
+      "id": "metodo",
+      "nombre": "El método Delphi"
+    },
+    {
+      "id": "resultados",
+      "nombre": "Hechos portadores y consenso"
+    },
+    {
+      "id": "comparar",
+      "nombre": "Delphi y ábaco de Régnier"
+    }
+  ],
+  "piezas": [
+    {
+      "id": "pro-de-h01-delphi-o-no",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h01-delphi-o-no.jsx",
+      "nombre": "¿Delphi o no?",
+      "concepto": "prospectiva/delphi",
+      "subtema": "metodo",
+      "orden": 2,
+      "bases": [
+        "prospectiva/fuentes-prospectiva",
+        "prospectiva/abaco-regnier"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "c1-gremio": "cuestionario a 30 expertos aislados, 2.ª ronda con síntesis: Delphi",
+        "c2-sala": "reunión en sala, uno opina primero: no (E-DE1)",
+        "c3-encuesta": "encuesta única a 500 clientes: no (E-DE2)",
+        "c4-acero": "Acero 2015, 48 expertos, junio y septiembre de 2014: Delphi",
+        "c5-sin-sintesis": "dos cuestionarios sin ver la síntesis: no"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de una cooperativa cafetera y quieres consultar a expertos. Una alcaldía reunió a 8 expertos en una sala y el secretario de Agricultura opinó primero. ¿Eso es un Delphi?",
+          "opciones": [
+            "No: es una reunión cara a cara",
+            "Sí: consultó a expertos",
+            "Sí, si hubo dos rondas"
+          ],
+          "correcta": 0,
+          "retro": "El Delphi aísla a los expertos para que nadie se pliegue al que habla primero."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. Una tostadora preguntó una sola vez a 500 clientes qué precio pagarían por el café en 2035. ¿Eso es un Delphi?",
+          "opciones": [
+            "No: es una encuesta de una sola vez",
+            "Sí: preguntó a mucha gente",
+            "Sí: fue anónima"
+          ],
+          "correcta": 0,
+          "retro": "Sin rondas ni expertos no hay convergencia: es una encuesta."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. Una universidad mandó dos cuestionarios a 20 expertos, pero en el segundo nadie vio lo que respondió el grupo. ¿Es un Delphi?",
+          "opciones": [
+            "No: falta mostrar la síntesis del grupo",
+            "Sí: hubo dos rondas",
+            "Sí: los expertos no se vieron"
+          ],
+          "correcta": 0,
+          "retro": "En la 2.ª ronda cada experto responde viendo la síntesis del grupo."
+        }
+      ]
+    },
+    {
+      "id": "pro-de-h02-ordena-rondas",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h02-ordena-rondas.jsx",
+      "nombre": "Ordena las rondas",
+      "concepto": "prospectiva/rondas-delphi",
+      "subtema": "metodo",
+      "orden": 4,
+      "bases": [
+        "prospectiva/delphi"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "tema": "paso 1: definir el tema y recopilar fuentes",
+        "expertos": "paso 2: elegir a los expertos",
+        "cuestionario": "paso 3: cuestionario abierto validado con muestra de control",
+        "c1": "paso 4: 1.ª circulación (junio de 2014)",
+        "sintesis": "paso 5: síntesis (moda y análisis cualitativo)",
+        "cuestionario2": "paso 6: 2.º cuestionario (importancia, tiempo, restricciones, colaboración)",
+        "c2": "paso 7: 2.ª circulación con la síntesis (septiembre de 2014)",
+        "analisis": "paso 8: media, moda, percentil; acepta con 75 % a 100 %",
+        "q-hueco": "el paso que falta entre las circulaciones es la síntesis (E-DE2)",
+        "q-para-que": "la síntesis vuelve para que cada experto reconsidere en anonimato"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de una cooperativa cafetera y estudias un Delphi. Ya volvieron las respuestas de la primera circulación. ¿Qué paso sigue?",
+          "opciones": [
+            "Hacer la síntesis: moda y análisis cualitativo",
+            "Enviar otra vez el mismo cuestionario",
+            "Calcular el consenso final y cerrar"
+          ],
+          "correcta": 0,
+          "retro": "La síntesis da la lista de hechos con que se arma el 2.º cuestionario."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. En el Delphi de Acero (2015), ¿qué preguntó el segundo cuestionario?",
+          "opciones": [
+            "Importancia, tiempo de ocurrencia, restricciones y colaboración",
+            "Las mismas preguntas abiertas de la primera ronda",
+            "Solo los datos personales de cada experto"
+          ],
+          "correcta": 0,
+          "retro": "La 2.ª ronda pregunta otra cosa y viene con la síntesis del grupo."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. La gerente pregunta para qué se le reenvía a cada experto la síntesis del grupo en la 2.ª ronda. ¿Qué le respondes?",
+          "opciones": [
+            "Para que reconsidere viendo al grupo, en anonimato",
+            "Para que el de más rango corrija a los demás",
+            "Para repetir las preguntas y promediar"
+          ],
+          "correcta": 0,
+          "retro": "Así converge la opinión sin que nadie se pliegue a un jefe."
+        }
+      ]
+    },
+    {
+      "id": "pro-de-h03-pasa-el-umbral",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h03-pasa-el-umbral.jsx",
+      "nombre": "¿Pasa el umbral?",
+      "concepto": "prospectiva/hechos-portadores",
+      "subtema": "resultados",
+      "orden": 7,
+      "bases": [
+        "prospectiva/rondas-delphi",
+        "prospectiva/tendencias-megatendencias",
+        "precalculo/porcentaje"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "t1-altomira": "umbral 75 %: entran 91, 84 y 77 (este último disminuye) — mini-Delphi inventado",
+        "t2-acero-80": "umbral 80 % (prueba): entran 87,3 y 81,2 de la figura 3 de Acero",
+        "t3-sociedad": "umbral 80 %: entra 80,25; quedan fuera 79,9 y 75,3"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. En su Delphi, el hecho «jóvenes que se quedan en las fincas» disminuye con 77 % de consenso. El umbral es 75 %. ¿Se acepta?",
+          "opciones": [
+            "Sí: 77 % pasa el umbral",
+            "No: el hecho disminuye",
+            "No: hace falta 100 %"
+          ],
+          "correcta": 0,
+          "retro": "El umbral mide acuerdo entre expertos, no si el hecho sube o baja."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. En el Delphi de Acero (2015), la corrupción disminuye con 79,3 % de consenso. Si el umbral fuera 80 %, ¿se aceptaría?",
+          "opciones": [
+            "No: 79,3 % no llega a 80 %",
+            "Sí: se redondea a 80 %",
+            "Sí: es casi seguro"
+          ],
+          "correcta": 0,
+          "retro": "Bajo el umbral queda fuera; las décimas cuentan y no se redondea."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. Acero aceptó hechos portadores con 75 % a 100 % de consenso. ¿Cuál de estos se acepta?",
+          "opciones": [
+            "Veeduría social, 80,25 %",
+            "Precio del café, 62 %",
+            "Certificación orgánica, 58 %"
+          ],
+          "correcta": 0,
+          "retro": "Solo 80,25 % está entre 75 % y 100 %."
+        }
+      ]
+    },
+    {
+      "id": "pro-de-h04-encuentra-error",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h04-encuentra-error.jsx",
+      "nombre": "Encuentra el error",
+      "concepto": "prospectiva/hechos-portadores",
+      "subtema": "resultados",
+      "orden": 8,
+      "bases": [
+        "prospectiva/rondas-delphi",
+        "precalculo/porcentaje"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "i1-probabilidad": "«87,3 % de probabilidad»: es acuerdo entre expertos (E-DE4)",
+        "i2-certeza": "«consenso alto = seguro»: consenso no es certeza (E-DE4)",
+        "i3-una-ronda": "«una sola ronda»: hubo dos, junio y septiembre de 2014 (E-DE2)"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. En el Delphi de Acero (2015), la delincuencia común urbana aumenta con 87,3 % de consenso. ¿Qué significa ese 87,3 %?",
+          "opciones": [
+            "Cuánto coinciden los expertos en que aumenta",
+            "La probabilidad de que aumente",
+            "El porcentaje de delitos que habrá"
+          ],
+          "correcta": 0,
+          "retro": "El consenso mide acuerdo entre expertos, no probabilidad."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. El pasante escribió: «La corrupción tuvo 79,3 % de consenso en que disminuye; entonces es seguro que bajará». ¿Qué le corriges?",
+          "opciones": [
+            "Consenso alto no es certeza",
+            "Nada: 79,3 % es seguro",
+            "Que debía decir 100 %"
+          ],
+          "correcta": 0,
+          "retro": "Es la percepción de un panel en 2014, no un hecho cumplido."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. Un informe dice que el Delphi de Acero (2015) tuvo una sola ronda. ¿Cuántas circulaciones hubo?",
+          "opciones": [
+            "Dos: junio y septiembre de 2014",
+            "Una: junio de 2014",
+            "Cuatro: una por foco"
+          ],
+          "correcta": 0,
+          "retro": "Hubo dos circulaciones; la segunda llevó la síntesis del grupo."
+        }
+      ]
+    },
+    {
+      "id": "pro-de-h05-delphi-o-abaco",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h05-delphi-o-abaco.jsx",
+      "nombre": "¿Delphi o ábaco?",
+      "concepto": "prospectiva/delphi-vs-abaco",
+      "subtema": "comparar",
+      "orden": 10,
+      "bases": [
+        "prospectiva/delphi",
+        "prospectiva/abaco-regnier"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "s1-roya": "año de llegada sin que el presidente arrastre: Delphi",
+        "s2-organico": "ver el desacuerdo en una sesión: ábaco de Régnier",
+        "s3-agua": "primero colores, luego convergencia: Delphi-Ábaco",
+        "s4-pasante": "«el ábaco también busca consenso»: no (E-DE5)"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. La gerente quiere saber en qué año llegará la roya resistente, sin que el presidente del gremio arrastre a los demás. ¿Qué herramienta usas?",
+          "opciones": [
+            "El Delphi",
+            "El ábaco de Régnier",
+            "Una reunión abierta"
+          ],
+          "correcta": 0,
+          "retro": "Expertos aislados en rondas anónimas: nadie se pliega al presidente."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. La gerente quiere ver, en una sola reunión, en qué están en desacuerdo socios y expertos. ¿Qué herramienta usas?",
+          "opciones": [
+            "El ábaco de Régnier",
+            "El Delphi",
+            "Una encuesta única"
+          ],
+          "correcta": 0,
+          "retro": "El ábaco muestra con colores dónde está el desacuerdo, en una sesión."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. El pasante dice que el ábaco de Régnier también busca el consenso, solo que con colores. ¿Qué le respondes?",
+          "opciones": [
+            "No: el ábaco muestra el desacuerdo",
+            "Sí: los dos buscan consenso",
+            "Sí, en dos rondas anónimas"
+          ],
+          "correcta": 0,
+          "retro": "El ábaco abre el debate; el Delphi es el que busca convergencia."
+        }
+      ]
+    },
+    {
+      "id": "pro-de-h06-arregla-la-pregunta",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h06-arregla-la-pregunta.jsx",
+      "nombre": "Arregla la pregunta",
+      "concepto": "prospectiva/limites-delphi",
+      "subtema": "metodo",
+      "orden": 12,
+      "bases": [
+        "prospectiva/rondas-delphi"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "r1-doble": "pregunta doble (precio y fertilizante) → dos preguntas de un hecho (E-DE6)",
+        "r2-vaga": "pregunta vaga («¿mejorará el futuro?») → precisa y cuantificable",
+        "r3-dependiente": "pregunta que depende de otra respuesta → independiente"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de una cooperativa cafetera y revisas el cuestionario de su Delphi. Dice: «¿Subirán el precio del café y el costo del fertilizante antes de 2035?». ¿Qué falla?",
+          "opciones": [
+            "Pide dos cosas a la vez",
+            "Es demasiado corta",
+            "Pregunta por el futuro"
+          ],
+          "correcta": 0,
+          "retro": "Es doble: un experto no puede decir sí a una y no a la otra."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera y revisas su cuestionario Delphi. Dice: «¿Mejorará el futuro del café en la región?». ¿Cómo la arreglas?",
+          "opciones": [
+            "«¿En qué año la mitad de los socios venderá café con sello de calidad?»",
+            "«¿Mejorará mucho el café de la región?»",
+            "«¿Mejorarán la calidad, el precio y el clima?»"
+          ],
+          "correcta": 0,
+          "retro": "Precisa y cuantificable: todos entienden lo mismo y se responde con un año."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. Su cuestionario Delphi pregunta: «Si la variedad resistente llega en 2028, ¿en qué año la tendrá la mitad de las fincas?». ¿Qué regla de Godet rompe?",
+          "opciones": [
+            "Independencia: depende de otra respuesta",
+            "Precisión: es vaga",
+            "Ninguna: está bien"
+          ],
+          "correcta": 0,
+          "retro": "Solo se responde sabiendo cuándo llega la variedad: no es independiente."
+        }
+      ]
+    },
+    {
+      "id": "pro-de-h07-repaso",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h07-repaso.jsx",
+      "nombre": "Repaso mezclado T5–T8",
+      "concepto": "prospectiva/hechos-portadores",
+      "subtema": "resultados",
+      "orden": 13,
+      "bases": [
+        "prospectiva/abaco-regnier",
+        "prospectiva/plano-micmac",
+        "prospectiva/delphi"
+      ],
+      "casoDelDia": false,
+      "sala": true,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "r1-abaco": "T5: fila mezclada en el ábaco = divergencia",
+        "r2-plano": "T6: influencia 9, dependencia 2 = entrada",
+        "r3-actor": "T7: «el precio del café» no es actor (E-JA1)",
+        "r4-delphi": "T8: videollamada con voto a mano alzada, una sesión = no es Delphi",
+        "r5-umbral": "T8: umbral 75 %: entran 81 y 76, no 72",
+        "r6-informe": "T8: «81 % = casi seguro» es error (E-DE4)"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. En un ábaco de Régnier, tres expertos ponen «muy en desacuerdo» y dos «muy de acuerdo» a un factor. ¿Qué muestra esa fila?",
+          "opciones": [
+            "Divergencia: hay que debatirlo",
+            "Consenso a favor",
+            "Consenso en contra"
+          ],
+          "correcta": 0,
+          "retro": "El ábaco no busca acuerdo: muestra dónde está la divergencia."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. Para el juego de actores, el pasante listó al comprador internacional, al gobierno local y «el precio del café». ¿Cuál no es actor?",
+          "opciones": [
+            "El precio del café",
+            "El gobierno local",
+            "El comprador internacional"
+          ],
+          "correcta": 0,
+          "retro": "El precio es una variable: no tiene objetivos ni medios de acción."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. Otra cooperativa reunió a 12 expertos por videollamada y votaron a mano alzada, en una sola sesión. ¿Es un Delphi?",
+          "opciones": [
+            "No: sin anonimato ni segunda ronda",
+            "Sí: fue a distancia",
+            "Sí: consultó a expertos"
+          ],
+          "correcta": 0,
+          "retro": "A distancia no basta: el Delphi es anónimo y va en rondas."
+        }
+      ]
+    }
+  ]
+}

@@ -35,3 +35,19 @@
   .pc .po1-cadena .ea6-grupo { margin: 0 2px; }
   .pc .po1-cadena .ea6-punto { padding: 0 2px; }
 }
+
+/* ── P2 · el monomio reparte (rectángulo partido + expresión) ── */
+.pc .po2-pizarra { display: grid; gap: 8px; }
+.pc .po2-reparto { display: grid; justify-items: center; gap: 8px; }
+.pc .po2-reparto .pc-bald text { font: 700 17px var(--pc-mono); }
+.pc .po2-expr { font-size: 22px; min-height: 1.6em; display: flex; justify-content: center; }
+.pc .po2-cuenta { margin: 0; font: 600 15px var(--pc-sans); color: var(--pc-ink2); text-align: center; }
+.pc .po2-controles { display: grid; gap: 8px; }
+.pc .po2-repartir { justify-self: start; }
+.pc .po2-vistos { font: 600 14px var(--pc-sans); color: var(--pc-ink2); }
+@media (prefers-reduced-motion: no-preference) {
+  .pc .po2-cuenta { animation: ea5-baja 620ms var(--pc-ease) both; }
+}
+@media (max-width: 360px) {
+  .pc .po2-expr { font-size: 19px; }
+}

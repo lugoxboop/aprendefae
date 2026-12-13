@@ -1,3 +1,18 @@
+2026-12-13 11:35 (Bogotá) — Gen, turno automático de la línea de producción.
+
+- **Prospectiva · T8 Delphi (orden 0005): etapa `actividades` HECHA.** 7 Hacer en
+  `temas/prospectiva/delphi/piezas/h01…h07` (rama claude/project-thread-z7qrtx, PR en borrador que
+  **sale de main**, sin publicar). Casillas y decisiones: `…/delphi/gen-hacer.md`.
+- Mecánicas: ¿Delphi o no? con el panel de cubículos que revela cómo fue cada consulta; los ocho pasos de
+  Acero con el cuestionario que viaja y vuelve (junio y septiembre de 2014); barras de consenso con la
+  línea de umbral (cifras reales de Acero); tres informes del pasante con el medidor «acuerdo ≠
+  probabilidad»; Delphi o ábaco con comparador lado a lado (la única A-B-C-D); arreglar el cuestionario
+  con fichas (difícil, 50 FP); repaso T5–T8 con seis mecánicas.
+- Común propio `temas/prospectiva/comun/delphi.jsx` (Panel, RONDAS, Barras, Medidor). 6 nodos de T8
+  provisionales en el mapa de bases.
+- Pendiente: escena de expertos con Gemini; prueba en frío de caso del día y sala; `delphi.alinear`.
+- Siguiente en la cola de Gen: `escenarios.actividades` (T9) o `estrategias.actividades`.
+
 2026-12-13 09:41 (Bogotá) — Gen, turno automático de la línea de producción.
 
 - **Precálculo · T2 expresiones algebraicas (orden 0001): etapa `alinear` HECHA.** Solo texto en
