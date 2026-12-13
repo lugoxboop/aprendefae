@@ -11448,6 +11448,61 @@ export const PAQUETES = {
             "retro": "Mismo signo no nulo en un objetivo: una convergencia."
           }
         ]
+      },
+      {
+        "id": "pro-ja-h03-quienes-se-alian",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h03-quienes-se-alian.jsx",
+        "nombre": "¿Quiénes se alían?",
+        "concepto": "prospectiva/matriz-posiciones",
+        "subtema": "posiciones",
+        "orden": 6,
+        "bases": [
+          "prospectiva/actores"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "conv": "par con más convergencias: caficultores y gerencia (3)",
+          "div": "par con más divergencias: gobierno y ambiental (3)",
+          "cero": "caficultores y gerencia se enfrentan en 0 objetivos: el 0 no enfrenta (E-JA3)",
+          "menos": "comprador y ambiental convergen en 2: dos −1 al mismo objetivo unen; a objetivos distintos, no"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. En la matriz de posiciones, los caficultores tienen 0 en «sello obligatorio» y la gerencia +1. ¿Cuenta como divergencia?",
+            "opciones": [
+              "No: el 0 es neutral",
+              "Sí: piensan distinto",
+              "Sí, media divergencia"
+            ],
+            "correcta": 0,
+            "retro": "Divergencia es +1 contra −1 en el mismo objetivo. El 0 no enfrenta."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. El comprador y la asociación ambiental tienen −1 en «tostar en el país». ¿Qué es eso en la matriz de posiciones?",
+            "opciones": [
+              "Una convergencia: rechazan juntos el mismo objetivo",
+              "Una divergencia",
+              "Nada: los −1 no cuentan"
+            ],
+            "correcta": 0,
+            "retro": "Mismo signo no nulo en el mismo objetivo: convergen, aunque sea rechazando."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. El comprador tiene −1 en «precio mínimo» y la asociación ambiental −1 en «vía al puerto». ¿Convergen por eso?",
+            "opciones": [
+              "No: son objetivos distintos",
+              "Sí: los dos dicen −1",
+              "Sí, en dos objetivos"
+            ],
+            "correcta": 0,
+            "retro": "La convergencia se cuenta en un mismo objetivo; aquí son dos distintos."
+          }
+        ]
       }
     ]
   }
@@ -11821,4 +11876,5 @@ export const COMPONENTES = {
   "pro-fc-h08-repaso": () => import("../../temas/prospectiva/factores-de-cambio/piezas/h08-repaso.jsx"),
   "pro-ja-h01-actor-o-no": () => import("../../temas/prospectiva/juego-de-actores/piezas/h01-actor-o-no.jsx"),
   "pro-ja-h02-llena-la-matriz": () => import("../../temas/prospectiva/juego-de-actores/piezas/h02-llena-la-matriz.jsx"),
+  "pro-ja-h03-quienes-se-alian": () => import("../../temas/prospectiva/juego-de-actores/piezas/h03-quienes-se-alian.jsx"),
 };

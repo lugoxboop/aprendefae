@@ -87,7 +87,8 @@ export function Grafo({ actores, pares, tipo = "conv", elegidos = [], marcaPar =
       <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={`Gráfico de ${tipo === "conv" ? "convergencias" : "divergencias"}: ${pares.filter((p) => p.valor > 0).map((p) => `${ACTORES[p.a].corto} y ${ACTORES[p.b].corto}, ${p.valor}`).join("; ") || "sin líneas"}`}>
         {pares.filter((p) => p.valor > 0).map((p) => {
           const A = pos[p.a], B = pos[p.b];
-          const f = p.en ?? 0.4; const mx = A.x + (B.x - A.x) * f, my = A.y + (B.y - A.y) * f; // el número, fuera del cruce del centro
+          const centro = Math.hypot((A.x + B.x) / 2 - cx, (A.y + B.y) / 2 - cy) < 14; // dos líneas que se cruzan en el centro: el número se corre
+          const f = p.en ?? (centro ? 0.36 : 0.5); const mx = A.x + (B.x - A.x) * f, my = A.y + (B.y - A.y) * f;
           const g = 1.5 + (5.5 * Math.min(p.valor, max)) / max;
           const marcado = marcaPar && ((marcaPar.a === p.a && marcaPar.b === p.b) || (marcaPar.a === p.b && marcaPar.b === p.a));
           return (
@@ -160,7 +161,7 @@ export const CSS_JA = `
 .ja-matriz-caja { background: #F6F1E7; border-radius: 14px; padding: 8px 6px; overflow-x: auto; }
 .ja-matriz { width: 100%; table-layout: fixed; border-collapse: collapse; color: #1B1E24; font: 600 12px/1.2 Geist, Inter, sans-serif; }
 .ja-matriz th, .ja-matriz td { padding: 4px 3px; text-align: center; border-bottom: 1px solid #DCD3C2; }
-.ja-matriz thead th { font: 700 11px/1.15 Geist, Inter, sans-serif; color: #5A4A2A; vertical-align: bottom; }
+.ja-matriz thead th { hyphens: auto; font: 700 11px/1.15 Geist, Inter, sans-serif; color: #5A4A2A; vertical-align: bottom; }
 .ja-matriz thead th:first-child { width: 36%; }
 .ja-matriz tbody th { text-align: left; font: 700 11.5px/1.15 Geist, Inter, sans-serif; }
 .ja-matriz tbody th > span { display: flex; flex-direction: column; align-items: flex-start; gap: 1px; }
