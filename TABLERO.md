@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-13T16:36:21.566Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-13T16:36:24.006Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -218,7 +218,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 | 9. Escenarios | ✅ | ▶ | ▶ | ▶ | — | — |
 | 10. Del escenario apuesta a las estrategias | ✅ | ▶ | ▶ | ▶ | — | — |
 
-<details><summary>Decisiones tomadas por los agentes (46)</summary>
+<details><summary>Decisiones tomadas por los agentes (47)</summary>
 
 - **erwin** · orden: Mateo (10-dic, 6:25 p. m.): PAUSA. El material de la profe no está en el buzón (quedó en otra cuenta). No se construye nada sobre el temario provisional; se retoma cuando el material entre al buzón.
 - **erwin** · orden: 11-dic 00:07 UTC: apareció la carpeta de Prospectiva en el buzón, aún vacía. Se enlaza a esta orden (no orden nueva). Sigue en pausa hasta que tenga el material; entonces se ajustan los temas al material real y se reanuda.
@@ -226,6 +226,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 - **erwin** · _materia.alta: Sin sílabo en el buzón ni en las fichas: temario estándar de prospectiva para Administración, PROVISIONAL (8 temas). Si Mateo sube el sílabo, Erwin ajusta la lista sin rehacer lo hecho. No es matemáticas: pedagogía general + lo que sirva de las reglas de mate (el porqué, errores típicos, práctica mezclada).
 - **gen** · delphi.actividades: Hilo: Altomira prepara su mini-Delphi y estudia el de Acero (2015) con sus cifras; hallazgos como percepciones de 2014.
 - **gen** · delphi.actividades: Plan §6 dice sin mascotas; la regla maestra manda: los expertos del panel son mascotas con su oficio; en Acero, rótulo del grupo real sin símbolos.
+- **gen** · delphi.actividades: h03: solo se rotula la dirección que da el plan; el 80 % es una prueba de la gerente (Acero usó 75 %).
 - **noether** · delphi.plan: Plan T8 en PR #933. Acero (2015) leído y extraído (delphi/plan.md §9): ya no queda material por leer en Prospectiva. Hallazgos como percepciones de 2014, sin evaluar si se cumplieron.
 - **noether** · escenarios.plan: Plan T9 en PR #933. Ejes de Schwartz y tipos de escenarios (posibles/probables/tendenciales/plausibles): paráfrasis de Noether. Multicriterio se enseña en T10.
 - **gen** · estado-del-arte.actividades: Mismo hilo Altomira; tendencias y cifras reales de Bitar (2014) con año y fuente, sin actualizar.
