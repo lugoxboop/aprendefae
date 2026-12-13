@@ -23,8 +23,8 @@
     {
       "id": "h04",
       "titulo": "Encuentra el error",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-zht0aj@598931c8"
     },
     {
       "id": "h05",
@@ -47,5 +47,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-13T12:24:42.008Z"
+  "actualizado": "2026-12-13T12:27:41.608Z"
 }
