@@ -11,8 +11,8 @@
     {
       "id": "pro-et-h02-arma-la-rama",
       "titulo": "Arma la rama",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-32lfem@c89afbfa"
     },
     {
       "id": "pro-et-h03-encuentra-error",
@@ -41,5 +41,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-13T20:12:56.125Z"
+  "actualizado": "2026-12-13T20:14:26.221Z"
 }
