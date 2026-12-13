@@ -1,0 +1,69 @@
+{
+  "estado": "en-curso",
+  "dueno": "noether",
+  "piezas": [
+    {
+      "id": "P1",
+      "titulo": "Multiplicación de monomios",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "P2",
+      "titulo": "Monomio por polinomio",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "P3",
+      "titulo": "Polinomio por polinomio",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "P4",
+      "titulo": "Cuadrado de un binomio",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "P5",
+      "titulo": "Suma por diferencia",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "P6",
+      "titulo": "Cubo de un binomio (ficha)",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "P7",
+      "titulo": "Productos notables como atajo",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "P8",
+      "titulo": "Polinomio entre monomio",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "P9",
+      "titulo": "División larga de polinomios",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "P10",
+      "titulo": "Algoritmo de la división",
+      "hecha": false,
+      "ref": null
+    }
+  ],
+  "decisiones": [],
+  "bloqueo": null,
+  "actualizado": "2026-12-13T14:29:42.674Z"
+}
