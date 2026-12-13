@@ -36,7 +36,7 @@
 | [x] | pro-ea-h04-cruce-tendencias | EA5 | El cruce de tendencias | Tocar las dos tendencias que se cruzan en un efecto de Bitar | medio |
 | [x] | pro-ea-h05-encuentra-error | EA6 (E-EA5) | Encuentra el error | Tocar el eslabón mal hecho de la cadena de impacto y elegir el arreglo | medio |
 | [x] | pro-ea-h06-tu-tendencia | EA6 | Tu tendencia, tu impacto | Escribir el impacto (revisor de palabras clave) y decidir riesgo u oportunidad | dificil |
-| [ ] | pro-ea-h07-cual-vigilarias | EA7 (E-EA6) | ¿Cuál vigilarías? | A-B-C-D (la única) con el plano probabilidad × impacto | medio |
+| [x] | pro-ea-h07-cual-vigilarias | EA7 (E-EA6) | ¿Cuál vigilarías? | A-B-C-D (la única) con el plano probabilidad × impacto | medio |
 | [ ] | pro-ea-h08-repaso | T1–T4 | Repaso mezclado T1–T4 | 6 microdesafíos mezclados | medio |
 
 ## Pasada de alineación con los Aprender

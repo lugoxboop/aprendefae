@@ -10617,6 +10617,61 @@ export const PAQUETES = {
           "a": "recursos naturales (agua): escribir qué significa (ahorro → oportunidad; costo → riesgo), decidir y elegir qué vigilar"
         },
         "preguntas": []
+      },
+      {
+        "id": "pro-ea-h07-cual-vigilarias",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h07-cual-vigilarias.jsx",
+        "nombre": "¿Cuál vigilarías?",
+        "concepto": "prospectiva/imponderables",
+        "subtema": "imponderables",
+        "orden": 14,
+        "bases": [
+          "prospectiva/tendencias-megatendencias",
+          "prospectiva/imponderables"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "v1": "pandemia que cierra puertos → imponderable que se vigila",
+          "v2": "comprador asiático de toda la cosecha → imponderable positivo",
+          "v3": "borrar el ataque cibernético por improbable → no: se vigila (E-EA6)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera y armas la lista de imponderables para vigilar. ¿Cuál de estos hechos va en la lista?",
+            "opciones": [
+              "Una pandemia que cierra los puertos meses",
+              "Que llueva en temporada de lluvias",
+              "Que el precio suba un centavo"
+            ],
+            "correcta": 0,
+            "retro": "Poco probable, pero de enorme impacto: un imponderable."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Un comprador asiático podría pedir toda la cosecha especial por diez años. Es improbable y sería bueno. ¿Se vigila?",
+            "opciones": [
+              "Sí: también hay imponderables positivos",
+              "No: solo se vigilan amenazas",
+              "No: es improbable"
+            ],
+            "correcta": 0,
+            "retro": "Bitar pide escrutar también los inesperados de consecuencias positivas."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. La gerente quiere borrar «ataque cibernético a los pagos» de la lista porque casi nunca pasa. ¿Qué haces?",
+            "opciones": [
+              "Dejarlo: su impacto sería enorme",
+              "Borrarlo: no pasará",
+              "Esperar a que pase"
+            ],
+            "correcta": 0,
+            "retro": "Un imponderable se vigila aunque sea improbable."
+          }
+        ]
       }
     ]
   }
@@ -10973,4 +11028,5 @@ export const COMPONENTES = {
   "pro-ea-h04-cruce-tendencias": () => import("../../temas/prospectiva/estado-del-arte/piezas/h04-cruce-tendencias.jsx"),
   "pro-ea-h05-encuentra-error": () => import("../../temas/prospectiva/estado-del-arte/piezas/h05-encuentra-error.jsx"),
   "pro-ea-h06-tu-tendencia": () => import("../../temas/prospectiva/estado-del-arte/piezas/h06-tu-tendencia.jsx"),
+  "pro-ea-h07-cual-vigilarias": () => import("../../temas/prospectiva/estado-del-arte/piezas/h07-cual-vigilarias.jsx"),
 };
