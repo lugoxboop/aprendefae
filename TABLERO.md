@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-13T12:44:44.744Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-13T12:44:47.078Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -216,7 +216,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 | 9. Escenarios | ✅ | ▶ | ▶ | ▶ | — | — |
 | 10. Del escenario apuesta a las estrategias | ✅ | ▶ | ▶ | ▶ | — | — |
 
-<details><summary>Decisiones tomadas por los agentes (37)</summary>
+<details><summary>Decisiones tomadas por los agentes (38)</summary>
 
 - **erwin** · orden: Mateo (10-dic, 6:25 p. m.): PAUSA. El material de la profe no está en el buzón (quedó en otra cuenta). No se construye nada sobre el temario provisional; se retoma cuando el material entre al buzón.
 - **erwin** · orden: 11-dic 00:07 UTC: apareció la carpeta de Prospectiva en el buzón, aún vacía. Se enlaza a esta orden (no orden nueva). Sigue en pausa hasta que tenga el material; entonces se ajustan los temas al material real y se reanuda.
@@ -254,6 +254,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 - **gen** · variables-estrategicas.actividades: Difícil = 50 FP en h05 (Kit de Puntajes), no 40 como el plan §4.
 - **gen** · variables-estrategicas.actividades: A-B-C-D principal solo en h05 (1 de 7); el repaso h07 mezcla seis mecánicas.
 - **gen** · variables-estrategicas.actividades: h06 se arma con fichas, no con texto libre: no hay revisor de palabras clave.
+- **gen** · variables-estrategicas.actividades: VE1 y VE7 sin Hacer propio: E-VE1 entra en h04 y E-VE7 en h07.
 - **noether** · variables-estrategicas.plan: Plan T6 en PR #933. Variables estratégicas = zonas de entrada y enlace, retos y direccionadores: paráfrasis de Noether (la fuente solo los nombra). Potencias del MICMAC como conteo de caminos, sin álgebra.
 
 </details>

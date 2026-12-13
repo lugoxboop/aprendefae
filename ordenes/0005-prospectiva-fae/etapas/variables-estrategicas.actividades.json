@@ -57,8 +57,12 @@
     {
       "fecha": "2026-12-13T12:44:44.740Z",
       "texto": "h06 se arma con fichas, no con texto libre: no hay revisor de palabras clave."
+    },
+    {
+      "fecha": "2026-12-13T12:44:47.076Z",
+      "texto": "VE1 y VE7 sin Hacer propio: E-VE1 entra en h04 y E-VE7 en h07."
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-13T12:44:44.740Z"
+  "actualizado": "2026-12-13T12:44:47.076Z"
 }
