@@ -137,6 +137,69 @@
           "retro": "El plan vigía mide qué tan probable es cada escenario (con SMIC)."
         }
       ]
+    },
+    {
+      "id": "pro-mv-h03-que-herramienta",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h03-que-herramienta.jsx",
+      "nombre": "¿Qué herramienta va aquí?",
+      "concepto": "prospectiva/herramientas-modelo",
+      "subtema": "herramientas",
+      "orden": 8,
+      "bases": [
+        "prospectiva/pasos-modelo",
+        "prospectiva/herramientas-modelo"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "dofa": "DOFA → factores de cambio",
+        "matriz": "matriz del cambio → factores de cambio",
+        "micmac": "MICMAC → variables estratégicas (E-MV4 si va a actores)",
+        "mactor": "MACTOR → juego de actores",
+        "schwartz": "ejes de Schwartz → escenarios",
+        "arbol": "árbol de competencias → factores de cambio",
+        "morfo": "análisis morfológico → escenarios",
+        "smic": "SMIC → plan vigía",
+        "pertinencia": "árbol de pertinencia → estrategias",
+        "c1": "poder de la exportadora → MACTOR (E-MV4)",
+        "c2": "probabilidad de los escenarios → SMIC"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de una cooperativa cafetera que aplica el modelo voluntarista. La gerente quiere saber cuánto poder tiene la exportadora para mover el precio. ¿Qué herramienta usas?",
+          "opciones": [
+            "MACTOR",
+            "MICMAC",
+            "SMIC"
+          ],
+          "correcta": 0,
+          "retro": "MACTOR mide el poder y las jugadas de los actores; MICMAC es para variables."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. Tienes 30 factores de cambio y debes hallar cuáles influyen más sobre los demás. ¿Qué herramienta usas?",
+          "opciones": [
+            "MICMAC",
+            "MACTOR",
+            "Ejes de Peter Schwartz"
+          ],
+          "correcta": 0,
+          "retro": "MICMAC, el análisis estructural, halla las variables estratégicas."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. Ya hay cuatro escenarios y la gerente quiere saber cuál tiene más opción de ocurrir. ¿Qué herramienta usas?",
+          "opciones": [
+            "SMIC",
+            "Ejes de Peter Schwartz",
+            "DOFA"
+          ],
+          "correcta": 0,
+          "retro": "El plan vigía usa SMIC para la probabilidad de los escenarios."
+        }
+      ]
     }
   ]
 }

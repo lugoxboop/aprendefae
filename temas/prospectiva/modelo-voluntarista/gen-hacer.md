@@ -33,7 +33,7 @@
 |---|---|---|---|---|---|
 | [x] | pro-mv-h01-ordena-modelo | MV2 (E-MV2, E-MV3) | Ordena el modelo | Llenar el embudo tocando los siete pasos en orden; hueco y primer paso | facil |
 | [x] | pro-mv-h02-que-sale | MV3 | ¿Qué sale de cada paso? | Unir paso con su producto; el embudo cuenta lo que queda | medio |
-| [ ] | pro-mv-h03-que-herramienta | MV5 | ¿Qué herramienta va aquí? | Llevar cada herramienta a la estación de su paso | medio |
+| [x] | pro-mv-h03-que-herramienta | MV5 | ¿Qué herramienta va aquí? | Llevar cada herramienta a la estación de su paso | medio |
 | [ ] | pro-mv-h04-encuentra-error | MV1, MV2, MV5 (E-MV4, E-MV1, E-MV2) | Encuentra el error | Tocar el renglón malo del borrador y elegir el arreglo | medio |
 | [ ] | pro-mv-h05-apuesta-o-probable | MV6 (E-MV5) | ¿Apuesta o probable? | A-B-C-D (la única) con los medidores del plan vigía | medio |
 | [ ] | pro-mv-h06-repaso | T1 + T2 + T3 | Repaso mezclado T1–T3 | 6 microdesafíos mezclados | medio |
