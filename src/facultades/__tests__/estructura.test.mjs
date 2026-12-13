@@ -23,7 +23,7 @@ test("una materia dice a qué facultades sirve; lo viejo es de la FAE", () => {
 test("cada inicio ve lo suyo y lo transversal (con el equipo)", () => {
   assert.deepEqual(materiasDeFacultad("gri", true).map((m) => m.id).sort(), ["calculo-1", "fundamentos", "precalculo"]);
   assert.deepEqual(materiasDeFacultad("fae", true).map((m) => m.id).sort(), ["fundamentos", "prospectiva"], "Mateo, 10-dic: Prospectiva es de Administración");
-  assert.deepEqual(materiasDeFacultad("gri", false), [], "en preparación: un estudiante no ve nada todavía");
+  assert.deepEqual(materiasDeFacultad("gri", false).map((m) => m.id), ["calculo-1"], "Cálculo 1 publicada (Mateo, 13-dic): el estudiante de Gobierno ya la ve");
 });
 
 test("★ «¿Te perdiste?» lleva a Fundamentos desde Gobierno, aunque la facultad sea fija", () => {
@@ -43,11 +43,12 @@ test("la facultad fija sigue cerrando lo de otras facultades", () => {
   assert.equal(vistaPermitida("perfil", null, "gri"), true);
 });
 
-test("el caso del día por facultad está construido pero apagado hasta que abra una 2.ª facultad", () => {
-  assert.deepEqual([...facultadesConMateriaAbierta()], ["fae"]);
-  assert.equal(casoPorFacultadActivo(), false);
+test("el caso del día por facultad se activó al abrir la 2.ª facultad (Gobierno, 13-dic)", () => {
+  assert.deepEqual([...facultadesConMateriaAbierta()], ["fae", "gri"]);
+  assert.equal(casoPorFacultadActivo(), true);
   const lista = [{ id: "macroeconomia" }, { id: "calculo-1" }];
-  assert.deepEqual(materiasDelCaso(lista, "gri"), lista, "apagado: la lista de siempre");
+  assert.deepEqual(materiasDelCaso(lista, "gri"), [{ id: "calculo-1" }], "activo: cada facultad ve solo lo suyo");
+  assert.deepEqual(materiasDelCaso(lista, "fae"), [{ id: "macroeconomia" }]);
   assert.deepEqual(materiasDelCaso(lista, "gri", true), [{ id: "calculo-1" }]);
   assert.deepEqual(materiasDelCaso(lista, "fae", true), [{ id: "macroeconomia" }]);
 });
