@@ -17,8 +17,8 @@
     {
       "id": "pro-es-h03-cuantos-futuros",
       "titulo": "¿Cuántos futuros?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-dl07p0@4e3b8034"
     },
     {
       "id": "pro-es-h04-encuentra-error",
@@ -47,5 +47,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-13T18:19:34.733Z"
+  "actualizado": "2026-12-13T18:22:04.736Z"
 }
