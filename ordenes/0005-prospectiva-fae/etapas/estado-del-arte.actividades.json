@@ -35,8 +35,8 @@
     {
       "id": "pro-ea-h06-tu-tendencia",
       "titulo": "Tu tendencia, tu impacto",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-xxsapx@09d223d7"
     },
     {
       "id": "pro-ea-h07-cual-vigilarias",
@@ -53,5 +53,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-13T02:21:37.263Z"
+  "actualizado": "2026-12-13T02:27:52.031Z"
 }
