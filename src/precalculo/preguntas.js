@@ -22,6 +22,7 @@ const MONITOR_N = "Eres monitor del taller de números reales de Precálculo.";
 const CUMBRE = "Organizas la cumbre de la oficina de cooperación.";
 const TEO = "Revisas los atajos que Teo, el pasante, usa para hacer cuentas.";
 const TALLER_EA = "Resuelves la tarea de expresiones algebraicas de Precálculo.";
+const INFORME = "Ayudas a Teo, el pasante, con las cuentas del informe.";
 
 const o = (texto, bien, devolucion) => ({ texto, bien, devolucion });
 
@@ -563,19 +564,19 @@ export const PREGUNTAS = {
     opciones: [o("10 y 14", true, "Eso: √(36 + 64) = √100 = 10, pero 6 + 8 = 14. La igualdad de Teo es falsa."), o("14 y 14", false, "Primero se suma adentro: √(36 + 64) = √100 = 10. La raíz no se parte en √36 + √64."), o("100 y 14", false, "100 es lo de adentro, 36 + 64. Falta sacar la raíz: √100 = 10.")] },
   "ea9-q4": { pieza: "pc-ea-a09-potencia-suma", subtema: "precalculo/potencia-de-suma", rol: TALLER_EA, situacion: "Un cuadrado tiene lado x + 5. Escribe su área como suma de las piezas del dibujo.",
     pregunta: "¿Cómo se escribe (x + 5)² sin paréntesis?" },
-  "ea10-q1": { pieza: "pc-ea-a10-simplificar-exponentes", subtema: "precalculo/simplificar-exponentes", rol: TEO, situacion: "En el informe, Teo debe simplificar (x⁴)² · x⁻³ y dejar una sola potencia de x.",
+  "ea10-q1": { pieza: "pc-ea-a10-simplificar-exponentes", subtema: "precalculo/simplificar-exponentes", rol: INFORME, situacion: "Teo debe dejar la expresión de la pizarra como una sola potencia de x.",
     pregunta: "¿Qué queda al simplificar (x⁴)² · x⁻³?",
-    opciones: [o("x³", false, "Así se sumó 4 + 2 dentro del paréntesis. Un paréntesis elevado multiplica: (x⁴)² = x⁸, y x⁸ · x⁻³ = x⁵."), o("x⁵", true, "Eso: (x⁴)² = x⁸ (4 · 2) y x⁸ · x⁻³ = x⁵ (8 − 3). Mira los dos pasos."), o("x¹¹", false, "El 8 va bien, pero el −3 se suma con su signo: 8 + (−3) = 5, no 8 + 3.")] },
-  "ea10-q2": { pieza: "pc-ea-a10-simplificar-exponentes", subtema: "precalculo/simplificar-exponentes", rol: TEO, situacion: "En este paso del ejemplo, x⁴ · x⁻⁵ se volvió x⁻¹.",
-    pregunta: "¿Qué ley se usó en este paso?",
-    opciones: [o("Producto de igual base: 4 + (−5)", true, "Eso: misma base que se multiplica, los exponentes se suman: 4 + (−5) = −1."), o("Potencia de una potencia: 4 · (−5)", false, "Así daría x⁻²⁰. No hay paréntesis elevado: son dos potencias de x que se multiplican, y se suman."), o("Exponente negativo: x⁻⁵ = 1/x⁵", false, "Esa ley manda una potencia abajo, y aquí nada bajó: las dos x se juntaron en una, x⁻¹.")] },
-  "ea10-q3": { pieza: "pc-ea-a10-simplificar-exponentes", subtema: "precalculo/simplificar-exponentes", rol: TEO, situacion: "Para 9x⁻¹y⁻⁶, Teo escribió 1/(9xy⁶). El ejemplo dice 9/(xy⁶).",
-    pregunta: "¿Cuál está bien, y por qué?",
-    opciones: [o("Teo: con exponente negativo, todo baja", false, "Solo bajan los factores con exponente negativo: x⁻¹ y y⁻⁶. El 9 tiene exponente positivo y se queda arriba."), o("Los dos: valen lo mismo", false, "Prueba con x = 1 y y = 1: 1/(9 · 1 · 1) = 1/9, pero 9/(1 · 1) = 9. Dan distinto."), o("El ejemplo: el 9 tiene exponente positivo", true, "Eso: solo bajan x⁻¹ y y⁻⁶. El 9 es 9¹, exponente positivo: se queda arriba.")] },
-  "ea10-q4": { pieza: "pc-ea-a10-simplificar-exponentes", subtema: "precalculo/simplificar-exponentes", rol: TEO, situacion: "El ejemplo llegó a x⁻⁴ (x distinto de 0). Falta dejar el exponente positivo.",
-    pregunta: "¿Cómo se escribe x⁻⁴ sin exponentes negativos?" },
-  "ea10-q5": { pieza: "pc-ea-a10-simplificar-exponentes", subtema: "precalculo/simplificar-exponentes", rol: TEO, situacion: "Teo debe simplificar (5x⁻²)² · x³ y dejar todos los exponentes positivos (x distinto de 0).",
-    pregunta: "¿Cómo queda (5x⁻²)² · x³ simplificada?" },
+    opciones: [o("x³", false, "Así se sumó 4 + 2 dentro del paréntesis. Un paréntesis elevado multiplica: (x⁴)² = x⁸, y x⁸ · x⁻³ = x⁵."), o("x⁵", true, "Eso: (x⁴)² = x⁸ (4 · 2) y x⁸ · x⁻³ = x⁵ (8 − 3). Mira los dos pasos en la pizarra."), o("x¹¹", false, "El 8 va bien, pero el −3 se suma con su signo: 8 + (−3) = 5, no 8 + 3.")] },
+  "ea10-q2": { pieza: "pc-ea-a10-simplificar-exponentes", subtema: "precalculo/simplificar-exponentes", rol: INFORME, situacion: "En el paso 3 del ejemplo, x⁴ · x⁻⁵ pasó a ser x⁻¹.",
+    pregunta: "¿Qué ley convierte x⁴ · x⁻⁵ en x⁻¹?",
+    opciones: [o("Producto de igual base", true, "Eso: dos potencias de x que se multiplican; los exponentes se suman: 4 + (−5) = −1."), o("Cociente de igual base", false, "Aquí nada divide: x⁴ y x⁻⁵ se multiplican. El exponente negativo no vuelve división al «·»: se suman, 4 + (−5) = −1."), o("Potencia de una potencia", false, "No hay paréntesis elevado. Con esa ley daría 4 · (−5) = −20; aquí se suman: 4 + (−5) = −1.")] },
+  "ea10-q3": { pieza: "pc-ea-a10-simplificar-exponentes", subtema: "precalculo/simplificar-exponentes", rol: INFORME, situacion: "Teo va a dejar 9x⁻¹y⁻⁶ con exponentes positivos y duda si el 9 también baja.",
+    pregunta: "¿Qué factores pasan al denominador?",
+    opciones: [o("El 9, x⁻¹ y y⁻⁶", false, "El 9 es 9¹: su exponente es positivo y se queda arriba. Solo bajan x⁻¹ y y⁻⁶."), o("Solo x⁻¹ y y⁻⁶", true, "Eso: bajan los factores con exponente negativo, y llegan abajo con exponente positivo. El 9 se queda arriba."), o("Solo y⁻⁶", false, "x⁻¹ también tiene exponente negativo: baja como x. Bajan x⁻¹ y y⁻⁶.")] },
+  "ea10-q4": { pieza: "pc-ea-a10-simplificar-exponentes", subtema: "precalculo/simplificar-exponentes", rol: INFORME, situacion: "El ejemplo llegó a x⁻⁴ (x distinto de 0). Falta dejar el exponente positivo.",
+    pregunta: "¿Cómo queda x⁻⁴ con exponente positivo?" },
+  "ea10-q5": { pieza: "pc-ea-a10-simplificar-exponentes", subtema: "precalculo/simplificar-exponentes", rol: INFORME, situacion: "Teo debe simplificar la expresión de la pizarra y dejar exponentes positivos (x distinto de 0).",
+    pregunta: "¿Cómo queda simplificada esta expresión?" },
 };
 
 export const palabras = (s) => (s || "").replace(/[−+·=()]/g, " ").split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length;
