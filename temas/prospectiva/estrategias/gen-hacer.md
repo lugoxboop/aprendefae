@@ -52,8 +52,13 @@
 
 ## Evidencia y pruebas
 
-Videos y capturas a 320 y 375 px y el arnés de prueba, en la carpeta del proyecto
-`prospectiva/estrategias-gen/`.
+Videos y capturas a 320 y 375 px de las 6 piezas, y el arnés de prueba, en la carpeta del proyecto
+`prospectiva/estrategias-gen/`. Recorridos: 6/6 terminan, 0 errores de consola, 0 desborde
+horizontal. `indexar --revisar` en regla; `npm test`: 1437/1438, solo el rojo esperado de
+`catalogo.test` (la migración del catálogo la genera Erwin al integrar).
+
+Pendiente: las dos imágenes de Gemini del plan §6 (asamblea de cierre y tablero de vigía) y prueba en
+frío de las 18 preguntas de caso del día y sala (este turno no usa subagentes).
 
 ## Pasada de alineación con los Aprender
 

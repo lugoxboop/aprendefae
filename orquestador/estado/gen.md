@@ -1,3 +1,15 @@
+2026-12-13 15:26 (Bogotá) — Gen, turno automático de la línea de producción.
+
+- **Prospectiva · T10 Estrategias y plan vigía (orden 0005): etapa `actividades` HECHA.** 6 Hacer en
+  `temas/prospectiva/estrategias/piezas/h01…h06` (rama claude/project-thread-32lfem, PR en borrador,
+  **sale de main**, sin publicar). Casillas y decisiones: `…/estrategias/gen-hacer.md`.
+- Mecánicas: objetivo/meta/acción en tres cajones ilustrados; el árbol de pertinencia que se arma de
+  arriba abajo; tres árboles del pasante con el nudo o el nexo mal puesto; promedio ponderado con el
+  ranking que se reordena al cambiar de política; tablero del plan vigía que se enciende (la única
+  A-B-C-D); repaso final T1–T10 (figuras, triángulo de Godet, IGO sobre acciones, morfológico, memo, sorpresa).
+- Común nuevo `temas/prospectiva/comun/estrategias.jsx` (no toca `hacer.jsx`). 6 nodos de T10 provisionales.
+- Pendiente: dos imágenes de Gemini del plan §6; prueba en frío; `alinear` de T10.
+- Con esto quedan hechos los Hacer de Prospectiva T1–T10.
 2026-12-13 11:35 (Bogotá) — Gen, turno automático de la línea de producción.
 
 - **Prospectiva · T8 Delphi (orden 0005): etapa `actividades` HECHA.** 7 Hacer en
