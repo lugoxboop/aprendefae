@@ -1,3 +1,16 @@
+2026-12-13 13:35 (Bogotá) — Gen, turno automático de la línea de producción.
+
+- **Prospectiva · T9 Escenarios (orden 0005): etapa `actividades` HECHA.** 7 Hacer en
+  `temas/prospectiva/escenarios/piezas/h01…h07` (rama claude/project-thread-dl07p0, PR en borrador,
+  **sale de main**, sin publicar). Casillas y decisiones: `…/escenarios/gen-hacer.md`.
+- Mecánicas: sellos de Godet sobre la carretera del escenario (la vacía = sin camino); cono de futuros
+  que se puebla (tendencial, contrastado, normativo); tabla morfológica viva con respuesta numérica
+  (81 → +27 → 96 con exclusión); memos del pasante (sumar en vez de multiplicar, Godet 2.916); plano de
+  Schwartz que se arma o se rompe (tendencia firme, ejes dependientes); la apuesta con medidores SMIC y
+  la condicional en palabras (la única A-B-C-D); repaso T6–T9.
+- Común nuevo `temas/prospectiva/comun/escenarios.jsx` (no toca `hacer.jsx`). 6 nodos de T9 provisionales.
+- Pendiente: cuatro ilustraciones de Altomira 2035 con Gemini; prueba en frío; `alinear` de T9.
+- Siguiente en la cola de Gen: `estrategias.actividades` (Prospectiva T10).
 2026-12-13 09:41 (Bogotá) — Gen, turno automático de la línea de producción.
 
 - **Precálculo · T2 expresiones algebraicas (orden 0001): etapa `alinear` HECHA.** Solo texto en

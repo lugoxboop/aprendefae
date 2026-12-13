@@ -41,6 +41,16 @@
 | [x] | pro-es-h06-cual-apuestas | EC6 (E-EC6, E-EC5) | ¿Cuál apuestas? | A-B-C-D (la única) sobre los cuatro espacios con su probabilidad | medio |
 | [x] | pro-es-h07-repaso | T6–T9 | Repaso mezclado T6–T9 | Microdesafíos con mecánicas mezcladas | medio |
 
+## Evidencia y pruebas
+
+Videos y capturas a 320 y 375 px de las 7 piezas, y el arnés de prueba, en la carpeta del proyecto
+`prospectiva/escenarios-gen/`. Recorridos: 7/7 terminan, 0 errores de consola, 0 desborde
+horizontal. `indexar --revisar` en regla; `npm test`: 1437/1438, solo el rojo esperado de
+`catalogo.test` (la migración del catálogo la genera Erwin al integrar).
+
+Pendiente: las cuatro ilustraciones de Altomira 2035 por cuadrante con Gemini (plan §6) y prueba en
+frío de las 21 preguntas de caso del día y sala (este turno no usa subagentes).
+
 ## Pasada de alineación con los Aprender
 
 - [ ] Cuando estén los Aprender de Noether del tema: alinear términos y textos (etapa `escenarios.alinear`).
