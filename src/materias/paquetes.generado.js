@@ -4847,67 +4847,6 @@ export const PAQUETES = {
         "archivo": "piezas/a05-suma-resta.jsx"
       },
       {
-        "id": "pc-ea-a06-igual-base",
-        "tipo": "aprender",
-        "formato": "componente",
-        "nombre": "Producto y cociente de igual base",
-        "concepto": "precalculo/leyes-exponentes",
-        "subtema": "leyes-exponentes",
-        "orden": 6,
-        "bases": [
-          "precalculo/potencias-y-raices"
-        ],
-        "casoDelDia": false,
-        "sala": false,
-        "archivo": "piezas/a06-igual-base.jsx"
-      },
-      {
-        "id": "pc-ea-a07-potencia-potencia",
-        "tipo": "aprender",
-        "formato": "componente",
-        "nombre": "Potencia de una potencia, de un producto y de un cociente",
-        "concepto": "precalculo/leyes-exponentes",
-        "subtema": "leyes-exponentes",
-        "orden": 7,
-        "bases": [
-          "precalculo/potencias-y-raices"
-        ],
-        "casoDelDia": false,
-        "sala": false,
-        "archivo": "piezas/a07-potencia-potencia.jsx"
-      },
-      {
-        "id": "pc-ea-a08-exponente-cero-negativo",
-        "tipo": "aprender",
-        "formato": "componente",
-        "nombre": "Exponente cero y exponentes negativos",
-        "concepto": "precalculo/exponente-cero-negativo",
-        "subtema": "leyes-exponentes",
-        "orden": 8,
-        "bases": [
-          "precalculo/leyes-exponentes"
-        ],
-        "casoDelDia": false,
-        "sala": false,
-        "archivo": "piezas/a08-exponente-cero-negativo.jsx"
-      },
-      {
-        "id": "pc-ea-a09-potencia-suma",
-        "tipo": "aprender",
-        "formato": "componente",
-        "nombre": "La potencia no reparte sobre una suma",
-        "concepto": "precalculo/potencia-de-suma",
-        "subtema": "leyes-exponentes",
-        "orden": 9,
-        "bases": [
-          "precalculo/leyes-exponentes",
-          "precalculo/potencias-y-raices"
-        ],
-        "casoDelDia": false,
-        "sala": false,
-        "archivo": "piezas/a09-potencia-suma.jsx"
-      },
-      {
         "id": "pc-ea-h01-cuanto-cuesta",
         "tipo": "hacer",
         "formato": "componente",
@@ -10797,6 +10736,505 @@ export const PAQUETES = {
         ]
       }
     ]
+  },
+  "prospectiva/factores-de-cambio": {
+    "materia": "prospectiva",
+    "tema": "factores-de-cambio",
+    "estado": "preparacion",
+    "subtemas": [
+      {
+        "id": "recoger",
+        "nombre": "Recoger los factores"
+      },
+      {
+        "id": "priorizar",
+        "nombre": "Priorizar: ábaco e IGO"
+      },
+      {
+        "id": "listado",
+        "nombre": "Listado y familias"
+      }
+    ],
+    "piezas": [
+      {
+        "id": "pro-fc-h01-factor-actor-opinion",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h01-factor-actor-opinion.jsx",
+        "nombre": "¿Factor, actor u opinión?",
+        "concepto": "prospectiva/factores-de-cambio",
+        "subtema": "recoger",
+        "orden": 2,
+        "bases": [
+          "prospectiva/impacto-tendencias",
+          "prospectiva/factores-de-cambio"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "f1": "precio internacional del café → factor",
+          "f2": "régimen de lluvias → factor",
+          "f3": "la Federación Nacional de Cafeteros → actor (E-FC1)",
+          "f4": "«hay que exportar más» → opinión (E-FC1)",
+          "f5": "costo de los fertilizantes → factor",
+          "f6": "compradores de café especial de Asia → actor",
+          "f7": "«deberíamos tener marca propia» → opinión",
+          "f8": "interés de los jóvenes por quedarse en el campo → factor (parece actor)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera en su taller de factores de cambio. Un socio dice: «La Federación Nacional de Cafeteros». ¿Qué es esa frase?",
+            "opciones": [
+              "Un actor",
+              "Un factor de cambio",
+              "Una opinión"
+            ],
+            "correcta": 0,
+            "retro": "Es una entidad que actúa, no algo que varía: es un actor."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera en su taller de factores de cambio. Un socio dice: «Hay que exportar más café». ¿Qué es esa frase?",
+            "opciones": [
+              "Una opinión",
+              "Un factor de cambio",
+              "Un actor"
+            ],
+            "correcta": 0,
+            "retro": "Dice qué hacer, no nombra algo que varía: es una opinión."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera en su taller de factores de cambio. Un socio dice: «El interés de los jóvenes por quedarse en el campo». ¿Qué es esa frase?",
+            "opciones": [
+              "Un factor de cambio",
+              "Un actor",
+              "Una opinión"
+            ],
+            "correcta": 0,
+            "retro": "Nombra el interés, que sube o baja: es un factor de cambio."
+          }
+        ]
+      },
+      {
+        "id": "pro-fc-h02-arma-el-arbol",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h02-arma-el-arbol.jsx",
+        "nombre": "Arma el árbol",
+        "concepto": "prospectiva/arbol-competencias",
+        "subtema": "recoger",
+        "orden": 5,
+        "bases": [
+          "prospectiva/puntos-criticos",
+          "prospectiva/arbol-competencias"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "a1": "fermentar masa madre → raíces",
+          "a2": "horno de 600 panes al día → tronco",
+          "a3": "pan tajado a tiendas → ramas",
+          "a4": "dominan el horneado con leña → raíces",
+          "a5": "tortas para matrimonios → ramas",
+          "a6": "línea de amasado y horneado → tronco",
+          "a7": "futuro: pan sin gluten a clínicas → ramas (E-FC3)",
+          "a8": "saben qué harina sirve para cada pan → raíces"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa y practicas el árbol de competencias con una panadería. Su horno de leña produce 600 panes al día. ¿En qué parte del árbol va?",
+            "opciones": [
+              "Tronco",
+              "Raíces",
+              "Ramas"
+            ],
+            "correcta": 0,
+            "retro": "Es la capacidad de producción: va en el tronco."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa y practicas el árbol de competencias con una panadería. Quieren vender pan sin gluten a clínicas en el futuro. ¿En qué parte del árbol va?",
+            "opciones": [
+              "Ramas",
+              "Raíces",
+              "Tronco"
+            ],
+            "correcta": 0,
+            "retro": "Es un producto para un mercado, aunque sea futuro: ramas."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa y practicas el árbol de competencias con una panadería. Sus panaderos dominan el horneado con leña. ¿En qué parte del árbol va?",
+            "opciones": [
+              "Raíces",
+              "Tronco",
+              "Ramas"
+            ],
+            "correcta": 0,
+            "retro": "Es una competencia técnica de su gente: raíces."
+          }
+        ]
+      },
+      {
+        "id": "pro-fc-h03-encuentra-error",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h03-encuentra-error.jsx",
+        "nombre": "Encuentra el error: la matriz del cambio",
+        "concepto": "prospectiva/matriz-cambio",
+        "subtema": "recoger",
+        "orden": 7,
+        "bases": [
+          "prospectiva/factores-de-cambio",
+          "prospectiva/matriz-cambio"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "marca": "marca propia en tres países: estaba en esperados → anhelados",
+          "sello": "perder el sello de comercio justo: estaba en esperados → temidos",
+          "carretera": "carretera ya contratada: estaba en anhelados → esperados (E-FC4: esperado no es bueno)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera y revisas su matriz del cambio. La carretera a la vereda, ya contratada, se entrega en 2026. ¿En qué columna va?",
+            "opciones": [
+              "Esperados",
+              "Anhelados",
+              "Temidos"
+            ],
+            "correcta": 0,
+            "retro": "Llegará de todos modos: es esperado, aunque sea bueno."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera y revisas su matriz del cambio. La cooperativa quiere tener marca propia en tres países. ¿En qué columna va?",
+            "opciones": [
+              "Anhelados",
+              "Esperados",
+              "Temidos"
+            ],
+            "correcta": 0,
+            "retro": "No llega sola: Altomira quiere lograrla. Es anhelado."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera y revisas su matriz del cambio. Nadie sabe si perderán el sello de comercio justo, pero no quieren perderlo. ¿En qué columna va?",
+            "opciones": [
+              "Temidos",
+              "Esperados",
+              "Anhelados"
+            ],
+            "correcta": 0,
+            "retro": "Se quiere evitar y no es seguro que llegue: temido."
+          }
+        ]
+      },
+      {
+        "id": "pro-fc-h04-dentro-o-fuera",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h04-dentro-o-fuera.jsx",
+        "nombre": "¿Dentro o fuera?",
+        "concepto": "prospectiva/dofa",
+        "subtema": "recoger",
+        "orden": 9,
+        "bases": [
+          "prospectiva/arbol-competencias",
+          "prospectiva/dofa"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "d1": "cultivan café de altura hace 40 años → fortaleza",
+          "d2": "planta de secado se daña → debilidad",
+          "d3": "compradores de Asia buscan café especial → oportunidad",
+          "d4": "plaga nueva en la región → amenaza",
+          "d5": "sin página web ni ventas en línea → debilidad",
+          "d6": "créditos baratos del Gobierno → oportunidad",
+          "d7": "premio de catación → fortaleza",
+          "d8": "pocos cafetales con variedades resistentes → debilidad",
+          "d9": "clima cambiante, lluvias irregulares → amenaza (E-FC5)",
+          "cruce": "la plaga enciende la debilidad «cafetales viejos»"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera y armas su DOFA. Hallazgo: el clima cambia y las lluvias son irregulares. ¿Dónde va en la DOFA?",
+            "opciones": [
+              "Amenaza",
+              "Debilidad",
+              "Oportunidad",
+              "Fortaleza"
+            ],
+            "correcta": 0,
+            "retro": "El clima no es de la cooperativa: viene de fuera. Es amenaza."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera y armas su DOFA. Hallazgo: la cooperativa no tiene página web ni ventas en línea. ¿Dónde va en la DOFA?",
+            "opciones": [
+              "Debilidad",
+              "Amenaza",
+              "Oportunidad",
+              "Fortaleza"
+            ],
+            "correcta": 0,
+            "retro": "Es una carencia propia, interna: debilidad."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Llega una plaga nueva a la región. ¿Qué debilidad pesa más ahora: cafetales sin variedades resistentes, planta de secado dañada o no vender en línea?",
+            "opciones": [
+              "Cafetales sin variedades resistentes",
+              "Planta de secado dañada",
+              "No vender en línea"
+            ],
+            "correcta": 0,
+            "retro": "La plaga ataca la mata: pesa la debilidad de los cafetales."
+          }
+        ]
+      },
+      {
+        "id": "pro-fc-h05-lee-el-mosaico",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h05-lee-el-mosaico.jsx",
+        "nombre": "Lee el mosaico",
+        "concepto": "prospectiva/abaco-regnier",
+        "subtema": "priorizar",
+        "orden": 11,
+        "bases": [
+          "prospectiva/factores-de-cambio",
+          "prospectiva/abaco-regnier"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "divergencia": "fila de más divergencia → demanda de café con marca propia",
+          "acuerdo": "fila de más acuerdo → precio internacional",
+          "blanco-negro": "blanco = voto en blanco; negro = abstención",
+          "mayoria": "no se aprueba por mayoría: se debate y cada uno puede cambiar su color (E-FC6)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. En el ábaco de Régnier, cuatro de siete expertos están a favor de un factor y tres en contra. El pasante dice que ganó la mayoría. ¿Qué se hace?",
+            "opciones": [
+              "Se debate y cada uno puede cambiar su color",
+              "Se aprueba por mayoría",
+              "Se promedian los colores"
+            ],
+            "correcta": 0,
+            "retro": "El ábaco no busca consenso: muestra la divergencia para debatirla."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera y lees el ábaco de Régnier. Un experto marcó blanco y otro marcó negro. ¿Qué significa cada color?",
+            "opciones": [
+              "Blanco: voto en blanco; negro: abstención",
+              "Los dos: nadie opinó",
+              "Blanco: a favor; negro: en contra"
+            ],
+            "correcta": 0,
+            "retro": "Son respuestas distintas: voto en blanco y abstención."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. En el ábaco, un factor tiene verdes y rojos en la misma fila. ¿Qué muestra esa fila?",
+            "opciones": [
+              "Divergencia que hay que debatir",
+              "Consenso de los expertos",
+              "Que el factor no importa"
+            ],
+            "correcta": 0,
+            "retro": "Verde y rojo juntos son divergencia: ahí se debate."
+          }
+        ]
+      },
+      {
+        "id": "pro-fc-h06-reto-o-exito",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h06-reto-o-exito.jsx",
+        "nombre": "¿Reto o éxito?",
+        "concepto": "prospectiva/igo",
+        "subtema": "priorizar",
+        "orden": 13,
+        "bases": [
+          "prospectiva/abaco-regnier",
+          "prospectiva/igo"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "precio": "precio internacional (predicción) → reto",
+          "secado": "calidad del secado → elemento de éxito",
+          "uniformes": "color de uniformes → menos urgente",
+          "moda": "moda de sabor en país lejano → innecesario",
+          "lluvias": "lluvias irregulares → reto",
+          "catacion": "formación en catación → elemento de éxito",
+          "tachar": "no se tacha lo importante y poco gobernable: se vigila (E-FC7)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera y priorizas con el IGO. El precio internacional del café pesa muchísimo, pero lo fija el mercado mundial. ¿En qué cuadrante cae?",
+            "opciones": [
+              "Retos",
+              "Elementos de éxito",
+              "Innecesarios",
+              "Menos urgentes"
+            ],
+            "correcta": 0,
+            "retro": "Muy importante y poco gobernable: es un reto que se vigila."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. El pasante quiere quitar del listado el precio internacional porque no depende de la cooperativa. ¿Qué le respondes?",
+            "opciones": [
+              "No: es un reto, se vigila",
+              "Sí: lo que no se controla no importa",
+              "No: hay que fijarlo nosotros"
+            ],
+            "correcta": 0,
+            "retro": "Gobernabilidad no es importancia: no se descarta, se vigila."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. La calidad del secado define el precio de cada lote y la planta es de la cooperativa. ¿En qué cuadrante del IGO cae?",
+            "opciones": [
+              "Elementos de éxito",
+              "Retos",
+              "Menos urgentes",
+              "Innecesarios"
+            ],
+            "correcta": 0,
+            "retro": "Importante y gobernable: elemento de éxito, actuar ya."
+          }
+        ]
+      },
+      {
+        "id": "pro-fc-h07-depura-el-listado",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h07-depura-el-listado.jsx",
+        "nombre": "Depura el listado",
+        "concepto": "prospectiva/listado-factores",
+        "subtema": "listado",
+        "orden": 15,
+        "bases": [
+          "prospectiva/igo",
+          "prospectiva/listado-factores"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "unir-A": "lluvias irregulares = cambio en el régimen de lluvias (E-FC8)",
+          "unir-B": "precio internacional = precio en la bolsa de Nueva York (E-FC8)",
+          "unir-C": "secado deficiente = la planta de secado se daña (E-FC8)",
+          "nombrar": "«Los jóvenes» → interés de los jóvenes por quedarse en el campo (E-FC1)",
+          "precio1": "precio internacional → familia económica",
+          "lluvias1": "lluvias irregulares → familia ambiental",
+          "jovenes": "interés de los jóvenes → familia social",
+          "traz": "normas de trazabilidad → familia político-institucional"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera y depuras el listado de factores. Tienes «Lluvias irregulares» y «Cambio en el régimen de lluvias». ¿Qué haces con ellos?",
+            "opciones": [
+              "Unirlos: son un solo factor",
+              "Dejar los dos: vienen de fuentes distintas",
+              "Quitar los dos del listado"
+            ],
+            "correcta": 0,
+            "retro": "Los dos hablan de cómo cambian las lluvias: un solo factor."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. El pasante anotó «Los jóvenes» como factor de cambio. ¿Cómo debe quedar nombrado?",
+            "opciones": [
+              "Interés de los jóvenes por quedarse en el campo",
+              "Los jóvenes de la región",
+              "Hay que atraer a los jóvenes"
+            ],
+            "correcta": 0,
+            "retro": "Un factor se nombra como algo que varía, no como alguien."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera y agrupas factores en familias. La tesorera propuso «Normas de trazabilidad para exportar». ¿En qué familia va?",
+            "opciones": [
+              "Político-institucional",
+              "Económica",
+              "Organizacional"
+            ],
+            "correcta": 0,
+            "retro": "Se agrupa por lo que es: una norma de una autoridad."
+          }
+        ]
+      },
+      {
+        "id": "pro-fc-h08-repaso",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h08-repaso.jsx",
+        "nombre": "Repaso mezclado T3–T5",
+        "concepto": "prospectiva/listado-factores",
+        "subtema": "listado",
+        "orden": 16,
+        "bases": [
+          "prospectiva/pasos-modelo",
+          "prospectiva/imponderables",
+          "prospectiva/factores-de-cambio",
+          "prospectiva/puntos-criticos",
+          "prospectiva/arbol-competencias",
+          "prospectiva/igo"
+        ],
+        "casoDelDia": false,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "r1": "la Federación → actor (T5, E-FC1)",
+          "r2": "la planta de secado se daña hoy → punto crítico (T5, E-FC2)",
+          "r3": "decreto sorpresa → imponderable (T4)",
+          "r4": "saber catar → raíces (T5)",
+          "r5": "el listado entra al paso 3, variables estratégicas (T3)",
+          "r6": "lluvias: importante y poco gobernable → reto (T5, E-FC7)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Hoy la planta de secado se daña en cada cosecha. Para el taller de factores de cambio, ¿qué es?",
+            "opciones": [
+              "Un punto crítico",
+              "Una amenaza futura",
+              "Un cambio anhelado"
+            ],
+            "correcta": 0,
+            "retro": "Es un problema presente que frena a la cooperativa: punto crítico."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Ya tienes el listado de factores limpio y agrupado en familias. ¿A qué paso del modelo entra?",
+            "opciones": [
+              "Variables estratégicas",
+              "Escenarios",
+              "Estrategias"
+            ],
+            "correcta": 0,
+            "retro": "El listado entra al paso 3, donde se buscan las variables que mandan."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Un decreto sorpresa prohíbe exportar café durante un mes. Para el estado del arte, ¿qué es?",
+            "opciones": [
+              "Un imponderable",
+              "Una tendencia",
+              "Una moda pasajera"
+            ],
+            "correcta": 0,
+            "retro": "Improbable, de golpe y de enorme impacto: imponderable."
+          }
+        ]
+      }
+    ]
   }
 };
 
@@ -10986,10 +11424,6 @@ export const COMPONENTES = {
   "pc-ea-a03-polinomios": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a03-polinomios.jsx"),
   "pc-ea-a04-semejantes": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a04-semejantes.jsx"),
   "pc-ea-a05-suma-resta": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a05-suma-resta.jsx"),
-  "pc-ea-a06-igual-base": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a06-igual-base.jsx"),
-  "pc-ea-a07-potencia-potencia": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a07-potencia-potencia.jsx"),
-  "pc-ea-a08-exponente-cero-negativo": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a08-exponente-cero-negativo.jsx"),
-  "pc-ea-a09-potencia-suma": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a09-potencia-suma.jsx"),
   "pc-ea-h01-cuanto-cuesta": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h01-cuanto-cuesta.jsx"),
   "pc-ea-h02-receta": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h02-receta.jsx"),
   "pc-ea-h03-semejantes": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h03-semejantes.jsx"),
@@ -11157,4 +11591,12 @@ export const COMPONENTES = {
   "pro-ea-h06-tu-tendencia": () => import("../../temas/prospectiva/estado-del-arte/piezas/h06-tu-tendencia.jsx"),
   "pro-ea-h07-cual-vigilarias": () => import("../../temas/prospectiva/estado-del-arte/piezas/h07-cual-vigilarias.jsx"),
   "pro-ea-h08-repaso": () => import("../../temas/prospectiva/estado-del-arte/piezas/h08-repaso.jsx"),
+  "pro-fc-h01-factor-actor-opinion": () => import("../../temas/prospectiva/factores-de-cambio/piezas/h01-factor-actor-opinion.jsx"),
+  "pro-fc-h02-arma-el-arbol": () => import("../../temas/prospectiva/factores-de-cambio/piezas/h02-arma-el-arbol.jsx"),
+  "pro-fc-h03-encuentra-error": () => import("../../temas/prospectiva/factores-de-cambio/piezas/h03-encuentra-error.jsx"),
+  "pro-fc-h04-dentro-o-fuera": () => import("../../temas/prospectiva/factores-de-cambio/piezas/h04-dentro-o-fuera.jsx"),
+  "pro-fc-h05-lee-el-mosaico": () => import("../../temas/prospectiva/factores-de-cambio/piezas/h05-lee-el-mosaico.jsx"),
+  "pro-fc-h06-reto-o-exito": () => import("../../temas/prospectiva/factores-de-cambio/piezas/h06-reto-o-exito.jsx"),
+  "pro-fc-h07-depura-el-listado": () => import("../../temas/prospectiva/factores-de-cambio/piezas/h07-depura-el-listado.jsx"),
+  "pro-fc-h08-repaso": () => import("../../temas/prospectiva/factores-de-cambio/piezas/h08-repaso.jsx"),
 };
