@@ -57,8 +57,12 @@
     {
       "fecha": "2026-12-13T18:35:38.993Z",
       "texto": "Gen T9: difícil = 50 FP en h05 (Kit de Puntajes), no 40 como en el plan."
+    },
+    {
+      "fecha": "2026-12-13T18:35:41.456Z",
+      "texto": "Gen T9: sin generador de Gemini en el turno; objetos del catálogo ilustrado; las 4 ilustraciones de Altomira 2035 por cuadrante quedan pendientes."
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-13T18:35:38.993Z"
+  "actualizado": "2026-12-13T18:35:41.457Z"
 }
