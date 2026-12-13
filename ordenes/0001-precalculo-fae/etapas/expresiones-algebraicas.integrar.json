@@ -2,7 +2,12 @@
   "estado": "hecha",
   "dueno": "erwin",
   "piezas": [],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-13T15:43:39.511Z",
+      "texto": "Cerrado con 3 rondas de verificador (PR 991). Sin bloquear: a 320 los superíndices del tablero de leyes (A10/A11) miden 10,5 px y la portada de H09 recorta un poco la decoración"
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-13T15:43:36.822Z"
+  "actualizado": "2026-12-13T15:43:39.511Z"
 }

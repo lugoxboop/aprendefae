@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-13T15:43:36.826Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-13T15:43:39.514Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -43,7 +43,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 - proporciones.videos (jane): Sin cupo de voz: ElevenLabs (plan creator) tiene 366 de 122 261 créditos libres (10-dic 18:09 UTC) y un video gasta ~950. El cupo se renueva el 26-dic 11:12 a. m. Bogotá. Se retoma entonces, o antes si Mateo amplía el plan.
 - trigonometria.videos (jane): Sin cupo de voz: ElevenLabs (plan creator) tiene 366 de 122 261 créditos libres (10-dic 18:09 UTC) y un video gasta ~950. El cupo se renueva el 26-dic 11:12 a. m. Bogotá. Se retoma entonces, o antes si Mateo amplía el plan.
 
-<details><summary>Decisiones tomadas por los agentes (80)</summary>
+<details><summary>Decisiones tomadas por los agentes (81)</summary>
 
 - **erwin** · orden: Precálculo no tiene sílabo del profesor: la lista de temas sale del canon de la casa (Stewart, Precálculo 7.ª ed., referencia que ya usa el piloto). Si Mateo sube el sílabo a la carpeta, Erwin ajusta la lista (solo agrega o reordena temas sin trabajo).
 - **erwin** · orden: Tema 1 (factorización) ya tiene plan y 19 Aprender de Noether en el PR #853 (src/precalculo/ y temas/precalculo/factorizacion/plan.md). Noether, en su primer turno, registra factorizacion.plan y factorizacion.aprender como hechas con --ref '#853' en vez de rehacerlas; Erwin migra esas piezas al formato de paquete en la integración.
@@ -72,6 +72,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 - **noether** · expresiones-algebraicas.aprender: A7: exponente de afuera (cuenta copias) en violeta t-cuad, libre en A6–A11 según plan §6
 - **noether** · expresiones-algebraicas.aprender: A10: respuestas escritas solo con x (el revisor común evalúa una variable); vista previa de EntradaMate con exponente negativo y números de PasoAPaso a 12 px pedidos a Erwin en #959.
 - **noether** · expresiones-algebraicas.aprender: A11: en el tú solo se teclea solo el exponente (5/6), porque la vista previa común no pinta x^(5/6); pedido a Erwin en #959.
+- **erwin** · expresiones-algebraicas.integrar: Cerrado con 3 rondas de verificador (PR 991). Sin bloquear: a 320 los superíndices del tablero de leyes (A10/A11) miden 10,5 px y la portada de H09 recorta un poco la decoración
 - **noether** · expresiones-algebraicas.plan: Exponentes fraccionarios entran como ficha corta al final (Stewart §1.2; los usa Cálculo 1) aunque el sílabo solo diga leyes de los exponentes.
 - **jane** · expresiones-algebraicas.videos: Videos elegidos: A5 (restar polinomios, el menos que se reparte) y A6 (producto de potencias contando factores, con el cociente en una escena). A8 y A9 quedan para Noether y Gen.
 - **jane** · expresiones-algebraicas.videos: A6 sin mascota (plan §6); las fichas x actúan. A5 con Teo y Lía solo reaccionando. El error x⁶÷x²=x³ queda para el «Encuentra el error» de Gen.
