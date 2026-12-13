@@ -12703,6 +12703,63 @@ export const PAQUETES = {
             "retro": "Sin cuánto ni para cuándo es un objetivo, no una meta."
           }
         ]
+      },
+      {
+        "id": "pro-et-h02-arma-la-rama",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h02-arma-la-rama.jsx",
+        "nombre": "Arma la rama",
+        "concepto": "prospectiva/arbol-pertinencia",
+        "subtema": "estrategias",
+        "orden": 4,
+        "bases": [
+          "prospectiva/objetivos-metas",
+          "prospectiva/arbol-competencias"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "escuela": "«escuela de catación los sábados»: acción (nivel 4)",
+          "relevo": "«lograr el relevo generacional»: objetivo (nivel 2)",
+          "formar": "«formar a los jóvenes en el oficio»: medio (nivel 3)",
+          "sillas": "«dos sillas jóvenes en la junta»: acción (nivel 4)",
+          "voz": "«dar voz a los jóvenes»: medio (nivel 3)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera y armas su árbol de pertinencia: apuesta, objetivos, medios y acciones. ¿En qué nivel va «escuela de catación los sábados»?",
+            "opciones": [
+              "Acciones",
+              "Medios",
+              "Objetivos"
+            ],
+            "correcta": 0,
+            "retro": "Es algo concreto que se hace: va abajo, en acciones."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. En su árbol de pertinencia, «formar a los jóvenes en el oficio» cuelga del objetivo «lograr el relevo». ¿En qué nivel va?",
+            "opciones": [
+              "Medios",
+              "Objetivos",
+              "Finalidad"
+            ],
+            "correcta": 0,
+            "retro": "Sirve al relevo y agrupa acciones como la escuela: es un medio."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. ¿Qué va arriba del todo en su árbol de pertinencia?",
+            "opciones": [
+              "La finalidad: el escenario apuesta",
+              "Las acciones del lunes",
+              "Las competencias técnicas"
+            ],
+            "correcta": 0,
+            "retro": "Se dibuja de arriba abajo: de la finalidad a las acciones."
+          }
+        ]
       }
     ]
   }
@@ -13099,4 +13156,5 @@ export const COMPONENTES = {
   "pro-de-h06-arregla-la-pregunta": () => import("../../temas/prospectiva/delphi/piezas/h06-arregla-la-pregunta.jsx"),
   "pro-de-h07-repaso": () => import("../../temas/prospectiva/delphi/piezas/h07-repaso.jsx"),
   "pro-et-h01-objetivo-meta-accion": () => import("../../temas/prospectiva/estrategias/piezas/h01-objetivo-meta-accion.jsx"),
+  "pro-et-h02-arma-la-rama": () => import("../../temas/prospectiva/estrategias/piezas/h02-arma-la-rama.jsx"),
 };
