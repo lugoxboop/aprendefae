@@ -11,8 +11,8 @@
     {
       "id": "pro-ea-h02-proyectivo-prospectivo",
       "titulo": "¿Proyectivo o prospectivo?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-xxsapx@219d699d"
     },
     {
       "id": "pro-ea-h03-tendencia-o-no",
@@ -53,5 +53,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-13T02:12:58.113Z"
+  "actualizado": "2026-12-13T02:14:29.122Z"
 }
