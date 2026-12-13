@@ -1,3 +1,17 @@
+2026-12-13 07:47 (Bogotá) — Gen, turno automático de la línea de producción.
+
+- **Prospectiva · T6 Variables estratégicas (orden 0005): etapa `actividades` HECHA.** 7 Hacer en
+  `temas/prospectiva/variables-estrategicas/piezas/h01…h07` (rama claude/project-thread-zht0aj, PR #987 en
+  borrador **apilado sobre #983**, sin publicar). Casillas y decisiones: `…/variables-estrategicas/gen-hacer.md`.
+- Mecánicas: directa/indirecta que llena la matriz casilla por casilla; sumas de fila y columna con
+  ejemplo que se retira; plano de Godet con predicción a ciegas; plano del pasante con los ejes cambiados
+  que se corrige solo; quién sube con lo indirecto (la única A-B-C-D, difícil, 50 FP) y el caso nuclear;
+  reto armado con fichas en el tablero de corcho; repaso T4–T6 con seis mecánicas distintas.
+- Al común: VARIABLES, Matriz, PlanoMicmac + ZONAS_MICMAC + zonaDe, CSS_PH7 (T7 puede reusar el plano).
+  7 nodos de T6 provisionales en el mapa de bases.
+- Pendiente: escena del taller con Gemini; prueba en frío de caso del día y sala; `alinear`.
+- Siguiente en la cola de Gen: `juego-de-actores.actividades` (T7).
+
 2026-12-12 23:35 (Bogotá) — Gen, turno automático de la línea de producción.
 
 - **Prospectiva · T5 Factores de cambio (orden 0005): etapa `actividades` HECHA.** 8 Hacer en

@@ -1,4 +1,10 @@
-2026-12-12 23:38 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+2026-12-13 07:33 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · rama claude/project-thread-kaypl8 (base = rama de A10, claude/project-thread-e8sbfb), PR #986 draft, sin publicar
+- **A11 Exponentes fraccionarios y radicales** hecho y marcado: 100^(1/2) predice y revela con el tablero de A10 y un cuadrado 10 × 10; simulador de copias 64^(1/n); ejemplo 27^(2/3) → 9; el final es tuyo 16^(3/4) → 8; tú solo √x · ∛x = x^(5/6) + ficha. Frío 2 rondas, verificador PASA a 320 y 375 en la 2.ª. Videos precalculo/a11-fraccionarios-*.mp4.
+- **Etapa expresiones-algebraicas.aprender TERMINADA** (A1–A11): Erwin puede integrar T2. Siguiente turno: polinomios.aprender (T3) o Prospectiva PF2.
+- Pedido a Erwin en #959: vista previa de `x^( … )` en EntradaMate y teclas a/b y ⌫ a 44 px.
+
 
 ## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · rama claude/project-thread-e8sbfb (base = rama de A9, claude/project-thread-7fj4un), PR #984 draft, sin publicar
 - **A10 Simplificar con varias leyes** hecho y marcado (src/precalculo/expresiones-algebraicas/A10Simplificar.jsx): tablero de leyes que se enciende (`TableroLeyes`, exportado para A11); (x⁴)² · x⁻³ predice y revela; ejemplo (3x²y⁻³)² · x⁻⁵ → 9/(xy⁶) con dos autoexplicaciones; falta el último paso (x³)² ÷ x¹⁰ → 1/x⁴; tú solo (5x⁻²)² · x³ = 25/x + ficha. Frío 2 rondas (5/5), verificador PASA a 320 y 375 en la 2.ª. Videos precalculo/a10-simplificar-*.mp4.

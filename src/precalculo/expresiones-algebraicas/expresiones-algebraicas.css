@@ -286,7 +286,7 @@
 .pc .ea10-ley:last-child { grid-column: 1 / -1; }
 .pc .ea10-ley { display: grid; gap: 2px; padding: 5px 7px; align-content: start; border: 1px solid var(--pc-borde); border-radius: 10px; background: var(--pc-s1); transition: background-color 300ms, border-color 300ms, opacity 300ms; }
 .pc .ea10-ley-nombre { font: 600 13px/1.25 var(--pc-sans); color: var(--pc-ink2); }
-.pc .ea10-ley-tex { font-size: 16px; }
+.pc .ea10-ley-tex { font-size: 18px; }
 .pc .ea10-ley-tex .katex { font-size: 1em; }
 .pc .ea10-ley[data-usada="1"] { border-color: color-mix(in srgb, var(--t-cuad) 45%, transparent); }
 .pc .ea10-ley[data-activa="1"] { border: 2px solid var(--t-cuad); background: color-mix(in srgb, var(--t-cuad) 16%, var(--pc-s1)); }
@@ -299,3 +299,24 @@
 .pc .ea10-pasos .pc-expr, .pc .ea10-pasos .pc-paso-prev { font-size: 22px; }
 .pc .ea10-p4 .ea-grande { font-size: 34px; }
 .pc .ea10-rotulo { font-size: 14px; }
+
+/* ── A11 · exponentes fraccionarios ─────────────────────────────────── */
+.pc .ea11-expr { font-size: 28px; }
+.pc .ea11-cuadrado { margin: 0 auto; display: grid; justify-items: center; gap: 6px; max-width: 240px; }
+.pc .ea11-cuadrado svg { width: 100%; height: auto; display: block; }
+.pc .ea11-celda { fill: color-mix(in srgb, var(--t-cte) 28%, transparent); stroke: var(--t-cte); stroke-width: 0.6; }
+.pc .ea11-lado { stroke: var(--t-lin); stroke-width: 2.5; stroke-linecap: round; }
+.pc .ea11-lado-num { fill: var(--t-lin); font: 700 15px var(--pc-sans); }
+.pc .ea11-cuadrado figcaption { font: 600 15px/1.4 var(--pc-sans); color: var(--pc-ink2); text-align: center; }
+@media (prefers-reduced-motion: no-preference) {
+  .pc .ea11-celda { animation: ea11-celda 360ms ease-out both; }
+}
+@keyframes ea11-celda { from { opacity: 0; } to { opacity: 1; } }
+.pc .ea11-sim { display: grid; gap: 8px; justify-items: center; }
+.pc .ea11-copias { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 4px 10px; font-size: 22px; }
+.pc .ea11-n { font: 700 14px var(--pc-sans); color: var(--t-cuad); border: 1.5px solid var(--t-cuad); border-radius: 999px; padding: 1px 9px; }
+.pc .ea11-suma { font-size: 19px; }
+.pc .ea11-veredicto { margin: 0; font: 600 16px/1.4 var(--pc-sans); color: var(--pc-ink2); text-align: center; padding: 4px 10px; border-radius: 10px; }
+.pc .ea11-veredicto[data-da="1"] { color: var(--pc-ink); background: color-mix(in srgb, var(--pc-ok) 16%, transparent); }
+.pc .ea11-pasos .pc-expr, .pc .ea11-pasos .pc-paso-prev { font-size: 24px; }
+.pc .ea11-buscas { font-size: 30px; margin: 0; }
