@@ -11750,6 +11750,84 @@ export const PAQUETES = {
         ]
       }
     ]
+  },
+  "prospectiva/delphi": {
+    "materia": "prospectiva",
+    "tema": "delphi",
+    "estado": "preparacion",
+    "subtemas": [
+      {
+        "id": "metodo",
+        "nombre": "El método Delphi"
+      },
+      {
+        "id": "resultados",
+        "nombre": "Hechos portadores y consenso"
+      },
+      {
+        "id": "comparar",
+        "nombre": "Delphi y ábaco de Régnier"
+      }
+    ],
+    "piezas": [
+      {
+        "id": "pro-de-h01-delphi-o-no",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h01-delphi-o-no.jsx",
+        "nombre": "¿Delphi o no?",
+        "concepto": "prospectiva/delphi",
+        "subtema": "metodo",
+        "orden": 2,
+        "bases": [
+          "prospectiva/fuentes-prospectiva",
+          "prospectiva/abaco-regnier"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "c1-gremio": "cuestionario a 30 expertos aislados, 2.ª ronda con síntesis: Delphi",
+          "c2-sala": "reunión en sala, uno opina primero: no (E-DE1)",
+          "c3-encuesta": "encuesta única a 500 clientes: no (E-DE2)",
+          "c4-acero": "Acero 2015, 48 expertos, junio y septiembre de 2014: Delphi",
+          "c5-sin-sintesis": "dos cuestionarios sin ver la síntesis: no"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera y quieres consultar a expertos. Una alcaldía reunió a 8 expertos en una sala y el secretario de Agricultura opinó primero. ¿Eso es un Delphi?",
+            "opciones": [
+              "No: es una reunión cara a cara",
+              "Sí: consultó a expertos",
+              "Sí, si hubo dos rondas"
+            ],
+            "correcta": 0,
+            "retro": "El Delphi aísla a los expertos para que nadie se pliegue al que habla primero."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Una tostadora preguntó una sola vez a 500 clientes qué precio pagarían por el café en 2035. ¿Eso es un Delphi?",
+            "opciones": [
+              "No: es una encuesta de una sola vez",
+              "Sí: preguntó a mucha gente",
+              "Sí: fue anónima"
+            ],
+            "correcta": 0,
+            "retro": "Sin rondas ni expertos no hay convergencia: es una encuesta."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Una universidad mandó dos cuestionarios a 20 expertos, pero en el segundo nadie vio lo que respondió el grupo. ¿Es un Delphi?",
+            "opciones": [
+              "No: falta mostrar la síntesis del grupo",
+              "Sí: hubo dos rondas",
+              "Sí: los expertos no se vieron"
+            ],
+            "correcta": 0,
+            "retro": "En la 2.ª ronda cada experto responde viendo la síntesis del grupo."
+          }
+        ]
+      }
+    ]
   }
 };
 
@@ -12127,4 +12205,5 @@ export const COMPONENTES = {
   "pro-ve-h05-quien-sube": () => import("../../temas/prospectiva/variables-estrategicas/piezas/h05-quien-sube.jsx"),
   "pro-ve-h06-escribe-el-reto": () => import("../../temas/prospectiva/variables-estrategicas/piezas/h06-escribe-el-reto.jsx"),
   "pro-ve-h07-repaso": () => import("../../temas/prospectiva/variables-estrategicas/piezas/h07-repaso.jsx"),
+  "pro-de-h01-delphi-o-no": () => import("../../temas/prospectiva/delphi/piezas/h01-delphi-o-no.jsx"),
 };
