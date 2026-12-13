@@ -4847,51 +4847,6 @@ export const PAQUETES = {
         "archivo": "piezas/a05-suma-resta.jsx"
       },
       {
-        "id": "pc-ea-a06-igual-base",
-        "tipo": "aprender",
-        "formato": "componente",
-        "nombre": "Producto y cociente de igual base",
-        "concepto": "precalculo/leyes-exponentes",
-        "subtema": "leyes-exponentes",
-        "orden": 6,
-        "bases": [
-          "precalculo/potencias-y-raices"
-        ],
-        "casoDelDia": false,
-        "sala": false,
-        "archivo": "piezas/a06-igual-base.jsx"
-      },
-      {
-        "id": "pc-ea-a07-potencia-potencia",
-        "tipo": "aprender",
-        "formato": "componente",
-        "nombre": "Potencia de una potencia, de un producto y de un cociente",
-        "concepto": "precalculo/leyes-exponentes",
-        "subtema": "leyes-exponentes",
-        "orden": 7,
-        "bases": [
-          "precalculo/potencias-y-raices"
-        ],
-        "casoDelDia": false,
-        "sala": false,
-        "archivo": "piezas/a07-potencia-potencia.jsx"
-      },
-      {
-        "id": "pc-ea-a08-exponente-cero-negativo",
-        "tipo": "aprender",
-        "formato": "componente",
-        "nombre": "Exponente cero y exponentes negativos",
-        "concepto": "precalculo/exponente-cero-negativo",
-        "subtema": "leyes-exponentes",
-        "orden": 8,
-        "bases": [
-          "precalculo/leyes-exponentes"
-        ],
-        "casoDelDia": false,
-        "sala": false,
-        "archivo": "piezas/a08-exponente-cero-negativo.jsx"
-      },
-      {
         "id": "pc-ea-h01-cuanto-cuesta",
         "tipo": "hacer",
         "formato": "componente",
@@ -10333,6 +10288,454 @@ export const PAQUETES = {
         ]
       }
     ]
+  },
+  "prospectiva/estado-del-arte": {
+    "materia": "prospectiva",
+    "tema": "estado-del-arte",
+    "estado": "preparacion",
+    "subtemas": [
+      {
+        "id": "estado-del-arte",
+        "nombre": "El estado del arte"
+      },
+      {
+        "id": "tendencias",
+        "nombre": "Tendencias y megatendencias"
+      },
+      {
+        "id": "imponderables",
+        "nombre": "Acontecimientos inesperados"
+      }
+    ],
+    "piezas": [
+      {
+        "id": "pro-ea-h01-que-analisis",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h01-que-analisis.jsx",
+        "nombre": "¿A qué análisis va?",
+        "concepto": "prospectiva/analisis-estado-del-arte",
+        "subtema": "estado-del-arte",
+        "orden": 3,
+        "bases": [
+          "prospectiva/estado-del-arte",
+          "prospectiva/analisis-estado-del-arte"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "d1": "café especial y microlote → conceptual",
+          "d2": "normas del país para exportar → contextual",
+          "d3": "cooperativa vecina con marca propia → competitividad",
+          "d4": "90 % de América Latina en ciudades → tendencias",
+          "d5": "artículos sobre la roya por año → cienciométrico",
+          "d6": "clase media mundial → tendencias",
+          "d7": "impuestos y créditos para el campo → contextual",
+          "d8": "planta, marca y precios de la tostadora rival → competitividad (E-EA2)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera que arma su estado del arte. Tienes este dato: la tostadora rival tiene planta propia, marca y precios bajos. ¿A qué análisis va?",
+            "opciones": [
+              "Competitividad",
+              "Contextual",
+              "Conceptual"
+            ],
+            "correcta": 0,
+            "retro": "Son capacidades de un rival: análisis de competitividad."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera que arma su estado del arte. Tienes este dato: las nuevas normas del país para exportar café. ¿A qué análisis va?",
+            "opciones": [
+              "Contextual",
+              "Competitividad",
+              "Cienciométrico"
+            ],
+            "correcta": 0,
+            "retro": "Las normas del país son el entorno: análisis contextual."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera que arma su estado del arte. Tienes este dato: cuántos artículos científicos sobre la roya salen cada año. ¿A qué análisis va?",
+            "opciones": [
+              "Cienciométrico",
+              "Conceptual",
+              "Tendencias y megatendencias"
+            ],
+            "correcta": 0,
+            "retro": "Medir cuánto se investiga es el análisis cienciométrico."
+          }
+        ]
+      },
+      {
+        "id": "pro-ea-h02-proyectivo-prospectivo",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h02-proyectivo-prospectivo.jsx",
+        "nombre": "¿Proyectivo o prospectivo?",
+        "concepto": "prospectiva/proyectivo-prospectivo",
+        "subtema": "tendencias",
+        "orden": 5,
+        "bases": [
+          "prospectiva/prospectiva",
+          "prospectiva/proyectivo-prospectivo"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "p1": "10 % más cada año → el doble en 2035 → proyectivo",
+          "p2": "tres futuros (roya, marca, sequía) → prospectivo",
+          "p3": "Internet crecerá poco a poco como en los noventa → proyectivo (Bitar)",
+          "p4": "¿y si un comprador de Asia cambia el mercado? → prospectivo",
+          "p5": "el precio seguirá como los últimos dos años → proyectivo (tendencia corta)",
+          "p6": "rupturas que hoy no se ven → prospectivo"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Un informe dice: «Si vendimos 10 % más cada año, en 2035 venderemos el doble». ¿Ese informe es proyectivo o prospectivo?",
+            "opciones": [
+              "Proyectivo",
+              "Prospectivo"
+            ],
+            "correcta": 0,
+            "retro": "Alarga en línea recta el crecimiento del pasado: es proyectivo."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Un informe propone explorar tres futuros: con roya, con marca propia y con sequía. ¿Es proyectivo o prospectivo?",
+            "opciones": [
+              "Prospectivo",
+              "Proyectivo"
+            ],
+            "correcta": 0,
+            "retro": "Explora varios futuros posibles, no una sola línea: es prospectivo."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Un informe dice: «El precio del café seguirá como en los últimos dos años». ¿Qué error comete según Bitar?",
+            "opciones": [
+              "Prolonga una tendencia corta",
+              "Explora demasiados futuros",
+              "Ignora a los rivales"
+            ],
+            "correcta": 0,
+            "retro": "Se adapta a una tendencia corta y la alarga: es proyectivo."
+          }
+        ]
+      },
+      {
+        "id": "pro-ea-h03-tendencia-o-no",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h03-tendencia-o-no.jsx",
+        "nombre": "Tendencia, megatendencia o imponderable",
+        "concepto": "prospectiva/tendencias-megatendencias",
+        "subtema": "tendencias",
+        "orden": 7,
+        "bases": [
+          "prospectiva/proyectivo-prospectivo",
+          "prospectiva/tendencias-megatendencias"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "t1": "más gente en ciudades en todo el mundo → megatendencia",
+          "t2": "precio alto este año → ni lo uno ni lo otro (E-EA4)",
+          "t3": "crisis de 2008 → imponderable",
+          "t4": "café especial crece 15 años en el país → tendencia",
+          "t5": "el planeta se calienta → megatendencia",
+          "t6": "bebida de moda un verano → ni lo uno ni lo otro (E-EA4)",
+          "t7": "pandemia que cierra puertos → imponderable",
+          "t8": "más fincas venden por internet → tendencia (sector, no mundial)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. El pasante dice que el precio del café subió mucho este año y lo anota como tendencia. ¿Tiene razón?",
+            "opciones": [
+              "No: un año no es un cambio sostenido",
+              "Sí: subió mucho",
+              "Sí: es una megatendencia"
+            ],
+            "correcta": 0,
+            "retro": "Una tendencia es un cambio sostenido; un año suelto no lo es."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. En todo el mundo, cada década más gente vive en ciudades. ¿Qué es eso?",
+            "opciones": [
+              "Megatendencia",
+              "Imponderable",
+              "Moda pasajera"
+            ],
+            "correcta": 0,
+            "retro": "Mundial, de largo plazo y toca todos los sectores: megatendencia."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Una pandemia mundial podría cerrar los puertos durante meses. ¿Qué es ese hecho?",
+            "opciones": [
+              "Imponderable",
+              "Tendencia",
+              "Megatendencia"
+            ],
+            "correcta": 0,
+            "retro": "Poco probable y de enorme impacto: un imponderable."
+          }
+        ]
+      },
+      {
+        "id": "pro-ea-h04-cruce-tendencias",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h04-cruce-tendencias.jsx",
+        "nombre": "El cruce de tendencias",
+        "concepto": "prospectiva/tendencias-mundiales",
+        "subtema": "tendencias",
+        "orden": 9,
+        "bases": [
+          "prospectiva/tendencias-megatendencias",
+          "prospectiva/tendencias-mundiales"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "x1": "9.000 millones en 2050 y tierra que cubre el 20 % → demografía × recursos naturales",
+          "x2": "lluvias que cambian y cosechas inciertas → cambio climático × recursos naturales",
+          "x3": "incongruencia clase media que consume y clima → demografía × cambio climático",
+          "x4": "clases medias exigen participación → demografía × empoderamiento ciudadano"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera y lees a Bitar (2014): en 2050 seremos 9.000 millones y la tierra nueva no alcanza para la comida. ¿Qué dos tendencias se cruzan?",
+            "opciones": [
+              "Demografía y recursos naturales",
+              "Urbanización y tecnologías",
+              "Clima y empoderamiento"
+            ],
+            "correcta": 0,
+            "retro": "Más gente (demografía) presiona los alimentos y la tierra (recursos naturales)."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Bitar ve una «incongruencia»: la clase media crece y consume más justo cuando el clima amenaza. ¿Qué tendencias se cruzan?",
+            "opciones": [
+              "Demografía y cambio climático",
+              "Tecnologías y urbanización",
+              "Recursos naturales y empoderamiento"
+            ],
+            "correcta": 0,
+            "retro": "Clases medias (demografía) frente al cambio climático."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Según Bitar, las clases medias más educadas exigen más participación a sus gobiernos. ¿Qué tendencias se cruzan?",
+            "opciones": [
+              "Demografía y empoderamiento ciudadano",
+              "Urbanización y clima",
+              "Tecnologías y recursos naturales"
+            ],
+            "correcta": 0,
+            "retro": "Clases medias (demografía) que piden participar: empoderamiento ciudadano."
+          }
+        ]
+      },
+      {
+        "id": "pro-ea-h05-encuentra-error",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h05-encuentra-error.jsx",
+        "nombre": "Encuentra el error",
+        "concepto": "prospectiva/impacto-tendencias",
+        "subtema": "tendencias",
+        "orden": 11,
+        "bases": [
+          "prospectiva/tendencias-mundiales",
+          "prospectiva/impacto-tendencias"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "e1": "cambio climático: «qué significa» copia la tendencia → cosechas de los socios más inciertas (E-EA5)",
+          "e2": "clase media en Asia: no dice oportunidad o riesgo → oportunidad: vender café especial en Asia",
+          "e3": "tecnologías disruptivas: no vigila nada → precio de los sensores y quién los usa"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. El pasante escribió: «Qué significa para la cooperativa: hay cambio climático en el mundo». ¿Qué falla?",
+            "opciones": [
+              "Copia la tendencia sin traducirla",
+              "Dice que es un riesgo",
+              "Cita a Bitar"
+            ],
+            "correcta": 0,
+            "retro": "Debe decir qué le hace a la cooperativa: cosechas más inciertas."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. La clase media de Asia crece y paga por café especial. El pasante anotó: «Es una tendencia importante». ¿Qué falta decir?",
+            "opciones": [
+              "Si es oportunidad o riesgo",
+              "Su fuente",
+              "Su año"
+            ],
+            "correcta": 0,
+            "retro": "La cadena pide decidir: aquí es oportunidad de vender en Asia."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Llegan sensores baratos para medir el suelo. El pasante escribió: «Qué vigilar: nada, siempre llega tarde». ¿Qué conviene vigilar?",
+            "opciones": [
+              "El precio de los sensores y quién los usa",
+              "Nada, como dice el pasante",
+              "Solo el clima"
+            ],
+            "correcta": 0,
+            "retro": "Vigilar avisa a tiempo si la oportunidad se acerca."
+          }
+        ]
+      },
+      {
+        "id": "pro-ea-h06-tu-tendencia",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h06-tu-tendencia.jsx",
+        "nombre": "Tu tendencia, tu impacto",
+        "concepto": "prospectiva/impacto-tendencias",
+        "subtema": "tendencias",
+        "orden": 12,
+        "bases": [
+          "prospectiva/tendencias-mundiales",
+          "prospectiva/impacto-tendencias"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "u": "urbanización: escribir qué significa (mercado → oportunidad; mano de obra → riesgo), decidir y elegir qué vigilar",
+          "a": "recursos naturales (agua): escribir qué significa (ahorro → oportunidad; costo → riesgo), decidir y elegir qué vigilar"
+        },
+        "preguntas": []
+      },
+      {
+        "id": "pro-ea-h07-cual-vigilarias",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h07-cual-vigilarias.jsx",
+        "nombre": "¿Cuál vigilarías?",
+        "concepto": "prospectiva/imponderables",
+        "subtema": "imponderables",
+        "orden": 14,
+        "bases": [
+          "prospectiva/tendencias-megatendencias",
+          "prospectiva/imponderables"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "v1": "pandemia que cierra puertos → imponderable que se vigila",
+          "v2": "comprador asiático de toda la cosecha → imponderable positivo",
+          "v3": "borrar el ataque cibernético por improbable → no: se vigila (E-EA6)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera y armas la lista de imponderables para vigilar. ¿Cuál de estos hechos va en la lista?",
+            "opciones": [
+              "Una pandemia que cierra los puertos meses",
+              "Que llueva en temporada de lluvias",
+              "Que el precio suba un centavo"
+            ],
+            "correcta": 0,
+            "retro": "Poco probable, pero de enorme impacto: un imponderable."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Un comprador asiático podría pedir toda la cosecha especial por diez años. Es improbable y sería bueno. ¿Se vigila?",
+            "opciones": [
+              "Sí: también hay imponderables positivos",
+              "No: solo se vigilan amenazas",
+              "No: es improbable"
+            ],
+            "correcta": 0,
+            "retro": "Bitar pide escrutar también los inesperados de consecuencias positivas."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. La gerente quiere borrar «ataque cibernético a los pagos» de la lista porque casi nunca pasa. ¿Qué haces?",
+            "opciones": [
+              "Dejarlo: su impacto sería enorme",
+              "Borrarlo: no pasará",
+              "Esperar a que pase"
+            ],
+            "correcta": 0,
+            "retro": "Un imponderable se vigila aunque sea improbable."
+          }
+        ]
+      },
+      {
+        "id": "pro-ea-h08-repaso",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h08-repaso.jsx",
+        "nombre": "Repaso mezclado T1–T4",
+        "concepto": "prospectiva/estado-del-arte",
+        "subtema": "estado-del-arte",
+        "orden": 16,
+        "bases": [
+          "prospectiva/actitudes-futuro",
+          "prospectiva/cinco-p",
+          "prospectiva/pasos-modelo",
+          "prospectiva/estado-del-arte",
+          "prospectiva/fuentes-prospectiva",
+          "prospectiva/proyectivo-prospectivo"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "r1": "T4: saltarse el estado del arte → no, va primero (E-EA1)",
+          "r2": "T1: «cuando llegue la roya veremos» → bombero (reactivo)",
+          "r3": "T4: opinión de quienes más saben → consulta a expertos (EA8)",
+          "r4": "T3: el estado del arte alimenta → factores de cambio",
+          "r5": "T2: «somos guardianes del café de montaña» → perspectiva",
+          "r6": "T4: 5 % cada año como siempre → proyectivo"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera que aplica el modelo voluntarista. La gerente quiere saltarse el estado del arte porque «ya conocemos el café». ¿Qué respondes?",
+            "opciones": [
+              "Hacerlo primero",
+              "Saltarlo",
+              "Hacerlo al final"
+            ],
+            "correcta": 0,
+            "retro": "Sin estado del arte, los factores de cambio salen de la intuición."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Quieren saber qué opinan del café de 2035 quienes más lo conocen. ¿Qué fuente del estado del arte usas?",
+            "opciones": [
+              "Consulta a expertos",
+              "Modelo de simulación",
+              "Una búsqueda en internet"
+            ],
+            "correcta": 0,
+            "retro": "El análisis es cualitativo y se apoya en consultas a expertos."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Terminaste el estado del arte. En el modelo voluntarista, ¿qué paso alimenta primero?",
+            "opciones": [
+              "Factores de cambio",
+              "Escenarios",
+              "Estrategias"
+            ],
+            "correcta": 0,
+            "retro": "Los factores de cambio salen del estado del arte."
+          }
+        ]
+      }
+    ]
   }
 };
 
@@ -10522,9 +10925,6 @@ export const COMPONENTES = {
   "pc-ea-a03-polinomios": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a03-polinomios.jsx"),
   "pc-ea-a04-semejantes": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a04-semejantes.jsx"),
   "pc-ea-a05-suma-resta": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a05-suma-resta.jsx"),
-  "pc-ea-a06-igual-base": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a06-igual-base.jsx"),
-  "pc-ea-a07-potencia-potencia": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a07-potencia-potencia.jsx"),
-  "pc-ea-a08-exponente-cero-negativo": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/a08-exponente-cero-negativo.jsx"),
   "pc-ea-h01-cuanto-cuesta": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h01-cuanto-cuesta.jsx"),
   "pc-ea-h02-receta": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h02-receta.jsx"),
   "pc-ea-h03-semejantes": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h03-semejantes.jsx"),
@@ -10684,4 +11084,12 @@ export const COMPONENTES = {
   "pro-mv-h04-encuentra-error": () => import("../../temas/prospectiva/modelo-voluntarista/piezas/h04-encuentra-error.jsx"),
   "pro-mv-h05-apuesta-o-probable": () => import("../../temas/prospectiva/modelo-voluntarista/piezas/h05-apuesta-o-probable.jsx"),
   "pro-mv-h06-repaso": () => import("../../temas/prospectiva/modelo-voluntarista/piezas/h06-repaso.jsx"),
+  "pro-ea-h01-que-analisis": () => import("../../temas/prospectiva/estado-del-arte/piezas/h01-que-analisis.jsx"),
+  "pro-ea-h02-proyectivo-prospectivo": () => import("../../temas/prospectiva/estado-del-arte/piezas/h02-proyectivo-prospectivo.jsx"),
+  "pro-ea-h03-tendencia-o-no": () => import("../../temas/prospectiva/estado-del-arte/piezas/h03-tendencia-o-no.jsx"),
+  "pro-ea-h04-cruce-tendencias": () => import("../../temas/prospectiva/estado-del-arte/piezas/h04-cruce-tendencias.jsx"),
+  "pro-ea-h05-encuentra-error": () => import("../../temas/prospectiva/estado-del-arte/piezas/h05-encuentra-error.jsx"),
+  "pro-ea-h06-tu-tendencia": () => import("../../temas/prospectiva/estado-del-arte/piezas/h06-tu-tendencia.jsx"),
+  "pro-ea-h07-cual-vigilarias": () => import("../../temas/prospectiva/estado-del-arte/piezas/h07-cual-vigilarias.jsx"),
+  "pro-ea-h08-repaso": () => import("../../temas/prospectiva/estado-del-arte/piezas/h08-repaso.jsx"),
 };

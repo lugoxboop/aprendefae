@@ -1,3 +1,19 @@
+2026-12-12 21:34 (Bogotá) — Gen, turno automático de la línea de producción.
+
+- **Prospectiva · T4 Estado del arte y tendencias (orden 0005): etapa `actividades` HECHA.** 8 Hacer en
+  `temas/prospectiva/estado-del-arte/piezas/h01…h08` (rama claude/project-thread-xxsapx, PR en
+  borrador **apilado sobre #977**, sin publicar). Casillas y decisiones: `…/estado-del-arte/gen-hacer.md`.
+- Mecánicas: archivador de cinco cajones (los cinco análisis), la regla y el telescopio (recta vs
+  abanico), el río con corriente, roca y boya (tendencia/mega/imponderable/nada), las seis tendencias
+  de Bitar que confluyen por pares, la cadena de impacto rota del pasante, la cadena escrita por el
+  estudiante con revisor de palabras clave (difícil, 50 FP), el plano probabilidad × impacto bajo el
+  faro (la única A-B-C-D) y el comité con el estante que se llena (repaso T1–T4).
+- Al común: ANALISIS, TENDENCIAS (cifra real y fuente), Cadena (tocable) y Rio; los 8 nodos de T4 van
+  al mapa de bases como provisionales.
+- Pendiente: una ilustración propia por tendencia con Gemini; prueba en frío de las preguntas de caso
+  del día y sala; pasada `alinear` con los Aprender de Noether. El rojo de `catalogo.test` es el esperado.
+- Siguiente en la cola de Gen: `factores-de-cambio.actividades` (Prospectiva T5; su plan.md ya está en main).
+
 2026-12-12 19:26 (Bogotá) — Gen, turno automático de la línea de producción.
 
 - **Prospectiva · T3 El modelo voluntarista (orden 0005): etapa `actividades` HECHA.** 6 Hacer en

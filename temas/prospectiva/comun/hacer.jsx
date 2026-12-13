@@ -593,3 +593,110 @@ export const CSS_PH4 = `
 export function Fases() {
   return <p className="ph-fases" aria-label="Fases: anticipación, pasos 1 a 3; actores, paso 4; acción, pasos 5 a 7.">{Object.entries(FASES).map(([k, f]) => <span key={k} style={{ "--fase": f.color }}>{f.nombre} {k === "ant" ? "1–3" : k === "per" ? "4" : "5–7"}</span>)}</p>;
 }
+
+/* ═══════════════ T4 · Estado del arte y tendencias (presentación base; Bitar, 2014) ═══════════════ */
+
+/*
+ * LOS CINCO ANÁLISIS del estado del arte, con los nombres tal cual la presentación (plan T4, EA2).
+ * def: paráfrasis de Noether (plan T4 §8.1). Cada uno con su objeto ilustrado y su nombre escrito.
+ */
+export const ANALISIS = {
+  conceptual: { nombre: "Conceptual", sub: "qué es el tema y sus términos", img: "m:marco-pizarra" },
+  contextual: { nombre: "Contextual", sub: "el entorno: país, sector, normas", img: "m:edificio-gobierno" },
+  competitividad: { nombre: "Competitividad", sub: "los rivales y sus capacidades", img: "binoculares" },
+  tendencias: { nombre: "Tendencias", sub: "y megatendencias: fuerzas largas", img: "m:globo" },
+  cienciometrico: { nombre: "Cienciométrico", sub: "cuánto y qué se investiga", img: "universidad" },
+};
+export const cajonesAnalisis = (ids = Object.keys(ANALISIS)) => ids.map((id) => ({ id, ...ANALISIS[id], alto: 44 }));
+
+/*
+ * LAS SEIS TENDENCIAS MUNDIALES de Bitar (2014), cada una con UNA cifra real y su fuente
+ * (plan T4 §9; proyecciones publicadas hasta 2013, dichas con su año, sin actualizar: §8.2).
+ * Se dibujan como CORRIENTES de un río que empujan a todos (plan §1, regla 10), nunca como
+ * flechas que llegan a un punto.
+ */
+export const TENDENCIAS = {
+  tecnologias: { nombre: "Tecnologías disruptivas", img: "antena", cifra: "Cinco esferas; se acorta el paso del invento a la venta", fuente: "Bitar, 2014" },
+  recursos: { nombre: "Recursos naturales", img: "m:grifo", cifra: "El 70 % del agua va a la agricultura", fuente: "Bitar, 2014" },
+  demografia: { nombre: "Demografía", img: "anden-metro", cifra: "Clase media: 1.845 → 4.884 millones (2009–2030)", fuente: "Kharas, 2010" },
+  urbanizacion: { nombre: "Urbanización", img: "edificio-oficinas", cifra: "Más del 90 % de América Latina en ciudades hacia 2030", fuente: "Bitar, 2014" },
+  clima: { nombre: "Cambio climático", img: "m:nube-tormenta", cifra: "Lluvias que cambian y afectan las cosechas", fuente: "Bitar, 2014" },
+  ciudadania: { nombre: "Empoderamiento ciudadano", img: "urna-vidrio", cifra: "Alfabetización: 84 % (2010) → 90 % (2030)", fuente: "UNESCO" },
+};
+
+/*
+ * CADENA — de la tendencia al impacto (plan T4, EA6): cinco eslabones en orden.
+ * valores: { [eslabon]: texto } · roto: id del eslabón mal hecho (borde coral punteado + «✗», no solo color)
+ * · arreglado: id que ya se corrigió (✓). Los eslabones son de un objeto ilustrado (cadena) + su nombre.
+ */
+export const ESLABONES = [
+  { id: "tendencia", nombre: "Tendencia" },
+  { id: "cambia", nombre: "Qué cambia" },
+  { id: "significa", nombre: "Qué significa para Altomira" },
+  { id: "signo", nombre: "Oportunidad o riesgo" },
+  { id: "vigilar", nombre: "Qué vigilar" },
+];
+export function Cadena({ valores, roto = null, arreglado = null, marcas = null, onTocar = null, deshabilitado = false }) {
+  return (
+    <ol className="ph-cadena" aria-label={`Cadena de impacto: ${ESLABONES.map((e) => `${e.nombre}: ${valores[e.id] ?? "vacío"}${e.id === roto ? " (mal hecho)" : ""}`).join("; ")}.`}>
+      {ESLABONES.map((e, k) => {
+        const m = marcas?.[e.id] ?? (e.id === arreglado ? "bien" : e.id === roto ? "mal" : undefined);
+        const dentro = <><span className="ph-eslabon-n">{k + 1}</span>
+          <span className="ph-eslabon-txt"><small>{m === "mal" ? "✗ " : m === "bien" ? "✓ " : ""}{e.nombre}</small>{valores[e.id] ?? "…"}</span></>;
+        return (
+          <li key={"e-" + e.id} className="ph-eslabon" data-eslabon={e.id} data-marca={m} aria-hidden={onTocar ? undefined : "true"}>
+            {onTocar ? <button type="button" className="ph-eslabon-boton" data-renglon={e.id} disabled={deshabilitado} onClick={() => onTocar(e.id)}>{dentro}</button> : dentro}
+          </li>
+        );
+      })}
+    </ol>
+  );
+}
+
+export const CSS_PH5 = `
+.ph-cadena { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
+.ph-eslabon { position: relative; display: flex; gap: 8px; align-items: flex-start; padding: 7px 10px; margin-left: 10px; border-left: 3px solid #8E94A0; }
+.ph-eslabon::before { content: ""; position: absolute; left: -10px; top: 12px; width: 14px; height: 9px; border: 3px solid #C9CDD5; border-radius: 6px; background: #141a26; }
+.ph-eslabon-boton { all: unset; box-sizing: border-box; display: flex; gap: 8px; align-items: flex-start; width: 100%; min-height: 44px; cursor: pointer; touch-action: manipulation; border-radius: 8px; }
+.ph-eslabon-boton:focus-visible { outline: 3px solid #6F86FF; }
+.ph-eslabon-boton:disabled { cursor: default; }
+.ph-eslabon-n { flex: none; display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: #F6EFD9; color: #1c1a16; font: 800 12px/1 "Geist Mono", monospace; }
+.ph-eslabon-txt { display: grid; gap: 1px; font: 600 14.5px/1.3 Geist, Inter, sans-serif; color: #F4F5F7; min-width: 0; }
+.ph-eslabon-txt small { font: 700 11.5px/1.2 "Geist Mono", monospace; letter-spacing: .05em; text-transform: uppercase; color: #B6BBC5; }
+.ph-eslabon[data-marca="mal"] { border-left: 3px dashed ${COLOR.mal}; background: rgba(242,139,106,.08); border-radius: 0 10px 10px 0; }
+.ph-eslabon[data-marca="mal"] small { color: ${COLOR.mal}; }
+.ph-eslabon[data-marca="bien"] { border-left-color: ${COLOR.bien}; background: rgba(79,194,178,.10); border-radius: 0 10px 10px 0; }
+.ph-eslabon[data-marca="bien"] small { color: ${COLOR.bien}; }
+.ph-rio { position: relative; overflow: hidden; border-radius: 14px; border: 1px solid #2f4a5c; background: linear-gradient(180deg, #17303d 0%, #12222c 100%); }
+.ph-rio-agua { position: absolute; inset: auto 0 0 0; opacity: .9; }
+.ph-corriente { stroke: ${TONO.ant}; stroke-width: 3; fill: none; stroke-linecap: round; stroke-dasharray: 10 12; animation: ph-fluye 1.6s linear infinite; }
+@keyframes ph-fluye { to { stroke-dashoffset: -44; } }
+@media (prefers-reduced-motion: reduce) { .ph-corriente { animation: none; } }
+@keyframes ph-boya { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+.ph-boya { animation: ph-boya 1.8s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .ph-boya { animation: none; } }
+`;
+
+/*
+ * RÍO — la escena de las tendencias (plan T4 §1): corrientes cian que empujan al barco de Altomira
+ * (y a todos), una roca cuando hay imponderable y una boya que sube y baja (lo pasajero).
+ * Las corrientes son trazos exactos sobre el agua ilustrada (paso 6).
+ * con: lista de lo que se muestra: "corriente" | "megacorriente" | "roca" | "boya".
+ */
+export function Rio({ con = ["corriente"], alto = 150, rotulo = null }) {
+  const has = (k) => con.includes(k);
+  return (
+    <figure className="ph-rio" style={{ margin: 0, height: alto }} role="img"
+      aria-label={`Río de tendencias: el barco de Altomira${has("megacorriente") ? ", una corriente que cruza todo el río" : has("corriente") ? ", una corriente por un carril" : ""}${has("roca") ? ", una roca que aparece de golpe" : ""}${has("boya") ? ", una boya que sube y baja sin mover el barco" : ""}.${rotulo ? ` ${rotulo}` : ""}`}>
+      <Img id="mar-ondas" alto={Math.round(alto * 0.55)} className="ph-rio-agua" style={{ position: "absolute", left: 0, right: 0, bottom: 0, width: "100%", objectFit: "cover" }} />
+      <svg viewBox="0 0 320 150" preserveAspectRatio="none" style={{ position: "absolute", inset: 0, width: "100%", height: "100%" }} aria-hidden="true">
+        {has("megacorriente") && [30, 62, 94, 126].map((y) => <path key={y} className="ph-corriente" d={`M0 ${y} Q80 ${y - 10} 160 ${y} T320 ${y}`} />)}
+        {has("corriente") && !has("megacorriente") && <path className="ph-corriente" d="M0 96 Q80 86 160 96 T320 96" />}
+      </svg>
+      <span style={{ position: "absolute", left: "40%", bottom: "18%" }}><Img id="barco-pesca" alto={Math.round(alto * 0.42)} /></span>
+      {has("roca") && <span className="of-cae" style={{ position: "absolute", right: "8%", bottom: "14%" }}><Img id="piedra" alto={Math.round(alto * 0.36)} /></span>}
+      {has("boya") && <span className="ph-boya" style={{ position: "absolute", left: "10%", bottom: "22%" }}><Img id="boya" alto={Math.round(alto * 0.34)} /></span>}
+      {rotulo && <figcaption style={{ position: "absolute", left: 8, top: 6, right: 8, font: "700 13px/1.25 Geist, Inter, sans-serif", color: "#F4F5F7", textShadow: "0 1px 3px #000" }}>{rotulo}</figcaption>}
+    </figure>
+  );
+}
