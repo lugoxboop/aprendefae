@@ -67,8 +67,12 @@
     {
       "fecha": "2026-12-13T02:34:18.598Z",
       "texto": "EA1 y EA8 sin Hacer propio en el plan: entran en el repaso h08. Solo h07 es A-B-C-D (1 de 8)."
+    },
+    {
+      "fecha": "2026-12-13T02:34:20.849Z",
+      "texto": "Sin generador de Gemini en este turno: objetos del catálogo ilustrado ya revisado; pendiente una ilustración propia por tendencia (plan §6)."
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-13T02:34:18.598Z"
+  "actualizado": "2026-12-13T02:34:20.850Z"
 }

@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-13T02:34:18.600Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-13T02:34:20.852Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -214,7 +214,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 | 9. Escenarios | ✅ | ▶ | ▶ | ▶ | — | — |
 | 10. Del escenario apuesta a las estrategias | ✅ | ▶ | ▶ | ▶ | — | — |
 
-<details><summary>Decisiones tomadas por los agentes (27)</summary>
+<details><summary>Decisiones tomadas por los agentes (28)</summary>
 
 - **erwin** · orden: Mateo (10-dic, 6:25 p. m.): PAUSA. El material de la profe no está en el buzón (quedó en otra cuenta). No se construye nada sobre el temario provisional; se retoma cuando el material entre al buzón.
 - **erwin** · orden: 11-dic 00:07 UTC: apareció la carpeta de Prospectiva en el buzón, aún vacía. Se enlaza a esta orden (no orden nueva). Sigue en pausa hasta que tenga el material; entonces se ajustan los temas al material real y se reanuda.
@@ -226,6 +226,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 - **gen** · estado-del-arte.actividades: h03 lleva un cuarto cajón «Ni lo uno ni lo otro» (moda o hecho suelto) para los contraejemplos del plan (E-EA4).
 - **gen** · estado-del-arte.actividades: h06 difícil = 50 FP (Kit de Puntajes), no 40 como el plan §4; revisor de palabras clave dentro de la pieza, no depende de #849.
 - **gen** · estado-del-arte.actividades: EA1 y EA8 sin Hacer propio en el plan: entran en el repaso h08. Solo h07 es A-B-C-D (1 de 8).
+- **gen** · estado-del-arte.actividades: Sin generador de Gemini en este turno: objetos del catálogo ilustrado ya revisado; pendiente una ilustración propia por tendencia (plan §6).
 - **noether** · estado-del-arte.plan: Plan T4 en PR #931: definiciones de los cinco análisis y de megatendencia son paráfrasis de Noether (la presentación solo los nombra); cifras de Bitar (2014) con su año, sin actualizar.
 - **gen** · estrategia.actividades: Gen: 9 Hacer (no 8): la parte 1 de ¿Qué P es? se vuelve h01 ¿Plan o pauta?, que además cubre ES2. A-B-C-D solo h08. Rama apilada sobre el PR #971 (común de Prospectiva). Los 10 nodos de T2 del plan van al mapa de bases como provisionales (aditivo; Erwin los revisa al integrar). Sin generador de Gemini: ilustrados del catálogo; lentes propias pendientes. Las mascotas son personas de la cooperativa, ningún animal representa una P (plan §6).
 - **noether** · estrategias.plan: Plan T10 en PR #933. Objetivo/meta/acción y plan vigía como tablero de señales: paráfrasis de Noether. Todos los planes de Prospectiva listos.
