@@ -9422,6 +9422,526 @@ export const PAQUETES = {
         }
       }
     ]
+  },
+  "prospectiva/estrategia": {
+    "materia": "prospectiva",
+    "tema": "estrategia",
+    "estado": "preparacion",
+    "subtemas": [
+      {
+        "id": "cinco-p",
+        "nombre": "Las cinco P de la estrategia (Mintzberg)"
+      },
+      {
+        "id": "prospectiva-estrategica",
+        "nombre": "Prospectiva y estrategia (Godet)"
+      }
+    ],
+    "piezas": [
+      {
+        "id": "pro-est-h01-plan-o-pauta",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h01-plan-o-pauta.jsx",
+        "nombre": "¿Plan o pauta?",
+        "concepto": "prospectiva/estrategia-pauta",
+        "subtema": "cinco-p",
+        "orden": 3,
+        "bases": [
+          "prospectiva/estrategia-plan",
+          "prospectiva/estrategia-pauta"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "a1": "trilladora con presupuesto y fecha → plan",
+          "a2": "anunciar trilladora para que Cafexport pague mejor → pauta (E-ES2)",
+          "a3": "ampliar la bodega para disuadir a la compradora → pauta (la planta de Mintzberg)",
+          "a4": "40 fincas orgánicas por trimestres → plan",
+          "a5": "correr la voz de Japón para retener al comprador → pauta",
+          "a6": "empaque nuevo con fecha para supermercados → plan"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. La gerente aprueba comprar una trilladora en 2027, con presupuesto y fecha de obra. Según Mintzberg, ¿qué estrategia es?",
+            "opciones": [
+              "Un plan: acción pensada para cumplirse",
+              "Una pauta: maniobra ante un rival"
+            ],
+            "correcta": 0,
+            "retro": "Es un curso de acción decidido antes y con propósito: un plan."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. La gerente le dice a la trilladora rival que tendrá trilladora propia, solo para que le pague mejor. ¿Qué estrategia es?",
+            "opciones": [
+              "Una pauta de acción: la amenaza es la estrategia",
+              "Un plan para tener trilladora"
+            ],
+            "correcta": 0,
+            "retro": "El fin no es la trilladora: es mover al rival. Eso es una pauta (maniobra)."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Amplía su bodega al doble para que una compradora nueva no llegue a la zona. ¿Cuál es la intención real?",
+            "opciones": [
+              "Disuadir a la compradora nueva",
+              "Guardar más café",
+              "Bajar los costos de la bodega"
+            ],
+            "correcta": 0,
+            "retro": "Como la planta de Mintzberg: ampliar es la maniobra; disuadir es la intención."
+          }
+        ]
+      },
+      {
+        "id": "pro-est-h02-deliberada-o-emergente",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h02-deliberada-o-emergente.jsx",
+        "nombre": "¿Deliberada o emergente?",
+        "concepto": "prospectiva/deliberada-emergente",
+        "subtema": "cinco-p",
+        "orden": 6,
+        "bases": [
+          "prospectiva/estrategia-patron",
+          "prospectiva/deliberada-emergente"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "d1": "tienda abierta en la fecha del plan → deliberada",
+          "d2": "tostado en la feria que se volvió línea fija → emergente",
+          "d3": "exportar a Alemania y nunca se hizo → no realizada",
+          "d4": "regla nunca escrita, decidida desde el inicio → deliberada (E-ES1)",
+          "d5": "secado bajo techo tras la sequía, hoy sello de calidad → emergente (E-ES3)",
+          "d6": "marca en supermercados anunciada y nunca intentada → no realizada"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Nadie lo planeó, pero vender café tostado en la feria se volvió, año tras año, una línea fija. Según Mintzberg, ¿qué estrategia es?",
+            "opciones": [
+              "Emergente",
+              "Deliberada",
+              "No realizada"
+            ],
+            "correcta": 0,
+            "retro": "Un patrón realizado sin intención previa es una estrategia emergente."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. La gerente decidió desde el inicio comprar solo café de altura y así ha sido siempre, aunque nunca lo escribió. ¿Qué estrategia es?",
+            "opciones": [
+              "Deliberada: hubo intención y se realizó",
+              "Emergente, porque no estaba escrita",
+              "No es estrategia"
+            ],
+            "correcta": 0,
+            "retro": "Un plan no tiene que estar escrito: hubo intención previa y se cumplió."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Tras una sequía, secar bajo techo se volvió costumbre de todas las fincas y hoy es su sello de calidad. ¿Qué es cierto?",
+            "opciones": [
+              "Es emergente, y emergente no quiere decir mala",
+              "Es mala porque fue improvisada",
+              "Es deliberada porque funcionó"
+            ],
+            "correcta": 0,
+            "retro": "Emergente es un patrón sin intención previa; puede ser aprendizaje valioso."
+          }
+        ]
+      },
+      {
+        "id": "pro-est-h03-ocho-tipos",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h03-ocho-tipos.jsx",
+        "nombre": "Los ocho tipos",
+        "concepto": "prospectiva/deliberada-emergente",
+        "subtema": "cinco-p",
+        "orden": 7,
+        "bases": [
+          "prospectiva/deliberada-emergente"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "s1": "metas exactas por finca y revisión mensual → planeada",
+          "s2": "el fundador y su idea, que cambia al ver oportunidades → empresarial",
+          "s3": "todos creen en el comercio justo → ideológica",
+          "s4": "límite «solo café especial», libertad adentro → sombrilla",
+          "s5": "la gerencia decide quién entra al comité y cómo vota → de proceso",
+          "s6": "una finca le vende a un cliente propio sin avisar → desarticulada",
+          "s7": "los socios coinciden poco a poco sin orden → de consenso",
+          "s8": "una norma obliga a registrar el origen → impuesta"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. La gerencia fija un límite, «solo café especial», y dentro de él cada finca escoge qué sembrar. ¿Qué tipo de estrategia es, según Mintzberg?",
+            "opciones": [
+              "Sombrilla",
+              "Planeada",
+              "Impuesta"
+            ],
+            "correcta": 0,
+            "retro": "Sombrilla: el líder pone los límites y otros deciden dentro de ellos."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Una norma nueva obliga a registrar el origen de cada lote y la cooperativa no tiene opción. ¿Qué tipo de estrategia es?",
+            "opciones": [
+              "Impuesta",
+              "De consenso",
+              "Empresarial"
+            ],
+            "correcta": 0,
+            "retro": "Impuesta: el entorno dicta el patrón, no una intención de la cooperativa."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Sin que nadie lo ordenara, los socios fueron coincidiendo en vender en ferias. ¿Qué tipo de estrategia es?",
+            "opciones": [
+              "De consenso",
+              "Planeada",
+              "Ideológica"
+            ],
+            "correcta": 0,
+            "retro": "De consenso: convergen poco a poco, sin una intención central previa."
+          }
+        ]
+      },
+      {
+        "id": "pro-est-h04-posicion-o-perspectiva",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h04-posicion-o-perspectiva.jsx",
+        "nombre": "¿Posición o perspectiva?",
+        "concepto": "prospectiva/estrategia-perspectiva",
+        "subtema": "cinco-p",
+        "orden": 10,
+        "bases": [
+          "prospectiva/estrategia-posicion",
+          "prospectiva/estrategia-perspectiva"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "p1": "Egg McMuffin (real) → posición",
+          "p2": "cena con candelabros en McDonald's (real) → perspectiva",
+          "p3": "vender a Europa el mismo café → posición",
+          "p4": "alianza con dos cooperativas vecinas → posición colectiva",
+          "p5": "café en cápsulas con la misma cultura → posición (E-ES4)",
+          "p6": "medir el éxito por taza, no por kilos → perspectiva",
+          "p7": "verse como comunidad que cuida la montaña → perspectiva"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. McDonald's sumó el desayuno Egg McMuffin con su mismo estilo rápido y estandarizado. Según Mintzberg, ¿qué cambió?",
+            "opciones": [
+              "Su posición, no su perspectiva",
+              "Su perspectiva",
+              "Las dos"
+            ],
+            "correcta": 0,
+            "retro": "Entró a otro nicho (el desayuno) con la misma manera de ver el negocio."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Lanza café en cápsulas para supermercados, y los socios siguen trabajando igual que siempre. ¿Qué cambia?",
+            "opciones": [
+              "La posición",
+              "La perspectiva",
+              "Nada"
+            ],
+            "correcta": 0,
+            "retro": "Producto nuevo en la misma cultura: cambia su lugar en el mercado, no su perspectiva."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Se une con dos cooperativas vecinas, que compiten por el mismo café, para negociar juntas. ¿Qué estrategia es?",
+            "opciones": [
+              "Posición colectiva",
+              "Perspectiva",
+              "Pauta de acción"
+            ],
+            "correcta": 0,
+            "retro": "Cooperar con posibles competidores para ubicarse ante el mercado: posición colectiva."
+          }
+        ]
+      },
+      {
+        "id": "pro-est-h05-que-p-es",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h05-que-p-es.jsx",
+        "nombre": "¿Qué P es?",
+        "concepto": "prospectiva/cinco-p",
+        "subtema": "cinco-p",
+        "orden": 12,
+        "bases": [
+          "prospectiva/estrategia-plan",
+          "prospectiva/estrategia-pauta",
+          "prospectiva/estrategia-patron",
+          "prospectiva/estrategia-posicion",
+          "prospectiva/estrategia-perspectiva",
+          "prospectiva/cinco-p"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "q1": "tienda aprobada por escrito para 2027 → plan",
+          "q2": "trilladora anunciada para frenar a Cafexport → pauta",
+          "q3": "Ford modelo T en negro (real) → patrón",
+          "q4": "«el café especial de la montaña» ante exportadores → posición",
+          "q5": "calidad antes que volumen, creencia compartida → perspectiva",
+          "q6": "Picasso en azul (real) → patrón",
+          "q7": "dos secadoras decididas antes de la cosecha → plan",
+          "q8": "ampliar la planta para disuadir (real) → pauta",
+          "q9": "descafeinado para hospitales, nicho libre → posición",
+          "q10": "la manera HP (real) → perspectiva",
+          "c1": "la tienda del pueblo es plan, patrón y posición a la vez → se complementan (E-ES5)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Recuerdas que Ford vendió durante años su modelo T solo en negro. Según Mintzberg, ¿qué P de la estrategia ilustra?",
+            "opciones": [
+              "Patrón",
+              "Plan",
+              "Pauta de acción"
+            ],
+            "correcta": 0,
+            "retro": "Patrón: una consistencia en el comportamiento, intencional o no."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Todos los socios creen que la calidad va antes que el volumen, y así deciden todo. ¿Qué P es?",
+            "opciones": [
+              "Perspectiva",
+              "Posición",
+              "Plan"
+            ],
+            "correcta": 0,
+            "retro": "Perspectiva: la manera compartida de ver el mundo, como una personalidad."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Su tienda del pueblo se planeó, abre cada fin de semana y le da un lugar entre turistas. ¿Qué P la describen?",
+            "opciones": [
+              "Varias a la vez: se complementan",
+              "Solo plan",
+              "Solo posición"
+            ],
+            "correcta": 0,
+            "retro": "Plan, patrón y posición a la vez: las cinco P no se excluyen."
+          }
+        ]
+      },
+      {
+        "id": "pro-est-h06-encuentra-error",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h06-encuentra-error.jsx",
+        "nombre": "Encuentra el error",
+        "concepto": "prospectiva/cinco-p",
+        "subtema": "cinco-p",
+        "orden": 13,
+        "bases": [
+          "prospectiva/estrategia-patron",
+          "prospectiva/deliberada-emergente",
+          "prospectiva/cinco-p"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "e1": "«como no está escrito, no hay estrategia» → lo que se repite es un patrón (E-ES1)",
+          "e2": "«por ser emergente es mala» → emergente puede ser aprendizaje (E-ES3)",
+          "e3": "«hay que escoger plan o posición» → las cinco P se complementan (E-ES5)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Hace 15 años compra solo café de altura, pero nadie lo escribió. El pasante dice que no hay estrategia. ¿Qué falla?",
+            "opciones": [
+              "Lo que se repite también es estrategia: un patrón",
+              "Tiene razón: sin documento no hay estrategia",
+              "Falta un plan a 2030"
+            ],
+            "correcta": 0,
+            "retro": "Mintzberg: un patrón es estrategia aunque nadie lo haya escrito."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Secar bajo techo nació sin plan tras una sequía y hoy los compradores pagan más. El pasante dice que es mala por emergente. ¿Qué falla?",
+            "opciones": [
+              "Emergente no quiere decir mala",
+              "Tiene razón: hay que cambiarla",
+              "En realidad es deliberada"
+            ],
+            "correcta": 0,
+            "retro": "Lo emergente nace actuando y puede ser aprendizaje valioso."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Su tienda es un plan y también una posición. El pasante pide escoger cuál es «la de verdad». ¿Qué le respondes?",
+            "opciones": [
+              "No hay que escoger: se complementan",
+              "La de verdad es el plan",
+              "La de verdad es la posición"
+            ],
+            "correcta": 0,
+            "retro": "Ninguna de las cinco P predomina: se complementan."
+          }
+        ]
+      },
+      {
+        "id": "pro-est-h07-ordena-q0-q4",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h07-ordena-q0-q4.jsx",
+        "nombre": "Ordena Q0–Q4",
+        "concepto": "prospectiva/cuestiones-q0-q4",
+        "subtema": "prospectiva-estrategica",
+        "orden": 15,
+        "bases": [
+          "prospectiva/prospectiva-estrategia",
+          "prospectiva/cuestiones-q0-q4"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "q0": "peldaño 1: ¿quiénes somos? (Q0)",
+          "q1": "peldaño 2: ¿qué puede ocurrir? (Q1)",
+          "q2": "peldaño 3: ¿qué podríamos hacer? (Q2)",
+          "q3": "peldaño 4: ¿qué vamos a hacer? (Q3)",
+          "q4": "peldaño 5: ¿cómo? (Q4)",
+          "r2": "hueco entre Q0 y Q2 → Q1",
+          "r3": "agenda que empieza en Q3 → empezar por Q0 (E-ES6)",
+          "r4": "Q2 antes de Q3: primero lo posible, luego se elige"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. La gerente quiere empezar el plan 2035 por «¿qué vamos a hacer?» (Q3). Según Godet, ¿con qué pregunta se empieza?",
+            "opciones": [
+              "Q0: ¿quiénes somos?",
+              "Q2: ¿qué podríamos hacer?",
+              "Q4: ¿cómo lo haremos?"
+            ],
+            "correcta": 0,
+            "retro": "Godet: primero «conócete a ti mismo» (Q0), luego Q1 y Q2, y solo después Q3."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. La agenda tiene Q0, un hueco, Q2, Q3 y Q4. ¿Qué pregunta falta en el hueco?",
+            "opciones": [
+              "¿Qué puede ocurrir? (Q1)",
+              "¿Qué vamos a hacer? (Q3)",
+              "¿Cómo lo haremos? (Q4)"
+            ],
+            "correcta": 0,
+            "retro": "Falta Q1: la prospectiva mira qué puede ocurrir antes de pensar en acciones."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. El comité pregunta por qué «¿qué podríamos hacer?» (Q2) va antes de «¿qué vamos a hacer?» (Q3). ¿Qué respondes?",
+            "opciones": [
+              "Para elegir, antes hay que ver las opciones",
+              "Porque Q2 es más fácil",
+              "Da igual el orden"
+            ],
+            "correcta": 0,
+            "retro": "Q2 abre las opciones posibles; Q3 elige entre ellas."
+          }
+        ]
+      },
+      {
+        "id": "pro-est-h08-que-estrategia",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h08-que-estrategia.jsx",
+        "nombre": "¿Arriesgada, robusta o flexible?",
+        "concepto": "prospectiva/estrategia-incertidumbre",
+        "subtema": "prospectiva-estrategica",
+        "orden": 19,
+        "bases": [
+          "prospectiva/exploratoria-normativa",
+          "prospectiva/estrategia-incertidumbre"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "i1": "incertidumbre baja, todo a un escenario → arriesgada",
+          "i2": "acción que sirve en los tres escenarios probables → robusta",
+          "i3": "incertidumbre alta, alquilar y contratos cortos → flexible",
+          "i4": "incertidumbre alta, todo a Japón → recomendar flexible (E-ES8)",
+          "i5": "deseable aprobado como estrategia → faltó la fase exploratoria (E-ES7)",
+          "i6": "trilladora de 20 años → decisión estratégica (irreversibilidad, Lesourne)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Sus seis escenarios a 2035 son casi igual de probables. El pasante propone invertirlo todo en exportar a Japón. ¿Qué recomiendas?",
+            "opciones": [
+              "Una estrategia flexible, con pasos reversibles",
+              "Apostar todo a Japón",
+              "No hacer nada hasta saber más"
+            ],
+            "correcta": 0,
+            "retro": "Con incertidumbre alta conviene lo flexible; y no hacer nada también es riesgo."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Tres escenarios suman casi todo lo probable, y la gerente mejora la calidad de la taza, que sirve en los tres. ¿Qué estrategia es?",
+            "opciones": [
+              "Robusta",
+              "Arriesgada",
+              "Flexible"
+            ],
+            "correcta": 0,
+            "retro": "Rinde bien en varios escenarios probables sin apostar a uno: robusta."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. La asamblea aprobó exportar café especial solo porque era el escenario más deseable. ¿Qué faltó?",
+            "opciones": [
+              "La fase exploratoria: ver qué puede ocurrir",
+              "Más presupuesto",
+              "La firma de la gerente"
+            ],
+            "correcta": 0,
+            "retro": "Godet: no tomar los deseos por realidades. Primero explorar, luego elegir."
+          }
+        ]
+      },
+      {
+        "id": "pro-est-h09-repaso",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h09-repaso.jsx",
+        "nombre": "Repaso: la junta directiva",
+        "concepto": "prospectiva/cinco-p",
+        "subtema": "prospectiva-estrategica",
+        "orden": 21,
+        "bases": [
+          "prospectiva/prospectiva",
+          "prospectiva/actitudes-futuro",
+          "prospectiva/estrategia-pauta",
+          "prospectiva/deliberada-emergente",
+          "prospectiva/cuestiones-q0-q4",
+          "prospectiva/estrategia-incertidumbre"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "r1": "ES2: trilladora para que Cafexport pague mejor → pauta",
+          "r2": "PF1 (T1): precio exacto para 2035 → pronóstico",
+          "r3": "ES4: la feria que nadie planeó → emergente",
+          "r4": "PF3 (T1): buscar compradores cuando el precio ya cayó → bombero, reactivo",
+          "r5": "ES8: la prospectiva responde Q1",
+          "r6": "ES10: incertidumbre alta → flexible"
+        }
+      }
+    ]
   }
 };
 
@@ -9757,4 +10277,13 @@ export const COMPONENTES = {
   "pro-pfu-h08-r-o-b": () => import("../../temas/prospectiva/pensar-el-futuro/piezas/h08-r-o-b.jsx"),
   "pro-pfu-h09-sintoma-o-fundamental": () => import("../../temas/prospectiva/pensar-el-futuro/piezas/h09-sintoma-o-fundamental.jsx"),
   "pro-pfu-h10-repaso": () => import("../../temas/prospectiva/pensar-el-futuro/piezas/h10-repaso.jsx"),
+  "pro-est-h01-plan-o-pauta": () => import("../../temas/prospectiva/estrategia/piezas/h01-plan-o-pauta.jsx"),
+  "pro-est-h02-deliberada-o-emergente": () => import("../../temas/prospectiva/estrategia/piezas/h02-deliberada-o-emergente.jsx"),
+  "pro-est-h03-ocho-tipos": () => import("../../temas/prospectiva/estrategia/piezas/h03-ocho-tipos.jsx"),
+  "pro-est-h04-posicion-o-perspectiva": () => import("../../temas/prospectiva/estrategia/piezas/h04-posicion-o-perspectiva.jsx"),
+  "pro-est-h05-que-p-es": () => import("../../temas/prospectiva/estrategia/piezas/h05-que-p-es.jsx"),
+  "pro-est-h06-encuentra-error": () => import("../../temas/prospectiva/estrategia/piezas/h06-encuentra-error.jsx"),
+  "pro-est-h07-ordena-q0-q4": () => import("../../temas/prospectiva/estrategia/piezas/h07-ordena-q0-q4.jsx"),
+  "pro-est-h08-que-estrategia": () => import("../../temas/prospectiva/estrategia/piezas/h08-que-estrategia.jsx"),
+  "pro-est-h09-repaso": () => import("../../temas/prospectiva/estrategia/piezas/h09-repaso.jsx"),
 };
