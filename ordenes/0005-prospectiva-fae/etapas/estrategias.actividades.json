@@ -5,8 +5,8 @@
     {
       "id": "pro-et-h01-objetivo-meta-accion",
       "titulo": "¿Objetivo, meta o acción?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-32lfem@7a195f5b"
     },
     {
       "id": "pro-et-h02-arma-la-rama",
@@ -41,5 +41,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-13T20:07:04.996Z"
+  "actualizado": "2026-12-13T20:12:56.125Z"
 }
