@@ -805,7 +805,7 @@ export function Mosaico({ filas, onFila = null, marcas = {}, ordenada = [], desh
           <button key={"f-" + f.id} type="button" className="ph-mos-fila" data-fila={f.id} data-marca={marcas[f.id]} data-resalta={resalta === f.id ? "1" : undefined}
             disabled={deshabilitado || !onFila} onClick={() => onFila?.(f.id)}
             aria-label={`${f.nombre}: ${f.votos.map((v, k) => `experto ${k + 1} ${REGNIER[v].nombre.toLowerCase()}`).join(", ")}`}>
-            <span className="ph-mos-nombre">{marcas[f.id] === "bien" ? "✓ " : marcas[f.id] === "mal" ? "✗ " : ""}{f.nombre}</span>
+            <span className="ph-mos-nombre">{marcas[f.id] === "bien" ? "✓ " : marcas[f.id] === "mal" ? "✗ " : ""}{f.nombre}{ordenada.includes(f.id) && <small className="ph-mos-orden"> · ordenados por color</small>}</span>
             <span className="ph-mos-cuadros" data-ordenada={ordenada.includes(f.id) ? "1" : undefined}>{votos.map((v, k) => <Cuadro key={k + v} k={v} chico={false} />)}</span>
           </button>
         );
@@ -889,6 +889,7 @@ export const CSS_PH6 = `
 .ph-mos-fila[data-marca="bien"] { border-color: #0e7f70; box-shadow: 0 0 0 3px rgba(79,194,178,.45); }
 .ph-mos-fila[data-marca="mal"] { border-color: #b0402a; border-style: dashed; }
 .ph-mos-fila[data-resalta] { box-shadow: 0 0 0 3px #F2C14E; }
+.ph-mos-orden { font: 600 11.5px/1.2 Geist, Inter, sans-serif; color: #6b5f45; }
 .ph-mos-cuadros { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 3px; }
 .ph-mos-cuadros .ph-cuadro { height: 30px; width: 100%; }
 .ph-mos-cuadros[data-ordenada] .ph-cuadro { animation: ph-entra 420ms cubic-bezier(.3,1.4,.5,1) both; }

@@ -255,6 +255,62 @@
           "retro": "La plaga ataca la mata: pesa la debilidad de los cafetales."
         }
       ]
+    },
+    {
+      "id": "pro-fc-h05-lee-el-mosaico",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h05-lee-el-mosaico.jsx",
+      "nombre": "Lee el mosaico",
+      "concepto": "prospectiva/abaco-regnier",
+      "subtema": "priorizar",
+      "orden": 11,
+      "bases": [
+        "prospectiva/factores-de-cambio",
+        "prospectiva/abaco-regnier"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "divergencia": "fila de más divergencia → demanda de café con marca propia",
+        "acuerdo": "fila de más acuerdo → precio internacional",
+        "blanco-negro": "blanco = voto en blanco; negro = abstención",
+        "mayoria": "no se aprueba por mayoría: se debate y cada uno puede cambiar su color (E-FC6)"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. En el ábaco de Régnier, cuatro de siete expertos están a favor de un factor y tres en contra. El pasante dice que ganó la mayoría. ¿Qué se hace?",
+          "opciones": [
+            "Se debate y cada uno puede cambiar su color",
+            "Se aprueba por mayoría",
+            "Se promedian los colores"
+          ],
+          "correcta": 0,
+          "retro": "El ábaco no busca consenso: muestra la divergencia para debatirla."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera y lees el ábaco de Régnier. Un experto marcó blanco y otro marcó negro. ¿Qué significa cada color?",
+          "opciones": [
+            "Blanco: voto en blanco; negro: abstención",
+            "Los dos: nadie opinó",
+            "Blanco: a favor; negro: en contra"
+          ],
+          "correcta": 0,
+          "retro": "Son respuestas distintas: voto en blanco y abstención."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. En el ábaco, un factor tiene verdes y rojos en la misma fila. ¿Qué muestra esa fila?",
+          "opciones": [
+            "Divergencia que hay que debatir",
+            "Consenso de los expertos",
+            "Que el factor no importa"
+          ],
+          "correcta": 0,
+          "retro": "Verde y rojo juntos son divergencia: ahí se debate."
+        }
+      ]
     }
   ]
 }
