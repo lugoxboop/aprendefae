@@ -711,28 +711,32 @@ export function Rio({ con = ["corriente"], alto = 150, rotulo = null }) {
  * puestos: [{ id, corto, zona, ok }] · marcas: { [zona]: "bien" | "mal" } · onTocar(zona).
  */
 export const ZONAS_ARBOL = [
-  { id: "ramas", nombre: "Ramas", sub: "productos y mercados", alto: 46 },
-  { id: "tronco", nombre: "Tronco", sub: "capacidad de producción", alto: 24 },
-  { id: "raices", nombre: "Raíces", sub: "competencias y saber-hacer", alto: 30 },
+  { id: "ramas", nombre: "Ramas", sub: "productos y mercados", desde: 0, hasta: 0.57 },
+  { id: "tronco", nombre: "Tronco", sub: "capacidad de producción", desde: 0.57, hasta: 0.74 },
+  { id: "raices", nombre: "Raíces", sub: "competencias y saber-hacer", desde: 0.74, hasta: 1 },
 ];
-export function Arbol({ puestos = [], marcas = {}, onTocar = null, deshabilitado = false, alto = 236 }) {
+/* El árbol «en tres pisos»: cada zona lleva su tajada del mismo árbol ilustrado, así crece con sus tarjetas sin despegarse del dibujo. */
+export function Arbol({ puestos = [], marcas = {}, onTocar = null, deshabilitado = false, ancho = 118 }) {
+  const [w0, h0] = ILUSTRADOS["arbol-raices"];
+  const altoImg = (ancho * h0) / w0;
   return (
-    <div className="ph-arbol" style={{ "--alto": `${alto}px` }}>
-      <Img id="m:arbol-raices" alto={alto} className="ph-arbol-img" />
-      <div className="ph-arbol-zonas" role="group" aria-label="Zonas del árbol de competencias">
-        {ZONAS_ARBOL.map((z) => {
-          const aqui = puestos.filter((p) => p.zona === z.id);
-          return (
-            <button key={"z-" + z.id} type="button" className="ph-zona" data-cajon={z.id} data-marca={marcas[z.id]} style={{ flexGrow: z.alto }}
-              disabled={deshabilitado || !onTocar} onClick={() => onTocar?.(z.id)}
-              aria-label={`${z.nombre}: ${z.sub}. ${aqui.length ? `Tiene: ${aqui.map((p) => p.corto).join(", ")}` : "Vacía"}`}>
+    <div className="ph-arbol" role="group" aria-label="Árbol de competencias: ramas, tronco y raíces">
+      {ZONAS_ARBOL.map((z) => {
+        const aqui = puestos.filter((p) => p.zona === z.id);
+        const h = (z.hasta - z.desde) * altoImg;
+        return (
+          <button key={"z-" + z.id} type="button" className="ph-zona" data-cajon={z.id} data-marca={marcas[z.id]}
+            disabled={deshabilitado || !onTocar} onClick={() => onTocar?.(z.id)}
+            aria-label={`${z.nombre}: ${z.sub}. ${aqui.length ? `Tiene: ${aqui.map((p) => p.corto).join(", ")}` : "Vacía"}`}>
+            <span className="ph-tajada" aria-hidden="true" style={{ width: ancho, height: h, backgroundImage: `url(${rutaIlustrado("arbol-raices")})`, backgroundSize: `${ancho}px ${altoImg}px`, backgroundPosition: `0 ${-z.desde * altoImg}px` }} />
+            <span className="ph-zona-txt">
               <span className="ph-cajon-nombre">{z.nombre}</span>
               <span className="ph-cajon-sub">{z.sub}</span>
               <span className="ph-chips" aria-hidden="true">{aqui.map((p) => <span key={"c-" + p.id} className="ph-chip" data-ok={p.ok ? "1" : "0"}>{p.corto}</span>)}</span>
-            </button>
-          );
-        })}
-      </div>
+            </span>
+          </button>
+        );
+      })}
     </div>
   );
 }
@@ -855,13 +859,13 @@ export const FAMILIAS = {
 };
 
 export const CSS_PH6 = `
-.ph-arbol { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 6px; align-items: stretch; }
-.ph-arbol-img { height: var(--alto); width: auto; max-width: 46vw; object-fit: contain; object-position: bottom; }
-.ph-arbol-zonas { display: flex; flex-direction: column; gap: 5px; min-height: var(--alto); }
-.ph-zona { position: relative; display: grid; align-content: start; gap: 1px; padding: 6px 8px 6px 12px; border-radius: 12px; border: 2px dashed #5a6272; background: #1B1E24; color: #F4F5F7;
-  text-align: left; cursor: pointer; touch-action: manipulation; font: inherit; min-height: 54px; flex-basis: 0; }
-.ph-zona::before { content: ""; position: absolute; left: -9px; top: 50%; width: 12px; border-top: 2px dashed #8E94A0; }
+.ph-arbol { display: grid; gap: 3px; }
+.ph-zona { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px; align-items: center; width: 100%; padding: 4px 8px 4px 4px; border-radius: 12px; border: 2px dashed #5a6272; background: rgba(27,30,36,.7); color: #F4F5F7;
+  text-align: left; cursor: pointer; touch-action: manipulation; font: inherit; }
+.ph-tajada { display: block; background-repeat: no-repeat; }
+.ph-zona-txt { display: grid; gap: 1px; align-content: center; min-width: 0; }
 .ph-zona .ph-chips { justify-content: flex-start; }
+.ph-zona .ph-chip { font-size: 11.5px; }
 .ph-zona:focus-visible { outline: 3px solid #F2C14E; outline-offset: 2px; }
 .ph-zona:disabled { cursor: default; }
 .ph-zona[data-marca="mal"] { border-style: solid; border-color: ${COLOR.mal}; background: rgba(242,139,106,.10); }

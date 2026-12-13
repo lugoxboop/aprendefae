@@ -76,6 +76,66 @@
           "retro": "Nombra el interés, que sube o baja: es un factor de cambio."
         }
       ]
+    },
+    {
+      "id": "pro-fc-h02-arma-el-arbol",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h02-arma-el-arbol.jsx",
+      "nombre": "Arma el árbol",
+      "concepto": "prospectiva/arbol-competencias",
+      "subtema": "recoger",
+      "orden": 5,
+      "bases": [
+        "prospectiva/puntos-criticos",
+        "prospectiva/arbol-competencias"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "a1": "fermentar masa madre → raíces",
+        "a2": "horno de 600 panes al día → tronco",
+        "a3": "pan tajado a tiendas → ramas",
+        "a4": "dominan el horneado con leña → raíces",
+        "a5": "tortas para matrimonios → ramas",
+        "a6": "línea de amasado y horneado → tronco",
+        "a7": "futuro: pan sin gluten a clínicas → ramas (E-FC3)",
+        "a8": "saben qué harina sirve para cada pan → raíces"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de una cooperativa y practicas el árbol de competencias con una panadería. Su horno de leña produce 600 panes al día. ¿En qué parte del árbol va?",
+          "opciones": [
+            "Tronco",
+            "Raíces",
+            "Ramas"
+          ],
+          "correcta": 0,
+          "retro": "Es la capacidad de producción: va en el tronco."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa y practicas el árbol de competencias con una panadería. Quieren vender pan sin gluten a clínicas en el futuro. ¿En qué parte del árbol va?",
+          "opciones": [
+            "Ramas",
+            "Raíces",
+            "Tronco"
+          ],
+          "correcta": 0,
+          "retro": "Es un producto para un mercado, aunque sea futuro: ramas."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa y practicas el árbol de competencias con una panadería. Sus panaderos dominan el horneado con leña. ¿En qué parte del árbol va?",
+          "opciones": [
+            "Raíces",
+            "Tronco",
+            "Ramas"
+          ],
+          "correcta": 0,
+          "retro": "Es una competencia técnica de su gente: raíces."
+        }
+      ]
     }
   ]
 }
