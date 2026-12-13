@@ -5,8 +5,8 @@
     {
       "id": "P1",
       "titulo": "Multiplicación de monomios",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#990"
     },
     {
       "id": "P2",
@@ -65,5 +65,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-13T14:29:42.674Z"
+  "actualizado": "2026-12-13T14:29:44.927Z"
 }
