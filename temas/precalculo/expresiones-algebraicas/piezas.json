@@ -147,6 +147,22 @@
       "archivo": "piezas/a08-exponente-cero-negativo.jsx"
     },
     {
+      "id": "pc-ea-a09-potencia-suma",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "La potencia no reparte sobre una suma",
+      "concepto": "precalculo/potencia-de-suma",
+      "subtema": "leyes-exponentes",
+      "orden": 9,
+      "bases": [
+        "precalculo/leyes-exponentes",
+        "precalculo/potencias-y-raices"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a09-potencia-suma.jsx"
+    },
+    {
       "id": "pc-ea-h01-cuanto-cuesta",
       "tipo": "hacer",
       "formato": "componente",
