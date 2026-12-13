@@ -636,15 +636,16 @@ export const ESLABONES = [
   { id: "signo", nombre: "Oportunidad o riesgo" },
   { id: "vigilar", nombre: "Qué vigilar" },
 ];
-export function Cadena({ valores, roto = null, arreglado = null }) {
+export function Cadena({ valores, roto = null, arreglado = null, marcas = null, onTocar = null, deshabilitado = false }) {
   return (
     <ol className="ph-cadena" aria-label={`Cadena de impacto: ${ESLABONES.map((e) => `${e.nombre}: ${valores[e.id] ?? "vacío"}${e.id === roto ? " (mal hecho)" : ""}`).join("; ")}.`}>
       {ESLABONES.map((e, k) => {
-        const m = e.id === arreglado ? "bien" : e.id === roto ? "mal" : undefined;
+        const m = marcas?.[e.id] ?? (e.id === arreglado ? "bien" : e.id === roto ? "mal" : undefined);
+        const dentro = <><span className="ph-eslabon-n">{k + 1}</span>
+          <span className="ph-eslabon-txt"><small>{m === "mal" ? "✗ " : m === "bien" ? "✓ " : ""}{e.nombre}</small>{valores[e.id] ?? "…"}</span></>;
         return (
-          <li key={"e-" + e.id} className="ph-eslabon" data-eslabon={e.id} data-marca={m} aria-hidden="true">
-            <span className="ph-eslabon-n">{k + 1}</span>
-            <span className="ph-eslabon-txt"><small>{m === "mal" ? "✗ " : m === "bien" ? "✓ " : ""}{e.nombre}</small>{valores[e.id] ?? "…"}</span>
+          <li key={"e-" + e.id} className="ph-eslabon" data-eslabon={e.id} data-marca={m} aria-hidden={onTocar ? undefined : "true"}>
+            {onTocar ? <button type="button" className="ph-eslabon-boton" data-renglon={e.id} disabled={deshabilitado} onClick={() => onTocar(e.id)}>{dentro}</button> : dentro}
           </li>
         );
       })}
@@ -656,6 +657,9 @@ export const CSS_PH5 = `
 .ph-cadena { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
 .ph-eslabon { position: relative; display: flex; gap: 8px; align-items: flex-start; padding: 7px 10px; margin-left: 10px; border-left: 3px solid #8E94A0; }
 .ph-eslabon::before { content: ""; position: absolute; left: -10px; top: 12px; width: 14px; height: 9px; border: 3px solid #C9CDD5; border-radius: 6px; background: #141a26; }
+.ph-eslabon-boton { all: unset; box-sizing: border-box; display: flex; gap: 8px; align-items: flex-start; width: 100%; min-height: 44px; cursor: pointer; touch-action: manipulation; border-radius: 8px; }
+.ph-eslabon-boton:focus-visible { outline: 3px solid #6F86FF; }
+.ph-eslabon-boton:disabled { cursor: default; }
 .ph-eslabon-n { flex: none; display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: #F6EFD9; color: #1c1a16; font: 800 12px/1 "Geist Mono", monospace; }
 .ph-eslabon-txt { display: grid; gap: 1px; font: 600 14.5px/1.3 Geist, Inter, sans-serif; color: #F4F5F7; min-width: 0; }
 .ph-eslabon-txt small { font: 700 11.5px/1.2 "Geist Mono", monospace; letter-spacing: .05em; text-transform: uppercase; color: #B6BBC5; }

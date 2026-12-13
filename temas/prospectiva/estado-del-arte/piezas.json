@@ -248,6 +248,61 @@
           "retro": "Clases medias (demografía) que piden participar: empoderamiento ciudadano."
         }
       ]
+    },
+    {
+      "id": "pro-ea-h05-encuentra-error",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h05-encuentra-error.jsx",
+      "nombre": "Encuentra el error",
+      "concepto": "prospectiva/impacto-tendencias",
+      "subtema": "tendencias",
+      "orden": 11,
+      "bases": [
+        "prospectiva/tendencias-mundiales",
+        "prospectiva/impacto-tendencias"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "e1": "cambio climático: «qué significa» copia la tendencia → cosechas de los socios más inciertas (E-EA5)",
+        "e2": "clase media en Asia: no dice oportunidad o riesgo → oportunidad: vender café especial en Asia",
+        "e3": "tecnologías disruptivas: no vigila nada → precio de los sensores y quién los usa"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. El pasante escribió: «Qué significa para la cooperativa: hay cambio climático en el mundo». ¿Qué falla?",
+          "opciones": [
+            "Copia la tendencia sin traducirla",
+            "Dice que es un riesgo",
+            "Cita a Bitar"
+          ],
+          "correcta": 0,
+          "retro": "Debe decir qué le hace a la cooperativa: cosechas más inciertas."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. La clase media de Asia crece y paga por café especial. El pasante anotó: «Es una tendencia importante». ¿Qué falta decir?",
+          "opciones": [
+            "Si es oportunidad o riesgo",
+            "Su fuente",
+            "Su año"
+          ],
+          "correcta": 0,
+          "retro": "La cadena pide decidir: aquí es oportunidad de vender en Asia."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. Llegan sensores baratos para medir el suelo. El pasante escribió: «Qué vigilar: nada, siempre llega tarde». ¿Qué conviene vigilar?",
+          "opciones": [
+            "El precio de los sensores y quién los usa",
+            "Nada, como dice el pasante",
+            "Solo el clima"
+          ],
+          "correcta": 0,
+          "retro": "Vigilar avisa a tiempo si la oportunidad se acerca."
+        }
+      ]
     }
   ]
 }
