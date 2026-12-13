@@ -253,3 +253,27 @@
 .pc .ea8-controles { scroll-margin-bottom: 96px; }
 .pc .ea8-avista { scroll-margin-bottom: 96px; }
 @media (prefers-reduced-motion: no-preference) { .pc .ea8-res { animation: ea-aparece 420ms 700ms var(--pc-ease) both; } }
+
+/* ── A9 · La potencia no reparte sobre una suma ── */
+.pc .ea9-pizarra { justify-items: center; scroll-margin-bottom: 96px; }
+.pc .ea9-cuadrado { width: 100%; height: auto; display: block; overflow: visible; }
+.pc .ea9-contorno { fill: none; stroke: var(--pc-ink3); stroke-width: 2; stroke-dasharray: 6 5; }
+.pc .ea9-rejilla line { stroke: var(--pc-ink3); stroke-opacity: .35; stroke-width: 1; }
+.pc .ea9-zona rect { fill: currentColor; fill-opacity: .2; stroke: currentColor; stroke-width: 2; }
+.pc .ea9-zona text { fill: currentColor; font: 700 15px var(--pc-mono); }
+.pc .ea9-lados text { fill: currentColor; font: 700 15px var(--pc-mono); }
+.pc .ea9-zona { transform-box: fill-box; }
+@media (prefers-reduced-motion: no-preference) {
+  .pc .ea9-pinta { animation: ea-aparece 480ms var(--pc-ease) both; }
+  .pc .ea9-entra-der { animation: ea9-der 900ms var(--pc-ease) both; }
+  .pc .ea9-entra-aba { animation: ea9-aba 900ms var(--pc-ease) 250ms both; }
+  .pc .ea9-cuenta { animation: ea-aparece 420ms var(--pc-ease) both; }
+}
+@keyframes ea9-der { from { opacity: 0; transform: translateX(60px); } to { opacity: 1; transform: none; } }
+@keyframes ea9-aba { from { opacity: 0; transform: translateY(60px); } to { opacity: 1; transform: none; } }
+.pc .ea9-cuenta { font-size: 16px; flex-wrap: nowrap; white-space: nowrap; }
+.pc .ea9-tabla { display: grid; gap: 4px; width: 100%; }
+.pc .ea9-tabla p { margin: 0; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 2px 10px; font-size: 17px; }
+.pc .ea9-tabla p > span:first-child { font: 600 13px var(--pc-sans); color: var(--pc-ink2); }
+.pc .ea9-falta { border-top: 1px solid var(--pc-borde); padding-top: 4px; }
+.pc .ea9-controles, .pc .ea9-avista { scroll-margin-bottom: 96px; }
