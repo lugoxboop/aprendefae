@@ -53,8 +53,12 @@
     {
       "fecha": "2026-12-13T12:44:42.502Z",
       "texto": "A-B-C-D principal solo en h05 (1 de 7); el repaso h07 mezcla seis mecánicas."
+    },
+    {
+      "fecha": "2026-12-13T12:44:44.740Z",
+      "texto": "h06 se arma con fichas, no con texto libre: no hay revisor de palabras clave."
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-13T12:44:42.503Z"
+  "actualizado": "2026-12-13T12:44:44.740Z"
 }
