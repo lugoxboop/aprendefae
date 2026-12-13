@@ -12760,6 +12760,61 @@ export const PAQUETES = {
             "retro": "Se dibuja de arriba abajo: de la finalidad a las acciones."
           }
         ]
+      },
+      {
+        "id": "pro-et-h03-encuentra-error",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h03-encuentra-error.jsx",
+        "nombre": "Encuentra el error",
+        "concepto": "prospectiva/arbol-pertinencia",
+        "subtema": "estrategias",
+        "orden": 5,
+        "bases": [
+          "prospectiva/objetivos-metas",
+          "prospectiva/arbol-competencias"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "subida": "«comprar una tostadora» puesto en objetivos: es acción (E-ET2)",
+          "bajada": "«que los jóvenes se queden» puesto en acciones: es objetivo (E-ET2)",
+          "nexo": "nexo entre dos medios del mismo nivel: sobra (Godet, ficha 12)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. En el árbol de pertinencia, el pasante puso «comprar una tostadora» en el nivel de objetivos. ¿Dónde va?",
+            "opciones": [
+              "En acciones, debajo de un medio",
+              "En la finalidad, arriba de todo",
+              "Se queda en objetivos"
+            ],
+            "correcta": 0,
+            "retro": "Comprar es algo que se hace: es una acción, no un objetivo."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. En el árbol de pertinencia, el pasante unió con una línea dos medios del mismo nivel. ¿Qué haces?",
+            "opciones": [
+              "Quitar la línea: cada medio cuelga de su objetivo",
+              "Dejarla: así se ve que se ayudan",
+              "Subir uno de los dos a objetivos"
+            ],
+            "correcta": 0,
+            "retro": "En el árbol de pertinencia no hay nexos entre nudos del mismo nivel."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. En el árbol de pertinencia, el pasante puso «que los jóvenes se queden en el campo» entre las acciones. ¿Dónde va?",
+            "opciones": [
+              "En objetivos: es un resultado que se quiere lograr",
+              "Se queda en acciones",
+              "En medios, junto a «formar»"
+            ],
+            "correcta": 0,
+            "retro": "Nadie «hace» que se queden el lunes: es lo que se quiere lograr."
+          }
+        ]
       }
     ]
   }
@@ -13157,4 +13212,5 @@ export const COMPONENTES = {
   "pro-de-h07-repaso": () => import("../../temas/prospectiva/delphi/piezas/h07-repaso.jsx"),
   "pro-et-h01-objetivo-meta-accion": () => import("../../temas/prospectiva/estrategias/piezas/h01-objetivo-meta-accion.jsx"),
   "pro-et-h02-arma-la-rama": () => import("../../temas/prospectiva/estrategias/piezas/h02-arma-la-rama.jsx"),
+  "pro-et-h03-encuentra-error": () => import("../../temas/prospectiva/estrategias/piezas/h03-encuentra-error.jsx"),
 };

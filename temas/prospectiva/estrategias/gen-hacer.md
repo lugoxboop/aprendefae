@@ -45,7 +45,7 @@
 |---|---|---|---|---|---|
 | [x] | pro-et-h01-objetivo-meta-accion | ET1 (E-ET1) | ¿Objetivo, meta o acción? | Clasificar ocho frases de la junta en tres cajones ilustrados | facil |
 | [x] | pro-et-h02-arma-la-rama | ET2 | Arma la rama | Soltar cada tarjeta en su nivel del árbol de pertinencia | medio |
-| [ ] | pro-et-h03-encuentra-error | ET2 (E-ET2) | Encuentra el error | Tocar el nudo (o el nexo) mal puesto en tres árboles del pasante | medio |
+| [x] | pro-et-h03-encuentra-error | ET2 (E-ET2) | Encuentra el error | Tocar el nudo (o el nexo) mal puesto en tres árboles del pasante | medio |
 | [ ] | pro-et-h04-calcula-el-puntaje | ET3 (E-ET3) | Calcula el puntaje | Respuesta numérica: promedio ponderado; el ranking se reordena al cambiar de política | medio |
 | [ ] | pro-et-h05-senal-util | ET5 (E-ET5, E-ET6) | ¿Señal útil? | A-B-C-D (la única) sobre el tablero del plan vigía que se enciende | medio |
 | [ ] | pro-et-h06-repaso | T1–T10 (ET4, ET6) | Repaso final T1–T10 | Microdesafíos con mecánicas mezcladas | dificil |
