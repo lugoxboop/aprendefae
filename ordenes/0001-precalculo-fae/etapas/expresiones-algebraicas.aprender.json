@@ -65,8 +65,8 @@
     {
       "id": "A11",
       "titulo": "Exponentes fraccionarios",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#986"
     }
   ],
   "decisiones": [
@@ -80,5 +80,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-13T04:38:49.483Z"
+  "actualizado": "2026-12-13T12:32:53.065Z"
 }
