@@ -29,8 +29,8 @@
     {
       "id": "P5",
       "titulo": "Suma por diferencia",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1004"
     },
     {
       "id": "P6",
@@ -65,5 +65,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-13T20:43:17.795Z"
+  "actualizado": "2026-12-13T22:31:28.159Z"
 }
