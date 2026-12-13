@@ -17,8 +17,8 @@
     {
       "id": "pro-et-h03-encuentra-error",
       "titulo": "Encuentra el error",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-32lfem@1a7b00f0"
     },
     {
       "id": "pro-et-h04-calcula-el-puntaje",
@@ -41,5 +41,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-13T20:14:26.221Z"
+  "actualizado": "2026-12-13T20:15:49.596Z"
 }
