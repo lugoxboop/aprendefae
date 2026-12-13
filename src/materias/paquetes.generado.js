@@ -5262,6 +5262,22 @@ export const PAQUETES = {
         "archivo": "piezas/a03-polinomio-por-polinomio.jsx"
       },
       {
+        "id": "pc-po-a04-cuadrado-binomio",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Cuadrado de un binomio",
+        "concepto": "precalculo/cuadrado-binomio",
+        "subtema": "productos-notables",
+        "orden": 4,
+        "bases": [
+          "precalculo/producto-polinomios",
+          "precalculo/potencia-de-suma"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/a04-cuadrado-binomio.jsx"
+      },
+      {
         "id": "pc-po-h01-reparte",
         "tipo": "hacer",
         "formato": "componente",
@@ -12848,6 +12864,7 @@ export const COMPONENTES = {
   "pc-po-a01-producto-monomios": () => import("../../temas/precalculo/polinomios/piezas/a01-producto-monomios.jsx"),
   "pc-po-a02-monomio-por-polinomio": () => import("../../temas/precalculo/polinomios/piezas/a02-monomio-por-polinomio.jsx"),
   "pc-po-a03-polinomio-por-polinomio": () => import("../../temas/precalculo/polinomios/piezas/a03-polinomio-por-polinomio.jsx"),
+  "pc-po-a04-cuadrado-binomio": () => import("../../temas/precalculo/polinomios/piezas/a04-cuadrado-binomio.jsx"),
   "pc-po-h01-reparte": () => import("../../temas/precalculo/polinomios/piezas/h01-reparte.jsx"),
   "pc-po-h02-ingreso": () => import("../../temas/precalculo/polinomios/piezas/h02-ingreso.jsx"),
   "pc-po-h03-cuentas-pasante": () => import("../../temas/precalculo/polinomios/piezas/h03-cuentas-pasante.jsx"),
