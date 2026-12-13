@@ -29,8 +29,8 @@
     {
       "id": "pro-mv-h05-apuesta-o-probable",
       "titulo": "¿Apuesta o probable?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-tmje4q@3c15893a"
     },
     {
       "id": "pro-mv-h06-repaso",
@@ -41,5 +41,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-13T00:18:28.155Z"
+  "actualizado": "2026-12-13T00:20:36.842Z"
 }
