@@ -181,7 +181,7 @@ function P2Escalera({ listo }) {
 /* ── P3 · x² ÷ x⁵ de dos formas (ejemplo resuelto) ─────────────────────── */
 const P3_OPS = [`\\dfrac{${cte(1)}}{${cte(27)}}`, `${cte(-27)}`, `-\\dfrac{${cte(1)}}{${cte(27)}}`];
 /* Opciones + devolución que se traen a la vista: la refutación no puede quedar bajo la barra (verificador, 2.ª ronda). */
-function PrediccionAVista({ q, tex, onElegir }) {
+export function PrediccionAVista({ q, tex, onElegir }) {
   const caja = useRef(null);
   const [n, setN] = useState(0);
   useEffect(() => {
