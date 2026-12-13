@@ -40,7 +40,9 @@ export const ITEMS = [
 const CSS = `
 .h09-pasos { display: grid; gap: 6px; font-size: 21px; }
 .h09-paso { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 8px; min-height: 44px; }
-.h09-paso small { font: 600 11px/1.2 Geist, Inter, sans-serif; color: #0f766e; max-width: 112px; text-align: right; }
+.h09-paso small { font: 600 12px/1.25 Geist, Inter, sans-serif; color: #0f766e; max-width: 112px; text-align: right; }
+.h09-paso .katex-html { white-space: nowrap; }
+@media (max-width: 359px) { .h09-paso { grid-template-columns: 1fr; gap: 2px; } .h09-paso small { max-width: none; text-align: left; } }
 .h09-leyes { display: grid; gap: 6px; }
 .h09-ley { min-height: 46px; text-align: left; font-size: 15px; }
 .h09-pide { color: #6F86FF; font: 700 14px/1 "Geist Mono", monospace; }

@@ -109,7 +109,7 @@ const TECLAS = [
 
 function aTex(s, div = false, fraccion = false) {
   try {
-    let t = normalizar(s).replace(/\^(\d+)/g, "^{$1}").replace(/\*/g, "\\cdot ");
+    let t = normalizar(s).replace(/\^(-?\d+)/g, "^{$1}").replace(/\*/g, "\\cdot ");
     /* Fracciones (T1 · N8 en adelante): «2/3» se ve como fracción, no como división. */
     if (fraccion) t = t.replace(/(\d+)\/(\d+)/g, "\\frac{$1}{$2}");
     return div ? t.replace(/\//g, "\\div ") : t;
