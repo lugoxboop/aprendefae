@@ -1,3 +1,18 @@
+2026-12-12 17:42 (Bogotá) — Gen, turno automático de la línea de producción.
+
+- **Prospectiva · T2 Estrategia y prospectiva (orden 0005): etapa `actividades` HECHA.** 9 Hacer en
+  `temas/prospectiva/estrategia/piezas/h01…h09` (rama claude/project-thread-9n96v6, PR #974 en
+  borrador, **apilado sobre #971**, sin publicar). Casillas y decisiones: `…/estrategia/gen-hacer.md`.
+- Mecánicas: anuncios a plano o megáfono con el telón de la intención, casos por los tres caminos
+  del diagrama de Mintzberg, unir los ocho tipos y verlos en el espectro, mapa de mercado contra el
+  espejo (posición o perspectiva), cinco lentes con cierre de que se complementan, borradores del
+  pasante, escalera Q0–Q4 que sube la gerente, campo de los probables (la única A-B-C-D) y junta
+  directiva (repaso T1–T2).
+- Al común: LENTES, Mintzberg, Unir, Espectro, LentesEncendidas. Los 10 nodos de T2 del plan van al
+  mapa de bases como provisionales (aditivo; Erwin los revisa al integrar).
+- Pendiente: lentes propias con Gemini; prueba en frío de las preguntas de caso del día y sala;
+  pasada `alinear` cuando estén los Aprender de Noether de T2.
+- Siguiente en la cola de Gen: `modelo-voluntarista.actividades` (Prospectiva T3).
 2026-12-12 15:44 (Bogotá) — Gen, turno automático de la línea de producción.
 
 - **Prospectiva · T1 Pensar el futuro (orden 0005): etapa `actividades` HECHA.** 10 Hacer en
