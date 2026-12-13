@@ -32,8 +32,8 @@ export const LINEAS = [
   { id: "l5", tex: "(2x)^3=2x^3", error: true, pedida: "8x^3", grupos: [["2", "x"], ["2", "x"], ["2", "x"]], cuenta: "2·2·2 y x·x·x → 8x³",
     retroJuicio: { bien: "El cubo es de todo el paréntesis: el 2 también se repite.", mal: "" }, retro: "8x³: el 2 también sale tres veces, 2³ = 8.",
     tipicos: [{ resp: "2x^3", retro: "El 2 está dentro del paréntesis: también va al cubo." }, { resp: "6x^3", retro: "2³ es 2·2·2 = 8, no 2·3." }] },
-  { id: "l6", tex: "x^6\\div x^2=x^3", error: true, pedida: "x^4", grupos: [["x", "x", "x", "x", "x", "x"]], abajo: ["x", "x"], cuenta: "6 − 2 = 4 factores quedan → x⁴",
-    retroJuicio: { bien: "Al dividir se tachan factores: no se divide el exponente.", mal: "" }, retro: "x⁴: se restan los exponentes, 6 − 2.",
+  { id: "l6", tex: "x^6\\div x^2=x^3", error: true, pedida: "x^4", grupos: [["x", "x", "x", "x", "x", "x"]], abajo: ["x", "x"], cuenta: "6 − 2 = 4 factores quedan → x⁴",
+    retroJuicio: { bien: "Al dividir se tachan factores: no se divide el exponente.", mal: "" }, retro: "x⁴: se restan los exponentes, 6 − 2.",
     tipicos: [{ resp: "x^3", retro: "6 ÷ 2 no: se tachan 2 factores de 6, quedan 4." }] },
 ];
 
@@ -41,6 +41,8 @@ const CSS = `
 .h07-libreta { position: relative; padding: 18px 14px 12px 34px; border-radius: 10px; background: #fffbe9; color: #121418; font-size: 24px; text-align: center; box-shadow: 0 10px 24px rgba(0,0,0,.35);
   background-image: radial-gradient(circle at 14px 50%, #151a26 5px, transparent 6px), repeating-linear-gradient(#fffbe9 0 33px, #dfe6f2 33px 34px); background-size: 28px 26px, auto; background-repeat: repeat-y, repeat; }
 .h07-libreta .katex { color: #121418; }
+.h07-libreta .katex-html { white-space: nowrap; }
+@media (max-width: 359px) { .h07-libreta { font-size: 20px; padding-left: 30px; } }
 .h07-sello { position: absolute; right: 6px; top: -12px; background: #fffbe9; padding: 2px 7px; border: 2.5px solid currentColor; border-radius: 6px; font: 800 12px/1.2 "Geist Mono", monospace; transform: rotate(-7deg); }
 .h07-despliegue { display: grid; gap: 8px; padding: 12px 10px; border-radius: 14px; background: #1B1E24; border: 1px solid #3A3F49; }
 .h07-grupos { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; align-items: center; }
@@ -67,9 +69,9 @@ export default function H07LibretaExponentes({ pieza, terminar, onFallo }) {
       <Portada id={id} css={CSS_EA + CSS} onEmpezar={() => setEmpezado(true)}
         escena={
           <div className="of-escena of-escena--piso" data-escena style={{ display: "flex", alignItems: "flex-end", justifyContent: "center", padding: "12px 6px 0", minHeight: 210 }}>
-            <Conejo tamano={150} style={{ flex: "none" }} />
-            <Ilustrado id="bitacora" alto={88} style={{ flex: "none", marginBottom: 22 }} />
-            <Gato tamano={120} style={{ flex: "none" }} />
+            <Conejo tamano={100} style={{ flex: "none" }} />
+            <Ilustrado id="bitacora" alto={64} style={{ flex: "none", marginBottom: 22 }} />
+            <Gato tamano={88} style={{ flex: "none" }} />
           </div>
         }
         papel="analista de presupuestos de la oficina de cooperación"
