@@ -39,7 +39,7 @@
 | [x] | pro-ja-h04-dominante-o-dominado | JA4 | ¿Dominante o dominado? | Ubicar seis actores en el plano de poder | medio |
 | [x] | pro-ja-h05-encuentra-error | JA4 (E-JA4) | Encuentra el error | Tocar la zona mal nombrada y el renglón errado | medio |
 | [x] | pro-ja-h06-que-alianza-crece | JA5 (E-JA5) | ¿Qué alianza crece? | Predecir (A-B-C-D, la única) y mover el deslizador de poder | dificil |
-| [ ] | pro-ja-h07-repaso | T5–T7 | Repaso mezclado T5–T7 | Microdesafíos con mecánicas mezcladas | medio |
+| [x] | pro-ja-h07-repaso | T5–T7 | Repaso mezclado T5–T7 | Microdesafíos con mecánicas mezcladas | medio |
 
 ## Pasada de alineación con los Aprender
 

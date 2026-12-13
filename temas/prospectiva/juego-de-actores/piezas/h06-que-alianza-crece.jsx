@@ -48,7 +48,7 @@ export const ITEMS = [
       { id: "C", texto: "Comprador + gerencia", retro: "Sí: junta al dominante más fuerte con un actor de enlace." },
       { id: "B", texto: "Gobierno + tostadora", retro: "Se queda en 2: el gobierno compensa a la tostadora." },
       { id: "A", texto: "Caficultores + ambiental", retro: "Son los dos actores con menos fuerza: su alianza se encoge." },
-      { id: "N", texto: "Ninguna: las tres siguen en 2", retro: "Eso es contar sin pesar el poder (E-JA5). La fase 6 pesa." },
+      { id: "N", texto: "Ninguna: las tres siguen en 2", retro: "Eso es contar sin pesar el poder. La fase 6 pesa." },
     ] },
   { id: "encoge", consigna: "Con el poder al máximo, ¿qué alianza se encoge más?", correcta: "A",
     opciones: [

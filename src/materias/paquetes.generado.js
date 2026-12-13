@@ -11673,6 +11673,66 @@ export const PAQUETES = {
             "retro": "El poder pesa la postura; no decide solo quién gana."
           }
         ]
+      },
+      {
+        "id": "pro-ja-h07-repaso",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h07-repaso.jsx",
+        "nombre": "Repaso mezclado T5–T7",
+        "concepto": "prospectiva/alianzas-conflictos",
+        "subtema": "poder",
+        "orden": 13,
+        "bases": [
+          "prospectiva/actores",
+          "prospectiva/matriz-posiciones",
+          "prospectiva/grados-poder",
+          "prospectiva/igo"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "m1": "T7 · la sequía no es actor: es variable (E-JA1)",
+          "m2": "T5 · importancia alta y gobernabilidad baja: retos (IGO)",
+          "m3": "T6 · influencia 10, dependencia 1: variable de entrada",
+          "m4": "T7 · «ni lo apoyamos ni lo frenamos»: 0 (E-JA3)",
+          "m5": "T7 · influencia 2, dependencia 10: dominados",
+          "m6": "T7 · postura declarada en público: contrastar fuentes (E-JA6)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. En una reunión pública, el gobierno local dijo +1 al precio mínimo, pero no ha hecho nada por él. ¿Qué pones en la matriz de posiciones?",
+            "opciones": [
+              "Contrasto con otras fuentes antes de poner la postura",
+              "+1: lo dijo en público",
+              "−1: seguro miente"
+            ],
+            "correcta": 0,
+            "retro": "Los actores pueden esconder su proyecto: la postura se contrasta."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Sobre «tostar en el país», el gobierno local dice: «Ni lo apoyamos ni lo frenamos». ¿Qué postura va en su casilla?",
+            "opciones": [
+              "0",
+              "+1",
+              "−1"
+            ],
+            "correcta": 0,
+            "retro": "Ni a favor ni en contra: neutral, 0."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Alguien propone poner «la sequía que puede llegar en 2030» en la lista de actores. ¿Va?",
+            "opciones": [
+              "No: es una variable, no tiene proyecto",
+              "Sí: cambia todo el sistema",
+              "Sí, si es muy probable"
+            ],
+            "correcta": 0,
+            "retro": "La sequía cambia el sistema, pero no quiere nada: es variable."
+          }
+        ]
       }
     ]
   }
@@ -12050,4 +12110,5 @@ export const COMPONENTES = {
   "pro-ja-h04-dominante-o-dominado": () => import("../../temas/prospectiva/juego-de-actores/piezas/h04-dominante-o-dominado.jsx"),
   "pro-ja-h05-encuentra-error": () => import("../../temas/prospectiva/juego-de-actores/piezas/h05-encuentra-error.jsx"),
   "pro-ja-h06-que-alianza-crece": () => import("../../temas/prospectiva/juego-de-actores/piezas/h06-que-alianza-crece.jsx"),
+  "pro-ja-h07-repaso": () => import("../../temas/prospectiva/juego-de-actores/piezas/h07-repaso.jsx"),
 };
