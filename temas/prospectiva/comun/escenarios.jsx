@@ -213,9 +213,9 @@ export const CUADRANTES_ES = {
 /*
  * PLANO DE EJES — x, y: ids de EJES (o null) · nombres: si true, cada cuadrante con su nombre e imagen ·
  * marca: clave "x-y" resaltada · prob: { "x-y": número 0–1 } medidor de probabilidad SMIC por cuadrante ·
- * bandera: clave con el banderín de la apuesta. Lo que no puede ser se raya en rosa y se dice.
+ * bandera: clave con el banderín de la apuesta · revela: false esconde lo imposible hasta que se responda. Lo que no puede ser se raya en rosa y se dice.
  */
-export function PlanoEjes({ x = null, y = null, nombres = false, marca = null, prob = null, bandera = null, onTocar = null }) {
+export function PlanoEjes({ x = null, y = null, revela = true, nombres = false, marca = null, prob = null, bandera = null, onTocar = null }) {
   const ex = x && EJES[x], ey = y && EJES[y];
   const apagado = (cx, cy) => {
     if (ex?.tipo === "firme" && cx === 0) return "Tendencia firme: este lado no va a pasar";
@@ -233,7 +233,7 @@ export function PlanoEjes({ x = null, y = null, nombres = false, marca = null, p
         {celdas.map(([cx, cy]) => {
           const k = `${cx}-${cy}`;
           const listo = ex && ey;
-          const off = listo ? apagado(cx, cy) : null;
+          const off = listo && revela ? apagado(cx, cy) : null;
           const q = CUADRANTES_ES[k];
           const P = prob?.[k];
           const Tag = onTocar && listo && !off ? "button" : "div";

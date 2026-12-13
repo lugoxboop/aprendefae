@@ -12431,6 +12431,61 @@ export const PAQUETES = {
             "retro": "La casilla nueva se combina con los 729 caminos de los otros seis."
           }
         ]
+      },
+      {
+        "id": "pro-es-h05-elige-tus-ejes",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h05-elige-tus-ejes.jsx",
+        "nombre": "Elige tus ejes",
+        "concepto": "prospectiva/ejes-schwartz",
+        "subtema": "construir",
+        "orden": 9,
+        "bases": [
+          "prospectiva/tipos-escenarios",
+          "prospectiva/imponderables"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "eje": "segundo eje con el relevo: precio internacional (no la edad, tendencia firme; no el color de los sacos, poco importante) (E-EC4)",
+          "depende": "precio internacional × precio de la tostadora: dependen, dos cuadrantes imposibles",
+          "relato": "«se paga bien, no hay quién recoja»: precio alto · jóvenes se van"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera y armas los ejes de Schwartz. Un colega propone como eje «la edad promedio de los socios sube», que ya se sabe que pasa. ¿Sirve?",
+            "opciones": [
+              "No: es tendencia firme, no incertidumbre",
+              "Sí: es muy importante",
+              "Sí, si se cruza con el precio"
+            ],
+            "correcta": 0,
+            "retro": "Un eje necesita incertidumbre: lo que ya se sabe deja medio plano vacío."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Un colega cruza el precio internacional del café con el precio que paga la tostadora, que lo sigue. ¿Sirven esos ejes?",
+            "opciones": [
+              "No: dependen entre sí",
+              "Sí: son dos precios inciertos",
+              "Sí: dan cuatro cuadrantes"
+            ],
+            "correcta": 0,
+            "retro": "Si un eje sigue al otro, dos de los cuatro espacios son imposibles."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Tus ejes son precio internacional y si los jóvenes vuelven al campo. ¿Cuántos espacios de futuro salen?",
+            "opciones": [
+              "4",
+              "2",
+              "8"
+            ],
+            "correcta": 0,
+            "retro": "Dos ejes cruzados, cada uno con dos polos: cuatro espacios de futuro."
+          }
+        ]
       }
     ]
   }
@@ -12822,4 +12877,5 @@ export const COMPONENTES = {
   "pro-es-h02-que-tipo-es": () => import("../../temas/prospectiva/escenarios/piezas/h02-que-tipo-es.jsx"),
   "pro-es-h03-cuantos-futuros": () => import("../../temas/prospectiva/escenarios/piezas/h03-cuantos-futuros.jsx"),
   "pro-es-h04-encuentra-error": () => import("../../temas/prospectiva/escenarios/piezas/h04-encuentra-error.jsx"),
+  "pro-es-h05-elige-tus-ejes": () => import("../../temas/prospectiva/escenarios/piezas/h05-elige-tus-ejes.jsx"),
 };
