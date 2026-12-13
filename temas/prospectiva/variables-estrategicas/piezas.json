@@ -246,6 +246,60 @@
           "retro": "Cada variable se define; si no, nadie puede llenar su casilla."
         }
       ]
+    },
+    {
+      "id": "pro-ve-h05-quien-sube",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h05-quien-sube.jsx",
+      "nombre": "¿Quién sube?",
+      "concepto": "prospectiva/micmac-indirecto",
+      "subtema": "micmac",
+      "orden": 10,
+      "bases": [
+        "prospectiva/plano-micmac"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "sube": "predicción: con caminos de dos pasos la formación sube del 2.º al 1.er puesto (E-VE5)",
+        "prima": "con la flecha nueva ingreso → formación, de la prima sale 1 camino de dos pasos",
+        "nuclear": "caso nuclear de Godet: el MICMAC reordena lo que dijo el grupo, no lo corrige"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. La formación influye solo en la calidad, y la calidad influye en la prima y en el ingreso. Al contar caminos de dos pasos, ¿qué le pasa a la formación?",
+          "opciones": [
+            "Sube en la clasificación",
+            "Baja en la clasificación",
+            "Queda igual"
+          ],
+          "correcta": 0,
+          "retro": "Llega a dos variables a través de la calidad: sube."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. En el estudio nuclear francés que cita Godet, una variable pasó del puesto 32 al 10 con el MICMAC. ¿Qué hizo el MICMAC?",
+          "opciones": [
+            "Reordenó lo que dijo el grupo",
+            "Corrigió al grupo",
+            "Trajo datos nuevos"
+          ],
+          "correcta": 0,
+          "retro": "Usa la misma matriz del grupo y cuenta caminos indirectos."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. La prima influye en el ingreso y el ingreso en la formación. ¿Cuántos caminos de dos pasos salen de la prima?",
+          "opciones": [
+            "1",
+            "0",
+            "2"
+          ],
+          "correcta": 0,
+          "retro": "Prima → ingreso → formación: un camino de dos pasos."
+        }
+      ]
     }
   ]
 }
