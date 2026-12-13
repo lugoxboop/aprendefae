@@ -593,6 +593,21 @@ export const PREGUNTAS = {
     pregunta: "¿Cómo queda x⁻⁴ con exponente positivo?" },
   "ea10-q5": { pieza: "pc-ea-a10-simplificar-exponentes", subtema: "precalculo/simplificar-exponentes", rol: INFORME, situacion: "Teo debe simplificar la expresión de la pizarra y dejar exponentes positivos (x distinto de 0).",
     pregunta: "¿Cómo queda simplificada esta expresión?" },
+  "ea11-q1": { pieza: "pc-ea-a11-exponentes-fraccionarios", subtema: "precalculo/exponentes-fraccionarios", rol: INFORME, situacion: "En el informe aparece 100 elevado a 1/2, un exponente que es fracción. Aún no lo vimos: predice.",
+    pregunta: "¿Cuánto vale 100 elevado a 1/2?",
+    opciones: [o("50", false, "Así se dividió 100 entre 2. El exponente ½ no divide: mira la pizarra, dos copias de ese número dan 100."), o("10", true, "Eso: dos copias de 100 elevado a ½ dan 100 elevado a 1, y 10 · 10 = 100. Mira la pizarra."), o("10\u00A0000", false, "10 000 es 100 · 100, que sería exponente 2. Con ½, dos copias dan apenas 100.")] },
+  "ea11-q2": { pieza: "pc-ea-a11-exponentes-fraccionarios", subtema: "precalculo/exponentes-fraccionarios", rol: INFORME, situacion: "El simulador llega solo hasta la raíz cúbica. Teo calcula a mano 81 elevado a 1/4.",
+    pregunta: "¿Cuánto vale 81 elevado a 1/4?" },
+  "ea11-q3": { pieza: "pc-ea-a11-exponentes-fraccionarios", subtema: "precalculo/exponentes-fraccionarios", rol: INFORME, situacion: "En el ejemplo, la línea 1 es 27 elevado a 2/3 y la línea 2 es (27 elevado a 1/3)².",
+    pregunta: "¿Qué ley convierte la línea 1 en la línea 2?",
+    opciones: [o("Cociente de igual base", false, "Aquí nada se divide. Sale un paréntesis elevado, y sus exponentes se multiplican: (1/3) · 2 = 2/3."), o("Potencia de una potencia", true, "Eso: un paréntesis elevado multiplica los exponentes, (1/3) · 2 = 2/3. Es la ley de A7."), o("Potencia de un producto", false, "Adentro hay un solo factor, 27. Aquí un paréntesis elevado: (1/3) · 2 = 2/3, se multiplican.")] },
+  "ea11-q4": { pieza: "pc-ea-a11-exponentes-fraccionarios", subtema: "precalculo/exponentes-fraccionarios", rol: INFORME, situacion: "Para seguir el ejemplo, Teo necesita lo de adentro del paréntesis: 27 elevado a 1/3, la raíz cúbica de 27.",
+    pregunta: "¿Cuánto vale 27 elevado a 1/3?",
+    opciones: [o("9", false, "Así se dividió 27 entre 3. El exponente ⅓ pide el número que, en 3 copias, da 27: 9 · 9 · 9 se pasa."), o("81", false, "81 es 27 · 3. El exponente ⅓ no multiplica: pide el número que, en 3 copias, da 27."), o("3", true, "Eso: 3 · 3 · 3 = 27, así que 27 elevado a ⅓ es la raíz cúbica de 27: 3.")] },
+  "ea11-q5": { pieza: "pc-ea-a11-exponentes-fraccionarios", subtema: "precalculo/exponentes-fraccionarios", rol: INFORME, situacion: "El ejemplo partió 16 elevado a 3/4 en (16 elevado a 1/4)³. Te toca terminar la cuenta.",
+    pregunta: "¿Cuánto vale 16 elevado a 3/4?" },
+  "ea11-q6": { pieza: "pc-ea-a11-exponentes-fraccionarios", subtema: "precalculo/exponentes-fraccionarios", rol: INFORME, situacion: "Teo expresa √x · ∛x como una sola potencia de x (x positivo). Teclea solo el exponente: numerador, a/b, denominador.",
+    pregunta: "¿Qué exponente lleva la x?" },
 };
 
 export const palabras = (s) => (s || "").replace(/[−+·=()]/g, " ").split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length;
