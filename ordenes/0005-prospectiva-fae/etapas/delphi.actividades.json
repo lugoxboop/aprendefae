@@ -35,8 +35,8 @@
     {
       "id": "pro-de-h06-arregla-la-pregunta",
       "titulo": "Arregla la pregunta",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-z7qrtx@4974ca0d"
     },
     {
       "id": "pro-de-h07-repaso",
@@ -47,5 +47,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-13T16:28:57.074Z"
+  "actualizado": "2026-12-13T16:31:09.824Z"
 }
