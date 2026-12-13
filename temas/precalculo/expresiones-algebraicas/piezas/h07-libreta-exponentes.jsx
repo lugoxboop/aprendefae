@@ -32,8 +32,8 @@ export const LINEAS = [
   { id: "l5", tex: "(2x)^3=2x^3", error: true, pedida: "8x^3", grupos: [["2", "x"], ["2", "x"], ["2", "x"]], cuenta: "2·2·2 y x·x·x → 8x³",
     retroJuicio: { bien: "El cubo es de todo el paréntesis: el 2 también se repite.", mal: "" }, retro: "8x³: el 2 también sale tres veces, 2³ = 8.",
     tipicos: [{ resp: "2x^3", retro: "El 2 está dentro del paréntesis: también va al cubo." }, { resp: "6x^3", retro: "2³ es 2·2·2 = 8, no 2·3." }] },
-  { id: "l6", tex: "x^6\\div x^2=x^3", error: true, pedida: "x^4", grupos: [["x", "x", "x", "x", "x", "x"]], abajo: ["x", "x"], cuenta: "6 − 2 = 4 factores quedan → x⁴",
-    retroJuicio: { bien: "Al dividir se tachan factores: no se divide el exponente.", mal: "" }, retro: "x⁴: se restan los exponentes, 6 − 2.",
+  { id: "l6", tex: "x^6\\div x^2=x^3", error: true, pedida: "x^4", grupos: [["x", "x", "x", "x", "x", "x"]], abajo: ["x", "x"], cuenta: "6 − 2 = 4 factores quedan → x⁴",
+    retroJuicio: { bien: "Al dividir se tachan factores: no se divide el exponente.", mal: "" }, retro: "x⁴: se restan los exponentes, 6 − 2.",
     tipicos: [{ resp: "x^3", retro: "6 ÷ 2 no: se tachan 2 factores de 6, quedan 4." }] },
 ];
 
@@ -69,9 +69,9 @@ export default function H07LibretaExponentes({ pieza, terminar, onFallo }) {
       <Portada id={id} css={CSS_EA + CSS} onEmpezar={() => setEmpezado(true)}
         escena={
           <div className="of-escena of-escena--piso" data-escena style={{ display: "flex", alignItems: "flex-end", justifyContent: "center", padding: "12px 6px 0", minHeight: 210 }}>
-            <Conejo tamano={112} style={{ flex: "none" }} />
-            <Ilustrado id="bitacora" alto={72} style={{ flex: "none", marginBottom: 22 }} />
-            <Gato tamano={96} style={{ flex: "none" }} />
+            <Conejo tamano={100} style={{ flex: "none" }} />
+            <Ilustrado id="bitacora" alto={64} style={{ flex: "none", marginBottom: 22 }} />
+            <Gato tamano={88} style={{ flex: "none" }} />
           </div>
         }
         papel="analista de presupuestos de la oficina de cooperación"

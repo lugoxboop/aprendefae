@@ -211,7 +211,7 @@ function P3Raiz({ listo }) {
       )}
       {fase >= 3 && (
         <AlaVista>
-          <p className="pc-porque"><M t={`\\sqrt{36 + 64} = \\sqrt{100} = 10`} /> es el lado de un cuadrado de área 100. El de lado <M t="6 + 8 = 14" /> tiene además las franjas. <strong>La raíz tampoco reparte sobre una suma.</strong></p>
+          <p className="pc-porque"><M t={`\\sqrt{36 + 64} = \\sqrt{100} = 10`} /> es el lado de un cuadrado de área 100. El de lado <span style={{ whiteSpace: "nowrap" }}><M t="6 + 8 = 14" /></span> tiene además las franjas. <strong>La raíz tampoco reparte sobre una suma.</strong></p>
         </AlaVista>
       )}
     </>

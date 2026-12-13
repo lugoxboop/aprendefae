@@ -329,4 +329,10 @@
   .pc .ea9-cuenta { flex-wrap: wrap; max-width: 100%; }
   .pc .ea9-suma { font-size: 18px; }
   .pc .ea11-p5.ea-grande { font-size: 20px; }
+  .pc .ea6-factores[data-largo="1"] { font-size: 16px; }
+  .pc .ea10-ley-tex { font-size: 15px; }
 }
+/* Cadenas de 8 a 10 factores (x⁵ · x⁵): en una sola línea también a 360–420. */
+.pc .ea6-factores[data-largo="1"] .ea6-punto { padding: 0 1px; font-size: 15px; }
+@media (min-width: 360px) { .pc .ea6-factores[data-largo="1"] { font-size: 18px; gap: 6px 0; } }
+.pc .ea10-ley-tex .katex-html { white-space: nowrap; }
