@@ -12054,6 +12054,60 @@ export const PAQUETES = {
             "retro": "El ábaco abre el debate; el Delphi es el que busca convergencia."
           }
         ]
+      },
+      {
+        "id": "pro-de-h06-arregla-la-pregunta",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h06-arregla-la-pregunta.jsx",
+        "nombre": "Arregla la pregunta",
+        "concepto": "prospectiva/limites-delphi",
+        "subtema": "metodo",
+        "orden": 12,
+        "bases": [
+          "prospectiva/rondas-delphi"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "r1-doble": "pregunta doble (precio y fertilizante) → dos preguntas de un hecho (E-DE6)",
+          "r2-vaga": "pregunta vaga («¿mejorará el futuro?») → precisa y cuantificable",
+          "r3-dependiente": "pregunta que depende de otra respuesta → independiente"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera y revisas el cuestionario de su Delphi. Dice: «¿Subirán el precio del café y el costo del fertilizante antes de 2035?». ¿Qué falla?",
+            "opciones": [
+              "Pide dos cosas a la vez",
+              "Es demasiado corta",
+              "Pregunta por el futuro"
+            ],
+            "correcta": 0,
+            "retro": "Es doble: un experto no puede decir sí a una y no a la otra."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera y revisas su cuestionario Delphi. Dice: «¿Mejorará el futuro del café en la región?». ¿Cómo la arreglas?",
+            "opciones": [
+              "«¿En qué año la mitad de los socios venderá café con sello de calidad?»",
+              "«¿Mejorará mucho el café de la región?»",
+              "«¿Mejorarán la calidad, el precio y el clima?»"
+            ],
+            "correcta": 0,
+            "retro": "Precisa y cuantificable: todos entienden lo mismo y se responde con un año."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Su cuestionario Delphi pregunta: «Si la variedad resistente llega en 2028, ¿en qué año la tendrá la mitad de las fincas?». ¿Qué regla de Godet rompe?",
+            "opciones": [
+              "Independencia: depende de otra respuesta",
+              "Precisión: es vaga",
+              "Ninguna: está bien"
+            ],
+            "correcta": 0,
+            "retro": "Solo se responde sabiendo cuándo llega la variedad: no es independiente."
+          }
+        ]
       }
     ]
   }
@@ -12438,4 +12492,5 @@ export const COMPONENTES = {
   "pro-de-h03-pasa-el-umbral": () => import("../../temas/prospectiva/delphi/piezas/h03-pasa-el-umbral.jsx"),
   "pro-de-h04-encuentra-error": () => import("../../temas/prospectiva/delphi/piezas/h04-encuentra-error.jsx"),
   "pro-de-h05-delphi-o-abaco": () => import("../../temas/prospectiva/delphi/piezas/h05-delphi-o-abaco.jsx"),
+  "pro-de-h06-arregla-la-pregunta": () => import("../../temas/prospectiva/delphi/piezas/h06-arregla-la-pregunta.jsx"),
 };
