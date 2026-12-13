@@ -621,7 +621,7 @@ export const TENDENCIAS = {
   demografia: { nombre: "Demografía", img: "anden-metro", cifra: "Clase media: 1.845 → 4.884 millones (2009–2030)", fuente: "Kharas, 2010" },
   urbanizacion: { nombre: "Urbanización", img: "edificio-oficinas", cifra: "Más del 90 % de América Latina en ciudades hacia 2030", fuente: "Bitar, 2014" },
   clima: { nombre: "Cambio climático", img: "m:nube-tormenta", cifra: "Lluvias que cambian y afectan las cosechas", fuente: "Bitar, 2014" },
-  ciudadania: { nombre: "Empoderamiento ciudadano", img: "ficha-voto", cifra: "Alfabetización: 84 % (2010) → 90 % (2030)", fuente: "UNESCO" },
+  ciudadania: { nombre: "Empoderamiento ciudadano", img: "urna-vidrio", cifra: "Alfabetización: 84 % (2010) → 90 % (2030)", fuente: "UNESCO" },
 };
 
 /*

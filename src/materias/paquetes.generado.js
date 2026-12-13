@@ -10483,6 +10483,62 @@ export const PAQUETES = {
             "retro": "Poco probable y de enorme impacto: un imponderable."
           }
         ]
+      },
+      {
+        "id": "pro-ea-h04-cruce-tendencias",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h04-cruce-tendencias.jsx",
+        "nombre": "El cruce de tendencias",
+        "concepto": "prospectiva/tendencias-mundiales",
+        "subtema": "tendencias",
+        "orden": 9,
+        "bases": [
+          "prospectiva/tendencias-megatendencias",
+          "prospectiva/tendencias-mundiales"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "x1": "9.000 millones en 2050 y tierra que cubre el 20 % → demografía × recursos naturales",
+          "x2": "lluvias que cambian y cosechas inciertas → cambio climático × recursos naturales",
+          "x3": "incongruencia clase media que consume y clima → demografía × cambio climático",
+          "x4": "clases medias exigen participación → demografía × empoderamiento ciudadano"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera y lees a Bitar (2014): en 2050 seremos 9.000 millones y la tierra nueva no alcanza para la comida. ¿Qué dos tendencias se cruzan?",
+            "opciones": [
+              "Demografía y recursos naturales",
+              "Urbanización y tecnologías",
+              "Clima y empoderamiento"
+            ],
+            "correcta": 0,
+            "retro": "Más gente (demografía) presiona los alimentos y la tierra (recursos naturales)."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Bitar ve una «incongruencia»: la clase media crece y consume más justo cuando el clima amenaza. ¿Qué tendencias se cruzan?",
+            "opciones": [
+              "Demografía y cambio climático",
+              "Tecnologías y urbanización",
+              "Recursos naturales y empoderamiento"
+            ],
+            "correcta": 0,
+            "retro": "Clases medias (demografía) frente al cambio climático."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Según Bitar, las clases medias más educadas exigen más participación a sus gobiernos. ¿Qué tendencias se cruzan?",
+            "opciones": [
+              "Demografía y empoderamiento ciudadano",
+              "Urbanización y clima",
+              "Tecnologías y recursos naturales"
+            ],
+            "correcta": 0,
+            "retro": "Clases medias (demografía) que piden participar: empoderamiento ciudadano."
+          }
+        ]
       }
     ]
   }
@@ -10836,4 +10892,5 @@ export const COMPONENTES = {
   "pro-ea-h01-que-analisis": () => import("../../temas/prospectiva/estado-del-arte/piezas/h01-que-analisis.jsx"),
   "pro-ea-h02-proyectivo-prospectivo": () => import("../../temas/prospectiva/estado-del-arte/piezas/h02-proyectivo-prospectivo.jsx"),
   "pro-ea-h03-tendencia-o-no": () => import("../../temas/prospectiva/estado-del-arte/piezas/h03-tendencia-o-no.jsx"),
+  "pro-ea-h04-cruce-tendencias": () => import("../../temas/prospectiva/estado-del-arte/piezas/h04-cruce-tendencias.jsx"),
 };
