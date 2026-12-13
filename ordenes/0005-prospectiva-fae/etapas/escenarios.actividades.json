@@ -41,11 +41,11 @@
     {
       "id": "pro-es-h07-repaso",
       "titulo": "Repaso mezclado T6–T9",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-dl07p0@78d83882"
     }
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-13T18:26:56.706Z"
+  "actualizado": "2026-12-13T18:29:41.513Z"
 }
