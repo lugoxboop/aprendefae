@@ -23,8 +23,8 @@
     {
       "id": "h04",
       "titulo": "¿Dentro o fuera?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-9u33kh@7eab4b6b"
     },
     {
       "id": "h05",
@@ -53,5 +53,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-13T04:22:11.404Z"
+  "actualizado": "2026-12-13T04:24:22.081Z"
 }
