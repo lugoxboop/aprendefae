@@ -59,8 +59,8 @@
     {
       "id": "A10",
       "titulo": "Simplificar con varias leyes",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#984"
     },
     {
       "id": "A11",
@@ -76,5 +76,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-13T02:35:07.457Z"
+  "actualizado": "2026-12-13T04:38:47.147Z"
 }
