@@ -277,3 +277,4 @@
 .pc .ea9-tabla p > span:first-child { font: 600 13px var(--pc-sans); color: var(--pc-ink2); }
 .pc .ea9-falta { border-top: 1px solid var(--pc-borde); padding-top: 4px; }
 .pc .ea9-controles, .pc .ea9-avista { scroll-margin-bottom: 96px; }
+.pc .ea9-pizarra .pc-rotulo { text-align: center; }
