@@ -39,7 +39,12 @@
       "ref": "claude/project-thread-32lfem@302ee5d5"
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-13T20:26:55.483Z",
+      "texto": "Gen T10: común propio estrategias.jsx; árbol de pertinencia de arriba abajo; 6 nodos provisionales (promedio ponderado → precalculo/porcentaje); ET4 y ET6 en el repaso; repaso 50 FP; imágenes Gemini del plan §6 pendientes. PR #1000 sin publicar."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-13T20:22:36.318Z"
+  "actualizado": "2026-12-13T20:26:55.484Z"
 }
