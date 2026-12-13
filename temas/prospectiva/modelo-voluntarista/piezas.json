@@ -1,0 +1,58 @@
+{
+  "materia": "prospectiva",
+  "tema": "modelo-voluntarista",
+  "estado": "preparacion",
+  "subtemas": [
+    { "id": "modelo", "nombre": "El modelo y sus pasos" },
+    { "id": "herramientas", "nombre": "Herramientas por paso" },
+    { "id": "escenario-apuesta", "nombre": "Escenario apuesta" }
+  ],
+  "piezas": [
+    {
+      "id": "pro-mv-h01-ordena-modelo",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h01-ordena-modelo.jsx",
+      "nombre": "Ordena el modelo",
+      "concepto": "prospectiva/pasos-modelo",
+      "subtema": "modelo",
+      "orden": 3,
+      "bases": ["prospectiva/modelo-voluntarista", "prospectiva/pasos-modelo"],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "estado": "paso 1: estado del arte",
+        "factores": "paso 2: factores de cambio",
+        "variables": "paso 3: variables estratégicas",
+        "actores": "paso 4: juego de actores",
+        "escenarios": "paso 5: escenarios (E-MV2 si va antes de variables)",
+        "vigia": "paso 6: plan vigía",
+        "estrategias": "paso 7: estrategias",
+        "r2": "hueco entre variables y escenarios → juego de actores",
+        "r3": "saltar el estado del arte → no (E-MV3)"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de una cooperativa cafetera que aplica el modelo prospectivo voluntarista. Ya tiene sus variables estratégicas. ¿Cuál es el paso siguiente?",
+          "opciones": ["Juego de actores", "Escenarios", "Estado del arte"],
+          "correcta": 0,
+          "retro": "Tras las variables se mira quién puede moverlas: el juego de actores."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. La gerente quiere saltarse el estado del arte porque «ya conocemos el café». En el modelo voluntarista, ¿qué respondes?",
+          "opciones": ["Va primero: sin él, los factores salen a ciegas", "Se puede saltar con experiencia", "Se hace al final, para confirmar"],
+          "correcta": 0,
+          "retro": "El estado del arte es el primer paso y el insumo de los demás."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera que aplica el modelo voluntarista. ¿Con qué paso termina el modelo?",
+          "opciones": ["Estrategias", "Escenarios", "Plan vigía"],
+          "correcta": 0,
+          "retro": "Termina en estrategias: objetivos, metas y acciones hacia el escenario apuesta."
+        }
+      ]
+    }
+  ]
+}

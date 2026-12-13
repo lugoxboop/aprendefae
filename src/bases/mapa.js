@@ -88,6 +88,7 @@ export const TEMAS_BASE = {
   "precalculo/trigonometria": { materia: "precalculo", id: "trigonometria", nombre: "Trigonometría" },
   "prospectiva/pensar-el-futuro": { materia: "prospectiva", id: "pensar-el-futuro", nombre: "Pensar el futuro" },
   "prospectiva/estrategia": { materia: "prospectiva", id: "estrategia", nombre: "Estrategia y prospectiva" },
+  "prospectiva/modelo-voluntarista": { materia: "prospectiva", id: "modelo-voluntarista", nombre: "El modelo prospectivo voluntarista" },
 };
 
 const F = "fundamentos";
@@ -2163,6 +2164,54 @@ export const CONCEPTOS = [
     materia: PR, tema: "estrategia",
     bases: ["prospectiva/exploratoria-normativa", "prospectiva/futuro-construido"],
     ficha: { idea: "Incertidumbre baja: arriesgada o robusta; alta: flexible; decisión estratégica = la que crea irreversibilidad", ejemplos: [], minutos: 2 },
+    aprender: null, video: null, estado: "provisional",
+  },
+  {
+    id: "prospectiva/modelo-voluntarista",
+    nombre: "El modelo voluntarista",
+    materia: PR, tema: "modelo-voluntarista",
+    bases: ["prospectiva/futuro-construido"],
+    ficha: { idea: "El modelo no calcula el futuro: se elige una apuesta y se construye (Mojica 2005; Vargas-Villarraga 2020)", ejemplos: [], minutos: 2 },
+    aprender: null, video: null, estado: "provisional",
+  },
+  {
+    id: "prospectiva/pasos-modelo",
+    nombre: "Los siete pasos del modelo",
+    materia: PR, tema: "modelo-voluntarista",
+    bases: ["prospectiva/modelo-voluntarista", "prospectiva/cuestiones-q0-q4"],
+    ficha: { idea: "Estado del arte, factores de cambio, variables estratégicas, juego de actores, escenarios, plan vigía y estrategias, en ese orden", ejemplos: [], minutos: 2 },
+    aprender: null, video: null, estado: "provisional",
+  },
+  {
+    id: "prospectiva/embudo-modelo",
+    nombre: "Cada paso alimenta el siguiente",
+    materia: PR, tema: "modelo-voluntarista",
+    bases: ["prospectiva/pasos-modelo"],
+    ficha: { idea: "Muchos factores, pocas variables, retos por actor, escenarios, una apuesta, acciones", ejemplos: [], minutos: 2 },
+    aprender: null, video: null, estado: "provisional",
+  },
+  {
+    id: "prospectiva/versiones-modelo",
+    nombre: "Versiones 2005 y 2020 del modelo",
+    materia: PR, tema: "modelo-voluntarista",
+    bases: ["prospectiva/pasos-modelo"],
+    ficha: { idea: "En 2020 los puntos críticos entran en factores de cambio", ejemplos: [], minutos: 2 },
+    aprender: null, video: null, estado: "provisional",
+  },
+  {
+    id: "prospectiva/herramientas-modelo",
+    nombre: "Herramientas por paso",
+    materia: PR, tema: "modelo-voluntarista",
+    bases: ["prospectiva/pasos-modelo"],
+    ficha: { idea: "MICMAC para variables, MACTOR para actores, SMIC para el plan vigía; cada herramienta en su paso", ejemplos: [], minutos: 2 },
+    aprender: null, video: null, estado: "provisional",
+  },
+  {
+    id: "prospectiva/escenario-apuesta",
+    nombre: "Escenario apuesta",
+    materia: PR, tema: "modelo-voluntarista",
+    bases: ["prospectiva/embudo-modelo", "prospectiva/exploratoria-normativa"],
+    ficha: { idea: "El futuro deseable y factible que se elige construir, no el más probable", ejemplos: [], minutos: 2 },
     aprender: null, video: null, estado: "provisional",
   },
 ];

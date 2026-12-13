@@ -505,3 +505,91 @@ export const CSS_LENTES = `
 .ph-lente[data-on="0"] img { opacity: .3; filter: grayscale(1); }
 .ph-lente[data-on="1"] { border-style: solid; border-color: #F2C14E; color: #F4F5F7; background: rgba(242,193,78,.10); }
 `;
+
+/* ═══════════════ T3 · El modelo prospectivo voluntarista (Mojica 2005; Vargas-Villarraga 2020) ═══════════════ */
+
+/*
+ * LOS SIETE PASOS del modelo, en orden (plan-curso §2). fase = color por papel (plan T3 §6): cian
+ * anticipación (1–3), ámbar actores (4), violeta acción (5–7); la fase también va escrita.
+ * pregunta: la pregunta guía de cada paso — paráfrasis didáctica de Noether (plan T3 §1), no del material.
+ * producto: lo que el paso le entrega al siguiente (sub-pasos de la presentación, en palabras propias).
+ * cifra: conteo DE JUGUETE de la pasada de Altomira por el modelo (plan T3, MV3: «cifras de juguete»).
+ */
+export const FASES = {
+  ant: { nombre: "Anticipación", color: "#4FC9E0" },
+  per: { nombre: "Actores", color: "#F2C14E" },
+  acc: { nombre: "Acción", color: "#B9A4FF" },
+};
+export const PASOS = [
+  { id: "estado", n: 1, nombre: "Estado del arte", fase: "ant", img: "estante-archivo", pregunta: "¿Qué se sabe hoy?",
+    producto: "Diagnóstico del sector", rasgo: "conceptos, contexto, competitividad y tendencias", cifra: "1 diagnóstico" },
+  { id: "factores", n: 2, nombre: "Factores de cambio", fase: "ant", img: "monton-hojas", pregunta: "¿Qué puede cambiar?",
+    producto: "Listado y familias de factores", rasgo: "todo lo que podría cambiar, agrupado", cifra: "30 factores" },
+  { id: "variables", n: 3, nombre: "Variables estratégicas", fase: "ant", img: "m:lupa", pregunta: "¿Qué factores mandan?",
+    producto: "Pocas variables y sus retos", rasgo: "los factores que más influyen", cifra: "6 variables" },
+  { id: "actores", n: 4, nombre: "Juego de actores", fase: "per", img: "mesa-redonda", pregunta: "¿Quién puede moverlas?",
+    producto: "Retos y poder de cada actor", rasgo: "quién mueve las variables y con cuánto poder", cifra: "8 actores" },
+  { id: "escenarios", n: 5, nombre: "Escenarios", fase: "acc", img: "telescopio", pregunta: "¿Qué futuros pueden darse?",
+    producto: "Escenarios y el escenario apuesta", rasgo: "los futuros posibles y el que se elige", cifra: "4 escenarios, 1 apuesta" },
+  { id: "vigia", n: 6, nombre: "Plan vigía", fase: "acc", img: "playa-faro", pregunta: "¿Qué tan probable es cada uno?",
+    producto: "Probabilidad de los escenarios", rasgo: "vigila cuán probable es cada escenario", cifra: "4 probabilidades" },
+  { id: "estrategias", n: 7, nombre: "Estrategias", fase: "acc", img: "letrero-meta", pregunta: "¿Cómo llegamos?",
+    producto: "Objetivos, metas y acciones", rasgo: "las acciones priorizadas hacia la apuesta", cifra: "5 acciones" },
+];
+export const paso = (id) => PASOS.find((p) => p.id === id);
+
+/*
+ * EMBUDO — el modelo como embudo con propósito (plan T3 §1): siete franjas de arriba abajo, cada
+ * una más angosta. Gancho de T3: el embudo ilustrado arriba y las franjas que se llenan.
+ * llenos: cuántas franjas están puestas (en orden) o un Set de ids · ver: "pregunta" | "producto" | "cifra" | null.
+ * nuevo: id de la franja que acaba de entrar (cae animada). Cada franja: número, objeto, nombre y fase escrita.
+ */
+export function Embudo({ llenos = 7, ver = "pregunta", nuevo = null, resalta = null, compacto = false }) {
+  const puesto = (p, k) => (typeof llenos === "number" ? k < llenos : llenos.has(p.id));
+  const n = PASOS.filter(puesto).length;
+  return (
+    <figure className="ph-embudo" data-compacto={compacto ? "1" : undefined} style={{ margin: 0 }} role="img"
+      aria-label={`Embudo del modelo voluntarista: ${n} de 7 pasos puestos${n ? `: ${PASOS.filter(puesto).map((p) => p.nombre).join(", ")}` : ""}.`}>
+      <Img id="embudo" alto={compacto ? 40 : 54} style={{ margin: "0 auto 2px" }} />
+      <ol aria-hidden="true">
+        {PASOS.map((p, k) => {
+          const on = puesto(p, k);
+          const f = FASES[p.fase];
+          return (
+            <li key={"f-" + p.id} className="ph-franja" data-paso={p.id} data-on={on ? "1" : undefined} data-resalta={resalta === p.id ? "1" : undefined}
+              style={{ width: `${100 - k * 5.5}%`, "--fase": f.color }}>
+              <span className={on && nuevo === p.id ? "ph-franja-in of-cae" : "ph-franja-in"}>
+                <span className="ph-franja-n">{on ? p.n : "?"}</span>
+                {on ? <>
+                  {!compacto && <Img id={p.img} alto={28} style={{ flex: "none" }} />}
+                  <span className="ph-franja-txt"><b>{p.nombre}</b>{ver && !compacto && <small>{ver === "fase" ? f.nombre : p[ver]}</small>}</span>
+                </> : <span className="ph-franja-txt ph-franja-vacia">paso {p.n}</span>}
+              </span>
+            </li>
+          );
+        })}
+      </ol>
+    </figure>
+  );
+}
+
+export const CSS_PH4 = `
+.ph-embudo ol { list-style: none; margin: 0; padding: 0; display: grid; justify-items: center; gap: 4px; }
+.ph-franja { min-height: 44px; border-radius: 10px; border: 2px dashed #4a5262; background: rgba(255,255,255,.03); display: flex; }
+.ph-embudo[data-compacto] .ph-franja { min-height: 30px; }
+.ph-franja[data-on] { border-style: solid; border-color: #3A3F49; border-left: 7px solid var(--fase); background: #F6EFD9; color: #1c1a16; }
+.ph-franja[data-resalta] { box-shadow: 0 0 0 3px #F2C14E; }
+.ph-franja-in { display: flex; align-items: center; gap: 6px; padding: 4px 8px; width: 100%; min-width: 0; }
+.ph-franja-n { flex: none; display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: #1c1a16; color: #F6EFD9; font: 800 12px/1 "Geist Mono", monospace; }
+.ph-franja:not([data-on]) .ph-franja-n { background: transparent; border: 2px dashed #6b7282; color: #8E94A0; }
+.ph-franja-txt { display: grid; min-width: 0; font: 700 14px/1.2 Geist, Inter, sans-serif; }
+.ph-franja-txt small { font: 600 12px/1.2 Geist, Inter, sans-serif; color: #5b5240; }
+.ph-franja-vacia { color: #8E94A0; font-weight: 600; font-size: 13px; }
+.ph-fases { display: flex; flex-wrap: wrap; gap: 4px 10px; justify-content: center; font: 600 12px/1.2 Geist, Inter, sans-serif; color: #D7DAE0; }
+.ph-fases span::before { content: ""; display: inline-block; width: 10px; height: 10px; margin-right: 4px; border-radius: 2px; background: var(--fase); vertical-align: -1px; }
+`;
+
+/* La leyenda de fases, escrita (el color nunca va solo). */
+export function Fases() {
+  return <p className="ph-fases" aria-label="Fases: anticipación, pasos 1 a 3; actores, paso 4; acción, pasos 5 a 7.">{Object.entries(FASES).map(([k, f]) => <span key={k} style={{ "--fase": f.color }}>{f.nombre} {k === "ant" ? "1–3" : k === "per" ? "4" : "5–7"}</span>)}</p>;
+}
