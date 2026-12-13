@@ -245,6 +245,62 @@
           "retro": "Hubo dos circulaciones; la segunda llevó la síntesis del grupo."
         }
       ]
+    },
+    {
+      "id": "pro-de-h05-delphi-o-abaco",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h05-delphi-o-abaco.jsx",
+      "nombre": "¿Delphi o ábaco?",
+      "concepto": "prospectiva/delphi-vs-abaco",
+      "subtema": "comparar",
+      "orden": 10,
+      "bases": [
+        "prospectiva/delphi",
+        "prospectiva/abaco-regnier"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "s1-roya": "año de llegada sin que el presidente arrastre: Delphi",
+        "s2-organico": "ver el desacuerdo en una sesión: ábaco de Régnier",
+        "s3-agua": "primero colores, luego convergencia: Delphi-Ábaco",
+        "s4-pasante": "«el ábaco también busca consenso»: no (E-DE5)"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. La gerente quiere saber en qué año llegará la roya resistente, sin que el presidente del gremio arrastre a los demás. ¿Qué herramienta usas?",
+          "opciones": [
+            "El Delphi",
+            "El ábaco de Régnier",
+            "Una reunión abierta"
+          ],
+          "correcta": 0,
+          "retro": "Expertos aislados en rondas anónimas: nadie se pliega al presidente."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. La gerente quiere ver, en una sola reunión, en qué están en desacuerdo socios y expertos. ¿Qué herramienta usas?",
+          "opciones": [
+            "El ábaco de Régnier",
+            "El Delphi",
+            "Una encuesta única"
+          ],
+          "correcta": 0,
+          "retro": "El ábaco muestra con colores dónde está el desacuerdo, en una sesión."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. El pasante dice que el ábaco de Régnier también busca el consenso, solo que con colores. ¿Qué le respondes?",
+          "opciones": [
+            "No: el ábaco muestra el desacuerdo",
+            "Sí: los dos buscan consenso",
+            "Sí, en dos rondas anónimas"
+          ],
+          "correcta": 0,
+          "retro": "El ábaco abre el debate; el Delphi es el que busca convergencia."
+        }
+      ]
     }
   ]
 }
