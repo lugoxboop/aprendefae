@@ -1,21 +1,21 @@
 /*
  * pro-de-h03 · ¿PASA EL UMBRAL? (Gen) — DE4 hechos portadores y consenso. Medio, 25 FP.
  *
- * Ingenio: Acero aceptaba como hecho portador de futuro lo que tuviera entre 75 % y 100 % de
+ * Ingenio: Acero aceptaba como hecho portador de futuro lo que tuviera entre 75 % y 100 % de
  * consenso. El analista recibe tableros de barras (un hecho por barra, con su cifra) y una línea de
  * umbral: toca las barras que quedan DENTRO y comprueba. Al comprobar, la línea punteada corta el
  * tablero y cada barra dice «dentro» o «fuera» (con ✓/✗ y palabra, no solo color).
- * Tres tableros con el mismo hilo: 1) el mini-Delphi de Altomira (inventado) con el 75 % de Acero;
- * la trampa es un hecho que DISMINUYE con 77 %: entra igual (el umbral mide acuerdo, no dirección).
- * 2) La gerente propone ser más exigente (80 %, hipotético) y se prueba con la figura 3 real de Acero.
- * 3) Los rasgos de la sociedad del futuro del mismo estudio, con décimas: 80,25 % entra, 79,9 % no.
+ * Tres tableros con el mismo hilo: 1) el mini-Delphi de Altomira (inventado) con el 75 % de Acero;
+ * la trampa es un hecho que DISMINUYE con 77 %: entra igual (el umbral mide acuerdo, no dirección).
+ * 2) La gerente propone ser más exigente (80 %, hipotético) y se prueba con la figura 3 real de Acero.
+ * 3) Los rasgos de la sociedad del futuro del mismo estudio, con décimas: 80,25 % entra, 79,9 % no.
  * Gancho visual: el tablero de consenso con la línea de umbral que corta en vivo.
  * Progresión: cifras lejos del umbral → cerca del umbral → a décimas del umbral.
  * Respaldo: predecir antes de ver (generación; Slamecka y Graf, 1978) y retroalimentación específica
  * por barra (Hattie y Timperley, 2007); cifras reales dan concreción (Mayer).
- * Fidelidad: plan T8 DE4 y §9 (cifras de Acero, 75 %–100 %; delincuencia común urbana aumenta,
+ * Fidelidad: plan T8 DE4 y §9 (cifras de Acero, 75 %–100 %; delincuencia común urbana aumenta,
  * corrupción disminuye). Solo se rotula la dirección que el plan da; los demás hechos llevan su
- * periodo o nada. El 80 % es una prueba de la gerente y se dice así. Los hallazgos son percepciones
+ * periodo o nada. El 80 % es una prueba de la gerente y se dice así. Los hallazgos son percepciones
  * de expertos en 2014.
  * Palabras: contexto 26, reto 9; contextos de tablero ≤ 25; retros ≤ 15.
  */
@@ -25,33 +25,33 @@ import { Barras, CSS_DE } from "../../comun/delphi.jsx";
 
 export const TABLEROS = [
   { id: "t1-altomira", umbral: 75, fuente: "Mini-Delphi de Altomira (inventado)", quien: "gato",
-    contexto: "Altomira corrió su mini-Delphi con la regla de Acero: se acepta lo que tenga 75 % de consenso o más.",
+    contexto: "Altomira corrió su mini-Delphi con la regla de Acero: se acepta lo que tenga 75 % de consenso o más.",
     hechos: [
-      { id: "lluvias", nombre: "Lluvias irregulares", v: 91, dir: "aumenta", no: "91 % de acuerdo supera el 75 %: entra." },
-      { id: "precio", nombre: "Precio internacional del café", v: 62, dir: "aumenta", si: "62 % de acuerdo no llega a 75 %: queda fuera." },
-      { id: "jovenes", nombre: "Jóvenes que se quedan en las fincas", v: 77, dir: "disminuye", no: "77 % pasa: el umbral mide acuerdo, no si el hecho sube o baja." },
-      { id: "roya", nombre: "Fincas con variedad resistente a la roya", v: 84, dir: "aumenta", no: "84 % pasa el 75 %: es hecho portador aceptado." },
-      { id: "organico", nombre: "Fincas con certificación orgánica", v: 58, dir: "aumenta", si: "58 %: los expertos no convergen; no se acepta." },
+      { id: "lluvias", nombre: "Lluvias irregulares", v: 91, dir: "aumenta", no: "91 % de acuerdo supera el 75 %: entra." },
+      { id: "precio", nombre: "Precio internacional del café", v: 62, dir: "aumenta", si: "62 % de acuerdo no llega a 75 %: queda fuera." },
+      { id: "jovenes", nombre: "Jóvenes que se quedan en las fincas", v: 77, dir: "disminuye", no: "77 % pasa: el umbral mide acuerdo, no si el hecho sube o baja." },
+      { id: "roya", nombre: "Fincas con variedad resistente a la roya", v: 84, dir: "aumenta", no: "84 % pasa el 75 %: es hecho portador aceptado." },
+      { id: "organico", nombre: "Fincas con certificación orgánica", v: 58, dir: "aumenta", si: "58 %: los expertos no convergen; no se acepta." },
     ],
     bien: "Pasan lluvias, roya y jóvenes. Que disminuya no lo saca: cuenta el acuerdo." },
   { id: "t2-acero-80", umbral: 80, fuente: "Acero (2015), figura 3 · percepciones de 2014", quien: "gerente",
-    contexto: "La gerente propone ser más exigente: 80 %. Lo prueban con la figura 3 de Acero, sobre criminalidad.",
+    contexto: "La gerente propone ser más exigente: 80 %. Lo prueban con la figura 3 de Acero, sobre criminalidad.",
     hechos: [
-      { id: "delincuencia", nombre: "Delincuencia común urbana", v: 87.3, dir: "aumenta", no: "87,3 % supera el 80 %: entra." },
-      { id: "transferencia", nombre: "Transferencia de conocimiento criminal", v: 81.2, periodo: "2015–2023", no: "81,2 % pasa el 80 %, por poco." },
-      { id: "corrupcion", nombre: "Corrupción", v: 79.3, dir: "disminuye", si: "79,3 % no llega a 80 %: con este umbral, fuera." },
-      { id: "alianza", nombre: "Alianza de grupos subversivos", v: 78.5, si: "78,5 % queda bajo el 80 %." },
-      { id: "transnacionales", nombre: "Delitos transnacionales", v: 77.8, si: "77,8 % queda bajo el 80 %." },
+      { id: "delincuencia", nombre: "Delincuencia común urbana", v: 87.3, dir: "aumenta", no: "87,3 % supera el 80 %: entra." },
+      { id: "transferencia", nombre: "Transferencia de conocimiento criminal", v: 81.2, periodo: "2015–2023", no: "81,2 % pasa el 80 %, por poco." },
+      { id: "corrupcion", nombre: "Corrupción", v: 79.3, dir: "disminuye", si: "79,3 % no llega a 80 %: con este umbral, fuera." },
+      { id: "alianza", nombre: "Alianza de grupos subversivos", v: 78.5, si: "78,5 % queda bajo el 80 %." },
+      { id: "transnacionales", nombre: "Delitos transnacionales", v: 77.8, si: "77,8 % queda bajo el 80 %." },
     ],
-    bien: "Con 80 % solo entran dos. Acero usó 75 %: entraron los cinco." },
+    bien: "Con 80 % solo entran dos. Acero usó 75 %: entraron los cinco." },
   { id: "t3-sociedad", umbral: 80, fuente: "Acero (2015) · sociedad del futuro", quien: "gato",
-    contexto: "Mismo estudio, ahora los rasgos de la sociedad del futuro. Sigue el umbral de 80 %: mira las décimas.",
+    contexto: "Mismo estudio, ahora los rasgos de la sociedad del futuro. Sigue el umbral de 80 %: mira las décimas.",
     hechos: [
-      { id: "veeduria", nombre: "Veeduría social", v: 80.25, periodo: "2015–2019", no: "80,25 % está sobre 80 %: entra por un cuarto de punto." },
-      { id: "respeto", nombre: "Respeto por las diferencias", v: 79.9, periodo: "2020–2028", si: "79,9 % no es 80 %: no se redondea hacia arriba." },
-      { id: "dignidad", nombre: "Valores de dignidad", v: 75.3, periodo: "2029–2032", si: "75,3 % queda lejos del 80 %." },
+      { id: "veeduria", nombre: "Veeduría social", v: 80.25, periodo: "2015–2019", no: "80,25 % está sobre 80 %: entra por un cuarto de punto." },
+      { id: "respeto", nombre: "Respeto por las diferencias", v: 79.9, periodo: "2020–2028", si: "79,9 % no es 80 %: no se redondea hacia arriba." },
+      { id: "dignidad", nombre: "Valores de dignidad", v: 75.3, periodo: "2029–2032", si: "75,3 % queda lejos del 80 %." },
     ],
-    bien: "Solo la veeduría social: 80,25 % pasa; 79,9 % no." },
+    bien: "Solo la veeduría social: 80,25 % pasa; 79,9 % no." },
 ];
 
 const pasan = (t) => t.hechos.filter((h) => h.v >= t.umbral).map((h) => h.id);
@@ -67,7 +67,7 @@ export default function H03PasaElUmbral({ pieza, terminar, onFallo }) {
       <Portada id={id} css={CSS_DE} onEmpezar={() => setEmpezado(true)}
         escena={<Escena izq={{ id: "tablero-magnetico", alto: 70 }} mascota={<Gato tamano={150} style={{ flex: "none", margin: "0 -4px" }} />} der={{ id: "calculadora", alto: 60 }} alto={206} />}
         papel={PAPEL_PF}
-        contexto="Acero aceptó como hecho portador de futuro todo lo que tuviera entre 75 % y 100 % de consenso entre sus expertos. Altomira hará lo mismo."
+        contexto="Acero aceptó como hecho portador de futuro todo lo que tuviera entre 75 % y 100 % de consenso entre sus expertos. Altomira hará lo mismo."
         reto="Marca los hechos que pasan el umbral y comprueba." />
     );
   }

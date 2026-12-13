@@ -190,6 +190,61 @@
           "retro": "Solo 80,25 % está entre 75 % y 100 %."
         }
       ]
+    },
+    {
+      "id": "pro-de-h04-encuentra-error",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h04-encuentra-error.jsx",
+      "nombre": "Encuentra el error",
+      "concepto": "prospectiva/hechos-portadores",
+      "subtema": "resultados",
+      "orden": 8,
+      "bases": [
+        "prospectiva/rondas-delphi",
+        "precalculo/porcentaje"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "i1-probabilidad": "«87,3 % de probabilidad»: es acuerdo entre expertos (E-DE4)",
+        "i2-certeza": "«consenso alto = seguro»: consenso no es certeza (E-DE4)",
+        "i3-una-ronda": "«una sola ronda»: hubo dos, junio y septiembre de 2014 (E-DE2)"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. En el Delphi de Acero (2015), la delincuencia común urbana aumenta con 87,3 % de consenso. ¿Qué significa ese 87,3 %?",
+          "opciones": [
+            "Cuánto coinciden los expertos en que aumenta",
+            "La probabilidad de que aumente",
+            "El porcentaje de delitos que habrá"
+          ],
+          "correcta": 0,
+          "retro": "El consenso mide acuerdo entre expertos, no probabilidad."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. El pasante escribió: «La corrupción tuvo 79,3 % de consenso en que disminuye; entonces es seguro que bajará». ¿Qué le corriges?",
+          "opciones": [
+            "Consenso alto no es certeza",
+            "Nada: 79,3 % es seguro",
+            "Que debía decir 100 %"
+          ],
+          "correcta": 0,
+          "retro": "Es la percepción de un panel en 2014, no un hecho cumplido."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. Un informe dice que el Delphi de Acero (2015) tuvo una sola ronda. ¿Cuántas circulaciones hubo?",
+          "opciones": [
+            "Dos: junio y septiembre de 2014",
+            "Una: junio de 2014",
+            "Cuatro: una por foco"
+          ],
+          "correcta": 0,
+          "retro": "Hubo dos circulaciones; la segunda llevó la síntesis del grupo."
+        }
+      ]
     }
   ]
 }

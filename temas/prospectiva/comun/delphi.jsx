@@ -54,12 +54,12 @@ export const RONDAS = [
   { id: "sintesis", n: 5, nombre: "Síntesis: moda y análisis cualitativo", corto: "Síntesis", mesa: "calculadora", viaje: null, violeta: true },
   { id: "cuestionario2", n: 6, nombre: "Segundo cuestionario: importancia, tiempo, restricciones y colaboración", corto: "2.º cuestio\u00ADnario", mesa: "fajo-formularios", viaje: null },
   { id: "c2", n: 7, nombre: "Segunda circulación, con la síntesis", corto: "2.ª circulación", fecha: "septiembre de 2014", mesa: "sobre-carta", viaje: "sintesis" },
-  { id: "analisis", n: 8, nombre: "Análisis: media, moda y percentil; se acepta con 75 % a 100 %", corto: "Análisis y aceptación", mesa: "sumadora", viaje: null },
+  { id: "analisis", n: 8, nombre: "Análisis: media, moda y percentil; se acepta con 75 % a 100 %", corto: "Análisis y aceptación", mesa: "sumadora", viaje: null },
 ];
 export const ronda = (id) => RONDAS.find((r) => r.id === id);
 
-/* Cifra con coma decimal, como en el estudio (87,3 %). */
-export const pct = (v) => `${String(v).replace(".", ",")} %`;
+/* Cifra con coma decimal, como en el estudio (87,3 %). */
+export const pct = (v) => `${String(v).replace(".", ",")} %`;
 
 /*
  * PANEL — la escena del Delphi.
@@ -127,7 +127,7 @@ export function Dir({ dir }) {
 export function Barras({ hechos, umbral, elegidos = [], onTocar = null, revela = false, marcas = {}, deshabilitado = false }) {
   return (
     <div className="de-barras" role="group" aria-label={`Hechos y su consenso; umbral ${umbral} %`}>
-      <div className="de-fila de-escala-fila" aria-hidden="true"><div className="de-escala"><span>0 %</span><span style={{ left: "50%" }}>50 %</span><span style={{ left: "100%" }}>100 %</span></div><span /></div>
+      <div className="de-fila de-escala-fila" aria-hidden="true"><div className="de-escala"><span>0 %</span><span style={{ left: "50%" }}>50 %</span><span style={{ left: "100%" }}>100 %</span></div><span /></div>
       {hechos.map((h) => {
         const dentro = elegidos.includes(h.id);
         const pasa = h.v >= umbral;

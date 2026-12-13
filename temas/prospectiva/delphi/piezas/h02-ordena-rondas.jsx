@@ -14,7 +14,7 @@
  * Respaldo: recuperación de una secuencia con retroalimentación inmediata (Roediger y Karpicke, 2006);
  * contigüidad de Mayer (lo que pasa aparece junto al paso que se pone); autoexplicación (Chi, 1994).
  * Fidelidad: plan T8 DE2 y §9 (pasos de Acero con sus fechas; 2.º cuestionario con importancia,
- * tiempo de ocurrencia, restricciones y colaboración; aceptación con 75 % a 100 %).
+ * tiempo de ocurrencia, restricciones y colaboración; aceptación con 75 % a 100 %).
  * Palabras: contexto 24, reto 10; retros ≤ 15.
  */
 import { useRef, useState } from "react";
@@ -43,7 +43,7 @@ export const HIZO = {
   sintesis: "Moda y análisis cualitativo: queda una lista manejable de hechos.",
   cuestionario2: "Ahora pregunta importancia, tiempo de ocurrencia, restricciones y colaboración.",
   c2: "Septiembre de 2014: cada experto responde viendo la síntesis del grupo.",
-  analisis: "Media, moda y percentil; se acepta con 75 % a 100 % de consenso.",
+  analisis: "Media, moda y percentil; se acepta con 75 % a 100 % de consenso.",
 };
 
 export const PREGUNTAS = [
