@@ -73,6 +73,63 @@
           "retro": "La lluvia toca la calidad sin pasar por otra variable: es directa."
         }
       ]
+    },
+    {
+      "id": "pro-ve-h02-suma-la-matriz",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h02-suma-la-matriz.jsx",
+      "nombre": "Suma la matriz",
+      "concepto": "prospectiva/influencia-dependencia",
+      "subtema": "matriz",
+      "orden": 5,
+      "bases": [
+        "prospectiva/matriz-influencias"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "explica": "autoexplicación: la suma de la fila mide lo que la variable hace (influencia)",
+        "for-inf": "influencia de la formación = 3 (E-VE3: el 2 de la columna)",
+        "cal-inf": "influencia de la calidad = 3 (no 6, que es su columna)",
+        "cal-dep": "dependencia de la calidad = 6",
+        "pri-inf": "matriz nueva: influencia de la prima = 3",
+        "pri-dep": "matriz nueva: dependencia de la prima = 5"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. En la matriz de influencias, la fila de la calidad suma 3 y su columna suma 6. ¿Cuál es su influencia?",
+          "opciones": [
+            "3",
+            "6",
+            "9"
+          ],
+          "correcta": 0,
+          "retro": "La influencia es la suma de la fila: lo que la variable hace."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. La columna de la prima por calidad tiene 2, 3 y 0. ¿Cuál es su dependencia?",
+          "opciones": [
+            "5",
+            "3",
+            "2"
+          ],
+          "correcta": 0,
+          "retro": "La dependencia es la suma de la columna: 2 + 3 + 0 = 5."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. En la matriz, ¿qué mide la suma de la fila de una variable?",
+          "opciones": [
+            "Cuánto influye en las demás",
+            "Cuánto la influyen las demás",
+            "Cuántas casillas no son cero"
+          ],
+          "correcta": 0,
+          "retro": "La fila es lo que la variable hace: su influencia."
+        }
+      ]
     }
   ]
 }

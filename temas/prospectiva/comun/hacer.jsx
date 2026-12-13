@@ -968,7 +968,7 @@ export function Matriz({ ids, m, ocultas = [], conFila = false, conCol = false, 
   };
   return (
     <div className="ph-mz" role="group" aria-label="Matriz de influencias directas: la fila influye en la columna">
-      <table className="ph-mz-tabla">
+      <table className="ph-mz-tabla" data-sumas={conFila ? "1" : undefined}>
         <thead>
           <tr>
             <th className="ph-mz-esq" scope="col"><span style={{ color: INF }}>fila influye →</span><span style={{ color: DEP }}>↓ columna recibe</span></th>
@@ -981,7 +981,7 @@ export function Matriz({ ids, m, ocultas = [], conFila = false, conCol = false, 
         <tbody>
           {ids.map((v, i) => (
             <tr key={v}>
-              <th scope="row" className="ph-mz-fil" data-fila={filaVer === i ? "1" : undefined}><Img id={VARIABLES[v].img} alto={20} style={{ maxWidth: 24, objectFit: "contain" }} /><span>{VARIABLES[v].corto}</span></th>
+              <th scope="row" className="ph-mz-fil" data-fila={filaVer === i ? "1" : undefined}>{!conFila && <Img id={VARIABLES[v].img} alto={20} style={{ maxWidth: 24, objectFit: "contain" }} />}<span>{VARIABLES[v].corto}</span></th>
               {ids.map((_, j) => celda(i, j))}
               {conFila && <td className="ph-mz-suma ph-mz-suma-f" data-suma-f={i} data-fila={filaVer === i ? "1" : undefined}>{sumasOcultas.f.includes(i) ? "?" : sumaFila(m, i)}</td>}
             </tr>
@@ -1093,7 +1093,7 @@ export const CSS_PH7 = `
 .ph-mz-suma-c { background: rgba(185,164,255,.16); color: ${DEP}; border: 2px solid ${DEP}; }
 th.ph-mz-suma { font: 700 10px/1.15 Geist, Inter, sans-serif; padding: 2px; }
 th.ph-mz-suma span { display: block; } th.ph-mz-suma small { display: block; font-size: 9px; font-weight: 600; opacity: .85; }
-th.ph-mz-suma-f { width: 54px; } th.ph-mz-suma-c { text-align: left; }
+th.ph-mz-suma-f { width: 48px; } .ph-mz-tabla[data-sumas] .ph-mz-esq { width: 64px; } th.ph-mz-suma { font-size: 9.5px; letter-spacing: -.02em; } th.ph-mz-suma-c { text-align: left; }
 .ph-mz-escala { margin: 0; text-align: center; font: 600 11.5px/1.3 Geist, Inter, sans-serif; color: #B6BBC5; }
 @keyframes ph-mz-nueva { 0% { transform: scale(.4); background: #F2C14E; } 60% { transform: scale(1.15); } 100% { transform: none; } }
 .ph-mz-celda[data-nueva] { animation: ph-mz-nueva 520ms cubic-bezier(.3,1.4,.5,1) both; }
