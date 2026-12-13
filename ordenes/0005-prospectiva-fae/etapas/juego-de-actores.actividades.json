@@ -5,8 +5,8 @@
     {
       "id": "h01",
       "titulo": "¿Actor o no?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-76m49t@7dc781aa"
     },
     {
       "id": "h02",
@@ -60,5 +60,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-13T14:17:01.539Z"
+  "actualizado": "2026-12-13T14:17:05.722Z"
 }
