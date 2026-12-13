@@ -300,6 +300,64 @@
           "retro": "Prima → ingreso → formación: un camino de dos pasos."
         }
       ]
+    },
+    {
+      "id": "pro-ve-h06-escribe-el-reto",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h06-escribe-el-reto.jsx",
+      "nombre": "Escribe el reto",
+      "concepto": "prospectiva/retos",
+      "subtema": "retos",
+      "orden": 12,
+      "bases": [
+        "prospectiva/micmac-indirecto",
+        "prospectiva/abaco-regnier",
+        "prospectiva/igo"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "reconoce": "ejemplo completo: el reto lleva verbo, qué lograr y frente a qué (E-VE6)",
+        "verbo": "falta el verbo: «Garantizar» el relevo generacional",
+        "solo-verbo": "solo: «Proteger» (Altomira no fija el precio mundial)",
+        "solo-que": "solo: el ingreso de los socios ante la caída del precio internacional",
+        "direccionadores": "los direccionadores de futuro se eligen con el ábaco de Régnier y el IGO"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. Tu listado dice «La calidad del café» como variable estratégica. ¿Cómo se escribe como reto?",
+          "opciones": [
+            "Asegurar la calidad del café ante las lluvias irregulares, hacia 2035",
+            "La calidad del café",
+            "Tema: la calidad"
+          ],
+          "correcta": 0,
+          "retro": "Un reto lleva un verbo, qué lograr y frente a qué."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. El precio internacional es variable estratégica, pero la cooperativa no lo fija. ¿Qué reto escribes?",
+          "opciones": [
+            "Proteger el ingreso de los socios ante la caída del precio",
+            "Fijar el precio internacional",
+            "El precio internacional"
+          ],
+          "correcta": 0,
+          "retro": "El reto es lo que la cooperativa sí puede enfrentar."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. Ya tienes tus retos escritos. ¿Con qué se eligen los direccionadores de futuro?",
+          "opciones": [
+            "Con el ábaco de Régnier y el IGO",
+            "Basta con la zona del plano",
+            "Los elige la gerente sola"
+          ],
+          "correcta": 0,
+          "retro": "Los expertos votan y el IGO cruza importancia y gobernabilidad."
+        }
+      ]
     }
   ]
 }
