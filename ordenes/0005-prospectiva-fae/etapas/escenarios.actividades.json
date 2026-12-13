@@ -35,8 +35,8 @@
     {
       "id": "pro-es-h06-cual-apuestas",
       "titulo": "¿Cuál apuestas?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-dl07p0@4993bd03"
     },
     {
       "id": "pro-es-h07-repaso",
@@ -47,5 +47,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-13T18:25:32.823Z"
+  "actualizado": "2026-12-13T18:26:56.706Z"
 }
