@@ -11618,6 +11618,61 @@ export const PAQUETES = {
             "retro": "El pelotón está en el plano de variables; los actores tienen otras zonas."
           }
         ]
+      },
+      {
+        "id": "pro-ja-h06-que-alianza-crece",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h06-que-alianza-crece.jsx",
+        "nombre": "¿Qué alianza crece?",
+        "concepto": "prospectiva/alianzas-conflictos",
+        "subtema": "posiciones",
+        "orden": 11,
+        "bases": [
+          "prospectiva/matriz-posiciones",
+          "prospectiva/grados-poder"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "crece": "con el poder al máximo pesa más comprador + gerencia (3,5); contar sin pesar es E-JA5",
+          "encoge": "se encoge caficultores + ambiental (0,5)",
+          "aliado": "un pequeño aliado de un dominante pesa más (gobierno + tostadora, 2)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Tres alianzas comparten 2 objetivos cada una. Un colega dice que, por eso, pesan igual. En MACTOR, ¿qué falta?",
+            "opciones": [
+              "Pesar cada postura con la fuerza del actor",
+              "Nada: empatan",
+              "Contar también los 0"
+            ],
+            "correcta": 0,
+            "retro": "La fase 6 multiplica la postura por la fuerza: el conteo solo no basta."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Al pesar el poder, la alianza de caficultores (fuerza 0,2) y ambiental (0,3) baja de 2 a 0,5. ¿Por qué?",
+            "opciones": [
+              "Los dos tienen poca fuerza: su postura pesa poco",
+              "Cambiaron de postura",
+              "Comparten menos objetivos"
+            ],
+            "correcta": 0,
+            "retro": "Las posturas no cambian; pesan menos porque los dos actores tienen poca fuerza."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. El comprador es el actor dominante más fuerte. ¿Qué dice eso de las decisiones del sistema?",
+            "opciones": [
+              "Su postura pesa más, pero otros pueden contrapesarlo aliados",
+              "Que gana siempre",
+              "Nada: el poder no cuenta en MACTOR"
+            ],
+            "correcta": 0,
+            "retro": "El poder pesa la postura; no decide solo quién gana."
+          }
+        ]
       }
     ]
   }
@@ -11994,4 +12049,5 @@ export const COMPONENTES = {
   "pro-ja-h03-quienes-se-alian": () => import("../../temas/prospectiva/juego-de-actores/piezas/h03-quienes-se-alian.jsx"),
   "pro-ja-h04-dominante-o-dominado": () => import("../../temas/prospectiva/juego-de-actores/piezas/h04-dominante-o-dominado.jsx"),
   "pro-ja-h05-encuentra-error": () => import("../../temas/prospectiva/juego-de-actores/piezas/h05-encuentra-error.jsx"),
+  "pro-ja-h06-que-alianza-crece": () => import("../../temas/prospectiva/juego-de-actores/piezas/h06-que-alianza-crece.jsx"),
 };

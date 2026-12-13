@@ -95,7 +95,7 @@ export function Grafo({ actores, pares, tipo = "conv", elegidos = [], marcaPar =
             <g key={`${p.a}-${p.b}`} className="ja-linea" style={{ opacity: marcaPar && !marcado ? 0.35 : 1 }}>
               <line x1={A.x} y1={A.y} x2={B.x} y2={B.y} stroke={color} strokeWidth={g} strokeLinecap="round" strokeDasharray={tipo === "div" ? "7 5" : undefined} />
               <circle cx={mx} cy={my} r="10" fill="#14171D" stroke={color} strokeWidth="1.5" />
-              <text x={mx} y={my + 4} textAnchor="middle" fontSize="12" fontWeight="700" fill="#F4F5F7" fontFamily="Geist Mono, monospace">{Number.isInteger(p.valor) ? p.valor : p.valor.toFixed(1)}</text>
+              <text x={mx} y={my + 4} textAnchor="middle" fontSize="12" fontWeight="700" fill="#F4F5F7" fontFamily="Geist Mono, monospace">{Number.isInteger(p.valor) ? p.valor : p.valor.toFixed(1).replace(".", ",")}</text>
             </g>
           );
         })}
