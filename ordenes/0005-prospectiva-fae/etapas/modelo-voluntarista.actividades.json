@@ -5,8 +5,8 @@
     {
       "id": "pro-mv-h01-ordena-modelo",
       "titulo": "Ordena el modelo",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-tmje4q@9eb464be"
     },
     {
       "id": "pro-mv-h02-que-sale",
@@ -41,5 +41,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-13T00:06:15.904Z"
+  "actualizado": "2026-12-13T00:11:15.462Z"
 }
