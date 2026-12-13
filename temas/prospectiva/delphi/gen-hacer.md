@@ -31,7 +31,7 @@
 | | Id | Idea | Nombre | Mecánica | Dific. |
 |---|---|---|---|---|---|
 | [x] | pro-de-h01-delphi-o-no | DE1 (E-DE1, E-DE2) | ¿Delphi o no? | Clasificar cinco consultas; el panel revela cómo fue cada una | facil |
-| [ ] | pro-de-h02-ordena-rondas | DE2 (E-DE2) | Ordena las rondas | Ordenar los ocho pasos de Acero; el cuestionario viaja en el panel | medio |
+| [x] | pro-de-h02-ordena-rondas | DE2 (E-DE2) | Ordena las rondas | Ordenar los ocho pasos de Acero; el cuestionario viaja en el panel | medio |
 | [ ] | pro-de-h03-pasa-el-umbral | DE4 | ¿Pasa el umbral? | Marcar en las barras los hechos que pasan el umbral (cifras de Acero) | medio |
 | [ ] | pro-de-h04-encuentra-error | DE4 (E-DE4, E-DE2) | Encuentra el error | Tocar el renglón errado de tres informes del pasante | medio |
 | [ ] | pro-de-h05-delphi-o-abaco | DE5 (E-DE5) | ¿Delphi o ábaco? | A-B-C-D (la única del tema) con el comparador animado | medio |

@@ -11826,6 +11826,67 @@ export const PAQUETES = {
             "retro": "En la 2.ª ronda cada experto responde viendo la síntesis del grupo."
           }
         ]
+      },
+      {
+        "id": "pro-de-h02-ordena-rondas",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h02-ordena-rondas.jsx",
+        "nombre": "Ordena las rondas",
+        "concepto": "prospectiva/rondas-delphi",
+        "subtema": "metodo",
+        "orden": 4,
+        "bases": [
+          "prospectiva/delphi"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "tema": "paso 1: definir el tema y recopilar fuentes",
+          "expertos": "paso 2: elegir a los expertos",
+          "cuestionario": "paso 3: cuestionario abierto validado con muestra de control",
+          "c1": "paso 4: 1.ª circulación (junio de 2014)",
+          "sintesis": "paso 5: síntesis (moda y análisis cualitativo)",
+          "cuestionario2": "paso 6: 2.º cuestionario (importancia, tiempo, restricciones, colaboración)",
+          "c2": "paso 7: 2.ª circulación con la síntesis (septiembre de 2014)",
+          "analisis": "paso 8: media, moda, percentil; acepta con 75 % a 100 %",
+          "q-hueco": "el paso que falta entre las circulaciones es la síntesis (E-DE2)",
+          "q-para-que": "la síntesis vuelve para que cada experto reconsidere en anonimato"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera y estudias un Delphi. Ya volvieron las respuestas de la primera circulación. ¿Qué paso sigue?",
+            "opciones": [
+              "Hacer la síntesis: moda y análisis cualitativo",
+              "Enviar otra vez el mismo cuestionario",
+              "Calcular el consenso final y cerrar"
+            ],
+            "correcta": 0,
+            "retro": "La síntesis da la lista de hechos con que se arma el 2.º cuestionario."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. En el Delphi de Acero (2015), ¿qué preguntó el segundo cuestionario?",
+            "opciones": [
+              "Importancia, tiempo de ocurrencia, restricciones y colaboración",
+              "Las mismas preguntas abiertas de la primera ronda",
+              "Solo los datos personales de cada experto"
+            ],
+            "correcta": 0,
+            "retro": "La 2.ª ronda pregunta otra cosa y viene con la síntesis del grupo."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. La gerente pregunta para qué se le reenvía a cada experto la síntesis del grupo en la 2.ª ronda. ¿Qué le respondes?",
+            "opciones": [
+              "Para que reconsidere viendo al grupo, en anonimato",
+              "Para que el de más rango corrija a los demás",
+              "Para repetir las preguntas y promediar"
+            ],
+            "correcta": 0,
+            "retro": "Así converge la opinión sin que nadie se pliegue a un jefe."
+          }
+        ]
       }
     ]
   }
@@ -12206,4 +12267,5 @@ export const COMPONENTES = {
   "pro-ve-h06-escribe-el-reto": () => import("../../temas/prospectiva/variables-estrategicas/piezas/h06-escribe-el-reto.jsx"),
   "pro-ve-h07-repaso": () => import("../../temas/prospectiva/variables-estrategicas/piezas/h07-repaso.jsx"),
   "pro-de-h01-delphi-o-no": () => import("../../temas/prospectiva/delphi/piezas/h01-delphi-o-no.jsx"),
+  "pro-de-h02-ordena-rondas": () => import("../../temas/prospectiva/delphi/piezas/h02-ordena-rondas.jsx"),
 };

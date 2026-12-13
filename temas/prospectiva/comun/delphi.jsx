@@ -49,10 +49,10 @@ export const ROTULOS_ACERO = ["Inteligencia", "Directivos", "Oficiales", "Academ
 export const RONDAS = [
   { id: "tema", n: 1, nombre: "Definir el tema y recopilar fuentes", corto: "Tema y fuentes", mesa: "archivador-cajones", viaje: null },
   { id: "expertos", n: 2, nombre: "Elegir a los expertos", corto: "Expertos", mesa: "rolodex", viaje: "elige" },
-  { id: "cuestionario", n: 3, nombre: "Cuestionario abierto, validado con una muestra de control", corto: "Cuestionario validado", mesa: "portapapeles", viaje: null },
+  { id: "cuestionario", n: 3, nombre: "Cuestionario abierto, validado con una muestra de control", corto: "Cuestio\u00ADnario validado", mesa: "portapapeles", viaje: null },
   { id: "c1", n: 4, nombre: "Primera circulación", corto: "1.ª circulación", fecha: "junio de 2014", mesa: "sobre-carta", viaje: "idavuelta" },
   { id: "sintesis", n: 5, nombre: "Síntesis: moda y análisis cualitativo", corto: "Síntesis", mesa: "calculadora", viaje: null, violeta: true },
-  { id: "cuestionario2", n: 6, nombre: "Segundo cuestionario: importancia, tiempo, restricciones y colaboración", corto: "2.º cuestionario", mesa: "fajo-formularios", viaje: null },
+  { id: "cuestionario2", n: 6, nombre: "Segundo cuestionario: importancia, tiempo, restricciones y colaboración", corto: "2.º cuestio\u00ADnario", mesa: "fajo-formularios", viaje: null },
   { id: "c2", n: 7, nombre: "Segunda circulación, con la síntesis", corto: "2.ª circulación", fecha: "septiembre de 2014", mesa: "sobre-carta", viaje: "sintesis" },
   { id: "analisis", n: 8, nombre: "Análisis: media, moda y percentil; se acepta con 75 % a 100 %", corto: "Análisis y aceptación", mesa: "sumadora", viaje: null },
 ];
@@ -173,7 +173,7 @@ export const CSS_DE = `
 .de-cubiculos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; align-items: end; }
 .de-cubiculo { position: relative; display: grid; justify-items: center; gap: 2px; padding: 16px 2px 4px; border-left: 3px solid #4a5262; border-right: 3px solid #4a5262; background: linear-gradient(#1e2533, #161b26); }
 .de-cubiculo + .de-cubiculo { border-left-width: 0; }
-.de-cubiculo small { font: 700 11px/1.1 Geist, Inter, sans-serif; color: ${EXP}; text-align: center; overflow-wrap: anywhere; }
+.de-cubiculo small { font: 700 clamp(9.5px, 2.9vw, 11px)/1.1 Geist, Inter, sans-serif; color: ${EXP}; text-align: center; overflow-wrap: anywhere; }
 .de-cubiculo[data-on] { animation: de-luz 600ms ease-out both; animation-delay: calc(var(--i) * 160ms); }
 @keyframes de-luz { from { background: linear-gradient(#1e2533, #161b26); } 50% { background: linear-gradient(#4a3d17, #2a2414); } to { background: linear-gradient(#3a3018, #1e1b14); } }
 .de-cubiculos[data-sala] { border-radius: 40px 40px 12px 12px; background: radial-gradient(90% 80% at 50% 0%, #3a2f22 0%, #1c1916 80%); }
@@ -182,12 +182,12 @@ export const CSS_DE = `
 .de-bocadillo--jefe { background: ${EXP}; top: -14px; font-size: 12px; }
 .de-duda { position: absolute; top: 0; font: 800 15px/1 "Geist Mono", monospace; color: #B6BBC5; }
 .de-vuelos { position: absolute; inset: 0; pointer-events: none; z-index: 3; }
-.de-sobre { position: absolute; left: var(--x); top: 70%; transform: translate(-50%, -50%); opacity: 0; filter: drop-shadow(0 3px 0 rgba(0,0,0,.35)); }
+.de-sobre { position: absolute; left: var(--x); top: 60%; transform: translate(-50%, -50%); opacity: 0; filter: drop-shadow(0 3px 0 rgba(0,0,0,.35)); }
 .de-sobre[data-modo="ida"] { animation: de-ida 1000ms cubic-bezier(.4,.1,.3,1) both; animation-delay: calc(var(--i) * 130ms); }
 .de-sobre[data-modo="sintesis"] { animation: de-ida 1100ms cubic-bezier(.4,.1,.3,1) both; animation-delay: calc(var(--i) * 130ms); }
 .de-sobre[data-modo="idavuelta"] { animation: de-idavuelta 2200ms cubic-bezier(.4,.1,.3,1) both; animation-delay: calc(var(--i) * 130ms); }
-@keyframes de-ida { 0% { left: 50%; top: 30px; opacity: 0; } 12% { opacity: 1; } 100% { left: var(--x); top: 70%; opacity: 1; } }
-@keyframes de-idavuelta { 0% { left: 50%; top: 30px; opacity: 0; } 8% { opacity: 1; } 42%, 58% { left: var(--x); top: 70%; opacity: 1; } 92% { opacity: 1; } 100% { left: 50%; top: 30px; opacity: 0; } }
+@keyframes de-ida { 0% { left: 50%; top: 30px; opacity: 0; } 12% { opacity: 1; } 100% { left: var(--x); top: 60%; opacity: 1; } }
+@keyframes de-idavuelta { 0% { left: 50%; top: 30px; opacity: 0; } 8% { opacity: 1; } 42%, 58% { left: var(--x); top: 60%; opacity: 1; } 92% { opacity: 1; } 100% { left: 50%; top: 30px; opacity: 0; } }
 .de-hoja-sin { display: block; padding: 2px; border-radius: 6px; outline: 3px solid ${SIN}; background: rgba(185,164,255,.25); }
 .de-gente { position: relative; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; padding: 8px 4px 2px; }
 .de-voto { animation: de-voto 900ms ease-in both; animation-delay: calc(var(--i) * 70ms); }
