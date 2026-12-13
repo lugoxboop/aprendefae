@@ -36,7 +36,7 @@
 | [x] | pro-es-h01-cumple-las-cinco | EC1 (E-EC1) | ¿Cumple las cinco? | Sellar qué condición falla en cuatro borradores con su camino dibujado | medio |
 | [x] | pro-es-h02-que-tipo-es | EC2 (E-EC2) | ¿Qué tipo es? | Clasificar seis escenarios; cada uno cae en su lugar del cono de futuros | facil |
 | [x] | pro-es-h03-cuantos-futuros | EC3 | ¿Cuántos futuros? | Respuesta numérica sobre la tabla morfológica: producto, casilla nueva, exclusión | medio |
-| [ ] | pro-es-h04-encuentra-error | EC3 (E-EC3) | Encuentra el error | Tocar el renglón errado en tres memos del pasante | medio |
+| [x] | pro-es-h04-encuentra-error | EC3 (E-EC3) | Encuentra el error | Tocar el renglón errado en tres memos del pasante | medio |
 | [ ] | pro-es-h05-elige-tus-ejes | EC4 (E-EC4) | Elige tus ejes | Escoger dos incertidumbres; el plano de Schwartz se arma o se rompe | dificil |
 | [ ] | pro-es-h06-cual-apuestas | EC6 (E-EC6, E-EC5) | ¿Cuál apuestas? | A-B-C-D (la única) sobre los cuatro espacios con su probabilidad | medio |
 | [ ] | pro-es-h07-repaso | T6–T9 | Repaso mezclado T6–T9 | Microdesafíos con mecánicas mezcladas | medio |

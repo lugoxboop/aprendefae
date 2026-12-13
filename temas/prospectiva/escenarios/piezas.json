@@ -185,6 +185,60 @@
           "retro": "Se quitan todos los caminos que pasan por el par: 108 − 12 = 96."
         }
       ]
+    },
+    {
+      "id": "pro-es-h04-encuentra-error",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h04-encuentra-error.jsx",
+      "nombre": "Encuentra el error",
+      "concepto": "prospectiva/analisis-morfologico",
+      "subtema": "construir",
+      "orden": 7,
+      "bases": [
+        "prospectiva/escenario"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "suma": "3 + 3 + 3 + 3 = 12 en vez de 81 (E-EC3)",
+        "coherentes": "«las 81 son coherentes»: faltan las exclusiones",
+        "godet": "Godet 2.916: una configuración más suma 729, no 1"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de prospectiva de una cooperativa cafetera. El pasante escribe: «4 componentes con 3 configuraciones: 3 + 3 + 3 + 3 = 12 escenarios». ¿Qué está mal?",
+          "opciones": [
+            "Se multiplica: son 81",
+            "Se resta: son 0",
+            "Nada: son 12"
+          ],
+          "correcta": 0,
+          "retro": "Cada escenario toma una casilla por fila: 3 × 3 × 3 × 3 = 81."
+        },
+        {
+          "consigna": "Eres analista de prospectiva de una cooperativa cafetera. El pasante dice que las 81 combinaciones de la tabla morfológica son todas coherentes. ¿Qué le respondes?",
+          "opciones": [
+            "Algunas se excluyen por incoherentes",
+            "Sí: todas sirven igual",
+            "Solo sirve la más probable"
+          ],
+          "correcta": 0,
+          "retro": "Precio bajo con expansión agresiva no cabe: hay combinaciones que se excluyen."
+        },
+        {
+          "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Godet tiene 2.916 escenarios (729 × 4). El pasante agrega una configuración al último componente. ¿Cuántos escenarios más hay?",
+          "opciones": [
+            "729",
+            "1",
+            "4"
+          ],
+          "correcta": 0,
+          "retro": "La casilla nueva se combina con los 729 caminos de los otros seis."
+        }
+      ]
     }
   ]
 }
