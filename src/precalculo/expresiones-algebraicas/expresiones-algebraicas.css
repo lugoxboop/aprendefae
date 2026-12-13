@@ -244,3 +244,10 @@
 }
 @keyframes ea8-baja { from { opacity: 0; transform: translateY(-26px); } to { opacity: 1; transform: none; } }
 .pc .ea8-fila[data-neg="1"] { padding: 6px 0; }
+.pc .ea8-escalon { height: 24px; font-size: 15px; grid-template-columns: 64px 18px auto; }
+.pc .ea8-escalon > :first-child { padding-right: 4px; }
+.pc .ea8-flecha { font: 600 16px/1 var(--pc-sans); }
+.pc .ea8-fila[data-cero="1"] { box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--t-cte) 35%, transparent); }
+.pc .ea8-p3 .ea6-uno.t-fac { color: var(--t-cte); }
+.pc .ea8-p4 .ea-grande { font-size: 44px; }
+.pc .ea8-controles { scroll-margin-bottom: 96px; }
