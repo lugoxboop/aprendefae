@@ -1,4 +1,10 @@
-2026-12-12 17:27 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+2026-12-12 19:36 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · rama claude/project-thread-uy2v9y (base = rama de A7, claude/project-thread-r0oydu, #975), sin publicar
+- **A8 Exponente cero y exponentes negativos** hecho y marcado (src/precalculo/expresiones-algebraicas/A8Cero.jsx): escalera de potencias (3³ → 3⁰ = ?: cada fila divide entre la base) y el porqué con la ley de A6; simulador de la escalera bajo el 0; x² ÷ x⁵ de dos formas (x⁻³ = 1/x³); tú solo 5⁻² + ficha. Prueba en frío 3 rondas, verificador PASA a 320 y 375 en la 3.ª. Videos precalculo/a8-exponente-cero-negativo-*.mp4.
+- Decisión: el paso «÷ base» va en violeta (libre en A6–A11 según el plan §6). `Cociente` ahora se exporta de A6.
+- Siguiente: A9 (la potencia no reparte sobre una suma).
+
 
 ## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · rama claude/project-thread-r0oydu (base = linea/integrar-pro-a6 de Erwin #973, que ya trae A6), sin publicar
 - **A7 Potencia de una potencia, de un producto y de un cociente** hecho y marcado (src/precalculo/expresiones-algebraicas/A7Potencias.jsx): (x³)² con la cadena de A6 (dos copias); simulador (xᵐ)ⁿ de copias con corchete; predice y revela de (3x)² (E-A8) con los factores que viajan a juntarse; ejemplo resuelto de (x/2)³; tú solo (2x³)² + ficha. Prueba en frío 2 rondas, verificador PASA a 320 y 375. Videos precalculo/a7-potencias-*.mp4.
