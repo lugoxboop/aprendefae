@@ -41,8 +41,8 @@
     {
       "id": "h07",
       "titulo": "Repaso mezclado T5–T7",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-76m49t@9307dd82"
     }
   ],
   "decisiones": [
@@ -60,5 +60,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-13T14:33:38.368Z"
+  "actualizado": "2026-12-13T14:38:23.869Z"
 }
