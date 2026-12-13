@@ -35,8 +35,8 @@
     {
       "id": "h06",
       "titulo": "¿Reto o éxito?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-9u33kh@1c3bed92"
     },
     {
       "id": "h07",
@@ -53,5 +53,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-13T04:26:48.209Z"
+  "actualizado": "2026-12-13T04:29:39.590Z"
 }
