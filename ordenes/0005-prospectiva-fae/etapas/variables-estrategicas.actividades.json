@@ -45,7 +45,12 @@
       "ref": "claude/project-thread-zht0aj@087c0820"
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-13T12:44:39.934Z",
+      "texto": "Difícil = 50 FP en h05 (Kit de Puntajes), no 40 como el plan §4."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-13T12:36:19.329Z"
+  "actualizado": "2026-12-13T12:44:39.934Z"
 }
