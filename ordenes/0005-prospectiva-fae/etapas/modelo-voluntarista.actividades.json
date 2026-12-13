@@ -23,8 +23,8 @@
     {
       "id": "pro-mv-h04-encuentra-error",
       "titulo": "Encuentra el error",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-tmje4q@6d1c83a4"
     },
     {
       "id": "pro-mv-h05-apuesta-o-probable",
@@ -41,5 +41,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-13T00:16:20.069Z"
+  "actualizado": "2026-12-13T00:18:28.155Z"
 }
