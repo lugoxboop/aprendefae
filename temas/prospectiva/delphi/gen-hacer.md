@@ -36,7 +36,7 @@
 | [x] | pro-de-h04-encuentra-error | DE4 (E-DE4, E-DE2) | Encuentra el error | Tocar el renglón errado de tres informes del pasante | medio |
 | [x] | pro-de-h05-delphi-o-abaco | DE5 (E-DE5) | ¿Delphi o ábaco? | A-B-C-D (la única del tema) con el comparador animado | medio |
 | [x] | pro-de-h06-arregla-la-pregunta | DE6 (E-DE6) | Arregla la pregunta | Encontrar la pregunta mala del cuestionario y rehacerla con fichas | dificil |
-| [ ] | pro-de-h07-repaso | T5–T8 | Repaso mezclado T5–T8 | 6 microdesafíos con mecánicas mezcladas | medio |
+| [x] | pro-de-h07-repaso | T5–T8 | Repaso mezclado T5–T8 | 6 microdesafíos con mecánicas mezcladas | medio |
 
 ## Pasada de alineación con los Aprender
 

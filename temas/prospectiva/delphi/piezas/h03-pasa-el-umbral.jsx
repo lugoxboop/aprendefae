@@ -101,7 +101,7 @@ export default function H03PasaElUmbral({ pieza, terminar, onFallo }) {
       <Progreso total={TABLEROS.length} resultados={ronda.resultados} />
       <div className="ph-escena h03-cab">
         <M tamano={62} animo={st.revela ? "feliz" : "tranquila"} style={{ flex: "none" }} />
-        <div className="h03-letrero"><Img id="letrero-meta" alto={44} /><span><small>Umbral</small><b>{t.umbral} %</b></span></div>
+        <div className="h03-letrero"><Img id="letrero-meta" alto={44} /><span><small>Umbral</small><b>{t.umbral} %</b></span></div>
         <p className="h03-fuente">{t.fuente}</p>
       </div>
       <p className="of-caso" key={t.id}>{t.contexto}</p>

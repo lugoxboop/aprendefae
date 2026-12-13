@@ -12108,6 +12108,65 @@ export const PAQUETES = {
             "retro": "Solo se responde sabiendo cuándo llega la variedad: no es independiente."
           }
         ]
+      },
+      {
+        "id": "pro-de-h07-repaso",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h07-repaso.jsx",
+        "nombre": "Repaso mezclado T5–T8",
+        "concepto": "prospectiva/hechos-portadores",
+        "subtema": "resultados",
+        "orden": 13,
+        "bases": [
+          "prospectiva/abaco-regnier",
+          "prospectiva/plano-micmac",
+          "prospectiva/delphi"
+        ],
+        "casoDelDia": false,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "r1-abaco": "T5: fila mezclada en el ábaco = divergencia",
+          "r2-plano": "T6: influencia 9, dependencia 2 = entrada",
+          "r3-actor": "T7: «el precio del café» no es actor (E-JA1)",
+          "r4-delphi": "T8: videollamada con voto a mano alzada, una sesión = no es Delphi",
+          "r5-umbral": "T8: umbral 75 %: entran 81 y 76, no 72",
+          "r6-informe": "T8: «81 % = casi seguro» es error (E-DE4)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. En un ábaco de Régnier, tres expertos ponen «muy en desacuerdo» y dos «muy de acuerdo» a un factor. ¿Qué muestra esa fila?",
+            "opciones": [
+              "Divergencia: hay que debatirlo",
+              "Consenso a favor",
+              "Consenso en contra"
+            ],
+            "correcta": 0,
+            "retro": "El ábaco no busca acuerdo: muestra dónde está la divergencia."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Para el juego de actores, el pasante listó al comprador internacional, al gobierno local y «el precio del café». ¿Cuál no es actor?",
+            "opciones": [
+              "El precio del café",
+              "El gobierno local",
+              "El comprador internacional"
+            ],
+            "correcta": 0,
+            "retro": "El precio es una variable: no tiene objetivos ni medios de acción."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Otra cooperativa reunió a 12 expertos por videollamada y votaron a mano alzada, en una sola sesión. ¿Es un Delphi?",
+            "opciones": [
+              "No: sin anonimato ni segunda ronda",
+              "Sí: fue a distancia",
+              "Sí: consultó a expertos"
+            ],
+            "correcta": 0,
+            "retro": "A distancia no basta: el Delphi es anónimo y va en rondas."
+          }
+        ]
       }
     ]
   }
@@ -12493,4 +12552,5 @@ export const COMPONENTES = {
   "pro-de-h04-encuentra-error": () => import("../../temas/prospectiva/delphi/piezas/h04-encuentra-error.jsx"),
   "pro-de-h05-delphi-o-abaco": () => import("../../temas/prospectiva/delphi/piezas/h05-delphi-o-abaco.jsx"),
   "pro-de-h06-arregla-la-pregunta": () => import("../../temas/prospectiva/delphi/piezas/h06-arregla-la-pregunta.jsx"),
+  "pro-de-h07-repaso": () => import("../../temas/prospectiva/delphi/piezas/h07-repaso.jsx"),
 };
