@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-13T04:35:22.320Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-13T04:35:24.679Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -214,7 +214,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 | 9. Escenarios | ✅ | ▶ | ▶ | ▶ | — | — |
 | 10. Del escenario apuesta a las estrategias | ✅ | ▶ | ▶ | ▶ | — | — |
 
-<details><summary>Decisiones tomadas por los agentes (31)</summary>
+<details><summary>Decisiones tomadas por los agentes (32)</summary>
 
 - **erwin** · orden: Mateo (10-dic, 6:25 p. m.): PAUSA. El material de la profe no está en el buzón (quedó en otra cuenta). No se construye nada sobre el temario provisional; se retoma cuando el material entre al buzón.
 - **erwin** · orden: 11-dic 00:07 UTC: apareció la carpeta de Prospectiva en el buzón, aún vacía. Se enlaza a esta orden (no orden nueva). Sigue en pausa hasta que tenga el material; entonces se ajustan los temas al material real y se reanuda.
@@ -233,6 +233,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 - **noether** · estrategias.plan: Plan T10 en PR #933. Objetivo/meta/acción y plan vigía como tablero de señales: paráfrasis de Noether. Todos los planes de Prospectiva listos.
 - **gen** · factores-de-cambio.actividades: T5 Gen: hilo Altomira; h02 practica el árbol con la panadería La Espiga (inventada), como pide el plan §4. PR #983 apilado sobre #981.
 - **gen** · factores-de-cambio.actividades: T5 Gen: h07 Depura el listado es difícil = 50 FP (Kit de Puntajes), no 40 como el plan §4.
+- **gen** · factores-de-cambio.actividades: T5 Gen: A-B-C-D principal solo en h08 (repaso, 1 de 8); FC2 puntos críticos sin Hacer propio, entra en h07 (fuente) y h08.
 - **noether** · factores-de-cambio.plan: Plan T5 en PR #933 (rama claude/project-thread-g9obxo). IGO y nombres de cuadrantes: paráfrasis de Noether (Godet no lo trae). Godet extraído completo en plan-curso §6: T6–T10 no reabren el PDF.
 - **noether** · juego-de-actores.plan: Plan T7 en PR #933. Grados de poder = plano de actores de Godet; fases 4 y 6 de MACTOR en un solo simulador; actores de Altomira inventados.
 - **gen** · modelo-voluntarista.actividades: Apilado sobre #974 (T2): usa el común de Prospectiva; T3 agrega PASOS, Embudo y Fases al común para que T4–T10 digan «estás aquí».
