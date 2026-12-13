@@ -125,17 +125,28 @@ export const zonaActor = ({ inf, dep }, corte = 6) => (inf > corte ? (dep > cort
  * PLANO DE ACTORES. puntos: [{ id, inf, dep, ok }] · max 12, corte 6 (el promedio) · marcas: { zona: "bien"|"mal"|"error" }
  * revela: con nombres o con «?» · nombres: { zona: "texto" } para sobrescribir un rótulo (el del pasante).
  */
-export function PlanoActores({ puntos = [], max = 12, corte = 6, marcas = {}, onTocar = null, deshabilitado = false, revela = true, nombres = {}, resalta = null }) {
+export function PlanoActores({ puntos = [], max = 13, corte = 6, marcas = {}, onTocar = null, deshabilitado = false, revela = true, nombres = {}, resalta = null }) {
+  // Los nombres de zona van FUERA del área (arriba las de mucha influencia, abajo las de poca):
+  // así ningún actor queda encima de un rótulo. El área sigue tocable por cuadrante.
+  const rotulo = (z) => {
+    const d = ZONAS_ACTORES[z];
+    return (
+      <span key={z} className="ja-rotulo" data-zona-rotulo={z} data-marca={marcas[z]} style={{ gridColumn: d.col + 1 }}>
+        <b>{revela ? (nombres[z] ?? d.nombre) : "?"}</b>
+        {revela && !nombres[z] && <small>{d.sub}</small>}
+      </span>
+    );
+  };
+  const cols = { gridTemplateColumns: `${(corte / max) * 100}% 1fr` };
   return (
     <div className="ja-plano">
       <span className="ja-eje-y" style={{ color: INF_A }}>Influencia ↑</span>
-      <div className="ja-plano-area" style={{ "--corte": `${(corte / max) * 100}%` }}>
+      <div className="ja-rotulos" style={cols}>{["dominantes", "enlace"].map(rotulo)}</div>
+      <div className="ja-plano-area" style={{ ...cols, gridTemplateRows: `1fr ${(corte / max) * 100}%` }}>
         {Object.entries(ZONAS_ACTORES).map(([z, d]) => (
           <button key={z} type="button" className="ja-zona" data-zona={z} data-marca={marcas[z]} disabled={deshabilitado || !onTocar}
-            style={{ gridRow: d.fila + 1, gridColumn: d.col + 1 }} onClick={() => onTocar?.(z)}>
-            <b>{revela ? (nombres[z] ?? d.nombre) : "?"}</b>
-            {revela && !nombres[z] && <small>{d.sub}</small>}
-          </button>
+            aria-label={revela ? (nombres[z] ?? d.nombre) : `Zona ${d.fila === 0 ? "de arriba" : "de abajo"} a la ${d.col === 0 ? "izquierda" : "derecha"}`}
+            style={{ gridRow: d.fila + 1, gridColumn: d.col + 1 }} onClick={() => onTocar?.(z)} />
         ))}
         {puntos.map((p) => (
           <span key={p.id} className="ja-punto" data-ok={p.ok === false ? "0" : "1"} data-resalta={resalta === p.id ? "1" : undefined}
@@ -145,6 +156,7 @@ export function PlanoActores({ puntos = [], max = 12, corte = 6, marcas = {}, on
           </span>
         ))}
       </div>
+      <div className="ja-rotulos ja-rotulos--abajo" style={cols}>{["autonomos", "dominados"].map(rotulo)}</div>
       <span className="ja-eje-x">Dependencia →</span>
     </div>
   );
@@ -173,10 +185,17 @@ export const CSS_JA = `
 .ja-nodo { position: absolute; transform: translate(-50%, -50%); display: grid; justify-items: center; gap: 2px; min-width: 64px; min-height: 44px; padding: 4px 5px; border-radius: 12px; border: 2px solid ${PER}; background: #1B1E24; color: #F4F5F7; font: 700 11px/1.1 Geist, Inter, sans-serif; cursor: pointer; }
 .ja-nodo:disabled { cursor: default; opacity: 1; }
 .ja-nodo[data-elegido="1"] { background: ${PER}; color: #1B1E24; box-shadow: 0 0 0 3px #F2C14E55; }
-.ja-plano { display: grid; grid-template-columns: auto 1fr; grid-template-rows: 1fr auto; gap: 4px; }
-.ja-eje-y { writing-mode: vertical-rl; transform: rotate(180deg); font: 700 12px/1 Geist, Inter, sans-serif; text-align: center; }
-.ja-eje-x { grid-column: 2; text-align: right; font: 700 12px/1 Geist, Inter, sans-serif; color: #B6BBC5; }
-.ja-plano-area { position: relative; display: grid; grid-template-columns: var(--corte) 1fr; grid-template-rows: 1fr var(--corte); aspect-ratio: 1 / 0.92; border-left: 2px solid ${INF_A}; border-bottom: 2px solid #B6BBC5; background: #F6F1E7; border-radius: 0 12px 0 0; overflow: visible; }
+.ja-plano { display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto 1fr auto auto; gap: 4px; }
+.ja-rotulos { grid-column: 2; display: grid; gap: 4px; }
+.ja-rotulo { display: grid; justify-items: center; text-align: center; padding: 3px 2px; border-radius: 8px; color: #F4F5F7; font: 700 14px/1.15 Geist, Inter, sans-serif; }
+.ja-rotulo small { font: 600 10.5px/1.2 Geist, Inter, sans-serif; color: #B6BBC5; }
+.ja-rotulo[data-marca="bien"] { background: #3CCB8F33; outline: 2px solid ${TONO.bien}; }
+.ja-rotulo[data-marca="mal"] { background: #FF6B5A26; outline: 2px solid ${TONO.mal}; }
+.ja-rotulo[data-marca="error"] { background: #FF6B5A26; outline: 2px dashed ${TONO.mal}; }
+.ja-rotulo[data-marca="error"] b { text-decoration: line-through; text-decoration-color: ${TONO.mal}; }
+.ja-eje-y { grid-row: 1 / 4; writing-mode: vertical-rl; transform: rotate(180deg); font: 700 12px/1 Geist, Inter, sans-serif; text-align: center; }
+.ja-eje-x { grid-column: 2; grid-row: 4; text-align: right; font: 700 12px/1 Geist, Inter, sans-serif; color: #B6BBC5; }
+.ja-plano-area { grid-column: 2; position: relative; display: grid; grid-template-columns: var(--corte) 1fr; grid-template-rows: 1fr var(--corte); aspect-ratio: 1 / 0.9; border-left: 2px solid ${INF_A}; border-bottom: 2px solid #B6BBC5; background: #F6F1E7; border-radius: 0 12px 0 0; overflow: visible; }
 .ja-zona { position: relative; display: grid; align-content: start; justify-items: center; gap: 2px; padding: 6px 4px; border: 1px dashed #BFB39B; background: transparent; color: #3A2E14; font: 700 14px/1.15 Geist, Inter, sans-serif; text-align: center; cursor: pointer; min-height: 44px; }
 .ja-zona small { font: 600 10.5px/1.2 Geist, Inter, sans-serif; color: #6A5A3A; }
 .ja-zona:disabled { cursor: default; }

@@ -11503,6 +11503,67 @@ export const PAQUETES = {
             "retro": "La convergencia se cuenta en un mismo objetivo; aquí son dos distintos."
           }
         ]
+      },
+      {
+        "id": "pro-ja-h04-dominante-o-dominado",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h04-dominante-o-dominado.jsx",
+        "nombre": "¿Dominante o dominado?",
+        "concepto": "prospectiva/grados-poder",
+        "subtema": "poder",
+        "orden": 8,
+        "bases": [
+          "prospectiva/matriz-posiciones"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "com": "comprador (10, 2): dominante (predicción)",
+          "gob": "gobierno (8, 4): dominante",
+          "caf": "caficultores (3, 11): dominados",
+          "amb": "ambiental (2, 2): autónoma",
+          "ger": "gerencia (8, 9): de enlace (grande no es dominante)",
+          "tos": "tostadora (5, 8): dominada",
+          "gana": "el dominante no gana siempre: su postura pesa más"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. En el plano de actores (cortes en 6), el comprador internacional tiene influencia 10 y dependencia 2. ¿En qué zona cae?",
+            "opciones": [
+              "Dominantes",
+              "De enlace",
+              "Dominados",
+              "Autónomos"
+            ],
+            "correcta": 0,
+            "retro": "Mucha influencia y poca dependencia: dominante."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. La gerencia es el actor más grande del caso: influencia 8 y dependencia 9, con cortes en 6. ¿En qué zona cae?",
+            "opciones": [
+              "De enlace",
+              "Dominantes",
+              "Dominados",
+              "Autónomos"
+            ],
+            "correcta": 0,
+            "retro": "Influye mucho y depende mucho: de enlace. Grande no es dominante."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Los caficultores tienen influencia 3 y dependencia 11 en el plano de actores, con cortes en 6. ¿En qué zona caen?",
+            "opciones": [
+              "Dominados",
+              "Autónomos",
+              "Dominantes",
+              "De enlace"
+            ],
+            "correcta": 0,
+            "retro": "Poca influencia y mucha dependencia: dominados."
+          }
+        ]
       }
     ]
   }
@@ -11877,4 +11938,5 @@ export const COMPONENTES = {
   "pro-ja-h01-actor-o-no": () => import("../../temas/prospectiva/juego-de-actores/piezas/h01-actor-o-no.jsx"),
   "pro-ja-h02-llena-la-matriz": () => import("../../temas/prospectiva/juego-de-actores/piezas/h02-llena-la-matriz.jsx"),
   "pro-ja-h03-quienes-se-alian": () => import("../../temas/prospectiva/juego-de-actores/piezas/h03-quienes-se-alian.jsx"),
+  "pro-ja-h04-dominante-o-dominado": () => import("../../temas/prospectiva/juego-de-actores/piezas/h04-dominante-o-dominado.jsx"),
 };
