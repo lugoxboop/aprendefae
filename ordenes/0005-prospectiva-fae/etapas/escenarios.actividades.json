@@ -5,8 +5,8 @@
     {
       "id": "pro-es-h01-cumple-las-cinco",
       "titulo": "¿Cumple las cinco?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-dl07p0@a3d01e9d"
     },
     {
       "id": "pro-es-h02-que-tipo-es",
@@ -47,5 +47,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-13T18:08:02.830Z"
+  "actualizado": "2026-12-13T18:15:37.556Z"
 }
