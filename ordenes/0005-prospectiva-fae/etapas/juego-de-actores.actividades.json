@@ -45,7 +45,12 @@
       "ref": null
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-13T14:16:57.069Z",
+      "texto": "T7 sale de main con su común propio temas/prospectiva/comun/actores.jsx (no apilado sobre T6 #987); nodos T7 provisionales con base en listado-factores (T5) hasta integrar T6."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-13T14:16:53.758Z"
+  "actualizado": "2026-12-13T14:16:57.069Z"
 }
