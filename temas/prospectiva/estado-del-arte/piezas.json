@@ -1,0 +1,81 @@
+{
+  "materia": "prospectiva",
+  "tema": "estado-del-arte",
+  "estado": "preparacion",
+  "subtemas": [
+    {
+      "id": "estado-del-arte",
+      "nombre": "El estado del arte"
+    },
+    {
+      "id": "tendencias",
+      "nombre": "Tendencias y megatendencias"
+    },
+    {
+      "id": "imponderables",
+      "nombre": "Acontecimientos inesperados"
+    }
+  ],
+  "piezas": [
+    {
+      "id": "pro-ea-h01-que-analisis",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h01-que-analisis.jsx",
+      "nombre": "¿A qué análisis va?",
+      "concepto": "prospectiva/analisis-estado-del-arte",
+      "subtema": "estado-del-arte",
+      "orden": 3,
+      "bases": [
+        "prospectiva/estado-del-arte",
+        "prospectiva/analisis-estado-del-arte"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "d1": "café especial y microlote → conceptual",
+        "d2": "normas del país para exportar → contextual",
+        "d3": "cooperativa vecina con marca propia → competitividad",
+        "d4": "90 % de América Latina en ciudades → tendencias",
+        "d5": "artículos sobre la roya por año → cienciométrico",
+        "d6": "clase media mundial → tendencias",
+        "d7": "impuestos y créditos para el campo → contextual",
+        "d8": "planta, marca y precios de la tostadora rival → competitividad (E-EA2)"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de una cooperativa cafetera que arma su estado del arte. Tienes este dato: la tostadora rival tiene planta propia, marca y precios bajos. ¿A qué análisis va?",
+          "opciones": [
+            "Competitividad",
+            "Contextual",
+            "Conceptual"
+          ],
+          "correcta": 0,
+          "retro": "Son capacidades de un rival: análisis de competitividad."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera que arma su estado del arte. Tienes este dato: las nuevas normas del país para exportar café. ¿A qué análisis va?",
+          "opciones": [
+            "Contextual",
+            "Competitividad",
+            "Cienciométrico"
+          ],
+          "correcta": 0,
+          "retro": "Las normas del país son el entorno: análisis contextual."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera que arma su estado del arte. Tienes este dato: cuántos artículos científicos sobre la roya salen cada año. ¿A qué análisis va?",
+          "opciones": [
+            "Cienciométrico",
+            "Conceptual",
+            "Tendencias y megatendencias"
+          ],
+          "correcta": 0,
+          "retro": "Medir cuánto se investiga es el análisis cienciométrico."
+        }
+      ]
+    }
+  ]
+}
