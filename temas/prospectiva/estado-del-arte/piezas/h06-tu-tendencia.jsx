@@ -21,7 +21,7 @@
 import { useState } from "react";
 import { BotonSeguir, CSS_PF, CSS_PH, CSS_PH5, Cadena, Elige, Escena, Gerente, Img, PAPEL_PF, Portada, Progreso, RetroOF, TENDENCIAS, barajar, useRonda } from "../../comun/hacer.jsx";
 
-const norm = (t) => t.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+const norm = (t) => t.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "");
 
 export const ITEMS = [
   { id: "u", t: "urbanizacion",
