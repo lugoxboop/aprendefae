@@ -10171,6 +10171,61 @@ export const PAQUETES = {
             "retro": "Es voluntarista: se elige un escenario apuesta y se construye; no se calcula."
           }
         ]
+      },
+      {
+        "id": "pro-mv-h05-apuesta-o-probable",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h05-apuesta-o-probable.jsx",
+        "nombre": "¿Apuesta o probable?",
+        "concepto": "prospectiva/escenario-apuesta",
+        "subtema": "escenario-apuesta",
+        "orden": 11,
+        "bases": [
+          "prospectiva/embudo-modelo",
+          "prospectiva/escenario-apuesta"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "p1": "elegir la apuesta: deseable y factible (café con marca, 20 %), no el más probable (E-MV5)",
+          "p2": "plan vigía: vigila la probabilidad de cada escenario; no cambia la apuesta",
+          "p3": "las estrategias apuntan al escenario apuesta"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Hay cuatro escenarios; el más probable (50 %) es seguir vendiendo café barato sin marca. ¿Ese debe ser el escenario apuesta?",
+            "opciones": [
+              "No: la apuesta es el futuro deseable y factible que se elige construir",
+              "Sí: siempre se apuesta al más probable",
+              "Sí, para no equivocarse"
+            ],
+            "correcta": 0,
+            "retro": "El modelo es voluntarista: la apuesta se elige y se construye; no es la más probable."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Su escenario apuesta tiene hoy 20 % de probabilidad. ¿Para qué sirve el plan vigía?",
+            "opciones": [
+              "Para vigilar qué tan probable es cada escenario",
+              "Para cambiar la apuesta por la más probable",
+              "Para nada: la apuesta ya está elegida"
+            ],
+            "correcta": 0,
+            "retro": "El plan vigía mide la probabilidad de los escenarios mientras se construye la apuesta."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera que eligió su escenario apuesta. ¿Hacia dónde apuntan sus estrategias?",
+            "opciones": [
+              "Hacia el escenario apuesta",
+              "Hacia el escenario más probable",
+              "Hacia todos los escenarios a la vez"
+            ],
+            "correcta": 0,
+            "retro": "Objetivos, metas y acciones buscan construir el escenario apuesta."
+          }
+        ]
       }
     ]
   }
@@ -10519,4 +10574,5 @@ export const COMPONENTES = {
   "pro-mv-h02-que-sale": () => import("../../temas/prospectiva/modelo-voluntarista/piezas/h02-que-sale.jsx"),
   "pro-mv-h03-que-herramienta": () => import("../../temas/prospectiva/modelo-voluntarista/piezas/h03-que-herramienta.jsx"),
   "pro-mv-h04-encuentra-error": () => import("../../temas/prospectiva/modelo-voluntarista/piezas/h04-encuentra-error.jsx"),
+  "pro-mv-h05-apuesta-o-probable": () => import("../../temas/prospectiva/modelo-voluntarista/piezas/h05-apuesta-o-probable.jsx"),
 };
