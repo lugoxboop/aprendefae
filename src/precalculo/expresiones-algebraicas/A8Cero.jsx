@@ -65,7 +65,7 @@ function Escalera({ b, desde = 3, hasta, escalones = Infinity, oculto = null, ti
       <div key={`f${k}`} className="ea8-fila" data-k={k} data-cero={k === 0 ? "1" : "0"} data-neg={k < 0 ? "1" : "0"}>
         <span className="ea8-pot"><M t={pot(b, neg(k))} /></span>
         <span className="ea8-igual">=</span>
-        <span className="ea8-valor" key={oculto === k ? "o" : "v"} data-oculto={oculto === k ? "1" : "0"}>
+        <span className="ea8-valor" key={oculto === k ? "o" : `v${b}`} data-oculto={oculto === k ? "1" : "0"}>
           {oculto === k ? <span className="ea8-hueco">?</span> : <M t={valor(b, k)} />}
         </span>
       </div>,
@@ -86,11 +86,14 @@ function P1Cero({ listo }) {
     return () => clearTimeout(t);
   }, [op, escalones]);
   useEffect(() => { if (escalones >= 3) { const t = setTimeout(() => setLleno(true), suave() ? 1200 : 40); return () => clearTimeout(t); } return undefined; }, [escalones]);
-  useEffect(() => { if (lleno) { const t = setTimeout(listo, 1800); return () => clearTimeout(t); } return undefined; }, [lleno]); // eslint-disable-line react-hooks/exhaustive-deps
+  const [porque, setPorque] = useState(false);
+  /* El «1» baja en 620 ms: el porqué llega después, para que la pizarra no se vaya antes de verlo (verificador). */
+  useEffect(() => { if (lleno) { const t = setTimeout(() => setPorque(true), suave() ? 1300 : 40); return () => clearTimeout(t); } return undefined; }, [lleno]);
+  useEffect(() => { if (porque) { const t = setTimeout(listo, 1200); return () => clearTimeout(t); } return undefined; }, [porque]); // eslint-disable-line react-hooks/exhaustive-deps
   const pizarra = useRef(null);
   useEffect(() => {
     if (!escalones) return undefined;
-    const t = setTimeout(() => pizarra.current?.scrollIntoView({ block: "nearest", behavior: suave() ? "smooth" : "auto" }), 200);
+    const t = setTimeout(() => pizarra.current?.scrollIntoView({ block: "center", behavior: suave() ? "smooth" : "auto" }), 200);
     return () => clearTimeout(t);
   }, [escalones]);
   const rotulo = !op ? "La tabla de Teo" : escalones < 3 ? "Fila por fila, hacia abajo" : lleno ? "3 ÷ 3 = 1" : "Un escalón más";
@@ -107,7 +110,7 @@ function P1Cero({ listo }) {
       </div>
       <Enunciado q={q} datos={false} />
       <PrediccionTex q={q} tex={[cte(0), cte(1), cte(3)]} onElegir={setOp} />
-      {lleno && (
+      {porque && (
         <AlaVista>
           <p className="pc-porque">Bajar una fila resta 1 al exponente y <strong>divide entre la base</strong>. De <M t={pot(3, 1)} /> a <M t={pot(3, 0)} />: <M t={`${cte(3)} ${div(3)} = ${cte(1)}`} />.</p>
           <div className="pc-pizarra ea8-ley">
@@ -129,31 +132,39 @@ function P2Escalera({ listo }) {
   const [armo, setArmo] = useState(false);
   const [respondio, setRespondio] = useState(false);
   useEffect(() => { if (b === 4 && k === -2) setArmo(true); }, [b, k]);
-  useEffect(() => { if (respondio) listo(); }, [respondio]); // eslint-disable-line react-hooks/exhaustive-deps
+  const [cierre, setCierre] = useState(false);
+  useEffect(() => { if (respondio) { const t = setTimeout(() => { setCierre(true); listo(); }, suave() ? 2200 : 40); return () => clearTimeout(t); } return undefined; }, [respondio]); // eslint-disable-line react-hooks/exhaustive-deps
   const pizarra = useRef(null);
+  const controles = useRef(null);
+  /* La fila nueva crece justo encima de los controles: se traen los controles a la vista, así el botón
+     recién pulsado no se va bajo la barra fija (verificador, 1.ª ronda). */
+  const primera = useRef(true);
   useEffect(() => {
-    const t = setTimeout(() => pizarra.current?.querySelector(`[data-k="${k}"]`)?.scrollIntoView({ block: "nearest", behavior: suave() ? "smooth" : "auto" }), 380);
+    if (primera.current) { primera.current = false; return undefined; }
+    /* Tras la predicción, la fila 4⁻³ aparece sola: se muestra ella, no los controles. */
+    const destino = respondio ? pizarra.current?.querySelector(`[data-k="${k}"]`) : controles.current;
+    const t = setTimeout(() => destino?.scrollIntoView({ block: respondio ? "center" : "nearest", behavior: suave() ? "smooth" : "auto" }), 380);
     return () => clearTimeout(t);
-  }, [b, k]);
+  }, [b, k]); // eslint-disable-line react-hooks/exhaustive-deps
   return (
     <>
       <p className="pc-texto">Sigue bajando la escalera, también bajo el 0. Cada fila resta 1 al exponente y divide entre la base.</p>
       <div className="pc-pizarra ea6-pizarra ea8-sim" ref={pizarra} aria-live="polite">
         <span className="pc-rotulo">Base <M t={`\\htmlClass{t-lin}{${b}}`} />, hasta <M t={pot(b, neg(k))} /></span>
-        <Escalera key={b} b={b} hasta={k} titulo={`Escalera de ${b}, de ${b}³ a ${b}${sup(k)} = ${valorTexto(b, k)}`} />
+        <Escalera b={b} hasta={k} titulo={`Escalera de ${b}, de ${b}³ a ${b}${sup(k)} = ${valorTexto(b, k)}`} />
       </div>
-      <div className="ea6-controles">
+      <div className="ea6-controles ea8-controles" ref={controles}>
         <Stepper nombre="la base" etiqueta={<>Base</>} valor={b} min={2} max={5} onCambio={setB} />
         <Stepper nombre="el último exponente" etiqueta={<>Hasta el exponente</>} valor={k} min={-3} max={3} onCambio={setK} formato={(v) => (v < 0 ? `−${-v}` : v)} />
       </div>
       {!armo && <p className="pc-texto-2">Tarea: arma con los botones la escalera de base 4 hasta <M t={pot(4, -2)} />.</p>}
       {armo && (
         <AlaVista bloque="end">
-          <p className="pc-texto-2">Ya está armada. Mira la última fila.</p>
-          <Autoexplicacion pregunta={Q("ea8-q2").pregunta} opciones={Q("ea8-q2").opciones} onBien={() => setTimeout(() => setRespondio(true), 700)} />
+          <p className="pc-texto-2">Ya está armada. Ahora predice la fila que sigue.</p>
+          <Autoexplicacion pregunta={Q("ea8-q2").pregunta} opciones={Q("ea8-q2").opciones} onBien={() => setTimeout(() => { setRespondio(true); setK(-3); }, 1200)} />
         </AlaVista>
       )}
-      {respondio && (
+      {cierre && (
         <AlaVista bloque="end">
           <p className="pc-porque">
             Bajo el 0 se sigue dividiendo. Un <strong>exponente negativo</strong> da una fracción, <strong>no un número negativo</strong>:
@@ -166,6 +177,11 @@ function P2Escalera({ listo }) {
 }
 
 /* ── P3 · x² ÷ x⁵ de dos formas (ejemplo resuelto) ─────────────────────── */
+const P3_OPS = [
+  `${pot("x", "-3")} = \\dfrac{${cte(1)}}{${pot("x", 3)}}`,
+  `${pot("x", "-3")} = -${pot("x", 3)}`,
+  `${pot("x", "-3")} = -\\dfrac{${cte(1)}}{${pot("x", 3)}}`,
+];
 function P3DosFormas({ listo }) {
   const [tachados, setTachados] = useState(0);
   const [corre, setCorre] = useState(false);
@@ -184,7 +200,7 @@ function P3DosFormas({ listo }) {
       <p className="pc-texto">Con la ley de A6, restando exponentes (<M t="x \ne 0" />):</p>
       <p className="ea-linea ea8-linea"><M t={`${pot("x", 2)} \\div ${pot("x", 5)} = ${pot("x", "2-5")} = ${pot("x", "-3")}`} /></p>
       <p className="pc-texto-2">Ahora la misma división como fracción de factores:</p>
-      <div className="pc-pizarra ea6-pizarra" aria-live="polite">
+      <div className="pc-pizarra ea6-pizarra ea8-p3" aria-live="polite">
         <span className="pc-rotulo">{listos ? "Arriba no queda ninguna x; abajo quedan 3" : tachados ? "Cada x de arriba se tacha con una de abajo" : "Arriba 2 factores, abajo 5"}</span>
         <Cociente arriba={2} abajo={5} tachados={tachados} unos={listos} titulo={listos ? "Dos pares x sobre x tachados; queda 1 sobre x³" : "x² sobre x⁵ desplegados en factores"} />
         {listos && <p className="ea6-res ea8-res"><M t={`= \\dfrac{${cte(1)}}{${pot("x", 3)}}`} /><small>arriba solo quedan los 1 de los pares</small></p>}
@@ -192,7 +208,8 @@ function P3DosFormas({ listo }) {
       {!corre && <button type="button" className="pc-boton pc-boton-chico" onClick={() => setCorre(true)}>Tachar los pares</button>}
       {pregunta && (
         <AlaVista>
-          <Autoexplicacion q={Q("ea8-q3")} onBien={() => setTimeout(() => setEntendio(true), 700)} />
+          <Enunciado q={Q("ea8-q3")} datos={false} />
+          <PrediccionTex q={Q("ea8-q3")} tex={P3_OPS} onElegir={(o) => { if (o.bien) setTimeout(() => setEntendio(true), 900); }} />
         </AlaVista>
       )}
       {entendio && (
@@ -223,11 +240,11 @@ function P4Solo({ listo }) {
   const [bien, setBien] = useState(false);
   return (
     <>
-      <div className="pc-pizarra ea6-pizarra">
+      <div className="pc-pizarra ea6-pizarra ea8-p4">
         <span className="pc-rotulo">Tú solo · exponente negativo</span>
         <p className="ea-linea ea-grande"><M t={pot(5, -2)} /></p>
       </div>
-      <EntradaMate q={Q("ea8-q4")} datos={false} etiqueta="Una fracción sin exponentes" placeholder="Ej.: 1/7" teclas={TECLAS_FRAC} fraccion ejercicio={P4_RES} onBien={() => { setBien(true); listo(); }} />
+      <EntradaMate q={Q("ea8-q4")} datos={false} etiqueta="Una fracción sin exponentes" placeholder="Ej.: 3/4" teclas={TECLAS_FRAC} fraccion ejercicio={P4_RES} onBien={() => { setBien(true); listo(); }} />
       {bien && (
         <AlaVista>
           <Ficha titulo="Exponente cero y exponentes negativos" boton="Ver la ficha: exponente cero y exponentes negativos"
