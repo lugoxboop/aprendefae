@@ -77,8 +77,12 @@
     {
       "fecha": "2026-12-13T04:38:49.483Z",
       "texto": "A10: respuestas escritas solo con x (el revisor común evalúa una variable); vista previa de EntradaMate con exponente negativo y números de PasoAPaso a 12 px pedidos a Erwin en #959."
+    },
+    {
+      "fecha": "2026-12-13T12:32:55.298Z",
+      "texto": "A11: en el tú solo se teclea solo el exponente (5/6), porque la vista previa común no pinta x^(5/6); pedido a Erwin en #959."
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-13T12:32:53.065Z"
+  "actualizado": "2026-12-13T12:32:55.299Z"
 }
