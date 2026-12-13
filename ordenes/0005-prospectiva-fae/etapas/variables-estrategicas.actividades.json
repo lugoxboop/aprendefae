@@ -5,8 +5,8 @@
     {
       "id": "h01",
       "titulo": "¿Directa o indirecta?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-zht0aj@ddbcfff4"
     },
     {
       "id": "h02",
@@ -47,5 +47,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-13T12:08:20.149Z"
+  "actualizado": "2026-12-13T12:17:28.643Z"
 }
