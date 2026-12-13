@@ -36,7 +36,7 @@
 | [x] | pro-mv-h03-que-herramienta | MV5 | ¿Qué herramienta va aquí? | Llevar cada herramienta a la estación de su paso | medio |
 | [x] | pro-mv-h04-encuentra-error | MV1, MV2, MV5 (E-MV4, E-MV1, E-MV2) | Encuentra el error | Tocar el renglón malo del borrador y elegir el arreglo | medio |
 | [x] | pro-mv-h05-apuesta-o-probable | MV6 (E-MV5) | ¿Apuesta o probable? | A-B-C-D (la única) con los medidores del plan vigía | medio |
-| [ ] | pro-mv-h06-repaso | T1 + T2 + T3 | Repaso mezclado T1–T3 | 6 microdesafíos mezclados | medio |
+| [x] | pro-mv-h06-repaso | T1 + T2 + T3 | Repaso mezclado T1–T3 | 6 microdesafíos mezclados | medio |
 
 ## Pasada de alineación con los Aprender
 

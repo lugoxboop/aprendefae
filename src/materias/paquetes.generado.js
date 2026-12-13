@@ -10226,6 +10226,66 @@ export const PAQUETES = {
             "retro": "Objetivos, metas y acciones buscan construir el escenario apuesta."
           }
         ]
+      },
+      {
+        "id": "pro-mv-h06-repaso",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h06-repaso.jsx",
+        "nombre": "Repaso mezclado T1–T3",
+        "concepto": "prospectiva/pasos-modelo",
+        "subtema": "modelo",
+        "orden": 12,
+        "bases": [
+          "prospectiva/actitudes-futuro",
+          "prospectiva/cinco-p",
+          "prospectiva/pasos-modelo",
+          "prospectiva/herramientas-modelo",
+          "prospectiva/escenario-apuesta"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "r1": "T3: dónde se elige el futuro → escenarios (escenario apuesta)",
+          "r2": "T1: elegir el futuro y trabajar para que pase → conspirador (proactivo)",
+          "r3": "T2: un lote especial cada cosecha → patrón",
+          "r4": "T3: MICMAC → variables estratégicas",
+          "r5": "T1: precio exacto de la libra en 2035 → pronóstico (E-MV1)",
+          "r6": "T3: avisar si la apuesta se vuelve más probable → plan vigía"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Un socio pregunta en qué paso del modelo voluntarista se elige el café que quieren tener en 2035. ¿Qué paso es?",
+            "opciones": [
+              "Escenarios",
+              "Factores de cambio",
+              "Estado del arte"
+            ],
+            "correcta": 0,
+            "retro": "En el paso de escenarios se elige el escenario apuesta."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Una socia dice: «Elegimos el café con marca propia y ya trabajamos para que pase». ¿Qué figura de Godet es?",
+            "opciones": [
+              "El conspirador",
+              "El bombero",
+              "El avestruz"
+            ],
+            "correcta": 0,
+            "retro": "Proactivo: provoca el cambio que desea, como pide el modelo voluntarista."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Un socio pide que el modelo diga el precio exacto de la libra en 2035. ¿Eso es prospectiva o pronóstico?",
+            "opciones": [
+              "Pronóstico",
+              "Prospectiva"
+            ],
+            "correcta": 0,
+            "retro": "Una cifra única es pronóstico; el modelo voluntarista no adivina, construye."
+          }
+        ]
       }
     ]
   }
@@ -10575,4 +10635,5 @@ export const COMPONENTES = {
   "pro-mv-h03-que-herramienta": () => import("../../temas/prospectiva/modelo-voluntarista/piezas/h03-que-herramienta.jsx"),
   "pro-mv-h04-encuentra-error": () => import("../../temas/prospectiva/modelo-voluntarista/piezas/h04-encuentra-error.jsx"),
   "pro-mv-h05-apuesta-o-probable": () => import("../../temas/prospectiva/modelo-voluntarista/piezas/h05-apuesta-o-probable.jsx"),
+  "pro-mv-h06-repaso": () => import("../../temas/prospectiva/modelo-voluntarista/piezas/h06-repaso.jsx"),
 };
