@@ -21,6 +21,16 @@
 4. **Imágenes:** este turno no tiene generador de Gemini; se usan ilustrados del catálogo ya
    revisados. Matriz, flechas y plano llevan datos exactos y van con código (plan §6), montados en
    la escena del taller con las mascotas.
+5. **Difícil = 50 FP** (Kit de Puntajes) en h05, no 40 como en el plan §4.
+6. **A-B-C-D principal: solo h05** (1 de 7). El repaso h07 mezcla seis mecánicas (cajones, número,
+   plano, IGO, cajones del estado del arte, encuentra el error).
+7. **h06 se arma con fichas**, no con respuesta abierta: no hay revisor de palabras clave. Si Erwin lo
+   construye, la pieza puede pasar a texto libre sin cambiar sus datos.
+8. **VE1 y VE7 sin Hacer propio** (el plan no les da): E-VE1 entra en h04 (variable sin definir) y
+   E-VE7 en h07 (conclusiones). h04 además repite E-VE3.
+9. **h05 usa matriz binaria** (1 = hay influencia), como el MICMAC original, para contar caminos
+   (plan §8.3: sin álgebra de matrices).
+10. **Orden en el camino** (`orden` en piezas.json): plan §5, con huecos para los Aprender de Noether.
 
 ## Casillas (una por Hacer)
 
