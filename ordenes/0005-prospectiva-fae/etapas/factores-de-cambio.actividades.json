@@ -11,8 +11,8 @@
     {
       "id": "h02",
       "titulo": "Arma el árbol",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-9u33kh@96084c88"
     },
     {
       "id": "h03",
@@ -53,5 +53,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-13T04:13:19.245Z"
+  "actualizado": "2026-12-13T04:19:44.744Z"
 }
