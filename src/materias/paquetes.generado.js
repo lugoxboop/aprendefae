@@ -11312,6 +11312,88 @@ export const PAQUETES = {
         ]
       }
     ]
+  },
+  "prospectiva/juego-de-actores": {
+    "materia": "prospectiva",
+    "tema": "juego-de-actores",
+    "estado": "preparacion",
+    "subtemas": [
+      {
+        "id": "actores",
+        "nombre": "Actores y retos"
+      },
+      {
+        "id": "posiciones",
+        "nombre": "Posiciones y alianzas"
+      },
+      {
+        "id": "poder",
+        "nombre": "Grados de poder"
+      }
+    ],
+    "piezas": [
+      {
+        "id": "pro-ja-h01-actor-o-no",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h01-actor-o-no.jsx",
+        "nombre": "¿Actor o no?",
+        "concepto": "prospectiva/actores",
+        "subtema": "actores",
+        "orden": 2,
+        "bases": [
+          "prospectiva/listado-factores"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "caf": "caficultores asociados: actor (controlan la calidad)",
+          "tur": "turistas: no es actor (no controlan variable clave)",
+          "com": "comprador internacional: actor (fija la prima)",
+          "llu": "lluvias: no es actor, es variable (E-JA1)",
+          "gob": "gobierno local: actor (controla las vías)",
+          "pre": "precio internacional: no es actor, es variable (E-JA1)",
+          "tos": "tostadora nacional: actor (mueve el precio)",
+          "red": "opinión pública en redes: no es actor (no controla)",
+          "amb": "asociación ambiental: actor (da el sello)",
+          "ger": "gerencia de la cooperativa: actor (la propia organización)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera y listas los actores de su sistema. Alguien propone incluir «el precio internacional del café». ¿Va en la lista de actores?",
+            "opciones": [
+              "No: es una variable; actor es quien la mueve",
+              "Sí: es lo que más influye",
+              "Sí, si sube mucho"
+            ],
+            "correcta": 0,
+            "retro": "El precio es una variable clave; los actores son quienes lo mueven."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. El gobierno local decide qué vías rurales se arreglan, y las vías son una variable clave. ¿Es actor?",
+            "opciones": [
+              "Sí: controla una variable clave",
+              "No: no vende café",
+              "No: es una variable"
+            ],
+            "correcta": 0,
+            "retro": "Actor es quien controla una variable clave, venda o no café."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Muchas personas comentan su café en redes, pero no deciden precio, calidad, relevo ni vías. ¿Son actores?",
+            "opciones": [
+              "No: no controlan ninguna variable clave",
+              "Sí: opinan del café",
+              "Sí: son muchas personas"
+            ],
+            "correcta": 0,
+            "retro": "Opinar no es controlar: sin variable clave que mover, no es actor."
+          }
+        ]
+      }
+    ]
   }
 };
 
@@ -11681,4 +11763,5 @@ export const COMPONENTES = {
   "pro-fc-h06-reto-o-exito": () => import("../../temas/prospectiva/factores-de-cambio/piezas/h06-reto-o-exito.jsx"),
   "pro-fc-h07-depura-el-listado": () => import("../../temas/prospectiva/factores-de-cambio/piezas/h07-depura-el-listado.jsx"),
   "pro-fc-h08-repaso": () => import("../../temas/prospectiva/factores-de-cambio/piezas/h08-repaso.jsx"),
+  "pro-ja-h01-actor-o-no": () => import("../../temas/prospectiva/juego-de-actores/piezas/h01-actor-o-no.jsx"),
 };
