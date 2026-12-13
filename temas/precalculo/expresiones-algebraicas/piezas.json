@@ -132,6 +132,21 @@
       "archivo": "piezas/a07-potencia-potencia.jsx"
     },
     {
+      "id": "pc-ea-a08-exponente-cero-negativo",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Exponente cero y exponentes negativos",
+      "concepto": "precalculo/exponente-cero-negativo",
+      "subtema": "leyes-exponentes",
+      "orden": 8,
+      "bases": [
+        "precalculo/leyes-exponentes"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a08-exponente-cero-negativo.jsx"
+    },
+    {
       "id": "pc-ea-h01-cuanto-cuesta",
       "tipo": "hacer",
       "formato": "componente",
