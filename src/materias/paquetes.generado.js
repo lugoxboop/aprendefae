@@ -10736,6 +10736,87 @@ export const PAQUETES = {
         ]
       }
     ]
+  },
+  "prospectiva/factores-de-cambio": {
+    "materia": "prospectiva",
+    "tema": "factores-de-cambio",
+    "estado": "preparacion",
+    "subtemas": [
+      {
+        "id": "recoger",
+        "nombre": "Recoger los factores"
+      },
+      {
+        "id": "priorizar",
+        "nombre": "Priorizar: ábaco e IGO"
+      },
+      {
+        "id": "listado",
+        "nombre": "Listado y familias"
+      }
+    ],
+    "piezas": [
+      {
+        "id": "pro-fc-h01-factor-actor-opinion",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h01-factor-actor-opinion.jsx",
+        "nombre": "¿Factor, actor u opinión?",
+        "concepto": "prospectiva/factores-de-cambio",
+        "subtema": "recoger",
+        "orden": 2,
+        "bases": [
+          "prospectiva/impacto-tendencias",
+          "prospectiva/factores-de-cambio"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "f1": "precio internacional del café → factor",
+          "f2": "régimen de lluvias → factor",
+          "f3": "la Federación Nacional de Cafeteros → actor (E-FC1)",
+          "f4": "«hay que exportar más» → opinión (E-FC1)",
+          "f5": "costo de los fertilizantes → factor",
+          "f6": "compradores de café especial de Asia → actor",
+          "f7": "«deberíamos tener marca propia» → opinión",
+          "f8": "interés de los jóvenes por quedarse en el campo → factor (parece actor)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera en su taller de factores de cambio. Un socio dice: «La Federación Nacional de Cafeteros». ¿Qué es esa frase?",
+            "opciones": [
+              "Un actor",
+              "Un factor de cambio",
+              "Una opinión"
+            ],
+            "correcta": 0,
+            "retro": "Es una entidad que actúa, no algo que varía: es un actor."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera en su taller de factores de cambio. Un socio dice: «Hay que exportar más café». ¿Qué es esa frase?",
+            "opciones": [
+              "Una opinión",
+              "Un factor de cambio",
+              "Un actor"
+            ],
+            "correcta": 0,
+            "retro": "Dice qué hacer, no nombra algo que varía: es una opinión."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera en su taller de factores de cambio. Un socio dice: «El interés de los jóvenes por quedarse en el campo». ¿Qué es esa frase?",
+            "opciones": [
+              "Un factor de cambio",
+              "Un actor",
+              "Una opinión"
+            ],
+            "correcta": 0,
+            "retro": "Nombra el interés, que sube o baja: es un factor de cambio."
+          }
+        ]
+      }
+    ]
   }
 };
 
@@ -11092,4 +11173,5 @@ export const COMPONENTES = {
   "pro-ea-h06-tu-tendencia": () => import("../../temas/prospectiva/estado-del-arte/piezas/h06-tu-tendencia.jsx"),
   "pro-ea-h07-cual-vigilarias": () => import("../../temas/prospectiva/estado-del-arte/piezas/h07-cual-vigilarias.jsx"),
   "pro-ea-h08-repaso": () => import("../../temas/prospectiva/estado-del-arte/piezas/h08-repaso.jsx"),
+  "pro-fc-h01-factor-actor-opinion": () => import("../../temas/prospectiva/factores-de-cambio/piezas/h01-factor-actor-opinion.jsx"),
 };

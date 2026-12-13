@@ -700,3 +700,212 @@ export function Rio({ con = ["corriente"], alto = 150, rotulo = null }) {
     </figure>
   );
 }
+
+/* ═══════════════ T5 · Factores de cambio (presentación base; Godet, 2000) ═══════════════ */
+
+/*
+ * ÁRBOL DE COMPETENCIAS (Giget, en Godet 2000, ficha 3): la metáfora es del autor, así que el
+ * árbol ilustrado es fiel. Tres zonas CON TRONCO (si no, sería un árbol tecnológico):
+ * raíces = competencias técnicas y saber-hacer; tronco = capacidad de producción; ramas =
+ * productos y mercados. Cada zona: su nombre escrito, su rasgo y las tarjetas que le cayeron.
+ * puestos: [{ id, corto, zona, ok }] · marcas: { [zona]: "bien" | "mal" } · onTocar(zona).
+ */
+export const ZONAS_ARBOL = [
+  { id: "ramas", nombre: "Ramas", sub: "productos y mercados", alto: 46 },
+  { id: "tronco", nombre: "Tronco", sub: "capacidad de producción", alto: 24 },
+  { id: "raices", nombre: "Raíces", sub: "competencias y saber-hacer", alto: 30 },
+];
+export function Arbol({ puestos = [], marcas = {}, onTocar = null, deshabilitado = false, alto = 236 }) {
+  return (
+    <div className="ph-arbol" style={{ "--alto": `${alto}px` }}>
+      <Img id="m:arbol-raices" alto={alto} className="ph-arbol-img" />
+      <div className="ph-arbol-zonas" role="group" aria-label="Zonas del árbol de competencias">
+        {ZONAS_ARBOL.map((z) => {
+          const aqui = puestos.filter((p) => p.zona === z.id);
+          return (
+            <button key={"z-" + z.id} type="button" className="ph-zona" data-cajon={z.id} data-marca={marcas[z.id]} style={{ flexGrow: z.alto }}
+              disabled={deshabilitado || !onTocar} onClick={() => onTocar?.(z.id)}
+              aria-label={`${z.nombre}: ${z.sub}. ${aqui.length ? `Tiene: ${aqui.map((p) => p.corto).join(", ")}` : "Vacía"}`}>
+              <span className="ph-cajon-nombre">{z.nombre}</span>
+              <span className="ph-cajon-sub">{z.sub}</span>
+              <span className="ph-chips" aria-hidden="true">{aqui.map((p) => <span key={"c-" + p.id} className="ph-chip" data-ok={p.ok ? "1" : "0"}>{p.corto}</span>)}</span>
+            </button>
+          );
+        })}
+      </div>
+    </div>
+  );
+}
+
+/*
+ * MATRIZ DEL CAMBIO (Godet, caso Axa; presentación: «anhelados», Godet: «deseables»).
+ * Las columnas van por la ACTITUD de la organización, no por si el cambio es bueno o malo (E-FC4).
+ */
+export const CAMBIOS = {
+  esperados: { nombre: "Esperados", sub: "llegarán", pregunta: "¿Qué hacer si llega?", img: "calendario-pared" },
+  temidos: { nombre: "Temidos", sub: "se quieren evitar", pregunta: "¿Qué hacer para evitarlo?", img: "m:nube-tormenta" },
+  anhelados: { nombre: "Anhelados", sub: "se quieren lograr", pregunta: "¿Qué hacer para lograrlo?", img: "letrero-meta" },
+};
+
+/*
+ * DOFA con el árbol (Godet, ficha 5): lo interno sale del árbol, lo externo del entorno.
+ * dentro/fuera va ESCRITO en cada cajón (no solo el color ámbar o cian).
+ */
+export const DOFA = {
+  fortaleza: { nombre: "Fortaleza", sub: "dentro · del árbol", img: "muro-contencion", lado: "dentro" },
+  debilidad: { nombre: "Debilidad", sub: "dentro · del árbol", img: "puente-grietas", lado: "dentro" },
+  oportunidad: { nombre: "Oportunidad", sub: "fuera · del entorno", img: "puerta-embarque", lado: "fuera" },
+  amenaza: { nombre: "Amenaza", sub: "fuera · del entorno", img: "m:nube-tormenta", lado: "fuera" },
+};
+export const cajonesDofa = () => Object.entries(DOFA).map(([id, d]) => ({ id, ...d, alto: 42 }));
+
+/*
+ * ÁBACO DE RÉGNIER (Godet, ficha 10): colores del semáforo SOLO dentro del mosaico (plan T5 §6),
+ * con su leyenda siempre a la vista y un signo en cada cuadro (no depende del color); blanco y
+ * negro llevan además rayas. El ábaco no busca consenso: muestra dónde está la divergencia.
+ */
+export const REGNIER = {
+  vv: { nombre: "Muy de acuerdo", c: "#2E9E4F", t: "#fff", s: "++" },
+  v: { nombre: "De acuerdo", c: "#9AD68F", t: "#10301a", s: "+" },
+  n: { nombre: "Dudoso", c: "#F0A43A", t: "#3a2405", s: "?" },
+  r: { nombre: "En desacuerdo", c: "#F4AAA4", t: "#4a1410", s: "−" },
+  rr: { nombre: "Muy en desacuerdo", c: "#D9433B", t: "#fff", s: "−−" },
+  b: { nombre: "Voto en blanco", c: "#FFFFFF", t: "#222", s: "B", rayas: true },
+  x: { nombre: "Abstención", c: "#15171C", t: "#fff", s: "A", rayas: true },
+};
+const ORDEN_REGNIER = ["vv", "v", "n", "r", "rr", "b", "x"];
+export function Leyenda() {
+  return (
+    <ul className="ph-leyenda" aria-label="Leyenda del ábaco">
+      {ORDEN_REGNIER.map((k) => <li key={"l-" + k}><Cuadro k={k} />{REGNIER[k].nombre}</li>)}
+    </ul>
+  );
+}
+function Cuadro({ k, chico = true }) {
+  const r = REGNIER[k];
+  return <span className="ph-cuadro" data-k={k} data-rayas={r.rayas ? "1" : undefined} data-chico={chico ? "1" : undefined} style={{ "--c": r.c, color: r.t }} aria-hidden="true">{r.s}</span>;
+}
+/*
+ * MOSAICO — filas = factores, columnas = expertos. Cada fila es un botón (se toca la fila).
+ * filas: [{ id, nombre, votos: ["vv"|"v"|"n"|"r"|"rr"|"b"|"x", …] }] · ordenada: ids de filas
+ * cuyos cuadros se reordenan por color (para ver el reparto) · marcas: { [fila]: "bien"|"mal" }.
+ */
+export function Mosaico({ filas, onFila = null, marcas = {}, ordenada = [], deshabilitado = false, resalta = null }) {
+  const n = filas[0]?.votos.length ?? 0;
+  return (
+    <div className="ph-mosaico" role="group" aria-label="Mosaico del ábaco: factores por expertos">
+      <div className="ph-mos-exp" aria-hidden="true"><span>Experto</span>{Array.from({ length: n }, (_, k) => <b key={k}>{k + 1}</b>)}</div>
+      {filas.map((f) => {
+        const votos = ordenada.includes(f.id) ? [...f.votos].sort((a, b) => ORDEN_REGNIER.indexOf(a) - ORDEN_REGNIER.indexOf(b)) : f.votos;
+        return (
+          <button key={"f-" + f.id} type="button" className="ph-mos-fila" data-fila={f.id} data-marca={marcas[f.id]} data-resalta={resalta === f.id ? "1" : undefined}
+            disabled={deshabilitado || !onFila} onClick={() => onFila?.(f.id)}
+            aria-label={`${f.nombre}: ${f.votos.map((v, k) => `experto ${k + 1} ${REGNIER[v].nombre.toLowerCase()}`).join(", ")}`}>
+            <span className="ph-mos-nombre">{marcas[f.id] === "bien" ? "✓ " : marcas[f.id] === "mal" ? "✗ " : ""}{f.nombre}</span>
+            <span className="ph-mos-cuadros" data-ordenada={ordenada.includes(f.id) ? "1" : undefined}>{votos.map((v, k) => <Cuadro key={k + v} k={v} chico={false} />)}</span>
+          </button>
+        );
+      })}
+    </div>
+  );
+}
+
+/*
+ * PLANO IGO — importancia (vertical) × gobernabilidad (horizontal). Cuatro cuadrantes tocables;
+ * nombres PROVISIONALES de Noether (plan T5 §8.1): éxito, retos, menos urgentes, innecesarios.
+ * puestos: [{ id, corto, cuad, ok }] · marcas: { [cuad]: "bien"|"mal" } · revela: muestra qué hacer.
+ */
+export const CUADRANTES = {
+  retos: { nombre: "Retos", que: "vigilar y buscar aliados", imp: "alta", gob: "baja", img: "binoculares" },
+  exito: { nombre: "Elementos de éxito", que: "actuar ya", imp: "alta", gob: "alta", img: "letrero-meta" },
+  innecesarios: { nombre: "Innecesarios", que: "dejar de lado", imp: "baja", gob: "baja", img: "caneca" },
+  urgentes: { nombre: "Menos urgentes", que: "atender después", imp: "baja", gob: "alta", img: "reloj-arena" },
+};
+export function PlanoIGO({ puestos = [], marcas = {}, onTocar = null, deshabilitado = false, revela = true }) {
+  return (
+    <figure className="ph-igo" style={{ margin: 0 }}>
+      <span className="ph-igo-y" aria-hidden="true">Importancia ▲</span>
+      <div className="ph-igo-plano" role="group" aria-label="Plano IGO: importancia arriba, gobernabilidad a la derecha">
+        {Object.entries(CUADRANTES).map(([id, q]) => {
+          const aqui = puestos.filter((p) => p.cuad === id);
+          return (
+            <button key={"q-" + id} type="button" className="ph-cuad" data-cajon={id} data-marca={marcas[id]} disabled={deshabilitado || !onTocar} onClick={() => onTocar?.(id)}
+              aria-label={`Importancia ${q.imp}, gobernabilidad ${q.gob}${revela ? `: ${q.nombre}, ${q.que}` : ""}. ${aqui.map((p) => p.corto).join(", ")}`}>
+              <span className="ph-cuad-ejes" aria-hidden="true">I {q.imp} · G {q.gob}</span>
+              <Img id={q.img} alto={30} style={{ opacity: revela ? 1 : 0.35 }} />
+              {revela ? <span className="ph-cajon-nombre">{q.nombre}<small>{q.que}</small></span> : <span className="ph-cajon-nombre" style={{ color: "#8E94A0" }}>?</span>}
+              <span className="ph-chips" aria-hidden="true">{aqui.map((p) => <span key={"p-" + p.id} className="ph-chip" data-ok={p.ok ? "1" : "0"}>● {p.corto}</span>)}</span>
+            </button>
+          );
+        })}
+      </div>
+      <span className="ph-igo-x" aria-hidden="true">Gobernabilidad ▶</span>
+    </figure>
+  );
+}
+
+/* Familias de factores POR SU NATURALEZA (plan T5 §8.3: ejemplo, el material no da lista fija). */
+export const FAMILIAS = {
+  economica: { nombre: "Económica", img: "bolsa-dinero" },
+  social: { nombre: "Social", img: "anden-metro" },
+  ambiental: { nombre: "Ambiental", img: "m:montana" },
+  tecnologica: { nombre: "Tecnológica", img: "antena" },
+  politica: { nombre: "Político-institucional", img: "m:edificio-gobierno" },
+  organizacional: { nombre: "Organizacional", img: "tablero-organigrama" },
+};
+
+export const CSS_PH6 = `
+.ph-arbol { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 6px; align-items: stretch; }
+.ph-arbol-img { height: var(--alto); width: auto; max-width: 46vw; object-fit: contain; object-position: bottom; }
+.ph-arbol-zonas { display: flex; flex-direction: column; gap: 5px; min-height: var(--alto); }
+.ph-zona { position: relative; display: grid; align-content: start; gap: 1px; padding: 6px 8px 6px 12px; border-radius: 12px; border: 2px dashed #5a6272; background: #1B1E24; color: #F4F5F7;
+  text-align: left; cursor: pointer; touch-action: manipulation; font: inherit; min-height: 54px; flex-basis: 0; }
+.ph-zona::before { content: ""; position: absolute; left: -9px; top: 50%; width: 12px; border-top: 2px dashed #8E94A0; }
+.ph-zona .ph-chips { justify-content: flex-start; }
+.ph-zona:focus-visible { outline: 3px solid #F2C14E; outline-offset: 2px; }
+.ph-zona:disabled { cursor: default; }
+.ph-zona[data-marca="mal"] { border-style: solid; border-color: ${COLOR.mal}; background: rgba(242,139,106,.10); }
+.ph-zona[data-marca="bien"] { border-style: solid; border-color: ${COLOR.bien}; background: rgba(79,194,178,.12); }
+.ph-zona[data-marca="mal"] .ph-cajon-nombre::before { content: "✗ "; color: ${COLOR.mal}; }
+.ph-zona[data-marca="bien"] .ph-cajon-nombre::before { content: "✓ "; color: ${COLOR.bien}; }
+.ph-leyenda { list-style: none; margin: 0; padding: 6px 8px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 8px; border-radius: 10px; background: #141820; border: 1px solid #3A3F49;
+  font: 600 12px/1.2 Geist, Inter, sans-serif; color: #D7DAE0; }
+.ph-leyenda li { display: flex; align-items: center; gap: 6px; }
+.ph-cuadro { display: inline-grid; place-items: center; flex: none; background: var(--c); border: 1.5px solid rgba(0,0,0,.35); border-radius: 4px; font: 800 12px/1 "Geist Mono", monospace; }
+.ph-cuadro[data-chico] { width: 22px; height: 18px; font-size: 10.5px; }
+.ph-cuadro[data-rayas] { background-image: repeating-linear-gradient(45deg, transparent 0 4px, rgba(128,128,128,.55) 4px 5.5px); }
+.ph-cuadro[data-k="x"] { border-color: #8E94A0; }
+.ph-mosaico { display: grid; gap: 6px; }
+.ph-mos-exp { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 3px; padding: 0 8px; font: 700 11px/1 "Geist Mono", monospace; color: #B6BBC5; text-align: center; }
+.ph-mos-exp span { grid-column: 1 / -1; text-align: left; font-family: Geist, Inter, sans-serif; }
+.ph-mos-fila { display: grid; gap: 4px; width: 100%; padding: 6px 8px 8px; border-radius: 12px; border: 2px solid #3A3F49; background: #F6EFD9; color: #1c1a16; text-align: left;
+  cursor: pointer; touch-action: manipulation; font: 700 14px/1.25 Geist, Inter, sans-serif; }
+.ph-mos-fila:disabled { cursor: default; }
+.ph-mos-fila:focus-visible { outline: 3px solid #6F86FF; outline-offset: 2px; }
+.ph-mos-fila[data-marca="bien"] { border-color: #0e7f70; box-shadow: 0 0 0 3px rgba(79,194,178,.45); }
+.ph-mos-fila[data-marca="mal"] { border-color: #b0402a; border-style: dashed; }
+.ph-mos-fila[data-resalta] { box-shadow: 0 0 0 3px #F2C14E; }
+.ph-mos-cuadros { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 3px; }
+.ph-mos-cuadros .ph-cuadro { height: 30px; width: 100%; }
+.ph-mos-cuadros[data-ordenada] .ph-cuadro { animation: ph-entra 420ms cubic-bezier(.3,1.4,.5,1) both; }
+.ph-mos-cuadros[data-ordenada] .ph-cuadro:nth-child(2) { animation-delay: 50ms; } .ph-mos-cuadros[data-ordenada] .ph-cuadro:nth-child(3) { animation-delay: 100ms; }
+.ph-mos-cuadros[data-ordenada] .ph-cuadro:nth-child(4) { animation-delay: 150ms; } .ph-mos-cuadros[data-ordenada] .ph-cuadro:nth-child(5) { animation-delay: 200ms; }
+.ph-mos-cuadros[data-ordenada] .ph-cuadro:nth-child(6) { animation-delay: 250ms; } .ph-mos-cuadros[data-ordenada] .ph-cuadro:nth-child(7) { animation-delay: 300ms; }
+.ph-igo { display: grid; grid-template-columns: 18px minmax(0, 1fr); grid-template-rows: auto auto; gap: 4px; }
+.ph-igo-y { grid-row: 1; grid-column: 1; writing-mode: vertical-rl; transform: rotate(180deg); text-align: center; font: 700 12px/1 Geist, Inter, sans-serif; color: #D7DAE0; }
+.ph-igo-x { grid-row: 2; grid-column: 2; text-align: right; font: 700 12px/1 Geist, Inter, sans-serif; color: #D7DAE0; }
+.ph-igo-plano { grid-row: 1; grid-column: 2; display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-left: 3px solid #D7DAE0; border-bottom: 3px solid #D7DAE0; border-radius: 0 12px 0 0; overflow: hidden;
+  background: linear-gradient(180deg, rgba(79,201,224,.08), rgba(79,201,224,0)); }
+.ph-cuad { display: grid; justify-items: center; align-content: start; gap: 2px; min-height: 124px; padding: 6px 4px; border: 1px dashed #4a5262; background: transparent; color: #F4F5F7; text-align: center;
+  cursor: pointer; touch-action: manipulation; font: inherit; }
+.ph-cuad .ph-cajon-nombre { font-size: 13.5px; }
+.ph-cuad .ph-cajon-nombre small { display: block; font: 500 11.5px/1.2 Geist, Inter, sans-serif; color: #B6BBC5; }
+.ph-cuad-ejes { font: 600 10px/1 "Geist Mono", monospace; color: #8E94A0; }
+.ph-cuad:focus-visible { outline: 3px solid #F2C14E; outline-offset: -3px; }
+.ph-cuad:disabled { cursor: default; }
+.ph-cuad[data-marca="mal"] { border: 2px solid ${COLOR.mal}; background: rgba(242,139,106,.10); }
+.ph-cuad[data-marca="bien"] { border: 2px solid ${COLOR.bien}; background: rgba(79,194,178,.12); }
+.ph-cuad[data-marca="mal"] .ph-cajon-nombre::before { content: "✗ "; color: ${COLOR.mal}; }
+.ph-cuad[data-marca="bien"] .ph-cajon-nombre::before { content: "✓ "; color: ${COLOR.bien}; }
+@media (prefers-reduced-motion: reduce) { .ph-mos-cuadros[data-ordenada] .ph-cuadro { animation: none; } }
+`;
