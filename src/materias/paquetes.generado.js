@@ -10594,6 +10594,29 @@ export const PAQUETES = {
             "retro": "Vigilar avisa a tiempo si la oportunidad se acerca."
           }
         ]
+      },
+      {
+        "id": "pro-ea-h06-tu-tendencia",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h06-tu-tendencia.jsx",
+        "nombre": "Tu tendencia, tu impacto",
+        "concepto": "prospectiva/impacto-tendencias",
+        "subtema": "tendencias",
+        "orden": 12,
+        "bases": [
+          "prospectiva/tendencias-mundiales",
+          "prospectiva/impacto-tendencias"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "u": "urbanización: escribir qué significa (mercado → oportunidad; mano de obra → riesgo), decidir y elegir qué vigilar",
+          "a": "recursos naturales (agua): escribir qué significa (ahorro → oportunidad; costo → riesgo), decidir y elegir qué vigilar"
+        },
+        "preguntas": []
       }
     ]
   }
@@ -10949,4 +10972,5 @@ export const COMPONENTES = {
   "pro-ea-h03-tendencia-o-no": () => import("../../temas/prospectiva/estado-del-arte/piezas/h03-tendencia-o-no.jsx"),
   "pro-ea-h04-cruce-tendencias": () => import("../../temas/prospectiva/estado-del-arte/piezas/h04-cruce-tendencias.jsx"),
   "pro-ea-h05-encuentra-error": () => import("../../temas/prospectiva/estado-del-arte/piezas/h05-encuentra-error.jsx"),
+  "pro-ea-h06-tu-tendencia": () => import("../../temas/prospectiva/estado-del-arte/piezas/h06-tu-tendencia.jsx"),
 };
