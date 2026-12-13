@@ -61,8 +61,12 @@
     {
       "fecha": "2026-12-13T12:44:47.076Z",
       "texto": "VE1 y VE7 sin Hacer propio: E-VE1 entra en h04 y E-VE7 en h07."
+    },
+    {
+      "fecha": "2026-12-13T12:44:49.618Z",
+      "texto": "Nodos VE1–VE7 agregados a src/bases/mapa.js como provisionales."
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-13T12:44:47.076Z"
+  "actualizado": "2026-12-13T12:44:49.618Z"
 }
