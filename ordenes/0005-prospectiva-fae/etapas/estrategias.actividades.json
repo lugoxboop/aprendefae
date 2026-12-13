@@ -29,8 +29,8 @@
     {
       "id": "pro-et-h05-senal-util",
       "titulo": "¿Señal útil?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-32lfem@14836e0f"
     },
     {
       "id": "pro-et-h06-repaso",
@@ -41,5 +41,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-13T20:17:12.039Z"
+  "actualizado": "2026-12-13T20:19:28.442Z"
 }
