@@ -17,8 +17,8 @@
     {
       "id": "h03",
       "titulo": "¿En qué zona cae?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-zht0aj@b98016b5"
     },
     {
       "id": "h04",
@@ -47,5 +47,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-13T12:20:48.486Z"
+  "actualizado": "2026-12-13T12:24:42.008Z"
 }
