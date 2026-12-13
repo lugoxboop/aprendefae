@@ -28,7 +28,7 @@
 |---|---|---|---|---|---|
 | [x] | pro-ve-h01-directa-o-indirecta | VE2 (E-VE2) | ¿Directa o indirecta? | Clasificar seis relaciones; cada respuesta llena su casilla de la matriz | facil |
 | [x] | pro-ve-h02-suma-la-matriz | VE3 (E-VE3) | Suma la matriz | Ejemplo que se retira: sumar filas y columnas | medio |
-| [ ] | pro-ve-h03-en-que-zona | VE4 | ¿En qué zona cae? | Tocar la zona del plano donde cae cada variable | medio |
+| [x] | pro-ve-h03-en-que-zona | VE4 | ¿En qué zona cae? | Tocar la zona del plano donde cae cada variable | medio |
 | [ ] | pro-ve-h04-encuentra-error | VE4 (E-VE4, E-VE3, E-VE7) | Encuentra el error | Tocar el eje mal puesto y los renglones errados del informe | medio |
 | [ ] | pro-ve-h05-quien-sube | VE5 (E-VE5) | ¿Quién sube? | Predecir quién sube con lo indirecto (A-B-C-D, la única) y contar caminos | dificil |
 | [ ] | pro-ve-h06-escribe-el-reto | VE6 (E-VE6) | Escribe el reto | Ejemplo que se retira: armar el reto con fichas | medio |

@@ -1109,7 +1109,10 @@ th.ph-mz-suma-f { width: 48px; } .ph-mz-tabla[data-sumas] .ph-mz-esq { width: 64
 .ph-mm-punto { transition: transform 900ms cubic-bezier(.5,0,.3,1); }
 .ph-mm-zona { position: absolute; display: grid; place-items: start center; padding: 4px 2px; border: 1px dashed #4a5262; background: transparent; color: #F4F5F7; cursor: pointer; touch-action: manipulation; font: inherit; z-index: 1; }
 .ph-mm-zona[data-zona="peloton"] { border-radius: 50%; border: none; place-items: center; z-index: 3; }
-.ph-mm-zona[data-zona="resultado"], .ph-mm-zona[data-zona="excluidas"] { place-items: end center; }
+.ph-mm-zona[data-zona="entrada"] { place-items: start end; }
+.ph-mm-zona[data-zona="enlace"] { place-items: start end; }
+.ph-mm-zona[data-zona="excluidas"] { place-items: end end; }
+.ph-mm-zona[data-zona="resultado"] { place-items: end end; }
 .ph-mm-zona:focus-visible { outline: 3px solid #F2C14E; outline-offset: -3px; }
 .ph-mm-zona:disabled { cursor: default; }
 .ph-mm-zona[data-marca="mal"] { border: 2px solid ${COLOR.mal}; background: rgba(242,139,106,.14); }

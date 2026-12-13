@@ -130,6 +130,66 @@
           "retro": "La fila es lo que la variable hace: su influencia."
         }
       ]
+    },
+    {
+      "id": "pro-ve-h03-en-que-zona",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h03-en-que-zona.jsx",
+      "nombre": "¿En qué zona cae?",
+      "concepto": "prospectiva/plano-micmac",
+      "subtema": "micmac",
+      "orden": 7,
+      "bases": [
+        "prospectiva/influencia-dependencia"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "pre": "precio (influencia 10, dependencia 1), predicción → entrada",
+        "ing": "ingreso (2, 10) → resultado",
+        "cal": "calidad (9, 9) → enlace",
+        "fer": "feria (2, 1) → excluidas",
+        "sec": "secado (7, 7) → pelotón",
+        "rel": "relevo (8, 10) → enlace, no resultado",
+        "descartar": "no se descarta una variable de enlace por depender mucho"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. En el plano de Godet, el precio internacional tiene influencia 10 y dependencia 1 (promedio 6). ¿En qué zona cae?",
+          "opciones": [
+            "Entrada",
+            "Enlace",
+            "Resultado",
+            "Excluidas"
+          ],
+          "correcta": 0,
+          "retro": "Mucha influencia y poca dependencia: variable de entrada."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. El relevo generacional tiene influencia 8 y dependencia 10; los cortes están en 6. ¿En qué zona cae?",
+          "opciones": [
+            "Enlace",
+            "Resultado",
+            "Entrada",
+            "Pelotón"
+          ],
+          "correcta": 0,
+          "retro": "Influye y depende mucho: enlace, no solo resultado."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. La calidad del café influye 9 y depende 9. El pasante quiere descartarla porque depende de todo. ¿Qué le respondes?",
+          "opciones": [
+            "No: es de enlace y lo que le pase rebota en todo",
+            "Sí: lo que depende no decide",
+            "Sí: es de resultado"
+          ],
+          "correcta": 0,
+          "retro": "Las de enlace son inestables y estratégicas: no se descartan."
+        }
+      ]
     }
   ]
 }
