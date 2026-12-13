@@ -39,7 +39,12 @@
       "ref": "claude/project-thread-tmje4q@72638ec3"
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-13T00:26:08.661Z",
+      "texto": "Apilado sobre #974 (T2): usa el común de Prospectiva; T3 agrega PASOS, Embudo y Fases al común para que T4–T10 digan «estás aquí»."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-13T00:23:15.019Z"
+  "actualizado": "2026-12-13T00:26:08.661Z"
 }
