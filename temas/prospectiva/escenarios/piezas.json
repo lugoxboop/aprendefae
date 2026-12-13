@@ -72,6 +72,64 @@
           "retro": "Si un supuesto clave no se dice, nadie puede revisar el escenario."
         }
       ]
+    },
+    {
+      "id": "pro-es-h02-que-tipo-es",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h02-que-tipo-es.jsx",
+      "nombre": "¿Qué tipo es?",
+      "concepto": "prospectiva/tipos-escenarios",
+      "subtema": "escenarios",
+      "orden": 4,
+      "bases": [
+        "prospectiva/escenario",
+        "prospectiva/exploratoria-normativa"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "igual": "si todo sigue como va: tendencial",
+        "roya": "roya y sequía juntas: contrastado",
+        "meta": "la junta describe la meta y traza el camino hacia atrás: normativo",
+        "triple": "un comprador paga el triple: contrastado",
+        "pasante": "tendencial que el pasante llama «el que queremos»: tendencial (E-EC2)",
+        "temido": "parte de la cooperativa cerrada para evitarla: normativo"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Un colega prolonga hasta 2035 lo que ya pasa: socios mayores y café sin marca. Dice: «Es el que queremos». ¿Qué tipo es?",
+          "opciones": [
+            "Tendencial",
+            "Normativo",
+            "Contrastado"
+          ],
+          "correcta": 0,
+          "retro": "Prolonga el presente: es tendencial, aunque alguien diga que lo quiere."
+        },
+        {
+          "consigna": "Eres analista de prospectiva de una cooperativa cafetera. La junta describe el café con marca propia que quiere en 2035 y traza el camino hacia atrás. ¿Qué tipo de escenario es?",
+          "opciones": [
+            "Normativo",
+            "Tendencial",
+            "Contrastado"
+          ],
+          "correcta": 0,
+          "retro": "Parte de un futuro deseado y se construye hacia atrás: normativo."
+        },
+        {
+          "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Exploras a propósito un extremo: roya y sequía juntas se llevan casi toda la cosecha. ¿Qué tipo de escenario es?",
+          "opciones": [
+            "Contrastado",
+            "Tendencial",
+            "Normativo"
+          ],
+          "correcta": 0,
+          "retro": "Explora un extremo, una ruptura: es contrastado."
+        }
+      ]
     }
   ]
 }

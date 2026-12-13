@@ -68,40 +68,46 @@ export function Camino({ titulo, hitos = [], final, sello = null, arreglo = null
  * Normativo: banderín violeta en 2035 con la flecha que vuelve hacia hoy (se construye hacia atrás).
  */
 export function Conos({ marcas = [], resalta = null }) {
-  const W = 320, H = 178, x0 = 26, x1 = 300, cy = 88;
+  const W = 320, H = 190, x0 = 22, x1 = 214, cy = 95;
   const borde = (f) => ({ arriba: cy - f, abajo: cy + f });
   const anillos = [
-    { id: "posibles", f: 78, fill: "#4FC9E018", trazo: CIAN, rot: "posibles" },
-    { id: "plausibles", f: 54, fill: "#4FC9E022", trazo: CIAN, rot: "plausibles" },
-    { id: "probables", f: 28, fill: "#4FC9E033", trazo: CIAN, rot: "probables" },
+    { id: "posibles", f: 80, fill: "#4FC9E018", rot: "posibles" },
+    { id: "plausibles", f: 54, fill: "#4FC9E022", rot: "plausibles" },
+    { id: "probables", f: 28, fill: "#4FC9E033", rot: "probables" },
   ];
   const ten = marcas.filter((m) => m.tipo === "tendencial");
   const con = marcas.filter((m) => m.tipo === "contrastado");
   const nor = marcas.filter((m) => m.tipo === "normativo");
+  const fBorde = (x) => ((x - x0) / (x1 - x0)) * 80;
   return (
     <svg className="es-conos" viewBox={`0 0 ${W} ${H}`} role="img"
       aria-label={`Cono de futuros. Tendenciales: ${ten.map((m) => m.corto).join(", ") || "ninguno"}. Contrastados: ${con.map((m) => m.corto).join(", ") || "ninguno"}. Normativos: ${nor.map((m) => m.corto).join(", ") || "ninguno"}.`}>
+      <defs><marker id="es-flecha" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M8,0 L0,4 L8,8 Z" fill={VIO} /></marker></defs>
       {anillos.map((a) => {
         const b = borde(a.f);
         return (
-          <g key={a.id} data-resalta={resalta === a.id ? "1" : undefined}>
-            <path d={`M${x0},${cy} L${x1},${b.arriba} L${x1},${b.abajo} Z`} fill={a.fill} stroke={a.trazo} strokeWidth={resalta === a.id ? 2.4 : 1} strokeOpacity=".7" />
-            <text x={x1 - 4} y={b.arriba + 12} textAnchor="end" className="es-cono-rot">{a.rot}</text>
+          <g key={a.id}>
+            <path d={`M${x0},${cy} L${x1},${b.arriba} L${x1},${b.abajo} Z`} fill={a.fill} stroke={CIAN} strokeWidth={resalta === a.id ? 2.4 : 1} strokeOpacity=".7" />
+            <text x={x1 - 4} y={b.arriba + 11} textAnchor="end" className="es-cono-rot">{a.rot}</text>
           </g>
         );
       })}
       <line x1={x0} y1={cy} x2={x1} y2={cy} stroke={AMB} strokeWidth="2.4" strokeDasharray="6 4" />
-      <text x={x0 + 50} y={cy - 5} className="es-cono-rot" fill={AMB}>tendencial →</text>
-      <circle cx={x0} cy={cy} r="5" fill={AMB} /><text x={x0 - 2} y={cy + 18} className="es-cono-rot">hoy</text>
-      <text x={x1} y={H - 2} textAnchor="end" className="es-cono-rot">2035</text>
-      {ten.map((m, k) => (
-        <g key={m.id} className="es-marca" data-marca-tipo="tendencial">
-          <circle cx={150 + k * 60} cy={cy} r="7" fill="#1B1E24" stroke={AMB} strokeWidth="2.4" />
-          <text x={150 + k * 60} y={cy + 20} textAnchor="middle" className="es-cono-m">{m.corto}</text>
-        </g>
-      ))}
+      <text x={x0 + 26} y={cy - 6} className="es-cono-rot" style={{ fill: AMB }}>tendencial →</text>
+      <circle cx={x0} cy={cy} r="5" fill={AMB} /><text x={x0 - 4} y={cy + 18} className="es-cono-rot">hoy</text>
+      <text x={x1} y={H - 3} textAnchor="end" className="es-cono-rot">2035</text>
+      <text x={274} y={16} textAnchor="middle" className="es-cono-rot" style={{ fill: VIO }}>normativos</text>
+      {ten.map((m, k) => {
+        const x = k % 2 === 0 ? 92 : 166; const abajo = true;
+        return (
+          <g key={m.id} className="es-marca" data-marca-tipo="tendencial">
+            <circle cx={x} cy={cy} r="7" fill="#1B1E24" stroke={AMB} strokeWidth="2.4" />
+            <text x={x} y={abajo ? cy + 21 : cy - 13} textAnchor="middle" className="es-cono-m">{m.corto}</text>
+          </g>
+        );
+      })}
       {con.map((m, k) => {
-        const arriba = k % 2 === 0; const x = 200 + Math.floor(k / 2) * 46; const f = ((x - x0) / (x1 - x0)) * 78 - 9;
+        const arriba = k % 2 === 0; const x = 112 + Math.floor(k / 2) * 30; const f = fBorde(x) - 9;
         const y = arriba ? cy - f : cy + f;
         return (
           <g key={m.id} className="es-marca" data-marca-tipo="contrastado">
@@ -111,16 +117,15 @@ export function Conos({ marcas = [], resalta = null }) {
         );
       })}
       {nor.map((m, k) => {
-        const y = cy - 22 + k * 44;
+        const y = k % 2 === 0 ? cy - 34 : cy + 40;
         return (
           <g key={m.id} className="es-marca" data-marca-tipo="normativo">
-            <path d={`M${x1 - 18},${y} C ${210},${y} ${120},${cy - 4} ${x0 + 14},${cy - 2}`} fill="none" stroke={VIO} strokeWidth="1.8" strokeDasharray="3 3" markerEnd="url(#es-flecha)" />
-            <path d={`M${x1 - 14},${y + 10} L${x1 - 14},${y - 14} L${x1 + 2},${y - 9} L${x1 - 14},${y - 4}`} fill={VIO} stroke={VIO} strokeWidth="1.6" />
-            <text x={x1 - 22} y={y + 4} textAnchor="end" className="es-cono-m">{m.corto}</text>
+            <path d={`M${244},${y} C ${190},${y} ${120},${cy - 3} ${x0 + 12},${cy - 2}`} fill="none" stroke={VIO} strokeWidth="1.6" strokeDasharray="3 3" markerEnd="url(#es-flecha)" />
+            <path d={`M${248},${y + 8} L${248},${y - 18} L${266},${y - 12} L${248},${y - 6}`} fill={VIO} stroke={VIO} strokeWidth="1.6" strokeLinejoin="round" />
+            <text x={274} y={y + 22} textAnchor="middle" className="es-cono-m">{m.corto}</text>
           </g>
         );
       })}
-      <defs><marker id="es-flecha" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M8,0 L0,4 L8,8 Z" fill={VIO} /></marker></defs>
     </svg>
   );
 }
