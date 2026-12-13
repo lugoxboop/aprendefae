@@ -23,8 +23,8 @@
     {
       "id": "P4",
       "titulo": "Cuadrado de un binomio",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1001"
     },
     {
       "id": "P5",
@@ -65,5 +65,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-13T18:36:47.272Z"
+  "actualizado": "2026-12-13T20:43:17.795Z"
 }
