@@ -177,11 +177,11 @@ export function TablaMorfo({ morfo = MORFO, camino: dado = null, onTocar = null,
             <span className="es-confs" style={{ gridTemplateColumns: `repeat(${f.conf.length}, minmax(0, 1fr))` }}>
               {f.conf.map((c, i) => {
                 const on = camino[f.id] === i;
-                const props = { key: c, className: "es-conf", "data-conf": `${f.id}-${i}`, "data-on": on ? (fuera ? "fuera" : "1") : undefined,
+                const props = { className: "es-conf", "data-conf": `${f.id}-${i}`, "data-on": on ? (fuera ? "fuera" : "1") : undefined,
                   "data-nueva": nueva && nueva[0] === f.id && nueva[1] === i ? "1" : undefined, "data-excl": esExcl(f, i) ? "1" : undefined };
                 return onTocar
-                  ? <button type="button" {...props} aria-pressed={on} onClick={() => onTocar(f.id, i)}>{c}</button>
-                  : <span {...props}>{c}</span>;
+                  ? <button key={c} type="button" {...props} aria-pressed={on} onClick={() => onTocar(f.id, i)}>{c}</button>
+                  : <span key={c} {...props}>{c}</span>;
               })}
             </span>
           </div>

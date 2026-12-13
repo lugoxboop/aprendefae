@@ -130,6 +130,61 @@
           "retro": "Explora un extremo, una ruptura: es contrastado."
         }
       ]
+    },
+    {
+      "id": "pro-es-h03-cuantos-futuros",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h03-cuantos-futuros.jsx",
+      "nombre": "¿Cuántos futuros?",
+      "concepto": "prospectiva/analisis-morfologico",
+      "subtema": "construir",
+      "orden": 6,
+      "bases": [
+        "prospectiva/escenario",
+        "prospectiva/retos"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "total": "tabla 4 × 3: 3 × 3 × 3 × 3 = 81 (no 12, E-EC3)",
+        "mas": "agregar «Heladas» al clima: 27 escenarios más",
+        "quedan": "excluir precio bajo + expansión agresiva: 108 − 12 = 96"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Tu tabla morfológica tiene 4 componentes con 3 configuraciones cada uno. ¿Cuántos escenarios salen?",
+          "opciones": [
+            "81",
+            "12",
+            "7"
+          ],
+          "correcta": 0,
+          "retro": "Una casilla por fila y todas las combinaciones: 3 × 3 × 3 × 3 = 81."
+        },
+        {
+          "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Tu tabla tiene 3 componentes con 3 configuraciones: 27 escenarios. Agregas una configuración a uno. ¿Cuántos hay ahora?",
+          "opciones": [
+            "36",
+            "28",
+            "30"
+          ],
+          "correcta": 0,
+          "retro": "3 × 3 × 4 = 36: la casilla nueva se combina con 9 caminos."
+        },
+        {
+          "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Tu tabla da 108 escenarios. Excluyes un par de casillas que deja fuera 12 caminos. ¿Cuántos escenarios quedan?",
+          "opciones": [
+            "96",
+            "107",
+            "12"
+          ],
+          "correcta": 0,
+          "retro": "Se quitan todos los caminos que pasan por el par: 108 − 12 = 96."
+        }
+      ]
     }
   ]
 }
