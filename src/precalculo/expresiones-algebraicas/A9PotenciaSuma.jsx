@@ -169,7 +169,7 @@ function P2Franjas({ listo }) {
       {ya && (
         <AlaVista bloque="end">
           <Enunciado q={Q("ea9-q2")} datos={false} />
-          <PrediccionAVista q={Q("ea9-q2")} tex={[cte(60), cte(30), cte(169)]} onElegir={(o) => { if (o.bien) setTimeout(() => setBien(true), 900); }} />
+          <PrediccionAVista q={Q("ea9-q2")} tex={[cte(60), cte(30), cte(109)]} onElegir={(o) => { if (o.bien) setTimeout(() => setBien(true), 900); }} />
         </AlaVista>
       )}
       {cierre && (

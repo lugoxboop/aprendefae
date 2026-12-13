@@ -1,3 +1,12 @@
+2026-12-12 21:33 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · rama claude/project-thread-7fj4un (base = rama de A8, claude/project-thread-uy2v9y, #978), sin publicar
+- **A9 La potencia no reparte sobre una suma** hecho y marcado (src/precalculo/expresiones-algebraicas/A9PotenciaSuma.jsx): cuadrado de lado partido a escala (`CuadradoSuma`, exportado para T3): (6 + 2)² con las dos franjas que faltan; simulador (x + 3)² contra x² + 9; la raíz tampoco reparte (√(x² + 64) con x = 6); tú solo (x + 5)² + ficha. Prueba en frío 3 rondas, verificador PASA a 320 y 375 en la 2.ª. Videos precalculo/a9-potencia-suma-*.mp4.
+- Decisión: colores de A9 = a² violeta, franjas cian, b² ámbar (coinciden con x², x y número del tema). `PrediccionAVista` ahora se exporta de A8.
+- Observación para lo común (Erwin): Aprender.jsx no guarda el progreso al recargar (vuelve a P1) en todo el piloto de Precálculo.
+- Siguiente: A10 (simplificar con varias leyes).
+
+## Turno anterior
 2026-12-12 19:36 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
 
 ## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · rama claude/project-thread-uy2v9y (base = rama de A7, claude/project-thread-r0oydu, #975), sin publicar
