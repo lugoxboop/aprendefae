@@ -1,0 +1,45 @@
+{
+  "estado": "en-curso",
+  "dueno": "gen",
+  "piezas": [
+    {
+      "id": "pro-mv-h01-ordena-modelo",
+      "titulo": "Ordena el modelo",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "pro-mv-h02-que-sale",
+      "titulo": "¿Qué sale de cada paso?",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "pro-mv-h03-que-herramienta",
+      "titulo": "¿Qué herramienta va aquí?",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "pro-mv-h04-encuentra-error",
+      "titulo": "Encuentra el error",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "pro-mv-h05-apuesta-o-probable",
+      "titulo": "¿Apuesta o probable?",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "pro-mv-h06-repaso",
+      "titulo": "Repaso mezclado T1–T3",
+      "hecha": false,
+      "ref": null
+    }
+  ],
+  "decisiones": [],
+  "bloqueo": null,
+  "actualizado": "2026-12-13T00:06:15.904Z"
+}
