@@ -51,7 +51,12 @@
       "ref": "claude/project-thread-9u33kh@fa7f6afa"
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-13T04:35:19.783Z",
+      "texto": "T5 Gen: hilo Altomira; h02 practica el árbol con la panadería La Espiga (inventada), como pide el plan §4. PR #983 apilado sobre #981."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-13T04:34:53.077Z"
+  "actualizado": "2026-12-13T04:35:19.784Z"
 }
