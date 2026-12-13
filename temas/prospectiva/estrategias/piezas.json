@@ -300,6 +300,66 @@
           "retro": "El plan vigía existe para corregir a tiempo, sin tirar todo."
         }
       ]
+    },
+    {
+      "id": "pro-et-h06-repaso",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h06-repaso.jsx",
+      "nombre": "Repaso final T1–T10",
+      "concepto": "prospectiva/cierre-modelo",
+      "subtema": "cierre",
+      "orden": 12,
+      "bases": [
+        "prospectiva/plan-vigia",
+        "prospectiva/priorizar-acciones",
+        "prospectiva/actitudes-futuro",
+        "prospectiva/deliberada-emergente"
+      ],
+      "casoDelDia": false,
+      "sala": true,
+      "dificultad": "dificil",
+      "fp": 50,
+      "items": {
+        "figura": "T1: el conspirador provoca el cambio que desea",
+        "triangulo": "T1/T10: anticipación → apropiación → acción",
+        "igo": "T5/ET4: acción con importancia y gobernabilidad altas = elemento de éxito (E-ET4)",
+        "morfo": "T9: 2 × 3 × 4 = 24 escenarios (no 9)",
+        "memo": "T10/ET3: promediar sin pesos (E-ET3)",
+        "sorpresa": "ET6: ante una sorpresa se ajusta, no se tira ni se sigue igual (E-ET6)"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de prospectiva de una cooperativa cafetera. La acción «dos sillas jóvenes en la junta» importa mucho para la apuesta y la cooperativa la decide sola. ¿Dónde cae en el IGO?",
+          "opciones": [
+            "Elementos de éxito: actuar ya",
+            "Retos: vigilar y buscar aliados",
+            "Menos urgentes: atender después"
+          ],
+          "correcta": 0,
+          "retro": "Importancia alta y gobernabilidad alta: el IGO también ordena acciones."
+        },
+        {
+          "consigna": "Eres analista de prospectiva de una cooperativa cafetera. ¿En qué orden se recorre el triángulo de Godet?",
+          "opciones": [
+            "Anticipación, apropiación, acción",
+            "Acción, anticipación, apropiación",
+            "Apropiación, acción, anticipación"
+          ],
+          "correcta": 0,
+          "retro": "Primero se mira el futuro, la gente lo hace suyo y luego se actúa."
+        },
+        {
+          "consigna": "Eres analista de prospectiva de una cooperativa cafetera. En 2031 llega una plaga que nadie previó. ¿Qué pasa con el plan estratégico?",
+          "opciones": [
+            "Se ajusta: lo emergente convive con lo deliberado",
+            "Se tira y se empieza de cero",
+            "Se sigue tal cual"
+          ],
+          "correcta": 0,
+          "retro": "La estrategia aprende sobre la marcha; el plan vigía ayuda a ajustar."
+        }
+      ]
     }
   ]
 }
