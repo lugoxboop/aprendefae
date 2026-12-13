@@ -23,8 +23,8 @@
     {
       "id": "pro-et-h04-calcula-el-puntaje",
       "titulo": "Calcula el puntaje",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-32lfem@69f130c2"
     },
     {
       "id": "pro-et-h05-senal-util",
@@ -41,5 +41,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-13T20:15:49.596Z"
+  "actualizado": "2026-12-13T20:17:12.039Z"
 }
