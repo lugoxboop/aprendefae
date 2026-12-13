@@ -28,6 +28,15 @@
 5. **Postura sin depender del color**: +1 violeta en círculo, −1 rosa en cuadrado, 0 gris con borde
    punteado; siempre con el número escrito.
 6. **Difícil = 50 FP** (Kit de Puntajes) en h06, no 40 como en el plan §4.
+7. **A-B-C-D principal: solo h06** (1 de 7). h02–h05 cierran con una respuesta al pasante, pero su
+   mecánica principal es la matriz, la red, el plano o el error.
+8. **Fuerza de los actores en h06** con la fórmula de Godet (r = M/(M+D) · M/ΣM, normalizada a 1) y
+   las cifras de juguete de h04; el deslizador junta las fases 4 y 6 (plan §8.3). Con s = 0 las tres
+   alianzas empatan en 2; con s = 1, 0,5 · 2 · 3,5.
+9. **JA2 y JA6 sin Hacer propio** (el plan no les da): E-JA6 entra en el repaso h07; JA2 queda en el
+   contexto de h02 («objetivos del reto de cómo vender el café»).
+10. **Orden en el camino** (`orden` en piezas.json): plan §5, con huecos para los Aprender de Noether
+    (h01 = 2, h02 = 5, h03 = 6, h04 = 8, h05 = 9, h06 = 11, h07 = 13).
 
 ## Casillas (una por Hacer del plan §4)
 
@@ -40,6 +49,16 @@
 | [x] | pro-ja-h05-encuentra-error | JA4 (E-JA4) | Encuentra el error | Tocar la zona mal nombrada y el renglón errado | medio |
 | [x] | pro-ja-h06-que-alianza-crece | JA5 (E-JA5) | ¿Qué alianza crece? | Predecir (A-B-C-D, la única) y mover el deslizador de poder | dificil |
 | [x] | pro-ja-h07-repaso | T5–T7 | Repaso mezclado T5–T7 | Microdesafíos con mecánicas mezcladas | medio |
+
+## Evidencia y pruebas
+
+Videos y capturas a 320 y 375 px de las 7 piezas, y el arnés de prueba, en la carpeta del proyecto
+`prospectiva/juego-de-actores-gen/`. Recorridos: 7/7 terminan, 0 errores de consola, 0 desborde
+horizontal. `indexar --revisar` en regla; `npm test`: solo el rojo esperado de `catalogo.test`
+(la migración del catálogo la genera Erwin al integrar).
+
+Pendiente: retratos de los seis actores con Gemini (plan §6) y prueba en frío de las 21 preguntas
+de caso del día y sala (este turno no usa subagentes).
 
 ## Pasada de alineación con los Aprender
 
