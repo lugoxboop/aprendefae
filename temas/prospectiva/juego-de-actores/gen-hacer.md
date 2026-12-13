@@ -19,8 +19,7 @@
    se integra sin esperar a T6. El plano de actores es propio: sus zonas no son las de variables
    (E-JA4), así que no reutilizar `PlanoMicmac` evita mezclar nombres.
 3. **Nodos del mapa de bases**: `prospectiva/actores`, `matriz-posiciones`, `grados-poder` y
-   `alianzas-conflictos` como `provisional`, con base en `prospectiva/listado-factores` (T5, en main)
-   mientras T6 no esté integrado. Al integrar T6, Erwin puede cambiar la base a `prospectiva/retos`.
+   `alianzas-conflictos` como `provisional`, con base en `prospectiva/retos` (T6, ya integrado en main el 13-dic).
 4. **Imágenes:** este turno no tiene generador de Gemini; los actores van con un objeto del catálogo
    ilustrado ya revisado (rama de cafeto, edificio de oficinas, portacontenedores, tostadora, edificio
    de gobierno, edificio ambiental). Los retratos de actores del plan §6 quedan pendientes. Matriz,
