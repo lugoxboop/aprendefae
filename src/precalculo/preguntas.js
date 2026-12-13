@@ -541,6 +541,17 @@ export const PREGUNTAS = {
     opciones: [o("La compañera: el exponente solo llega a la x de arriba", false, "Mira la fracción de arriba: son tres copias de x/2, y cada una trae su 2 abajo."), o("Teo: son tres fracciones x/2, y abajo queda 2 · 2 · 2", true, "Eso: cada copia trae su 2 abajo, y 2 · 2 · 2 = 2³ = 8. Así (x/2)³ = x³/8."), o("Ninguno: da x³/6, porque abajo queda 2 · 3", false, "Abajo hay tres factores 2 que se multiplican: 2 · 2 · 2 = 8, no 2 · 3.")] },
   "ea7-q5": { pieza: "pc-ea-a07-potencia-potencia", subtema: "precalculo/leyes-exponentes", rol: OFICINA, situacion: "Teo debe simplificar (2x³)² y dejar un número multiplicado por una sola potencia de x.",
     pregunta: "¿Cuánto da (2x³)²?" },
+  "ea8-q1": { pieza: "pc-ea-a08-exponente-cero-negativo", subtema: "precalculo/exponente-cero-negativo", rol: OFICINA, situacion: "Teo arma una tabla de potencias de 3: ya tiene 3³ = 27, 3² = 9 y 3¹ = 3.",
+    pregunta: "¿Cuánto vale 3⁰?",
+    opciones: [o("0", false, "Un exponente 0 no deja «nada». Mira la tabla: cada fila divide entre 3, y 3 ÷ 3 = 1."), o("1", true, "Eso: cada fila divide entre 3, y 3 ÷ 3 = 1. Mira la tabla."), o("3", false, "3 es la fila de 3¹. Mira la tabla: la fila de 3⁰ divide ese 3 entre 3.")] },
+  "ea8-q2": { pieza: "pc-ea-a08-exponente-cero-negativo", subtema: "precalculo/exponente-cero-negativo", rol: OFICINA, situacion: "La escalera de base 4 ya baja hasta 4⁻² = 1/16. Teo va a agregar la fila siguiente.",
+    pregunta: "¿Cuánto vale la fila siguiente, 4⁻³?",
+    opciones: [o("1/64", true, "Eso: una fila más divide otra vez entre 4: 1/16 ÷ 4 = 1/64. Mírala aparecer."), o("1/12", false, "Cada fila divide entre 4: 1/16 ÷ 4 deja 64 abajo, no 12 (que sería 4 · 3)."), o("−1/64", false, "El 64 abajo va bien, pero dividir entre 4 nunca vuelve negativo el resultado: todas las filas son positivas.")] },
+  "ea8-q3": { pieza: "pc-ea-a08-exponente-cero-negativo", subtema: "precalculo/exponente-cero-negativo", rol: OFICINA, situacion: "Teo vio que x² ÷ x⁵ da x⁻³ y también 1/x³ (x distinto de 0). Ahora prueba con x = 3.",
+    pregunta: "¿Cuánto vale 3⁻³?",
+    opciones: [o("1/27", true, "Eso: x⁻³ = 1/x³, así que 3⁻³ = 1/3³ = 1/27."), o("−27", false, "El exponente negativo no cambia el signo: manda la potencia abajo. 3⁻³ = 1/3³."), o("−1/27", false, "El 27 abajo va bien, pero sin signo menos: el tachado deja 1/x³, que es positivo.")] },
+  "ea8-q4": { pieza: "pc-ea-a08-exponente-cero-negativo", subtema: "precalculo/exponente-cero-negativo", rol: OFICINA, situacion: "Teo debe escribir 5⁻² como una fracción sin exponentes.",
+    pregunta: "¿Cuánto vale 5⁻²?" },
 };
 
 export const palabras = (s) => (s || "").replace(/[−+·=()]/g, " ").split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length;

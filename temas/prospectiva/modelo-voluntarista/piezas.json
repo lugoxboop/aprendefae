@@ -1,0 +1,376 @@
+{
+  "materia": "prospectiva",
+  "tema": "modelo-voluntarista",
+  "estado": "preparacion",
+  "subtemas": [
+    {
+      "id": "modelo",
+      "nombre": "El modelo y sus pasos"
+    },
+    {
+      "id": "herramientas",
+      "nombre": "Herramientas por paso"
+    },
+    {
+      "id": "escenario-apuesta",
+      "nombre": "Escenario apuesta"
+    }
+  ],
+  "piezas": [
+    {
+      "id": "pro-mv-h01-ordena-modelo",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h01-ordena-modelo.jsx",
+      "nombre": "Ordena el modelo",
+      "concepto": "prospectiva/pasos-modelo",
+      "subtema": "modelo",
+      "orden": 3,
+      "bases": [
+        "prospectiva/modelo-voluntarista",
+        "prospectiva/pasos-modelo"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "facil",
+      "fp": 10,
+      "items": {
+        "estado": "paso 1: estado del arte",
+        "factores": "paso 2: factores de cambio",
+        "variables": "paso 3: variables estratégicas",
+        "actores": "paso 4: juego de actores",
+        "escenarios": "paso 5: escenarios (E-MV2 si va antes de variables)",
+        "vigia": "paso 6: plan vigía",
+        "estrategias": "paso 7: estrategias",
+        "r2": "hueco entre variables y escenarios → juego de actores",
+        "r3": "saltar el estado del arte → no (E-MV3)"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de una cooperativa cafetera que aplica el modelo prospectivo voluntarista. Ya tiene sus variables estratégicas. ¿Cuál es el paso siguiente?",
+          "opciones": [
+            "Juego de actores",
+            "Escenarios",
+            "Estado del arte"
+          ],
+          "correcta": 0,
+          "retro": "Tras las variables se mira quién puede moverlas: el juego de actores."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. La gerente quiere saltarse el estado del arte porque «ya conocemos el café». En el modelo voluntarista, ¿qué respondes?",
+          "opciones": [
+            "Va primero: sin él, los factores salen a ciegas",
+            "Se puede saltar con experiencia",
+            "Se hace al final, para confirmar"
+          ],
+          "correcta": 0,
+          "retro": "El estado del arte es el primer paso y el insumo de los demás."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera que aplica el modelo voluntarista. ¿Con qué paso termina el modelo?",
+          "opciones": [
+            "Estrategias",
+            "Escenarios",
+            "Plan vigía"
+          ],
+          "correcta": 0,
+          "retro": "Termina en estrategias: objetivos, metas y acciones hacia el escenario apuesta."
+        }
+      ]
+    },
+    {
+      "id": "pro-mv-h02-que-sale",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h02-que-sale.jsx",
+      "nombre": "¿Qué sale de cada paso?",
+      "concepto": "prospectiva/embudo-modelo",
+      "subtema": "modelo",
+      "orden": 5,
+      "bases": [
+        "prospectiva/pasos-modelo",
+        "prospectiva/embudo-modelo"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "estado": "estado del arte → diagnóstico del sector",
+        "factores": "factores de cambio → listado y familias de factores",
+        "variables": "variables estratégicas → pocas variables y sus retos",
+        "actores": "juego de actores → retos y poder de cada actor",
+        "escenarios": "escenarios → escenarios y el escenario apuesta",
+        "vigia": "plan vigía → probabilidad de los escenarios",
+        "estrategias": "estrategias → objetivos, metas y acciones",
+        "c1": "de 30 factores a 6 variables: los demás influyen menos, no se botan"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de una cooperativa cafetera que aplica el modelo prospectivo voluntarista. ¿Qué entrega el paso «factores de cambio» al siguiente?",
+          "opciones": [
+            "El listado y las familias de factores",
+            "La probabilidad de los escenarios",
+            "Las acciones priorizadas"
+          ],
+          "correcta": 0,
+          "retro": "Factores de cambio lista todo lo que podría cambiar y lo agrupa en familias."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. El modelo partió de 30 factores de cambio y quedaron 6 variables estratégicas. ¿Qué pasó con los otros 24?",
+          "opciones": [
+            "Siguen en el listado; las 6 son las que más influyen",
+            "Se borran porque no sirven",
+            "Se agruparon en 6 familias, que son las variables"
+          ],
+          "correcta": 0,
+          "retro": "El paso de variables filtra los factores que más influyen; el resto no se declara inútil."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera que aplica el modelo voluntarista. ¿Qué paso entrega la probabilidad de cada escenario?",
+          "opciones": [
+            "Plan vigía",
+            "Juego de actores",
+            "Estado del arte"
+          ],
+          "correcta": 0,
+          "retro": "El plan vigía mide qué tan probable es cada escenario (con SMIC)."
+        }
+      ]
+    },
+    {
+      "id": "pro-mv-h03-que-herramienta",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h03-que-herramienta.jsx",
+      "nombre": "¿Qué herramienta va aquí?",
+      "concepto": "prospectiva/herramientas-modelo",
+      "subtema": "herramientas",
+      "orden": 8,
+      "bases": [
+        "prospectiva/pasos-modelo",
+        "prospectiva/herramientas-modelo"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "dofa": "DOFA → factores de cambio",
+        "matriz": "matriz del cambio → factores de cambio",
+        "micmac": "MICMAC → variables estratégicas (E-MV4 si va a actores)",
+        "mactor": "MACTOR → juego de actores",
+        "schwartz": "ejes de Schwartz → escenarios",
+        "arbol": "árbol de competencias → factores de cambio",
+        "morfo": "análisis morfológico → escenarios",
+        "smic": "SMIC → plan vigía",
+        "pertinencia": "árbol de pertinencia → estrategias",
+        "c1": "poder de la exportadora → MACTOR (E-MV4)",
+        "c2": "probabilidad de los escenarios → SMIC"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de una cooperativa cafetera que aplica el modelo voluntarista. La gerente quiere saber cuánto poder tiene la exportadora para mover el precio. ¿Qué herramienta usas?",
+          "opciones": [
+            "MACTOR",
+            "MICMAC",
+            "SMIC"
+          ],
+          "correcta": 0,
+          "retro": "MACTOR mide el poder y las jugadas de los actores; MICMAC es para variables."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. Tienes 30 factores de cambio y debes hallar cuáles influyen más sobre los demás. ¿Qué herramienta usas?",
+          "opciones": [
+            "MICMAC",
+            "MACTOR",
+            "Ejes de Peter Schwartz"
+          ],
+          "correcta": 0,
+          "retro": "MICMAC, el análisis estructural, halla las variables estratégicas."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. Ya hay cuatro escenarios y la gerente quiere saber cuál tiene más opción de ocurrir. ¿Qué herramienta usas?",
+          "opciones": [
+            "SMIC",
+            "Ejes de Peter Schwartz",
+            "DOFA"
+          ],
+          "correcta": 0,
+          "retro": "El plan vigía usa SMIC para la probabilidad de los escenarios."
+        }
+      ]
+    },
+    {
+      "id": "pro-mv-h04-encuentra-error",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h04-encuentra-error.jsx",
+      "nombre": "Encuentra el error",
+      "concepto": "prospectiva/herramientas-modelo",
+      "subtema": "herramientas",
+      "orden": 9,
+      "bases": [
+        "prospectiva/modelo-voluntarista",
+        "prospectiva/pasos-modelo",
+        "prospectiva/herramientas-modelo"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "e1": "escenarios antes de variables → pasarlos después de variables y actores (E-MV2)",
+        "e2": "MICMAC para el poder de los actores → MACTOR (E-MV4)",
+        "e3": "«el modelo nos dirá qué va a pasar» → no adivina: se elige y se construye (E-MV1)"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. El pasante escribió: «Para medir el poder de cada actor usaremos MICMAC». ¿Cómo lo corriges?",
+          "opciones": [
+            "Usar MACTOR, que mide el poder de los actores",
+            "Usar SMIC, que mide probabilidades",
+            "Saltar el juego de actores"
+          ],
+          "correcta": 0,
+          "retro": "MICMAC es para hallar variables; el poder de los actores se mide con MACTOR."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. El plan de trabajo pone los escenarios en la semana 3 y las variables estratégicas en la semana 4. ¿Qué está mal?",
+          "opciones": [
+            "Los escenarios van después de variables y actores",
+            "Las variables sobran",
+            "Nada: el orden da igual"
+          ],
+          "correcta": 0,
+          "retro": "Los escenarios se arman con las variables estratégicas y los actores ya vistos."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. Un mensaje dice: «el modelo voluntarista nos dirá qué va a pasar con el café en 2035». ¿Qué corriges?",
+          "opciones": [
+            "El modelo no adivina: ayuda a elegir un futuro y construirlo",
+            "Falta la fecha exacta del pronóstico",
+            "Hay que cambiar 2035 por 2030"
+          ],
+          "correcta": 0,
+          "retro": "Es voluntarista: se elige un escenario apuesta y se construye; no se calcula."
+        }
+      ]
+    },
+    {
+      "id": "pro-mv-h05-apuesta-o-probable",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h05-apuesta-o-probable.jsx",
+      "nombre": "¿Apuesta o probable?",
+      "concepto": "prospectiva/escenario-apuesta",
+      "subtema": "escenario-apuesta",
+      "orden": 11,
+      "bases": [
+        "prospectiva/embudo-modelo",
+        "prospectiva/escenario-apuesta"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "p1": "elegir la apuesta: deseable y factible (café con marca, 20 %), no el más probable (E-MV5)",
+        "p2": "plan vigía: vigila la probabilidad de cada escenario; no cambia la apuesta",
+        "p3": "las estrategias apuntan al escenario apuesta"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. Hay cuatro escenarios; el más probable (50 %) es seguir vendiendo café barato sin marca. ¿Ese debe ser el escenario apuesta?",
+          "opciones": [
+            "No: la apuesta es el futuro deseable y factible que se elige construir",
+            "Sí: siempre se apuesta al más probable",
+            "Sí, para no equivocarse"
+          ],
+          "correcta": 0,
+          "retro": "El modelo es voluntarista: la apuesta se elige y se construye; no es la más probable."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. Su escenario apuesta tiene hoy 20 % de probabilidad. ¿Para qué sirve el plan vigía?",
+          "opciones": [
+            "Para vigilar qué tan probable es cada escenario",
+            "Para cambiar la apuesta por la más probable",
+            "Para nada: la apuesta ya está elegida"
+          ],
+          "correcta": 0,
+          "retro": "El plan vigía mide la probabilidad de los escenarios mientras se construye la apuesta."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera que eligió su escenario apuesta. ¿Hacia dónde apuntan sus estrategias?",
+          "opciones": [
+            "Hacia el escenario apuesta",
+            "Hacia el escenario más probable",
+            "Hacia todos los escenarios a la vez"
+          ],
+          "correcta": 0,
+          "retro": "Objetivos, metas y acciones buscan construir el escenario apuesta."
+        }
+      ]
+    },
+    {
+      "id": "pro-mv-h06-repaso",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h06-repaso.jsx",
+      "nombre": "Repaso mezclado T1–T3",
+      "concepto": "prospectiva/pasos-modelo",
+      "subtema": "modelo",
+      "orden": 12,
+      "bases": [
+        "prospectiva/actitudes-futuro",
+        "prospectiva/cinco-p",
+        "prospectiva/pasos-modelo",
+        "prospectiva/herramientas-modelo",
+        "prospectiva/escenario-apuesta"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "r1": "T3: dónde se elige el futuro → escenarios (escenario apuesta)",
+        "r2": "T1: elegir el futuro y trabajar para que pase → conspirador (proactivo)",
+        "r3": "T2: un lote especial cada cosecha → patrón",
+        "r4": "T3: MICMAC → variables estratégicas",
+        "r5": "T1: precio exacto de la libra en 2035 → pronóstico (E-MV1)",
+        "r6": "T3: avisar si la apuesta se vuelve más probable → plan vigía"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. Un socio pregunta en qué paso del modelo voluntarista se elige el café que quieren tener en 2035. ¿Qué paso es?",
+          "opciones": [
+            "Escenarios",
+            "Factores de cambio",
+            "Estado del arte"
+          ],
+          "correcta": 0,
+          "retro": "En el paso de escenarios se elige el escenario apuesta."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. Una socia dice: «Elegimos el café con marca propia y ya trabajamos para que pase». ¿Qué figura de Godet es?",
+          "opciones": [
+            "El conspirador",
+            "El bombero",
+            "El avestruz"
+          ],
+          "correcta": 0,
+          "retro": "Proactivo: provoca el cambio que desea, como pide el modelo voluntarista."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. Un socio pide que el modelo diga el precio exacto de la libra en 2035. ¿Eso es prospectiva o pronóstico?",
+          "opciones": [
+            "Pronóstico",
+            "Prospectiva"
+          ],
+          "correcta": 0,
+          "retro": "Una cifra única es pronóstico; el modelo voluntarista no adivina, construye."
+        }
+      ]
+    }
+  ]
+}
