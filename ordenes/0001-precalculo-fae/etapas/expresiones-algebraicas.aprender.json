@@ -53,8 +53,8 @@
     {
       "id": "A9",
       "titulo": "La potencia no reparte sobre una suma",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#980"
     },
     {
       "id": "A10",
@@ -76,5 +76,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-13T00:36:46.190Z"
+  "actualizado": "2026-12-13T02:35:07.457Z"
 }
