@@ -12815,6 +12815,62 @@ export const PAQUETES = {
             "retro": "Nadie «hace» que se queden el lunes: es lo que se quiere lograr."
           }
         ]
+      },
+      {
+        "id": "pro-et-h04-calcula-el-puntaje",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h04-calcula-el-puntaje.jsx",
+        "nombre": "Calcula el puntaje",
+        "concepto": "prospectiva/multicriterio",
+        "subtema": "estrategias",
+        "orden": 7,
+        "bases": [
+          "prospectiva/arbol-pertinencia",
+          "prospectiva/igo",
+          "precalculo/porcentaje"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "escuela-apuesta": "escuela con «Apuesta primero» (20/60/20): 4×0,2 + 5×0,6 + 3×0,2 = 4,4 (no 4, E-ET3)",
+          "escuela-caja": "escuela con «Caja corta» (50/20/30): 3,9",
+          "sillas-caja": "sillas jóvenes con «Caja corta»: 4,5; pasan al primer puesto (el orden cambia con la política)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Una acción saca 4, 5 y 3 en tres criterios que pesan 20 %, 60 % y 20 %. ¿Cuál es su puntaje?",
+            "opciones": [
+              "4,4",
+              "4",
+              "12"
+            ],
+            "correcta": 0,
+            "retro": "4 × 0,2 + 5 × 0,6 + 3 × 0,2 = 4,4. Sin pesos daría 4."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Con la política «Apuesta primero» gana la escuela; con «Caja corta» ganan las sillas jóvenes. ¿Qué cambió?",
+            "opciones": [
+              "Los pesos de los criterios",
+              "Las notas de cada acción",
+              "Los criterios"
+            ],
+            "correcta": 0,
+            "retro": "Una política es un juego de pesos: otros pesos, otro orden."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. El pasante promedió las notas de cada acción sin mirar los pesos de la política. ¿Qué falla?",
+            "opciones": [
+              "Cada nota debe multiplicarse por su peso",
+              "Nada: el promedio simple basta",
+              "Debió sumar las notas sin dividir"
+            ],
+            "correcta": 0,
+            "retro": "El multicriterio promedia con pesos: no todos los criterios valen igual."
+          }
+        ]
       }
     ]
   }
@@ -13213,4 +13269,5 @@ export const COMPONENTES = {
   "pro-et-h01-objetivo-meta-accion": () => import("../../temas/prospectiva/estrategias/piezas/h01-objetivo-meta-accion.jsx"),
   "pro-et-h02-arma-la-rama": () => import("../../temas/prospectiva/estrategias/piezas/h02-arma-la-rama.jsx"),
   "pro-et-h03-encuentra-error": () => import("../../temas/prospectiva/estrategias/piezas/h03-encuentra-error.jsx"),
+  "pro-et-h04-calcula-el-puntaje": () => import("../../temas/prospectiva/estrategias/piezas/h04-calcula-el-puntaje.jsx"),
 };
