@@ -238,7 +238,7 @@ function P4Solo({ listo }) {
     <>
       <div className="pc-pizarra ea6-pizarra ea9-pizarra">
         <span className="pc-rotulo">Tú solo · lado x + 5</span>
-        <CuadradoSuma a={7} b={5} ancho={170} ladoA="x" ladoB="5" rotulos={bien ? ["x²", "5x", "5x", "25"] : ["?", "?", "?", "?"]}
+        <CuadradoSuma a={7} b={5} ancho={124} ladoA="x" ladoB="5" rotulos={bien ? ["x²", "5x", "5x", "25"] : ["?", "?", "?", "?"]}
           titulo={bien ? "Cuadrado de lado x + 5: x², dos franjas 5x y 25" : "Cuadrado de lado x + 5, partido en cuatro zonas sin rótulo"} />
       </div>
       <EntradaMate q={Q("ea9-q4")} datos={false} etiqueta="Sin paréntesis" placeholder="Ej.: x² + 2x + 1" ejercicio={P4_RES} onBien={() => { setBien(true); listo(); }} />
