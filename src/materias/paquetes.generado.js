@@ -10423,6 +10423,66 @@ export const PAQUETES = {
             "retro": "Se adapta a una tendencia corta y la alarga: es proyectivo."
           }
         ]
+      },
+      {
+        "id": "pro-ea-h03-tendencia-o-no",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h03-tendencia-o-no.jsx",
+        "nombre": "Tendencia, megatendencia o imponderable",
+        "concepto": "prospectiva/tendencias-megatendencias",
+        "subtema": "tendencias",
+        "orden": 7,
+        "bases": [
+          "prospectiva/proyectivo-prospectivo",
+          "prospectiva/tendencias-megatendencias"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "t1": "más gente en ciudades en todo el mundo → megatendencia",
+          "t2": "precio alto este año → ni lo uno ni lo otro (E-EA4)",
+          "t3": "crisis de 2008 → imponderable",
+          "t4": "café especial crece 15 años en el país → tendencia",
+          "t5": "el planeta se calienta → megatendencia",
+          "t6": "bebida de moda un verano → ni lo uno ni lo otro (E-EA4)",
+          "t7": "pandemia que cierra puertos → imponderable",
+          "t8": "más fincas venden por internet → tendencia (sector, no mundial)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. El pasante dice que el precio del café subió mucho este año y lo anota como tendencia. ¿Tiene razón?",
+            "opciones": [
+              "No: un año no es un cambio sostenido",
+              "Sí: subió mucho",
+              "Sí: es una megatendencia"
+            ],
+            "correcta": 0,
+            "retro": "Una tendencia es un cambio sostenido; un año suelto no lo es."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. En todo el mundo, cada década más gente vive en ciudades. ¿Qué es eso?",
+            "opciones": [
+              "Megatendencia",
+              "Imponderable",
+              "Moda pasajera"
+            ],
+            "correcta": 0,
+            "retro": "Mundial, de largo plazo y toca todos los sectores: megatendencia."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Una pandemia mundial podría cerrar los puertos durante meses. ¿Qué es ese hecho?",
+            "opciones": [
+              "Imponderable",
+              "Tendencia",
+              "Megatendencia"
+            ],
+            "correcta": 0,
+            "retro": "Poco probable y de enorme impacto: un imponderable."
+          }
+        ]
       }
     ]
   }
@@ -10775,4 +10835,5 @@ export const COMPONENTES = {
   "pro-mv-h06-repaso": () => import("../../temas/prospectiva/modelo-voluntarista/piezas/h06-repaso.jsx"),
   "pro-ea-h01-que-analisis": () => import("../../temas/prospectiva/estado-del-arte/piezas/h01-que-analisis.jsx"),
   "pro-ea-h02-proyectivo-prospectivo": () => import("../../temas/prospectiva/estado-del-arte/piezas/h02-proyectivo-prospectivo.jsx"),
+  "pro-ea-h03-tendencia-o-no": () => import("../../temas/prospectiva/estado-del-arte/piezas/h03-tendencia-o-no.jsx"),
 };
