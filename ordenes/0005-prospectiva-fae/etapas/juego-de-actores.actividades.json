@@ -11,8 +11,8 @@
     {
       "id": "h02",
       "titulo": "Llena la matriz de posiciones",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-76m49t@cd77ee88"
     },
     {
       "id": "h03",
@@ -60,5 +60,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-13T14:17:05.722Z"
+  "actualizado": "2026-12-13T14:21:37.562Z"
 }
