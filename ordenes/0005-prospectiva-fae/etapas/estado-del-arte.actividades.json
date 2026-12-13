@@ -1,0 +1,57 @@
+{
+  "estado": "en-curso",
+  "dueno": "gen",
+  "piezas": [
+    {
+      "id": "pro-ea-h01-que-analisis",
+      "titulo": "¿A qué análisis va?",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "pro-ea-h02-proyectivo-prospectivo",
+      "titulo": "¿Proyectivo o prospectivo?",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "pro-ea-h03-tendencia-o-no",
+      "titulo": "Tendencia, megatendencia o imponderable",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "pro-ea-h04-cruce-tendencias",
+      "titulo": "El cruce de tendencias",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "pro-ea-h05-encuentra-error",
+      "titulo": "Encuentra el error",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "pro-ea-h06-tu-tendencia",
+      "titulo": "Tu tendencia, tu impacto",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "pro-ea-h07-cual-vigilarias",
+      "titulo": "¿Cuál vigilarías?",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "pro-ea-h08-repaso",
+      "titulo": "Repaso mezclado T1–T4",
+      "hecha": false,
+      "ref": null
+    }
+  ],
+  "decisiones": [],
+  "bloqueo": null,
+  "actualizado": "2026-12-13T02:06:47.570Z"
+}
