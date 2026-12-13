@@ -11,8 +11,8 @@
     {
       "id": "pro-mv-h02-que-sale",
       "titulo": "¿Qué sale de cada paso?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-tmje4q@feb64dd2"
     },
     {
       "id": "pro-mv-h03-que-herramienta",
@@ -41,5 +41,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-13T00:11:15.462Z"
+  "actualizado": "2026-12-13T00:14:04.310Z"
 }
