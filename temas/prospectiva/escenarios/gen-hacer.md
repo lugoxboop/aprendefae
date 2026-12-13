@@ -39,7 +39,7 @@
 | [x] | pro-es-h04-encuentra-error | EC3 (E-EC3) | Encuentra el error | Tocar el renglón errado en tres memos del pasante | medio |
 | [x] | pro-es-h05-elige-tus-ejes | EC4 (E-EC4) | Elige tus ejes | Escoger dos incertidumbres; el plano de Schwartz se arma o se rompe | dificil |
 | [x] | pro-es-h06-cual-apuestas | EC6 (E-EC6, E-EC5) | ¿Cuál apuestas? | A-B-C-D (la única) sobre los cuatro espacios con su probabilidad | medio |
-| [ ] | pro-es-h07-repaso | T6–T9 | Repaso mezclado T6–T9 | Microdesafíos con mecánicas mezcladas | medio |
+| [x] | pro-es-h07-repaso | T6–T9 | Repaso mezclado T6–T9 | Microdesafíos con mecánicas mezcladas | medio |
 
 ## Pasada de alineación con los Aprender
 

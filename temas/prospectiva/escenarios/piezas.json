@@ -349,6 +349,66 @@
           "retro": "Una hipótesis cambia la probabilidad de otra: es la probabilidad condicional del SMIC."
         }
       ]
+    },
+    {
+      "id": "pro-es-h07-repaso",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h07-repaso.jsx",
+      "nombre": "Repaso mezclado T6–T9",
+      "concepto": "prospectiva/escenario-apuesta-elegir",
+      "subtema": "probabilizar-elegir",
+      "orden": 13,
+      "bases": [
+        "prospectiva/retos",
+        "prospectiva/alianzas-conflictos",
+        "prospectiva/tipos-escenarios",
+        "prospectiva/analisis-morfologico"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "m1": "T9: prolongar las ventas de hoy = tendencial",
+        "m2": "T6: mucha influencia y mucha dependencia = enlace",
+        "m3": "T9: 4 × 5 = 20 escenarios (no 9)",
+        "m4": "T7: en la fase 6 la postura se pesa con la fuerza",
+        "m5": "T8: Delphi = rondas anónimas con la síntesis del grupo",
+        "m6": "T9: la apuesta es deseable y factible, no la más probable"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de prospectiva de una cooperativa cafetera. En el plano MICMAC, la prima por calidad tiene mucha influencia y mucha dependencia. ¿En qué zona queda?",
+          "opciones": [
+            "Enlace",
+            "Entrada",
+            "Resultado"
+          ],
+          "correcta": 0,
+          "retro": "Mueve mucho y la mueven mucho: es una variable de enlace, inestable."
+        },
+        {
+          "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Tu tabla morfológica tiene precio con 4 configuraciones y clima con 5. ¿Cuántos escenarios salen?",
+          "opciones": [
+            "20",
+            "9",
+            "5"
+          ],
+          "correcta": 0,
+          "retro": "Cada precio va con cada clima: 4 × 5 = 20."
+        },
+        {
+          "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Consultas a 20 expertos sobre la roya en 2035. ¿Qué hace que la consulta sea un Delphi?",
+          "opciones": [
+            "Rondas anónimas viendo la síntesis del grupo",
+            "Una reunión en sala",
+            "Una sola encuesta"
+          ],
+          "correcta": 0,
+          "retro": "Expertos aislados y rondas que muestran lo que respondió el grupo."
+        }
+      ]
     }
   ]
 }
