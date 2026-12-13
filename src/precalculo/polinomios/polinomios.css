@@ -1,0 +1,37 @@
+/* Precálculo · T3 Operaciones con polinomios (Noether). Prefijo po*. Colores del plan §6 (temas/precalculo/polinomios/plan.md). */
+
+/* ── P1 · el stand partido en cuadrados x² ── */
+.pc .po1-pizarra { display: grid; gap: 6px; }
+.pc .po1-stand { position: relative; display: grid; justify-items: center; gap: 6px; }
+.pc .po1-svg { width: min(100%, 250px); height: auto; overflow: visible; }
+.pc .po1-borde { fill: none; stroke: var(--pc-ink2); stroke-width: 2.5; }
+.pc .po1-celda rect { fill: var(--t-cuad); fill-opacity: .24; stroke: var(--t-cuad); stroke-width: 2; }
+.pc .po1-x2 { fill: var(--t-cuad); font: 700 19px var(--pc-mono); text-anchor: middle; dominant-baseline: middle; }
+.pc .po1-num { fill: var(--t-fac); font: 700 13px var(--pc-mono); }
+.pc .po1-tx { fill: var(--t-lin); font: 700 17px var(--pc-mono); text-anchor: middle; }
+.pc .po1-marca { stroke: var(--pc-ink2); stroke-width: 2; }
+.pc .po1-lado { position: absolute; font-size: 20px; background: var(--pc-s1); padding: 0 4px; border-radius: 6px; }
+.pc .po1-lado-arriba { top: -2px; left: 50%; transform: translateX(-50%); }
+.pc .po1-lado-izq { left: calc(50% - 125px - 4px); top: 50%; transform: translateY(-50%); }
+.pc .po1-res { margin: 0; display: grid; justify-items: center; gap: 2px; font: 600 26px/1.3 var(--pc-mono); }
+.pc .po1-res small { font: 600 14px var(--pc-sans); color: var(--pc-ink2); }
+
+/* ── P2 · la cadena de factores con coeficientes ── */
+.pc .po1-coef .ea6-base { min-width: 1.1em; }
+.pc .po1-prod .ea6-base { font-size: 24px; }
+.pc .po1-corchete { border-top-color: var(--t-cte); }
+.pc .po1-nota { font: 600 14px var(--pc-sans); color: var(--pc-ink2); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .pc .po1-celda { animation: po1-entra 420ms var(--pc-ease) both; transform-box: fill-box; transform-origin: center; }
+  .pc .po1-tramo { animation: ea-aparece 360ms var(--pc-ease) both; }
+  .pc .po1-res { animation: ea5-baja 620ms var(--pc-ease) both; }
+}
+@keyframes po1-entra { from { opacity: 0; transform: scale(.5); } to { opacity: 1; transform: none; } }
+
+/* A 320 px la cadena desplegada (con corchetes) no cabía en una línea: se achica un poco (verificador, 1.ª ronda). */
+@media (max-width: 360px) {
+  .pc .po1-cadena .ea6-fila { font-size: 19px; }
+  .pc .po1-cadena .ea6-grupo { margin: 0 2px; }
+  .pc .po1-cadena .ea6-punto { padding: 0 2px; }
+}

@@ -5214,6 +5214,22 @@ export const PAQUETES = {
     ],
     "piezas": [
       {
+        "id": "pc-po-a01-producto-monomios",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Multiplicación de monomios",
+        "concepto": "precalculo/producto-monomios",
+        "subtema": "multiplicacion",
+        "orden": 1,
+        "bases": [
+          "precalculo/leyes-exponentes",
+          "precalculo/propiedades-reales"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/a01-producto-monomios.jsx"
+      },
+      {
         "id": "pc-po-h01-reparte",
         "tipo": "hacer",
         "formato": "componente",
@@ -11750,6 +11766,429 @@ export const PAQUETES = {
         ]
       }
     ]
+  },
+  "prospectiva/juego-de-actores": {
+    "materia": "prospectiva",
+    "tema": "juego-de-actores",
+    "estado": "preparacion",
+    "subtemas": [
+      {
+        "id": "actores",
+        "nombre": "Actores y retos"
+      },
+      {
+        "id": "posiciones",
+        "nombre": "Posiciones y alianzas"
+      },
+      {
+        "id": "poder",
+        "nombre": "Grados de poder"
+      }
+    ],
+    "piezas": [
+      {
+        "id": "pro-ja-h01-actor-o-no",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h01-actor-o-no.jsx",
+        "nombre": "¿Actor o no?",
+        "concepto": "prospectiva/actores",
+        "subtema": "actores",
+        "orden": 2,
+        "bases": [
+          "prospectiva/listado-factores"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "facil",
+        "fp": 10,
+        "items": {
+          "caf": "caficultores asociados: actor (controlan la calidad)",
+          "tur": "turistas: no es actor (no controlan variable clave)",
+          "com": "comprador internacional: actor (fija la prima)",
+          "llu": "lluvias: no es actor, es variable (E-JA1)",
+          "gob": "gobierno local: actor (controla las vías)",
+          "pre": "precio internacional: no es actor, es variable (E-JA1)",
+          "tos": "tostadora nacional: actor (mueve el precio)",
+          "red": "opinión pública en redes: no es actor (no controla)",
+          "amb": "asociación ambiental: actor (da el sello)",
+          "ger": "gerencia de la cooperativa: actor (la propia organización)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera y listas los actores de su sistema. Alguien propone incluir «el precio internacional del café». ¿Va en la lista de actores?",
+            "opciones": [
+              "No: es una variable; actor es quien la mueve",
+              "Sí: es lo que más influye",
+              "Sí, si sube mucho"
+            ],
+            "correcta": 0,
+            "retro": "El precio es una variable clave; los actores son quienes lo mueven."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. El gobierno local decide qué vías rurales se arreglan, y las vías son una variable clave. ¿Es actor?",
+            "opciones": [
+              "Sí: controla una variable clave",
+              "No: no vende café",
+              "No: es una variable"
+            ],
+            "correcta": 0,
+            "retro": "Actor es quien controla una variable clave, venda o no café."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Muchas personas comentan su café en redes, pero no deciden precio, calidad, relevo ni vías. ¿Son actores?",
+            "opciones": [
+              "No: no controlan ninguna variable clave",
+              "Sí: opinan del café",
+              "Sí: son muchas personas"
+            ],
+            "correcta": 0,
+            "retro": "Opinar no es controlar: sin variable clave que mover, no es actor."
+          }
+        ]
+      },
+      {
+        "id": "pro-ja-h02-llena-la-matriz",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h02-llena-la-matriz.jsx",
+        "nombre": "Llena la matriz de posiciones",
+        "concepto": "prospectiva/matriz-posiciones",
+        "subtema": "posiciones",
+        "orden": 5,
+        "bases": [
+          "prospectiva/actores"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "caf": "caficultores: +1 precio mínimo, 0 sello, +1 tostar aquí",
+          "com": "comprador: −1, +1, −1",
+          "tos": "tostadora: 0, 0, +1 (dos neutrales, E-JA3)",
+          "amb": "ambiental: +1, +1, 0",
+          "cero": "un 0 frente a +1 no es divergencia (E-JA3)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera y llenas la matriz de posiciones. La tostadora dice: «El precio al productor no es asunto nuestro». ¿Qué postura le pones en el objetivo «precio mínimo al productor»?",
+            "opciones": [
+              "0: neutral",
+              "−1: en desacuerdo",
+              "+1: de acuerdo"
+            ],
+            "correcta": 0,
+            "retro": "No lo apoya ni lo rechaza: dice que no es su asunto. Es 0."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. En la matriz de posiciones, el comprador tiene +1 en «sello obligatorio» y la tostadora tiene 0. ¿Hay divergencia entre ellos en ese objetivo?",
+            "opciones": [
+              "No: el 0 es neutral",
+              "Sí: el 0 es desacuerdo",
+              "Media divergencia"
+            ],
+            "correcta": 0,
+            "retro": "Divergencia es +1 contra −1. Con un 0 no hay choque."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Los caficultores y la tostadora tienen +1 en «tostar en el país». ¿Qué marca eso en el gráfico de convergencias?",
+            "opciones": [
+              "Una línea entre ellos con valor 1",
+              "Una divergencia",
+              "Nada: solo cuenta el +1 de los dos en todo"
+            ],
+            "correcta": 0,
+            "retro": "Mismo signo no nulo en un objetivo: una convergencia."
+          }
+        ]
+      },
+      {
+        "id": "pro-ja-h03-quienes-se-alian",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h03-quienes-se-alian.jsx",
+        "nombre": "¿Quiénes se alían?",
+        "concepto": "prospectiva/matriz-posiciones",
+        "subtema": "posiciones",
+        "orden": 6,
+        "bases": [
+          "prospectiva/actores"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "conv": "par con más convergencias: caficultores y gerencia (3)",
+          "div": "par con más divergencias: gobierno y ambiental (3)",
+          "cero": "caficultores y gerencia se enfrentan en 0 objetivos: el 0 no enfrenta (E-JA3)",
+          "menos": "comprador y ambiental convergen en 2: dos −1 al mismo objetivo unen; a objetivos distintos, no"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. En la matriz de posiciones, los caficultores tienen 0 en «sello obligatorio» y la gerencia +1. ¿Cuenta como divergencia?",
+            "opciones": [
+              "No: el 0 es neutral",
+              "Sí: piensan distinto",
+              "Sí, media divergencia"
+            ],
+            "correcta": 0,
+            "retro": "Divergencia es +1 contra −1 en el mismo objetivo. El 0 no enfrenta."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. El comprador y la asociación ambiental tienen −1 en «tostar en el país». ¿Qué es eso en la matriz de posiciones?",
+            "opciones": [
+              "Una convergencia: rechazan juntos el mismo objetivo",
+              "Una divergencia",
+              "Nada: los −1 no cuentan"
+            ],
+            "correcta": 0,
+            "retro": "Mismo signo no nulo en el mismo objetivo: convergen, aunque sea rechazando."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. El comprador tiene −1 en «precio mínimo» y la asociación ambiental −1 en «vía al puerto». ¿Convergen por eso?",
+            "opciones": [
+              "No: son objetivos distintos",
+              "Sí: los dos dicen −1",
+              "Sí, en dos objetivos"
+            ],
+            "correcta": 0,
+            "retro": "La convergencia se cuenta en un mismo objetivo; aquí son dos distintos."
+          }
+        ]
+      },
+      {
+        "id": "pro-ja-h04-dominante-o-dominado",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h04-dominante-o-dominado.jsx",
+        "nombre": "¿Dominante o dominado?",
+        "concepto": "prospectiva/grados-poder",
+        "subtema": "poder",
+        "orden": 8,
+        "bases": [
+          "prospectiva/matriz-posiciones"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "com": "comprador (10, 2): dominante (predicción)",
+          "gob": "gobierno (8, 4): dominante",
+          "caf": "caficultores (3, 11): dominados",
+          "amb": "ambiental (2, 2): autónoma",
+          "ger": "gerencia (8, 9): de enlace (grande no es dominante)",
+          "tos": "tostadora (5, 8): dominada",
+          "gana": "el dominante no gana siempre: su postura pesa más"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. En el plano de actores (cortes en 6), el comprador internacional tiene influencia 10 y dependencia 2. ¿En qué zona cae?",
+            "opciones": [
+              "Dominantes",
+              "De enlace",
+              "Dominados",
+              "Autónomos"
+            ],
+            "correcta": 0,
+            "retro": "Mucha influencia y poca dependencia: dominante."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. La gerencia es el actor más grande del caso: influencia 8 y dependencia 9, con cortes en 6. ¿En qué zona cae?",
+            "opciones": [
+              "De enlace",
+              "Dominantes",
+              "Dominados",
+              "Autónomos"
+            ],
+            "correcta": 0,
+            "retro": "Influye mucho y depende mucho: de enlace. Grande no es dominante."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Los caficultores tienen influencia 3 y dependencia 11 en el plano de actores, con cortes en 6. ¿En qué zona caen?",
+            "opciones": [
+              "Dominados",
+              "Autónomos",
+              "Dominantes",
+              "De enlace"
+            ],
+            "correcta": 0,
+            "retro": "Poca influencia y mucha dependencia: dominados."
+          }
+        ]
+      },
+      {
+        "id": "pro-ja-h05-encuentra-error",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h05-encuentra-error.jsx",
+        "nombre": "Encuentra el error",
+        "concepto": "prospectiva/grados-poder",
+        "subtema": "poder",
+        "orden": 9,
+        "bases": [
+          "prospectiva/matriz-posiciones"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "entrada": "«variables de entrada» en vez de dominantes (E-JA4)",
+          "resultado": "«variables de resultado» en vez de dominados (E-JA4)",
+          "peloton": "«pelotón» para un actor: la gerencia es de enlace (E-JA4)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. En el plano de poder de los actores, el pasante llamó «variables de entrada» a la zona de mucha influencia y poca dependencia. ¿Cómo se llama?",
+            "opciones": [
+              "Dominantes",
+              "Motrices",
+              "De enlace"
+            ],
+            "correcta": 0,
+            "retro": "En el plano de actores, mucha influencia y poca dependencia: dominantes."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. En el plano de actores, el pasante llamó «resultado» a la zona de poca influencia y mucha dependencia. ¿Cómo se llama?",
+            "opciones": [
+              "Dominados",
+              "Autónomos",
+              "Excluidos"
+            ],
+            "correcta": 0,
+            "retro": "Poca influencia y mucha dependencia, en actores: dominados."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Un informe dice: «La gerencia está en el pelotón del plano de actores». ¿Qué está mal?",
+            "opciones": [
+              "«Pelotón» es una zona de variables, no de actores",
+              "Nada: la gerencia es pelotón",
+              "Que la gerencia no es actor"
+            ],
+            "correcta": 0,
+            "retro": "El pelotón está en el plano de variables; los actores tienen otras zonas."
+          }
+        ]
+      },
+      {
+        "id": "pro-ja-h06-que-alianza-crece",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h06-que-alianza-crece.jsx",
+        "nombre": "¿Qué alianza crece?",
+        "concepto": "prospectiva/alianzas-conflictos",
+        "subtema": "posiciones",
+        "orden": 11,
+        "bases": [
+          "prospectiva/matriz-posiciones",
+          "prospectiva/grados-poder"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "dificil",
+        "fp": 50,
+        "items": {
+          "crece": "con el poder al máximo pesa más comprador + gerencia (3,5); contar sin pesar es E-JA5",
+          "encoge": "se encoge caficultores + ambiental (0,5)",
+          "aliado": "un pequeño aliado de un dominante pesa más (gobierno + tostadora, 2)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Tres alianzas comparten 2 objetivos cada una. Un colega dice que, por eso, pesan igual. En MACTOR, ¿qué falta?",
+            "opciones": [
+              "Pesar cada postura con la fuerza del actor",
+              "Nada: empatan",
+              "Contar también los 0"
+            ],
+            "correcta": 0,
+            "retro": "La fase 6 multiplica la postura por la fuerza: el conteo solo no basta."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Al pesar el poder, la alianza de caficultores (fuerza 0,2) y ambiental (0,3) baja de 2 a 0,5. ¿Por qué?",
+            "opciones": [
+              "Los dos tienen poca fuerza: su postura pesa poco",
+              "Cambiaron de postura",
+              "Comparten menos objetivos"
+            ],
+            "correcta": 0,
+            "retro": "Las posturas no cambian; pesan menos porque los dos actores tienen poca fuerza."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. El comprador es el actor dominante más fuerte. ¿Qué dice eso de las decisiones del sistema?",
+            "opciones": [
+              "Su postura pesa más, pero otros pueden contrapesarlo aliados",
+              "Que gana siempre",
+              "Nada: el poder no cuenta en MACTOR"
+            ],
+            "correcta": 0,
+            "retro": "El poder pesa la postura; no decide solo quién gana."
+          }
+        ]
+      },
+      {
+        "id": "pro-ja-h07-repaso",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h07-repaso.jsx",
+        "nombre": "Repaso mezclado T5–T7",
+        "concepto": "prospectiva/alianzas-conflictos",
+        "subtema": "poder",
+        "orden": 13,
+        "bases": [
+          "prospectiva/actores",
+          "prospectiva/matriz-posiciones",
+          "prospectiva/grados-poder",
+          "prospectiva/igo"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "m1": "T7 · la sequía no es actor: es variable (E-JA1)",
+          "m2": "T5 · importancia alta y gobernabilidad baja: retos (IGO)",
+          "m3": "T6 · influencia 10, dependencia 1: variable de entrada",
+          "m4": "T7 · «ni lo apoyamos ni lo frenamos»: 0 (E-JA3)",
+          "m5": "T7 · influencia 2, dependencia 10: dominados",
+          "m6": "T7 · postura declarada en público: contrastar fuentes (E-JA6)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. En una reunión pública, el gobierno local dijo +1 al precio mínimo, pero no ha hecho nada por él. ¿Qué pones en la matriz de posiciones?",
+            "opciones": [
+              "Contrasto con otras fuentes antes de poner la postura",
+              "+1: lo dijo en público",
+              "−1: seguro miente"
+            ],
+            "correcta": 0,
+            "retro": "Los actores pueden esconder su proyecto: la postura se contrasta."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Sobre «tostar en el país», el gobierno local dice: «Ni lo apoyamos ni lo frenamos». ¿Qué postura va en su casilla?",
+            "opciones": [
+              "0",
+              "+1",
+              "−1"
+            ],
+            "correcta": 0,
+            "retro": "Ni a favor ni en contra: neutral, 0."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Alguien propone poner «la sequía que puede llegar en 2030» en la lista de actores. ¿Va?",
+            "opciones": [
+              "No: es una variable, no tiene proyecto",
+              "Sí: cambia todo el sistema",
+              "Sí, si es muy probable"
+            ],
+            "correcta": 0,
+            "retro": "La sequía cambia el sistema, pero no quiere nada: es variable."
+          }
+        ]
+      }
+    ]
   }
 };
 
@@ -11955,6 +12394,7 @@ export const COMPONENTES = {
   "pc-ea-h08-igual-o-distinto": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h08-igual-o-distinto.jsx"),
   "pc-ea-h09-simplifica": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h09-simplifica.jsx"),
   "pc-ea-h10-repaso": () => import("../../temas/precalculo/expresiones-algebraicas/piezas/h10-repaso.jsx"),
+  "pc-po-a01-producto-monomios": () => import("../../temas/precalculo/polinomios/piezas/a01-producto-monomios.jsx"),
   "pc-po-h01-reparte": () => import("../../temas/precalculo/polinomios/piezas/h01-reparte.jsx"),
   "pc-po-h02-ingreso": () => import("../../temas/precalculo/polinomios/piezas/h02-ingreso.jsx"),
   "pc-po-h03-cuentas-pasante": () => import("../../temas/precalculo/polinomios/piezas/h03-cuentas-pasante.jsx"),
@@ -12127,4 +12567,11 @@ export const COMPONENTES = {
   "pro-ve-h05-quien-sube": () => import("../../temas/prospectiva/variables-estrategicas/piezas/h05-quien-sube.jsx"),
   "pro-ve-h06-escribe-el-reto": () => import("../../temas/prospectiva/variables-estrategicas/piezas/h06-escribe-el-reto.jsx"),
   "pro-ve-h07-repaso": () => import("../../temas/prospectiva/variables-estrategicas/piezas/h07-repaso.jsx"),
+  "pro-ja-h01-actor-o-no": () => import("../../temas/prospectiva/juego-de-actores/piezas/h01-actor-o-no.jsx"),
+  "pro-ja-h02-llena-la-matriz": () => import("../../temas/prospectiva/juego-de-actores/piezas/h02-llena-la-matriz.jsx"),
+  "pro-ja-h03-quienes-se-alian": () => import("../../temas/prospectiva/juego-de-actores/piezas/h03-quienes-se-alian.jsx"),
+  "pro-ja-h04-dominante-o-dominado": () => import("../../temas/prospectiva/juego-de-actores/piezas/h04-dominante-o-dominado.jsx"),
+  "pro-ja-h05-encuentra-error": () => import("../../temas/prospectiva/juego-de-actores/piezas/h05-encuentra-error.jsx"),
+  "pro-ja-h06-que-alianza-crece": () => import("../../temas/prospectiva/juego-de-actores/piezas/h06-que-alianza-crece.jsx"),
+  "pro-ja-h07-repaso": () => import("../../temas/prospectiva/juego-de-actores/piezas/h07-repaso.jsx"),
 };
