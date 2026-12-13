@@ -47,8 +47,8 @@
     {
       "id": "A8",
       "titulo": "Exponente cero y negativo",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#978"
     },
     {
       "id": "A9",
@@ -76,5 +76,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-12T22:29:33.827Z"
+  "actualizado": "2026-12-13T00:36:46.190Z"
 }
