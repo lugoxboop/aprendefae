@@ -286,7 +286,7 @@
 .pc .ea10-ley:last-child { grid-column: 1 / -1; }
 .pc .ea10-ley { display: grid; gap: 2px; padding: 5px 7px; align-content: start; border: 1px solid var(--pc-borde); border-radius: 10px; background: var(--pc-s1); transition: background-color 300ms, border-color 300ms, opacity 300ms; }
 .pc .ea10-ley-nombre { font: 600 13px/1.25 var(--pc-sans); color: var(--pc-ink2); }
-.pc .ea10-ley-tex { font-size: 14px; }
+.pc .ea10-ley-tex { font-size: 16px; }
 .pc .ea10-ley-tex .katex { font-size: 1em; }
 .pc .ea10-ley[data-usada="1"] { border-color: color-mix(in srgb, var(--t-cuad) 45%, transparent); }
 .pc .ea10-ley[data-activa="1"] { border: 2px solid var(--t-cuad); background: color-mix(in srgb, var(--t-cuad) 16%, var(--pc-s1)); }
@@ -298,3 +298,4 @@
 .pc .ea10-fila-prueba[data-bien="1"] { background: color-mix(in srgb, var(--pc-ok) 14%, transparent); }
 .pc .ea10-pasos .pc-expr, .pc .ea10-pasos .pc-paso-prev { font-size: 22px; }
 .pc .ea10-p4 .ea-grande { font-size: 34px; }
+.pc .ea10-rotulo { font-size: 14px; }

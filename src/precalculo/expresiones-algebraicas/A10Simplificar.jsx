@@ -24,7 +24,7 @@ import "./expresiones-algebraicas.css";
  *   P1 predice y revela (problema antes): (x⁴)² · x⁻³ (x³, x⁵ o x¹¹). Revela los dos pasos con la ley de cada
  *      uno encendida en el tablero de leyes y la prueba con x = 2 (32 = 2⁵).
  *   P2 ejemplo completo: (3x²y⁻³)² · x⁻⁵ → 9x⁴y⁻⁶ · x⁻⁵ → 9x⁻¹y⁻⁶ → 9/(xy⁶). Autoexplicación en el paso 3
- *      («¿qué ley se usó?») y en el 4 (el 9 se queda arriba: 1/(9xy⁶) es el error real).
+ *      («¿qué ley convierte…?») y antes del 4 («¿qué factores bajan?»: 1/(9xy⁶) es el error real).
  *   P3 falta el último paso: (x³)² ÷ x¹⁰ → x⁶ ÷ x¹⁰ → x⁻⁴ → el estudiante escribe 1/x⁴.
  *   P4 tú solo: (5x⁻²)² · x³ = 25/x escrito (revisor rechaza x⁻¹ y nombra los errores) + la ficha.
  * Colores (plan §6): base = cian, exponente = rosa, coeficiente = ámbar; el exponente de afuera de un
@@ -88,13 +88,16 @@ function P1Orden({ listo }) {
   const [fase, setFase] = useState(0);
   const [prueba, setPrueba] = useState(false);
   const pizarra = useRef(null);
+  /* Primero se lee la devolución; luego la pizarra sube a la vista y SOLO entonces corre la 1.ª ley
+     (verificador, 1.ª ronda: el primer paso ocurría fuera de pantalla). */
   useEffect(() => {
-    if (!elegida || fase >= 2) return undefined;
-    const tt = setTimeout(() => setFase((f) => f + 1), fase === 0 ? (suave() ? 900 : 40) : suave() ? 1900 : 40);
-    return () => clearTimeout(tt);
-  }, [elegida, fase]);
+    if (!elegida) return undefined;
+    const t1 = setTimeout(() => pizarra.current?.scrollIntoView({ block: "start", behavior: suave() ? "smooth" : "auto" }), suave() ? 1700 : 40);
+    const t2 = setTimeout(() => setFase(1), suave() ? 2500 : 80);
+    return () => { clearTimeout(t1); clearTimeout(t2); };
+  }, [elegida]);
   useEffect(() => {
-    if (fase === 1) { const tt = setTimeout(() => pizarra.current?.scrollIntoView({ block: "start", behavior: suave() ? "smooth" : "auto" }), 120); return () => clearTimeout(tt); }
+    if (fase === 1) { const tt = setTimeout(() => setFase(2), suave() ? 2000 : 40); return () => clearTimeout(tt); }
     if (fase === 2) { const tt = setTimeout(() => setPrueba(true), suave() ? 1900 : 40); return () => clearTimeout(tt); }
     return undefined;
   }, [fase]);
@@ -107,7 +110,7 @@ function P1Orden({ listo }) {
         <p className="pc-globo">Dos leyes en la misma cuenta. Predice.</p>
       </div>
       <div className="pc-pizarra ea6-pizarra ea10-pizarra" ref={pizarra} aria-live="polite">
-        <span className="pc-rotulo">{f.rotulo}</span>
+        <span className="pc-rotulo ea10-rotulo">{f.rotulo}</span>
         <div className="ea10-expr"><Expresion partes={f.partes} lectura={f.lectura} /></div>
         {elegida && <TableroLeyes activa={f.ley} usadas={P1_FASES.slice(1, fase + 1).map((g) => g.ley)} />}
       </div>
@@ -141,12 +144,15 @@ const PASOS_P2 = [
     porque: "Potencia de un producto: el 2 de afuera eleva cada factor. 3² = 9, (x²)² = x⁴ y (y⁻³)² = y⁻⁶." },
   { lectura: "9 x a la menos 1, y a la menos 6",
     partes: [t("c", cte(9)), t("x1", pot("x", "-1"), { desde: "x4" }), t("y6", y("-6"))],
-    porque: "Las dos potencias de x se juntaron en una sola. La y es otra base: se queda igual.",
+    porque: "La y es otra base: se queda igual.",
     pregunta: Q("ea10-q2") },
+  { lectura: "9 x a la menos 1, y a la menos 6",
+    partes: [t("c", cte(9)), t("x1", pot("x", "-1")), t("y6", y("-6"))],
+    porque: "Cada base aparece una vez. Falta dejar los exponentes positivos.",
+    pregunta: Q("ea10-q3") },
   { lectura: "9 sobre x por y a la 6",
     partes: [t("f", `\\dfrac{${cte(9)}}{\\htmlClass{t-lin}{x}\\,${y(6)}}`, { desde: "c" })],
-    porque: "Exponente negativo: x⁻¹ = 1/x y y⁻⁶ = 1/y⁶.",
-    pregunta: Q("ea10-q3") },
+    porque: "Exponente negativo: x⁻¹ = 1/x y y⁻⁶ = 1/y⁶ bajan con exponente positivo. El 9 (9¹) se queda arriba." },
 ];
 function P2Ejemplo({ listo }) {
   const [fin, setFin] = useState(false);
@@ -186,13 +192,13 @@ const PASOS_P3 = [
     porque: "Un paréntesis elevado y una división de igual base. El último paso te toca." },
   { lectura: "x a la 6 dividido entre x a la 10",
     partes: [t("x6", pot("x", 6), { desde: "p" }), op("d", "÷"), t("d10", pot("x", 10))],
-    porque: "Potencia de una potencia: (x³)² = x³ · ² = x⁶. Los exponentes se multiplican." },
+    porque: "Potencia de una potencia: (x³)² = x⁶, porque 3 · 2 = 6. Los exponentes se multiplican." },
   { lectura: "x a la menos 4",
     partes: [t("x4", pot("x", "-4"), { desde: "x6" })],
-    porque: "Cociente de igual base: x⁶ ÷ x¹⁰ = x⁶ ⁻ ¹⁰ = x⁻⁴. Aún queda un exponente negativo." },
+    porque: "Cociente de igual base: x⁶ ÷ x¹⁰ = x⁻⁴, porque 6 − 10 = −4. Aún queda un exponente negativo." },
   { lectura: "1 sobre x a la 4",
     partes: [t("f", `\\dfrac{${cte(1)}}{${pot("x", 4)}}`, { desde: "x4" })],
-    hueco: { q: Q("ea10-q4"), teclas: TECLAS_EXP, placeholder: "Ej.: 1/x^2", ejercicio: P3_RES },
+    hueco: { q: Q("ea10-q4"), teclas: TECLAS_EXP, placeholder: "Usa / y ^", ejercicio: P3_RES },
     porque: "Exponente negativo: x⁻⁴ = 1/x⁴. Ahora sí: una sola x y exponente positivo." },
 ];
 function P3UnPaso({ listo }) {
@@ -208,7 +214,7 @@ function P3UnPaso({ listo }) {
 const P4_RES = {
   respuesta: "25/x", pideFactorizada: false,
   sinOperar: "\\^\\(?-|x.*x|\\*|\\(",
-  mensajeSinOperar: "Es la misma expresión, pero aún queda un exponente negativo, un paréntesis o más de una x. Déjala como número/potencia de x.",
+  mensajeSinOperar: "Es la misma expresión, pero aún queda un exponente negativo, un paréntesis o más de una x. Déjala como un número sobre una potencia de\u00A0x.",
   alAcertar: "Eso: (5x⁻²)² = 25x⁻⁴; x⁻⁴ · x³ = x⁻¹; y 25x⁻¹ = 25/x. El 25 se queda arriba.",
   errores: [
     { expresion: "1/(25x)", codigo: "E-A10c", mensaje: "Solo baja el factor con exponente negativo, x⁻¹. El 25 tiene exponente positivo: se queda arriba." },
@@ -228,7 +234,7 @@ function P4Solo({ listo }) {
         <span className="pc-rotulo">Tú solo · simplifica</span>
         <p className="ea-linea ea-grande"><M t={`(${cte(5)}${pot("x", "-2")})^{\\htmlClass{t-cuad}{2}} \\cdot ${pot("x", 3)}`} /></p>
       </div>
-      <EntradaMate q={Q("ea10-q5")} datos={false} etiqueta="Simplificada, con exponentes positivos" placeholder="Ej.: 4/x^2" teclas={TECLAS_EXP} ejercicio={P4_RES} onBien={() => { setBien(true); listo(); }} />
+      <EntradaMate q={Q("ea10-q5")} datos={false} etiqueta="Tu respuesta" placeholder="Usa / y ^" teclas={TECLAS_EXP} ejercicio={P4_RES} onBien={() => { setBien(true); listo(); }} />
       {bien && (
         <AlaVista>
           <Ficha titulo="Simplificar expresiones con exponentes" boton="Ver la ficha: simplificar expresiones con exponentes"
