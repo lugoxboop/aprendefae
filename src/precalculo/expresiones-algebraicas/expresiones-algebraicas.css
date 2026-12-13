@@ -278,3 +278,24 @@
 .pc .ea9-falta { border-top: 1px solid var(--pc-borde); padding-top: 4px; }
 .pc .ea9-controles, .pc .ea9-avista { scroll-margin-bottom: 96px; }
 .pc .ea9-pizarra .pc-rotulo { text-align: center; }
+
+/* ── A10 · Simplificar con varias leyes ── */
+.pc .ea10-pizarra { display: grid; gap: 10px; justify-items: center; scroll-margin-top: 12px; scroll-margin-bottom: 96px; }
+.pc .ea10-expr { font-size: 26px; min-height: 48px; display: flex; align-items: center; justify-content: center; }
+.pc .ea10-tablero { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 5px; width: 100%; }
+.pc .ea10-ley:last-child { grid-column: 1 / -1; }
+.pc .ea10-ley { display: grid; gap: 2px; padding: 5px 7px; align-content: start; border: 1px solid var(--pc-borde); border-radius: 10px; background: var(--pc-s1); transition: background-color 300ms, border-color 300ms, opacity 300ms; }
+.pc .ea10-ley-nombre { font: 600 13px/1.25 var(--pc-sans); color: var(--pc-ink2); }
+.pc .ea10-ley-tex { font-size: 16px; }
+.pc .ea10-ley-tex .katex { font-size: 1em; }
+.pc .ea10-ley[data-usada="1"] { border-color: color-mix(in srgb, var(--t-cuad) 45%, transparent); }
+.pc .ea10-ley[data-activa="1"] { border: 2px solid var(--t-cuad); background: color-mix(in srgb, var(--t-cuad) 16%, var(--pc-s1)); }
+.pc .ea10-ley[data-activa="1"] .ea10-ley-nombre { color: var(--pc-ink); }
+.pc .ea10-prueba { display: grid; gap: 4px; }
+.pc .ea10-fila-prueba { display: grid; grid-template-columns: auto 14px 1fr; align-items: center; gap: 6px; margin: 0; font-size: 17px; padding: 2px 6px; border-radius: 8px; }
+.pc .ea10-fila-prueba small { grid-column: 1 / -1; font: 600 13px var(--pc-sans); color: var(--pc-ink2); }
+.pc .ea10-sin-corte { white-space: nowrap; }
+.pc .ea10-fila-prueba[data-bien="1"] { background: color-mix(in srgb, var(--pc-ok) 14%, transparent); }
+.pc .ea10-pasos .pc-expr, .pc .ea10-pasos .pc-paso-prev { font-size: 22px; }
+.pc .ea10-p4 .ea-grande { font-size: 34px; }
+.pc .ea10-rotulo { font-size: 14px; }

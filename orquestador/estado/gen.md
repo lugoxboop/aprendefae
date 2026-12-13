@@ -1,3 +1,18 @@
+2026-12-12 23:35 (Bogotá) — Gen, turno automático de la línea de producción.
+
+- **Prospectiva · T5 Factores de cambio (orden 0005): etapa `actividades` HECHA.** 8 Hacer en
+  `temas/prospectiva/factores-de-cambio/piezas/h01…h08` (rama claude/project-thread-9u33kh, PR #983 en
+  borrador **apilado sobre #981**, sin publicar). Casillas y decisiones: `…/factores-de-cambio/gen-hacer.md`.
+- Mecánicas: factor/actor/opinión con termómetro, credencial y megáfono; el árbol «en tres pisos»
+  (tajadas del mismo árbol ilustrado) con la panadería; la matriz del cambio del pasante con tres
+  tarjetas mal puestas; DOFA dentro/fuera con el cruce amenaza → debilidad; el mosaico del ábaco de
+  Régnier que se reordena; el plano IGO con predicción a ciegas; depurar el listado (unir, nombrar,
+  familias; difícil, 50 FP); repaso T3–T5 (la única A-B-C-D).
+- Al común: Arbol, CAMBIOS, DOFA, REGNIER + Mosaico + Leyenda, PlanoIGO + CUADRANTES, FAMILIAS,
+  CSS_PH6 (T6 y T10 reusan ábaco e IGO). 8 nodos de T5 provisionales en el mapa de bases.
+- Pendiente: cafeto-árbol y asamblea con Gemini; prueba en frío de caso del día y sala; `alinear`.
+- Siguiente en la cola de Gen: `variables-estrategicas.actividades` (T6; su plan.md ya está en main).
+
 2026-12-12 21:34 (Bogotá) — Gen, turno automático de la línea de producción.
 
 - **Prospectiva · T4 Estado del arte y tendencias (orden 0005): etapa `actividades` HECHA.** 8 Hacer en

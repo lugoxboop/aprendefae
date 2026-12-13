@@ -1,0 +1,52 @@
+// Recorrido de A10 (simplificar con varias leyes) a un ancho dado: capturas + video.
+// Uso: node scripts/precalculo/recorrido-a10.cjs 320   (con vite en --port 5199)
+const { chromium } = require('playwright');
+(async () => {
+  const w = +process.argv[2];
+  const dir = `/tmp/a10/v${w}`;
+  const b = await chromium.launch();
+  const ctx = await b.newContext({ viewport: { width: w, height: 700 }, deviceScaleFactor: 1, recordVideo: { dir, size: { width: w, height: 700 } } });
+  const p = await ctx.newPage();
+  const errs = [];
+  p.on('console', m => { if (m.type() === 'error') errs.push(m.text()); });
+  p.on('pageerror', e => errs.push(String(e)));
+  await p.goto('http://localhost:5199/piloto-precalculo/#pc-ea-a10-simplificar-exponentes'); await p.waitForTimeout(1500);
+  let k = 0; const s = async (n) => { const o = await p.evaluate(() => document.documentElement.scrollWidth > innerWidth); if (o) errs.push(`desborde en ${n}`); await p.screenshot({ path: `/tmp/a10/${w}-${String(k++).padStart(2,'0')}-${n}.png`, fullPage: true }); await p.screenshot({ path: `/tmp/a10/${w}-${String(k-1).padStart(2,'0')}-${n}-ventana.png` }); };
+  const sig = async () => { await p.getByRole('button', { name: 'Siguiente', exact: true }).click(); await p.waitForTimeout(700); };
+  const paso = async (t = 1000) => { await p.getByRole('button', { name: 'Siguiente paso', exact: true }).click(); await p.waitForTimeout(t); };
+  const boton = async (n, t = 600) => { await p.getByRole('button', { name: n, exact: typeof n === 'string' }).first().click(); await p.waitForTimeout(t); };
+  const escribir = async (etq, v, t = 1000) => { const c = p.getByLabel(etq).last(); await c.fill(v); await c.press('Enter'); await p.waitForTimeout(t); };
+  // P1
+  await s('p1');
+  await boton('x³', 900); await s('p1-error');
+  await p.waitForTimeout(2300); await s('p1-ley1');
+  await p.waitForTimeout(2000); await s('p1-ley2');
+  await p.waitForTimeout(3600); await s('p1-prueba');
+  await sig(); await s('p2');
+  await paso(); await s('p2-paso2');
+  await paso(1400); await s('p2-paso3');
+  await boton(/^Potencia de una potencia/, 900); await s('p2-q2-error');
+  await boton(/^Producto de igual base/, 900); await s('p2-q2-bien');
+  await paso(1400); await s('p2-paso4');
+  await boton('El 9, x⁻¹ y y⁻⁶', 900); await s('p2-q3-error');
+  await boton('Solo x⁻¹ y y⁻⁶', 900); await s('p2-q3-bien');
+  await paso(1400); await s('p2-paso5');
+  await boton('Listo', 1200); await s('p2-fin');
+  await sig(); await s('p3');
+  await paso(); await paso(); await s('p3-paso3');
+  await paso(1200); await s('p3-hueco');
+  await escribir('Tu respuesta', 'x^-4'); await s('p3-sinoperar');
+  await escribir('Tu respuesta', '-x^4'); await s('p3-error');
+  await escribir('Tu respuesta', '1/x^4', 2200); await s('p3-bien');
+  await boton('Listo', 900);
+  await sig(); await s('p4');
+  await escribir('Tu respuesta', '1/(25x)'); await s('p4-error');
+  await escribir('Tu respuesta', '25x^-1'); await s('p4-sinoperar');
+  await escribir('Tu respuesta', '25/x', 1300); await s('p4-bien');
+  await boton('Ver la ficha: simplificar expresiones con exponentes', 900); await s('p4-ficha');
+  await p.evaluate(() => { const d = document.querySelector('dialog[open]'); if (d) d.scrollTop = d.scrollHeight; }); await p.waitForTimeout(500); await s('p4-ficha-abajo');
+  await boton('Cerrar', 600);
+  await p.getByRole('button', { name: 'Terminar', exact: true }).click(); await p.waitForTimeout(600); await s('fin');
+  await ctx.close(); await b.close();
+  console.log(errs.length ? errs.join('\n') : 'sin errores');
+})();
