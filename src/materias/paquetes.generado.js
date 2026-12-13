@@ -11596,6 +11596,65 @@ export const PAQUETES = {
             "retro": "Los expertos votan y el IGO cruza importancia y gobernabilidad."
           }
         ]
+      },
+      {
+        "id": "pro-ve-h07-repaso",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h07-repaso.jsx",
+        "nombre": "Repaso mezclado T4–T6",
+        "concepto": "prospectiva/limites-micmac",
+        "subtema": "micmac",
+        "orden": 14,
+        "bases": [
+          "prospectiva/micmac-indirecto",
+          "prospectiva/igo"
+        ],
+        "casoDelDia": false,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "r1": "T6: lluvias → relevo es indirecta (pasa por el ingreso)",
+          "r2": "T6: influencia del secado = 3 + 1 + 0 = 4",
+          "r3": "T6: prima (3, 9) → resultado",
+          "r4": "T5: certificación orgánica → elemento de éxito en el IGO",
+          "r5": "T4: contar artículos científicos → análisis cienciométrico",
+          "r6": "T6: «el MICMAC demuestra el futuro» es el error (E-VE7)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. El pasante concluye: «El MICMAC demuestra cuál será el futuro de la cooperativa». ¿Qué le corriges?",
+            "opciones": [
+              "Muestra cómo percibe el grupo el sistema, no la realidad",
+              "Nada: el MICMAC es la realidad",
+              "Que el MICMAC solo sirve para el pasado"
+            ],
+            "correcta": 0,
+            "retro": "Godet: un análisis estructural no es la realidad, es un medio para verla."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. La prima por calidad tiene influencia 3 y dependencia 9; los cortes están en 6. ¿En qué zona del plano cae?",
+            "opciones": [
+              "Resultado",
+              "Entrada",
+              "Enlace",
+              "Excluidas"
+            ],
+            "correcta": 0,
+            "retro": "Poca influencia y mucha dependencia: variable de resultado."
+          },
+          {
+            "consigna": "Eres analista de una cooperativa cafetera. Las lluvias irregulares hacen que los jóvenes dejen las fincas porque bajan el ingreso. ¿Cómo va lluvias → relevo en la matriz directa?",
+            "opciones": [
+              "Indirecta: vale 0",
+              "Directa: va con su fuerza",
+              "No hay ningún efecto"
+            ],
+            "correcta": 0,
+            "retro": "Pasa por el ingreso: es un camino de dos pasos."
+          }
+        ]
       }
     ]
   }
@@ -11968,4 +12027,5 @@ export const COMPONENTES = {
   "pro-ve-h04-encuentra-error": () => import("../../temas/prospectiva/variables-estrategicas/piezas/h04-encuentra-error.jsx"),
   "pro-ve-h05-quien-sube": () => import("../../temas/prospectiva/variables-estrategicas/piezas/h05-quien-sube.jsx"),
   "pro-ve-h06-escribe-el-reto": () => import("../../temas/prospectiva/variables-estrategicas/piezas/h06-escribe-el-reto.jsx"),
+  "pro-ve-h07-repaso": () => import("../../temas/prospectiva/variables-estrategicas/piezas/h07-repaso.jsx"),
 };

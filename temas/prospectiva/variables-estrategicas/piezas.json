@@ -405,6 +405,16 @@
           ],
           "correcta": 0,
           "retro": "Poca influencia y mucha dependencia: variable de resultado."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. Las lluvias irregulares hacen que los jóvenes dejen las fincas porque bajan el ingreso. ¿Cómo va lluvias → relevo en la matriz directa?",
+          "opciones": [
+            "Indirecta: vale 0",
+            "Directa: va con su fuerza",
+            "No hay ningún efecto"
+          ],
+          "correcta": 0,
+          "retro": "Pasa por el ingreso: es un camino de dos pasos."
         }
       ]
     }
