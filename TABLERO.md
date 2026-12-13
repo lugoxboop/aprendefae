@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-13T14:16:57.071Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-13T14:16:59.293Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -217,7 +217,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 | 9. Escenarios | ✅ | ▶ | ▶ | ▶ | — | — |
 | 10. Del escenario apuesta a las estrategias | ✅ | ▶ | ▶ | ▶ | — | — |
 
-<details><summary>Decisiones tomadas por los agentes (41)</summary>
+<details><summary>Decisiones tomadas por los agentes (42)</summary>
 
 - **erwin** · orden: Mateo (10-dic, 6:25 p. m.): PAUSA. El material de la profe no está en el buzón (quedó en otra cuenta). No se construye nada sobre el temario provisional; se retoma cuando el material entre al buzón.
 - **erwin** · orden: 11-dic 00:07 UTC: apareció la carpeta de Prospectiva en el buzón, aún vacía. Se enlaza a esta orden (no orden nueva). Sigue en pausa hasta que tenga el material; entonces se ajustan los temas al material real y se reanuda.
@@ -241,6 +241,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 - **gen** · factores-de-cambio.actividades: T5 Gen: sin generador de Gemini en el turno; ilustrados del catálogo revisados (árbol con raíces, tronco y ramas). Pendiente: cafeto-árbol propio y escena de la asamblea (plan §6).
 - **noether** · factores-de-cambio.plan: Plan T5 en PR #933 (rama claude/project-thread-g9obxo). IGO y nombres de cuadrantes: paráfrasis de Noether (Godet no lo trae). Godet extraído completo en plan-curso §6: T6–T10 no reabren el PDF.
 - **gen** · juego-de-actores.actividades: T7 sale de main con su común propio temas/prospectiva/comun/actores.jsx (no apilado sobre T6 #987); nodos T7 provisionales con base en listado-factores (T5) hasta integrar T6.
+- **gen** · juego-de-actores.actividades: Sin Gemini en el turno: actores con objetos del catálogo ilustrado; retratos del plan §6 pendientes.
 - **noether** · juego-de-actores.plan: Plan T7 en PR #933. Grados de poder = plano de actores de Godet; fases 4 y 6 de MACTOR en un solo simulador; actores de Altomira inventados.
 - **gen** · modelo-voluntarista.actividades: Apilado sobre #974 (T2): usa el común de Prospectiva; T3 agrega PASOS, Embudo y Fases al común para que T4–T10 digan «estás aquí».
 - **gen** · modelo-voluntarista.actividades: Seis Hacer como el plan §4. MV1 entra en h04 (E-MV1) y en el repaso; MV4 (versiones 2005/2020) queda en el Aprender. Solo h05 es A-B-C-D.
