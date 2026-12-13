@@ -12871,6 +12871,62 @@ export const PAQUETES = {
             "retro": "El multicriterio promedia con pesos: no todos los criterios valen igual."
           }
         ]
+      },
+      {
+        "id": "pro-et-h05-senal-util",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h05-senal-util.jsx",
+        "nombre": "¿Señal útil?",
+        "concepto": "prospectiva/plan-vigia",
+        "subtema": "plan-vigia",
+        "orden": 10,
+        "bases": [
+          "prospectiva/objetivos-metas",
+          "prospectiva/imponderables"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "util": "elegir la señal conectada a la hipótesis «los jóvenes se van»",
+          "entorno": "señal del entorno (prima internacional), no algo que Altomira controla",
+          "cronograma": "una lista de fechas de acciones es un cronograma, no un plan vigía (E-ET5)",
+          "actuar": "se encienden las señales: avisar y ajustar a tiempo, no seguir igual (E-ET6)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Su escenario alterno es «los jóvenes se van del campo». ¿Qué señal pones en el plan vigía?",
+            "opciones": [
+              "Jóvenes del municipio que se van a la ciudad cada año",
+              "La fecha del curso de catación",
+              "Las ventas de la tienda este mes"
+            ],
+            "correcta": 0,
+            "retro": "Una señal útil se conecta con una hipótesis del escenario alterno."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. El pasante entrega como plan vigía: «marzo, curso; junio, tostadora; septiembre, feria». ¿Qué entregó en realidad?",
+            "opciones": [
+              "Un cronograma de acciones",
+              "Un plan vigía",
+              "Un árbol de pertinencia"
+            ],
+            "correcta": 0,
+            "retro": "Son fechas de lo que se hace; el plan vigía mira señales del entorno."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Dos señales del plan vigía se encienden: el escenario alterno se vuelve más probable. ¿Qué haces?",
+            "opciones": [
+              "Avisar a la junta y ajustar las estrategias",
+              "Seguir el plan tal cual",
+              "Borrar la apuesta y empezar de cero"
+            ],
+            "correcta": 0,
+            "retro": "El plan vigía existe para corregir a tiempo, sin tirar todo."
+          }
+        ]
       }
     ]
   }
@@ -13270,4 +13326,5 @@ export const COMPONENTES = {
   "pro-et-h02-arma-la-rama": () => import("../../temas/prospectiva/estrategias/piezas/h02-arma-la-rama.jsx"),
   "pro-et-h03-encuentra-error": () => import("../../temas/prospectiva/estrategias/piezas/h03-encuentra-error.jsx"),
   "pro-et-h04-calcula-el-puntaje": () => import("../../temas/prospectiva/estrategias/piezas/h04-calcula-el-puntaje.jsx"),
+  "pro-et-h05-senal-util": () => import("../../temas/prospectiva/estrategias/piezas/h05-senal-util.jsx"),
 };
