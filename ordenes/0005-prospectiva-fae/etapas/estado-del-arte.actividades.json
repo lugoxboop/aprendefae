@@ -17,8 +17,8 @@
     {
       "id": "pro-ea-h03-tendencia-o-no",
       "titulo": "Tendencia, megatendencia o imponderable",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-xxsapx@36110f86"
     },
     {
       "id": "pro-ea-h04-cruce-tendencias",
@@ -53,5 +53,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-13T02:14:29.122Z"
+  "actualizado": "2026-12-13T02:16:10.820Z"
 }
