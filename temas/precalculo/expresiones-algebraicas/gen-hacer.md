@@ -204,3 +204,30 @@
 - **Ítems:** m1 −2² + 3 = −1 · m2 ½ + ⅓ = 5/6 · m3 3x² − x, x = −2 → 14 · m4 4x − (x − 5) → 3x + 5 ·
   m5 2⁻² = ¼ · m6 x⁴·x² → x⁶ · m7 9^(1/2) = 3 · m8 8^(2/3) = 4. Retro propia por típico.
 - **Puntaje:** medio, 25 FP × % al primer intento. Va después de A11 en el camino.
+
+## Pasada de alineación con los Aprender (expresiones-algebraicas.alinear)
+
+Hecha el 13-dic con A1–A10 en main y A11 en el PR #986 de Noether. Solo texto: ids, puntajes,
+ítems y respuestas intactos.
+
+- [x] **h09:** los nombres de las leyes son ahora los del tablero de A10, tal cual: «Producto de
+  igual base», «Cociente de igual base», «Potencia de un producto», «Exponente negativo». Antes
+  el paso (x³y⁻²)² → x⁶y⁻⁴ decía «Potencia de una potencia (y de un producto)»; A10 llama a ese
+  mismo paso «Potencia de un producto». Además, los cuatro botones quedan del mismo largo (con
+  la coletilla, el bueno ocupaba dos renglones a 320 px y se delataba).
+- [x] **h04:** «Repartir el menos» → «El menos de afuera cambia cada signo de abajo» y botón
+  «Cambiar los signos», con las palabras de A5 («el menos de afuera es un −1…, cada signo cambia»).
+- [x] **h05:** «signo volteado» → «signo cambiado» (misma razón).
+- [x] Vocabulario que ya coincidía y no se toca: coeficiente / variable / constante (A1), grado
+  y polinomio (A3), términos semejantes (A4), cadena de factores (A6, h07), escalera ÷ base
+  (A8, h06), franjas del cuadrado y «no reparte sobre una suma» (A9, h08).
+- [x] Personaje: en los Aprender Teo es «el zorro que lleva las cuentas de la oficina», igual que
+  el tesorero de los Hacer. Que Teo se equivoque en A6–A9 no choca: en los Hacer el que deja
+  errores escritos es el conejo pasante.
+- [x] Números distintos de los ejemplos resueltos de A1–A11 (recuperación, no copia); A11 los
+  eligió distintos de h10 a propósito.
+- [x] Orden del camino: h10 usa 9^(1/2) y 8^(2/3), de A11. Debe ir **después de A11** (ya anotado
+  en la decisión 4; recordatorio para Erwin al integrar).
+
+Evidencia a 320 y 375 px de h04, h05 y h09 en la carpeta del proyecto
+`precalculo-expresiones-algebraicas/gen-hacer/alinear/`: sin errores de consola ni desborde.

@@ -114,8 +114,8 @@ export default function H04RestaPresupuestos({ pieza, terminar, onFallo }) {
       </div>
       {!listo ? (
         <>
-          <h2 className="of-consigna">Primero, reparte el menos en la fila de abajo.</h2>
-          <button type="button" className="of-boton of-boton--primario" data-repartir onClick={() => setRepartido(true)}>Repartir el menos</button>
+          <h2 className="of-consigna">Primero: el menos de afuera cambia cada signo de abajo.</h2>
+          <button type="button" className="of-boton of-boton--primario" data-repartir onClick={() => setRepartido(true)}>Cambiar los signos</button>
         </>
       ) : (
         <>
