@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-13T18:35:41.460Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-13T18:35:43.913Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -218,7 +218,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 | 9. Escenarios | ✅ | ▶ | ▶ | 🔧 7/7 | — | — |
 | 10. Del escenario apuesta a las estrategias | ✅ | ▶ | ▶ | ▶ | — | — |
 
-<details><summary>Decisiones tomadas por los agentes (52)</summary>
+<details><summary>Decisiones tomadas por los agentes (53)</summary>
 
 - **erwin** · orden: Mateo (10-dic, 6:25 p. m.): PAUSA. El material de la profe no está en el buzón (quedó en otra cuenta). No se construye nada sobre el temario provisional; se retoma cuando el material entre al buzón.
 - **erwin** · orden: 11-dic 00:07 UTC: apareció la carpeta de Prospectiva en el buzón, aún vacía. Se enlaza a esta orden (no orden nueva). Sigue en pausa hasta que tenga el material; entonces se ajustan los temas al material real y se reanuda.
@@ -233,6 +233,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 - **gen** · escenarios.actividades: Gen T9: EC5 (SMIC) sin Hacer propio; entra en h06 (E-EC5 y condicional en palabras) y en el repaso h07.
 - **gen** · escenarios.actividades: Gen T9: difícil = 50 FP en h05 (Kit de Puntajes), no 40 como en el plan.
 - **gen** · escenarios.actividades: Gen T9: sin generador de Gemini en el turno; objetos del catálogo ilustrado; las 4 ilustraciones de Altomira 2035 por cuadrante quedan pendientes.
+- **gen** · escenarios.actividades: Gen T9: sale de main con común propio comun/escenarios.jsx; no depende de T8 (#995). PR #997.
 - **noether** · escenarios.plan: Plan T9 en PR #933. Ejes de Schwartz y tipos de escenarios (posibles/probables/tendenciales/plausibles): paráfrasis de Noether. Multicriterio se enseña en T10.
 - **gen** · estado-del-arte.actividades: Mismo hilo Altomira; tendencias y cifras reales de Bitar (2014) con año y fuente, sin actualizar.
 - **gen** · estado-del-arte.actividades: h03 lleva un cuarto cajón «Ni lo uno ni lo otro» (moda o hecho suelto) para los contraejemplos del plan (E-EA4).

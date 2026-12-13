@@ -61,8 +61,12 @@
     {
       "fecha": "2026-12-13T18:35:41.456Z",
       "texto": "Gen T9: sin generador de Gemini en el turno; objetos del catálogo ilustrado; las 4 ilustraciones de Altomira 2035 por cuadrante quedan pendientes."
+    },
+    {
+      "fecha": "2026-12-13T18:35:43.910Z",
+      "texto": "Gen T9: sale de main con común propio comun/escenarios.jsx; no depende de T8 (#995). PR #997."
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-13T18:35:41.457Z"
+  "actualizado": "2026-12-13T18:35:43.910Z"
 }
