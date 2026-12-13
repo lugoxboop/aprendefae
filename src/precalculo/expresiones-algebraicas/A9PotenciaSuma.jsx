@@ -121,7 +121,7 @@ function P1Afiche({ listo }) {
           <span className="pc-rotulo">{rotulo}</span>
           <CuadradoSuma a={6} b={2} ladoA="6" ladoB="2" rotulos={["36", "12", "12", "4"]} fase={Math.min(fase, 2)} rejilla
             titulo={fase >= 2 ? "Cuadrado de lado 6 + 2: un cuadrado de 36, otro de 4 y dos franjas de 12" : "Cuadrado de lado 6 + 2 con solo los cuadrados de 36 y de 4 pintados"} />
-          {fase >= 3 && <p className="ea-linea ea9-cuenta"><M t={`(6 + 2)^2 = ${cuad(36)} + ${lin(12)} + ${lin(12)} + ${cte(4)} = 64`} /></p>}
+          {fase >= 3 && <p className="ea-linea ea9-cuenta"><M t={`(6 + 2)^2 = ${cuad(36)} + ${lin(12)} + ${lin(12)} + ${cte(4)}`} /><M t="= 64" /></p>}
         </div>
       )}
       {fase >= 4 && (
@@ -174,7 +174,7 @@ function P2Franjas({ listo }) {
       )}
       {cierre && (
         <AlaVista bloque="end">
-          <p className="ea-linea ea-junto"><M t={`(x + 3)^2 = ${cuad("x^2")} + ${lin("6x")} + ${cte(9)}`} /></p>
+          <p className="ea-linea ea-junto ea9-suma"><M t={`(x + 3)^2 = ${cuad("x^2")} + ${lin("6x")} + ${cte(9)}`} /></p>
           <p className="pc-porque">Las dos franjas valen <M t={lin("3x")} /> cada una: <M t={lin("6x")} /> en total. Teo las dejó por fuera. En el tema 3 sacarás lo mismo multiplicando <span className="nr-sin-corte"><M t="(x + 3)(x + 3)" />.</span></p>
         </AlaVista>
       )}
@@ -211,7 +211,7 @@ function P3Raiz({ listo }) {
       )}
       {fase >= 3 && (
         <AlaVista>
-          <p className="pc-porque"><M t={`\\sqrt{36 + 64} = \\sqrt{100} = 10`} /> es el lado de un cuadrado de área 100. El de lado <M t="6 + 8 = 14" /> tiene además las franjas. <strong>La raíz tampoco reparte sobre una suma.</strong></p>
+          <p className="pc-porque"><M t={`\\sqrt{36 + 64} = \\sqrt{100} = 10`} /> es el lado de un cuadrado de área 100. El de lado <span style={{ whiteSpace: "nowrap" }}><M t="6 + 8 = 14" /></span> tiene además las franjas. <strong>La raíz tampoco reparte sobre una suma.</strong></p>
         </AlaVista>
       )}
     </>
@@ -241,7 +241,7 @@ function P4Solo({ listo }) {
         <CuadradoSuma a={7} b={5} ancho={124} ladoA="x" ladoB="5" rotulos={bien ? ["x²", "5x", "5x", "25"] : ["?", "?", "?", "?"]}
           titulo={bien ? "Cuadrado de lado x + 5: x², dos franjas 5x y 25" : "Cuadrado de lado x + 5, partido en cuatro zonas sin rótulo"} />
       </div>
-      <EntradaMate q={Q("ea9-q4")} datos={false} etiqueta="Sin paréntesis" placeholder="Ej.: x²+2x+1" ejercicio={P4_RES} onBien={() => { setBien(true); listo(); }} />
+      <EntradaMate q={Q("ea9-q4")} datos={false} etiqueta="Sin paréntesis" placeholder="Ej.: x²+1" ejercicio={P4_RES} onBien={() => { setBien(true); listo(); }} />
       {bien && (
         <AlaVista>
           <Ficha titulo="La potencia no reparte sobre una suma" boton="Ver la ficha: la potencia no reparte sobre una suma"

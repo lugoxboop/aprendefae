@@ -121,7 +121,7 @@ export function Cadena({ base = "x", grupos, fase, titulo, suma = true }) {
   };
   return (
     <div className="ea6-cadena" ref={caja} role="img" aria-label={titulo}>
-      <p className="ea6-fila ea6-factores" data-junta={fase >= 2 ? "1" : "0"}>
+      <p className="ea6-fila ea6-factores" data-junta={fase >= 2 ? "1" : "0"} data-largo={grupos.reduce((a, b) => a + b, 0) > 7 ? "1" : "0"}>
         {grupos.map((n, i) => (
           fase === 1 ? (
             <span key={i} className="ea6-grupo">

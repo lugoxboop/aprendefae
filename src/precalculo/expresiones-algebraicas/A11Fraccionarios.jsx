@@ -167,7 +167,7 @@ function P2Copias({ listo }) {
         <AlaVista bloque="end">
           <p className="pc-porque">Con 3 copias: <span className="nr-sin-corte"><M t={`4 \\cdot 4 \\cdot 4 = 64`} /></span>. Por eso <span className="nr-sin-corte"><M t={`${pot(64, fr(1, 3))} = \\sqrt[3]{64}`} /></span>: el denominador <M t="n" /> es el <strong>índice de la raíz</strong>.</p>
           <EntradaMate q={Q("ea11-q2")} datos={false} etiqueta="Tu respuesta" placeholder="Un número" teclas={false} ejercicio={P2_RES} onBien={() => { setBien(true); listo(); }} />
-          {bien && <p className="pc-texto-2">Cuatro copias de 3: <M t="3 \cdot 3 \cdot 3 \cdot 3 = 81" />.</p>}
+          {bien && <p className="pc-texto-2">Cuatro copias de 3: <span style={{ whiteSpace: "nowrap" }}><M t="3 \cdot 3 \cdot 3 \cdot 3 = 81" />.</span></p>}
         </AlaVista>
       )}
     </>
@@ -274,9 +274,9 @@ function P5Solo({ listo }) {
     <>
       <div className="pc-pizarra ea6-pizarra ea10-p4">
         <span className="pc-rotulo">Tú solo · una sola potencia</span>
-        <p className="ea-linea ea-grande"><M t={`\\sqrt{\\htmlClass{t-lin}{x}} \\cdot \\sqrt[3]{\\htmlClass{t-lin}{x}} = \\htmlClass{t-lin}{x}^{\\htmlClass{t-fac}{\\boxed{?}}}`} /></p>
+        <p className="ea-linea ea-grande ea11-p5"><M t={`\\sqrt{\\htmlClass{t-lin}{x}} \\cdot \\sqrt[3]{\\htmlClass{t-lin}{x}} = \\htmlClass{t-lin}{x}^{\\htmlClass{t-fac}{\\boxed{?}}}`} /></p>
       </div>
-      <EntradaMate q={Q("ea11-q6")} datos={false} etiqueta="El exponente" placeholder="Una fracción" teclas={TECLAS_FRAC} fraccion ejercicio={P5_RES} onBien={() => { setBien(true); listo(); }} />
+      <EntradaMate q={Q("ea11-q6")} datos={false} etiqueta="El exponente" placeholder="a/b" teclas={TECLAS_FRAC} fraccion ejercicio={P5_RES} onBien={() => { setBien(true); listo(); }} />
       {bien && (
         <AlaVista>
           <Ficha titulo="Exponentes fraccionarios y radicales" boton="Ver la ficha: exponentes fraccionarios"
