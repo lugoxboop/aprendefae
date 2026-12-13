@@ -29,8 +29,8 @@
     {
       "id": "h05",
       "titulo": "¿Quién sube?",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-zht0aj@f516b964"
     },
     {
       "id": "h06",
@@ -47,5 +47,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-13T12:27:41.608Z"
+  "actualizado": "2026-12-13T12:30:55.255Z"
 }
