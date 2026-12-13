@@ -32,7 +32,7 @@
 | [x] | pro-ve-h04-encuentra-error | VE4 (E-VE4, E-VE3, E-VE7) | Encuentra el error | Tocar el eje mal puesto y los renglones errados del informe | medio |
 | [x] | pro-ve-h05-quien-sube | VE5 (E-VE5) | ¿Quién sube? | Predecir quién sube con lo indirecto (A-B-C-D, la única) y contar caminos | dificil |
 | [x] | pro-ve-h06-escribe-el-reto | VE6 (E-VE6) | Escribe el reto | Ejemplo que se retira: armar el reto con fichas | medio |
-| [ ] | pro-ve-h07-repaso | T4–T6 | Repaso mezclado T4–T6 | 6 microdesafíos con mecánicas mezcladas | medio |
+| [x] | pro-ve-h07-repaso | T4–T6 | Repaso mezclado T4–T6 | 6 microdesafíos con mecánicas mezcladas | medio |
 
 ## Pasada de alineación con los Aprender
 
