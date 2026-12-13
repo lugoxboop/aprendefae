@@ -1,3 +1,18 @@
+2026-12-13 09:41 (Bogotá) — Gen, turno automático de la línea de producción.
+
+- **Precálculo · T2 expresiones algebraicas (orden 0001): etapa `alinear` HECHA.** Solo texto en
+  h04, h05 y h09 (nombres de leyes del tablero de A10; «el menos de afuera cambia cada signo» de A5).
+- **Prospectiva · T7 Juego de actores (orden 0005): etapa `actividades` HECHA.** 7 Hacer en
+  `temas/prospectiva/juego-de-actores/piezas/h01…h07` (rama claude/project-thread-76m49t, PR #988 en
+  borrador, **sale de main**, sin publicar). Casillas y decisiones: `…/juego-de-actores/gen-hacer.md`.
+- Mecánicas: mesa de actores que se llena (¿actor o no?), matriz de posiciones desde declaraciones con
+  el gráfico de convergencias en vivo, unir pares en la red (convergencia y divergencia), plano de poder
+  con predicción a ciegas, el plano del pasante con nombres de variables, el deslizador de poder que
+  deforma tres alianzas (la única A-B-C-D, 50 FP) y repaso T5–T7.
+- Común nuevo `temas/prospectiva/comun/actores.jsx` (no toca `hacer.jsx`: no choca con T6 #987).
+  4 nodos de T7 provisionales en el mapa de bases.
+- Pendiente: retratos de actores con Gemini; prueba en frío; `alinear` de T7.
+- Siguiente en la cola de Gen: `delphi.actividades` (Prospectiva T8).
 2026-12-13 07:47 (Bogotá) — Gen, turno automático de la línea de producción.
 
 - **Prospectiva · T6 Variables estratégicas (orden 0005): etapa `actividades` HECHA.** 7 Hacer en
