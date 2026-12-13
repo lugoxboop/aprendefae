@@ -60,7 +60,7 @@ export function CuadradoSuma({ a, b, ladoA, ladoB, rotulos, fase = 2, rejilla = 
   return (
     <svg className="ea9-cuadrado" viewBox={`0 0 ${W} ${W}`} style={{ maxWidth: W }} role="img" aria-label={titulo}>
       <g transform={`translate(${pad + (ancho - L) / 2} ${pad + (ancho - L) / 2})`}>
-        <rect className="ea9-contorno" x="0" y="0" width={L} height={L} />
+        {fase < 2 && <rect className="ea9-contorno" x="0" y="0" width={L} height={L} />}
         {rejilla && (
           <g className="ea9-rejilla" aria-hidden="true">
             {Array.from({ length: a + b - 1 }, (_, i) => (
@@ -169,7 +169,7 @@ function P2Franjas({ listo }) {
       {ya && (
         <AlaVista bloque="end">
           <Enunciado q={Q("ea9-q2")} datos={false} />
-          <PrediccionAVista q={Q("ea9-q2")} tex={[cte(60), cte(30), cte(9)]} onElegir={(o) => { if (o.bien) setTimeout(() => setBien(true), 900); }} />
+          <PrediccionAVista q={Q("ea9-q2")} tex={[cte(60), cte(30), cte(169)]} onElegir={(o) => { if (o.bien) setTimeout(() => setBien(true), 900); }} />
         </AlaVista>
       )}
       {cierre && (
@@ -241,7 +241,7 @@ function P4Solo({ listo }) {
         <CuadradoSuma a={7} b={5} ancho={124} ladoA="x" ladoB="5" rotulos={bien ? ["x²", "5x", "5x", "25"] : ["?", "?", "?", "?"]}
           titulo={bien ? "Cuadrado de lado x + 5: x², dos franjas 5x y 25" : "Cuadrado de lado x + 5, partido en cuatro zonas sin rótulo"} />
       </div>
-      <EntradaMate q={Q("ea9-q4")} datos={false} etiqueta="Sin paréntesis" placeholder="Ej.: x² + 2x + 1" ejercicio={P4_RES} onBien={() => { setBien(true); listo(); }} />
+      <EntradaMate q={Q("ea9-q4")} datos={false} etiqueta="Sin paréntesis" placeholder="Ej.: x²+2x+1" ejercicio={P4_RES} onBien={() => { setBien(true); listo(); }} />
       {bien && (
         <AlaVista>
           <Ficha titulo="La potencia no reparte sobre una suma" boton="Ver la ficha: la potencia no reparte sobre una suma"
