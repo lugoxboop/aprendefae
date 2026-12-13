@@ -60,7 +60,7 @@ export function MatrizPosiciones({ actores, objetivos, m, resalta = null, marcas
         <tbody>
           {actores.map((a, i) => (
             <tr key={a} data-activa={resalta === i ? "1" : undefined}>
-              <th scope="row"><Img id={ACTORES[a].img} alto={22} /><span>{ACTORES[a].corto}</span></th>
+              <th scope="row"><span><Img id={ACTORES[a].img} alto={18} style={{ flex: "none" }} /><span>{ACTORES[a].corto}</span></span></th>
               {objetivos.map((o, k) => <td key={o.id}><Postura v={m[i]?.[k] ?? null} tam={28} marca={marcas[`${i}-${k}`]} /></td>)}
             </tr>
           ))}
@@ -87,7 +87,7 @@ export function Grafo({ actores, pares, tipo = "conv", elegidos = [], marcaPar =
       <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={`Gráfico de ${tipo === "conv" ? "convergencias" : "divergencias"}: ${pares.filter((p) => p.valor > 0).map((p) => `${ACTORES[p.a].corto} y ${ACTORES[p.b].corto}, ${p.valor}`).join("; ") || "sin líneas"}`}>
         {pares.filter((p) => p.valor > 0).map((p) => {
           const A = pos[p.a], B = pos[p.b];
-          const mx = (A.x + B.x) / 2, my = (A.y + B.y) / 2;
+          const f = p.en ?? 0.4; const mx = A.x + (B.x - A.x) * f, my = A.y + (B.y - A.y) * f; // el número, fuera del cruce del centro
           const g = 1.5 + (5.5 * Math.min(p.valor, max)) / max;
           const marcado = marcaPar && ((marcaPar.a === p.a && marcaPar.b === p.b) || (marcaPar.a === p.b && marcaPar.b === p.a));
           return (
@@ -158,10 +158,12 @@ export const CSS_JA = `
 .ja-pos[data-marca="mal"] { outline: 3px solid ${TONO.mal}; outline-offset: 2px; }
 .ja-pos[data-marca="bien"] { outline: 3px solid ${TONO.bien}; outline-offset: 2px; }
 .ja-matriz-caja { background: #F6F1E7; border-radius: 14px; padding: 8px 6px; overflow-x: auto; }
-.ja-matriz { width: 100%; border-collapse: collapse; color: #1B1E24; font: 600 12px/1.2 Geist, Inter, sans-serif; }
+.ja-matriz { width: 100%; table-layout: fixed; border-collapse: collapse; color: #1B1E24; font: 600 12px/1.2 Geist, Inter, sans-serif; }
 .ja-matriz th, .ja-matriz td { padding: 4px 3px; text-align: center; border-bottom: 1px solid #DCD3C2; }
 .ja-matriz thead th { font: 700 11px/1.15 Geist, Inter, sans-serif; color: #5A4A2A; vertical-align: bottom; }
-.ja-matriz tbody th { text-align: left; display: flex; align-items: center; gap: 5px; font: 700 12px/1.15 Geist, Inter, sans-serif; }
+.ja-matriz thead th:first-child { width: 36%; }
+.ja-matriz tbody th { text-align: left; font: 700 11.5px/1.15 Geist, Inter, sans-serif; }
+.ja-matriz tbody th > span { display: flex; flex-direction: column; align-items: flex-start; gap: 1px; }
 .ja-matriz tr[data-activa="1"] { background: #F2C14E55; }
 .ja-esquina { font: 600 10px/1.1 Geist, Inter, sans-serif; color: #7A6A4A; }
 .ja-grafo { position: relative; width: 100%; background: radial-gradient(circle at 50% 50%, #1E2230 0%, #14171D 75%); border-radius: 16px; border: 1px solid #2E3340; }

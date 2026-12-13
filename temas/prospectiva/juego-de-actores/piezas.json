@@ -3,9 +3,18 @@
   "tema": "juego-de-actores",
   "estado": "preparacion",
   "subtemas": [
-    { "id": "actores", "nombre": "Actores y retos" },
-    { "id": "posiciones", "nombre": "Posiciones y alianzas" },
-    { "id": "poder", "nombre": "Grados de poder" }
+    {
+      "id": "actores",
+      "nombre": "Actores y retos"
+    },
+    {
+      "id": "posiciones",
+      "nombre": "Posiciones y alianzas"
+    },
+    {
+      "id": "poder",
+      "nombre": "Grados de poder"
+    }
   ],
   "piezas": [
     {
@@ -17,7 +26,9 @@
       "concepto": "prospectiva/actores",
       "subtema": "actores",
       "orden": 2,
-      "bases": ["prospectiva/listado-factores"],
+      "bases": [
+        "prospectiva/listado-factores"
+      ],
       "casoDelDia": true,
       "sala": true,
       "dificultad": "facil",
@@ -37,21 +48,89 @@
       "preguntas": [
         {
           "consigna": "Eres analista de prospectiva de una cooperativa cafetera y listas los actores de su sistema. Alguien propone incluir «el precio internacional del café». ¿Va en la lista de actores?",
-          "opciones": ["No: es una variable; actor es quien la mueve", "Sí: es lo que más influye", "Sí, si sube mucho"],
+          "opciones": [
+            "No: es una variable; actor es quien la mueve",
+            "Sí: es lo que más influye",
+            "Sí, si sube mucho"
+          ],
           "correcta": 0,
           "retro": "El precio es una variable clave; los actores son quienes lo mueven."
         },
         {
           "consigna": "Eres analista de prospectiva de una cooperativa cafetera. El gobierno local decide qué vías rurales se arreglan, y las vías son una variable clave. ¿Es actor?",
-          "opciones": ["Sí: controla una variable clave", "No: no vende café", "No: es una variable"],
+          "opciones": [
+            "Sí: controla una variable clave",
+            "No: no vende café",
+            "No: es una variable"
+          ],
           "correcta": 0,
           "retro": "Actor es quien controla una variable clave, venda o no café."
         },
         {
           "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Muchas personas comentan su café en redes, pero no deciden precio, calidad, relevo ni vías. ¿Son actores?",
-          "opciones": ["No: no controlan ninguna variable clave", "Sí: opinan del café", "Sí: son muchas personas"],
+          "opciones": [
+            "No: no controlan ninguna variable clave",
+            "Sí: opinan del café",
+            "Sí: son muchas personas"
+          ],
           "correcta": 0,
           "retro": "Opinar no es controlar: sin variable clave que mover, no es actor."
+        }
+      ]
+    },
+    {
+      "id": "pro-ja-h02-llena-la-matriz",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h02-llena-la-matriz.jsx",
+      "nombre": "Llena la matriz de posiciones",
+      "concepto": "prospectiva/matriz-posiciones",
+      "subtema": "posiciones",
+      "orden": 5,
+      "bases": [
+        "prospectiva/actores"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "caf": "caficultores: +1 precio mínimo, 0 sello, +1 tostar aquí",
+        "com": "comprador: −1, +1, −1",
+        "tos": "tostadora: 0, 0, +1 (dos neutrales, E-JA3)",
+        "amb": "ambiental: +1, +1, 0",
+        "cero": "un 0 frente a +1 no es divergencia (E-JA3)"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de prospectiva de una cooperativa cafetera y llenas la matriz de posiciones. La tostadora dice: «El precio al productor no es asunto nuestro». ¿Qué postura le pones en el objetivo «precio mínimo al productor»?",
+          "opciones": [
+            "0: neutral",
+            "−1: en desacuerdo",
+            "+1: de acuerdo"
+          ],
+          "correcta": 0,
+          "retro": "No lo apoya ni lo rechaza: dice que no es su asunto. Es 0."
+        },
+        {
+          "consigna": "Eres analista de prospectiva de una cooperativa cafetera. En la matriz de posiciones, el comprador tiene +1 en «sello obligatorio» y la tostadora tiene 0. ¿Hay divergencia entre ellos en ese objetivo?",
+          "opciones": [
+            "No: el 0 es neutral",
+            "Sí: el 0 es desacuerdo",
+            "Media divergencia"
+          ],
+          "correcta": 0,
+          "retro": "Divergencia es +1 contra −1. Con un 0 no hay choque."
+        },
+        {
+          "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Los caficultores y la tostadora tienen +1 en «tostar en el país». ¿Qué marca eso en el gráfico de convergencias?",
+          "opciones": [
+            "Una línea entre ellos con valor 1",
+            "Una divergencia",
+            "Nada: solo cuenta el +1 de los dos en todo"
+          ],
+          "correcta": 0,
+          "retro": "Mismo signo no nulo en un objetivo: una convergencia."
         }
       ]
     }

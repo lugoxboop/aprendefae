@@ -11392,6 +11392,62 @@ export const PAQUETES = {
             "retro": "Opinar no es controlar: sin variable clave que mover, no es actor."
           }
         ]
+      },
+      {
+        "id": "pro-ja-h02-llena-la-matriz",
+        "tipo": "hacer",
+        "formato": "componente",
+        "archivo": "piezas/h02-llena-la-matriz.jsx",
+        "nombre": "Llena la matriz de posiciones",
+        "concepto": "prospectiva/matriz-posiciones",
+        "subtema": "posiciones",
+        "orden": 5,
+        "bases": [
+          "prospectiva/actores"
+        ],
+        "casoDelDia": true,
+        "sala": true,
+        "dificultad": "medio",
+        "fp": 25,
+        "items": {
+          "caf": "caficultores: +1 precio mínimo, 0 sello, +1 tostar aquí",
+          "com": "comprador: −1, +1, −1",
+          "tos": "tostadora: 0, 0, +1 (dos neutrales, E-JA3)",
+          "amb": "ambiental: +1, +1, 0",
+          "cero": "un 0 frente a +1 no es divergencia (E-JA3)"
+        },
+        "preguntas": [
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera y llenas la matriz de posiciones. La tostadora dice: «El precio al productor no es asunto nuestro». ¿Qué postura le pones en el objetivo «precio mínimo al productor»?",
+            "opciones": [
+              "0: neutral",
+              "−1: en desacuerdo",
+              "+1: de acuerdo"
+            ],
+            "correcta": 0,
+            "retro": "No lo apoya ni lo rechaza: dice que no es su asunto. Es 0."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. En la matriz de posiciones, el comprador tiene +1 en «sello obligatorio» y la tostadora tiene 0. ¿Hay divergencia entre ellos en ese objetivo?",
+            "opciones": [
+              "No: el 0 es neutral",
+              "Sí: el 0 es desacuerdo",
+              "Media divergencia"
+            ],
+            "correcta": 0,
+            "retro": "Divergencia es +1 contra −1. Con un 0 no hay choque."
+          },
+          {
+            "consigna": "Eres analista de prospectiva de una cooperativa cafetera. Los caficultores y la tostadora tienen +1 en «tostar en el país». ¿Qué marca eso en el gráfico de convergencias?",
+            "opciones": [
+              "Una línea entre ellos con valor 1",
+              "Una divergencia",
+              "Nada: solo cuenta el +1 de los dos en todo"
+            ],
+            "correcta": 0,
+            "retro": "Mismo signo no nulo en un objetivo: una convergencia."
+          }
+        ]
       }
     ]
   }
@@ -11764,4 +11820,5 @@ export const COMPONENTES = {
   "pro-fc-h07-depura-el-listado": () => import("../../temas/prospectiva/factores-de-cambio/piezas/h07-depura-el-listado.jsx"),
   "pro-fc-h08-repaso": () => import("../../temas/prospectiva/factores-de-cambio/piezas/h08-repaso.jsx"),
   "pro-ja-h01-actor-o-no": () => import("../../temas/prospectiva/juego-de-actores/piezas/h01-actor-o-no.jsx"),
+  "pro-ja-h02-llena-la-matriz": () => import("../../temas/prospectiva/juego-de-actores/piezas/h02-llena-la-matriz.jsx"),
 };

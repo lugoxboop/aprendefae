@@ -34,7 +34,7 @@
 | | Id | Idea | Nombre | Mecánica | Dific. |
 |---|---|---|---|---|---|
 | [x] | pro-ja-h01-actor-o-no | JA1 (E-JA1) | ¿Actor o no? | Clasificar diez tarjetas; los actores se sientan en la mesa | facil |
-| [ ] | pro-ja-h02-llena-la-matriz | JA3 (E-JA3) | Llena la matriz de posiciones | Poner +1/0/−1 desde cuatro declaraciones; el gráfico de convergencias se dibuja en vivo | medio |
+| [x] | pro-ja-h02-llena-la-matriz | JA3 (E-JA3) | Llena la matriz de posiciones | Poner +1/0/−1 desde cuatro declaraciones; el gráfico de convergencias se dibuja en vivo | medio |
 | [ ] | pro-ja-h03-quienes-se-alian | JA3 (E-JA3) | ¿Quiénes se alían? | Leer la matriz y unir el par que más converge y el que más diverge | medio |
 | [ ] | pro-ja-h04-dominante-o-dominado | JA4 | ¿Dominante o dominado? | Ubicar seis actores en el plano de poder | medio |
 | [ ] | pro-ja-h05-encuentra-error | JA4 (E-JA4) | Encuentra el error | Tocar la zona mal nombrada y el renglón errado | medio |
