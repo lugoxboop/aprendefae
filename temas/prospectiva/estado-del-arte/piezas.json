@@ -381,6 +381,68 @@
           "retro": "Un imponderable se vigila aunque sea improbable."
         }
       ]
+    },
+    {
+      "id": "pro-ea-h08-repaso",
+      "tipo": "hacer",
+      "formato": "componente",
+      "archivo": "piezas/h08-repaso.jsx",
+      "nombre": "Repaso mezclado T1–T4",
+      "concepto": "prospectiva/estado-del-arte",
+      "subtema": "estado-del-arte",
+      "orden": 16,
+      "bases": [
+        "prospectiva/actitudes-futuro",
+        "prospectiva/cinco-p",
+        "prospectiva/pasos-modelo",
+        "prospectiva/estado-del-arte",
+        "prospectiva/fuentes-prospectiva",
+        "prospectiva/proyectivo-prospectivo"
+      ],
+      "casoDelDia": true,
+      "sala": true,
+      "dificultad": "medio",
+      "fp": 25,
+      "items": {
+        "r1": "T4: saltarse el estado del arte → no, va primero (E-EA1)",
+        "r2": "T1: «cuando llegue la roya veremos» → bombero (reactivo)",
+        "r3": "T4: opinión de quienes más saben → consulta a expertos (EA8)",
+        "r4": "T3: el estado del arte alimenta → factores de cambio",
+        "r5": "T2: «somos guardianes del café de montaña» → perspectiva",
+        "r6": "T4: 5 % cada año como siempre → proyectivo"
+      },
+      "preguntas": [
+        {
+          "consigna": "Eres analista de una cooperativa cafetera que aplica el modelo voluntarista. La gerente quiere saltarse el estado del arte porque «ya conocemos el café». ¿Qué respondes?",
+          "opciones": [
+            "Hacerlo primero",
+            "Saltarlo",
+            "Hacerlo al final"
+          ],
+          "correcta": 0,
+          "retro": "Sin estado del arte, los factores de cambio salen de la intuición."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. Quieren saber qué opinan del café de 2035 quienes más lo conocen. ¿Qué fuente del estado del arte usas?",
+          "opciones": [
+            "Consulta a expertos",
+            "Modelo de simulación",
+            "Una búsqueda en internet"
+          ],
+          "correcta": 0,
+          "retro": "El análisis es cualitativo y se apoya en consultas a expertos."
+        },
+        {
+          "consigna": "Eres analista de una cooperativa cafetera. Terminaste el estado del arte. En el modelo voluntarista, ¿qué paso alimenta primero?",
+          "opciones": [
+            "Factores de cambio",
+            "Escenarios",
+            "Estrategias"
+          ],
+          "correcta": 0,
+          "retro": "Los factores de cambio salen del estado del arte."
+        }
+      ]
     }
   ]
 }
