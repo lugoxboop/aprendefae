@@ -59,8 +59,8 @@
     {
       "id": "P10",
       "titulo": "Algoritmo de la división",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1014"
     }
   ],
   "decisiones": [
@@ -70,5 +70,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-14T12:49:05.637Z"
+  "actualizado": "2026-12-14T14:25:55.985Z"
 }
