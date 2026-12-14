@@ -25,7 +25,7 @@ export const CASILLAS = [
   { id: "m5", tema: "T3 · Producto de binomios", caso: "El tapete mide (2x + 1) por (x − 3).", tex: "(2x+1)(x-3)", pregunta: "Escribe el producto, ya reducido.", expr: "2x^2-5x-3", teclas: ["x", "²", "+", "−", "⌫"],
     retro: "2x² − 5x − 3: −6x + x = −5x.", tipicos: [{ resp: "2x^2-3", retro: "Faltan las casillas cruzadas: −6x y x." }, { resp: "2x^2-7x-3", retro: "1 · x = +x: −6x + x = −5x." }, { resp: "2x^2-5x+3", retro: "1 · (−3) = −3." }] },
   { id: "m6", tema: "T3 · Cuadrado de un binomio", caso: "El stand cuadrado tiene lado x + 4.", tex: "(x+4)^2", pregunta: "Escribe el área, ya reducida.", expr: "x^2+8x+16", teclas: ["x", "²", "+", "−", "⌫"],
-    retro: "x² + 8x + 16: el doble producto es 8x.", tipicos: [{ resp: "x^2+16", retro: "Falta el doble producto: 2 · x · 4 = 8x." }, { resp: "x^2+4x+16", retro: "Son dos rectángulos 4x: 8x." }] },
+    retro: "x² + 8x + 16: el término del medio es 8x.", tipicos: [{ resp: "x^2+16", retro: "Falta el término del medio: 2 · x · 4 = 8x." }, { resp: "x^2+4x+16", retro: "Son dos rectángulos 4x: 8x." }] },
   { id: "m7", tema: "T3 · Polinomio entre monomio", caso: "El costo total es 12x³ − 8x² y hay 4x asistentes.", tex: "\\dfrac{12x^3-8x^2}{4x}", pregunta: "¿Cuál es el costo promedio?", expr: "3x^2-2x", teclas: ["x", "²", "+", "−", "⌫"],
     retro: "3x² − 2x: los dos términos entre 4x.", tipicos: [{ resp: "3x^2-8x^2", retro: "Solo dividiste el primero: −8x² ÷ 4x = −2x." }, { resp: "3x^3-2x^2", retro: "x³ ÷ x = x²: los exponentes se restan." }] },
   { id: "m8", tema: "T3 · Algoritmo de la división", caso: "(x² + 2x + 5) ÷ (x + 1) da cociente x + 1.", tex: "x^2+2x+5=(x+1)(x+1)+r", pregunta: "¿Cuál es el residuo r?", num: "4",

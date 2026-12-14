@@ -25,7 +25,7 @@ export const ITEMS = [
     tipicos: [{ resp: "x^2+25", retro: "Faltan los dos rectángulos 5x." }, { resp: "x^2+5x+25", retro: "Son dos rectángulos 5x: 10x." }] },
   { id: "c3", lado: [[1, 1], [-4, 0]], pasante: "x^2-16", titulo: "El stand recortado",
     retro: "x² − 8x + 16: −4x dos veces y (−4)(−4) = +16.",
-    tipicos: [{ resp: "x^2-16", retro: "Faltan −4x dos veces, y (−4)(−4) = +16." }, { resp: "x^2+16", retro: "Falta −8x: las casillas cruzadas son −4x y −4x." }, { resp: "x^2-8x-16", retro: "(−4)(−4) = +16: menos por menos da más." }, { resp: "x^2+8x+16", retro: "x · (−4) = −4x: el doble producto es −8x." }] },
+    tipicos: [{ resp: "x^2-16", retro: "Faltan −4x dos veces, y (−4)(−4) = +16." }, { resp: "x^2+16", retro: "Falta −8x: las casillas cruzadas son −4x y −4x." }, { resp: "x^2-8x-16", retro: "(−4)(−4) = +16: menos por menos da más." }, { resp: "x^2+8x+16", retro: "x · (−4) = −4x: el término del medio es −8x." }] },
   { id: "c4", lado: [[2, 1], [1, 0]], pasante: "4x^2+1", titulo: "El stand doble",
     retro: "4x² + 4x + 1: (2x)² = 4x² y 2 · 2x · 1 = 4x.",
     tipicos: [{ resp: "4x^2+1", retro: "Faltan los dos rectángulos 2x." }, { resp: "2x^2+4x+1", retro: "(2x)² = 2x · 2x = 4x²." }, { resp: "4x^2+2x+1", retro: "Son dos rectángulos 2x: 4x." }] },
