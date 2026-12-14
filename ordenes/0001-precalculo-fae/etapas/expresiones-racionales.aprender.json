@@ -29,8 +29,8 @@
     {
       "id": "R5",
       "titulo": "Sumar y restar con igual denominador",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1025"
     },
     {
       "id": "R6",
@@ -68,5 +68,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-14T20:26:38.489Z"
+  "actualizado": "2026-12-14T22:36:19.653Z"
 }
