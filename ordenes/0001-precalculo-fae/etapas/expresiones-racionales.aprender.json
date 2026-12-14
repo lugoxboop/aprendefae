@@ -5,8 +5,8 @@
     {
       "id": "R1",
       "titulo": "Expresión racional y su dominio",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1017"
     },
     {
       "id": "R2",
@@ -59,5 +59,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-14T16:11:58.790Z"
+  "actualizado": "2026-12-14T16:31:12.959Z"
 }
