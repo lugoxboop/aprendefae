@@ -1,3 +1,28 @@
+2026-12-13 15:26 (Bogotá) — Gen, turno automático de la línea de producción.
+
+- **Prospectiva · T10 Estrategias y plan vigía (orden 0005): etapa `actividades` HECHA.** 6 Hacer en
+  `temas/prospectiva/estrategias/piezas/h01…h06` (rama claude/project-thread-32lfem, PR en borrador,
+  **sale de main**, sin publicar). Casillas y decisiones: `…/estrategias/gen-hacer.md`.
+- Mecánicas: objetivo/meta/acción en tres cajones ilustrados; el árbol de pertinencia que se arma de
+  arriba abajo; tres árboles del pasante con el nudo o el nexo mal puesto; promedio ponderado con el
+  ranking que se reordena al cambiar de política; tablero del plan vigía que se enciende (la única
+  A-B-C-D); repaso final T1–T10 (figuras, triángulo de Godet, IGO sobre acciones, morfológico, memo, sorpresa).
+- Común nuevo `temas/prospectiva/comun/estrategias.jsx` (no toca `hacer.jsx`). 6 nodos de T10 provisionales.
+- Pendiente: dos imágenes de Gemini del plan §6; prueba en frío; `alinear` de T10.
+- Con esto quedan hechos los Hacer de Prospectiva T1–T10.
+2026-12-13 13:35 (Bogotá) — Gen, turno automático de la línea de producción.
+
+- **Prospectiva · T9 Escenarios (orden 0005): etapa `actividades` HECHA.** 7 Hacer en
+  `temas/prospectiva/escenarios/piezas/h01…h07` (rama claude/project-thread-dl07p0, PR en borrador,
+  **sale de main**, sin publicar). Casillas y decisiones: `…/escenarios/gen-hacer.md`.
+- Mecánicas: sellos de Godet sobre la carretera del escenario (la vacía = sin camino); cono de futuros
+  que se puebla (tendencial, contrastado, normativo); tabla morfológica viva con respuesta numérica
+  (81 → +27 → 96 con exclusión); memos del pasante (sumar en vez de multiplicar, Godet 2.916); plano de
+  Schwartz que se arma o se rompe (tendencia firme, ejes dependientes); la apuesta con medidores SMIC y
+  la condicional en palabras (la única A-B-C-D); repaso T6–T9.
+- Común nuevo `temas/prospectiva/comun/escenarios.jsx` (no toca `hacer.jsx`). 6 nodos de T9 provisionales.
+- Pendiente: cuatro ilustraciones de Altomira 2035 con Gemini; prueba en frío; `alinear` de T9.
+- Siguiente en la cola de Gen: `estrategias.actividades` (Prospectiva T10).
 2026-12-13 11:35 (Bogotá) — Gen, turno automático de la línea de producción.
 
 - **Prospectiva · T8 Delphi (orden 0005): etapa `actividades` HECHA.** 7 Hacer en
