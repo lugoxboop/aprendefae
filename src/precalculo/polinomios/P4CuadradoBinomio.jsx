@@ -276,7 +276,7 @@ const PASOS_P4 = [
     porque: "El molde de la suma: todos los signos más." },
   { lectura: "4 x al cuadrado más 28 x más 49",
     partes: [{ k: "r1", tex: cuad("4x^2"), desde: "a2" }, { k: "o1", op: "+" }, { k: "r2", tex: lin("28x"), desde: "ab" }, { k: "o2", op: "+" }, { k: "r3", tex: cte("49"), desde: "b2" }],
-    hueco: { q: Q("po4-q4"), teclas: TECLAS_POLI, placeholder: "Usa ^ para el exponente", ejercicio: P4_RES },
+    hueco: { q: Q("po4-q4"), teclas: TECLAS_POLI, placeholder: "Ej.: a^2", ejercicio: P4_RES },
     porque: "Cada parte del molde, ya calculada." },
 ];
 function P4UnPaso({ listo }) {
@@ -310,7 +310,7 @@ function P5Solo({ listo }) {
         <span className="pc-rotulo">Tú solo · cuadrado de un binomio</span>
         <p className="ea-linea ea-grande"><M t={`(${lin("4x")} - ${cte("3")})^2`} /></p>
       </div>
-      <EntradaMate q={Q("po4-q5")} datos={false} etiqueta="Sin paréntesis" placeholder="Usa ^ para el exponente" teclas={TECLAS_POLI} ejercicio={P5_RES} onBien={() => { setBien(true); listo(); }} />
+      <EntradaMate q={Q("po4-q5")} datos={false} etiqueta="Sin paréntesis" placeholder="Ej.: a^2" teclas={TECLAS_POLI} ejercicio={P5_RES} onBien={() => { setBien(true); listo(); }} />
       {bien && (
         <AlaVista>
           <Ficha titulo="Cuadrado de un binomio" boton="Ver la ficha: cuadrado de un binomio"

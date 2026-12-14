@@ -262,7 +262,7 @@ const PASOS_P4 = [
       { k: "r2", tex: "12x^2", desde: "p2" }, { k: "o2", op: "+" },
       { k: "r3", tex: "20x", desde: "p3" },
     ],
-    hueco: { q: Q("po2-q4"), teclas: TECLAS_POLI, placeholder: "Escribe aquí", ejercicio: P4_RES },
+    hueco: { q: Q("po2-q4"), teclas: TECLAS_POLI, placeholder: "Escribe", ejercicio: P4_RES },
     porque: "Tres productos de monomios, como en P1." },
 ];
 function P4UnPaso({ listo }) {
@@ -292,9 +292,9 @@ function P5Solo({ listo }) {
     <>
       <div className="pc-pizarra ea6-pizarra">
         <span className="pc-rotulo">Tú solo · monomio por polinomio</span>
-        <p className="ea-linea ea-grande"><M t={`${fac("-2x")}(${cuad("3x^2")} + ${lin("x")} - ${cte("4")})`} /></p>
+        <p className="ea-linea ea-grande po2-p5"><M t={`${fac("-2x")}(${cuad("3x^2")} + ${lin("x")} - ${cte("4")})`} /></p>
       </div>
-      <EntradaMate q={Q("po2-q5")} datos={false} etiqueta="Sin paréntesis" placeholder="Escribe aquí" teclas={TECLAS_POLI} ejercicio={P5_RES} onBien={() => { setBien(true); listo(); }} />
+      <EntradaMate q={Q("po2-q5")} datos={false} etiqueta="Sin paréntesis" placeholder="Escribe" teclas={TECLAS_POLI} ejercicio={P5_RES} onBien={() => { setBien(true); listo(); }} />
       {bien && (
         <AlaVista>
           <Ficha titulo="Monomio por polinomio" boton="Ver la ficha: monomio por polinomio"

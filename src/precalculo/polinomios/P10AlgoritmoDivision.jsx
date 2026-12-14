@@ -184,7 +184,7 @@ function P3TeToca({ listo }) {
         <p className="ea-linea po10-ficha-div"><M t={`(3x^2 + 4x - 2) \\div (${fac("x + 2")})`} /></p>
         <p className="po10-datos"><span>Cociente <M t={lin("3x - 2")} /></span><span>Residuo <M t={res("2")} /></span></p>
       </div>
-      <EntradaMate q={Q("po10-q3")} datos={false} etiqueta="Divisor · cociente" placeholder="Escribe aquí" teclas={TECLAS_POLI} ejercicio={P3_PROD} onBien={() => setProd(true)} />
+      <EntradaMate q={Q("po10-q3")} datos={false} etiqueta="Divisor · cociente" placeholder="Escribe" teclas={TECLAS_POLI} ejercicio={P3_PROD} onBien={() => setProd(true)} />
       {suma && (
         <AlaVista>
           <div className="pc-pizarra po10-suma" aria-live="polite">
@@ -197,7 +197,7 @@ function P3TeToca({ listo }) {
       )}
       {suma && (
         <AlaVistaTras ms={2600}>
-          <EntradaMate q={Q("po10-q4")} datos={false} etiqueta="El dividendo" placeholder="Escribe aquí" teclas={TECLAS_POLI} ejercicio={P3_DIVIDENDO} onBien={() => { setDividendo(true); listo(); }} />
+          <EntradaMate q={Q("po10-q4")} datos={false} etiqueta="El dividendo" placeholder="Escribe" teclas={TECLAS_POLI} ejercicio={P3_DIVIDENDO} onBien={() => { setDividendo(true); listo(); }} />
         </AlaVistaTras>
       )}
       {dividendo && (

@@ -90,7 +90,7 @@ function Bloques({ rotulos }) {
               {Array.from({ length: b.n }, (_, k) => <Caja key={k} w={w} d={d} h={h} color={COL_GRADO(b.grado)} x={4 + k * 5} y={alto - h - k * 5} />)}
             </svg>
             <b style={{ color: COL_GRADO(b.grado) }}>{b.n} ×</b>
-            <span style={{ font: "600 11.5px/1.25 Geist Mono, monospace", color: "#D7DAE0", minHeight: 30 }}>{rotulos ? b.txt : ["x·x·x", "x·x·2", "x·2·2", "2·2·2"][i]}</span>
+            <span style={{ font: "600 12px/1.25 Geist Mono, monospace", color: "#D7DAE0", minHeight: 30 }}>{rotulos ? b.txt : ["x·x·x", "x·x·2", "x·2·2", "2·2·2"][i]}</span>
           </div>
         );
       })}

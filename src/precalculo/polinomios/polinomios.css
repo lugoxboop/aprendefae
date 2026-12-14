@@ -204,3 +204,25 @@
 }
 @keyframes po10-viaja { from { opacity: 0; transform: translate(-40px, -46px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: no-preference) { .pc .po10-aparece { animation: ea-aparece 500ms var(--pc-ease) both; } }
+
+/* ── Cierre del tema (verificador a 320 y 375) ── */
+/* Fórmulas que no se parten: cada una cabe entera; a 320 bajan un poco de tamaño. */
+.pc .po2-p5 .katex-html, .pc .po2-controles .katex-html, .pc .po6-pred .katex-html,
+.pc .po8-prueba .katex-html, .pc .po8-pasos .pc-tok .katex-html, .po6-ficha .pc-ficha-item .katex-html { white-space: nowrap; }
+@media (max-width: 359px) {
+  .pc .po2-p5.ea-grande { font-size: 21px; }
+  .pc .po6-pred .pc-opcion .katex { font-size: 1.05em; }
+  .pc .po8-prueba { font-size: 16px; }
+  .pc .po8-pasos .pc-tok .katex { font-size: .9em; }
+  .po6-ficha .pc-ficha-item .katex { font-size: 1em; }
+}
+/* P9: la galera cabe entera en su pizarra (el cociente se salía 18 px a 320 y a 375). */
+@media (max-width: 420px) {
+  .pc .po9-galera { --po9-col: 42px; }
+  .pc .po9-galera.po9-num { --po9-col: 15px; }
+}
+@media (max-width: 350px) {
+  .pc .po9-galera { --po9-col: 33px; font-size: 14px; }
+  .pc .po9-galera.po9-num { --po9-col: 15px; font-size: 15px; }
+  .pc .po9-enunciado { font-size: 17px; }
+}

@@ -56,7 +56,7 @@ const CSS = `
 .h04-carta[data-sel="1"] { border-color: #6F86FF; box-shadow: 0 0 0 3px rgba(111,134,255,.45); }
 .h04-carta[data-hecha="1"] { border-color: ${COLOR.bien}; cursor: default; }
 .h04-carta:focus-visible { outline: 3px solid #F2C14E; outline-offset: 2px; }
-.h04-forma { display: block; margin-top: 3px; white-space: normal; font: 700 9.5px/1.2 "Geist Mono", monospace; letter-spacing: .04em; text-transform: uppercase; color: #0f766e; background: #e6f6f3; border-radius: 6px; padding: 1px 2px; text-align: center; }
+.h04-forma { display: block; margin-top: 3px; white-space: normal; font: 700 12px/1.2 "Geist Mono", monospace; letter-spacing: 0; text-transform: uppercase; color: #0f766e; background: #e6f6f3; border-radius: 6px; padding: 1px 2px; text-align: center; }
 .h04-lineas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1; overflow: visible; }
 .h04-lineas line { stroke-linecap: round; stroke-dasharray: 400; animation: h04-traza 420ms ease-out both; }
 @keyframes h04-traza { from { stroke-dashoffset: 400; } to { stroke-dashoffset: 0; } }

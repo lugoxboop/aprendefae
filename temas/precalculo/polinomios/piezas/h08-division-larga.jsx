@@ -91,7 +91,7 @@ const CSS = `
 .h08-raya { border-top: 2px solid #121418; }
 .h08-hueco { display: inline-grid; place-items: center; min-width: 34px; height: 28px; border-radius: 7px; border: 2px dashed #6F86FF; color: #3b4fd0; font: 700 15px/1 "Geist Mono", monospace; background: rgba(111,134,255,.1); }
 .h08-hueco[data-actual="1"] { border-style: solid; box-shadow: 0 0 0 3px rgba(111,134,255,.3); }
-.h08-cab { font: 700 11px/1 "Geist Mono", monospace; letter-spacing: .04em; color: #565C66; border-bottom: 3px solid; min-height: 20px; }
+.h08-cab { font: 700 12px/1 "Geist Mono", monospace; letter-spacing: 0; color: #565C66; border-bottom: 3px solid; min-height: 20px; }
 .h08-pasos { display: flex; gap: 6px; justify-content: center; flex-wrap: wrap; }
 .h08-pasos span { padding: 3px 8px; border-radius: 999px; border: 1.5px solid #3A3F49; font: 600 12px/1.2 Geist, Inter, sans-serif; color: #B6BBC5; }
 .h08-pasos span[data-on="1"] { border-color: #6F86FF; color: #F4F5F7; background: rgba(111,134,255,.18); }
