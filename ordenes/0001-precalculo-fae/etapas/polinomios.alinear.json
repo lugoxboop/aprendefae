@@ -5,11 +5,11 @@
     {
       "id": "alinear",
       "titulo": "Pasada de alineación con P1–P10",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "claude/project-thread-4c45ok@e5b25b13"
     }
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-14T16:12:43.505Z"
+  "actualizado": "2026-12-14T16:12:46.051Z"
 }
