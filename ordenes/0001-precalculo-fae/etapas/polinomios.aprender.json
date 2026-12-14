@@ -47,8 +47,8 @@
     {
       "id": "P8",
       "titulo": "Polinomio entre monomio",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1010"
     },
     {
       "id": "P9",
@@ -70,5 +70,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-14T02:27:44.691Z"
+  "actualizado": "2026-12-14T04:31:10.934Z"
 }
