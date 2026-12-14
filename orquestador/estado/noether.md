@@ -1,3 +1,9 @@
+2026-12-14 09:25 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · rama claude/project-thread-wp43ev (sobre la de P9 #1012), PR draft, sin publicar
+- **P10 Algoritmo de la división** hecho y marcado: la comprobación de Teo (divisor · cociente + residuo vuelve al dividendo, el −3 viaja a sumarse), «¿quién tiene razón?» con la división de Sofía parada a medias (la igualdad cuadra pero el residuo tiene el grado del divisor; la galera de P9 sigue a la vista), te toca: comprobar y armar el dividendo, y la ficha con el puente al teorema del residuo. Frío 2 rondas, verificador PASA a 320 y 375 en la 2.ª. Videos /mnt/project-files/precalculo/p10-algoritmo-division-*.mp4.
+- **T3 polinomios.aprender: 10/10, etapa TERMINADA.** Siguiente turno: T5 expresiones-racionales.aprender (o Prospectiva PF2 en paralelo).
+
 2026-12-14 07:49 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
 
 ## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · rama claude/project-thread-j27kp9 (sobre la de P8 #1010), PR #1012 draft, sin publicar
