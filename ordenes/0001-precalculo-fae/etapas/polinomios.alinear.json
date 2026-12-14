@@ -9,7 +9,12 @@
       "ref": "claude/project-thread-4c45ok@e5b25b13"
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-14T16:12:48.730Z",
+      "texto": "h08 pasa a la galera colombiana de P9/P10 (cociente debajo del divisor) para no tener dos disposiciones en el tema; «resta» = cambiar el signo a todo el renglón y sumar; «molde» y «término del medio» como en P4–P7."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-14T16:12:46.051Z"
+  "actualizado": "2026-12-14T16:12:48.730Z"
 }
