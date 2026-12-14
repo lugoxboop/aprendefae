@@ -56,7 +56,7 @@ const fr = (a, b) => `\\dfrac{${num(a)}}{${den(b)}}`;
 const tac = (s) => `\\htmlClass{t-fac}{\\cancel{${s}}}`;
 
 /* Predicción en texto, con la devolución traída a la vista (como en R1). */
-function PrediccionVista({ q, onElegir }) {
+export function PrediccionVista({ q, onElegir }) {
   const caja = useRef(null);
   const [n, setN] = useState(0);
   useEffect(() => {
