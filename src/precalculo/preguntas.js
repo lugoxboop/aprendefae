@@ -179,6 +179,17 @@ export const PREGUNTAS = {
     pregunta: "¿Qué fracción queda al cancelar los factores comunes?" },
   "fr3-q4": { pieza: "pc-fr-a03-multiplicar", subtema: "precalculo/producto-racional", rol: TALLER_FR, situacion: "El ejercicio es (x² − 16)/(2x + 6) · (x + 3)/(x² + 4x).",
     pregunta: "¿Qué fracción da el producto, ya simplificada?" },
+  /* ── R4 · dividir (Noether) ── */
+  "fr4-q1": { pieza: "pc-fr-a04-dividir", subtema: "precalculo/division-racional", rol: DIVIDEN, situacion: "Quedan 3/4 de hora para charlas de 1/8 de hora cada una. Teo escribe 4/3 · 1/8 y Sofía escribe 3/4 · 8/1.",
+    pregunta: "¿Qué cuenta da cuántas charlas caben?",
+    opciones: [o("La de Teo, 4/3 · 1/8", false, "Teo volteó la primera: 4/3 · 1/8 = 1/6, ni una charla entera. Mira abajo cuántas caben."), o("La de Sofía, 3/4 · 8/1", true, "Eso: 3/4 · 8 = 6. Mira abajo las charlas una tras otra."), o("Las dos: dan lo mismo", false, "No dan lo mismo: la de Teo da 1/6 y la de Sofía da 6. Mira abajo cuál cuenta las charlas."), o("Ninguna: es 3/4 · 1/8", false, "3/4 · 1/8 = 3/32, menos de una charla. Mira abajo: caben varias.")] },
+  "fr4-q2": { pieza: "pc-fr-a04-dividir", subtema: "precalculo/division-racional", rol: EJEMPLO, situacion: "En (x² − 4)/(x² + 3x) ÷ (x − 2)/(x + 3), los denominadores prohíben x = 0 y x = −3. También queda prohibido x = 2.",
+    pregunta: "¿Por qué queda prohibido x = 2?",
+    opciones: [o("Porque con x = 2 el resultado (x + 2)/x vale 0", false, "Con x = 2 el resultado vale (2 + 2)/2 = 2. Lo que pasa es que al voltear, (x − 2) queda abajo, y con x = 2 vale 0: entre 0 no se divide."), o("Porque al voltear, (x − 2) queda abajo y con x = 2 vale 0", true, "Eso: después de voltear, (x − 2) es un denominador, y con x = 2 vale 0. Entre 0 no se divide."), o("Porque al voltear, (x + 3) queda arriba y con x = 2 vale 0", false, "Con x = 2, x + 3 = 5, y además lo de arriba no prohíbe nada. El que importa es (x − 2): al voltear queda abajo, y con x = 2 vale 0."), o("Porque con x = 2 el denominador x² + 3x vale 0", false, "Con x = 2, x² + 3x = 4 + 6 = 10. El que importa es (x − 2): al voltear queda abajo, y con x = 2 vale 0.")] },
+  "fr4-q3": { pieza: "pc-fr-a04-dividir", subtema: "precalculo/division-racional", rol: EJEMPLO, situacion: "Ya volteado y factorizado: x(x + 5)(x − 4) arriba y (x − 4)(x − 5)(x + 5) abajo.",
+    pregunta: "¿Qué fracción queda al cancelar los factores comunes?" },
+  "fr4-q4": { pieza: "pc-fr-a04-dividir", subtema: "precalculo/division-racional", rol: TALLER_FR, situacion: "El ejercicio es (4x + 12)/(x² − 49) ÷ (x + 3)/(x − 7). Los números se escriben con el teclado del teléfono.",
+    pregunta: "¿Qué fracción da la división, ya simplificada?" },
   /* ── B0 · igualdad ── */
   "b0-q1": { pieza: "fu26-b0-igualdad", subtema: "fu-igualdad", rol: BASE, situacion: "En esta igualdad falta un número: el del cuadro.", datos: "2 + 3 = \\square + 1",
     pregunta: "¿Qué número va en el cuadro?", antes: "Completa la igualdad. Sin pensarlo mucho: lo primero que te salga. · ¿Qué número va en el cuadro?" },
