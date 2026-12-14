@@ -5599,6 +5599,22 @@ export const PAQUETES = {
         "casoDelDia": false,
         "sala": false,
         "archivo": "piezas/a08-polinomio-entre-monomio.jsx"
+      },
+      {
+        "id": "pc-po-a09-division-larga",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "División larga de polinomios",
+        "concepto": "precalculo/division-larga",
+        "subtema": "division",
+        "orden": 9,
+        "bases": [
+          "precalculo/polinomio-entre-monomio",
+          "precalculo/producto-polinomios"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/a09-division-larga.jsx"
       }
     ]
   },
@@ -13720,6 +13736,7 @@ export const COMPONENTES = {
   "pc-po-a06-cubo-binomio": () => import("../../temas/precalculo/polinomios/piezas/a06-cubo-binomio.jsx"),
   "pc-po-a07-productos-notables": () => import("../../temas/precalculo/polinomios/piezas/a07-productos-notables.jsx"),
   "pc-po-a08-polinomio-entre-monomio": () => import("../../temas/precalculo/polinomios/piezas/a08-polinomio-entre-monomio.jsx"),
+  "pc-po-a09-division-larga": () => import("../../temas/precalculo/polinomios/piezas/a09-division-larga.jsx"),
   "pc-fac-a01-que-es": () => import("../../temas/precalculo/factorizacion/piezas/a01-que-es.jsx"),
   "pc-fac-a02-factor-comun": () => import("../../temas/precalculo/factorizacion/piezas/a02-factor-comun.jsx"),
   "pc-fac-a03-agrupacion": () => import("../../temas/precalculo/factorizacion/piezas/a03-agrupacion.jsx"),
