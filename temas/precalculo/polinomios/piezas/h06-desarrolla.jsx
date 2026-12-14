@@ -25,19 +25,19 @@ const FORMAS = [
 ];
 export const ITEMS = [
   { id: "d1", tex: "(x-5)^2", forma: "cuad", titulo: "El piso del stand de café", pedida: "x^2-10x+25", retro: "x² − 10x + 25: a² − 2ab + b².",
-    retroForma: { spd: "Suma por diferencia necesita un + y un −. Aquí es (x − 5) dos veces.", cubo: "El exponente es 2, no 3.", nada: "Sí tiene forma: es (x − 5) al cuadrado." },
-    tipicos: [{ resp: "x^2-25", retro: "Eso es suma por diferencia. Aquí falta −2 · x · 5 = −10x." }, { resp: "x^2+25", retro: "Falta el doble producto −10x." }, { resp: "x^2-10x-25", retro: "(−5)² = +25." }] },
+    retroForma: { spd: "Suma por diferencia necesita un + y un −. Aquí es (x − 5) dos veces.", cubo: "El exponente es 2, no 3.", nada: "Sí tiene molde: es (x − 5) al cuadrado." },
+    tipicos: [{ resp: "x^2-25", retro: "Eso es suma por diferencia. Aquí falta −2 · x · 5 = −10x." }, { resp: "x^2+25", retro: "Falta el término del medio −10x." }, { resp: "x^2-10x-25", retro: "(−5)² = +25." }] },
   { id: "d2", tex: "(3x+2)(3x-2)", forma: "spd", titulo: "El marco de la pancarta", pedida: "9x^2-4", retro: "9x² − 4: (3x)² − 2². Los 6x se cancelan.",
-    retroForma: { cuad: "Los dos paréntesis no son iguales: uno suma, otro resta.", cubo: "Son dos factores, no tres.", nada: "Sí tiene forma: mismos términos, uno con + y otro con −." },
+    retroForma: { cuad: "Los dos paréntesis no son iguales: uno suma, otro resta.", cubo: "Son dos factores, no tres.", nada: "Sí tiene molde: mismos términos, uno con + y otro con −." },
     tipicos: [{ resp: "9x^2+4", retro: "2 · (−2) = −4: la resta de cuadrados." }, { resp: "3x^2-4", retro: "(3x)² = 9x²: el 3 también se eleva." }, { resp: "9x^2-12x-4", retro: "6x − 6x = 0: no queda término en x." }] },
-  { id: "d3", tex: "(x+2)(x+5)", forma: "nada", titulo: "El tapete de la tarima", pedida: "x^2+7x+10", retro: "x² + 7x + 10: aquí no hay atajo, se multiplica.",
+  { id: "d3", tex: "(x+2)(x+5)", forma: "nada", titulo: "El tapete de la tarima", pedida: "x^2+7x+10", retro: "x² + 7x + 10: aquí no hay molde, se multiplica.",
     retroForma: { cuad: "Para ser cuadrado, los dos paréntesis tendrían que ser iguales.", spd: "Para suma por diferencia: mismos números, distinto signo.", cubo: "Hay dos factores distintos, no un cubo." },
     tipicos: [{ resp: "x^2+10", retro: "Faltan las casillas cruzadas: 5x + 2x = 7x." }, { resp: "x^2+7x+7", retro: "2 · 5 = 10, no 2 + 5." }] },
   { id: "d4", tex: "(x+2)^3", forma: "cubo", titulo: "Las cajas de material", pedida: "x^3+6x^2+12x+8", retro: "x³ + 6x² + 12x + 8: 1 + 3 + 3 + 1 bloques.", bloques: true,
-    retroForma: { cuad: "El exponente es 3: es un cubo, no un cuadrado.", spd: "No hay un + y un −: es (x + 2) tres veces.", nada: "Sí tiene forma: (x + 2) al cubo." },
+    retroForma: { cuad: "El exponente es 3: es un cubo, no un cuadrado.", spd: "No hay un + y un −: es (x + 2) tres veces.", nada: "Sí tiene molde: (x + 2) al cubo." },
     tipicos: [{ resp: "x^3+8", retro: "Faltan 6 bloques: 3·x²·2 y 3·x·2²." }, { resp: "x^3+6x+8", retro: "Faltan bloques: 3 · x² · 2 = 6x² y 3 · x · 4 = 12x." }, { resp: "x^3+2x^2+4x+8", retro: "Cada tipo de bloque mediano aparece 3 veces: 6x² y 12x." }] },
   { id: "d5", tex: "(x-1)^3", forma: "cubo", titulo: "El ajuste de las cajas", pedida: "x^3-3x^2+3x-1", retro: "x³ − 3x² + 3x − 1: 1, 3, 3, 1 con signos alternos.", signos: true,
-    retroForma: { cuad: "El exponente es 3: es un cubo.", spd: "Es (x − 1) tres veces, no suma por diferencia.", nada: "Sí tiene forma: (x − 1) al cubo." },
+    retroForma: { cuad: "El exponente es 3: es un cubo.", spd: "Es (x − 1) tres veces, no suma por diferencia.", nada: "Sí tiene molde: (x − 1) al cubo." },
     tipicos: [{ resp: "x^3-1", retro: "Faltan −3x² y +3x: el cubo no reparte." }, { resp: "x^3-3x^2-3x-1", retro: "Los signos alternan: −, +, −. (−1)² = +1." }, { resp: "x^3+3x^2+3x+1", retro: "Ese es (x + 1)³: con − los signos alternan." }] },
 ];
 
@@ -140,7 +140,7 @@ export default function H06Desarrolla({ pieza, terminar, onFallo }) {
         <Teo tamano={100} animo={ronda.resuelto ? "feliz" : "tranquila"} style={{ flex: "none" }} />
         <div style={{ paddingBottom: 12 }}>
           <p className="of-rotulo">{it.titulo}</p>
-          <p className="of-texto" style={{ fontSize: 15, marginTop: 4 }}>{formaOk ? "Ahora el atajo, sin tabla." : "Primero, ¿qué forma tiene?"}</p>
+          <p className="of-texto" style={{ fontSize: 15, marginTop: 4 }}>{formaOk ? "Ahora el molde, sin tabla." : "Primero, ¿qué forma tiene?"}</p>
         </div>
       </div>
       <div className="h06-hoja" key={it.id}><Formula tex={it.tex} /></div>

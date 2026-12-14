@@ -2,8 +2,9 @@
  * pc-po-h08 · COMPLETA LA DIVISIÓN LARGA (Gen) — P9. Difícil.
  *
  * Ingenio: la división larga es la de números (1 573 ÷ 12) con letras:
- * DIVIDE, MULTIPLICA, RESTA, BAJA. La división se arma en columnas por grado
- * (x³ | x² | x | número) y los huecos se llenan en orden. Ejemplo que se
+ * DIVIDE, MULTIPLICA, RESTA, BAJA. La división se arma en la galera de P9
+ * (dividendo | divisor, cociente debajo del divisor), con el dividendo en
+ * columnas por grado (x³ | x² | x | número), y los huecos se llenan en orden. Ejemplo que se
  * retira (M4): en dl1 los dos primeros pasos los hace Teo (se ven aparecer),
  * el analista sigue; en dl2 el analista divide y resta (los productos salen
  * solos); en dl3 primero pone los 0 que faltan en x³ − 8 (E-P8) y escribe el
@@ -43,18 +44,18 @@ export function dividir(D, d) {
 export const ITEMS = [
   { id: "dl1", titulo: "Reparto de las sillas", D: [1, 5, 6], d: [1, 2],
     pasos: [
-      { t: "q:0", auto: true, nota: "Divide: x² ÷ x = x. Va arriba, en la columna de x." },
+      { t: "q:0", auto: true, nota: "Divide: x² ÷ x = x. Va debajo del divisor: es el cociente." },
       { t: "p:0", auto: true, nota: "Multiplica: x · (x + 2) = x² + 2x, debajo de su columna." },
-      { t: "r:0", preg: "Resta (el menos va a los dos) y baja el 6.", tipicos: [{ resp: "7x+6", retro: "El menos va a los dos: 5x − 2x = 3x." }, { resp: "3x", retro: "Baja el 6: queda 3x + 6." }] },
+      { t: "r:0", preg: "Resta: cambia el signo a los dos, suma y baja el 6.", tipicos: [{ resp: "7x+6", retro: "Cambia el signo a los dos: 5x − 2x = 3x." }, { resp: "3x", retro: "Baja el 6: queda 3x + 6." }] },
       { t: "q:1", preg: "Divide: 3x ÷ x. ¿Qué va en el cociente?", tipicos: [{ resp: "3x", retro: "3x ÷ x = 3: la x se cancela." }] },
       { t: "p:1", auto: true, nota: "Multiplica: 3 · (x + 2) = 3x + 6." },
-      { t: "r:1", preg: "Resta. ¿Cuál es el residuo?", tipicos: [{ resp: "12", retro: "6 − 6 = 0: el menos va a los dos." }] },
+      { t: "r:1", preg: "Resta. ¿Cuál es el residuo?", tipicos: [{ resp: "12", retro: "6 − 6 = 0: el signo cambia en los dos." }] },
     ] },
   { id: "dl2", titulo: "Reparto de los refrigerios", D: [2, 3, -5], d: [1, -1],
     pasos: [
-      { t: "q:0", preg: "Divide: 2x² ÷ x. ¿Qué va arriba?", tipicos: [{ resp: "2x^2", retro: "x² ÷ x = x: queda 2x." }, { resp: "2", retro: "x² ÷ x = x: queda 2x, no 2." }] },
+      { t: "q:0", preg: "Divide: 2x² ÷ x. ¿Qué va en el cociente?", tipicos: [{ resp: "2x^2", retro: "x² ÷ x = x: queda 2x." }, { resp: "2", retro: "x² ÷ x = x: queda 2x, no 2." }] },
       { t: "p:0", auto: true, nota: "Multiplica: 2x · (x − 1) = 2x² − 2x." },
-      { t: "r:0", preg: "Resta y baja el −5.", tipicos: [{ resp: "x-5", retro: "El menos va a los dos: 3x − (−2x) = 5x." }, { resp: "5x+5", retro: "El −5 baja tal cual: 5x − 5." }] },
+      { t: "r:0", preg: "Resta y baja el −5.", tipicos: [{ resp: "x-5", retro: "Cambia el signo a los dos: 3x − (−2x) = 5x." }, { resp: "5x+5", retro: "El −5 baja tal cual: 5x − 5." }] },
       { t: "q:1", preg: "Divide: 5x ÷ x.", tipicos: [{ resp: "5x", retro: "5x ÷ x = 5." }] },
       { t: "p:1", auto: true, nota: "Multiplica: 5 · (x − 1) = 5x − 5." },
       { t: "r:1", preg: "Resta. ¿Cuál es el residuo?", tipicos: [{ resp: "-10", retro: "−5 − (−5) = 0." }] },
@@ -66,7 +67,7 @@ export const ITEMS = [
   { id: "dl4", titulo: "Las mesas del almuerzo", D: [1, 3, 5], d: [1, 1],
     pasos: [
       { t: "q", preg: "Escribe el cociente.", tipicos: [{ resp: "x+3", retro: "Tras restar x² + x quedan 2x: el segundo es +2." }, { resp: "x+4", retro: "3x − x = 2x, y 2x ÷ x = 2." }] },
-      { t: "r:1", preg: "¿Cuál es el residuo?", tipicos: [{ resp: "0", retro: "5 − 2 = 3: aquí sí sobra." }, { resp: "7", retro: "El menos va a los dos: 5 − 2 = 3." }] },
+      { t: "r:1", preg: "¿Cuál es el residuo?", tipicos: [{ resp: "0", retro: "5 − 2 = 3: aquí sí sobra." }, { resp: "7", retro: "Cambia el signo a los dos: 5 − 2 = 3." }] },
     ] },
 ];
 ITEMS.forEach((it) => { it.div = dividir(it.D, it.d); });
@@ -86,7 +87,12 @@ const CSS = `
 .h08-rej { display: grid; align-items: center; row-gap: 2px; min-width: max-content; margin: 0 auto; font-size: 17px; }
 .h08-c { display: flex; align-items: center; justify-content: center; min-height: 34px; padding: 0 3px; }
 .h08-etq { justify-content: flex-end; font: 700 12px/1.1 "Geist Mono", monospace; color: #565C66; padding-right: 6px; white-space: nowrap; }
-.h08-divid { border-top: 2.5px solid #121418; }
+.h08-divisor { justify-content: flex-start; border-left: 2.5px solid #121418; border-bottom: 2.5px solid #121418; padding: 0 6px 0 8px; color: #b3277f; white-space: nowrap; }
+.h08-cociente { justify-content: flex-start; align-self: start; gap: 2px; border-left: 2.5px solid #121418; padding: 0 6px 0 8px; color: #1f7f99; font-weight: 700; white-space: nowrap; }
+.h08-cociente .katex { color: #1f7f99; }
+.h08-divisor .katex { color: #b3277f; }
+@media (max-width: 420px) { .h08-rej { font-size: 15.5px; --h08-col: 31px; } .h08-c { padding: 0 2px; } .h08-divisor, .h08-cociente { padding: 0 3px 0 6px; } }
+@media (max-width: 350px) { .h08-div { padding: 10px 4px 8px; } .h08-rej { font-size: 14px; --h08-col: 28px; } .h08-c { padding: 0 1px; } .h08-etq { font-size: 12px; padding-right: 3px; } .h08-divisor, .h08-cociente { padding: 0 2px 0 5px; } }
 .h08-prod { background: rgba(245,146,207,.16); border-radius: 6px; }
 .h08-raya { border-top: 2px solid #121418; }
 .h08-hueco { display: inline-grid; place-items: center; min-width: 34px; height: 28px; border-radius: 7px; border: 2px dashed #6F86FF; color: #3b4fd0; font: 700 15px/1 "Geist Mono", monospace; background: rgba(111,134,255,.1); }
@@ -142,6 +148,7 @@ export default function H08DivisionLarga({ pieza, terminar, onFallo }) {
   };
   const col = (e) => 2 + (grado - e); // columna de la rejilla para el grado e
   const COLS = grado + 2;
+  const G = COLS + 1; // columna de la galera: divisor arriba, cociente debajo
   function celdas(terms, clave, extra = "", inicio = true) {
     const v = visible(clave);
     const esActual = actual && (actual.t === clave || (actual.t === "q" && clave.startsWith("q:")));
@@ -183,12 +190,10 @@ export default function H08DivisionLarga({ pieza, terminar, onFallo }) {
       </div>
       <div className="h08-pasos" aria-hidden="true">{["Divide", "Multiplica", "Resta y baja"].map((e) => <span key={e} data-on={etapa === e ? "1" : "0"}>{e}</span>)}</div>
       <div className="h08-div" key={it.id} data-escena role="img" aria-label={`División larga de ${textoP(aTerminos(it.D))} entre ${divisorTex}`}>
-        <div className="h08-rej" style={{ gridTemplateColumns: `auto repeat(${COLS - 1}, minmax(46px, auto))` }}>
+        <div className="h08-rej" style={{ gridTemplateColumns: `auto repeat(${COLS - 1}, minmax(var(--h08-col, 34px), auto)) auto` }}>
           <span className="h08-c h08-etq" style={{ gridColumn: 1 }} />
           {Array.from({ length: grado + 1 }, (_, k) => { const e = grado - k; return <span key={"cab" + e} className="h08-c h08-cab" style={{ gridColumn: col(e), borderColor: COL_GRADO(e) }}>{e === 0 ? "NÚM." : e === 1 ? "x" : `x${"²³"[e - 2]}`}</span>; })}
-          <span className="h08-c h08-etq" style={{ gridColumn: 1 }}>cociente</span>
-          {q.length ? (visible("q:0") || !it.pasos.some((p) => p.t === "q") ? q.flatMap((t, k) => celdas([t], `q:${k}`, "", k === 0)) : celdas(q, "q:0")) : null}
-          <span className="h08-c h08-etq" style={{ gridColumn: 1, fontSize: 16, color: "#b3277f" }}><Formula tex={`${divisorTex}\\,\\big)`} /></span>
+          <span className="h08-c h08-etq" style={{ gridColumn: 1 }} />
           {dividendo.map((t, k) => {
             const e = grado - k;
             if (t === null) {
@@ -198,6 +203,19 @@ export default function H08DivisionLarga({ pieza, terminar, onFallo }) {
             }
             return <span key={"d" + k} className="h08-c h08-divid" style={{ gridColumn: col(e) }}><Formula tex={texT(t, k === 0)} /></span>;
           })}
+          <span className="h08-c h08-divisor" style={{ gridColumn: G, gridRow: 2 }}><Formula tex={divisorTex} /></span>
+          <span className="h08-c h08-cociente" style={{ gridColumn: G, gridRow: 3 }} aria-label="cociente">
+            {!q.length ? null : it.pasos.some((p) => p.t === "q") && !visible("q:0")
+              ? <span className="h08-hueco" data-actual={actual?.t === "q" ? "1" : "0"} data-hueco="q:0">?</span>
+              : (() => {
+                const n = q.findIndex((_, k) => !visible(`q:${k}`));
+                const vistos = n < 0 ? q : q.slice(0, n);
+                return <>
+                  {vistos.length > 0 && <span key={vistos.length} className="of-cae"><Formula tex={textoP(vistos)} /></span>}
+                  {q.slice(vistos.length).map((_, j) => { const k = vistos.length + j; return <span key={"h" + k} className="h08-hueco" data-actual={actual?.t === `q:${k}` ? "1" : "0"} data-hueco={`q:${k}`}>?</span>; })}
+                </>;
+              })()}
+          </span>
           {!faltanCeros && filas.map((f, i) => {
             const clave = `${f.tipo === "prod" ? "p" : "r"}:${Math.floor(i / 2)}`;
             return (

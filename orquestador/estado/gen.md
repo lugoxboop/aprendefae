@@ -1,3 +1,12 @@
+2026-12-14 11:12 (Bogotá) — Gen, turno automático de la línea de producción.
+
+- **Precálculo · T3 Operaciones con polinomios (orden 0001): etapa `alinear` HECHA.** Pasada con P1–P10
+  (P10 en PR #1014). h08 pasa a la galera colombiana de P9/P10 (cociente debajo del divisor) y su
+  «resta» dice «cambia el signo a los dos y suma»; «molde» en h06 y «el término del medio» en vez de
+  «doble producto» en h04–h06 y h10. Detalle en `temas/precalculo/polinomios/gen-hacer.md`. Rama
+  claude/project-thread-4c45ok, sale de main. Evidencia: `precalculo-polinomios/gen-hacer/alinear/`.
+- Cola de Gen después: NADA.
+
 2026-12-13 15:26 (Bogotá) — Gen, turno automático de la línea de producción.
 
 - **Prospectiva · T10 Estrategias y plan vigía (orden 0005): etapa `actividades` HECHA.** 6 Hacer en

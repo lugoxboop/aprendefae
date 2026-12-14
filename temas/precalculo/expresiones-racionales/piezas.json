@@ -18,6 +18,22 @@
   ],
   "piezas": [
     {
+      "id": "pc-fr-a01-expresion-racional",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Expresión racional y su dominio",
+      "concepto": "precalculo/expresion-racional",
+      "subtema": "multiplicacion-division",
+      "orden": 1,
+      "bases": [
+        "precalculo/racionales",
+        "precalculo/factorizar"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a01-expresion-racional.jsx"
+    },
+    {
       "id": "pc-fr-h01-valores-prohibidos",
       "tipo": "hacer",
       "formato": "componente",
