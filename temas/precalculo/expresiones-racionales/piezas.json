@@ -77,6 +77,22 @@
       "archivo": "piezas/a03-multiplicar.jsx"
     },
     {
+      "id": "pc-fr-a04-dividir",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Dividir fracciones algebraicas",
+      "concepto": "precalculo/division-racional",
+      "subtema": "multiplicacion-division",
+      "orden": 4,
+      "bases": [
+        "precalculo/producto-racional",
+        "precalculo/producto-fracciones"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a04-dividir.jsx"
+    },
+    {
       "id": "pc-fr-h03-costo-delegado",
       "tipo": "hacer",
       "formato": "componente",

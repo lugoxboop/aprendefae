@@ -6237,6 +6237,22 @@ export const PAQUETES = {
         "archivo": "piezas/a03-multiplicar.jsx"
       },
       {
+        "id": "pc-fr-a04-dividir",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Dividir fracciones algebraicas",
+        "concepto": "precalculo/division-racional",
+        "subtema": "multiplicacion-division",
+        "orden": 4,
+        "bases": [
+          "precalculo/producto-racional",
+          "precalculo/producto-fracciones"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/a04-dividir.jsx"
+      },
+      {
         "id": "pc-fr-h03-costo-delegado",
         "tipo": "hacer",
         "formato": "componente",
@@ -13812,6 +13828,7 @@ export const COMPONENTES = {
   "pc-fr-a01-expresion-racional": () => import("../../temas/precalculo/expresiones-racionales/piezas/a01-expresion-racional.jsx"),
   "pc-fr-h01-valores-prohibidos": () => import("../../temas/precalculo/expresiones-racionales/piezas/h01-valores-prohibidos.jsx"),
   "pc-fr-a03-multiplicar": () => import("../../temas/precalculo/expresiones-racionales/piezas/a03-multiplicar.jsx"),
+  "pc-fr-a04-dividir": () => import("../../temas/precalculo/expresiones-racionales/piezas/a04-dividir.jsx"),
   "pc-fr-h03-costo-delegado": () => import("../../temas/precalculo/expresiones-racionales/piezas/h03-costo-delegado.jsx"),
   "pc-fr-h04-libreta-division": () => import("../../temas/precalculo/expresiones-racionales/piezas/h04-libreta-division.jsx"),
   "pc-fr-h05-menos-reparte": () => import("../../temas/precalculo/expresiones-racionales/piezas/h05-menos-reparte.jsx"),

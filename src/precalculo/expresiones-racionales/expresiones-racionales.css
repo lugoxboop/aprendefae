@@ -91,3 +91,38 @@
   .pc .fr-ef-piso { grid-template-columns: 6em minmax(0, 1fr); }
   .pc .fr-ef-raya { margin-left: calc(6em + 8px); }
 }
+
+/* ── R4 · dividir: la que divide (violeta) se voltea moviéndose ── */
+.pc .fr4-div { display: flex; align-items: center; justify-content: center; gap: 8px; flex-wrap: nowrap; font-size: 19px; max-width: 100%; }
+.pc .fr4-primera { flex: 0 1 auto; min-width: 0; }
+.pc .fr4-op { font-size: 22px; font-weight: 700; color: var(--pc-ink); }
+.pc .fr4-divisor { position: relative; display: inline-grid; gap: 4px; justify-items: center; }
+.pc .fr4-piso { display: block; white-space: nowrap; }
+.pc .fr4-raya { justify-self: stretch; border-top: 2px solid var(--t-cuad); }
+.pc .fr4-cuentas { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 4px 10px; }
+.pc .fr4-quien { font: 700 15px var(--pc-sans); color: var(--pc-ink2); }
+.pc .fr4-revela { display: grid; gap: 8px; grid-template-columns: minmax(0, 1fr); }
+.pc .fr4-barra { width: 100%; height: auto; display: block; }
+.pc .fr4-svg-rot { font: 700 18px var(--pc-sans); fill: var(--pc-ink); }
+.pc .fr4-svg-tenue { fill: var(--pc-ink2); font-weight: 600; }
+.pc .fr4-svg-cuenta { fill: var(--t-cuad); }
+.pc .fr4-svg-chica { font: 600 17px var(--pc-sans); fill: var(--pc-ink2); }
+.pc .fr4-svg-hora { fill: none; stroke: var(--pc-ink2); stroke-width: 2; stroke-dasharray: 5 4; }
+.pc .fr4-svg-tres { fill: rgba(128, 128, 128, .12); fill: color-mix(in srgb, var(--pc-ink) 8%, transparent); stroke: var(--pc-ink); stroke-width: 2; }
+.pc .fr4-charla rect { fill: var(--t-cuad); }
+.pc .fr4-charla text { font: 700 18px var(--pc-sans); fill: var(--pc-bg); }
+.pc .fr4-charla-fantasma rect { fill: none; stroke: var(--t-cuad); stroke-width: 2; stroke-dasharray: 4 3; }
+.pc .fr4-charla-fantasma text { font: 700 18px var(--pc-sans); fill: var(--t-cuad); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .pc .fr4-piso { transition: transform 750ms cubic-bezier(.3, .9, .4, 1); }
+  .pc .fr4-op { animation: fr-aparece 360ms var(--pc-ease) both; }
+  .pc .fr4-charla, .pc .fr4-charla-fantasma { animation: fr4-cae 420ms var(--pc-ease) both; }
+  .pc .fr4-charla-fantasma { animation-name: fr4-asoma; }
+}
+@keyframes fr4-cae { from { opacity: 0; transform: translateY(-16px); } to { opacity: 1; transform: none; } }
+@keyframes fr4-asoma { from { opacity: 0; } to { opacity: .9; } }
+
+@media (max-width: 360px) {
+  .pc .fr4-div { font-size: 17px; gap: 6px; }
+}

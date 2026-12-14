@@ -95,6 +95,7 @@ H «Los dos traductores» → R8 → H «¿Igual o distinto?» → R9 → H «Si
 | Factor común que se cancela | `.t-fac` | rosa #F592CF | R2–R4, R6, R9 (el mismo rosa que en factorización y en los primos de T1) |
 | Numerador | `.t-lin` | cian #4FC9E0 | R3–R9 |
 | Denominador | `.t-cte` | ámbar #F2C14E | R3–R9 (como en T1 N8) |
+| La fracción que divide (se voltea) | `.t-cuad` | violeta #B9A4FF | R4 (y R9 si hace falta): deja ver adónde va cada piso al voltearla. Decisión de Noether, 14-dic |
 | Restricción (valor prohibido) | marco y rótulo «x ≠ …» en tinta | — | R1: posición y texto, **nunca coral** (no es un error del estudiante) |
 
 Pantalla partida: los dos lados usan los mismos colores para el mismo papel. Máximo 4 colores. Mascota: el
