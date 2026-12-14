@@ -91,7 +91,7 @@ const CSS = `
 .h08-cociente { justify-content: flex-start; align-self: start; gap: 2px; border-left: 2.5px solid #121418; padding: 0 6px 0 8px; color: #1f7f99; font-weight: 700; white-space: nowrap; }
 .h08-cociente .katex { color: #1f7f99; }
 .h08-divisor .katex { color: #b3277f; }
-@media (max-width: 350px) { .h08-div { padding: 10px 4px 8px; } .h08-rej { font-size: 15px; } .h08-c { padding: 0 1px; } .h08-etq { font-size: 10.5px; padding-right: 3px; } .h08-divisor, .h08-cociente { padding: 0 2px 0 5px; } }
+@media (max-width: 350px) { .h08-div { padding: 10px 4px 8px; } .h08-rej { font-size: 15px; } .h08-c { padding: 0 1px; } .h08-etq { font-size: 12px; padding-right: 3px; } .h08-divisor, .h08-cociente { padding: 0 2px 0 5px; } }
 .h08-prod { background: rgba(245,146,207,.16); border-radius: 6px; }
 .h08-raya { border-top: 2px solid #121418; }
 .h08-hueco { display: inline-grid; place-items: center; min-width: 34px; height: 28px; border-radius: 7px; border: 2px dashed #6F86FF; color: #3b4fd0; font: 700 15px/1 "Geist Mono", monospace; background: rgba(111,134,255,.1); }
