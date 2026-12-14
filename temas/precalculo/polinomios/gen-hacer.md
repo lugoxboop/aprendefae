@@ -224,3 +224,34 @@
   m7 (12x³ − 8x²) ÷ 4x → 3x² − 2x · m8 residuo de (x² + 2x + 5) ÷ (x + 1) con cociente x + 1 → 4.
 - **Caso del día y sala:** sí (3 preguntas con su dato completo).
 - **Puntaje:** medio, 25 FP × % al primer intento.
+
+## Pasada de alineación con los Aprender (polinomios.alinear)
+
+Hecha el 14-dic con P1–P9 en main y P10 en el PR #1014 de Noether. Ids, puntajes, ítems y
+respuestas intactos.
+
+- [x] **h08 pasa a la galera de P9** (el único cambio de forma): P9, P10 y el video de Jane
+  dividen en la galera colombiana (dividendo | divisor, cociente DEBAJO del divisor); h08 usaba
+  la caja de EE. UU. (cociente arriba, divisor a la izquierda). Dos disposiciones distintas en el
+  mismo tema confunden, así que h08 ahora arma la galera: divisor rosa arriba a la derecha con
+  sus dos rayas, cociente cian debajo; el dividendo sigue en columnas por grado. Textos: «Va
+  arriba» → «Va debajo del divisor: es el cociente»; «¿Qué va arriba?» → «¿Qué va en el cociente?».
+- [x] **h08, el «resta» de P9:** P9 dice «Restar es cambiar el signo a TODO el renglón y sumar».
+  «Resta (el menos va a los dos) y baja el 6.» → «Resta: cambia el signo a los dos, suma y baja
+  el 6.»; la retro «El menos va a los dos» → «Cambia el signo a los dos». La fila «−( )» se queda.
+- [x] **h06, «molde»:** P4–P7 llaman *molde* a la fórmula del producto notable. «Sí tiene forma»
+  → «Sí tiene molde»; «aquí no hay atajo» → «aquí no hay molde»; «Ahora el atajo» → «Ahora el
+  molde». Las cuatro formas ya eran las de P7, tal cual.
+- [x] **h04, h05, h06, h10, «el término del medio»:** los Aprender nunca dicen «doble producto»;
+  P4 dice «el término del medio son los dos productos cruzados». Siete retros cambiadas.
+- [x] Vocabulario que ya coincidía y no se toca: tabla de productos y «Juntar semejantes» (P3),
+  el monomio que reparte (P2), cuadrado de un binomio / suma por diferencia / cubo de un binomio
+  (P4–P7), la fracción que se parte (P8), dividendo = divisor · cociente + residuo y «el residuo
+  aún cabe» (P10, h09).
+- [x] Personajes: Teo organiza el evento en los dos; Sofía solo aparece en los Aprender (P7, P8,
+  P10) y el que se equivoca por escrito en los Hacer sigue siendo el conejo pasante.
+- [x] Números distintos de los ejemplos de P1–P10 (P10 eligió los suyos distintos de h09).
+
+Evidencia a 320 y 375 px (h08 completo con un error de signo, h06 a 375) en la carpeta del
+proyecto `precalculo-polinomios/gen-hacer/alinear/`: sin errores de consola ni desborde; la galera
+de dl3 (x³ + 0x² + 0x − 8) cabe a 320 (296 de 296 px).

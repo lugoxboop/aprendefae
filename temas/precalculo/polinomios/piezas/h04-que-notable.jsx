@@ -27,8 +27,8 @@ export const RONDAS = [
       { id: "a", tex: "x^2+6x+9" }, { id: "b", tex: "x^2-6x+9" }, { id: "c", tex: "x^2-9" }, { id: "t", tex: "x^2+9", trampa: true },
     ],
     retro: {
-      "n1|b": "En (x + 3)² todo suma: el doble producto es +6x.", "n1|c": "x² − 9 es de (x + 3)(x − 3): el cuadrado sí tiene 6x.", "n1|t": "Falta el doble producto: 2 · x · 3 = 6x.",
-      "n2|a": "Con (x − 3)² el doble producto es −6x.", "n2|c": "x² − 9 es de suma por diferencia; (x − 3)² tiene −6x.", "n2|t": "Falta −6x, y (−3)² = +9: no hay resta de cuadrados.",
+      "n1|b": "En (x + 3)² todo suma: el término del medio es +6x.", "n1|c": "x² − 9 es de (x + 3)(x − 3): el cuadrado sí tiene 6x.", "n1|t": "Falta el término del medio: 2 · x · 3 = 6x.",
+      "n2|a": "Con (x − 3)² el término del medio es −6x.", "n2|c": "x² − 9 es de suma por diferencia; (x − 3)² tiene −6x.", "n2|t": "Falta −6x, y (−3)² = +9: no hay resta de cuadrados.",
       "n3|a": "En (x + 3)(x − 3) el 3x y el −3x se cancelan: no queda 6x.", "n3|b": "3x − 3x = 0: suma por diferencia no deja término en x.", "n3|t": "3 · (−3) = −9, no +9.",
     } },
   { id: "r2", titulo: "Los stands del pabellón",
