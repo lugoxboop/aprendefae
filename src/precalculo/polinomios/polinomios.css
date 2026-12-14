@@ -142,3 +142,49 @@
 .pc .po8-tapado-rect { aspect-ratio: 6 / 5; border: 2px solid var(--pc-ink2); border-left: 3px solid var(--t-fac); border-radius: 6px; display: grid; place-items: center; font-size: 19px; background: rgba(255,255,255,.03); }
 .pc .po8-tapado-frente { position: absolute; top: -24px; left: 50%; transform: translateX(-50%); font: 700 18px/1 Geist, Inter, sans-serif; }
 .pc .po8-tapado-fondo { position: absolute; left: -26px; top: 50%; transform: translateY(-50%) rotate(-90deg); font: 700 17px/1 Geist, Inter, sans-serif; }
+
+/* ── P9 · división larga: la galera ── */
+.pc .po9-pizarra { display: grid; gap: 6px; justify-items: center; }
+.pc .po9-dos { display: grid; gap: 10px; justify-items: center; width: 100%; }
+.pc .po9-galera { --po9-col: 48px; --po9-fila: 30px; max-width: 100%; display: flex; align-items: flex-start; font-size: 17px; }
+.pc .po9-num { --po9-col: 15px; --po9-fila: 20px; font: 600 15px/1 var(--pc-mono); }
+.pc .po9-izq { display: grid; column-gap: 6px; grid-auto-rows: var(--po9-fila); justify-items: end; align-items: center; padding-right: 8px; border-right: 2px solid var(--pc-ink2); }
+.pc .po9-num .po9-izq { justify-items: center; padding-right: 5px; }
+.pc .po9-der { display: grid; grid-template-rows: var(--po9-fila) auto; padding-left: 8px; }
+.pc .po9-divisor { display: flex; align-items: center; border-bottom: 2px solid var(--pc-ink2); padding: 0 4px 2px 0; white-space: nowrap; border-radius: 4px; }
+.pc .po9-cociente { display: flex; gap: 2px; align-items: center; padding-top: 3px; white-space: nowrap; font-weight: 700; }
+.pc .po9-celda { position: relative; display: inline-flex; align-items: center; white-space: nowrap; border-radius: 5px; padding: 0 1px; }
+.pc .po9-signo { display: inline-block; margin-right: 1px; }
+.pc .po9-cero { color: var(--pc-ink2); }
+.pc .po9-hueco { width: 100%; height: 70%; border-bottom: 2px dashed var(--pc-ink3); }
+.pc .po9-raya { align-self: start; height: 0; border-top: 2px solid var(--pc-ink2); width: 100%; }
+.pc .po9-tacha { position: relative; display: inline-block; opacity: .45; }
+.pc .po9-tacha::after { content: ""; position: absolute; left: 0; right: 0; top: 50%; border-top: 2px solid var(--pc-ink2); }
+.pc .po9-foco { outline: 2px solid currentColor; outline-offset: 1px; }
+.pc .po9-residuo { font-weight: 700; outline: 2px solid var(--t-cte); outline-offset: 1px; }
+.pc .po9-menos-num { justify-self: start; margin-left: -9px; }
+.pc .po9-leyenda { margin: 2px 0 0; font: 600 14px/1.3 var(--pc-sans); }
+.pc .po9-porque { margin: 0; }
+.pc .po9-pasos { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
+@media (max-width: 350px) {
+  .pc .po9-galera { --po9-col: 39px; font-size: 15px; }
+  .pc .po9-galera.po9-num { --po9-col: 15px; font-size: 15px; }
+  .pc .po9-izq { column-gap: 5px; }
+  .pc .po9-izq { padding-right: 5px; }
+  .pc .po9-der { padding-left: 5px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .pc .po9-llega { animation: po9-llega 650ms var(--pc-ease) both; }
+  .pc .po9-sale { animation: po9-sale 650ms var(--pc-ease) both; }
+  .pc .po9-voltea { animation: po9-voltea 520ms var(--pc-ease) both; }
+  .pc .po9-aparece { animation: ea-aparece 500ms var(--pc-ease) both; }
+  .pc .po9-traza { transform-origin: left; animation: po9-traza 400ms var(--pc-ease) both; }
+  .pc .po9-baja { animation: po9-baja 800ms var(--pc-ease) both; }
+  .pc .po9-entra { animation: po9-sale 650ms var(--pc-ease) both; }
+}
+@keyframes po9-llega { from { opacity: 0; transform: translate(-60px, -26px); } to { opacity: 1; transform: none; } }
+@keyframes po9-sale { from { opacity: 0; transform: translate(40px, -22px); } to { opacity: 1; transform: none; } }
+@keyframes po9-voltea { 0% { transform: rotateX(0); } 50% { transform: rotateX(90deg); } 100% { transform: none; } }
+@keyframes po9-traza { from { transform: scaleX(0); } to { transform: none; } }
+@keyframes po9-baja { from { transform: translateY(calc(var(--filas) * var(--po9-fila) * -1)); } to { transform: none; } }
+.pc .po9-enunciado { font-size: 19px; white-space: nowrap; text-align: center; }

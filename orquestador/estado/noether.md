@@ -1,3 +1,9 @@
+2026-12-14 07:49 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · rama claude/project-thread-j27kp9 (sobre la de P8 #1010), PR #1012 draft, sin publicar
+- **P9 División larga de polinomios** hecho y marcado: `Galera` (dividendo | divisor, columnas por grado; los signos de todo el producto giran; el término baja moviéndose) con 1 573 ÷ 12 arriba a la par (x = 10); falta un paso con 0x² y el renglón de signos cambiados; tú solo (2x³ + 3x² + 7) ÷ (x + 2) y ficha. Frío 4 rondas, verificador PASA a 320 y 375 en la 2.ª. Videos /mnt/project-files/precalculo/p9-division-larga-*.mp4.
+- T3 polinomios.aprender: 9/10. Siguiente turno: P10 algoritmo de la división (ficha + comprobación, reusa `Galera`).
+
 2026-12-13 23:31 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
 
 ## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · rama claude/project-thread-wzmt26 (sobre la de P7 #1008), PR #1010 draft, sin publicar
