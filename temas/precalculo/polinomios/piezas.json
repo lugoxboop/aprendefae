@@ -391,6 +391,22 @@
       "casoDelDia": false,
       "sala": false,
       "archivo": "piezas/a07-productos-notables.jsx"
+    },
+    {
+      "id": "pc-po-a08-polinomio-entre-monomio",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Polinomio entre monomio",
+      "concepto": "precalculo/polinomio-entre-monomio",
+      "subtema": "division",
+      "orden": 8,
+      "bases": [
+        "precalculo/producto-monomios",
+        "precalculo/monomio-por-polinomio"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a08-polinomio-entre-monomio.jsx"
     }
   ]
 }

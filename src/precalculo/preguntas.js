@@ -24,6 +24,7 @@ const MONITOR_N = "Eres monitor del taller de números reales de Precálculo.";
 const CUMBRE = "Organizas la cumbre de la oficina de cooperación.";
 const TEO = "Revisas los atajos que Teo, el pasante, usa para hacer cuentas.";
 const TALLER_EA = "Resuelves la tarea de expresiones algebraicas de Precálculo.";
+const DIVIDEN = "Revisas cómo dividen Teo y la pasante Sofía.";
 const INFORME = "Ayudas a Teo, el pasante, con las cuentas del informe.";
 
 const o = (texto, bien, devolucion) => ({ texto, bien, devolucion });
@@ -116,6 +117,17 @@ export const PREGUNTAS = {
     opciones: [o("Sofía: un factor suma y el otro resta", false, "Un más y un menos no bastan: deben ser los mismos dos términos. Con x = 1, el producto es 7 · 0 = 0 y Sofía da 1 − 6 = −5."), o("Teo: el 6 y el 1 son distintos, así que el molde no aplica", true, "Eso: suma por diferencia pide los mismos dos términos. Con x = 1, el producto es 7 · 0 = 0 y Teo da 1 + 5 − 6 = 0."), o("Los dos: con molde o sin él, el resultado es igual", false, "Con x = 1 el producto es 7 · 0 = 0; Sofía da −5 y Teo da 0. Solo coinciden cuando el molde sí aplica."), o("Ninguno: el bueno es x² − 5x − 6", false, "x · (−1) = −x y 6 · x = +6x: juntos dan +5x, no −5x. Teo lo hizo bien.")] },
   "po7-q3": { pieza: "pc-po-a07-productos-notables", subtema: "precalculo/productos-notables", rol: TALLER_PO, situacion: "Te piden multiplicar (5 + 2x)⁠(2x + 5) y dejar el resultado sin paréntesis.",
     pregunta: "¿Qué polinomio da (5 + 2x)⁠(2x + 5)?" },
+  /* ── T3 · P8 polinomio entre monomio (Noether) ── */
+  "po8-q1": { pieza: "pc-po-a08-polinomio-entre-monomio", subtema: "precalculo/polinomio-entre-monomio", rol: EVENTO, situacion: "La tarima rectangular tiene 4x² + 12x metros cuadrados de área y 4x metros de fondo.",
+    pregunta: "¿Cuánto mide la tarima de frente, en metros?",
+    opciones: [o("x + 12", false, "El 4x² ÷ 4x = x está bien. Pero 12x ÷ 4x también divide los números: 12 ÷ 4 = 3. Mira abajo."), o("x + 3", true, "Eso: 4x² ÷ 4x = x y 12x ÷ 4x = 3. Mira abajo cómo se ve en la tarima."), o("x² + 3", false, "El 3 está bien. Pero 4x² ÷ 4x = x: al dividir, los exponentes se restan. Mira abajo."), o("x² + 12", false, "Dos cosas: 4x² ÷ 4x = x, no x², y 12x ÷ 4x = 3, no 12. Mira abajo.")] },
+  "po8-q2": { pieza: "pc-po-a08-polinomio-entre-monomio", subtema: "precalculo/polinomio-entre-monomio", rol: DIVIDEN, situacion: "Para 6x² ÷ 6x², el último término, Sofía escribe 0: le queda 2x² − 3x. Teo escribe 1: 2x² − 3x + 1.",
+    pregunta: "¿Quién tiene razón?",
+    opciones: [o("Sofía: lo que se divide entre sí mismo se va y deja 0", false, "Se «va» la fracción, pero deja 1: 6 ÷ 6 = 1, como 5 ÷ 5. Con x = 1: (12 − 18 + 6) ÷ 6 = 0, y Sofía da 2 − 3 = −1."), o("Teo: algo distinto de 0 entre sí mismo da 1, como 5 ÷ 5", true, "Eso: 6 ÷ 6 = 1 y x² ÷ x² = x⁰ = 1. Con x = 1: (12 − 18 + 6) ÷ 6 = 0, y Teo da 2 − 3 + 1 = 0."), o("Los dos: sumar 0 o sumar 1 al final no cambia nada", false, "Sumar 1 sí cambia el valor: con x = 1, Teo da 2 − 3 + 1 = 0 y Sofía da 2 − 3 = −1."), o("Ninguno: 6x² ÷ 6x² da x, porque x² ÷ x² = x", false, "Los exponentes se restan: x² ÷ x² = x²⁻² = x⁰ = 1, como en A8. No queda x.")] },
+  "po8-q3": { pieza: "pc-po-a08-polinomio-entre-monomio", subtema: "precalculo/polinomio-entre-monomio", rol: EJEMPLO, situacion: "Ya se partió (10x³ − 4x² + 6x) ÷ 2x en tres fracciones, cada término entre 2x.",
+    pregunta: "¿Cuánto da el cociente, sin fracciones?" },
+  "po8-q4": { pieza: "pc-po-a08-polinomio-entre-monomio", subtema: "precalculo/polinomio-entre-monomio", rol: TALLER_PO, situacion: "Te piden dividir y dejar el resultado sin fracciones. Ojo: el divisor, −7x², es negativo.",
+    pregunta: "¿Cuánto da (21x⁵ − 14x³) ÷ (−7x²)?" },
   /* ── B0 · igualdad ── */
   "b0-q1": { pieza: "fu26-b0-igualdad", subtema: "fu-igualdad", rol: BASE, situacion: "En esta igualdad falta un número: el del cuadro.", datos: "2 + 3 = \\square + 1",
     pregunta: "¿Qué número va en el cuadro?", antes: "Completa la igualdad. Sin pensarlo mucho: lo primero que te salga. · ¿Qué número va en el cuadro?" },
