@@ -98,6 +98,15 @@ export const PREGUNTAS = {
     pregunta: "¿Cuánto da, escrito sin paréntesis?" },
   "po5-q5": { pieza: "pc-po-a05-suma-por-diferencia", subtema: "precalculo/suma-por-diferencia", rol: TALLER_PO, situacion: "Te piden multiplicar (6x − 1)⁠(6x + 1) y dejar el resultado sin paréntesis.",
     pregunta: "¿Cuánto da (6x − 1)⁠(6x + 1)?" },
+  /* ── T3 · P6 cubo de un binomio (Noether) ── */
+  "po6-q1": { pieza: "pc-po-a06-cubo-binomio", subtema: "precalculo/cubo-binomio", rol: EVENTO, situacion: "Teo arma cajas cúbicas para el material del evento. Cada arista mide x + 3 decímetros.",
+    pregunta: "¿Cuál es el volumen de la caja, en decímetros cúbicos?",
+    opciones: [o("x³ + 27", false, "Con x = 1 la caja mide 4 de arista: 4 · 4 · 4 = 64, y 1 + 27 = 28. Faltan términos: mira abajo cuáles."), o("x³ + 9x² + 27x + 27", true, "Eso: cuatro términos. Mira abajo de dónde sale cada uno."), o("x³ + 9", false, "3³ es 3 · 3 · 3 = 27, no 9. Y además faltan términos: mira abajo."), o("x³ + 9x² + 27x + 9", false, "Los del medio están bien. El último es 3³ = 3 · 3 · 3 = 27: mira abajo.")] },
+  "po6-q2": { pieza: "pc-po-a06-cubo-binomio", subtema: "precalculo/cubo-binomio", rol: EJEMPLO, situacion: "En (x − 4)³ quedó x³ − 12x² + 48x − 64. El −12x² salió con menos y el +48x con más.",
+    pregunta: "¿Qué hace que el +48x salga con más?",
+    opciones: [o("Lleva el −4 dos veces: menos por menos", true, "Eso: 3 · x · (−4) · (−4) = 3 · x · 16 = 48x, positivo."), o("El 3 le cambia el signo al −4", false, "El 3 también va en el −12x², y ese salió con menos. Multiplicar por 3 no cambia el signo."), o("La x sola siempre deja el término positivo", false, "3 · x · (−4) daría −12x, con x sola y negativo. Lo que cuenta es cuántas veces va el −4."), o("Lleva el −4 tres veces: menos por menos por menos", false, "Eso es (−4) · (−4) · (−4) = −64, el último término: tres menos dan menos.")] },
+  "po6-q3": { pieza: "pc-po-a06-cubo-binomio", subtema: "precalculo/cubo-binomio", rol: TALLER_PO, situacion: "Te piden desarrollar (2x − 1)³ y dejar el resultado sin paréntesis.",
+    pregunta: "¿Qué polinomio da (2x − 1)³?" },
   /* ── B0 · igualdad ── */
   "b0-q1": { pieza: "fu26-b0-igualdad", subtema: "fu-igualdad", rol: BASE, situacion: "En esta igualdad falta un número: el del cuadro.", datos: "2 + 3 = \\square + 1",
     pregunta: "¿Qué número va en el cuadro?", antes: "Completa la igualdad. Sin pensarlo mucho: lo primero que te salga. · ¿Qué número va en el cuadro?" },
