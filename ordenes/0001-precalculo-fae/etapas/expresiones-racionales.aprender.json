@@ -1,0 +1,63 @@
+{
+  "estado": "en-curso",
+  "dueno": "noether",
+  "piezas": [
+    {
+      "id": "R1",
+      "titulo": "Expresión racional y su dominio",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "R2",
+      "titulo": "Simplificar (F11 del piloto)",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "R3",
+      "titulo": "Multiplicar",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "R4",
+      "titulo": "Dividir",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "R5",
+      "titulo": "Sumar y restar con igual denominador",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "R6",
+      "titulo": "Mínimo común denominador",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "R7",
+      "titulo": "Sumar y restar con distinto denominador",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "R8",
+      "titulo": "Errores de reparto",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "R9",
+      "titulo": "Fracciones complejas",
+      "hecha": false,
+      "ref": null
+    }
+  ],
+  "decisiones": [],
+  "bloqueo": null,
+  "actualizado": "2026-12-14T16:11:55.929Z"
+}
