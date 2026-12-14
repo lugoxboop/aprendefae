@@ -1,4 +1,9 @@
-2026-12-14 11:31 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+2026-12-14 13:40 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Turno 2026-12-14 13:40 · Precálculo T5 · rama claude/project-thread-ssq87i (base = rama de R1, #1017), sin publicar
+- **R3 Multiplicar** hecho y marcado: problema antes (Teo multiplicó primero y quedó con dos cúbicos), ejemplo completo en pantalla partida (4/9 · 3/8 en primos junto a la algebraica, factores que viajan y se tachan en rosa), ejemplo al que le falta el final y tú solo escrito en numerador/denominador + ficha. Frío 3 rondas, verificador PASA en la 2.ª. Videos /mnt/project-files/precalculo/r3-multiplicar-*.mp4.
+- Nuevos exportados para R4–R9: `FraccionPasos`, `EntradaFraccion`, `revisarFraccion`.
+- Siguiente turno: R4 dividir. Prospectiva sigue en PF2.
 
 ## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · rama claude/project-thread-pv5c5l (base main), PR #1017 draft, sin publicar
 - T5 expresiones-racionales.aprender empezada: casillas R1–R9 en la cola y en `temas/precalculo/expresiones-racionales/noether-aprender.md`. R2 = F11 del piloto (#853), marcada sin rehacer.

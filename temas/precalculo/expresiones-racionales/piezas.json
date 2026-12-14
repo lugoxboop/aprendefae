@@ -60,6 +60,23 @@
       }
     },
     {
+      "id": "pc-fr-a03-multiplicar",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Multiplicar fracciones algebraicas",
+      "concepto": "precalculo/producto-racional",
+      "subtema": "multiplicacion-division",
+      "orden": 3,
+      "bases": [
+        "precalculo/simplificar-racional",
+        "precalculo/producto-fracciones",
+        "precalculo/factorizar"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a03-multiplicar.jsx"
+    },
+    {
       "id": "pc-fr-h03-costo-delegado",
       "tipo": "hacer",
       "formato": "componente",

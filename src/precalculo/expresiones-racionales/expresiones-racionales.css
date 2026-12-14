@@ -50,3 +50,44 @@
   .pc .fr-tabla-fila { font-size: 16px; }
   .pc .fr-sim-cuenta { font-size: 19px; }
 }
+
+/* ── R3 · multiplicar: pantalla partida y fracción con factores que viajan ── */
+.pc .fr3-linea { margin: 0; text-align: center; font-size: 20px; max-width: 100%; overflow-x: auto; overflow-y: hidden; padding: 2px 0; }
+.pc .fr3-chica { font-size: 17px; }
+.pc .fr3-larga { font-size: 17px; }
+.pc .fr3-teo, .pc .fr3-ejercicio, .pc .fr3-numeros { display: grid; gap: 6px; grid-template-columns: minmax(0, 1fr); }
+.pc .fr3-ley { text-align: center; margin: 0; color: var(--pc-ink2); white-space: normal; }
+.pc .fr3-pasos { display: grid; gap: 10px; grid-template-columns: minmax(0, 1fr); }
+.pc .fr3-partida { display: grid; gap: 10px; grid-template-columns: minmax(0, 1fr); }
+.pc .fr3-lado { display: grid; gap: 6px; grid-template-columns: minmax(0, 1fr); min-width: 0; }
+.pc .fr3-lado-num { padding-bottom: 10px; border-bottom: 1px dashed var(--pc-borde); }
+.pc .fr3-paso-n { display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: var(--pc-accent); color: var(--pc-bg); font-size: 12px; margin-right: 4px; vertical-align: 1px; }
+
+.pc .fr-fp { display: flex; align-items: center; justify-content: center; gap: 6px 10px; flex-wrap: wrap; font-size: 19px; }
+.pc .fr-fp-frac { display: inline-grid; gap: 4px; justify-items: center; min-width: 0; }
+.pc .fr-fp-frac .pc-expr { justify-content: center; gap: 2px; }
+.pc .fr-fp-raya { justify-self: stretch; border-top: 2px solid var(--pc-ink); }
+.pc .fr-fp-resto { font-size: 17px; color: var(--pc-ink2); }
+/* Cancelar no es un error: la raya va en rosa (t-fac), no en coral. */
+.pc .fr-fp .pc-tachado::after, .pc .fr-fp .pc-fantasma.t-fac::after { content: ""; position: absolute; left: -2px; right: -2px; top: 36%; border-top: 2.5px solid var(--t-fac); transform: rotate(-9deg); }
+/* El factor que se va no parte línea mientras viaja (verificador, 1.ª ronda). */
+.pc .fr-fp .pc-fantasma { white-space: nowrap; }
+
+/* ── EntradaFraccion: numerador y denominador apilados ── */
+.pc .fr-ef-frac { display: grid; gap: 4px; grid-template-columns: minmax(0, 1fr); }
+.pc .fr-ef-piso { display: grid; grid-template-columns: 6.6em minmax(0, 1fr); align-items: center; gap: 8px; }
+.pc .fr-ef-piso label { font: 700 14px var(--pc-sans); }
+.pc .fr-ef-num label { color: var(--t-lin); }
+.pc .fr-ef-den label { color: var(--t-cte); }
+.pc .fr-ef-piso .pc-campo[data-activo="1"] { outline: 2px solid var(--pc-accent); outline-offset: 1px; }
+.pc .fr-ef-raya { height: 3px; border-radius: 2px; background: var(--pc-ink); margin-left: calc(6.6em + 8px); }
+.pc .fr-ef-pie { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.pc .fr-ef-vista { flex: 1; min-width: 0; min-height: 56px; overflow-x: auto; }
+
+@media (max-width: 360px) {
+  .pc .fr-fp { font-size: 17px; }
+  .pc .fr3-linea { font-size: 18px; }
+  .pc .fr3-chica, .pc .fr3-larga { font-size: 15.5px; }
+  .pc .fr-ef-piso { grid-template-columns: 6em minmax(0, 1fr); }
+  .pc .fr-ef-raya { margin-left: calc(6em + 8px); }
+}
