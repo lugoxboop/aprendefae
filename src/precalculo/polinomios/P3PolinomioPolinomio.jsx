@@ -305,7 +305,7 @@ const PASOS_P4 = [
       { k: "r1", tex: "x^3" }, { k: "o1", op: "-" }, { k: "s2", tex: cuad("x^2"), desde: "r2" }, { k: "o2", op: "-" }, { k: "s3", tex: lin("11x"), desde: "r3" },
       { k: "o5", op: "+" }, { k: "r6", tex: cte("15") },
     ],
-    hueco: { q: Q("po3-q4"), teclas: TECLAS_POLI, placeholder: "Escribe aquí", ejercicio: P4_RES },
+    hueco: { q: Q("po3-q4"), teclas: TECLAS_POLI, placeholder: "Escribe", ejercicio: P4_RES },
     porque: "Un solo término de cada grado." },
 ];
 function P4UnPaso({ listo }) {
@@ -336,7 +336,7 @@ function P5Solo({ listo }) {
         <span className="pc-rotulo">Tú solo · polinomio por polinomio</span>
         <p className="ea-linea ea-grande"><M t={`(${lin("3x")} - ${cte("2")})(${lin("2x")} + ${cte("5")})`} /></p>
       </div>
-      <EntradaMate q={Q("po3-q5")} datos={false} etiqueta="Sin paréntesis" placeholder="Escribe aquí" teclas={TECLAS_POLI} ejercicio={P5_RES} onBien={() => { setBien(true); listo(); }} />
+      <EntradaMate q={Q("po3-q5")} datos={false} etiqueta="Sin paréntesis" placeholder="Escribe" teclas={TECLAS_POLI} ejercicio={P5_RES} onBien={() => { setBien(true); listo(); }} />
       {bien && (
         <AlaVista>
           <Ficha titulo="Polinomio por polinomio" boton="Ver la ficha: polinomio por polinomio"

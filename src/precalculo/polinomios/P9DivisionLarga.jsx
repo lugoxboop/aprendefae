@@ -316,7 +316,7 @@ function P2UnPaso({ listo }) {
     { hasta: 0, porque: "x³ − 7x + 6 salta del grado 3 al 1. El ejemplo lo escribe como x³ + 0x² − 7x + 6.", pregunta: Q("po9-q3") },
     { hasta: 0, porque: "Se escribe 0x²: el valor no cambia y cada grado tiene su columna." },
     { hasta: idx(F2, 0, "multiplica"), porque: "x³ ÷ x = x². Multiplica: x²(x − 2) = x³ − 2x². El −2x² cae en la columna del 0x²." },
-    { hasta: idx(F2, 0, "baja"), porque: "Sumas 0x² + 2x² = 2x² y baja el −7x.", hueco: { q: Q("po9-q4"), teclas: TECLAS_POLI, placeholder: "Escribe aquí", ejercicio: P2_RES } },
+    { hasta: idx(F2, 0, "baja"), porque: "Sumas 0x² + 2x² = 2x² y baja el −7x.", hueco: { q: Q("po9-q4"), teclas: TECLAS_POLI, placeholder: "Escribe", ejercicio: P2_RES } },
     { hasta: idx(F2, 1, "multiplica"), porque: "2x² ÷ x = 2x, y 2x(x − 2) = 2x² − 4x." },
     { hasta: idx(F2, 1, "baja"), porque: "Cambia los dos signos: −2x² + 4x. Suma: −7x + 4x = −3x. Baja el +6." },
     { hasta: idx(F2, 2, "multiplica"), porque: "−3x ÷ x = −3, y −3(x − 2) = −3x + 6." },
@@ -362,10 +362,10 @@ function P3Solo({ listo }) {
         <span className="pc-rotulo">Tú solo · división larga</span>
         <p className="ea-linea po9-enunciado"><M t="(2x^3 + 3x^2 + 7) \div (\htmlClass{t-fac}{x + 2})" /></p>
       </div>
-      <EntradaMate q={Q("po9-q5")} datos={false} etiqueta="El cociente" placeholder="Escribe aquí" teclas={TECLAS_POLI} ejercicio={P3_COC} onBien={() => setCoc(true)} />
+      <EntradaMate q={Q("po9-q5")} datos={false} etiqueta="El cociente" placeholder="Escribe" teclas={TECLAS_POLI} ejercicio={P3_COC} onBien={() => setCoc(true)} />
       {coc && (
         <AlaVista>
-          <EntradaMate q={Q("po9-q6")} datos={false} etiqueta="El residuo" placeholder="Un número" teclas={false} ejercicio={P3_RESIDUO} onBien={() => { setRes(true); listo(); }} />
+          <EntradaMate q={Q("po9-q6")} datos={false} etiqueta="El residuo" placeholder="Número" teclas={false} ejercicio={P3_RESIDUO} onBien={() => { setRes(true); listo(); }} />
         </AlaVista>
       )}
       {res && (

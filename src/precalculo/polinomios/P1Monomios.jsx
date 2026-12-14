@@ -348,7 +348,7 @@ const PASOS_P4 = [
     porque: "Se reordena: números con números, x con x. −x⁴ es −1 · x⁴." },
   { lectura: "menos 6 x a la 6",
     partes: [t("r", mono("-6", 6), { desde: "c" })],
-    hueco: { q: Q("po1-q4"), teclas: TECLAS_MONO, placeholder: "Escribe aquí", ejercicio: P4_RES },
+    hueco: { q: Q("po1-q4"), teclas: TECLAS_MONO, placeholder: "Escribe", ejercicio: P4_RES },
     porque: "6 · (−1) = −6 y x² · x⁴ = x⁶." },
 ];
 function P4UnPaso({ listo }) {
@@ -381,7 +381,7 @@ function P5Solo({ listo }) {
         <span className="pc-rotulo">Tú solo · producto de monomios</span>
         <p className="ea-linea ea-grande"><M t={`(${mono("-2", 3)})(${mono("-7", 4)})`} /></p>
       </div>
-      <EntradaMate q={Q("po1-q5")} datos={false} etiqueta="Un solo monomio" placeholder="Escribe aquí" teclas={TECLAS_MONO} ejercicio={P5_RES} onBien={() => { setBien(true); listo(); }} />
+      <EntradaMate q={Q("po1-q5")} datos={false} etiqueta="Un solo monomio" placeholder="Escribe" teclas={TECLAS_MONO} ejercicio={P5_RES} onBien={() => { setBien(true); listo(); }} />
       {bien && (
         <AlaVista>
           <Ficha titulo="Multiplicación de monomios" boton="Ver la ficha: multiplicación de monomios"

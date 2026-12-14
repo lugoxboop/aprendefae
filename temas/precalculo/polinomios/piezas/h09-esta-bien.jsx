@@ -38,10 +38,11 @@ export const ITEMS = [
 ];
 
 const CSS = `
-.h09-ficha { display: grid; grid-template-columns: auto 1fr; gap: 4px 10px; align-items: center; padding: 14px 12px; border-radius: 12px; background: #fffbe9; color: #121418; box-shadow: 0 10px 24px rgba(0,0,0,.35); font-size: 16px; border-top: 6px solid #F592CF; }
+.h09-ficha { display: grid; grid-template-columns: 1fr; gap: 2px; align-items: center; padding: 14px 12px; border-radius: 12px; background: #fffbe9; color: #121418; box-shadow: 0 10px 24px rgba(0,0,0,.35); font-size: 16px; border-top: 6px solid #F592CF; }
 .h09-ficha .katex { color: #121418; }
-.h09-ficha dt { font: 700 11px/1.2 "Geist Mono", monospace; letter-spacing: .06em; text-transform: uppercase; color: #565C66; }
-.h09-ficha dd { margin: 0; min-width: 0; overflow-x: auto; white-space: nowrap; }
+.h09-ficha dt { font: 700 12px/1.2 "Geist Mono", monospace; letter-spacing: .06em; text-transform: uppercase; color: #565C66; }
+.h09-ficha dd { margin: 0 0 4px; min-width: 0; white-space: nowrap; }
+@media (max-width: 359px) { .h09-ficha { font-size: 15px; padding: 12px 10px; } }
 .h09-ops { display: grid; gap: 8px; }
 .h09-op { display: flex; gap: 10px; align-items: center; min-height: 52px; padding: 8px 12px; border-radius: 12px; border: 1.5px solid #3A3F49; background: #262A32; color: #F4F5F7; font: 600 15.5px/1.25 Geist, Inter, sans-serif; text-align: left; cursor: pointer; touch-action: manipulation; }
 .h09-op b { display: grid; place-items: center; flex: none; width: 28px; height: 28px; border-radius: 8px; background: #1B1E24; font: 700 14px/1 "Geist Mono", monospace; }
@@ -51,7 +52,9 @@ const CSS = `
 .h09-op:focus-visible { outline: 3px solid #F2C14E; outline-offset: 2px; }
 .h09-check { display: grid; grid-template-columns: auto 1fr; gap: 10px; align-items: start; padding: 10px 12px; border-radius: 12px; background: #1B1E24; border: 1px solid #3A3F49; }
 .h09-check ol { margin: 0; padding: 0; list-style: none; display: grid; gap: 4px; font-size: 15px; }
-.h09-check li { animation: h09-entra 360ms cubic-bezier(.3,.9,.4,1) both; overflow-x: auto; }
+.h09-check li { animation: h09-entra 360ms cubic-bezier(.3,.9,.4,1) both; }
+.h09-linea { display: block; }
+.h09-linea .katex-html { white-space: nowrap; }
 @keyframes h09-entra { from { opacity: 0; transform: translateX(-10px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .h09-check li { animation: none; } }
 `;
@@ -63,9 +66,9 @@ function Comprobacion({ it }) {
   const gradoOk = grado(it.r) < grado(it.d);
   const rTex = it.r.length ? texP(it.r) : "0";
   const filas = [
-    { tex: `(${texP(it.d)})(${texP(it.q)})=${texP(prod)}` },
-    { tex: `${texP(prod)}+${it.r.length ? `(${rTex})` : "0"}=${texP(tot)}` },
-    { tex: `${texP(tot)}\\ ${iguales ? "=" : "\\neq"}\\ ${texP(it.D)}`, ok: iguales, txt: iguales ? "igual al dividendo" : "no es el dividendo" },
+    { tex: `(${texP(it.d)})(${texP(it.q)})`, der: `=${texP(prod)}` },
+    { tex: `${texP(prod)}+${it.r.length ? `(${rTex})` : "0"}`, der: `=${texP(tot)}` },
+    { tex: texP(tot), der: `${iguales ? "=" : "\\neq"}\\ ${texP(it.D)}`, ok: iguales, txt: iguales ? "igual al dividendo" : "no es el dividendo" },
     { tex: `\\text{grado}(${rTex})${gradoOk ? "<" : "\\geq"}\\text{grado}(${texP(it.d)})`, ok: gradoOk, txt: gradoOk ? "el residuo ya no cabe" : "el residuo aún cabe" },
   ];
   return (
@@ -76,7 +79,8 @@ function Comprobacion({ it }) {
         <ol>
           {filas.map((f, k) => (
             <li key={k} style={{ animationDelay: `${k * 380}ms` }}>
-              <Formula tex={f.tex} />
+              <span className="h09-linea"><Formula tex={f.tex} /></span>
+              {f.der && <span className="h09-linea"><Formula tex={f.der} /></span>}
               {f.txt && <span style={{ marginLeft: 6, font: "700 13px Geist, Inter, sans-serif", color: f.ok ? COLOR.bien : COLOR.mal }}>{f.ok ? "✓" : "✗"} {f.txt}</span>}
             </li>
           ))}

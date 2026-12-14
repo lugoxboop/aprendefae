@@ -36,6 +36,10 @@ const CSS = `
 .h03-libreta { position: relative; padding: 18px 12px 12px 32px; border-radius: 10px; background: #fffbe9; color: #121418; font-size: 21px; text-align: center; box-shadow: 0 10px 24px rgba(0,0,0,.35);
   background-image: radial-gradient(circle at 14px 50%, #151a26 5px, transparent 6px), repeating-linear-gradient(#fffbe9 0 33px, #dfe6f2 33px 34px); background-size: 28px 26px, auto; background-repeat: repeat-y, repeat; }
 .h03-libreta .katex { color: #121418; }
+.h03-linea { display: block; }
+.h03-linea .katex-html { white-space: nowrap; }
+.of[data-pieza] .ea-comprueba .katex-html { white-space: nowrap; }
+@media (max-width: 359px) { .h03-libreta { font-size: 18px; padding-left: 28px; } }
 .h03-sello { position: absolute; right: 6px; top: -12px; background: #fffbe9; padding: 2px 7px; border: 2.5px solid currentColor; border-radius: 6px; font: 800 12px/1.2 "Geist Mono", monospace; transform: rotate(-7deg); }
 `;
 
@@ -83,7 +87,7 @@ export default function H03CuentasPasante({ pieza, terminar, onFallo }) {
       <div style={{ display: "flex", alignItems: "flex-end", gap: 6 }}>
         <Conejo tamano={84} animo={juicio ? (l.error ? "triste" : "feliz") : "tranquila"} style={{ flex: "none" }} />
         <div className="h03-libreta" key={l.id} style={{ flex: 1, minWidth: 0 }}>
-          <Formula tex={`${l.izq}=${l.der}`} />
+          <span className="h03-linea"><Formula tex={l.izq} /></span><span className="h03-linea"><Formula tex={`=${l.der}`} /></span>
           {juicio && <span className="h03-sello of-cae" style={{ color: l.error ? "#c2410c" : "#0f766e" }}>{l.error ? "✗ ERROR" : "✓ BIEN"}</span>}
         </div>
       </div>

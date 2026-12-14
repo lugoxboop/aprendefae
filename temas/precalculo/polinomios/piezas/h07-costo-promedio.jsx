@@ -39,6 +39,8 @@ const CSS = `
 .h07-hoja .katex { color: #121418; }
 .h07-ley { display: flex; gap: 12px; justify-content: center; font: 600 12px/1.2 Geist, Inter, sans-serif; color: #565C66; }
 .h07-ley i { font-style: normal; font-weight: 800; }
+.h07-linea { display: block; }
+.h07-linea .katex-html { white-space: nowrap; }
 .h07-vuelta { display: grid; grid-template-columns: auto 1fr; gap: 8px; align-items: center; padding: 8px 10px; border-radius: 12px; background: #1B1E24; border: 1px solid #3A3F49; font-size: 16px; }
 `;
 
@@ -113,7 +115,8 @@ export default function H07CostoPromedio({ pieza, terminar, onFallo }) {
           <Gato tamano={70} animo="feliz" />
           <div>
             <p className="of-rotulo">El gato multiplica de vuelta</p>
-            <Formula tex={`${texT(it.den, true)}\\,(${texP(coc)})=${texP(it.num)}\\ \\checkmark`} />
+            <span className="h07-linea"><Formula tex={`${texT(it.den, true)}\\,(${texP(coc)})`} /></span>
+            <span className="h07-linea"><Formula tex={`=${texP(it.num)}\\ \\checkmark`} /></span>
           </div>
         </div>
       )}

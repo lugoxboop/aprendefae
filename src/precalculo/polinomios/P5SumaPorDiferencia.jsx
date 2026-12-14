@@ -276,7 +276,7 @@ const PASOS_P4 = [
     porque: "Cada término por cada término. El último paso te toca." },
   { lectura: "x a la cuarta menos 36",
     partes: [{ k: "r1", tex: cuad("x^4"), desde: "a2" }, { k: "o3", op: "-" }, { k: "r3", tex: cte("36"), desde: "b2" }],
-    hueco: { q: Q("po5-q4"), teclas: TECLAS_POLI, placeholder: "Exponente: ^", ejercicio: P4_RES },
+    hueco: { q: Q("po5-q4"), teclas: TECLAS_POLI, placeholder: "Ej.: a^2", ejercicio: P4_RES },
     porque: "Lo que queda tras operar y juntar." },
 ];
 function P4UnPaso({ listo }) {
@@ -309,7 +309,7 @@ function P5Solo({ listo }) {
         <span className="pc-rotulo">Tú solo · suma por diferencia</span>
         <p className="ea-linea ea-grande"><M t={`(${lin("6x")} - ${cte("1")})(${lin("6x")} + ${cte("1")})`} /></p>
       </div>
-      <EntradaMate q={Q("po5-q5")} datos={false} etiqueta="Sin paréntesis" placeholder="Exponente: ^" teclas={TECLAS_POLI} ejercicio={P5_RES} onBien={() => { setBien(true); listo(); }} />
+      <EntradaMate q={Q("po5-q5")} datos={false} etiqueta="Sin paréntesis" placeholder="Ej.: a^2" teclas={TECLAS_POLI} ejercicio={P5_RES} onBien={() => { setBien(true); listo(); }} />
       {bien && (
         <AlaVista>
           <Ficha titulo="Suma por diferencia" boton="Ver la ficha: suma por diferencia"

@@ -246,7 +246,7 @@ function P4Solo({ listo }) {
         <p className="ea-linea ea-grande"><M t={`(${ct("5")} + ${li("2x")})(${li("2x")} + ${ct("5")})`} /></p>
       </div>
       <p className="pc-texto">Los números van con el teclado de tu teléfono; las teclas de abajo traen x, ^ y los signos. Los términos, en el orden que quieras.</p>
-      <EntradaMate q={Q("po7-q3")} datos={false} etiqueta="Sin paréntesis" placeholder="Ej.: x^2+3x" teclas={TECLAS_POLI} ejercicio={P4_RES} onBien={() => { setBien(true); listo(); }} />
+      <EntradaMate q={Q("po7-q3")} datos={false} etiqueta="Sin paréntesis" placeholder="Ej.: a^2" teclas={TECLAS_POLI} ejercicio={P4_RES} onBien={() => { setBien(true); listo(); }} />
       {bien && (
         <AlaVista>
           <Ficha titulo="¿Qué forma tiene? Productos notables" boton="Ver la ficha: ¿qué forma tiene?"

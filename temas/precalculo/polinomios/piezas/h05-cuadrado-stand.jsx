@@ -34,6 +34,8 @@ const PASANTE = new Set(["0-0", "1-1"]);
 const CSS = `
 .h05-nota { display: flex; align-items: center; gap: 8px; padding: 8px 10px; border-radius: 12px; background: #fffbe9; color: #121418; box-shadow: 0 8px 18px rgba(0,0,0,.3); font-size: 17px; white-space: nowrap; }
 .h05-nota .katex { color: #121418; }
+.h05-nota { flex-direction: column; align-items: flex-start; gap: 0; }
+.h05-linea { display: block; }
 .h05-nota .cancel-pad { color: #c2410c; }
 `;
 
@@ -75,7 +77,7 @@ export default function H05CuadradoStand({ pieza, terminar, onFallo }) {
         <div style={{ paddingBottom: 12, minWidth: 0 }}>
           <p className="of-rotulo">{it.titulo}</p>
           <div className="h05-nota" style={{ marginTop: 4 }}>
-            <Formula tex={`(${lado})^2=${faltan === 0 ? `\\cancel{${it.pasante}}` : it.pasante}`} />
+            <span className="h05-linea"><Formula tex={`(${lado})^2`} /></span><span className="h05-linea"><Formula tex={`=${faltan === 0 ? `\\cancel{${it.pasante}}` : it.pasante}`} /></span>
           </div>
         </div>
       </div>

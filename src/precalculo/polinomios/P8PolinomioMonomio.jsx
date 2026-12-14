@@ -179,7 +179,7 @@ const PASOS_P2 = [
 function P2Ejemplo({ listo }) {
   const [fin, setFin] = useState(false);
   return (
-    <div className="nr-n9-pasos po1-pasos">
+    <div className="nr-n9-pasos po1-pasos po8-pasos">
       <p className="pc-contexto">Ejemplo resuelto: polinomio entre monomio. <span className="po8-leyenda-in"><span className="t-fac">divisor</span> · <span className="t-lin">cociente</span></span></p>
       <PasoAPaso pasos={PASOS_P2} onFin={() => { setFin(true); listo(); }} />
       {fin && (
@@ -216,7 +216,7 @@ const PASOS_P3 = [
     porque: "El 2x va debajo de cada término. Las cuentas te tocan." },
   { lectura: "5 x al cuadrado menos 2 x más 3",
     partes: [t("q1", lin("5x^2"), { desde: "f1" }), op("o1", "-"), t("q2", lin("2x"), { desde: "f2" }), op("o2", "+"), t("q3", lin("3"), { desde: "f3" })],
-    hueco: { q: Q("po8-q3"), teclas: TECLAS_POLI, placeholder: "Escribe aquí", ejercicio: P3_RES },
+    hueco: { q: Q("po8-q3"), teclas: TECLAS_POLI, placeholder: "Escribe", ejercicio: P3_RES },
     porque: "10 ÷ 2 = 5 con x³ ÷ x = x²; −4 ÷ 2 = −2 con x² ÷ x = x; 6x ÷ 2x = 3." },
   { lectura: "Prueba: 2 x por 5 x al cuadrado menos 2 x más 3 da 10 x al cubo menos 4 x al cuadrado más 6 x",
     partes: [t("d", fac("2x")), t("p", `(${lin("5x^2")} - ${lin("2x")} + ${lin("3")})`), { k: "br", br: true }, t("r", "= 10x^3 - 4x^2 + 6x\\;\\checkmark")],
@@ -224,7 +224,7 @@ const PASOS_P3 = [
 ];
 function P3UnPaso({ listo }) {
   return (
-    <div className="nr-n9-pasos po1-pasos">
+    <div className="nr-n9-pasos po1-pasos po8-pasos">
       <p className="pc-contexto">Ejemplo resuelto con un paso que te toca a ti.</p>
       <PasoAPaso pasos={PASOS_P3} onFin={listo} />
     </div>
@@ -252,7 +252,7 @@ function P4Solo({ listo }) {
         <span className="pc-rotulo">Tú solo · polinomio entre monomio</span>
         <p className="ea-linea ea-grande"><M t={fr("21x^5 - 14x^3", "-7x^2")} /></p>
       </div>
-      <EntradaMate q={Q("po8-q4")} datos={false} etiqueta="El cociente" placeholder="Escribe aquí" teclas={TECLAS_POLI} ejercicio={P4_RES} onBien={() => { setBien(true); listo(); }} />
+      <EntradaMate q={Q("po8-q4")} datos={false} etiqueta="El cociente" placeholder="Escribe" teclas={TECLAS_POLI} ejercicio={P4_RES} onBien={() => { setBien(true); listo(); }} />
       {bien && (
         <AlaVista>
           <div className="pc-pizarra po8-prueba-caja">

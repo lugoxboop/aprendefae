@@ -146,7 +146,7 @@ function P1Caja({ listo }) {
     <>
       <p className="pc-globo po4-globo">Aún no lo vimos: predice.</p>
       <Enunciado q={q} datos={false} />
-      <PrediccionAVista q={q} tex={["x^3 + 27", "x^3 + 9x^2 + 27x + 27", "x^3 + 9", "x^3 + 9x^2 + 27x + 9"]} onElegir={(o) => setOp((e) => e || o)} />
+      <div className="po6-pred"><PrediccionAVista q={q} tex={["x^3 + 27", "x^3 + 9x^2 + 27x + 27", "x^3 + 9", "x^3 + 9x^2 + 27x + 9"]} onElegir={(o) => setOp((e) => e || o)} /></div>
       <div className="pc-pizarra po2-pizarra po6-pizarra" ref={pizarra} style={{ scrollMarginBottom: 96 }} aria-live="polite">
         <span className="pc-rotulo">{ROTULO[fase]}</span>
         <div className="po2-expr po6-expr" aria-hidden="true"><Expresion partes={partesP1(fase)} lectura="" sinCorte={fase !== 6} /></div>
@@ -228,10 +228,10 @@ function P3Solo({ listo }) {
         <p className="ea-linea ea-grande"><M t={`(2x - 1)^3`} /></p>
       </div>
       <p className="pc-texto">Los números van con el teclado de tu teléfono; las teclas de abajo traen x, ^ y los signos. Los términos, en el orden que quieras.</p>
-      <EntradaMate q={Q("po6-q3")} datos={false} etiqueta="Sin paréntesis" placeholder="Ej.: x^3+2x" teclas={TECLAS_POLI} ejercicio={P3_RES} onBien={() => { setBien(true); listo(); }} />
+      <EntradaMate q={Q("po6-q3")} datos={false} etiqueta="Sin paréntesis" placeholder="Ej.: a^3" teclas={TECLAS_POLI} ejercicio={P3_RES} onBien={() => { setBien(true); listo(); }} />
       {bien && (
         <AlaVista>
-          <Ficha titulo="Cubo de un binomio" boton="Ver la ficha: cubo de un binomio"
+          <Ficha clase="po6-ficha" titulo="Cubo de un binomio" boton="Ver la ficha: cubo de un binomio"
             definicion={<>Es un producto notable: siempre <strong>cuatro términos</strong>, con 1, 3, 3, 1 adelante.
               <span className="nr-sin-corte po6-def-f"><M t="(a + b)^3 = a^3 + 3a^2b + 3ab^2 + b^3" /></span>
               <span className="nr-sin-corte po6-def-f"><M t="(a - b)^3 = a^3 - 3a^2b + 3ab^2 - b^3" /></span>

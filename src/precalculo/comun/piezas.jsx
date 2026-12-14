@@ -171,7 +171,7 @@ export function EntradaMate({ q, datos = true, ejercicio, etiqueta = "Tu respues
 }
 
 /* ── Ficha: la definición formal, aparte (hoja inferior con <dialog>) ─ */
-export function Ficha({ titulo, definicion, ejemplos = [], contraejemplos = [], boton = "Ver la definición" }) {
+export function Ficha({ titulo, definicion, ejemplos = [], contraejemplos = [], boton = "Ver la definición", clase = "" }) {
   const ref = useRef(null);
   const tituloId = useId();
   useEffect(() => {
@@ -184,7 +184,7 @@ export function Ficha({ titulo, definicion, ejemplos = [], contraejemplos = [], 
   return (
     <>
       <button type="button" className="pc-enlace" onClick={() => { const d = ref.current; d?.showModal(); /* abre arriba, en el título: una ficha larga no debe empezar en «Cerrar» */ d?.querySelector("h2")?.focus(); if (d) d.scrollTop = 0; }}>{boton}</button>
-      <dialog ref={ref} className="pc-ficha" aria-labelledby={tituloId}>
+      <dialog ref={ref} className={clase ? `pc-ficha ${clase}` : "pc-ficha"} aria-labelledby={tituloId}>
         <div className="pc-ficha-cuerpo">
           <span className="pc-rotulo">Ficha</span>
           <h2 id={tituloId} tabIndex={-1} style={{ outline: "none" }}>{titulo}</h2>
