@@ -91,7 +91,8 @@ const CSS = `
 .h08-cociente { justify-content: flex-start; align-self: start; gap: 2px; border-left: 2.5px solid #121418; padding: 0 6px 0 8px; color: #1f7f99; font-weight: 700; white-space: nowrap; }
 .h08-cociente .katex { color: #1f7f99; }
 .h08-divisor .katex { color: #b3277f; }
-@media (max-width: 350px) { .h08-div { padding: 10px 4px 8px; } .h08-rej { font-size: 15px; } .h08-c { padding: 0 1px; } .h08-etq { font-size: 12px; padding-right: 3px; } .h08-divisor, .h08-cociente { padding: 0 2px 0 5px; } }
+@media (max-width: 420px) { .h08-rej { font-size: 15.5px; --h08-col: 31px; } .h08-c { padding: 0 2px; } .h08-divisor, .h08-cociente { padding: 0 3px 0 6px; } }
+@media (max-width: 350px) { .h08-div { padding: 10px 4px 8px; } .h08-rej { font-size: 14px; --h08-col: 28px; } .h08-c { padding: 0 1px; } .h08-etq { font-size: 12px; padding-right: 3px; } .h08-divisor, .h08-cociente { padding: 0 2px 0 5px; } }
 .h08-prod { background: rgba(245,146,207,.16); border-radius: 6px; }
 .h08-raya { border-top: 2px solid #121418; }
 .h08-hueco { display: inline-grid; place-items: center; min-width: 34px; height: 28px; border-radius: 7px; border: 2px dashed #6F86FF; color: #3b4fd0; font: 700 15px/1 "Geist Mono", monospace; background: rgba(111,134,255,.1); }
@@ -189,7 +190,7 @@ export default function H08DivisionLarga({ pieza, terminar, onFallo }) {
       </div>
       <div className="h08-pasos" aria-hidden="true">{["Divide", "Multiplica", "Resta y baja"].map((e) => <span key={e} data-on={etapa === e ? "1" : "0"}>{e}</span>)}</div>
       <div className="h08-div" key={it.id} data-escena role="img" aria-label={`División larga de ${textoP(aTerminos(it.D))} entre ${divisorTex}`}>
-        <div className="h08-rej" style={{ gridTemplateColumns: `auto repeat(${COLS - 1}, minmax(34px, auto)) auto` }}>
+        <div className="h08-rej" style={{ gridTemplateColumns: `auto repeat(${COLS - 1}, minmax(var(--h08-col, 34px), auto)) auto` }}>
           <span className="h08-c h08-etq" style={{ gridColumn: 1 }} />
           {Array.from({ length: grado + 1 }, (_, k) => { const e = grado - k; return <span key={"cab" + e} className="h08-c h08-cab" style={{ gridColumn: col(e), borderColor: COL_GRADO(e) }}>{e === 0 ? "NÚM." : e === 1 ? "x" : `x${"²³"[e - 2]}`}</span>; })}
           <span className="h08-c h08-etq" style={{ gridColumn: 1 }} />

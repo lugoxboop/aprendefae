@@ -141,7 +141,7 @@ function P1Sala({ listo }) {
                 <span>{x}</span>
                 <span className="t-cte">{d}</span>
                 {d === 0
-                  ? <span className="fr-noexiste"><M t={`${num("600")} \\div ${den("0")}`} /> no existe</span>
+                  ? <span className="fr-noexiste"><span style={{ whiteSpace: "nowrap" }}><M t={`${num("600")} \\div ${den("0")}`} /></span> no existe</span>
                   : <span><M t={`${num("600")} \\div ${den(d)} = ${600 / d}`} /></span>}
               </div>
             );
@@ -319,7 +319,7 @@ function EntradaValores({ q, onBien }) {
       <Enunciado q={q} datos={false} />
       <label htmlFor="fr1-valores" className="pc-rotulo">Los valores prohibidos</label>
       <div className="pc-campo-fila">
-        <input id="fr1-valores" ref={campo} className="pc-campo" value={texto} readOnly={fin} placeholder="Ej.: 1, 4" inputMode="decimal"
+        <input id="fr1-valores" ref={campo} className="pc-campo" value={texto} readOnly={fin} placeholder="1, 4" inputMode="decimal"
           autoComplete="off" autoCorrect="off" autoCapitalize="off" spellCheck={false}
           onChange={(ev) => { setTexto(ev.target.value); setRes(null); }} onKeyDown={(ev) => { if (ev.key === "Enter" && texto) comprobar(); }} />
         <button type="button" className="pc-boton pc-boton-chico" onClick={comprobar} disabled={!texto || fin}>Comprobar</button>
