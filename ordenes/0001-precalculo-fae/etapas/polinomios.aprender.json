@@ -63,7 +63,12 @@
       "ref": null
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-14T02:27:44.691Z",
+      "texto": "P7 se arma como Aprender corto (predice y revela + clasificador de 6 productos + contraejemplo + tú solo) con la ficha «¿qué forma tiene?» al final, en vez de una ficha suelta: la clasificación se aprende comparando ejemplos y contraejemplos (Rittle-Johnson y Star, 2007)."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-14T02:27:42.381Z"
+  "actualizado": "2026-12-14T02:27:44.691Z"
 }
