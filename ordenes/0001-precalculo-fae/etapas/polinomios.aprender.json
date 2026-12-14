@@ -53,8 +53,8 @@
     {
       "id": "P9",
       "titulo": "División larga de polinomios",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1012"
     },
     {
       "id": "P10",
@@ -70,5 +70,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-14T04:31:10.934Z"
+  "actualizado": "2026-12-14T12:49:05.637Z"
 }
