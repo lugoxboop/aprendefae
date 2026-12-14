@@ -1,3 +1,9 @@
+2026-12-13 23:31 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · rama claude/project-thread-wzmt26 (sobre la de P7 #1008), PR #1010 draft, sin publicar
+- **P8 Polinomio entre monomio** hecho y marcado: la tarima de Teo (área 4x² + 12x, fondo 4x) con `Reparticion`, el reparto de P2 al revés; ejemplo completo con prueba multiplicando de vuelta; falta un paso; tú solo con divisor negativo y ficha. Frío 4 rondas, verificador PASA a 320 y 375 en la 1.ª. Videos /mnt/project-files/precalculo/p8-polinomio-entre-monomio-*.mp4.
+- T3 polinomios.aprender: 8/10. Siguiente turno: P9 división larga (ejemplo que se retira, junto a 1 573 ÷ 12).
+
 2026-12-13 21:25 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
 
 ## Precálculo (GRI) · orden 0001-precalculo-fae (#880) · rama claude/project-thread-vetxa2 (sobre la de P6 #1006, con main fusionado), PR draft, sin publicar
