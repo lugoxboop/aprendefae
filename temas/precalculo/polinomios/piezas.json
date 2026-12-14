@@ -344,6 +344,21 @@
           "retro": "El residuo debe tener menor grado que el divisor: falta + 1 en el cociente."
         }
       ]
+    },
+    {
+      "id": "pc-po-a05-suma-por-diferencia",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Suma por diferencia",
+      "concepto": "precalculo/suma-por-diferencia",
+      "subtema": "productos-notables",
+      "orden": 5,
+      "bases": [
+        "precalculo/producto-polinomios"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a05-suma-por-diferencia.jsx"
     }
   ]
 }
