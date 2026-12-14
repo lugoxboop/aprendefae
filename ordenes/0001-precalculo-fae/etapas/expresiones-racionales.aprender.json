@@ -23,8 +23,8 @@
     {
       "id": "R4",
       "titulo": "Dividir",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1023"
     },
     {
       "id": "R5",
@@ -64,5 +64,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-14T18:38:17.965Z"
+  "actualizado": "2026-12-14T20:26:35.890Z"
 }
