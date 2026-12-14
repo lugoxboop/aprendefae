@@ -100,3 +100,15 @@
 .pc .po5-lado { font-size: 16px; }
 .pc .po5-pizarra { justify-items: center; }
 .pc .po5-reserva { visibility: hidden; }
+
+/* ── P6 · cubo de un binomio: la tabla 3 × 2 y la expresión de cuatro términos ── */
+.pc .po6-pizarra { justify-items: center; }
+.pc .po6-expr { flex-wrap: wrap; row-gap: 4px; }
+.pc .po6-tabla td { min-width: 68px; height: 46px; }
+.pc .po6-molde { flex-wrap: wrap; font-size: 17px; }
+@media (max-width: 359px) {
+  .pc .po6-expr { font-size: 18px; }
+  .pc .po6-molde { font-size: 15px; }
+}
+/* La ficha de P6: cada fórmula en su línea, un poco más chica, para que quepa a 320 (verificador, 1.ª ronda). */
+.po6-def-f { display: block; margin: 6px 0; font-size: .92em; }

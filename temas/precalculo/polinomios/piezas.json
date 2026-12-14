@@ -359,6 +359,21 @@
       "casoDelDia": false,
       "sala": false,
       "archivo": "piezas/a05-suma-por-diferencia.jsx"
+    },
+    {
+      "id": "pc-po-a06-cubo-binomio",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Cubo de un binomio",
+      "concepto": "precalculo/cubo-binomio",
+      "subtema": "productos-notables",
+      "orden": 6,
+      "bases": [
+        "precalculo/cuadrado-binomio"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a06-cubo-binomio.jsx"
     }
   ]
 }

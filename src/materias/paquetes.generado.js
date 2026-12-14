@@ -5551,6 +5551,21 @@ export const PAQUETES = {
         "casoDelDia": false,
         "sala": false,
         "archivo": "piezas/a05-suma-por-diferencia.jsx"
+      },
+      {
+        "id": "pc-po-a06-cubo-binomio",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Cubo de un binomio",
+        "concepto": "precalculo/cubo-binomio",
+        "subtema": "productos-notables",
+        "orden": 6,
+        "bases": [
+          "precalculo/cuadrado-binomio"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/a06-cubo-binomio.jsx"
       }
     ]
   },
@@ -13669,6 +13684,7 @@ export const COMPONENTES = {
   "pc-po-h08-division-larga": () => import("../../temas/precalculo/polinomios/piezas/h08-division-larga.jsx"),
   "pc-po-h09-esta-bien": () => import("../../temas/precalculo/polinomios/piezas/h09-esta-bien.jsx"),
   "pc-po-a05-suma-por-diferencia": () => import("../../temas/precalculo/polinomios/piezas/a05-suma-por-diferencia.jsx"),
+  "pc-po-a06-cubo-binomio": () => import("../../temas/precalculo/polinomios/piezas/a06-cubo-binomio.jsx"),
   "pc-fac-a01-que-es": () => import("../../temas/precalculo/factorizacion/piezas/a01-que-es.jsx"),
   "pc-fac-a02-factor-comun": () => import("../../temas/precalculo/factorizacion/piezas/a02-factor-comun.jsx"),
   "pc-fac-a03-agrupacion": () => import("../../temas/precalculo/factorizacion/piezas/a03-agrupacion.jsx"),
