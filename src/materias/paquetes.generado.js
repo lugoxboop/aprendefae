@@ -5615,6 +5615,21 @@ export const PAQUETES = {
         "casoDelDia": false,
         "sala": false,
         "archivo": "piezas/a09-division-larga.jsx"
+      },
+      {
+        "id": "pc-po-a10-algoritmo-division",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Algoritmo de la división",
+        "concepto": "precalculo/algoritmo-division",
+        "subtema": "division",
+        "orden": 10,
+        "bases": [
+          "precalculo/division-larga"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/a10-algoritmo-division.jsx"
       }
     ]
   },
@@ -13753,6 +13768,7 @@ export const COMPONENTES = {
   "pc-po-a07-productos-notables": () => import("../../temas/precalculo/polinomios/piezas/a07-productos-notables.jsx"),
   "pc-po-a08-polinomio-entre-monomio": () => import("../../temas/precalculo/polinomios/piezas/a08-polinomio-entre-monomio.jsx"),
   "pc-po-a09-division-larga": () => import("../../temas/precalculo/polinomios/piezas/a09-division-larga.jsx"),
+  "pc-po-a10-algoritmo-division": () => import("../../temas/precalculo/polinomios/piezas/a10-algoritmo-division.jsx"),
   "pc-fac-a01-que-es": () => import("../../temas/precalculo/factorizacion/piezas/a01-que-es.jsx"),
   "pc-fac-a02-factor-comun": () => import("../../temas/precalculo/factorizacion/piezas/a02-factor-comun.jsx"),
   "pc-fac-a03-agrupacion": () => import("../../temas/precalculo/factorizacion/piezas/a03-agrupacion.jsx"),

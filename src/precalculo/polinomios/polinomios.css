@@ -188,3 +188,19 @@
 @keyframes po9-traza { from { transform: scaleX(0); } to { transform: none; } }
 @keyframes po9-baja { from { transform: translateY(calc(var(--filas) * var(--po9-fila) * -1)); } to { transform: none; } }
 .pc .po9-enunciado { font-size: 19px; white-space: nowrap; text-align: center; }
+
+/* ── P10 · algoritmo de la división ── */
+.pc .po10-igualdad { margin: 2px 0 0; text-align: center; font-size: 16px; line-height: 1.6; }
+.pc .po10-ficha-div { font-size: 19px; text-align: center; white-space: nowrap; }
+.pc .po10-datos { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 18px; margin: 4px 0 0; font: 600 15px/1.4 var(--pc-sans); }
+.pc .po10-datos span { white-space: nowrap; }
+.pc .po10-suma { display: grid; gap: 4px; justify-items: center; }
+.pc .po10-suma .ea-linea { font-size: 18px; white-space: nowrap; }
+.pc .po10-viaja { display: inline-block; font-weight: 700; }
+.pc .po10-nota { margin: 4px 0 0; font: 500 15px/1.4 var(--pc-sans); text-align: center; }
+@media (prefers-reduced-motion: no-preference) {
+  .pc .po10-viaja { animation: po10-viaja 800ms var(--pc-ease) both; }
+  .pc .po10-llega { animation: ea-aparece 500ms var(--pc-ease) 900ms both; }
+}
+@keyframes po10-viaja { from { opacity: 0; transform: translate(-40px, -46px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: no-preference) { .pc .po10-aparece { animation: ea-aparece 500ms var(--pc-ease) both; } }
