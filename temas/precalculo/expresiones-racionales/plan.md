@@ -96,6 +96,7 @@ H «Los dos traductores» → R8 → H «¿Igual o distinto?» → R9 → H «Si
 | Numerador | `.t-lin` | cian #4FC9E0 | R3–R9 |
 | Denominador | `.t-cte` | ámbar #F2C14E | R3–R9 (como en T1 N8) |
 | La fracción que divide (se voltea) | `.t-cuad` | violeta #B9A4FF | R4 (y R9 si hace falta): deja ver adónde va cada piso al voltearla. Decisión de Noether, 14-dic |
+| El menos que reparte y su paréntesis | `.t-fac` | rosa #F592CF | R5 (y R7): como en el Hacer h05 de Gen («el menos rosa cae sobre él»). En R5 no se cancelan factores salvo al final de P4, sin menos rosa en esa pantalla. Decisión de Noether, 14-dic |
 | Restricción (valor prohibido) | marco y rótulo «x ≠ …» en tinta | — | R1: posición y texto, **nunca coral** (no es un error del estudiante) |
 
 Pantalla partida: los dos lados usan los mismos colores para el mismo papel. Máximo 4 colores. Mascota: el

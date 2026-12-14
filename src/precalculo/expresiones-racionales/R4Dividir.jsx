@@ -141,8 +141,10 @@ function P1Cual({ listo }) {
   );
 }
 
-/* ── Pasos: un paso a la vez; con `pregunta`, el botón espera la autoexplicación ── */
-function Pasos({ pasos, numeros, onFin }) {
+/* ── Pasos: un paso a la vez; con `pregunta`, el botón espera la autoexplicación ──
+ * Cada paso pinta una Division (`div`), una línea TeX (`tex`) o una FraccionPasos (numP/denP).
+ * Exportado para R5–R9. */
+export function Pasos({ pasos, numeros, onFin }) {
   const [i, setI] = useState(0);
   const [ok, setOk] = useState(false);
   const boton = useRef(null);
@@ -178,6 +180,8 @@ function Pasos({ pasos, numeros, onFin }) {
           <span className="pc-rotulo"><span className="fr3-paso-n">{i + 1}</span> {p.titulo}</span>
           {p.div
             ? <Division {...p.div} />
+            : p.tex
+            ? <p className="fr3-linea"><M t={p.tex} /></p>
             : <FraccionPasos numP={p.numP} denP={p.denP} resto={p.resto} lecturaNum={p.ln} lecturaDen={p.ld} />}
         </div>
       </div>
