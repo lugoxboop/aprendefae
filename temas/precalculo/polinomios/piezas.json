@@ -374,6 +374,23 @@
       "casoDelDia": false,
       "sala": false,
       "archivo": "piezas/a06-cubo-binomio.jsx"
+    },
+    {
+      "id": "pc-po-a07-productos-notables",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Productos notables: ¿qué forma tiene?",
+      "concepto": "precalculo/productos-notables",
+      "subtema": "productos-notables",
+      "orden": 7,
+      "bases": [
+        "precalculo/cuadrado-binomio",
+        "precalculo/suma-por-diferencia",
+        "precalculo/cubo-binomio"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a07-productos-notables.jsx"
     }
   ]
 }

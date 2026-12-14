@@ -112,3 +112,21 @@
 }
 /* La ficha de P6: cada fórmula en su línea, un poco más chica, para que quepa a 320 (verificador, 1.ª ronda). */
 .po6-def-f { display: block; margin: 6px 0; font-size: .92em; }
+
+/* ── P7 · productos notables: ¿qué forma tiene? ── */
+.pc .po7-pizarra { justify-items: center; }
+.pc .po7-expr { flex-wrap: nowrap; }
+.pc .po7-item { font-size: 30px; margin: 10px 0; }
+.pc .po7-formas { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.pc .po7-forma { min-height: 52px; font-size: 15px; line-height: 1.25; text-align: center; justify-content: center; }
+.pc .po7-forma:disabled { opacity: .45; }
+.pc .po7-des { font-size: 19px; margin: 8px 0; }
+.pc .po7-sig { width: 100%; }
+.pc .po7-preguntas { margin: 4px 0 8px; padding-left: 22px; display: grid; gap: 6px; font-size: 15px; line-height: 1.4; }
+.pc .po7-hojas { justify-items: stretch; gap: 8px; }
+.pc .po7-hoja { display: flex; flex-direction: column; gap: 2px; margin: 0; font-size: 17px; }
+.pc .po7-quien { font-size: 13px; font-weight: 600; letter-spacing: .02em; opacity: .8; }
+@media (max-width: 359px) {
+  .pc .po7-item { font-size: 26px; }
+  .pc .po7-hoja { font-size: 15px; }
+}
