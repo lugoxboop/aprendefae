@@ -5583,6 +5583,22 @@ export const PAQUETES = {
         "casoDelDia": false,
         "sala": false,
         "archivo": "piezas/a07-productos-notables.jsx"
+      },
+      {
+        "id": "pc-po-a08-polinomio-entre-monomio",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Polinomio entre monomio",
+        "concepto": "precalculo/polinomio-entre-monomio",
+        "subtema": "division",
+        "orden": 8,
+        "bases": [
+          "precalculo/producto-monomios",
+          "precalculo/monomio-por-polinomio"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/a08-polinomio-entre-monomio.jsx"
       }
     ]
   },
@@ -13703,6 +13719,7 @@ export const COMPONENTES = {
   "pc-po-a05-suma-por-diferencia": () => import("../../temas/precalculo/polinomios/piezas/a05-suma-por-diferencia.jsx"),
   "pc-po-a06-cubo-binomio": () => import("../../temas/precalculo/polinomios/piezas/a06-cubo-binomio.jsx"),
   "pc-po-a07-productos-notables": () => import("../../temas/precalculo/polinomios/piezas/a07-productos-notables.jsx"),
+  "pc-po-a08-polinomio-entre-monomio": () => import("../../temas/precalculo/polinomios/piezas/a08-polinomio-entre-monomio.jsx"),
   "pc-fac-a01-que-es": () => import("../../temas/precalculo/factorizacion/piezas/a01-que-es.jsx"),
   "pc-fac-a02-factor-comun": () => import("../../temas/precalculo/factorizacion/piezas/a02-factor-comun.jsx"),
   "pc-fac-a03-agrupacion": () => import("../../temas/precalculo/factorizacion/piezas/a03-agrupacion.jsx"),
