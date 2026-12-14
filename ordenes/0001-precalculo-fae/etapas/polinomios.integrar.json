@@ -2,7 +2,12 @@
   "estado": "hecha",
   "dueno": "erwin",
   "piezas": [],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-14T18:13:46.869Z",
+      "texto": "Cierre: PR 1018 (textos de ejemplo, fórmulas enteras, galera a09, rótulos ≥12 px, cuentas partidas en el «=»); verificador ronda 2 PASA 38/38."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-14T18:13:39.613Z"
+  "actualizado": "2026-12-14T18:13:46.869Z"
 }
