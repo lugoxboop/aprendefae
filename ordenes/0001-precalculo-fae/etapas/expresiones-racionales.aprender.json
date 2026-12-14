@@ -57,7 +57,12 @@
       "ref": null
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-14T18:38:17.965Z",
+      "texto": "R3: el tú solo se responde en dos campos (numerador/denominador) con EntradaFraccion propia del tema, exportada para R4–R9; si Erwin entrega el teclado común (#849/#959), se cambia."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-14T18:38:15.407Z"
+  "actualizado": "2026-12-14T18:38:17.965Z"
 }
