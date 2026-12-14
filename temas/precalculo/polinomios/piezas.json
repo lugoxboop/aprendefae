@@ -407,6 +407,22 @@
       "casoDelDia": false,
       "sala": false,
       "archivo": "piezas/a08-polinomio-entre-monomio.jsx"
+    },
+    {
+      "id": "pc-po-a09-division-larga",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "División larga de polinomios",
+      "concepto": "precalculo/division-larga",
+      "subtema": "division",
+      "orden": 9,
+      "bases": [
+        "precalculo/polinomio-entre-monomio",
+        "precalculo/producto-polinomios"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a09-division-larga.jsx"
     }
   ]
 }
