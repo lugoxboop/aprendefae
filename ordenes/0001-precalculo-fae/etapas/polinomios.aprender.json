@@ -41,8 +41,8 @@
     {
       "id": "P7",
       "titulo": "Productos notables como atajo",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1008"
     },
     {
       "id": "P8",
@@ -65,5 +65,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-14T00:37:12.967Z"
+  "actualizado": "2026-12-14T02:27:42.381Z"
 }
