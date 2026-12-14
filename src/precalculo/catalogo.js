@@ -51,6 +51,7 @@ import P6CuboBinomio, { P6 } from "./polinomios/P6CuboBinomio.jsx";
 import P7ProductosNotables, { P7 } from "./polinomios/P7ProductosNotables.jsx";
 import P8PolinomioMonomio, { P8 } from "./polinomios/P8PolinomioMonomio.jsx";
 import P9DivisionLarga, { P9 } from "./polinomios/P9DivisionLarga.jsx";
+import R1ExpresionRacional, { R1 } from "./expresiones-racionales/R1ExpresionRacional.jsx";
 
 export const PIEZAS = [
   { grupo: "Bases", def: B0, C: B0Igualdad, requiere: [] },
@@ -106,4 +107,5 @@ export const PIEZAS = [
   { grupo: "Operaciones con polinomios", def: P7, C: P7ProductosNotables, requiere: ["precalculo/cuadrado-binomio", "precalculo/suma-por-diferencia", "precalculo/cubo-binomio"] },
   { grupo: "Operaciones con polinomios", def: P8, C: P8PolinomioMonomio, requiere: ["precalculo/producto-monomios", "precalculo/monomio-por-polinomio"] },
   { grupo: "Operaciones con polinomios", def: P9, C: P9DivisionLarga, requiere: ["precalculo/polinomio-entre-monomio", "precalculo/producto-polinomios"] },
+  { grupo: "Fracciones algebraicas", def: R1, C: R1ExpresionRacional, requiere: ["precalculo/racionales", "precalculo/factorizar"] },
 ];

@@ -1,0 +1,52 @@
+/* Precálculo · T5 Fracciones algebraicas (Noether). Prefijo fr*. Colores del plan §6
+   (temas/precalculo/expresiones-racionales/plan.md): numerador cian, denominador ámbar, factor rosa;
+   la restricción en tinta, nunca coral. */
+
+.pc .fr-formula { display: grid; justify-items: center; gap: 6px; font-size: 22px; }
+.pc .fr-formula .katex { font-size: 1.1em; }
+
+/* ── R1 · la tabla de la sala ── */
+.pc .fr-tabla { display: grid; gap: 4px; min-width: 0; }
+.pc .fr-tabla-cab, .pc .fr-tabla-fila { display: grid; grid-template-columns: 2.2em 3.6em minmax(0, 1fr); align-items: center; gap: 8px; }
+.pc .fr-tabla-cab { font: 600 14px var(--pc-mono); color: var(--pc-ink2); border-bottom: 1px solid var(--pc-borde); padding-bottom: 4px; }
+.pc .fr-tabla-fila { font: 600 18px/1.6 var(--pc-mono); }
+.pc .fr-tabla-fila[data-cero="1"] { border-top: 1px dashed var(--pc-ink3); padding-top: 4px; }
+.pc .fr-noexiste { display: inline-flex; align-items: center; gap: 6px; font: 700 16px var(--pc-sans); color: var(--pc-ink); }
+.pc .fr-noexiste::before { content: ""; width: 12px; height: 12px; border-radius: 50%; border: 2.5px solid var(--pc-ink); flex: 0 0 auto; }
+.pc .fr-tabla-fila[data-cero="1"] .fr-noexiste::before { display: none; }
+
+/* ── R1 · el simulador ── */
+.pc .fr-sim { display: grid; gap: 10px; grid-template-columns: minmax(0, 1fr); }
+.pc .fr-tarea { margin: 0; font-size: 15px; color: var(--pc-ink2); }
+.pc .fr-sim-cuenta { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 4px 8px; font-size: 21px; min-height: 64px; }
+.pc .fr-sim-cuenta .fr-noexiste { font-size: 18px; }
+.pc .fr-leyenda { margin: 0; font-size: 14px; color: var(--pc-ink2); display: flex; align-items: center; justify-content: center; gap: 6px; }
+.pc .fr-ley-lleno, .pc .fr-ley-hueco { display: inline-block; width: 11px; height: 11px; border-radius: 50%; }
+.pc .fr-ley-lleno { background: var(--t-lin); }
+.pc .fr-ley-hueco { border: 2.5px solid var(--pc-ink); }
+.pc .fr-leyenda-in { white-space: nowrap; font-size: 14px; }
+
+/* ── R1 · la recta del dominio ── */
+.pc .fr-recta { width: min(100%, 300px); height: auto; justify-self: center; display: block; margin: 0 auto; overflow: visible; }
+.pc .fr-recta-eje { stroke: var(--pc-ink2); stroke-width: 2; }
+.pc .fr-recta-marca { stroke: var(--pc-ink3); stroke-width: 1.5; }
+.pc .fr-recta-num { fill: var(--pc-ink2); font: 600 16px var(--pc-mono); }
+.pc .fr-recta-lleno { fill: var(--t-lin); }
+.pc .fr-recta-hueco circle { fill: var(--pc-bg); stroke: var(--pc-ink); stroke-width: 3; }
+.pc .fr-recta-hueco text { fill: var(--pc-ink); font: 700 17px var(--pc-mono); }
+.pc .fr-recta-actual { fill: var(--pc-accent); }
+.pc .fr-cierre-recta { display: grid; gap: 6px; }
+.pc .fr-dominio { margin: 0; text-align: center; font-size: 20px; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .pc .fr-tabla-fila { animation: fr-baja 520ms var(--pc-ease) both; }
+  .pc .fr-recta-hueco, .pc .fr-recta-lleno { animation: fr-aparece 360ms var(--pc-ease) both; transform-box: fill-box; transform-origin: center; }
+  .pc .fr-recta-actual { transition: transform 300ms var(--pc-ease); }
+}
+@keyframes fr-baja { from { opacity: 0; transform: translateY(-10px); } to { opacity: 1; transform: none; } }
+@keyframes fr-aparece { from { opacity: 0; transform: scale(.4); } to { opacity: 1; transform: none; } }
+
+@media (max-width: 360px) {
+  .pc .fr-tabla-fila { font-size: 16px; }
+  .pc .fr-sim-cuenta { font-size: 19px; }
+}

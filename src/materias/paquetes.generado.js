@@ -6163,6 +6163,22 @@ export const PAQUETES = {
     ],
     "piezas": [
       {
+        "id": "pc-fr-a01-expresion-racional",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Expresión racional y su dominio",
+        "concepto": "precalculo/expresion-racional",
+        "subtema": "multiplicacion-division",
+        "orden": 1,
+        "bases": [
+          "precalculo/racionales",
+          "precalculo/factorizar"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/a01-expresion-racional.jsx"
+      },
+      {
         "id": "pc-fr-h01-valores-prohibidos",
         "tipo": "hacer",
         "formato": "componente",
@@ -13760,6 +13776,7 @@ export const COMPONENTES = {
   "pc-fac-h10-producto-cero": () => import("../../temas/precalculo/factorizacion/piezas/h10-producto-cero.jsx"),
   "pc-fac-h11-se-cancela": () => import("../../temas/precalculo/factorizacion/piezas/h11-se-cancela.jsx"),
   "pc-fac-h12-repaso-mezclado": () => import("../../temas/precalculo/factorizacion/piezas/h12-repaso-mezclado.jsx"),
+  "pc-fr-a01-expresion-racional": () => import("../../temas/precalculo/expresiones-racionales/piezas/a01-expresion-racional.jsx"),
   "pc-fr-h01-valores-prohibidos": () => import("../../temas/precalculo/expresiones-racionales/piezas/h01-valores-prohibidos.jsx"),
   "pc-fr-h03-costo-delegado": () => import("../../temas/precalculo/expresiones-racionales/piezas/h03-costo-delegado.jsx"),
   "pc-fr-h04-libreta-division": () => import("../../temas/precalculo/expresiones-racionales/piezas/h04-libreta-division.jsx"),

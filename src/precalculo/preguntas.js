@@ -26,6 +26,7 @@ const TEO = "Revisas los atajos que Teo, el pasante, usa para hacer cuentas.";
 const TALLER_EA = "Resuelves la tarea de expresiones algebraicas de Precálculo.";
 const DIVIDEN = "Revisas cómo dividen Teo y la pasante Sofía.";
 const INFORME = "Ayudas a Teo, el pasante, con las cuentas del informe.";
+const TALLER_FR = "Resuelves la tarea de fracciones algebraicas de Precálculo.";
 
 const o = (texto, bien, devolucion) => ({ texto, bien, devolucion });
 
@@ -144,6 +145,18 @@ export const PREGUNTAS = {
     pregunta: "¿Cuál es el cociente de esa división?" },
   "po9-q6": { pieza: "pc-po-a09-division-larga", subtema: "precalculo/division-larga", rol: TALLER_PO, situacion: "Al dividir 2x³ + 3x² + 7 entre x + 2, el cociente es 2x² − x + 2.",
     pregunta: "¿Cuál es el residuo de esa división?" },
+  /* ── T5 · R1 expresión racional y su dominio (Noether) ── */
+  "fr1-q1": { pieza: "pc-fr-a01-expresion-racional", subtema: "precalculo/expresion-racional", rol: CUMBRE, situacion: "Hay x inscritos; 2 son invitados y no pagan. Los demás pagan la sala de 600 dólares: cada uno, 600/(x − 2).",
+    pregunta: "¿Con qué valor de x la fórmula deja de dar un número?",
+    opciones: [o("x = 3", false, "Con 3 queda 600 ÷ 1 = 600: un solo inscrito paga toda la sala, pero es un número. Mira abajo qué pasa al bajar x."), o("x = 2", true, "Eso: con x = 2, x − 2 = 0, y 600 ÷ 0 no da ningún número. Mira abajo la tabla."), o("x = 0", false, "Con 0 queda 600 ÷ (−2) = −300: raro para un costo, pero es un número. Mira abajo qué pasa al bajar x."), o("Ninguno", false, "Hay uno. Mira abajo qué pasa al bajar x: el de abajo, x − 2, llega a 0.")] },
+  "fr1-q2": { pieza: "pc-fr-a01-expresion-racional", subtema: "precalculo/expresion-racional", rol: TALLER_FR, situacion: "En (x − 3)/(x + 1), con x = 3 el numerador da 3 − 3 = 0 y el denominador da 3 + 1 = 4.",
+    pregunta: "¿Qué pasa con la expresión cuando x = 3?",
+    opciones: [o("Vale 4", false, "4 es lo que da el denominador. La expresión es 0 ÷ 4, que da 0, porque 4 · 0 = 0."), o("No existe", false, "Eso pasaría si el de abajo diera 0. Aquí el que da 0 es el de arriba: 0 ÷ 4 = 0, porque 4 · 0 = 0."), o("Vale 0", true, "Eso: 0 ÷ 4 = 0, porque 4 · 0 = 0. Ahora mueve x y busca dónde la expresión deja de existir."), o("Vale 3", false, "3 es el valor de x, no el de la expresión: (3 − 3) ÷ (3 + 1) = 0 ÷ 4 = 0.")] },
+  "fr1-q3": { pieza: "pc-fr-a01-expresion-racional", subtema: "precalculo/expresion-racional", rol: EJEMPLO, situacion: "Para el dominio de (x + 2)/(x² − 2x − 15), el ejemplo escribió el denominador como (x − 5)(x + 3).",
+    pregunta: "¿Para qué se factoriza el denominador?",
+    opciones: [o("Para cancelarlo con el numerador, x + 2", false, "Aquí nada se cancela: x + 2 no está abajo. Se factoriza porque un producto da 0 solo si uno de sus factores da 0."), o("Para que el denominador cambie de valor", false, "Factorizar no cambia el valor: (x − 5)(x + 3) es x² − 2x − 15. Se factoriza porque un producto da 0 solo si uno de sus factores da 0."), o("Para ver con qué valor de x da 0 el numerador", false, "El numerador puede dar 0 sin problema, y aquí se factorizó el de abajo. Un producto da 0 solo si uno de sus factores da 0."), o("Para ver con qué valor de x da 0 cada factor", true, "Eso: un producto da 0 solo si uno de sus factores da 0. x − 5 = 0 con x = 5 y x + 3 = 0 con x = −3, sin tantear.")] },
+  "fr1-q4": { pieza: "pc-fr-a01-expresion-racional", subtema: "precalculo/expresion-racional", rol: TALLER_FR, situacion: "El ejercicio es (x − 2)/(x² − 7x). Escribe los valores separados por coma.",
+    pregunta: "¿Qué valores de x quedan fuera del dominio?" },
   /* ── B0 · igualdad ── */
   "b0-q1": { pieza: "fu26-b0-igualdad", subtema: "fu-igualdad", rol: BASE, situacion: "En esta igualdad falta un número: el del cuadro.", datos: "2 + 3 = \\square + 1",
     pregunta: "¿Qué número va en el cuadro?", antes: "Completa la igualdad. Sin pensarlo mucho: lo primero que te salga. · ¿Qué número va en el cuadro?" },
