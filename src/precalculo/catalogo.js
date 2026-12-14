@@ -48,6 +48,7 @@ import P3PolinomioPolinomio, { P3 } from "./polinomios/P3PolinomioPolinomio.jsx"
 import P4CuadradoBinomio, { P4 } from "./polinomios/P4CuadradoBinomio.jsx";
 import P5SumaPorDiferencia, { P5 } from "./polinomios/P5SumaPorDiferencia.jsx";
 import P6CuboBinomio, { P6 } from "./polinomios/P6CuboBinomio.jsx";
+import P7ProductosNotables, { P7 } from "./polinomios/P7ProductosNotables.jsx";
 
 export const PIEZAS = [
   { grupo: "Bases", def: B0, C: B0Igualdad, requiere: [] },
@@ -100,4 +101,5 @@ export const PIEZAS = [
   { grupo: "Operaciones con polinomios", def: P4, C: P4CuadradoBinomio, requiere: ["precalculo/producto-polinomios"] },
   { grupo: "Operaciones con polinomios", def: P5, C: P5SumaPorDiferencia, requiere: ["precalculo/producto-polinomios"] },
   { grupo: "Operaciones con polinomios", def: P6, C: P6CuboBinomio, requiere: ["precalculo/cuadrado-binomio"] },
+  { grupo: "Operaciones con polinomios", def: P7, C: P7ProductosNotables, requiere: ["precalculo/cuadrado-binomio", "precalculo/suma-por-diferencia", "precalculo/cubo-binomio"] },
 ];

@@ -5566,6 +5566,23 @@ export const PAQUETES = {
         "casoDelDia": false,
         "sala": false,
         "archivo": "piezas/a06-cubo-binomio.jsx"
+      },
+      {
+        "id": "pc-po-a07-productos-notables",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Productos notables: ¿qué forma tiene?",
+        "concepto": "precalculo/productos-notables",
+        "subtema": "productos-notables",
+        "orden": 7,
+        "bases": [
+          "precalculo/cuadrado-binomio",
+          "precalculo/suma-por-diferencia",
+          "precalculo/cubo-binomio"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/a07-productos-notables.jsx"
       }
     ]
   },
@@ -13685,6 +13702,7 @@ export const COMPONENTES = {
   "pc-po-h09-esta-bien": () => import("../../temas/precalculo/polinomios/piezas/h09-esta-bien.jsx"),
   "pc-po-a05-suma-por-diferencia": () => import("../../temas/precalculo/polinomios/piezas/a05-suma-por-diferencia.jsx"),
   "pc-po-a06-cubo-binomio": () => import("../../temas/precalculo/polinomios/piezas/a06-cubo-binomio.jsx"),
+  "pc-po-a07-productos-notables": () => import("../../temas/precalculo/polinomios/piezas/a07-productos-notables.jsx"),
   "pc-fac-a01-que-es": () => import("../../temas/precalculo/factorizacion/piezas/a01-que-es.jsx"),
   "pc-fac-a02-factor-comun": () => import("../../temas/precalculo/factorizacion/piezas/a02-factor-comun.jsx"),
   "pc-fac-a03-agrupacion": () => import("../../temas/precalculo/factorizacion/piezas/a03-agrupacion.jsx"),
