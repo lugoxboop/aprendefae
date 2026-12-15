@@ -44,6 +44,11 @@ import "./ecuaciones.css";
 const suave = () => window.matchMedia?.("(prefers-reduced-motion: no-preference)").matches;
 const verAhora = (el, block = "nearest", ms = 80) => setTimeout(() => el?.scrollIntoView({ block, behavior: suave() ? "smooth" : "auto" }), ms);
 const coma = (v) => (Number.isInteger(v) ? String(v) : String(Math.round(v * 100) / 100).replace(".", ",")).replace(/-/g, "−");
+/* Coma decimal dentro de KaTeX sin espacio: 0{,}75. */
+const comaTex = (v) => coma(v).replace(",", "{,}").replace(/−/g, "-");
+const LIN = "#4FC9E0", CTE = "#F2C14E";
+/* x en cian y números en ámbar (plan §6), para las líneas escritas a mano: «6x - 9 = 2x + 23». */
+const pintar = (t) => t.split(" ").map((w) => (/x$/.test(w) ? `\\color{${LIN}}{${w}}` : /^-?[\d{},]+$/.test(w) ? `\\color{${CTE}}{${w}}` : w)).join(" ");
 const TECLAS_MENOS = [{ v: "−", l: "−", a: "Menos" }, { v: "⌫", l: "⌫", a: "Borrar" }];
 
 function FinTras({ ms, listo }) {
@@ -94,9 +99,9 @@ function P1Maquina({ listo }) {
           ))}
         </div>
         <ol className="ec-cadena" aria-live="polite">
-          <li><M t="31" /></li>
+          <li><M t={`\\color{${CTE}}{31}`} /></li>
           {hechos.map((k, i) => (
-            <li key={k}><span className="ec-op-chica"><M t={DESHACER.find((d) => d.k === k).tex} /></span><M t={`\\to ${coma(valores[i + 1])}`} /></li>
+            <li key={k}><span className="ec-op-chica"><M t={DESHACER.find((d) => d.k === k).tex} /></span><M t={`\\to \\color{${CTE}}{${comaTex(valores[i + 1])}}`} /></li>
           ))}
         </ol>
       </div>
@@ -105,7 +110,7 @@ function P1Maquina({ listo }) {
           <div className="pc-pizarra ec-lista">
             <div className="pc-fila-mascota ec-gato">
               <Mascota especie="gato" puestos={["gafas"]} tamano={56} animo="tranquila" titulo="El gato, que comprueba con números" />
-              <p className="ec-nota">Meto {coma(entrada)} en la máquina: <span className="ec-sin-corte"><M t={`${coma(entrada)} \\times 4 + 7 = ${coma(vuelve)}`} /></span></p>
+              <p className="ec-nota">Meto {coma(entrada)} en la máquina: <span className="ec-sin-corte"><M t={pintar(`${comaTex(entrada)} \\times 4 + 7 = ${comaTex(vuelve)}`)} /></span></p>
             </div>
             {bien
               ? <Banda tipo="bien">Sale 31: entró el <strong>6</strong>.</Banda>
@@ -116,7 +121,7 @@ function P1Maquina({ listo }) {
       </div>
       {bien && (
         <AlaVistaTras ms={1100}>
-          <p className="pc-porque">Se deshace <strong>al revés</strong>: lo último que se hizo (+ 7) es lo primero que se quita. Como medias y zapatos: te pones primero las medias; para quitártelas, primero los zapatos. <span className="ec-sin-corte"><M t="4x + 7 = 31" /></span> es esta máquina: x = 6.</p>
+          <p className="pc-porque">Se deshace <strong>al revés</strong>: lo último que se hizo (+ 7) es lo primero que se quita. Como medias y zapatos: te pones primero las medias; para quitártelas, primero los zapatos. <span className="ec-sin-corte"><M t={pintar("4x + 7 = 31")} /></span> es esta máquina: <span className="ec-sin-corte"><M t={pintar("x = 6")} /></span>.</p>
           <FinTras ms={1200} listo={listo} />
         </AlaVistaTras>
       )}
@@ -151,9 +156,13 @@ function P2Repartir({ listo }) {
   const [op, setOp] = useState(null);
   const [fase, setFase] = useState(0);
   const [ver, setVer] = useState(false);
+  const [toques, setToques] = useState(0);
   const piz = useRef(null);
+  const boton = useRef(null);
+  /* Tras cada opción (también tras un error), el botón rosa se trae a la vista: la devolución lo nombra. */
+  useEffect(() => { if (toques > 1 && !fase) { const t = verAhora(boton.current, "nearest", suave() ? 900 : 30); return () => clearTimeout(t); } return undefined; }, [toques]); // eslint-disable-line react-hooks/exhaustive-deps
   const res = useRef(null);
-  useEffect(() => { if (op) { const t = verAhora(piz.current, "start", suave() ? 1500 : 30); return () => clearTimeout(t); } return undefined; }, [op]);
+  useEffect(() => { if (op) { const t = verAhora(piz.current, "start", suave() ? 900 : 30); return () => clearTimeout(t); } return undefined; }, [op]);
   useEffect(() => {
     if (!fase) return undefined;
     const t = setTimeout(() => setVer(true), suave() ? 1300 : 30);
@@ -163,13 +172,13 @@ function P2Repartir({ listo }) {
   return (
     <>
       <Enunciado q={q} datos={false} />
-      <PrediccionVista q={q} onElegir={(o) => setOp((x) => x || o)} />
+      <PrediccionVista q={q} onElegir={(o) => { setOp((x) => x || o); setToques((n) => n + 1); }} />
       {op && (
         <div className="pc-pizarra ec-sim" ref={piz} style={{ scrollMarginTop: 12, scrollMarginBottom: 96 }}>
           <span className="pc-rotulo">{fase ? "Entre 3: tres montones iguales" : "El plato izquierdo"}</span>
           <p className="ec-centro"><M t={`${fase ? "(" : ""}\\color{#4FC9E0}{3x} + \\color{#F2C14E}{12}${fase ? ")\\;\\color{#F592CF}{\\div 3}" : ""}`} /></p>
           <Reparto fase={fase} />
-          {!fase && <button type="button" className="pc-boton pc-boton-2 ec-boton-op" onClick={() => setFase(1)}>Repartir el plato entre 3</button>}
+          {!fase && <button ref={boton} style={{ scrollMarginBottom: 96 }} type="button" className="pc-boton pc-boton-2 ec-boton-op" onClick={() => setFase(1)}>Repartir el plato entre 3</button>}
         </div>
       )}
       <div ref={res} style={{ scrollMarginBottom: 96 }}>
@@ -181,7 +190,7 @@ function P2Repartir({ listo }) {
               <li><span className="ec-sin-corte"><M t="\color{#4FC9E0}{x} + \color{#F2C14E}{4} = \color{#F2C14E}{9}" /></span><span className="ec-op-chica"><M t="\div 3" /> a los dos</span></li>
               <li><span className="ec-sin-corte"><M t="\color{#4FC9E0}{x} = \color{#F2C14E}{5}" /></span><span className="ec-op-chica"><M t="-\,4" /> a los dos</span></li>
             </ol>
-            <p className="ec-nota">Teo había escrito <span className="ec-sin-corte"><M t="x + 12 = 9" /></span>, que da x = −3. Pero <span className="ec-sin-corte"><M t="3(-3) + 12 = 3" /></span>, no 27.</p>
+            <p className="ec-nota">Teo había escrito <span className="ec-sin-corte"><M t={pintar("x + 12 = 9")} /></span>, que da <span className="ec-sin-corte"><M t={pintar("x = -3")} /></span>. Pero <span className="ec-sin-corte"><M t={`3(\\color{${CTE}}{-3}) + \\color{${CTE}}{12} = \\color{${CTE}}{3}`} /></span>, no 27.</p>
           </div>
         )}
       </div>
@@ -241,8 +250,10 @@ const P4_PASOS = [
   { partes: ex("4x:lin#f|=#eq|-20:cte#g", "t3"), lectura: "4x igual a menos 20",
     hueco: { q: Q("ec2-q3"), teclas: TECLAS_MENOS, placeholder: "Un número", ejercicio: P4_RES },
     porque: "Se restó 4 a los dos lados: a la izquierda 4 − 4 = 0, a la derecha −16 − 4 = −20." },
-  { partes: ex("x:lin#h|=#eq|-5:cte#i", "t4"), lectura: "x igual a menos 5",
-    porque: "Los dos lados entre 4: x = −5. Comprobación: 7(−5) + 4 = −31 y 3(−5) − 16 = −31." },
+  { partes: ex("4x:lin#f|÷#o7|4:fac#l4|=#eq|-20:cte#g|÷#o8|4:fac#r4", "t4", { hacia: { f: "h", l4: "h", g: "i", r4: "i" } }),
+    lectura: "4x entre 4 igual a menos 20 entre 4", porque: "Al final, los dos lados entre 4." },
+  { partes: ex("x:lin#h|=#eq|-5:cte#i", "t5"), lectura: "x igual a menos 5",
+    porque: "x = −5. Comprobación: 7(−5) + 4 = −31 y 3(−5) − 16 = −31." },
 ];
 function P4FaltaUno({ listo }) {
   return (
@@ -266,12 +277,14 @@ const P5_RES = {
 const P5_LINEAS = [
   ["6x - 9 = 2x + 23", null], ["4x - 9 = 23", "-\\,2x"], ["4x = 32", "+\\,9"], ["x = 8", "\\div 4"],
 ];
-/* x en cian y números en ámbar (plan §6), para las líneas escritas a mano. */
-const pintar = (t) => t.split(" ").map((w) => (/x$/.test(w) ? `\\color{#4FC9E0}{${w}}` : /^\d+$/.test(w) ? `\\color{#F2C14E}{${w}}` : w)).join(" ");
 function P5Solo({ listo }) {
   const [bien, setBien] = useState(false);
   return (
     <>
+      <div className="pc-pizarra ec-sim">
+        <span className="pc-rotulo">Tu ecuación</span>
+        <p className="ec-centro ec-grande"><span className="ec-sin-corte"><M t={pintar("6x - 9 = 2x + 23")} /></span></p>
+      </div>
       <EntradaMate q={Q("ec2-q4")} etiqueta="Tu respuesta" teclas={TECLAS_MENOS} placeholder="Un número" ejercicio={P5_RES} onBien={() => { setBien(true); listo(); }} />
       {bien && (
         <AlaVista>
@@ -309,7 +322,7 @@ export const Q2 = {
   titulo: "Ecuaciones lineales: deshacer al revés",
   pantallas: [
     { C: P1Maquina, titulo: "¿Qué número entró?" },
-    { C: P2Repartir, titulo: "Dividir un plato entre 3" },
+    { C: P2Repartir, titulo: "Dividir los dos platos entre 3" },
     { C: P3Completo, titulo: "Un ejemplo completo" },
     { C: P4FaltaUno, titulo: "Te falta un paso" },
     { C: P5Solo, titulo: "Ahora tú solo" },

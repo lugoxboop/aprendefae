@@ -829,15 +829,15 @@ export const PREGUNTAS = {
   "ec1-q3": { pieza: "pc-ec-a01-resolver", subtema: "precalculo/resolver-ecuacion", rol: SOFIA, situacion: "Sofía dice que x = 3 es la solución de 7x − 2 = 4x + 10.",
     pregunta: "¿Qué muestra la comprobación con x = 3?",
     opciones: [o("Es solución: los dos lados dan 19", false, "La izquierda da 7 · 3 − 2 = 19, pero la derecha da 4 · 3 + 10 = 22. No pesan lo mismo."), o("Es solución: los dos lados dan 21", false, "La izquierda da 7 · 3 − 2 = 19 (no 21) y la derecha 4 · 3 + 10 = 22. No pesan lo mismo."), o("No es solución: da 19 a un lado y 22 al otro", true, "Eso: 7 · 3 − 2 = 19 y 4 · 3 + 10 = 22. Con x = 3 la igualdad es falsa. (La solución es x = 4: 26 = 26.)"), o("No es solución: da 21 a un lado y 22 al otro", false, "La conclusión es buena, pero la izquierda es 7 · 3 − 2 = 19: faltó restar el 2.")] },
-  "ec2-q1": { pieza: "pc-ec-a02-lineales", subtema: "precalculo/ecuacion-lineal", rol: BALANZA, situacion: "La balanza tiene 3x + 12 en el plato izquierdo y 27 en el derecho. Teo divide los dos platos entre 3.",
-    pregunta: "¿Qué queda en el plato izquierdo?",
+  "ec2-q1": { pieza: "pc-ec-a02-lineales", subtema: "precalculo/ecuacion-lineal", rol: BALANZA, situacion: "Hay 3x + 12 en el plato izquierdo y 27 en el derecho. Teo va a dividir los dos platos entre 3.",
+    pregunta: "¿Qué debe quedar en el plato izquierdo, si se hace bien?",
     opciones: [o("x + 12", false, "Así se dividió solo el 3x. Toca el botón rosa y mira qué pasa con las 12 unidades al repartir."), o("3x + 4", false, "Así se dividió solo el 12. Toca el botón rosa y mira qué pasa con las tres x al repartir."), o("x + 4", true, "Eso. Toca el botón rosa para ver el reparto en tres montones."), o("3x + 12", false, "Así el plato queda igual, sin dividir. Toca el botón rosa para ver el reparto.")] },
   "ec2-q2": { pieza: "pc-ec-a02-lineales", subtema: "precalculo/ecuacion-lineal", rol: EJEMPLO, situacion: "El ejemplo va en 3x − 8 = 13. Ahora se quiere dejar el 3x solo a la izquierda.",
     pregunta: "¿Qué se hace a los dos lados?",
     opciones: [o("Restar 8", false, "Así la izquierda queda 3x − 8 − 8 = 3x − 16: el 8 no se va."), o("Restar 13", false, "Así queda 3x − 21 = 0: el 3x sigue acompañado del −21."), o("Sumar 8", true, "Eso: −8 + 8 = 0 y el 3x queda solo. A la derecha, 13 + 8.")] },
   "ec2-q3": { pieza: "pc-ec-a02-lineales", subtema: "precalculo/ecuacion-lineal", rol: EJEMPLO, situacion: "El ejemplo va en 4x + 4 = −16. Se quita el +4 de la izquierda haciendo lo mismo a los dos lados.",
     pregunta: "¿Qué número queda a la derecha?" },
-  "ec2-q4": { pieza: "pc-ec-a02-lineales", subtema: "precalculo/ecuacion-lineal", rol: TALLER_EC, situacion: "Resuelve 6x − 9 = 2x + 23 en tu hoja, con lo mismo a los dos lados en cada paso.",
+  "ec2-q4": { pieza: "pc-ec-a02-lineales", subtema: "precalculo/ecuacion-lineal", rol: TALLER_EC, situacion: "La ecuación es 6x − 9 = 2x + 23. Trabaja en tu hoja, con lo mismo a los dos lados en cada paso.",
     pregunta: "¿Cuánto vale x?" },
 };
 

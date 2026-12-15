@@ -24,7 +24,7 @@ const { chromium } = require('playwright');
   await p.waitForTimeout(1600); await s('p1-cierre');
   // P2 · repartir
   await sig(); await s('p2');
-  await boton('x + 12', 900); await s('p2-error');
+  await boton('x + 12', 2200); await s('p2-error');
   await boton('x + 4', 1700); await s('p2-bien');
   await boton('Repartir el plato entre 3', 700); await s('p2-viaje');
   await p.waitForTimeout(1500); await s('p2-reparto');
@@ -41,7 +41,7 @@ const { chromium } = require('playwright');
   await paso(); await paso(); await paso(1500); await s('p4-hueco');
   await escribir('Tu respuesta', '-12'); await s('p4-error');
   await escribir('Tu respuesta', '-20', 2400); await s('p4-bien');
-  await paso(); await s('p4-x');
+  await paso(); await paso(); await s('p4-x');
   await boton('Listo', 700);
   // P5 · tú solo
   await sig(); await s('p5');

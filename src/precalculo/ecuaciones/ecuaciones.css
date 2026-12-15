@@ -61,4 +61,5 @@
   .pc .ec-rep-x, .pc .ec-rep-u { transition: none; }
   .pc .ec-rep-tot { animation: none; }
 }
-.pc .ec-pasos-largos .pc-expr:not(.pc-chica) { font-size: 19px; }
+.pc .ec-pasos-largos .pc-expr:not(.pc-chica) { font-size: 18px; }
+.pc .ec-grande { font-size: 24px; }
