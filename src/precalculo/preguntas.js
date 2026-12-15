@@ -845,7 +845,7 @@ export const PREGUNTAS = {
   "ec3-q2": { pieza: "pc-ec-a03-fracciones", subtema: "precalculo/lineal-con-fracciones", rol: EJEMPLO, situacion: "El ejemplo es x/2 + 1/3 = x/6 + 3. Sus denominadores son 2, 3 y 6.",
     pregunta: "¿Por qué número se multiplican los dos lados para quitar las fracciones?",
     opciones: [o("Por 11", false, "11 es la suma de los denominadores: 11 · x/2 = 11x/2, y queda fracción."), o("Por 6", true, "Eso: 2, 3 y 6 dividen a 6. Es el mínimo común denominador."), o("Por 3", false, "3 · x/2 = 3x/2: el 2 no divide a 3, y queda fracción.")] },
-  "ec3-q3": { pieza: "pc-ec-a03-fracciones", subtema: "precalculo/lineal-con-fracciones", rol: EJEMPLO, situacion: "El ejemplo multiplica por 10 los dos lados de x/5 − 2 = x/2 + 1. El x/5 ya quedó como 2x.",
+  "ec3-q3": { pieza: "pc-ec-a03-fracciones", subtema: "precalculo/lineal-con-fracciones", rol: EJEMPLO, situacion: "El ejemplo multiplica por 10 los dos lados de x/5 − 2 = x/2 + 1. Escribe el número con su signo.",
     pregunta: "¿En qué número se convierte el −2?" },
   "ec3-q4": { pieza: "pc-ec-a03-fracciones", subtema: "precalculo/lineal-con-fracciones", rol: TALLER_EC, situacion: "La ecuación es 2x/3 − 1 = x/2 + 2. Trabaja en tu hoja, con lo mismo a los dos lados en cada paso.",
     pregunta: "¿Cuánto vale x?" },

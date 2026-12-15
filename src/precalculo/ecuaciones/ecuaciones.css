@@ -90,3 +90,6 @@
   .pc .ec-cop-q, .pc .ec-cop-u { transition: none; }
   .pc .ec-cop-xl, .pc .ec-cop-tot { animation: none; }
 }
+.pc .ec-fondo-rot { font-size: 14px; }
+.pc .ec-fondo-fr { font: italic 700 15px var(--pc-serif, serif); margin-right: 3px; }
+.pc .ec-fondo-rot { flex-wrap: wrap; gap: 2px 16px; }
