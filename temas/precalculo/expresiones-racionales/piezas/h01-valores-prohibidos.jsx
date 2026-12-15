@@ -67,7 +67,7 @@ function RectaHuecos({ marcados, comprobados }) {
         {VALORES.map((v) => (
           <g key={v}>
             <line x1={X(v)} y1="20" x2={X(v)} y2="32" stroke="#B6BBC5" strokeWidth="1.5" />
-            <text x={X(v)} y="50" textAnchor="middle" fill="#B6BBC5" fontSize="12" fontFamily="Geist Mono, monospace">{num(v)}</text>
+            <text x={X(v)} y="50" textAnchor="middle" fill="#B6BBC5" fontSize="14.5" fontFamily="Geist Mono, monospace">{num(v)}</text>
           </g>
         ))}
         {marcados.map((v) => {

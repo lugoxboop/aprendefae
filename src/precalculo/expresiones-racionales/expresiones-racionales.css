@@ -225,3 +225,8 @@
 .pc .fr9-elegido { margin: 0; font: 700 15px var(--pc-sans); color: var(--pc-ink2); }
 .pc .fr9-dos { display: grid; gap: 6px; grid-template-columns: minmax(0, 1fr); }
 .pc .fr9-peq { font-family: var(--pc-sans); font-weight: 600; }
+/* A 320 la vista previa de la fracción escrita va en su fila, encima de «Comprobar» (no se corta). */
+@media (max-width: 360px) {
+  .pc .fr-ef-pie { flex-wrap: wrap; }
+  .pc .fr-ef-vista { flex-basis: 100%; }
+}
