@@ -11,8 +11,8 @@
     {
       "id": "Q2",
       "titulo": "Ecuaciones lineales",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1038"
     },
     {
       "id": "Q3",
@@ -88,5 +88,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-15T14:44:20.930Z"
+  "actualizado": "2026-12-15T16:33:31.723Z"
 }
