@@ -51,3 +51,6 @@ Los 9 Reels con «Coméntalo 👇 y síguenos» tuvieron 0 compartidos; 3 de los
 
 ## 2026-12-11 · Salto en 3 s separa los pisos (investigación de mercado)
 Metricool ya da la tasa de salto en 3 s (`IGRE30`). En los 29 Reels, el piso alto (~1.000 de alcance) tiene mediana 34,7 % y el bajo (~100-350) 41,3 %; con salto ≤ 35 %, 8 de 11 quedaron arriba. Correlación, no conclusión. Vara de control: **meta ≤ 33 % a las 24 h**; el gancho se ve (contradicción o escena) antes de leerse. Detalle: `tendencias/2026-12-11-mercado.md`.
+
+## 2026-12-15 · Trial Reels tienen tope (investigación de mercado)
+Instagram limita cuántos Trial Reels se publican en 30 días (sin número oficial; tercero). Reservarlos para la prueba A/B que importe, no usarlos por rutina. Salario mínimo 2027: 10,1 % ($1.927.746; con auxilio $2.222.000), por concertación. Detalle: `tendencias/2026-12-15-mercado.md`.
