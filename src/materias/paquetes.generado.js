@@ -6566,6 +6566,22 @@ export const PAQUETES = {
     ],
     "piezas": [
       {
+        "id": "pc-ec-a01-resolver",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Qué es resolver una ecuación",
+        "concepto": "precalculo/resolver-ecuacion",
+        "subtema": "lineales",
+        "orden": 1,
+        "bases": [
+          "precalculo/evaluar-expresion",
+          "fundamentos/igualdad"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/a01-resolver.jsx"
+      },
+      {
         "id": "pc-ec-h01-balanza-dias",
         "tipo": "hacer",
         "formato": "componente",
@@ -13923,6 +13939,7 @@ export const COMPONENTES = {
   "pc-fr-h08-igual-distinto": () => import("../../temas/precalculo/expresiones-racionales/piezas/h08-igual-distinto.jsx"),
   "pc-fr-h09-fraccion-compleja": () => import("../../temas/precalculo/expresiones-racionales/piezas/h09-fraccion-compleja.jsx"),
   "pc-fr-h10-repaso": () => import("../../temas/precalculo/expresiones-racionales/piezas/h10-repaso.jsx"),
+  "pc-ec-a01-resolver": () => import("../../temas/precalculo/ecuaciones/piezas/a01-resolver.jsx"),
   "pc-ec-h01-balanza-dias": () => import("../../temas/precalculo/ecuaciones/piezas/h01-balanza-dias.jsx"),
   "pc-ec-h02-libreta-lineal": () => import("../../temas/precalculo/ecuaciones/piezas/h02-libreta-lineal.jsx"),
   "pc-ec-h03-una-ninguna-infinitas": () => import("../../temas/precalculo/ecuaciones/piezas/h03-una-ninguna-infinitas.jsx"),
