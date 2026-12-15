@@ -22,6 +22,22 @@
   ],
   "piezas": [
     {
+      "id": "pc-ec-a01-resolver",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Qué es resolver una ecuación",
+      "concepto": "precalculo/resolver-ecuacion",
+      "subtema": "lineales",
+      "orden": 1,
+      "bases": [
+        "precalculo/evaluar-expresion",
+        "fundamentos/igualdad"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a01-resolver.jsx"
+    },
+    {
       "id": "pc-ec-h01-balanza-dias",
       "tipo": "hacer",
       "formato": "componente",
