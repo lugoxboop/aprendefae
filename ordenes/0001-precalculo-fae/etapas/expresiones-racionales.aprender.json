@@ -35,8 +35,8 @@
     {
       "id": "R6",
       "titulo": "Mínimo común denominador",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1027"
     },
     {
       "id": "R7",
@@ -72,5 +72,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-14T22:36:25.703Z"
+  "actualizado": "2026-12-15T00:37:06.567Z"
 }
