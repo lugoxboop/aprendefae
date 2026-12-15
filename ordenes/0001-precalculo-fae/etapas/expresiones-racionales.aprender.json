@@ -47,8 +47,8 @@
     {
       "id": "R8",
       "titulo": "Errores de reparto",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1031"
     },
     {
       "id": "R9",
@@ -80,5 +80,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-15T02:27:39.151Z"
+  "actualizado": "2026-12-15T04:31:06.071Z"
 }
