@@ -51,8 +51,8 @@ const CSS = `
 .h09-torre { display: grid; grid-template-columns: auto 1fr; align-items: end; gap: 6px; padding: 12px 8px 0; }
 .h09-edif { position: relative; display: grid; place-items: center; min-height: 170px; padding: 14px 10px; border-radius: 14px 14px 4px 4px; background: #F6F1E7; color: #121418; font-size: 24px; box-shadow: 0 10px 24px rgba(0,0,0,.35); border-bottom: 8px solid #6b5a49; overflow-x: auto; }
 .h09-edif .katex { color: #121418; }
-.h09-edif::before { content: "piso de arriba"; position: absolute; top: 6px; left: 10px; font: 700 10.5px/1 Geist, sans-serif; letter-spacing: .06em; text-transform: uppercase; color: #0b7d93; }
-.h09-edif::after { content: "piso de abajo"; position: absolute; bottom: 6px; left: 10px; font: 700 10.5px/1 Geist, sans-serif; letter-spacing: .06em; text-transform: uppercase; color: #9a6b00; }
+.h09-edif::before { content: "piso de arriba"; position: absolute; top: 6px; left: 10px; font: 700 12px/1 Geist, sans-serif; letter-spacing: .03em; text-transform: uppercase; color: #0b7d93; }
+.h09-edif::after { content: "piso de abajo"; position: absolute; bottom: 6px; left: 10px; font: 700 12px/1 Geist, sans-serif; letter-spacing: .03em; text-transform: uppercase; color: #9a6b00; }
 .h09-metodos { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .h09-m { min-height: 58px; padding: 8px 10px; border-radius: 12px; border: 1.5px solid #3A3F49; background: #262A32; color: #F4F5F7; font: 600 15px/1.25 Geist, Inter, sans-serif; cursor: pointer; touch-action: manipulation; }
 .h09-m[aria-pressed="true"] { border-color: #6F86FF; box-shadow: 0 0 0 2px #6F86FF; }
