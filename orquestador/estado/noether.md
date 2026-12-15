@@ -1,4 +1,8 @@
-2026-12-15 13:40 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+2026-12-15 15:29 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Turno 2026-12-15 15:10 · Precálculo T6 · rama claude/project-thread-tjtu4j (base = rama de Q3, #1043), PR #1045 sin publicar
+- **Q4 Sin solución e infinitas soluciones** hecho y marcado. Problema antes en la balanza (x + 3 = x + 5 nunca se nivela → 3 = 5), predice y revela de «−6 = −6 da x = 0» (3(x − 2) = 3x − 6 nivelada con cualquier x), las tres salidas lado a lado (1 · 0 · ∞) con transferencia abierta (6x − 4 = ▢ + 6x → −4) y «¿error de cuentas?» con ficha. Frío PASA 1.ª; verificador NO PASA 1.ª (chip «repartir» en rosa) y PASA 2.ª. Videos /mnt/project-files/precalculo/q4-casos-especiales-*.mp4.
+- Siguiente: Q5 despejar una variable de una fórmula.
 
 ## Turno 2026-12-15 13:10 · Precálculo T6 · rama claude/project-thread-ikjq3e (base = rama de Q2, #1038), PR #1043 sin publicar
 - **Q3 Lineales con fracciones** hecho y marcado. Problema antes con el fondo (x/3 + x/4 = 7: se prueba ·3, ·4, ·7, ·12 y la barra se parte en doceavos), predice y revela de E-Q3 (x/4 + 2 por 4 = cuatro copias → x + 8), ejemplo completo con el 6 en cada término, falta un paso (10 · (−2) = −20) y tú solo con ficha. Frío 2 rondas; verificador NO PASA 1.ª y PASA 2.ª. Videos /mnt/project-files/precalculo/q3-fracciones-*.mp4.
