@@ -6302,6 +6302,22 @@ export const PAQUETES = {
         "archivo": "piezas/a07-distinto-denominador.jsx"
       },
       {
+        "id": "pc-fr-a08-errores-reparto",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Errores de reparto",
+        "concepto": "precalculo/errores-racionales",
+        "subtema": "suma-resta",
+        "orden": 8,
+        "bases": [
+          "precalculo/suma-racional",
+          "precalculo/suma-fracciones"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/a08-errores-reparto.jsx"
+      },
+      {
         "id": "pc-fr-h03-costo-delegado",
         "tipo": "hacer",
         "formato": "componente",
@@ -13881,6 +13897,7 @@ export const COMPONENTES = {
   "pc-fr-a05-mismo-denominador": () => import("../../temas/precalculo/expresiones-racionales/piezas/a05-mismo-denominador.jsx"),
   "pc-fr-a06-comun-denominador": () => import("../../temas/precalculo/expresiones-racionales/piezas/a06-comun-denominador.jsx"),
   "pc-fr-a07-distinto-denominador": () => import("../../temas/precalculo/expresiones-racionales/piezas/a07-distinto-denominador.jsx"),
+  "pc-fr-a08-errores-reparto": () => import("../../temas/precalculo/expresiones-racionales/piezas/a08-errores-reparto.jsx"),
   "pc-fr-h03-costo-delegado": () => import("../../temas/precalculo/expresiones-racionales/piezas/h03-costo-delegado.jsx"),
   "pc-fr-h04-libreta-division": () => import("../../temas/precalculo/expresiones-racionales/piezas/h04-libreta-division.jsx"),
   "pc-fr-h05-menos-reparte": () => import("../../temas/precalculo/expresiones-racionales/piezas/h05-menos-reparte.jsx"),

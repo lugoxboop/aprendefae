@@ -225,6 +225,18 @@ export const PREGUNTAS = {
     pregunta: "¿Qué fracción da la resta?" },
   "fr7-q4": { pieza: "pc-fr-a07-distinto-denominador", subtema: "precalculo/suma-racional", rol: TALLER_FR, situacion: "El ejercicio es 2/(x + 5) + 10/(x² + 5x). Los números se escriben con el teclado del teléfono.",
     pregunta: "¿Qué fracción da la suma, ya simplificada?" },
+  /* ── R8 · errores de reparto (Noether) ── */
+  "fr8-q1": { pieza: "pc-fr-a08-errores-reparto", subtema: "precalculo/errores-racionales", rol: TEO, situacion: "Teo usa el atajo 1/x + 1/y = 1/(x + y). Para probarlo, toma x = 3 y y = 6.",
+    pregunta: "¿Cuánto vale 1/x + 1/y con x = 3 y y = 6?",
+    opciones: [o("1/9", false, "Eso da el atajo de Teo: 1/(3 + 6). La suma es 1/3 + 1/6 = 2/6 + 1/6 = 3/6 = 1/2. Mira abajo."), o("1/2", true, "Eso: 1/3 = 2/6, y 2/6 + 1/6 = 3/6 = 1/2. Mira abajo qué da el atajo de Teo."), o("2/9", false, "Así se suma arriba con arriba y abajo con abajo. 1/3 = 2/6, y 2/6 + 1/6 = 1/2. Mira abajo."), o("1/18", false, "18 = 3 · 6 sirve de común, pero arriba no queda 1: 6/18 + 3/18 = 9/18 = 1/2. Mira abajo.")] },
+  "fr8-q2": { pieza: "pc-fr-a08-errores-reparto", subtema: "precalculo/errores-racionales", rol: TEO, situacion: "En el simulador, con x y y positivos, la suma y el atajo dieron distinto en todas las parejas.",
+    pregunta: "¿Por qué el atajo nunca da lo mismo que la suma?",
+    opciones: [o("Porque el atajo siempre da justo la mitad de la suma", false, "Con 3 y 6, la suma da 1/2 y el atajo 1/9: no es la mitad. Con 1 y 1, 2 contra 1/2. La razón es otra."), o("Porque 1/(x + y) es menos que 1/x, y la suma es más que 1/x", true, "Eso: x + y es más que x, así que 1/(x + y) es menos que 1/x. Y la suma pasa de 1/x. Nunca se encuentran."), o("Porque 1/(x + y) es más que 1/x, y la suma es menos que 1/x", false, "Al revés: un denominador más grande da una fracción más chica. 1/9 es menos que 1/3. Mira las barras.")] },
+  "fr8-q3": { pieza: "pc-fr-a08-errores-reparto", subtema: "precalculo/errores-racionales", rol: BUSCAN, situacion: "Teo escribe 12/(x + 2) = 12/x + 12/2. Sofía escribe (x + 2)/12 = x/12 + 2/12.",
+    pregunta: "¿Cuál de las dos igualdades se cumple para todo x?",
+    opciones: [o("Solo la de Teo", false, "Con x = 4: 12/6 = 2, pero 12/4 + 12/2 = 3 + 6 = 9. Mira abajo."), o("Las dos", false, "La de Teo falla: con x = 4, 12/6 = 2 y 12/4 + 12/2 = 9. Mira abajo cuál sí vale."), o("Solo la de Sofía", true, "Eso: con x = 4, 6/12 = 4/12 + 2/12. Mira abajo por qué la de Teo falla."), o("Ninguna de las dos", false, "La de Sofía sí vale: x/12 + 2/12 = (x + 2)/12, igual denominador al revés. Mira abajo.")] },
+  "fr8-q4": { pieza: "pc-fr-a08-errores-reparto", subtema: "precalculo/errores-racionales", rol: TALLER_FR, largo: "El aviso del teclado hace falta (prueba en frío, 1.ª ronda).", situacion: "El ejercicio es 1/x + 1/5. Los números van con el teclado del teléfono; la x y los signos, con los botones de abajo.",
+    pregunta: "¿Qué fracción da la suma, escrita como una sola fracción?" },
   /* ── B0 · igualdad ── */
   "b0-q1": { pieza: "fu26-b0-igualdad", subtema: "fu-igualdad", rol: BASE, situacion: "En esta igualdad falta un número: el del cuadro.", datos: "2 + 3 = \\square + 1",
     pregunta: "¿Qué número va en el cuadro?", antes: "Completa la igualdad. Sin pensarlo mucho: lo primero que te salga. · ¿Qué número va en el cuadro?" },
