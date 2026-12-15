@@ -181,3 +181,6 @@
   .pc .fr6-fila { gap: 4px; }
   .pc .fr6-rot { font-size: .84em; }
 }
+/* R6 a 320: las cuentas largas caben enteras (sin desplazamiento lateral ni corte). */
+.pc .fr6-ajusta .katex-html { white-space: nowrap; }
+@media (max-width: 359px) { .pc .fr6-ajusta { font-size: 14.5px; } }

@@ -186,7 +186,7 @@ const PASOS_P2 = [
   { titulo: "Lo que piden", tex: `${fr("3", "x^2 - 2x + 1")} + ${fr("2", "x^2 - 1")}`,
     porque: "Para sumar hace falta un mismo denominador. Se busca el más pequeño que tenga a los dos denominadores como factores: el mínimo común denominador." },
   { titulo: "Factorizar cada denominador",
-    vista: <p className="fr3-linea fr3-chica"><M t={`\\begin{aligned} ${den("x^2 - 2x + 1")} &= ${den("(x - 1)^2")} \\\\ ${den("x^2 - 1")} &= ${den("(x - 1)(x + 1)")} \\end{aligned}`} /></p>,
+    vista: <p className="fr3-linea fr3-chica fr6-ajusta"><M t={`\\begin{aligned} ${den("x^2 - 2x + 1")} &= ${den("(x - 1)^2")} \\\\ ${den("x^2 - 1")} &= ${den("(x - 1)(x + 1)")} \\end{aligned}`} /></p>,
     porque: "Como los primos de un número. x² − 2x + 1 es un trinomio cuadrado perfecto; x² − 1, una diferencia de cuadrados." },
   { titulo: "Una columna por factor",
     vista: <TablaFactores factores={FAC_P2} filas={FILAS_P2} lectura={LEE_P2} />,
@@ -227,7 +227,7 @@ const PASOS_P3 = [
   { titulo: "Lo que piden", tex: `${fr("5", "x^2 + 4x")} - ${fr("1", "x^2 + 8x + 16")}`,
     porque: "Primero, el mínimo común denominador de x² + 4x y x² + 8x + 16." },
   { titulo: "Factorizar cada denominador",
-    vista: <p className="fr3-linea fr3-chica"><M t={`\\begin{aligned} ${den("x^2 + 4x")} &= ${den("x(x + 4)")} \\\\ ${den("x^2 + 8x + 16")} &= ${den("(x + 4)^2")} \\end{aligned}`} /></p>,
+    vista: <p className="fr3-linea fr3-chica fr6-ajusta"><M t={`\\begin{aligned} ${den("x^2 + 4x")} &= ${den("x(x + 4)")} \\\\ ${den("x^2 + 8x + 16")} &= ${den("(x + 4)^2")} \\end{aligned}`} /></p>,
     porque: "x² + 4x tiene factor común x; x² + 8x + 16 es un trinomio cuadrado perfecto." },
   { titulo: "Una columna por factor",
     vista: <TablaFactores factores={FAC_P3} filas={FILAS_P3} lectura={LEE_P3} />,
@@ -263,7 +263,7 @@ function P3Falta({ listo }) {
             <TablaFactores factores={FAC_P3} filas={FILAS_P3} lectura={LEE_P3} comun={bien} />
           </div>
           <AlaVista>
-            <EntradaMate q={Q("fr6-q3")} datos={false} etiqueta="Mínimo común denominador" placeholder="Producto (^)" ejercicio={EJ_P3}
+            <EntradaMate q={Q("fr6-q3")} datos={false} etiqueta="Mínimo común denominador" placeholder="Producto" ejercicio={EJ_P3}
               onBien={() => setBien(true)} />
           </AlaVista>
         </>
@@ -300,9 +300,9 @@ function P4Solo({ listo }) {
     <>
       <div className="pc-pizarra fr3-ejercicio">
         <span className="pc-rotulo">Tú solo · el mínimo común denominador</span>
-        <p className="fr3-linea"><M t={`${fr("1", "2x - 10")} + ${fr("x", "x^2 - 10x + 25")}`} /></p>
+        <p className="fr3-linea fr6-ajusta"><M t={`${fr("1", "2x - 10")} + ${fr("x", "x^2 - 10x + 25")}`} /></p>
       </div>
-      <EntradaMate q={Q("fr6-q4")} datos={false} etiqueta="Mínimo común denominador" placeholder="Producto (^)" ejercicio={EJ_P4}
+      <EntradaMate q={Q("fr6-q4")} datos={false} etiqueta="Mínimo común denominador" placeholder="Producto" ejercicio={EJ_P4}
         onBien={() => { setBien(true); listo(); }} />
       {bien && (
         <AlaVista>
