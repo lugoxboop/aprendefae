@@ -62,6 +62,7 @@ import R8ErroresReparto, { R8 } from "./expresiones-racionales/R8ErroresReparto.
 import R9FraccionCompleja, { R9 } from "./expresiones-racionales/R9FraccionCompleja.jsx";
 import Q1Resolver, { Q1 } from "./ecuaciones/Q1Resolver.jsx";
 import Q2Lineales, { Q2 } from "./ecuaciones/Q2Lineales.jsx";
+import Q3Fracciones, { Q3 } from "./ecuaciones/Q3Fracciones.jsx";
 
 export const PIEZAS = [
   { grupo: "Bases", def: B0, C: B0Igualdad, requiere: [] },
@@ -128,4 +129,5 @@ export const PIEZAS = [
   { grupo: "Fracciones algebraicas", def: R9, C: R9FraccionCompleja, requiere: ["precalculo/division-racional", "precalculo/suma-racional"] },
   { grupo: "Ecuaciones", def: Q1, C: Q1Resolver, requiere: ["precalculo/evaluar-expresion", "fundamentos/igualdad"] },
   { grupo: "Ecuaciones", def: Q2, C: Q2Lineales, requiere: ["precalculo/resolver-ecuacion", "precalculo/terminos-semejantes"] },
+  { grupo: "Ecuaciones", def: Q3, C: Q3Fracciones, requiere: ["precalculo/ecuacion-lineal", "precalculo/mcd-mcm"] },
 ];

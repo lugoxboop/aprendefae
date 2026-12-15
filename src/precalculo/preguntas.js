@@ -839,6 +839,16 @@ export const PREGUNTAS = {
     pregunta: "¿Qué número queda a la derecha?" },
   "ec2-q4": { pieza: "pc-ec-a02-lineales", subtema: "precalculo/ecuacion-lineal", rol: TALLER_EC, situacion: "La ecuación es 6x − 9 = 2x + 23. Trabaja en tu hoja, con lo mismo a los dos lados en cada paso.",
     pregunta: "¿Cuánto vale x?" },
+  "ec3-q1": { pieza: "pc-ec-a03-fracciones", subtema: "precalculo/lineal-con-fracciones", rol: BALANZA, situacion: "Hay x/4 + 2 en el plato izquierdo y 5 en el derecho. Teo va a multiplicar los dos platos por 4.",
+    pregunta: "¿Qué debe quedar en el plato izquierdo, si se hace bien?",
+    opciones: [o("x + 2", false, "Así se multiplicó solo el x/4. Toca el botón rosa y mira qué pasa con las 2 unidades al copiar el plato."), o("x/4 + 8", false, "Así se multiplicó solo el 2. Toca el botón rosa y mira qué pasa con el cuarto de x."), o("4x + 8", false, "4 · x/4 no es 4x: son cuatro cuartos de x. Toca el botón rosa y míralo."), o("x + 8", true, "Eso. Toca el botón rosa para ver las cuatro copias del plato.")] },
+  "ec3-q2": { pieza: "pc-ec-a03-fracciones", subtema: "precalculo/lineal-con-fracciones", rol: EJEMPLO, situacion: "El ejemplo es x/2 + 1/3 = x/6 + 3. Sus denominadores son 2, 3 y 6.",
+    pregunta: "¿Por qué número se multiplican los dos lados para quitar las fracciones?",
+    opciones: [o("Por 11", false, "11 es la suma de los denominadores: 11 · x/2 = 11x/2, y queda fracción."), o("Por 6", true, "Eso: 2, 3 y 6 dividen a 6. Es el mínimo común denominador."), o("Por 3", false, "3 · x/2 = 3x/2: el 2 no divide a 3, y queda fracción.")] },
+  "ec3-q3": { pieza: "pc-ec-a03-fracciones", subtema: "precalculo/lineal-con-fracciones", rol: EJEMPLO, situacion: "El ejemplo multiplica por 10 los dos lados de x/5 − 2 = x/2 + 1. Escribe el número con su signo.",
+    pregunta: "¿En qué número se convierte el −2?" },
+  "ec3-q4": { pieza: "pc-ec-a03-fracciones", subtema: "precalculo/lineal-con-fracciones", rol: TALLER_EC, situacion: "La ecuación es 2x/3 − 1 = x/2 + 2. Trabaja en tu hoja, con lo mismo a los dos lados en cada paso.",
+    pregunta: "¿Cuánto vale x?" },
 };
 
 export const palabras = (s) => (s || "").replace(/[−+·=()]/g, " ").split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length;

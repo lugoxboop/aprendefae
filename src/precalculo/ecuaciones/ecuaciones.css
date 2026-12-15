@@ -63,3 +63,33 @@
 }
 .pc .ec-pasos-largos .pc-expr:not(.pc-chica) { font-size: 18px; }
 .pc .ec-grande { font-size: 24px; }
+
+/* ── Q3 · la barra del fondo (tercio + cuarto), partida en doceavos ── */
+.pc .ec-fondo { display: grid; gap: 4px; }
+.pc .ec-fondo-barra { position: relative; height: 34px; border-radius: 8px; border: 2px solid var(--pc-borde); overflow: hidden; background: rgba(255, 255, 255, .04); }
+.pc .ec-fondo-viajes, .pc .ec-fondo-talleres { position: absolute; top: 0; bottom: 0; background: var(--t-lin); }
+.pc .ec-fondo-viajes { left: 0; width: 33.333%; }
+.pc .ec-fondo-talleres { left: 33.333%; width: 25%; opacity: .55; border-left: 2px solid #06222a; }
+.pc .ec-fondo-raya { position: absolute; top: 0; bottom: 0; border-left: 1.5px solid var(--pc-ink); opacity: 0; transition: opacity .35s; }
+.pc .ec-fondo-raya[data-ve] { opacity: .7; }
+.pc .ec-fondo-rot { display: flex; font: 600 13px var(--pc-sans); color: var(--pc-ink2); }
+.pc .ec-fondo-rot span { white-space: nowrap; }
+.pc .ec-fondo-rot b { color: var(--pc-ink); }
+.pc .ec-fondo-total { margin: 0; font-size: 14px; color: var(--pc-ink2); }
+@media (prefers-reduced-motion: reduce) { .pc .ec-fondo-raya { transition: none; } }
+
+/* ── Q3 · multiplicar el plato por 4: cuatro copias ── */
+.pc .ec-cop { position: relative; height: 150px; border-radius: 12px; background: rgba(255, 255, 255, .04); border: 1px solid var(--pc-borde); }
+.pc .ec-cop-q, .pc .ec-cop-u { position: absolute; transition: left .9s cubic-bezier(.3, .9, .4, 1), top .9s cubic-bezier(.3, .9, .4, 1), opacity .5s; }
+.pc .ec-cop-q { width: 11%; height: 28px; border-radius: 5px; background: var(--t-lin); color: #06222a; font: italic 700 14px/28px var(--pc-serif, serif); text-align: center; outline: 1px solid #06222a; }
+.pc .ec-cop-u { width: 16px; height: 16px; border-radius: 4px; background: var(--t-cte); }
+.pc .ec-cop-x4 { position: absolute; right: 8px; top: 50%; transform: translateY(-50%); font: 700 15px var(--pc-sans); color: var(--t-fac); border: 1.5px dashed var(--t-fac); border-radius: 8px; padding: 2px 8px; }
+.pc .ec-cop-xl { position: absolute; left: 6%; width: 44%; top: 28px; text-align: center; font: italic 700 18px var(--pc-serif, serif); color: var(--t-lin); animation: ec-entra .4s .9s both; }
+.pc .ec-cop-tot { position: absolute; left: 0; right: 0; bottom: 4px; text-align: center; font-size: 17px; animation: ec-entra .4s .9s both; }
+@media (prefers-reduced-motion: reduce) {
+  .pc .ec-cop-q, .pc .ec-cop-u { transition: none; }
+  .pc .ec-cop-xl, .pc .ec-cop-tot { animation: none; }
+}
+.pc .ec-fondo-rot { font-size: 14px; }
+.pc .ec-fondo-fr { font: italic 700 15px var(--pc-serif, serif); margin-right: 3px; }
+.pc .ec-fondo-rot { flex-wrap: wrap; gap: 2px 16px; }

@@ -54,6 +54,22 @@
       "archivo": "piezas/a02-lineales.jsx"
     },
     {
+      "id": "pc-ec-a03-fracciones",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Ecuaciones lineales con fracciones",
+      "concepto": "precalculo/lineal-con-fracciones",
+      "subtema": "lineales",
+      "orden": 3,
+      "bases": [
+        "precalculo/ecuacion-lineal",
+        "precalculo/mcd-mcm"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a03-fracciones.jsx"
+    },
+    {
       "id": "pc-ec-h01-balanza-dias",
       "tipo": "hacer",
       "formato": "componente",
