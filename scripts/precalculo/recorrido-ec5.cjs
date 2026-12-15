@@ -34,12 +34,12 @@ const { chromium } = require('playwright');
   await sig(); await s('p3');
   await paso(1500); await s('p3-pregunta');
   await boton('Restar F cambia un solo lado', 900); await s('p3-q2-error');
-  await boton('A v · q se le sumó F de último', 1600); await s('p3-q2-bien');
+  await boton('F fue lo último que se le hizo a v · q', 1600); await s('p3-q2-bien');
   await paso(); await s('p3-vq'); await paso(); await s('p3-div'); await paso(); await s('p3-q'); await paso(); await s('p3-fin');
   await boton('Listo', 700);
   // P4 · falta un paso
   await sig(); await s('p4');
-  await paso(); await s('p4-por2'); await paso(1500); await paso(1500); await s('p4-hueco');
+  await paso(); await s('p4-por2'); await paso(1500); await paso(1500); await s('p4-rosa'); await paso(1500); await s('p4-hueco');
   await escribir('Tu respuesta', '2p+a'); await s('p4-error');
   await escribir('Tu respuesta', '2p-a', 2400); await s('p4-bien');
   await paso(); await s('p4-b');
@@ -47,6 +47,7 @@ const { chromium } = require('playwright');
   // P5 · tú solo
   await sig(); await s('p5');
   await escribir('Tu respuesta', 'I/r'); await s('p5-error');
+  await escribir('Tu respuesta', 'I/r·t'); await s('p5-error2');
   await escribir('Tu respuesta', 'I/(r·t)', 1800); await s('p5-bien');
   await boton('Ver la ficha: despejar una variable', 900); await s('p5-ficha');
   await p.evaluate(() => { const d = document.querySelector('dialog[open]'); if (d) d.scrollTop = d.scrollHeight; }); await p.waitForTimeout(500); await s('p5-ficha-abajo');

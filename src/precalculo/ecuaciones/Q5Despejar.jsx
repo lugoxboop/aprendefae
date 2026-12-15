@@ -94,7 +94,7 @@ function P1Numeros({ listo }) {
   const linea = (i) => (i === 0 ? "" : i === 1 ? hechos[0] : "dos");
   return (
     <>
-      <p className="pc-contexto">Teo busca la tasa <strong>r</strong> de un fondo. Usa el interés simple: <span className="ec-sin-corte"><M t={LET[""]} /></span></p>
+      <p className="pc-contexto">Teo busca la tasa <M t={L("r")} /> de un fondo. Usa el interés simple: <span className="ec-sin-corte"><M t={LET[""]} /></span></p>
       <p className="ec-nota ec-leyenda"><span><M t={K("I")} /> interés</span><span><M t={K("P")} /> lo invertido</span><span><M t={L("r")} /> tasa anual</span><span><M t={K("t")} /> años</span></p>
       <div className="pc-pizarra ec-sim">
         <span className="pc-rotulo">Fondo A, con números</span>
@@ -155,10 +155,12 @@ const conHacia = (partes, hacia) => partes.map((p) => (hacia[p.k] ? { ...p, haci
 function P2Medias({ listo }) {
   const q = Q("ec5-q1");
   const [op, setOp] = useState(null);
+  const [toques, setToques] = useState(0);
   const [fase, setFase] = useState(0);
   const piz = useRef(null);
   const gato = useRef(null);
-  useEffect(() => { if (op) { const t = verAhora(piz.current, "start", suave() ? 900 : 30); return () => clearTimeout(t); } return undefined; }, [op]);
+  /* Tras cada opción (también tras un error) se trae la pizarra: la devolución dice «míralo en la pizarra». */
+  useEffect(() => { if (toques && !fase) { const t = verAhora(piz.current, "start", suave() ? 1500 : 30); return () => clearTimeout(t); } return undefined; }, [toques]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => {
     if (fase !== 1) return undefined;
     const t = setTimeout(() => setFase(2), suave() ? 1300 : 60);
@@ -169,7 +171,7 @@ function P2Medias({ listo }) {
   return (
     <>
       <Enunciado q={q} datos={false} />
-      <PrediccionVista q={q} onElegir={(o) => setOp((x) => x || o)} />
+      <PrediccionVista q={q} onElegir={(o) => { setOp((x) => x || o); setToques((n) => n + 1); }} />
       {op && (
         <div className="pc-pizarra ec-sim" ref={piz} style={{ scrollMarginTop: 12, scrollMarginBottom: 96 }}>
           <span className="pc-rotulo">{fase ? "Los dos lados entre P" : "La fórmula de Sofía"}</span>
@@ -189,7 +191,7 @@ function P2Medias({ listo }) {
               <li><span className="ec-sin-corte"><M t={`\\dfrac{${K("I")}}{${K("P")}} = \\dfrac{${K(72)}}{${K(300)}} = ${K("0{,}24")}`} /></span></li>
               <li><span className="ec-sin-corte"><M t={`${L("r")} \\cdot ${K("t")} = ${K("0{,}06")} \\cdot ${K(4)} = ${K("0{,}24")}`} /></span><span className="ec-check">igual</span></li>
             </ol>
-            <p className="ec-nota">Si Sofía escribe <M t={`${L("r")} = \\dfrac{${K("I")}}{${K("P")}}`} />, le da 24 % y no 6 %.</p>
+            <p className="ec-nota">Si Sofía escribe <M t={`${L("r")} = ${K("\\dfrac{I}{P}")}`} />, le da 24 % y no 6 %.</p>
           </div>
         )}
       </div>
@@ -206,7 +208,7 @@ function P2Medias({ listo }) {
 /* ── P3 · Ejemplo completo: C = F + v · q → q ─────────────────────────── */
 const P3_PASOS = [
   { partes: ex("C:cte#c|=#eq|F:cte#f|+#o1|v:cte#v|·#m|q:lin#q", "s0"), lectura: "C igual a F más v por q",
-    porque: "Se quiere q sola. C, F y v son números que ya se conocen: se deshace al revés lo que le pasó a q." },
+    porque: "Se quiere q sola. C, F y v son números que ya se conocen. A q se le hizo · v y luego + F: lo último que se hizo se deshace primero." },
   { partes: rosa(ex("C:cte#c|−#o2|F:fac#fl|=#eq|F:cte#f|+#o1|v:cte#v|·#m|q:lin#q|−#o3|F:fac#fr", "s1", { desde: { fl: "f" } }), ["o2", "o3"]),
     lectura: "C menos F igual a F más v por q menos F", porque: "Se resta F a los dos lados (en rosa).", pregunta: Q("ec5-q2") },
   { partes: ex("C:cte#c|−#o2|F:cte#fl|=#eq|v:cte#v|·#m|q:lin#q", "s2"), lectura: "C menos F igual a v por q",
@@ -245,15 +247,17 @@ const P4_RES = conLetras({
 const TECLAS_P4 = [{ v: "2", l: "2" }, { v: "p", l: "p" }, { v: "a", l: "a" }, { v: "−", l: "−", a: "Menos" }, { v: "+", l: "+", a: "Más" }, { v: "(", l: "(" }, { v: ")", l: ")" }, { v: "⌫", l: "⌫", a: "Borrar" }];
 const P4_PASOS = [
   { partes: [{ k: "p", tex: "p", rol: "cte" }, { k: "eq", op: "=" }, { k: "fr", tex: FR }], lectura: "p igual a a más b, sobre 2",
-    porque: "Se quiere b sola. Lo último que se hizo fue dividir entre 2: se deshace primero. Ahora falta un paso, y lo escribes tú." },
+    porque: "Se quiere b sola. Lo último que se hizo fue dividir entre 2: se deshace primero. A este ejemplo le falta un paso." },
   { partes: [{ k: "dl", tex: "2", rol: "fac" }, { k: "x1", op: "·", rol: "fac" }, { k: "p", tex: "p", rol: "cte" }, { k: "eq", op: "=" }, { k: "fr", tex: FR }, { k: "x2", op: "·", rol: "fac" }, { k: "dr", tex: "2", rol: "fac" }],
     lectura: "2 por p igual a a más b, sobre 2, por 2", porque: "Se multiplica por 2 a los dos lados." },
   { partes: [{ k: "dl", tex: "2", rol: "cte" }, { k: "p", tex: "p", rol: "cte" }, { k: "eq", op: "=" }, { k: "a", tex: "a", rol: "cte" }, { k: "o1", op: "+" }, { k: "b", tex: "b", rol: "lin" }],
     lectura: "2p igual a a más b", porque: "A la derecha, ÷ 2 y · 2 se anulan: queda a + b." },
+  { partes: [{ k: "dl", tex: "2", rol: "cte" }, { k: "p", tex: "p", rol: "cte" }, { k: "o2", op: "-", rol: "fac" }, { k: "a2", tex: "a", rol: "fac", desde: "a" }, { k: "eq", op: "=" }, { k: "a", tex: "a", rol: "cte" }, { k: "o1", op: "+" }, { k: "b", tex: "b", rol: "lin" }, { k: "o3", op: "-", rol: "fac" }, { k: "a3", tex: "a", rol: "fac", desde: "a" }],
+    lectura: "2p menos a igual a a más b menos a", porque: "Se resta la letra a en los dos lados (en rosa). Ahora lo escribes tú." },
   { partes: [{ k: "dl", tex: "2", rol: "cte" }, { k: "p", tex: "p", rol: "cte" }, { k: "o2", op: "-" }, { k: "a2", tex: "a", rol: "cte", desde: "a" }, { k: "eq", op: "=" }, { k: "b", tex: "b", rol: "lin" }],
     lectura: "2p menos a igual a b",
     hueco: { q: Q("ec5-q3"), teclas: TECLAS_P4, placeholder: "Con p y a", ejercicio: P4_RES },
-    porque: "Se restó a a los dos lados: a la derecha a − a = 0 y b quedó sola." },
+    porque: "A la derecha, a − a = 0 y b quedó sola." },
   { partes: [{ k: "b", tex: "b", rol: "lin" }, { k: "eq", op: "=" }, { k: "dl", tex: "2", rol: "cte" }, { k: "p", tex: "p", rol: "cte" }, { k: "o2", op: "-" }, { k: "a2", tex: "a", rol: "cte" }],
     lectura: "b igual a 2p menos a", porque: "Comprobación con números inventados: p = 7 y a = 6 dan b = 14 − 6 = 8. Y (6 + 8) ÷ 2 = 7." },
 ];
@@ -276,6 +280,7 @@ const P5_RES = conLetras({
     { resp: "I/t", retro: "Despejada a medias: la r sigue multiplicando a P. Divide también entre r." },
     { resp: "r*t/I", retro: "Al revés: I va arriba y r · t abajo." },
     { resp: "I-r-t", retro: "r y t multiplican a P, no suman: se quitan dividiendo." },
+    { resp: "I/r*t", retro: "Sin paréntesis, solo la r queda dividiendo y la t multiplica. Divide entre todo r · t: I ÷ (r · t)." },
   ],
   otro: "No da P. Divide los dos lados de I = P · r · t entre lo que acompaña a P.",
   alAcertar: "Eso: P = I ÷ (r · t). Se dividieron los dos lados entre r y entre t.",
@@ -290,7 +295,7 @@ function P5Solo({ listo }) {
         <p className="ec-centro ec-grande"><span className="ec-sin-corte"><M t={`${K("I")} = ${L("P")} \\cdot ${K("r")} \\cdot ${K("t")}`} /></span></p>
         <p className="ec-nota ec-centro-txt">Ahora se busca lo invertido, <M t={L("P")} />.</p>
       </div>
-      <EntradaMate q={Q("ec5-q4")} etiqueta="Tu respuesta" teclas={TECLAS_P5} placeholder="Con I, r y t" ejercicio={P5_RES} onBien={() => { setBien(true); listo(); }} />
+      <EntradaMate q={Q("ec5-q4")} etiqueta="Tu respuesta" teclas={TECLAS_P5} placeholder="Con I, r, t y ( )" ejercicio={P5_RES} onBien={() => { setBien(true); listo(); }} />
       {bien && (
         <AlaVista>
           <div className="pc-pizarra ec-lista">
@@ -310,16 +315,16 @@ function P5Solo({ listo }) {
           </div>
           <Ficha titulo="Despejar una variable de una fórmula" boton="Ver la ficha: despejar una variable"
             definicion={<><strong>Despejar</strong> una variable es resolver la fórmula para esa letra: dejarla sola a un lado del igual.
-              Las demás letras se tratan como <strong>números conocidos</strong>. Se usan las mismas ecuaciones equivalentes de siempre, en <strong>orden inverso</strong>, con lo mismo a <strong>todo</strong> cada lado.</>}
+              Las demás letras se tratan como <strong>números conocidos</strong>. Se hacen las mismas operaciones de siempre, en <strong>orden inverso</strong>, con lo mismo a cada lado.</>}
             ejemplos={[
-              { tex: "I = Prt \\;\\Rightarrow\\; r = \\dfrac{I}{Pt}", nota: "Se dividen los dos lados entre P y entre t." },
-              { tex: "C = F + vq \\;\\Rightarrow\\; q = \\dfrac{C - F}{v}", nota: "Primero − F, luego ÷ v (todo C − F)." },
-              { tex: "p = \\dfrac{a + b}{2} \\;\\Rightarrow\\; b = 2p - a", nota: "Primero · 2, luego − a." },
+              { tex: "r = \\dfrac{I}{Pt}", nota: "De I = Prt: los dos lados entre P y entre t." },
+              { tex: "q = \\dfrac{C - F}{v}", nota: "De C = F + vq: primero − F, luego ÷ v (todo C − F)." },
+              { tex: "b = 2p - a", nota: "De p = (a + b)/2: primero · 2, luego − a." },
             ]}
             contraejemplos={[
-              { tex: "I = Prt \\;\\to\\; r = \\dfrac{I}{P}", nota: "A medias: la t sigue multiplicando a r." },
-              { tex: "C = F + vq \\;\\to\\; q = C - \\dfrac{F}{v}", nota: "Mal: se dividió solo la F. Va todo C − F entre v." },
-              { tex: "2p = a + b \\;\\to\\; b = 2p + a", nota: "Mal: para quitar + a se resta a a los dos lados." },
+              { tex: "r = \\dfrac{I}{P}", nota: "De I = Prt: a medias, la t sigue multiplicando a r." },
+              { tex: "q = C - \\dfrac{F}{v}", nota: "De C = F + vq: mal, se dividió solo la F. Va todo C − F entre v." },
+              { tex: "b = 2p + a", nota: "De 2p = a + b: mal, para quitar + a se resta la letra a." },
             ]} />
         </AlaVista>
       )}

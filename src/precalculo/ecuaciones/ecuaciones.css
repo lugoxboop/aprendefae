@@ -124,7 +124,7 @@
 .pc .ec-lista-ol li { list-style: none; display: flex; flex-wrap: wrap; align-items: center; gap: 2px 10px; font-size: 18px; min-height: 40px;
   border-bottom: 1px solid var(--pc-borde); padding-bottom: 4px; }
 .pc .ec-lista-ol li:last-child { border-bottom: 0; }
-.pc .ec-par li { display: grid; gap: 2px; }
+.pc .ec-par li { display: grid; gap: 10px; padding-top: 4px; }
 .pc .ec-par-num { font-size: 17px; color: var(--pc-ink2); }
 .pc .ec-par-num .katex { opacity: .85; }
 .pc .ec-par-let { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 10px; font-size: 20px; }
