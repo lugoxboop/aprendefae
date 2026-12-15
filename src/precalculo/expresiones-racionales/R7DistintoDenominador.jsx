@@ -155,7 +155,7 @@ const LD_P2 = "x por x más 1 por x más 2";
 const NUM_P2 = [
   `\\dfrac{2}{${den("12")}} + \\dfrac{2}{${den("20")}}`,
   `\\begin{aligned} ${den("12")} &= ${den("2^2 \\cdot 3")} \\\\ ${den("20")} &= ${den("2^2 \\cdot 5")} \\\\ \\text{común} &= ${den("60")} \\end{aligned}`,
-  `\\dfrac{2}{${den("12")}} \\text{ le falta } ${fac("5")} \\qquad \\dfrac{2}{${den("20")}} \\text{ le falta } ${fac("3")}`,
+  `\\dfrac{2}{${den("12")}} \\text{ le falta } ${fac("5")} \\quad \\dfrac{2}{${den("20")}} \\text{ le falta } ${fac("3")}`,
   `\\dfrac{2 \\cdot ${fac("5")}}{${den("12")} \\cdot ${fac("5")}} + \\dfrac{2 \\cdot ${fac("3")}}{${den("20")} \\cdot ${fac("3")}} = \\dfrac{10}{${den("60")}} + \\dfrac{6}{${den("60")}}`,
   `\\dfrac{${num("10 + 6")}}{${den("60")}}`,
   `\\dfrac{${num("16")}}{${den("60")}}`,
@@ -165,13 +165,13 @@ const PASOS_P2 = [
   { titulo: "Lo que piden", tex: `${fr("2", "x^2 + x")} + ${fr("2", "x^2 + 3x + 2")}`,
     porque: "Denominadores distintos: como con 2/12 + 2/20, primero se busca el mínimo común denominador." },
   { titulo: "El mínimo común denominador",
-    vista: <p className="fr3-linea fr3-chica"><M t={`\\begin{aligned} ${den("x^2 + x")} &= ${den("x(x + 1)")} \\\\ ${den("x^2 + 3x + 2")} &= ${den("(x + 1)(x + 2)")} \\\\ \\text{común} &= ${den("x(x + 1)(x + 2)")} \\end{aligned}`} /></p>,
+    vista: <p className="fr3-linea fr3-chica fr6-ajusta"><M t={`\\begin{aligned} ${den("x^2 + x")} &= ${den("x(x + 1)")} \\\\ ${den("x^2 + 3x + 2")} &= ${den("(x + 1)(x + 2)")} \\\\ \\text{común} &= ${den("x(x + 1)(x + 2)")} \\end{aligned}`} /></p>,
     porque: "Se factoriza cada denominador y se toma cada factor una vez: x, (x + 1) y (x + 2)." },
   { titulo: "Lo que le falta a cada una",
     vista: (
       <div className="fr7-falta">
-        <p className="fr3-linea fr3-chica"><M t={`${fr("2", "x(x + 1)")} \\;\\; \\text{le falta } ${fac("(x + 2)")}`} /></p>
-        <p className="fr3-linea fr3-chica"><M t={`${fr("2", "(x + 1)(x + 2)")} \\;\\; \\text{le falta } ${fac("x")}`} /></p>
+        <p className="fr3-linea fr3-chica fr6-ajusta"><M t={`${fr("2", "x(x + 1)")} \\;\\; \\text{le falta } ${fac("(x + 2)")}`} /></p>
+        <p className="fr3-linea fr3-chica fr6-ajusta"><M t={`${fr("2", "(x + 1)(x + 2)")} \\;\\; \\text{le falta } ${fac("x")}`} /></p>
       </div>
     ),
     porque: "Cada denominador se compara con el común. A la primera le falta (x + 2); a la segunda, x.",
@@ -222,7 +222,7 @@ const PASOS_P3 = [
   { titulo: "Lo que piden", tex: `${fr("5", "x^2 + 3x")} - ${fr("2", "x + 3")}`,
     porque: "Denominadores distintos: primero el mínimo común denominador." },
   { titulo: "El mínimo común denominador",
-    vista: <p className="fr3-linea fr3-chica"><M t={`\\begin{aligned} ${den("x^2 + 3x")} &= ${den("x(x + 3)")} \\\\ \\text{común} &= ${den("x(x + 3)")} \\end{aligned}`} /></p>,
+    vista: <p className="fr3-linea fr3-chica fr6-ajusta"><M t={`\\begin{aligned} ${den("x^2 + 3x")} &= ${den("x(x + 3)")} \\\\ \\text{común} &= ${den("x(x + 3)")} \\end{aligned}`} /></p>,
     porque: "x² + 3x = x(x + 3) ya trae el (x + 3) de la segunda: es el común." },
   { titulo: "Completar la segunda",
     vista: <p className="fr3-linea fr3-chica"><M t={`${fr("5", "x(x + 3)")} - \\dfrac{${num("2")}${fac("x")}}{${fac("x")}${den("(x + 3)")}}`} /></p>,
