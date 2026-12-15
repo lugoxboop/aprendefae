@@ -85,6 +85,21 @@
       "archivo": "piezas/a04-casos-especiales.jsx"
     },
     {
+      "id": "pc-ec-a05-despejar",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Despejar una variable de una fórmula",
+      "concepto": "precalculo/despejar-formula",
+      "subtema": "lineales",
+      "orden": 5,
+      "bases": [
+        "precalculo/ecuacion-lineal"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a05-despejar.jsx"
+    },
+    {
       "id": "pc-ec-h01-balanza-dias",
       "tipo": "hacer",
       "formato": "componente",
