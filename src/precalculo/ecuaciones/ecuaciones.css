@@ -81,7 +81,7 @@
 /* ── Q3 · multiplicar el plato por 4: cuatro copias ── */
 .pc .ec-cop { position: relative; height: 150px; border-radius: 12px; background: rgba(255, 255, 255, .04); border: 1px solid var(--pc-borde); }
 .pc .ec-cop-q, .pc .ec-cop-u { position: absolute; transition: left .9s cubic-bezier(.3, .9, .4, 1), top .9s cubic-bezier(.3, .9, .4, 1), opacity .5s; }
-.pc .ec-cop-q { width: 11%; height: 28px; border-radius: 5px; background: var(--t-lin); color: #06222a; font: italic 700 12px/28px var(--pc-serif, serif); text-align: center; outline: 1px solid #06222a; }
+.pc .ec-cop-q { width: 11%; height: 28px; border-radius: 5px; background: var(--t-lin); color: #06222a; font: italic 700 14px/28px var(--pc-serif, serif); text-align: center; outline: 1px solid #06222a; }
 .pc .ec-cop-u { width: 16px; height: 16px; border-radius: 4px; background: var(--t-cte); }
 .pc .ec-cop-x4 { position: absolute; right: 8px; top: 50%; transform: translateY(-50%); font: 700 15px var(--pc-sans); color: var(--t-fac); border: 1.5px dashed var(--t-fac); border-radius: 8px; padding: 2px 8px; }
 .pc .ec-cop-xl { position: absolute; left: 6%; width: 44%; top: 28px; text-align: center; font: italic 700 18px var(--pc-serif, serif); color: var(--t-lin); animation: ec-entra .4s .9s both; }
