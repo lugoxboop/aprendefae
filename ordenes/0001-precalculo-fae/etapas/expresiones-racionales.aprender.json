@@ -69,8 +69,12 @@
     {
       "fecha": "2026-12-14T22:36:25.703Z",
       "texto": "R5: el rosa marca el menos que reparte y su paréntesis (como h05 de Gen); anotado en plan §6"
+    },
+    {
+      "fecha": "2026-12-15T00:37:09.218Z",
+      "texto": "R6 dice «mínimo común denominador» completo (la sigla MCD de Stewart choca con el M. C. D. de T1 N7; la ficha la aclara) y usa ejemplos distintos de x² − 4 y x + 2 del borrador del plan, que ya usa el Hacer h06 de Gen."
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-15T00:37:06.567Z"
+  "actualizado": "2026-12-15T00:37:09.218Z"
 }
