@@ -6318,6 +6318,22 @@ export const PAQUETES = {
         "archivo": "piezas/a08-errores-reparto.jsx"
       },
       {
+        "id": "pc-fr-a09-fraccion-compleja",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Fracciones complejas",
+        "concepto": "precalculo/fraccion-compleja",
+        "subtema": "multiplicacion-division",
+        "orden": 9,
+        "bases": [
+          "precalculo/division-racional",
+          "precalculo/suma-racional"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/a09-fraccion-compleja.jsx"
+      },
+      {
         "id": "pc-fr-h03-costo-delegado",
         "tipo": "hacer",
         "formato": "componente",
@@ -13898,6 +13914,7 @@ export const COMPONENTES = {
   "pc-fr-a06-comun-denominador": () => import("../../temas/precalculo/expresiones-racionales/piezas/a06-comun-denominador.jsx"),
   "pc-fr-a07-distinto-denominador": () => import("../../temas/precalculo/expresiones-racionales/piezas/a07-distinto-denominador.jsx"),
   "pc-fr-a08-errores-reparto": () => import("../../temas/precalculo/expresiones-racionales/piezas/a08-errores-reparto.jsx"),
+  "pc-fr-a09-fraccion-compleja": () => import("../../temas/precalculo/expresiones-racionales/piezas/a09-fraccion-compleja.jsx"),
   "pc-fr-h03-costo-delegado": () => import("../../temas/precalculo/expresiones-racionales/piezas/h03-costo-delegado.jsx"),
   "pc-fr-h04-libreta-division": () => import("../../temas/precalculo/expresiones-racionales/piezas/h04-libreta-division.jsx"),
   "pc-fr-h05-menos-reparte": () => import("../../temas/precalculo/expresiones-racionales/piezas/h05-menos-reparte.jsx"),
