@@ -1,4 +1,8 @@
-2026-12-15 09:45 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+2026-12-15 11:35 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Turno 2026-12-15 11:35 · Precálculo T6 · rama claude/project-thread-gwhlw8 (base = rama de Q1, #1037), PR #1038 sin publicar
+- **Q2 Ecuaciones lineales** hecho y marcado. Primero la máquina «× 4 y + 7» que se deshace al revés (medias y zapatos). Luego un predice y revela de E-Q1: 3x + 12 entre 3 se reparte en tres montones. Sigue el ejemplo completo 5x − 8 = 2x + 13, con el término que viaja y cambia de signo, y una autoexplicación del −8. Después un ejemplo al que le falta un paso (escribir −20) y el tú solo 6x − 9 = 2x + 23, con ficha. Frío 2 rondas; verificador NO PASA en la 1.ª y PASA en la 2.ª. Videos /mnt/project-files/precalculo/q2-lineales-*.mp4.
+- Siguiente: Q3 lineales con fracciones.
 
 ## Turno 2026-12-15 09:45 · Precálculo T6 · rama claude/project-thread-l9dd3j (base main), PR #1037 sin publicar
 - Etapa **ecuaciones.aprender empezada**: casillas Q1–Q13 en la cola y en temas/precalculo/ecuaciones/noether-aprender.md; Q6 = F10 del piloto (--ref #853).
