@@ -18,9 +18,9 @@ const { chromium } = require('playwright');
   const escribir = async (etq, v, t = 1200) => { const c = p.getByLabel(etq, { exact: true }).last(); await c.fill(v); await p.getByRole('button', { name: 'Comprobar', exact: true }).last().click(); await p.waitForTimeout(t); };
   // P1 · la máquina
   await s('p1');
-  await boton('Dividir entre 4', 700); await boton('Restar 7', 1200); await s('p1-mal');
+  await boton('Dividir entre\u00A04', 700); await boton('Restar 7', 1200); await s('p1-mal');
   await boton('Empezar de nuevo', 600);
-  await boton('Restar 7', 700); await boton('Dividir entre 4', 1400); await s('p1-bien');
+  await boton('Restar 7', 700); await boton('Dividir entre\u00A04', 1400); await s('p1-bien');
   await p.waitForTimeout(1600); await s('p1-cierre');
   // P2 · repartir
   await sig(); await s('p2');

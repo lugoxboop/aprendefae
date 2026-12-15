@@ -68,7 +68,7 @@ const ex = (cad, pref, { desde = {}, hacia = {} } = {}) => cad.split("|").flatMa
 /* ── P1 · La máquina: deshacer al revés (problema antes) ──────────────── */
 const DESHACER = [
   { k: "m7", texto: "Restar 7", f: (v) => v - 7, tex: "-\\,7" },
-  { k: "d4", texto: "Dividir entre 4", f: (v) => v / 4, tex: "\\div 4" },
+  { k: "d4", texto: "Dividir entre\u00A04", f: (v) => v / 4, tex: "\\div 4" },
 ];
 function P1Maquina({ listo }) {
   const [hechos, setHechos] = useState([]);
@@ -302,7 +302,7 @@ function P5Solo({ listo }) {
               Se resuelve con ecuaciones equivalentes, en <strong>orden inverso</strong>: se juntan las x en un lado, se quita la constante y se divide entre el coeficiente de x. Cada operación se hace a <strong>todos los términos</strong> de los dos lados.</>}
             ejemplos={[
               { tex: "5x - 8 = 2x + 13", nota: "Lineal: la x tiene exponente 1. Su solución es x = 7." },
-              { tex: "\\tfrac{x}{2} + 3 = 7", nota: "También lineal: x/2 es ½ por x." },
+              { tex: "\\dfrac{x}{2} + 3 = 7", nota: "También lineal: x/2 es ½ por x." },
               { tex: "4(x - 1) = 12", nota: "Lineal: al repartir queda 4x − 4 = 12." },
             ]}
             contraejemplos={[
