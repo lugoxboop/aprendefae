@@ -52,6 +52,8 @@ const pf = (t) => t.split(" ").map((w) => {
   return pintar(w);
 }).join(" ");
 const FAC = "#F592CF";
+/* El signo de la operación que se aplica a los dos lados también va en rosa (no solo el número). */
+const rosa = (partes, ks) => partes.map((p) => (ks.includes(p.k) ? { ...p, rol: "fac" } : p));
 
 /* ── P1 · El fondo: ¿por cuál número multiplicar? (problema antes) ─────── */
 const PRUEBAS = [
@@ -78,8 +80,8 @@ function Barra({ partida }) {
         {Array.from({ length: 11 }, (_, i) => <span key={i} className="ec-fondo-raya" data-ve={partida ? "1" : undefined} style={{ left: `${((i + 1) * 100) / 12}%`, transitionDelay: `${i * 60}ms` }} />)}
       </div>
       <div className="ec-fondo-rot">
-        <span style={{ width: `${100 / 3}%` }}><M t={`\\color{${LIN}}{\\tfrac{x}{3}}`} /> viajes{partida && <b> = 4</b>}</span>
-        <span style={{ width: "25%" }}><M t={`\\color{${LIN}}{\\tfrac{x}{4}}`} /> talleres{partida && <b> = 3</b>}</span>
+        <span><span className="t-lin ec-fondo-fr">x/3</span> viajes{partida && <b> = 4</b>}</span>
+        <span><span className="t-lin ec-fondo-fr">x/4</span> talleres{partida && <b> = 3</b>}</span>
       </div>
       <p className="ec-fondo-total">Viajes y talleres juntos: <strong className="t-cte">7 millones</strong>{partida && <> = 7 cuadros</>}</p>
     </div>
@@ -99,7 +101,7 @@ function P1Fondo({ listo }) {
       <p className="pc-contexto">La oficina reparte un fondo: un <strong>tercio</strong> va a viajes y un <strong>cuarto</strong> a talleres. Juntos son <strong>7 millones</strong>. ¿De cuánto es el fondo?</p>
       <div className="pc-pizarra ec-sim">
         <span className="pc-rotulo">El fondo, en millones</span>
-        <Barra partida={bien} />
+        <Barra partida={false} />
         <p className="ec-centro ec-grande"><span className="ec-sin-corte"><M t={pf("x/3 + x/4 = 7")} /></span></p>
         <p className="ec-tarea">¿Por cuál número multiplicas los dos lados para que no quede <strong>ninguna</strong> fracción? Prueba.</p>
         <div className="ec-ops" role="group" aria-label="Multiplicar los dos lados por">
@@ -121,6 +123,7 @@ function P1Fondo({ listo }) {
                 <li><span className="ec-sin-corte"><M t={pintar("x = 12")} /></span><span className="ec-op-chica"><M t="\div 7" /> a los dos</span></li>
               </>}
             </ol>
+            {bien && <Barra partida />}
             {bien ? <Banda tipo="bien">Con 12 no queda ninguna fracción. El fondo es de <strong>12 millones</strong>.</Banda>
               : <Banda tipo="casi">{ultimo.nota} Prueba otro.</Banda>}
           </div>
@@ -232,11 +235,11 @@ const P3_PASOS = [
     porque: "Los dos lados por 6, el mínimo común denominador. El 6 va a cada término: también al 3, que no tiene fracción." },
   { partes: ex("3x:lin#a2|+#o1|2:cte#b2|=#eq|x:lin#c2|+#o2|18:cte#d2", "s2"), lectura: "3x más 2 igual a x más 18",
     porque: "6 ÷ 2 = 3, 6 ÷ 3 = 2, 6 ÷ 6 = 1 y 6 · 3 = 18. Sin fracciones, se sigue como antes." },
-  { partes: ex("3x:lin#a2|+#o1|2:cte#b2|−#o3|x:fac#l1|=#eq|x:lin#c2|+#o2|18:cte#d2|−#o4|x:fac#r1", "s3", { desde: { l1: "c2" }, hacia: { a2: "f", l1: "f" } }),
+  { partes: rosa(ex("3x:lin#a2|+#o1|2:cte#b2|−#o3|x:fac#l1|=#eq|x:lin#c2|+#o2|18:cte#d2|−#o4|x:fac#r1", "s3", { desde: { l1: "c2" }, hacia: { a2: "f", l1: "f" } }), ["o3","o4"]),
     lectura: "3x más 2 menos x igual a x más 18 menos x", porque: "Se resta x a los dos lados." },
   { partes: ex("2x:lin#f|+#o1|2:cte#b2|=#eq|18:cte#d2", "s4"), lectura: "2x más 2 igual a 18",
     porque: "3x − x = 2x, y a la derecha x − x = 0." },
-  { partes: ex("2x:lin#f|+#o1|2:cte#b2|−#o5|2:fac#l2|=#eq|18:cte#d2|−#o6|2:fac#r2", "s5", { desde: { r2: "b2" }, hacia: { d2: "g", r2: "g" } }),
+  { partes: rosa(ex("2x:lin#f|+#o1|2:cte#b2|−#o5|2:fac#l2|=#eq|18:cte#d2|−#o6|2:fac#r2", "s5", { desde: { r2: "b2" }, hacia: { d2: "g", r2: "g" } }), ["o5","o6"]),
     lectura: "2x más 2 menos 2 igual a 18 menos 2", porque: "Se resta 2 a los dos lados." },
   { partes: ex("2x:lin#f|=#eq|16:cte#g", "s6"), lectura: "2x igual a 16", porque: "18 − 2 = 16. Falta dividir." },
   { partes: ex("x:lin#h|=#eq|8:cte#i", "s7"), lectura: "x igual a 8",
@@ -245,7 +248,7 @@ const P3_PASOS = [
 function P3Completo({ listo }) {
   return (
     <>
-      <p className="pc-contexto">Un ejemplo completo. Mira cómo el <strong className="t-fac">6</strong> llega a <strong>cada</strong> término.</p>
+      <p className="pc-contexto">Mira cómo el <strong className="t-fac">6</strong> llega a <strong>cada</strong> término.</p>
       <div className="ec-pasos-largos"><PasoAPaso pasos={P3_PASOS} onFin={listo} /></div>
     </>
   );
@@ -265,17 +268,17 @@ const P4_RES = {
 const P4_PASOS = [
   { partes: ex("\\dfrac{x}{5}:lin#a|−#o1|2:cte#b|=#eq|\\dfrac{x}{2}:lin#c|+#o2|1:cte#d", "t0"), lectura: "x sobre 5 menos 2 igual a x sobre 2 más 1",
     porque: "Denominadores 5 y 2: el mínimo común denominador es 10. Falta un paso, y lo escribes tú." },
-  { partes: ex("10:fac#m1|·#p1|\\dfrac{x}{5}:lin#a|−#o1|10:fac#m2|·#p2|2:cte#b|=#eq|BR#br|10:fac#m3|·#p3|\\dfrac{x}{2}:lin#c|+#o2|10:fac#m4|·#p4|1:cte#d", "t1",
-    { hacia: { a: "a2", m1: "a2", b: "b2", m2: "b2", c: "c2", m3: "c2", d: "d2", m4: "d2" } }),
-    lectura: "10 por x sobre 5, menos 10 por 2, igual a 10 por x sobre 2, más 10 por 1", porque: "Los dos lados por 10, término por término." },
+  { partes: ex("10:fac#m1|·#p1|\\dfrac{x}{5}:lin#a|+#o1|10:fac#m2|·#p2|(#pa|-2:cte#b|)#pc|=#eq|BR#br|10:fac#m3|·#p3|\\dfrac{x}{2}:lin#c|+#o2|10:fac#m4|·#p4|1:cte#d", "t1",
+    { hacia: { a: "a2", m1: "a2", b: "b2", m2: "b2", pa: "b2", pc: "b2", c: "c2", m3: "c2", d: "d2", m4: "d2" } }),
+    lectura: "10 por x sobre 5, más 10 por menos 2, igual a 10 por x sobre 2, más 10 por 1", porque: "Los dos lados por 10, término por término. El −2 va con su signo." },
   { partes: ex("2x:lin#a2|−#o1|20:cte#b2|=#eq|5x:lin#c2|+#o2|10:cte#d2", "t2"), lectura: "2x menos 20 igual a 5x más 10",
     hueco: { q: Q("ec3-q3"), teclas: TECLAS_MENOS, placeholder: "Un número", ejercicio: P4_RES },
     porque: "10 ÷ 5 = 2, así que queda 2x. Y 10 · (−2) = −20: también el entero se multiplica." },
-  { partes: ex("2x:lin#a2|−#o1|20:cte#b2|−#o3|2x:fac#l1|=#eq|5x:lin#c2|+#o2|10:cte#d2|−#o4|2x:fac#r1", "t3", { desde: { r1: "a2" }, hacia: { c2: "f", r1: "f" } }),
+  { partes: rosa(ex("2x:lin#a2|−#o1|20:cte#b2|−#o3|2x:fac#l1|=#eq|5x:lin#c2|+#o2|10:cte#d2|−#o4|2x:fac#r1", "t3", { desde: { r1: "a2" }, hacia: { c2: "f", r1: "f" } }), ["o3","o4"]),
     lectura: "2x menos 20 menos 2x igual a 5x más 10 menos 2x", porque: "Se resta 2x a los dos lados: así la x queda a la derecha y con coeficiente positivo." },
   { partes: ex("-20:cte#b2|=#eq|3x:lin#f|+#o2|10:cte#d2", "t4"), lectura: "menos 20 igual a 3x más 10",
     porque: "A la izquierda 2x − 2x = 0; a la derecha 5x − 2x = 3x. La x puede quedar en cualquier lado." },
-  { partes: ex("-20:cte#b2|−#o5|10:fac#l2|=#eq|3x:lin#f|+#o2|10:cte#d2|−#o6|10:fac#r2", "t5", { desde: { l2: "d2" }, hacia: { b2: "g", l2: "g" } }),
+  { partes: rosa(ex("-20:cte#b2|−#o5|10:fac#l2|=#eq|3x:lin#f|+#o2|10:cte#d2|−#o6|10:fac#r2", "t5", { desde: { l2: "d2" }, hacia: { b2: "g", l2: "g" } }), ["o5","o6"]),
     lectura: "menos 20 menos 10 igual a 3x más 10 menos 10", porque: "Se resta 10 a los dos lados." },
   { partes: ex("-30:cte#g|=#eq|3x:lin#f", "t6"), lectura: "menos 30 igual a 3x", porque: "−20 − 10 = −30. Falta dividir entre 3." },
   { partes: ex("-10:cte#i|=#eq|x:lin#h", "t7"), lectura: "menos 10 igual a x",
@@ -333,7 +336,7 @@ function P5Solo({ listo }) {
             ]}
             contraejemplos={[
               { tex: "\\dfrac{x}{4} + 2 = 5 \\to x + 2 = 20", nota: "Mal: el 2 también va por 4 (x + 8 = 20)." },
-              { tex: "\\tfrac{x}{3} + \\tfrac{x}{4} = 7 \\to \\tfrac{7x}{3} + \\tfrac{7x}{4} = 49", nota: "No sirve: 7 es la suma de los denominadores, no un múltiplo de 3 y de 4." },
+              { tex: "\\dfrac{x}{3} + \\dfrac{x}{4} = 7 \\;\\;(\\cdot\\,7)", nota: "Por 7 no sirve: queda 7x/3 + 7x/4 = 49. 7 es la suma de los denominadores, no un múltiplo de 3 y de 4." },
             ]} />
         </AlaVista>
       )}
