@@ -23,8 +23,8 @@
     {
       "id": "Q4",
       "titulo": "Sin solución e infinitas soluciones",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1045"
     },
     {
       "id": "Q5",
@@ -88,5 +88,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-15T18:40:01.416Z"
+  "actualizado": "2026-12-15T20:29:34.696Z"
 }
