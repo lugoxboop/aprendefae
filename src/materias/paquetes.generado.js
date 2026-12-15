@@ -6285,6 +6285,23 @@ export const PAQUETES = {
         "archivo": "piezas/a06-comun-denominador.jsx"
       },
       {
+        "id": "pc-fr-a07-distinto-denominador",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Sumar y restar con distinto denominador",
+        "concepto": "precalculo/suma-racional",
+        "subtema": "suma-resta",
+        "orden": 7,
+        "bases": [
+          "precalculo/mcd-algebraico",
+          "precalculo/suma-mismo-denominador",
+          "precalculo/suma-fracciones"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/a07-distinto-denominador.jsx"
+      },
+      {
         "id": "pc-fr-h03-costo-delegado",
         "tipo": "hacer",
         "formato": "componente",
@@ -13863,6 +13880,7 @@ export const COMPONENTES = {
   "pc-fr-a04-dividir": () => import("../../temas/precalculo/expresiones-racionales/piezas/a04-dividir.jsx"),
   "pc-fr-a05-mismo-denominador": () => import("../../temas/precalculo/expresiones-racionales/piezas/a05-mismo-denominador.jsx"),
   "pc-fr-a06-comun-denominador": () => import("../../temas/precalculo/expresiones-racionales/piezas/a06-comun-denominador.jsx"),
+  "pc-fr-a07-distinto-denominador": () => import("../../temas/precalculo/expresiones-racionales/piezas/a07-distinto-denominador.jsx"),
   "pc-fr-h03-costo-delegado": () => import("../../temas/precalculo/expresiones-racionales/piezas/h03-costo-delegado.jsx"),
   "pc-fr-h04-libreta-division": () => import("../../temas/precalculo/expresiones-racionales/piezas/h04-libreta-division.jsx"),
   "pc-fr-h05-menos-reparte": () => import("../../temas/precalculo/expresiones-racionales/piezas/h05-menos-reparte.jsx"),
