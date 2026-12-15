@@ -38,6 +38,22 @@
       "archivo": "piezas/a01-resolver.jsx"
     },
     {
+      "id": "pc-ec-a02-lineales",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Ecuaciones lineales: deshacer al revés",
+      "concepto": "precalculo/ecuacion-lineal",
+      "subtema": "lineales",
+      "orden": 2,
+      "bases": [
+        "precalculo/resolver-ecuacion",
+        "precalculo/terminos-semejantes"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a02-lineales.jsx"
+    },
+    {
       "id": "pc-ec-h01-balanza-dias",
       "tipo": "hacer",
       "formato": "componente",
