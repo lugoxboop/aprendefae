@@ -11,11 +11,11 @@
     {
       "id": "h09",
       "titulo": "Fracción compleja y métodos de R9",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1034"
     }
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-15T14:08:51.433Z"
+  "actualizado": "2026-12-15T14:08:54.085Z"
 }
