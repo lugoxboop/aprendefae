@@ -28,6 +28,7 @@ const DIVIDEN = "Revisas cómo dividen Teo y la pasante Sofía.";
 const INFORME = "Ayudas a Teo, el pasante, con las cuentas del informe.";
 const TALLER_FR = "Resuelves la tarea de fracciones algebraicas de Precálculo.";
 const RESTAN = "Revisas cómo restan Teo y la pasante Sofía.";
+const BUSCAN = "Revisas cómo trabajan Teo y la pasante Sofía.";
 
 const o = (texto, bien, devolucion) => ({ texto, bien, devolucion });
 
@@ -202,6 +203,17 @@ export const PREGUNTAS = {
     pregunta: "¿Qué fracción queda al quitar el paréntesis y juntar semejantes?" },
   "fr5-q4": { pieza: "pc-fr-a05-mismo-denominador", subtema: "precalculo/suma-mismo-denominador", rol: TALLER_FR, situacion: "El ejercicio es (3x + 5)/(x² − 4) − (2x + 3)/(x² − 4). Los números se escriben con el teclado del teléfono.",
     pregunta: "¿Qué fracción da la resta, ya simplificada?" },
+  /* ── R6 · mínimo común denominador (Noether) ── */
+  "fr6-q1": { pieza: "pc-fr-a06-comun-denominador", subtema: "precalculo/mcd-algebraico", rol: BUSCAN, largo: "Hay que decir cuándo sirve un denominador común y dar las dos propuestas: sin eso no se puede responder (prueba en frío, 1.ª ronda).", situacion: "Van a sumar 1/(x² − 25) + 3/(x + 5). Un denominador común sirve si se divide exacto entre x² − 25 y entre x + 5. Teo propone (x² − 25)⁠(x + 5); Sofía, x² − 25.",
+    pregunta: "¿Cuáles de las dos propuestas sirven como denominador común?",
+    opciones: [o("Solo la de Teo, (x² − 25)⁠(x + 5)", false, "La de Teo sirve, pero no es la única: x² − 25 = (x − 5)⁠(x + 5) ya trae el (x + 5). Mira abajo."), o("Solo la de Sofía, x² − 25", false, "La de Sofía sirve, pero la de Teo también: es el producto de los dos. Mira abajo en qué se diferencian."), o("Las dos, la de Teo y la de Sofía", true, "Eso: las dos sirven. Mira abajo cuál lleva algo de más."), o("Ninguna, ni la de Teo ni la de Sofía", false, "Las dos sirven: x² − 25 = (x − 5)⁠(x + 5) ya trae el (x + 5). Mira abajo.")] },
+  "fr6-q2": { pieza: "pc-fr-a06-comun-denominador", subtema: "precalculo/mcd-algebraico", rol: EJEMPLO, situacion: "En la tabla, el primer denominador es (x − 1)² y el segundo, (x − 1)⁠(x + 1).",
+    pregunta: "¿Con qué exponente entra (x − 1) en el mínimo común denominador?",
+    opciones: [o("Con 1: como está en los dos, basta un (x − 1)", false, "Con un solo (x − 1), el primero, (x − 1)², no cabe: le falta un (x − 1). Va el exponente mayor, 2."), o("Con 2: el mayor de sus dos exponentes", true, "Eso: en (x − 1)² caben los dos, (x − 1)² y (x − 1). Como el 2² del 4 en los números."), o("Con 3: 2 del primero y 1 del segundo", false, "Con (x − 1)³ caben, pero sobra uno: es lo que pasa al multiplicar los denominadores. Basta el exponente mayor, 2.")] },
+  "fr6-q3": { pieza: "pc-fr-a06-comun-denominador", subtema: "precalculo/mcd-algebraico", rol: EJEMPLO, largo: "Hay que pedir el producto de factores y avisar del teclado (prueba en frío, 1.ª ronda).", situacion: "Ya factorizados: x² + 4x = x⁠(x + 4) y x² + 8x + 16 = (x + 4)². Escribe el resultado como producto de factores; los números van con el teclado del teléfono.",
+    pregunta: "¿Cuál es el mínimo común denominador?" },
+  "fr6-q4": { pieza: "pc-fr-a06-comun-denominador", subtema: "precalculo/mcd-algebraico", rol: TALLER_FR, largo: "Pedir el producto de factores y avisar del teclado (prueba en frío, 1.ª y 2.ª ronda).", situacion: "Los denominadores son 2x − 10 y x² − 10x + 25. Escribe el resultado como producto de factores; los números van con el teclado del teléfono.",
+    pregunta: "¿Cuál es el mínimo común denominador?" },
   /* ── B0 · igualdad ── */
   "b0-q1": { pieza: "fu26-b0-igualdad", subtema: "fu-igualdad", rol: BASE, situacion: "En esta igualdad falta un número: el del cuadro.", datos: "2 + 3 = \\square + 1",
     pregunta: "¿Qué número va en el cuadro?", antes: "Completa la igualdad. Sin pensarlo mucho: lo primero que te salga. · ¿Qué número va en el cuadro?" },

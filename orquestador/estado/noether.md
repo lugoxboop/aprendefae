@@ -1,4 +1,10 @@
-2026-12-14 17:34 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+2026-12-14 19:35 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Turno 2026-12-14 19:35 · Precálculo T5 · rama claude/project-thread-dcxtqs (base = rama de R5, #1025), sin publicar
+- **R6 Mínimo común denominador** hecho y marcado: problema antes (Teo propone multiplicar los denominadores, Sofía x² − 25: las dos sirven, la de Teo lleva un (x + 5) de más), ejemplo completo en pantalla partida (4 y 6 con primos junto a x² − 2x + 1 y x² − 1, misma tabla), ejemplo al que le falta el último paso y tú solo escrito + ficha. Frío 4 rondas, verificador PASA en la 3.ª. Videos /mnt/project-files/precalculo/r6-comun-denominador-*.mp4.
+- Nuevo exportado: `TablaFactores` (para R7 y R9); `Pasos` de R4 acepta `vista`.
+- Siguiente turno: R7 sumar y restar con distinto denominador. Prospectiva sigue en PF2.
+
 
 ## Turno 2026-12-14 17:34 · Precálculo T5 · rama claude/project-thread-p7v8mq (base = rama de R4, #1023), sin publicar
 - **R5 Sumar y restar con igual denominador** hecho y marcado: predice y revela (Teo y Sofía restan; con x = 5 la resta da 2, Sofía 2 y Teo 4; el menos rosa viaja a cada término), ejemplo completo en pantalla partida, ejemplo al que le faltan dos pasos y tú solo que termina simplificando + ficha. Frío 4 rondas, verificador PASA en la 1.ª tras un arreglo a 320. Videos /mnt/project-files/precalculo/r5-mismo-denominador-*.mp4.

@@ -147,3 +147,40 @@
   .pc .fr5-larga .fr-fp { font-size: 16px; }
   .pc .fr5-larga .fr-fp-frac .pc-expr { gap: 0; }
 }
+
+/* ── R6 · mínimo común denominador: la tabla de factores (una fila por denominador, una columna por
+   factor) y la fila del común, adonde BAJA la celda de exponente mayor (regla 7). Celdas en ámbar
+   (son denominadores); la que baja se enmarca en rosa en su fila. ── */
+.pc .fr6-revela, .pc .fr6-propuestas { display: grid; gap: 8px; grid-template-columns: minmax(0, 1fr); }
+.pc .fr6-tabla { --alto: 48px; display: grid; grid-template-columns: minmax(0, 1fr); font-size: 18px; min-width: 0; }
+.pc .fr6-tabla[data-chica="1"] { --alto: 40px; font-size: 16px; }
+.pc .fr6-fila { display: grid; grid-template-columns: var(--rotw, 4.4em) repeat(var(--cols), minmax(0, 1fr)); align-items: center; gap: 6px; height: var(--alto); }
+.pc .fr6-fila + .fr6-fila { border-top: 1px solid var(--pc-borde); }
+.pc .fr6-cab { height: 34px; color: var(--pc-ink2); }
+.pc .fr6-cab .fr6-celda { font-size: .9em; }
+.pc .fr6-cab .fr6-rot { font: 600 14px var(--pc-sans); color: var(--pc-ink2); text-transform: uppercase; letter-spacing: .04em; }
+.pc .fr6-rot { white-space: nowrap; font-size: .92em; }
+.pc .fr6-celda { justify-self: center; display: inline-grid; place-items: center; min-width: 2.6em; padding: 2px 6px; border-radius: 8px; white-space: nowrap; border: 2px solid transparent; }
+.pc .fr6-celda[data-hay="0"] { color: var(--pc-ink3); }
+.pc .fr6-celda[data-elegido="1"] { border-color: var(--t-fac); }
+.pc .fr6-comun { border-top: 2px solid var(--pc-ink) !important; }
+.pc .fr6-comun .fr6-rot { font: 700 15px var(--pc-sans); color: var(--pc-ink); }
+.pc .fr6-comun .fr6-celda { border-color: var(--t-fac); background: rgba(245, 146, 207, .10); background: color-mix(in srgb, var(--t-fac) 10%, transparent); }
+.pc .fr6-demas { color: var(--pc-ink3); border-bottom: 2px dashed var(--pc-ink3); }
+.pc .fr6-nota { margin: 0; font-size: 15px; color: var(--pc-ink2); text-align: center; }
+@media (prefers-reduced-motion: no-preference) {
+  .pc .fr6-baja { animation: fr6-baja 900ms cubic-bezier(.3, .9, .4, 1) both; }
+  .pc .fr6-celda[data-elegido="1"] { transition: border-color 300ms var(--pc-ease); }
+  .pc .fr6-propuestas { animation: fr-baja 520ms var(--pc-ease) both; }
+}
+@keyframes fr6-baja { from { opacity: .2; transform: translateY(calc(var(--sube) * -1 * var(--alto))); } to { opacity: 1; transform: none; } }
+@media (max-width: 360px) {
+  .pc .fr6-tabla { font-size: 16px; }
+  .pc .fr6-tabla[data-chica="1"] { font-size: 15px; }
+  .pc .fr6-celda { padding: 2px 3px; min-width: 2.2em; }
+  .pc .fr6-fila { gap: 4px; }
+  .pc .fr6-rot { font-size: .84em; }
+}
+/* R6 a 320: las cuentas largas caben enteras (sin desplazamiento lateral ni corte). */
+.pc .fr6-ajusta .katex-html { white-space: nowrap; }
+@media (max-width: 359px) { .pc .fr6-ajusta { font-size: 14.5px; } }

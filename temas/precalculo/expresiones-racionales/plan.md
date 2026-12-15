@@ -117,3 +117,4 @@ intuiciones falsas, comprobando con números (refutación); FI para la definici�
 1. **F11 del piloto #853 es R2**: no se rehace; Erwin lo enlaza en la integración.
 2. Se enseña dominio y simplificar (R1–R2) antes de sumar, aunque el sílabo ponga la suma en la sesión 22.
 3. Las ecuaciones con fracciones algebraicas son del tema 6 (ecuaciones); aquí solo se opera.
+4. **R6 dice «mínimo común denominador» completo** en pantalla: la sigla MCD de Stewart choca con el M. C. D. (máximo común divisor) de T1 N7; solo la ficha aclara la sigla. Los ejemplos de R6 cambian los x² − 4 y x + 2 del borrador porque ya los usa el Hacer h06 de Gen. Decisión de Noether, 14-dic.

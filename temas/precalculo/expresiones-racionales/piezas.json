@@ -109,6 +109,22 @@
       "archivo": "piezas/a05-mismo-denominador.jsx"
     },
     {
+      "id": "pc-fr-a06-comun-denominador",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Mínimo común denominador",
+      "concepto": "precalculo/mcd-algebraico",
+      "subtema": "suma-resta",
+      "orden": 6,
+      "bases": [
+        "precalculo/mcd-mcm",
+        "precalculo/factorizar"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a06-comun-denominador.jsx"
+    },
+    {
       "id": "pc-fr-h03-costo-delegado",
       "tipo": "hacer",
       "formato": "componente",
