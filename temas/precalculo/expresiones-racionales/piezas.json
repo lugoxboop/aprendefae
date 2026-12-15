@@ -158,6 +158,22 @@
       "archivo": "piezas/a08-errores-reparto.jsx"
     },
     {
+      "id": "pc-fr-a09-fraccion-compleja",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Fracciones complejas",
+      "concepto": "precalculo/fraccion-compleja",
+      "subtema": "multiplicacion-division",
+      "orden": 9,
+      "bases": [
+        "precalculo/division-racional",
+        "precalculo/suma-racional"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a09-fraccion-compleja.jsx"
+    },
+    {
       "id": "pc-fr-h03-costo-delegado",
       "tipo": "hacer",
       "formato": "componente",
