@@ -22,7 +22,7 @@ const { chromium } = require('playwright');
   // P2 · predice y revela
   await sig(); await s('p2');
   await boton('Sigue nivelada', 900); await s('p2-error');
-  await boton('Baja el plato derecho', 900); await p.waitForTimeout(1300); await s('p2-bien');
+  await boton('Se hunde el plato derecho', 900); await p.waitForTimeout(1300); await s('p2-bien');
   await boton('Quitar 5 solo a la izquierda', 1300); await s('p2-solo-izq');
   await boton('Quitar 5 de los dos platos', 1300); await s('p2-dos');
   await boton('Dividir los dos platos entre 3', 1300); await s('p2-x5');
@@ -35,8 +35,8 @@ const { chromium } = require('playwright');
   await boton('restar 3 a los dos lados', 1000);
   await boton('dividir entre 2 a los dos lados', 1200); await s('p3-sola');
   await p.waitForTimeout(3200); await s('p3-gato');
-  await boton('Porque cualquier operación deja la balanza nivelada', 900); await s('p3-q2-error');
-  await boton('Porque cada ficha cayó igual en los dos platos', 900); await p.waitForTimeout(1500); await s('p3-q2-bien');
+  await boton('x = 4', 900); await s('p3-q2-error');
+  await boton('x = 1,5', 900); await p.waitForTimeout(1500); await s('p3-q2-bien');
   await p.waitForTimeout(1300);
   // P4 · tú solo
   await sig(); await s('p4');

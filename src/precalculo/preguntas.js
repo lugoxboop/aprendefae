@@ -30,7 +30,8 @@ const TALLER_FR = "Resuelves la tarea de fracciones algebraicas de Precálculo."
 const RESTAN = "Revisas cómo restan Teo y la pasante Sofía.";
 const BUSCAN = "Revisas cómo trabajan Teo y la pasante Sofía.";
 const TALLER_EC = "Resuelves la tarea de ecuaciones de Precálculo.";
-const BALANZA = "Ayudas a Teo, el pasante, con la balanza de la igualdad.";
+const BALANZA = "Ayudas a Teo, el pasante, con la balanza.";
+const SOFIA = "Revisas el trabajo de Sofía, la otra pasante.";
 
 const o = (texto, bien, devolucion) => ({ texto, bien, devolucion });
 
@@ -805,15 +806,15 @@ export const PREGUNTAS = {
   "ea11-q6": { pieza: "pc-ea-a11-exponentes-fraccionarios", subtema: "precalculo/exponentes-fraccionarios", rol: INFORME, situacion: "Teo expresa √x · ∛x como una sola potencia de x (x positivo). Teclea solo el exponente: numerador, a/b, denominador.",
     pregunta: "¿Qué exponente lleva la x?" },
   /* ── T6 Ecuaciones · Q1 qué es resolver (Noether) ── */
-  "ec1-q1": { pieza: "pc-ec-a01-resolver", subtema: "precalculo/resolver-ecuacion", rol: BALANZA, situacion: "Nivelada: 3x + 5 a la izquierda y 20 a la derecha. Teo quita el 5 solo del plato izquierdo.",
+  "ec1-q1": { pieza: "pc-ec-a01-resolver", subtema: "precalculo/resolver-ecuacion", rol: BALANZA, situacion: "La balanza está nivelada: 3x + 5 a la izquierda, 20 a la derecha. Teo quita el 5 únicamente del plato izquierdo.",
     pregunta: "¿Qué pasa con la balanza?",
-    opciones: [o("Sigue nivelada", false, "Al plato izquierdo le quitaron 5 y al derecho nada: ya no pesan lo mismo. Toca el botón de la balanza y míralo."), o("Baja el plato derecho", true, "Eso: la izquierda quedó más liviana. Toca el botón de la balanza y míralo con x = 5."), o("Baja el plato izquierdo", false, "Al izquierdo le quitaron peso: queda más liviano y sube. Toca el botón de la balanza y míralo.")] },
-  "ec1-q2": { pieza: "pc-ec-a01-resolver", subtema: "precalculo/resolver-ecuacion", rol: TALLER_EC, situacion: "Tus fichas llevaron 4x + 3 = 2x + 11 hasta x = 4. El gato comprobó: x = 4 cumple todas las ecuaciones de tu lista.",
-    pregunta: "¿Por qué x = 4 las cumple todas?",
-    opciones: [o("Porque cualquier operación deja la balanza nivelada", false, "Con Teo no fue así: quitar el 5 de un solo plato la inclinó. Sigue nivelada porque cada ficha cae en los dos platos."), o("Porque cada ficha cayó igual en los dos platos", true, "Eso: lo mismo a los dos lados deja una igualdad que sigue siendo verdadera con el mismo x."), o("Porque cada término que pasa de lado cambia de signo", false, "Ese atajo describe la resta, no la explica, y el ÷ 2 no cambió ningún signo. Se mantiene porque cada ficha cae en los dos platos.")] },
-  "ec1-q3": { pieza: "pc-ec-a01-resolver", subtema: "precalculo/resolver-ecuacion", rol: BUSCAN, situacion: "Sofía dice que x = 3 es la solución de 7x − 2 = 4x + 10.",
+    opciones: [o("Sigue nivelada", false, "Al plato izquierdo le quitaron 5 y al derecho nada: ya no pesan lo mismo. Toca el botón rosa de la balanza para verlo."), o("Se hunde el plato derecho", true, "Eso: la izquierda quedó más liviana. Toca el botón rosa de la balanza para verlo."), o("Se hunde el plato izquierdo", false, "Al izquierdo le quitaron peso: queda más liviano y sube. Toca el botón rosa de la balanza para verlo.")] },
+  "ec1-q2": { pieza: "pc-ec-a01-resolver", subtema: "precalculo/resolver-ecuacion", rol: SOFIA, situacion: "Sofía tenía 2x = 8, con solución x = 4. Sumó 5 solo a la izquierda y escribió 2x + 5 = 8.",
+    pregunta: "¿Qué valor de x cumple 2x + 5 = 8, la que escribió Sofía?",
+    opciones: [o("x = 4", false, "Ya no es 4: 2 · 4 + 5 = 13, no 8. Sumar solo a un lado cambió la solución; las dos ecuaciones no son equivalentes."), o("x = 1,5", true, "Eso: 2 · 1,5 + 5 = 8. La solución pasó de 4 a 1,5: sumar solo a un lado cambió la ecuación por otra que no es equivalente."), o("x = 6,5", false, "Con x = 6,5: 2 · 6,5 + 5 = 18, no 8. Resuelve 2x + 5 = 8 tal como quedó: queda 2x = 3."), o("x = 3", false, "Con x = 3: 2 · 3 + 5 = 11, no 8. De 2x = 3 falta dividir entre 2.")] },
+  "ec1-q3": { pieza: "pc-ec-a01-resolver", subtema: "precalculo/resolver-ecuacion", rol: SOFIA, situacion: "Sofía dice que x = 3 es la solución de 7x − 2 = 4x + 10.",
     pregunta: "¿Qué muestra la comprobación con x = 3?",
-    opciones: [o("Es solución: los dos lados dan 19", false, "La izquierda da 7 · 3 − 2 = 19, pero la derecha da 4 · 3 + 10 = 22. No pesan lo mismo."), o("Es solución: los dos lados dan 22", false, "La derecha da 22, pero la izquierda da 7 · 3 − 2 = 19. No pesan lo mismo."), o("No es solución: da 19 a un lado y 22 al otro", true, "Eso: 7 · 3 − 2 = 19 y 4 · 3 + 10 = 22. Con x = 3 la igualdad es falsa. (La solución es x = 4: 26 = 26.)"), o("No es solución: da 21 a un lado y 22 al otro", false, "La conclusión es buena, pero la izquierda es 7 · 3 − 2 = 19: faltó restar el 2.")] },
+    opciones: [o("Es solución: los dos lados dan 19", false, "La izquierda da 7 · 3 − 2 = 19, pero la derecha da 4 · 3 + 10 = 22. No pesan lo mismo."), o("Es solución: los dos lados dan 21", false, "La izquierda da 7 · 3 − 2 = 19 (no 21) y la derecha 4 · 3 + 10 = 22. No pesan lo mismo."), o("No es solución: da 19 a un lado y 22 al otro", true, "Eso: 7 · 3 − 2 = 19 y 4 · 3 + 10 = 22. Con x = 3 la igualdad es falsa. (La solución es x = 4: 26 = 26.)"), o("No es solución: da 21 a un lado y 22 al otro", false, "La conclusión es buena, pero la izquierda es 7 · 3 − 2 = 19: faltó restar el 2.")] },
 };
 
 export const palabras = (s) => (s || "").replace(/[−+·=()]/g, " ").split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length;

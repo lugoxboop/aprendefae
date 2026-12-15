@@ -159,10 +159,8 @@ function P2DosLados({ listo }) {
   const lineas = [P2_FASES[0], P2_FASES[2], P2_FASES[3]].slice(0, fase >= 3 ? 3 : fase >= 2 ? 2 : 1);
   return (
     <>
-      <div className="pc-fila-mascota">
-        <Mascota especie="zorro" puestos={["gorra"]} tamano={72} animo="tranquila" titulo="Teo, el pasante de la oficina" />
-        <p className="pc-globo">Para dejar sola la x, quito el 5. ¿Del plato izquierdo basta?</p>
-      </div>
+      <Enunciado q={q} datos={false} />
+      <PrediccionVista q={q} onElegir={(o) => setOp((e) => e || o)} />
       <div className="pc-pizarra ec-sim" ref={piz} style={{ scrollMarginTop: 12, scrollMarginBottom: 96 }}>
         <span className="pc-rotulo">{fase === 1 ? "Solo a un lado" : fase >= 2 ? "A los dos lados" : "La ecuación en la balanza"}</span>
         <BalanzaLados izq={platoTex(f.e, "i")} der={platoTex(fase === 1 ? f.der : f.e, "d")} inclina={inclinacion(iz, de)} caida={f.caida} nivel={op ? iz === de : null}
@@ -172,11 +170,9 @@ function P2DosLados({ listo }) {
           <button type="button" className="pc-boton pc-boton-2 ec-boton-op" onClick={() => setFase(fase + 1)}>{P2_BOTON[fase]}</button>
         )}
       </div>
-      <Enunciado q={q} datos={false} />
-      <PrediccionVista q={q} onElegir={(o) => setOp((e) => e || o)} />
       {fase >= 2 && (
         <div className="pc-pizarra ec-lista" ref={lista} style={{ scrollMarginBottom: 96 }}>
-          <span className="pc-rotulo">Lo que hizo el panda</span>
+          <span className="pc-rotulo">Los pasos, a los dos lados</span>
           <ol>
             {lineas.map((l, k) => (
               <li key={k}><span className="ec-sin-corte"><M t={igualTex(l.e)} /></span>{k > 0 && <span className="ec-op-chica"><M t={P2_FASES[k + 1].caida.tex} /> a los dos</span>}</li>
@@ -295,7 +291,7 @@ function P3Equivalentes({ listo }) {
       )}
       {bien && (
         <AlaVistaTras ms={1400}>
-          <p className="pc-porque">Dos ecuaciones con las mismas soluciones son <strong>equivalentes</strong>. Cada ficha cambia la ecuación por otra equivalente y más simple, hasta que se lee la solución: <strong>x = 4</strong>.</p>
+          <p className="pc-porque">Hacerlo en un solo lado cambia la solución (de 4 a 1,5). Tus fichas caían en los <strong>dos</strong> platos: por eso todas las líneas de tu lista tienen la misma solución, x = 4. Ecuaciones con las mismas soluciones son <strong>equivalentes</strong>.</p>
           <FinTras ms={1200} listo={listo} />
         </AlaVistaTras>
       )}
