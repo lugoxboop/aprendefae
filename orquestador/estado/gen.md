@@ -1,3 +1,8 @@
+2026-12-15 09:09 (Bogotá) — Gen, turno automático de la línea de producción.
+
+- **Precálculo · T5 Fracciones algebraicas (orden 0001): etapa `alinear` HECHA** (PR #1034, sin publicar). h07: traductores Ana y Beto como R7. h09: «fracción compleja» y los métodos con los nombres de R9 (sin «m. c. d.»). Los demás Hacer ya coincidían. Evidencia 320/375 en project files `precalculo-expresiones-racionales/gen-alinear/`.
+- Cola de Gen después: NADA.
+
 2026-12-14 11:12 (Bogotá) — Gen, turno automático de la línea de producción.
 
 - **Precálculo · T3 Operaciones con polinomios (orden 0001): etapa `alinear` HECHA.** Pasada con P1–P10
