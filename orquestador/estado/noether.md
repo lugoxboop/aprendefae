@@ -1,4 +1,9 @@
-2026-12-14 23:31 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+2026-12-15 09:45 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Turno 2026-12-15 09:45 · Precálculo T6 · rama claude/project-thread-l9dd3j (base main), PR #1037 sin publicar
+- Etapa **ecuaciones.aprender empezada**: casillas Q1–Q13 en la cola y en temas/precalculo/ecuaciones/noether-aprender.md; Q6 = F10 del piloto (--ref #853).
+- **Q1 Qué es resolver** hecho y marcado: tanteo en la balanza del panda (3x + 5 = 20), predice y revela (Teo quita el 5 de un solo plato: se inclina), simulador de fichas que caen en los dos platos con la comprobación del gato en cada línea (equivalentes), tú solo + comprobar el x = 3 de Sofía + ficha (Stewart §1.5). Usa la balanza de los Hacer de Gen; nuevo `BalanzaLados`. Frío 6 rondas, verificador PASA en la 1.ª a 320 y 375. Videos /mnt/project-files/precalculo/q1-resolver-*.mp4.
+- Siguiente: Q2 ecuaciones lineales.
 
 ## Turno 2026-12-14 23:31 · Precálculo T5 · rama claude/project-thread-werd9e (base = rama de R7, #1029), PR #1031 sin publicar
 - **R8 Errores de reparto** hecho y marcado: predice y revela con el atajo de Teo 1/x + 1/y = 1/(x + y) (x = 3, y = 6: da 1/9, menos que 1/3 sola), simulador para buscar una pareja donde sí dé (no existe) con autoexplicación, predice y revela Teo/Sofía (abajo no se reparte, arriba sí) y tú solo 1/x + 1/5 + ficha. Frío 2 rondas, verificador PASA en la 1.ª a 320 y 375. Videos /mnt/project-files/precalculo/r8-errores-reparto-*.mp4.
