@@ -6582,6 +6582,22 @@ export const PAQUETES = {
         "archivo": "piezas/a01-resolver.jsx"
       },
       {
+        "id": "pc-ec-a02-lineales",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Ecuaciones lineales: deshacer al revés",
+        "concepto": "precalculo/ecuacion-lineal",
+        "subtema": "lineales",
+        "orden": 2,
+        "bases": [
+          "precalculo/resolver-ecuacion",
+          "precalculo/terminos-semejantes"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/a02-lineales.jsx"
+      },
+      {
         "id": "pc-ec-h01-balanza-dias",
         "tipo": "hacer",
         "formato": "componente",
@@ -13940,6 +13956,7 @@ export const COMPONENTES = {
   "pc-fr-h09-fraccion-compleja": () => import("../../temas/precalculo/expresiones-racionales/piezas/h09-fraccion-compleja.jsx"),
   "pc-fr-h10-repaso": () => import("../../temas/precalculo/expresiones-racionales/piezas/h10-repaso.jsx"),
   "pc-ec-a01-resolver": () => import("../../temas/precalculo/ecuaciones/piezas/a01-resolver.jsx"),
+  "pc-ec-a02-lineales": () => import("../../temas/precalculo/ecuaciones/piezas/a02-lineales.jsx"),
   "pc-ec-h01-balanza-dias": () => import("../../temas/precalculo/ecuaciones/piezas/h01-balanza-dias.jsx"),
   "pc-ec-h02-libreta-lineal": () => import("../../temas/precalculo/ecuaciones/piezas/h02-libreta-lineal.jsx"),
   "pc-ec-h03-una-ninguna-infinitas": () => import("../../temas/precalculo/ecuaciones/piezas/h03-una-ninguna-infinitas.jsx"),
