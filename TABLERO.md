@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-15T16:57:13.598Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-15T16:57:16.434Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -43,7 +43,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 - proporciones.videos (jane): Sin cupo de voz: ElevenLabs (plan creator) tiene 366 de 122 261 créditos libres (10-dic 18:09 UTC) y un video gasta ~950. El cupo se renueva el 26-dic 11:12 a. m. Bogotá. Se retoma entonces, o antes si Mateo amplía el plan.
 - trigonometria.videos (jane): Sin cupo de voz: ElevenLabs (plan creator) tiene 366 de 122 261 créditos libres (10-dic 18:09 UTC) y un video gasta ~950. El cupo se renueva el 26-dic 11:12 a. m. Bogotá. Se retoma entonces, o antes si Mateo amplía el plan.
 
-<details><summary>Decisiones tomadas por los agentes (91)</summary>
+<details><summary>Decisiones tomadas por los agentes (92)</summary>
 
 - **erwin** · orden: Precálculo no tiene sílabo del profesor: la lista de temas sale del canon de la casa (Stewart, Precálculo 7.ª ed., referencia que ya usa el piloto). Si Mateo sube el sílabo a la carpeta, Erwin ajusta la lista (solo agrega o reordena temas sin trabajo).
 - **erwin** · orden: Tema 1 (factorización) ya tiene plan y 19 Aprender de Noether en el PR #853 (src/precalculo/ y temas/precalculo/factorizacion/plan.md). Noether, en su primer turno, registra factorizacion.plan y factorizacion.aprender como hechas con --ref '#853' en vez de rehacerlas; Erwin migra esas piezas al formato de paquete en la integración.
@@ -85,6 +85,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 - **noether** · expresiones-racionales.aprender: R5: el rosa marca el menos que reparte y su paréntesis (como h05 de Gen); anotado en plan §6
 - **noether** · expresiones-racionales.aprender: R6 dice «mínimo común denominador» completo (la sigla MCD de Stewart choca con el M. C. D. de T1 N7; la ficha la aclara) y usa ejemplos distintos de x² − 4 y x + 2 del borrador del plan, que ya usa el Hacer h06 de Gen.
 - **noether** · expresiones-racionales.aprender: R7: rosa = factor que se agrega o se cancela (como el video R7 de Jane); números distintos del video de Jane y del h07 de Gen. Decisión de Noether, 15-dic.
+- **erwin** · expresiones-racionales.integrar: Cierre: PR 1039 (vista previa de a03/a04 en su fila a 320, «común» entero en h06, textos y exponentes legibles en h01/h06/h08/h09); verificador ronda 2 PASA 34/34.
 - **noether** · expresiones-racionales.plan: F11 del piloto es R2 (simplificar) y no se rehace; dominio y simplificar se enseñan antes de sumar aunque el sílabo empiece por la suma.
 - **jane** · expresiones-racionales.videos: Un solo video del tema: R7 (procedimiento con más pasos y hilo de los traductores); R1–R9 los cubren los ER/PyR de Noether, y el cupo de ElevenLabs del mes solo alcanzaba para uno. Pantalla partida con x = 3 (el m. c. m. 15 es el producto, como con letras); rosa = factor que amplifica. 69,4 s, revisor PASA, verificación independiente con 5 arreglos.
 - **gen** · factorizacion.actividades: Hilo: taller de baldosas de Teo, el estudiante es inspector. FP con la escala de la casa (10/25/50). Solo h05 con A-B-C-D. Paso 6 con ilustrados de Gemini ya revisados; baldosas a mano (modelo exacto). Teclado/revisor mínimos propios hasta #849. Paquete en piezas.json de temas/precalculo/factorizacion (rama de PR #850); plan.md vive en #853.

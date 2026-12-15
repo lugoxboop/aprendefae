@@ -2,7 +2,12 @@
   "estado": "hecha",
   "dueno": "erwin",
   "piezas": [],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-15T16:57:16.431Z",
+      "texto": "Cierre: PR 1039 (vista previa de a03/a04 en su fila a 320, «común» entero en h06, textos y exponentes legibles en h01/h06/h08/h09); verificador ronda 2 PASA 34/34."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-15T16:57:13.596Z"
+  "actualizado": "2026-12-15T16:57:16.432Z"
 }
