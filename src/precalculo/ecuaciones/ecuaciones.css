@@ -93,3 +93,24 @@
 .pc .ec-fondo-rot { font-size: 14px; }
 .pc .ec-fondo-fr { font: italic 700 15px var(--pc-serif, serif); margin-right: 3px; }
 .pc .ec-fondo-rot { flex-wrap: wrap; gap: 2px 16px; }
+
+/* ── Q4 · una, ninguna o infinitas (iconos 1 · 0 · ∞ como en el Hacer h03 de Gen) ── */
+.pc .ec-falso, .pc .ec-cierto { margin-left: auto; font: 700 14px var(--pc-sans); border-radius: 8px; padding: 1px 8px; white-space: nowrap; }
+.pc .ec-falso { color: var(--pc-err); border: 1.5px solid currentColor; }
+.pc .ec-cierto { color: var(--pc-ok); border: 1.5px solid currentColor; }
+.pc .ec-caso { margin-bottom: 10px; }
+.pc .ec-caso[hidden] { display: none; }
+.pc .ec-veredicto { margin: 4px 0 0; display: flex; align-items: center; gap: 10px; font-size: 16px; color: var(--pc-ink2); }
+.pc .ec-veredicto strong { color: var(--pc-ink); display: block; font-size: 17px; }
+.pc .ec-veredicto i { font-style: normal; display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 9px; flex: none;
+  background: rgba(127, 127, 127, .12); border: 1px solid var(--pc-borde); font: 800 17px/1 var(--pc-sans); color: var(--t-cte); }
+.pc .ec-entra { animation: ec-entra .5s both; }
+.pc .ec-lista li.ec-entra:nth-child(3) { animation-delay: .6s; }
+.pc .ec-veredicto.ec-entra { animation-delay: .9s; }
+@media (prefers-reduced-motion: reduce) { .pc .ec-entra { animation: none; } }
+.pc .ec-tres { margin: 6px 0; display: grid; gap: 4px; }
+.pc .ec-tres > span::before { content: "• "; color: var(--pc-ink2); }
+.pc .ec-cuenta.ec-cuenta-larga { font-size: 17px; }
+.pc .ec-cuenta.ec-cuenta-larga p { grid-template-columns: 5.4em auto; }
+/* Reescribir un solo lado (repartir) no es una operación a los dos lados: chip neutro, no rosa. */
+.pc .ec-op-neutra { font: 600 14px var(--pc-sans); color: var(--pc-ink2); border: 1.5px solid var(--pc-borde); border-radius: 8px; padding: 1px 7px; white-space: nowrap; }
