@@ -41,8 +41,8 @@
     {
       "id": "R7",
       "titulo": "Sumar y restar con distinto denominador",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1029"
     },
     {
       "id": "R8",
@@ -76,5 +76,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-15T00:37:09.218Z"
+  "actualizado": "2026-12-15T02:27:36.489Z"
 }
