@@ -147,7 +147,7 @@ function P2Siempre({ listo }) {
             </div>
             <ol>
               <li><span className="ec-sin-corte"><M t={pinta("3(x - 2) = 3x - 6")} /></span></li>
-              <li><span className="ec-sin-corte"><M t={pinta("3x - 6 = 3x - 6")} /></span><span className="ec-op-chica">repartir</span></li>
+              <li><span className="ec-sin-corte"><M t={pinta("3x - 6 = 3x - 6")} /></span><span className="ec-op-neutra">repartir</span></li>
               <li><span className="ec-sin-corte"><M t={pinta("-6 = -6")} /></span><span className="ec-op-chica"><M t="-\,3x" /> a los dos</span><span className="ec-cierto">verdadero</span></li>
             </ol>
           </div>
@@ -197,7 +197,7 @@ function P3Tres({ listo }) {
           <ol>
             <li><span className="ec-sin-corte"><M t={pinta(c.eq)} /></span></li>
             {i < abiertos && c.pasos.map(([t, op]) => (
-              <li key={t} className="ec-entra"><span className="ec-sin-corte"><M t={pinta(t)} /></span><span className="ec-op-chica">{op ? <><M t={op} /> a los dos</> : "repartir"}</span></li>
+              <li key={t} className="ec-entra"><span className="ec-sin-corte"><M t={pinta(t)} /></span>{op ? <span className="ec-op-chica"><M t={op} /> a los dos</span> : <span className="ec-op-neutra">repartir</span>}</li>
             ))}
           </ol>
           {i < abiertos && (

@@ -112,3 +112,5 @@
 .pc .ec-tres > span::before { content: "• "; color: var(--pc-ink2); }
 .pc .ec-cuenta.ec-cuenta-larga { font-size: 17px; }
 .pc .ec-cuenta.ec-cuenta-larga p { grid-template-columns: 5.4em auto; }
+/* Reescribir un solo lado (repartir) no es una operación a los dos lados: chip neutro, no rosa. */
+.pc .ec-op-neutra { font: 600 14px var(--pc-sans); color: var(--pc-ink2); border: 1.5px solid var(--pc-borde); border-radius: 8px; padding: 1px 7px; white-space: nowrap; }
