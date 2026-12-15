@@ -191,7 +191,7 @@ function P2Medias({ listo }) {
               <li><span className="ec-sin-corte"><M t={`\\dfrac{${K("I")}}{${K("P")}} = \\dfrac{${K(72)}}{${K(300)}} = ${K("0{,}24")}`} /></span></li>
               <li><span className="ec-sin-corte"><M t={`${L("r")} \\cdot ${K("t")} = ${K("0{,}06")} \\cdot ${K(4)} = ${K("0{,}24")}`} /></span><span className="ec-check">igual</span></li>
             </ol>
-            <p className="ec-nota">Si Sofía escribe <M t={`${L("r")} = ${K("\\dfrac{I}{P}")}`} />, le da 24 % y no 6 %.</p>
+            <p className="ec-nota">Si Sofía escribe <M t={`${L("r")} = ${K("\\dfrac{I}{P}")}`} />, le da 24 % y no 6 %.</p>
           </div>
         )}
       </div>
@@ -218,7 +218,7 @@ const P3_PASOS = [
   { partes: ex("\\dfrac{C - F}{v}:cte#res|=#eq|q:lin#q", "s4"), lectura: "C menos F, sobre v, igual a q",
     porque: "A la derecha, v ÷ v = 1: q quedó sola." },
   { partes: ex("q:lin#q|=#eq|\\dfrac{C - F}{v}:cte#res", "s5"), lectura: "q igual a C menos F, sobre v",
-    porque: "Con números inventados: C = 900, F = 300 y v = 20 dan q = 600 ÷ 20 = 30 asistentes. Y 300 + 20 · 30 = 900." },
+    porque: <>Con números inventados: <span className="ec-sin-corte"><M t={`${K("C")} = ${K(900)},\\ ${K("F")} = ${K(300)},\\ ${K("v")} = ${K(20)}`} /></span> dan <span className="ec-sin-corte"><M t={`${L("q")} = ${K(600)} \\div ${K(20)} = ${K(30)}`} /></span> asistentes. Y <span className="ec-sin-corte"><M t={`${K(300)} + ${K(20)} \\cdot ${K(30)} = ${K(900)}`} /></span>.</> },
 ];
 function P3Completo({ listo }) {
   return (
@@ -236,7 +236,7 @@ const FR = `\\dfrac{\\color{${CTE}}{a} + \\color{${LIN}}{b}}{\\color{${CTE}}{2}}
 const P4_RES = conLetras({
   pedida: "2p-a",
   tipicos: [
-    { resp: "2p+a", retro: "Para quitar el +a de la derecha se resta a a los dos lados: queda 2p − a." },
+    { resp: "2p+a", retro: "Para quitar el + a de la derecha se resta la letra a en los dos lados: queda 2p − a." },
     { resp: "p-a", retro: "Falta el 2: el lado izquierdo ya es 2p, no p." },
     { resp: "2p-2a", retro: "Se resta a una sola vez: 2p − a. El 2 multiplica a p, no a a." },
     { resp: "a-2p", retro: "Al revés: se resta a, así que es 2p − a." },
@@ -259,7 +259,7 @@ const P4_PASOS = [
     hueco: { q: Q("ec5-q3"), teclas: TECLAS_P4, placeholder: "Con p y a", ejercicio: P4_RES },
     porque: "A la derecha, a − a = 0 y b quedó sola." },
   { partes: [{ k: "b", tex: "b", rol: "lin" }, { k: "eq", op: "=" }, { k: "dl", tex: "2", rol: "cte" }, { k: "p", tex: "p", rol: "cte" }, { k: "o2", op: "-" }, { k: "a2", tex: "a", rol: "cte" }],
-    lectura: "b igual a 2p menos a", porque: "Comprobación con números inventados: p = 7 y a = 6 dan b = 14 − 6 = 8. Y (6 + 8) ÷ 2 = 7." },
+    lectura: "b igual a 2p menos a", porque: <>Comprobación con números inventados: <span className="ec-sin-corte"><M t={`${K("p")} = ${K(7)},\\ ${K("a")} = ${K(6)}`} /></span> dan <span className="ec-sin-corte"><M t={`${L("b")} = ${K(14)} - ${K(6)} = ${K(8)}`} /></span>. Y <span className="ec-sin-corte"><M t={`(${K(6)} + ${K(8)}) \\div ${K(2)} = ${K(7)}`} /></span>.</> },
 ];
 function P4FaltaUno({ listo }) {
   return (
@@ -295,7 +295,7 @@ function P5Solo({ listo }) {
         <p className="ec-centro ec-grande"><span className="ec-sin-corte"><M t={`${K("I")} = ${L("P")} \\cdot ${K("r")} \\cdot ${K("t")}`} /></span></p>
         <p className="ec-nota ec-centro-txt">Ahora se busca lo invertido, <M t={L("P")} />.</p>
       </div>
-      <EntradaMate q={Q("ec5-q4")} etiqueta="Tu respuesta" teclas={TECLAS_P5} placeholder="Con I, r, t y ( )" ejercicio={P5_RES} onBien={() => { setBien(true); listo(); }} />
+      <EntradaMate q={Q("ec5-q4")} etiqueta="Tu respuesta" teclas={TECLAS_P5} placeholder="I, r, t y ( )" ejercicio={P5_RES} onBien={() => { setBien(true); listo(); }} />
       {bien && (
         <AlaVista>
           <div className="pc-pizarra ec-lista">
@@ -317,14 +317,14 @@ function P5Solo({ listo }) {
             definicion={<><strong>Despejar</strong> una variable es resolver la fórmula para esa letra: dejarla sola a un lado del igual.
               Las demás letras se tratan como <strong>números conocidos</strong>. Se hacen las mismas operaciones de siempre, en <strong>orden inverso</strong>, con lo mismo a cada lado.</>}
             ejemplos={[
-              { tex: "r = \\dfrac{I}{Pt}", nota: "De I = Prt: los dos lados entre P y entre t." },
-              { tex: "q = \\dfrac{C - F}{v}", nota: "De C = F + vq: primero − F, luego ÷ v (todo C − F)." },
-              { tex: "b = 2p - a", nota: "De p = (a + b)/2: primero · 2, luego − a." },
+              { tex: `${L("r")} = \\dfrac{${K("I")}}{${K("Pt")}}`, nota: "De I = Prt: los dos lados entre P y entre t." },
+              { tex: `${L("q")} = \\dfrac{${K("C")} - ${K("F")}}{${K("v")}}`, nota: "De C = F + vq: primero − F, luego ÷ v (todo C − F)." },
+              { tex: `${L("b")} = ${K("2p")} - ${K("a")}`, nota: "De p = (a + b)/2: primero · 2, luego − a." },
             ]}
             contraejemplos={[
-              { tex: "r = \\dfrac{I}{P}", nota: "De I = Prt: a medias, la t sigue multiplicando a r." },
-              { tex: "q = C - \\dfrac{F}{v}", nota: "De C = F + vq: mal, se dividió solo la F. Va todo C − F entre v." },
-              { tex: "b = 2p + a", nota: "De 2p = a + b: mal, para quitar + a se resta la letra a." },
+              { tex: `${L("r")} = \\dfrac{${K("I")}}{${K("P")}}`, nota: "De I = Prt: a medias, la t sigue multiplicando a r." },
+              { tex: `${L("q")} = ${K("C")} - \\dfrac{${K("F")}}{${K("v")}}`, nota: "De C = F + vq: mal, se dividió solo la F. Va todo C − F entre v." },
+              { tex: `${L("b")} = ${K("2p")} + ${K("a")}`, nota: "De 2p = a + b: mal, para quitar + a se resta la letra a." },
             ]} />
         </AlaVista>
       )}
