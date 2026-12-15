@@ -196,7 +196,7 @@ export function Pasos({ pasos, numeros, onFin }) {
           <Autoexplicacion key={`q${i}`} q={Q(p.pregunta)} datos={false} onBien={() => setTimeout(() => setOk(true), 1200)} />
         </div>
       )}
-      <button ref={boton} type="button" className="pc-boton pc-a-la-vista" style={{ flex: "0 0 auto" }} hidden={espera || (ultimo && !onFin)} onClick={avanzar}>
+      <button ref={boton} type="button" className="pc-boton pc-a-la-vista" style={{ flex: "0 0 auto", scrollMarginBottom: 96 }} hidden={espera || (ultimo && !onFin)} onClick={avanzar}>
         {ultimo ? "Listo" : "Siguiente paso"}
       </button>
     </div>
