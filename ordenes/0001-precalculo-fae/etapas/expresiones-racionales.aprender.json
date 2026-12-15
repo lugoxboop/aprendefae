@@ -53,8 +53,8 @@
     {
       "id": "R9",
       "titulo": "Fracciones complejas",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1033"
     }
   ],
   "decisiones": [
@@ -80,5 +80,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-15T04:31:06.071Z"
+  "actualizado": "2026-12-15T12:41:47.920Z"
 }
