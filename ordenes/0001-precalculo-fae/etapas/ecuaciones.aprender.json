@@ -81,7 +81,12 @@
       "ref": null
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-15T14:44:20.930Z",
+      "texto": "Q1 usa la balanza y lineal.js de los Hacer de Gen (misma escena); BalanzaLados nuevo deja caer la ficha en un solo plato para mostrar el error."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-15T14:44:18.182Z"
+  "actualizado": "2026-12-15T14:44:20.930Z"
 }
