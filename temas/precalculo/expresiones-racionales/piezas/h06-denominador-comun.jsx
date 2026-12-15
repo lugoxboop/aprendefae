@@ -49,6 +49,8 @@ const CSS = `
 .h06-den { padding: 10px 6px; border-radius: 12px; background: #F6F1E7; color: #121418; text-align: center; box-shadow: 0 8px 18px rgba(0,0,0,.3); border-top: 5px solid #F2C14E; }
 .h06-den .katex { color: #121418; }
 .h06-den small { display: block; font: 700 12px/1.3 Geist, sans-serif; color: #565C66; margin-top: 4px; }
+.h06-den small .katex { font-size: 15.5px; }
+.h06-total .katex-html { white-space: nowrap; }
 .h06-cabe { display: table; margin: 6px auto 0; padding: 2px 8px; border-radius: 999px; font: 700 13px/1.4 Geist, sans-serif; }
 .h06-cabe[data-ok="1"] { background: rgba(79,194,178,.2); color: #1d6f64; }
 .h06-cabe[data-ok="0"] { background: rgba(242,139,106,.2); color: #9c3a22; }
@@ -60,6 +62,8 @@ const CSS = `
 .h06-exp { min-width: 30px; text-align: center; font: 700 20px/1 "Geist Mono", monospace; }
 .h06-total { text-align: center; padding: 8px; border-radius: 10px; background: #F6F1E7; color: #121418; font-size: 19px; overflow-x: auto; }
 .h06-total .katex { color: #121418; }
+@media (max-width: 420px) { .h06-total { font-size: 17px; padding: 8px 4px; } }
+@media (max-width: 359px) { .h06-total { font-size: 14px; } }
 `;
 
 export default function H06DenominadorComun({ pieza, terminar, onFallo }) {

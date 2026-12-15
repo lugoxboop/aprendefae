@@ -54,7 +54,7 @@ const CSS = `
 .h08-gato { display: grid; grid-template-columns: auto 1fr; gap: 10px; align-items: center; padding: 10px 12px; border-radius: 12px; background: #1B1E24; border: 1px solid #3A3F49; }
 .h08-gato table { width: 100%; border-collapse: collapse; font: 600 14px/1.3 "Geist Mono", monospace; }
 .h08-gato td, .h08-gato th { padding: 3px 4px; border-bottom: 1px dashed #3A3F49; text-align: right; } .h08-gato td:first-child, .h08-gato th:first-child { text-align: left; }
-.h08-gato th { font: 600 11px/1.2 Geist, sans-serif; color: #B6BBC5; text-transform: uppercase; letter-spacing: .06em; }
+.h08-gato th { font: 600 12px/1.2 Geist, sans-serif; color: #B6BBC5; text-transform: uppercase; letter-spacing: .03em; }
 `;
 
 export default function H08IgualDistinto({ pieza, terminar, onFallo }) {
