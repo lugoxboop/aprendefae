@@ -1,0 +1,87 @@
+{
+  "estado": "en-curso",
+  "dueno": "noether",
+  "piezas": [
+    {
+      "id": "Q1",
+      "titulo": "Qué es resolver",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "Q2",
+      "titulo": "Ecuaciones lineales",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "Q3",
+      "titulo": "Lineales con fracciones",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "Q4",
+      "titulo": "Sin solución e infinitas soluciones",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "Q5",
+      "titulo": "Despejar una variable de una fórmula",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "Q6",
+      "titulo": "Cuadráticas por factorización (F10)",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "Q7",
+      "titulo": "Dividir entre x pierde soluciones",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "Q8",
+      "titulo": "Completar el cuadrado",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "Q9",
+      "titulo": "Fórmula cuadrática",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "Q10",
+      "titulo": "Discriminante",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "Q11",
+      "titulo": "Elegir el método",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "Q12",
+      "titulo": "Ecuaciones con fracciones algebraicas",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "Q13",
+      "titulo": "Plantear desde un problema",
+      "hecha": false,
+      "ref": null
+    }
+  ],
+  "decisiones": [],
+  "bloqueo": null,
+  "actualizado": "2026-12-15T14:12:26.705Z"
+}
