@@ -5,8 +5,8 @@
     {
       "id": "h07",
       "titulo": "Ana y Beto como en R7",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1034"
     },
     {
       "id": "h09",
@@ -17,5 +17,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-15T14:08:48.798Z"
+  "actualizado": "2026-12-15T14:08:51.433Z"
 }
