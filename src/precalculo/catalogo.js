@@ -58,6 +58,7 @@ import R4Dividir, { R4 } from "./expresiones-racionales/R4Dividir.jsx";
 import R5MismoDenominador, { R5 } from "./expresiones-racionales/R5MismoDenominador.jsx";
 import R6ComunDenominador, { R6 } from "./expresiones-racionales/R6ComunDenominador.jsx";
 import R7DistintoDenominador, { R7 } from "./expresiones-racionales/R7DistintoDenominador.jsx";
+import R8ErroresReparto, { R8 } from "./expresiones-racionales/R8ErroresReparto.jsx";
 
 export const PIEZAS = [
   { grupo: "Bases", def: B0, C: B0Igualdad, requiere: [] },
@@ -120,4 +121,5 @@ export const PIEZAS = [
   { grupo: "Fracciones algebraicas", def: R5, C: R5MismoDenominador, requiere: ["precalculo/suma-fracciones", "precalculo/suma-resta-polinomios"] },
   { grupo: "Fracciones algebraicas", def: R6, C: R6ComunDenominador, requiere: ["precalculo/mcd-mcm", "precalculo/factorizar"] },
   { grupo: "Fracciones algebraicas", def: R7, C: R7DistintoDenominador, requiere: ["precalculo/mcd-algebraico", "precalculo/suma-mismo-denominador"] },
+  { grupo: "Fracciones algebraicas", def: R8, C: R8ErroresReparto, requiere: ["precalculo/suma-racional", "precalculo/suma-fracciones"] },
 ];
