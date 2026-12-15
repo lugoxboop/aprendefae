@@ -4,7 +4,7 @@
  * Ingenio: una fracción compleja es un edificio de tres plantas: el piso de
  * arriba (una fracción), la raya gruesa (la planta principal) y el piso de
  * abajo (otra fracción). El analista ELIGE el método (los dos del plan R9):
- * «arriba y abajo por separado» o «multiplicar todo por el m. c. d.». La hoja
+ * «Método 1: juntar cada piso y dividir» o «Método 2: los dos pisos por el común» (los nombres de R9). La hoja
  * muestra el primer paso del método elegido y el analista termina y escribe.
  * El gato pone x = 3 en el edificio y en lo escrito. Retirada: f1 muestra el
  * primer paso de los dos métodos; f2 y f3, solo el elegido; f4 ninguno.
@@ -45,14 +45,14 @@ export const ITEMS = [
     tipicos: [{ num: "1", den: "2x+1", retro: "Volteaste: dividir entre 1/(x(x + 1)) es multiplicar por x(x + 1)." }, { num: "2x+1", den: "(x(x+1))^2", retro: "El piso de abajo divide: se multiplica por su recíproca." }] },
 ];
 const CON = 3;
-const METODOS = [{ v: SEP, rot: "Arriba y abajo por separado" }, { v: MCD, rot: "Multiplicar todo por el m. c. d." }];
+const METODOS = [{ v: SEP, rot: "Método 1: juntar cada piso y dividir" }, { v: MCD, rot: "Método 2: los dos pisos por el común" }];
 
 const CSS = `
 .h09-torre { display: grid; grid-template-columns: auto 1fr; align-items: end; gap: 6px; padding: 12px 8px 0; }
 .h09-edif { position: relative; display: grid; place-items: center; min-height: 170px; padding: 14px 10px; border-radius: 14px 14px 4px 4px; background: #F6F1E7; color: #121418; font-size: 24px; box-shadow: 0 10px 24px rgba(0,0,0,.35); border-bottom: 8px solid #6b5a49; overflow-x: auto; }
 .h09-edif .katex { color: #121418; }
-.h09-edif::before { content: "piso de arriba"; position: absolute; top: 6px; left: 10px; font: 700 10.5px/1 Geist, sans-serif; letter-spacing: .06em; text-transform: uppercase; color: #0b7d93; }
-.h09-edif::after { content: "piso de abajo"; position: absolute; bottom: 6px; left: 10px; font: 700 10.5px/1 Geist, sans-serif; letter-spacing: .06em; text-transform: uppercase; color: #9a6b00; }
+.h09-edif::before { content: "piso de arriba"; position: absolute; top: 6px; left: 10px; font: 700 12px/1 Geist, sans-serif; letter-spacing: .03em; text-transform: uppercase; color: #0b7d93; }
+.h09-edif::after { content: "piso de abajo"; position: absolute; bottom: 6px; left: 10px; font: 700 12px/1 Geist, sans-serif; letter-spacing: .03em; text-transform: uppercase; color: #9a6b00; }
 .h09-metodos { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .h09-m { min-height: 58px; padding: 8px 10px; border-radius: 12px; border: 1.5px solid #3A3F49; background: #262A32; color: #F4F5F7; font: 600 15px/1.25 Geist, Inter, sans-serif; cursor: pointer; touch-action: manipulation; }
 .h09-m[aria-pressed="true"] { border-color: #6F86FF; box-shadow: 0 0 0 2px #6F86FF; }
@@ -82,8 +82,8 @@ export default function H09FraccionCompleja({ pieza, terminar, onFallo }) {
           </div>
         }
         papel="analista de presupuestos de la cumbre"
-        contexto="Algunas cuentas de la cumbre quedaron como edificios: una fracción encima de otra. Teo necesita cada una como una sola fracción simplificada."
-        reto="Elige un método y simplifica el edificio." />
+        contexto="Algunas cuentas de la cumbre quedaron como fracciones complejas: una fracción encima de otra, como un edificio de dos pisos. Teo necesita cada una como una sola fracción simplificada."
+        reto="Elige un método y simplifica la fracción compleja." />
     );
   }
 

@@ -78,7 +78,7 @@ export function PreguntaFraccion({ pedida, tipicos = [], simplificada = true, re
       <input id={`ra-${lado}`} ref={refs[lado]} className="of-campo ra-campo" value={txt[lado]} disabled={hecha} data-activo={activo === lado ? "1" : undefined}
         data-estado={retro?.estado} aria-label={`${etiqueta}: ${rot}`} data-entrada={lado}
         inputMode="text" autoComplete="off" autoCorrect="off" autoCapitalize="off" spellCheck={false} enterKeyHint="done"
-        placeholder={lado === "den" ? "vacío = 1" : ""}
+        placeholder={lado === "den" ? "vacío=1" : ""}
         onFocus={() => setActivo(lado)} onChange={(e) => setTxt((s) => ({ ...s, [lado]: e.target.value }))} onKeyDown={(e) => { if (e.key === "Enter") comprobar(); }} />
     </div>
   );
