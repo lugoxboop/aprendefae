@@ -1,5 +1,5 @@
 {
-  "estado": "en-curso",
+  "estado": "hecha",
   "dueno": "gen",
   "piezas": [
     {
@@ -22,5 +22,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-15T14:08:56.703Z"
+  "actualizado": "2026-12-15T14:08:59.186Z"
 }
