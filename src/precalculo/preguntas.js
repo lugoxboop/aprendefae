@@ -214,6 +214,17 @@ export const PREGUNTAS = {
     pregunta: "¿Cuál es el mínimo común denominador?" },
   "fr6-q4": { pieza: "pc-fr-a06-comun-denominador", subtema: "precalculo/mcd-algebraico", rol: TALLER_FR, largo: "Pedir el producto de factores y avisar del teclado (prueba en frío, 1.ª y 2.ª ronda).", situacion: "Los denominadores son 2x − 10 y x² − 10x + 25. Escribe el resultado como producto de factores; los números van con el teclado del teléfono.",
     pregunta: "¿Cuál es el mínimo común denominador?" },
+  /* ── R7 · distinto denominador (Noether) ── */
+  "fr7-q1": { pieza: "pc-fr-a07-distinto-denominador", subtema: "precalculo/suma-racional", rol: CUMBRE, situacion: "Con x = 4, Ana avanza 1/4 del documento por hora y Beto, 1/8. Teo suma arriba con arriba y abajo con abajo.",
+    pregunta: "¿Cuánto avanzan los dos juntos en una hora?",
+    opciones: [o("2/8 del documento", false, "1/4 no es 1/8: 1/4 = 2/8. Entonces 2/8 + 1/8 = 3/8. Mira abajo."), o("3/8 del documento", true, "Eso: 1/4 = 2/8, y 2/8 + 1/8 = 3/8. Mira abajo qué da la fórmula de Teo."), o("2/12 del documento", false, "Eso da la fórmula de Teo: 1 + 1 arriba y 4 + 8 abajo. Es menos que Ana sola, 1/4. Mira abajo."), o("3/12 del documento", false, "El 12 sale de sumar 4 + 8, y los denominadores no se suman. Mira abajo.")] },
+  "fr7-q2": { pieza: "pc-fr-a07-distinto-denominador", subtema: "precalculo/suma-racional", rol: EJEMPLO, situacion: "Para llegar a x⁠(x + 1)⁠(x + 2), al denominador de 2/(x⁠(x + 1)) se le pone el factor (x + 2).",
+    pregunta: "¿Qué se hace con el numerador 2?",
+    opciones: [o("Se queda igual: sigue siendo 2", false, "Si solo cambia abajo, la fracción cambia de valor: con x = 3, 2/12 pasaría a 2/60. Arriba también va por (x + 2)."), o("Se multiplica por todo el común: 2x⁠(x + 1)⁠(x + 2)", false, "Abajo solo entró (x + 2): arriba también va solo (x + 2). Con x = 3, 2/12 pasaría a 120/60, que es 2 y no 1/6."), o("Se multiplica por (x + 2): 2(x + 2)", true, "Eso: (x + 2)/(x + 2) vale 1, así que la fracción vale lo mismo. Con x = 3: 2/12 = 10/60.")] },
+  "fr7-q3": { pieza: "pc-fr-a07-distinto-denominador", subtema: "precalculo/suma-racional", rol: EJEMPLO, situacion: "Ya con el mismo denominador: 5/(x⁠(x + 3)) − 2x/(x⁠(x + 3)). Los números se escriben con el teclado del teléfono.",
+    pregunta: "¿Qué fracción da la resta?" },
+  "fr7-q4": { pieza: "pc-fr-a07-distinto-denominador", subtema: "precalculo/suma-racional", rol: TALLER_FR, situacion: "El ejercicio es 2/(x + 5) + 10/(x² + 5x). Los números se escriben con el teclado del teléfono.",
+    pregunta: "¿Qué fracción da la suma, ya simplificada?" },
   /* ── B0 · igualdad ── */
   "b0-q1": { pieza: "fu26-b0-igualdad", subtema: "fu-igualdad", rol: BASE, situacion: "En esta igualdad falta un número: el del cuadro.", datos: "2 + 3 = \\square + 1",
     pregunta: "¿Qué número va en el cuadro?", antes: "Completa la igualdad. Sin pensarlo mucho: lo primero que te salga. · ¿Qué número va en el cuadro?" },
