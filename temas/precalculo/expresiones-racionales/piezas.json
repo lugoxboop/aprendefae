@@ -142,6 +142,22 @@
       "archivo": "piezas/a07-distinto-denominador.jsx"
     },
     {
+      "id": "pc-fr-a08-errores-reparto",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Errores de reparto",
+      "concepto": "precalculo/errores-racionales",
+      "subtema": "suma-resta",
+      "orden": 8,
+      "bases": [
+        "precalculo/suma-racional",
+        "precalculo/suma-fracciones"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a08-errores-reparto.jsx"
+    },
+    {
       "id": "pc-fr-h03-costo-delegado",
       "tipo": "hacer",
       "formato": "componente",
