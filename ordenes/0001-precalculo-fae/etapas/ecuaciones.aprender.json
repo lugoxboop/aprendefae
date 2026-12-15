@@ -35,8 +35,8 @@
     {
       "id": "Q6",
       "titulo": "Cuadráticas por factorización (F10)",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#853"
     },
     {
       "id": "Q7",
@@ -83,5 +83,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-15T14:12:26.705Z"
+  "actualizado": "2026-12-15T14:12:29.547Z"
 }
