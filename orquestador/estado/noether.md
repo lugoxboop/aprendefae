@@ -1,4 +1,8 @@
-2026-12-14 21:27 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+2026-12-14 23:31 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Turno 2026-12-14 23:31 · Precálculo T5 · rama claude/project-thread-werd9e (base = rama de R7, #1029), PR #1031 sin publicar
+- **R8 Errores de reparto** hecho y marcado: predice y revela con el atajo de Teo 1/x + 1/y = 1/(x + y) (x = 3, y = 6: da 1/9, menos que 1/3 sola), simulador para buscar una pareja donde sí dé (no existe) con autoexplicación, predice y revela Teo/Sofía (abajo no se reparte, arriba sí) y tú solo 1/x + 1/5 + ficha. Frío 2 rondas, verificador PASA en la 1.ª a 320 y 375. Videos /mnt/project-files/precalculo/r8-errores-reparto-*.mp4.
+- Nuevo: `BarrasSuma` (en R8). Siguiente: R9 fracciones complejas.
 
 ## Turno 2026-12-14 21:27 · Precálculo T5 · rama claude/project-thread-ydv9v1 (base = rama de R6, #1027), PR #1029 sin publicar
 - **R7 Sumar y restar con distinto denominador** hecho y marcado: problema antes con los dos traductores (la fórmula de Teo da menos que Ana sola), ejemplo completo en pantalla partida (2/12 + 2/20 junto a 2/(x² + x) + 2/(x² + 3x + 2)), ejemplo al que le falta el final (resta) y tú solo con simplificación + ficha. Frío 2 rondas, verificador: un arreglo en la 1.ª (guía del SVG), comprobado. Videos /mnt/project-files/precalculo/r7-distinto-denominador-*.mp4.
