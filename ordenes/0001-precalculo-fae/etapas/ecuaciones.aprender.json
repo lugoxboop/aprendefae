@@ -17,8 +17,8 @@
     {
       "id": "Q3",
       "titulo": "Lineales con fracciones",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1043"
     },
     {
       "id": "Q4",
@@ -88,5 +88,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-15T16:33:31.723Z"
+  "actualizado": "2026-12-15T18:40:01.416Z"
 }
