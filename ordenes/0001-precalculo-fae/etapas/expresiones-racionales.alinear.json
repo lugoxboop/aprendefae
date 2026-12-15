@@ -1,0 +1,21 @@
+{
+  "estado": "en-curso",
+  "dueno": "gen",
+  "piezas": [
+    {
+      "id": "h07",
+      "titulo": "Ana y Beto como en R7",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h09",
+      "titulo": "Fracción compleja y métodos de R9",
+      "hecha": false,
+      "ref": null
+    }
+  ],
+  "decisiones": [],
+  "bloqueo": null,
+  "actualizado": "2026-12-15T14:08:48.798Z"
+}
