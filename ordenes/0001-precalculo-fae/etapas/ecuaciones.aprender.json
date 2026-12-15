@@ -5,8 +5,8 @@
     {
       "id": "Q1",
       "titulo": "Qué es resolver",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1037"
     },
     {
       "id": "Q2",
@@ -83,5 +83,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-15T14:12:29.547Z"
+  "actualizado": "2026-12-15T14:44:18.182Z"
 }
