@@ -25,16 +25,17 @@ const { chromium } = require('playwright');
   await p.waitForTimeout(2200); await s('p1-porque');
   // P2 · método 1
   await sig(); await s('p2');
-  for (let i = 0; i < 5; i++) { await paso(); await s(`p2-paso${i + 2}`); }
-  await boton(/cada una en su piso/, 900); await s('p2-q2-error');
-  await boton(/x quedó abajo/, 1800); await s('p2-q2-bien');
+  for (let i = 0; i < 4; i++) { await paso(); await s(`p2-paso${i + 2}`); }
+  await boton(/porque está en otra fracción/, 900); await s('p2-q2-error');
+  await boton(/del numerador de la segunda/, 2800); await s('p2-q2-bien');
+  await paso(); await s('p2-paso6');
   await paso(); await s('p2-paso7');
   await listo(); await s('p2-cierre');
   // P3 · método 2
   await sig(); await s('p3');
   await paso(); await s('p3-paso2');
-  await boton(/simplificar lo arregla/, 900); await s('p3-q3-error');
-  await boton(/por 1 nada cambia/, 1800); await s('p3-q3-bien');
+  await boton(/por un positivo/, 900); await s('p3-q3-error');
+  await boton(/por 1 nada cambia/, 2800); await s('p3-q3-bien');
   await paso(); await s('p3-paso3'); await paso(); await s('p3-paso4');
   await listo(1600); await s('p3-cierre');
   // P4 · elige el método

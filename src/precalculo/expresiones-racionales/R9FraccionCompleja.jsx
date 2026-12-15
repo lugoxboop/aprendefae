@@ -26,7 +26,7 @@ import "./expresiones-racionales.css";
  *      pisos (3/8). ¿Cuánto vale? → la raya gruesa se vuelve ÷, el piso de abajo se voltea (Division de
  *      R4) y la barra muestra un turno y medio: 3/2.
  *   P2 método 1 completo (7 pasos) en pantalla partida con x = 3: (1 + 2/x)/(1 − 4/x²) → x/(x − 2);
- *      autoexplicación fr9-q2 antes de cancelar: ¿por qué ya se cancelan la x y la x²?
+ *      autoexplicación fr9-q2 al voltear: ¿por qué la x de abajo se simplifica con la x² de arriba?
  *   P3 método 2 completo sobre el MISMO ejercicio (4 pasos, con x = 3: todo por 9); autoexplicación
  *      fr9-q3: ¿por qué sigue valiendo lo mismo? Cierra: los dos métodos dan lo mismo.
  *   P4 falta el final: (x/2 − 2/x)/(x − 2); el estudiante ELIGE el método, lo ve hasta un paso del final
@@ -162,11 +162,17 @@ const PASOS_P2 = [
   { titulo: "La raya gruesa divide", div: { primera: fr("x + 2", "x"), arriba: "x^2 - 4", abajo: "x^2", volteada: false, lectura: "x más 2 sobre x, dividido entre x cuadrado menos 4 sobre x cuadrado" },
     porque: "Ya son dos fracciones, una en cada piso. La raya gruesa es un ÷ entre ellas." },
   { titulo: "Voltear el piso de abajo", div: { primera: fr("x + 2", "x"), arriba: "x^2 - 4", abajo: "x^2", volteada: true, lectura: "x más 2 sobre x, por x cuadrado sobre x cuadrado menos 4" },
-    porque: "Dividir es multiplicar por el recíproco: se voltea el de abajo, nunca el de arriba." },
-  { titulo: "Factorizar", tex: `${fr("x + 2", "x")} \\cdot \\dfrac{${vio("x^2")}}{${vio("(x - 2)(x + 2)")}}`,
-    porque: "x² − 4 = (x − 2)(x + 2). Ahora todo es un producto de fracciones, como en multiplicar.",
+    porque: "Dividir es multiplicar por el recíproco: se voltea el de abajo, nunca el de arriba.",
     pregunta: "fr9-q2" },
-  { titulo: "Cancelar", tex: `\\dfrac{${tac("(x + 2)")}}{${tac("x")}} \\cdot \\dfrac{${tac("x")}\\,${vio("x")}}{${vio("(x - 2)")}${tac("(x + 2)")}} = ${fr("x", "x - 2")}`,
+  { titulo: "Factorizar", tex: `${fr("x + 2", "x")} \\cdot \\dfrac{${vio("x^2")}}{${vio("(x - 2)(x + 2)")}}`,
+    porque: "x² − 4 = (x − 2)(x + 2). Ahora se ve qué factor está arriba y abajo, como en multiplicar." },
+  { titulo: "Cancelar",
+    vista: (
+      <div className="fr7-falta">
+        <p className="fr3-linea fr3-chica"><M t={`\\dfrac{${tac("(x + 2)")}}{${tac("x")}} \\cdot \\dfrac{${tac("x")}\\,${vio("x")}}{${vio("(x - 2)")}${tac("(x + 2)")}}`} /></p>
+        <p className="fr3-linea"><M t={`= ${fr("x", "x - 2")}`} /></p>
+      </div>
+    ),
     porque: "Se van (x + 2) y una x. Con x = 3 da 3, como con números. Prohibidos: x = 0, 2 y −2." },
 ];
 
