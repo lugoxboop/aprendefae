@@ -125,6 +125,23 @@
       "archivo": "piezas/a06-comun-denominador.jsx"
     },
     {
+      "id": "pc-fr-a07-distinto-denominador",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Sumar y restar con distinto denominador",
+      "concepto": "precalculo/suma-racional",
+      "subtema": "suma-resta",
+      "orden": 7,
+      "bases": [
+        "precalculo/mcd-algebraico",
+        "precalculo/suma-mismo-denominador",
+        "precalculo/suma-fracciones"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a07-distinto-denominador.jsx"
+    },
+    {
       "id": "pc-fr-h03-costo-delegado",
       "tipo": "hacer",
       "formato": "componente",

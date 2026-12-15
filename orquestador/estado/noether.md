@@ -1,4 +1,8 @@
-2026-12-14 19:35 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+2026-12-14 21:27 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Turno 2026-12-14 21:27 · Precálculo T5 · rama claude/project-thread-ydv9v1 (base = rama de R6, #1027), PR #1029 sin publicar
+- **R7 Sumar y restar con distinto denominador** hecho y marcado: problema antes con los dos traductores (la fórmula de Teo da menos que Ana sola), ejemplo completo en pantalla partida (2/12 + 2/20 junto a 2/(x² + x) + 2/(x² + 3x + 2)), ejemplo al que le falta el final (resta) y tú solo con simplificación + ficha. Frío 2 rondas, verificador: un arreglo en la 1.ª (guía del SVG), comprobado. Videos /mnt/project-files/precalculo/r7-distinto-denominador-*.mp4.
+- Siguiente: R8 errores de reparto.
 
 ## Turno 2026-12-14 19:35 · Precálculo T5 · rama claude/project-thread-dcxtqs (base = rama de R5, #1025), sin publicar
 - **R6 Mínimo común denominador** hecho y marcado: problema antes (Teo propone multiplicar los denominadores, Sofía x² − 25: las dos sirven, la de Teo lleva un (x + 5) de más), ejemplo completo en pantalla partida (4 y 6 con primos junto a x² − 2x + 1 y x² − 1, misma tabla), ejemplo al que le falta el último paso y tú solo escrito + ficha. Frío 4 rondas, verificador PASA en la 3.ª. Videos /mnt/project-files/precalculo/r6-comun-denominador-*.mp4.

@@ -184,3 +184,20 @@
 /* R6 a 320: las cuentas largas caben enteras (sin desplazamiento lateral ni corte). */
 .pc .fr6-ajusta .katex-html { white-space: nowrap; }
 @media (max-width: 359px) { .pc .fr6-ajusta { font-size: 14.5px; } }
+
+/* ── R7 · distinto denominador: barras de avance de los traductores y lo que le falta a cada fracción ── */
+.pc .fr7-de { font-size: 15px; color: var(--pc-ink2); }
+.pc .fr7-falta { display: grid; gap: 4px; grid-template-columns: minmax(0, 1fr); }
+.pc .fr7-barras { width: 100%; height: auto; display: block; }
+.pc .fr7-svg-rot { font: 700 17px var(--pc-sans); fill: var(--pc-ink); }
+.pc .fr7-svg-val { font: 700 17px var(--pc-mono); fill: var(--pc-ink); }
+.pc .fr7-svg-doc { fill: none; stroke: var(--pc-ink3); stroke-width: 1.5; stroke-dasharray: 4 3; }
+.pc .fr7-svg-ana { fill: var(--pc-accent); }
+.pc .fr7-svg-beto { stroke: var(--pc-accent); stroke-width: 2; }
+.pc .fr7-svg-beto-fondo { fill: var(--pc-bg); }
+.pc .fr7-svg-raya { stroke: var(--pc-accent); stroke-width: 3.5; }
+.pc .fr7-svg-teo { fill: none; stroke: var(--pc-ink); stroke-width: 2.5; stroke-dasharray: 6 4; }
+.pc .fr7-svg-guia { stroke: var(--pc-ink2); stroke-width: 1.5; stroke-dasharray: 2 4; }
+@media (prefers-reduced-motion: no-preference) {
+  .pc .fr7-fila-svg { animation: fr4-cae 460ms var(--pc-ease) both; }
+}
