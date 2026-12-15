@@ -41,17 +41,17 @@ import "./ecuaciones.css";
  *   sílabo FIGO201I, sesión 24. Cifras inventadas.
  */
 
-const suave = () => window.matchMedia?.("(prefers-reduced-motion: no-preference)").matches;
-const verAhora = (el, block = "nearest", ms = 80) => setTimeout(() => el?.scrollIntoView({ block, behavior: suave() ? "smooth" : "auto" }), ms);
-const coma = (v) => (Number.isInteger(v) ? String(v) : String(Math.round(v * 100) / 100).replace(".", ",")).replace(/-/g, "−");
+export const suave = () => window.matchMedia?.("(prefers-reduced-motion: no-preference)").matches;
+export const verAhora = (el, block = "nearest", ms = 80) => setTimeout(() => el?.scrollIntoView({ block, behavior: suave() ? "smooth" : "auto" }), ms);
+export const coma = (v) => (Number.isInteger(v) ? String(v) : String(Math.round(v * 100) / 100).replace(".", ",")).replace(/-/g, "−");
 /* Coma decimal dentro de KaTeX sin espacio: 0{,}75. */
-const comaTex = (v) => coma(v).replace(",", "{,}").replace(/−/g, "-");
-const LIN = "#4FC9E0", CTE = "#F2C14E";
+export const comaTex = (v) => coma(v).replace(",", "{,}").replace(/−/g, "-");
+export const LIN = "#4FC9E0", CTE = "#F2C14E";
 /* x en cian y números en ámbar (plan §6), para las líneas escritas a mano: «6x - 9 = 2x + 23». */
-const pintar = (t) => t.split(" ").map((w) => (/x$/.test(w) ? `\\color{${LIN}}{${w}}` : /^-?[\d{},]+$/.test(w) ? `\\color{${CTE}}{${w}}` : w)).join(" ");
-const TECLAS_MENOS = [{ v: "−", l: "−", a: "Menos" }, { v: "⌫", l: "⌫", a: "Borrar" }];
+export const pintar = (t) => t.split(" ").map((w) => (/x$/.test(w) ? `\\color{${LIN}}{${w}}` : /^-?[\d{},]+$/.test(w) ? `\\color{${CTE}}{${w}}` : w)).join(" ");
+export const TECLAS_MENOS = [{ v: "−", l: "−", a: "Menos" }, { v: "⌫", l: "⌫", a: "Borrar" }];
 
-function FinTras({ ms, listo }) {
+export function FinTras({ ms, listo }) {
   useEffect(() => { const t = setTimeout(listo, ms); return () => clearTimeout(t); }, []); // eslint-disable-line react-hooks/exhaustive-deps
   return null;
 }
@@ -60,7 +60,7 @@ function FinTras({ ms, listo }) {
  * Pasos de Expresion con movimiento: `desde` en la parte que nace (viaja desde ese término) y `hacia`
  * en la que se va (su fantasma viaja hasta allá). «÷» se escribe como operador propio.
  */
-const ex = (cad, pref, { desde = {}, hacia = {} } = {}) => cad.split("|").flatMap((t, i) => {
+export const ex = (cad, pref, { desde = {}, hacia = {} } = {}) => cad.split("|").flatMap((t, i) => {
   if (t.startsWith("÷")) return [{ k: t.split("#")[1] || `${pref}d${i}`, op: "÷" }];
   return e(t, `${pref}${i}-`).map((p) => ({ ...p, ...(desde[p.k] ? { desde: desde[p.k] } : {}), ...(hacia[p.k] ? { hacia: hacia[p.k] } : {}) }));
 });
