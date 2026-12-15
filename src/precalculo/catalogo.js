@@ -60,6 +60,7 @@ import R6ComunDenominador, { R6 } from "./expresiones-racionales/R6ComunDenomina
 import R7DistintoDenominador, { R7 } from "./expresiones-racionales/R7DistintoDenominador.jsx";
 import R8ErroresReparto, { R8 } from "./expresiones-racionales/R8ErroresReparto.jsx";
 import R9FraccionCompleja, { R9 } from "./expresiones-racionales/R9FraccionCompleja.jsx";
+import Q1Resolver, { Q1 } from "./ecuaciones/Q1Resolver.jsx";
 
 export const PIEZAS = [
   { grupo: "Bases", def: B0, C: B0Igualdad, requiere: [] },
@@ -124,4 +125,5 @@ export const PIEZAS = [
   { grupo: "Fracciones algebraicas", def: R7, C: R7DistintoDenominador, requiere: ["precalculo/mcd-algebraico", "precalculo/suma-mismo-denominador"] },
   { grupo: "Fracciones algebraicas", def: R8, C: R8ErroresReparto, requiere: ["precalculo/suma-racional", "precalculo/suma-fracciones"] },
   { grupo: "Fracciones algebraicas", def: R9, C: R9FraccionCompleja, requiere: ["precalculo/division-racional", "precalculo/suma-racional"] },
+  { grupo: "Ecuaciones", def: Q1, C: Q1Resolver, requiere: ["precalculo/evaluar-expresion", "fundamentos/igualdad"] },
 ];
