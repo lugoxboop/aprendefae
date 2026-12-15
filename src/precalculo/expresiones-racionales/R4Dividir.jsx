@@ -142,7 +142,8 @@ function P1Cual({ listo }) {
 }
 
 /* ── Pasos: un paso a la vez; con `pregunta`, el botón espera la autoexplicación ──
- * Cada paso pinta una Division (`div`), una línea TeX (`tex`) o una FraccionPasos (numP/denP).
+ * Cada paso pinta una vista propia (`vista`, R6), una Division (`div`), una línea TeX (`tex`) o una
+ * FraccionPasos (numP/denP). `numeros[i]` puede ser TeX o un nodo (R6: la misma tabla con números).
  * Exportado para R5–R9. */
 export function Pasos({ pasos, numeros, onFin }) {
   const [i, setI] = useState(0);
@@ -173,12 +174,16 @@ export function Pasos({ pasos, numeros, onFin }) {
         {numeros && (
           <div className="fr3-lado fr3-lado-num">
             <span className="pc-rotulo">Con números</span>
-            <p className="fr3-linea fr3-chica" aria-live="polite"><M t={numeros[i]} /></p>
+            {typeof numeros[i] === "string"
+              ? <p className="fr3-linea fr3-chica" aria-live="polite"><M t={numeros[i]} /></p>
+              : numeros[i]}
           </div>
         )}
         <div className="fr3-lado">
           <span className="pc-rotulo"><span className="fr3-paso-n">{i + 1}</span> {p.titulo}</span>
-          {p.div
+          {p.vista
+            ? p.vista
+            : p.div
             ? <Division {...p.div} />
             : p.tex
             ? <p className="fr3-linea"><M t={p.tex} /></p>

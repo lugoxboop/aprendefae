@@ -6269,6 +6269,22 @@ export const PAQUETES = {
         "archivo": "piezas/a05-mismo-denominador.jsx"
       },
       {
+        "id": "pc-fr-a06-comun-denominador",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Mínimo común denominador",
+        "concepto": "precalculo/mcd-algebraico",
+        "subtema": "suma-resta",
+        "orden": 6,
+        "bases": [
+          "precalculo/mcd-mcm",
+          "precalculo/factorizar"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/a06-comun-denominador.jsx"
+      },
+      {
         "id": "pc-fr-h03-costo-delegado",
         "tipo": "hacer",
         "formato": "componente",
@@ -13846,6 +13862,7 @@ export const COMPONENTES = {
   "pc-fr-a03-multiplicar": () => import("../../temas/precalculo/expresiones-racionales/piezas/a03-multiplicar.jsx"),
   "pc-fr-a04-dividir": () => import("../../temas/precalculo/expresiones-racionales/piezas/a04-dividir.jsx"),
   "pc-fr-a05-mismo-denominador": () => import("../../temas/precalculo/expresiones-racionales/piezas/a05-mismo-denominador.jsx"),
+  "pc-fr-a06-comun-denominador": () => import("../../temas/precalculo/expresiones-racionales/piezas/a06-comun-denominador.jsx"),
   "pc-fr-h03-costo-delegado": () => import("../../temas/precalculo/expresiones-racionales/piezas/h03-costo-delegado.jsx"),
   "pc-fr-h04-libreta-division": () => import("../../temas/precalculo/expresiones-racionales/piezas/h04-libreta-division.jsx"),
   "pc-fr-h05-menos-reparte": () => import("../../temas/precalculo/expresiones-racionales/piezas/h05-menos-reparte.jsx"),
