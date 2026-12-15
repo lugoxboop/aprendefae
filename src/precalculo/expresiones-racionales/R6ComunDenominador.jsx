@@ -263,7 +263,7 @@ function P3Falta({ listo }) {
             <TablaFactores factores={FAC_P3} filas={FILAS_P3} lectura={LEE_P3} comun={bien} />
           </div>
           <AlaVista>
-            <EntradaMate q={Q("fr6-q3")} datos={false} etiqueta="Mínimo común denominador" placeholder="Exponente: ^" ejercicio={EJ_P3}
+            <EntradaMate q={Q("fr6-q3")} datos={false} etiqueta="Mínimo común denominador" placeholder="Producto (^)" ejercicio={EJ_P3}
               onBien={() => setBien(true)} />
           </AlaVista>
         </>
@@ -302,7 +302,7 @@ function P4Solo({ listo }) {
         <span className="pc-rotulo">Tú solo · el mínimo común denominador</span>
         <p className="fr3-linea"><M t={`${fr("1", "2x - 10")} + ${fr("x", "x^2 - 10x + 25")}`} /></p>
       </div>
-      <EntradaMate q={Q("fr6-q4")} datos={false} etiqueta="Mínimo común denominador" placeholder="Exponente: ^" ejercicio={EJ_P4}
+      <EntradaMate q={Q("fr6-q4")} datos={false} etiqueta="Mínimo común denominador" placeholder="Producto (^)" ejercicio={EJ_P4}
         onBien={() => { setBien(true); listo(); }} />
       {bien && (
         <AlaVista>
