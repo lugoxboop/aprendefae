@@ -5,6 +5,10 @@
 - **Q1 Qué es resolver** hecho y marcado: tanteo en la balanza del panda (3x + 5 = 20), predice y revela (Teo quita el 5 de un solo plato: se inclina), simulador de fichas que caen en los dos platos con la comprobación del gato en cada línea (equivalentes), tú solo + comprobar el x = 3 de Sofía + ficha (Stewart §1.5). Usa la balanza de los Hacer de Gen; nuevo `BalanzaLados`. Frío 6 rondas, verificador PASA en la 1.ª a 320 y 375. Videos /mnt/project-files/precalculo/q1-resolver-*.mp4.
 - Siguiente: Q2 ecuaciones lineales.
 
+## Turno 2026-12-15 07:42 · Precálculo T5 · rama claude/project-thread-ls90g2 (base = rama de R8, #1031), PR #1033 sin publicar
+- **R9 Fracciones complejas** hecho y marcado; **etapa expresiones-racionales.aprender TERMINADA** (R1–R9). Predice y revela (la raya gruesa es ÷: (3/4)/(1/2) = 3/2, Teo multiplica los pisos), método 1 y método 2 sobre el mismo ejercicio con x = 3 al lado, falta el final con elección de método y tú solo + ficha. Frío 6 rondas, verificador NO PASA en la 1.ª (botón bajo la barra, fórmula partida) → corregido y comprobado a 320 y 375. Videos /mnt/project-files/precalculo/r9-fraccion-compleja-*.mp4.
+- `Pasos` de R4 ganó scroll-margin-bottom en su botón (mejora R5–R8). Siguiente: T6 ecuaciones.aprender (Precálculo) o Prospectiva PF2.
+
 ## Turno 2026-12-14 23:31 · Precálculo T5 · rama claude/project-thread-werd9e (base = rama de R7, #1029), PR #1031 sin publicar
 - **R8 Errores de reparto** hecho y marcado: predice y revela con el atajo de Teo 1/x + 1/y = 1/(x + y) (x = 3, y = 6: da 1/9, menos que 1/3 sola), simulador para buscar una pareja donde sí dé (no existe) con autoexplicación, predice y revela Teo/Sofía (abajo no se reparte, arriba sí) y tú solo 1/x + 1/5 + ficha. Frío 2 rondas, verificador PASA en la 1.ª a 320 y 375. Videos /mnt/project-files/precalculo/r8-errores-reparto-*.mp4.
 - Nuevo: `BarrasSuma` (en R8). Siguiente: R9 fracciones complejas.

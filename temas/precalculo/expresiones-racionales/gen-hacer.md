@@ -196,3 +196,25 @@
   `errores-racionales`, `fraccion-compleja`. Hasta entonces `indexar --revisar` avisa.
 - R2 = `pc-fac-h11-se-cancela` (paquete de factorización, PR #850).
 - Teclado y revisor comunes (#849): reemplazan `PreguntaFraccion` y `racional.js`.
+
+## Pasada de alineación con los Aprender (`expresiones-racionales.alinear`, 2026-12-15 09:08)
+
+Comparados los 9 Hacer con R1, R3–R8 (main) y R9 (PR #1033): nombres, personajes y números.
+Noether ya usó números distintos de los Hacer en todos los Aprender, así que ningún ítem
+repite un ejemplo resuelto. Cambios (solo texto; ids, ítems y puntajes intactos):
+
+- [x] **h07 · traductores con nombre:** «traductora A» y «traductor B» pasan a **Ana** y
+  **Beto**, como en R7 (Ana tarda x horas, Beto x + 4). Contexto (28): «Ana y Beto traducen
+  un documento de la cumbre. Si uno tarda x horas solo, en una hora avanza 1/x. Teo paga por
+  hora de los dos juntos.» Barras, fórmula, título de t4 y consigna de la resta con los nombres.
+- [x] **h09 · el nombre del profesor y los métodos de R9:** el contexto dice **fracciones
+  complejas** (el edificio queda como imagen, no como nombre). Contexto (29): «Algunas cuentas
+  de la cumbre quedaron como fracciones complejas: una fracción encima de otra, como un
+  edificio de dos pisos. Teo necesita cada una como una sola fracción simplificada.» Reto (8):
+  «Elige un método y simplifica la fracción compleja.» Botones con los nombres de R9:
+  «Método 1: juntar cada piso y dividir» / «Método 2: los dos pisos por el común» (antes «m.
+  c. d.», sigla que R6 evita porque choca con el M. C. D. de T1).
+- Sin cambio: h01 (prohibido, dominio, «x ≠» como R1), h03 (cancelar, R3), h04 (recíproca y
+  voltear, R4), h05 («el menos que reparte», R5), h06 («mínimo común denominador», R6), h08
+  (atajos, R8), h10. Piso de arriba/abajo y raya gruesa ya eran las palabras de R9.
+- Evidencia a 320 y 375 px (sin desborde, sin errores): /mnt/project-files/precalculo-expresiones-racionales/gen-alinear/.

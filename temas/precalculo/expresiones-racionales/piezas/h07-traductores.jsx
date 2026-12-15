@@ -35,7 +35,7 @@ export const ITEMS = [
     pasos: [],
     pedida: { num: "x+1", den: "x^2" }, bien: "(x + 1)/x²: el común es x², no x³.",
     tipicos: [{ num: "2", den: "x+x^2", retro: "Abajo no se suma: el común de x y x² es x²." }] },
-  { id: "t4", titulo: "¿Cuánto le saca A a B?", op: "-", a: "x-1", b: "x+1", horasA: "x\u00a0−\u00a01", horasB: "x\u00a0+\u00a01",
+  { id: "t4", titulo: "¿Cuánto le saca Ana a Beto?", op: "-", a: "x-1", b: "x+1", horasA: "x\u00a0−\u00a01", horasB: "x\u00a0+\u00a01",
     pasos: [],
     pedida: { num: "2", den: "(x-1)(x+1)" }, bien: "2/((x − 1)(x + 1)): (x + 1) − (x − 1) = 2.",
     tipicos: [{ num: "0", den: "1", retro: "No da 0: −(x − 1) = −x + 1, y queda 2." }, { num: "2x", den: "(x-1)(x+1)", retro: "La x se va: x + 1 − x + 1 = 2." }] },
@@ -81,13 +81,13 @@ export default function H07Traductores({ pieza, terminar, onFallo }) {
       <Portada id={id} css={CSS_EA + CSS_RA + CSS} onEmpezar={() => setEmpezado(true)}
         escena={
           <div className="of-escena of-escena--piso" data-escena style={{ display: "flex", alignItems: "flex-end", justifyContent: "center", padding: "12px 6px 0", minHeight: 210 }}>
-            <Mascota especie="panda" tamano={140} titulo="La traductora A" style={{ flex: "none" }} />
+            <Mascota especie="panda" tamano={140} titulo="Ana, la traductora" style={{ flex: "none" }} />
             <Ilustrado id="maquina-escribir" alto={80} style={{ flex: "none", marginBottom: 22 }} />
-            <Mascota especie="conejo" tamano={140} titulo="El traductor B" style={{ flex: "none" }} />
+            <Mascota especie="conejo" tamano={140} titulo="Beto, el traductor" style={{ flex: "none" }} />
           </div>
         }
         papel="analista de presupuestos de la cumbre"
-        contexto="Dos traductores pasan un documento de la cumbre. Si uno tarda x horas en hacerlo solo, en una hora avanza 1/x. Teo paga por hora de los dos juntos."
+        contexto="Ana y Beto traducen un documento de la cumbre. Si uno tarda x horas solo, en una hora avanza 1/x. Teo paga por hora de los dos juntos."
         reto="Escribe en una sola fracción cuánto avanzan en una hora." />
     );
   }
@@ -106,20 +106,20 @@ export default function H07Traductores({ pieza, terminar, onFallo }) {
       <style>{CSS_OF}{CSS_EA}{CSS_RA}{CSS}</style>
       <Progreso total={ITEMS.length} resultados={ronda.resultados} />
       <div className="of-escena" data-escena style={{ display: "flex", alignItems: "flex-end", gap: 4, padding: "8px 8px 0" }}>
-        <Mascota especie="panda" tamano={84} titulo="La traductora A" animo={ronda.resuelto ? "feliz" : "tranquila"} style={{ flex: "none" }} />
+        <Mascota especie="panda" tamano={84} titulo="Ana, la traductora" animo={ronda.resuelto ? "feliz" : "tranquila"} style={{ flex: "none" }} />
         <div style={{ paddingBottom: 10, minWidth: 0, flex: 1 }}>
           <p className="of-rotulo">{it.titulo}</p>
-          <p className="of-texto" style={{ fontSize: 14.5, marginTop: 4 }}>A tarda {it.horasA ?? "x"} horas; B tarda {it.horasB}.</p>
+          <p className="of-texto" style={{ fontSize: 14.5, marginTop: 4 }}>Ana tarda {it.horasA ?? "x"} horas; Beto tarda {it.horasB}.</p>
         </div>
-        <Mascota especie="conejo" tamano={84} titulo="El traductor B" animo={ronda.resuelto ? "feliz" : "tranquila"} style={{ flex: "none" }} />
+        <Mascota especie="conejo" tamano={84} titulo="Beto, el traductor" animo={ronda.resuelto ? "feliz" : "tranquila"} style={{ flex: "none" }} />
       </div>
       <div className="h07-sim of-cae" key={it.id} data-escena>
-        <div style={{ textAlign: "center", fontSize: 20 }}><Formula tex={`${resta ? "\\text{A}-\\text{B}" : "\\text{A}+\\text{B}"}=${cuenta}`} /></div>
+        <div style={{ textAlign: "center", fontSize: 20 }}><Formula tex={`${resta ? "\\text{Ana}-\\text{Beto}" : "\\text{Ana}+\\text{Beto}"}=${cuenta}`} /></div>
         <label className="h07-cab" htmlFor="h07-x"><span>Prueba otro x (horas)</span><output>x = {x}</output></label>
         <input id="h07-x" type="range" min={2} max={8} step={1} value={x} onChange={(e) => setX(+e.target.value)} data-x />
-        <Barra rot="A, 1 hora" v={vA} color="#4FC9E0" />
-        <Barra rot="B, 1 hora" v={vB} color="#B9A4FF" patron="repeating-linear-gradient(135deg, #B9A4FF 0 6px, #9d86f0 6px 9px)" />
-        <Barra rot={resta ? "A − B" : "Juntos"} v={vJ} color="#F2C14E" />
+        <Barra rot="Ana, 1 hora" v={vA} color="#4FC9E0" />
+        <Barra rot="Beto, 1 hora" v={vB} color="#B9A4FF" patron="repeating-linear-gradient(135deg, #B9A4FF 0 6px, #9d86f0 6px 9px)" />
+        <Barra rot={resta ? "Ana − Beto" : "Juntos"} v={vJ} color="#F2C14E" />
         {vT !== null && tuya && <Barra rot="Tu fórmula" v={vT} color={coincide ? "#4FC2B2" : "#F28B6A"} />}
         {tuya && <p className="h07-ok" style={{ color: coincide ? "#1d6f64" : "#9c3a22" }}>{coincide ? `✓ Con x = ${x} tu fórmula da lo mismo. Mueve x.` : `✗ Con x = ${x} tu fórmula no da lo mismo.`}</p>}
       </div>
@@ -129,7 +129,7 @@ export default function H07Traductores({ pieza, terminar, onFallo }) {
           {it.pasos.map((p, k) => <Formula key={k} tex={p} />)}
         </div>
       )}
-      {!ronda.resuelto && <h2 className="of-consigna">{resta ? "¿Cuánto más avanza A que B en una hora?" : "¿Cuánto avanzan juntos en una hora?"}</h2>}
+      {!ronda.resuelto && <h2 className="of-consigna">{resta ? "¿Cuánto más avanza Ana que Beto en una hora?" : "¿Cuánto avanzan juntos en una hora?"}</h2>}
       <PreguntaFraccion key={"q" + it.id} pedida={it.pedida} tipicos={it.tipicos} retroBien={it.bien} etiqueta="Avance en una hora"
         nota="Una sola fracción, simplificada. Abajo puedes dejarlo factorizado."
         onIntento={(t) => setTuya(t)}
