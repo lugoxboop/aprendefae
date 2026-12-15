@@ -25,7 +25,7 @@ export const CSS_BZ = `
 .bz-viga { transform-origin: 170px 46px; transition: transform 700ms cubic-bezier(.3,.9,.4,1); }
 .bz-plato { position: absolute; top: 70px; width: 47%; min-height: 58px; display: grid; place-items: center; padding: 6px 4px; border-radius: 14px; background: #F4EBD6; color: #121418;
   box-shadow: 0 6px 14px rgba(0,0,0,.4); transition: transform 700ms cubic-bezier(.3,.9,.4,1); text-align: center; overflow: visible; }
-.bz-plato small { display: block; font: 600 11px/1.2 Geist, Inter, sans-serif; color: #565C66; letter-spacing: .04em; text-transform: uppercase; }
+.bz-plato small { display: block; font: 600 12px/1.2 Geist, Inter, sans-serif; color: #565C66; letter-spacing: .02em; text-transform: uppercase; }
 .bz-plato .katex { white-space: nowrap; font-size: 1.15em; }
 .bz-plato .katex .mord, .bz-plato .katex .mbin { text-shadow: 0 0 1px rgba(0,0,0,.35); }
 .bz-ficha { position: absolute; top: -26px; left: 50%; transform: translateX(-50%); padding: 3px 9px; border-radius: 9px; border: 2px dashed #b3277f; background: #FDE3F3; color: #7d1356;
