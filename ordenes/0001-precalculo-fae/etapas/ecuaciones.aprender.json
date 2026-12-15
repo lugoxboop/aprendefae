@@ -29,8 +29,8 @@
     {
       "id": "Q5",
       "titulo": "Despejar una variable de una fórmula",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1048"
     },
     {
       "id": "Q6",
@@ -92,5 +92,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-15T20:29:37.543Z"
+  "actualizado": "2026-12-15T22:40:15.885Z"
 }
