@@ -70,6 +70,21 @@
       "archivo": "piezas/a03-fracciones.jsx"
     },
     {
+      "id": "pc-ec-a04-casos-especiales",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Sin solución e infinitas soluciones",
+      "concepto": "precalculo/casos-especiales-ecuacion",
+      "subtema": "lineales",
+      "orden": 4,
+      "bases": [
+        "precalculo/ecuacion-lineal"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a04-casos-especiales.jsx"
+    },
+    {
       "id": "pc-ec-h01-balanza-dias",
       "tipo": "hacer",
       "formato": "componente",

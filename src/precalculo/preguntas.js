@@ -849,6 +849,15 @@ export const PREGUNTAS = {
     pregunta: "¿En qué número se convierte el −2?" },
   "ec3-q4": { pieza: "pc-ec-a03-fracciones", subtema: "precalculo/lineal-con-fracciones", rol: TALLER_EC, situacion: "La ecuación es 2x/3 − 1 = x/2 + 2. Trabaja en tu hoja, con lo mismo a los dos lados en cada paso.",
     pregunta: "¿Cuánto vale x?" },
+  /* ── T6 Ecuaciones · Q4 sin solución e infinitas soluciones (Noether) ── */
+  "ec4-q1": { pieza: "pc-ec-a04-casos-especiales", subtema: "precalculo/casos-especiales-ecuacion", rol: BALANZA, situacion: "Teo resolvió 3(x − 2) = 3x − 6 y le quedó −6 = −6. Entonces escribió «x = 0».",
+    pregunta: "¿Qué valores de x cumplen 3(x − 2) = 3x − 6?",
+    opciones: [o("Solo x = 0", false, "Con x = 0 sí cumple, pero no es el único. Mueve la x en la balanza y mira qué pasa con otros valores."), o("Ninguno: no tiene solución", false, "Con x = 0 los dos lados dan −6: sí hay solución. Mueve la x en la balanza y prueba otros valores."), o("Todos los números reales", true, "Eso. Mueve la x en la balanza para verlo con varios valores."), o("Solo x = −6", false, "El −6 es lo que valen los lados con x = 0, no un valor de x. Mueve la x en la balanza para verlo.")] },
+  "ec4-q2": { pieza: "pc-ec-a04-casos-especiales", subtema: "precalculo/casos-especiales-ecuacion", rol: TALLER_EC, situacion: "La tarea pide completar 6x − 4 = ▢ + 6x para que todo número real sea solución. Escribe el número con su signo.",
+    pregunta: "¿Qué número va en el recuadro?" },
+  "ec4-q3": { pieza: "pc-ec-a04-casos-especiales", subtema: "precalculo/casos-especiales-ecuacion", rol: SOFIA, situacion: "En 4x + 9 = 4x + 2, Sofía restó 4x a los dos lados, obtuvo 9 = 2 y dijo «error de cuentas».",
+    pregunta: "¿Qué se concluye sobre la ecuación?",
+    opciones: [o("Hay un error: hay que rehacer las cuentas", false, "Las cuentas están bien: 4x − 4x = 0 a los dos lados. Lo que queda, 9 = 2, es falso con cualquier x."), o("Tiene infinitas soluciones", false, "Sería así si quedara algo verdadero, como 9 = 9. Pero 9 = 2 es falso con cualquier x."), o("La ecuación no tiene solución", true, "Eso: 9 = 2 no tiene x y es falso, así que ningún número la cumple. Los pasos de Sofía estaban bien."), o("La solución es x = 0", false, "Con x = 0 la izquierda da 9 y la derecha 2: no cumple. Ningún número la cumple.")] },
 };
 
 export const palabras = (s) => (s || "").replace(/[−+·=()]/g, " ").split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length;
