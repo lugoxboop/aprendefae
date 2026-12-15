@@ -27,6 +27,7 @@ const TALLER_EA = "Resuelves la tarea de expresiones algebraicas de Precálculo.
 const DIVIDEN = "Revisas cómo dividen Teo y la pasante Sofía.";
 const INFORME = "Ayudas a Teo, el pasante, con las cuentas del informe.";
 const TALLER_FR = "Resuelves la tarea de fracciones algebraicas de Precálculo.";
+const RESTAN = "Revisas cómo restan Teo y la pasante Sofía.";
 
 const o = (texto, bien, devolucion) => ({ texto, bien, devolucion });
 
@@ -190,6 +191,17 @@ export const PREGUNTAS = {
     pregunta: "¿Qué fracción queda al cancelar los factores comunes?" },
   "fr4-q4": { pieza: "pc-fr-a04-dividir", subtema: "precalculo/division-racional", rol: TALLER_FR, situacion: "El ejercicio es (4x + 12)/(x² − 49) ÷ (x + 3)/(x − 7). Los números se escriben con el teclado del teléfono.",
     pregunta: "¿Qué fracción da la división, ya simplificada?" },
+  /* ── R5 · igual denominador (Noether) ── */
+  "fr5-q1": { pieza: "pc-fr-a05-mismo-denominador", subtema: "precalculo/suma-mismo-denominador", rol: RESTAN, situacion: "Restan (2x + 7)/(x − 1) − (x + 4)/(x − 1). Teo obtiene (x + 11)/(x − 1) y Sofía, (x + 3)/(x − 1).",
+    pregunta: "¿Qué resultado es igual a la resta?",
+    opciones: [o("El de Teo, (x + 11)/(x − 1)", false, "Con x = 5 la resta da 2 y el de Teo da 4. Mira abajo dónde se perdió."), o("El de Sofía, (x + 3)/(x − 1)", true, "Eso: con x = 5 la resta y el de Sofía dan 2. Mira abajo por qué."), o("Los dos: dan lo mismo", false, "Con x = 5 el de Teo da 4 y el de Sofía da 2: no dan lo mismo. Mira abajo."), o("Ninguno de los dos", false, "Con x = 5 la resta da 2, igual que el de Sofía. Mira abajo cuál falla.")] },
+  "fr5-q2": { pieza: "pc-fr-a05-mismo-denominador", subtema: "precalculo/suma-mismo-denominador", rol: EJEMPLO, situacion: "En 4x + 1 − (x − 5) hay que quitar el paréntesis rosa.",
+    pregunta: "¿Qué hace el menos con el paréntesis (x − 5)?",
+    opciones: [o("Lo pasa al otro lado: queda + x − 5", false, "Aquí no hay «otro lado»: no es una ecuación. El menos multiplica cada término por −1: (−1)⁠(x) = −x y (−1)⁠(−5) = +5."), o("Multiplica cada término por −1: queda −x + 5", true, "Eso: −(x − 5) = (−1)⁠(x) + (−1)⁠(−5) = −x + 5. Míralo moverse."), o("Le cambia el signo solo a la x: queda −x − 5", false, "Ese fue el error de Teo: el menos afecta también al 5, (−1)⁠(−5) = +5. Queda −x + 5.")] },
+  "fr5-q3": { pieza: "pc-fr-a05-mismo-denominador", subtema: "precalculo/suma-mismo-denominador", rol: EJEMPLO, largo: "El aviso del teclado hace falta: sin él no se sabe cómo escribir los números (prueba en frío, 1.ª ronda).", situacion: "Ya con una sola raya: x² + 2x − (x² − 3x + 4) arriba y (x + 5) abajo. Los números se escriben con el teclado del teléfono.",
+    pregunta: "¿Qué fracción queda al quitar el paréntesis y juntar semejantes?" },
+  "fr5-q4": { pieza: "pc-fr-a05-mismo-denominador", subtema: "precalculo/suma-mismo-denominador", rol: TALLER_FR, situacion: "El ejercicio es (3x + 5)/(x² − 4) − (2x + 3)/(x² − 4). Los números se escriben con el teclado del teléfono.",
+    pregunta: "¿Qué fracción da la resta, ya simplificada?" },
   /* ── B0 · igualdad ── */
   "b0-q1": { pieza: "fu26-b0-igualdad", subtema: "fu-igualdad", rol: BASE, situacion: "En esta igualdad falta un número: el del cuadro.", datos: "2 + 3 = \\square + 1",
     pregunta: "¿Qué número va en el cuadro?", antes: "Completa la igualdad. Sin pensarlo mucho: lo primero que te salga. · ¿Qué número va en el cuadro?" },

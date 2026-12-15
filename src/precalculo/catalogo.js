@@ -55,6 +55,7 @@ import P10AlgoritmoDivision, { P10 } from "./polinomios/P10AlgoritmoDivision.jsx
 import R1ExpresionRacional, { R1 } from "./expresiones-racionales/R1ExpresionRacional.jsx";
 import R3Multiplicar, { R3 } from "./expresiones-racionales/R3Multiplicar.jsx";
 import R4Dividir, { R4 } from "./expresiones-racionales/R4Dividir.jsx";
+import R5MismoDenominador, { R5 } from "./expresiones-racionales/R5MismoDenominador.jsx";
 
 export const PIEZAS = [
   { grupo: "Bases", def: B0, C: B0Igualdad, requiere: [] },
@@ -114,4 +115,5 @@ export const PIEZAS = [
   { grupo: "Fracciones algebraicas", def: R1, C: R1ExpresionRacional, requiere: ["precalculo/racionales", "precalculo/factorizar"] },
   { grupo: "Fracciones algebraicas", def: R3, C: R3Multiplicar, requiere: ["precalculo/simplificar-racional", "precalculo/producto-fracciones"] },
   { grupo: "Fracciones algebraicas", def: R4, C: R4Dividir, requiere: ["precalculo/producto-racional", "precalculo/producto-fracciones"] },
+  { grupo: "Fracciones algebraicas", def: R5, C: R5MismoDenominador, requiere: ["precalculo/suma-fracciones", "precalculo/suma-resta-polinomios"] },
 ];

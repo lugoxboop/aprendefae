@@ -93,6 +93,22 @@
       "archivo": "piezas/a04-dividir.jsx"
     },
     {
+      "id": "pc-fr-a05-mismo-denominador",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Sumar y restar con igual denominador",
+      "concepto": "precalculo/suma-mismo-denominador",
+      "subtema": "suma-resta",
+      "orden": 5,
+      "bases": [
+        "precalculo/suma-fracciones",
+        "precalculo/suma-resta-polinomios"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a05-mismo-denominador.jsx"
+    },
+    {
       "id": "pc-fr-h03-costo-delegado",
       "tipo": "hacer",
       "formato": "componente",
