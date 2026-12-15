@@ -15,7 +15,12 @@
       "ref": "#1034"
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-15T14:08:56.703Z",
+      "texto": "Solo texto: h07 traductores = Ana y Beto (R7); h09 dice fracción compleja y nombra los métodos como R9, sin la sigla m. c. d. (R6). Los demás Hacer ya coincidían; ningún ítem copia ejemplos resueltos. R9 comparado en la rama de #1033."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-15T14:08:54.085Z"
+  "actualizado": "2026-12-15T14:08:56.703Z"
 }

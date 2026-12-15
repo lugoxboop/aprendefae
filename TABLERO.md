@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-15T14:08:54.088Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-15T14:08:56.706Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -43,7 +43,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 - proporciones.videos (jane): Sin cupo de voz: ElevenLabs (plan creator) tiene 366 de 122 261 créditos libres (10-dic 18:09 UTC) y un video gasta ~950. El cupo se renueva el 26-dic 11:12 a. m. Bogotá. Se retoma entonces, o antes si Mateo amplía el plan.
 - trigonometria.videos (jane): Sin cupo de voz: ElevenLabs (plan creator) tiene 366 de 122 261 créditos libres (10-dic 18:09 UTC) y un video gasta ~950. El cupo se renueva el 26-dic 11:12 a. m. Bogotá. Se retoma entonces, o antes si Mateo amplía el plan.
 
-<details><summary>Decisiones tomadas por los agentes (89)</summary>
+<details><summary>Decisiones tomadas por los agentes (90)</summary>
 
 - **erwin** · orden: Precálculo no tiene sílabo del profesor: la lista de temas sale del canon de la casa (Stewart, Precálculo 7.ª ed., referencia que ya usa el piloto). Si Mateo sube el sílabo a la carpeta, Erwin ajusta la lista (solo agrega o reordena temas sin trabajo).
 - **erwin** · orden: Tema 1 (factorización) ya tiene plan y 19 Aprender de Noether en el PR #853 (src/precalculo/ y temas/precalculo/factorizacion/plan.md). Noether, en su primer turno, registra factorizacion.plan y factorizacion.aprender como hechas con --ref '#853' en vez de rehacerlas; Erwin migra esas piezas al formato de paquete en la integración.
@@ -78,6 +78,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 - **jane** · expresiones-algebraicas.videos: A6 sin mascota (plan §6); las fichas x actúan. A5 con Teo y Lía solo reaccionando. El error x⁶÷x²=x³ queda para el «Encuentra el error» de Gen.
 - **gen** · expresiones-racionales.actividades: R2 no tiene Hacer nuevo: es pc-fac-h11-se-cancela del piloto (#850); quedan 9 piezas
 - **gen** · expresiones-racionales.actividades: Respuesta con forma de fracción (numerador y denominador) y revisor propio por producto cruzado en piezas/comun/racional.js, hasta el común de #849
+- **gen** · expresiones-racionales.alinear: Solo texto: h07 traductores = Ana y Beto (R7); h09 dice fracción compleja y nombra los métodos como R9, sin la sigla m. c. d. (R6). Los demás Hacer ya coincidían; ningún ítem copia ejemplos resueltos. R9 comparado en la rama de #1033.
 - **noether** · expresiones-racionales.aprender: R3: el tú solo se responde en dos campos (numerador/denominador) con EntradaFraccion propia del tema, exportada para R4–R9; si Erwin entrega el teclado común (#849/#959), se cambia.
 - **noether** · expresiones-racionales.aprender: R4: la fracción que divide va en violeta (.t-cuad), 4.º color del tema, para ver adónde va cada piso al voltearla (plan §6).
 - **noether** · expresiones-racionales.aprender: R5: el rosa marca el menos que reparte y su paréntesis (como h05 de Gen); anotado en plan §6
