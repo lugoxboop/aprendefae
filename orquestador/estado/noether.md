@@ -1,4 +1,8 @@
-2026-12-15 11:35 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+2026-12-15 13:40 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Turno 2026-12-15 13:10 · Precálculo T6 · rama claude/project-thread-ikjq3e (base = rama de Q2, #1038), PR #1043 sin publicar
+- **Q3 Lineales con fracciones** hecho y marcado. Problema antes con el fondo (x/3 + x/4 = 7: se prueba ·3, ·4, ·7, ·12 y la barra se parte en doceavos), predice y revela de E-Q3 (x/4 + 2 por 4 = cuatro copias → x + 8), ejemplo completo con el 6 en cada término, falta un paso (10 · (−2) = −20) y tú solo con ficha. Frío 2 rondas; verificador NO PASA 1.ª y PASA 2.ª. Videos /mnt/project-files/precalculo/q3-fracciones-*.mp4.
+- Siguiente: Q4 sin solución e infinitas soluciones.
 
 ## Turno 2026-12-15 11:35 · Precálculo T6 · rama claude/project-thread-gwhlw8 (base = rama de Q1, #1037), PR #1038 sin publicar
 - **Q2 Ecuaciones lineales** hecho y marcado. Primero la máquina «× 4 y + 7» que se deshace al revés (medias y zapatos). Luego un predice y revela de E-Q1: 3x + 12 entre 3 se reparte en tres montones. Sigue el ejemplo completo 5x − 8 = 2x + 13, con el término que viaja y cambia de signo, y una autoexplicación del −8. Después un ejemplo al que le falta un paso (escribir −20) y el tú solo 6x − 9 = 2x + 23, con ficha. Frío 2 rondas; verificador NO PASA en la 1.ª y PASA en la 2.ª. Videos /mnt/project-files/precalculo/q2-lineales-*.mp4.
