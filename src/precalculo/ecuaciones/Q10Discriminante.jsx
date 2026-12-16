@@ -263,7 +263,7 @@ function P2Simulador({ listo }) {
 const P3_PASOS = [
   { partes: [t("e", texEc(2, -3, -5))], lectura: "2 x al cuadrado menos 3 x menos 5 igual a 0",
     porque: <>¿Cuántas soluciones tiene? Se leen los coeficientes, con su signo: <span className="ec-sin-corte"><M t={`${A("a")} = ${A(2)}`} /></span>, <span className="ec-sin-corte"><M t={`${B("b")} = ${B(-3)}`} /></span>, <span className="ec-sin-corte"><M t={`${C("c")} = ${C(-5)}`} /></span>.</> },
-  { partes: [t("d1", texD(2, -3, -5))], lectura: "D igual a menos 3 al cuadrado menos 4 por 2 por menos 5",
+  { partes: [t("d1", `D = ${B(`${par(-3)}^2`)}`), { k: "br", br: true }, t("d1b", `- 4 \\cdot ${A(par(2))} \\cdot ${C(par(-5))}`)], lectura: "D igual a menos 3 al cuadrado menos 4 por 2 por menos 5",
     porque: "Cada letra de b² − 4ac se cambia por su número. Los negativos van entre paréntesis." },
   { partes: [t("d2", `D = ${B(9)} + 40`)], lectura: "D igual a 9 más 40",
     porque: "(−3)² = 9, positivo. Y −4 · 2 · (−5) = +40: a y c tienen signos contrarios, así que −4ac suma.",

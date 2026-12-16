@@ -209,7 +209,7 @@ function P2Raya({ listo }) {
 /* ── P3 · Ejemplo completo con la fórmula: 2x² + 7x + 3 = 0 ─────────────── */
 const P3_PASOS = [
   { partes: [t("i", pinta("2x^2 + 7x + 3")), op("eq", "="), t("d", C("0"))], lectura: "2 x al cuadrado más 7 x más 3 igual a 0",
-    porque: <>La misma de antes. Se leen los coeficientes: <M t={`${A("a")} = ${A(2)}`} />, <M t={`${B("b")} = ${B(7)}`} />, <M t={`${C("c")} = ${C(3)}`} />.</> },
+    porque: <>La misma de antes. Se leen los coeficientes: <span className="ec-sin-corte"><M t={`${A("a")} = ${A(2)}`} /></span>, <span className="ec-sin-corte"><M t={`${B("b")} = ${B(7)}`} /></span>, <span className="ec-sin-corte"><M t={`${C("c")} = ${C(3)}`} />.</span></> },
   { partes: [t("x", L("x")), op("eq", "="), t("f1", fr(`-${B(7)} \\pm \\sqrt{${B(7)}^2 - 4 \\cdot ${A(2)} \\cdot ${C(3)}}`, `2 \\cdot ${A(2)}`))],
     lectura: "x igual a menos 7 más o menos raíz de 7 al cuadrado menos 4 por 2 por 3, sobre 2 por 2",
     porque: "Cada letra se cambia por su número. −b es el opuesto de b: con b = 7, −b = −7.",
@@ -218,7 +218,7 @@ const P3_PASOS = [
     porque: "Bajo la raíz: 49 − 24 = 25. Abajo: 2 · 2 = 4." },
   { partes: [t("x", L("x")), op("eq", "="), t("f3", fr(`-${B(7)} \\pm ${C(5)}`, C(4)))], lectura: "x igual a menos 7 más o menos 5, sobre 4",
     porque: "√25 = 5. Es la misma línea a la que llegó el gemelo con números de la deducción." },
-  { partes: [t("x", L("x")), op("eq", "="), t("f4", fr(`-${B(7)} + ${C(5)}`, C(4))), t("o", O), t("x2", L("x")), op("eq2", "="), t("f5", fr(`-${B(7)} - ${C(5)}`, C(4)))],
+  { partes: [t("x", L("x")), op("eq", "="), t("f4", fr(`-${B(7)} + ${C(5)}`, C(4))), { k: "br", br: true }, t("o", O), t("x2", L("x")), op("eq2", "="), t("f5", fr(`-${B(7)} - ${C(5)}`, C(4)))],
     lectura: "x igual a menos 7 más 5 sobre 4, o x igual a menos 7 menos 5 sobre 4",
     porque: "El ± da dos caminos: uno con + y otro con −." },
   { partes: [t("x", L("x")), op("eq", "="), t("f6", `-${fr(C(1), C(2))}`), t("o", O), t("x2", L("x")), op("eq2", "="), t("f7", `-${C(3)}`)],

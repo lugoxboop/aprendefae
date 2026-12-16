@@ -177,6 +177,12 @@
   .pc .ec9-raya, .pc .ec9-gemelo .ec-sin-corte { animation: none; }
 }
 
+/* Q8 · a 320 en la plantilla (columna de 288 px) el rótulo de P2 no se parte */
+@media (max-width: 359px) { .pc .ec8-rotulo { letter-spacing: 0; } }
+
+/* Q9 · a 320 en la plantilla (columna de 288 px): el gemelo cabe en su tarjeta y «c = 3» no se parte */
+.pc .ec9-coef { white-space: nowrap; }
+@media (max-width: 359px) { .pc .ec9-gemelo { padding-inline: 6px; } .pc .ec9-gemelo .ec-centro { font-size: 14.5px; } }
 /* ── Q10 · el discriminante: simulador a, b, c con la curva y = ax² + bx + c como apoyo ── */
 .pc .ec10-curva { display: block; width: 100%; max-width: 320px; margin: 0 auto; border-radius: 10px; background: rgba(255, 255, 255, .03); border: 1px solid var(--pc-borde); }
 .pc .ec10-eje { stroke: var(--pc-ink2); stroke-width: 1.5; }
@@ -211,6 +217,9 @@
 .pc .ec10-para { font: 600 14px var(--pc-sans); color: var(--pc-ink2); }
 .pc .ec10-mandos { gap: 2px; margin-top: 6px; }
 
+/* Q10 · a 320 en la plantilla: «y = 0» del SVG ≥ 12 px en pantalla y las tres salidas pasan de línea si no caben */
+.pc .ec10-eje-txt { font-size: 17px; }
+.pc .ec10-reto { flex-wrap: wrap; }
 /* ── Q11 · elegir el método: el diagrama de cuatro preguntas ── */
 .pc .ec11-diag ol { margin: 0; padding: 0; display: grid; gap: 6px; }
 .pc .ec11-diag li { list-style: none; display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 2px 8px; align-items: start; padding: 7px 8px;
