@@ -33,7 +33,12 @@
       "ref": "#1067"
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-16T22:10:58.042Z",
+      "texto": "Solo texto (PR #1067): h07 curva/y = 0 (Q10); h08 tablero con el orden y nombres del diagrama de Q11 (Fórmula cuadrática); h09 y h11 «prohibido» y «solución extraña» (Q12); h10 cinco pasos de Q13 (rama #1063); h01/h04/h05 «a los dos lados», «equivalente», «producto cero»; h06 la raya de Q9. Teo/Sofía como quienes se equivocan solo aparecen en comentarios de los Aprender: se deja el conejo pasante."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-16T22:10:55.520Z"
+  "actualizado": "2026-12-16T22:10:58.042Z"
 }
