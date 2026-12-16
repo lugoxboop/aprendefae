@@ -70,9 +70,9 @@ const rosa = (partes, ks) => partes.map((p) => (ks.includes(p.k) ? { ...p, rol: 
 const ORIGINAL = "\\dfrac{x + 4}{x - 2} = \\dfrac{6}{x - 2} + 2";
 const NUEVA = "x + 4 = 6 + 2(x - 2)";
 function filaP1(x) {
-  if (x === 2) return { oi: "\\dfrac{6}{0}", od: "\\dfrac{6}{0} + 2", ov: "no existe", ni: 6, nd: 6, nv: "se cumple" };
+  if (x === 2) return { oi: "\\dfrac{6}{0}", od: "\\dfrac{6}{0} + 2", ov: "no existe", ni: 6, nd: 6, nv: "cumple" };
   const oi = (x + 4) / (x - 2), od = 6 / (x - 2) + 2;
-  return { oi: String(oi), od: String(od), ov: "no se cumple", ni: x + 4, nd: 2 * x + 2, nv: x + 4 === 2 * x + 2 ? "se cumple" : "no se cumple" };
+  return { oi: String(oi), od: String(od), ov: "no cumple", ni: x + 4, nd: 2 * x + 2, nv: x + 4 === 2 * x + 2 ? "cumple" : "no cumple" };
 }
 function P1Sirve({ listo }) {
   const q = Q("ec12-q1");
@@ -103,7 +103,7 @@ function P1Sirve({ listo }) {
           <div className="ec12-filas" aria-live="polite">
             <p className="ec12-xval">Con <M t={`${pinta("x")} = ${pinta(String(x))}`} />: izquierda y derecha</p>
             <p><span className="ec-lado">Original</span><span className="ec-sin-corte"><M t={x === 2 ? pinta(f.oi) : `${pinta(f.oi)} \\neq ${pinta(f.od)}`} /></span><span className={`ec12-ver${x === 2 ? " ec12-no" : ""}`}>{f.ov}</span></p>
-            <p><span className="ec-lado">Tras ×</span><span className="ec-sin-corte"><M t={`${pinta(String(f.ni))} ${f.ni === f.nd ? "=" : "\\neq"} ${pinta(String(f.nd))}`} /></span><span className={`ec12-ver${f.nv === "se cumple" ? " ec12-si" : ""}`}>{f.nv}</span></p>
+            <p><span className="ec-lado">Tras ×</span><span className="ec-sin-corte"><M t={`${pinta(String(f.ni))} ${f.ni === f.nd ? "=" : "\\neq"} ${pinta(String(f.nd))}`} /></span><span className={`ec12-ver${f.nv === "cumple" ? " ec12-si" : ""}`}>{f.nv}</span></p>
           </div>
           <Stepper etiqueta="Valor de x" nombre="x" valor={x} min={-1} max={5} onCambio={mover} formato={sinMenos} />
         </div>
@@ -117,7 +117,7 @@ function P1Sirve({ listo }) {
       </div>
       {listos && (
         <AlaVistaTras ms={1400}>
-          <p className="pc-porque">Multiplicar por <strong>x − 2</strong> vale si x − 2 ≠ 0. Con x = 2 vale 0, y ese paso <strong>agregó</strong> x = 2: es una <strong>solución extraña</strong>. La original no tiene solución.</p>
+          <p className="pc-porque">Multiplicar por <strong>x − 2</strong> vale si x − 2 ≠ 0. Con x = 2 vale 0, y ese paso <strong>agregó</strong> x = 2: es una <strong>solución extraña</strong>. La original no tiene solución.</p>
           <FinTras ms={1200} listo={listo} />
         </AlaVistaTras>
       )}
