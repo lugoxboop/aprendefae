@@ -50,3 +50,26 @@
 .pc .pc-ficha-item small { font-size: 14px; }
 .pc .pp-pred .pc-banda[data-tipo="casi"] { background: var(--pc-err-soft); border-color: var(--pc-err); }
 .pc .pp-aire { margin: 4px 0 14px; }
+
+/* P2 · la tabla de Gen en su hoja; th a 14 px (la común trae 12,5). */
+.pc .pp-hoja .pr-tabla th { font-size: 14px; }
+.pc .pp-hoja .pr-tabla { font-size: 20px; }
+.pc .pp-ops { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.pc .pp-op { min-height: 48px; padding: 0 4px; font: 700 18px/1 var(--pc-mono); border: 2px dashed var(--t-fac); color: var(--t-fac); background: rgba(245, 146, 207, .08); }
+.pc .pp-op[aria-pressed="true"] { background: rgba(245, 146, 207, .24); border-style: solid; }
+/* Medidor de la constante (delegados por termo). */
+.pc .pp-medidor { display: grid; gap: 8px; }
+.pc .pp-medidor-rot { font-size: 14px; font-weight: 600; color: var(--pc-ink2); }
+.pc .pp-medidor-pista { position: relative; height: 22px; border-radius: 11px; background: #1B1E24; border: 1px solid #3A3F49; overflow: visible; }
+.pc .pp-medidor-barra { position: absolute; inset: 0; border-radius: 11px; transform-origin: left center; transition: transform .7s var(--pc-ease), background-color .3s; background: var(--t-cte); }
+.pc .pp-medidor-barra[data-igual="0"] { background: var(--pc-err); }
+.pc .pp-medidor-marca { position: absolute; top: -6px; bottom: -6px; width: 0; border-left: 3px dashed var(--t-cte); }
+.pc .pp-medidor-valor { margin: 0; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-size: 18px; min-height: 52px; }
+.pc .pp-ok { color: var(--pc-ok, #4FC2B2); font-weight: 700; font-size: 15px; }
+.pc .pp-mal { color: var(--pc-err); font-weight: 700; font-size: 15px; }
+/* Los productos cruzados de la libreta de Teo. */
+.pc .pp-cruces { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.pc .pp-cruces li { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 4px 10px; padding: 6px 0; border-bottom: 1px dashed #3A3F49; font-size: 16px; }
+.pc .pp-cruz-cuenta { display: flex; flex-wrap: wrap; gap: 2px 12px; font-size: 15px; }
+.pc .pp-teo-dice { margin: 0; flex: 1 1 0; min-width: 0; }
+@media (prefers-reduced-motion: reduce) { .pc .pp-medidor-barra { transition: none; } }

@@ -48,6 +48,17 @@ export const PREGUNTAS = {
     opciones: [o("4 : 3", false, "Eso escribió Teo: 4 son los negociadores (16 ÷ 4) y 3 los asesores (12 ÷ 4). Si los asesores van primero, su número va primero."), o("3 : 7", false, "3 : 7 compara asesores con toda la delegación (12 de 28). Se pedía asesores con negociadores."), o("3 : 4", true, "Eso: 12 : 16 simplificada ÷ 4. Primero los asesores, como en las palabras. Mira abajo."), o("16 : 12", false, "16 son los negociadores. Si los asesores van primero, el 12 va primero.")] },
   "pr1-q4": { pieza: "pc-pr-a01-razon", subtema: "precalculo/razon", rol: DELEGACION, situacion: "En el equipo de prensa, la razón periodistas : fotógrafos es 5 : 3. Responde con una fracción.",
     pregunta: "¿Qué fracción de todo el equipo son fotógrafos?" },
+  /* ── T7 · P2 proporción (Noether) ── */
+  "pr2-q1": { pieza: "pc-pr-a02-proporcion", subtema: "precalculo/proporcion", rol: DELEGACION, situacion: "En el café de la mañana, 3 termos alcanzan para 8 delegados. Todos los termos rinden igual.",
+    pregunta: "¿Para cuántos delegados alcanzan 9 termos?",
+    opciones: [o("14", false, "De 3 a 9 termos sumaste 6, y sumaste 6 delegados. Pero 9 termos son 3 veces 3 termos. Mira abajo la tabla."), o("24", true, "Eso: 9 termos son 3 veces 3, y atienden 3 veces 8 delegados. Mira abajo la tabla."), o("17", false, "17 suma 8 delegados y 9 termos: junta cosas distintas. Mira abajo la tabla."), o("72", false, "72 es 8 · 9: como si cada termo atendiera a 8 delegados, y 8 delegados son de 3 termos. Mira abajo la tabla.")] },
+  "pr2-q2": { pieza: "pc-pr-a02-proporcion", subtema: "precalculo/proporcion", rol: DELEGACION, situacion: "Con el mismo café, 3 termos alcanzan para 8 delegados. Al almuerzo de trabajo van 40 delegados.",
+    pregunta: "¿Cuántos termos se necesitan para 40 delegados?" },
+  "pr2-q3": { pieza: "pc-pr-a02-proporcion", subtema: "precalculo/proporcion", rol: DELEGACION, situacion: "Teo anotó cuatro igualdades en su libreta y dice que en todas la razón es la misma.",
+    pregunta: "¿Cuál de las cuatro igualdades es una proporción?",
+    opciones: [o("4/6 = 6/8", false, "En cruz: 4 · 8 = 32 y 6 · 6 = 36. No son iguales: sumar 2 arriba y abajo cambia la razón."), o("4/6 = 10/15", true, "Eso: 4 · 15 = 60 y 6 · 10 = 60. Mira abajo las cuatro."), o("4/6 = 6/4", false, "En cruz: 4 · 4 = 16 y 6 · 6 = 36. Voltear una razón cambia el orden y el cociente."), o("4/6 = 8/10", false, "En cruz: 4 · 10 = 40 y 6 · 8 = 48. No son iguales: sumar 4 arriba y abajo cambia la razón.")] },
+  "pr2-q4": { pieza: "pc-pr-a02-proporcion", subtema: "precalculo/proporcion", rol: DELEGACION, situacion: "Van 6 intérpretes por cada 15 delegados. Ahora son 40 delegados, con la misma razón.",
+    pregunta: "¿Cuántos intérpretes se necesitan para los 40 delegados?" },
   /* ── T3 · P1 multiplicación de monomios (Noether) ── */
   "po1-q1": { pieza: "pc-po-a01-producto-monomios", subtema: "precalculo/producto-monomios", rol: EVENTO, situacion: "El stand rectangular mide 3x metros de ancho y 2x metros de fondo.",
     pregunta: "¿Cuál es el área del stand, en metros cuadrados?",
