@@ -62,6 +62,8 @@ const pinta = (t, oscuro = false) => t.replace(/\\[a-zA-Z]+|\d*x\^2|\d*x|\d+/g, 
 });
 const sinMenos = (v) => String(v).replace(/-/g, "−");
 const O = "\\;\\text{o}\\;";
+/* Dentro de una ficha-fracción, cada término con su color (si no, la ficha entera sale cian). */
+const pf = (partes) => partes.map((p) => (p.tex?.includes("\\dfrac") ? { ...p, tex: pinta(p.tex) } : p));
 const rosa = (partes, ks) => partes.map((p) => (ks.includes(p.k) ? { ...p, rol: "fac" } : p));
 
 /* ── P1 · ¿Sirve x = 2? (predice y revela) ─────────────────────────────── */
@@ -125,11 +127,11 @@ function P1Sirve({ listo }) {
 
 /* ── P2 · Ejemplo completo: prohibidos → × m. c. d. → candidatos → revisar ── */
 const P2_PASOS = [
-  { partes: ex("\\dfrac{x}{x-2}:lin#a|−#o1|\\dfrac{1}{x}:lin#b|=#eq|\\dfrac{2}{x(x-2)}:lin#c", "s0"),
+  { partes: pf(ex("\\dfrac{x}{x-2}:lin#a|−#o1|\\dfrac{1}{x}:lin#b|=#eq|\\dfrac{2}{x(x-2)}:lin#c", "s0")),
     lectura: "x sobre x menos 2, menos 1 sobre x, igual a 2 sobre x por x menos 2",
     porque: "Primero, los prohibidos: los x que anulan un denominador. Son x = 0 y x = 2 (mira la recta)." },
-  { partes: ex("x(x-2):fac#m1|·#p1|\\dfrac{x}{x-2}:lin#a|BR#br0|−#o1|x(x-2):fac#m2|·#p2|\\dfrac{1}{x}:lin#b|=#eq|BR#br|x(x-2):fac#m3|·#p3|\\dfrac{2}{x(x-2)}:lin#c", "s1",
-    { hacia: { a: "a2", m1: "a2", b: "b2", m2: "b2", c: "c2", m3: "c2" } }),
+  { partes: pf(ex("x(x-2):fac#m1|·#p1|\\dfrac{x}{x-2}:lin#a|BR#br0|−#o1|x(x-2):fac#m2|·#p2|\\dfrac{1}{x}:lin#b|=#eq|BR#br|x(x-2):fac#m3|·#p3|\\dfrac{2}{x(x-2)}:lin#c", "s1",
+    { hacia: { a: "a2", m1: "a2", b: "b2", m2: "b2", c: "c2", m3: "c2" } })),
     lectura: "x por x menos 2, por cada término", porque: "Los dos lados por x(x − 2), el mínimo común denominador. Va a cada término.",
     pregunta: Q("ec12-q2") },
   { partes: ex("x\\cdot x:lin#a2|−#o1|(#pa|x:lin#b2|−#o2|2:cte#d|)#pc|=#eq|2:cte#c2", "s2"), lectura: "x por x, menos, x menos 2, igual a 2",
@@ -197,7 +199,7 @@ const P3_RES = {
   },
 };
 const P3_PASOS = [
-  { partes: ex("\\dfrac{x^2}{x+1}:cuad#a|=#eq|\\dfrac{4x+5}{x+1}:lin#b", "t0"), lectura: "x al cuadrado sobre x más 1, igual a 4x más 5 sobre x más 1",
+  { partes: pf(ex("\\dfrac{x^2}{x+1}:cuad#a|=#eq|\\dfrac{4x+5}{x+1}:lin#b", "t0")), lectura: "x al cuadrado sobre x más 1, igual a 4x más 5 sobre x más 1",
     porque: "Prohibido: x = −1, que anula x + 1. Falta el último paso, y lo escribes tú." },
   { partes: ex("x^2:cuad#a2|=#eq|4x:lin#b2|+#o1|5:cte#c2", "t1", { desde: { a2: "a", b2: "b", c2: "b" } }), lectura: "x al cuadrado igual a 4x más 5",
     porque: "Los dos lados por x + 1, el denominador común." },
@@ -209,7 +211,7 @@ const P3_PASOS = [
     porque: "Dos candidatos. Ahora, contra el prohibido." },
   { partes: ex(`x:lin#f|=#e1|5:cte#g|${O}#o|x:lin#h|=#e2|-1:cte#j`, "t5").map((p) => (["h", "e2", "j"].includes(p.k) ? { ...p, tachar: true } : p)),
     lectura: "x igual a 5; x igual a menos 1 se descarta",
-    hueco: { q: Q("ec12-q3"), teclas: [{ v: ", ", l: ",", a: "Coma" }, { v: "−", l: "−", a: "Menos" }, { v: "⌫", l: "⌫", a: "Borrar" }], placeholder: "Por ejemplo 2, 7", ejercicio: P3_RES },
+    hueco: { q: Q("ec12-q3"), teclas: [{ v: ", ", l: ",", a: "Coma" }, { v: "−", l: "−", a: "Menos" }, { v: "⌫", l: "⌫", a: "Borrar" }], placeholder: "Ej.: 2, 7", ejercicio: P3_RES },
     porque: "−1 es el prohibido: se descarta. La solución es x = 5 (25 = 20 + 5)." },
 ];
 function P3Falta({ listo }) {
@@ -249,7 +251,7 @@ function P4Solo({ listo }) {
         <span className="pc-rotulo">Tu ecuación</span>
         <p className="ec-centro"><span className="ec-sin-corte"><M t={pinta("\\dfrac{x}{x + 2} - \\dfrac{2}{x} = \\dfrac{4}{x(x + 2)}")} /></span></p>
       </div>
-      <EntradaMate q={Q("ec12-q4")} etiqueta="Tus soluciones" teclas={[{ v: ", ", l: ",", a: "Coma" }, { v: "−", l: "−", a: "Menos" }, { v: "⌫", l: "⌫", a: "Borrar" }]} placeholder="Por ejemplo 2, 7" ejercicio={P4_RES} onBien={() => { setBien(true); listo(); }} />
+      <EntradaMate q={Q("ec12-q4")} etiqueta="Tus soluciones" teclas={[{ v: ", ", l: ",", a: "Coma" }, { v: "−", l: "−", a: "Menos" }, { v: "⌫", l: "⌫", a: "Borrar" }]} placeholder="Ej.: 2, 7" ejercicio={P4_RES} onBien={() => { setBien(true); listo(); }} />
       {bien && (
         <AlaVista>
           <div className="pc-pizarra ec-lista">

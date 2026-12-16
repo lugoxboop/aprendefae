@@ -943,9 +943,9 @@ export const PREGUNTAS = {
   "ec12-q2": { pieza: "pc-ec-a12-ecuacion-racional", subtema: "precalculo/ecuacion-racional", rol: EJEMPLO, situacion: "El ejemplo resuelve x/(x − 2) − 1/x = 2/(x(x − 2)). Multiplica los dos lados por x(x − 2).",
     pregunta: "¿Por qué se multiplica por x(x − 2)?",
     opciones: [o("Quita todos los denominadores de una vez", true, "Eso: es el mínimo común denominador. Cada denominador se cancela con su parte."), o("Porque x(x − 2) nunca vale 0", false, "Sí puede valer 0: con x = 0 o x = 2. Por eso esos x se revisan al final."), o("Así las soluciones extrañas se van solas", false, "Al revés: este paso puede agregar soluciones extrañas. Se descartan al final, a mano."), o("Para que la x quede sola en un lado", false, "Todavía no: este paso quita los denominadores. Despejar viene después.")] },
-  "ec12-q3": { pieza: "pc-ec-a12-ecuacion-racional", subtema: "precalculo/ecuacion-racional", rol: EJEMPLO, situacion: "Los candidatos de x²/(x + 1) = (4x + 5)/(x + 1) son x = 5 y x = −1. Escribe las soluciones, separadas por coma.",
-    pregunta: "¿Qué soluciones tiene esa ecuación?" },
-  "ec12-q4": { pieza: "pc-ec-a12-ecuacion-racional", subtema: "precalculo/ecuacion-racional", rol: TALLER_EC, situacion: "La ecuación es x/(x + 2) − 2/x = 4/(x(x + 2)). Escribe todas sus soluciones, separadas por una coma.",
+  "ec12-q3": { pieza: "pc-ec-a12-ecuacion-racional", subtema: "precalculo/ecuacion-racional", rol: EJEMPLO, situacion: "Los candidatos de x²/(x + 1) = (4x + 5)/(x + 1) son x = 5 y x = −1. Escribe solo los que sirven; si son varios, con coma.", largo: "Hacen falta la ecuación, los dos candidatos y que un solo número vale (prueba en frío, 1.ª ronda).",
+    pregunta: "¿Cuáles de esos candidatos son soluciones?" },
+  "ec12-q4": { pieza: "pc-ec-a12-ecuacion-racional", subtema: "precalculo/ecuacion-racional", rol: TALLER_EC, situacion: "La ecuación es x/(x + 2) − 2/x = 4/(x(x + 2)). Escribe sus soluciones; si hay más de una, sepáralas con coma.",
     pregunta: "¿Cuáles son las soluciones de esa ecuación?" },
 };
 
