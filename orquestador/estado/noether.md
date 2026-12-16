@@ -1,4 +1,9 @@
-2026-12-16 11:31 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+2026-12-16 15:26 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Turno 2026-12-16 15:10 · Precálculo T7 · rama claude/project-thread-o4u6ib (base main), PR #1065 sin publicar
+- Etapa **proporciones.aprender** empezada: 14 casillas P1–P14 en la cola y en temas/precalculo/proporciones/noether-aprender.md.
+- **P1 Razón** hecho y marcado. Predice y revela 4 : 3 → ¿qué fracción son negociadores? (la barra de cintas de Gen cae: 4/7, no 4/3), simulador de personas por cinta (la razón no cambia), transferencia 42 → 18 asesores, el informe de Teo (el orden importa; los bloques se cambian de lugar moviéndose) y tú solo 5 : 3 → 3/8 con ficha. Frío: q3 NO PASA 1.ª → PASA; verificador NO PASA 1.ª (13 px en la ficha) → medido 14 px. Videos /mnt/project-files/precalculo/pr1-razon-*.mp4.
+- Siguiente: P2 proporción (problema antes: 2 mesas para 6 delegados → 6 mesas; tabla de razones con la operación rosa en las dos columnas).
 
 ## Turno 2026-12-16 11:10 · Precálculo T6 · rama claude/project-thread-k9rzbc (base = rama de Q11, #1059), PR #1061 sin publicar
 - **Q12 Ecuaciones con fracciones algebraicas** hecho y marcado. Predice y revela «¿sirve x = 2?» (el gato prueba x en la original y en la multiplicada: con 2 la nueva cumple y la original pide 6/0), ejemplo completo con los prohibidos en la recta de R1 y el candidato 0 tachado, falta un paso (candidatos 5 y −1 → 5) y tú solo x/(x + 2) − 2/x = 4/(x(x + 2)) → 4 con ficha. Frío PASA (q3 en 2.ª); verificador: 2 rondas de arreglos, luego medido. Videos /mnt/project-files/precalculo/q12-ecuacion-racional-*.mp4.
