@@ -947,6 +947,19 @@ export const PREGUNTAS = {
     pregunta: "¿Cuáles de esos candidatos son soluciones?" },
   "ec12-q4": { pieza: "pc-ec-a12-ecuacion-racional", subtema: "precalculo/ecuacion-racional", rol: TALLER_EC, situacion: "La ecuación es x/(x + 2) − 2/x = 4/(x(x + 2)). Escribe sus soluciones; si hay más de una, sepáralas con coma.",
     pregunta: "¿Cuáles son las soluciones de esa ecuación?" },
+  /* ── T6 · Q13 plantear desde un problema (Noether) ── */
+  "ec13-q1": { pieza: "pc-ec-a13-plantear-ecuacion", subtema: "precalculo/plantear-ecuacion", rol: CUMBRE, situacion: "Cada asistente recibe 2 refrigerios. Asisten x inscritos y 3 invitados; se pidieron 40. Teo, el pasante, escribió 2x + 3 = 40.",
+    pregunta: "¿Está bien planteada la ecuación de Teo?",
+    opciones: [o("Sí: 2x son los inscritos y 3 los invitados", false, "Los inscritos reciben 2x, pero los 3 invitados también reciben 2 cada uno: son 6, no 3. Míralo abajo."), o("Sí: el 2 va solo con la x, la incógnita", false, "El 2 va con cada persona, no solo con la incógnita: los invitados también comen. Míralo abajo."), o("No: los 3 invitados también reciben 2", true, "Eso: cada persona recibe 2, inscrita o invitada. Míralo abajo, ronda por ronda."), o("No: le sobra el 2, va x + 3 = 40", false, "x + 3 cuenta personas, no refrigerios: falta el 2 de cada una. Míralo abajo.")] },
+  "ec13-q2": { pieza: "pc-ec-a13-plantear-ecuacion", subtema: "precalculo/plantear-ecuacion", rol: EJEMPLO, situacion: "Hay 59 millones; los tiquetes costaron 14 y cada día de foro cuesta 3. El ejemplo escribe 3x + 14 = 59.",
+    pregunta: "¿Por qué el 14 va sin la x?",
+    opciones: [o("Los tiquetes se pagan una sola vez", true, "Eso: 14 no depende de los días. Solo lo que se paga cada día va con x."), o("Porque 14 es mayor que 3", false, "El tamaño no decide. Decide si se paga cada día o una sola vez."), o("Porque la x va solo a la izquierda", false, "La x va donde haga falta. El 14 no depende de los días: se paga una sola vez."), o("El 14 ya incluye todos los días", false, "No: los 14 millones son de tiquetes. Los días van aparte, en 3x.")] },
+  "ec13-q3": { pieza: "pc-ec-a13-plantear-ecuacion", subtema: "precalculo/plantear-ecuacion", rol: EJEMPLO, situacion: "Teo invierte 40 millones a interés simple del 6 % anual para ganar 12 millones. El ejemplo llegó a 2,4x = 12 (x: años).",
+    pregunta: "¿En cuántos años lo logra?" },
+  "ec13-q4": { pieza: "pc-ec-a13-plantear-ecuacion", subtema: "precalculo/plantear-ecuacion", rol: EJEMPLO, situacion: "El salón rectangular mide 60 m²; el largo es 4 m más que el ancho. Se llegó a x² + 4x − 60 = 0.",
+    pregunta: "¿Cuánto mide el ancho del salón, en metros?" },
+  "ec13-q5": { pieza: "pc-ec-a13-plantear-ecuacion", subtema: "precalculo/plantear-ecuacion", rol: CUMBRE, situacion: "Se mezclan 12 kg de café en total: uno de 18 mil pesos el kilo y otro de 24 mil el kilo. Los 12 kg valen 264 mil pesos.", largo: "Hacen falta el total, los dos precios por kilo y el valor de la mezcla (prueba en frío, 1.ª ronda: sin «en total» ni «el kilo» se dudaba).",
+    pregunta: "¿Cuántos kilos del café de 18 mil se usan?" },
 };
 
 export const palabras = (s) => (s || "").replace(/[−+·=()]/g, " ").split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length;

@@ -197,6 +197,22 @@
       "archivo": "piezas/a12-ecuacion-racional.jsx"
     },
     {
+      "id": "pc-ec-a13-plantear-ecuacion",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Plantear una ecuación desde un problema",
+      "concepto": "precalculo/plantear-ecuacion",
+      "subtema": "aplicaciones",
+      "orden": 13,
+      "bases": [
+        "precalculo/ecuacion-lineal",
+        "precalculo/formula-cuadratica"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a13-plantear-ecuacion.jsx"
+    },
+    {
       "id": "pc-ec-h01-balanza-dias",
       "tipo": "hacer",
       "formato": "componente",
