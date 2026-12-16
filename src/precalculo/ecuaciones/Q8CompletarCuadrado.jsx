@@ -64,7 +64,7 @@ export function PisoCuadrado({ b, partida, esquina = 0, cerrado = false, titulo 
   const n = esquina * U;
   const cabe = esquina * 2 === b;
   return (
-    <svg className="ec8-piso" viewBox={`${-pad} ${-pad} ${ancho} ${alto}`} role="img" aria-label={titulo}>
+    <svg className={`ec8-piso ${partida ? "" : "ec8-entera"}`} viewBox={`${-pad} ${-pad} ${ancho} ${alto}`} role="img" aria-label={titulo}>
       <g>
         <rect className="ec8-cuad" x="0" y="0" width={X} height={X} rx="3" />
         <text className="ec8-txt" x={X / 2} y={X / 2} dominantBaseline="central" textAnchor="middle">x²</text>
@@ -129,7 +129,7 @@ function P1Esquina({ listo }) {
         {!partida && (
           <>
             <p className="ec-nota ec-centro-txt">Hay x² y x: despejar no sale directo. Mira la forma del piso.</p>
-            <button type="button" className="pc-btn ec-boton-op" onClick={() => setPartida(true)}>Partir la tira en dos</button>
+            <button type="button" className="pc-boton pc-boton-2 ec-boton-op" onClick={() => setPartida(true)}>Partir la tira en dos</button>
           </>
         )}
         {partida && (
@@ -144,7 +144,7 @@ function P1Esquina({ listo }) {
           <div className="pc-pizarra ec-lista">
             <p className="ec-nota">La esquina mide <span className="ec-sin-corte"><M t={`4 \\cdot 4 = ${rosa("16")}`} /></span>. El piso no la tiene: hay que sumarla <strong>a los dos lados</strong>.</p>
             {!sumado
-              ? <button type="button" className="pc-btn ec-boton-op" onClick={() => setSumado(true)}>Sumar <M t="16" /> a los dos lados</button>
+              ? <button type="button" className="pc-boton pc-boton-2 ec-boton-op" onClick={() => setSumado(true)}>Sumar <M t="16" /> a los dos lados</button>
               : (
                 <ol className="ec-entra">
                   <li><span className="ec-sin-corte"><M t={`${pinta("x^2 + 8x")} + ${rosa("16")} = ${pinta("20")} + ${rosa("16")}`} /></span><span className="ec-op-chica"><M t="+\,16" /> a los dos</span></li>
@@ -315,7 +315,7 @@ const P5_RES = {
   alAcertar: "Eso: (x + 1)² = 36, x + 1 = ±6, así que x = 5 o x = −7.",
   revisor: (escrito) => {
     const l = leerLista(escrito);
-    if (!l || !l.length) return { estado: "ilegible", mensaje: "No alcanzo a leerlas. Escribe los números separados por una coma, por ejemplo 2, −5." };
+    if (!l || !l.length) return { estado: "ilegible", mensaje: "No alcanzo a leerlas. Escribe los números separados por una coma, por ejemplo 3, −8." };
     const malo = l.find((v) => !cumpleP5(v));
     if (malo !== undefined) {
       if (malo === 7) return { estado: "error", mensaje: "Con x = 7: 49 + 14 = 63, no 35. Si x + 1 = −6, entonces x = −7, no 7." };
@@ -343,7 +343,7 @@ function P5Solo({ listo }) {
         <span className="pc-rotulo">Tu ecuación</span>
         <p className="ec-centro ec-grande"><span className="ec-sin-corte"><M t={pinta("x^2 + 2x = 35")} /></span></p>
       </div>
-      <EntradaMate q={Q("ec8-q4")} etiqueta="Tus soluciones" teclas={TECLAS_LISTA} placeholder="Ej.: 2, −5" ejercicio={P5_RES} onBien={() => { setBien(true); listo(); }} />
+      <EntradaMate q={Q("ec8-q4")} etiqueta="Tus soluciones" teclas={TECLAS_LISTA} placeholder="Ej.: 3, −8" ejercicio={P5_RES} onBien={() => { setBien(true); listo(); }} />
       {bien && (
         <AlaVista>
           <div className="pc-pizarra ec-lista">
@@ -381,7 +381,7 @@ export const Q8 = {
   titulo: "Completar el cuadrado",
   pantallas: [
     { C: P1Esquina, titulo: "La esquina que falta" },
-    { C: P2Mas, titulo: "¿Una solución o dos?" },
+    { C: P2Mas, titulo: "La raíz de Teo" },
     { C: P3Completo, titulo: "Un ejemplo completo" },
     { C: P4FaltaUno, titulo: "Te falta un paso" },
     { C: P5Solo, titulo: "Tú solo" },
