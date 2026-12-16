@@ -104,8 +104,10 @@ function Parabola({ a, b, c, titulo, H = 170 }) {
         <line className="ec10-eje" x1="0" x2={W} y1={sy(0)} y2={sy(0)} />
         {(() => { /* El rótulo de la línea del 0 va donde no pise un corte. */
           const der = cortes.every((x) => sx(x) < W - 56), izq = cortes.every((x) => sx(x) > 56);
-          const ty = sy(0) + (sy(0) > H - 24 ? -8 : 17);
-          return <text className="ec10-eje-txt" x={der ? W - 6 : izq ? 6 : W / 2} y={der || izq ? ty : sy(0) + 17} textAnchor={der ? "end" : izq ? "start" : "middle"}>y = 0</text>;
+          /* Del lado contrario al que abre la curva: ahí, fuera de los cortes, no pasa la curva. */
+          const abajo = (der || izq) ? a > 0 : a < 0; /* en medio, entre los cortes, la curva va del otro lado */
+          const ty = abajo ? sy(0) + 17 : sy(0) - 8;
+          return <text className="ec10-eje-txt" x={der ? W - 6 : izq ? 6 : W / 2} y={ty} textAnchor={der ? "end" : izq ? "start" : "middle"}>y = 0</text>;
         })()}
         <polyline className="ec10-par" points={pts.join(" ")} />
         {cortes.map((x) => <circle key={x} className="ec10-corte" cx={sx(x)} cy={sy(0)} r="7" />)}
