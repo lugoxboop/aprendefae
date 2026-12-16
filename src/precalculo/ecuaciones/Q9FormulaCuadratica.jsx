@@ -46,7 +46,7 @@ import "./ecuaciones.css";
 const CUAD = "#B9A4FF", ROSA = "#F592CF";
 const COL = { a: CUAD, b: LIN, c: CTE, x: LIN };
 /* Letras: a violeta, b y x cian, c ámbar. Salta los comandos de TeX (\dfrac, \sqrt…). */
-const L = (t) => t.replace(/\\[a-zA-Z]+|[abcx]/g, (m) => (m.length === 1 ? `\\textcolor{${COL[m]}}{${m}}` : m));
+const L = (t) => t.replace(/\\[a-zA-Z]+|x\^2|[abcx]/g, (m) => (m === "x^2" ? `\\textcolor{${CUAD}}{x^2}` : m.length === 1 ? `\\textcolor{${COL[m]}}{${m}}` : m));
 /* Números: término x² violeta, término con x cian, constante ámbar (como en Q8). */
 const pinta = (t) => t.replace(/\d*x\^2|\d*x|\d+/g, (m) => `\\textcolor{${m.includes("x^") ? CUAD : m.includes("x") ? LIN : CTE}}{${m}}`);
 const A = (n) => `\\textcolor{${CUAD}}{${n}}`;
@@ -77,12 +77,12 @@ const ba = fr(L("b"), L("a")), ca = fr(L("c"), L("a")), b2a = fr(L("b"), L("2a")
 const P1_PASOS = [
   { partes: [t("i", L("ax^2 + bx + c")), op("eq", "="), t("d", C("0"))], lectura: "a x al cuadrado más b x más c igual a 0",
     porque: "La cuadrática general: a, b y c son números y a ≠ 0. Se le completa el cuadrado, como en Q8." },
-  { partes: [t("i1", `${L("x")}^2 + ${ba}${L("x")} + ${ca}`), op("eq", "="), t("d", C("0"))], lectura: "x al cuadrado más b sobre a por x más c sobre a igual a 0",
+  { partes: [t("i1", `${L("x^2")} + ${ba}${L("x")} + ${ca}`), op("eq", "="), t("d", C("0"))], lectura: "x al cuadrado más b sobre a por x más c sobre a igual a 0",
     porque: "Se divide entre a a los dos lados, para que x² quede solo, como en Q8. Se puede porque a ≠ 0." },
-  { partes: [t("i2", `${L("x")}^2 + ${ba}${L("x")}`), op("eq", "="), t("d2", `-${ca}`)], lectura: "x al cuadrado más b sobre a por x igual a menos c sobre a",
+  { partes: [t("i2", `${L("x^2")} + ${ba}${L("x")}`), op("eq", "="), t("d2", `-${ca}`)], lectura: "x al cuadrado más b sobre a por x igual a menos c sobre a",
     porque: "Se resta c/a a los dos lados: la constante pasa a la derecha.",
     pregunta: Q("ec9-q1") },
-  { partes: [t("i2", `${L("x")}^2 + ${ba}${L("x")}`), op("o1", "+"), t("e1", rosa(`\\left(${b2a}\\right)^2`)), { k: "br", br: true }, op("eq", "="), t("d2", `-${ca}`), op("o2", "+"), t("e2", rosa(`\\left(${b2a}\\right)^2`))],
+  { partes: [t("i2", `${L("x^2")} + ${ba}${L("x")}`), op("o1", "+"), t("e1", rosa(`\\left(${b2a}\\right)^2`)), { k: "br", br: true }, op("eq", "="), t("d2", `-${ca}`), op("o2", "+"), t("e2", rosa(`\\left(${b2a}\\right)^2`))],
     lectura: "x al cuadrado más b sobre a por x, más b sobre 2a al cuadrado, igual a menos c sobre a más b sobre 2a al cuadrado",
     porque: "La esquina: la mitad de b/a, al cuadrado. Se suma a los dos lados (en rosa)." },
   { partes: [t("i3", `\\left(${L("x")} + ${b2a}\\right)^2`), op("eq", "="), t("d3", fr(L("b^2 - 4ac"), L("4a^2")))],
@@ -108,7 +108,7 @@ const GEMELO = [
   `\\left(${L("x")} + ${fr(B(7), `2 \\cdot ${A(2)}`)}\\right)^2 = ${fr(C(25), C(16))}`,
   `${L("x")} + ${fr(B(7), `2 \\cdot ${A(2)}`)} = \\pm${fr(C(5), C(4))}`,
   `${L("x")} = -${fr(B(7), `2 \\cdot ${A(2)}`)} \\pm ${fr(C(5), C(4))}`,
-  `${L("x")} = ${fr(`-${C(7)} \\pm ${C(5)}`, C(4))}`,
+  `${L("x")} = ${fr(`-${B(7)} \\pm ${C(5)}`, C(4))}`,
 ];
 function P1Deduccion({ listo }) {
   const [i, setI] = useState(0);
@@ -152,8 +152,8 @@ function P2Raya({ listo }) {
         <Coefs a="1" b="-2" c="-8" />
         <ol>
           <li><span className="ec-sin-corte"><M t={`${L("x")} = -${L("b")} \\pm ${fr(L("\\sqrt{b^2 - 4ac}"), L("2a"))}`} /></span></li>
-          <li><span className="ec-sin-corte"><M t={`${L("x")} = ${C(2)} \\pm ${fr(`\\sqrt{${C(36)}}`, C(2))}`} /></span></li>
-          <li><span className="ec-sin-corte"><M t={`${L("x")} = ${C(2)} \\pm ${C(3)}`} /></span></li>
+          <li><span className="ec-sin-corte"><M t={`${L("x")} = ${B(2)} \\pm ${fr(`\\sqrt{${C(36)}}`, C(2))}`} /></span></li>
+          <li><span className="ec-sin-corte"><M t={`${L("x")} = ${B(2)} \\pm ${C(3)}`} /></span></li>
           <li><span className="ec-sin-corte"><M t={`${L("x")} = ${C(5)}${O}${L("x")} = -${C(1)}`} /></span></li>
         </ol>
       </div>
@@ -174,7 +174,7 @@ function P2Raya({ listo }) {
             <p className="ec-nota">La fórmula divide entre 2a <strong>todo</strong>: −b y la raíz. Teo dividió solo la raíz.</p>
             {fase >= 2 && (
               <ol className="ec-entra" ref={cuenta} style={{ scrollMarginBottom: 96 }}>
-                <li><span className="ec-sin-corte"><M t={`${L("x")} = ${fr(`${C(2)} \\pm ${C(6)}`, C(2))}`} /></span><span className="ec-op-neutra">−b = 2 y √36 = 6</span></li>
+                <li><span className="ec-sin-corte"><M t={`${L("x")} = ${fr(`${B(2)} \\pm ${C(6)}`, C(2))}`} /></span><span className="ec-op-neutra">−b = 2 y √36 = 6</span></li>
                 <li><span className="ec-sin-corte"><M t={`${L("x")} = ${fr(C(8), C(2))}${O}${L("x")} = ${fr(`-${C(4)}`, C(2))}`} /></span></li>
                 <li><span className="ec-sin-corte"><M t={`${L("x")} = ${C(4)}${O}${L("x")} = -${C(2)}`} /></span></li>
               </ol>
@@ -332,13 +332,13 @@ function P5Solo({ listo }) {
             <p className="ec-nota">Como b = −1, el −b de arriba es +1; y −4 · 2 · (−6) = +48.</p>
           </div>
           <Ficha titulo="La fórmula cuadrática" boton="Ver la ficha: fórmula cuadrática"
-            definicion={<>Las soluciones de <span className="ec-sin-corte"><M t={`${L("ax^2 + bx + c")} = 0`} /></span>, con <M t={`${L("a")} \\neq 0`} />, son
+            definicion={<>Las soluciones de <span className="ec-sin-corte"><M t={`${L("ax^2 + bx + c")} = ${C(0)}`} /></span>, con <M t={`${L("a")} \\neq 0`} />, son
               <span className="ec-def-f"><M t={FORMULA} /></span>
               Sale de completar el cuadrado. La raya va debajo de <strong>todo</strong>, y −b es el opuesto de b.</>}
             ejemplos={[
-              { tex: `${pinta("2x^2 + 7x + 3")} = 0`, nota: "x = (−7 ± 5)/4: −1/2 o −3." },
-              { tex: `${pinta("x^2 - 2x - 8")} = 0`, nota: "b = −2, así que −b = 2: x = (2 ± 6)/2, 4 o −2." },
-              { tex: `${pinta("3x^2 - 4x - 4")} = 0`, nota: "b² − 4ac = 16 + 48 = 64: 2 o −2/3." },
+              { tex: `${pinta("2x^2 + 7x + 3")} = ${C(0)}`, nota: "x = (−7 ± 5)/4: −1/2 o −3." },
+              { tex: `${pinta("x^2 - 2x - 8")} = ${C(0)}`, nota: "b = −2, así que −b = 2: x = (2 ± 6)/2, 4 o −2." },
+              { tex: `${pinta("3x^2 - 4x - 4")} = ${C(0)}`, nota: "b² − 4ac = 16 + 48 = 64: 2 o −2/3." },
             ]}
             contraejemplos={[
               { tex: `${L("x")} = -${L("b")} \\pm ${fr(L("\\sqrt{b^2 - 4ac}"), L("2a"))}`, nota: "Mal: la raya cubre solo la raíz." },
