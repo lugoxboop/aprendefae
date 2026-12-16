@@ -149,7 +149,9 @@ jobs:
         # La mayor de Postgres del proyecto en Supabase. Si allí sube, aquí
         # también: una diferencia de versión es de las cosas que este montaje
         # no puede detectar por su cuenta.
-        image: postgres:16
+        # Imagen oficial desde el espejo público de ECR: el 16-dic el pull desde
+        # Docker Hub falló en todos los runners («authentication required»).
+        image: public.ecr.aws/docker/library/postgres:16
         env:
           POSTGRES_PASSWORD: postgres
           POSTGRES_DB: aprendefae
