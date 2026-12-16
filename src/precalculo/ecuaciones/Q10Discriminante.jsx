@@ -80,8 +80,8 @@ const VEREDICTO = {
 const num = (n) => (n < 0 ? `−${-n}` : `${n}`);
 
 /* ── La curva y = ax² + bx + c (apoyo): datos exactos, cortes con la línea del 0 marcados ── */
-function Parabola({ a, b, c, titulo }) {
-  const W = 300, H = 170, pad = 10;
+function Parabola({ a, b, c, titulo, H = 170 }) {
+  const W = 300, pad = 10;
   const h = -b / (2 * a), k = c - (b * b) / (4 * a);
   const lo = Math.min(k, 0), hi = Math.max(k, 0);
   const rango = Math.max(hi - lo, 4);
@@ -102,7 +102,11 @@ function Parabola({ a, b, c, titulo }) {
       <defs><clipPath id="ec10-marco"><rect x="0" y="0" width={W} height={H} rx="10" /></clipPath></defs>
       <g clipPath="url(#ec10-marco)">
         <line className="ec10-eje" x1="0" x2={W} y1={sy(0)} y2={sy(0)} />
-        <text className="ec10-eje-txt" x={W - 6} y={sy(0) - 6} textAnchor="end">y = 0</text>
+        {(() => { /* El rótulo de la línea del 0 va donde no pise un corte. */
+          const der = cortes.every((x) => sx(x) < W - 56), izq = cortes.every((x) => sx(x) > 56);
+          const ty = sy(0) + (sy(0) > H - 24 ? -8 : 17);
+          return <text className="ec10-eje-txt" x={der ? W - 6 : izq ? 6 : W / 2} y={der || izq ? ty : sy(0) + 17} textAnchor={der ? "end" : izq ? "start" : "middle"}>y = 0</text>;
+        })()}
         <polyline className="ec10-par" points={pts.join(" ")} />
         {cortes.map((x) => <circle key={x} className="ec10-corte" cx={sx(x)} cy={sy(0)} r="7" />)}
       </g>
@@ -217,13 +221,15 @@ function P2Simulador({ listo }) {
   const todas = vistos.size === 3;
   const pista = !todas && movidas >= 8 && !vistos.has(1);
   const cierre = useRef(null);
+  const refPista = useRef(null);
+  useEffect(() => { if (pista) { const tt = verAhora(refPista.current, "nearest", 120); return () => clearTimeout(tt); } return undefined; }, [pista]);
   useEffect(() => { if (todas) { const tt = verAhora(cierre.current, "start", 500); return () => clearTimeout(tt); } return undefined; }, [todas]);
   return (
     <>
       <p className="pc-contexto">Mueve <M t={A("a")} />, <M t={B("b")} /> y <M t={C("c")} />. Consigue las <strong>tres salidas</strong>: dos, una y ninguna solución.</p>
       <div className="pc-pizarra ec-sim ec10-sim">
         <p className="ec-centro"><span className="ec-sin-corte"><M t={texEc(a, b, c)} /></span></p>
-        <Parabola a={a} b={b} c={c} />
+        <Parabola a={a} b={b} c={c} H={140} />
         <p className="ec-centro ec10-d"><span className="ec-sin-corte"><M t={texD(a, b, c)} /></span> <span className="ec-sin-corte"><M t={`= ${d}`} /></span></p>
         <Veredicto d={d} vivo />
       </div>
@@ -239,7 +245,7 @@ function P2Simulador({ listo }) {
           <li key={k} data-visto={vistos.has(k) ? "1" : "0"}><i aria-hidden="true">{k}</i>{VEREDICTO[k].k}<span className="ec10-ok">{vistos.has(k) ? ", hallada" : ", por hallar"}</span></li>
         ))}
       </ul>
-      {pista && <p className="ec-nota ec10-pista">Pista para «una»: D = 0 pide b² = 4ac. Prueba a = 1, b = 2, c = 1.</p>}
+      {pista && <p ref={refPista} style={{ scrollMarginBottom: 96 }} className="ec-nota ec10-pista">Pista para «una»: D = 0 pide b² = 4ac. Prueba <span className="ec-sin-corte">a = 1, b = 2, c = 1</span>.</p>}
       <div ref={cierre} style={{ scrollMarginTop: 100, scrollMarginBottom: 96 }}>
         {todas && (
           <div className="ec-entra">
@@ -254,11 +260,11 @@ function P2Simulador({ listo }) {
 /* ── P3 · Ejemplo completo: 2x² − 3x − 5 = 0 ───────────────────────────── */
 const P3_PASOS = [
   { partes: [t("e", texEc(2, -3, -5))], lectura: "2 x al cuadrado menos 3 x menos 5 igual a 0",
-    porque: <>¿Cuántas soluciones tiene? Se leen los coeficientes, con su signo: <M t={`${A("a")} = ${A(2)}`} />, <M t={`${B("b")} = ${B(-3)}`} />, <M t={`${C("c")} = ${C(-5)}`} />.</> },
+    porque: <>¿Cuántas soluciones tiene? Se leen los coeficientes, con su signo: <span className="ec-sin-corte"><M t={`${A("a")} = ${A(2)}`} /></span>, <span className="ec-sin-corte"><M t={`${B("b")} = ${B(-3)}`} /></span>, <span className="ec-sin-corte"><M t={`${C("c")} = ${C(-5)}`} /></span>.</> },
   { partes: [t("d1", texD(2, -3, -5))], lectura: "D igual a menos 3 al cuadrado menos 4 por 2 por menos 5",
     porque: "Cada letra de b² − 4ac se cambia por su número. Los negativos van entre paréntesis." },
   { partes: [t("d2", `D = ${B(9)} + 40`)], lectura: "D igual a 9 más 40",
-    porque: "(−3)² = 9, positivo. Y −4 · 2 · (−5) = +40: como c es negativo, la resta se vuelve suma.",
+    porque: "(−3)² = 9, positivo. Y −4 · 2 · (−5) = +40: a y c tienen signos contrarios, así que −4ac suma.",
     pregunta: Q("ec10-q3") },
   { partes: [t("d3", "D = 49 > 0")], lectura: "D igual a 49, mayor que 0",
     porque: "D es positivo: la raíz √49 existe, y el ± da dos números distintos." },
@@ -336,7 +342,7 @@ function P5Solo({ listo }) {
       <div className="pc-pizarra ec-sim">
         <span className="pc-rotulo">Tu ecuación</span>
         <p className="ec-centro ec-grande"><span className="ec-sin-corte"><M t={texEc(3, 4, 2)} /></span></p>
-        <p className="ec-centro ec9-recuerda"><span className="ec-sin-corte"><M t={DISC} /></span></p>
+        <p className="ec-centro ec9-recuerda"><span className="ec10-para">Para contar:</span> <span className="ec-sin-corte"><M t={DISC} /></span></p>
       </div>
       <EntradaMate q={Q("ec10-q5")} etiqueta="Cuántas soluciones" teclas={TECLAS_NUM} placeholder="0, 1 o 2" ejercicio={P5_RES} onBien={() => { setBien(true); listo(); }} />
       {bien && (

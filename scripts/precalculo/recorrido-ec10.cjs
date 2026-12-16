@@ -24,20 +24,19 @@ const { chromium } = require('playwright');
   await p.waitForTimeout(3400); await s('p1-cierre');
   // P2 · simulador
   await sig(); await s('p2');
-  for (let i = 0; i < 6; i++) await boton('Bajar el coeficiente c', 250);
-  await s('p2-dos');
-  for (let i = 0; i < 4; i++) await boton('Subir el coeficiente b', 250);
-  await p.waitForTimeout(400); await s('p2-pista');
-  await p.getByLabel('el coeficiente c', { exact: true }).fill('1'); await p.waitForTimeout(500); await s('p2-una');
+  for (let i = 0; i < 8; i++) await boton('Subir el coeficiente b', 250);
+  await p.waitForTimeout(600); await s('p2-pista');
+  await p.getByLabel('el coeficiente c', { exact: true }).fill('-3'); await p.waitForTimeout(500); await s('p2-dos');
+  await p.getByLabel('el coeficiente b', { exact: true }).fill('2'); await p.getByLabel('el coeficiente c', { exact: true }).fill('1'); await p.waitForTimeout(500); await s('p2-una');
   await p.waitForTimeout(900); await s('p2-pregunta');
   await boton('√0 no existe en los reales', 900); await s('p2-q2-error');
-  await boton('+√0 y −√0 son el mismo número', 1200); await s('p2-q2-bien');
+  await boton('Sumar 0 o restar 0 da lo mismo', 1200); await s('p2-q2-bien');
   await boton('Bajar el coeficiente a', 400); await boton('Bajar el coeficiente a', 400); await s('p2-a-negativa');
   // P3 · ejemplo completo
   await sig(); await s('p3');
   await paso(); await paso(1500); await s('p3-pregunta');
   await boton('Negativo, porque c = −7', 900); await s('p3-q3-error');
-  await boton('Positivo, porque −4ac suma', 2700); await s('p3-q3-bien');
+  await boton('Positivo: b² y −4ac son positivos', 2700); await s('p3-q3-bien');
   await paso(); await s('p3-49'); await paso(); await s('p3-fin');
   await boton('Listo', 700);
   // P4 · falta un paso
