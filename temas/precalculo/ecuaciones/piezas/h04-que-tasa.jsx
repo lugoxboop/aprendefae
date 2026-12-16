@@ -23,7 +23,7 @@ export const ITEMS = [
     leyenda: "I interés · P lo invertido · r tasa · t años", ayuda: "\\div\\,(P\\cdot t)\\ \\text{a los dos lados}",
     pedida: "I/(P*t)", mostrar: "I/(P t)", teclas: ["I", "P", "t", "/", "(", ")", "·", "⌫"],
     tipicos: [{ resp: "I*P*t", retro: "r está multiplicada: para quitar P y t se divide." }, { resp: "I/P", retro: "Falta dividir también entre t." }, { resp: "P*t/I", retro: "Al revés: I queda arriba." }],
-    bienDespeje: "r = I/(P·t): P y t pasan dividiendo a los dos lados.",
+    bienDespeje: "r = I/(P·t): se divide entre P·t a los dos lados.",
     datos: "I = 6\\quad P = 40\\quad t = 3", calc: "r=\\dfrac{6}{40\\cdot 3}", pregunta: "¿Qué tasa hace falta? (en decimal)", num: "1/20",
     tipicosNum: [{ resp: "20", retro: "Al revés: 6 ÷ 120, no 120 ÷ 6." }, { resp: "1/2", retro: "Abajo va 40 · 3 = 120." }],
     bienNum: "r = 0,05, es decir 5 % al año (cifras inventadas)." },

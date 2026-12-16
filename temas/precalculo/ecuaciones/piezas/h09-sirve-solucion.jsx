@@ -30,20 +30,20 @@ const X = (v) => q(v);
 export const ITEMS = [
   { id: "s1", titulo: "Las tres sillas", tex: "\\dfrac{x}{x-3}=\\dfrac{3}{x-3}+2", mult: "x-3", queda: "x=3+2(x-3)", cand: [3], prohibidos: [3],
     lados: (x) => [div(X(x), res(X(x), q(3))), sum(div(q(3), res(X(x), q(3))), q(2))],
-    bien: "Se descarta 3: anula x − 3. No tiene solución.",
-    retroTodas: "Con x = 3 el denominador x − 3 da 0: no existe." },
+    bien: "3 anula x − 3: es una solución extraña. No tiene solución.",
+    retroTodas: "Con x = 3 el denominador x − 3 da 0: solución extraña." },
   { id: "s2", titulo: "Un cuarto del viaje", tex: "\\dfrac{1}{x}+\\dfrac{1}{2}=\\dfrac{3}{4}", mult: "4x", queda: "4+2x=3x", cand: [4], prohibidos: [0],
     lados: (x) => [sum(div(q(1), X(x)), q(1, 2)), q(3, 4)],
     bien: "Sirve: 4 no anula ningún denominador. Solo x = 0 está prohibido.",
     retroDescarta: { 4: "4 no anula x ni 2: 1/4 + 1/2 = 3/4." } },
   { id: "s3", titulo: "El cuadrado de la sala", tex: "\\dfrac{x^2}{x-1}=\\dfrac{1}{x-1}", mult: "x-1", queda: "x^2=1", cand: [1, -1], prohibidos: [1],
     lados: (x) => [div(mul(X(x), X(x)), res(X(x), q(1))), div(q(1), res(X(x), q(1)))],
-    bien: "Se descarta 1 (anula x − 1). Queda x = −1.",
-    retroTodas: "Con x = 1 los denominadores dan 0: no existe.", retroDescarta: { "-1": "−1 no anula x − 1: da −2. Sirve." } },
+    bien: "1 anula x − 1: es una solución extraña. Queda x = −1.",
+    retroTodas: "Con x = 1 los denominadores dan 0: solución extraña.", retroDescarta: { "-1": "−1 no anula x − 1: da −2. Sirve." } },
   { id: "s4", titulo: "Dos por delegado", tex: "\\dfrac{2x}{x-1}-\\dfrac{2}{x-1}=x", mult: "x-1", queda: "x^2-3x+2=0", cand: [1, 2], prohibidos: [1],
     lados: (x) => [res(div(mul(q(2), X(x)), res(X(x), q(1))), div(q(2), res(X(x), q(1)))), X(x)],
-    bien: "Se descarta 1 (anula x − 1). Queda x = 2.",
-    retroTodas: "Con x = 1 el denominador x − 1 da 0: no existe.", retroDescarta: { 2: "2 no anula x − 1: 4 − 2 = 2. Sirve." } },
+    bien: "1 anula x − 1: es una solución extraña. Queda x = 2.",
+    retroTodas: "Con x = 1 el denominador x − 1 da 0: solución extraña.", retroDescarta: { 2: "2 no anula x − 1: 4 − 2 = 2. Sirve." } },
   { id: "s5", titulo: "Seis por grupo", tex: "\\dfrac{6}{x+2}=x-3", mult: "x+2", queda: "x^2-x-12=0", cand: [4, -3], prohibidos: [-2],
     lados: (x) => [div(q(6), sum(X(x), q(2))), res(X(x), q(3))],
     bien: "Las dos sirven: solo x = −2 está prohibido.",
@@ -94,8 +94,8 @@ export default function H09SirveSolucion({ pieza, terminar, onFallo }) {
           </div>
         }
         papel="analista de presupuestos de la cumbre"
-        contexto="El pasante resolvió ecuaciones con x en el denominador: multiplicó por el denominador y halló candidatos. Pero un x que hace 0 un denominador no sirve."
-        reto="Toca los candidatos que se descartan." />
+        contexto="El pasante multiplicó por el denominador y halló candidatos. Un candidato prohibido, que hace 0 un denominador, es una solución extraña."
+        reto="Toca las soluciones extrañas para descartarlas." />
     );
   }
 
@@ -150,7 +150,7 @@ export default function H09SirveSolucion({ pieza, terminar, onFallo }) {
         <div className="of-escena of-cae" style={{ padding: 12, display: "grid", gridTemplateColumns: "auto 1fr", gap: 8, alignItems: "center" }} data-comprueba>
           <Gato tamano={70} animo="feliz" />
           <div style={{ minWidth: 0 }}>
-            <p className="of-rotulo" style={{ marginBottom: 4 }}>El gato prueba en la original</p>
+            <p className="of-rotulo" style={{ marginBottom: 4 }}>El gato prueba en la ecuación original</p>
             <table className="h09-tabla"><thead><tr><th>x</th><th>izq.</th><th>der.</th><th>¿Sirve?</th></tr></thead><tbody>
               {it.cand.map((c) => { const [a, b] = it.lados(c); const ok = a && b && a.n === b.n && a.d === b.d; return (
                 <tr key={c}><td>{verNumero(c)}</td><td>{a ? verNumero(a) : "÷ 0"}</td><td>{b ? verNumero(b) : "÷ 0"}</td><td style={{ color: ok ? "#4FC2B2" : "#F28B6A" }}>{ok ? "✓ sí" : a && b ? "✗ no" : "✗ no existe"}</td></tr>

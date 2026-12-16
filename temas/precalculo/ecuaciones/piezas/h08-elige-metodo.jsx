@@ -19,10 +19,10 @@ import { BotonSeguir, CSS_EA, Hoja, useRonda } from "./comun/presupuesto.jsx";
 import { CSS_SO, PreguntaSoluciones } from "./comun/soluciones.jsx";
 
 const METODOS = [
-  { id: "factorizar", nombre: "Factorizar", icono: "( )( )", cuando: "producto = 0" },
   { id: "raiz", nombre: "Raíz cuadrada", icono: "±√", cuando: "un cuadrado = número" },
+  { id: "factorizar", nombre: "Factorizar", icono: "( )( )", cuando: "se factoriza fácil" },
   { id: "completar", nombre: "Completar el cuadrado", icono: "▣", cuando: "a = 1 y b par" },
-  { id: "formula", nombre: "Fórmula", icono: "−b±√", cuando: "siempre sirve" },
+  { id: "formula", nombre: "Fórmula cuadrática", icono: "−b±√", cuando: "siempre sirve" },
 ];
 
 /* paso: primer paso de cada método (TeX). retro ≤ 15 palabras. */
