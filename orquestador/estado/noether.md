@@ -1,4 +1,10 @@
-2026-12-15 23:45 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+2026-12-16 07:38 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Turno 2026-12-16 07:00 · Precálculo T6 · rama claude/project-thread-5nwayg (base = rama de Q9, #1054), PR #1055 sin publicar
+- **Q10 El discriminante** hecho y marcado. Predice y revela «¿siempre dos?» (x² − 2x + 3 = 0 pide √(−8); el gato no halla cuadrado negativo; la curva no toca y = 0), simulador a, b, c con la curva y = ax² + bx + c y el veredicto 2 · 1 · 0 en vivo (reto: las tres salidas), ejemplo completo 2x² − 3x − 5 = 0 → 49 con transferencia del signo de −4ac, falta un paso (D = 0 en 4x² − 12x + 9) y tú solo 3x² + 4x + 2 = 0 → 0 con ficha. Frío PASA (q3 en 3.ª); verificador: 0 de 676 combinaciones malas a 320 y 375 tras 2 rondas de arreglos. Videos /mnt/project-files/precalculo/q10-discriminante-*.mp4.
+- Componente nuevo `Parabola` en Q10 (exportable si T10 función cuadrática lo quiere).
+- Siguiente: Q11 elegir el método (diagrama de decisión + práctica mezclada).
+
 
 ## Turno 2026-12-15 23:05 · Precálculo T6 · rama claude/project-thread-00guz6 (base = rama de Q8, #1052), PR sin publicar
 - **Q9 La fórmula cuadrática** hecho y marcado. Deducción con letras (completar el cuadrado en ax² + bx + c = 0, 8 pasos) con su gemelo en números 2x² + 7x + 3 = 0 arriba, paso a paso; predice y revela de la raya (Teo divide solo la raíz en x² − 2x − 8 = 0 → 5 y −1; la raya rosa crece hasta cubrir −b → 4 y −2); la fórmula directa en el gemelo con transferencia sobre −b; falta un paso (b² − 4ac = 64) y tú solo 2x² − x − 6 = 0 → 2, −3/2 con ficha. Frío PASA 3.ª; verificador PASA 3.ª. Videos /mnt/project-files/precalculo/q9-formula-cuadratica-*.mp4.
