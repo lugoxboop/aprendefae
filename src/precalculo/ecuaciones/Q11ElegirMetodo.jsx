@@ -62,7 +62,7 @@ const EC = {
 
 /* ── El diagrama: cuatro preguntas en orden; se para en el primer «sí» ── */
 export const METODOS = [
-  { id: "raiz", pregunta: "¿Es un cuadrado = número?", cuando: <>como <M t={`${A("x^2")} = ${C(25)}`} /> o <M t={`(${B("x")} + ${C(2)})^2 = ${C(9)}`} /></>, metodo: "Raíz cuadrada" },
+  { id: "raiz", pregunta: "¿Es un cuadrado = número?", cuando: <>como <M t={`${A("x^2")} = ${C(25)}`} /> o <M t={`(${B("x")} + ${C(5)})^2 = ${C(4)}`} /></>, metodo: "Raíz cuadrada" },
   { id: "factorizar", pregunta: "¿Se factoriza fácil?", cuando: "con 0 a un lado: factor común, o dos números", metodo: "Factorizar" },
   { id: "completar", pregunta: "¿a = 1 y b par?", cuando: "la esquina (b/2)² sale entera", metodo: "Completar el cuadrado" },
   { id: "formula", pregunta: "Si no:", cuando: "siempre sirve", metodo: "Fórmula cuadrática" },
@@ -155,7 +155,7 @@ function P1Dos({ listo }) {
       </div>
       {fase >= 3 && (
         <AlaVistaTras ms={1800}>
-          <p className="pc-porque">Los dos llegan a 5 y −5. La fórmula sirve <strong>siempre</strong>, pero aquí no hay término en x: queda un cuadrado igual a un número, y la raíz llega en dos renglones. La <strong>forma</strong> de la ecuación dice qué camino es corto.</p>
+          <p className="pc-porque">La fórmula sirve <strong>siempre</strong>, pero aquí no hay término en x: queda un cuadrado igual a un número, y la raíz llega en dos renglones. La <strong>forma</strong> de la ecuación dice qué camino es corto.</p>
           <FinTras ms={1200} listo={listo} />
         </AlaVistaTras>
       )}
@@ -195,6 +195,8 @@ function P3Recorre({ listo }) {
   const refAviso = useRef(null);
   const refFin = useRef(null);
   useEffect(() => { if (aviso) { const tt = verAhora(refAviso.current, "nearest", 80); return () => clearTimeout(tt); } return undefined; }, [aviso]);
+  const refAuto = useRef(null);
+  useEffect(() => { if (nodo === 2) { const tt = verAhora(refAuto.current, "start", 500); return () => clearTimeout(tt); } return undefined; }, [nodo]);
   useEffect(() => { if (nodo === 3) { const tt = verAhora(refFin.current, "start", 300); return () => clearTimeout(tt); } return undefined; }, [nodo]);
   const responder = (si) => {
     if (si) { setAviso({ tipo: "error", texto: P3_NO[nodo].si }); return; }
@@ -207,7 +209,6 @@ function P3Recorre({ listo }) {
         <span className="pc-rotulo">Recórrelo tú</span>
         <p className="ec-centro ec-grande"><span className="ec-sin-corte"><M t={EC.p3} /></span></p>
       </div>
-      <DiagramaMetodo actual={nodo} sale={nodo === 3 ? 3 : null} />
       {nodo < 2 && (
         <div className="ec11-sino" role="group" aria-label={METODOS[nodo].pregunta}>
           <p className="pc-pregunta">Pregunta {nodo + 1}: {METODOS[nodo].pregunta}</p>
@@ -220,8 +221,9 @@ function P3Recorre({ listo }) {
       <div ref={refAviso} style={{ scrollMarginBottom: 96 }}>
         {aviso && nodo < 3 && <Banda tipo={aviso.tipo}>{aviso.texto}</Banda>}
       </div>
+      <DiagramaMetodo actual={nodo} sale={nodo === 3 ? 3 : null} />
       {nodo === 2 && (
-        <div className="ec-entra">
+        <div ref={refAuto} className="ec-entra" style={{ scrollMarginTop: 100, scrollMarginBottom: 96 }}>
           <Autoexplicacion q={Q("ec11-q2")} onBien={() => setTimeout(() => { setAviso(null); setNodo(3); }, suave() ? 1600 : 40)} />
         </div>
       )}
@@ -247,7 +249,7 @@ const MEZCLA = [
   { q: "ec11-q3", tex: EC.mx1, sale: 1, paso: `(${B("x")} - ${C(4)})(${B("x")} + ${C(3)}) = 0`, fin: "x = 4 o x = −3" },
   { q: "ec11-q4", tex: EC.mx2, sale: 0, paso: `${B("x")} + ${C(2)} = \\pm ${C(3)}`, fin: "x = 1 o x = −5" },
   { q: "ec11-q5", tex: EC.mx3, sale: 3, paso: `${L("x")} = ${fr(`${B(2)} \\pm \\sqrt{52}`, A(6))}`, fin: "D = 4 + 48 = 52" },
-  { q: "ec11-q6", tex: EC.mx4, sale: 2, paso: `(${B("x")} + ${C(2)})^2 = ${C(5)}`, fin: "se suma 4 a los dos lados" },
+  { q: "ec11-q6", tex: EC.mx4, sale: 2, paso: `(${B("x")} + ${C(2)})^2 = ${C(5)}`, op: "+ 4 a los dos lados", fin: "x + 2 = ±√5" },
 ];
 function P4Mezcla({ listo }) {
   const [k, setK] = useState(0);
@@ -272,7 +274,7 @@ function P4Mezcla({ listo }) {
             <DiagramaMetodo sale={it.sale} titulo="Dónde se para" />
             <div className="pc-pizarra ec-lista">
               <span className="pc-rotulo">Primer paso</span>
-              <p className="ec-centro"><span className="ec-sin-corte"><M t={it.paso} /></span></p>
+              <p className="ec-centro"><span className="ec-sin-corte"><M t={it.paso} /></span>{it.op && <> <span className="ec-op-chica">{it.op}</span></>}</p>
               <p className="ec-nota ec-centro-txt">{it.fin}</p>
             </div>
             {k < MEZCLA.length - 1
@@ -301,7 +303,7 @@ const P5_RES = {
     if (!l || !l.length) return { estado: "ilegible", mensaje: "No alcanzo a leerlas. Escribe los números separados por una coma, por ejemplo 3, −8." };
     const malo = l.find((v) => izqP5(v) !== 18);
     if (malo !== undefined) {
-      if (malo === 10 || malo === -8) return { estado: "error", mensaje: "Primero ÷ 2 a los dos lados: (x − 1)² = 9, no 81. Luego la raíz." };
+      if (malo === 10 || malo === -8) return { estado: "error", mensaje: "Falta la raíz: (x − 1)² = 9 da x − 1 = ±3, no ±9." };
       return { estado: "error", mensaje: `Con x = ${sinMenos(malo)} no cumple: 2(x − 1)² da ${sinMenos(izqP5(malo))}, no 18.` };
     }
     const hay = new Set(l);

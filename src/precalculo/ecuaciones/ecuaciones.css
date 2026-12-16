@@ -235,3 +235,7 @@
 .pc .ec11-botones .pc-boton { flex: 1; }
 .pc .ec11-seguir { display: flex; margin-top: 10px; }
 @media (prefers-reduced-motion: reduce) { .pc .ec11-diag li { transition: none; } }
+.pc .ec11-diag li { padding: 5px 8px; }
+.pc .ec11-diag ol { gap: 5px; }
+.pc .ec11-diag li[data-estado="no"] small { display: none; }
+.pc .ec11-preg, .pc .ec11-met { grid-column: 2; }
