@@ -65,7 +65,7 @@ export default function PasoAPaso({ pasos, onFin, onPaso, onEstado }) {
         </>
       ) : (
         <>
-          {paso.porque && <p className="pc-porque">{pegar(paso.porque)}</p>}
+          {paso.porque && <p className="pc-porque">{typeof paso.porque === "string" ? pegar(paso.porque) : paso.porque}</p>}
           {paso.pregunta && <div ref={preg} style={{ scrollMarginBottom: 96 }}><Autoexplicacion key={i} q={paso.pregunta.pregunta ? paso.pregunta : undefined} pregunta={paso.pregunta.texto ?? paso.pregunta.pregunta} opciones={paso.pregunta.opciones} onBien={marcar} /></div>}
         </>
       )}

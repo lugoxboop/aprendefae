@@ -6629,6 +6629,21 @@ export const PAQUETES = {
         "archivo": "piezas/a04-casos-especiales.jsx"
       },
       {
+        "id": "pc-ec-a05-despejar",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Despejar una variable de una fórmula",
+        "concepto": "precalculo/despejar-formula",
+        "subtema": "lineales",
+        "orden": 5,
+        "bases": [
+          "precalculo/ecuacion-lineal"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/a05-despejar.jsx"
+      },
+      {
         "id": "pc-ec-h01-balanza-dias",
         "tipo": "hacer",
         "formato": "componente",
@@ -13990,6 +14005,7 @@ export const COMPONENTES = {
   "pc-ec-a02-lineales": () => import("../../temas/precalculo/ecuaciones/piezas/a02-lineales.jsx"),
   "pc-ec-a03-fracciones": () => import("../../temas/precalculo/ecuaciones/piezas/a03-fracciones.jsx"),
   "pc-ec-a04-casos-especiales": () => import("../../temas/precalculo/ecuaciones/piezas/a04-casos-especiales.jsx"),
+  "pc-ec-a05-despejar": () => import("../../temas/precalculo/ecuaciones/piezas/a05-despejar.jsx"),
   "pc-ec-h01-balanza-dias": () => import("../../temas/precalculo/ecuaciones/piezas/h01-balanza-dias.jsx"),
   "pc-ec-h02-libreta-lineal": () => import("../../temas/precalculo/ecuaciones/piezas/h02-libreta-lineal.jsx"),
   "pc-ec-h03-una-ninguna-infinitas": () => import("../../temas/precalculo/ecuaciones/piezas/h03-una-ninguna-infinitas.jsx"),

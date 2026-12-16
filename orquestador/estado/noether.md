@@ -1,4 +1,8 @@
-2026-12-15 15:29 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+2026-12-15 17:41 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Turno 2026-12-15 17:00 · Precálculo T6 · rama claude/project-thread-ogt2cd (base = rama de Q4, #1045), PR #1048 sin publicar
+- **Q5 Despejar una variable de una fórmula** hecho y marcado. Problema antes «cada letra es un número» (72 = 300 · r · 4 con números y luego los mismos pasos con letras → r = I/(P·t)), predice y revela de despejar a medias (I/P = r · t, el gato lo comprueba), ejemplo completo C = F + v · q → q con autoexplicación, falta un paso p = (a + b)/2 → b = 2p − a y tú solo I = P · r · t → P con ficha. Frío PASA 2.ª; verificador PASA 3.ª. Videos /mnt/project-files/precalculo/q5-despejar-*.mp4.
+- Siguiente: Q7 dividir entre x pierde soluciones (Q6 = F10 del piloto, ya marcada).
 
 ## Turno 2026-12-15 15:10 · Precálculo T6 · rama claude/project-thread-tjtu4j (base = rama de Q3, #1043), PR #1045 sin publicar
 - **Q4 Sin solución e infinitas soluciones** hecho y marcado. Problema antes en la balanza (x + 3 = x + 5 nunca se nivela → 3 = 5), predice y revela de «−6 = −6 da x = 0» (3(x − 2) = 3x − 6 nivelada con cualquier x), las tres salidas lado a lado (1 · 0 · ∞) con transferencia abierta (6x − 4 = ▢ + 6x → −4) y «¿error de cuentas?» con ficha. Frío PASA 1.ª; verificador NO PASA 1.ª (chip «repartir» en rosa) y PASA 2.ª. Videos /mnt/project-files/precalculo/q4-casos-especiales-*.mp4.
