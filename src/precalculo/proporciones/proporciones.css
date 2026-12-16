@@ -73,3 +73,9 @@
 .pc .pp-cruz-cuenta { display: flex; flex-wrap: wrap; gap: 2px 12px; font-size: 15px; }
 .pc .pp-teo-dice { margin: 0; flex: 1 1 0; min-width: 0; }
 @media (prefers-reduced-motion: reduce) { .pc .pp-medidor-barra { transition: none; } }
+.pc .pp-hoja .of-rotulo { font-size: 14px; letter-spacing: .06em; }
+.pc .pp-hoja .pr-tabla td.pr-op { width: 52px; }
+.pc .pp-hoja .pr-op { padding: 3px 4px; }
+/* Verificador P2: icono de la predicción errada en coral (el ámbar es la constante); rótulos a 14 px. */
+.pc .pp-pred .pc-banda[data-tipo="casi"] { --pc-warn: var(--pc-err); }
+.pc .pp-sim .pc-rotulo, .pc label.pc-rotulo, .pc .pc-paso-num { font-size: 14px; }

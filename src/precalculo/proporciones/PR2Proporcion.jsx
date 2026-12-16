@@ -92,7 +92,7 @@ function P1Termos({ listo }) {
       <div className="pp-pred"><PrediccionVista q={q} onElegir={(o) => setOp((e) => e || o)} /></div>
       {op && (
         <div ref={piz} className="pp-sim" style={{ scrollMarginTop: 12, scrollMarginBottom: 96 }}>
-          <Tabla filas={[{ a: 3, b: 8 }, { a: 9, b: 24 }]} ops={[{ texto: "× 3" }]} rotulo="La misma operación en las dos columnas"
+          <Tabla filas={[{ a: 3, b: 8 }, { a: 9, b: 24 }]} ops={[{ texto: "× 3" }]} rotulo="Lo mismo a las dos"
             etiqueta="Tabla: de 3 a 9 termos es por 3; de 8 a 24 delegados también es por 3." />
         </div>
       )}
@@ -153,7 +153,7 @@ function P2Simulador({ listo }) {
       <div ref={preg} style={{ scrollMarginTop: 12, scrollMarginBottom: 96 }}>
         {listos && (
           <>
-            <div className="pp-aire"><Banda tipo="bien">Multiplicar las dos columnas deja cada termo con <strong>8/3</strong> de delegado. Sumar lo mismo cambia la razón: con + 6, cada termo atiende a menos gente.</Banda></div>
+            <div className="pp-aire"><Banda tipo="bien">Al multiplicar las dos columnas, cada termo sigue atendiendo <strong>8/3</strong>: unos 2,7 delegados por termo. Al sumar, la razón cambia: con + 6, cada termo atiende a menos gente.</Banda></div>
             <EntradaMate q={Q("pr2-q2")} ejercicio={P2_RES} teclas={false} placeholder="Un número" onBien={() => { setBien(true); listo(); }} />
           </>
         )}
@@ -169,8 +169,8 @@ function P2Simulador({ listo }) {
 }
 
 /* ── P3 · Por qué funcionan los productos cruzados (ejemplo resuelto) ── */
-const fL = (cancel) => ({ k: "fL", tex: `${fac(cancel ? "\\cancel{8}" : "8")} ${fac("\\cdot")} ${fac("24")} \\cdot` });
-const fR = (cancel) => ({ k: "fR", tex: `${fac("8")} ${fac("\\cdot")} ${fac(cancel ? "\\cancel{24}" : "24")} \\cdot` });
+const fL = (cancel) => ({ k: "fL", tex: `${fac(cancel ? "\\cancel{8}" : "8")} ${fac("\\cdot")} ${fac("24")} \\cdot\\,` });
+const fR = (cancel) => ({ k: "fR", tex: `${fac("8")} ${fac("\\cdot")} ${fac(cancel ? "\\cancel{24}" : "24")} \\cdot\\,` });
 const PASOS = [
   { partes: [{ k: "L", tex: fr(3, 8) }, { k: "e", op: "=" }, { k: "R", tex: fr(9, 24) }],
     lectura: "3 octavos igual a 9 veinticuatroavos",
@@ -219,7 +219,7 @@ function P3Cruzados({ listo }) {
       <div ref={cruces} style={{ scrollMarginTop: 12, scrollMarginBottom: 96 }}>
         {bien && (
           <div className="pc-pizarra pp-sim pp-entra">
-            <span className="pc-rotulo">Los productos cruzados de la libreta</span>
+            <span className="pc-rotulo">En cruz</span>
             <ul className="pp-cruces">
               {CRUCES.map((x) => (
                 <li key={x.tex} data-ok={x.ok ? "1" : "0"}>
@@ -234,7 +234,7 @@ function P3Cruzados({ listo }) {
       </div>
       {bien && (
         <AlaVistaTras ms={2600}>
-          <p className="pc-porque">Sumar lo mismo arriba y abajo (6/8, 8/10) o voltear la razón (6/4) cambia el cociente. Solo 10/15 conserva la razón: es 4/6 con las dos partes × 2,5.</p>
+          <p className="pc-porque">Sumar lo mismo arriba y abajo (6/8, 8/10) o voltear la razón (6/4) cambia el cociente. Solo 10/15 conserva la razón: es 4/6 con las dos partes × 2,5.</p>
           <FinTras ms={1200} listo={listo} />
         </AlaVistaTras>
       )}
@@ -257,7 +257,7 @@ function P4Solo({ listo }) {
   const [bien, setBien] = useState(false);
   return (
     <>
-      <Tabla filas={[{ a: 6, b: 15 }, { a: null, b: 40 }]} colA="intérpretes" colB="delegados" rotulo="Los intérpretes de la cumbre"
+      <Tabla filas={[{ a: 6, b: 15 }, { a: null, b: 40 }]} colA="intérpretes" colB="delegados" rotulo="Los intérpretes"
         etiqueta="Tabla: 6 intérpretes para 15 delegados; cuántos intérpretes para 40 delegados." />
       <EntradaMate q={Q("pr2-q4")} ejercicio={P4_RES} teclas={false} placeholder="Un número" onBien={() => { setBien(true); listo(); }} />
       {bien && (
