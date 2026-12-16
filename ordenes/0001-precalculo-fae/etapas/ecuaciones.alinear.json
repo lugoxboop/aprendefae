@@ -23,8 +23,8 @@
     {
       "id": "h10",
       "titulo": "Cinco pasos de Q13",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1067"
     },
     {
       "id": "h01-h06",
@@ -35,5 +35,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-16T22:10:50.403Z"
+  "actualizado": "2026-12-16T22:10:52.998Z"
 }
