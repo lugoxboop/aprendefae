@@ -162,6 +162,24 @@
       "archivo": "piezas/a10-discriminante.jsx"
     },
     {
+      "id": "pc-ec-a11-elegir-metodo",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Elegir el método",
+      "concepto": "precalculo/elegir-metodo-cuadratica",
+      "subtema": "cuadraticas",
+      "orden": 11,
+      "bases": [
+        "precalculo/producto-cero",
+        "precalculo/perder-soluciones",
+        "precalculo/completar-cuadrado",
+        "precalculo/formula-cuadratica"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a11-elegir-metodo.jsx"
+    },
+    {
       "id": "pc-ec-h01-balanza-dias",
       "tipo": "hacer",
       "formato": "componente",

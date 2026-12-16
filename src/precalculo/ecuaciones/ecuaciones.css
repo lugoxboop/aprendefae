@@ -220,3 +220,34 @@
 /* Q10 · a 320 en la plantilla: «y = 0» del SVG ≥ 12 px en pantalla y las tres salidas pasan de línea si no caben */
 .pc .ec10-eje-txt { font-size: 17px; }
 .pc .ec10-reto { flex-wrap: wrap; }
+/* ── Q11 · elegir el método: el diagrama de cuatro preguntas ── */
+.pc .ec11-diag ol { margin: 0; padding: 0; display: grid; gap: 6px; }
+.pc .ec11-diag li { list-style: none; display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 2px 8px; align-items: start; padding: 7px 8px;
+  border-radius: 10px; border: 1.5px solid var(--pc-borde); color: var(--pc-ink2); transition: border-color .3s, background .3s, opacity .3s; }
+.pc .ec11-num { grid-row: span 2; display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 13px; background: var(--pc-s2);
+  font: 700 14px var(--pc-mono); color: var(--pc-ink); }
+.pc .ec11-preg { display: grid; gap: 1px; }
+.pc .ec11-preg strong { font-size: 16px; color: var(--pc-ink); }
+.pc .ec11-preg small { font-size: 14px; color: var(--pc-ink2); }
+.pc .ec11-met { font: 700 15px var(--pc-sans); color: var(--pc-ink); }
+.pc .ec11-si { color: var(--pc-ink2); font-weight: 600; margin-right: 4px; }
+.pc .ec11-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.pc .ec11-diag li[data-estado="actual"] { border-color: var(--pc-accent); background: var(--pc-accent-soft); }
+.pc .ec11-diag li[data-estado="no"] { opacity: .65; border-style: dashed; }
+.pc .ec11-diag li[data-estado="no"] .ec11-num { color: var(--pc-ink2); }
+.pc .ec11-diag li[data-estado="sale"] { border-color: var(--pc-ok); background: var(--pc-ok-soft); }
+.pc .ec11-diag li[data-estado="sale"] .ec11-met { color: var(--pc-ok); }
+.pc .ec11-diag li[data-estado="sale"] .ec11-num { background: var(--pc-ok); color: var(--pc-bg); }
+.pc .ec11-diag + .pc-pizarra { margin-top: 10px; }
+.pc .ec11-sino { margin-top: 10px; }
+.pc .ec11-botones { display: flex; gap: 10px; }
+.pc .ec11-botones .pc-boton { flex: 1; }
+.pc .ec11-seguir { display: flex; margin-top: 10px; }
+@media (prefers-reduced-motion: reduce) { .pc .ec11-diag li { transition: none; } }
+.pc .ec11-diag li { padding: 5px 8px; }
+.pc .ec11-diag ol { gap: 5px; }
+.pc .ec11-diag li[data-estado="no"] small { display: none; }
+.pc .ec11-preg, .pc .ec11-met { grid-column: 2; }
+
+/* Q11 · a 320 en la plantilla (columna de 288 px): rótulos largos en una línea */
+@media (max-width: 359px) { .pc .ec11-rotulo { letter-spacing: 0; } }
