@@ -1,4 +1,8 @@
-2026-12-15 19:41 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+2026-12-15 21:25 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Turno 2026-12-15 21:05 · Precálculo T6 · rama claude/project-thread-p437u7 (base = rama de Q7, #1050), PR sin publicar
+- **Q8 Completar el cuadrado** hecho y marcado. Simulador del piso (x² + 8x = 20: la tira se parte, la mitad gira y baja, el estudiante prueba el lado de la esquina hasta que 4 cierra; + 16 a los dos lados → (x + 4)² = 36), predice y revela del ± (Teo da solo x = 2; (−6)² = 36 → −10, el gato lo comprueba), ejemplo completo x² + 12x = 28 con transferencia (x² + 10x → 25), falta un paso x² + 14x = 32 (49) y tú solo x² + 2x = 35 → 5, −7 con ficha. Frío PASA 2.ª; verificador NO PASA 1.ª (botones sin estilo, rótulo partido) → corregido. Videos /mnt/project-files/precalculo/q8-completar-cuadrado-*.mp4.
+- Siguiente: Q9 fórmula cuadrática (puede reutilizar `PisoCuadrado`).
 
 ## Turno 2026-12-15 19:10 · Precálculo T6 · rama claude/project-thread-xhupzv (base = rama de Q5, #1048), PR #1050 sin publicar
 - **Q7 Dividir entre x pierde soluciones** hecho y marcado. Predice y revela en la balanza (x² = 4x se nivela con 4 y con 0; el ÷ x de Teo era ÷ 0), ejemplo completo x² = 7x sin dividir (todo a un lado → x(x − 7) = 0 → producto cero) con autoexplicación, transferencia «¿qué solución perdió Teo?» al dividir entre x − 1 (→ 1) y tú solo 4x² = 24x → 0, 6 con ficha. Frío PASA 2.ª; verificador PASA 3.ª. Videos /mnt/project-files/precalculo/q7-perder-soluciones-*.mp4.

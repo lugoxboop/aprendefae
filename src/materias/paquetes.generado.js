@@ -6660,6 +6660,22 @@ export const PAQUETES = {
         "archivo": "piezas/a07-perder-soluciones.jsx"
       },
       {
+        "id": "pc-ec-a08-completar-cuadrado",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Completar el cuadrado",
+        "concepto": "precalculo/completar-cuadrado",
+        "subtema": "cuadraticas",
+        "orden": 8,
+        "bases": [
+          "precalculo/cuadrado-binomio",
+          "precalculo/resolver-ecuacion"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/a08-completar-cuadrado.jsx"
+      },
+      {
         "id": "pc-ec-h01-balanza-dias",
         "tipo": "hacer",
         "formato": "componente",
@@ -14023,6 +14039,7 @@ export const COMPONENTES = {
   "pc-ec-a04-casos-especiales": () => import("../../temas/precalculo/ecuaciones/piezas/a04-casos-especiales.jsx"),
   "pc-ec-a05-despejar": () => import("../../temas/precalculo/ecuaciones/piezas/a05-despejar.jsx"),
   "pc-ec-a07-perder-soluciones": () => import("../../temas/precalculo/ecuaciones/piezas/a07-perder-soluciones.jsx"),
+  "pc-ec-a08-completar-cuadrado": () => import("../../temas/precalculo/ecuaciones/piezas/a08-completar-cuadrado.jsx"),
   "pc-ec-h01-balanza-dias": () => import("../../temas/precalculo/ecuaciones/piezas/h01-balanza-dias.jsx"),
   "pc-ec-h02-libreta-lineal": () => import("../../temas/precalculo/ecuaciones/piezas/h02-libreta-lineal.jsx"),
   "pc-ec-h03-una-ninguna-infinitas": () => import("../../temas/precalculo/ecuaciones/piezas/h03-una-ninguna-infinitas.jsx"),
