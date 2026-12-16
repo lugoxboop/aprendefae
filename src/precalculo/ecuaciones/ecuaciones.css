@@ -216,3 +216,7 @@
 .pc .ec10-veredicto i, .pc .ec10-reto i { color: var(--pc-ink); }
 .pc .ec10-para { font: 600 14px var(--pc-sans); color: var(--pc-ink2); }
 .pc .ec10-mandos { gap: 2px; margin-top: 6px; }
+
+/* Q10 · a 320 en la plantilla: «y = 0» del SVG ≥ 12 px en pantalla y las tres salidas pasan de línea si no caben */
+.pc .ec10-eje-txt { font-size: 17px; }
+.pc .ec10-reto { flex-wrap: wrap; }
