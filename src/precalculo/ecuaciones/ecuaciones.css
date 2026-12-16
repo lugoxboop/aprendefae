@@ -257,8 +257,8 @@
 .pc .ec12-dos .ec-lado { justify-self: start; }
 .pc .ec12-rosa { color: var(--t-fac); text-transform: none; letter-spacing: 0; }
 .pc .ec12-filas { display: grid; gap: 6px; border-top: 1px solid var(--pc-borde); padding-top: 8px; }
-.pc .ec12-filas p { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 6px; font-size: 18px; min-height: 44px; }
-.pc .ec12-filas .ec-lado { font-size: 13px; white-space: nowrap; }
+.pc .ec12-filas p { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 8px; font-size: 17px; min-height: 44px; }
+.pc .ec12-filas .ec-lado { font-size: 14px; white-space: nowrap; }
 .pc .ec12-filas .ec12-xval { display: block; min-height: 0; font: 600 15px var(--pc-sans); color: var(--pc-ink2); }
 .pc .ec12-ver { font: 600 14px var(--pc-sans); color: var(--pc-ink2); border: 1.5px solid var(--pc-borde); border-radius: 8px; padding: 2px 7px; white-space: nowrap; }
 .pc .ec12-ver.ec12-si { color: var(--pc-ink); border-color: var(--t-lin); }
