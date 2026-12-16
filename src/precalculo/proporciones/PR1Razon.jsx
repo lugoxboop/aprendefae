@@ -70,7 +70,7 @@ function P1Fraccion({ listo }) {
         <p className="pp-leyenda"><span className="t-lin">negociadores</span> : <span className="t-cuad pp-raya">asesores</span></p>
       </div>
       <Enunciado q={q} datos={false} />
-      <PrediccionVista q={q} onElegir={(o) => setOp((e) => e || o)} />
+      <div className="pp-pred"><PrediccionVista q={q} onElegir={(o) => setOp((e) => e || o)} /></div>
       {op && (
         <div ref={piz} className="pc-pizarra pp-sim" style={{ scrollMarginTop: 12, scrollMarginBottom: 96 }}>
           <span className="pc-rotulo">En cintas iguales</span>
@@ -128,7 +128,7 @@ function P2Cintas({ listo }) {
       <div ref={preg} style={{ scrollMarginTop: 12, scrollMarginBottom: 96 }}>
         {listos && (
           <>
-            <Banda tipo="bien">Crece la delegación, no la razón: siempre <strong>4 : 3</strong> y siempre <strong>4/7</strong> de negociadores. Cada cinta vale lo mismo.</Banda>
+            <div className="pp-aire"><Banda tipo="bien">Crece la delegación, no la razón: siempre <strong>4 : 3</strong> y siempre <strong>4/7</strong> de negociadores. Cada cinta vale lo mismo.</Banda></div>
             <EntradaMate q={Q("pr1-q2")} ejercicio={P2_RES} teclas={false} placeholder="Un número" onBien={() => { setBien(true); listo(); }} />
           </>
         )}

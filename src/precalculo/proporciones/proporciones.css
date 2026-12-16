@@ -46,3 +46,7 @@
   .pc .pp-informe { font-size: 17px; }
   .pc .pp-teo .mascota, .pc .pp-teo svg:first-child { max-width: 56px; }
 }
+/* Ficha: notas a 14 px (la común trae 13; pedido en #959). Predicción errada en coral: el ámbar es la constante del tema. */
+.pc .pc-ficha-item small { font-size: 14px; }
+.pc .pp-pred .pc-banda[data-tipo="casi"] { background: var(--pc-err-soft); border-color: var(--pc-err); }
+.pc .pp-aire { margin: 4px 0 14px; }
