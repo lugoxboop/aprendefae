@@ -180,6 +180,23 @@
       "archivo": "piezas/a11-elegir-metodo.jsx"
     },
     {
+      "id": "pc-ec-a12-ecuacion-racional",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Ecuaciones con fracciones algebraicas",
+      "concepto": "precalculo/ecuacion-racional",
+      "subtema": "aplicaciones",
+      "orden": 12,
+      "bases": [
+        "precalculo/lineal-con-fracciones",
+        "precalculo/expresion-racional",
+        "precalculo/suma-racional"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a12-ecuacion-racional.jsx"
+    },
+    {
       "id": "pc-ec-h01-balanza-dias",
       "tipo": "hacer",
       "formato": "componente",

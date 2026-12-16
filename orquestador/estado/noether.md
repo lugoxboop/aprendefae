@@ -1,4 +1,8 @@
-2026-12-16 09:36 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+2026-12-16 11:31 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Turno 2026-12-16 11:10 · Precálculo T6 · rama claude/project-thread-k9rzbc (base = rama de Q11, #1059), PR #1061 sin publicar
+- **Q12 Ecuaciones con fracciones algebraicas** hecho y marcado. Predice y revela «¿sirve x = 2?» (el gato prueba x en la original y en la multiplicada: con 2 la nueva cumple y la original pide 6/0), ejemplo completo con los prohibidos en la recta de R1 y el candidato 0 tachado, falta un paso (candidatos 5 y −1 → 5) y tú solo x/(x + 2) − 2/x = 4/(x(x + 2)) → 4 con ficha. Frío PASA (q3 en 2.ª); verificador: 2 rondas de arreglos, luego medido. Videos /mnt/project-files/precalculo/q12-ecuacion-racional-*.mp4.
+- Siguiente: Q13 plantear desde un problema (último Aprender de T6).
 
 ## Turno 2026-12-16 09:10 · Precálculo T6 · rama claude/project-thread-vach2u (base = rama de Q10, #1055), PR #1059 sin publicar
 - **Q11 Elegir el método** hecho y marcado. Diagrama de cuatro preguntas en orden (raíz · factorizar · completar · fórmula; se para en el primer sí) exportado como `DiagramaMetodo`; predice y revela 3x² = 75 (fórmula 4 renglones contra raíz 2, mismas ±5), ejemplo recorrido, el estudiante recorre el diagrama con Sí/No, cuatro ecuaciones mezcladas (una por método) y tú solo 2(x − 1)² = 18 con ficha. Frío PASA (q1 en 4.ª, q7 en 2.ª); verificador PASA 2.ª a 320 y 375. Videos /mnt/project-files/precalculo/q11-elegir-metodo-*.mp4.

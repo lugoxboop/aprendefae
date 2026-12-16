@@ -251,3 +251,16 @@
 
 /* Q11 · a 320 en la plantilla (columna de 288 px): rótulos largos en una línea */
 @media (max-width: 359px) { .pc .ec11-rotulo { letter-spacing: 0; } }
+/* Q12 · ecuaciones con fracciones algebraicas: la prueba de Teo (original contra multiplicada). */
+.pc .ec12-dos { display: grid; gap: 8px; }
+.pc .ec12-dos p { margin: 0; display: grid; gap: 2px; justify-items: center; font-size: 19px; }
+.pc .ec12-dos .ec-lado { justify-self: start; }
+.pc .ec12-rosa { color: var(--t-fac); text-transform: none; letter-spacing: 0; }
+.pc .ec12-filas { display: grid; gap: 6px; border-top: 1px solid var(--pc-borde); padding-top: 8px; }
+.pc .ec12-filas p { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 8px; font-size: 17px; min-height: 44px; }
+.pc .ec12-filas .ec-lado { font-size: 14px; white-space: nowrap; }
+.pc .ec12-filas .ec12-xval { display: block; min-height: 0; font: 600 15px var(--pc-sans); color: var(--pc-ink2); }
+.pc .ec12-ver { font: 600 14px var(--pc-sans); color: var(--pc-ink2); border: 1.5px solid var(--pc-borde); border-radius: 8px; padding: 2px 7px; white-space: nowrap; }
+.pc .ec12-ver.ec12-si { color: var(--pc-ink); border-color: var(--t-lin); }
+.pc .ec12-ver.ec12-no { color: var(--pc-ink); border-color: var(--pc-ink); border-style: dashed; }
+.pc .ec12-recta { display: grid; gap: 4px; }

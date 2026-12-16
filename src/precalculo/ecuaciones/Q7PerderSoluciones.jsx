@@ -191,7 +191,7 @@ function P3Perdida({ listo }) {
 }
 
 /* ── P4 · Tú solo (todas las soluciones) + ficha ──────────────────────── */
-const leerLista = (s) => {
+export const leerLista = (s) => {
   const partes = String(s).replace(/−/g, "-").split(/[,;]|\by\b/).map((t) => t.replace(/x\s*=/gi, "").trim()).filter(Boolean);
   const nums = partes.map((t) => (/^-?\d+([.,]\d+)?$/.test(t) ? Number(t.replace(",", ".")) : NaN));
   return nums.some(Number.isNaN) ? null : nums;

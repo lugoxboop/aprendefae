@@ -937,6 +937,16 @@ export const PREGUNTAS = {
     opciones: [o("Raíz cuadrada", false, "Tiene el término 4x: no es un cuadrado igual a un número."), o("Factorizar", false, "x² + 4x − 1 = 0: ningún par de enteros da −1 y suma 4."), o("Completar el cuadrado", true, "Eso: a = 1 y b = 4 par. Se suma 4: (x + 2)² = 5."), o("Fórmula cuadrática", false, "Sirve, pero a = 1 y b = 4 par: completar es más corto. Se suma 4.")] },
   "ec11-q7": { pieza: "pc-ec-a11-elegir-metodo", subtema: "precalculo/elegir-metodo-cuadratica", rol: TALLER_EC, situacion: "La ecuación es 2(x − 1)² = 18. Usa el diagrama. Escribe solo los números de las soluciones, separados por coma.",
     pregunta: "¿Cuáles son las soluciones de 2(x − 1)² = 18?" },
+  "ec12-q1": { pieza: "pc-ec-a12-ecuacion-racional", subtema: "precalculo/ecuacion-racional", rol: "Revisas la hoja de Teo, el pasante.", situacion: "Teo resolvió (x + 4)/(x − 2) = 6/(x − 2) + 2. Multiplicó los dos lados por x − 2 y llegó a x = 2.",
+    pregunta: "¿Es x = 2 una solución de esa ecuación?",
+    opciones: [o("Sí: cada paso de Teo está bien hecho", false, "Las cuentas están bien, pero con x = 2 el denominador x − 2 vale 0: 6/0 no existe. Pruébalo abajo."), o("No: con x = 2 un denominador vale 0", true, "Eso: 6/0 no existe. Pruébalo abajo con otros x."), o("Sí: con x = 2 los dos lados dan 6", false, "Eso pasa en x + 4 = 6 + 2(x − 2), no en la original: ahí 6/0 no existe. Pruébalo abajo."), o("No: Teo debía dividir entre x − 2", false, "Multiplicar estaba bien. El problema es x = 2: anula x − 2. Pruébalo abajo.")] },
+  "ec12-q2": { pieza: "pc-ec-a12-ecuacion-racional", subtema: "precalculo/ecuacion-racional", rol: EJEMPLO, situacion: "El ejemplo resuelve x/(x − 2) − 1/x = 2/(x(x − 2)). Multiplica los dos lados por x(x − 2).",
+    pregunta: "¿Por qué se multiplica por x(x − 2)?",
+    opciones: [o("Quita todos los denominadores de una vez", true, "Eso: es el mínimo común denominador. Cada denominador se cancela con su parte."), o("Porque x(x − 2) nunca vale 0", false, "Sí puede valer 0: con x = 0 o x = 2. Por eso esos x se revisan al final."), o("Así las soluciones extrañas se van solas", false, "Al revés: este paso puede agregar soluciones extrañas. Se descartan al final, a mano."), o("Para que la x quede sola en un lado", false, "Todavía no: este paso quita los denominadores. Despejar viene después.")] },
+  "ec12-q3": { pieza: "pc-ec-a12-ecuacion-racional", subtema: "precalculo/ecuacion-racional", rol: EJEMPLO, situacion: "Los candidatos de x²/(x + 1) = (4x + 5)/(x + 1) son x = 5 y x = −1. Escribe solo los que sirven; si son varios, con coma.", largo: "Hacen falta la ecuación, los dos candidatos y que un solo número vale (prueba en frío, 1.ª ronda).",
+    pregunta: "¿Cuáles de esos candidatos son soluciones?" },
+  "ec12-q4": { pieza: "pc-ec-a12-ecuacion-racional", subtema: "precalculo/ecuacion-racional", rol: TALLER_EC, situacion: "La ecuación es x/(x + 2) − 2/x = 4/(x(x + 2)). Escribe sus soluciones; si hay más de una, sepáralas con coma.",
+    pregunta: "¿Cuáles son las soluciones de esa ecuación?" },
 };
 
 export const palabras = (s) => (s || "").replace(/[−+·=()]/g, " ").split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length;
