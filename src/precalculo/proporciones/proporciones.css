@@ -1,0 +1,52 @@
+/* T7 · Razones, proporciones y porcentajes (Noether). Prefijo pp-. Colores del plan §6. */
+.pc .pp-sin-corte { white-space: nowrap; }
+.pc .pp-centro { margin: 0; text-align: center; font-size: 34px; line-height: 1.2; }
+.pc .pp-leyenda { margin: 2px 0 0; text-align: center; font-size: 16px; font-weight: 600; }
+.pc .pp-raya { text-decoration: underline dashed; text-underline-offset: 4px; }
+.pc .pp-razon-grande { display: grid; gap: 4px; }
+.pc .pp-sim { display: grid; gap: 12px; min-width: 0; grid-template-columns: minmax(0, 1fr); }
+.pc .pp-nota { margin: 0; font-size: 14px; color: var(--pc-ink2); }
+.pc .pp-cuentas { display: grid; gap: 6px; }
+.pc .pp-cuentas p { margin: 0; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-size: 18px; min-height: 44px; }
+.pc .pp-lado { flex: 0 0 7.6em; font-size: 14px; font-weight: 600; color: var(--pc-ink2); }
+
+/* La barra de Gen dentro de la pizarra oscura: rótulos legibles a 320 (≥ 14 px). */
+.pc .pp-barra .pr-llave { font-size: 14px; }
+.pc .pp-barra .pr-cinta { font-size: 16px; animation: pp-cinta .42s var(--pc-ease) both; }
+@keyframes pp-cinta { from { opacity: 0; transform: translateY(-12px) scale(.9); } to { opacity: 1; transform: none; } }
+
+/* P3 · dos bloques que cambian de lugar (se mueven; no se redibujan). */
+.pc .pp-orden { position: relative; display: flex; width: 100%; padding-bottom: 4px; }
+.pc .pp-bloque { flex: none; display: grid; gap: 6px; transition: transform .9s var(--pc-ease); }
+.pc .pp-cintas { display: flex; gap: 4px; padding-right: 4px; }
+.pc .pp-cinta { flex: 1 1 0; min-width: 0; height: 42px; border-radius: 7px; border: 2px solid #D7DAE0; display: grid; place-items: center;
+  font: 700 16px/1 var(--pc-mono); color: #0d1220; }
+.pc .pp-cinta[data-papel="a"] { background: var(--t-lin); }
+.pc .pp-cinta[data-papel="b"] { background-color: var(--t-cuad); background-image: repeating-linear-gradient(135deg, rgba(13,18,32,.28) 0 4px, transparent 4px 9px); }
+.pc .pp-bloque-rot { text-align: center; font-size: 14px; font-weight: 600; border-top: 2px solid; padding-top: 3px; margin-right: 4px; }
+.pc .pp-bloque-a .pp-bloque-rot { color: var(--t-lin); border-color: var(--t-lin); }
+.pc .pp-bloque-b .pp-bloque-rot { color: var(--t-cuad); border-color: var(--t-cuad); }
+
+.pc .pp-entra { animation: pp-entra .5s var(--pc-ease) both; }
+@keyframes pp-entra { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .pc .pp-barra .pr-cinta, .pc .pp-entra { animation: none; }
+  .pc .pp-bloque { transition: none; }
+}
+@media (max-width: 359px) {
+  .pc .pp-lado { flex-basis: 100%; }
+  .pc .pp-cuentas p { gap: 2px 10px; }
+}
+.pc .pp-informe { font-size: 20px; }
+.pc .pp-teo > .pc-pizarra { flex: 1 1 0; min-width: 0; }
+.pc .pp-bloque { min-width: 0; grid-template-columns: minmax(0, 1fr); }
+.pc .pp-bloque-rot { margin: 0 8px 0 4px; }
+@media (max-width: 359px) {
+  .pc .pp-informe { font-size: 17px; }
+  .pc .pp-teo .mascota, .pc .pp-teo svg:first-child { max-width: 56px; }
+}
+/* Ficha: notas a 14 px (la común trae 13; pedido en #959). Predicción errada en coral: el ámbar es la constante del tema. */
+.pc .pc-ficha-item small { font-size: 14px; }
+.pc .pp-pred .pc-banda[data-tipo="casi"] { background: var(--pc-err-soft); border-color: var(--pc-err); }
+.pc .pp-aire { margin: 4px 0 14px; }
