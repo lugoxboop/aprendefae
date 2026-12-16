@@ -183,3 +183,32 @@
 /* Q9 · a 320 en la plantilla (columna de 288 px): el gemelo cabe en su tarjeta y «c = 3» no se parte */
 .pc .ec9-coef { white-space: nowrap; }
 @media (max-width: 359px) { .pc .ec9-gemelo { padding-inline: 6px; } .pc .ec9-gemelo .ec-centro { font-size: 14.5px; } }
+/* ── Q10 · el discriminante: simulador a, b, c con la curva y = ax² + bx + c como apoyo ── */
+.pc .ec10-curva { display: block; width: 100%; max-width: 320px; margin: 0 auto; border-radius: 10px; background: rgba(255, 255, 255, .03); border: 1px solid var(--pc-borde); }
+.pc .ec10-eje { stroke: var(--pc-ink2); stroke-width: 1.5; }
+.pc .ec10-eje-txt { font: 600 13px var(--pc-sans); fill: var(--pc-ink2); }
+.pc .ec10-par { fill: none; stroke: var(--t-cuad); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.pc .ec10-corte { fill: none; stroke: var(--t-lin); stroke-width: 3; }
+.pc .ec10-d { font-size: 17px; }
+.pc .ec10-veredicto { margin: 0; }
+.pc .ec10-veredicto strong { margin-bottom: 1px; }
+.pc .ec10-veredicto span { font-size: 15px; }
+.pc .ec10-pruebas { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 18px; font-size: 19px; }
+.pc .ec10-mandos { display: grid; gap: 6px; margin-top: 10px; }
+.pc .ec10-coef { display: grid; grid-template-columns: 4.3em 44px minmax(0, 1fr) 44px; align-items: center; gap: 6px; }
+.pc .ec10-coef-n { font-size: 18px; white-space: nowrap; }
+.pc .ec10-rango { width: 100%; min-width: 0; height: 44px; margin: 0; }
+.pc .ec10-nota-a { font-size: 14px; }
+.pc .ec10-reto { margin: 10px 0 0; padding: 0; display: flex; justify-content: center; gap: 8px; }
+.pc .ec10-reto li { list-style: none; display: flex; align-items: center; gap: 6px; padding: 4px 10px 4px 4px; border-radius: 10px;
+  border: 1.5px dashed var(--pc-borde); font: 600 15px var(--pc-sans); color: var(--pc-ink2); }
+.pc .ec10-reto li[data-visto="1"] { border-style: solid; border-color: var(--pc-ok); color: var(--pc-ink); }
+.pc .ec10-reto i { font-style: normal; display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 7px;
+  background: rgba(127, 127, 127, .12); font: 800 15px/1 var(--pc-sans); color: var(--t-cte); }
+.pc .ec10-pista { margin-top: 8px; text-align: center; }
+.pc .ec10-reto { gap: 6px; }
+.pc .ec10-reto li { white-space: nowrap; padding: 4px 8px 4px 4px; gap: 5px; }
+.pc .ec10-ok { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.pc .ec10-reto li[data-visto="1"]::after { content: "✓"; color: var(--pc-ok); font-weight: 800; }
+.pc .ec10-reto li { font-size: 14px; gap: 4px; padding: 3px 7px 3px 3px; }
+.pc .ec10-reto i { width: 22px; height: 22px; font-size: 14px; }

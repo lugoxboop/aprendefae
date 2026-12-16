@@ -68,6 +68,7 @@ import Q5Despejar, { Q5 } from "./ecuaciones/Q5Despejar.jsx";
 import Q7PerderSoluciones, { Q7 } from "./ecuaciones/Q7PerderSoluciones.jsx";
 import Q8CompletarCuadrado, { Q8 } from "./ecuaciones/Q8CompletarCuadrado.jsx";
 import Q9FormulaCuadratica, { Q9 } from "./ecuaciones/Q9FormulaCuadratica.jsx";
+import Q10Discriminante, { Q10 } from "./ecuaciones/Q10Discriminante.jsx";
 
 export const PIEZAS = [
   { grupo: "Bases", def: B0, C: B0Igualdad, requiere: [] },
@@ -140,4 +141,5 @@ export const PIEZAS = [
   { grupo: "Ecuaciones", def: Q7, C: Q7PerderSoluciones, requiere: ["precalculo/producto-cero", "precalculo/factorizar"] },
   { grupo: "Ecuaciones", def: Q8, C: Q8CompletarCuadrado, requiere: ["precalculo/cuadrado-binomio", "precalculo/resolver-ecuacion"] },
   { grupo: "Ecuaciones", def: Q9, C: Q9FormulaCuadratica, requiere: ["precalculo/completar-cuadrado"] },
+  { grupo: "Ecuaciones", def: Q10, C: Q10Discriminante, requiere: ["precalculo/formula-cuadratica"] },
 ];
