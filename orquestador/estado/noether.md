@@ -1,4 +1,8 @@
-2026-12-16 15:26 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+2026-12-16 17:50 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Turno 2026-12-16 17:00 · Precálculo T7 · rama claude/project-thread-d5xsfs (base = rama de P1, #1065), PR #1070 sin publicar
+- **P2 Proporción** hecho y marcado (2/14). Predice y revela 3 termos → 8 delegados, ¿9 termos? (tabla de Gen × 3: 24, no 14), simulador × / + a las dos columnas con el medidor «delegados por termo» (constante 8/3), transferencia 40 → 15 termos, ejemplo resuelto del porqué de los productos cruzados + la libreta de Teo (solo 4/6 = 10/15) y tú solo 6 : 15 → 40 → 16 con ficha. Frío: q2 NO PASA 1.ª → reescrita; verificador NO PASA 1.ª (icono ámbar, rótulos 12 px) → PASA 2.ª. Videos /mnt/project-files/precalculo/pr2-proporcion-*.mp4.
+- Siguiente: P3 proporcionalidad directa (simulador con la recta por el origen y el interruptor de cargo fijo).
 
 ## Turno 2026-12-16 15:10 · Precálculo T7 · rama claude/project-thread-o4u6ib (base main), PR #1065 sin publicar
 - Etapa **proporciones.aprender** empezada: 14 casillas P1–P14 en la cola y en temas/precalculo/proporciones/noether-aprender.md.
