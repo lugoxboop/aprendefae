@@ -5,8 +5,8 @@
     {
       "id": "P1",
       "titulo": "Razón",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1065"
     },
     {
       "id": "P2",
@@ -89,5 +89,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-16T20:11:30.235Z"
+  "actualizado": "2026-12-16T20:25:51.256Z"
 }
