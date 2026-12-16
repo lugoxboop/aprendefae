@@ -1,0 +1,39 @@
+{
+  "estado": "en-curso",
+  "dueno": "gen",
+  "piezas": [
+    {
+      "id": "h07",
+      "titulo": "Curva y y = 0 como Q10",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h08",
+      "titulo": "Diagrama de métodos de Q11",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h09",
+      "titulo": "Solución extraña de Q12",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h10",
+      "titulo": "Cinco pasos de Q13",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h01-h06",
+      "titulo": "A los dos lados, equivalente, producto cero, raya",
+      "hecha": false,
+      "ref": null
+    }
+  ],
+  "decisiones": [],
+  "bloqueo": null,
+  "actualizado": "2026-12-16T22:10:42.730Z"
+}
