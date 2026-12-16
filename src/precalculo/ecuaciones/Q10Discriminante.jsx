@@ -47,12 +47,12 @@ import "./ecuaciones.css";
  *   sesión 25. Cifras inventadas.
  */
 
-const CUAD = "#B9A4FF";
-const A = (n) => `\\textcolor{${CUAD}}{${n}}`;
-const B = (n) => `\\textcolor{${LIN}}{${n}}`;
-const C = (n) => `\\textcolor{${CTE}}{${n}}`;
+export const CUAD = "#B9A4FF";
+export const A = (n) => `\\textcolor{${CUAD}}{${n}}`;
+export const B = (n) => `\\textcolor{${LIN}}{${n}}`;
+export const C = (n) => `\\textcolor{${CTE}}{${n}}`;
 const COL = { a: CUAD, b: LIN, c: CTE, x: LIN };
-const L = (t) => t.replace(/\\[a-zA-Z]+|x\^2|[abcx]/g, (m) => (m === "x^2" ? A("x^2") : m.length === 1 ? `\\textcolor{${COL[m]}}{${m}}` : m));
+export const L = (t) => t.replace(/\\[a-zA-Z]+|x\^2|[abcx]/g, (m) => (m === "x^2" ? A("x^2") : m.length === 1 ? `\\textcolor{${COL[m]}}{${m}}` : m));
 const fr = (n, d) => `\\dfrac{${n}}{${d}}`;
 const O = "\\;\\text{o}\\;";
 const t = (k, tex) => ({ k, tex });
@@ -61,7 +61,7 @@ const FORMULA = `${L("x")} = ${fr(L("-b \\pm \\sqrt{b^2 - 4ac}"), L("2a"))}`;
 const TECLAS_NUM = [{ v: "−", l: "−", a: "Menos" }, { v: "⌫", l: "⌫", a: "Borrar" }];
 
 /* La ecuación ax² + bx + c = 0 con sus números, término a término en su color. */
-function texEc(a, b, c) {
+export function texEc(a, b, c) {
   const ta = `${a === 1 ? "" : a === -1 ? "-" : a}x^2`;
   const tb = b === 0 ? "" : ` ${b < 0 ? "-" : "+"} ${B(`${Math.abs(b) === 1 ? "" : Math.abs(b)}x`)}`;
   const tc = c === 0 ? "" : ` ${c < 0 ? "-" : "+"} ${C(Math.abs(c))}`;
@@ -80,7 +80,7 @@ const VEREDICTO = {
 const num = (n) => (n < 0 ? `−${-n}` : `${n}`);
 
 /* ── La curva y = ax² + bx + c (apoyo): datos exactos, cortes con la línea del 0 marcados ── */
-function Parabola({ a, b, c, titulo, H = 170 }) {
+export function Parabola({ a, b, c, titulo, H = 170 }) {
   const W = 300, pad = 10;
   const h = -b / (2 * a), k = c - (b * b) / (4 * a);
   const lo = Math.min(k, 0), hi = Math.max(k, 0);
