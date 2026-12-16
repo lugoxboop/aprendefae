@@ -75,7 +75,7 @@ function P1Cuantas({ listo }) {
       <Enunciado q={q} datos={false} />
       <PrediccionVista q={q} onElegir={(o) => setOp((e) => e || o)} />
       {op && (
-        <div className="pc-pizarra ec-sim" ref={piz} style={{ scrollMarginTop: 12, scrollMarginBottom: 96 }}>
+        <div className="pc-pizarra ec-sim" ref={piz} style={{ scrollMarginTop: 100, scrollMarginBottom: 96 }}>
           <div className="pc-fila-mascota">
             <Panda tamano={64} />
             <p className="pc-globo">En mi balanza: <span className="ec-sin-corte"><M t={pinta("x^2 = 4x")} /></span>. Busca <strong>todos</strong> los x que la nivelan.</p>
@@ -207,7 +207,7 @@ const P4_RES = {
     if (malo !== undefined) return { estado: "error", mensaje: `Con x = ${sinMenos(malo)} no cumple: la izquierda da ${sinMenos(4 * malo * malo)} y la derecha ${sinMenos(24 * malo)}.` };
     const hay = new Set(l);
     if (hay.has(0) && hay.has(6)) return { estado: "bien" };
-    if (!hay.has(0)) return { estado: "error", mensaje: "x = 6 cumple, pero falta una: x = 0 también (4 · 0² = 0 = 24 · 0). Dividir entre x la borra." };
+    if (!hay.has(0)) return { estado: "error", mensaje: "x = 6 cumple, pero falta una: x = 0 también (4 · 0² = 0 y 24 · 0 = 0). Dividir entre x la borra." };
     return { estado: "error", mensaje: "x = 0 cumple, pero falta otra. Saca 4x de factor común: 4x(x − 6) = 0." };
   },
 };
@@ -238,7 +238,7 @@ function P4Solo({ listo }) {
             definicion={<>Dividir los dos lados entre una expresión con x solo es válido si esa expresión <strong>no vale 0</strong>. Si puede valer 0, se pierde la solución que la anula.
               <span className="ec-tres">
                 <span>Lo seguro: todo a un lado, factorizar y usar el <strong>producto cero</strong>:</span>
-                <span><M t="A \cdot B = 0 \iff A = 0 \;\text{o}\; B = 0" /></span>
+                <span className="ec-sin-corte"><M t="AB = 0 \iff A = 0\;\text{o}\;B = 0" /></span>
               </span></>}
             ejemplos={[
               { tex: pinta("x^2 = 7x"), nota: "x(x − 7) = 0: x = 0 o x = 7." },
@@ -246,9 +246,9 @@ function P4Solo({ listo }) {
               { tex: pinta("4x^2 = 24x"), nota: "Entre 4 sí se divide (4 ≠ 0): x² = 6x." },
             ]}
             contraejemplos={[
-              { tex: "x^2 = 4x \\to x = 4", nota: "Mal: ÷ x borró x = 0." },
-              { tex: "x(x - 7) = 0 \\to x = 7", nota: "Mal: el factor x también puede valer 0." },
-              { tex: "x^2 = x \\to x = 1", nota: "Mal: falta x = 0 (0² = 0 · 0)." },
+              { tex: `${pinta("x^2 = 4x")} \\to ${pinta("x = 4")}`, nota: "Mal: ÷ x borró x = 0." },
+              { tex: `${pinta("x(x - 7) = 0")} \\to ${pinta("x = 7")}`, nota: "Mal: el factor x también puede valer 0." },
+              { tex: `${pinta("x^2 = x")} \\to ${pinta("x = 1")}`, nota: "Mal: falta x = 0 (0² = 0 · 0)." },
             ]} />
         </AlaVista>
       )}

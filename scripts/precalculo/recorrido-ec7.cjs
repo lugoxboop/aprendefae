@@ -26,7 +26,7 @@ const { chromium } = require('playwright');
   // P2 · ejemplo completo
   await sig(); await s('p2');
   await paso(1500); await s('p2-pregunta');
-  await boton('Restar es más corto que dividir', 900); await s('p2-q2-error');
+  await boton('Dividir entre x agrega la solución falsa x = 0', 900); await s('p2-q2-error');
   await boton('Dividir entre x pierde la solución x = 0', 1600); await s('p2-q2-bien');
   await paso(); await s('p2-cero'); await paso(); await s('p2-factor'); await paso(); await s('p2-o'); await paso(); await s('p2-fin');
   await boton('Listo', 700);
