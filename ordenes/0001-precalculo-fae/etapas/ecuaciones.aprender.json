@@ -77,8 +77,8 @@
     {
       "id": "Q13",
       "titulo": "Plantear desde un problema",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1063"
     }
   ],
   "decisiones": [
@@ -92,5 +92,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-16T16:31:35.103Z"
+  "actualizado": "2026-12-16T18:34:52.499Z"
 }
