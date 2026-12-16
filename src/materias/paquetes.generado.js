@@ -6724,6 +6724,23 @@ export const PAQUETES = {
         "archivo": "piezas/a11-elegir-metodo.jsx"
       },
       {
+        "id": "pc-ec-a12-ecuacion-racional",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Ecuaciones con fracciones algebraicas",
+        "concepto": "precalculo/ecuacion-racional",
+        "subtema": "aplicaciones",
+        "orden": 12,
+        "bases": [
+          "precalculo/lineal-con-fracciones",
+          "precalculo/expresion-racional",
+          "precalculo/suma-racional"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/a12-ecuacion-racional.jsx"
+      },
+      {
         "id": "pc-ec-h01-balanza-dias",
         "tipo": "hacer",
         "formato": "componente",
@@ -14091,6 +14108,7 @@ export const COMPONENTES = {
   "pc-ec-a09-formula-cuadratica": () => import("../../temas/precalculo/ecuaciones/piezas/a09-formula-cuadratica.jsx"),
   "pc-ec-a10-discriminante": () => import("../../temas/precalculo/ecuaciones/piezas/a10-discriminante.jsx"),
   "pc-ec-a11-elegir-metodo": () => import("../../temas/precalculo/ecuaciones/piezas/a11-elegir-metodo.jsx"),
+  "pc-ec-a12-ecuacion-racional": () => import("../../temas/precalculo/ecuaciones/piezas/a12-ecuacion-racional.jsx"),
   "pc-ec-h01-balanza-dias": () => import("../../temas/precalculo/ecuaciones/piezas/h01-balanza-dias.jsx"),
   "pc-ec-h02-libreta-lineal": () => import("../../temas/precalculo/ecuaciones/piezas/h02-libreta-lineal.jsx"),
   "pc-ec-h03-una-ninguna-infinitas": () => import("../../temas/precalculo/ecuaciones/piezas/h03-una-ninguna-infinitas.jsx"),
