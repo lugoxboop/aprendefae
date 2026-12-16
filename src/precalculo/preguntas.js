@@ -880,6 +880,17 @@ export const PREGUNTAS = {
     pregunta: "¿Qué solución perdió Teo?" },
   "ec7-q4": { pieza: "pc-ec-a07-perder-soluciones", subtema: "precalculo/perder-soluciones", rol: TALLER_EC, situacion: "La ecuación es 4x² = 24x. Escribe todas sus soluciones, separadas por una coma.",
     pregunta: "¿Cuáles son las soluciones de 4x² = 24x?" },
+  /* ── T6 Ecuaciones · Q8 completar el cuadrado (Noether) ── */
+  "ec8-q1": { pieza: "pc-ec-a08-completar-cuadrado", subtema: "precalculo/completar-cuadrado", rol: "Revisas la hoja de Teo, el pasante.", situacion: "Teo resolvió (x + 4)² = 36: sacó raíz cuadrada a los dos lados, escribió x + 4 = 6 y obtuvo x = 2.",
+    pregunta: "¿Qué valores de x cumplen (x + 4)² = 36?",
+    opciones: [o("Solo x = 2", false, "x = 2 sí cumple: 6² = 36. Pero (−6)² también da 36: x + 4 = −6 da otra."), o("x = 2 y x = −10", true, "Eso: x + 4 = 6 o x + 4 = −6, porque 6² y (−6)² dan 36."), o("x = 2 y x = −2", false, "Con x = −2: (−2 + 4)² = 2² = 4, no 36. La otra sale de x + 4 = −6."), o("x = 2 y x = 10", false, "Con x = 10: (10 + 4)² = 196, no 36. La otra sale de x + 4 = −6.")] },
+  "ec8-q2": { pieza: "pc-ec-a08-completar-cuadrado", subtema: "precalculo/completar-cuadrado", rol: EJEMPLO, situacion: "El ejemplo suma 36 a los dos lados de x² + 12x = 28 para completar el cuadrado.",
+    pregunta: "¿Qué número se sumaría en x² + 10x = 24?",
+    opciones: [o("100", false, "100 es 10². La tira 10x se parte en dos de 5x: la esquina es 5 por 5."), o("5", false, "5 es la mitad de 10, el lado de la esquina. Se suma su área: 5 por 5."), o("25", true, "Eso: la mitad de 10 es 5, y 5² = 25. Queda (x + 5)² = 49."), o("50", false, "50 es 10 · 5. La esquina es un cuadrado: 5 por 5.")] },
+  "ec8-q3": { pieza: "pc-ec-a08-completar-cuadrado", subtema: "precalculo/completar-cuadrado", rol: EJEMPLO, situacion: "El ejemplo completa el cuadrado en x² + 14x = 32. Falta el número que se suma a los dos lados.",
+    pregunta: "¿Qué número se suma a los dos lados?" },
+  "ec8-q4": { pieza: "pc-ec-a08-completar-cuadrado", subtema: "precalculo/completar-cuadrado", rol: TALLER_EC, situacion: "La ecuación es x² + 2x = 35. Complétale el cuadrado y escribe todas sus soluciones, separadas por una coma.",
+    pregunta: "¿Cuáles son las soluciones de x² + 2x = 35?" },
 };
 
 export const palabras = (s) => (s || "").replace(/[−+·=()]/g, " ").split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length;
