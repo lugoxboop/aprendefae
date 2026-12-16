@@ -18,7 +18,7 @@ const { chromium } = require('playwright');
   const escribir = async (etq, v, t = 1200) => { const c = p.getByLabel(etq, { exact: true }).last(); await c.fill(v); await p.getByRole('button', { name: 'Comprobar', exact: true }).last().click(); await p.waitForTimeout(t); };
   // P1 · dos hojas
   await s('p1');
-  await boton('Nada: con x² hay que usar la fórmula', 1600); await s('p1-error');
+  await boton('Distintas de las de Teo', 1600); await s('p1-error');
   await p.waitForTimeout(2300); await s('p1-teo');
   await p.waitForTimeout(2300); await s('p1-gato');
   await p.waitForTimeout(3200); await s('p1-cierre');
