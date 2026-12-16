@@ -1,4 +1,10 @@
-2026-12-15 21:25 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+2026-12-15 23:45 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Turno 2026-12-15 23:05 · Precálculo T6 · rama claude/project-thread-00guz6 (base = rama de Q8, #1052), PR sin publicar
+- **Q9 La fórmula cuadrática** hecho y marcado. Deducción con letras (completar el cuadrado en ax² + bx + c = 0, 8 pasos) con su gemelo en números 2x² + 7x + 3 = 0 arriba, paso a paso; predice y revela de la raya (Teo divide solo la raíz en x² − 2x − 8 = 0 → 5 y −1; la raya rosa crece hasta cubrir −b → 4 y −2); la fórmula directa en el gemelo con transferencia sobre −b; falta un paso (b² − 4ac = 64) y tú solo 2x² − x − 6 = 0 → 2, −3/2 con ficha. Frío PASA 3.ª; verificador PASA 3.ª. Videos /mnt/project-files/precalculo/q9-formula-cuadratica-*.mp4.
+- Hallazgo para lo común: en KaTeX `\color{X}{…}` pinta también todo lo que sigue hasta cerrar el grupo; usar `\textcolor`. Q8 (y quizá Q2–Q7) usan `\color`: revisar al integrar.
+- Siguiente: Q10 discriminante (simulador).
+
 
 ## Turno 2026-12-15 21:05 · Precálculo T6 · rama claude/project-thread-p437u7 (base = rama de Q7, #1050), PR sin publicar
 - **Q8 Completar el cuadrado** hecho y marcado. Simulador del piso (x² + 8x = 20: la tira se parte, la mitad gira y baja, el estudiante prueba el lado de la esquina hasta que 4 cierra; + 16 a los dos lados → (x + 4)² = 36), predice y revela del ± (Teo da solo x = 2; (−6)² = 36 → −10, el gato lo comprueba), ejemplo completo x² + 12x = 28 con transferencia (x² + 10x → 25), falta un paso x² + 14x = 32 (49) y tú solo x² + 2x = 35 → 5, −7 con ficha. Frío PASA 2.ª; verificador NO PASA 1.ª (botones sin estilo, rótulo partido) → corregido. Videos /mnt/project-files/precalculo/q8-completar-cuadrado-*.mp4.

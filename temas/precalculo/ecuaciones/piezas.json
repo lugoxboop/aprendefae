@@ -132,6 +132,21 @@
       "archivo": "piezas/a08-completar-cuadrado.jsx"
     },
     {
+      "id": "pc-ec-a09-formula-cuadratica",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "La fórmula cuadrática",
+      "concepto": "precalculo/formula-cuadratica",
+      "subtema": "cuadraticas",
+      "orden": 9,
+      "bases": [
+        "precalculo/completar-cuadrado"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a09-formula-cuadratica.jsx"
+    },
+    {
       "id": "pc-ec-h01-balanza-dias",
       "tipo": "hacer",
       "formato": "componente",
