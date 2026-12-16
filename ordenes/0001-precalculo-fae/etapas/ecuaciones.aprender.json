@@ -71,8 +71,8 @@
     {
       "id": "Q12",
       "titulo": "Ecuaciones con fracciones algebraicas",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1061"
     },
     {
       "id": "Q13",
@@ -92,5 +92,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-16T14:35:01.777Z"
+  "actualizado": "2026-12-16T16:31:35.103Z"
 }
