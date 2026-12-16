@@ -59,8 +59,8 @@
     {
       "id": "Q10",
       "titulo": "Discriminante",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1055"
     },
     {
       "id": "Q11",
@@ -92,5 +92,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-16T04:46:33.533Z"
+  "actualizado": "2026-12-16T12:37:42.480Z"
 }
