@@ -904,6 +904,19 @@ export const PREGUNTAS = {
     pregunta: "¿Cuánto vale b² − 4ac?" },
   "ec9-q5": { pieza: "pc-ec-a09-formula-cuadratica", subtema: "precalculo/formula-cuadratica", rol: TALLER_EC, situacion: "La ecuación es 2x² − x − 6 = 0. Usa la fórmula y escribe todas sus soluciones, separadas por una coma; las fracciones, con /.",
     pregunta: "¿Cuáles son las soluciones de 2x² − x − 6 = 0?" },
+  "ec10-q1": { pieza: "pc-ec-a10-discriminante", subtema: "precalculo/discriminante", rol: "Revisas la hoja de Teo, el pasante.", situacion: "Teo dice que toda ecuación cuadrática tiene dos soluciones. Va a resolver x² − 2x + 3 = 0 con la fórmula.",
+    pregunta: "¿Cuántas soluciones reales tiene x² − 2x + 3 = 0?",
+    opciones: [o("Dos soluciones reales", false, "La fórmula pide √(4 − 12) = √(−8), y ningún número real al cuadrado da −8."), o("Una solución real", false, "Una sola sale cuando lo de adentro de la raíz es 0. Aquí es 4 − 12 = −8."), o("Ninguna solución real", true, "Eso: la fórmula pide √(−8), y ningún número real al cuadrado da negativo.")] },
+  "ec10-q2": { pieza: "pc-ec-a10-discriminante", subtema: "precalculo/discriminante", rol: "Usas el simulador del discriminante.", situacion: "Con D = 0, la raíz de la fórmula es √0 = 0.",
+    pregunta: "¿Por qué sale una sola solución?",
+    opciones: [o("√0 no existe en los reales", false, "√0 = 0 sí existe, porque 0² = 0. Lo que pasa es que +0 y −0 son lo mismo."), o("Sumar 0 o restar 0 da lo mismo", true, "Eso: +√0 y −√0 son el mismo 0, y los dos caminos del ± dan −b/(2a)."), o("La fórmula falla cuando D = 0", false, "La fórmula sí sirve: da x = −b/(2a). Lo que pasa es que el ± suma y resta 0."), o("La otra solución es negativa", false, "Una solución negativa también cuenta. Con D = 0, +√0 y −√0 dan el mismo número.")] },
+  "ec10-q3": { pieza: "pc-ec-a10-discriminante", subtema: "precalculo/discriminante", rol: EJEMPLO, situacion: "El ejemplo mostró que en 2x² − 3x − 5 = 0, D = 9 + 40. Ahora toca 5x² + x − 7 = 0.",
+    pregunta: "¿Qué signo tiene D en 5x² + x − 7 = 0?",
+    opciones: [o("Negativo, porque c = −7", false, "c negativo con a positivo hace que −4ac sume: −4 · 5 · (−7) = +140. D = 1 + 140."), o("Negativo, porque −4ac siempre resta", false, "Depende de los signos: −4 · 5 · (−7) = +140, suma. D = 1 + 140 = 141."), o("Positivo: b² y −4ac son positivos", true, "Eso: −4 · 5 · (−7) = +140 y b² = 1. Dos soluciones reales."), o("Depende del valor de x", false, "D solo usa a, b y c: no tiene x. Aquí D = 1 + 140 = 141.")] },
+  "ec10-q4": { pieza: "pc-ec-a10-discriminante", subtema: "precalculo/discriminante", rol: "Completas un ejemplo del taller de Precálculo.", situacion: "El ejemplo cuenta las soluciones de 4x² − 12x + 9 = 0: a = 4, b = −12, c = 9.",
+    pregunta: "¿Cuánto vale D = b² − 4ac?" },
+  "ec10-q5": { pieza: "pc-ec-a10-discriminante", subtema: "precalculo/discriminante", rol: TALLER_EC, situacion: "La ecuación es 3x² + 4x + 2 = 0. Escribe cuántas soluciones reales tiene: 0, 1 o 2.",
+    pregunta: "¿Cuántas soluciones reales tiene 3x² + 4x + 2 = 0?" },
 };
 
 export const palabras = (s) => (s || "").replace(/[−+·=()]/g, " ").split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length;
