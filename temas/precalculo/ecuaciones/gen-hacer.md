@@ -241,3 +241,20 @@
 - Teclado y revisor comunes (#849): reemplazan `PreguntaNumero`, `PreguntaExpresion` y
   `PreguntaSoluciones`; con raíz en el teclado se pueden sumar cuadráticas con soluciones
   irracionales a h06 y h08.
+
+## Alineación con los Aprender Q1–Q13 (etapa `ecuaciones.alinear`, 16-dic)
+
+Solo texto; ids, puntajes, ítems y respuestas intactos. Q13 comparado en la rama de #1063.
+
+- **h07 · Q10:** «parábola» y «eje x» → «la curva» y «y = 0», como Q10 (la parábola la estudia el tema 10).
+- **h08 · Q11:** el tablero sigue el orden y las palabras del diagrama de Q11: Raíz cuadrada, Factorizar
+  («se factoriza fácil»), Completar el cuadrado, **Fórmula cuadrática**.
+- **h09 · Q12 (y h11 r6):** el candidato que anula un denominador es **prohibido** y se nombra
+  **solución extraña** (contexto, reto y retros).
+- **h10 · Q13:** los cinco pasos de Q13 (leer, nombrar, traducir, resolver, responder) en el contexto y
+  en los rótulos «Nombrar: x = …» y «Traducir: lleva una ficha a cada plato».
+- **h01, h04, h05 · Q1/Q7:** «pasar al otro lado» → la operación «a los dos lados»; «ecuación
+  equivalente» y «ecuación original» como Q1; «producto cero» como Q6/Q7.
+- **h06 · Q9:** «la raya de 2a va bajo TODO −b ± √» (la raya de Q9).
+- Personajes: los Aprender usan a Teo y a Sofía como quienes se equivocan solo en comentarios del
+  código; en pantalla no hay choque con el conejo pasante de los Hacer. Se deja.
