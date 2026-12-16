@@ -11,8 +11,8 @@
     {
       "id": "P2",
       "titulo": "Proporción",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1070"
     },
     {
       "id": "P3",
@@ -89,5 +89,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-16T20:25:51.256Z"
+  "actualizado": "2026-12-16T22:50:28.838Z"
 }
