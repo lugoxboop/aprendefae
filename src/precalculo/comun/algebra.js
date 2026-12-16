@@ -238,6 +238,8 @@ export function seSigueFactorizando(n) {
  *   "ilegible"    no se pudo leer
  */
 export function revisar(escrito, ejercicio) {
+  /* Revisor propio (T6 · Q5: fórmulas con varias letras, I = P·r·t): mismo contrato { estado, mensaje }. */
+  if (typeof ejercicio.revisor === "function") return ejercicio.revisor(escrito);
   if (ejercicio.primos) return revisarPrimos(escrito, ejercicio.primos, ejercicio);
   const { errores = [], pideFactorizada = true } = ejercicio;
   const respuestas = ejercicio.respuestas || [ejercicio.respuesta];

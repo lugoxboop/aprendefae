@@ -114,3 +114,19 @@
 .pc .ec-cuenta.ec-cuenta-larga p { grid-template-columns: 5.4em auto; }
 /* Reescribir un solo lado (repartir) no es una operación a los dos lados: chip neutro, no rosa. */
 .pc .ec-op-neutra { font: 600 14px var(--pc-sans); color: var(--pc-ink2); border: 1.5px solid var(--pc-borde); border-radius: 8px; padding: 1px 7px; white-space: nowrap; }
+
+/* ── Q5 · despejar una fórmula: números arriba, letras abajo, mismo color por posición ── */
+.pc .ec-leyenda { margin: -4px 0 10px; font-size: 14px; display: flex; flex-wrap: wrap; gap: 2px 14px; }
+.pc .ec-leyenda > span { white-space: nowrap; }
+.pc .ec-ops.ec-ops-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.pc .ec-ops.ec-ops-3 .ec-op { font-size: 15px; line-height: 1.15; padding: 4px; }
+.pc .ec-lista-ol { margin: 0; padding: 0; display: grid; gap: 4px; }
+.pc .ec-lista-ol li { list-style: none; display: flex; flex-wrap: wrap; align-items: center; gap: 2px 10px; font-size: 18px; min-height: 40px;
+  border-bottom: 1px solid var(--pc-borde); padding-bottom: 4px; }
+.pc .ec-lista-ol li:last-child { border-bottom: 0; }
+.pc .ec-par li { display: grid; gap: 10px; padding-top: 4px; }
+.pc .ec-par-num { font-size: 17px; color: var(--pc-ink2); }
+.pc .ec-par-num .katex { opacity: .85; }
+.pc .ec-par-let { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 10px; font-size: 20px; }
+.pc .ec-centro-txt { text-align: center; }
+.pc .ec-expr .pc-expr { justify-content: center; }

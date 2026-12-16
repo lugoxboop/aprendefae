@@ -858,6 +858,17 @@ export const PREGUNTAS = {
   "ec4-q3": { pieza: "pc-ec-a04-casos-especiales", subtema: "precalculo/casos-especiales-ecuacion", rol: SOFIA, situacion: "En 4x + 9 = 4x + 2, Sofía restó 4x a los dos lados, obtuvo 9 = 2 y dijo «error de cuentas».",
     pregunta: "¿Qué se concluye sobre la ecuación?",
     opciones: [o("Hay un error: hay que rehacer las cuentas", false, "Las cuentas están bien: 4x − 4x = 0 a los dos lados. Lo que queda, 9 = 2, es falso con cualquier x."), o("Tiene infinitas soluciones", false, "Sería así si quedara algo verdadero, como 9 = 9. Pero 9 = 2 es falso con cualquier x."), o("La ecuación no tiene solución", true, "Eso: 9 = 2 no tiene x y es falso, así que ningún número la cumple. Los pasos de Sofía estaban bien."), o("La solución es x = 0", false, "Con x = 0 la izquierda da 9 y la derecha 2: no cumple. Ningún número la cumple.")] },
+  /* ── T6 Ecuaciones · Q5 despejar una variable de una fórmula (Noether) ── */
+  "ec5-q1": { pieza: "pc-ec-a05-despejar", subtema: "precalculo/despejar-formula", rol: SOFIA, situacion: "Sofía quiere despejar r de I = P · r · t. Su primer paso es dividir los dos lados entre P.",
+    pregunta: "¿Qué le queda a la derecha después de ese paso?",
+    opciones: [o("r", false, "La P se fue, pero la t no se tocó: sigue multiplicando a r. Divide entre P en la pizarra y míralo."), o("r · t", true, "Eso: P ÷ P = 1, pero la t sigue multiplicando a r. Míralo en la pizarra."), o("r ÷ t", false, "La t multiplicaba a r y nadie la tocó: sigue multiplicando. Míralo en la pizarra."), o("P · r", false, "La P es justo la que se quitó: P ÷ P = 1. Míralo en la pizarra.")] },
+  "ec5-q2": { pieza: "pc-ec-a05-despejar", subtema: "precalculo/despejar-formula", rol: EJEMPLO, situacion: "El ejemplo despeja q de C = F + v · q. Su primer paso es restar F a los dos lados.",
+    pregunta: "¿Por qué se empieza por F?",
+    opciones: [o("F fue lo último que se le hizo a v · q", true, "Eso: se deshace al revés. Lo último que se hizo, + F, es lo primero que se quita."), o("F aparece primero en la fórmula", false, "El lugar en la fórmula no decide. Se empieza por F porque fue lo último que se le hizo a v · q: se deshace al revés."), o("Restar F cambia un solo lado", false, "F se resta a los dos lados, siempre. Se empieza por F porque fue lo último que se le hizo a v · q."), o("Entre v no se puede dividir", false, "Sí se puede dividir entre v (si v ≠ 0): es el paso siguiente. Primero va F porque fue lo último que se le hizo a v · q.")] },
+  "ec5-q3": { pieza: "pc-ec-a05-despejar", subtema: "precalculo/despejar-formula", rol: EJEMPLO, situacion: "El ejemplo va en 2p = a + b. Para dejar b sola, se resta la letra a en los dos lados.",
+    pregunta: "¿Qué expresión queda igual a b?" },
+  "ec5-q4": { pieza: "pc-ec-a05-despejar", subtema: "precalculo/despejar-formula", rol: TALLER_EC, situacion: "La fórmula del interés simple es I = P · r · t. Despeja P, con lo mismo a los dos lados en cada paso.",
+    pregunta: "¿A qué es igual P?" },
 };
 
 export const palabras = (s) => (s || "").replace(/[−+·=()]/g, " ").split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length;

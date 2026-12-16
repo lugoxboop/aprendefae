@@ -64,6 +64,7 @@ import Q1Resolver, { Q1 } from "./ecuaciones/Q1Resolver.jsx";
 import Q2Lineales, { Q2 } from "./ecuaciones/Q2Lineales.jsx";
 import Q3Fracciones, { Q3 } from "./ecuaciones/Q3Fracciones.jsx";
 import Q4CasosEspeciales, { Q4 } from "./ecuaciones/Q4CasosEspeciales.jsx";
+import Q5Despejar, { Q5 } from "./ecuaciones/Q5Despejar.jsx";
 
 export const PIEZAS = [
   { grupo: "Bases", def: B0, C: B0Igualdad, requiere: [] },
@@ -132,4 +133,5 @@ export const PIEZAS = [
   { grupo: "Ecuaciones", def: Q2, C: Q2Lineales, requiere: ["precalculo/resolver-ecuacion", "precalculo/terminos-semejantes"] },
   { grupo: "Ecuaciones", def: Q3, C: Q3Fracciones, requiere: ["precalculo/ecuacion-lineal", "precalculo/mcd-mcm"] },
   { grupo: "Ecuaciones", def: Q4, C: Q4CasosEspeciales, requiere: ["precalculo/ecuacion-lineal"] },
+  { grupo: "Ecuaciones", def: Q5, C: Q5Despejar, requiere: ["precalculo/ecuacion-lineal"] },
 ];
