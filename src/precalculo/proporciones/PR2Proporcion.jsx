@@ -257,7 +257,7 @@ function P4Solo({ listo }) {
   const [bien, setBien] = useState(false);
   return (
     <>
-      <Tabla filas={[{ a: 6, b: 15 }, { a: null, b: 40 }]} colA="intérpretes" colB="delegados" rotulo="Los intérpretes"
+      <Tabla filas={[{ a: 6, b: 15 }, { a: bien ? 16 : null, b: 40 }]} colA="intérpretes" colB="delegados" rotulo="Los intérpretes"
         etiqueta="Tabla: 6 intérpretes para 15 delegados; cuántos intérpretes para 40 delegados." />
       <EntradaMate q={Q("pr2-q4")} ejercicio={P4_RES} teclas={false} placeholder="Un número" onBien={() => { setBien(true); listo(); }} />
       {bien && (
