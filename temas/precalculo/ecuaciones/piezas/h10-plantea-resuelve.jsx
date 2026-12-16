@@ -105,7 +105,7 @@ export default function H10PlanteaResuelve({ pieza, terminar, onFallo }) {
           </div>
         }
         papel="analista de presupuestos de la cumbre"
-        contexto="Teo trae cuatro problemas de la cumbre escritos en palabras. Primero se traducen a una ecuación; después se resuelven y se responde con su unidad."
+        contexto="Teo trae cuatro problemas de la cumbre en palabras. Cinco pasos: leer, nombrar la incógnita con x, traducir a una ecuación, resolver y responder con unidad."
         reto="Arma la ecuación en la balanza y responde." />
     );
   }
@@ -122,7 +122,7 @@ export default function H10PlanteaResuelve({ pieza, terminar, onFallo }) {
     const nuevos = { ...platos, [f.lado]: f.id };
     setPlatos(nuevos);
     setRetro({ estado: "bien", texto: f.lado === "izq" ? "Esa traduce lo que se calcula con x." : "Ese es el total que da el problema." });
-    if (nuevos.izq && nuevos.der) { setArmada(true); setRetro({ estado: "bien", texto: "Ecuación armada. Ahora resuélvela." }); }
+    if (nuevos.izq && nuevos.der) { setArmada(true); setRetro({ estado: "bien", texto: "Ecuación armada. Ahora resuelve y responde." }); }
   }
   function seguir() {
     const sig = PROBLEMAS[ronda.paso + 1];
@@ -141,7 +141,7 @@ export default function H10PlanteaResuelve({ pieza, terminar, onFallo }) {
       </div>
       <div className="h10-prob">
         {pr.texto}
-        <div><span className="h10-inc">{pr.incognita}</span></div>
+        <div><span className="h10-inc">Nombrar: {pr.incognita}</span></div>
       </div>
       <div className="of-escena" style={{ padding: "10px 6px 4px" }}>
         <Balanza izq={platos.izq ? tex(platos.izq) : "\\square"} der={platos.der ? tex(platos.der) : "\\square"} nivel={armada ? true : null}
@@ -149,7 +149,7 @@ export default function H10PlanteaResuelve({ pieza, terminar, onFallo }) {
       </div>
       {!armada && (
         <>
-          <h2 className="of-consigna">Lleva una ficha a cada plato.</h2>
+          <h2 className="of-consigna">Traducir: lleva una ficha a cada plato.</h2>
           {pr.pista && <p className="of-texto--2" style={{ margin: 0 }}>{pr.pista}</p>}
           <div className="h10-fichas" role="group" aria-label="Fichas">
             {fichas.map((f) => (

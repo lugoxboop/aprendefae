@@ -109,7 +109,7 @@ export default function H01BalanzaDias({ pieza, terminar, onFallo }) {
       ronda.anotar(it.id, ok, pasosTexto([...pasos, { op }]));
       return;
     }
-    const [texto, acerca] = it.retro[k(op)] ?? ["Válido: la balanza sigue nivelada. ¿Te acerca a x sola?", 1];
+    const [texto, acerca] = it.retro[k(op)] ?? ["Válido: ecuación equivalente, la balanza sigue nivelada. ¿Te acerca a x sola?", 1];
     setRetro({ estado: acerca ? "bien" : "mal", texto: acerca ? texto : `${texto} Puedes deshacerlo.` });
     if (!acerca) onFallo?.({ item: it.id, op: textoOp(op) });
   }
@@ -174,7 +174,7 @@ export default function H01BalanzaDias({ pieza, terminar, onFallo }) {
         <div className="h01-check of-cae" data-comprueba>
           <Panda tamano={64} animo="feliz" />
           <div>
-            <p className="of-rotulo" style={{ marginBottom: 4 }}>El panda comprueba en la cuenta original</p>
+            <p className="of-rotulo" style={{ marginBottom: 4 }}>El panda comprueba en la ecuación original</p>
             <Formula tex={`${it.comprueba}\\ \\checkmark`} />
           </div>
         </div>

@@ -32,7 +32,7 @@ export const ITEMS = [
     tipicos: [{ resp: [-1], retro: "Falta la otra: x + 5 = −4 también." }, { resp: [1, 9], retro: "x + 5 = 4 da x = −1, no 1." }],
     falta: { "-9": "Falta x = −9: x + 5 = −4.", "-1": "Falta x = −1: x + 5 = 4." }, bien: "−1 y −9: (x + 5)² = 16." },
   { id: "c4", titulo: "La rampa de acceso", formula: true, a: 2, b: 3, c: -2, pedida: ["1/2", -2],
-    tipicos: [{ resp: ["-7/4", "-17/4"], retro: "Divide entre 2a TODO −b ± √: (−3 ± 5)/4." }, { resp: [2, "-1/2"], retro: "−b es −3, no 3." }],
+    tipicos: [{ resp: ["-7/4", "-17/4"], retro: "La raya de 2a va bajo TODO −b ± √: (−3 ± 5)/4." }, { resp: [2, "-1/2"], retro: "−b es −3, no 3." }],
     falta: { "1/2": "Falta 1/2: (−3 + 5)/4.", "-2": "Falta −2: (−3 − 5)/4." }, bien: "1/2 y −2: (−3 ± 5)/4, con b² − 4ac = 25." },
 ];
 

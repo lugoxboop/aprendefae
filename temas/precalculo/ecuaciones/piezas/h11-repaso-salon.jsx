@@ -26,7 +26,7 @@ export const CASOS = [
   { id: "r3", tema: "T6 · lineal con fracciones", objeto: "taza-cafe", caso: "Un tercio y un sexto del café del salón suman 5 kilos.", tex: "\\dfrac{x}{3}+\\dfrac{x}{6}=5", pedida: [10],
     tipicos: [{ resp: ["5/2"], retro: "Por 6 también el 5: 2x + x = 30." }, { resp: ["10/3"], retro: "Por 6: 2x + x = 30, así que 3x = 30." }], bien: "x = 10: por 6, 2x + x = 30." },
   { id: "r4", tema: "T5 · simplificar antes", objeto: "mesa-conferencias", caso: "El costo por mesa quedó como una fracción con x. Simplifícala antes de resolver.", tex: "\\dfrac{x^2-4}{x-2}=10", pedida: [8],
-    tipicos: [{ resp: [8, 2], retro: "x = 2 anula el denominador: no sirve." }, { resp: [12], retro: "(x² − 4)/(x − 2) = x + 2, no x − 2." }], sobra: { 2: "x = 2 anula x − 2: no existe." }, bien: "x = 8: queda x + 2 = 10, con x ≠ 2." },
+    tipicos: [{ resp: [8, 2], retro: "x = 2 anula el denominador: es una solución extraña." }, { resp: [12], retro: "(x² − 4)/(x − 2) = x + 2, no x − 2." }], sobra: { 2: "x = 2 anula x − 2: no existe." }, bien: "x = 8: queda x + 2 = 10, con x ≠ 2." },
   { id: "r5", tema: "T6 · discriminante", objeto: "pantalla-proyeccion", caso: "Teo revisa si algún ancho x del pasillo cumple esta ecuación.", tex: "x^2+4x+7=0", pedida: [],
     tipicos: [{ resp: [-2], retro: "Con x = −2: 4 − 8 + 7 = 3, no 0. D = 16 − 28 < 0." }], bien: "No tiene: D = 16 − 28 = −12 < 0." },
   { id: "r6", tema: "T6 · ecuación con fracciones", objeto: "fajo-formularios", caso: "Los formularios se reparten entre dos grupos según esta igualdad.", tex: "\\dfrac{3}{x-1}=\\dfrac{6}{x+1}", pedida: [3],

@@ -67,9 +67,9 @@ function Parabola({ it }) {
   const fmt = (r) => (Number.isInteger(r) ? num(r) : `≈ ${r.toFixed(2).replace(".", ",").replace("-", "−")}`);
   const n = cuantas(d);
   return (
-    <svg className="h07-svg" viewBox={`-8 -8 ${W + 16} ${H + 30}`} role="img" aria-label={`Parábola de ${texEc(it)}: ${n === 0 ? "no corta el eje x" : n === 1 ? "toca el eje x en un punto" : "corta el eje x en dos puntos"}.`}>
+    <svg className="h07-svg" viewBox={`-8 -8 ${W + 16} ${H + 30}`} role="img" aria-label={`Curva de ${texEc(it)}: ${n === 0 ? "no toca y = 0" : n === 1 ? "toca y = 0 en un punto" : "corta y = 0 en dos puntos"}.`}>
       <line x1="0" y1={Y(0)} x2={W} y2={Y(0)} stroke="#E8EDE6" strokeWidth="2" />
-      <text x={W - 2} y={Y(0) - 6} textAnchor="end" style={{ font: "600 12px Geist Mono, monospace", fill: "#E8EDE6" }}>eje x</text>
+      <text x={W - 2} y={Y(0) - 6} textAnchor="end" style={{ font: "600 12px Geist Mono, monospace", fill: "#E8EDE6" }}>y = 0</text>
       {x0 < 0 && x1 > 0 && <line x1={X(0)} y1="0" x2={X(0)} y2={H} stroke="#E8EDE6" strokeWidth="1" opacity=".45" />}
       <polyline points={pts.join(" ")} fill="none" stroke="#F2C14E" strokeWidth="3.2" strokeLinecap="round" className="h07-traza" pathLength="100" style={{ strokeDasharray: 100, strokeDashoffset: 0, animation: "h07-dibuja 900ms ease-out both" }} />
       {raices.map((r, k) => (
@@ -78,7 +78,7 @@ function Parabola({ it }) {
           <text x={X(r)} y={Y(0) + 24} textAnchor="middle" style={{ font: "700 13px Geist Mono, monospace", fill: "#4FC9E0" }}>{fmt(r)}</text>
         </g>
       ))}
-      {n === 0 && <text x={W / 2} y={a > 0 ? Y(0) + 22 : Y(0) - 12} textAnchor="middle" style={{ font: "700 13px Geist, sans-serif", fill: "#F2C14E" }}>no toca el eje x</text>}
+      {n === 0 && <text x={W / 2} y={a > 0 ? Y(0) + 22 : Y(0) - 12} textAnchor="middle" style={{ font: "700 13px Geist, sans-serif", fill: "#F2C14E" }}>no toca y = 0</text>}
       <style>{"@keyframes h07-dibuja { from { stroke-dashoffset: 100; } } @media (prefers-reduced-motion: reduce) { .h07-traza { animation: none !important; } }"}</style>
     </svg>
   );
@@ -160,7 +160,7 @@ export default function H07CuantasSoluciones({ pieza, terminar, onFallo }) {
       )}
       {ronda.resuelto && (
         <div className="of-cae" data-comprueba>
-          <div style={{ display: "flex", alignItems: "flex-end", gap: 8, marginBottom: 4 }}><Gato tamano={64} animo="feliz" style={{ flex: "none" }} /><p className="of-rotulo" style={{ paddingBottom: 8 }}>El gato proyecta la parábola: los cortes con el eje x son las soluciones</p></div>
+          <div style={{ display: "flex", alignItems: "flex-end", gap: 8, marginBottom: 4 }}><Gato tamano={64} animo="feliz" style={{ flex: "none" }} /><p className="of-rotulo" style={{ paddingBottom: 8 }}>El gato proyecta la curva: las soluciones son las x donde toca y = 0</p></div>
           <Pizarra><Parabola it={it} /></Pizarra>
         </div>
       )}
