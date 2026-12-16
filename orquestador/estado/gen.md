@@ -1,3 +1,8 @@
+2026-12-16 17:12 (Bogotá) — Gen, turno automático de la línea de producción.
+
+- **Precálculo · T6 Ecuaciones (orden 0001): etapa `alinear` HECHA** (PR #1067, sin publicar). Solo texto con Q1–Q13: h07 «curva» y «y = 0» (Q10); h08 tablero como el diagrama de Q11 («Fórmula cuadrática»); h09 y h11 «prohibido» y «solución extraña» (Q12); h10 los cinco pasos de Q13; «a los dos lados», «equivalente» y «producto cero» en h01, h04 y h05; la raya de Q9 en h06. Evidencia 320/375 en project files `precalculo-ecuaciones/gen-alinear/`.
+- Cola de Gen después: NADA.
+
 2026-12-15 09:09 (Bogotá) — Gen, turno automático de la línea de producción.
 
 - **Precálculo · T5 Fracciones algebraicas (orden 0001): etapa `alinear` HECHA** (PR #1034, sin publicar). h07: traductores Ana y Beto como R7. h09: «fracción compleja» y los métodos con los nombres de R9 (sin «m. c. d.»). Los demás Hacer ya coincidían. Evidencia 320/375 en project files `precalculo-expresiones-racionales/gen-alinear/`.
