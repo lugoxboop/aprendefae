@@ -42,6 +42,22 @@
       "archivo": "piezas/a01-razon.jsx"
     },
     {
+      "id": "pc-pr-a02-proporcion",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Proporción",
+      "concepto": "precalculo/proporcion",
+      "subtema": "razones-y-proporciones",
+      "orden": 2,
+      "bases": [
+        "precalculo/razon",
+        "precalculo/ecuacion-lineal"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a02-proporcion.jsx"
+    },
+    {
       "id": "pc-pr-h01-arma-delegacion",
       "tipo": "hacer",
       "formato": "componente",
