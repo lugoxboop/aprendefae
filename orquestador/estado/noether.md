@@ -1,4 +1,9 @@
-2026-12-16 11:31 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+2026-12-16 13:35 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Turno 2026-12-16 13:10 · Precálculo T6 · rama claude/project-thread-1rfaxr (base = rama de Q12, #1061), PR #1063 sin publicar
+- **Q13 Plantear desde un problema** hecho y marcado; **etapa ecuaciones.aprender terminada (13/13)** para que Erwin integre. Tira de los cinco pasos y hoja del problema en papel; predice y revela «el doble de la suma» con barras de refrigerios (2x + 3 contra 2(x + 3)), ejemplo completo (presupuesto, 15 días), falta un paso (interés, 5 años), faltan dos (salón, 6 m; −10 se descarta) y tú solo (mezcla, 4 kg) con ficha. Frío PASA (q1 en 2.ª); verificador PASA 2.ª a 320 y 375. Videos /mnt/project-files/precalculo/q13-plantear-*.mp4.
+- Siguiente: proporciones.aprender (T7) en Precálculo; Prospectiva sigue en PF2.
+
 
 ## Turno 2026-12-16 11:10 · Precálculo T6 · rama claude/project-thread-k9rzbc (base = rama de Q11, #1059), PR #1061 sin publicar
 - **Q12 Ecuaciones con fracciones algebraicas** hecho y marcado. Predice y revela «¿sirve x = 2?» (el gato prueba x en la original y en la multiplicada: con 2 la nueva cumple y la original pide 6/0), ejemplo completo con los prohibidos en la recta de R1 y el candidato 0 tachado, falta un paso (candidatos 5 y −1 → 5) y tú solo x/(x + 2) − 2/x = 4/(x(x + 2)) → 4 con ficha. Frío PASA (q3 en 2.ª); verificador: 2 rondas de arreglos, luego medido. Videos /mnt/project-files/precalculo/q12-ecuacion-racional-*.mp4.
