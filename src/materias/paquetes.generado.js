@@ -6706,6 +6706,24 @@ export const PAQUETES = {
         "archivo": "piezas/a10-discriminante.jsx"
       },
       {
+        "id": "pc-ec-a11-elegir-metodo",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Elegir el método",
+        "concepto": "precalculo/elegir-metodo-cuadratica",
+        "subtema": "cuadraticas",
+        "orden": 11,
+        "bases": [
+          "precalculo/producto-cero",
+          "precalculo/perder-soluciones",
+          "precalculo/completar-cuadrado",
+          "precalculo/formula-cuadratica"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/a11-elegir-metodo.jsx"
+      },
+      {
         "id": "pc-ec-h01-balanza-dias",
         "tipo": "hacer",
         "formato": "componente",
@@ -14072,6 +14090,7 @@ export const COMPONENTES = {
   "pc-ec-a08-completar-cuadrado": () => import("../../temas/precalculo/ecuaciones/piezas/a08-completar-cuadrado.jsx"),
   "pc-ec-a09-formula-cuadratica": () => import("../../temas/precalculo/ecuaciones/piezas/a09-formula-cuadratica.jsx"),
   "pc-ec-a10-discriminante": () => import("../../temas/precalculo/ecuaciones/piezas/a10-discriminante.jsx"),
+  "pc-ec-a11-elegir-metodo": () => import("../../temas/precalculo/ecuaciones/piezas/a11-elegir-metodo.jsx"),
   "pc-ec-h01-balanza-dias": () => import("../../temas/precalculo/ecuaciones/piezas/h01-balanza-dias.jsx"),
   "pc-ec-h02-libreta-lineal": () => import("../../temas/precalculo/ecuaciones/piezas/h02-libreta-lineal.jsx"),
   "pc-ec-h03-una-ninguna-infinitas": () => import("../../temas/precalculo/ecuaciones/piezas/h03-una-ninguna-infinitas.jsx"),

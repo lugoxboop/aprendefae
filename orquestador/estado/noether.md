@@ -1,4 +1,8 @@
-2026-12-16 07:38 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+2026-12-16 09:36 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Turno 2026-12-16 09:10 · Precálculo T6 · rama claude/project-thread-vach2u (base = rama de Q10, #1055), PR #1059 sin publicar
+- **Q11 Elegir el método** hecho y marcado. Diagrama de cuatro preguntas en orden (raíz · factorizar · completar · fórmula; se para en el primer sí) exportado como `DiagramaMetodo`; predice y revela 3x² = 75 (fórmula 4 renglones contra raíz 2, mismas ±5), ejemplo recorrido, el estudiante recorre el diagrama con Sí/No, cuatro ecuaciones mezcladas (una por método) y tú solo 2(x − 1)² = 18 con ficha. Frío PASA (q1 en 4.ª, q7 en 2.ª); verificador PASA 2.ª a 320 y 375. Videos /mnt/project-files/precalculo/q11-elegir-metodo-*.mp4.
+- Siguiente: Q12 ecuaciones con fracciones algebraicas y soluciones extrañas.
 
 ## Turno 2026-12-16 07:00 · Precálculo T6 · rama claude/project-thread-5nwayg (base = rama de Q9, #1054), PR #1055 sin publicar
 - **Q10 El discriminante** hecho y marcado. Predice y revela «¿siempre dos?» (x² − 2x + 3 = 0 pide √(−8); el gato no halla cuadrado negativo; la curva no toca y = 0), simulador a, b, c con la curva y = ax² + bx + c y el veredicto 2 · 1 · 0 en vivo (reto: las tres salidas), ejemplo completo 2x² − 3x − 5 = 0 → 49 con transferencia del signo de −4ac, falta un paso (D = 0 en 4x² − 12x + 9) y tú solo 3x² + 4x + 2 = 0 → 0 con ficha. Frío PASA (q3 en 3.ª); verificador: 0 de 676 combinaciones malas a 320 y 375 tras 2 rondas de arreglos. Videos /mnt/project-files/precalculo/q10-discriminante-*.mp4.
