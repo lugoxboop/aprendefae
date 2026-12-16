@@ -100,6 +100,22 @@
       "archivo": "piezas/a05-despejar.jsx"
     },
     {
+      "id": "pc-ec-a07-perder-soluciones",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Dividir entre x pierde soluciones",
+      "concepto": "precalculo/perder-soluciones",
+      "subtema": "cuadraticas",
+      "orden": 7,
+      "bases": [
+        "precalculo/producto-cero",
+        "precalculo/factorizar"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a07-perder-soluciones.jsx"
+    },
+    {
       "id": "pc-ec-h01-balanza-dias",
       "tipo": "hacer",
       "formato": "componente",

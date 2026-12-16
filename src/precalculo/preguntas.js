@@ -869,6 +869,17 @@ export const PREGUNTAS = {
     pregunta: "¿Qué expresión queda igual a b?" },
   "ec5-q4": { pieza: "pc-ec-a05-despejar", subtema: "precalculo/despejar-formula", rol: TALLER_EC, situacion: "La fórmula del interés simple es I = P · r · t. Despeja P, con lo mismo a los dos lados en cada paso.",
     pregunta: "¿A qué es igual P?" },
+  /* ── T6 Ecuaciones · Q7 dividir entre x pierde soluciones (Noether) ── */
+  "ec7-q1": { pieza: "pc-ec-a07-perder-soluciones", subtema: "precalculo/perder-soluciones", rol: BALANZA, situacion: "Teo resolvió x² = 4x: dividió los dos lados entre x y escribió x = 4.",
+    pregunta: "¿Qué valores de x cumplen x² = 4x?",
+    opciones: [o("Solo x = 4", false, "x = 4 sí cumple (16 = 16), pero no es el único. Mueve la x en la balanza y prueba x = 0."), o("x = 0 y x = 4", true, "Eso. Mueve la x en la balanza para ver las dos."), o("x = −4 y x = 4", false, "(−4)² = 16, pero 4 · (−4) = −16: no cumple. Pruébalo en la balanza."), o("Solo x = 0", false, "x = 0 sí cumple (0 = 0), pero x = 4 también: 16 = 16. Pruébalo en la balanza.")] },
+  "ec7-q2": { pieza: "pc-ec-a07-perder-soluciones", subtema: "precalculo/perder-soluciones", rol: EJEMPLO, situacion: "El ejemplo resuelve x² = 7x. Su primer paso es restar 7x a los dos lados.",
+    pregunta: "¿Por qué se resta 7x en vez de dividir entre x?",
+    opciones: [o("Dividir entre x pierde la solución x = 0", true, "Eso: con x = 0, dividir entre x es dividir entre 0. Restando 7x no se pierde ninguna."), o("Restar es más corto que dividir", false, "No es por lo corto: dividir entre x borra x = 0, porque con x = 0 sería dividir entre 0."), o("Dividir entre x da una solución que no cumple", false, "Lo que da, x = 7, sí cumple. El problema es lo que borra: x = 0."), o("Entre x solo se divide si x es negativo", false, "El signo no importa: el problema es x = 0, porque no se divide entre 0.")] },
+  "ec7-q3": { pieza: "pc-ec-a07-perder-soluciones", subtema: "precalculo/perder-soluciones", rol: "Revisas la hoja de Teo, el pasante.", situacion: "Teo dividió los dos lados de (x − 1)(x + 4) = 3(x − 1) entre x − 1 y obtuvo x = −1. Hay otra solución.",
+    pregunta: "¿Qué solución perdió Teo?" },
+  "ec7-q4": { pieza: "pc-ec-a07-perder-soluciones", subtema: "precalculo/perder-soluciones", rol: TALLER_EC, situacion: "La ecuación es 4x² = 24x. Escribe todas sus soluciones, separadas por una coma.",
+    pregunta: "¿Cuáles son las soluciones de 4x² = 24x?" },
 };
 
 export const palabras = (s) => (s || "").replace(/[−+·=()]/g, " ").split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length;
