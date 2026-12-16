@@ -269,7 +269,7 @@
 .pc .ec13-etapas { margin: 0 0 10px; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
 .pc .ec13-etapa { list-style: none; display: inline-flex; align-items: center; gap: 5px; padding: 3px 9px 3px 4px; border-radius: 999px; border: 1.5px solid var(--pc-borde);
   font: 600 14px var(--pc-sans); color: var(--pc-ink2); transition: border-color .3s, color .3s, background-color .3s; }
-.pc .ec13-num { display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: rgba(255, 255, 255, .08); font-size: 12px; }
+.pc .ec13-num { display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: rgba(255, 255, 255, .08); font-size: 13px; }
 .pc .ec13-etapa.activa { color: var(--pc-ink); border-color: var(--t-cte); background: rgba(242, 193, 78, .12); }
 .pc .ec13-etapa.activa .ec13-num { background: var(--t-cte); color: #1b1508; }
 .pc .ec13-etapa.hecha { color: var(--pc-ink); border-color: var(--pc-ok); }
@@ -298,3 +298,7 @@
 .pc .ec13-rect-x { fill: var(--t-lin); font: italic 700 18px var(--pc-serif, serif); }
 @media (prefers-reduced-motion: reduce) { .pc .ec13-ins, .pc .ec13-etapa { transition: none; } }
 .pc .ec13-cinco > span::before { content: none; }
+/* Rótulos de Q13 a 14 px (el común .pc-rotulo mide 12) y paso activo de la tira en tinta, no en ámbar (ámbar = constante). */
+.pc .ec13-rondas .pc-rotulo, .pc .ec13-p5 .pc-rotulo { font-size: 14px; }
+.pc .ec13-etapa.activa { border-color: var(--pc-ink); background: rgba(255, 255, 255, .1); }
+.pc .ec13-etapa.activa .ec13-num { background: var(--pc-ink); color: #121418; }

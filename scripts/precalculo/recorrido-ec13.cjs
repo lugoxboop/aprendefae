@@ -28,7 +28,7 @@ const { chromium } = require('playwright');
   await paso(1500); await s('p2-pregunta');
   await boton('Porque 14 es mayor que 3', 900); await s('p2-q2-error');
   await boton('Los tiquetes se pagan una sola vez', 1600); await s('p2-q2-bien');
-  for (const n of ['resta', 'divide', 'x', 'responde']) { await paso(); await s(`p2-${n}`); }
+  for (const n of ['resta', 'cuenta', 'divide', 'x', 'responde']) { await paso(); await s(`p2-${n}`); }
   await boton('Listo', 1200); await s('p2-fin');
   // P3 · falta un paso
   await sig(); await s('p3');
