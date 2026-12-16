@@ -41,11 +41,11 @@ export const PREGUNTAS = {
   "pr1-q1": { pieza: "pc-pr-a01-razon", subtema: "precalculo/razon", rol: DELEGACION, situacion: "En la delegación, la razón negociadores : asesores es 4 : 3.",
     pregunta: "¿Qué fracción de toda la delegación son negociadores?",
     opciones: [o("4/3", false, "4/3 compara negociadores con asesores: parte con parte. Mira abajo cuál es el todo."), o("4/7", true, "Eso: 4 de 7 cintas iguales. Mira abajo la barra."), o("3/7", false, "3/7 es la parte de los asesores. Mira abajo la barra."), o("3/4", false, "3/4 compara asesores con negociadores. Mira abajo cuál es el todo.")] },
-  "pr1-q2": { pieza: "pc-pr-a01-razon", subtema: "precalculo/razon", rol: DELEGACION, situacion: "Otra delegación, de 42 personas (más que en el simulador), tiene negociadores : asesores = 4 : 3.",
+  "pr1-q2": { pieza: "pc-pr-a01-razon", subtema: "precalculo/razon", rol: DELEGACION, situacion: "Otra delegación tiene 42 personas, con negociadores : asesores = 4 : 3.",
     pregunta: "¿Cuántos asesores viajan en esa delegación?" },
   "pr1-q3": { pieza: "pc-pr-a01-razon", subtema: "precalculo/razon", rol: DELEGACION, situacion: "Viajan 16 negociadores y 12 asesores. Teo escribió en el informe: «asesores : negociadores = 4 : 3».",
     pregunta: "¿Qué razón asesores : negociadores debía escribir Teo?",
-    opciones: [o("4 : 3", false, "Esa es la de Teo: dice negociadores : asesores. En el informe van primero los asesores."), o("3 : 7", false, "3 : 7 compara asesores con toda la delegación (12 de 28). Se pedía asesores con negociadores."), o("3 : 4", true, "Eso: 12 : 16 simplificada ÷ 4. Primero los asesores, como en las palabras. Mira abajo."), o("16 : 12", false, "16 : 12 pone primero a los negociadores, igual que Teo. En el informe van primero los asesores.")] },
+    opciones: [o("4 : 3", false, "Eso escribió Teo: 4 son los negociadores (16 ÷ 4) y 3 los asesores (12 ÷ 4). Si los asesores van primero, su número va primero."), o("3 : 7", false, "3 : 7 compara asesores con toda la delegación (12 de 28). Se pedía asesores con negociadores."), o("3 : 4", true, "Eso: 12 : 16 simplificada ÷ 4. Primero los asesores, como en las palabras. Mira abajo."), o("16 : 12", false, "16 son los negociadores. Si los asesores van primero, el 12 va primero.")] },
   "pr1-q4": { pieza: "pc-pr-a01-razon", subtema: "precalculo/razon", rol: DELEGACION, situacion: "En el equipo de prensa, la razón periodistas : fotógrafos es 5 : 3. Responde con una fracción.",
     pregunta: "¿Qué fracción de todo el equipo son fotógrafos?" },
   /* ── T3 · P1 multiplicación de monomios (Noether) ── */
