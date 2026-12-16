@@ -157,3 +157,6 @@
   .pc .ec8-tarde, .pc .ec8-marco { animation: none; }
 }
 .pc .ec8-entera .ec8-lin { stroke: none; }
+
+/* Q8 · a 320 en la plantilla (columna de 288 px) el rótulo de P2 no se parte */
+@media (max-width: 359px) { .pc .ec8-rotulo { letter-spacing: 0; } }

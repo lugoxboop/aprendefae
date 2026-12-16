@@ -200,7 +200,7 @@ function P2Mas({ listo }) {
       <div ref={piz} style={{ scrollMarginTop: 100, scrollMarginBottom: 96 }}>
         {fase >= 1 && (
           <div className="pc-pizarra ec-lista">
-            <span className="pc-rotulo">¿Qué número al cuadrado da 36?</span>
+            <span className="pc-rotulo ec8-rotulo">¿Qué número al cuadrado da 36?</span>
             <div className="ec8-dos ec-entra">
               <span className="ec-sin-corte"><M t={`${pinta("6")}^2 = ${pinta("36")}`} /></span>
               <span className="ec-sin-corte"><M t={`(-${pinta("6")})^2 = ${pinta("36")}`} /></span>
@@ -222,7 +222,7 @@ function P2Mas({ listo }) {
               <Mascota especie="gato" puestos={["gafas"]} tamano={56} animo="tranquila" titulo="El gato, que comprueba con números" />
               <p className="ec-nota">Con x = −10 en la ecuación:</p>
             </div>
-            <p className="ec-centro"><span className="ec-sin-corte"><M t={`(-${pinta("10")} + ${pinta("4")})^2 = (-${pinta("6")})^2 = ${pinta("36")}`} /></span></p>
+            <p className="ec-centro"><span className="ec-sin-corte"><M t={`(-${pinta("10")} + ${pinta("4")})^2 = (-${pinta("6")})^2`} /></span> <span className="ec-sin-corte"><M t={`= ${pinta("36")}`} /></span></p>
             <p className="ec-nota">Cumple: <strong>x = −10 también es solución</strong>.</p>
           </div>
         )}
