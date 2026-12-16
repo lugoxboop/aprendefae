@@ -262,3 +262,37 @@
 .pc .ec12-ver.ec12-si { color: var(--pc-ink); border-color: var(--t-lin); }
 .pc .ec12-ver.ec12-no { color: var(--pc-ink); border-color: var(--pc-ink); border-style: dashed; }
 .pc .ec12-recta { display: grid; gap: 4px; }
+
+/* ── Q13 · plantear desde un problema ── */
+.pc .ec13-etapas { margin: 0 0 10px; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
+.pc .ec13-etapa { list-style: none; display: inline-flex; align-items: center; gap: 5px; padding: 3px 9px 3px 4px; border-radius: 999px; border: 1.5px solid var(--pc-borde);
+  font: 600 14px var(--pc-sans); color: var(--pc-ink2); transition: border-color .3s, color .3s, background-color .3s; }
+.pc .ec13-num { display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: rgba(255, 255, 255, .08); font-size: 12px; }
+.pc .ec13-etapa.activa { color: var(--pc-ink); border-color: var(--t-cte); background: rgba(242, 193, 78, .12); }
+.pc .ec13-etapa.activa .ec13-num { background: var(--t-cte); color: #1b1508; }
+.pc .ec13-etapa.hecha { color: var(--pc-ink); border-color: var(--pc-ok); }
+.pc .ec13-etapa.hecha .ec13-num { background: var(--pc-ok); color: #06210f; }
+.pc .ec13-hoja { margin: 0 0 12px; padding: 12px 14px; border-radius: 12px; background: #F6F1E7; color: #121418; box-shadow: 0 8px 18px rgba(0, 0, 0, .3); }
+.pc .ec13-hoja p { margin: 0; font-size: 16px; line-height: 1.5; }
+.pc .ec13-hoja-tit { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; font: 700 14px var(--pc-sans); color: #4a4f57; text-transform: uppercase; letter-spacing: .04em; }
+.pc .ec13-hoja .katex { color: #121418; }
+.pc .ec13-hx { color: #0b7d93; font-weight: 700; }
+.pc .ec13-hn { color: #8a5f00; font-weight: 700; }
+.pc .ec13-rondas { display: grid; gap: 6px; padding-top: 8px; border-top: 1px solid var(--pc-borde); }
+.pc .ec13-fila { display: grid; grid-template-columns: 2.2em minmax(0, 1fr); align-items: center; gap: 6px; }
+.pc .ec13-ronda { font: 600 14px var(--pc-sans); color: var(--pc-ink2); }
+.pc .ec13-barra { display: flex; height: 34px; border-radius: 8px; overflow: hidden; }
+.pc .ec13-ins { display: grid; place-items: center; background: var(--t-lin); color: #06222a; font: 700 14px var(--pc-sans); white-space: nowrap; transition: width .5s cubic-bezier(.3, .9, .4, 1); }
+.pc .ec13-inv, .pc .ec13-falta { flex: 1; display: grid; place-items: center; font: 700 14px var(--pc-sans); }
+.pc .ec13-inv { background: var(--t-cte); color: #1b1508; border-left: 2px solid #121418; }
+.pc .ec13-falta { color: var(--pc-ink2); border: 2px dashed var(--pc-ink2); border-radius: 0 8px 8px 0; }
+.pc .ec13-total { margin: 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 4px 10px; font-size: 19px; }
+.pc .ec13-ver { font: 600 14px var(--pc-sans); color: var(--pc-ink2); border: 1.5px solid var(--pc-borde); border-radius: 8px; padding: 2px 7px; white-space: nowrap; }
+.pc .ec13-ver.ec13-si { color: var(--pc-ink); border-color: var(--pc-ok); }
+.pc .ec13-dibujo { padding-block: 6px; }
+.pc .ec13-rect { display: block; width: 100%; max-width: 300px; margin: 0 auto; }
+.pc .ec13-rect-r { fill: rgba(242, 193, 78, .12); stroke: var(--t-lin); stroke-width: 3; }
+.pc .ec13-rect-a { fill: var(--t-cte); font: 700 20px var(--pc-sans); }
+.pc .ec13-rect-x { fill: var(--t-lin); font: italic 700 18px var(--pc-serif, serif); }
+@media (prefers-reduced-motion: reduce) { .pc .ec13-ins, .pc .ec13-etapa { transition: none; } }
+.pc .ec13-cinco > span::before { content: none; }
