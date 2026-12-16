@@ -62,7 +62,7 @@ const EC = {
 
 /* ── El diagrama: cuatro preguntas en orden; se para en el primer «sí» ── */
 export const METODOS = [
-  { id: "raiz", pregunta: "¿Es un cuadrado = número?", cuando: <>como <M t={`${A("x^2")} = ${C(25)}`} /> o <M t={`(${B("x")} + ${C(5)})^2 = ${C(4)}`} /></>, metodo: "Raíz cuadrada" },
+  { id: "raiz", pregunta: "¿Es un cuadrado = número?", cuando: <>como <span className="ec-sin-corte"><M t={`${A("x^2")} = ${C(25)}`} /></span> o <span className="ec-sin-corte"><M t={`(${B("x")} + ${C(5)})^2 = ${C(4)}`} /></span></>, metodo: "Raíz cuadrada" },
   { id: "factorizar", pregunta: "¿Se factoriza fácil?", cuando: "con 0 a un lado: factor común, o dos números", metodo: "Factorizar" },
   { id: "completar", pregunta: "¿a = 1 y b par?", cuando: "la esquina (b/2)² sale entera", metodo: "Completar el cuadrado" },
   { id: "formula", pregunta: "Si no:", cuando: "siempre sirve", metodo: "Fórmula cuadrática" },
@@ -72,7 +72,7 @@ export const METODOS = [
 export function DiagramaMetodo({ actual = -1, sale = null, titulo = "Para elegir, en orden" }) {
   return (
     <div className="pc-pizarra ec11-diag">
-      <span className="pc-rotulo">{titulo}</span>
+      <span className="pc-rotulo ec11-rotulo">{titulo}</span>
       <ol aria-label="Diagrama para elegir el método: cuatro preguntas en orden; se para en el primer sí">
         {METODOS.map((m, i) => {
           const estado = sale === i ? "sale" : sale != null && i > sale ? "luego" : i < actual || (sale != null && i < sale) ? "no" : i === actual ? "actual" : "luego";
@@ -121,7 +121,7 @@ function P1Dos({ listo }) {
       <div ref={refs[0]} style={{ scrollMarginTop: 100, scrollMarginBottom: 96 }}>
         {fase >= 1 && (
           <div className="pc-pizarra ec-lista ec-entra">
-            <span className="pc-rotulo">Sofía · raíz cuadrada · 2 renglones</span>
+            <span className="pc-rotulo ec11-rotulo">Sofía · raíz · 2 renglones</span>
             <ol>
               <li><span className="ec-sin-corte"><M t={`${A("x^2")} = ${C(25)}`} /></span><span className="ec-op-chica">÷ 3 a los dos lados</span></li>
               <li><span className="ec-sin-corte"><M t={`${B("x")} = \\pm 5`} /></span><span className="ec-op-neutra">raíz, con ±</span></li>
@@ -132,7 +132,7 @@ function P1Dos({ listo }) {
       <div ref={refs[1]} style={{ scrollMarginBottom: 96 }}>
         {fase >= 2 && (
           <div className="pc-pizarra ec-lista ec-entra">
-            <span className="pc-rotulo">Teo · fórmula · 4 renglones</span>
+            <span className="pc-rotulo ec11-rotulo">Teo · fórmula · 4 renglones</span>
             <ol>
               <li><span className="ec-sin-corte"><M t={texEc(3, 0, -75)} /></span><span className="ec-op-chica">− 75</span></li>
               <li><span className="ec-sin-corte"><M t={`${L("a")} = ${A(3)},\\ ${L("b")} = ${B(0)},\\ ${L("c")} = ${C("-75")}`} /></span></li>
@@ -168,7 +168,7 @@ const P2_PASOS = [
   { partes: [t("e", EC.p2)], lectura: "x al cuadrado menos 3 x menos 10 igual a 0", sale: null, actual: 0,
     porque: <>Pregunta 1: ¿es un cuadrado = número? <strong>No</strong>: tiene el término <M t={B("-3x")} />. Se pasa a la 2.</> },
   { partes: [t("f", `(${B("x")} - ${C(5)})(${B("x")} + ${C(2)}) = 0`)], lectura: "x menos 5, por x más 2, igual a 0", sale: 1, actual: 1,
-    porque: <>Pregunta 2: ¿se factoriza fácil? <strong>Sí</strong>: <M t={`-5 \\cdot 2 = ${C("-10")}`} /> y <M t={`-5 + 2 = ${B("-3")}`} />. Al primer sí se para: factorizar.</> },
+    porque: <>Pregunta 2: ¿se factoriza fácil? <strong>Sí</strong>: <span className="ec-sin-corte"><M t={`-5 \\cdot 2 = ${C("-10")}`} /></span> y <span className="ec-sin-corte"><M t={`-5 + 2 = ${B("-3")}`} /></span>. Al primer sí se para: factorizar.</> },
   { partes: [t("s", `${B("x")} = 5 ${O} ${B("x")} = -2`)], lectura: "x igual a 5 o x igual a menos 2", sale: 1, actual: 1,
     porque: "Producto cero: si un producto da 0, uno de los factores es 0. Las preguntas 3 y 4 no hicieron falta." },
 ];
@@ -230,7 +230,7 @@ function P3Recorre({ listo }) {
       <div ref={refFin} style={{ scrollMarginTop: 100, scrollMarginBottom: 96 }}>
         {nodo === 3 && (
           <div className="pc-pizarra ec-lista ec-entra">
-            <span className="pc-rotulo">Pregunta 4 · fórmula cuadrática</span>
+            <span className="pc-rotulo ec11-rotulo">Pregunta 4 · fórmula cuadrática</span>
             <ol>
               <li><span className="ec-sin-corte"><M t={`D = ${B(25)} + 8 = 33`} /></span></li>
               <li><span className="ec-sin-corte"><M t={`${L("x")} = ${fr(`${B(-5)} \\pm \\sqrt{33}`, A(4))}`} /></span></li>
@@ -320,7 +320,7 @@ function P5Solo({ listo }) {
         <span className="pc-rotulo">Tu ecuación</span>
         <p className="ec-centro ec-grande"><span className="ec-sin-corte"><M t={EC.p5} /></span></p>
       </div>
-      <DiagramaMetodo titulo="El diagrama, por si lo necesitas" />
+      <DiagramaMetodo titulo="El diagrama, de apoyo" />
       <EntradaMate q={Q("ec11-q7")} etiqueta="Tus soluciones" teclas={TECLAS_LISTA} placeholder="Por ejemplo 3, −8" ejercicio={P5_RES} onBien={() => { setBien(true); listo(); }} />
       {bien && (
         <AlaVista>

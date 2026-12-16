@@ -248,3 +248,6 @@
 .pc .ec11-diag ol { gap: 5px; }
 .pc .ec11-diag li[data-estado="no"] small { display: none; }
 .pc .ec11-preg, .pc .ec11-met { grid-column: 2; }
+
+/* Q11 · a 320 en la plantilla (columna de 288 px): rótulos largos en una línea */
+@media (max-width: 359px) { .pc .ec11-rotulo { letter-spacing: 0; } }
