@@ -141,7 +141,7 @@ function P1Doble({ listo }) {
   return (
     <>
       <Hoja titulo="Los refrigerios del taller" zorro>
-        Cada asistente recibe <N>2 refrigerios</N>. Asisten <X>x inscritos</X> y <N>3 invitados</N>, y se pidieron <N>40 refrigerios</N>. Teo escribió <span className="ec-sin-corte"><M t={pinta("2x + 3 = 40", true)} /></span>.
+        Cada asistente recibe <N>2 refrigerios</N>. Asisten <X>x inscritos</X> y <N>3 invitados</N>, y se pidieron <N>40 refrigerios</N>. Teo, el pasante, escribió <span className="ec-sin-corte"><M t={pinta("2x + 3 = 40", true)} /></span>.
       </Hoja>
       <p className="pc-pregunta">{q.pregunta}</p>
       <PrediccionVista q={q} onElegir={(o) => setOp((e) => e || o)} />
@@ -179,12 +179,14 @@ const P2_PASOS = [
     pregunta: Q("ec13-q2") },
   { partes: rosa(ex("3x:lin#a|+#o1|14:cte#b|−#o2|14:fac#l2|=#eq|59:cte#c|−#o3|14:fac#r2", "s2", { hacia: { b: "n", l2: "n", c: "n", r2: "n" } }), ["o2", "o3"]),
     lectura: "menos 14 a los dos lados", porque: "Resolver: se resta 14 a los dos lados." },
-  { partes: ex("3x:lin#a|=#eq|45:cte#n", "s3"), lectura: "3x igual a 45", porque: "59 − 14 = 45. Ahora, entre 3 a los dos lados." },
-  { partes: ex("x:lin#a|=#eq|15:cte#n", "s4"), lectura: "x igual a 15", porque: "45 ÷ 3 = 15. Ojo: x = 15 todavía no es la respuesta del problema." },
-  { partes: ex("15:cte#n|\\text{días}#u", "s5"), lectura: "15 días",
+  { partes: ex("3x:lin#a|=#eq|45:cte#n", "s3"), lectura: "3x igual a 45", porque: "59 − 14 = 45." },
+  { partes: rosa(ex("3x:lin#a|÷#o1|3:fac#l|=#eq|45:cte#n|÷#o2|3:fac#r", "s4"), ["o1", "o2"]), lectura: "entre 3 a los dos lados",
+    porque: "Se divide entre 3 a los dos lados." },
+  { partes: ex("x:lin#a|=#eq|15:cte#n", "s5"), lectura: "x igual a 15", porque: "45 ÷ 3 = 15. Ojo: x = 15 todavía no es la respuesta del problema." },
+  { partes: ex("15:cte#n|\\text{días}#u", "s6"), lectura: "15 días",
     porque: "Responder, con unidad: alcanza para 15 días. Se comprueba en el texto: 3 · 15 + 14 = 59 millones." },
 ];
-const ETAPA_P2 = [1, 2, 3, 3, 3, 4];
+const ETAPA_P2 = [1, 2, 3, 3, 3, 3, 4];
 function P2Completo({ listo }) {
   const [i, setI] = useState(0);
   const [fin, setFin] = useState(false);
@@ -272,6 +274,8 @@ const P4_PASOS = [
     porque: "Candidatos −10 y 6. −10 resuelve la ecuación, no el problema: se descarta. Ancho 6 m, largo 10 m: 6 · 10 = 60." },
 ];
 const ETAPA_P4 = [1, 2, 3, 3, 4];
+/* Con el hueco abierto, el estudiante todavía está resolviendo: la tira marca «Resolver». */
+const etapaP4 = ({ i, hueco }) => (hueco ? 3 : ETAPA_P4[i]);
 function Rectangulo({ resuelto }) {
   const l = (t) => (resuelto ? t[1] : t[0]);
   return (
@@ -284,16 +288,16 @@ function Rectangulo({ resuelto }) {
   );
 }
 function P4Faltan({ listo }) {
-  const [i, setI] = useState(0);
+  const [est, setEst] = useState({ i: 0, hueco: false });
   const [fin, setFin] = useState(false);
   return (
     <>
-      <Etapas activa={ETAPA_P4[i]} todas={fin} />
+      <Etapas activa={etapaP4(est)} todas={fin} />
       <Hoja titulo="El salón del taller">
         El salón es un rectángulo de <N>60 m²</N>. El largo mide <N>4 m más</N> que el ancho. <X>¿Cuánto mide el ancho?</X>
       </Hoja>
-      <div className="pc-pizarra ec13-dibujo"><Rectangulo resuelto={i >= 4} /></div>
-      <div className="ec-pasos-largos ec13-pasos"><PasoAPaso pasos={P4_PASOS} onPaso={setI} onFin={() => { setFin(true); listo(); }} /></div>
+      <div className="pc-pizarra ec13-dibujo"><Rectangulo resuelto={est.i >= 4 && !est.hueco} /></div>
+      <div className="ec-pasos-largos ec13-pasos"><PasoAPaso pasos={P4_PASOS} onEstado={setEst} onFin={() => { setFin(true); listo(); }} /></div>
     </>
   );
 }
@@ -326,8 +330,9 @@ function P5Solo({ listo }) {
     <>
       <Etapas activa={0} todas={bien} />
       <Hoja titulo="La mezcla de café">
-        Se mezclan <N>12 kg</N> de café: uno de <N>18 mil pesos</N> el kilo y otro de <N>24 mil</N>. La mezcla completa vale <N>264 mil</N>. <X>¿Cuántos kilos del de 18 mil se usan?</X>
+        Se mezclan <N>12 kg</N> de café en total: uno de <N>18 mil pesos</N> el kilo y otro de <N>24 mil</N> el kilo. Los 12 kg valen <N>264 mil pesos</N>. <X>¿Cuántos kilos del de 18 mil se usan?</X>
       </Hoja>
+      <div className="ec13-p5">
       <EntradaMate etiqueta="Kilos del de 18 mil" teclas={[{ v: ",", l: ",", a: "Coma decimal" }, { v: "⌫", l: "⌫", a: "Borrar" }]} placeholder="Ej.: 3" ejercicio={P5_RES} onBien={() => { setBien(true); listo(); }} />
       {bien && (
         <AlaVista>
@@ -337,9 +342,9 @@ function P5Solo({ listo }) {
               {P5_LINEAS.map(([t, neutra, op]) => (
                 <li key={t}><span className="ec-sin-corte"><M t={pinta(t)} /></span>{op && <span className="ec-op-chica"><M t={op} /> a los dos</span>}{neutra && <span className="ec-op-neutra">{neutra}</span>}</li>
               ))}
-              <li><span>4 kg del de 18 mil y 8 del de 24 mil</span><span className="ec-op-neutra">responder</span></li>
+              <li><span>4 kg del de 18 mil y 8 del de 24 mil</span><span className="ec-op-neutra">responder</span></li>
             </ol>
-            <p className="ec-nota">En el texto: <span className="ec-sin-corte"><M t={pinta("18 \\cdot 4 + 24 \\cdot 8 = 264")} /></span> mil.</p>
+            <p className="ec-nota">En el texto: <span className="ec-sin-corte"><M t={pinta("18 \\cdot 4 + 24 \\cdot 8 = 264")} /> mil.</span></p>
           </div>
           <Ficha titulo="Plantear una ecuación" boton="Ver la ficha: los cinco pasos"
             definicion={<>Una ecuación <strong>modela</strong> un problema: dice con símbolos lo que dice el texto.
@@ -360,6 +365,7 @@ function P5Solo({ listo }) {
             ]} />
         </AlaVista>
       )}
+      </div>
     </>
   );
 }
