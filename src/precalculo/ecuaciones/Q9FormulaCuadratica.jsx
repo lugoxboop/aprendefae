@@ -46,13 +46,13 @@ import "./ecuaciones.css";
 const CUAD = "#B9A4FF", ROSA = "#F592CF";
 const COL = { a: CUAD, b: LIN, c: CTE, x: LIN };
 /* Letras: a violeta, b y x cian, c ámbar. Salta los comandos de TeX (\dfrac, \sqrt…). */
-const L = (t) => t.replace(/\\[a-zA-Z]+|[abcx]/g, (m) => (m.length === 1 ? `\\color{${COL[m]}}{${m}}` : m));
+const L = (t) => t.replace(/\\[a-zA-Z]+|[abcx]/g, (m) => (m.length === 1 ? `\\textcolor{${COL[m]}}{${m}}` : m));
 /* Números: término x² violeta, término con x cian, constante ámbar (como en Q8). */
-const pinta = (t) => t.replace(/\d*x\^2|\d*x|\d+/g, (m) => `\\color{${m.includes("x^") ? CUAD : m.includes("x") ? LIN : CTE}}{${m}}`);
-const A = (n) => `\\color{${CUAD}}{${n}}`;
-const B = (n) => `\\color{${LIN}}{${n}}`;
-const C = (n) => `\\color{${CTE}}{${n}}`;
-const rosa = (t) => `\\color{${ROSA}}{${t}}`;
+const pinta = (t) => t.replace(/\d*x\^2|\d*x|\d+/g, (m) => `\\textcolor{${m.includes("x^") ? CUAD : m.includes("x") ? LIN : CTE}}{${m}}`);
+const A = (n) => `\\textcolor{${CUAD}}{${n}}`;
+const B = (n) => `\\textcolor{${LIN}}{${n}}`;
+const C = (n) => `\\textcolor{${CTE}}{${n}}`;
+const rosa = (t) => `\\textcolor{${ROSA}}{${t}}`;
 const O = "\\;\\text{o}\\;";
 const fr = (n, d) => `\\dfrac{${n}}{${d}}`;
 const t = (k, tex) => ({ k, tex });
@@ -99,14 +99,15 @@ const P1_PASOS = [
     porque: "Mismo denominador 2a: una sola fracción. Es la fórmula cuadrática. La raya va debajo de todo: de −b y de la raíz." },
 ];
 /* El mismo paso con 2x² + 7x + 3 = 0 (a = 2, b = 7, c = 3). */
+const X2 = A("x^2");
 const GEMELO = [
   `${pinta("2x^2 + 7x + 3")} = ${C(0)}`,
-  `${L("x")}^2 + ${fr(B(7), A(2))}${L("x")} + ${fr(C(3), A(2))} = ${C(0)}`,
-  `${L("x")}^2 + ${fr(B(7), A(2))}${L("x")} = -${fr(C(3), A(2))}`,
-  `${L("x")}^2 + ${fr(B(7), A(2))}${L("x")} + ${rosa(`\\left(\\tfrac{7}{4}\\right)^2`)} = -${fr(C(3), A(2))} + ${rosa(`\\left(\\tfrac{7}{4}\\right)^2`)}`,
-  `\\left(${L("x")} + ${fr(C(7), C(4))}\\right)^2 = ${fr(C(25), C(16))}`,
-  `${L("x")} + ${fr(C(7), C(4))} = \\pm${fr(C(5), C(4))}`,
-  `${L("x")} = -${fr(C(7), C(4))} \\pm ${fr(C(5), C(4))}`,
+  `${X2} + ${fr(B(7), A(2))}${L("x")} + ${fr(C(3), A(2))} = ${C(0)}`,
+  `${X2} + ${fr(B(7), A(2))}${L("x")} = -${fr(C(3), A(2))}`,
+  `${X2} + ${fr(B(7), A(2))}${L("x")} + ${rosa(`\\left(\\dfrac{7}{4}\\right)^2`)} = -${fr(C(3), A(2))} + ${rosa(`\\left(\\dfrac{7}{4}\\right)^2`)}`,
+  `\\left(${L("x")} + ${fr(B(7), `2 \\cdot ${A(2)}`)}\\right)^2 = ${fr(C(25), C(16))}`,
+  `${L("x")} + ${fr(B(7), `2 \\cdot ${A(2)}`)} = \\pm${fr(C(5), C(4))}`,
+  `${L("x")} = -${fr(B(7), `2 \\cdot ${A(2)}`)} \\pm ${fr(C(5), C(4))}`,
   `${L("x")} = ${fr(`-${C(7)} \\pm ${C(5)}`, C(4))}`,
 ];
 function P1Deduccion({ listo }) {
@@ -141,6 +142,8 @@ function P2Raya({ listo }) {
   const raya = useRef(null);
   const gato = useRef(null);
   useEffect(() => { if (fase === 1) { const tt = verAhora(raya.current, "start", 60); return () => clearTimeout(tt); } return undefined; }, [fase]);
+  const cuenta = useRef(null);
+  useEffect(() => { if (fase === 2) { const tt = verAhora(cuenta.current, "end", 120); return () => clearTimeout(tt); } return undefined; }, [fase]);
   useEffect(() => { if (fase === 3) { const tt = verAhora(gato.current, "end", 120); return () => clearTimeout(tt); } return undefined; }, [fase]);
   return (
     <>
@@ -170,7 +173,7 @@ function P2Raya({ listo }) {
             </div>
             <p className="ec-nota">La fórmula divide entre 2a <strong>todo</strong>: −b y la raíz. Teo dividió solo la raíz.</p>
             {fase >= 2 && (
-              <ol className="ec-entra">
+              <ol className="ec-entra" ref={cuenta} style={{ scrollMarginBottom: 96 }}>
                 <li><span className="ec-sin-corte"><M t={`${L("x")} = ${fr(`${C(2)} \\pm ${C(6)}`, C(2))}`} /></span><span className="ec-op-neutra">−b = 2 y √36 = 6</span></li>
                 <li><span className="ec-sin-corte"><M t={`${L("x")} = ${fr(C(8), C(2))}${O}${L("x")} = ${fr(`-${C(4)}`, C(2))}`} /></span></li>
                 <li><span className="ec-sin-corte"><M t={`${L("x")} = ${C(4)}${O}${L("x")} = -${C(2)}`} /></span></li>
@@ -329,7 +332,7 @@ function P5Solo({ listo }) {
             <p className="ec-nota">Como b = −1, el −b de arriba es +1; y −4 · 2 · (−6) = +48.</p>
           </div>
           <Ficha titulo="La fórmula cuadrática" boton="Ver la ficha: fórmula cuadrática"
-            definicion={<>Las soluciones de <M t={`${L("ax^2 + bx + c")} = 0`} />, con <M t={`${L("a")} \\neq 0`} />, son
+            definicion={<>Las soluciones de <span className="ec-sin-corte"><M t={`${L("ax^2 + bx + c")} = 0`} /></span>, con <M t={`${L("a")} \\neq 0`} />, son
               <span className="ec-def-f"><M t={FORMULA} /></span>
               Sale de completar el cuadrado. La raya va debajo de <strong>todo</strong>, y −b es el opuesto de b.</>}
             ejemplos={[
