@@ -1,0 +1,93 @@
+{
+  "estado": "en-curso",
+  "dueno": "noether",
+  "piezas": [
+    {
+      "id": "P1",
+      "titulo": "Razón",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "P2",
+      "titulo": "Proporción",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "P3",
+      "titulo": "Proporcionalidad directa",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "P4",
+      "titulo": "Proporcionalidad inversa",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "P5",
+      "titulo": "Regla de tres directa",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "P6",
+      "titulo": "Regla de tres inversa",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "P7",
+      "titulo": "Regla de tres compuesta",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "P8",
+      "titulo": "Porcentaje",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "P9",
+      "titulo": "Aumentos y descuentos",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "P10",
+      "titulo": "Cambio porcentual y puntos porcentuales",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "P11",
+      "titulo": "Porcentaje al revés",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "P12",
+      "titulo": "Conversión de unidades",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "P13",
+      "titulo": "Unidades de área y volumen",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "P14",
+      "titulo": "Elegir la herramienta",
+      "hecha": false,
+      "ref": null
+    }
+  ],
+  "decisiones": [],
+  "bloqueo": null,
+  "actualizado": "2026-12-16T20:11:30.235Z"
+}
