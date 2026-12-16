@@ -41,8 +41,8 @@
     {
       "id": "Q7",
       "titulo": "Dividir entre x pierde soluciones",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1050"
     },
     {
       "id": "Q8",
@@ -92,5 +92,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-15T22:40:15.885Z"
+  "actualizado": "2026-12-16T00:41:14.523Z"
 }
