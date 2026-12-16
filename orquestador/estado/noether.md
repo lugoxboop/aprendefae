@@ -1,4 +1,8 @@
-2026-12-15 17:41 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+2026-12-15 19:41 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Turno 2026-12-15 19:10 · Precálculo T6 · rama claude/project-thread-xhupzv (base = rama de Q5, #1048), PR #1050 sin publicar
+- **Q7 Dividir entre x pierde soluciones** hecho y marcado. Predice y revela en la balanza (x² = 4x se nivela con 4 y con 0; el ÷ x de Teo era ÷ 0), ejemplo completo x² = 7x sin dividir (todo a un lado → x(x − 7) = 0 → producto cero) con autoexplicación, transferencia «¿qué solución perdió Teo?» al dividir entre x − 1 (→ 1) y tú solo 4x² = 24x → 0, 6 con ficha. Frío PASA 2.ª; verificador PASA 3.ª. Videos /mnt/project-files/precalculo/q7-perder-soluciones-*.mp4.
+- Siguiente: Q8 completar el cuadrado.
 
 ## Turno 2026-12-15 17:00 · Precálculo T6 · rama claude/project-thread-ogt2cd (base = rama de Q4, #1045), PR #1048 sin publicar
 - **Q5 Despejar una variable de una fórmula** hecho y marcado. Problema antes «cada letra es un número» (72 = 300 · r · 4 con números y luego los mismos pasos con letras → r = I/(P·t)), predice y revela de despejar a medias (I/P = r · t, el gato lo comprueba), ejemplo completo C = F + v · q → q con autoexplicación, falta un paso p = (a + b)/2 → b = 2p − a y tú solo I = P · r · t → P con ficha. Frío PASA 2.ª; verificador PASA 3.ª. Videos /mnt/project-files/precalculo/q5-despejar-*.mp4.
