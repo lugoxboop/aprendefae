@@ -157,6 +157,29 @@
   .pc .ec8-tarde, .pc .ec8-marco { animation: none; }
 }
 .pc .ec8-entera .ec8-lin { stroke: none; }
+/* Q9 · fórmula cuadrática */
+.pc .ec9-pasos .pc-paso-prev { padding-block: 8px; font-size: 17px; }
+.pc .ec9-pasos .pc-paso-prev .katex { font-size: 1.12em; }
+.pc .ec9-gemelo { padding-top: 8px; padding-bottom: 8px; }
+.pc .ec9-gemelo .ec-centro { font-size: 16px; margin: 2px 0 0; min-height: 44px; display: flex; align-items: center; justify-content: center; }
+.pc .ec9-gemelo .ec-sin-corte { animation: ec-entra .5s both; }
+.pc .ec9-coefs { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 10px; margin: 2px 0 4px; font-size: 17px; }
+.pc .ec9-coef { border-radius: 8px; padding: 1px 8px; border: 1.5px solid; }
+.pc .ec9-a { border-color: var(--t-cuad); }
+.pc .ec9-b { border-color: var(--t-lin); }
+.pc .ec9-c { border-color: var(--t-cte); }
+.pc .ec9-frac { display: flex; align-items: center; justify-content: center; gap: 8px; font-size: 21px; margin: 4px 0; }
+.pc .ec9-fr { display: inline-grid; justify-items: center; }
+.pc .ec9-raya { display: block; width: 100%; height: 2.5px; margin: 3px 0; background: var(--t-fac); border-radius: 2px; transform-origin: right center; animation: ec9-raya 1.1s .4s cubic-bezier(.3, .9, .4, 1) both; }
+@keyframes ec9-raya { from { transform: scaleX(.56); } to { transform: scaleX(1); } }
+.pc .ec9-recuerda { font-size: 19px; opacity: .92; margin-top: 4px; }
+@media (prefers-reduced-motion: reduce) {
+  .pc .ec9-raya, .pc .ec9-gemelo .ec-sin-corte { animation: none; }
+}
 
 /* Q8 · a 320 en la plantilla (columna de 288 px) el rótulo de P2 no se parte */
 @media (max-width: 359px) { .pc .ec8-rotulo { letter-spacing: 0; } }
+
+/* Q9 · a 320 en la plantilla (columna de 288 px): el gemelo cabe en su tarjeta y «c = 3» no se parte */
+.pc .ec9-coef { white-space: nowrap; }
+@media (max-width: 359px) { .pc .ec9-gemelo { padding-inline: 6px; } .pc .ec9-gemelo .ec-centro { font-size: 14.5px; } }
