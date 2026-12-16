@@ -891,6 +891,19 @@ export const PREGUNTAS = {
     pregunta: "¿Qué número se suma a los dos lados?" },
   "ec8-q4": { pieza: "pc-ec-a08-completar-cuadrado", subtema: "precalculo/completar-cuadrado", rol: TALLER_EC, situacion: "La ecuación es x² + 2x = 35. Complétale el cuadrado y escribe todas sus soluciones, separadas por una coma.",
     pregunta: "¿Cuáles son las soluciones de x² + 2x = 35?" },
+  "ec9-q1": { pieza: "pc-ec-a09-formula-cuadratica", subtema: "precalculo/formula-cuadratica", rol: EJEMPLO, situacion: "El ejemplo completa el cuadrado en ax² + bx + c = 0. Ya llegó a x² + (b/a)x = −c/a.",
+    pregunta: "¿Qué se suma a los dos lados para cerrar el cuadrado?",
+    opciones: [o("La mitad de b/a, al cuadrado: (b/2a)²", true, "Eso: la esquina de Q8 es la mitad del coeficiente de x, al cuadrado. Aquí el coeficiente es b/a."), o("b/a, al cuadrado: (b/a)²", false, "Ese es el coeficiente entero al cuadrado. La esquina usa la mitad: la tira se parte en dos."), o("La mitad de b/a, sin elevar: b/2a", false, "b/2a es el lado de la esquina. Se suma su área: el lado al cuadrado."), o("La mitad de b, al cuadrado: (b/2)²", false, "Después de dividir entre a, el coeficiente de x es b/a, no b. Su mitad es b/2a.")] },
+  "ec9-q2": { pieza: "pc-ec-a09-formula-cuadratica", subtema: "precalculo/formula-cuadratica", rol: "Revisas la hoja de Teo, el pasante.", situacion: "Teo usó la fórmula en x² − 2x − 8 = 0 y escribió que solo la raíz va sobre 2a. Obtuvo 5 y −1.",
+    pregunta: "¿Qué valores de x cumplen x² − 2x − 8 = 0?",
+    opciones: [o("x = 5 y x = −1", false, "Con x = 5: 25 − 10 − 8 = 7, no 0. La raya de la fórmula va debajo de −b también."), o("x = 2 y x = −4", false, "Con x = 2: 4 − 4 − 8 = −8, no 0. Como b = −2, el −b es +2, no −2."), o("x = 4 y x = −2", true, "Eso: x = (2 ± 6)/2, así que 4 o −2. Las dos dan 0."), o("x = 8 y x = −4", false, "Con x = 8: 64 − 16 − 8 = 40, no 0. 2 ± 6 todavía se divide entre 2a = 2.")] },
+  "ec9-q3": { pieza: "pc-ec-a09-formula-cuadratica", subtema: "precalculo/formula-cuadratica", rol: EJEMPLO, situacion: "En 2x² + 7x + 3 = 0, el ejemplo puso −7 en el lugar de −b. Ahora la ecuación es 3x² − 5x − 2 = 0.",
+    pregunta: "¿Qué número va en el lugar de −b?",
+    opciones: [o("−5", false, "−5 es b. La fórmula pide −b, su opuesto: −(−5) = 5."), o("5", true, "Eso: b = −5, y el opuesto de −5 es 5."), o("−2", false, "−2 es c, el término sin x. b es el coeficiente de x: −5."), o("3", false, "3 es a, el coeficiente de x². b es el coeficiente de x: −5.")] },
+  "ec9-q4": { pieza: "pc-ec-a09-formula-cuadratica", subtema: "precalculo/formula-cuadratica", rol: "Completas un ejemplo del taller de Precálculo.", situacion: "El ejemplo usa la fórmula en 3x² − 4x − 4 = 0: a = 3, b = −4, c = −4.",
+    pregunta: "¿Cuánto vale b² − 4ac?" },
+  "ec9-q5": { pieza: "pc-ec-a09-formula-cuadratica", subtema: "precalculo/formula-cuadratica", rol: TALLER_EC, situacion: "La ecuación es 2x² − x − 6 = 0. Usa la fórmula y escribe todas sus soluciones, separadas por una coma.",
+    pregunta: "¿Cuáles son las soluciones de 2x² − x − 6 = 0?" },
 };
 
 export const palabras = (s) => (s || "").replace(/[−+·=()]/g, " ").split(/\s+/).filter((w) => /[\p{L}\d]/u.test(w)).length;
