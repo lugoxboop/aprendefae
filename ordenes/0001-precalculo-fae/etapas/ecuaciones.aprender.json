@@ -65,8 +65,8 @@
     {
       "id": "Q11",
       "titulo": "Elegir el método",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1059"
     },
     {
       "id": "Q12",
@@ -92,5 +92,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-16T12:37:42.480Z"
+  "actualizado": "2026-12-16T14:35:01.777Z"
 }
