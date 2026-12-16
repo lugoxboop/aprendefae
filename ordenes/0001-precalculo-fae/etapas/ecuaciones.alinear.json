@@ -29,11 +29,11 @@
     {
       "id": "h01-h06",
       "titulo": "A los dos lados, equivalente, producto cero, raya",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1067"
     }
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-16T22:10:52.998Z"
+  "actualizado": "2026-12-16T22:10:55.520Z"
 }
