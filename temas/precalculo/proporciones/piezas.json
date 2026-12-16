@@ -26,6 +26,22 @@
   ],
   "piezas": [
     {
+      "id": "pc-pr-a01-razon",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Razón",
+      "concepto": "precalculo/razon",
+      "subtema": "razones-y-proporciones",
+      "orden": 1,
+      "bases": [
+        "precalculo/racionales",
+        "precalculo/mcd-mcm"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a01-razon.jsx"
+    },
+    {
       "id": "pc-pr-h01-arma-delegacion",
       "tipo": "hacer",
       "formato": "componente",
