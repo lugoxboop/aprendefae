@@ -317,8 +317,8 @@ const P5_RES = {
   },
 };
 const P5_LINEAS = [
-  ["x = \\text{kg del de 18 mil}", "nombrar"],
-  ["12 - x = \\text{kg del de 24 mil}", "nombrar lo demás"],
+  ["x = \\text{kg de 18 mil}", "nombrar"],
+  ["12 - x = \\text{kg de 24 mil}", "nombrar lo demás"],
   ["18x + 24(12 - x) = 264", "traducir: valor = valor"],
   ["18x + 288 - 24x = 264", "repartir"],
   ["-6x = -24", null, "-\\,288"],
