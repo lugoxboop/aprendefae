@@ -47,8 +47,8 @@
     {
       "id": "Q8",
       "titulo": "Completar el cuadrado",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1052"
     },
     {
       "id": "Q9",
@@ -92,5 +92,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-16T00:41:14.523Z"
+  "actualizado": "2026-12-16T02:26:08.926Z"
 }
