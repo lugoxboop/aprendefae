@@ -7121,6 +7121,22 @@ export const PAQUETES = {
     ],
     "piezas": [
       {
+        "id": "pc-pr-a01-razon",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Razón",
+        "concepto": "precalculo/razon",
+        "subtema": "razones-y-proporciones",
+        "orden": 1,
+        "bases": [
+          "precalculo/racionales",
+          "precalculo/mcd-mcm"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/a01-razon.jsx"
+      },
+      {
         "id": "pc-pr-h01-arma-delegacion",
         "tipo": "hacer",
         "formato": "componente",
@@ -14120,6 +14136,7 @@ export const COMPONENTES = {
   "pc-ec-h09-sirve-solucion": () => import("../../temas/precalculo/ecuaciones/piezas/h09-sirve-solucion.jsx"),
   "pc-ec-h10-plantea-resuelve": () => import("../../temas/precalculo/ecuaciones/piezas/h10-plantea-resuelve.jsx"),
   "pc-ec-h11-repaso-salon": () => import("../../temas/precalculo/ecuaciones/piezas/h11-repaso-salon.jsx"),
+  "pc-pr-a01-razon": () => import("../../temas/precalculo/proporciones/piezas/a01-razon.jsx"),
   "pc-pr-h01-arma-delegacion": () => import("../../temas/precalculo/proporciones/piezas/h01-arma-delegacion.jsx"),
   "pc-pr-h02-tabla-razones": () => import("../../temas/precalculo/proporciones/piezas/h02-tabla-razones.jsx"),
   "pc-pr-h03-directa-inversa": () => import("../../temas/precalculo/proporciones/piezas/h03-directa-inversa.jsx"),
