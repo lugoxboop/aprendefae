@@ -147,6 +147,21 @@
       "archivo": "piezas/a09-formula-cuadratica.jsx"
     },
     {
+      "id": "pc-ec-a10-discriminante",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "El discriminante",
+      "concepto": "precalculo/discriminante",
+      "subtema": "cuadraticas",
+      "orden": 10,
+      "bases": [
+        "precalculo/formula-cuadratica"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a10-discriminante.jsx"
+    },
+    {
       "id": "pc-ec-h01-balanza-dias",
       "tipo": "hacer",
       "formato": "componente",
