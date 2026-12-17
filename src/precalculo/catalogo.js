@@ -64,6 +64,7 @@ import PR1Razon, { PR1 } from "./proporciones/PR1Razon.jsx";
 import PR2Proporcion, { PR2 } from "./proporciones/PR2Proporcion.jsx";
 import PR3Directa, { PR3 } from "./proporciones/PR3Directa.jsx";
 import PR4Inversa, { PR4 } from "./proporciones/PR4Inversa.jsx";
+import PR5ReglaDeTres, { PR5 } from "./proporciones/PR5ReglaDeTres.jsx";
 import Q1Resolver, { Q1 } from "./ecuaciones/Q1Resolver.jsx";
 import Q2Lineales, { Q2 } from "./ecuaciones/Q2Lineales.jsx";
 import Q3Fracciones, { Q3 } from "./ecuaciones/Q3Fracciones.jsx";
@@ -144,6 +145,7 @@ export const PIEZAS = [
   { grupo: "Proporciones", def: PR2, C: PR2Proporcion, requiere: ["precalculo/razon", "precalculo/ecuacion-lineal"] },
   { grupo: "Proporciones", def: PR3, C: PR3Directa, requiere: ["precalculo/proporcion"] },
   { grupo: "Proporciones", def: PR4, C: PR4Inversa, requiere: ["precalculo/proporcion", "precalculo/proporcionalidad-directa"] },
+  { grupo: "Proporciones", def: PR5, C: PR5ReglaDeTres, requiere: ["precalculo/proporcionalidad-directa", "precalculo/ecuacion-lineal"] },
   { grupo: "Ecuaciones", def: Q1, C: Q1Resolver, requiere: ["precalculo/evaluar-expresion", "fundamentos/igualdad"] },
   { grupo: "Ecuaciones", def: Q2, C: Q2Lineales, requiere: ["precalculo/resolver-ecuacion", "precalculo/terminos-semejantes"] },
   { grupo: "Ecuaciones", def: Q3, C: Q3Fracciones, requiere: ["precalculo/ecuacion-lineal", "precalculo/mcd-mcm"] },
