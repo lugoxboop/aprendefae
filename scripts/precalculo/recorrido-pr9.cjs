@@ -17,7 +17,7 @@ const { chromium } = require('playwright');
   const escribir = async (etq, v, t = 1200) => { const c = p.getByLabel(etq, { exact: true }).last(); await c.fill(v); await p.getByRole('button', { name: 'Comprobar', exact: true }).last().click(); await p.waitForTimeout(t); };
   // P1 · predice y revela
   await s('p1');
-  await boton('100 dólares', 2200); await s('p1-error');
+  await boton('250 dólares', 2200); await s('p1-error');
   await p.waitForTimeout(2600); await s('p1-tramo2');
   await p.waitForTimeout(4200); await s('p1-cierre');
   // P2 · simulador
@@ -28,8 +28,8 @@ const { chromium } = require('playwright');
   await escribir('Tu respuesta', '363', 2600); await s('p2-bien');
   // P3 · Teo
   await sig(); await s('p3');
-  await boton('0,15: el descuento que se quita', 900); await s('p3-error');
-  await boton('0,85: lo que queda al quitar el 15\u00a0%', 2800); await s('p3-bien');
+  await boton('85, porque 100 − 15 = 85', 900); await s('p3-error');
+  await boton('0,85, porque 100\u00a0% − 15\u00a0% = 85\u00a0%', 2800); await s('p3-bien');
   await p.waitForTimeout(3000); await s('p3-cierre');
   // P4 · tú solo + ficha
   await sig(); await s('p4');

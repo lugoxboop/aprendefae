@@ -110,22 +110,22 @@ function P1Vuelve({ listo }) {
       <Enunciado q={q} />
       <div className="pp-pred"><PrediccionVista q={q} onElegir={(o) => setOp((e) => e || o)} /></div>
       {op && (
-        <div ref={piz} className="pc-pizarra pp-sim" style={{ scrollMarginTop: 12, scrollMarginBottom: 96 }}>
-          <span className="pc-rotulo">Primero sube el 20 % de 100</span>
-          <TramoCambio base={100} p={20} escala={125} etiqueta="Tramo 1: la base es 100, en 10 cintas de 10. Sube el 20 %, dos cintas: 20. Quedan 120." />
-          <div className="pp-cuentas pp-entra"><p><span className="pp-lado">Sube</span><span className="pp-sin-corte"><M t={`${ant("100")} \\cdot ${mul("1{,}2")} = ${des("120")}`} /></span></p></div>
+        <div ref={piz} className="pc-pizarra pp-sim p9-piz" style={{ scrollMarginTop: 12, scrollMarginBottom: 96 }}>
+          <span className="pc-rotulo">Primero sube el 20 % de 250</span>
+          <TramoCambio base={250} p={20} escala={312} etiqueta="Tramo 1: la base es 250, en 10 cintas de 25. Sube el 20 %, dos cintas: 50. Quedan 300." />
+          <div className="pp-cuentas pp-entra"><p><span className="pp-lado">Sube</span><span className="pp-sin-corte"><M t={`${ant("250")} \\cdot ${mul("1{,}2")} = ${des("300")}`} /></span></p></div>
           {paso >= 1 && (
             <div ref={segundo} className="p9-segundo pp-entra" style={{ scrollMarginBottom: 96 }}>
-              <span className="pc-rotulo">Luego baja 20 %, pero de 120</span>
-              <TramoCambio base={120} p={-20} escala={125} etiqueta="Tramo 2: la base ahora es 120, en 10 cintas de 12. Baja el 20 %, dos cintas: 24. Quedan 96, menos que 100." />
-              <div className="pp-cuentas pp-entra"><p><span className="pp-lado">Baja</span><span className="pp-sin-corte"><M t={`${ant("120")} \\cdot ${mul("0{,}8")} = ${des("96")}`} /></span></p></div>
+              <span className="pc-rotulo">Luego baja 20 %, pero de 300</span>
+              <TramoCambio base={300} p={-20} escala={312} etiqueta="Tramo 2: la base ahora es 300, en 10 cintas de 30. Baja el 20 %, dos cintas: 60. Quedan 240, menos que 250." />
+              <div className="pp-cuentas pp-entra"><p><span className="pp-lado">Baja</span><span className="pp-sin-corte"><M t={`${ant("300")} \\cdot ${mul("0{,}8")} = ${des("240")}`} /></span></p></div>
             </div>
           )}
         </div>
       )}
       {paso >= 1 && (
         <AlaVistaTras ms={3000}>
-          <p className="pc-porque">El 20 % que sube es de 100: <strong>20</strong>. El que baja es de 120: <strong>24</strong>. Se quita más de lo que se sumó: queda <strong>96</strong>. Cada porcentaje se calcula sobre el valor de ese momento.</p>
+          <p className="pc-porque">El 20 % que sube es de 250: <strong>50</strong>. El que baja es de 300: <strong>60</strong>. Se quita más de lo que se sumó: queda <strong>240</strong>. Cada porcentaje se calcula sobre el valor de ese momento.</p>
           <FinTras ms={1200} listo={listo} />
         </AlaVistaTras>
       )}
@@ -176,11 +176,12 @@ function P2Simulador({ listo }) {
   return (
     <>
       <p className="pc-contexto">Un precio de <span className="t-lin">100</span> cambia dos veces. Mueve los dos cambios y compara la <strong>suma de los %</strong> con el <strong>cambio total</strong>.</p>
-      <div className="pc-pizarra pp-sim">
-        <span className="pc-rotulo">Cambio 1 · sobre 100</span>
-        <TramoCambio base={100} p={p1} escala={escala} numeros={100 / escala >= 0.78} etiqueta={`Cambio 1: 100 ${firmado(p1)} % queda ${fmt(v1)}.`} />
-        <span className="pc-rotulo p9-rot2">Cambio 2 · sobre {fmt(v1)}</span>
-        <TramoCambio base={v1} p={p2} escala={escala} numeros={v1 / escala >= 0.78} etiqueta={`Cambio 2: ${fmt(v1)} ${firmado(p2)} % queda ${fmt(v2)}.`} />
+      <div className="pc-pizarra pp-sim p9-piz">
+        <span className="pc-rotulo">Cambio 1 · 100 → {fmt(v1)}</span>
+        <TramoCambio base={100} p={p1} escala={escala} numeros={100 / escala >= 0.65} rotulos={false} etiqueta={`Cambio 1: 100 ${firmado(p1)} % queda ${fmt(v1)}.`} />
+        <span className="pc-rotulo p9-rot2">Cambio 2 · {fmt(v1)} → {fmt(v2)}</span>
+        <TramoCambio base={v1} p={p2} escala={escala} numeros={v1 / escala >= 0.65} rotulos={false} etiqueta={`Cambio 2: ${fmt(v1)} ${firmado(p2)} % queda ${fmt(v2)}.`} />
+        {!listos && <p className="pp-nota">Prueba 3 combinaciones distintas ({vistas.length - 1} de 3), entre ellas +20 y −20.</p>}
         <div className="pp-mandos">
           <Mando nombre="Cambio 1, en %" valor={p1} tex={cam("1")} onCambio={(v) => cambia(v, p2)} />
           <Mando nombre="Cambio 2, en %" valor={p2} tex={cam("2")} onCambio={(v) => cambia(p1, v)} />
@@ -189,22 +190,21 @@ function P2Simulador({ listo }) {
           <p><span className="pp-lado">Se multiplica</span><span className="pp-sin-corte"><M t={`${ant("100")} \\cdot ${mul(fmtTex(m1))} \\cdot ${mul(fmtTex(m2))} = ${des(fmtTex(v2))}`} /></span></p>
         </div>
         <p className="pp-veredicto p9-veredicto" data-ok={igual ? "1" : "0"} aria-live="polite">
-          Suma de los %: <strong>{firmado(suma)} %</strong> · cambio total: <strong>{firmado(total)} %</strong>.{" "}
+          Suma de los %: <strong>{firmado(suma)} %</strong> · cambio total: <strong>{firmado(total)} %</strong>.{" "}
           {igual ? "Coinciden solo si uno de los cambios es 0." : `No coinciden: el cambio 2 se calcula sobre ${fmt(v1)}, no sobre 100.`}
         </p>
-        {!listos && <p className="pp-nota">Prueba 3 combinaciones más ({vistas.length - 1} de 3). Prueba +20 y −20.</p>}
       </div>
       <div ref={preg} style={{ scrollMarginTop: 12, scrollMarginBottom: 96 }}>
         {listos && (
           <>
-            <div className="pp-aire"><Banda tipo="bien">Subir p % es <strong>× (1 + p/100)</strong>; bajar, <strong>× (1 − p/100)</strong>. Dos cambios seguidos <strong>multiplican</strong> sus multiplicadores: los % no se suman.</Banda></div>
+            <div className="pp-aire"><Banda tipo="bien">Subir p % es <strong className="pp-sin-corte">× (1 + p/100)</strong>; bajar, <strong className="pp-sin-corte">× (1 − p/100)</strong>. Dos cambios seguidos <strong>multiplican</strong> sus multiplicadores: los % no se suman.</Banda></div>
             <EntradaMate q={Q("pr9-q2")} ejercicio={P2_RES} teclas={false} placeholder="Un número" onBien={() => { setBien(true); listo(); }} />
           </>
         )}
       </div>
       {bien && (
         <AlaVistaTras ms={1300}>
-          <div className="pc-pizarra pp-sim">
+          <div className="pc-pizarra pp-sim p9-piz">
             <span className="pc-rotulo">Enero · sobre 300</span>
             <TramoCambio base={300} p={10} escala={380} etiqueta="Enero: la base es 300, cintas de 30; sube 10 %: 30. Quedan 330." />
             <span className="pc-rotulo p9-rot2">Febrero · sobre 330</span>
@@ -236,7 +236,7 @@ function P3Teo({ listo }) {
       <Autoexplicacion pregunta={q.pregunta} opciones={q.opciones} onBien={() => setBien(true)} />
       <div ref={piz} style={{ scrollMarginTop: 12, scrollMarginBottom: 96 }}>
         {bien && (
-          <div className="pc-pizarra pp-sim">
+          <div className="pc-pizarra pp-sim p9-piz">
             <span className="pc-rotulo">Quitar el 15 % deja el 85 %</span>
             <TramoCambio base={240} p={-15} escala={250} etiqueta="La base es 240, en 10 cintas de 24. Se quita el 15 %, cinta y media: 36. Quedan 204, el 85 %." />
             <div className="pp-cuentas pp-entra">
@@ -259,7 +259,7 @@ function P3Teo({ listo }) {
 /* ── P4 · Tú solo + ficha ─────────────────────────────────────────────── */
 const P4_RES = {
   respuesta: "54", pideFactorizada: false,
-  alAcertar: "Eso: 80 · 0,75 = 60 y 60 · 0,9 = 54. El 10 % es de 60: 6, no 8.",
+  alAcertar: "Eso: 80 · 0,75 = 60 y 60 · 0,9 = 54. El 10 % es de 60: 6, no 8.",
   errores: [
     { expresion: "52", codigo: "E-P7", mensaje: "52 quita 25 % + 10 % = 35 % de 80. Pero el 10 % es del precio rebajado, 60: 6." },
     { expresion: "28", codigo: "E-P7", mensaje: "28 es el 35 % de 80: lo que se quitaría, y los % no se suman. Multiplica: 80 · 0,75 · 0,9." },
@@ -277,7 +277,7 @@ function P4Solo({ listo }) {
       <EntradaMate q={Q("pr9-q4")} ejercicio={P4_RES} teclas={false} placeholder="Un número" onBien={() => { setBien(true); listo(); }} />
       {bien && (
         <AlaVista>
-          <div className="pc-pizarra pp-sim">
+          <div className="pc-pizarra pp-sim p9-piz">
             <span className="pc-rotulo">Descuento 1 · sobre 80</span>
             <TramoCambio base={80} p={-25} escala={85} etiqueta="La base es 80, cintas de 8; se quita el 25 %: 20. Quedan 60." />
             <span className="pc-rotulo p9-rot2">Descuento 2 · sobre 60</span>
@@ -285,15 +285,15 @@ function P4Solo({ listo }) {
             <div className="pp-cuentas"><p><span className="pp-lado">Junto</span><span className="pp-sin-corte"><M t={`${ant("80")} \\cdot ${mul("0{,}75")} \\cdot ${mul("0{,}9")} = ${des("54")}`} /></span></p></div>
           </div>
           <Ficha titulo="Aumentos y descuentos" boton="Ver la ficha: aumentos y descuentos"
-            definicion={<>Subir el <M t="p\,\%" /> es multiplicar por el <strong>multiplicador</strong> <span className="pp-sin-corte"><M t={mul("1 + \\tfrac{p}{100}")} /></span>; bajarlo, por <span className="pp-sin-corte"><M t={mul("1 - \\tfrac{p}{100}")} /></span>. En cambios <strong>sucesivos</strong>, cada % se calcula sobre el valor de ese momento: los multiplicadores se multiplican y los % no se suman.</>}
+            definicion={<>Subir el <M t="p\,\%" /> es multiplicar por el <strong>multiplicador</strong> <span className="pp-sin-corte"><M t={mul("1 + p/100")} /></span>; bajarlo, por <span className="pp-sin-corte"><M t={mul("1 - p/100")} /></span>. En cambios <strong>sucesivos</strong>, cada % se calcula sobre el valor de ese momento: los multiplicadores se multiplican y los % no se suman.</>}
             ejemplos={[
               { tex: `${ant("100")} \\cdot ${mul("1{,}2")} = ${des("120")}`, nota: "Subir 20 %." },
               { tex: `${ant("240")} \\cdot ${mul("0{,}85")} = ${des("204")}`, nota: "Bajar 15 %: queda el 85 %." },
               { tex: `${ant("80")} \\cdot ${mul("0{,}75")} \\cdot ${mul("0{,}9")} = ${des("54")}`, nota: "−25 % y luego −10 %: en total −32,5 %." },
             ]}
             contraejemplos={[
-              { tex: "+20\\,\\%\\ \\text{y}\\ -20\\,\\% = 0\\,\\%", nota: "Mal: 1,2 · 0,8 = 0,96. Baja 4 %." },
-              { tex: "-25\\,\\%\\ \\text{y}\\ -10\\,\\% = -35\\,\\%", nota: "Mal: 0,75 · 0,9 = 0,675. Baja 32,5 %." },
+              { tex: "+20\\,\\%\\ \\text{y}\\ -20\\,\\% = 0\\,\\%", nota: "Mal: 1,2 · 0,8 = 0,96. Baja 4 %." },
+              { tex: "-25\\,\\%\\ \\text{y}\\ -10\\,\\% = -35\\,\\%", nota: "Mal: 0,75 · 0,9 = 0,675. Baja 32,5 %." },
               { tex: "240 \\cdot 0{,}15 = 36", nota: "Mal como precio: 36 es lo que se quita. El precio es 240 · 0,85." },
             ]} />
         </AlaVista>
@@ -307,7 +307,7 @@ export const PR9 = {
   etiqueta: "precalculo/aumento-descuento",
   titulo: "Aumentos y descuentos",
   pantallas: [
-    { C: P1Vuelve, titulo: "¿Vuelve a 100?" },
+    { C: P1Vuelve, titulo: "¿Vuelve a 250?" },
     { C: P2Simulador, titulo: "Dos cambios seguidos" },
     { C: P3Teo, titulo: "La libreta de Teo" },
     { C: P4Solo, titulo: "Tú solo: la camioneta" },
