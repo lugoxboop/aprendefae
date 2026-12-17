@@ -1,4 +1,8 @@
-2026-12-16 23:45 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+2026-12-17 07:35 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Turno 2026-12-17 07:00 · Precálculo T7 · rama claude/project-thread-0zuyms (base = rama de P5, #1077), PR sin publicar
+- **P6 Regla de tres simple inversa** hecho y marcado (6/14). Ejemplo resuelto que se retira, en paralelo con P5: el café de P5 con una palabra cambiada (kg → días: 120 · 7 = 168 · x, x = 5) y cierre «Lado a lado» directa/inversa; stands sin despeje (10 h), mesas sin igualdad ni despeje (16), cocineros tú solo (12 h) con el rectángulo de área 48 y ficha. Frío: q2, q5 y una devolución de q8 reescritas → PASA 2.ª; verificador NO PASA 1.ª (cierre de P1 a 320×568) → PASA 2.ª. Videos /mnt/project-files/precalculo/pr6-regla-de-tres-inversa-*.mp4.
+- Siguiente: P7 regla de tres compuesta (tabla de flechas, una magnitud a la vez).
 
 ## Turno 2026-12-16 23:00 · Precálculo T7 · rama claude/project-thread-318qs7 (base main), PR #1077 sin publicar
 - **P5 Regla de tres simple directa** hecho y marcado (5/14). Ejemplo resuelto que se retira desde el final (café completo, agua sin despeje, gafetes sin cruce ni despeje, jugo tú solo), con «¿sube o baja?» antes de cada caso y la tabla de razones que comprueba con el factor. Frío: q2 y q5 reescritas; verificador 3 rondas: todo PASA salvo cruces de ~0,1 s de `Expresion` común → pedido a Erwin en #1076. Videos /mnt/project-files/precalculo/pr5-regla-de-tres-*.mp4.
