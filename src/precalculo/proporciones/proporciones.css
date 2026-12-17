@@ -195,3 +195,5 @@
 .pc .p7-cadena p { font-size: 16px; min-height: 36px; }
 @media (prefers-reduced-motion: reduce) { .pc .p7-tabla td { transition: none; } }
 .pc .p7-def-nota { display: block; white-space: normal; font-size: 14px; color: var(--pc-ink2); margin-top: 2px; }
+/* Integración T7 · a 320 en la plantilla la cabecera «voluntarios» de P7 no se parte en la «s» */
+@media (max-width: 359px) { .pc .p7-tabla th { font-size: 12.5px; padding-inline: 0; letter-spacing: -.01em; } }
