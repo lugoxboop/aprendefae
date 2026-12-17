@@ -1,4 +1,8 @@
-2026-12-17 11:45 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+2026-12-17 13:40 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Turno 2026-12-17 13:00 · Precálculo T7 · rama claude/project-thread-elwubm (base = rama de P8, #1083), PR #1085 sin publicar
+- **P9 Aumentos y descuentos** hecho y marcado (9/14). Tramos de cambio a escala común (`TramoCambio`, exportado para P10–P11): +20 % y −20 % de 250 dejan 240; el simulador compara la suma de los % con el cambio total; Teo multiplica por 0,15 en vez de 0,85; tú solo 80 · 0,75 · 0,9 = 54 + ficha. Frío: q1–q3 PASA 2.ª, q4 1.ª; verificador PASA 2.ª. Videos /mnt/project-files/precalculo/pr9-aumentos-descuentos-*.mp4.
+- Siguiente: P10 cambio porcentual y puntos porcentuales.
 
 ## Turno 2026-12-17 11:00 · Precálculo T7 · rama claude/project-thread-tmrlij (base = rama de P7, #1080, con main fusionado), PR sin publicar
 - **P8 Porcentaje** hecho y marcado (8/14). Barra de 100 (`BarraCien`, exportada para P9–P11): las tres preguntas son la misma proporción p/100 = B/A y solo cambia dónde está el «?». Predice y revela contra confundir la base (20 = 40 % → 50, no 8), Teo con el todo en B (192 > 48), tú solo 12 % de 250 = 30 + ficha. Frío: q2 PASA 2.ª, q3 reescrita tres veces; verificador PASA 3.ª. Videos /mnt/project-files/precalculo/pr8-porcentaje-*.mp4.
