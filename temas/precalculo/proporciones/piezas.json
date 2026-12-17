@@ -153,6 +153,21 @@
       "archivo": "piezas/a08-porcentaje.jsx"
     },
     {
+      "id": "pc-pr-a09-aumentos-descuentos",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Aumentos y descuentos",
+      "concepto": "precalculo/aumento-descuento",
+      "subtema": "porcentajes",
+      "orden": 9,
+      "bases": [
+        "precalculo/porcentaje"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a09-aumentos-descuentos.jsx"
+    },
+    {
       "id": "pc-pr-h01-arma-delegacion",
       "tipo": "hacer",
       "formato": "componente",
