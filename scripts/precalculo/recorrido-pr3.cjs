@@ -31,8 +31,8 @@ const { chromium } = require('playwright');
   await escribir('Tu respuesta', '66', 2200); await s('p2-bien');
   // P3 · las tres cotizaciones
   await sig(); await s('p3');
-  await boton('Las tres', 900); await s('p3-error');
-  await boton('Imprenta B', 2400); await s('p3-rectas');
+  await boton('En las tres', 900); await s('p3-error');
+  await boton('Solo en B', 2400); await s('p3-rectas');
   await p.waitForTimeout(3000); await s('p3-cierre');
   // P4 · tú solo + ficha
   await sig(); await s('p4');

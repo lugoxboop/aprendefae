@@ -134,3 +134,6 @@
 .pc .pp-sim .pp-mandos { margin-top: 0; }
 .pc .pp-interruptor { background: #1B1E24; color: var(--pc-ink, #fff); border: 1.5px solid #3A3F49; font-weight: 600; }
 .pc .pp-interruptor[aria-pressed="true"] { border-color: var(--pc-err); background: var(--pc-err-soft); }
+/* Verificador P3: a 320 el SVG se dibuja a 0,97 → texto de los ejes a 15 px (sale ≥ 14,5); rótulo de la caja de Teo a 14. */
+.pc .pp-eje-num, .pc .pp-eje-rot { font-size: 15px; }
+.pc .pp-cot-caja .pc-rotulo { font-size: 14px; }
