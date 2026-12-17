@@ -219,7 +219,16 @@
 .pc .p8-tres { display: grid; gap: 8px; }
 .pc .p8-tres-b[aria-pressed="true"] { border-color: var(--t-cte); background: rgba(242, 193, 78, .12); box-shadow: inset 4px 0 0 var(--t-cte); }
 .pc .p8-libreta { font-size: 26px; }
+.pc .p8-celda[data-dentro="medio"] .p8-v { color: #F4F5F7; text-shadow: 0 0 2px #0D1220, 0 0 3px #0D1220, 0 0 5px #0D1220; }
+.pc .p8-quieta .p8-relleno, .pc .p8-quieta .p8-llave-b, .pc .p8-quieta .p8-pct { animation-play-state: paused; }
+/* Al entrar, la parte se ESTIRA desde 0 y el % se desliza con ella (regla 7: nunca aparece ya hecha). */
+.pc .p8-relleno, .pc .p8-llave-b { animation: p8-crece .9s var(--pc-ease) .15s both; }
+@keyframes p8-crece { from { width: 0; } }
+.pc .p8-pct { animation: p8-desliza .9s var(--pc-ease) .15s both; }
+@keyframes p8-desliza { from { left: 9%; opacity: 0; } }
+.pc .pp-razon-grande .pc-rotulo { font-size: 14px; }
+.pc .p8-libreta { margin-top: 4px; }
 @media (prefers-reduced-motion: reduce) {
   .pc .p8-pct, .pc .p8-relleno, .pc .p8-llave { transition: none; }
-  .pc .p8-v { animation: none; }
+  .pc .p8-v, .pc .p8-relleno, .pc .p8-llave-b, .pc .p8-pct { animation: none; }
 }

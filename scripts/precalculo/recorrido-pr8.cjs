@@ -29,8 +29,8 @@ const { chromium } = require('playwright');
   await escribir('Tu respuesta, en %', '15', 2400); await s('p2-bien');
   // P3 · la libreta de Teo
   await sig(); await s('p3');
-  await boton('En B, la parte: es el dato que se tiene', 900); await s('p3-error');
-  await boton('En A, el todo: son todos los delegados', 2600); await s('p3-bien');
+  await boton('En B, la parte: el 25 % se saca de ahí', 900); await s('p3-error');
+  await boton('En A, el todo: el 100 % del grupo', 2600); await s('p3-bien');
   await p.waitForTimeout(2600); await s('p3-cierre');
   // P4 · tú solo + ficha
   await sig(); await s('p4');
