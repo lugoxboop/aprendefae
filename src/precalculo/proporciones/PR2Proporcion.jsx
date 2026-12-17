@@ -271,7 +271,7 @@ function P4Solo({ listo }) {
             </div>
           </div>
           <Ficha titulo="Proporción" boton="Ver la ficha: proporción"
-            definicion={<>Una <strong>proporción</strong> es una igualdad de dos razones: <span className="pp-sin-corte"><M t="\dfrac{a}{b} = \dfrac{c}{d}" /></span> (con <M t="b, d \neq 0" />). Se conserva multiplicando o dividiendo las dos partes por lo mismo. <strong>Productos cruzados</strong>: <span className="pp-sin-corte"><M t="\dfrac{a}{b} = \dfrac{c}{d} \iff a \cdot d = b \cdot c" /></span>, porque se multiplican los dos lados por <M t="b \cdot d" />.</>}
+            definicion={<>Una <strong>proporción</strong> es una igualdad de dos razones: <span className="pp-sin-corte"><M t="\dfrac{a}{b} = \dfrac{c}{d}" /></span> (con <M t="b, d \neq 0" />). Se conserva multiplicando o dividiendo las dos partes por lo mismo. <strong>Productos cruzados</strong>: <span className="pp-sin-corte"><M t="\dfrac{a}{b} = \dfrac{c}{d} \iff a \cdot d = b \cdot c" /></span>, porque se multiplican los dos lados por <span className="pp-sin-corte"><M t="b \cdot d" /></span>.</>}
             ejemplos={[
               { tex: `${fr(3, 8)} = ${fr(9, 24)}`, nota: "× 3 en las dos partes: 3 · 24 = 8 · 9 = 72." },
               { tex: "\\dfrac{4}{6} = \\dfrac{10}{15}", nota: "× 2,5 en las dos partes: 4 · 15 = 6 · 10 = 60." },

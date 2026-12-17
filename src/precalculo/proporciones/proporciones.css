@@ -156,3 +156,6 @@
 .pc .pp-ejes { margin: 0; display: flex; justify-content: center; gap: 18px; font-size: 15px; font-weight: 600; }
 /* Verificador P4: el contorno punteado de «antes» cruzaba el texto del área → placa ámbar detrás del texto. */
 .pc .pp-area-placa { fill: var(--t-cte); }
+
+/* Integración T7 · a 320 en la plantilla (columna de 288 px) el rótulo del precio de P3 no se parte */
+@media (max-width: 359px) { .pc .pr3-rotulo { letter-spacing: 0; } }

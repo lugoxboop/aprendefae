@@ -264,7 +264,7 @@ function P3Cotizaciones({ listo }) {
       <div ref={piz} style={{ scrollMarginTop: 12, scrollMarginBottom: 96 }}>
         {bien && (
           <div className="pc-pizarra pp-sim pp-entra">
-            <span className="pc-rotulo">Precio por credencial: y ÷ x</span>
+            <span className="pc-rotulo pr3-rotulo">Precio unitario: y ÷ x</span>
             <table className="pp-cot pp-cot-q" aria-label="Precio entre credenciales. A: 2,5; 2,25; 2,13. B: 3; 3; 3. C: 4; 2,5; 1,75.">
               <thead><tr><th className="t-lin">credenciales</th><th>A</th><th>B</th><th>C</th></tr></thead>
               <tbody>
