@@ -228,7 +228,7 @@ const COC_RES = {
     { expresion: "5.33", codigo: "E-P4", mensaje: "5,33 es 8 · 4 ÷ 6: la resolviste como directa. Con menos cocineros se tarda más, no menos." },
     { expresion: "10", codigo: "E-P2", mensaje: "10 suma 2 horas porque faltan 2 cocineros. No se suma: se conserva el producto 6 · 8." },
     { expresion: "48", codigo: "E-P4", mensaje: "48 es 6 · 8, las horas de trabajo. Ahora repártelas entre los 4 cocineros." },
-    { expresion: "6", codigo: "E-P4", mensaje: "6 resta horas, pero con menos cocineros se tarda más." },
+    { expresion: "6", codigo: "E-P4", mensaje: "6 es 8 − 2: restaste 2 horas por los 2 cocineros que faltan. Con menos cocineros se tarda más; se conserva el producto 6 · 8." },
   ],
   mensajes: { error: "Halla 6 · 8 y divídelo entre 4." },
 };
