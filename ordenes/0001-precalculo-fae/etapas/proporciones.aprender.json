@@ -87,7 +87,12 @@
       "ref": null
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-17T04:44:47.392Z",
+      "texto": "P5: cruces de ~0,1 s de fantasmas opacos al salir de una fracción vienen de Expresion común (también en P2 integrada); se aceptan en P5 y se pide el arreglo a Erwin en #1076. P5 queda en Competente en movimiento hasta entonces."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-17T04:44:45.048Z"
+  "actualizado": "2026-12-17T04:44:47.392Z"
 }
