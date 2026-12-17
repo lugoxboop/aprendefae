@@ -279,3 +279,17 @@
 /* P9 · verificador 1.ª ronda: rótulos de las pizarras a 14 px y fórmulas sin partir. */
 .pc .p9-piz .pc-rotulo { font-size: 14px; }
 .pc .pp-sin-corte .katex, .pc .pp-sin-corte .katex-html { white-space: nowrap; }
+
+/* P10 · puntos porcentuales (rosa: la resta) y cambio porcentual (ámbar: la razón que compara con el
+   valor de antes). Reutiliza el tramo y los chips de P9. */
+.pc .p10-salto { display: grid; gap: 6px; }
+.pc .p10-veredicto { font: 800 16px/1.3 var(--pc-mono); text-align: center; min-height: 0; border-color: rgba(244, 245, 247, .25); background: transparent; }
+.pc .p10-ctrl { grid-template-columns: 3.4em 44px minmax(0, 1fr) 44px; }
+.pc .p10-ctrl-n { font-size: 14px; font-weight: 700; }
+.pc .p10-pts { color: var(--t-fac); font-weight: 800; }
+.pc .p10-rel { color: var(--t-cte); font-weight: 800; }
+.pc .p10-lista { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 4px; font-size: 15px; font-weight: 600; }
+.pc .p10-lista li { white-space: nowrap; }
+@media (max-width: 359px) { .pc .p10-lista { font-size: 14px; } .pc .p10-lista li { white-space: normal; } }
+/* P10 · verificador: sin recuadro de 4 px cuando no se quita nada (ancho 0). */
+.pc .p9-menos[style*="width: 0%"], .pc .p9-mas[style*="width: 0%"] { border-width: 0; }
