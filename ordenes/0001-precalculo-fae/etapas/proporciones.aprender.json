@@ -29,8 +29,8 @@
     {
       "id": "P5",
       "titulo": "Regla de tres directa",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1077"
     },
     {
       "id": "P6",
@@ -89,5 +89,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-17T02:43:03.268Z"
+  "actualizado": "2026-12-17T04:44:45.048Z"
 }
