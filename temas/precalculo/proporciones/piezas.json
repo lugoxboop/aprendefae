@@ -58,6 +58,21 @@
       "archivo": "piezas/a02-proporcion.jsx"
     },
     {
+      "id": "pc-pr-a03-directa",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Proporcionalidad directa",
+      "concepto": "precalculo/proporcionalidad-directa",
+      "subtema": "razones-y-proporciones",
+      "orden": 3,
+      "bases": [
+        "precalculo/proporcion"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a03-directa.jsx"
+    },
+    {
       "id": "pc-pr-h01-arma-delegacion",
       "tipo": "hacer",
       "formato": "componente",

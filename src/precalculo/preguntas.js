@@ -59,6 +59,17 @@ export const PREGUNTAS = {
     opciones: [o("4/6 = 6/8", false, "En cruz: 4 · 8 = 32 y 6 · 6 = 36. No son iguales: sumar 2 arriba y abajo cambia la razón."), o("4/6 = 10/15", true, "Eso: 4 · 15 = 60 y 6 · 10 = 60. Mira abajo las cuatro."), o("4/6 = 6/4", false, "En cruz: 4 · 4 = 16 y 6 · 6 = 36. Voltear una razón cambia el orden y el cociente."), o("4/6 = 8/10", false, "En cruz: 4 · 10 = 40 y 6 · 8 = 48. No son iguales: sumar 4 arriba y abajo cambia la razón.")] },
   "pr2-q4": { pieza: "pc-pr-a02-proporcion", subtema: "precalculo/proporcion", rol: DELEGACION, situacion: "Van 6 intérpretes por cada 15 delegados. Ahora son 40 delegados, con la misma razón.",
     pregunta: "¿Cuántos intérpretes se necesitan para los 40 delegados?" },
+  /* ── T7 · P3 proporcionalidad directa (Noether) ── */
+  "pr3-q1": { pieza: "pc-pr-a03-directa", subtema: "precalculo/proporcionalidad-directa", rol: DELEGACION, situacion: "La camioneta cobra 30 mil de arranque más 5 mil por km: 4 km cuestan 50 mil.",
+    pregunta: "¿Cuántos miles de pesos cuestan 8 km?",
+    opciones: [o("100", false, "100 duplica los 50 mil porque se duplicaron los km. Pero el arranque se paga una sola vez: no se duplica. Mira abajo."), o("70", true, "Eso: 30 de arranque + 8 · 5 = 70. Mira abajo: no es el doble de 50."), o("80", false, "80 suma otro arranque a los 50 mil, que ya lo traían. El arranque se paga una sola vez. Mira abajo."), o("40", false, "40 es solo 8 · 5, sin el arranque de 30 mil. Mira abajo.")] },
+  "pr3-q2": { pieza: "pc-pr-a03-directa", subtema: "precalculo/proporcionalidad-directa", rol: DELEGACION, situacion: "Otra camioneta cobra solo por km, sin arranque: 3 km cuestan 18 mil pesos.",
+    pregunta: "¿Cuántos miles de pesos cuestan 11 km?" },
+  "pr3-q3": { pieza: "pc-pr-a03-directa", subtema: "precalculo/proporcionalidad-directa", rol: DELEGACION, situacion: "Teo trae tres cotizaciones de credenciales. Dice que las tres son proporcionales porque crecen con la cantidad.",
+    pregunta: "¿Cuál cotización es proporcional a las credenciales?",
+    opciones: [o("Imprenta A", false, "A crece, pero 25 ÷ 10 = 2,5 y 45 ÷ 20 = 2,25: el precio por credencial cambia."), o("Imprenta B", true, "Eso: 30 ÷ 10 = 60 ÷ 20 = 120 ÷ 40 = 3 mil por credencial. Mira abajo."), o("Imprenta C", false, "C crece, pero 40 ÷ 10 = 4 y 50 ÷ 20 = 2,5: el precio por credencial cambia."), o("Las tres", false, "Las tres crecen, pero solo en una el precio entre las credenciales da siempre lo mismo. Crecer juntas no basta.")] },
+  "pr3-q4": { pieza: "pc-pr-a03-directa", subtema: "precalculo/proporcionalidad-directa", rol: DELEGACION, situacion: "Cada escarapela vale lo mismo: x = 6 escarapelas cuestan y = 15 mil pesos.",
+    pregunta: "¿Cuánto vale la constante k = y ÷ x?" },
   /* ── T3 · P1 multiplicación de monomios (Noether) ── */
   "po1-q1": { pieza: "pc-po-a01-producto-monomios", subtema: "precalculo/producto-monomios", rol: EVENTO, situacion: "El stand rectangular mide 3x metros de ancho y 2x metros de fondo.",
     pregunta: "¿Cuál es el área del stand, en metros cuadrados?",
