@@ -180,6 +180,17 @@ export const PREGUNTAS = {
     opciones: [o("50 %, porque 4 ÷ 8 = 0,5", false, "8 es el valor nuevo. El cambio porcentual divide entre el de antes: 4 ÷ 12."), o("33,3 %, porque 4 ÷ 12 = 0,333", true, "Eso: la resta, 4 puntos, se compara con el valor de antes, 12."), o("66,7 %, porque 8 ÷ 12 = 0,667", false, "8 es el 66,7 % de 12: eso es lo que queda, no lo que bajó. Bajó el resto: 33,3 %.")] },
   "pr10-q4": { pieza: "pc-pr-a10-cambio-porcentual", subtema: "precalculo/cambio-porcentual", rol: DELEGACION, situacion: "En el informe de la cumbre, la pobreza del país sede bajó de 15 % a 12 %.",
     pregunta: "¿En qué porcentaje bajó la pobreza?" },
+  /* ── T7 · P11 porcentaje al revés (Noether) ── */
+  "pr11-q1": { pieza: "pc-pr-a11-porcentaje-inverso", subtema: "precalculo/porcentaje-inverso", rol: DELEGACION, situacion: "La cena de la delegación costó 714 mil pesos, con el IVA de 19 % ya incluido.",
+    pregunta: "¿Qué obtienes si le quitas el 19 % a 714?",
+    opciones: [o("Justo el precio sin IVA", false, "Parece, pero ese 19 % se calculó sobre el precio sin IVA, que es menor que 714. Mira abajo."), o("Menos que el precio sin IVA", true, "Eso: el 19 % de 714 es más que el IVA de verdad, así que se quita de más. Mira abajo."), o("Más que el precio sin IVA", false, "Al revés: el 19 % de 714 es más grande que el IVA de verdad, así que se quita de más. Mira abajo.")] },
+  "pr11-q2": { pieza: "pc-pr-a11-porcentaje-inverso", subtema: "precalculo/porcentaje-inverso", rol: DELEGACION, situacion: "El tiquete de bus a la cumbre costó 270 dólares, con un impuesto de 8 % ya incluido.",
+    pregunta: "¿Cuántos dólares valía el tiquete sin el impuesto?" },
+  "pr11-q3": { pieza: "pc-pr-a11-porcentaje-inverso", subtema: "precalculo/porcentaje-inverso", rol: DELEGACION, largo: "Hace falta decir qué cuenta hizo Teo: la pregunta es sobre su método.", situacion: "La factura del hotel fue de 952 mil pesos, con el IVA de 19 % incluido. Para hallar el precio sin IVA, Teo multiplicó 952 · 0,81.",
+    pregunta: "¿Entre qué número había que dividir 952?",
+    opciones: [o("1,19, porque 952 es el 119 % del precio sin IVA", true, "Eso: el precio sin IVA · 1,19 = 952; dividir entre 1,19 deshace esa multiplicación."), o("0,81, porque al quitar el 19 % queda el 81 %", false, "Ese 81 % sería del precio sin IVA, no de 952. 952 ÷ 0,81 da 1175,31: más que la factura."), o("0,19, porque el IVA es el 19 % del precio", false, "0,19 da solo el IVA, no el total: 952 ÷ 0,19 = 5010,53. El total es el 119 % del precio.")] },
+  "pr11-q4": { pieza: "pc-pr-a11-porcentaje-inverso", subtema: "precalculo/porcentaje-inverso", rol: DELEGACION, situacion: "El salón de la reunión final costó 1071 mil pesos, con el IVA de 19 % incluido.",
+    pregunta: "¿Cuántos miles de pesos valía el salón sin IVA?" },
   /* ── T3 · P1 multiplicación de monomios (Noether) ── */
   "po1-q1": { pieza: "pc-po-a01-producto-monomios", subtema: "precalculo/producto-monomios", rol: EVENTO, situacion: "El stand rectangular mide 3x metros de ancho y 2x metros de fondo.",
     pregunta: "¿Cuál es el área del stand, en metros cuadrados?",
