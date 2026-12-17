@@ -169,6 +169,17 @@ export const PREGUNTAS = {
     opciones: [o("85, porque 100 − 15 = 85", false, "Es el 85 %, pero un multiplicador va sobre 100: 0,85. Con 85, el vuelo costaría 20 400 dólares."), o("0,85, porque 100 % − 15 % = 85 %", true, "Eso: si se quita el 15 %, queda el 85 %. 240 · 0,85 = 204."), o("1,15, porque 100 % + 15 % = 115 %", false, "1,15 sube el 15 %. Un descuento baja: queda el 100 % − 15 % = 85 %.")] },
   "pr9-q4": { pieza: "pc-pr-a09-aumentos-descuentos", subtema: "precalculo/aumento-descuento", rol: DELEGACION, situacion: "La camioneta cuesta 80 dólares por día. Le rebajan 25 % y, al precio rebajado, otro 10 %.",
     pregunta: "¿Cuántos dólares cuesta ahora el día de camioneta?" },
+  /* ── T7 · P10 cambio porcentual y puntos porcentuales (Noether) ── */
+  "pr10-q1": { pieza: "pc-pr-a10-cambio-porcentual", subtema: "precalculo/cambio-porcentual", rol: DELEGACION, situacion: "El informe de la cumbre dice que el desempleo del país sede pasó de 8 % a 10 %.",
+    pregunta: "¿En qué porcentaje subió el desempleo?",
+    opciones: [o("Subió 2 %", false, "2 es la resta, 10 − 8: son 2 puntos porcentuales. En por ciento, esos 2 se comparan con el 8 de antes. Mira abajo."), o("Subió 20 %", false, "20 % sale de 2 ÷ 10, el valor nuevo. Se compara con el de antes, 8. Mira abajo."), o("Subió 25 %", true, "Eso: la resta es 2 puntos, y 2 de 8 es el 25 %. Mira abajo."), o("Subió 10 %", false, "10 % es el desempleo de ahora, no cuánto cambió. Mira abajo.")] },
+  "pr10-q2": { pieza: "pc-pr-a10-cambio-porcentual", subtema: "precalculo/cambio-porcentual", rol: DELEGACION, situacion: "El mismo informe dice que la inflación del país sede pasó de 2,5 % a 3 %.",
+    pregunta: "¿En qué porcentaje subió la inflación?" },
+  "pr10-q3": { pieza: "pc-pr-a10-cambio-porcentual", subtema: "precalculo/cambio-porcentual", rol: DELEGACION, largo: "Hace falta decir qué escribió Teo: la pregunta es sobre su frase.", situacion: "El desempleo de la ciudad de la cumbre bajó de 12 % a 9 %. Teo escribió en su informe: «El desempleo bajó 3 %».",
+    pregunta: "¿En qué porcentaje bajó de verdad el desempleo?",
+    opciones: [o("25 %, porque 3 ÷ 12 = 0,25", true, "Eso: la resta, 3 puntos, se compara con el valor de antes, 12."), o("33,3 %, porque 3 ÷ 9 = 0,333", false, "9 es el valor nuevo. El cambio porcentual divide entre el de antes: 3 ÷ 12."), o("75 %, porque 9 ÷ 12 = 0,75", false, "9 es el 75 % de 12: eso es lo que queda, no lo que bajó. Bajó el resto: 25 %.")] },
+  "pr10-q4": { pieza: "pc-pr-a10-cambio-porcentual", subtema: "precalculo/cambio-porcentual", rol: DELEGACION, situacion: "En el informe de la cumbre, la pobreza del país sede bajó de 15 % a 12 %.",
+    pregunta: "¿En qué porcentaje bajó la pobreza?" },
   /* ── T3 · P1 multiplicación de monomios (Noether) ── */
   "po1-q1": { pieza: "pc-po-a01-producto-monomios", subtema: "precalculo/producto-monomios", rol: EVENTO, situacion: "El stand rectangular mide 3x metros de ancho y 2x metros de fondo.",
     pregunta: "¿Cuál es el área del stand, en metros cuadrados?",

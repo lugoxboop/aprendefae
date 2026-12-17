@@ -7279,6 +7279,21 @@ export const PAQUETES = {
         "archivo": "piezas/a09-aumentos-descuentos.jsx"
       },
       {
+        "id": "pc-pr-a10-cambio-porcentual",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Cambio porcentual y puntos porcentuales",
+        "concepto": "precalculo/cambio-porcentual",
+        "subtema": "porcentajes",
+        "orden": 10,
+        "bases": [
+          "precalculo/porcentaje"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/a10-cambio-porcentual.jsx"
+      },
+      {
         "id": "pc-pr-h01-arma-delegacion",
         "tipo": "hacer",
         "formato": "componente",
@@ -14288,6 +14303,7 @@ export const COMPONENTES = {
   "pc-pr-a07-regla-de-tres-compuesta": () => import("../../temas/precalculo/proporciones/piezas/a07-regla-de-tres-compuesta.jsx"),
   "pc-pr-a08-porcentaje": () => import("../../temas/precalculo/proporciones/piezas/a08-porcentaje.jsx"),
   "pc-pr-a09-aumentos-descuentos": () => import("../../temas/precalculo/proporciones/piezas/a09-aumentos-descuentos.jsx"),
+  "pc-pr-a10-cambio-porcentual": () => import("../../temas/precalculo/proporciones/piezas/a10-cambio-porcentual.jsx"),
   "pc-pr-h01-arma-delegacion": () => import("../../temas/precalculo/proporciones/piezas/h01-arma-delegacion.jsx"),
   "pc-pr-h02-tabla-razones": () => import("../../temas/precalculo/proporciones/piezas/h02-tabla-razones.jsx"),
   "pc-pr-h03-directa-inversa": () => import("../../temas/precalculo/proporciones/piezas/h03-directa-inversa.jsx"),
