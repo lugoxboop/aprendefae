@@ -69,7 +69,7 @@ export const PREGUNTAS = {
     pregunta: "¿En qué imprentas el precio es proporcional a las credenciales?",
     opciones: [o("Solo en A", false, "A crece, pero 25 ÷ 10 = 2,5 y 45 ÷ 20 = 2,25: el precio por credencial cambia."), o("Solo en B", true, "Eso: 30 ÷ 10 = 60 ÷ 20 = 120 ÷ 40 = 3 mil por credencial. Mira abajo."), o("Solo en C", false, "C crece, pero 40 ÷ 10 = 4 y 50 ÷ 20 = 2,5: el precio por credencial cambia."), o("En las tres", false, "Las tres crecen, pero precio ÷ credenciales da siempre lo mismo solo en una. Crecer juntas no basta.")] },
   "pr3-q4": { pieza: "pc-pr-a03-directa", subtema: "precalculo/proporcionalidad-directa", rol: DELEGACION, situacion: "Cada escarapela vale lo mismo: 6 escarapelas cuestan 15 mil pesos (x = 6, y = 15).",
-    pregunta: "¿Cuántos miles de pesos vale k = y ÷ x?" },
+    pregunta: "¿Cuántos miles de pesos vale una escarapela (k = y ÷ x)?" },
   /* ── T3 · P1 multiplicación de monomios (Noether) ── */
   "po1-q1": { pieza: "pc-po-a01-producto-monomios", subtema: "precalculo/producto-monomios", rol: EVENTO, situacion: "El stand rectangular mide 3x metros de ancho y 2x metros de fondo.",
     pregunta: "¿Cuál es el área del stand, en metros cuadrados?",
