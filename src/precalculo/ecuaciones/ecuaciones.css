@@ -312,4 +312,5 @@
   .pc .ec-cuenta.ec-cuenta-larga p { grid-template-columns: auto auto; }
   .pc .ec-lista .katex { font-size: 1.08em; }
   .pc .pc-pizarra > .pc-rotulo { letter-spacing: .01em; }
+  .pc .ec-ops.ec-ops-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
