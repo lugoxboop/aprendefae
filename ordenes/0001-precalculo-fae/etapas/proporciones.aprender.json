@@ -41,8 +41,8 @@
     {
       "id": "P7",
       "titulo": "Regla de tres compuesta",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1080"
     },
     {
       "id": "P8",
@@ -94,5 +94,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-17T12:35:39.283Z"
+  "actualizado": "2026-12-17T14:29:43.067Z"
 }
