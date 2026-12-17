@@ -48,7 +48,7 @@ const ter = (t) => c(LIN, t), del = (t) => c(CUAD, t), fac = (t) => c(FAC, t);
 const fr = (a, b) => `\\dfrac{${ter(a)}}{${del(b)}}`;
 
 /* La tabla de razones de Gen, sobre su hoja de papel (como en los Hacer). */
-function Tabla({ filas, ops = [], colA = "termos", colB = "delegados", rotulo = "La tabla de razones", etiqueta }) {
+export function Tabla({ filas, ops = [], colA = "termos", colB = "delegados", rotulo = "La tabla de razones", etiqueta }) {
   return (
     <div className="pp-hoja">
       <style>{CSS_OF}{CSS_EA}{CSS_PR}</style>

@@ -89,6 +89,22 @@
       "archivo": "piezas/a04-inversa.jsx"
     },
     {
+      "id": "pc-pr-a05-regla-de-tres-directa",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Regla de tres simple directa",
+      "concepto": "precalculo/regla-de-tres-directa",
+      "subtema": "regla-de-tres",
+      "orden": 5,
+      "bases": [
+        "precalculo/proporcionalidad-directa",
+        "precalculo/ecuacion-lineal"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a05-regla-de-tres-directa.jsx"
+    },
+    {
       "id": "pc-pr-h01-arma-delegacion",
       "tipo": "hacer",
       "formato": "componente",
