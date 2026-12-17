@@ -36,7 +36,7 @@ export const MATERIAS_PLANTILLA = [
     "icono": "LineChart",
     "profesor": "Daniel Arbeláez Alvarado",
     "prefijo": "c1-",
-    "estado": "preparacion",
+    "estado": "publicado",
     "transversal": false,
     "facultades": [
       "gri"
@@ -265,7 +265,7 @@ export const PAQUETES = {
   "calculo-1/desigualdades": {
     "materia": "calculo-1",
     "tema": "desigualdades",
-    "estado": "preparacion",
+    "estado": "publicado",
     "subtemas": [
       {
         "id": "intervalos",
@@ -674,7 +674,7 @@ export const PAQUETES = {
   "calculo-1/rectas": {
     "materia": "calculo-1",
     "tema": "rectas",
-    "estado": "preparacion",
+    "estado": "publicado",
     "subtemas": [
       {
         "id": "plano",
@@ -954,7 +954,7 @@ export const PAQUETES = {
   "calculo-1/funciones": {
     "materia": "calculo-1",
     "tema": "funciones",
-    "estado": "preparacion",
+    "estado": "publicado",
     "subtemas": [
       {
         "id": "idea",
@@ -1331,7 +1331,7 @@ export const PAQUETES = {
   "calculo-1/transformaciones": {
     "materia": "calculo-1",
     "tema": "transformaciones",
-    "estado": "preparacion",
+    "estado": "publicado",
     "subtemas": [
       {
         "id": "mover",
@@ -1663,7 +1663,7 @@ export const PAQUETES = {
   "calculo-1/exponenciales-logaritmos": {
     "materia": "calculo-1",
     "tema": "exponenciales-logaritmos",
-    "estado": "preparacion",
+    "estado": "publicado",
     "subtemas": [
       {
         "id": "exponencial",
@@ -2047,7 +2047,7 @@ export const PAQUETES = {
   "calculo-1/interes-compuesto": {
     "materia": "calculo-1",
     "tema": "interes-compuesto",
-    "estado": "preparacion",
+    "estado": "publicado",
     "subtemas": [
       {
         "id": "compuesto",
@@ -2307,7 +2307,7 @@ export const PAQUETES = {
   "calculo-1/limites": {
     "materia": "calculo-1",
     "tema": "limites",
-    "estado": "preparacion",
+    "estado": "publicado",
     "subtemas": [
       {
         "id": "idea",
@@ -2673,7 +2673,7 @@ export const PAQUETES = {
   "calculo-1/derivada": {
     "materia": "calculo-1",
     "tema": "derivada",
-    "estado": "preparacion",
+    "estado": "publicado",
     "subtemas": [
       {
         "id": "tangente",
@@ -2946,7 +2946,7 @@ export const PAQUETES = {
   "calculo-1/reglas-derivacion": {
     "materia": "calculo-1",
     "tema": "reglas-derivacion",
-    "estado": "preparacion",
+    "estado": "publicado",
     "subtemas": [
       {
         "id": "basicas",
@@ -3359,7 +3359,7 @@ export const PAQUETES = {
   "calculo-1/razones-de-cambio": {
     "materia": "calculo-1",
     "tema": "razones-de-cambio",
-    "estado": "preparacion",
+    "estado": "publicado",
     "subtemas": [
       {
         "id": "contexto",
@@ -3619,7 +3619,7 @@ export const PAQUETES = {
   "calculo-1/optimizacion": {
     "materia": "calculo-1",
     "tema": "optimizacion",
-    "estado": "preparacion",
+    "estado": "publicado",
     "subtemas": [
       {
         "id": "extremos",
