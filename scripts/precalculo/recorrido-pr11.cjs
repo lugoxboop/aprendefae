@@ -17,7 +17,7 @@ const { chromium } = require('playwright');
   const escribir = async (etq, v, t = 1200) => { const c = p.getByLabel(etq, { exact: true }).last(); await c.fill(v); await p.getByRole('button', { name: 'Comprobar', exact: true }).last().click(); await p.waitForTimeout(t); };
   // P1 · predice y revela
   await s('p1');
-  await boton('Justo el precio sin IVA', 2400); await s('p1-error');
+  await boton('Igual al precio sin IVA', 2400); await s('p1-error');
   await p.waitForTimeout(3000); await s('p1-tramos');
   await p.waitForTimeout(2600); await s('p1-cierre');
   // P2 · simulador
@@ -26,16 +26,16 @@ const { chromium } = require('playwright');
   for (let i = 0; i < 5; i++) await boton('Subir el porcentaje', 200);
   await p.waitForTimeout(2400); await s('p2-50');
   await escribir('Tu respuesta', '248,4'); await s('p2-error');
-  await escribir('Tu respuesta', '250', 2600); await s('p2-bien');
+  await escribir('Tu respuesta', '250', 3400); await s('p2-bien');
   // P3 · Teo
   await sig(); await s('p3');
-  await boton('0,81, porque al quitar el 19\u00a0% queda el 81\u00a0%', 900); await s('p3-error');
-  await boton('1,19, porque 952 es el 119\u00a0% del precio sin IVA', 2800); await s('p3-bien');
+  await boton('El 19\u00a0% de 952 sí es el IVA; su error fue multiplicar en vez de restarlo', 900); await s('p3-error');
+  await boton('Sacó el 19\u00a0% de 952; el IVA era el 19\u00a0% del precio sin IVA, que es menor', 2800); await s('p3-bien');
   await p.waitForTimeout(3000); await s('p3-cierre');
   // P4 · tú solo + ficha
   await sig(); await s('p4');
-  await escribir('Tu respuesta', '867,51'); await s('p4-error');
-  await escribir('Tu respuesta', '900', 3200); await s('p4-bien');
+  await escribir('Tu respuesta', '674,73'); await s('p4-error');
+  await escribir('Tu respuesta', '700', 3200); await s('p4-bien');
   await boton('Ver la ficha: porcentaje al revés', 900); await s('p4-ficha');
   await p.evaluate(() => { const d = document.querySelector('dialog[open]'); if (d) d.scrollTop = d.scrollHeight; }); await p.waitForTimeout(500); await s('p4-ficha-abajo');
   await boton('Cerrar', 600);

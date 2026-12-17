@@ -21,7 +21,7 @@ import "./proporciones.css";
  * Formato (plan): PREDICE Y REVELA «¿cuánto valía sin IVA?» → la cinta muestra que el 19 % se calculó
  *   sobre la base, no sobre el total.
  *   P1 predice y revela (pr11-q1): la cena, 714 mil con IVA. Si le quitas el 19 % a 714, ¿qué obtienes?
- *      Un poco menos que el precio sin IVA. La pregunta no lleva números en las opciones: con IVA de 19 %
+ *      Menor que el precio sin IVA. La pregunta no lleva números en las opciones: con IVA de 19 %
  *      la cuenta mala nunca da redondo y un número «raro» delataría la correcta (lección P9).
  *      Dos tramos con la misma escala: arriba cómo se armó (cintas de 60, +114 → 714); abajo cómo se
  *      quita mal (cintas de 71,4, −135,66 → 578,34, por debajo de la marca de 600).
@@ -30,9 +30,9 @@ import "./proporciones.css";
  *      abierta (pr11-q2): tiquete de 270 dólares con 8 % de impuesto incluido → 250 (8 no está en los pasos
  *      del simulador y la base no es 100).
  *   P3 autoexplicación con Teo (pr11-q3): hotel, 952 mil con IVA; Teo hace 952 · 0,81 = 771,12.
- *      ¿Entre qué número había que dividir 952? 1,19, porque el total es el 119 % del precio sin IVA.
- *      Opciones paralelas «número, porque …»; la cuenta de Teo NO es opción (lección P9).
- *   P4 tú solo (pr11-q4): el salón, 1071 mil con IVA → 900 + ficha.
+ *      ¿Por qué falla? Sacó el 19 % de 952; el IVA era el 19 % del precio sin IVA, que es menor. Frío 1.ª: la
+ *      versión «¿entre qué número dividir?» se delataba (1,19 era la única opción mayor que 1).
+ *   P4 tú solo (pr11-q4): el salón, 833 mil con IVA → 700 + ficha.
  * Colores (plan §6, los de P9 y P10): la base (sin IVA) en cian (.t-lin), el total (con IVA) en violeta
  *   (.t-cuad), el IVA que se suma o se quita en rosa (.t-fac) y el multiplicador 1,19 en ámbar (.t-cte).
  *   Nunca solo color: todo lleva su rótulo.
@@ -190,7 +190,7 @@ function P2Simulador({ listo }) {
         {listos && (
           <>
             <div className="pp-aire"><Banda tipo="bien">Subir un p&nbsp;% es multiplicar por <strong className="pp-sin-corte">1&nbsp;+&nbsp;p/100</strong>. Para volver, se <strong>divide</strong> entre ese mismo número. Quitar el p&nbsp;% del total siempre se queda corto, y más cuanto más grande es p.</Banda></div>
-            <EntradaMate q={Q("pr11-q2")} ejercicio={P2_RES} teclas={false} placeholder="Dólares, solo el número" onBien={() => { setBien(true); listo(); }} />
+            <EntradaMate q={Q("pr11-q2")} ejercicio={P2_RES} teclas={false} placeholder="Número" onBien={() => { setBien(true); listo(); }} />
           </>
         )}
       </div>
@@ -246,30 +246,31 @@ function P3Teo({ listo }) {
 
 /* ── P4 · Tú solo + ficha ─────────────────────────────────────────────── */
 const P4_RES = {
-  respuesta: "900", pideFactorizada: false,
-  alAcertar: "Eso: 1071 ÷ 1,19 = 900. Y de ida: 900 · 1,19 = 1071.",
+  respuesta: "700", pideFactorizada: false,
+  alAcertar: "Eso: 833 ÷ 1,19 = 700. Y de ida: 700 · 1,19 = 833.",
   errores: [
-    { expresion: "867.51", codigo: "E-P9", mensaje: "Le quitaste el 19 % a 1071. El IVA se calculó sobre el precio sin IVA: divide 1071 entre 1,19." },
-    { expresion: "867.5", codigo: "E-P9", mensaje: "Le quitaste el 19 % a 1071. El IVA se calculó sobre el precio sin IVA: divide 1071 entre 1,19." },
-    { expresion: "868", codigo: "E-P9", mensaje: "Le quitaste el 19 % a 1071. El IVA se calculó sobre el precio sin IVA: divide 1071 entre 1,19." },
-    { expresion: "1052", codigo: "E-P9", mensaje: "Restaste 19 mil; el IVA es un 19 %. Divide 1071 entre 1,19." },
-    { expresion: "1274.49", codigo: "E-P9", mensaje: "Multiplicaste por 1,19: eso suma otro IVA. Para quitarlo, divide entre 1,19." },
-    { expresion: "171", codigo: "E-P9", mensaje: "171 es el IVA. Piden el salón sin IVA: 1071 − 171." },
-    { expresion: "5636.84", codigo: "E-P9", mensaje: "Dividiste entre 0,19. Se divide entre 1,19: el precio sin IVA más su 19 %." },
+    { expresion: "674.73", codigo: "E-P9", mensaje: "Le quitaste el 19 % a 833. El IVA se calculó sobre el precio sin IVA: divide 833 entre 1,19." },
+    { expresion: "674.7", codigo: "E-P9", mensaje: "Le quitaste el 19 % a 833. El IVA se calculó sobre el precio sin IVA: divide 833 entre 1,19." },
+    { expresion: "675", codigo: "E-P9", mensaje: "Le quitaste el 19 % a 833. El IVA se calculó sobre el precio sin IVA: divide 833 entre 1,19." },
+    { expresion: "814", codigo: "E-P9", mensaje: "Restaste 19 mil; el IVA es un 19 %. Divide 833 entre 1,19." },
+    { expresion: "991.27", codigo: "E-P9", mensaje: "Multiplicaste por 1,19: eso suma otro IVA. Para quitarlo, divide entre 1,19." },
+    { expresion: "700000", codigo: "E-P9", mensaje: "Bien dividido, pero va en miles de pesos: escribe 700." },
+    { expresion: "133", codigo: "E-P9", mensaje: "133 es el IVA. Piden el salón sin IVA: 833 − 133." },
+    { expresion: "4384.21", codigo: "E-P9", mensaje: "Dividiste entre 0,19. Se divide entre 1,19: el precio sin IVA más su 19 %." },
   ],
-  mensajes: { error: "1071 ya trae el IVA: es el precio sin IVA · 1,19. Divide 1071 entre 1,19." },
+  mensajes: { error: "833 ya trae el IVA: es el precio sin IVA · 1,19. Divide 833 entre 1,19." },
 };
 function P4Solo({ listo }) {
   const [bien, setBien] = useState(false);
   return (
     <>
-      <EntradaMate q={Q("pr11-q4")} ejercicio={P4_RES} teclas={false} placeholder="Miles de pesos, solo el número" onBien={() => { setBien(true); listo(); }} />
+      <EntradaMate q={Q("pr11-q4")} ejercicio={P4_RES} teclas={false} placeholder="Número" onBien={() => { setBien(true); listo(); }} />
       {bien && (
         <AlaVista>
           <div className="pc-pizarra pp-sim p9-piz">
-            <span className="pc-rotulo">Cintas de 90: el 10 % de 900</span>
-            <Ida base={900} p={19} escala={1130} etiqueta="Sin IVA 900, en 10 cintas de 90. El IVA es el 19 % de 900: 171. Con IVA 1071." />
-            <div className="pp-cuentas"><p><span className="pp-sin-corte"><M t={`${con("1071")} \\div ${mul("1{,}19")} = ${sin("900")}`} /></span></p></div>
+            <span className="pc-rotulo">Cintas de 70: el 10 % de 700</span>
+            <Ida base={700} p={19} escala={880} etiqueta="Sin IVA 700, en 10 cintas de 70. El IVA es el 19 % de 700: 133. Con IVA 833." />
+            <div className="pp-cuentas"><p><span className="pp-sin-corte"><M t={`${con("833")} \\div ${mul("1{,}19")} = ${sin("700")}`} /></span></p></div>
           </div>
           <Ficha titulo="Porcentaje al revés" boton="Ver la ficha: porcentaje al revés"
             definicion={<>Si un <span className="t-cuad">total</span> ya trae sumado un p&nbsp;% de la <span className="t-lin">base</span>, entonces <span className="pp-sin-corte"><span className="t-cuad">total</span> = <span className="t-lin">base</span> · <span className="t-cte">(1 + p/100)</span></span>. La base sale <strong>dividiendo</strong>: <span className="pp-sin-corte"><span className="t-lin">base</span> = <span className="t-cuad">total</span> ÷ <span className="t-cte">(1 + p/100)</span></span>.</>}
