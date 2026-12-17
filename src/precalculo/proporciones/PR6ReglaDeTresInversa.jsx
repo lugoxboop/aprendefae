@@ -118,6 +118,13 @@ function Caso({ sentido, tabla, pasos, cierre, listo, extra = null }) {
               etiqueta={`Tabla: ${f1.a} por ${f1.b} da ${f1.a * f1.b}; ${f2.a} por ${f2.b} también da ${f2.a * f2.b}.`} />
           </div>
           <p className="pc-porque">{cierre}</p>
+          {!extra && <FinTras ms={1400} listo={listo} />}
+        </AlaVistaTras>
+      )}
+      {/* Lo de «lado a lado» llega después: a 320 no cabe con la tabla, y la tabla debe quedarse
+          quieta a la vista antes (verificador, 1.ª ronda). */}
+      {fin && extra && (
+        <AlaVistaTras ms={3200}>
           {extra}
           <FinTras ms={1400} listo={listo} />
         </AlaVistaTras>
@@ -217,7 +224,7 @@ const COC_RES = {
   respuesta: "12", pideFactorizada: false,
   alAcertar: "Eso: 6 · 8 = 48 horas de trabajo, y 48 ÷ 4 = 12 horas.",
   errores: [
-    { expresion: "16/3", codigo: "E-P4", mensaje: "5,33 es 8 · 4 ÷ 6: la resolviste como directa. Con menos cocineros se tarda más, no menos." },
+    { expresion: "16/3", codigo: "E-P4", mensaje: "16/3 (unos 5,33) es 8 · 4 ÷ 6: la resolviste como directa. Con menos cocineros se tarda más, no menos." },
     { expresion: "5.33", codigo: "E-P4", mensaje: "5,33 es 8 · 4 ÷ 6: la resolviste como directa. Con menos cocineros se tarda más, no menos." },
     { expresion: "10", codigo: "E-P2", mensaje: "10 suma 2 horas porque faltan 2 cocineros. No se suma: se conserva el producto 6 · 8." },
     { expresion: "48", codigo: "E-P4", mensaje: "48 es 6 · 8, las horas de trabajo. Ahora repártelas entre los 4 cocineros." },
