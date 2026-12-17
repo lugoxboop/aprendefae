@@ -17,8 +17,8 @@
     {
       "id": "P3",
       "titulo": "Proporcionalidad directa",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1071"
     },
     {
       "id": "P4",
@@ -89,5 +89,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-16T22:50:28.838Z"
+  "actualizado": "2026-12-17T00:38:26.670Z"
 }
