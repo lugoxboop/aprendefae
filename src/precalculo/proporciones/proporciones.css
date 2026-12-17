@@ -234,3 +234,45 @@
   .pc .p8-pct, .pc .p8-relleno, .pc .p8-llave { transition: none; }
   .pc .p8-v, .pc .p8-relleno, .pc .p8-llave-b, .pc .p8-pct { animation: none; }
 }
+/* Integración T7 · a 320 en la plantilla la cabecera «voluntarios» de P7 no se parte en la «s» */
+@media (max-width: 359px) { .pc .p7-tabla th { font-size: 12.5px; padding-inline: 0; letter-spacing: -.01em; } }
+
+/* P9 · tramos de cambio porcentual (misma escala por pantalla). Base: borde cian y 10 cintas de 10 % de
+   ESA base; lo que se suma o se quita en rosa (.t-fac); lo que queda en violeta con rayas, que se estira
+   o se encoge DESDE el largo de la base (regla 7: nunca cambia de golpe). Rótulos ≥ 14 px a 320. */
+.pc .p9-tramo { display: grid; gap: 4px; padding: 0 2px; }
+.pc .p9-chips { display: flex; flex-wrap: wrap; gap: 4px 6px; margin: 0; font-size: 14px; font-weight: 700; }
+.pc .p9-chip { white-space: nowrap; padding: 2px 7px; border-radius: 999px; border: 1.5px solid currentColor; }
+.pc .p9-chip-a { color: var(--t-lin); }
+.pc .p9-chip-c { color: var(--t-fac); }
+.pc .p9-chip-d { color: var(--t-cuad); }
+.pc .p9-pista { position: relative; height: 40px; }
+.pc .p9-pista-res { height: 22px; }
+.pc .p9-base { position: absolute; inset: 0 auto 0 0; display: flex; border: 2.5px solid var(--t-lin); border-radius: 8px; overflow: hidden; background: #14171D; transition: width .8s var(--pc-ease); }
+.pc .p9-celda { flex: 1 1 0; min-width: 0; display: grid; place-items: center; font: 700 14px/1 var(--pc-mono); color: var(--pc-ink); }
+.pc .p9-celda + .p9-celda { border-left: 1.5px solid rgba(79, 201, 224, .55); }
+.pc .p9-mas, .pc .p9-menos { position: absolute; top: 0; bottom: 0; border-radius: 0 8px 8px 0; transition: width .8s var(--pc-ease), left .8s var(--pc-ease); }
+.pc .p9-mas { background-color: var(--t-fac); background-image: repeating-linear-gradient(135deg, rgba(13,18,32,.3) 0 4px, transparent 4px 9px); }
+.pc .p9-menos { background-color: rgba(245, 146, 207, .55); background-image: repeating-linear-gradient(45deg, rgba(13,18,32,.55) 0 2px, transparent 2px 7px), repeating-linear-gradient(135deg, rgba(13,18,32,.55) 0 2px, transparent 2px 7px); border: 2px dashed var(--t-fac); }
+.pc .p9-res { position: absolute; inset: 0 auto 0 0; border-radius: 6px; background-color: var(--t-cuad);
+  background-image: repeating-linear-gradient(135deg, rgba(13,18,32,.28) 0 4px, transparent 4px 9px); transition: width .8s var(--pc-ease); }
+/* Al entrar: lo que cambia crece desde 0 y lo que queda parte del largo de la base. */
+.pc .p9-mas, .pc .p9-menos { animation: p8-crece .9s var(--pc-ease) .3s both; }
+.pc .p9-res { animation: p9-desde .9s var(--pc-ease) 1.3s both; }
+@keyframes p9-desde { from { width: var(--p9-desde); } }
+.pc .p9-quieta .p9-mas, .pc .p9-quieta .p9-menos, .pc .p9-quieta .p9-res { animation-play-state: paused; }
+.pc .p9-segundo { margin-top: 12px; display: grid; gap: 6px; }
+.pc .p9-rot2 { margin-top: 10px; display: block; }
+.pc .p9-ctrl { grid-template-columns: 2em 44px minmax(0, 1fr) 44px 3.6em; }
+.pc .p9-ctrl-v { font: 800 15px/1 var(--pc-mono); color: var(--t-fac); text-align: right; white-space: nowrap; }
+@media (max-width: 359px) { .pc .p9-ctrl { grid-template-columns: 1.6em 44px minmax(0, 1fr) 44px 3.4em; gap: 4px; } }
+@media (prefers-reduced-motion: reduce) {
+  .pc .p9-base, .pc .p9-mas, .pc .p9-menos, .pc .p9-res { transition: none; animation: none; }
+}
+/* Lo que se quita va DEBAJO de las cintas (sus números se siguen leyendo, con halo). */
+.pc .p9-base { background: transparent; z-index: 2; }
+.pc .p9-menos { z-index: 1; }
+.pc .p9-celda { letter-spacing: -.03em; text-shadow: 0 0 2px #0D1220, 0 0 3px #0D1220; }
+/* El veredicto del simulador no es un error del estudiante: rosa (la operación), no coral. */
+.pc .p9-veredicto[data-ok="0"] { border-color: var(--t-fac); background: rgba(245, 146, 207, .08); }
+.pc .p9-libreta { font-size: 21px; margin-top: 4px; white-space: nowrap; }

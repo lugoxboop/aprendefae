@@ -158,6 +158,17 @@ export const PREGUNTAS = {
     opciones: [o("En B, la parte: es un número de personas", false, "Así lo puso Teo. Los de vuelo directo también son personas, pero son la parte que se busca. Los 48 son todos: van en A."), o("En A, el todo: el 100 % del grupo", true, "Eso: el 25 % DE los 48. El todo es lo que sigue a «de»."), o("En p, junto al 25: los dos son datos", false, "En p solo va el porcentaje, el 25. Los 48 son todos los asesores: van en A, el 100 %.")] },
   "pr8-q4": { pieza: "pc-pr-a08-porcentaje", subtema: "precalculo/porcentaje", rol: DELEGACION, situacion: "El viático de cada delegado es de 250 dólares. El 12 % es para transporte.",
     pregunta: "¿Cuántos dólares del viático son para transporte?" },
+  /* ── T7 · P9 aumentos y descuentos (Noether) ── */
+  "pr9-q1": { pieza: "pc-pr-a09-aumentos-descuentos", subtema: "precalculo/aumento-descuento", rol: DELEGACION, situacion: "La noche de hotel costaba 100 dólares. En temporada alta subió 20 %; después bajó 20 %.",
+    pregunta: "¿Cuánto cuesta ahora la noche de hotel?",
+    opciones: [o("100 dólares", false, "Subió 20 de 100 y llegó a 120. El 20 % que baja es de 120: 24, más de lo que subió. Mira abajo."), o("80 dólares", false, "80 baja el 20 % de 100, como si no hubiera subido. La baja es sobre 120. Mira abajo."), o("96 dólares", true, "Eso: sube 20 (de 100) y baja 24 (de 120). Mira abajo.")] },
+  "pr9-q2": { pieza: "pc-pr-a09-aumentos-descuentos", subtema: "precalculo/aumento-descuento", rol: DELEGACION, situacion: "El alquiler del salón costaba 300 dólares. En enero subió 10 %; en febrero, otro 10 %.",
+    pregunta: "¿Cuántos dólares cuesta ahora el alquiler del salón?" },
+  "pr9-q3": { pieza: "pc-pr-a09-aumentos-descuentos", subtema: "precalculo/aumento-descuento", rol: DELEGACION, largo: "Hace falta decir qué buscaba Teo y qué escribió: la pregunta es sobre su cuenta.", situacion: "Un vuelo de 240 dólares tiene 15 % de descuento. Teo buscó el precio con descuento y escribió 240 · 0,15 = 36.",
+    pregunta: "¿Qué número debió usar Teo para multiplicar los 240?",
+    opciones: [o("0,85: lo que queda al quitar el 15 %", true, "Eso: si se quita el 15 %, queda el 85 %. 240 · 0,85 = 204."), o("0,15: el descuento que se quita", false, "Eso hizo Teo: 36 es lo que se quita, no el precio. El precio es lo que queda: el 85 %."), o("1,15: el precio más el 15 %", false, "1,15 sube el 15 %. Un descuento baja: queda el 85 %."), o("85: el 100 % menos el 15 %", false, "Es el 85 %, pero en multiplicador va sobre 100: 0,85. Con 85 saldría más de 20 000.")] },
+  "pr9-q4": { pieza: "pc-pr-a09-aumentos-descuentos", subtema: "precalculo/aumento-descuento", rol: DELEGACION, situacion: "La camioneta cuesta 80 dólares por día. Le rebajan 25 % y, al precio rebajado, otro 10 %.",
+    pregunta: "¿Cuántos dólares cuesta ahora el día de camioneta?" },
   /* ── T3 · P1 multiplicación de monomios (Noether) ── */
   "po1-q1": { pieza: "pc-po-a01-producto-monomios", subtema: "precalculo/producto-monomios", rol: EVENTO, situacion: "El stand rectangular mide 3x metros de ancho y 2x metros de fondo.",
     pregunta: "¿Cuál es el área del stand, en metros cuadrados?",
