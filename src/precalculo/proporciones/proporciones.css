@@ -289,3 +289,5 @@
 .pc .p10-lista { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 4px; font-size: 15px; font-weight: 600; }
 .pc .p10-lista li { white-space: nowrap; }
 @media (max-width: 359px) { .pc .p10-lista { font-size: 14px; } .pc .p10-lista li { white-space: normal; } }
+/* P10 · verificador: sin recuadro de 4 px cuando no se quita nada (ancho 0). */
+.pc .p9-menos[style*="width: 0%"], .pc .p9-mas[style*="width: 0%"] { border-width: 0; }

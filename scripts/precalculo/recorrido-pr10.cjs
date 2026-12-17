@@ -29,12 +29,12 @@ const { chromium } = require('playwright');
   for (let i = 0; i < 8; i++) await boton('Subir ahora', 150);
   for (let i = 0; i < 8; i++) await boton('Subir antes', 150);
   await p.waitForTimeout(2200); await s('p2-18-20');
-  await escribir('Tu respuesta', '16,7'); await s('p2-error');
-  await escribir('Tu respuesta', '20', 2600); await s('p2-bien');
+  await escribir('Tu respuesta', '28,6'); await s('p2-error');
+  await escribir('Tu respuesta', '40', 2600); await s('p2-bien');
   // P3 · Teo
   await sig(); await s('p3');
-  await boton('33,3 %, porque 3 ÷ 9 = 0,333'.replace(' %', N), 900); await s('p3-error');
-  await boton('25 %, porque 3 ÷ 12 = 0,25'.replace(' %', N), 2800); await s('p3-bien');
+  await boton('50 %, porque 4 ÷ 8 = 0,5'.replace(' %', N), 900); await s('p3-error');
+  await boton('33,3 %, porque 4 ÷ 12 = 0,333'.replace(' %', N), 2800); await s('p3-bien');
   await p.waitForTimeout(3000); await s('p3-cierre');
   // P4 · tú solo + ficha
   await sig(); await s('p4');

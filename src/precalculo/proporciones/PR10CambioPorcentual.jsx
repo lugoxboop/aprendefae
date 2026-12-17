@@ -25,16 +25,16 @@ import "./proporciones.css";
  *      2 puntos que se suman ocupan dos cintas y media = 25 %.
  *   P2 simulador «los mismos 2 puntos»: anterior y nuevo de 1 % a 20 %; con 2 puntos de diferencia en
  *      tres niveles distintos, el cambio porcentual cambia (2 → 4: +100 %; 10 → 12: +20 %). Transferencia
- *      abierta (pr10-q2): inflación 2,5 % → 3 % → 20 % (fuera de los pasos del simulador).
- *   P3 autoexplicación con Teo (pr10-q3): 12 % → 9 %, Teo escribe «bajó 3 %». ¿En qué porcentaje bajó?
- *      25 %, porque 3 ÷ 12 (no 3 ÷ 9 ni 9 ÷ 12). La opción de Teo NO está (lección P9).
+ *      abierta (pr10-q2): inflación 2,5 % → 3,5 % → 40 % (fuera de los pasos del simulador y de su lista).
+ *   P3 autoexplicación con Teo (pr10-q3): 12 % → 8 %, Teo escribe «bajó 4 %». ¿En qué porcentaje bajó?
+ *      33,3 %, porque 4 ÷ 12 (no 4 ÷ 8 ni 8 ÷ 12). La opción de Teo NO está (lección P9).
  *   P4 tú solo (pr10-q4): pobreza 15 % → 12 % → bajó 20 % + ficha.
  * Colores (plan §6, los de P9): el valor anterior en cian (.t-lin), el nuevo en violeta (.t-cuad), la
  *   resta en puntos en rosa (.t-fac, lo que se suma o se quita) y el cambio porcentual en ámbar (.t-cte,
  *   la razón que compara, como el multiplicador de P9). Nunca solo color: todo lleva su rótulo.
  * Mascota: sin mascota en la barra; Teo solo en P3, donde es el que se equivoca.
  * Números distintos de h09 de Gen (10 → 12, 5 → 4, 40 → 50).
- * Fidelidad: anchos proporcionales con una escala común por pantalla; las cintas son el 10 % del
+ * Fidelidad: anchos proporcionales con una escala común por pizarra (el cierre de P2 es un acercamiento rotulado); las cintas son el 10 % del
  *   valor ANTERIOR (por eso el cambio porcentual se lee en cintas).
  * Respaldo: predice y revela contra la intuición aditiva (Tippett, 2010); diagramas de barras para
  *   porcentajes (Ng y Lee, 2009); simulación para relaciones entre variables (de Jong y van Joolingen,
@@ -123,18 +123,19 @@ function Mando({ nombre, valor, onCambio, color }) {
   );
 }
 const P2_RES = {
-  respuesta: "20", pideFactorizada: false,
-  alAcertar: "Eso: subió 0,5 puntos, y 0,5 ÷ 2,5 = 0,2 = 20 %.",
+  respuesta: "40", pideFactorizada: false,
+  alAcertar: "Eso: subió 1 punto, y 1 ÷ 2,5 = 0,4 = 40 %.",
   errores: [
-    { expresion: "0.5", codigo: "E-P8", mensaje: "0,5 son los puntos porcentuales (la resta). En por ciento: 0,5 ÷ 2,5." },
-    { expresion: "16.7", codigo: "E-P8", mensaje: "Dividiste entre 3, el valor nuevo. Se divide entre el de antes: 0,5 ÷ 2,5." },
-    { expresion: "16.67", codigo: "E-P8", mensaje: "Dividiste entre 3, el valor nuevo. Se divide entre el de antes: 0,5 ÷ 2,5." },
-    { expresion: "16", codigo: "E-P8", mensaje: "Dividiste entre 3, el valor nuevo. Se divide entre el de antes: 0,5 ÷ 2,5." },
-    { expresion: "3", codigo: "E-P8", mensaje: "3 % es la inflación de ahora, no el cambio. Resta y divide entre 2,5." },
-    { expresion: "120", codigo: "E-P8", mensaje: "3 es el 120 % de 2,5: falta quitar el 100 % de partida. El cambio es 20 %." },
-    { expresion: "0.2", codigo: "E-P8", mensaje: "0,2 es la razón; en por ciento es 0,2 · 100." },
+    { expresion: "1", codigo: "E-P8", mensaje: "1 es la resta: 1 punto porcentual. En por ciento: 1 ÷ 2,5." },
+    { expresion: "28.6", codigo: "E-P8", mensaje: "Dividiste entre 3,5, el valor nuevo. Se divide entre el de antes: 1 ÷ 2,5." },
+    { expresion: "28.57", codigo: "E-P8", mensaje: "Dividiste entre 3,5, el valor nuevo. Se divide entre el de antes: 1 ÷ 2,5." },
+    { expresion: "28", codigo: "E-P8", mensaje: "Dividiste entre 3,5, el valor nuevo. Se divide entre el de antes: 1 ÷ 2,5." },
+    { expresion: "29", codigo: "E-P8", mensaje: "Dividiste entre 3,5, el valor nuevo. Se divide entre el de antes: 1 ÷ 2,5." },
+    { expresion: "3.5", codigo: "E-P8", mensaje: "3,5 % es la inflación de ahora, no el cambio. Resta y divide entre 2,5." },
+    { expresion: "140", codigo: "E-P8", mensaje: "3,5 es el 140 % de 2,5: falta quitar el 100 % de partida. El cambio es 40 %." },
+    { expresion: "0.4", codigo: "E-P8", mensaje: "0,4 es la razón; en por ciento es 0,4 · 100." },
   ],
-  mensajes: { error: "Resta para los puntos (3 − 2,5) y divide esa resta entre el valor de antes, 2,5." },
+  mensajes: { error: "Resta para los puntos (3,5 − 2,5) y divide esa resta entre el valor de antes, 2,5." },
 };
 function P2Simulador({ listo }) {
   const [a, setA] = useState(2);
@@ -170,15 +171,15 @@ function P2Simulador({ listo }) {
         {listos && (
           <>
             <div className="pp-aire"><Banda tipo="bien">La resta se dice en <strong>puntos porcentuales</strong>. El <strong>cambio porcentual</strong> divide esa resta entre el valor de <strong>antes</strong>: los mismos 2 puntos pesan más sobre 2 % que sobre 18 %.</Banda></div>
-            <EntradaMate q={Q("pr10-q2")} ejercicio={P2_RES} teclas={false} placeholder="Número" onBien={() => { setBien(true); listo(); }} />
+            <EntradaMate q={Q("pr10-q2")} ejercicio={P2_RES} teclas={false} placeholder="Número sin %" onBien={() => { setBien(true); listo(); }} />
           </>
         )}
       </div>
       {bien && (
         <AlaVistaTras ms={1300}>
           <div className="pc-pizarra pp-sim p9-piz">
-            <span className="pc-rotulo">La inflación · cintas de 0,25</span>
-            <Salto a={2.5} b={3} escala={3.2} etiqueta="Antes 2,5 %, en 10 cintas de 0,25. Se suman 0,5 puntos: dos cintas, el 20 %. Ahora 3 %." />
+            <span className="pc-rotulo">Acercamiento · cintas de 0,25</span>
+            <Salto a={2.5} b={3.5} escala={3.7} etiqueta="Acercamiento con otra escala. Antes 2,5 %, en 10 cintas de 0,25. Se suma 1 punto: cuatro cintas, el 40 %. Ahora 3,5 %." />
           </div>
         </AlaVistaTras>
       )}
@@ -197,10 +198,10 @@ function P3Teo({ listo }) {
       <p className="pc-contexto">{pegar(`${q.rol} ${q.situacion}`)}</p>
       <div className="pc-fila-mascota pp-teo">
         <Teo tamano={60} titulo="Teo, el pasante" />
-        <div className="pc-pizarra pp-razon-grande" aria-label="El informe de Teo: desempleo, de 12 % a 9 %. Bajó 3 %.">
+        <div className="pc-pizarra pp-razon-grande" aria-label="El informe de Teo: desempleo, de 12 % a 8 %. Bajó 4 %.">
           <span className="pc-rotulo">El informe de Teo</span>
-          <p className="pp-centro p9-libreta"><M t="12\,\% \to 9\,\%" /></p>
-          <p className="pp-leyenda">«El desempleo bajó 3 %».</p>
+          <p className="pp-centro p9-libreta"><M t="12\,\% \to 8\,\%" /></p>
+          <p className="pp-leyenda">«El desempleo bajó 4 %».</p>
         </div>
       </div>
       <Autoexplicacion pregunta={q.pregunta} opciones={q.opciones} onBien={() => setBien(true)} />
@@ -208,13 +209,13 @@ function P3Teo({ listo }) {
         {bien && (
           <div className="pc-pizarra pp-sim p9-piz">
             <span className="pc-rotulo">Cada cinta es el 10 % de 12</span>
-            <Salto a={12} b={9} escala={12.6} etiqueta="Antes 12 %, en 10 cintas de 1,2. Se quitan 3 puntos: dos cintas y media, el 25 % de 12. Ahora 9 %." />
+            <Salto a={12} b={8} escala={12.6} etiqueta="Antes 12 %, en 10 cintas de 1,2. Se quitan 4 puntos: tres cintas y un tercio, el 33,3 % de 12. Ahora 8 %." />
           </div>
         )}
       </div>
       {bien && (
         <AlaVistaTras ms={2800}>
-          <p className="pc-porque">Teo mezcló las dos medidas. 3 es la resta: <strong>3 puntos porcentuales</strong>. En por ciento, 3 de 12 es <strong>25 %</strong>. «Bajó 3 %» diría que quedó en 11,64 %.</p>
+          <p className="pc-porque">Teo mezcló las dos medidas. 4 es la resta: <strong>4 puntos porcentuales</strong>. En por ciento, 4 de 12 es un tercio: <strong>33,3 %</strong>. «Bajó 4 %» diría que quedó en 11,52 %.</p>
           <FinTras ms={1200} listo={listo} />
         </AlaVistaTras>
       )}
@@ -241,7 +242,7 @@ function P4Solo({ listo }) {
   const [bien, setBien] = useState(false);
   return (
     <>
-      <EntradaMate q={Q("pr10-q4")} ejercicio={P4_RES} teclas={false} placeholder="Número" onBien={() => { setBien(true); listo(); }} />
+      <EntradaMate q={Q("pr10-q4")} ejercicio={P4_RES} teclas={false} placeholder="Número sin %" onBien={() => { setBien(true); listo(); }} />
       {bien && (
         <AlaVista>
           <div className="pc-pizarra pp-sim p9-piz">
@@ -258,7 +259,7 @@ function P4Solo({ listo }) {
             contraejemplos={[
               { tex: "8\\,\\% \\to 10\\,\\%", nota: "Mal decir «subió 2 %»: subió 2 puntos. Subir 2 % de 8 da 8,16 %." },
               { tex: "2 \\div 10 = 20\\,\\%", nota: "Mal: se divide entre el de antes, 8, no entre 10." },
-              { tex: "12\\,\\% \\to 9\\,\\%", nota: "Mal decir «bajó 25 puntos»: bajó 3 puntos; el 25 % es el cambio porcentual." },
+              { tex: "12\\,\\% \\to 8\\,\\%", nota: "Mal decir «bajó 4 %»: bajó 4 puntos; en por ciento bajó 33,3 %." },
             ]} />
         </AlaVista>
       )}
