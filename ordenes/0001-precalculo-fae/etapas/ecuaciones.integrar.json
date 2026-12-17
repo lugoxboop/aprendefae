@@ -2,7 +2,12 @@
   "estado": "hecha",
   "dueno": "erwin",
   "piezas": [],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-17T03:01:12.866Z",
+      "texto": "T6 Ecuaciones integrado y verificado en la plantilla a 320/375 (PR 1073: 12 Aprender + 11 Hacer; verificador ronda 2 PASA tras 3 detalles a 320)"
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-17T03:01:10.121Z"
+  "actualizado": "2026-12-17T03:01:12.866Z"
 }
