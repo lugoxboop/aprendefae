@@ -47,14 +47,14 @@ function pasosDe({ a, b, c: cc, prod, res, porques, desde = 0, hasta = 5 }) {
   const P = [
     { partes: [{ k: "L", tex: fr(a, b) }, { k: "e", op: "=" }, { k: "R", tex: fr(cc, "x") }],
       lectura: `${a} sobre ${b} igual a ${cc} sobre x` },
-    { partes: [{ k: "a", tex: con(a), desde: "L" }, { k: "p1", op: "·" }, { k: "x", tex: bus("x"), desde: "R" }, { k: "e", op: "=" },
-      { k: "b", tex: bus(b), desde: "L" }, { k: "p2", op: "·" }, { k: "c", tex: con(cc), desde: "R" }],
+    { partes: [{ k: "a", tex: con(a), desde: "L", hacia: "x" }, { k: "p1", op: "·", hacia: "a" }, { k: "x", tex: bus("x"), desde: "R", hacia: "a" }, { k: "e", op: "=" },
+      { k: "b", tex: bus(b), desde: "L" }, { k: "p2", op: "·", hacia: "b" }, { k: "c", tex: con(cc), desde: "R", hacia: "b" }],
       lectura: `${a} por x igual a ${b} por ${cc}` },
-    { partes: [{ k: "a", tex: `${con(a)}${bus("x")}` }, { k: "e", op: "=" }, { k: "b", tex: String(prod) }],
+    { partes: [{ k: "a", tex: `${con(a)}${bus("x")}`, hacia: "x" }, { k: "e", op: "=" }, { k: "b", tex: String(prod) }],
       lectura: `${a} x igual a ${prod}` },
-    { partes: [{ k: "x", tex: bus("x"), desde: "a" }, { k: "e", op: "=" }, { k: "b", tex: String(prod) }, { k: "d", tex: fac(`\\div ${a}`), desde: "a" }],
+    { partes: [{ k: "x", tex: bus("x"), desde: "a" }, { k: "e", op: "=" }, { k: "b", tex: String(prod) }, { k: "d", tex: fac(`\\div ${a}`), desde: "a", hacia: "b" }],
       lectura: `x igual a ${prod} entre ${a}` },
-    { partes: [{ k: "x", tex: bus("x") }, { k: "e", op: "=" }, { k: "b", tex: bus(res) }],
+    { partes: [{ k: "x", tex: bus("x"), desde: "a" }, { k: "e", op: "=" }, { k: "b", tex: bus(res) }],
       lectura: `x igual a ${res}` },
   ];
   return P.slice(desde, hasta).map((p, i) => ({ ...p, porque: porques[i] }));
