@@ -274,3 +274,6 @@
 /* El veredicto del simulador no es un error del estudiante: rosa (la operación), no coral. */
 .pc .p9-veredicto[data-ok="0"] { border-color: var(--t-fac); background: rgba(245, 146, 207, .08); }
 .pc .p9-libreta { font-size: 21px; margin-top: 4px; white-space: nowrap; }
+/* P9 · verificador 1.ª ronda: rótulos de las pizarras a 14 px y fórmulas sin partir. */
+.pc .p9-piz .pc-rotulo { font-size: 14px; }
+.pc .pp-sin-corte .katex, .pc .pp-sin-corte .katex-html { white-space: nowrap; }
