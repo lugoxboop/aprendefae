@@ -164,7 +164,7 @@
 .pc .pp-def-f { display: block; margin: 8px 0 0; text-align: center; font-size: 18px; white-space: nowrap; }
 /* P6 · las dos reglas de tres lado a lado (Rittle-Johnson y Star, 2007); a 320 caben si las
    fórmulas bajan a 16 px; si no, una debajo de la otra (auto-fit), nunca encogidas. */
-.pc .pp-lal { display: grid; grid-template-columns: repeat(auto-fit, minmax(128px, 1fr)); gap: 10px; }
+.pc .pp-lal { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; }
 .pc .pp-lal-col { display: grid; gap: 6px; align-content: start; padding: 10px 8px; border-radius: 10px; border: 1.5px solid #3A3F49; min-width: 0; text-align: center; }
 .pc .pp-lal-col + .pp-lal-col { border-color: var(--t-cuad); }
 .pc .pp-lal-col p { margin: 0; }
