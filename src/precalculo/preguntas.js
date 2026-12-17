@@ -67,7 +67,7 @@ export const PREGUNTAS = {
     pregunta: "¿Cuántos miles de pesos cuestan 11 km?" },
   "pr3-q3": { pieza: "pc-pr-a03-directa", subtema: "precalculo/proporcionalidad-directa", rol: DELEGACION, situacion: "Teo trae cotizaciones de tres imprentas para las credenciales y dice que las tres son proporcionales.",
     pregunta: "¿En qué imprentas el precio es proporcional a las credenciales?",
-    opciones: [o("Solo en A", false, "A crece, pero 25 ÷ 10 = 2,5 y 45 ÷ 20 = 2,25: el precio por credencial cambia."), o("Solo en B", true, "Eso: 30 ÷ 10 = 60 ÷ 20 = 120 ÷ 40 = 3 mil por credencial. Mira abajo."), o("Solo en C", false, "C crece, pero 40 ÷ 10 = 4 y 50 ÷ 20 = 2,5: el precio por credencial cambia."), o("En las tres", false, "Las tres crecen, pero precio ÷ credenciales da siempre lo mismo solo en una. Crecer juntas no basta.")] },
+    opciones: [o("Solo en A", false, "A crece, pero 25 ÷ 10 = 2,5 y 45 ÷ 20 = 2,25: el precio por credencial cambia."), o("Solo en B", true, "Eso: 30 ÷ 10, 60 ÷ 20 y 120 ÷ 40 dan 3 mil por credencial. Mira abajo."), o("Solo en C", false, "C crece, pero 40 ÷ 10 = 4 y 50 ÷ 20 = 2,5: el precio por credencial cambia."), o("En las tres", false, "Las tres crecen, pero precio ÷ credenciales da siempre lo mismo solo en una. Crecer juntas no basta.")] },
   "pr3-q4": { pieza: "pc-pr-a03-directa", subtema: "precalculo/proporcionalidad-directa", rol: DELEGACION, situacion: "Cada escarapela vale lo mismo: 6 escarapelas cuestan 15 mil pesos (x = 6, y = 15).",
     pregunta: "¿Cuántos miles de pesos vale una escarapela (k = y ÷ x)?" },
   /* ── T7 · P4 proporcionalidad inversa (Noether) ── */
