@@ -137,6 +137,22 @@
       "archivo": "piezas/a07-regla-de-tres-compuesta.jsx"
     },
     {
+      "id": "pc-pr-a08-porcentaje",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Porcentaje",
+      "concepto": "precalculo/porcentaje",
+      "subtema": "porcentajes",
+      "orden": 8,
+      "bases": [
+        "precalculo/proporcion",
+        "precalculo/producto-fracciones"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a08-porcentaje.jsx"
+    },
+    {
       "id": "pc-pr-h01-arma-delegacion",
       "tipo": "hacer",
       "formato": "componente",
