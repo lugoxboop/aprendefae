@@ -70,6 +70,17 @@ export const PREGUNTAS = {
     opciones: [o("Solo en A", false, "A crece, pero 25 ÷ 10 = 2,5 y 45 ÷ 20 = 2,25: el precio por credencial cambia."), o("Solo en B", true, "Eso: 30 ÷ 10 = 60 ÷ 20 = 120 ÷ 40 = 3 mil por credencial. Mira abajo."), o("Solo en C", false, "C crece, pero 40 ÷ 10 = 4 y 50 ÷ 20 = 2,5: el precio por credencial cambia."), o("En las tres", false, "Las tres crecen, pero precio ÷ credenciales da siempre lo mismo solo en una. Crecer juntas no basta.")] },
   "pr3-q4": { pieza: "pc-pr-a03-directa", subtema: "precalculo/proporcionalidad-directa", rol: DELEGACION, situacion: "Cada escarapela vale lo mismo: 6 escarapelas cuestan 15 mil pesos (x = 6, y = 15).",
     pregunta: "¿Cuántos miles de pesos vale una escarapela (k = y ÷ x)?" },
+  /* ── T7 · P4 proporcionalidad inversa (Noether) ── */
+  "pr4-q1": { pieza: "pc-pr-a04-inversa", subtema: "precalculo/proporcionalidad-inversa", rol: DELEGACION, situacion: "La comida alcanza 9 días para 8 delegados que comen igual. Llegan 4: ahora son 12.",
+    pregunta: "¿Para cuántos días alcanza ahora la comida?",
+    opciones: [o("13,5", false, "13,5 es 9 · 12 ÷ 8: la resolviste como directa. Pero con más delegados la comida dura menos, no más. Mira abajo."), o("6", true, "Eso: 8 · 9 = 72 raciones, y 72 ÷ 12 = 6 días. Mira abajo."), o("5", false, "5 resta 4 días porque llegaron 4 delegados. No se resta: la misma comida se reparte entre más. Mira abajo."), o("13", false, "13 suma 4 días porque llegaron 4 delegados. Más delegados gastan la comida más rápido. Mira abajo.")] },
+  "pr4-q2": { pieza: "pc-pr-a04-inversa", subtema: "precalculo/proporcionalidad-inversa", rol: DELEGACION, situacion: "En otra sede, la comida alcanza 16 días para 5 delegados. Llegan más: ahora son 10.",
+    pregunta: "¿Para cuántos días alcanza la comida con 10 delegados?" },
+  "pr4-q3": { pieza: "pc-pr-a04-inversa", subtema: "precalculo/proporcionalidad-inversa", rol: DELEGACION, situacion: "Teo trae tres agencias de traducción. En las tres, con más traductores, tardan menos horas.",
+    pregunta: "¿En qué agencias las horas son inversamente proporcionales a los traductores?",
+    opciones: [o("Solo en A", false, "A baja, pero 2 · 30 = 60 y 4 · 25 = 100: traductores · horas cambia."), o("Solo en B", false, "B baja, pero 2 · 36 = 72 y 4 · 30 = 120: traductores · horas cambia."), o("Solo en C", true, "Eso: 2 · 48 = 4 · 24 = 8 · 12 = 96 horas de trabajo. Mira abajo."), o("En las tres", false, "Las tres bajan, pero traductores · horas da siempre lo mismo solo en una. Bajar no basta.")] },
+  "pr4-q4": { pieza: "pc-pr-a04-inversa", subtema: "precalculo/proporcionalidad-inversa", rol: DELEGACION, situacion: "4 impresoras iguales imprimen los programas de la cumbre en 15 minutos. Ahora se usan 6.",
+    pregunta: "¿En cuántos minutos imprimen los programas las 6 impresoras?" },
   /* ── T3 · P1 multiplicación de monomios (Noether) ── */
   "po1-q1": { pieza: "pc-po-a01-producto-monomios", subtema: "precalculo/producto-monomios", rol: EVENTO, situacion: "El stand rectangular mide 3x metros de ancho y 2x metros de fondo.",
     pregunta: "¿Cuál es el área del stand, en metros cuadrados?",

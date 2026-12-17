@@ -40,10 +40,10 @@ import "./proporciones.css";
 const LIN = "#4FC9E0", CUAD = "#B9A4FF", CTE = "#F2C14E";
 const c = (col, t) => `\\textcolor{${col}}{${t}}`;
 const X = (t) => c(LIN, t), Y = (t) => c(CUAD, t), K = (t) => c(CTE, t);
-const ctex = (v) => coma(v).replace(",", "{,}");
+export const ctex = (v) => coma(v).replace(",", "{,}");
 
 /* Un número que se mueve hasta su valor nuevo (regla 7: nada cambia de golpe). */
-function useSuave(v, ms = 520) {
+export function useSuave(v, ms = 520) {
   const [d, setD] = useState(v);
   const ref = useRef(v);
   useEffect(() => {

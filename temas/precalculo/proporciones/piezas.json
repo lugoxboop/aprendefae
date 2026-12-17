@@ -73,6 +73,22 @@
       "archivo": "piezas/a03-directa.jsx"
     },
     {
+      "id": "pc-pr-a04-inversa",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Proporcionalidad inversa",
+      "concepto": "precalculo/proporcionalidad-inversa",
+      "subtema": "razones-y-proporciones",
+      "orden": 4,
+      "bases": [
+        "precalculo/proporcion",
+        "precalculo/proporcionalidad-directa"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a04-inversa.jsx"
+    },
+    {
       "id": "pc-pr-h01-arma-delegacion",
       "tipo": "hacer",
       "formato": "componente",

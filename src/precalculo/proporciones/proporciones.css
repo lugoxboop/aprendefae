@@ -137,3 +137,20 @@
 /* Verificador P3: a 320 el SVG se dibuja a 0,97 → texto de los ejes a 15 px (sale ≥ 14,5); rótulo de la caja de Teo a 14. */
 .pc .pp-eje-num, .pc .pp-eje-rot { font-size: 15px; }
 .pc .pp-cot-caja .pc-rotulo { font-size: 14px; }
+
+/* P4 · proporcionalidad inversa: el rectángulo de área fija (x · y = k) y la tabla con la operación contraria. */
+.pc .pp-area { display: block; width: 100%; height: auto; max-width: 420px; margin: 0 auto; overflow: visible; }
+.pc .pp-area-k { fill: var(--t-cte); fill-opacity: .88; }
+.pc .pp-cel { stroke: #121418; stroke-opacity: .32; stroke-width: 1; fill: none; }
+.pc .pp-antes { fill: none; stroke: #F4F5F7; stroke-width: 2; stroke-dasharray: 6 5; }
+.pc .pp-hiper { fill: none; stroke: var(--t-cte); stroke-width: 2; stroke-dasharray: 4 5; opacity: .75; }
+.pc .pp-esquina { fill: var(--t-cte); stroke: #121418; stroke-width: 2.5; }
+.pc .pp-area-txt { fill: #121418; font: 700 16px var(--pc-mono); }
+.pc .pp-area .pp-eje-num.pp-eje-x { fill: var(--t-lin); font-weight: 700; }
+.pc .pp-area .pp-eje-num.pp-eje-y { fill: var(--t-cuad); font-weight: 700; }
+.pc .pp-cuadrito { flex: none; width: 14px; height: 14px; border-radius: 2px; background: var(--t-cte); outline: 1px solid #121418; }
+.pc .pp-inv .pp-inv-op td { border-bottom: 0; padding: 0; }
+.pc .pp-chip { display: inline-block; padding: 2px 8px; border-radius: 8px; border: 2px dashed var(--t-fac); color: var(--t-fac); background: rgba(245, 146, 207, .1); font: 700 15px var(--pc-mono); white-space: nowrap; }
+.pc .pp-ops .pp-op:disabled { opacity: .35; }
+.pc .pp-area-caja { display: grid; gap: 2px; }
+.pc .pp-ejes { margin: 0; display: flex; justify-content: center; gap: 18px; font-size: 15px; font-weight: 600; }
