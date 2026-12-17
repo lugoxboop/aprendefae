@@ -96,7 +96,7 @@ export function AreaK({ k, x, xt = x, maxX, maxY, rotX, rotY, antes = null, curv
 }
 
 /* La tabla x · y · x · y: el producto en ámbar si es el mismo en todas las filas; si cambia, en coral. */
-function TablaP({ filas, colX, colY, etiqueta, sinK = false }) {
+export function TablaP({ filas, colX, colY, etiqueta, sinK = false }) {
   const ps = filas.map(([x, y]) => x * y);
   const fijo = ps.every((v) => Math.abs(v - ps[0]) < 1e-9);
   return (
