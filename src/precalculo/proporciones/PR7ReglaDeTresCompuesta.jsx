@@ -290,7 +290,7 @@ function P4Solo({ listo }) {
           <Ficha titulo="Regla de tres compuesta" boton="Ver la ficha: regla de tres compuesta"
             definicion={<>Con <strong>tres o más magnitudes</strong>, se compara <strong>cada una con la incógnita</strong>, dejando las demás fijas. Se parte del valor conocido de la incógnita y se multiplica por una fracción por magnitud: <strong>directa</strong>, nuevo sobre viejo; <strong>inversa</strong>, viejo sobre nuevo.
               <span className="pp-def-f"><M t={`x = b \\cdot ${fac(frac("\\text{nuevo}", "\\text{viejo}"))} \\cdot ${fac(frac("\\text{viejo}", "\\text{nuevo}"))}`} /></span>
-              <span className="pp-def-f">(la primera, directa; la segunda, inversa)</span></>}
+              <span className="p7-def-nota">(la primera, directa; la segunda, inversa)</span></>}
             ejemplos={[
               { tex: `${bus("x")} = 5 \\cdot ${fac(frac(8, 10))} \\cdot ${fac(frac(600, 400))} = ${bus(6)}`, nota: "Delegados inversa, folletos directa: 6 horas." },
               { tex: `${bus("x")} = 90 \\cdot ${fac(frac(80, 60))} \\cdot ${fac(frac(6, 3))} = ${bus(240)}`, nota: "Las dos directas: 240 botellas." },

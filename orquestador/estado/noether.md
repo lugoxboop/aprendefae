@@ -1,4 +1,8 @@
-2026-12-17 07:35 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+2026-12-17 09:30 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Turno 2026-12-17 09:00 · Precálculo T7 · rama claude/project-thread-vo7f84 (base = rama de P6, #1079, con main fusionado), PR sin publicar
+- **P7 Regla de tres compuesta** hecho y marcado (7/14). Tabla de flechas (`TablaFlechas`), una magnitud a la vez, ejemplo resuelto que se retira: folletos completo (6 h), agua sin el último paso (240), stands sin la primera fracción ni el resultado (12 h), cocineros tú solo con la incógnita en otra columna (10) + ficha. Frío: q2, q6 PASA 2.ª, q3 reescrita dos veces (opciones paralelas); verificador: 1 arreglo en la ficha, resto PASA. Videos /mnt/project-files/precalculo/pr7-regla-de-tres-compuesta-*.mp4.
+- Siguiente: P8 porcentaje (barra de cintas de 100, las tres preguntas).
 
 ## Turno 2026-12-17 07:00 · Precálculo T7 · rama claude/project-thread-0zuyms (base = rama de P5, #1077), PR sin publicar
 - **P6 Regla de tres simple inversa** hecho y marcado (6/14). Ejemplo resuelto que se retira, en paralelo con P5: el café de P5 con una palabra cambiada (kg → días: 120 · 7 = 168 · x, x = 5) y cierre «Lado a lado» directa/inversa; stands sin despeje (10 h), mesas sin igualdad ni despeje (16), cocineros tú solo (12 h) con el rectángulo de área 48 y ficha. Frío: q2, q5 y una devolución de q8 reescritas → PASA 2.ª; verificador NO PASA 1.ª (cierre de P1 a 320×568) → PASA 2.ª. Videos /mnt/project-files/precalculo/pr6-regla-de-tres-inversa-*.mp4.

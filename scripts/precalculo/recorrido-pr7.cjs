@@ -27,7 +27,7 @@ const { chromium } = require('playwright');
   await boton('Listo', 2600); await s('p1-cierre');
   // P2 · falta un paso
   await sig(); await s('p2');
-  await boton('Inversa: con más delegados, las botellas duran menos días', 900); await s('p2-q3-error');
+  await boton('Inversa: con las mismas botellas, más delegados, menos días', 900); await s('p2-q3-error');
   await boton('Directa: con los mismos delegados, más días, más botellas', 3200); await s('p2-pasos');
   await paso('p2-paso2'); await paso('p2-paso3'); await paso('p2-paso4'); await paso('p2-hueco');
   await escribir('Tu respuesta', '60'); await s('p2-error');

@@ -194,3 +194,4 @@
 .pc .p7-tabla td.p7-factor[data-col="inc"] { background: transparent; }
 .pc .p7-cadena p { font-size: 16px; min-height: 36px; }
 @media (prefers-reduced-motion: reduce) { .pc .p7-tabla td { transition: none; } }
+.pc .p7-def-nota { display: block; white-space: normal; font-size: 14px; color: var(--pc-ink2); margin-top: 2px; }
