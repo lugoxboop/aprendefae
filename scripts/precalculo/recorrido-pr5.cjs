@@ -21,8 +21,8 @@ const { chromium } = require('playwright');
   await boton('Baja: más delegados, menos café', 900); await s('p1-sentido-error');
   await boton('Sube: más delegados, más café', 2200); await s('p1-pasos');
   await paso('p1-paso2');
-  await boton('Por 168', 900); await s('p1-cruce-error');
-  await boton('Por 120', 900); await s('p1-cruce-bien');
+  await boton('168', 900); await s('p1-cruce-error');
+  await boton('120', 900); await s('p1-cruce-bien');
   await paso('p1-paso3'); await paso('p1-paso4'); await paso('p1-paso5'); await paso('p1-paso6');
   await boton('Listo', 2400); await s('p1-cierre');
   // P2 · falta un paso
@@ -34,7 +34,8 @@ const { chromium } = require('playwright');
   await boton('Listo', 2400); await s('p2-cierre');
   // P3 · faltan dos
   await sig(); await s('p3');
-  await boton('Suben: más gafetes, más cinta', 2200); await s('p3-pasos');
+  await boton('Suben 75, como los gafetes', 900); await s('p3-sentido-error');
+  await boton('Se multiplican por 2,25', 2200); await s('p3-pasos');
   await boton('60 · 4 = 135 · x', 900); await s('p3-cruce-error');
   await boton('60 · x = 4 · 135', 900); await s('p3-cruce-bien');
   await paso('p3-paso2'); await paso('p3-hueco');

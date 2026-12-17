@@ -43,18 +43,21 @@ const con = (t) => c(LIN, t), bus = (t) => c(CUAD, t), fac = (t) => c(FAC, t);
 const fr = (a, b) => `\\dfrac{${con(a)}}{${bus(b)}}`;
 
 /* Los pasos de una regla de tres directa a/b = c/x, con los términos que viajan. */
-function pasosDe({ a, b, c: cc, prod, res, porques, desde = 0, hasta = 5 }) {
+function pasosDe({ a, b, c: cc, prod, res, porques, desde = 0, hasta = 5, kfin = "r" }) {
+  /* Claves pensadas para que nada cambie de golpe: lo que se junta viaja como fantasma hacia la
+     clave nueva (hacia) y el resultado nace con un fundido cuando ya llegó. `kfin` = clave del
+     resultado, para que los saltos de los huecos (paso 3 → 5 o 2 → 5) tengan adónde viajar. */
   const P = [
     { partes: [{ k: "L", tex: fr(a, b) }, { k: "e", op: "=" }, { k: "R", tex: fr(cc, "x") }],
       lectura: `${a} sobre ${b} igual a ${cc} sobre x` },
-    { partes: [{ k: "a", tex: con(a), desde: "L", hacia: "x" }, { k: "p1", op: "·", hacia: "a" }, { k: "x", tex: bus("x"), desde: "R", hacia: "a" }, { k: "e", op: "=" },
-      { k: "b", tex: bus(b), desde: "L" }, { k: "p2", op: "·", hacia: "b" }, { k: "c", tex: con(cc), desde: "R", hacia: "b" }],
+    { partes: [{ k: "a", tex: con(a), desde: "L", hacia: "p" }, { k: "p1", op: "·", hacia: "x" }, { k: "x", tex: bus("x"), desde: "R" }, { k: "e", op: "=" },
+      { k: "b", tex: bus(b), desde: "L", hacia: "p" }, { k: "p2", op: "·", hacia: "p" }, { k: "c", tex: con(cc), desde: "R", hacia: "p" }],
       lectura: `${a} por x igual a ${b} por ${cc}` },
-    { partes: [{ k: "a", tex: `${con(a)}${bus("x")}`, hacia: "x" }, { k: "e", op: "=" }, { k: "b", tex: String(prod) }],
+    { partes: [{ k: "a", tex: con(a), hacia: "q" }, { k: "x", tex: bus("x") }, { k: "e", op: "=" }, { k: "p", tex: String(prod), hacia: "q" }],
       lectura: `${a} x igual a ${prod}` },
-    { partes: [{ k: "x", tex: bus("x"), desde: "a" }, { k: "e", op: "=" }, { k: "b", tex: String(prod) }, { k: "d", tex: fac(`\\div ${a}`), desde: "a", hacia: "b" }],
+    { partes: [{ k: "x", tex: bus("x") }, { k: "e", op: "=" }, { k: "q", tex: `\\dfrac{${prod}}{${fac(a)}}`, hacia: kfin }],
       lectura: `x igual a ${prod} entre ${a}` },
-    { partes: [{ k: "x", tex: bus("x"), desde: "a" }, { k: "e", op: "=" }, { k: "b", tex: bus(res) }],
+    { partes: [{ k: "x", tex: bus("x") }, { k: "e", op: "=" }, { k: kfin, tex: bus(res) }],
       lectura: `x igual a ${res}` },
   ];
   return P.slice(desde, hasta).map((p, i) => ({ ...p, porque: porques[i] }));
@@ -99,7 +102,7 @@ const PASOS_CAFE = (() => {
     "Es directa: delegados arriba y café abajo, en los dos lados. 120 delegados con 5 kg; 168 con x.",
     "Cada numerador por el denominador del otro lado: 120 con x, y 5 con 168.",
     "5 · 168 = 840. Queda una ecuación con una sola incógnita.",
-    "Para dejar sola la x, se divide entre 120, el número que la multiplica.",
+    "Para dejar sola la x, se divide entre 120, el número que la multiplica: 840 entre 120.",
     "Hacen falta 7 kg de café. Tiene sentido: más delegados, más café.",
   ] });
   /* Antes de mostrar el cruce, se pregunta por él (con la proporción todavía a la vista). */
@@ -132,7 +135,7 @@ const PASOS_AGUA = [
     "En cruz: 45 con x, y 6 con 75.",
     "6 · 75 = 450.",
   ] }),
-  { ...pasosDe({ a: 45, b: 6, c: 75, prod: 450, res: 10, desde: 4, porques: ["Hacen falta 10 cajas. Más delegados, más agua."] })[0],
+  { ...pasosDe({ a: 45, b: 6, c: 75, prod: 450, res: 10, kfin: "q", desde: 4, porques: ["Hacen falta 10 cajas. Más delegados, más agua."] })[0],
     hueco: { q: sinContexto("pr5-q4"), ejercicio: AGUA_RES, teclas: false, placeholder: "Un número" } },
 ];
 function P2Agua({ listo }) {
@@ -161,7 +164,7 @@ const PASOS_GAF = (() => {
     "Es directa: gafetes arriba y rollos abajo, en los dos lados. Ahora, en cruz.",
     "Cada numerador por el denominador del otro lado: 60 con x, y 4 con 135.",
   ] });
-  const fin = pasosDe({ a: 60, b: 4, c: 135, prod: 540, res: 9, desde: 4, porques: ["Hacen falta 9 rollos de cinta."] })[0];
+  const fin = pasosDe({ a: 60, b: 4, c: 135, prod: 540, res: 9, kfin: "p", desde: 4, porques: ["Hacen falta 9 rollos de cinta."] })[0];
   return [{ ...p[0], pregunta: { texto: qCruce3.pregunta, opciones: qCruce3.opciones } }, p[1],
     { ...fin, hueco: { q: sinContexto("pr5-q7"), ejercicio: GAF_RES, teclas: false, placeholder: "Un número" } }];
 })();
@@ -170,7 +173,7 @@ function P3Gafetes({ listo }) {
     <Caso sentido="pr5-q5" listo={listo} pasos={PASOS_GAF}
       tabla={{ filas: [{ a: 60, b: 4 }, { a: 135, b: 9 }], colA: "gafetes", colB: "rollos de cinta", rotulo: "Los gafetes",
         etiqueta: "Tabla: 60 gafetes con 4 rollos de cinta; 135 gafetes con cuántos rollos." }}
-      cierre={{ op: "× 2,25", texto: "De 60 a 135 gafetes es × 2,25, y 4 × 2,25 = 9 rollos. Con números así, la proporción es más cómoda que buscar el factor." }} />
+      cierre={{ op: "× 2,25", texto: "4 × 2,25 = 9 rollos: lo mismo que dio la proporción. Con un factor así, armar la proporción es más cómodo que buscarlo." }} />
   );
 }
 
