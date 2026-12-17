@@ -195,6 +195,8 @@
 .pc .p7-cadena p { font-size: 16px; min-height: 36px; }
 @media (prefers-reduced-motion: reduce) { .pc .p7-tabla td { transition: none; } }
 .pc .p7-def-nota { display: block; white-space: normal; font-size: 14px; color: var(--pc-ink2); margin-top: 2px; }
+/* Integración T7 · a 320 en la plantilla la cabecera «voluntarios» de P7 no se parte en la «s» */
+@media (max-width: 359px) { .pc .p7-tabla th { font-size: 12.5px; padding-inline: 0; letter-spacing: -.01em; } }
 
 /* P8 · la barra de 100 (10 cintas de 10 %). El todo en cian (borde), la parte en violeta con rayas
    (se ESTIRA: transición de ancho, nunca salta), el porcentaje en ámbar sobre el borde del relleno.

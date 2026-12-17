@@ -212,7 +212,7 @@ function P3Teo({ listo }) {
       <div ref={piz} style={{ scrollMarginTop: 12, scrollMarginBottom: 96 }}>
         {bien && (
           <div className="pc-pizarra pp-sim">
-            <span className="pc-rotulo">El todo es lo que sigue a «de»</span>
+            <span className="pc-rotulo">El todo va después de «de»</span>
             <BarraCien p={25} B={12} A={48} etiqueta="Barra de 100: el todo, 48 asesores; el 25 % son 12." />
             <div className="pp-cuentas pp-entra">
               <p><span className="pp-lado">Bien escrita</span><span className="pp-sin-corte"><M t={`\\dfrac{${pct("25")}}{100} = \\dfrac{${parte("B")}}{${todo("48")}} \\Rightarrow ${parte("B")} = ${parte("12")}`} /></span></p>
