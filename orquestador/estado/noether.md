@@ -1,4 +1,8 @@
-2026-12-17 13:40 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+2026-12-17 15:30 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Turno 2026-12-17 15:00 · Precálculo T7 · rama claude/project-thread-fefvfq (base = rama de P9, #1085), PR #1087 sin publicar
+- **P10 Cambio porcentual y puntos porcentuales** hecho y marcado (10/14). La resta entre porcentajes en puntos (rosa) y el cambio porcentual sobre el valor de antes (ámbar), con el tramo de P9: 8 % → 10 % = +2 puntos y +25 %; simulador de los mismos 2 puntos en tres niveles; Teo escribe «bajó 4 %» de 12 a 8; tú solo 15 → 12 = 20 % + ficha. `Salto` exportado para P11. Frío PASA 2.ª 4/4; verificador PASA 1.ª. Videos /mnt/project-files/precalculo/pr10-cambio-porcentual-*.mp4.
+- Siguiente: P11 porcentaje al revés (quitar el IVA).
 
 ## Turno 2026-12-17 13:00 · Precálculo T7 · rama claude/project-thread-elwubm (base = rama de P8, #1083), PR #1085 sin publicar
 - **P9 Aumentos y descuentos** hecho y marcado (9/14). Tramos de cambio a escala común (`TramoCambio`, exportado para P10–P11): +20 % y −20 % de 250 dejan 240; el simulador compara la suma de los % con el cambio total; Teo multiplica por 0,15 en vez de 0,85; tú solo 80 · 0,75 · 0,9 = 54 + ficha. Frío: q1–q3 PASA 2.ª, q4 1.ª; verificador PASA 2.ª. Videos /mnt/project-files/precalculo/pr9-aumentos-descuentos-*.mp4.
