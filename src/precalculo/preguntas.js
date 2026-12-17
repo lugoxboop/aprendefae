@@ -155,7 +155,7 @@ export const PREGUNTAS = {
     pregunta: "¿Qué porcentaje de esa delegación son periodistas?" },
   "pr8-q3": { pieza: "pc-pr-a08-porcentaje", subtema: "precalculo/porcentaje", rol: DELEGACION, largo: "Hace falta decir qué buscaba Teo: sin eso no se sabe si el 48 es la parte o el todo (prueba en frío, 2.ª ronda).", situacion: "El 25 % de los 48 asesores toma vuelo directo. Teo buscó cuántos son: escribió 25/100 = 48/x, con x = 192.",
     pregunta: "¿En qué lugar de p/100 = B/A debe ir el 48?",
-    opciones: [o("En B, la parte: el 25 % se saca de ahí", false, "Así lo puso Teo. Pero B es la parte: los de vuelo directo, lo que se busca. El 25 % se saca DE los 48: van en A."), o("En A, el todo: el 100 % del grupo", true, "Eso: el 25 % DE los 48. El todo es lo que sigue a «de»."), o("En p, junto al 25: los dos son datos", false, "En p solo va el porcentaje, el 25. Los 48 son todos los asesores: van en A, el 100 %.")] },
+    opciones: [o("En B, la parte: es un número de personas", false, "Así lo puso Teo. Los de vuelo directo también son personas, pero son la parte que se busca. Los 48 son todos: van en A."), o("En A, el todo: el 100 % del grupo", true, "Eso: el 25 % DE los 48. El todo es lo que sigue a «de»."), o("En p, junto al 25: los dos son datos", false, "En p solo va el porcentaje, el 25. Los 48 son todos los asesores: van en A, el 100 %.")] },
   "pr8-q4": { pieza: "pc-pr-a08-porcentaje", subtema: "precalculo/porcentaje", rol: DELEGACION, situacion: "El viático de cada delegado es de 250 dólares. El 12 % es para transporte.",
     pregunta: "¿Cuántos dólares del viático son para transporte?" },
   /* ── T3 · P1 multiplicación de monomios (Noether) ── */

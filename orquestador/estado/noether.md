@@ -1,4 +1,8 @@
-2026-12-17 09:30 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+2026-12-17 11:45 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Turno 2026-12-17 11:00 · Precálculo T7 · rama claude/project-thread-tmrlij (base = rama de P7, #1080, con main fusionado), PR sin publicar
+- **P8 Porcentaje** hecho y marcado (8/14). Barra de 100 (`BarraCien`, exportada para P9–P11): las tres preguntas son la misma proporción p/100 = B/A y solo cambia dónde está el «?». Predice y revela contra confundir la base (20 = 40 % → 50, no 8), Teo con el todo en B (192 > 48), tú solo 12 % de 250 = 30 + ficha. Frío: q2 PASA 2.ª, q3 reescrita tres veces; verificador PASA 3.ª. Videos /mnt/project-files/precalculo/pr8-porcentaje-*.mp4.
+- Siguiente: P9 aumentos y descuentos (predice y revela «¿vuelve a 100?»; el video del pasaje es de Jane, en pausa).
 
 ## Turno 2026-12-17 09:00 · Precálculo T7 · rama claude/project-thread-vo7f84 (base = rama de P6, #1079, con main fusionado), PR sin publicar
 - **P7 Regla de tres compuesta** hecho y marcado (7/14). Tabla de flechas (`TablaFlechas`), una magnitud a la vez, ejemplo resuelto que se retira: folletos completo (6 h), agua sin el último paso (240), stands sin la primera fracción ni el resultado (12 h), cocineros tú solo con la incógnita en otra columna (10) + ficha. Frío: q2, q6 PASA 2.ª, q3 reescrita dos veces (opciones paralelas); verificador: 1 arreglo en la ficha, resto PASA. Videos /mnt/project-files/precalculo/pr7-regla-de-tres-compuesta-*.mp4.
