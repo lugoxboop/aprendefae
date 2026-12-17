@@ -47,8 +47,8 @@
     {
       "id": "P8",
       "titulo": "Porcentaje",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1083"
     },
     {
       "id": "P9",
@@ -94,5 +94,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-17T14:29:43.067Z"
+  "actualizado": "2026-12-17T16:46:22.719Z"
 }
