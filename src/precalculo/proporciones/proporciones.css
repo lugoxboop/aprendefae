@@ -160,3 +160,5 @@
 /* Integración T7 · a 320 en la plantilla (columna de 288 px) el rótulo del precio de P3 no se parte */
 @media (max-width: 359px) { .pc .pr3-rotulo { letter-spacing: 0; } }
 @media (max-width: 359px) { .pc .nr-cierre:has(.pp-hoja) { grid-template-columns: minmax(0, 1fr); } .pc .pp-hoja .pr-tabla { font-size: 17px; } }
+/* P5 · fórmulas de la ficha, cada una en su línea (inline se encogen a 320). */
+.pc .pp-def-f { display: block; margin: 8px 0 0; text-align: center; font-size: 18px; white-space: nowrap; }

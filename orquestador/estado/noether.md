@@ -1,4 +1,9 @@
-2026-12-16 21:43 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+2026-12-16 23:45 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Turno 2026-12-16 23:00 · Precálculo T7 · rama claude/project-thread-318qs7 (base main), PR #1077 sin publicar
+- **P5 Regla de tres simple directa** hecho y marcado (5/14). Ejemplo resuelto que se retira desde el final (café completo, agua sin despeje, gafetes sin cruce ni despeje, jugo tú solo), con «¿sube o baja?» antes de cada caso y la tabla de razones que comprueba con el factor. Frío: q2 y q5 reescritas; verificador 3 rondas: todo PASA salvo cruces de ~0,1 s de `Expresion` común → pedido a Erwin en #1076. Videos /mnt/project-files/precalculo/pr5-regla-de-tres-*.mp4.
+- Siguiente: P6 regla de tres inversa (en paralelo con P5: mismo enunciado con una palabra cambiada).
+
 
 ## Turno 2026-12-16 21:00 · Precálculo T7 · rama claude/project-thread-ems7cn (base = rama de P3, #1071), PR #1072 sin publicar
 - **P4 Proporcionalidad inversa** hecho y marcado (4/14). Predice y revela la comida (9 días, 8 → 12 delegados: 6, no 13,5) con el rectángulo de área fija que se mueve por la curva y = 72 ÷ x, simulador × / ÷ con la operación contraria en rosa, las tres agencias de Teo (solo C) y tú solo con ficha. Frío 4/4 PASA; verificador NO PASA 1.ª (contorno sobre el texto, tabla bajo la barra) → PASA 2.ª. Videos /mnt/project-files/precalculo/pr4-inversa-*.mp4.
