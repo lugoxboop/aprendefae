@@ -65,8 +65,8 @@
     {
       "id": "P11",
       "titulo": "Porcentaje al revés",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1089"
     },
     {
       "id": "P12",
@@ -94,5 +94,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-17T20:30:26.800Z"
+  "actualizado": "2026-12-17T22:38:51.103Z"
 }
