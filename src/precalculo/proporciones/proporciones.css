@@ -154,3 +154,5 @@
 .pc .pp-ops .pp-op:disabled { opacity: .35; }
 .pc .pp-area-caja { display: grid; gap: 2px; }
 .pc .pp-ejes { margin: 0; display: flex; justify-content: center; gap: 18px; font-size: 15px; font-weight: 600; }
+/* Verificador P4: el contorno punteado de «antes» cruzaba el texto del área → placa ámbar detrás del texto. */
+.pc .pp-area-placa { fill: var(--t-cte); }
