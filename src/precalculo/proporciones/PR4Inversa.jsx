@@ -83,7 +83,11 @@ export function AreaK({ k, x, xt = x, maxX, maxY, rotX, rotY, antes = null, curv
       <text className="pp-eje-num" x={iz - 6} y={sy(0) + 5} textAnchor="end">0</text>
       <text className="pp-eje-num pp-eje-y" x={iz - 6} y={sy(y) + 5} textAnchor="end">{coma(yt)}</text>
       <text className="pp-eje-num pp-eje-x" x={sx(x)} y={H - 8} textAnchor="middle">{coma(xt)}</text>
-      {dentro && altoR > 26 && anchoR > String(dentro).length * 9.8 + 10 && <text className="pp-area-txt" x={iz + anchoR / 2} y={sy(y / 2) + 6} textAnchor="middle">{dentro}</text>}
+      {dentro && altoR > 26 && anchoR > String(dentro).length * 9.8 + 10 && (() => {
+        /* Placa ámbar detrás del texto: tapa la cuadrícula y el contorno de «antes» que lo cruzaba. */
+        const an = String(dentro).length * 9.8 + 10, cx = iz + anchoR / 2, cy = sy(y / 2);
+        return <g><rect className="pp-area-placa" x={cx - an / 2} y={cy - 13} width={an} height={26} rx="5" /><text className="pp-area-txt" x={cx} y={cy + 6} textAnchor="middle">{dentro}</text></g>;
+      })()}
     </svg>
     {/* Los nombres de los ejes van fuera del dibujo: dentro chocaban con el rectángulo cuando llega al borde. */}
     <p className="pp-ejes" aria-hidden="true"><span className="t-lin">→ {rotX}</span><span className="t-cuad">↑ {rotY}</span></p>
@@ -92,7 +96,7 @@ export function AreaK({ k, x, xt = x, maxX, maxY, rotX, rotY, antes = null, curv
 }
 
 /* La tabla x · y · x · y: el producto en ámbar si es el mismo en todas las filas; si cambia, en coral. */
-function TablaP({ filas, colX, colY, etiqueta }) {
+function TablaP({ filas, colX, colY, etiqueta, sinK = false }) {
   const ps = filas.map(([x, y]) => x * y);
   const fijo = ps.every((v) => Math.abs(v - ps[0]) < 1e-9);
   return (
@@ -100,7 +104,7 @@ function TablaP({ filas, colX, colY, etiqueta }) {
       <thead><tr><th className="t-lin">x: {colX}</th><th className="t-cuad">y: {colY}</th><th className="pp-tk-q">x · y</th></tr></thead>
       <tbody>
         {filas.map(([x, y], i) => (
-          <tr key={i}><td className="t-lin">{coma(x)}</td><td className="t-cuad">{coma(y)}</td><td className="pp-tk-q">{coma(x * y)}</td></tr>
+          <tr key={i}><td className="t-lin">{coma(x)}</td><td className="t-cuad">{coma(y)}</td><td className="pp-tk-q">{sinK ? "?" : coma(x * y)}</td></tr>
         ))}
       </tbody>
     </table>
@@ -181,6 +185,8 @@ function P2Simulador({ listo }) {
   const [usadas, setUsadas] = useState([]);
   const [bien, setBien] = useState(false);
   const preg = useRef(null);
+  const tabla = useRef(null);
+  useEffect(() => { if (usadas.length) { const t = verAhora(tabla.current, "nearest", suave() ? 450 : 30); return () => clearTimeout(t); } return undefined; }, [usadas.length]);
   const listos = usadas.length >= 3 && usadas.some((t) => t[0] === "×") && usadas.some((t) => t[0] === "÷");
   useEffect(() => { if (listos) { const t = verAhora(preg.current, "start", suave() ? 1300 : 30); return () => clearTimeout(t); } return undefined; }, [listos]);
   const xv = useSuave(x, 700);
@@ -201,7 +207,7 @@ function P2Simulador({ listo }) {
           ))}
         </div>
         {!listos && <p className="pp-nota">Toca los botones tres veces, con algún × y algún ÷.</p>}
-        <table className="pp-tk pp-inv" data-fijo="1" aria-live="polite" aria-label={prev ? `Antes ${prev.x} delegados y ${coma(K2 / prev.x)} días; ahora ${x} delegados y ${coma(y)} días. Los delegados ${prev.op}, los días ${contraria(prev.op)}. El producto sigue en 72.` : `${x} delegados y ${coma(y)} días: 72 raciones.`}>
+        <table ref={tabla} style={{ scrollMarginBottom: 96 }} className="pp-tk pp-inv" data-fijo="1" aria-live="polite" aria-label={prev ? `Antes ${prev.x} delegados y ${coma(K2 / prev.x)} días; ahora ${x} delegados y ${coma(y)} días. Los delegados ${prev.op}, los días ${contraria(prev.op)}. El producto sigue en 72.` : `${x} delegados y ${coma(y)} días: 72 raciones.`}>
           <thead><tr><th className="t-lin">delegados</th><th className="t-cuad">días</th><th className="pp-tk-q">x · y</th></tr></thead>
           <tbody>
             {prev && <tr><td className="t-lin">{prev.x}</td><td className="t-cuad">{coma(K2 / prev.x)}</td><td className="pp-tk-q">72</td></tr>}
@@ -310,8 +316,8 @@ function P4Solo({ listo }) {
     <>
       <div className="pc-pizarra pp-sim">
         <span className="pc-rotulo">Las impresoras</span>
-        <TablaP filas={bien ? [[4, 15], [6, 10]] : [[4, 15]]} colX="impresoras" colY="minutos"
-          etiqueta={bien ? "Tabla: 4 impresoras, 15 minutos; 6 impresoras, 10 minutos; x por y da 60 en las dos." : "Tabla: 4 impresoras tardan 15 minutos."} />
+        <TablaP sinK={!bien} filas={bien ? [[4, 15], [6, 10]] : [[4, 15]]} colX="impresoras" colY="minutos"
+          etiqueta={bien ? "Tabla: 4 impresoras, 15 minutos; 6 impresoras, 10 minutos; x por y da 60 en las dos." : "Tabla: 4 impresoras tardan 15 minutos; x por y, sin calcular."} />
       </div>
       <EntradaMate q={Q("pr4-q4")} ejercicio={P4_RES} teclas={false} placeholder="Un número" onBien={() => { setBien(true); listo(); }} />
       {bien && (
