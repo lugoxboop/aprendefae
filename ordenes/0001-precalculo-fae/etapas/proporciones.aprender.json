@@ -35,8 +35,8 @@
     {
       "id": "P6",
       "titulo": "Regla de tres inversa",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1079"
     },
     {
       "id": "P7",
@@ -94,5 +94,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-17T04:44:47.392Z"
+  "actualizado": "2026-12-17T12:35:39.283Z"
 }
