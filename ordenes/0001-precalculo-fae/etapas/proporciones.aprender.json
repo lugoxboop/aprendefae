@@ -59,8 +59,8 @@
     {
       "id": "P10",
       "titulo": "Cambio porcentual y puntos porcentuales",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1087"
     },
     {
       "id": "P11",
@@ -94,5 +94,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-17T18:39:26.822Z"
+  "actualizado": "2026-12-17T20:30:26.800Z"
 }
