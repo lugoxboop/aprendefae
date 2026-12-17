@@ -162,3 +162,12 @@
 @media (max-width: 359px) { .pc .nr-cierre:has(.pp-hoja) { grid-template-columns: minmax(0, 1fr); } .pc .pp-hoja .pr-tabla { font-size: 17px; } }
 /* P5 · fórmulas de la ficha, cada una en su línea (inline se encogen a 320). */
 .pc .pp-def-f { display: block; margin: 8px 0 0; text-align: center; font-size: 18px; white-space: nowrap; }
+/* P6 · las dos reglas de tres lado a lado (Rittle-Johnson y Star, 2007); a 320 caben si las
+   fórmulas bajan a 16 px; si no, una debajo de la otra (auto-fit), nunca encogidas. */
+.pc .pp-lal { display: grid; grid-template-columns: repeat(auto-fit, minmax(128px, 1fr)); gap: 10px; }
+.pc .pp-lal-col { display: grid; gap: 6px; align-content: start; padding: 10px 8px; border-radius: 10px; border: 1.5px solid #3A3F49; min-width: 0; text-align: center; }
+.pc .pp-lal-col + .pp-lal-col { border-color: var(--t-cuad); }
+.pc .pp-lal-col p { margin: 0; }
+.pc .pp-lal-nom { font-size: 16px; font-weight: 700; }
+.pc .pp-lal-dato { font-size: 14px; color: var(--pc-ink2); }
+.pc .pp-lal-f { font-size: 16px; min-height: 40px; display: grid; place-items: center; }

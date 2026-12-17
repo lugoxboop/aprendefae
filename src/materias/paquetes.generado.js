@@ -7216,6 +7216,22 @@ export const PAQUETES = {
         "archivo": "piezas/a05-regla-de-tres-directa.jsx"
       },
       {
+        "id": "pc-pr-a06-regla-de-tres-inversa",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Regla de tres simple inversa",
+        "concepto": "precalculo/regla-de-tres-inversa",
+        "subtema": "regla-de-tres",
+        "orden": 6,
+        "bases": [
+          "precalculo/proporcionalidad-inversa",
+          "precalculo/regla-de-tres-directa"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/a06-regla-de-tres-inversa.jsx"
+      },
+      {
         "id": "pc-pr-h01-arma-delegacion",
         "tipo": "hacer",
         "formato": "componente",
@@ -14221,6 +14237,7 @@ export const COMPONENTES = {
   "pc-pr-a03-directa": () => import("../../temas/precalculo/proporciones/piezas/a03-directa.jsx"),
   "pc-pr-a04-inversa": () => import("../../temas/precalculo/proporciones/piezas/a04-inversa.jsx"),
   "pc-pr-a05-regla-de-tres-directa": () => import("../../temas/precalculo/proporciones/piezas/a05-regla-de-tres-directa.jsx"),
+  "pc-pr-a06-regla-de-tres-inversa": () => import("../../temas/precalculo/proporciones/piezas/a06-regla-de-tres-inversa.jsx"),
   "pc-pr-h01-arma-delegacion": () => import("../../temas/precalculo/proporciones/piezas/h01-arma-delegacion.jsx"),
   "pc-pr-h02-tabla-razones": () => import("../../temas/precalculo/proporciones/piezas/h02-tabla-razones.jsx"),
   "pc-pr-h03-directa-inversa": () => import("../../temas/precalculo/proporciones/piezas/h03-directa-inversa.jsx"),
