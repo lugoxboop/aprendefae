@@ -23,8 +23,8 @@
     {
       "id": "P4",
       "titulo": "Proporcionalidad inversa",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1072"
     },
     {
       "id": "P5",
@@ -89,5 +89,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-17T00:38:26.670Z"
+  "actualizado": "2026-12-17T02:43:03.268Z"
 }
