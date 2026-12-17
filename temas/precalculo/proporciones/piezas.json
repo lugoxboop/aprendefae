@@ -121,6 +121,22 @@
       "archivo": "piezas/a06-regla-de-tres-inversa.jsx"
     },
     {
+      "id": "pc-pr-a07-regla-de-tres-compuesta",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Regla de tres compuesta",
+      "concepto": "precalculo/regla-de-tres-compuesta",
+      "subtema": "regla-de-tres",
+      "orden": 7,
+      "bases": [
+        "precalculo/regla-de-tres-directa",
+        "precalculo/regla-de-tres-inversa"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a07-regla-de-tres-compuesta.jsx"
+    },
+    {
       "id": "pc-pr-h01-arma-delegacion",
       "tipo": "hacer",
       "formato": "componente",
