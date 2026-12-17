@@ -171,3 +171,26 @@
 .pc .pp-lal-nom { font-size: 16px; font-weight: 700; }
 .pc .pp-lal-dato { font-size: 14px; color: var(--pc-ink2); }
 .pc .pp-lal-f { font-size: 16px; min-height: 40px; display: grid; place-items: center; }
+
+/* P7 · la tabla de flechas (regla de tres compuesta). La incógnita en violeta; la magnitud que se
+   compara, resaltada en cian; las demás conocidas, «fija» y atenuadas. Tres columnas caben a 320
+   con los nombres a 14 px (el más largo, «voluntarios», mide ~80 px). */
+.pc .p7-tabla { width: 100%; border-collapse: collapse; table-layout: fixed; }
+.pc .p7-tabla th { font-size: 14px; font-weight: 600; color: var(--pc-ink2); padding: 0 2px 4px; text-align: center; overflow-wrap: anywhere; }
+.pc .p7-tabla th[data-col="inc"] { color: var(--t-cuad); }
+.pc .p7-tabla td { text-align: center; padding: 6px 2px; transition: opacity .4s var(--pc-ease), background-color .4s var(--pc-ease); }
+.pc .p7-flechas td { padding: 2px 2px 8px; min-height: 30px; }
+.pc .p7-flecha, .pc .p7-busca, .pc .p7-fija { display: inline-block; font-size: 14px; font-weight: 700; padding: 3px 6px; border-radius: 999px; white-space: nowrap; }
+.pc .p7-flecha[data-f="d"], .pc .p7-flecha[data-f="i"] { color: #0D1220; background: var(--t-lin); }
+.pc .p7-flecha[data-f="?"] { color: var(--pc-ink2); border: 1.5px dashed #5A606B; }
+.pc .p7-busca { color: var(--t-cuad); border: 1.5px solid var(--t-cuad); }
+.pc .p7-fija { color: var(--pc-ink2); border: 1.5px solid #3A3F49; }
+.pc .p7-valor { font: 700 22px/1.1 var(--pc-mono); color: var(--t-lin); border-top: 1px solid #3A3F49; }
+.pc .p7-tabla td[data-col="inc"] { color: var(--t-cuad); background: rgba(185, 164, 255, .12); }
+.pc .p7-tabla td[data-col="activa"] { background: rgba(79, 201, 224, .14); }
+.pc .p7-tabla [data-col="fija"] { opacity: .45; }
+.pc .p7-tabla .p7-fija { opacity: 1; }
+.pc .p7-factor { font-size: 18px; min-height: 52px; height: 52px; border-top: 1px solid #3A3F49; }
+.pc .p7-tabla td.p7-factor[data-col="inc"] { background: transparent; }
+.pc .p7-cadena p { font-size: 16px; min-height: 36px; }
+@media (prefers-reduced-motion: reduce) { .pc .p7-tabla td { transition: none; } }
