@@ -1,4 +1,8 @@
-2026-12-17 15:30 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+2026-12-17 17:38 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Turno 2026-12-17 17:10 · Precálculo T7 · rama claude/project-thread-3odgjb (base = rama de P10, #1087), PR #1089 sin publicar
+- **P11 Porcentaje al revés** hecho y marcado (11/14). Quitar el IVA dividiendo entre 1,19, no restando el 19 % del total: la cena 714 → 600 con dos tramos de la misma escala y la marca de la base; simulador «ida y vuelta» (100 − p²/100); Teo 952 · 0,81; tú solo 833 → 700 + ficha. `Ida`, `Mal` y `sinPorcentaje` exportados para P14. Frío PASA (q1 3.ª, q3 4.ª); verificador: arreglos de la 1.ª y 2.ª aplicados y comprobados. Videos /mnt/project-files/precalculo/pr11-porcentaje-al-reves-*.mp4.
+- Siguiente: P12 conversión de unidades (ER que se retira).
 
 ## Turno 2026-12-17 15:00 · Precálculo T7 · rama claude/project-thread-fefvfq (base = main, con P9 ya integrado en #1086), PR #1087 sin publicar
 - **P10 Cambio porcentual y puntos porcentuales** hecho y marcado (10/14). La resta entre porcentajes en puntos (rosa) y el cambio porcentual sobre el valor de antes (ámbar), con el tramo de P9: 8 % → 10 % = +2 puntos y +25 %; simulador de los mismos 2 puntos en tres niveles; Teo escribe «bajó 4 %» de 12 a 8; tú solo 15 → 12 = 20 % + ficha. `Salto` exportado para P11. Frío PASA 2.ª 4/4; verificador PASA 1.ª. Videos /mnt/project-files/precalculo/pr10-cambio-porcentual-*.mp4.
