@@ -168,6 +168,21 @@
       "archivo": "piezas/a09-aumentos-descuentos.jsx"
     },
     {
+      "id": "pc-pr-a10-cambio-porcentual",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Cambio porcentual y puntos porcentuales",
+      "concepto": "precalculo/cambio-porcentual",
+      "subtema": "porcentajes",
+      "orden": 10,
+      "bases": [
+        "precalculo/porcentaje"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a10-cambio-porcentual.jsx"
+    },
+    {
       "id": "pc-pr-h01-arma-delegacion",
       "tipo": "hacer",
       "formato": "componente",
