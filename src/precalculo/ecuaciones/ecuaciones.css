@@ -302,3 +302,15 @@
 .pc .ec13-rondas .pc-rotulo, .pc .ec13-p5 .pc-rotulo { font-size: 14px; }
 .pc .ec13-etapa.activa { border-color: var(--pc-ink); background: rgba(255, 255, 255, .1); }
 .pc .ec13-etapa.activa .ec13-num { background: var(--pc-ink); color: #121418; }
+
+/* Cierre de T6 · a 320 en la plantilla (columna de 288 px): la cuenta del simulador,
+   las hojas largas y los rótulos caben sin salirse de su tarjeta. */
+@media (max-width: 359px) {
+  .pc .ec-cuenta { font-size: 17px; }
+  .pc .ec-cuenta p { grid-template-columns: auto auto; gap: 6px; }
+  .pc .ec-cuenta.ec-cuenta-larga { font-size: 15.5px; }
+  .pc .ec-cuenta.ec-cuenta-larga p { grid-template-columns: auto auto; }
+  .pc .ec-lista .katex { font-size: 1.08em; }
+  .pc .pc-pizarra > .pc-rotulo { letter-spacing: .01em; }
+  .pc .ec-ops.ec-ops-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

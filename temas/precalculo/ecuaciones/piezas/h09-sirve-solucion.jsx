@@ -61,7 +61,7 @@ const CSS = `
 .h09-pesa { position: relative; min-width: 96px; min-height: 64px; padding: 10px 14px 8px; border-radius: 10px 10px 16px 16px; border: 2.5px solid #4FC9E0; background: linear-gradient(#2a3346, #1b2130);
   color: #F4F5F7; font: 800 20px/1 "Geist Mono", monospace; cursor: pointer; box-shadow: 0 6px 12px rgba(0,0,0,.4); }
 .h09-pesa::before { content: ""; position: absolute; top: -10px; left: 50%; width: 22px; height: 12px; margin-left: -11px; border: 3px solid #4FC9E0; border-bottom: none; border-radius: 12px 12px 0 0; }
-.h09-pesa small { display: block; margin-top: 4px; font: 700 11px/1 Geist, sans-serif; letter-spacing: .04em; text-transform: uppercase; color: #B6BBC5; }
+.h09-pesa small { display: block; margin-top: 4px; font: 700 12px/1 Geist, sans-serif; letter-spacing: .04em; text-transform: uppercase; color: #B6BBC5; }
 .h09-pesa[aria-pressed="true"] { border-color: #F592CF; border-style: dashed; background: rgba(245,146,207,.12); }
 .h09-pesa[aria-pressed="true"] .v { text-decoration: line-through; text-decoration-thickness: 3px; text-decoration-color: #F592CF; }
 .h09-pesa[aria-pressed="true"]::before { border-color: #F592CF; }
@@ -69,7 +69,7 @@ const CSS = `
 .h09-pesa:disabled { cursor: default; }
 .h09-restr { justify-self: center; padding: 4px 12px; border-radius: 8px; border: 2px solid #9a6b00; background: #fff4d6; font-size: 16px; }
 .h09-tabla { width: 100%; border-collapse: collapse; font: 600 15px/1.3 "Geist Mono", monospace; }
-.h09-tabla th { font: 600 11px/1.2 Geist, sans-serif; text-transform: uppercase; letter-spacing: .05em; color: #B6BBC5; text-align: left; padding: 4px; }
+.h09-tabla th { font: 600 12px/1.2 Geist, sans-serif; text-transform: uppercase; letter-spacing: .05em; color: #B6BBC5; text-align: left; padding: 4px; }
 .h09-tabla td { padding: 5px 4px; border-top: 1px dashed #3A3F49; }
 .h09-tabla td:last-child { text-align: right; font-family: Geist, sans-serif; }
 `;

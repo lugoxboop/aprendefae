@@ -60,6 +60,7 @@ const CSS = `
 .h04-ayuda { display: inline-block; margin-top: 8px; padding: 4px 10px; border-radius: 9px; border: 2px dashed #b3277f; background: #FDE3F3; font-size: 15px; }
 .h04-ayuda .katex { color: #7d1356; }
 .h04-datos { font-size: 18px; margin-top: 6px; }
+@media (max-width: 400px) { .h04-obj { max-width: 62px; height: auto; object-fit: contain; } .h04-cab > svg:first-child { max-width: 84px; height: auto; } }
 `;
 
 export default function H04QueTasa({ pieza, terminar, onFallo }) {
@@ -92,13 +93,13 @@ export default function H04QueTasa({ pieza, terminar, onFallo }) {
     <div className="of" data-pieza={id}>
       <style>{CSS_OF}{CSS_EA}{CSS}</style>
       <Progreso total={ITEMS.length} resultados={ronda.resultados} />
-      <div className="of-escena of-escena--piso" data-escena style={{ display: "flex", alignItems: "flex-end", gap: 4, padding: "8px 10px 0", minHeight: 128 }} key={it.id}>
+      <div className="of-escena of-escena--piso h04-cab" data-escena style={{ display: "flex", alignItems: "flex-end", gap: 4, padding: "8px 10px 0", minHeight: 128 }} key={it.id}>
         <Teo tamano={108} animo={ronda.resuelto ? "feliz" : "tranquila"} style={{ flex: "none" }} />
         <div style={{ paddingBottom: 30, minWidth: 0, flex: 1 }}>
           <p className="of-rotulo">{it.titulo}</p>
           <p className="of-texto" style={{ fontSize: 15, marginTop: 4 }}>Falta <b style={{ color: "#4FC9E0" }}>{it.letra}</b> (cifras inventadas).</p>
         </div>
-        <Ilustrado id={it.objeto} alto={84} style={{ flex: "none", marginBottom: 24 }} />
+        <Ilustrado id={it.objeto} alto={84} className="h04-obj" style={{ flex: "none", marginBottom: 24 }} />
       </div>
       <Hoja rotulo="La fórmula">
         <div className="h04-formula"><Formula tex={it.formula} /></div>

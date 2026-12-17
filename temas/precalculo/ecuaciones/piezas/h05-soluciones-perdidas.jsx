@@ -69,10 +69,10 @@ const CSS = `
 .h05-linea:disabled { cursor: default; }
 .h05-perdida { display: inline-block; margin-top: 4px; padding: 2px 8px; border-radius: 8px; border: 2px dashed #b3277f; background: #FDE3F3; color: #7d1356; font: 700 13px/1.3 Geist, sans-serif; }
 .h05-tabla { width: 100%; border-collapse: collapse; font: 600 15px/1.3 "Geist Mono", monospace; }
-.h05-tabla th { font: 600 11px/1.2 Geist, sans-serif; text-transform: uppercase; letter-spacing: .05em; color: #B6BBC5; text-align: left; padding: 4px; }
+.h05-tabla th { font: 600 12px/1.2 Geist, sans-serif; text-transform: uppercase; letter-spacing: .05em; color: #B6BBC5; text-align: left; padding: 4px; }
 .h05-tabla td { padding: 5px 4px; border-top: 1px dashed #3A3F49; }
 .h05-tabla td:last-child { text-align: right; font-family: Geist, sans-serif; }
-.h05-tabla small { font: 600 11px Geist, sans-serif; color: #B6BBC5; }
+.h05-tabla small { font: 600 12px Geist, sans-serif; color: #B6BBC5; }
 `;
 
 export default function H05SolucionesPerdidas({ pieza, terminar, onFallo }) {
