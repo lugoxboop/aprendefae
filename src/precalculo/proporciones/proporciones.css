@@ -195,3 +195,31 @@
 .pc .p7-cadena p { font-size: 16px; min-height: 36px; }
 @media (prefers-reduced-motion: reduce) { .pc .p7-tabla td { transition: none; } }
 .pc .p7-def-nota { display: block; white-space: normal; font-size: 14px; color: var(--pc-ink2); margin-top: 2px; }
+
+/* P8 · la barra de 100 (10 cintas de 10 %). El todo en cian (borde), la parte en violeta con rayas
+   (se ESTIRA: transición de ancho, nunca salta), el porcentaje en ámbar sobre el borde del relleno.
+   Rótulos ≥ 14 px a 320; los valores de cinta (hasta «25») caben en 10 cintas de ~25 px a 15 px. */
+.pc .p8-barra { display: grid; gap: 4px; padding: 0 2px; }
+.pc .p8-escala { position: relative; height: 30px; }
+.pc .p8-pct { position: absolute; bottom: 2px; transform: translateX(-50%); white-space: nowrap; font: 800 15px/1 var(--pc-mono); color: #0D1220;
+  background: var(--t-cte); border-radius: 999px; padding: 5px 8px; transition: left .8s var(--pc-ease); }
+.pc .p8-pct .p8-hueco { border-color: #0D1220; color: #0D1220; min-width: 18px; height: 18px; }
+.pc .p8-tubo { position: relative; display: flex; height: 44px; border: 2.5px solid var(--t-lin); border-radius: 8px; overflow: hidden; background: #14171D; }
+.pc .p8-relleno { position: absolute; inset: 0 auto 0 0; background-color: var(--t-cuad);
+  background-image: repeating-linear-gradient(135deg, rgba(13,18,32,.28) 0 4px, transparent 4px 9px); transition: width .8s var(--pc-ease); }
+.pc .p8-celda { position: relative; flex: 1 1 0; min-width: 0; display: grid; place-items: center; font: 700 15px/1 var(--pc-mono); color: var(--pc-ink); }
+.pc .p8-celda + .p8-celda { border-left: 1.5px solid rgba(79, 201, 224, .55); }
+.pc .p8-celda[data-dentro="1"] { color: #0D1220; }
+.pc .p8-v { animation: pp-entra .45s var(--pc-ease) both; }
+.pc .p8-llaves { display: grid; gap: 6px; }
+.pc .p8-llave { border-top: 2.5px solid; padding-top: 4px; font-size: 14px; font-weight: 700; white-space: nowrap; transition: width .8s var(--pc-ease); }
+.pc .p8-llave-b { color: var(--t-cuad); border-color: var(--t-cuad); min-width: 4px; }
+.pc .p8-llave-a { color: var(--t-lin); border-color: var(--t-lin); text-align: center; }
+.pc .p8-hueco { display: inline-grid; place-items: center; min-width: 22px; height: 22px; padding: 0 4px; border: 1.5px dashed currentColor; border-radius: 6px; font: 800 15px/1 var(--pc-mono); }
+.pc .p8-tres { display: grid; gap: 8px; }
+.pc .p8-tres-b[aria-pressed="true"] { border-color: var(--t-cte); background: rgba(242, 193, 78, .12); box-shadow: inset 4px 0 0 var(--t-cte); }
+.pc .p8-libreta { font-size: 26px; }
+@media (prefers-reduced-motion: reduce) {
+  .pc .p8-pct, .pc .p8-relleno, .pc .p8-llave { transition: none; }
+  .pc .p8-v { animation: none; }
+}

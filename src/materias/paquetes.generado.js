@@ -7248,6 +7248,22 @@ export const PAQUETES = {
         "archivo": "piezas/a07-regla-de-tres-compuesta.jsx"
       },
       {
+        "id": "pc-pr-a08-porcentaje",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Porcentaje",
+        "concepto": "precalculo/porcentaje",
+        "subtema": "porcentajes",
+        "orden": 8,
+        "bases": [
+          "precalculo/proporcion",
+          "precalculo/producto-fracciones"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/a08-porcentaje.jsx"
+      },
+      {
         "id": "pc-pr-h01-arma-delegacion",
         "tipo": "hacer",
         "formato": "componente",
@@ -14255,6 +14271,7 @@ export const COMPONENTES = {
   "pc-pr-a05-regla-de-tres-directa": () => import("../../temas/precalculo/proporciones/piezas/a05-regla-de-tres-directa.jsx"),
   "pc-pr-a06-regla-de-tres-inversa": () => import("../../temas/precalculo/proporciones/piezas/a06-regla-de-tres-inversa.jsx"),
   "pc-pr-a07-regla-de-tres-compuesta": () => import("../../temas/precalculo/proporciones/piezas/a07-regla-de-tres-compuesta.jsx"),
+  "pc-pr-a08-porcentaje": () => import("../../temas/precalculo/proporciones/piezas/a08-porcentaje.jsx"),
   "pc-pr-h01-arma-delegacion": () => import("../../temas/precalculo/proporciones/piezas/h01-arma-delegacion.jsx"),
   "pc-pr-h02-tabla-razones": () => import("../../temas/precalculo/proporciones/piezas/h02-tabla-razones.jsx"),
   "pc-pr-h03-directa-inversa": () => import("../../temas/precalculo/proporciones/piezas/h03-directa-inversa.jsx"),
