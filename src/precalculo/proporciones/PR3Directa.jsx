@@ -65,7 +65,7 @@ function useSuave(v, ms = 520) {
  * La recta: y = b + k · x en unos ejes con el origen marcado. `rectas` = [{ k, b, tipo }] donde
  * tipo "directa" (violeta, sale del 0) u "otra" (gris, con su arranque en coral). Sin mascota.
  */
-function Recta({ rectas, xMax, yMax, rotX, rotY = "miles de $", punto = null, etiqueta, rotulos = null }) {
+function Recta({ rectas, xMax, yMax, rotX, rotY = "miles de $", punto = null, etiqueta, rotulos = null, radio = 5.5 }) {
   const W = 270, H = 200, iz = 40, de = 14, ar = 14, ab = 30;
   const sx = (x) => iz + (x / xMax) * (W - iz - de);
   const sy = (y) => H - ab - (y / yMax) * (H - ar - ab);
@@ -86,8 +86,7 @@ function Recta({ rectas, xMax, yMax, rotX, rotY = "miles de $", punto = null, et
         return (
           <g key={i} data-tipo={r.tipo}>
             <line className={`pp-linea pp-linea-${r.tipo}`} x1={sx(0)} y1={sy(r.b)} x2={sx(xFin)} y2={sy(r.b + r.k * xFin)} />
-            {r.tipo === "otra" && r.b > 0 && <circle className="pp-arranque" cx={sx(0)} cy={sy(r.b)} r="5.5" />}
-            {r.tipo === "directa" && <circle className="pp-origen" cx={sx(0)} cy={sy(0)} r="5.5" />}
+            {r.tipo === "directa" && <circle className="pp-origen" cx={sx(0)} cy={sy(0)} r={radio} />}
             {rotulos?.[i] && (() => { const ro = rotulos[i], xr = ro.x ?? xFin; return <text className={`pp-rot-linea pp-rot-${r.tipo}`} x={sx(xr) + (ro.dx ?? -4)} y={sy(r.b + r.k * xr) + (ro.dy ?? 16)} textAnchor={ro.ancla ?? "end"}>{ro.t}</text>; })()}
           </g>
         );
@@ -99,6 +98,8 @@ function Recta({ rectas, xMax, yMax, rotX, rotY = "miles de $", punto = null, et
           <circle cx={sx(punto.x)} cy={sy(punto.y)} r="7" />
         </g>
       )}
+      {/* El arranque va encima de todo: que no lo tape el punto ni el origen de otra recta. */}
+      {rectas.map((r, i) => r.tipo === "otra" && r.b > 0 && <circle key={"a" + i} className="pp-arranque" cx={sx(0)} cy={sy(r.b)} r={radio} />)}
     </svg>
   );
 }
@@ -170,6 +171,7 @@ const P2_RES = {
     { expresion: "26", codigo: "E-P2", mensaje: "26 suma 8 porque hay 8 km más. En una directa no se suma: se multiplica por la tarifa k = 18 ÷ 3." },
     { expresion: "198", codigo: "E-P3", mensaje: "198 es 18 · 11, pero 18 mil son de 3 km, no de 1. Halla primero k = 18 ÷ 3." },
     { expresion: "6", codigo: "E-P3", mensaje: "6 es k, lo que cuesta 1 km. Te piden 11 km: 6 · 11." },
+    { expresion: "66000", codigo: "E-P3", mensaje: "Va en miles de pesos: escribe 66." },
   ],
   mensajes: { error: "Halla k = y ÷ x con los 3 km y multiplícala por 11." },
 };
@@ -192,7 +194,7 @@ function P2Simulador({ listo }) {
     <>
       <p className="pc-contexto">Mueve la tarifa <strong className="t-cte">k</strong> y los km. Luego prende el arranque.</p>
       <div className="pc-pizarra pp-sim">
-        <p className="pp-formula" aria-live="polite"><span className="pp-sin-corte"><M t={`${Y("y")} = ${arr ? `${ARR} + ` : ""}${K(k)} \\cdot ${X("x")}`} /></span></p>
+        <p className="pp-formula" aria-live="polite"><span className="pp-sin-corte"><M t={`${Y("y")} = ${arr ? `${c("#F28B6A", ARR)} + ` : ""}${K(k)} \\cdot ${X("x")}`} /></span></p>
         <Recta rectas={[{ k: kv, b: bv, tipo: arr ? "otra" : "directa" }]} xMax={10} yMax={120} rotX="km" punto={{ x: xv, y: bv + kv * xv }}
           etiqueta={`Recta y igual a ${arr ? "30 más " : ""}${k} por x: ${arr ? "empieza en 30 mil, no en 0" : "sale del origen"}. Con ${x} km, ${y} mil.`} />
         <p className="pp-veredicto" data-ok={arr ? "0" : "1"} aria-live="polite">
@@ -246,7 +248,7 @@ function P3Cotizaciones({ listo }) {
       <div className="pc-fila-mascota pp-teo">
         <Teo tamano={60} titulo="Teo, el pasante" />
         <div className="pc-pizarra pp-cot-caja">
-          <span className="pc-rotulo">Las cotizaciones de Teo</span>
+          <span className="pc-rotulo">Las tres imprentas</span>
           <table className="pp-cot" aria-label="Precio en miles de pesos según las credenciales. 10 credenciales: A 25, B 30, C 40. 20 credenciales: A 45, B 60, C 50. 40 credenciales: A 85, B 120, C 70.">
             <thead><tr><th className="t-lin">credenciales</th><th>A</th><th>B</th><th>C</th></tr></thead>
             <tbody>
@@ -272,7 +274,7 @@ function P3Cotizaciones({ listo }) {
               </tbody>
             </table>
             <Recta rectas={[{ k: 2, b: 5, tipo: "otra" }, { k: 3, b: 0, tipo: "directa" }, { k: 1, b: 30, tipo: "otra" }]} xMax={40} yMax={120} rotX="credenciales"
-              rotulos={[{ t: "A", dy: -8 }, { t: "B", dx: -8, dy: 4 }, { t: "C", dy: 22 }]}
+              rotulos={[{ t: "A", dy: -8 }, { t: "B", dx: -8, dy: 4 }, { t: "C", dy: 22 }]} radio={4}
               etiqueta="Las tres rectas: B sale del origen; A empieza en 5 mil y C en 30 mil, con 0 credenciales." />
           </div>
         )}
@@ -295,6 +297,7 @@ const P4_RES = {
     { expresion: "0.4", codigo: "E-P1", mensaje: "0,4 es 6 ÷ 15: x ÷ y, al revés. La constante es y ÷ x: miles de pesos entre escarapelas." },
     { expresion: "9", codigo: "E-P2", mensaje: "9 es 15 − 6: restaste. La constante es un cociente: y ÷ x." },
     { expresion: "90", codigo: "E-P3", mensaje: "90 es 15 · 6: multiplicaste. La constante es y ÷ x." },
+    { expresion: "2500", codigo: "E-P3", mensaje: "2500 está en pesos; aquí y va en miles: 15 ÷ 6 = 2,5." },
   ],
   mensajes: { error: "Divide los miles de pesos entre las escarapelas: y ÷ x." },
 };
