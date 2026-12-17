@@ -53,8 +53,8 @@
     {
       "id": "P9",
       "titulo": "Aumentos y descuentos",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1085"
     },
     {
       "id": "P10",
@@ -94,5 +94,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-17T16:46:22.719Z"
+  "actualizado": "2026-12-17T18:39:26.822Z"
 }
