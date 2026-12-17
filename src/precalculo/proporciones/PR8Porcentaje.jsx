@@ -56,7 +56,7 @@ export function BarraCien({ p, verP = p, B, A, valor = null, llenas = 10, etique
   useEffect(() => {
     const tubo = raiz.current?.querySelector(".p8-tubo");
     if (!tubo || typeof IntersectionObserver === "undefined") return undefined;
-    const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { setQuieta(false); io.disconnect(); } }, { threshold: 1, rootMargin: "0px 0px -96px 0px" });
+    const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { setQuieta(false); io.disconnect(); } }, { threshold: 1, rootMargin: "0px 0px -72px 0px" });
     io.observe(tubo);
     return () => io.disconnect();
   }, []);
