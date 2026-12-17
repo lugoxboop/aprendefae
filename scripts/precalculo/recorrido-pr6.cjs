@@ -23,7 +23,7 @@ const { chromium } = require('playwright');
   await boton('120', 900); await s('p1-prod-error');
   await boton('168', 900); await s('p1-prod-bien');
   await paso('p1-paso2'); await paso('p1-paso3'); await paso('p1-paso4'); await paso('p1-paso5');
-  await boton('Listo', 2400); await s('p1-cierre');
+  await boton('Listo', 2400); await s('p1-cierre-tabla'); await p.waitForTimeout(3500); await s('p1-cierre');
   // P2 · falta un paso
   await sig(); await s('p2');
   await boton('Bajan: más voluntarios, menos horas', 2200); await s('p2-pasos');
@@ -33,8 +33,8 @@ const { chromium } = require('playwright');
   await boton('Listo', 2400); await s('p2-cierre');
   // P3 · faltan dos
   await sig(); await s('p3');
-  await boton('Se multiplica por 0,75', 900); await s('p3-sentido-error');
-  await boton('Se divide entre 0,75', 2200); await s('p3-pasos');
+  await boton('Se multiplica por 0,75: bajan', 900); await s('p3-sentido-error');
+  await boton('Se divide entre 0,75: suben', 2200); await s('p3-pasos');
   await boton('8/12 = 6/x', 900); await s('p3-igualdad-error');
   await boton('8 · 12 = 6 · x', 900); await s('p3-igualdad-bien');
   await paso('p3-paso2'); await paso('p3-hueco');
