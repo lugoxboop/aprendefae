@@ -147,6 +147,17 @@ export const PREGUNTAS = {
     pregunta: "¿Cuántas horas tardan 9 voluntarios en armar 20 stands?" },
   "pr7-q8": { pieza: "pc-pr-a07-regla-de-tres-compuesta", subtema: "precalculo/regla-de-tres-compuesta", rol: DELEGACION, largo: "Hace falta decir que todos trabajan al mismo ritmo (prueba en frío, 1.ª ronda).", situacion: "5 cocineros, todos al mismo ritmo, preparan 200 platos en 4 horas. Ahora son 300 platos en 3 horas.",
     pregunta: "¿Cuántos cocineros hacen falta?" },
+  /* ── T7 · P8 porcentaje (Noether) ── */
+  "pr8-q1": { pieza: "pc-pr-a08-porcentaje", subtema: "precalculo/porcentaje", rol: DELEGACION, situacion: "20 delegados ya recogieron su credencial. Son el 40 % de toda la delegación.",
+    pregunta: "¿Cuántos delegados tiene toda la delegación?",
+    opciones: [o("8 delegados", false, "8 es el 40 % de 20: toma las 20 credenciales como si fueran todo. Los 20 son la parte. Mira abajo la barra."), o("50 delegados", true, "Eso: si 40 de cada 100 son 20, los 100 son 50. Mira abajo la barra."), o("60 delegados", false, "60 suma 20 + 40, pero 40 % no son 40 personas: son 40 de cada 100. Mira abajo la barra."), o("28 delegados", false, "28 le suma a 20 su 40 %. Pero los 20 ya son el 40 % del todo. Mira abajo la barra.")] },
+  "pr8-q2": { pieza: "pc-pr-a08-porcentaje", subtema: "precalculo/porcentaje", rol: DELEGACION, situacion: "Otra delegación tiene 140 personas; 21 son periodistas. Responde solo el número, sin el signo %.",
+    pregunta: "¿Qué porcentaje de esa delegación son periodistas?" },
+  "pr8-q3": { pieza: "pc-pr-a08-porcentaje", subtema: "precalculo/porcentaje", rol: DELEGACION, largo: "Hace falta decir qué buscaba Teo: sin eso no se sabe si el 48 es la parte o el todo (prueba en frío, 2.ª ronda).", situacion: "El 25 % de los 48 asesores toma vuelo directo. Teo buscó cuántos son: escribió 25/100 = 48/x, con x = 192.",
+    pregunta: "¿En qué lugar de p/100 = B/A debe ir el 48?",
+    opciones: [o("En B, la parte: es un número de personas", false, "Así lo puso Teo. Los de vuelo directo también son personas, pero son la parte que se busca. Los 48 son todos: van en A."), o("En A, el todo: el 100 % del grupo", true, "Eso: el 25 % DE los 48. El todo es lo que sigue a «de»."), o("En p, junto al 25: los dos son datos", false, "En p solo va el porcentaje, el 25. Los 48 son todos los asesores: van en A, el 100 %.")] },
+  "pr8-q4": { pieza: "pc-pr-a08-porcentaje", subtema: "precalculo/porcentaje", rol: DELEGACION, situacion: "El viático de cada delegado es de 250 dólares. El 12 % es para transporte.",
+    pregunta: "¿Cuántos dólares del viático son para transporte?" },
   /* ── T3 · P1 multiplicación de monomios (Noether) ── */
   "po1-q1": { pieza: "pc-po-a01-producto-monomios", subtema: "precalculo/producto-monomios", rol: EVENTO, situacion: "El stand rectangular mide 3x metros de ancho y 2x metros de fondo.",
     pregunta: "¿Cuál es el área del stand, en metros cuadrados?",
