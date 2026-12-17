@@ -1,4 +1,8 @@
-2026-12-16 19:38 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+2026-12-16 21:43 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Turno 2026-12-16 21:00 · Precálculo T7 · rama claude/project-thread-ems7cn (base = rama de P3, #1071), PR #1072 sin publicar
+- **P4 Proporcionalidad inversa** hecho y marcado (4/14). Predice y revela la comida (9 días, 8 → 12 delegados: 6, no 13,5) con el rectángulo de área fija que se mueve por la curva y = 72 ÷ x, simulador × / ÷ con la operación contraria en rosa, las tres agencias de Teo (solo C) y tú solo con ficha. Frío 4/4 PASA; verificador NO PASA 1.ª (contorno sobre el texto, tabla bajo la barra) → PASA 2.ª. Videos /mnt/project-files/precalculo/pr4-inversa-*.mp4.
+- Siguiente: P5 regla de tres directa (ejemplo resuelto que se retira).
 
 ## Turno 2026-12-16 19:10 · Precálculo T7 · rama claude/project-thread-lljt2a (base = rama de P2, #1070), PR #1071 sin publicar
 - **P3 Proporcionalidad directa** hecho y marcado (3/14). Predice y revela la camioneta con arranque (8 km = 70, no 100), simulador k · x · arranque con la recta por el origen y y ÷ x en vivo, las tres imprentas de Teo (solo B) y tú solo k = 2,5 con ficha. Frío: q3 y q4 NO PASA 1.ª → PASA 2.ª; verificador NO PASA 1.ª (ejes SVG 13,6 px a 320) → PASA 2.ª. Videos /mnt/project-files/precalculo/pr3-directa-*.mp4.
