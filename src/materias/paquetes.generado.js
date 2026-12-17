@@ -7153,6 +7153,53 @@ export const PAQUETES = {
         "archivo": "piezas/a01-razon.jsx"
       },
       {
+        "id": "pc-pr-a02-proporcion",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Proporción",
+        "concepto": "precalculo/proporcion",
+        "subtema": "razones-y-proporciones",
+        "orden": 2,
+        "bases": [
+          "precalculo/razon",
+          "precalculo/ecuacion-lineal"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/a02-proporcion.jsx"
+      },
+      {
+        "id": "pc-pr-a03-directa",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Proporcionalidad directa",
+        "concepto": "precalculo/proporcionalidad-directa",
+        "subtema": "razones-y-proporciones",
+        "orden": 3,
+        "bases": [
+          "precalculo/proporcion"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/a03-directa.jsx"
+      },
+      {
+        "id": "pc-pr-a04-inversa",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Proporcionalidad inversa",
+        "concepto": "precalculo/proporcionalidad-inversa",
+        "subtema": "razones-y-proporciones",
+        "orden": 4,
+        "bases": [
+          "precalculo/proporcion",
+          "precalculo/proporcionalidad-directa"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/a04-inversa.jsx"
+      },
+      {
         "id": "pc-pr-h01-arma-delegacion",
         "tipo": "hacer",
         "formato": "componente",
@@ -14154,6 +14201,9 @@ export const COMPONENTES = {
   "pc-ec-h10-plantea-resuelve": () => import("../../temas/precalculo/ecuaciones/piezas/h10-plantea-resuelve.jsx"),
   "pc-ec-h11-repaso-salon": () => import("../../temas/precalculo/ecuaciones/piezas/h11-repaso-salon.jsx"),
   "pc-pr-a01-razon": () => import("../../temas/precalculo/proporciones/piezas/a01-razon.jsx"),
+  "pc-pr-a02-proporcion": () => import("../../temas/precalculo/proporciones/piezas/a02-proporcion.jsx"),
+  "pc-pr-a03-directa": () => import("../../temas/precalculo/proporciones/piezas/a03-directa.jsx"),
+  "pc-pr-a04-inversa": () => import("../../temas/precalculo/proporciones/piezas/a04-inversa.jsx"),
   "pc-pr-h01-arma-delegacion": () => import("../../temas/precalculo/proporciones/piezas/h01-arma-delegacion.jsx"),
   "pc-pr-h02-tabla-razones": () => import("../../temas/precalculo/proporciones/piezas/h02-tabla-razones.jsx"),
   "pc-pr-h03-directa-inversa": () => import("../../temas/precalculo/proporciones/piezas/h03-directa-inversa.jsx"),

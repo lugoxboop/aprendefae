@@ -1,4 +1,16 @@
-2026-12-16 15:26 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+2026-12-16 21:43 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Turno 2026-12-16 21:00 · Precálculo T7 · rama claude/project-thread-ems7cn (base = rama de P3, #1071), PR #1072 sin publicar
+- **P4 Proporcionalidad inversa** hecho y marcado (4/14). Predice y revela la comida (9 días, 8 → 12 delegados: 6, no 13,5) con el rectángulo de área fija que se mueve por la curva y = 72 ÷ x, simulador × / ÷ con la operación contraria en rosa, las tres agencias de Teo (solo C) y tú solo con ficha. Frío 4/4 PASA; verificador NO PASA 1.ª (contorno sobre el texto, tabla bajo la barra) → PASA 2.ª. Videos /mnt/project-files/precalculo/pr4-inversa-*.mp4.
+- Siguiente: P5 regla de tres directa (ejemplo resuelto que se retira).
+
+## Turno 2026-12-16 19:10 · Precálculo T7 · rama claude/project-thread-lljt2a (base = rama de P2, #1070), PR #1071 sin publicar
+- **P3 Proporcionalidad directa** hecho y marcado (3/14). Predice y revela la camioneta con arranque (8 km = 70, no 100), simulador k · x · arranque con la recta por el origen y y ÷ x en vivo, las tres imprentas de Teo (solo B) y tú solo k = 2,5 con ficha. Frío: q3 y q4 NO PASA 1.ª → PASA 2.ª; verificador NO PASA 1.ª (ejes SVG 13,6 px a 320) → PASA 2.ª. Videos /mnt/project-files/precalculo/pr3-directa-*.mp4.
+- Siguiente: P4 proporcionalidad inversa (PyR + simulador del rectángulo de área fija; AreaFija de Gen).
+
+## Turno 2026-12-16 17:00 · Precálculo T7 · rama claude/project-thread-d5xsfs (base = rama de P1, #1065), PR #1070 sin publicar
+- **P2 Proporción** hecho y marcado (2/14). Predice y revela 3 termos → 8 delegados, ¿9 termos? (tabla de Gen × 3: 24, no 14), simulador × / + a las dos columnas con el medidor «delegados por termo» (constante 8/3), transferencia 40 → 15 termos, ejemplo resuelto del porqué de los productos cruzados + la libreta de Teo (solo 4/6 = 10/15) y tú solo 6 : 15 → 40 → 16 con ficha. Frío: q2 NO PASA 1.ª → reescrita; verificador NO PASA 1.ª (icono ámbar, rótulos 12 px) → PASA 2.ª. Videos /mnt/project-files/precalculo/pr2-proporcion-*.mp4.
+- Siguiente: P3 proporcionalidad directa (simulador con la recta por el origen y el interruptor de cargo fijo).
 
 ## Turno 2026-12-16 15:10 · Precálculo T7 · rama claude/project-thread-o4u6ib (base main), PR #1065 sin publicar
 - Etapa **proporciones.aprender** empezada: 14 casillas P1–P14 en la cola y en temas/precalculo/proporciones/noether-aprender.md.

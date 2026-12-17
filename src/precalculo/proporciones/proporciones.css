@@ -50,3 +50,113 @@
 .pc .pc-ficha-item small { font-size: 14px; }
 .pc .pp-pred .pc-banda[data-tipo="casi"] { background: var(--pc-err-soft); border-color: var(--pc-err); }
 .pc .pp-aire { margin: 4px 0 14px; }
+
+/* P2 · la tabla de Gen en su hoja; th a 14 px (la común trae 12,5). */
+.pc .pp-hoja .pr-tabla th { font-size: 14px; }
+.pc .pp-hoja .pr-tabla { font-size: 20px; }
+.pc .pp-ops { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.pc .pp-op { min-height: 48px; padding: 0 4px; font: 700 18px/1 var(--pc-mono); border: 2px dashed var(--t-fac); color: var(--t-fac); background: rgba(245, 146, 207, .08); }
+.pc .pp-op[aria-pressed="true"] { background: rgba(245, 146, 207, .24); border-style: solid; }
+/* Medidor de la constante (delegados por termo). */
+.pc .pp-medidor { display: grid; gap: 8px; }
+.pc .pp-medidor-rot { font-size: 14px; font-weight: 600; color: var(--pc-ink2); }
+.pc .pp-medidor-pista { position: relative; height: 22px; border-radius: 11px; background: #1B1E24; border: 1px solid #3A3F49; overflow: visible; }
+.pc .pp-medidor-barra { position: absolute; inset: 0; border-radius: 11px; transform-origin: left center; transition: transform .7s var(--pc-ease), background-color .3s; background: var(--t-cte); }
+.pc .pp-medidor-barra[data-igual="0"] { background: var(--pc-err); }
+.pc .pp-medidor-marca { position: absolute; top: -6px; bottom: -6px; width: 0; border-left: 3px dashed var(--t-cte); }
+.pc .pp-medidor-valor { margin: 0; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-size: 18px; min-height: 52px; }
+.pc .pp-ok { color: var(--pc-ok, #4FC2B2); font-weight: 700; font-size: 15px; }
+.pc .pp-mal { color: var(--pc-err); font-weight: 700; font-size: 15px; }
+/* Los productos cruzados de la libreta de Teo. */
+.pc .pp-cruces { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.pc .pp-cruces li { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 4px 10px; padding: 6px 0; border-bottom: 1px dashed #3A3F49; font-size: 16px; }
+.pc .pp-cruz-cuenta { display: flex; flex-wrap: wrap; gap: 2px 12px; font-size: 15px; }
+.pc .pp-teo-dice { margin: 0; flex: 1 1 0; min-width: 0; }
+@media (prefers-reduced-motion: reduce) { .pc .pp-medidor-barra { transition: none; } }
+.pc .pp-hoja .of-rotulo { font-size: 14px; letter-spacing: .06em; }
+.pc .pp-hoja .pr-tabla td.pr-op { width: 52px; }
+.pc .pp-hoja span.pr-op { padding: 3px 4px; }
+/* La regla .pr-op de Gen también pinta la celda td.pr-op (franja rosa en los bordes): se limpia aquí. */
+.pc .pp-hoja td.pr-op { background: none; border: 0; border-radius: 0; transform: none; padding: 0; text-decoration: none; }
+/* Verificador P2: icono de la predicción errada en coral (el ámbar es la constante); rótulos a 14 px. */
+.pc .pp-pred .pc-banda[data-tipo="casi"] { --pc-warn: var(--pc-err); }
+.pc .pp-sim .pc-rotulo, .pc label.pc-rotulo, .pc .pc-paso-num { font-size: 14px; }
+
+/* P3 · proporcionalidad directa: la recta, la tabla con y ÷ x y los mandos del simulador. */
+.pc .pp-recta { display: block; width: 100%; height: auto; max-width: 420px; margin: 0 auto; overflow: visible; }
+.pc .pp-rej { stroke: #2A2E36; stroke-width: 1; }
+.pc .pp-eje { stroke: #8A919C; stroke-width: 1.5; }
+.pc .pp-eje-num { fill: var(--pc-ink2); font: 500 14px var(--pc-mono); }
+.pc .pp-eje-rot { font: 600 14px var(--pc-sans, inherit); }
+.pc .pp-eje-x { fill: var(--t-lin); }
+.pc .pp-eje-y { fill: var(--t-cuad); }
+.pc .pp-linea { stroke-width: 3.5; stroke-linecap: round; }
+.pc .pp-linea-directa { stroke: var(--t-cuad); }
+.pc .pp-linea-otra { stroke: #9AA1AC; stroke-dasharray: 7 5; }
+.pc .pp-arranque { fill: var(--pc-err); stroke: #121418; stroke-width: 2; }
+.pc .pp-origen { fill: var(--t-cuad); stroke: #121418; stroke-width: 2; }
+.pc .pp-rot-linea { font: 700 15px var(--pc-mono); }
+.pc .pp-rot-directa { fill: var(--t-cuad); }
+.pc .pp-rot-otra { fill: #C4C9D1; }
+.pc .pp-punto circle { fill: var(--t-cuad); stroke: #fff; stroke-width: 2; }
+.pc .pp-guia { stroke: var(--pc-ink2); stroke-width: 1.2; stroke-dasharray: 3 4; }
+.pc .pp-leyenda-arr { margin: 0; display: flex; align-items: center; gap: 8px; font-size: 15px; color: var(--pc-ink2); }
+.pc .pp-punto-arr { flex: none; width: 12px; height: 12px; border-radius: 50%; background: var(--pc-err); }
+.pc .pp-formula { margin: 0; text-align: center; font-size: 22px; min-height: 36px; }
+.pc .pp-lectura { margin: -4px 0 0; text-align: center; font: 700 17px var(--pc-mono); }
+.pc .pp-tk, .pc .pp-cot { width: 100%; border-collapse: collapse; font: 600 18px var(--pc-mono); text-align: center; }
+.pc .pp-tk th, .pc .pp-cot th { font: 600 14px var(--pc-sans, inherit); padding: 4px 2px 6px; color: var(--pc-ink2); border-bottom: 1.5px solid #3A3F49; }
+.pc .pp-tk th.t-lin, .pc .pp-cot th.t-lin { color: var(--t-lin); }
+.pc .pp-tk th.t-cuad { color: var(--t-cuad); }
+.pc .pp-tk td, .pc .pp-cot td { padding: 6px 2px; border-bottom: 1px dashed #3A3F49; }
+.pc .pp-tk-q { transition: color .3s; }
+.pc .pp-tk[data-fijo="1"] td.pp-tk-q { color: var(--t-cte); }
+.pc .pp-tk[data-fijo="0"] td.pp-tk-q { color: var(--pc-err); }
+.pc .pp-cot-q td[data-fijo="1"] { color: var(--t-cte); background: rgba(242, 193, 78, .1); }
+.pc .pp-cot-q td[data-fijo="0"] { color: var(--pc-err); }
+.pc .pp-cot-caja { flex: 1 1 0; min-width: 0; display: grid; gap: 6px; }
+.pc .pp-veredicto { margin: 0; padding: 8px 10px; border-radius: 10px; font-size: 15px; border: 1.5px solid var(--pc-ok, #4FC2B2); background: rgba(79, 194, 178, .08); min-height: 3.6em; }
+.pc .pp-veredicto[data-ok="0"] { border-color: var(--pc-err); background: var(--pc-err-soft); }
+.pc .pp-mandos { display: grid; gap: 10px; margin-top: 12px; }
+.pc .pp-ctrl { display: grid; grid-template-columns: 4.2em 44px minmax(0, 1fr) 44px; align-items: center; gap: 6px; }
+.pc .pp-ctrl-n { font-size: 18px; white-space: nowrap; }
+.pc .pp-rango { width: 100%; min-width: 0; height: 44px; margin: 0; }
+.pc .pp-interruptor { min-height: 48px; display: flex; align-items: center; justify-content: center; gap: 10px; }
+.pc .pp-int-caja { width: 38px; height: 22px; border-radius: 11px; background: #3A3F49; position: relative; transition: background-color .25s; }
+.pc .pp-int-caja::after { content: ""; position: absolute; top: 3px; left: 3px; width: 16px; height: 16px; border-radius: 50%; background: #fff; transition: transform .25s var(--pc-ease); }
+.pc .pp-interruptor[aria-pressed="true"] .pp-int-caja { background: var(--pc-err); }
+.pc .pp-interruptor[aria-pressed="true"] .pp-int-caja::after { transform: translateX(16px); }
+@media (prefers-reduced-motion: reduce) { .pc .pp-int-caja, .pc .pp-int-caja::after, .pc .pp-tk-q { transition: none; } }
+@media (max-width: 359px) {
+  .pc .pp-tk, .pc .pp-cot { font-size: 16px; }
+  .pc .pp-ctrl { grid-template-columns: 3.8em 44px minmax(0, 1fr) 44px; gap: 4px; }
+}
+.pc .pp-sim .pp-mandos { margin-top: 0; }
+.pc .pp-interruptor { background: #1B1E24; color: var(--pc-ink, #fff); border: 1.5px solid #3A3F49; font-weight: 600; }
+.pc .pp-interruptor[aria-pressed="true"] { border-color: var(--pc-err); background: var(--pc-err-soft); }
+/* Verificador P3: a 320 el SVG se dibuja a 0,97 → texto de los ejes a 15 px (sale ≥ 14,5); rótulo de la caja de Teo a 14. */
+.pc .pp-eje-num, .pc .pp-eje-rot { font-size: 15px; }
+.pc .pp-cot-caja .pc-rotulo { font-size: 14px; }
+
+/* P4 · proporcionalidad inversa: el rectángulo de área fija (x · y = k) y la tabla con la operación contraria. */
+.pc .pp-area { display: block; width: 100%; height: auto; max-width: 420px; margin: 0 auto; overflow: visible; }
+.pc .pp-area-k { fill: var(--t-cte); fill-opacity: .88; }
+.pc .pp-cel { stroke: #121418; stroke-opacity: .32; stroke-width: 1; fill: none; }
+.pc .pp-antes { fill: none; stroke: #F4F5F7; stroke-width: 2; stroke-dasharray: 6 5; }
+.pc .pp-hiper { fill: none; stroke: var(--t-cte); stroke-width: 2; stroke-dasharray: 4 5; opacity: .75; }
+.pc .pp-esquina { fill: var(--t-cte); stroke: #121418; stroke-width: 2.5; }
+.pc .pp-area-txt { fill: #121418; font: 700 16px var(--pc-mono); }
+.pc .pp-area .pp-eje-num.pp-eje-x { fill: var(--t-lin); font-weight: 700; }
+.pc .pp-area .pp-eje-num.pp-eje-y { fill: var(--t-cuad); font-weight: 700; }
+.pc .pp-cuadrito { flex: none; width: 14px; height: 14px; border-radius: 2px; background: var(--t-cte); outline: 1px solid #121418; }
+.pc .pp-inv .pp-inv-op td { border-bottom: 0; padding: 0; }
+.pc .pp-chip { display: inline-block; padding: 2px 8px; border-radius: 8px; border: 2px dashed var(--t-fac); color: var(--t-fac); background: rgba(245, 146, 207, .1); font: 700 15px var(--pc-mono); white-space: nowrap; }
+.pc .pp-ops .pp-op:disabled { opacity: .35; }
+.pc .pp-area-caja { display: grid; gap: 2px; }
+.pc .pp-ejes { margin: 0; display: flex; justify-content: center; gap: 18px; font-size: 15px; font-weight: 600; }
+/* Verificador P4: el contorno punteado de «antes» cruzaba el texto del área → placa ámbar detrás del texto. */
+.pc .pp-area-placa { fill: var(--t-cte); }
+
+/* Integración T7 · a 320 en la plantilla (columna de 288 px) el rótulo del precio de P3 no se parte */
+@media (max-width: 359px) { .pc .pr3-rotulo { letter-spacing: 0; } }
+@media (max-width: 359px) { .pc .nr-cierre:has(.pp-hoja) { grid-template-columns: minmax(0, 1fr); } .pc .pp-hoja .pr-tabla { font-size: 17px; } }
