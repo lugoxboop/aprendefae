@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-17T16:46:22.722Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-17T18:08:21.487Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -10,7 +10,7 @@ Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su d
 | 1 | Precálculo | gri | en curso ← en la línea | 2026-12-10 |
 | 2 | Pensamiento crítico 2 | gri | nueva (esperando a Erwin) | 2026-12-10 |
 | 3 | Pensamiento crítico 1 | gri | nueva (esperando a Erwin) | 2026-12-10 |
-| 4 | Cálculo 1 | gri | completa: esperando el visto bueno de Mateo | 2026-12-10 |
+| 4 | Cálculo 1 | gri | publicada | 2026-12-10 |
 | 5 | Prospectiva | fae | en curso ← en paralelo | 2026-12-10 |
 
 ## 1. Precálculo — gri
@@ -184,10 +184,11 @@ Alta: ✅ · Cierre: ✅ · Aviso a Mateo: ✅
 | 10. Razones de cambio y marginalidad | ✅ | ✅ | ▶ | ✅ | ✅ | ✅ |
 | 11. Máximos, mínimos y optimización | ✅ | ✅ | ▶ | ✅ | ✅ | ✅ |
 
-<details><summary>Decisiones tomadas por los agentes (25)</summary>
+<details><summary>Decisiones tomadas por los agentes (26)</summary>
 
 - **erwin** · orden: Cálculo 1 ya existe en GRI como espacio, y hay trabajo previo sin fusionar (PR #873 plan del curso, PR #875 Aprender T1 y T2): al darla de alta, Erwin lo revisa y Noether lo registra en vez de rehacerlo.
 - **erwin** · orden: Mateo (10-dic): videos en pausa hasta el 26-dic; Noether y Gen siguen con todo lo que no necesita voz.
+- **erwin** · orden: Mateo fusionó #1002 (Publicar Cálculo 1) el 17-dic 12:18 Bogotá: materia abierta a estudiantes de GRI. Videos se agregan tras el 26-dic.
 - **erwin** · _materia.alta: Mateo (10-dic): Cálculo 1 arranca YA, en paralelo a Precálculo, en todo lo que no necesita voz. Temas = los 11 del plan del curso de Noether (#875), en el orden del profesor. Videos en pausa hasta el cupo de voz del 26-dic.
 - **gen** · derivada.actividades: Unidad de h01: fichas de unidad (puntos por mes, %, meses, meses por punto) mientras no exista el teclado de unidades de Erwin (#849).
 - **gen** · derivada.actividades: Hilo: otra encuesta, B(t) = 30 + 10t − t², distinta de la A(t) de los Aprender, para que los Hacer sean recuperación.

@@ -4,7 +4,7 @@
   "materia": "calculo-1",
   "nombre": "Cálculo 1",
   "facultad": "gri",
-  "estado": "esperando-visto-bueno",
+  "estado": "publicada",
   "llegada": "2026-12-10T01:46:15Z",
   "issue": null,
   "temas": [
@@ -61,6 +61,10 @@
     {
       "fecha": "2026-12-10T22:18:35.098Z",
       "texto": "Mateo (10-dic): videos en pausa hasta el 26-dic; Noether y Gen siguen con todo lo que no necesita voz."
+    },
+    {
+      "fecha": "2026-12-17T18:08:21.482Z",
+      "texto": "Mateo fusionó #1002 (Publicar Cálculo 1) el 17-dic 12:18 Bogotá: materia abierta a estudiantes de GRI. Videos se agregan tras el 26-dic."
     }
   ],
   "origen": {
