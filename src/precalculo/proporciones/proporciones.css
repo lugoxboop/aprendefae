@@ -232,3 +232,5 @@
   .pc .p8-pct, .pc .p8-relleno, .pc .p8-llave { transition: none; }
   .pc .p8-v, .pc .p8-relleno, .pc .p8-llave-b, .pc .p8-pct { animation: none; }
 }
+/* Integración T7 · a 320 en la plantilla la cabecera «voluntarios» de P7 no se parte en la «s» */
+@media (max-width: 359px) { .pc .p7-tabla th { font-size: 12.5px; padding-inline: 0; letter-spacing: -.01em; } }
