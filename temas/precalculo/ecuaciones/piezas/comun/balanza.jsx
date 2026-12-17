@@ -35,7 +35,7 @@ export const CSS_BZ = `
 .bz-nivel { position: absolute; left: 50%; top: 2px; transform: translateX(-50%); font: 700 12px/1 Geist, Inter, sans-serif; letter-spacing: .06em; text-transform: uppercase; padding: 4px 8px; border-radius: 999px; }
 .bz-nivel[data-nivel="1"] { color: #4FC2B2; background: rgba(79,194,178,.12); border: 1px solid rgba(79,194,178,.5); }
 .bz-nivel[data-nivel="0"] { color: #F28B6A; background: rgba(242,139,106,.1); border: 1px solid rgba(242,139,106,.5); }
-@media (max-width: 340px) { .bz { height: 190px; } .bz-plato .katex { font-size: 1.02em; } }
+@media (max-width: 340px) { .bz { height: 190px; } .bz .bz-plato .fae-formula .katex { font-size: 1em; } }
 @media (prefers-reduced-motion: reduce) { .bz-viga, .bz-plato { transition: none; } .bz-ficha { animation: none; } }
 `;
 

@@ -124,7 +124,7 @@ export default function H06EsquinaQueFalta({ pieza, terminar, onFallo }) {
         <Teo tamano={96} animo={ronda.resuelto ? "feliz" : "tranquila"} style={{ flex: "none" }} />
         <div style={{ paddingBottom: 12, minWidth: 0 }}>
           <p className="of-rotulo">{it.titulo} · cifras inventadas</p>
-          <div style={{ fontSize: 21, marginTop: 4 }}><Formula tex={ec} /></div>
+          <div className="of-ec-cab" style={{ fontSize: 21, marginTop: 4 }}><Formula tex={ec} /></div>
         </div>
       </div>
 
@@ -143,9 +143,9 @@ export default function H06EsquinaQueFalta({ pieza, terminar, onFallo }) {
         </Hoja>
       ) : (
         <div className="h06-fi" data-escena>
-          <p className="of-rotulo" style={{ color: "#565C66", marginBottom: 6 }}>Completar el cuadrado en ax² + bx + c = 0 da</p>
+          <p className="of-rotulo" style={{ color: "#565C66", marginBottom: 6 }}>Completar el cuadrado en <span className="of-mate">ax² + bx + c = 0</span> da</p>
           <Formula tex="x=\dfrac{-b\pm\sqrt{b^2-4ac}}{2a}" />
-          <p className="of-rotulo" style={{ color: "#565C66", margin: "8px 0 0" }}>Aquí a = 2 · b = 3 · c = −2</p>
+          <p className="of-rotulo" style={{ color: "#565C66", margin: "8px 0 0" }}>Aquí <span className="of-mate">a = 2 · b = 3 · c = −2</span></p>
         </div>
       )}
 

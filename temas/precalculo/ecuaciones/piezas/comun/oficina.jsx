@@ -37,6 +37,14 @@ export const CSS_OF = `
   background: radial-gradient(120% 90% at 50% 0%, #26304a 0%, #151a26 72%); }
 .of-escena--piso::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 26px; background: linear-gradient(#3a2f28, #2a221d); border-top: 2px solid #4a3c33; z-index: 0; }
 .of-escena > * { position: relative; z-index: 1; }
+/* Cierre T6 · a 320 en la plantilla (columna de 288 px): la ecuación de la cabecera no se parte,
+   las figuras de la escena se encogen en vez de recortarse y la matemática de un rótulo no va en mayúsculas */
+.of-ec-cab .katex { white-space: nowrap; }
+.of-rotulo .of-mate { text-transform: none; letter-spacing: .02em; }
+@media (max-width: 359px) { .of-ec-cab { font-size: 18px !important; } }
+@media (max-width: 400px) {
+  .of-escena--piso > img, .of-escena--piso > svg { flex-shrink: 1 !important; min-width: 0; height: auto; object-fit: contain; }
+}
 .of-texto { margin: 0; font-size: 16px; line-height: 1.45; color: #F4F5F7; }
 .of-texto--2 { color: #B6BBC5; font-size: 15px; }
 .of-papel { justify-self: start; margin: 0; padding: 4px 10px; border-radius: 999px; background: rgba(111,134,255,.16); color: #C9D2FF; font: 600 13px/1.4 Geist, Inter, sans-serif; }
@@ -93,6 +101,9 @@ export function Ilustrado({ id, alto = 80, style = null, ...resto }) {
 }
 
 /* ─── Retro: sube entera por encima de la barra fija (lección del 9-dic) ─── */
+/* Una cuenta dentro del texto («3 · 4 = 12») no se parte en el «=» ni en el «·». */
+const sinCorteEnCuentas = (c) => (typeof c === "string" ? c.replace(/ ([=·<>≠]) /g, "\u00a0$1\u00a0") : c);
+
 export function RetroOF({ estado, children }) {
   const ref = useRef(null);
   useEffect(() => {
@@ -103,7 +114,7 @@ export function RetroOF({ estado, children }) {
   if (!children) return <div role="status" aria-live="polite" />;
   return (
     <p ref={ref} role="status" aria-live="polite" className="of-retro of-cae" data-estado={estado} data-retro>
-      <b aria-hidden="true">{estado === "bien" ? "✓" : "✗"}</b><span>{children}</span>
+      <b aria-hidden="true">{estado === "bien" ? "✓" : "✗"}</b><span>{sinCorteEnCuentas(children)}</span>
     </p>
   );
 }

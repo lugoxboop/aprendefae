@@ -67,6 +67,8 @@ const CSS = `
 .h08-m[data-marca="largo"] { border-color: #b0402a; outline: 3px dashed #F28B6A; }
 .h08-m:disabled { cursor: default; opacity: .85; }
 .h08-paso { font-size: 18px; text-align: center; padding: 4px 0; overflow-x: auto; }
+.h08-paso .katex { white-space: nowrap; }
+@media (max-width: 359px) { .h08-paso { font-size: 17px; } }
 `;
 
 export default function H08EligeMetodo({ pieza, terminar, onFallo }) {
@@ -111,7 +113,7 @@ export default function H08EligeMetodo({ pieza, terminar, onFallo }) {
         <Teo tamano={92} animo={ronda.resuelto ? "feliz" : "tranquila"} style={{ flex: "none" }} />
         <div style={{ paddingBottom: 12, minWidth: 0 }}>
           <p className="of-rotulo">Ecuación {ronda.paso + 1} de {orden.length} · {it.titulo}</p>
-          <div style={{ fontSize: 23, marginTop: 4 }}><Formula tex={it.tex} /></div>
+          <div className="of-ec-cab" style={{ fontSize: 23, marginTop: 4 }}><Formula tex={it.tex} /></div>
         </div>
       </div>
       {!metodo && <h2 className="of-consigna">¿Qué método es más corto aquí?</h2>}
@@ -128,7 +130,7 @@ export default function H08EligeMetodo({ pieza, terminar, onFallo }) {
       {metodo && (
         <>
           <Hoja rotulo={`Primer paso: ${METODOS.find((m) => m.id === metodo).nombre.toLowerCase()}`}>
-            <div className="h08-paso of-cae"><Formula tex={it.paso[metodo]} /></div>
+            <div className="h08-paso of-cae">{it.paso[metodo].split("\\ \\to\\ ").map((p, i) => <div key={i}><Formula tex={(i ? "\\to\\ " : "") + p} /></div>)}</div>
           </Hoja>
           {!ronda.resuelto && <h2 className="of-consigna">Termina: escribe todas las soluciones.</h2>}
           <PreguntaSoluciones key={"q" + it.id} pedida={it.pedida} tipicos={it.tipicos} falta={it.falta} permitirNinguna={false}

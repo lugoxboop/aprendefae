@@ -309,7 +309,7 @@ function P5Solo({ listo }) {
               <p className="ec-nota">Lo compruebo con <span className="ec-sin-corte"><M t={`${K("I")} = ${K(36)},\\ ${K("r")} = ${K("0{,}04")},\\ ${K("t")} = ${K(3)}`} /></span>:</p>
             </div>
             <ol>
-              <li><span className="ec-sin-corte"><M t={`${L("P")} = \\dfrac{${K(36)}}{${K("0{,}04")} \\cdot ${K(3)}} = \\dfrac{${K(36)}}{${K("0{,}12")}} = ${K(300)}`} /></span></li>
+              <li><span className="ec-sin-corte"><M t={`${L("P")} = \\dfrac{${K(36)}}{${K("0{,}04")} \\cdot ${K(3)}}`} /></span> <span className="ec-sin-corte"><M t={`= \\dfrac{${K(36)}}{${K("0{,}12")}} = ${K(300)}`} /></span></li>
               <li><span className="ec-sin-corte"><M t={`${K(300)} \\cdot ${K("0{,}04")} \\cdot ${K(3)} = ${K(36)}`} /></span><span className="ec-check">da I</span></li>
             </ol>
           </div>

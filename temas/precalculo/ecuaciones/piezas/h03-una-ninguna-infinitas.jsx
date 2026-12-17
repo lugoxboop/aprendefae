@@ -51,7 +51,7 @@ const CSS = `
 .h03-op[data-marca="mal"] { border-color: #F28B6A; background: rgba(242,139,106,.1); }
 .h03-op:disabled { cursor: default; }
 .h03-tabla { width: 100%; border-collapse: collapse; font: 600 15px/1.3 "Geist Mono", monospace; }
-.h03-tabla th { font: 600 11px/1.2 Geist, sans-serif; text-transform: uppercase; letter-spacing: .06em; color: #B6BBC5; text-align: left; padding: 4px; }
+.h03-tabla th { font: 600 12px/1.2 Geist, sans-serif; text-transform: uppercase; letter-spacing: .06em; color: #B6BBC5; text-align: left; padding: 4px; }
 .h03-tabla td { padding: 5px 4px; border-top: 1px dashed #3A3F49; }
 .h03-tabla td:last-child { text-align: right; font-family: Geist, sans-serif; }
 `;
