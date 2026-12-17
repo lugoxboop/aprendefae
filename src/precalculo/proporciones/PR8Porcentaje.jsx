@@ -49,17 +49,28 @@ const fmt = (v) => String(v).replace(".", ",");
  * llenas: cuántas cintas muestran su valor (para contarlas una a una).
  */
 export function BarraCien({ p, verP = p, B, A, valor = null, llenas = 10, etiqueta }) {
+  /* La parte se estira solo cuando el tubo ya se ve entero (encima de la barra fija de botones):
+     si la pizarra aparece abajo y luego sube, el estiramiento no se pierde fuera de la vista. */
+  const raiz = useRef(null);
+  const [quieta, setQuieta] = useState(typeof IntersectionObserver !== "undefined");
+  useEffect(() => {
+    const tubo = raiz.current?.querySelector(".p8-tubo");
+    if (!tubo || typeof IntersectionObserver === "undefined") return undefined;
+    const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { setQuieta(false); io.disconnect(); } }, { threshold: 1, rootMargin: "0px 0px -96px 0px" });
+    io.observe(tubo);
+    return () => io.disconnect();
+  }, []);
   const pos = Math.min(Math.max(p, 9), 91);
   const hueco = (v) => (v === "?" ? <span className="p8-hueco">?</span> : v);
   return (
-    <div className="p8-barra" role="img" aria-label={etiqueta}>
+    <div ref={raiz} className={`p8-barra${quieta ? " p8-quieta" : ""}`} role="img" aria-label={etiqueta}>
       <div className="p8-escala" aria-hidden="true">
         <span className="p8-pct" style={{ left: `${pos}%` }}>{hueco(verP === "?" ? "?" : fmt(verP))}&nbsp;%</span>
       </div>
       <div className="p8-tubo" aria-hidden="true">
         <div className="p8-relleno" style={{ width: `${p}%` }} />
         {Array.from({ length: 10 }, (_, k) => (
-          <span key={k} className="p8-celda" data-dentro={k * 10 < p ? "1" : "0"}>
+          <span key={k} className="p8-celda" data-dentro={(k + 1) * 10 <= p ? "1" : k * 10 < p ? "medio" : "0"}>
             {valor != null && k < llenas && <span key={`${valor}-${k}`} className="p8-v" style={{ animationDelay: `${(k % 10) * 90}ms` }}>{fmt(valor)}</span>}
           </span>
         ))}
@@ -127,6 +138,8 @@ const P2_RES = {
     { expresion: "0.15", codigo: "E-base", mensaje: "0,15 es la fracción 21/140. En porcentaje es de cada 100: 0,15 · 100." },
     { expresion: "20/3", codigo: "E-base", mensaje: "Al revés: 140 ÷ 21. La parte va arriba: 21/140, y luego por 100." },
     { expresion: "2000/3", codigo: "E-base", mensaje: "Al revés: 140/21 · 100. La parte (21) va arriba y el todo (140) abajo." },
+    { expresion: "6.67", codigo: "E-base", mensaje: "Al revés: 140 ÷ 21. La parte va arriba: 21/140, y luego por 100." },
+    { expresion: "666.67", codigo: "E-base", mensaje: "Al revés: 140/21 · 100. La parte (21) va arriba y el todo (140) abajo." },
   ],
   mensajes: { error: "Pon los datos en p/100 = B/A: B = 21 (la parte), A = 140 (el todo). Despeja p." },
 };
@@ -186,7 +199,7 @@ function P3Teo({ listo }) {
   useEffect(() => { if (bien) { const t = verAhora(piz.current, "start", suave() ? 1400 : 30); return () => clearTimeout(t); } return undefined; }, [bien]);
   return (
     <>
-      <p className="pc-contexto">{pegar(`${q.rol} El 25 % de los 48 delegados toma vuelo directo.`)}</p>
+      <p className="pc-contexto">{pegar(`${q.rol} El 25 % de los 48 asesores toma vuelo directo. Teo quiere saber cuántos son y escribió esto:`)}</p>
       <div className="pc-fila-mascota pp-teo">
         <Teo tamano={60} titulo="Teo, el pasante" />
         <div className="pc-pizarra pp-razon-grande" aria-label="La libreta de Teo: 25 sobre 100 igual a 48 sobre x; x igual a 192">
@@ -200,7 +213,7 @@ function P3Teo({ listo }) {
         {bien && (
           <div className="pc-pizarra pp-sim">
             <span className="pc-rotulo">El todo es lo que sigue a «de»</span>
-            <BarraCien p={25} B={12} A={48} etiqueta="Barra de 100: el todo, 48 delegados; el 25 % son 12." />
+            <BarraCien p={25} B={12} A={48} etiqueta="Barra de 100: el todo, 48 asesores; el 25 % son 12." />
             <div className="pp-cuentas pp-entra">
               <p><span className="pp-lado">Bien escrita</span><span className="pp-sin-corte"><M t={`\\dfrac{${pct("25")}}{100} = \\dfrac{${parte("B")}}{${todo("48")}} \\Rightarrow ${parte("B")} = ${parte("12")}`} /></span></p>
               <p><span className="pp-lado">La de Teo</span><span className="pp-sin-corte"><M t={`x = 192 > ${todo("48")}`} /></span></p>
@@ -210,7 +223,7 @@ function P3Teo({ listo }) {
       </div>
       {bien && (
         <AlaVistaTras ms={2400}>
-          <p className="pc-porque">«El 25 % <strong>de</strong> los 48»: el todo es lo que sigue a «de». Va abajo, en A. Teo lo puso en B y le salieron 192 con vuelo directo: más que toda la delegación.</p>
+          <p className="pc-porque">«El 25 % <strong>de</strong> los 48»: el todo es lo que sigue a «de». Va abajo, en A. Teo lo puso en B y le salieron 192 con vuelo directo: más que todos los asesores.</p>
           <FinTras ms={1200} listo={listo} />
         </AlaVistaTras>
       )}
@@ -226,6 +239,8 @@ const P4_RES = {
     { expresion: "3000", codigo: "E-base", mensaje: "Falta dividir entre 100: 12 % es 12/100, no 12. Así da 30." },
     { expresion: "262", codigo: "E-base", mensaje: "12 % no son 12 dólares: son 12 de cada 100. Calcula 12/100 · 250." },
     { expresion: "6250/3", codigo: "E-base", mensaje: "Ahí 250 quedó como la parte. Es el todo: el 12 % DE 250. B = 12/100 · 250." },
+    { expresion: "2083.33", codigo: "E-base", mensaje: "Ahí 250 quedó como la parte. Es el todo: el 12 % DE 250. B = 12/100 · 250." },
+    { expresion: "238", codigo: "E-base", mensaje: "12 % no son 12 dólares: son 12 de cada 100. Calcula 12/100 · 250." },
     { expresion: "220", codigo: "E-base", mensaje: "220 es lo que queda para lo demás. Se pide la parte del transporte: el 12 %." },
   ],
   mensajes: { error: "Pon los datos en p/100 = B/A: p = 12, A = 250 (el todo). Despeja B." },
