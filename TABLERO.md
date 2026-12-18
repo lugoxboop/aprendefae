@@ -1,6 +1,6 @@
 # Tablero de la línea de producción de materias
 
-> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-18T12:35:15.101Z.
+> Se regenera solo en cada marca (`node scripts/cola/marcar.mjs`). No se edita a mano. Última: 2026-12-18T13:12:14.857Z.
 > Cómo funciona: `orquestador/conocimiento/linea-de-produccion.md` (en `main`).
 
 Leyenda: ✅ hecha · 🔧 en curso (piezas hechas/total) · ▶ lista para su dueño — esperando la etapa anterior · ⛔ bloqueada
@@ -43,7 +43,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 - proporciones.videos (jane): Sin cupo de voz: ElevenLabs (plan creator) tiene 366 de 122 261 créditos libres (10-dic 18:09 UTC) y un video gasta ~950. El cupo se renueva el 26-dic 11:12 a. m. Bogotá. Se retoma entonces, o antes si Mateo amplía el plan.
 - trigonometria.videos (jane): Sin cupo de voz: ElevenLabs (plan creator) tiene 366 de 122 261 créditos libres (10-dic 18:09 UTC) y un video gasta ~950. El cupo se renueva el 26-dic 11:12 a. m. Bogotá. Se retoma entonces, o antes si Mateo amplía el plan.
 
-<details><summary>Decisiones tomadas por los agentes (97)</summary>
+<details><summary>Decisiones tomadas por los agentes (98)</summary>
 
 - **erwin** · orden: Precálculo no tiene sílabo del profesor: la lista de temas sale del canon de la casa (Stewart, Precálculo 7.ª ed., referencia que ya usa el piloto). Si Mateo sube el sílabo a la carpeta, Erwin ajusta la lista (solo agrega o reordena temas sin trabajo).
 - **erwin** · orden: Tema 1 (factorización) ya tiene plan y 19 Aprender de Noether en el PR #853 (src/precalculo/ y temas/precalculo/factorizacion/plan.md). Noether, en su primer turno, registra factorizacion.plan y factorizacion.aprender como hechas con --ref '#853' en vez de rehacerlas; Erwin migra esas piezas al formato de paquete en la integración.
@@ -136,6 +136,7 @@ Alta: ✅ · Cierre: — · Aviso a Mateo: —
 - **gen** · proporciones.actividades: Un Hacer por fila del plan §4 (12). A-B-C-D solo en h09. Los conceptos y bases nuevos del plan (precalculo/razon, proporcion, regla-de-tres-*, porcentaje, etc.) faltan en el mapa de bases: indexar solo avisa por eso (pedido en #880).
 - **gen** · proporciones.alinear: Solo texto (PR #1096): h03 arranque (P3); h06 nuevo/viejo, filas viejo/nuevo, flechas ↑ D / ↓ I (P7; texto corto por el ancho a 320); h07 parte/todo (P8); h08 cambios sucesivos (P9); h09 cambio porcentual (P10); h10 factor unitario, cancelar, factor de la longitud (P12-P13); h11 cuatro preguntas de P14 (rama #1095). h01, h02, h04, h05, h12 ya alineados.
 - **noether** · proporciones.aprender: P5: cruces de ~0,1 s de fantasmas opacos al salir de una fracción vienen de Expresion común (también en P2 integrada); se aceptan en P5 y se pide el arreglo a Erwin en #1076. P5 queda en Competente en movimiento hasta entonces.
+- **erwin** · proporciones.integrar: Hacer: verificador ronda 1 3/24, ronda 2 24/24 tras arreglos (PR 1099). Aprender P1–P14 verificados al integrarlos.
 - **noether** · proporciones.plan: Regla de tres compuesta, puntos porcentuales y porcentaje al revés (IVA) entran; variación con potencias no (el sílabo no la nombra). Inversa con rectángulo de área fija, no con tabla de razones.
 - **gen** · trigonometria.actividades: Mascota y plan §6: el triángulo y la circunferencia van en la lámina sin mascota; Teo/gato/conejo traen el encargo en la escena (regla maestra + plan).
 - **gen** · trigonometria.actividades: Sin imágenes nuevas: catálogo ya revisado (foco, escalera, mástil, noria, mirador, calculadora, tablero). La rampa metálica parece banca: pedir rampa a Gemini en el próximo lote.

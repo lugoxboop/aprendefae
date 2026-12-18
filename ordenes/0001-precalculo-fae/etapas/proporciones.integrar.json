@@ -2,7 +2,12 @@
   "estado": "en-curso",
   "dueno": "erwin",
   "piezas": [],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-18T13:12:14.853Z",
+      "texto": "Hacer: verificador ronda 1 3/24, ronda 2 24/24 tras arreglos (PR 1099). Aprender P1–P14 verificados al integrarlos."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-18T12:22:17.150Z"
+  "actualizado": "2026-12-18T13:12:14.854Z"
 }
