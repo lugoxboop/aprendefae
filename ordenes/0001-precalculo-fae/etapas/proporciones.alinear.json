@@ -17,8 +17,8 @@
     {
       "id": "h09",
       "titulo": "Cambio porcentual de P10",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1096"
     },
     {
       "id": "h11",
@@ -35,5 +35,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-18T12:09:39.306Z"
+  "actualizado": "2026-12-18T12:09:41.787Z"
 }
