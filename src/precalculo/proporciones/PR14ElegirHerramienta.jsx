@@ -54,18 +54,19 @@ export const HERRAMIENTAS = {
   razon: "Razón (partes de un todo)",
   directa: "Regla de tres directa",
   inversa: "Regla de tres inversa",
+  ninguna: "Ni directa ni inversa",
 };
-const ORDEN_BOTONES = ["directa", "conversion", "razon", "inversa", "porcentaje"];
+const ORDEN_BOTONES = ["directa", "conversion", "razon", "inversa", "porcentaje", "ninguna"];
 
 /* Las cuatro preguntas del diagrama, en orden. La 4 tiene tres salidas. */
 export const NODOS = [
-  { q: "¿Es la misma cantidad en otra unidad?", si: [{ h: "conversion", cuando: "Sí" }] },
+  { q: "¿Es la misma cantidad en otra unidad? (km → m, pesos → dólares)", si: [{ h: "conversion", cuando: "Sí" }] },
   { q: "¿Hay un por ciento?", si: [{ h: "porcentaje", cuando: "Sí" }] },
   { q: "¿Es un todo repartido con una razón a : b?", si: [{ h: "razon", cuando: "Sí" }] },
   { q: "Dos magnitudes. Si una crece, la otra…", si: [
     { h: "directa", cuando: "crece al mismo ritmo (y ÷ x fijo)" },
     { h: "inversa", cuando: "baja, con x · y fijo" },
-    { h: "ninguna", cuando: "otra cosa (un arranque): ni una ni otra" },
+    { h: "ninguna", cuando: "hace otra cosa (hay un arranque)" },
   ] },
 ];
 
@@ -75,7 +76,7 @@ export const NODOS = [
  *   actual: índice de la pregunta en curso (4 = terminado) · salida: herramienta encendida o null
  *   respuestas: { [i]: "no" | "si" } lo ya contestado.
  */
-export function Diagrama({ actual, salida = null, respuestas = {}, compacto = false }) {
+export function Diagrama({ actual, salida = null, respuestas = {}, compacto = false, aqui = null }) {
   const caja = useRef(null);
   const filas = useRef([]);
   const [y, setY] = useState(0);
@@ -94,13 +95,14 @@ export function Diagrama({ actual, salida = null, respuestas = {}, compacto = fa
               <span className="p14-num" aria-hidden="true">{i + 1}</span>
               <div className="p14-nodo">
                 <p className="p14-q">{pegar(n.q)}{respuestas[i] === "no" && <span className="p14-no pp-entra"> No ↓</span>}</p>
-                <ul className="p14-salidas">
+                <ul className="p14-salidas" hidden={!compacto && est === "hecho"}>
                   {n.si.map((s) => (
                     <li key={s.h} data-on={salida === s.h ? "1" : undefined}>
-                      <span className="p14-cuando">{s.cuando} →</span> <strong>{s.h === "ninguna" ? "ni directa ni inversa" : HERRAMIENTAS[s.h]}</strong>
+                      <span className="p14-cuando">{s.cuando} →</span> <strong>{HERRAMIENTAS[s.h]}</strong>
                     </li>
                   ))}
                 </ul>
+                {i === actual && aqui}
               </div>
             </li>
           );
@@ -145,8 +147,8 @@ function P1Mismos({ listo }) {
     <>
       <Enunciado q={q} datos={false}>
         <div className="p14-par">
-          <FichaDatos letra="A" titulo="Guías y delegados" filas={<>3 guías → 24 delegados<br />6 guías → ?</>} />
-          <FichaDatos letra="B" titulo="Guías y minutos" filas={<>3 guías → 24 minutos<br />6 guías → ?</>} />
+          <FichaDatos letra="A" titulo="Guías y delegados" filas={<>3 guías → 24 delegados<br />6 guías → ? delegados</>} />
+          <FichaDatos letra="B" titulo="Guías y minutos" filas={<>3 guías → 24 minutos<br />6 guías → ? minutos</>} />
         </div>
       </Enunciado>
       <div className="pp-pred"><PrediccionVista q={q} onElegir={(o) => setOp((e) => e || o)} /></div>
@@ -204,7 +206,9 @@ function P2Meseros({ listo }) {
   const [ver, setVer] = useState(false);
   const diag = useRef(null);
   const abajo = useRef(null);
-  const avanzar = () => { setPaso((p) => p + 1); verAhora(diag.current, "start", 60); };
+  const pasoRef = useRef(null);
+  const avanzar = () => setPaso((p) => p + 1);
+  useEffect(() => { if (paso > 0 && paso < 3) { const t = verAhora(pasoRef.current, "end", suave() ? 750 : 30); return () => clearTimeout(t); } return undefined; }, [paso]);
   useEffect(() => {
     if (!bien) return undefined;
     const t0 = verAhora(diag.current, "start", suave() ? 1500 : 30);
@@ -218,14 +222,13 @@ function P2Meseros({ listo }) {
       <p className="pc-contexto">{pegar("Un ejemplo resuelto. La ficha baja pregunta por pregunta y se detiene en el primer «sí».")}</p>
       <FichaMeseros />
       <div ref={diag} style={{ scrollMarginTop: 8 }}>
-        <Diagrama actual={paso} respuestas={resp} salida={ver ? "inversa" : null} />
+        <Diagrama actual={paso} respuestas={resp} salida={ver ? "inversa" : null} aqui={paso < 3 && (
+          <div className="p14-paso p14-aqui" ref={pasoRef} style={{ scrollMarginBottom: 96 }}>
+            <p className="p14-nota pp-entra" key={paso}>{pegar(NOTAS_P2[paso])}</p>
+            <button type="button" className="pc-boton pc-boton-chico" onClick={avanzar}>Siguiente pregunta</button>
+          </div>
+        )} />
       </div>
-      {paso < 3 && (
-        <div className="p14-paso">
-          <p className="p14-nota pp-entra" key={paso}>{pegar(NOTAS_P2[paso])}</p>
-          <button type="button" className="pc-boton" onClick={avanzar}>Siguiente pregunta</button>
-        </div>
-      )}
       {paso === 3 && (
         <div className="p14-paso">
           <Autoexplicacion q={Q("pr14-q2")} onBien={() => setBien(true)} />
@@ -274,11 +277,12 @@ function P3Pasaje({ listo }) {
   const [bien, setBien] = useState(false);
   const diag = useRef(null);
   const campo = useRef(null);
+  const pasoRef = useRef(null);
   const responder = (r) => {
     const n = P3_SINO[actual];
     if (r !== n.bien) { setDicho({ i: actual, r }); return; }
     setDicho(null);
-    if (actual === 0) { setActual(1); verAhora(diag.current, "start", 60); } else { setSalida("porcentaje"); }
+    if (actual === 0) { setActual(1); verAhora(pasoRef.current, "end", suave() ? 750 : 30); } else { setSalida("porcentaje"); }
   };
   useEffect(() => { if (salida) { const t = verAhora(campo.current, "start", suave() ? 1400 : 30); return () => clearTimeout(t); } return undefined; }, [salida]);
   return (
@@ -289,18 +293,16 @@ function P3Pasaje({ listo }) {
         <p className="p14-fd">Costaba 800 dólares<br />Subió un 15 %</p>
       </div>
       <div ref={diag} style={{ scrollMarginTop: 8 }}>
-        <Diagrama actual={salida ? 1 : actual} respuestas={actual >= 1 ? { 0: "no" } : {}} salida={salida} />
-      </div>
-      {!salida && (
-        <div className="p14-paso" role="group" aria-label={`Pregunta ${actual + 1}: ${NODOS[actual].q}`}>
-          <p className="p14-preg">{actual + 1}. {pegar(NODOS[actual].q)}</p>
-          <div className="p14-sino">
-            <button type="button" className="pc-opcion" onClick={() => responder("si")}>Sí</button>
-            <button type="button" className="pc-opcion" onClick={() => responder("no")}>No</button>
+        <Diagrama actual={salida ? 1 : actual} respuestas={actual >= 1 ? { 0: "no" } : {}} salida={salida} aqui={!salida && (
+          <div className="p14-paso p14-aqui" ref={pasoRef} style={{ scrollMarginBottom: 96 }} role="group" aria-label={`Pregunta ${actual + 1}: tu respuesta`}>
+            <div className="p14-sino">
+              <button type="button" className="pc-opcion" onClick={() => responder("si")}>Sí</button>
+              <button type="button" className="pc-opcion" onClick={() => responder("no")}>No</button>
+            </div>
+            {dicho && dicho.i === actual && <Abajo key={`${actual}${dicho.r}`}><Banda tipo="error">{P3_SINO[actual].mal}</Banda></Abajo>}
           </div>
-          {dicho && dicho.i === actual && <Abajo key={`${actual}${dicho.r}`}><Banda tipo="error">{P3_SINO[actual].mal}</Banda></Abajo>}
-        </div>
-      )}
+        )} />
+      </div>
       <div ref={campo} style={{ scrollMarginTop: 12, scrollMarginBottom: 96 }}>
         {salida && (
           <>
@@ -325,21 +327,23 @@ function P3Pasaje({ listo }) {
 /* ── P4 · Mezclados + ficha ──────────────────────────────────────────── */
 const nro = (respuesta, alAcertar, errores, error) => ({ respuesta, pideFactorizada: false, alAcertar, errores, mensajes: { error } });
 const MEZCLA = [
-  { q: "pr14-q4", h: "directa", titulo: "Las pizzas", datos: <>30 delegados → 12 pizzas<br />45 delegados → ?</>,
+  { q: "pr14-q4", h: "directa", titulo: "Las pizzas", datos: <>30 delegados → 12 pizzas<br />45 delegados → ? pizzas</>,
     pista: "Mira la pregunta 4: con más delegados, ¿se piden más pizzas, al mismo ritmo?",
     res: nro("18", "Eso: 12 · 45 ÷ 30 = 18 pizzas. Por cada 10 delegados, 4 pizzas.", [
       { expresion: "8", codigo: "E-P4", mensaje: "8 sale de la inversa (30 · 12 ÷ 45). Con más delegados se piden MÁS pizzas: es directa." },
       { expresion: "27", codigo: "E-P2", mensaje: "27 suma 15 a 12, como suben los delegados. La razón se conserva multiplicando: 12 · 45 ÷ 30." },
     ], "Más delegados, más pizzas al mismo ritmo: 12 · 45 ÷ 30.") },
-  { q: "pr14-q5", h: "conversion", titulo: "El hotel", datos: <>4,5 km del centro<br />1 km = 1 000 m</>,
+  { q: "pr14-q5", h: "conversion", titulo: "El hotel", datos: <>4,5 km → ? m</>,
     pista: "Mira la pregunta 1: la distancia es la misma; solo cambia la unidad.",
+    tambien: "Con regla de tres también sale, pero la pregunta 1 ya dice «sí»: es la misma distancia en otra unidad. El primer «sí» manda: conversión.",
     res: nro("4500", "Eso: 4,5 · 1 000 = 4 500 m. La misma distancia en una unidad más pequeña: más metros.", [
       { expresion: "4.5", codigo: "E-P10", mensaje: "Si escribiste 4.500 con punto de miles, escríbelo sin punto: 4500. Si no, falta multiplicar por 1 000." },
       { expresion: "0.0045", codigo: "E-P10", mensaje: "Dividiste. El metro es más pequeño que el km: salen MÁS metros. Se multiplica." },
       { expresion: "450", codigo: "E-P10", mensaje: "450 usa el factor 100. De km a m el factor es 1 000: 4,5 · 1 000." },
     ], "1 km = 1 000 m: multiplica 4,5 por 1 000.") },
-  { q: "pr14-q6", h: "razon", titulo: "La delegación", datos: <>35 personas<br />negociadores : asesores = 3 : 4</>,
-    pista: "Mira la pregunta 3: un todo de 35 personas repartido con una razón 3 : 4.",
+  { q: "pr14-q6", h: "razon", titulo: "La delegación", datos: <>35 personas<br />negociadores : asesores<br />= 3{"\u00A0:\u00A0"}4</>,
+    pista: "Mira la pregunta 3: un todo de 35 personas repartido con una razón 3\u00A0:\u00A04.",
+    tambien: "Con regla de tres también sale, pero la pregunta 3 ya dice «sí»: un todo repartido con una razón. El primer «sí» manda: razón.",
     res: nro("20", "Eso: 3 + 4 = 7 partes iguales de 5 personas. Asesores: 4 · 5 = 20.", [
       { expresion: "15", codigo: "E-P1", mensaje: "15 son los negociadores (3 partes de 5). Los asesores son 4 partes." },
       { expresion: "46.67", codigo: "E-P1", mensaje: "Así tomaste 4/3 de 35. Asesores es 4 de 7 partes: 4/7 de 35." },
@@ -367,13 +371,13 @@ function Mezclado({ item, n, total, onFin }) {
         <p className="p14-fd">{item.datos}</p>
       </div>
       <Enunciado q={q} datos={false} />
-      <p className="p14-preg">Primero, ¿qué herramienta resuelve esta ficha?</p>
-      <div className="p14-herr" role="group" aria-label="Las cinco herramientas">
+      <p className="p14-preg">Primero, baja por las cuatro preguntas: ¿qué herramienta da el primer «sí»?</p>
+      <div className="p14-herr" role="group" aria-label="Las herramientas del diagrama">
         {ORDEN_BOTONES.map((h) => (
           <button key={h} type="button" className="pc-opcion" aria-pressed={elegida === h} disabled={ok} data-bien={ok && h === item.h ? "1" : undefined} onClick={() => elegir(h)}>{HERRAMIENTAS[h]}</button>
         ))}
       </div>
-      {elegida && !ok && <Abajo key={elegida}><Banda tipo="error">{item.pista}</Banda></Abajo>}
+      {elegida && !ok && <Abajo key={elegida}><Banda tipo="error">{(elegida === "directa" && item.tambien) || item.pista}</Banda></Abajo>}
       {ok && (
         <AlaVista>
           <Banda tipo="bien">{`Sí: ${HERRAMIENTAS[item.h].toLowerCase()}. Primer «sí» en la pregunta ${nodo + 1}. Ahora, el número.`}</Banda>
