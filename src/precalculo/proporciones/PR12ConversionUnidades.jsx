@@ -285,7 +285,7 @@ function P3Bus({ listo }) {
   const q = Q("pr12-q6");
   return (
     <Caso contexto={`${q.rol} ${q.situacion}`} pasos={PASOS_P3} listo={listo}
-      cierre={{ tex: [`${par(`15\\,\\dfrac{${MT}}{${SG}}`)} \\cdot ${fa("3\\,600")}\\,\\dfrac{${SG}}{${HR}}`, `= ${lle(`54\\,000\\,\\dfrac{${MT}}{${HR}}`)} = ${lle(`54\\,\\dfrac{${KM}}{${HR}}`)}`],
+      cierre={{ tex: [`${par(`15\\,\\dfrac{${MT}}{${SG}}`)} \\cdot ${fa("3\\,600")}\\,\\dfrac{${par(SG)}}{${lle(HR)}}`, `= ${lle(`54\\,000\\,\\dfrac{${MT}}{${HR}}`)} = ${lle(`54\\,\\dfrac{${KM}}{${HR}}`)}`],
         texto: "De vuelta: 15 m cada segundo, por los 3 600 segundos de una hora, son 54 000 m por hora: 54 km/h." }} />
   );
 }
@@ -311,7 +311,7 @@ function P4Solo({ listo }) {
         <AlaVista>
           <div className="pc-pizarra pp-sim p12-piz">
             <span className="pc-rotulo">La conversión</span>
-            <p className="p12-linea pp-sin-corte"><M t={`${par(`85\\,\\htmlClass{t-fac}{\\cancel{${DOLS}}}`)} \\cdot \\dfrac{${fa(4)}\\,${lle(MP)}}{${fa(1)}\\,\\htmlClass{t-fac}{\\cancel{${DOL}}}}`} /></p>
+            <p className="p12-linea pp-sin-corte"><M t={`${par("85")}\\,\\htmlClass{t-fac}{\\cancel{${par(DOLS)}}} \\cdot \\dfrac{${fa(4)}\\,${lle(MP)}}{${fa(1)}\\,\\htmlClass{t-fac}{\\cancel{${par(DOL)}}}}`} /></p>
             <p className="p12-linea pp-sin-corte"><M t={`= ${lle(`340\\,${MP}`)}`} /></p>
             <div className="pp-cuentas">
               <p><span className="pp-lado">Quitar</span><span>dólares: el factor lleva dólar abajo</span></p>
