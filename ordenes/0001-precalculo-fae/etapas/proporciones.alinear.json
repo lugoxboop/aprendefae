@@ -33,7 +33,12 @@
       "ref": "#1096"
     }
   ],
-  "decisiones": [],
+  "decisiones": [
+    {
+      "fecha": "2026-12-18T12:09:49.322Z",
+      "texto": "Solo texto (PR #1096): h03 arranque (P3); h06 nuevo/viejo, filas viejo/nuevo, flechas ↑ D / ↓ I (P7; texto corto por el ancho a 320); h07 parte/todo (P8); h08 cambios sucesivos (P9); h09 cambio porcentual (P10); h10 factor unitario, cancelar, factor de la longitud (P12-P13); h11 cuatro preguntas de P14 (rama #1095). h01, h02, h04, h05, h12 ya alineados."
+    }
+  ],
   "bloqueo": null,
-  "actualizado": "2026-12-18T12:09:46.887Z"
+  "actualizado": "2026-12-18T12:09:49.322Z"
 }
