@@ -44,7 +44,7 @@ export default function H08LibretaPorcentajes({ pieza, terminar, onFallo }) {
     <LibretaError id={pieza?.id ?? "pc-pr-h08-libreta-porcentajes"} paginas={PAGINAS} terminar={terminar} onFallo={onFallo}
       papel="coordinador de logística de la delegación"
       portada={{ objetos: ["sobre-boleto", "calculadora"], reto: "Toca la primera línea con error y corrígela.",
-        contexto: "El pasante llevó los precios del viaje en su libreta. A veces suma porcentajes que se multiplican o quita el IVA sobre el total." }}
+        contexto: "El pasante llevó los precios del viaje en su libreta. A veces suma los % de cambios sucesivos o quita el IVA sobre el total." }}
       pistaNoError="Sí hay un error. ¿Sobre qué base se calculó cada porcentaje?" />
   );
 }

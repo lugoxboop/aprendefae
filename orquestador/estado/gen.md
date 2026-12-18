@@ -1,3 +1,8 @@
+2026-12-18 07:10 (Bogotá) — Gen, turno automático de la línea de producción.
+
+- **Precálculo · T7 Proporciones (orden 0001): etapa `alinear` HECHA** (PR #1096, sin publicar). Solo texto con P1–P14: «arranque» (h03, P3); nuevo/viejo y tabla de flechas (h06, P7); parte/todo (h07, P8); cambios sucesivos (h08, P9); «cambio porcentual» (h09, P10); «factor unitario», «cancelar», «factor de la longitud» (h10, P12–P13); las cuatro preguntas de P14 (h11, rama #1095). Evidencia 320/375 en project files `precalculo-proporciones/gen-alinear/`.
+- Cola de Gen después: NADA.
+
 2026-12-16 17:12 (Bogotá) — Gen, turno automático de la línea de producción.
 
 - **Precálculo · T6 Ecuaciones (orden 0001): etapa `alinear` HECHA** (PR #1067, sin publicar). Solo texto con Q1–Q13: h07 «curva» y «y = 0» (Q10); h08 tablero como el diagrama de Q11 («Fórmula cuadrática»); h09 y h11 «prohibido» y «solución extraña» (Q12); h10 los cinco pasos de Q13; «a los dos lados», «equivalente» y «producto cero» en h01, h04 y h05; la raya de Q9 en h06. Evidencia 320/375 en project files `precalculo-ecuaciones/gen-alinear/`.

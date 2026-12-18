@@ -26,6 +26,22 @@
   ],
   "piezas": [
     {
+      "id": "pc-de-a01-intervalos",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Intervalos",
+      "concepto": "precalculo/intervalos",
+      "subtema": "intervalos",
+      "orden": 1,
+      "bases": [
+        "precalculo/enteros",
+        "precalculo/conjuntos-numericos"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a01-intervalos.jsx"
+    },
+    {
       "id": "pc-de-h01-tres-formas",
       "tipo": "hacer",
       "formato": "componente",

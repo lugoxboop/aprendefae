@@ -48,3 +48,23 @@
 | [x] | pc-pr-h10-cambia-unidad | P12–P13 | Cambia la unidad | Elegir el factor que cancela y escribir | medio |
 | [x] | pc-pr-h11-saber-pro | P14 | Problema tipo Saber Pro | Elegir la herramienta y escribir | difícil |
 | [x] | pc-pr-h12-repaso-mezclado | T6–T7 | Repaso mezclado | Escribir, tipos mezclados | medio |
+
+## Alineación con los Aprender P1–P14 (etapa `proporciones.alinear`, 18-dic)
+
+Solo texto; ids, puntajes, ítems y respuestas intactos. P14 comparado en la rama de #1095.
+Comprobado a 320 y 375 px (sin desborde horizontal, sin errores) en h03, h06, h09, h10 y h11.
+
+- **h03 · P3:** el costo fijo del taxi y del hotel se nombra **arranque**, como P3 (retros y el gato).
+- **h06 · P7:** fracciones **nuevo/viejo** (directa) y **viejo/nuevo** (inversa), filas «viejo» y
+  «nuevo»; «cada magnitud se compara con la incógnita, una a la vez, con las demás fijas»; las
+  flechas son ↑ D / ↓ I respecto de la incógnita, como la tabla de flechas de P7 (texto corto por
+  el ancho a 320 con cuatro columnas).
+- **h07 · P8:** «la **parte**» y «el **todo**» en vez de «total» en las retros de visa y anticipo.
+- **h08 · P9:** «los % de **cambios sucesivos**» en el contexto.
+- **h09 · P10:** «cambio relativo» → **cambio porcentual** (contexto y tres retros).
+- **h10 · P12–P13:** **factor unitario** y **cancelar** la unidad (contexto, reto, consigna, una
+  retro); «factor lineal» → **factor de la longitud**, como P13.
+- **h11 · P14:** el contexto remite a las **cuatro preguntas** del diagrama de P14 (unidad, por
+  ciento, razón, cómo se mueven). Los nombres de las herramientas ya eran los mismos.
+- h01, h02, h04, h05 y h12 ya usaban las palabras de P1, P2, P5 y P6 (razón por cociente,
+  se conserva multiplicando, «¿sube o baja?», producto de cada fila): sin cambios.
