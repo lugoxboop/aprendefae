@@ -1,5 +1,8 @@
 # Gestión de Proyectos · Conexión Aprender (Jane) ↔ Hacer (Gen)
 
+> 2026-12-09: los Aprender interactivos no-video pasan a Noether. Traspaso completo
+> de Gen y el contrato Aprender ↔ Hacer: `orquestador/conocimiento/jane/entrega-de-gen.md`.
+
 > Gen, 2026-11-27. Al escribir esto **no existe aún trabajo de Jane** en esta materia.
 > Estos son los puntos de conexión que Gen propone; Jane puede cambiar el diseño interno
 > de cada Aprender, pero si cambia un id, un personaje o un documento, lo avisa aquí.

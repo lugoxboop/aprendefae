@@ -34,7 +34,7 @@
 ## Pendientes
 - Parada corta: enviar a Mateo 3 voces de prueba de ElevenLabs (misma frase) y esperar que elija una; luego usar esa en todos los videos.
 - Llevar aquí los minutos de ElevenLabs usados en el mes (plan gratuito ≈10 min).
-- Recibir de Gen, por escrito en el repo, lo que lleva de Aprender (diagnóstico, diseños y avances).
+- ~~Recibir de Gen lo que lleva de Aprender~~ → entregado el 2026-12-09 en `orquestador/conocimiento/jane/entrega-de-gen.md` (Gen). Lo interactivo no-video pasa a Noether.
 
 ## Lo que aprendí que no hay que repetir
 -
