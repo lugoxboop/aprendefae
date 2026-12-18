@@ -5,8 +5,8 @@
     {
       "id": "h06",
       "titulo": "Nuevo/viejo y tabla de flechas de P7",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1096"
     },
     {
       "id": "h10",
@@ -35,5 +35,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-18T12:09:32.785Z"
+  "actualizado": "2026-12-18T12:09:36.918Z"
 }
