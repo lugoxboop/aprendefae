@@ -29,13 +29,13 @@ export const FICHAS = [
   { id: "c2", titulo: "Días que alcanza la comida", x: "delegados", y: "días", puntos: [[10, 12], [20, 6], [30, 4]], tipo: "inversa",
     retro: { inversa: "x · y = 120 siempre: la comida total no cambia.", directa: "Más delegados, MENOS días: y ÷ x no es fijo.", ninguna: "Sí hay constante: x · y = 120 en las tres filas." } },
   { id: "c3", titulo: "El taxi al aeropuerto", x: "km", y: "miles de pesos", puntos: [[2, 10], [4, 16], [6, 22]], tipo: "ninguna", corte: 4,
-    retro: { ninguna: "Crecen juntas, pero hay banderazo: ni y ÷ x ni x · y es fijo.", directa: "Crecen juntas, pero 10 ÷ 2 = 5 y 16 ÷ 4 = 4: no es fijo.", inversa: "x · y da 20, 64, 132: no es fijo." } },
+    retro: { ninguna: "Crecen juntas, pero hay un arranque (banderazo): ni y ÷ x ni x · y es fijo.", directa: "Crecen juntas, pero 10 ÷ 2 = 5 y 16 ÷ 4 = 4: no es fijo.", inversa: "x · y da 20, 64, 132: no es fijo." } },
   { id: "c4", titulo: "El bus a la sede", x: "km por hora", y: "horas", puntos: [[40, 3], [60, 2], [120, 1]], tipo: "inversa",
     retro: { inversa: "x · y = 120 km siempre: la distancia no cambia.", directa: "Más velocidad, MENOS horas: y ÷ x cambia.", ninguna: "Sí hay constante: x · y = 120 en las tres filas." } },
   { id: "c5", titulo: "Gasolina del bus", x: "litros", y: "km", puntos: [[5, 60], [10, 120], [15, 180]], tipo: "directa",
     retro: { directa: "y ÷ x = 12 km por litro en todas: directa.", inversa: "x · y cambia; lo fijo es y ÷ x = 12.", ninguna: "Sí hay constante: y ÷ x = 12 en las tres filas." } },
   { id: "c6", titulo: "Hotel con tarifa de aseo", x: "noches", y: "miles de pesos", puntos: [[1, 150], [2, 250], [3, 350]], tipo: "ninguna", corte: 50,
-    retro: { ninguna: "Hay un cobro fijo de aseo: ni y ÷ x ni x · y es fijo.", directa: "150, 125, 116,7 por noche: y ÷ x no es fijo (hay aseo).", inversa: "x · y da 150, 500, 1050: no es fijo." } },
+    retro: { ninguna: "Hay un arranque, el aseo: ni y ÷ x ni x · y es fijo.", directa: "150, 125, 116,7 por noche: y ÷ x no es fijo (hay aseo).", inversa: "x · y da 150, 500, 1050: no es fijo." } },
 ];
 
 const CSS = `
@@ -153,7 +153,7 @@ export default function H03DirectaInversa({ pieza, terminar, onFallo }) {
         <div className="ea-comprueba of-cae" data-comprueba>
           <Gato tamano={70} animo="feliz" />
           <p className="of-texto" style={{ fontSize: 14.5 }}>
-            {f.tipo === "directa" ? "Recta que sale del 0: y ÷ x fijo." : f.tipo === "inversa" ? "Curva que baja: x · y fijo." : "Recta que NO sale del 0: no es proporcional."}
+            {f.tipo === "directa" ? "Recta que sale del 0: y ÷ x fijo." : f.tipo === "inversa" ? "Curva que baja: x · y fijo." : "Recta que NO sale del 0 (hay arranque): no es proporcional."}
           </p>
         </div>
       )}

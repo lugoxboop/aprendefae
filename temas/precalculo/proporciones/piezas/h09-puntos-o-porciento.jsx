@@ -22,12 +22,12 @@ export const ITEMS = [
       { id: "o1", texto: "Subió 2 puntos porcentuales.", retro: "12 − 10 = 2 puntos porcentuales." },
       { id: "o2", texto: "Subió 2 %.", retro: "Un 2 % de 10 es 0,2: llegaría a 10,2 %, no a 12 %." },
       { id: "o3", texto: "Subió 12 %.", retro: "12 % es el nivel nuevo, no el cambio." },
-      { id: "o4", texto: "Subió 20 puntos porcentuales.", retro: "20 es el cambio relativo; en puntos son 2." }] },
+      { id: "o4", texto: "Subió 20 puntos porcentuales.", retro: "20 es el cambio porcentual; en puntos son 2." }] },
   { id: "a2", titulo: "El mismo desempleo", objeto: "pantalla-proyeccion", antes: 10, ahora: 12, unidad: "%", caso: "El mismo informe: el desempleo pasó de 10 % a 12 %.",
     pregunta: "¿En qué porcentaje subió el desempleo?", correcta: "o1",
     opciones: [
       { id: "o1", texto: "20 %", retro: "(12 − 10) ÷ 10 = 0,2 = 20 %." },
-      { id: "o2", texto: "2 %", retro: "2 son los puntos; el cambio relativo es 2 ÷ 10." },
+      { id: "o2", texto: "2 %", retro: "2 son los puntos; el cambio porcentual es 2 ÷ 10." },
       { id: "o3", texto: "16,7 %", retro: "Dividiste entre el valor nuevo; se divide entre el anterior." },
       { id: "o4", texto: "12 %", retro: "12 % es el nivel nuevo, no el cambio." }] },
   { id: "a3", titulo: "La inflación", objeto: "termometro-pared", antes: 5, ahora: 4, unidad: "%", caso: "La inflación del país sede bajó de 5 % a 4 %.",
@@ -36,7 +36,7 @@ export const ITEMS = [
       { id: "o1", texto: "Bajó 1 punto porcentual: un 20 %.", retro: "5 − 4 = 1 punto; 1 ÷ 5 = 20 %." },
       { id: "o2", texto: "Bajó 1 %.", retro: "Bajó 1 punto; en por ciento bajó 20 %." },
       { id: "o3", texto: "Bajó 1 punto porcentual: un 25 %.", retro: "Dividiste entre 4, el nuevo; es 1 ÷ 5 = 20 %." },
-      { id: "o4", texto: "Bajó 20 puntos porcentuales.", retro: "20 es el cambio relativo; en puntos es 1." }] },
+      { id: "o4", texto: "Bajó 20 puntos porcentuales.", retro: "20 es el cambio porcentual; en puntos es 1." }] },
   { id: "a4", titulo: "Inscritos a la cumbre", objeto: "fajo-formularios", antes: 40, ahora: 50, unidad: " delegados", caso: "Los delegados inscritos pasaron de 40 a 50.",
     pregunta: "¿Cuál fue el cambio porcentual?", correcta: "o1",
     opciones: [
@@ -88,7 +88,7 @@ export default function H09PuntosOPorciento({ pieza, terminar, onFallo }) {
       <Portada id={id} css={CSS_EA + CSS_PR} onEmpezar={() => setEmpezado(true)}
         escena={<Escena izq={{ id: "pantalla-proyeccion", alto: 96 }} mascota={<Teo tamano={165} style={{ flex: "none", margin: "0 -4px" }} />} der={{ id: "fajo-formularios", alto: 72 }} alto={210} />}
         papel="coordinador de logística de la delegación"
-        contexto="La delegación lee los informes de la cumbre. Un cambio se mide en puntos porcentuales (la resta) o en por ciento (la resta ÷ el anterior)."
+        contexto="La delegación lee los informes de la cumbre. Un cambio se mide en puntos porcentuales (la resta) o como cambio porcentual (la resta ÷ el anterior)."
         reto="Elige cómo se dice bien cada cambio." />
     );
   }
