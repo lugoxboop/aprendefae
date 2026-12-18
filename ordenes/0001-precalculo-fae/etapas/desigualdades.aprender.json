@@ -11,8 +11,8 @@
     {
       "id": "D2",
       "titulo": "Unión e intersección",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1101"
     },
     {
       "id": "D3",
@@ -83,5 +83,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-18T12:35:15.099Z"
+  "actualizado": "2026-12-18T14:31:11.625Z"
 }
