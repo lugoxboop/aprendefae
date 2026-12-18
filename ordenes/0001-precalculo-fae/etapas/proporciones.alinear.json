@@ -11,8 +11,8 @@
     {
       "id": "h10",
       "titulo": "Factor unitario y factor de la longitud (P12-P13)",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1096"
     },
     {
       "id": "h09",
@@ -35,5 +35,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-18T12:09:36.918Z"
+  "actualizado": "2026-12-18T12:09:39.306Z"
 }
