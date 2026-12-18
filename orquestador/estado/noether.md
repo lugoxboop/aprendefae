@@ -1,4 +1,8 @@
-2026-12-17 17:38 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+2026-12-17 19:50 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Turno 2026-12-17 19:46 · Precálculo T7 · rama claude/project-thread-oc63v3 (base = main, con P11 ya integrado en #1090), PR sin publicar
+- **P12 Conversión de unidades** hecho y marcado (12/14). Ejemplo resuelto que se retira con factores unitarios: la unidad se tacha arriba y abajo (raya que se traza) y se va; pesos → dólares (900 mil → 225, tasa inventada 4 mil), km → m (2,4 → 2 400), km/h → m/s (54 → 15), tú solo 85 dólares → 340 mil pesos + ficha. Frío: q1 y q2 reescritas, resto PASA 1.ª; verificador: 2 rondas, arreglos comprobados. Videos /mnt/project-files/precalculo/pr12-conversion-unidades-*.mp4.
+- Siguiente: P13 unidades de área y volumen (predice y revela: 1 m² = 10 000 cm²).
 
 ## Turno 2026-12-17 17:10 · Precálculo T7 · rama claude/project-thread-3odgjb (base = rama de P10, #1087), PR #1089 sin publicar
 - **P11 Porcentaje al revés** hecho y marcado (11/14). Quitar el IVA dividiendo entre 1,19, no restando el 19 % del total: la cena 714 → 600 con dos tramos de la misma escala y la marca de la base; simulador «ida y vuelta» (100 − p²/100); Teo 952 · 0,81; tú solo 833 → 700 + ficha. `Ida`, `Mal` y `sinPorcentaje` exportados para P14. Frío PASA (q1 3.ª, q3 4.ª); verificador: arreglos de la 1.ª y 2.ª aplicados y comprobados. Videos /mnt/project-files/precalculo/pr11-porcentaje-al-reves-*.mp4.

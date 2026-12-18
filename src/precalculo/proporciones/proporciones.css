@@ -308,3 +308,28 @@
 .pc .p11-libreta { font-size: 18px; }
 /* Integración T7 · a 320 en la plantilla: la cuenta de Teo de P11 cabe en su tarjeta y los «60» de las cintas no tocan los separadores */
 @media (max-width: 359px) { .pc .p11-libreta { font-size: 16px; } .pc .p9-v { font-size: 12px; } }
+
+/* ── P12 · conversión de unidades ── */
+.pc .p12-piz { display: grid; gap: 10px; min-width: 0; }
+.pc .p12-piz .pc-rotulo { font-size: 14px; }
+.pc .p12-unos { display: grid; gap: 10px; justify-items: center; font-size: 19px; }
+.pc .p12-igualdad { margin: 0; }
+.pc .p12-dos { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 28px; }
+.pc .p12-linea { margin: 0; text-align: center; font-size: 18px; }
+.pc .p12-piz .fr-fp-resto { color: var(--pc-ink); }
+@media (max-width: 360px) {
+  .pc .p12-unos, .pc .p12-linea { font-size: 17px; }
+}
+.pc .p12-piz .fr3-paso-n { font-size: 14px; width: 22px; height: 22px; }
+.pc .p12-resto { margin: 0; min-height: 1.7em; text-align: center; font-size: 19px; }
+.pc .p12-resto-in { display: inline-block; animation: p12-entra 420ms cubic-bezier(.3,.9,.4,1) 200ms both; }
+/* La unidad tachada que se va conserva su raya (el fantasma de Expresion no la trae). */
+.pc .p12-piz .fr-fp .pc-fantasma.t-lin::after { content: ""; position: absolute; left: -2px; right: -2px; top: 36%; border-top: 2.5px solid var(--t-fac); transform: rotate(-9deg); }
+/* La raya se traza, después de que entra el factor (≈ 600 ms del fundido de Expresion). */
+.pc .p12-piz .fr-fp .pc-tachado::after { transform-origin: left center; top: 60%; animation: p12-raya 360ms ease-out 650ms both; }
+@keyframes p12-raya { from { transform: rotate(-6deg) scaleX(0); } to { transform: rotate(-6deg) scaleX(1); } }
+@keyframes p12-entra { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .pc .p12-piz .fr-fp .pc-tachado::after, .pc .p12-resto-in { animation: none; }
+}
+@media (max-width: 360px) { .pc .p12-resto { font-size: 17px; } }

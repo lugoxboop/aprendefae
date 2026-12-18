@@ -7309,6 +7309,21 @@ export const PAQUETES = {
         "archivo": "piezas/a11-porcentaje-inverso.jsx"
       },
       {
+        "id": "pc-pr-a12-conversion-unidades",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Conversión de unidades",
+        "concepto": "precalculo/conversion-unidades",
+        "subtema": "conversion-de-unidades",
+        "orden": 12,
+        "bases": [
+          "precalculo/producto-fracciones"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/a12-conversion-unidades.jsx"
+      },
+      {
         "id": "pc-pr-h01-arma-delegacion",
         "tipo": "hacer",
         "formato": "componente",
@@ -14320,6 +14335,7 @@ export const COMPONENTES = {
   "pc-pr-a09-aumentos-descuentos": () => import("../../temas/precalculo/proporciones/piezas/a09-aumentos-descuentos.jsx"),
   "pc-pr-a10-cambio-porcentual": () => import("../../temas/precalculo/proporciones/piezas/a10-cambio-porcentual.jsx"),
   "pc-pr-a11-porcentaje-inverso": () => import("../../temas/precalculo/proporciones/piezas/a11-porcentaje-inverso.jsx"),
+  "pc-pr-a12-conversion-unidades": () => import("../../temas/precalculo/proporciones/piezas/a12-conversion-unidades.jsx"),
   "pc-pr-h01-arma-delegacion": () => import("../../temas/precalculo/proporciones/piezas/h01-arma-delegacion.jsx"),
   "pc-pr-h02-tabla-razones": () => import("../../temas/precalculo/proporciones/piezas/h02-tabla-razones.jsx"),
   "pc-pr-h03-directa-inversa": () => import("../../temas/precalculo/proporciones/piezas/h03-directa-inversa.jsx"),
