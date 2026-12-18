@@ -26,7 +26,7 @@ const { chromium } = require('playwright');
   await boton('Listo', 2600); await s('p1-cierre');
   // P2 · te falta un paso: km a m
   await sig(); await s('p2');
-  await boton('Porque 1 000 m y 1 km son la misma distancia: vale 1', 2400); await s('p2-porque');
+  await boton('Porque 1 000 m y 1 km son la misma distancia: el factor vale 1', 2400); await s('p2-porque');
   await paso('p2-multiplica'); await paso('p2-tacha'); await paso('p2-hueco');
   await escribir('Tu respuesta', '240'); await s('p2-error');
   await escribir('Tu respuesta', '2400', 2400); await s('p2-bien');

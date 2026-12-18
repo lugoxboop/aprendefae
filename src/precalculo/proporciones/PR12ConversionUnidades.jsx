@@ -70,7 +70,7 @@ function Pasos({ pasos, onFin }) {
   }, [i, espera]);
   useEffect(() => {
     if (!p.pregunta && !p.hueco) return undefined;
-    const t = setTimeout(() => preg.current?.scrollIntoView({ block: "nearest", behavior: suave() ? "smooth" : "auto" }), 900);
+    const t = setTimeout(() => preg.current?.scrollIntoView({ block: "nearest", behavior: suave() ? "smooth" : "auto" }), i === 0 ? 1900 : 900);
     return () => clearTimeout(t);
   }, [i]); // eslint-disable-line react-hooks/exhaustive-deps
   const avanzar = () => {
@@ -84,7 +84,10 @@ function Pasos({ pasos, onFin }) {
         <span className="pc-rotulo"><span className="fr3-paso-n">{i + 1}</span> {p.titulo}</span>
         {p.vista
           ? p.vista
-          : <FraccionPasos numP={p.numP} denP={p.denP} resto={p.resto} lecturaNum={p.ln} lecturaDen={p.ld} />}
+          : <>
+            <FraccionPasos numP={p.numP} denP={p.denP} lecturaNum={p.ln} lecturaDen={p.ld} />
+            <p className="p12-resto pp-sin-corte" aria-live="polite">{p.resto && <span key={p.resto} className="p12-resto-in"><M t={p.resto} /></span>}</p>
+          </>}
       </div>
       <p className="pc-porque" key={`p${i}`}>{pegar(p.porque)}</p>
       {(p.pregunta || p.hueco) && (
@@ -135,7 +138,8 @@ const PASOS_P1 = [
   { titulo: "Queda la unidad nueva",
     numP: [pt("n", "900", "p"), pt("ds", DOLS, "l", { desde: "d" })],
     denP: [pt("f4", "4", "f")],
-    ln: "900 dólares", ld: "4",
+    resto: "= \\,?",
+    ln: "900 dólares", ld: "4, igual a cuánto",
     porque: "Lo que queda es 900 entre 4, y la unidad es dólares. El 1 de arriba no cambia nada." },
   { titulo: "Dividir",
     numP: [pt("n", "900", "p"), pt("ds", DOLS, "l")],
@@ -175,7 +179,7 @@ function Caso({ sentido, contexto, pasos, cierre, listo }) {
 function P1Pesos({ listo }) {
   return (
     <Caso sentido="pr12-q1" pasos={PASOS_P1} listo={listo}
-      cierre={{ tex: [`${lle(`225\\,${DOLS}`)} \\cdot \\dfrac{${fa(4)}\\,${par(MP)}}{${fa(1)}\\,${lle(DOL)}}`, `= ${par(`900\\,${MP}`)}`],
+      cierre={{ tex: [`${par(`225\\,${DOLS}`)} \\cdot \\dfrac{${fa(4)}\\,${lle(MP)}}{${fa(1)}\\,${par(DOL)}}`, `= ${lle(`900\\,${MP}`)}`],
         texto: "De vuelta se usa el otro factor, el que tiene dólar abajo: 225 · 4 = 900 mil pesos. Multiplicar por la tasa es para ir de dólares a pesos, no al revés." }} />
   );
 }
@@ -228,7 +232,7 @@ function P2Km({ listo }) {
   const q = Q("pr12-q4");
   return (
     <Caso contexto={`${q.rol} ${q.situacion}`} pasos={PASOS_P2} listo={listo}
-      cierre={{ tex: [`${lle(`2\\,400\\,${MT}`)} \\cdot \\dfrac{${fa(1)}\\,${par(KM)}}{${fa("1\\,000")}\\,${lle(MT)}}`, `= ${par(`2{,}4\\,${KM}`)}`],
+      cierre={{ tex: [`${par(`2\\,400\\,${MT}`)} \\cdot \\dfrac{${fa(1)}\\,${lle(KM)}}{${fa("1\\,000")}\\,${par(MT)}}`, `= ${lle(`2{,}4\\,${KM}`)}`],
         texto: "De vuelta, el factor se voltea: 1 km / 1 000 m. Siempre abajo la unidad que se quiere quitar." }} />
   );
 }
@@ -249,18 +253,18 @@ const P3_RES = {
 const PASOS_P3 = [
   { titulo: "La velocidad es una fracción",
     numP: [pt("n", "54", "p"), pt("u", KM, "p")],
-    denP: [pt("h1", "1", "p"), pt("hh", HR, "p")],
+    denP: [pt("h1", "1", "n"), pt("hh", HR, "p")],
     ln: "54 kilómetros", ld: "1 hora",
     porque: "54 km/h son 54 km en 1 hora: km arriba y horas abajo. Hay dos unidades que cambiar." },
   { titulo: "Primero, los km",
     numP: [pt("n", "54", "p"), tacha("u", KM), por("o1"), pt("f1", "1\\,000", "f"), pt("d", MT, "l")],
-    denP: [pt("h1", "1", "p"), pt("hh", HR, "p"), por("o2"), pt("f4", "1", "f"), tacha("v", KM)],
+    denP: [pt("h1", "1", "n"), pt("hh", HR, "p"), por("o2"), pt("f4", "1", "f"), tacha("v", KM)],
     ln: "54, kilómetros tachado, por 1 000 metros", ld: "1 hora por 1, kilómetro tachado",
     porque: "Con 1 000 m / 1 km los km se cancelan. Quedan metros por hora: falta cambiar las horas.",
     pregunta: "pr12-q5" },
   { titulo: "Después, las horas",
     numP: [pt("n", "54", "p"), tacha("u", KM), por("o1"), pt("f1", "1\\,000", "f"), pt("d", MT, "l"), por("o3"), pt("g1", "1", "f"), tacha("hh2", HR)],
-    denP: [pt("h1", "1", "p"), tacha("hh", HR), por("o2"), pt("f4", "1", "f"), tacha("v", KM), por("o4"), pt("g2", "3\\,600", "f"), pt("s", SG, "l")],
+    denP: [pt("h1", "1", "n"), tacha("hh", HR), por("o2"), pt("f4", "1", "f"), tacha("v", KM), por("o4"), pt("g2", "3\\,600", "f"), pt("s", SG, "l")],
     ln: "54, kilómetros tachado, por 1 000 metros, por 1, hora tachada", ld: "1, hora tachada, por 1, kilómetro tachado, por 3 600 segundos",
     porque: "Con 1 h / 3 600 s, horas arriba y horas abajo se cancelan. Quedan metros por segundo." },
   { titulo: "Calcular",
@@ -281,8 +285,8 @@ function P3Bus({ listo }) {
   const q = Q("pr12-q6");
   return (
     <Caso contexto={`${q.rol} ${q.situacion}`} pasos={PASOS_P3} listo={listo}
-      cierre={{ tex: [`${lle(`15\\,${MT}`)} \\cdot ${fa("3\\,600")} = ${par(`54\\,000\\,${MT}`)}`, `= ${par(`54\\,${KM}`)}`],
-        texto: "De vuelta: 15 m cada segundo, en los 3 600 segundos de una hora, son 54 000 m, es decir 54 km. Cuadra con 54 km/h." }} />
+      cierre={{ tex: [`${par(`15\\,\\dfrac{${MT}}{${SG}}`)} \\cdot ${fa("3\\,600")}\\,\\dfrac{${SG}}{${HR}}`, `= ${lle(`54\\,000\\,\\dfrac{${MT}}{${HR}}`)} = ${lle(`54\\,\\dfrac{${KM}}{${HR}}`)}`],
+        texto: "De vuelta: 15 m cada segundo, por los 3 600 segundos de una hora, son 54 000 m por hora: 54 km/h." }} />
   );
 }
 
@@ -307,8 +311,8 @@ function P4Solo({ listo }) {
         <AlaVista>
           <div className="pc-pizarra pp-sim p12-piz">
             <span className="pc-rotulo">La conversión</span>
-            <p className="p12-linea pp-sin-corte"><M t={`${lle(`85\\,\\htmlClass{t-fac}{\\cancel{${DOLS}}}`)} \\cdot \\dfrac{${fa(4)}\\,${par(MP)}}{${fa(1)}\\,\\htmlClass{t-fac}{\\cancel{${DOL}}}}`} /></p>
-            <p className="p12-linea pp-sin-corte"><M t={`= ${par(`340\\,${MP}`)}`} /></p>
+            <p className="p12-linea pp-sin-corte"><M t={`${par(`85\\,\\htmlClass{t-fac}{\\cancel{${DOLS}}}`)} \\cdot \\dfrac{${fa(4)}\\,${lle(MP)}}{${fa(1)}\\,\\htmlClass{t-fac}{\\cancel{${DOL}}}}`} /></p>
+            <p className="p12-linea pp-sin-corte"><M t={`= ${lle(`340\\,${MP}`)}`} /></p>
             <div className="pp-cuentas">
               <p><span className="pp-lado">Quitar</span><span>dólares: el factor lleva dólar abajo</span></p>
               <p><span className="pp-lado">Sentido</span><span>340 es más que 85: cada dólar vale 4 mil pesos</span></p>
