@@ -83,8 +83,8 @@
     {
       "id": "P14",
       "titulo": "Elegir la herramienta",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1095"
     }
   ],
   "decisiones": [
@@ -94,5 +94,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-18T02:41:45.454Z"
+  "actualizado": "2026-12-18T04:49:37.923Z"
 }
