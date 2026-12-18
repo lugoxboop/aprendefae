@@ -397,7 +397,9 @@
 @media (max-width: 359px) { .pc .p13-teo-piz .p13-libreta { font-size: 15px; } .pc .p13-piz .p13-linea { font-size: 14px; } }
 
 /* ── P14 · Elegir la herramienta ─────────────────────────────────────── */
-.pc .p14-par, .pc .p14-dos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.pc .p14-par { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; margin: 6px 0 2px; }
+.pc .p14-dos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+@media (max-width: 479px) { .pc .p14-dos { grid-template-columns: minmax(0, 1fr); } }
 .pc .p14-ficha { position: relative; background: var(--pc-s1); border: 1.5px solid var(--pc-borde); border-radius: 10px; padding: 10px 10px 10px 12px; min-width: 0; }
 .pc .p14-ficha-sola { margin: 0 0 4px; }
 .pc .p14-letra { position: absolute; top: -10px; left: 10px; width: 24px; height: 24px; border-radius: 12px; display: grid; place-items: center; background: var(--pc-s2); border: 1.5px solid var(--pc-borde); font: 700 14px var(--pc-mono); color: var(--pc-ink); }
@@ -419,7 +421,7 @@
 .pc .p14-diag > ol > li[data-estado="actual"] { background: rgba(242, 193, 78, .08); }
 .pc .p14-diag > ol > li[data-estado="hecho"] { opacity: .72; }
 .pc .p14-num { position: relative; z-index: 1; flex: 0 0 auto; width: 28px; height: 28px; border-radius: 14px; display: grid; place-items: center; background: var(--pc-s2); border: 1.5px solid var(--pc-borde); font: 700 14px var(--pc-mono); color: var(--pc-ink2); }
-.pc .p14-diag li[data-estado="actual"] .p14-num { border-color: #E8B84A; color: var(--pc-ink); }
+.pc .p14-diag li[data-estado="actual"] .p14-num { color: var(--pc-ink); }
 .pc .p14-nodo { min-width: 0; flex: 1 1 0; }
 .pc .p14-q { margin: 2px 0 4px; font-size: 16px; font-weight: 600; line-height: 1.35; color: var(--pc-ink); }
 .pc .p14-no { font-size: 14px; color: var(--pc-ink2); white-space: nowrap; }
@@ -428,7 +430,7 @@
 .pc .p14-salidas li strong { color: var(--pc-ink); font-weight: 600; }
 .pc .p14-salidas li[data-on="1"] { border: 1.5px solid var(--pc-ok); background: var(--pc-ok-soft); color: var(--pc-ink); }
 .pc .p14-cuando { white-space: normal; }
-.pc .p14-marca { position: absolute; left: 21px; top: 12px; width: 22px; height: 22px; margin: -2px 0 0 -2px; border-radius: 6px; background: #E8B84A; box-shadow: 0 0 0 3px rgba(232, 184, 74, .28); transition: transform .7s var(--pc-ease); pointer-events: none; z-index: 2; }
+.pc .p14-marca { position: absolute; left: 13px; top: 3px; width: 34px; height: 34px; border-radius: 17px; border: 3px solid #E8B84A; box-shadow: 0 0 10px rgba(232, 184, 74, .45); transition: transform .7s var(--pc-ease); pointer-events: none; z-index: 2; }
 .pc .p14-diag-c .p14-marca { display: none; }
 .pc .p14-diag-c > ol > li { opacity: 1; background: none; }
 .pc .p14-diag-c .p14-q { font-size: 15px; }
