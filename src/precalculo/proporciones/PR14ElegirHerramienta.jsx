@@ -27,14 +27,14 @@ import "./proporciones.css";
  *      directa sirve en una y falla en la otra: las tablas con y ÷ x fijo y x · y fijo.
  *   P2 el diagrama, ejemplo resuelto completo: los meseros (4 → 30 min; 6 → 20). La ficha baja
  *      pregunta por pregunta; en la 4, autoexplicación (pr14-q2) y la tabla del producto.
- *   P3 el diagrama, ejemplo al que le faltan las respuestas: el pasaje (800 dólares, +15 % → 920).
+ *   P3 el diagrama, ejemplo al que le faltan las respuestas: el pasaje (800 dólares, +15 % → 920).
  *      El estudiante contesta Sí/No en cada pregunta y escribe el número (pr14-q3).
  *   P4 mezclados (pr14-q4 pizzas, directa; pr14-q5 km → m, conversión; pr14-q6 razón 3 : 4) en
  *      orden intercalado, primero la herramienta y después el número + ficha.
  * Colores (plan §6): primera magnitud cian, segunda violeta, la constante (y ÷ x, x · y, 1,15)
  *   ámbar. El diagrama es neutro (no usa colores de términos); la ficha en curso, con el acento.
  * Mascota: ninguna (el diagrama solo); el zorro está en el Hacer de Gen (h11), que sigue a esta pieza.
- * Números distintos de los Hacer de Gen (h11: 6 traductores 8 días, 2 400 · 15 %, 150 dólares,
+ * Números distintos de los Hacer de Gen (h11: 6 traductores 8 días, 2 400 · 15 %, 150 dólares,
  *   5 L / 60 km, 18 en 2 : 1, IVA 238; h12).
  * Respaldo: práctica intercalada para aprender a ELEGIR el método (Rohrer y Taylor, 2007); elegir la
  *   estrategia antes de calcular (Star y Rittle-Johnson, 2008); problema antes de la explicación
@@ -86,7 +86,7 @@ export function Diagrama({ actual, salida = null, respuestas = {}, compacto = fa
   }, [actual, salida, compacto]);
   return (
     <div className={`p14-diag${compacto ? " p14-diag-c" : ""}`} ref={caja}>
-      <span className="pc-rotulo">Cuatro preguntas, en orden</span>
+      <span className="pc-rotulo">Las 4 preguntas, en orden</span>
       <ol aria-label="Diagrama para elegir la herramienta">
         {NODOS.map((n, i) => {
           const est = i < actual ? "hecho" : i === actual ? "actual" : "luego";
@@ -147,15 +147,15 @@ function P1Mismos({ listo }) {
     <>
       <Enunciado q={q} datos={false}>
         <div className="p14-par">
-          <FichaDatos letra="A" titulo="Guías y delegados" filas={<>3 guías → 24 delegados<br />6 guías → ? delegados</>} />
-          <FichaDatos letra="B" titulo="Guías y minutos" filas={<>3 guías → 24 minutos<br />6 guías → ? minutos</>} />
+          <FichaDatos letra="A" titulo="Guías y delegados" filas={<>3 guías → 24 delegados<br />6 guías → ? delegados</>} />
+          <FichaDatos letra="B" titulo="Guías y minutos" filas={<>3 guías → 24 minutos<br />6 guías → ? minutos</>} />
         </div>
       </Enunciado>
       <div className="pp-pred"><PrediccionVista q={q} onElegir={(o) => setOp((e) => e || o)} /></div>
       <div ref={piz} style={{ scrollMarginTop: 12, scrollMarginBottom: 96 }}>
         {op && (
           <div className="pc-pizarra pp-sim">
-            <span className="pc-rotulo">La directa en las dos: × 2 a las dos columnas</span>
+            <span className="pc-rotulo">Directa en las dos: × 2</span>
             <div className="p14-dos">
               <div>
                 <p className="p14-sub">A · delegados</p>
@@ -189,14 +189,14 @@ function P1Mismos({ listo }) {
 /* ── P2 · El diagrama, ejemplo completo: los meseros ─────────────────── */
 const NOTAS_P2 = [
   "No: los meseros y los minutos son dos magnitudes distintas, no una cantidad en otra unidad.",
-  "No: la ficha no tiene ningún %.",
+  "No: la ficha no tiene ningún %.",
   "No: nada se reparte en partes con una razón a : b.",
 ];
 function FichaMeseros() {
   return (
     <div className="p14-ficha p14-ficha-sola">
       <p className="p14-ft">La cena de la delegación</p>
-      <p className="p14-fd">4 meseros → 30 minutos<br />6 meseros (mismo ritmo) → ?</p>
+      <p className="p14-fd">4 meseros → 30 minutos<br />6 meseros (mismo ritmo) → ?</p>
     </div>
   );
 }
@@ -242,7 +242,7 @@ function P2Meseros({ listo }) {
       <div ref={abajo} style={{ scrollMarginTop: 12, scrollMarginBottom: 96 }}>
         {ver && (
           <div className="pc-pizarra pp-sim pp-entra">
-            <span className="pc-rotulo">Regla de tres inversa: producto fijo</span>
+            <span className="pc-rotulo">Inversa: producto fijo</span>
             <TablaP filas={[[4, 30], [6, 20]]} colX="meseros" colY="min" etiqueta="4 meseros, 30 minutos; 6 meseros, 20 minutos. x por y da 120 en las dos filas." />
             <p className="p14-linea pp-sin-corte"><M t={`${c(LIN, 4)} \\cdot ${c(CUAD, 30)} = ${c(LIN, 6)} \\cdot ${c(CUAD, "x")}`} /></p>
             <p className="p14-linea pp-sin-corte"><M t={`${c(CUAD, "x")} = \\dfrac{${c(CTE, 120)}}{${c(LIN, 6)}} = ${c(CUAD, "20")}\\ \\text{min}`} /></p>
@@ -251,7 +251,7 @@ function P2Meseros({ listo }) {
       </div>
       {ver && (
         <AlaVistaTras ms={1600}>
-          <p className="pc-porque">Las preguntas 1 a 3 descartan lo que se ve en la letra (unidades, %, razón). La 4 mira cómo se mueven las dos magnitudes: aquí una sube y la otra baja con el producto fijo.</p>
+          <p className="pc-porque">Las preguntas 1 a 3 descartan lo que se ve en la letra (unidades, %, razón). La 4 mira cómo se mueven las dos magnitudes: aquí una sube y la otra baja con el producto fijo.</p>
           <FinTras ms={1300} listo={listo} />
         </AlaVistaTras>
       )}
@@ -262,18 +262,18 @@ function P2Meseros({ listo }) {
 /* ── P3 · El diagrama, ahora contestas tú: el pasaje ─────────────────── */
 const P3_SINO = [
   { bien: "no", mal: "Siguen siendo dólares: lo que cambia es el precio, no la unidad. Prueba otra vez." },
-  { bien: "si", mal: "Mira la ficha: «subió un 15 %». Eso es un por ciento. Prueba otra vez." },
+  { bien: "si", mal: "Mira la ficha: «subió un 15 %». Eso es un por ciento. Prueba otra vez." },
 ];
 const P3_RES = {
   respuesta: "920", pideFactorizada: false,
-  alAcertar: "Eso: 800 · 1,15 = 920 dólares. El 15 % es de los 800 de antes: 120 más.",
+  alAcertar: "Eso: 800 · 1,15 = 920 dólares. El 15 % es de los 800 de antes: 120 más.",
   errores: [
-    { expresion: "120", codigo: "E-P6", mensaje: "120 es lo que subió (el 15 % de 800). Falta sumarlo a los 800: ¿cuánto cuesta ahora?" },
-    { expresion: "815", codigo: "E-P6", mensaje: "Sumaste 15 dólares. El 15 % de 800 son 120 dólares: 800 · 1,15." },
-    { expresion: "680", codigo: "E-P6", mensaje: "680 es un descuento del 15 %. El pasaje subió: 800 · 1,15." },
-    { expresion: "12000", codigo: "E-P6", mensaje: "Multiplicaste por 15. El 15 % es 0,15: el pasaje nuevo es 800 · 1,15." },
+    { expresion: "120", codigo: "E-P6", mensaje: "120 es lo que subió (el 15 % de 800). Falta sumarlo a los 800: ¿cuánto cuesta ahora?" },
+    { expresion: "815", codigo: "E-P6", mensaje: "Sumaste 15 dólares. El 15 % de 800 son 120 dólares: 800 · 1,15." },
+    { expresion: "680", codigo: "E-P6", mensaje: "680 es un descuento del 15 %. El pasaje subió: 800 · 1,15." },
+    { expresion: "12000", codigo: "E-P6", mensaje: "Multiplicaste por 15. El 15 % es 0,15: el pasaje nuevo es 800 · 1,15." },
   ],
-  mensajes: { error: "Subir un 15 % es multiplicar por 1,15: 800 · 1,15." },
+  mensajes: { error: "Subir un 15 % es multiplicar por 1,15: 800 · 1,15." },
 };
 function P3Pasaje({ listo }) {
   const [actual, setActual] = useState(0);
@@ -295,7 +295,7 @@ function P3Pasaje({ listo }) {
       <p className="pc-contexto">{pegar("Ahora la ficha la bajas tú: contesta «sí» o «no» en cada pregunta, en orden.")}</p>
       <div className="p14-ficha p14-ficha-sola">
         <p className="p14-ft">El pasaje</p>
-        <p className="p14-fd">Costaba 800 dólares<br />Subió un 15 %<br />Ahora cuesta → ?</p>
+        <p className="p14-fd">Costaba 800 dólares<br />Subió un 15 %<br />Ahora cuesta → ?</p>
       </div>
       <div ref={diag} style={{ scrollMarginTop: 8 }}>
         <Diagrama actual={salida ? 1 : actual} respuestas={actual >= 1 ? { 0: "no" } : {}} salida={salida} aqui={!salida && (
@@ -319,8 +319,8 @@ function P3Pasaje({ listo }) {
       {bien && (
         <AlaVistaTras ms={1300}>
           <div className="pc-pizarra pp-sim">
-            <span className="pc-rotulo">El pasaje: + 15 % de 800</span>
-            <TramoCambio base={800} p={15} escala={920} numeros={false} etiqueta="Los 800 dólares de antes, más el 15 % de 800, que son 120: quedan 920." />
+            <span className="pc-rotulo">El pasaje: + 15 % de 800</span>
+            <TramoCambio base={800} p={15} escala={920} numeros={false} etiqueta="Los 800 dólares de antes, más el 15 % de 800, que son 120: quedan 920." />
             <p className="p14-linea pp-sin-corte"><M t={`${c(LIN, 800)} \\cdot ${c(CTE, "1{,}15")} = ${c(CUAD, 920)}`} /></p>
           </div>
         </AlaVistaTras>
@@ -332,13 +332,13 @@ function P3Pasaje({ listo }) {
 /* ── P4 · Mezclados + ficha ──────────────────────────────────────────── */
 const nro = (respuesta, alAcertar, errores, error) => ({ respuesta, pideFactorizada: false, alAcertar, errores, mensajes: { error } });
 const MEZCLA = [
-  { q: "pr14-q4", h: "directa", titulo: "Las pizzas", datos: <>30 delegados → 12 pizzas<br />45 delegados → ? pizzas</>,
+  { q: "pr14-q4", h: "directa", titulo: "Las pizzas", datos: <>30 delegados → 12 pizzas<br />45 delegados → ? pizzas</>,
     pista: "Mira la pregunta 4: con más delegados, ¿se piden más pizzas, al mismo ritmo?",
     res: nro("18", "Eso: 12 · 45 ÷ 30 = 18 pizzas. Por cada 10 delegados, 4 pizzas.", [
       { expresion: "8", codigo: "E-P4", mensaje: "8 sale de la inversa (30 · 12 ÷ 45). Con más delegados se piden MÁS pizzas: es directa." },
       { expresion: "27", codigo: "E-P2", mensaje: "27 suma 15 a 12, como suben los delegados. La razón se conserva multiplicando: 12 · 45 ÷ 30." },
     ], "Más delegados, más pizzas al mismo ritmo: 12 · 45 ÷ 30.") },
-  { q: "pr14-q5", h: "conversion", titulo: "El vuelo", datos: <>2,5 h → ? min</>,
+  { q: "pr14-q5", h: "conversion", titulo: "El vuelo", datos: <>2,5 h → ? min</>,
     pista: "Mira la pregunta 1: el tiempo es el mismo; solo cambia la unidad.",
     tambien: "Con regla de tres también sale, pero la pregunta 1 ya dice «sí»: es el mismo tiempo en otra unidad. Te detienes en la primera que la describe: conversión.",
     res: nro("150", "Eso: 2,5 · 60 = 150 min. El mismo tiempo en una unidad más pequeña: más minutos.", [
@@ -424,7 +424,7 @@ function P4Mezclados({ listo }) {
             contraejemplos={[
               { tex: `3 \\to 24,\\ 6 \\to 48\\ \\text{min}`, nota: "Mal: directa en una inversa. Más guías no tardan más." },
               { tex: `30 + 5x`, nota: "Con un arranque (30 mil + 5 mil por km) no hay regla de tres: ni directa ni inversa." },
-              { tex: `714 - 0{,}19 \\cdot 714`, nota: "Mal: quitar el IVA restando el 19 % del total. Se divide entre 1,19." },
+              { tex: `714 - 0{,}19 \\cdot 714`, nota: "Mal: quitar el IVA restando el 19 % del total. Se divide entre 1,19." },
             ]} />
         </Abajo>
       )}

@@ -228,7 +228,7 @@ export const PREGUNTAS = {
   "pr14-q2": { pieza: "pc-pr-a14-elegir-herramienta", subtema: "precalculo/elegir-herramienta-proporcion", rol: DELEGACION, situacion: "Con 4 meseros, la cena se sirve en 30 minutos. Ahora serán 6, todos al mismo ritmo.",
     pregunta: "¿Con 6 meseros, servir la cena toma más o menos minutos?",
     opciones: [o("Más minutos", false, "Más meseros se reparten la misma cena: cada uno sirve menos platos. Tardan MENOS minutos."), o("Menos minutos", true, "Eso: los meseros suben y los minutos bajan. Y el producto se conserva: 4 · 30 = 120. Es inversa."), o("Los mismos minutos", false, "Con más meseros, cada uno sirve menos platos: el tiempo baja. Una sube y la otra baja.")] },
-  "pr14-q3": { pieza: "pc-pr-a14-elegir-herramienta", subtema: "precalculo/elegir-herramienta-proporcion", rol: DELEGACION, situacion: "El pasaje a la cumbre costaba 800 dólares y subió un 15 %.",
+  "pr14-q3": { pieza: "pc-pr-a14-elegir-herramienta", subtema: "precalculo/elegir-herramienta-proporcion", rol: DELEGACION, situacion: "El pasaje a la cumbre costaba 800 dólares y subió un 15 %.",
     pregunta: "¿Cuántos dólares cuesta ahora el pasaje?" },
   "pr14-q4": { pieza: "pc-pr-a14-elegir-herramienta", subtema: "precalculo/elegir-herramienta-proporcion", rol: DELEGACION, situacion: "Para 30 delegados se piden 12 pizzas, y todos comen igual. Ahora vienen 45 delegados.",
     pregunta: "¿Cuántas pizzas se piden para 45 delegados?" },
