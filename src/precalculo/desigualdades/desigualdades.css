@@ -1,0 +1,46 @@
+/* T8 · Intervalos y desigualdades (Noether). Prefijo de-. Colores del plan §6:
+   conjunto cian (.t-lin), extremos ámbar (.t-cte). Abierto/cerrado por la FORMA, no por color. */
+.pc .de-sin-corte { white-space: nowrap; }
+.pc .de-sim { display: grid; gap: 12px; min-width: 0; grid-template-columns: minmax(0, 1fr); }
+.pc .de-nota { margin: 0; font-size: 14px; color: var(--pc-ink2); }
+.pc .de-aire { margin: 4px 0 14px; }
+.pc .de-entra { animation: de-entra .5s var(--pc-ease) both; }
+@keyframes de-entra { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .pc .de-entra { animation: none; } }
+
+.pc .de-regla { display: grid; gap: 6px; }
+.pc .de-regla-texto { margin: 0; font-size: 17px; line-height: 1.45; }
+.pc .de-centro { margin: 0; text-align: center; font-size: 28px; line-height: 1.3; }
+
+/* Las tres formas: rótulo a la izquierda, la forma a la derecha; la recta ocupa todo el ancho. */
+.pc .de-formas { display: grid; gap: 6px; min-width: 0; }
+.pc .de-formas p { margin: 0; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; min-height: 44px; font-size: 21px; }
+.pc .de-lado { flex: 0 0 6.4em; font-size: 14px; font-weight: 600; color: var(--pc-ink2); }
+.pc .de-recta { display: grid; gap: 2px; min-width: 0; }
+.pc .de-int { font-size: 24px; }
+
+/* Los puntos de prueba de P1, uno a uno. */
+.pc .de-chips { display: flex; flex-wrap: wrap; gap: 6px; min-height: 66px; align-content: flex-start; }
+.pc .de-chip { font: 600 14px/1.2 var(--pc-mono); padding: 5px 9px; border-radius: 999px; border: 1.5px solid var(--t-lin); color: var(--t-lin);
+  animation: de-entra .4s var(--pc-ease) both; }
+.pc .de-chip[data-ok="0"] { border-color: var(--t-cte); color: var(--t-cte); border-style: dashed; }
+
+/* El campo de intervalos: 8 teclas en una fila. */
+.pc .de-teclas { grid-template-columns: repeat(8, minmax(0, 1fr)); }
+
+/* P3 · el cierre del ∞: el corchete sale hacia arriba y el paréntesis entra desde abajo (se mueven). */
+.pc .de-teo { align-items: center; }
+.pc .de-teo .pc-pizarra { flex: 1 1 auto; min-width: 0; }
+.pc .de-teo-int { margin: 0; text-align: center; font-size: 30px; line-height: 1.3; }
+.pc .de-cierre { position: relative; display: inline-block; width: .45em; height: 1.2em; vertical-align: -0.25em; overflow: hidden; }
+.pc .de-cierre > span { position: absolute; left: 0; top: 0; transition: transform .8s var(--pc-ease), opacity .8s var(--pc-ease); }
+.pc .de-cierre-nuevo { transform: translateY(110%); opacity: 0; }
+.pc .de-cierre[data-corregido="1"] .de-cierre-viejo { transform: translateY(-110%); opacity: 0; }
+.pc .de-cierre[data-corregido="1"] .de-cierre-nuevo { transform: none; opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .pc .de-cierre > span { transition: none; } }
+.pc .de-flecha { text-align: left; }
+
+/* La predicción errada en coral (el ámbar es el color de los extremos en este tema). */
+.pc .de-pred .pc-banda[data-tipo="casi"] { background: var(--pc-err-soft); border-color: var(--pc-err); --pc-warn: var(--pc-err); }
+/* La recta (SVG de 320 que se encoge a ~0,82 a 320 px): rótulos a 17 → ≈ 14 px en pantalla. */
+.pc .de-sim .c1-svg text { font-size: 17px; }

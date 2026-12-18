@@ -37,6 +37,18 @@ const DELEGACION = "Coordinas la logística de la delegación que viaja a la cum
 const o = (texto, bien, devolucion) => ({ texto, bien, devolucion });
 
 export const PREGUNTAS = {
+  /* ── T8 · D1 intervalos (Noether) ── */
+  "de1-q1": { pieza: "pc-de-a01-intervalos", subtema: "precalculo/intervalos", rol: DELEGACION, situacion: "El agua del bebedero debe estar a más de 4 °C y a lo sumo 10 °C. La temperatura del agua puede tomar cualquier valor, con decimales.",
+    largo: "Sin «cualquier valor, con decimales», «Seis: de 5 a 10» se defendía contando grados enteros; y hablar del termómetro abría una lectura finita (prueba en frío, 2.ª y 3.ª ronda).",
+    pregunta: "¿Cuántas temperaturas cumplen esa regla?",
+    opciones: [o("Dos: 4 °C y 10 °C", false, "El 10 cumple, pero el 4 no: «más de 4» lo deja fuera. Y cumplen también 5, 7,5, 9,99… Mira abajo."), o("Seis: de 5 °C a 10 °C", false, "Esos enteros cumplen, pero también 4,1 o 7,5: la temperatura no salta de grado en grado. Mira abajo."), o("Infinitas: de más de 4 a 10 °C", true, "Eso: entre 4 y 10 hay infinitos números. Mira abajo cómo se dibujan."), o("Siete: de 4 °C a 10 °C", false, "El 4 no cumple: «más de 4» lo deja fuera. Y faltan 4,1, 7,5… Mira abajo.")] },
+  "de1-q2": { pieza: "pc-de-a01-intervalos", subtema: "precalculo/intervalos", rol: DELEGACION, situacion: "El pasaporte debe vencer en más de 6 meses. Llama m a los meses que le faltan.",
+    pregunta: "¿Qué intervalo describe los valores de m que sirven?" },
+  "de1-q3": { pieza: "pc-de-a01-intervalos", subtema: "precalculo/intervalos", rol: DELEGACION, situacion: "Cada delegado reserva al menos 3 noches de hotel. Teo lo anotó como el intervalo [3, ∞].",
+    pregunta: "¿Qué debe corregir Teo en su intervalo?",
+    opciones: [o("El 3: va con paréntesis", false, "«Al menos 3» incluye el 3: tres noches justas sirven. El corchete del 3 está bien."), o("Los dos: va (3, ∞)", false, "El 3 sí cumple: tres noches justas sirven, así que lleva corchete. Solo cambia el cierre del ∞."), o("El ∞: va con paréntesis", true, "Eso: ninguna cantidad de noches es ∞; la franja no tiene fin. Mira abajo."), o("Nada: el intervalo está bien", false, "Algo falla: ninguna cantidad de noches llega a ∞. Mira el cierre de la derecha.")] },
+  "de1-q4": { pieza: "pc-de-a01-intervalos", subtema: "precalculo/intervalos", rol: DELEGACION, situacion: "La alerta de clima de la cumbre suena cuando la temperatura t cumple −3 ≤ t < 2.",
+    pregunta: "¿Qué intervalo describe esas temperaturas?" },
   /* ── T7 · P1 razón (Noether) ── */
   "pr1-q1": { pieza: "pc-pr-a01-razon", subtema: "precalculo/razon", rol: DELEGACION, situacion: "En la delegación, la razón negociadores : asesores es 4 : 3.",
     pregunta: "¿Qué fracción de toda la delegación son negociadores?",
