@@ -213,6 +213,21 @@
       "archivo": "piezas/a12-conversion-unidades.jsx"
     },
     {
+      "id": "pc-pr-a13-area-volumen",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Unidades de área y volumen",
+      "concepto": "precalculo/conversion-area-volumen",
+      "subtema": "conversion-de-unidades",
+      "orden": 13,
+      "bases": [
+        "precalculo/conversion-unidades"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a13-area-volumen.jsx"
+    },
+    {
       "id": "pc-pr-h01-arma-delegacion",
       "tipo": "hacer",
       "formato": "componente",

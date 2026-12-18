@@ -210,6 +210,17 @@ export const PREGUNTAS = {
     pregunta: "¿A cuántos metros por segundo va el bus?" },
   "pr12-q7": { pieza: "pc-pr-a12-conversion-unidades", subtema: "precalculo/conversion-unidades", rol: DELEGACION, situacion: "El hotel de la cumbre cobra 85 dólares la noche. Tasa inventada: 1 dólar = 4 mil pesos.",
     pregunta: "¿Cuántos miles de pesos cuesta la noche?" },
+  /* ── T7 · P13 unidades de área y volumen (Noether) ── */
+  "pr13-q1": { pieza: "pc-pr-a13-area-volumen", subtema: "precalculo/conversion-area-volumen", rol: DELEGACION, situacion: "El tablero de avisos es un cuadrado de 1 m de lado (1 m = 100 cm).",
+    pregunta: "¿Cuántos cm² mide el tablero?",
+    opciones: [o("100 cm²", false, "100 cm es lo que mide UN lado. El tablero tiene dos lados: mira cuántos cuadritos de 1 cm de lado caben."), o("200 cm²", false, "200 suma los dos lados de 100 cm. Pero los cuadritos no se ponen en fila por el borde: llenan todo el tablero. Míralo."), o("1 000 cm²", false, "1 000 es el factor de km a m. De m a cm el factor es 100: mira cuántos cuadritos de 1 cm de lado caben."), o("10 000 cm²", true, "Eso: 100 filas de 100 cuadritos de 1 cm de lado. Míralo.")] },
+  "pr13-q2": { pieza: "pc-pr-a13-area-volumen", subtema: "precalculo/conversion-area-volumen", rol: DELEGACION, situacion: "El tanque de agua del hotel tiene 2 m³. Recuerda: 1 m = 10 dm.",
+    pregunta: "¿Cuántos dm³ tiene el tanque?" },
+  "pr13-q3": { pieza: "pc-pr-a13-area-volumen", subtema: "precalculo/conversion-area-volumen", rol: DELEGACION, situacion: "La alfombra mide 3 m por 2 m. Teo escribió: 6 m² · 100 = 600 cm².",
+    pregunta: "¿Qué falló en la cuenta de Teo?",
+    opciones: [o("Un m² tiene dos lados de 1 m: el 100 va una vez por cada lado", true, "Eso: cada lado pasa a cm con su 100. Son 6 · 100 · 100 = 60 000 cm², como 300 cm · 200 cm."), o("El cm es más pequeño que el m: había que dividir entre 100", false, "Con una unidad más pequeña salen MÁS unidades: se multiplica. Lo que falla es cuántas veces va el 100: una por cada lado."), o("Los dos lados de 100 cm suman 200: había que multiplicar por 200", false, "Los dos 100 no se suman: se multiplican, porque el área es lado por lado. 6 · 100 · 100 = 60 000 cm².")] },
+  "pr13-q4": { pieza: "pc-pr-a13-area-volumen", subtema: "precalculo/conversion-area-volumen", rol: DELEGACION, situacion: "La caja del equipo de sonido ocupa 0,2 m³. Recuerda: 1 m = 100 cm.",
+    pregunta: "¿Cuántos cm³ ocupa la caja?" },
   /* ── T3 · P1 multiplicación de monomios (Noether) ── */
   "po1-q1": { pieza: "pc-po-a01-producto-monomios", subtema: "precalculo/producto-monomios", rol: EVENTO, situacion: "El stand rectangular mide 3x metros de ancho y 2x metros de fondo.",
     pregunta: "¿Cuál es el área del stand, en metros cuadrados?",

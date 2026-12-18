@@ -333,3 +333,60 @@
   .pc .p12-piz .fr-fp .pc-tachado::after, .pc .p12-resto-in { animation: none; }
 }
 @media (max-width: 360px) { .pc .p12-resto { font-size: 17px; } }
+
+/* ── P13 · unidades de área y volumen ── */
+.pc .p13-piz { display: grid; gap: 10px; min-width: 0; }
+.pc .p13-piz .pc-rotulo { font-size: 14px; }
+.pc .p13-cuad { display: block; width: 100%; max-width: 330px; margin: 0 auto; overflow: visible; }
+.pc .p13-fig { display: block; width: 100%; max-width: 250px; margin: 0 auto; overflow: visible; }
+.pc .p13-alf { display: block; width: 100%; max-width: 420px; margin: 0 auto; overflow: visible; }
+.pc .p13-lado { font: 700 8px var(--pc-mono); fill: var(--pc-ink); }
+.pc .p13-lado-s { font-size: 15px; }
+.pc .p13-lado-a { font-size: 19px; }
+.pc .p13-m { fill: var(--t-lin); }
+.pc .p13-k { fill: var(--t-cte); }
+.pc .p13-u { fill: var(--t-cuad); }
+.pc .p13-fondo { fill: var(--pc-s1); }
+.pc .p13-borde { fill: none; stroke: var(--pc-ink2); stroke-width: .8; stroke-linejoin: round; }
+.pc .p13-fig .p13-borde, .pc .p13-alf .p13-borde { stroke-width: 2; }
+.pc .p13-rej line, .pc .p13-rej { stroke: var(--pc-borde); stroke-width: .35; }
+.pc .p13-fig .p13-rej line { stroke-width: .8; }
+.pc .p13-fila { fill: var(--t-cuad); transform-box: fill-box; transform-origin: left center; animation: p13-x 1600ms var(--pc-ease) both; }
+.pc .p13-filas { fill: var(--t-cuad); fill-opacity: .42; transform-box: fill-box; transform-origin: center top; animation: p13-y 2600ms linear both; }
+@keyframes p13-x { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes p13-y { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+.pc .p13-cuenta { margin: 0; min-height: 1.5em; text-align: center; font-size: 17px; }
+.pc .p13-num { display: inline-block; min-width: 3ch; text-align: left; font-variant-numeric: tabular-nums; }
+.pc .p13-lupa { display: grid; gap: 6px; justify-items: center; }
+.pc .p13-lupa-fila { display: grid; grid-template-columns: repeat(10, minmax(0, 26px)); gap: 2px; width: 100%; justify-content: center; }
+.pc .p13-lupa-fila span { aspect-ratio: 1; border-radius: 3px; background: var(--t-cuad); animation: p13-pop 300ms var(--pc-ease) both; }
+@keyframes p13-pop { from { transform: scale(0); } to { transform: scale(1); } }
+.pc .p13-lupa-nota { margin: 0; font-size: 14px; color: var(--pc-ink2); }
+.pc .p13-lineas { display: grid; gap: 4px; justify-items: center; font-size: 18px; }
+.pc .p13-lineas p, .pc .p13-linea { margin: 0; }
+.pc .p13-linea { text-align: center; font-size: 18px; }
+.pc .p13-grupo { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+.pc .p13-b { min-height: 44px; padding: 6px 4px; justify-content: center; text-align: center; font-size: 15px; font-weight: 600; }
+.pc .p13-b[aria-pressed="true"] { border-color: var(--t-cte); background: rgba(242, 193, 78, .14); box-shadow: inset 0 -3px 0 var(--t-cte); }
+.pc .p13-seg { stroke: var(--t-lin); stroke-width: 4; stroke-linecap: round; }
+.pc .p13-tic { stroke: var(--t-cte); stroke-width: 2; }
+.pc .p13-cara { fill: var(--t-cuad); fill-opacity: .3; }
+.pc .p13-cara-arriba { fill-opacity: .45; }
+.pc .p13-cara-lado { fill-opacity: .18; }
+.pc .p13-larga { font-size: 15px; }
+.pc .p13-libreta { font-size: 21px; }
+.pc .p13-metro { animation: p13-pop 380ms var(--pc-ease) both; transform-box: fill-box; transform-origin: center; }
+.pc .p13-diez { font: 700 19px var(--pc-mono); fill: var(--t-cuad); }
+.pc .p13-teo { fill: var(--pc-err); fill-opacity: .55; stroke: var(--pc-err); stroke-width: 1.5; transform-box: fill-box; transform-origin: left center; animation: p13-x 900ms var(--pc-ease) both; }
+.pc .p13-teo-nota { margin: 0; font-size: 15px; display: flex; gap: 8px; align-items: center; justify-content: center; text-align: left; }
+.pc .p13-teo-m { flex: none; width: 22px; height: 8px; border-radius: 2px; background: var(--pc-err); }
+.pc .p13-def-f { display: block; margin: 8px 0 0; overflow-x: auto; }
+@media (max-width: 360px) {
+  .pc .p13-lineas, .pc .p13-linea { font-size: 16px; }
+  .pc .p13-larga { font-size: 14px; }
+  .pc .p13-b { font-size: 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pc .p13-fila, .pc .p13-filas, .pc .p13-lupa-fila span, .pc .p13-metro, .pc .p13-teo { animation: none; }
+}
+.pc .p13-alf .p13-cara { stroke: var(--pc-ink3); stroke-width: 1.5; }
