@@ -49,7 +49,7 @@ export const ITEMS = [
 const coma = (v) => String(Math.round(v * 10) / 10).replace(".", ",");
 
 function Barras({ it, ver }) {
-  const W = 340, H = 190, base = 160, maxV = Math.max(it.antes, it.ahora) * 1.25;
+  const W = 340, H = 190, base = 160, maxV = Math.max(it.antes, it.ahora) * 1.4;
   const h = (v) => (v / maxV) * (base - 14);
   const xa = 70, xb = 200, bw = 70;
   const dif = it.ahora - it.antes, rel = (dif / it.antes) * 100;
@@ -61,16 +61,16 @@ function Barras({ it, ver }) {
       <rect className="h09-barra" x={xb} y={yB} width={bw} height={h(it.ahora)} rx="5" fill={PAPEL.b} />
       <rect x={xb} y={yB} width={bw} height={h(it.ahora)} rx="5" fill="url(#h09-r)" />
       <defs><pattern id="h09-r" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="4" height="9" fill="rgba(13,18,32,.25)" /></pattern></defs>
-      <text x={xa + bw / 2} y={yA - 6} textAnchor="middle" fill="#0b7d93" style={{ font: "800 15px Geist Mono, monospace" }}>{it.antes}{it.unidad === "%" ? " %" : ""}</text>
-      <text x={xb + bw / 2} y={yB - 6} textAnchor="middle" fill="#6b4fd8" style={{ font: "800 15px Geist Mono, monospace" }}>{it.ahora}{it.unidad === "%" ? " %" : ""}</text>
-      <text x={xa + bw / 2} y={base + 18} textAnchor="middle" fill="#565C66" style={{ font: "600 12px Geist, sans-serif" }}>antes</text>
-      <text x={xb + bw / 2} y={base + 18} textAnchor="middle" fill="#565C66" style={{ font: "600 12px Geist, sans-serif" }}>ahora</text>
+      <text x={xa + bw / 2} y={yA - 6} textAnchor="middle" fill="#0b7d93" style={{ font: "800 16px Geist Mono, monospace" }}>{it.antes}{it.unidad === "%" ? " %" : ""}</text>
+      <text x={xb + bw / 2} y={yB - 6} textAnchor="middle" fill="#6b4fd8" style={{ font: "800 16px Geist Mono, monospace" }}>{it.ahora}{it.unidad === "%" ? " %" : ""}</text>
+      <text x={xa + bw / 2} y={base + 18} textAnchor="middle" fill="#565C66" style={{ font: "600 16px Geist, sans-serif" }}>antes</text>
+      <text x={xb + bw / 2} y={base + 18} textAnchor="middle" fill="#565C66" style={{ font: "600 16px Geist, sans-serif" }}>ahora</text>
       {ver && (
         <g className="of-cae">
           <line x1={xa + bw} y1={yA} x2={xb + bw + 12} y2={yA} stroke="#121418" strokeDasharray="4 3" />
           <path d={`M${xb + bw + 14} ${yA} v${yB - yA}`} stroke="#9a6b00" strokeWidth="3" />
-          <text x={xb + bw + 18} y={(yA + yB) / 2 + 4} fill="#7a5600" style={{ font: "800 12px Geist Mono, monospace" }}>{dif > 0 ? "+" : "−"}{Math.abs(dif)}{it.unidad === "%" ? " pt" : ""}</text>
-          <text x={W / 2} y={22} textAnchor="middle" fill="#7a5600" style={{ font: "800 13px Geist Mono, monospace" }}>{`${Math.abs(dif)} ÷ ${it.antes} = ${coma(Math.abs(rel))} %`}</text>
+          <text x={xb + bw + 18} y={(yA + yB) / 2 + 4} fill="#7a5600" style={{ font: "800 16px Geist Mono, monospace" }}>{dif > 0 ? "+" : "−"}{Math.abs(dif)}{it.unidad === "%" ? " pt" : ""}</text>
+          <text x={W / 2} y={20} textAnchor="middle" fill="#7a5600" style={{ font: "800 16px Geist Mono, monospace" }}>{`${Math.abs(dif)} ÷ ${it.antes} = ${coma(Math.abs(rel))} %`}</text>
         </g>
       )}
     </svg>

@@ -95,7 +95,7 @@ export function LibretaError({ id, paginas, portada, pistaNoError, papel, termin
           <Gato tamano={74} animo="feliz" />
           <div>
             <p className="of-rotulo" style={{ marginBottom: 4 }}>El gato comprueba</p>
-            <div style={{ fontSize: 18 }}><Formula tex={pg.prueba} /></div>
+            <div style={{ fontSize: 18 }}>{partirEnIgual(pg.prueba).map((t, i) => <div key={i} style={{ whiteSpace: "nowrap" }}><Formula tex={t} /></div>)}</div>
           </div>
         </div>
       )}
@@ -105,4 +105,12 @@ export function LibretaError({ id, paginas, portada, pistaNoError, papel, termin
       <BotonSeguir ronda={{ ...ronda, seguir }} />
     </div>
   );
+}
+
+/* Una cuenta con dos «=» se parte a propósito antes del último, para que KaTeX no la corte a 320. */
+function partirEnIgual(tex) {
+  const n = (tex.match(/=/g) || []).length;
+  if (n < 2) return [tex];
+  const i = tex.lastIndexOf("=");
+  return [tex.slice(0, i).trim(), tex.slice(i).trim()];
 }

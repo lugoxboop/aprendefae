@@ -54,11 +54,11 @@ export const ITEMS = [
 
 const CSS = `
 .h06-tabla { border-collapse: collapse; width: 100%; font: 700 17px/1.1 "Geist Mono", ui-monospace, monospace; table-layout: fixed; }
-.h06-tabla th { font: 600 11.5px/1.2 Geist, Inter, sans-serif; color: #565C66; padding: 0 3px 6px; text-align: center; vertical-align: bottom; }
+.h06-tabla th { font: 600 12.5px/1.2 Geist, Inter, sans-serif; color: #565C66; padding: 0 3px 6px; text-align: center; vertical-align: bottom; }
 .h06-tabla th.inc { color: #6b4fd8; }
 .h06-tabla td { text-align: center; padding: 7px 2px; border-top: 1px solid #d9cfbd; color: #0b7d93; }
 .h06-tabla td.inc { color: #6b4fd8; background: rgba(185,164,255,.16); }
-.h06-tabla td.lado { font: 600 11px/1 Geist, Inter, sans-serif; color: #565C66; text-align: left; width: 46px; }
+.h06-tabla td.lado { font: 600 12.5px/1 Geist, Inter, sans-serif; color: #565C66; text-align: left; width: 46px; }
 .h06-flecha { display: inline-block; min-width: 30px; padding: 2px 4px; border-radius: 7px; font: 800 13px/1.1 Geist, Inter, sans-serif; }
 .h06-flecha[data-tipo="directa"] { color: #0b7d93; border: 2px solid #0b7d93; }
 .h06-flecha[data-tipo="inversa"] { color: #6b4fd8; border: 2px dashed #6b4fd8; }

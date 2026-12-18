@@ -52,8 +52,8 @@ function BarraCien({ it, lleno }) {
   const ver = (k) => (lleno || it.falta !== k ? null : "?");
   return (
     <svg viewBox={`0 0 ${W} 132`} role="img" aria-label={`Barra de 100: ${ver("p") ?? coma(it.p)} % es ${ver("B") ?? it.B} de ${ver("A") ?? it.A} ${it.unidad}`} style={{ display: "block", width: "100%", height: "auto" }}>
-      {Array.from({ length: 11 }, (_, k) => (
-        <text key={"t" + k} x={X(k * 10)} y="16" textAnchor="middle" fill="#565C66" style={{ font: "600 10px Geist Mono, monospace" }}>{k * 10}{k === 10 ? "%" : ""}</text>
+      {[0, 50, 100].map((v) => (
+        <text key={"t" + v} x={X(v)} y="16" textAnchor={v === 0 ? "start" : v === 100 ? "end" : "middle"} fill="#565C66" style={{ font: "600 16px Geist Mono, monospace" }}>{v}{v === 100 ? "\u00a0%" : ""}</text>
       ))}
       <rect x={x0} y="26" width={ancho} height="44" rx="6" fill="#fffaf0" stroke="#0b7d93" strokeWidth="2.5" />
       <rect x={x0} y="26" width={(pFill / 100) * ancho} height="44" rx="6" fill={PAPEL.b} style={{ transition: "width 700ms cubic-bezier(.3,.9,.4,1)" }} />
@@ -62,10 +62,10 @@ function BarraCien({ it, lleno }) {
       {Array.from({ length: 9 }, (_, k) => <line key={"l" + k} x1={X((k + 1) * 10)} y1="26" x2={X((k + 1) * 10)} y2="70" stroke="#0b7d93" strokeOpacity=".45" strokeWidth="1.2" />)}
       {/* la parte B, bajo el borde del relleno */}
       <line x1={x0} y1="80" x2={X(it.falta === "p" && !lleno ? 50 : it.p)} y2="80" stroke="#6b4fd8" strokeWidth="2.5" strokeDasharray={it.falta === "p" && !lleno ? "2 6" : undefined} style={{ transition: "all 700ms" }} />
-      <text x={(x0 + X(it.falta === "p" && !lleno ? 50 : it.p)) / 2} y="97" textAnchor="middle" fill="#6b4fd8" style={{ font: "700 14px Geist Mono, monospace" }}>parte: {ver("B") ?? it.B}</text>
+      <text x={Math.max((x0 + X(it.falta === "p" && !lleno ? 50 : it.p)) / 2, x0 + 2 + (`parte: ${ver("B") ?? it.B}`.length * 9.6) / 2)} y="97" textAnchor="middle" fill="#6b4fd8" style={{ font: "700 16px Geist Mono, monospace" }}>parte: {ver("B") ?? it.B}</text>
       <line x1={x0} y1="108" x2={x1} y2="108" stroke="#0b7d93" strokeWidth="2.5" />
-      <text x={(x0 + x1) / 2} y="126" textAnchor="middle" fill="#0b7d93" style={{ font: "700 14px Geist Mono, monospace" }}>todo (100 %): {ver("A") ?? it.A}</text>
-      {(lleno || it.falta !== "p") && <text x={Math.max(X(it.p) - 4, x0 + 30)} y="54" textAnchor="end" fill="#0d1220" style={{ font: "800 14px Geist Mono, monospace" }}>{coma(it.p)} %</text>}
+      <text x={(x0 + x1) / 2} y="126" textAnchor="middle" fill="#0b7d93" style={{ font: "700 16px Geist Mono, monospace" }}>todo (100 %): {ver("A") ?? it.A}</text>
+      {(lleno || it.falta !== "p") && <text x={Math.max(X(it.p) - 4, x0 + 64)} y="54" textAnchor="end" fill="#0d1220" style={{ font: "800 16px Geist Mono, monospace" }}>{coma(it.p)} %</text>}
       {!lleno && it.falta === "p" && <text x={X(50)} y="54" textAnchor="middle" fill="#6b4fd8" style={{ font: "800 16px Geist Mono, monospace" }}>? %</text>}
     </svg>
   );

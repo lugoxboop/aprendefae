@@ -44,6 +44,7 @@ export const ITEMS = [
 ];
 
 const CSS = `
+@media (max-width: 359px) { [data-pieza] .of-escena .of-rotulo { letter-spacing: 0; font-size: 12px; } }
 .h01-arma { display: grid; grid-template-columns: 52px 1fr 52px; gap: 8px; align-items: center; }
 .h01-arma .of-boton { min-height: 52px; padding: 0; font-size: 24px; }
 .h01-cuenta { text-align: center; font: 700 15px/1.3 Geist, Inter, sans-serif; color: #B6BBC5; }

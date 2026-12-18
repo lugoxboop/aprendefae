@@ -44,6 +44,7 @@ export const CSS_PR = `
 .pr-tabla td { text-align: center; padding: 8px 4px; border-top: 1px solid #d9cfbd; }
 .pr-tabla td.pr-a { color: #0b7d93; } .pr-tabla td.pr-b { color: #6b4fd8; }
 .pr-tabla td.pr-op { width: 66px; padding: 0; border: 0; }
+@media (max-width: 359px) { .pr-tabla td.pr-op { width: 50px; } .pr-op { font-size: 12.5px; padding: 2px 4px; } .pr-tabla th { padding-inline: 2px; } }
 .pr-op { display: inline-block; transform: translateY(-50%); padding: 3px 6px; border-radius: 8px; border: 2px dashed #b3277f; background: #FDE3F3; color: #7d1356; font: 700 14px/1.1 "Geist Mono", monospace; white-space: nowrap; }
 .pr-op[data-roto="1"] { border-color: #b0402a; background: #FCE3DB; color: #8a2a17; text-decoration: line-through; }
 .pr-hueco { display: inline-grid; place-items: center; min-width: 56px; height: 34px; padding: 0 6px; border-radius: 8px; border: 2px dashed #6F86FF; color: #3b4fd0; background: rgba(111,134,255,.1); }
@@ -149,11 +150,11 @@ export function AreaFija({ antes = null, x, y, maxX = 24, maxY = 12, rotX, rotY,
         <rect x={m} y={H - m - alto} width={ancho} height={alto} rx="3" fill={PAPEL.k} opacity=".9" style={{ transition: "all 520ms cubic-bezier(.3,.9,.4,1)" }} />
         {celdas.map(([i, j]) => <rect key={`${i}-${j}`} x={m + i * ux} y={H - m - (j + 1) * uy} width={ux} height={uy} fill="none" stroke="#0d1220" strokeOpacity=".35" strokeWidth="1" />)}
         {antes && <rect x={m} y={H - m - antes[1] * uy} width={antes[0] * ux} height={antes[1] * uy} fill="none" stroke="#121418" strokeWidth="2" strokeDasharray="5 4" />}
-        {antes && <text x={m + antes[0] * ux - 4} y={H - m - antes[1] * uy - 5} textAnchor="end" fill="#121418" style={{ font: "700 11px Geist Mono, monospace" }}>antes</text>}
+        {antes && <text x={m + antes[0] * ux - 4} y={H - m - antes[1] * uy - 5} textAnchor="end" fill="#121418" style={{ font: "700 16px Geist Mono, monospace" }}>antes</text>}
         <line x1={m} y1={H - m} x2={W - 4} y2={H - m} stroke={PAPEL.a} strokeWidth="3" />
         <line x1={m} y1={H - m} x2={m} y2={4} stroke={PAPEL.b} strokeWidth="3" strokeDasharray="6 4" />
-        <text x={m + ancho / 2} y={H - 8} textAnchor="middle" fill={PAPEL.a} style={{ font: "700 13px Geist Mono, monospace" }}>{rotX}</text>
-        <text x={m - 8} y={H - m - alto / 2} textAnchor="end" dominantBaseline="middle" fill={PAPEL.b} style={{ font: "700 13px Geist Mono, monospace" }} transform={`rotate(-90 ${m - 12} ${H - m - alto / 2})`}>{rotY}</text>
+        <text x={m + ancho / 2} y={H - 8} textAnchor="middle" fill={PAPEL.a} style={{ font: "700 16px Geist Mono, monospace" }}>{rotX}</text>
+        <text x={m - 8} y={H - m - alto / 2} textAnchor="end" dominantBaseline="middle" fill={PAPEL.b} style={{ font: "700 16px Geist Mono, monospace" }} transform={`rotate(-90 ${m - 12} ${H - m - alto / 2})`}>{rotY}</text>
       </svg>
     </div>
   );
