@@ -44,3 +44,37 @@
 .pc .de-pred .pc-banda[data-tipo="casi"] { background: var(--pc-err-soft); border-color: var(--pc-err); --pc-warn: var(--pc-err); }
 /* La recta (SVG de 320 que se encoge a ~0,82 a 320 px): rótulos a 17 → ≈ 14 px en pantalla. */
 .pc .de-sim .c1-svg text { font-size: 17px; }
+
+/* ── D2 · unión e intersección: dos carriles violeta (A llena, B a trazos) y el resultado cian ── */
+.pc .de2-svg { display: block; width: 100%; height: auto; overflow: visible; }
+.pc .de2-svg text { font-family: var(--pc-mono); }
+.pc .de2-carril { font-size: 17px; font-weight: 700; fill: #B9A4FF; }
+.pc .de2-rot { font-size: 17px; fill: var(--pc-ink2); }
+.pc .de2-rot-ext { fill: #F2C14E; font-weight: 700; }
+.pc .de2-vacio { font-size: 17px; font-weight: 700; fill: #4FC9E0; }
+.pc .de2-guia { stroke: #F2C14E; stroke-width: 1.6; stroke-dasharray: 4 4; animation: de-entra .4s var(--pc-ease) both; }
+.pc .de2-cae { animation: de2-cae .7s var(--pc-ease) both; }
+@keyframes de2-cae { from { transform: translateY(-40px); opacity: 0; } to { transform: none; opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .pc .de2-cae, .pc .de2-guia { animation: none; } }
+.pc .de2-leyenda { display: grid; gap: 4px; }
+.pc .de2-leyenda p { margin: 0; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-size: 15px; color: var(--pc-ink2); min-height: 32px; }
+.pc .de2-leyenda .katex { font-size: 1.3em; }
+.pc .de2-trazo { flex: 0 0 26px; height: 0; border-top: 5px solid #B9A4FF; border-radius: 3px; }
+.pc .de2-trazo-b { border-top-style: dashed; }
+.pc .de2-escrito { margin: 0; text-align: center; font-size: 18px; min-height: 40px; }
+.pc .de2-desliza { display: grid; gap: 4px; }
+.pc .de2-desliza input { width: 100%; min-height: 44px; accent-color: #B9A4FF; }
+.pc .de2-ops { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.pc .de2-op { min-height: 48px; padding: 0 8px; display: flex; align-items: center; justify-content: center; gap: 6px; white-space: nowrap; font-size: 15px; }
+.pc .de2-op[aria-pressed="true"] { border: 2px solid #4FC9E0; background: rgba(79,201,224,.14); }
+.pc .de2-op-s { font-size: 20px; }
+.pc .de2-teclas { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.pc .de2-tachado { position: relative; display: inline-block; }
+.pc .de2-tachado::after { content: ""; position: absolute; left: -4px; right: -4px; top: 50%; border-top: 3px solid var(--pc-err); transform: rotate(-10deg); animation: de-entra .4s var(--pc-ease) both; }
+/* ∅ y ∪ en el campo y sus teclas: Geist los pinta como «ø» y «U». Solo esos signos salen de la fuente AMS de KaTeX
+   y de la Main (las mismas de las fórmulas), con unicode-range: el resto del texto sigue en Geist. */
+@font-face { font-family: "DeVacio"; src: url("../../../node_modules/katex/dist/fonts/KaTeX_AMS-Regular.woff2") format("woff2"); unicode-range: U+2205; font-display: swap; }
+@font-face { font-family: "DeVacio"; src: url("../../../node_modules/katex/dist/fonts/KaTeX_Main-Regular.woff2") format("woff2"); unicode-range: U+222A, U+2229; font-display: swap; }
+.pc .de2-campo .pc-campo, .pc .de2-campo .pc-tecla { font-family: "DeVacio", var(--pc-mono); }
+.pc .de2-campo .pc-tecla[aria-label="Conjunto vacío"], .pc .de2-campo .pc-tecla[aria-label="Unión"] { font-size: 22px; }
+.pc .de2-texto, .pc .de2-campo .pc-pregunta, .pc .de2-campo .pc-contexto { font-family: "DeVacio", var(--pc-sans); }
