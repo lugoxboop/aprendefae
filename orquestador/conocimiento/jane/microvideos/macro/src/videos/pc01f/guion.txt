@@ -1,0 +1,23 @@
+Te dan un área y te piden los lados. ¿Se puede ir hacia atrás?
+
+Primero, al derecho. Teo arma un piso de equis más uno, por equis más dos.
+
+Lo llena: un cuadrado grande, tres tiras y dos cuadritos.
+
+Equis al cuadrado, más tres equis, más dos. De los lados al área: eso es multiplicar.
+
+Ahora, la película al revés: las baldosas llegan sueltas.
+
+¿Las tres tiras van juntas, o una de un lado y dos del otro?
+
+Juntas no cierra: los dos cuadritos quedan colgando.
+
+Una abajo y dos al lado: los cuadritos tapan la esquina. No sobra nada.
+
+Mides los lados: equis más uno, y equis más dos.
+
+Felicidades: has creado una factorización. La misma área, escrita como un producto.
+
+No cambió nada: multiplica de vuelta y vuelve a dar lo mismo.
+
+Del área a los lados. Ahora te toca armar el rectángulo.

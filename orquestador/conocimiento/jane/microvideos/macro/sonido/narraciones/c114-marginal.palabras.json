@@ -1,0 +1,565 @@
+{
+ "texto": "¿Cuánto cuesta el colegio número 101? No es el promedio. Ramiro dota colegios. 100 le costaron 5 200 millones, 52 por colegio, pero el costo fijo ya está pagado. Ramiro deriva el costo. En 100 colegios, la tasa de cambio es 34 millones por colegio. ¿El colegio 101 cuesta 52 millones o cerca de 34? Cerca de 34. Haciendo la resta, 34,02. ¡Felicidades! Has creado el costo marginal, la derivada del costo, lo que cuesta una unidad más. El promedio mira hacia atrás, el marginal al siguiente paso. Si un colegio más trae más de 34 millones en beneficios, vale la pena. Ahora te toca. Compara el costo marginal con el promedio.",
+ "palabras": [
+  {
+   "w": "¿Cuánto",
+   "ini": 0.04,
+   "fin": 0.36
+  },
+  {
+   "w": "cuesta",
+   "ini": 0.44,
+   "fin": 0.74
+  },
+  {
+   "w": "el",
+   "ini": 0.78,
+   "fin": 0.84
+  },
+  {
+   "w": "colegio",
+   "ini": 0.9,
+   "fin": 1.28
+  },
+  {
+   "w": "número",
+   "ini": 1.38,
+   "fin": 1.64
+  },
+  {
+   "w": "101?",
+   "ini": 1.78,
+   "fin": 2.42
+  },
+  {
+   "w": "No",
+   "ini": 3.46,
+   "fin": 3.56
+  },
+  {
+   "w": "es",
+   "ini": 3.68,
+   "fin": 3.84
+  },
+  {
+   "w": "el",
+   "ini": 3.9,
+   "fin": 4
+  },
+  {
+   "w": "promedio.",
+   "ini": 4.059,
+   "fin": 4.6
+  },
+  {
+   "w": "Ramiro",
+   "ini": 5.56,
+   "fin": 5.94
+  },
+  {
+   "w": "dota",
+   "ini": 6.04,
+   "fin": 6.28
+  },
+  {
+   "w": "colegios.",
+   "ini": 6.36,
+   "fin": 6.94
+  },
+  {
+   "w": "100",
+   "ini": 7.64,
+   "fin": 8.06
+  },
+  {
+   "w": "le",
+   "ini": 8.1,
+   "fin": 8.16
+  },
+  {
+   "w": "costaron",
+   "ini": 8.22,
+   "fin": 8.66
+  },
+  {
+   "w": "5",
+   "ini": 8.72,
+   "fin": 9.04
+  },
+  {
+   "w": "200",
+   "ini": 9.44,
+   "fin": 9.78
+  },
+  {
+   "w": "millones,",
+   "ini": 9.84,
+   "fin": 10.3
+  },
+  {
+   "w": "52",
+   "ini": 11.06,
+   "fin": 11.64
+  },
+  {
+   "w": "por",
+   "ini": 11.74,
+   "fin": 11.84
+  },
+  {
+   "w": "colegio,",
+   "ini": 11.92,
+   "fin": 12.38
+  },
+  {
+   "w": "pero",
+   "ini": 12.94,
+   "fin": 13.06
+  },
+  {
+   "w": "el",
+   "ini": 13.1,
+   "fin": 13.16
+  },
+  {
+   "w": "costo",
+   "ini": 13.24,
+   "fin": 13.52
+  },
+  {
+   "w": "fijo",
+   "ini": 13.64,
+   "fin": 13.92
+  },
+  {
+   "w": "ya",
+   "ini": 14.14,
+   "fin": 14.28
+  },
+  {
+   "w": "está",
+   "ini": 14.32,
+   "fin": 14.56
+  },
+  {
+   "w": "pagado.",
+   "ini": 14.64,
+   "fin": 15.06
+  },
+  {
+   "w": "Ramiro",
+   "ini": 15.86,
+   "fin": 16.26
+  },
+  {
+   "w": "deriva",
+   "ini": 16.44,
+   "fin": 16.72
+  },
+  {
+   "w": "el",
+   "ini": 16.76,
+   "fin": 16.82
+  },
+  {
+   "w": "costo.",
+   "ini": 16.9,
+   "fin": 17.26
+  },
+  {
+   "w": "En",
+   "ini": 17.84,
+   "fin": 18
+  },
+  {
+   "w": "100",
+   "ini": 18.06,
+   "fin": 18.24
+  },
+  {
+   "w": "colegios,",
+   "ini": 18.3,
+   "fin": 18.82
+  },
+  {
+   "w": "la",
+   "ini": 19.18,
+   "fin": 19.24
+  },
+  {
+   "w": "tasa",
+   "ini": 19.3,
+   "fin": 19.52
+  },
+  {
+   "w": "de",
+   "ini": 19.56,
+   "fin": 19.62
+  },
+  {
+   "w": "cambio",
+   "ini": 19.7,
+   "fin": 20.04
+  },
+  {
+   "w": "es",
+   "ini": 20.08,
+   "fin": 20.24
+  },
+  {
+   "w": "34",
+   "ini": 20.4,
+   "fin": 21.08
+  },
+  {
+   "w": "millones",
+   "ini": 21.14,
+   "fin": 21.6
+  },
+  {
+   "w": "por",
+   "ini": 21.68,
+   "fin": 21.78
+  },
+  {
+   "w": "colegio.",
+   "ini": 21.84,
+   "fin": 22.32
+  },
+  {
+   "w": "¿El",
+   "ini": 22.32,
+   "fin": 23.54
+  },
+  {
+   "w": "colegio",
+   "ini": 23.6,
+   "fin": 23.9
+  },
+  {
+   "w": "101",
+   "ini": 24,
+   "fin": 24.54
+  },
+  {
+   "w": "cuesta",
+   "ini": 24.64,
+   "fin": 24.92
+  },
+  {
+   "w": "52",
+   "ini": 25.3,
+   "fin": 25.7
+  },
+  {
+   "w": "millones",
+   "ini": 25.74,
+   "fin": 26.22
+  },
+  {
+   "w": "o",
+   "ini": 26.52,
+   "fin": 26.58
+  },
+  {
+   "w": "cerca",
+   "ini": 26.68,
+   "fin": 26.98
+  },
+  {
+   "w": "de",
+   "ini": 27.02,
+   "fin": 27.12
+  },
+  {
+   "w": "34?",
+   "ini": 27.38,
+   "fin": 28
+  },
+  {
+   "w": "Cerca",
+   "ini": 29.14,
+   "fin": 29.46
+  },
+  {
+   "w": "de",
+   "ini": 29.52,
+   "fin": 29.6
+  },
+  {
+   "w": "34.",
+   "ini": 29.82,
+   "fin": 30.48
+  },
+  {
+   "w": "Haciendo",
+   "ini": 31.22,
+   "fin": 31.66
+  },
+  {
+   "w": "la",
+   "ini": 31.7,
+   "fin": 31.76
+  },
+  {
+   "w": "resta,",
+   "ini": 31.84,
+   "fin": 32.159
+  },
+  {
+   "w": "34,02.",
+   "ini": 32.84,
+   "fin": 34.74
+  },
+  {
+   "w": "¡Felicidades!",
+   "ini": 34.74,
+   "fin": 36.28
+  },
+  {
+   "w": "Has",
+   "ini": 36.68,
+   "fin": 36.84
+  },
+  {
+   "w": "creado",
+   "ini": 36.9,
+   "fin": 37.28
+  },
+  {
+   "w": "el",
+   "ini": 37.44,
+   "fin": 37.52
+  },
+  {
+   "w": "costo",
+   "ini": 37.64,
+   "fin": 37.94
+  },
+  {
+   "w": "marginal,",
+   "ini": 38.02,
+   "fin": 38.58
+  },
+  {
+   "w": "la",
+   "ini": 39.3,
+   "fin": 39.36
+  },
+  {
+   "w": "derivada",
+   "ini": 39.4,
+   "fin": 39.82
+  },
+  {
+   "w": "del",
+   "ini": 39.88,
+   "fin": 40
+  },
+  {
+   "w": "costo,",
+   "ini": 40.08,
+   "fin": 40.44
+  },
+  {
+   "w": "lo",
+   "ini": 40.9,
+   "fin": 40.98
+  },
+  {
+   "w": "que",
+   "ini": 41.06,
+   "fin": 41.2
+  },
+  {
+   "w": "cuesta",
+   "ini": 41.24,
+   "fin": 41.6
+  },
+  {
+   "w": "una",
+   "ini": 41.88,
+   "fin": 42.08
+  },
+  {
+   "w": "unidad",
+   "ini": 42.14,
+   "fin": 42.6
+  },
+  {
+   "w": "más.",
+   "ini": 42.7,
+   "fin": 43
+  },
+  {
+   "w": "El",
+   "ini": 43.84,
+   "fin": 43.92
+  },
+  {
+   "w": "promedio",
+   "ini": 43.98,
+   "fin": 44.4
+  },
+  {
+   "w": "mira",
+   "ini": 44.5,
+   "fin": 44.72
+  },
+  {
+   "w": "hacia",
+   "ini": 44.76,
+   "fin": 45.02
+  },
+  {
+   "w": "atrás,",
+   "ini": 45.08,
+   "fin": 45.46
+  },
+  {
+   "w": "el",
+   "ini": 45.92,
+   "fin": 45.98
+  },
+  {
+   "w": "marginal",
+   "ini": 46.04,
+   "fin": 46.56
+  },
+  {
+   "w": "al",
+   "ini": 46.86,
+   "fin": 46.98
+  },
+  {
+   "w": "siguiente",
+   "ini": 47.06,
+   "fin": 47.48
+  },
+  {
+   "w": "paso.",
+   "ini": 47.58,
+   "fin": 47.88
+  },
+  {
+   "w": "Si",
+   "ini": 48.78,
+   "fin": 48.88
+  },
+  {
+   "w": "un",
+   "ini": 48.92,
+   "fin": 49
+  },
+  {
+   "w": "colegio",
+   "ini": 49.04,
+   "fin": 49.42
+  },
+  {
+   "w": "más",
+   "ini": 49.48,
+   "fin": 49.74
+  },
+  {
+   "w": "trae",
+   "ini": 49.96,
+   "fin": 50.2
+  },
+  {
+   "w": "más",
+   "ini": 50.32,
+   "fin": 50.52
+  },
+  {
+   "w": "de",
+   "ini": 50.56,
+   "fin": 50.66
+  },
+  {
+   "w": "34",
+   "ini": 50.8,
+   "fin": 51.32
+  },
+  {
+   "w": "millones",
+   "ini": 51.36,
+   "fin": 51.76
+  },
+  {
+   "w": "en",
+   "ini": 51.8,
+   "fin": 51.88
+  },
+  {
+   "w": "beneficios,",
+   "ini": 51.9,
+   "fin": 52.56
+  },
+  {
+   "w": "vale",
+   "ini": 52.98,
+   "fin": 53.2
+  },
+  {
+   "w": "la",
+   "ini": 53.24,
+   "fin": 53.3
+  },
+  {
+   "w": "pena.",
+   "ini": 53.38,
+   "fin": 53.66
+  },
+  {
+   "w": "Ahora",
+   "ini": 54.34,
+   "fin": 54.62
+  },
+  {
+   "w": "te",
+   "ini": 54.68,
+   "fin": 54.76
+  },
+  {
+   "w": "toca.",
+   "ini": 54.82,
+   "fin": 55.14
+  },
+  {
+   "w": "Compara",
+   "ini": 55.78,
+   "fin": 56.1
+  },
+  {
+   "w": "el",
+   "ini": 56.12,
+   "fin": 56.2
+  },
+  {
+   "w": "costo",
+   "ini": 56.26,
+   "fin": 56.5
+  },
+  {
+   "w": "marginal",
+   "ini": 56.56,
+   "fin": 57.06
+  },
+  {
+   "w": "con",
+   "ini": 57.16,
+   "fin": 57.28
+  },
+  {
+   "w": "el",
+   "ini": 57.32,
+   "fin": 57.4
+  },
+  {
+   "w": "promedio.",
+   "ini": 57.46,
+   "fin": 57.9
+  }
+ ]
+}

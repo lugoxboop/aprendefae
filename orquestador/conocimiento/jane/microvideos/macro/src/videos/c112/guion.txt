@@ -1,0 +1,21 @@
+El precio del café sube. Las toneladas exportadas bajan. ¿El ingreso del país sube o baja?
+
+Ingreso: precio por cantidad.
+
+El precio: doscientos dólares la tonelada, y sube diez por mes.
+
+La cantidad: cincuenta mil toneladas, y baja dos mil por mes.
+
+Tentación: multiplicar los cambios. Diez por menos dos mil: negativo. ¿Baja?
+
+No, sube. La derivada de un producto no es el producto de las derivadas.
+
+Regla del producto: cambio del primero por el segundo, más el primero por el cambio del segundo.
+
+Diez por cincuenta mil: quinientos mil. Doscientos por menos dos mil: menos cuatrocientos mil.
+
+El ingreso sube cien mil dólares por mes.
+
+Para un cociente, la idea es parecida, con una resta y el de abajo al cuadrado.
+
+Deriva uno, deja el otro, al revés, y suma. Ahora te toca.

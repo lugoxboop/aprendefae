@@ -1,0 +1,660 @@
+{
+ "texto": "El precio del café sube, las toneladas exportadas bajan. ¿El ingreso del país sube o baja? Ingreso: precio por cantidad. El precio: 200 dólares la tonelada y sube 10 por mes. La cantidad: 50 000 toneladas y baja 2 000 por mes. Tentación: multiplicar los cambios. 10 por -2 000, negativo. ¿Baja? No, sube. La derivada de un producto no es el producto de las derivadas. Regla del producto: cambio del primero por el segundo más el primero por el cambio del segundo. 10 por 50 000, 500 000. 200 por -2 000, -400 000. El ingreso sube 100 000 dólares por mes. Para un cociente, la idea es parecida, con una resta y el de abajo al cuadrado. Deriva uno, deja el otro al revés y suma. Ahora te toca.",
+ "palabras": [
+  {
+   "w": "El",
+   "ini": 0.08,
+   "fin": 0.16
+  },
+  {
+   "w": "precio",
+   "ini": 0.24,
+   "fin": 0.6
+  },
+  {
+   "w": "del",
+   "ini": 0.62,
+   "fin": 0.74
+  },
+  {
+   "w": "café",
+   "ini": 0.82,
+   "fin": 1.2
+  },
+  {
+   "w": "sube,",
+   "ini": 1.48,
+   "fin": 1.78
+  },
+  {
+   "w": "las",
+   "ini": 2.34,
+   "fin": 2.48
+  },
+  {
+   "w": "toneladas",
+   "ini": 2.56,
+   "fin": 3.1
+  },
+  {
+   "w": "exportadas",
+   "ini": 3.16,
+   "fin": 3.84
+  },
+  {
+   "w": "bajan.",
+   "ini": 3.9,
+   "fin": 4.28
+  },
+  {
+   "w": "¿El",
+   "ini": 4.8,
+   "fin": 4.92
+  },
+  {
+   "w": "ingreso",
+   "ini": 4.96,
+   "fin": 5.36
+  },
+  {
+   "w": "del",
+   "ini": 5.4,
+   "fin": 5.52
+  },
+  {
+   "w": "país",
+   "ini": 5.6,
+   "fin": 5.98
+  },
+  {
+   "w": "sube",
+   "ini": 6.36,
+   "fin": 6.66
+  },
+  {
+   "w": "o",
+   "ini": 6.94,
+   "fin": 7
+  },
+  {
+   "w": "baja?",
+   "ini": 7.06,
+   "fin": 7.36
+  },
+  {
+   "w": "Ingreso:",
+   "ini": 8.36,
+   "fin": 8.84
+  },
+  {
+   "w": "precio",
+   "ini": 9.38,
+   "fin": 9.76
+  },
+  {
+   "w": "por",
+   "ini": 9.86,
+   "fin": 9.96
+  },
+  {
+   "w": "cantidad.",
+   "ini": 10.04,
+   "fin": 10.56
+  },
+  {
+   "w": "El",
+   "ini": 11.32,
+   "fin": 11.4
+  },
+  {
+   "w": "precio:",
+   "ini": 11.5,
+   "fin": 11.86
+  },
+  {
+   "w": "200",
+   "ini": 12.56,
+   "fin": 13.04
+  },
+  {
+   "w": "dólares",
+   "ini": 13.12,
+   "fin": 13.48
+  },
+  {
+   "w": "la",
+   "ini": 13.54,
+   "fin": 13.62
+  },
+  {
+   "w": "tonelada",
+   "ini": 13.68,
+   "fin": 14.18
+  },
+  {
+   "w": "y",
+   "ini": 14.58,
+   "fin": 14.62
+  },
+  {
+   "w": "sube",
+   "ini": 14.74,
+   "fin": 15
+  },
+  {
+   "w": "10",
+   "ini": 15.26,
+   "fin": 15.58
+  },
+  {
+   "w": "por",
+   "ini": 15.62,
+   "fin": 15.74
+  },
+  {
+   "w": "mes.",
+   "ini": 15.82,
+   "fin": 16.059
+  },
+  {
+   "w": "La",
+   "ini": 16.86,
+   "fin": 16.92
+  },
+  {
+   "w": "cantidad:",
+   "ini": 17,
+   "fin": 17.5
+  },
+  {
+   "w": "50",
+   "ini": 18.36,
+   "fin": 18.62
+  },
+  {
+   "w": "000",
+   "ini": 18.7,
+   "fin": 18.88
+  },
+  {
+   "w": "toneladas",
+   "ini": 18.96,
+   "fin": 19.54
+  },
+  {
+   "w": "y",
+   "ini": 19.94,
+   "fin": 20
+  },
+  {
+   "w": "baja",
+   "ini": 20.08,
+   "fin": 20.38
+  },
+  {
+   "w": "2",
+   "ini": 20.8,
+   "fin": 20.86
+  },
+  {
+   "w": "000",
+   "ini": 20.9,
+   "fin": 21.1
+  },
+  {
+   "w": "por",
+   "ini": 21.18,
+   "fin": 21.32
+  },
+  {
+   "w": "mes.",
+   "ini": 21.38,
+   "fin": 21.62
+  },
+  {
+   "w": "Tentación:",
+   "ini": 22.54,
+   "fin": 23.18
+  },
+  {
+   "w": "multiplicar",
+   "ini": 23.62,
+   "fin": 24.34
+  },
+  {
+   "w": "los",
+   "ini": 24.38,
+   "fin": 24.54
+  },
+  {
+   "w": "cambios.",
+   "ini": 24.62,
+   "fin": 25.06
+  },
+  {
+   "w": "10",
+   "ini": 25.76,
+   "fin": 26.08
+  },
+  {
+   "w": "por",
+   "ini": 26.3,
+   "fin": 26.42
+  },
+  {
+   "w": "-2",
+   "ini": 26.44,
+   "fin": 26.98
+  },
+  {
+   "w": "000,",
+   "ini": 27.02,
+   "fin": 27.26
+  },
+  {
+   "w": "negativo.",
+   "ini": 27.68,
+   "fin": 28.22
+  },
+  {
+   "w": "¿Baja?",
+   "ini": 28.92,
+   "fin": 29.24
+  },
+  {
+   "w": "No,",
+   "ini": 30.04,
+   "fin": 30.2
+  },
+  {
+   "w": "sube.",
+   "ini": 30.66,
+   "fin": 30.98
+  },
+  {
+   "w": "La",
+   "ini": 31.72,
+   "fin": 31.78
+  },
+  {
+   "w": "derivada",
+   "ini": 31.84,
+   "fin": 32.24
+  },
+  {
+   "w": "de",
+   "ini": 32.28,
+   "fin": 32.36
+  },
+  {
+   "w": "un",
+   "ini": 32.42,
+   "fin": 32.52
+  },
+  {
+   "w": "producto",
+   "ini": 32.54,
+   "fin": 33.08
+  },
+  {
+   "w": "no",
+   "ini": 33.38,
+   "fin": 33.52
+  },
+  {
+   "w": "es",
+   "ini": 33.58,
+   "fin": 33.7
+  },
+  {
+   "w": "el",
+   "ini": 33.74,
+   "fin": 33.82
+  },
+  {
+   "w": "producto",
+   "ini": 33.9,
+   "fin": 34.36
+  },
+  {
+   "w": "de",
+   "ini": 34.4,
+   "fin": 34.46
+  },
+  {
+   "w": "las",
+   "ini": 34.5,
+   "fin": 34.62
+  },
+  {
+   "w": "derivadas.",
+   "ini": 34.68,
+   "fin": 35.22
+  },
+  {
+   "w": "Regla",
+   "ini": 36.06,
+   "fin": 36.34
+  },
+  {
+   "w": "del",
+   "ini": 36.4,
+   "fin": 36.5
+  },
+  {
+   "w": "producto:",
+   "ini": 36.56,
+   "fin": 37.02
+  },
+  {
+   "w": "cambio",
+   "ini": 37.7,
+   "fin": 38.02
+  },
+  {
+   "w": "del",
+   "ini": 38.06,
+   "fin": 38.18
+  },
+  {
+   "w": "primero",
+   "ini": 38.24,
+   "fin": 38.6
+  },
+  {
+   "w": "por",
+   "ini": 38.68,
+   "fin": 38.78
+  },
+  {
+   "w": "el",
+   "ini": 38.82,
+   "fin": 38.9
+  },
+  {
+   "w": "segundo",
+   "ini": 38.96,
+   "fin": 39.4
+  },
+  {
+   "w": "más",
+   "ini": 39.78,
+   "fin": 39.94
+  },
+  {
+   "w": "el",
+   "ini": 39.98,
+   "fin": 40.08
+  },
+  {
+   "w": "primero",
+   "ini": 40.16,
+   "fin": 40.54
+  },
+  {
+   "w": "por",
+   "ini": 40.66,
+   "fin": 40.76
+  },
+  {
+   "w": "el",
+   "ini": 40.8,
+   "fin": 40.88
+  },
+  {
+   "w": "cambio",
+   "ini": 41,
+   "fin": 41.3
+  },
+  {
+   "w": "del",
+   "ini": 41.34,
+   "fin": 41.46
+  },
+  {
+   "w": "segundo.",
+   "ini": 41.52,
+   "fin": 41.98
+  },
+  {
+   "w": "10",
+   "ini": 42.74,
+   "fin": 43.08
+  },
+  {
+   "w": "por",
+   "ini": 43.42,
+   "fin": 43.54
+  },
+  {
+   "w": "50",
+   "ini": 43.88,
+   "fin": 44.12
+  },
+  {
+   "w": "000,",
+   "ini": 44.16,
+   "fin": 44.36
+  },
+  {
+   "w": "500",
+   "ini": 44.88,
+   "fin": 45.4
+  },
+  {
+   "w": "000.",
+   "ini": 45.46,
+   "fin": 45.68
+  },
+  {
+   "w": "200",
+   "ini": 46.5,
+   "fin": 47.02
+  },
+  {
+   "w": "por",
+   "ini": 47.12,
+   "fin": 47.24
+  },
+  {
+   "w": "-2",
+   "ini": 47.26,
+   "fin": 47.78
+  },
+  {
+   "w": "000,",
+   "ini": 47.82,
+   "fin": 48.02
+  },
+  {
+   "w": "-400",
+   "ini": 49.04,
+   "fin": 49.8
+  },
+  {
+   "w": "000.",
+   "ini": 49.86,
+   "fin": 50.08
+  },
+  {
+   "w": "El",
+   "ini": 50.84,
+   "fin": 50.92
+  },
+  {
+   "w": "ingreso",
+   "ini": 50.96,
+   "fin": 51.36
+  },
+  {
+   "w": "sube",
+   "ini": 51.46,
+   "fin": 51.74
+  },
+  {
+   "w": "100",
+   "ini": 52.06,
+   "fin": 52.34
+  },
+  {
+   "w": "000",
+   "ini": 52.4,
+   "fin": 52.62
+  },
+  {
+   "w": "dólares",
+   "ini": 52.7,
+   "fin": 53.08
+  },
+  {
+   "w": "por",
+   "ini": 53.14,
+   "fin": 53.26
+  },
+  {
+   "w": "mes.",
+   "ini": 53.34,
+   "fin": 53.58
+  },
+  {
+   "w": "Para",
+   "ini": 54.34,
+   "fin": 54.5
+  },
+  {
+   "w": "un",
+   "ini": 54.56,
+   "fin": 54.66
+  },
+  {
+   "w": "cociente,",
+   "ini": 54.68,
+   "fin": 55.28
+  },
+  {
+   "w": "la",
+   "ini": 55.5,
+   "fin": 55.56
+  },
+  {
+   "w": "idea",
+   "ini": 55.64,
+   "fin": 55.9
+  },
+  {
+   "w": "es",
+   "ini": 55.94,
+   "fin": 56.06
+  },
+  {
+   "w": "parecida,",
+   "ini": 56.08,
+   "fin": 56.6
+  },
+  {
+   "w": "con",
+   "ini": 56.98,
+   "fin": 57.1
+  },
+  {
+   "w": "una",
+   "ini": 57.14,
+   "fin": 57.3
+  },
+  {
+   "w": "resta",
+   "ini": 57.38,
+   "fin": 57.76
+  },
+  {
+   "w": "y",
+   "ini": 58,
+   "fin": 58.04
+  },
+  {
+   "w": "el",
+   "ini": 58.1,
+   "fin": 58.18
+  },
+  {
+   "w": "de",
+   "ini": 58.22,
+   "fin": 58.28
+  },
+  {
+   "w": "abajo",
+   "ini": 58.3,
+   "fin": 58.62
+  },
+  {
+   "w": "al",
+   "ini": 58.66,
+   "fin": 58.72
+  },
+  {
+   "w": "cuadrado.",
+   "ini": 58.78,
+   "fin": 59.24
+  },
+  {
+   "w": "Deriva",
+   "ini": 59.88,
+   "fin": 60.2
+  },
+  {
+   "w": "uno,",
+   "ini": 60.32,
+   "fin": 60.5
+  },
+  {
+   "w": "deja",
+   "ini": 60.94,
+   "fin": 61.14
+  },
+  {
+   "w": "el",
+   "ini": 61.18,
+   "fin": 61.26
+  },
+  {
+   "w": "otro",
+   "ini": 61.32,
+   "fin": 61.56
+  },
+  {
+   "w": "al",
+   "ini": 61.78,
+   "fin": 61.88
+  },
+  {
+   "w": "revés",
+   "ini": 61.96,
+   "fin": 62.3
+  },
+  {
+   "w": "y",
+   "ini": 62.66,
+   "fin": 62.7
+  },
+  {
+   "w": "suma.",
+   "ini": 62.8,
+   "fin": 63.1
+  },
+  {
+   "w": "Ahora",
+   "ini": 63.9,
+   "fin": 64.22
+  },
+  {
+   "w": "te",
+   "ini": 64.28,
+   "fin": 64.36
+  },
+  {
+   "w": "toca.",
+   "ini": 64.44,
+   "fin": 64.7
+  }
+ ]
+}

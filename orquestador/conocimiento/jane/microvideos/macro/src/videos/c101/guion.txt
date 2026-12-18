@@ -1,0 +1,23 @@
+Peaje muy barato: recauda poco. Muy caro: nadie pasa. ¿Dónde está la zona buena?
+
+Para Sofía, de Hacienda, el recaudo es equis por diez menos equis, con el precio en miles.
+
+Quiere recaudar más de veintiún millones. Eso es una desigualdad.
+
+Todo a un lado: equis al cuadrado menos diez equis más veintiuno. ¿Mayor o menor que cero?
+
+Menor: multiplicaste por menos uno, y eso voltea el signo.
+
+Factorizas: equis menos tres, por equis menos siete.
+
+Tres y siete parten la recta en tres zonas.
+
+Pruebas una en cada zona. Con dos: menos por menos, positivo. No sirve.
+
+Con cinco: negativo. Sirve. Con ocho: positivo otra vez.
+
+La respuesta es una zona: entre tres mil y siete mil pesos.
+
+El error de siempre: no voltear el signo. Te da justo las zonas que recaudan menos.
+
+Todo a un lado, factoriza y prueba cada zona. Ahora te toca.

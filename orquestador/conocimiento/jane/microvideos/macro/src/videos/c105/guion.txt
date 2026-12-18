@@ -1,0 +1,21 @@
+Te suben el sueldo y pasas al siguiente tramo del impuesto. ¿Terminas ganando menos?
+
+Ramiro diseña un impuesto con dos reglas.
+
+Hasta diez millones, pagas cero.
+
+Por cada peso que pase de diez millones, pagas el veinte por ciento.
+
+Cada regla manda en su tramo. La frontera: diez millones.
+
+Si ganas once, ¿pagas el veinte por ciento de los once, o solo del millón que pasa?
+
+Solo del millón que pasa: doscientos mil pesos. Ganar más nunca te deja con menos.
+
+Felicidades: has creado una función definida por secciones. Una regla para cada tramo.
+
+En la gráfica: plana hasta diez, y después sube. Nunca cae.
+
+Así funciona la renta en Colombia, con más tramos y otras tarifas.
+
+Ahora te toca: calcula el impuesto de cada sueldo.

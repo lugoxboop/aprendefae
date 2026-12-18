@@ -1,0 +1,19 @@
+Vacunar a más gente abarata cada vacuna. ¿Hasta que salga gratis?
+
+El costo por persona, en miles de pesos: dos más cien entre equis, con equis en miles de vacunados.
+
+Asíntota horizontal: mira qué pasa cuando equis crece sin fin.
+
+Cien entre mil: cero coma uno. Entre un millón: casi nada. Ese término se apaga.
+
+¿El costo llega a cero, o se acerca a dos mil pesos?
+
+A dos mil: la vacuna nunca deja de costar. Ye igual a dos es la asíntota horizontal.
+
+Asíntota vertical: busca dónde se anula el denominador. Equis igual a cero.
+
+Cerca de cero, cien entre casi nada se dispara: un límite infinito.
+
+El error de siempre: buscar la vertical donde se anula el numerador.
+
+Horizontal: equis al infinito. Vertical: denominador en cero. Ahora te toca.

@@ -1,0 +1,19 @@
+A un cuadrado le arrancan una esquina. ¿Todavía sirve para armar un rectángulo?
+
+Teo tiene una baldosa de equis por equis, y le quita un cuadro de tres por tres.
+
+Queda una ele: equis al cuadrado, menos nueve.
+
+Corta la franja de la derecha. ¿La pones encima tal cual, o la giras?
+
+La giras: así mide lo mismo que el otro pedazo, y encaja.
+
+Mides los lados: equis más tres de alto, equis menos tres de ancho.
+
+Equis al cuadrado menos nueve es equis más tres, por equis menos tres.
+
+Felicidades: has creado la diferencia de cuadrados. Cuadrado menos cuadrado es suma por diferencia de los lados.
+
+Ojo con equis al cuadrado más nueve: equis más tres por equis menos tres da menos nueve, no más.
+
+Una suma de cuadrados no se parte así. Ahora te toca factorizar cuatro equis al cuadrado, menos veinticinco.

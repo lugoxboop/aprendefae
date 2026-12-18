@@ -1,0 +1,21 @@
+Arriba va a cero. Abajo también. ¿Cero entre cero da cero, uno, o cualquier cosa?
+
+Sofía busca el límite de e a la dos equis menos uno, entre equis, cuando equis tiende a cero.
+
+Reemplazar da cero entre cero: una forma indeterminada. Falta trabajo.
+
+Lo que decide es qué tan rápido va cada uno a cero. Esa rapidez es la derivada.
+
+Regla de L'Hôpital: derivas arriba y derivas abajo, cada uno por su lado.
+
+Arriba: dos, por e a la dos equis. Abajo: uno.
+
+Reemplazas cero. ¿Da dos, o vuelve a dar cero entre cero?
+
+Dos: el de arriba va a cero el doble de rápido.
+
+El error de siempre: usar la regla del cociente. Se deriva arriba y abajo por separado.
+
+Y solo vale con cero entre cero, o infinito entre infinito.
+
+Revisa la forma, deriva por separado, reemplaza. Ahora te toca.

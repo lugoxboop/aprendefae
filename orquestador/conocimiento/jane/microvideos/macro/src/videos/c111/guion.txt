@@ -1,0 +1,21 @@
+La aprobación del gobierno bajó seis puntos en un mes. Pero hoy, ¿qué tan rápido baja?
+
+Ramiro tiene la curva de aprobación, día por día.
+
+Toma dos días y traza una recta entre ellos: una secante.
+
+Su pendiente es la tasa de cambio promedio: puntos que bajó, entre días que pasaron.
+
+Un mes es mucho. Acerca el segundo día: una semana, un día.
+
+La secante gira cada vez menos, hasta asentarse.
+
+Si los dos días se juntan, ¿la pendiente es cero entre cero, o un número?
+
+Un número: el límite de esas pendientes. La recta que queda toca la curva en hoy: la tangente.
+
+Felicidades: has creado la derivada. La pendiente de la tangente: la tasa de cambio instantánea.
+
+Hoy, la aprobación baja medio punto por día.
+
+Ahora te toca: acerca la secante hasta volverla tangente.

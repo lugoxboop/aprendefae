@@ -840,6 +840,7 @@
 ## 2026-12-09T18:18:46.783Z
 - Cupo: plan creator, 90841 de 122261 créditos usados.
 ## 2026-12-09T18:28:58.704Z
+## 2026-12-09T18:39:15.004Z
 - Cupo: plan creator, 92887 de 122261 créditos usados.
 - Narración lg01-mismo-techo: ya existe.
 - Narración lg02-ocho-palancas: ya existe.
@@ -891,6 +892,11 @@
 
 ## 2026-12-09T18:57:52.975Z
 - Cupo: plan creator, 93950 de 122261 créditos usados.
+- Narración pc07f-metodo-ac: lista con eleven_v3 (1247 caracteres).
+- Transcripción pc07f-metodo-ac: 219 palabras.
+
+## 2026-12-09T18:41:47.940Z
+- Cupo: plan creator, 93470 de 122261 créditos usados.
 - Narración lg01-mismo-techo: ya existe.
 - Narración lg02-ocho-palancas: ya existe.
 - Narración lg03-perseguir-nivelar: ya existe.
@@ -938,6 +944,53 @@
 - Narración gp36f-raci: ya existe.
 - Narración gp40f-riesgos: ya existe.
 - Narración gp58f-validar: ya existe.
+- Narración pc07f-metodo-ac: ya existe.
+- Narración pc07f-metodo-ac-v2: lista con eleven_v3 (1026 caracteres).
+- Transcripción pc07f-metodo-ac-v2: 180 palabras.
+
+## 2026-12-09T22:09:14.291Z
+- Cupo: plan creator, 96448 de 122261 créditos usados.
+- Narración c101-desigualdad: lista con eleven_v3 (829 caracteres).
+- Transcripción c101-desigualdad: 145 palabras.
+- Narración c102-pendiente: lista con eleven_v3 (774 caracteres).
+- Transcripción c102-pendiente: 125 palabras.
+- Narración c103-funcion: lista con eleven_v3 (710 caracteres).
+- Transcripción c103-funcion: 124 palabras.
+- Narración c104-transformaciones: lista con eleven_v3 (803 caracteres).
+- Transcripción c104-transformaciones: 151 palabras.
+- Narración c105-por-secciones: lista con eleven_v3 (728 caracteres).
+- Transcripción c105-por-secciones: 122 palabras.
+- Narración c106-exponencial: lista con eleven_v3 (769 caracteres).
+- Transcripción c106-exponencial: 121 palabras.
+- Narración c107-logaritmo: lista con eleven_v3 (778 caracteres).
+- Transcripción c107-logaritmo: 124 palabras.
+- Narración c108-interes-compuesto: lista con eleven_v3 (762 caracteres).
+- Transcripción c108-interes-compuesto: 118 palabras.
+- Narración c109-limite: lista con eleven_v3 (719 caracteres).
+- Transcripción c109-limite: 119 palabras.
+- Narración c110-asintotas: lista con eleven_v3 (746 caracteres).
+- Transcripción c110-asintotas: 130 palabras.
+- Narración c111-derivada: lista con eleven_v3 (767 caracteres).
+- Transcripción c111-derivada: 136 palabras.
+- Narración c112-producto: lista con eleven_v3 (779 caracteres).
+- Transcripción c112-producto: 131 palabras.
+- Narración c113-cadena: lista con eleven_v3 (750 caracteres).
+- Transcripción c113-cadena: 123 palabras.
+- Narración c114-marginal: lista con eleven_v3 (772 caracteres).
+- Transcripción c114-marginal: 112 palabras.
+- Narración c115-extremos: lista con eleven_v3 (751 caracteres).
+- Transcripción c115-extremos: 135 palabras.
+- Narración c116-lhopital: lista con eleven_v3 (775 caracteres).
+- Transcripción c116-lhopital: 141 palabras.
+- Narración c117-optimizacion: lista con eleven_v3 (827 caracteres).
+- Transcripción c117-optimizacion: 139 palabras.
+
+## 2026-12-10T02:12:08.449Z
+- Cupo: plan creator, 117190 de 122261 créditos usados.
+- Narración pc01f-que-es: lista con eleven_v3 (788 caracteres).
+- Transcripción pc01f-que-es: 145 palabras.
+- Narración pc04f-diferencia: lista con eleven_v3 (802 caracteres).
+- Transcripción pc04f-diferencia: 144 palabras.
 - Narración gp35f-calidad: lista con eleven_v3 (797 caracteres).
 - Transcripción gp35f-calidad: 144 palabras.
 - Narración gp38f-comunicaciones: lista con eleven_v3 (860 caracteres).

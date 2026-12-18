@@ -1,0 +1,19 @@
+¿Cuánto cuesta el colegio número ciento uno? No es el promedio.
+
+Ramiro dota colegios. Cien le costaron cinco mil doscientos millones: cincuenta y dos por colegio.
+
+Pero el costo fijo ya está pagado.
+
+Ramiro deriva el costo: en cien colegios, la tasa de cambio es treinta y cuatro millones por colegio.
+
+¿El colegio ciento uno cuesta cincuenta y dos millones, o cerca de treinta y cuatro?
+
+Cerca de treinta y cuatro. Haciendo la resta: treinta y cuatro coma cero dos.
+
+Felicidades: has creado el costo marginal. La derivada del costo: lo que cuesta una unidad más.
+
+El promedio mira hacia atrás. El marginal, al siguiente paso.
+
+Si un colegio más trae más de treinta y cuatro millones en beneficios, vale la pena.
+
+Ahora te toca: compara el costo marginal con el promedio.
