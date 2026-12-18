@@ -105,7 +105,7 @@ function Recta({ rectas, xMax, yMax, rotX, rotY = "miles de $", punto = null, et
 }
 
 /* Tabla x · y · y ÷ x. El cociente va en ámbar si es el mismo en todas las filas; si cambia, en coral. */
-function TablaK({ filas, colX, colY = "miles de $", vivo = false, etiqueta }) {
+export function TablaK({ filas, colX, colY = "miles de $", vivo = false, etiqueta }) {
   const qs = filas.map(([x, y]) => (x === 0 ? null : y / x)).filter((v) => v !== null);
   const fijo = qs.length > 1 && qs.every((v) => Math.abs(v - qs[0]) < 1e-9);
   return (
