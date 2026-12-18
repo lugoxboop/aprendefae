@@ -5,8 +5,8 @@
     {
       "id": "D1",
       "titulo": "Intervalos",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1098"
     },
     {
       "id": "D2",
@@ -83,5 +83,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-18T12:35:12.488Z"
+  "actualizado": "2026-12-18T12:35:15.099Z"
 }
