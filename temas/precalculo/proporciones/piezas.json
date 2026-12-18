@@ -228,6 +228,24 @@
       "archivo": "piezas/a13-area-volumen.jsx"
     },
     {
+      "id": "pc-pr-a14-elegir-herramienta",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Elegir la herramienta",
+      "concepto": "precalculo/elegir-herramienta-proporcion",
+      "subtema": "conversion-de-unidades",
+      "orden": 14,
+      "bases": [
+        "precalculo/cambio-porcentual",
+        "precalculo/porcentaje-inverso",
+        "precalculo/conversion-unidades",
+        "precalculo/conversion-area-volumen"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a14-elegir-herramienta.jsx"
+    },
+    {
       "id": "pc-pr-h01-arma-delegacion",
       "tipo": "hacer",
       "formato": "componente",
