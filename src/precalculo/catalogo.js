@@ -86,6 +86,7 @@ import Q10Discriminante, { Q10 } from "./ecuaciones/Q10Discriminante.jsx";
 import Q11ElegirMetodo, { Q11 } from "./ecuaciones/Q11ElegirMetodo.jsx";
 import Q12Racionales, { Q12 } from "./ecuaciones/Q12Racionales.jsx";
 import Q13Plantear, { Q13 } from "./ecuaciones/Q13Plantear.jsx";
+import D1Intervalos, { D1 } from "./desigualdades/D1Intervalos.jsx";
 
 export const PIEZAS = [
   { grupo: "Bases", def: B0, C: B0Igualdad, requiere: [] },
@@ -176,4 +177,5 @@ export const PIEZAS = [
   { grupo: "Ecuaciones", def: Q11, C: Q11ElegirMetodo, requiere: ["precalculo/producto-cero", "precalculo/completar-cuadrado", "precalculo/formula-cuadratica"] },
   { grupo: "Ecuaciones", def: Q12, C: Q12Racionales, requiere: ["precalculo/lineal-con-fracciones", "precalculo/expresion-racional", "precalculo/suma-racional"] },
   { grupo: "Ecuaciones", def: Q13, C: Q13Plantear, requiere: ["precalculo/ecuacion-lineal", "precalculo/formula-cuadratica"] },
+  { grupo: "Desigualdades", def: D1, C: D1Intervalos, requiere: ["precalculo/enteros", "precalculo/conjuntos-numericos"] },
 ];
