@@ -29,11 +29,11 @@
     {
       "id": "h03-h08",
       "titulo": "Arranque, parte/todo, cambios sucesivos",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1096"
     }
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-18T12:09:44.228Z"
+  "actualizado": "2026-12-18T12:09:46.887Z"
 }
