@@ -81,7 +81,7 @@ export function Diagrama({ actual, salida = null, respuestas = {}, compacto = fa
   const [y, setY] = useState(0);
   useLayoutEffect(() => {
     const li = filas.current[Math.min(actual, NODOS.length - 1)];
-    if (li) setY(li.offsetTop + 14);
+    if (li) setY(li.offsetTop + (li.offsetParent && li.offsetParent !== caja.current ? li.offsetParent.offsetTop : 0));
   }, [actual, salida, compacto]);
   return (
     <div className={`p14-diag${compacto ? " p14-diag-c" : ""}`} ref={caja}>
@@ -109,6 +109,13 @@ export function Diagrama({ actual, salida = null, respuestas = {}, compacto = fa
       <span className="p14-marca" aria-hidden="true" style={{ transform: `translateY(${y}px)` }} />
     </div>
   );
+}
+
+/* Trae a la vista (sin quedar bajo la barra fija) lo que aparece abajo; `key` nuevo = otro desplazamiento. */
+function Abajo({ children }) {
+  const ref = useRef(null);
+  useEffect(() => { const t = verAhora(ref.current, "end", 60); return () => clearTimeout(t); }, []);
+  return <div ref={ref} style={{ scrollMarginBottom: 96 }}>{children}</div>;
 }
 
 /* ── P1 · Mismos números, otra herramienta (predice y revela) ─────────── */
@@ -227,9 +234,10 @@ function P2Meseros({ listo }) {
       <div ref={abajo} style={{ scrollMarginTop: 12, scrollMarginBottom: 96 }}>
         {ver && (
           <div className="pc-pizarra pp-sim pp-entra">
-            <span className="pc-rotulo">Regla de tres inversa: x · y fijo</span>
+            <span className="pc-rotulo">Regla de tres inversa: producto fijo</span>
             <TablaP filas={[[4, 30], [6, 20]]} colX="meseros" colY="min" etiqueta="4 meseros, 30 minutos; 6 meseros, 20 minutos. x por y da 120 en las dos filas." />
-            <p className="p14-linea pp-sin-corte"><M t={`${c(LIN, 4)} \\cdot ${c(CUAD, 30)} = ${c(LIN, 6)} \\cdot x \\;\\Rightarrow\\; x = \\dfrac{${c(CTE, 120)}}{${c(LIN, 6)}} = ${c(CUAD, "20")}`} /></p>
+            <p className="p14-linea pp-sin-corte"><M t={`${c(LIN, 4)} \\cdot ${c(CUAD, 30)} = ${c(LIN, 6)} \\cdot ${c(CUAD, "x")}`} /></p>
+            <p className="p14-linea pp-sin-corte"><M t={`${c(CUAD, "x")} = \\dfrac{${c(CTE, 120)}}{${c(LIN, 6)}} = ${c(CUAD, "20")}\\ \\text{min}`} /></p>
           </div>
         )}
       </div>
@@ -290,7 +298,7 @@ function P3Pasaje({ listo }) {
             <button type="button" className="pc-opcion" onClick={() => responder("si")}>Sí</button>
             <button type="button" className="pc-opcion" onClick={() => responder("no")}>No</button>
           </div>
-          {dicho && dicho.i === actual && <Banda tipo="error">{P3_SINO[actual].mal}</Banda>}
+          {dicho && dicho.i === actual && <Abajo key={`${actual}${dicho.r}`}><Banda tipo="error">{P3_SINO[actual].mal}</Banda></Abajo>}
         </div>
       )}
       <div ref={campo} style={{ scrollMarginTop: 12, scrollMarginBottom: 96 }}>
@@ -365,7 +373,7 @@ function Mezclado({ item, n, total, onFin }) {
           <button key={h} type="button" className="pc-opcion" aria-pressed={elegida === h} disabled={ok} data-bien={ok && h === item.h ? "1" : undefined} onClick={() => elegir(h)}>{HERRAMIENTAS[h]}</button>
         ))}
       </div>
-      {elegida && !ok && <Banda tipo="error">{item.pista}</Banda>}
+      {elegida && !ok && <Abajo key={elegida}><Banda tipo="error">{item.pista}</Banda></Abajo>}
       {ok && (
         <AlaVista>
           <Banda tipo="bien">{`Sí: ${HERRAMIENTAS[item.h].toLowerCase()}. Primer «sí» en la pregunta ${nodo + 1}. Ahora, el número.`}</Banda>
