@@ -33,7 +33,7 @@ const { chromium } = require('playwright');
   // P3 · Teo
   await sig(); await s('p3');
   await boton(/había que dividir/, 900); await s('p3-error');
-  await boton(/el 100 va una vez por cada lado/, 3800); await s('p3-alfombra');
+  await boton(/Usó el 100 una sola vez/, 3800); await s('p3-alfombra');
   await p.waitForTimeout(2600); await s('p3-cierre');
   // P4 · tú solo + ficha
   await sig(); await s('p4');

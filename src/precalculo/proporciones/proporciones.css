@@ -390,3 +390,6 @@
   .pc .p13-fila, .pc .p13-filas, .pc .p13-lupa-fila span, .pc .p13-metro, .pc .p13-teo { animation: none; }
 }
 .pc .p13-alf .p13-cara { stroke: var(--pc-ink3); stroke-width: 1.5; }
+.pc .p13-cuad .p13-fila { stroke: var(--t-cuad); stroke-width: .9; paint-order: stroke; filter: drop-shadow(0 0 1.5px var(--t-cuad)); }
+.pc .p13-teo-piz { border-color: var(--pc-err); }
+@media (max-width: 360px) { .pc .p13-libreta { font-size: 18px; } }
