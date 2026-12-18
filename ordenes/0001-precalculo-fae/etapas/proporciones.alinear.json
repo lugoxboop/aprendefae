@@ -23,8 +23,8 @@
     {
       "id": "h11",
       "titulo": "Cuatro preguntas de P14",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1096"
     },
     {
       "id": "h03-h08",
@@ -35,5 +35,5 @@
   ],
   "decisiones": [],
   "bloqueo": null,
-  "actualizado": "2026-12-18T12:09:41.787Z"
+  "actualizado": "2026-12-18T12:09:44.228Z"
 }
