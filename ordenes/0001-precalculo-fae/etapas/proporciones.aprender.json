@@ -71,8 +71,8 @@
     {
       "id": "P12",
       "titulo": "Conversión de unidades",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1091"
     },
     {
       "id": "P13",
@@ -94,5 +94,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-17T22:38:51.103Z"
+  "actualizado": "2026-12-18T00:46:39.129Z"
 }
