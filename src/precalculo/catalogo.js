@@ -70,6 +70,7 @@ import PR7ReglaDeTresCompuesta, { PR7 } from "./proporciones/PR7ReglaDeTresCompu
 import PR8Porcentaje, { PR8 } from "./proporciones/PR8Porcentaje.jsx";
 import PR9AumentosDescuentos, { PR9 } from "./proporciones/PR9AumentosDescuentos.jsx";
 import PR10CambioPorcentual, { PR10 } from "./proporciones/PR10CambioPorcentual.jsx";
+import PR11PorcentajeInverso, { PR11 } from "./proporciones/PR11PorcentajeInverso.jsx";
 import Q1Resolver, { Q1 } from "./ecuaciones/Q1Resolver.jsx";
 import Q2Lineales, { Q2 } from "./ecuaciones/Q2Lineales.jsx";
 import Q3Fracciones, { Q3 } from "./ecuaciones/Q3Fracciones.jsx";
@@ -156,6 +157,7 @@ export const PIEZAS = [
   { grupo: "Proporciones", def: PR8, C: PR8Porcentaje, requiere: ["precalculo/proporcion", "precalculo/producto-fracciones"] },
   { grupo: "Proporciones", def: PR9, C: PR9AumentosDescuentos, requiere: ["precalculo/porcentaje"] },
   { grupo: "Proporciones", def: PR10, C: PR10CambioPorcentual, requiere: ["precalculo/porcentaje"] },
+  { grupo: "Proporciones", def: PR11, C: PR11PorcentajeInverso, requiere: ["precalculo/aumento-descuento"] },
   { grupo: "Ecuaciones", def: Q1, C: Q1Resolver, requiere: ["precalculo/evaluar-expresion", "fundamentos/igualdad"] },
   { grupo: "Ecuaciones", def: Q2, C: Q2Lineales, requiere: ["precalculo/resolver-ecuacion", "precalculo/terminos-semejantes"] },
   { grupo: "Ecuaciones", def: Q3, C: Q3Fracciones, requiere: ["precalculo/ecuacion-lineal", "precalculo/mcd-mcm"] },

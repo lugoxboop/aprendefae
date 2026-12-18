@@ -183,6 +183,21 @@
       "archivo": "piezas/a10-cambio-porcentual.jsx"
     },
     {
+      "id": "pc-pr-a11-porcentaje-inverso",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Porcentaje al revés",
+      "concepto": "precalculo/porcentaje-inverso",
+      "subtema": "porcentajes",
+      "orden": 11,
+      "bases": [
+        "precalculo/aumento-descuento"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a11-porcentaje-inverso.jsx"
+    },
+    {
       "id": "pc-pr-h01-arma-delegacion",
       "tipo": "hacer",
       "formato": "componente",

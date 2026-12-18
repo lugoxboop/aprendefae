@@ -293,3 +293,18 @@
 @media (max-width: 359px) { .pc .p10-lista { font-size: 14px; } .pc .p10-lista li { white-space: normal; } }
 /* P10 · verificador: sin recuadro de 4 px cuando no se quita nada (ancho 0). */
 .pc .p9-menos[style*="width: 0%"], .pc .p9-mas[style*="width: 0%"] { border-width: 0; }
+
+/* P11 · porcentaje al revés: dos tramos con la misma escala (cómo se armó el total y cómo se quita mal);
+   una marca discontinua cian señala dónde estaba la base, para ver que quitar el p % del total se queda corto. */
+.pc .p11-tramo { display: grid; gap: 4px; }
+.pc .p11-chip-mal { color: var(--t-cuad); border-style: dashed; }
+.pc .p11-marcado { position: relative; padding-bottom: 22px; isolation: isolate; }
+.pc .p11-marca { position: absolute; top: -4px; bottom: 0; left: calc(2px + (100% - 4px) * var(--p11-x)); width: 0; border-left: 2.5px dashed var(--t-lin); z-index: 3; transition: left .8s var(--pc-ease); }
+.pc .p11-marca-t { position: absolute; bottom: 0; right: -2px; transform: translateX(0); white-space: nowrap; font: 700 14px/1.2 var(--pc-mono); color: var(--t-lin); background: #0D1220; padding: 1px 4px; border-radius: 4px; }
+.pc .p11-vuelta { margin: 6px 0 2px; }
+.pc .p11-veredicto { font-size: 15px; font-weight: 700; text-align: center; border-color: rgba(244, 245, 247, .25); background: transparent; }
+.pc .p11-mal { color: var(--t-cuad); font-weight: 800; font-family: var(--pc-mono); }
+@media (prefers-reduced-motion: reduce) { .pc .p11-marca { transition: none; } }
+.pc .p11-libreta { font-size: 18px; }
+/* Integración T7 · a 320 en la plantilla: la cuenta de Teo de P11 cabe en su tarjeta y los «60» de las cintas no tocan los separadores */
+@media (max-width: 359px) { .pc .p11-libreta { font-size: 16px; } .pc .p9-v { font-size: 12px; } }
