@@ -1,0 +1,39 @@
+{
+  "estado": "en-curso",
+  "dueno": "gen",
+  "piezas": [
+    {
+      "id": "h06",
+      "titulo": "Nuevo/viejo y tabla de flechas de P7",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h10",
+      "titulo": "Factor unitario y factor de la longitud (P12-P13)",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h09",
+      "titulo": "Cambio porcentual de P10",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h11",
+      "titulo": "Cuatro preguntas de P14",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "h03-h08",
+      "titulo": "Arranque, parte/todo, cambios sucesivos",
+      "hecha": false,
+      "ref": null
+    }
+  ],
+  "decisiones": [],
+  "bloqueo": null,
+  "actualizado": "2026-12-18T12:09:32.785Z"
+}
