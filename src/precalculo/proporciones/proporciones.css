@@ -451,3 +451,8 @@
   .pc .p14-dos .pp-tk { font-size: 15px; }
 }
 @media (prefers-reduced-motion: reduce) { .pc .p14-marca, .pc .p14-diag > ol > li, .pc .p14-salidas li { transition: none; } }
+.pc .p14-aqui { margin-top: 8px; }
+.pc .p14-aqui .p14-nota { font-size: 15px; }
+.pc .p14-diag > .pc-rotulo, .pc .p14-mezcla > .pc-rotulo { font-size: 14px; }
+.pc .p14-herr .pc-opcion:last-child:nth-child(odd) { grid-column: auto; }
+.pc .p14-salidas[hidden] { display: none; }

@@ -222,11 +222,11 @@ export const PREGUNTAS = {
   "pr13-q4": { pieza: "pc-pr-a13-area-volumen", subtema: "precalculo/conversion-area-volumen", rol: DELEGACION, situacion: "La caja del equipo de sonido ocupa 0,2 m³. Recuerda: 1 m = 100 cm.",
     pregunta: "¿Cuántos cm³ ocupa la caja?" },
   /* ── T7 · P14 elegir la herramienta (Noether) ── */
-  "pr14-q1": { pieza: "pc-pr-a14-elegir-herramienta", subtema: "precalculo/elegir-herramienta-proporcion", rol: DELEGACION, largo: "Son dos fichas con los mismos números: el contraste entre las dos es lo que se pregunta.", situacion: "Dos fichas con los mismos números. A: 3 guías acompañan a 24 delegados. B: 3 guías arman el salón en 24 minutos. En las dos, ahora son 6 guías.",
+  "pr14-q1": { pieza: "pc-pr-a14-elegir-herramienta", subtema: "precalculo/elegir-herramienta-proporcion", rol: DELEGACION, largo: "Son dos fichas con los mismos números: el contraste entre las dos es lo que se pregunta.", situacion: "Dos fichas, mismos números. A: 3 guías atienden a 24 delegados. B: 3 guías arman el salón en 24 minutos. En las dos, ahora son 6 guías, al mismo ritmo.",
     pregunta: "¿En cuál ficha sirve la regla de tres directa?",
-    opciones: [o("En las dos", false, "Mira la B: la directa daría 48 minutos, el doble de tiempo con el doble de guías. Más guías tardan menos. Mira abajo."), o("Solo en la A", true, "Eso: en la A, más guías acompañan a más delegados, al mismo ritmo. En la B, más guías tardan MENOS. Mira abajo."), o("Solo en la B", false, "Al revés: en la B, más guías tardan menos minutos. La A sí crece al mismo ritmo. Mira abajo."), o("En ninguna", false, "En la A sí sirve: 8 delegados por guía, siempre. La B es la que falla: más guías, menos minutos. Mira abajo.")] },
+    opciones: [o("En las dos", false, "Mira la B: la directa daría 48 minutos, el doble de tiempo con el doble de guías. Más guías tardan menos. Mira abajo."), o("Solo en la A", true, "Eso: en la A, más guías atienden a más delegados, al mismo ritmo. En la B, más guías tardan MENOS. Mira abajo."), o("Solo en la B", false, "Al revés: en la B, más guías tardan menos minutos. La A sí crece al mismo ritmo. Mira abajo."), o("En ninguna", false, "En la A sí sirve: 8 delegados por guía, siempre. La B es la que falla: más guías, menos minutos. Mira abajo.")] },
   "pr14-q2": { pieza: "pc-pr-a14-elegir-herramienta", subtema: "precalculo/elegir-herramienta-proporcion", rol: DELEGACION, situacion: "Con 4 meseros, la cena se sirve en 30 minutos. Ahora serán 6, todos al mismo ritmo.",
-    pregunta: "¿Con 6 meseros, la cena tarda más o menos minutos?",
+    pregunta: "¿Con 6 meseros, servir la cena toma más o menos minutos?",
     opciones: [o("Más minutos", false, "Más meseros se reparten la misma cena: cada uno sirve menos platos. Tardan MENOS minutos."), o("Menos minutos", true, "Eso: los meseros suben y los minutos bajan. Y el producto se conserva: 4 · 30 = 120. Es inversa."), o("Los mismos minutos", false, "Con más meseros, cada uno sirve menos platos: el tiempo baja. Una sube y la otra baja.")] },
   "pr14-q3": { pieza: "pc-pr-a14-elegir-herramienta", subtema: "precalculo/elegir-herramienta-proporcion", rol: DELEGACION, situacion: "El pasaje a la cumbre costaba 800 dólares y subió un 15 %.",
     pregunta: "¿Cuántos dólares cuesta ahora el pasaje?" },
@@ -234,7 +234,7 @@ export const PREGUNTAS = {
     pregunta: "¿Cuántas pizzas se piden para 45 delegados?" },
   "pr14-q5": { pieza: "pc-pr-a14-elegir-herramienta", subtema: "precalculo/elegir-herramienta-proporcion", rol: DELEGACION, situacion: "El hotel queda a 4,5 km del centro de convenciones. Recuerda: 1 km = 1 000 m.",
     pregunta: "¿A cuántos metros del centro queda el hotel?" },
-  "pr14-q6": { pieza: "pc-pr-a14-elegir-herramienta", subtema: "precalculo/elegir-herramienta-proporcion", rol: DELEGACION, situacion: "La delegación tiene 35 personas, entre negociadores y asesores. Negociadores : asesores = 3 : 4.",
+  "pr14-q6": { pieza: "pc-pr-a14-elegir-herramienta", subtema: "precalculo/elegir-herramienta-proporcion", rol: DELEGACION, situacion: "La delegación tiene 35 personas, entre negociadores y asesores. La razón negociadores : asesores es 3\u00A0:\u00A04.",
     pregunta: "¿Cuántos asesores tiene la delegación?" },
   /* ── T3 · P1 multiplicación de monomios (Noether) ── */
   "po1-q1": { pieza: "pc-po-a01-producto-monomios", subtema: "precalculo/producto-monomios", rol: EVENTO, situacion: "El stand rectangular mide 3x metros de ancho y 2x metros de fondo.",
