@@ -119,13 +119,13 @@ function Unos({ igualdad, fracciones, lectura }) {
 /* ── P1 · Ejemplo completo: pesos a dólares ───────────────────────────── */
 const MP = T("mil pesos"), DOL = T("dólar"), DOLS = T("dólares");
 const PASOS_P1 = [
-  { titulo: "Dos formas de escribir 1",
+  { titulo: "Dos formas del 1",
     vista: <Unos igualdad={`${fa(1)}\\,${lle(DOL)} = ${fa(4)}\\,${par(MP)}`}
       fracciones={[`\\dfrac{${fa(1)}\\,${lle(DOL)}}{${fa(4)}\\,${par(MP)}}`, `\\dfrac{${fa(4)}\\,${par(MP)}}{${fa(1)}\\,${lle(DOL)}}`]}
       lectura="1 dólar es igual a 4 mil pesos. 1 dólar sobre 4 mil pesos es igual a 1; 4 mil pesos sobre 1 dólar es igual a 1." />,
     porque: "Un dólar y 4 mil pesos son la misma plata. Por eso cada fracción vale 1, y multiplicar por 1 no cambia cuánta plata tienes.",
     pregunta: "pr12-q2" },
-  { titulo: "Multiplicar por el factor",
+  { titulo: "Por el factor",
     numP: [pt("n", "900", "p"), pt("u", MP, "p"), por("o"), pt("f1", "1", "f"), pt("d", DOL, "l")],
     denP: [pt("f4", "4", "f"), pt("v", MP, "p")],
     ln: "900 mil pesos por 1 dólar", ld: "4 mil pesos",
@@ -204,7 +204,7 @@ const PASOS_P2 = [
       lectura="1 kilómetro es igual a 1 000 metros. 1 000 metros sobre 1 kilómetro es igual a 1." />,
     porque: "Los km están en la cantidad, arriba: el factor que sirve lleva km abajo.",
     pregunta: "pr12-q3" },
-  { titulo: "Multiplicar por el factor",
+  { titulo: "Por el factor",
     numP: [pt("n", "2{,}4", "p"), pt("u", KM, "p"), por("o"), pt("f1", "1\\,000", "f"), pt("d", MT, "l")],
     denP: [pt("f4", "1", "f"), pt("v", KM, "p")],
     ln: "2,4 kilómetros por 1 000 metros", ld: "1 kilómetro",
@@ -251,7 +251,7 @@ const P3_RES = {
   mensajes: { error: "Arriba quedó 54 · 1 000 y abajo 3 600: divide." },
 };
 const PASOS_P3 = [
-  { titulo: "La velocidad es una fracción",
+  { titulo: "La velocidad: fracción",
     numP: [pt("n", "54", "p"), pt("u", KM, "p")],
     denP: [pt("h1", "1", "n"), pt("hh", HR, "p")],
     ln: "54 kilómetros", ld: "1 hora",

@@ -1,6 +1,6 @@
-2026-12-17 21:40 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+2026-12-17 21:50 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
 
-## Turno 2026-12-17 21:10 · Precálculo T7 · rama claude/project-thread-w5wit0 (base = rama de P12 #1091), PR sin publicar
+## Turno 2026-12-17 21:10 · Precálculo T7 · rama claude/project-thread-w5wit0 (base = main, con P12 ya integrado en #1092), PR sin publicar
 - **P13 Unidades de área y volumen** hecho y marcado (13/14). Predice y revela con 1 m en cuadritos de 1 cm (10 000 cm²), simulador «el factor se repite» (longitud, área, volumen), la alfombra de Teo (600 → 60 000 cm²) y tú solo 0,2 m³ → 200 000 cm³ + ficha. Frío: q3 reescrita; verificador: 3 rondas. Videos /mnt/project-files/precalculo/pr13-area-volumen-*.mp4.
 - Siguiente: P14 elegir la herramienta (diagrama de decisión + práctica mezclada); cierra proporciones.aprender.
 

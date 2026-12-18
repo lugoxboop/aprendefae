@@ -326,8 +326,8 @@
 /* La unidad tachada que se va conserva su raya (el fantasma de Expresion no la trae). */
 .pc .p12-piz .fr-fp .pc-fantasma.t-lin::after { content: ""; position: absolute; left: -2px; right: -2px; top: 36%; border-top: 2.5px solid var(--t-fac); transform: rotate(-9deg); }
 /* La raya se traza, después de que entra el factor (≈ 600 ms del fundido de Expresion). */
-.pc .p12-piz .fr-fp .pc-tachado::after { transform-origin: left center; animation: p12-raya 360ms ease-out 650ms both; }
-@keyframes p12-raya { from { transform: rotate(-9deg) scaleX(0); } to { transform: rotate(-9deg) scaleX(1); } }
+.pc .p12-piz .fr-fp .pc-tachado::after { transform-origin: left center; top: 60%; animation: p12-raya 360ms ease-out 650ms both; }
+@keyframes p12-raya { from { transform: rotate(-6deg) scaleX(0); } to { transform: rotate(-6deg) scaleX(1); } }
 @keyframes p12-entra { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) {
   .pc .p12-piz .fr-fp .pc-tachado::after, .pc .p12-resto-in { animation: none; }
