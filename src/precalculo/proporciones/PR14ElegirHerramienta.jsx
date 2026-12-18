@@ -60,7 +60,7 @@ const ORDEN_BOTONES = ["directa", "conversion", "razon", "inversa", "porcentaje"
 
 /* Las cuatro preguntas del diagrama, en orden. La 4 tiene tres salidas. */
 export const NODOS = [
-  { q: "¿Es la misma cantidad en otra unidad? (km → m, pesos → dólares)", si: [{ h: "conversion", cuando: "Sí" }] },
+  { q: "¿Es la misma cantidad en otra unidad? (km → m, kg → g)", si: [{ h: "conversion", cuando: "Sí" }] },
   { q: "¿Hay un por ciento?", si: [{ h: "porcentaje", cuando: "Sí" }] },
   { q: "¿Es un todo repartido con una razón a : b?", si: [{ h: "razon", cuando: "Sí" }] },
   { q: "Dos magnitudes. Si una crece, la otra…", si: [
@@ -208,7 +208,12 @@ function P2Meseros({ listo }) {
   const abajo = useRef(null);
   const pasoRef = useRef(null);
   const avanzar = () => setPaso((p) => p + 1);
-  useEffect(() => { if (paso > 0 && paso < 3) { const t = verAhora(pasoRef.current, "end", suave() ? 750 : 30); return () => clearTimeout(t); } return undefined; }, [paso]);
+  const autoRef = useRef(null);
+  useEffect(() => {
+    if (paso > 0 && paso < 3) { const t = verAhora(pasoRef.current, "end", suave() ? 750 : 30); return () => clearTimeout(t); }
+    if (paso === 3) { const t = verAhora(autoRef.current, "start", suave() ? 900 : 30); return () => clearTimeout(t); }
+    return undefined;
+  }, [paso]);
   useEffect(() => {
     if (!bien) return undefined;
     const t0 = verAhora(diag.current, "start", suave() ? 1500 : 30);
@@ -219,7 +224,7 @@ function P2Meseros({ listo }) {
   const resp = Object.fromEntries([0, 1, 2].filter((i) => i < paso).map((i) => [i, "no"]));
   return (
     <>
-      <p className="pc-contexto">{pegar("Un ejemplo resuelto. La ficha baja pregunta por pregunta y se detiene en el primer «sí».")}</p>
+      <p className="pc-contexto">{pegar("Un ejemplo resuelto. La ficha baja pregunta por pregunta y se detiene en la primera que la describe.")}</p>
       <FichaMeseros />
       <div ref={diag} style={{ scrollMarginTop: 8 }}>
         <Diagrama actual={paso} respuestas={resp} salida={ver ? "inversa" : null} aqui={paso < 3 && (
@@ -230,7 +235,7 @@ function P2Meseros({ listo }) {
         )} />
       </div>
       {paso === 3 && (
-        <div className="p14-paso">
+        <div className="p14-paso" ref={autoRef} style={{ scrollMarginTop: 12 }}>
           <Autoexplicacion q={Q("pr14-q2")} onBien={() => setBien(true)} />
         </div>
       )}
@@ -290,7 +295,7 @@ function P3Pasaje({ listo }) {
       <p className="pc-contexto">{pegar("Ahora la ficha la bajas tú: contesta «sí» o «no» en cada pregunta, en orden.")}</p>
       <div className="p14-ficha p14-ficha-sola">
         <p className="p14-ft">El pasaje</p>
-        <p className="p14-fd">Costaba 800 dólares<br />Subió un 15 %</p>
+        <p className="p14-fd">Costaba 800 dólares<br />Subió un 15 %<br />Ahora cuesta → ?</p>
       </div>
       <div ref={diag} style={{ scrollMarginTop: 8 }}>
         <Diagrama actual={salida ? 1 : actual} respuestas={actual >= 1 ? { 0: "no" } : {}} salida={salida} aqui={!salida && (
@@ -306,7 +311,7 @@ function P3Pasaje({ listo }) {
       <div ref={campo} style={{ scrollMarginTop: 12, scrollMarginBottom: 96 }}>
         {salida && (
           <>
-            <div className="pp-aire"><Banda tipo="bien">Primer «sí» en la pregunta 2: la herramienta es el <strong>porcentaje</strong>. Ya no hace falta seguir bajando.</Banda></div>
+            <div className="pp-aire"><Banda tipo="bien">Te detienes en la pregunta 2: la herramienta es el <strong>porcentaje</strong>. Ya no hace falta seguir bajando.</Banda></div>
             <EntradaMate q={Q("pr14-q3")} ejercicio={P3_RES} teclas={false} placeholder="Número" onBien={() => { setBien(true); listo(); }} />
           </>
         )}
@@ -333,17 +338,18 @@ const MEZCLA = [
       { expresion: "8", codigo: "E-P4", mensaje: "8 sale de la inversa (30 · 12 ÷ 45). Con más delegados se piden MÁS pizzas: es directa." },
       { expresion: "27", codigo: "E-P2", mensaje: "27 suma 15 a 12, como suben los delegados. La razón se conserva multiplicando: 12 · 45 ÷ 30." },
     ], "Más delegados, más pizzas al mismo ritmo: 12 · 45 ÷ 30.") },
-  { q: "pr14-q5", h: "conversion", titulo: "El hotel", datos: <>4,5 km → ? m</>,
-    pista: "Mira la pregunta 1: la distancia es la misma; solo cambia la unidad.",
-    tambien: "Con regla de tres también sale, pero la pregunta 1 ya dice «sí»: es la misma distancia en otra unidad. El primer «sí» manda: conversión.",
-    res: nro("4500", "Eso: 4,5 · 1 000 = 4 500 m. La misma distancia en una unidad más pequeña: más metros.", [
-      { expresion: "4.5", codigo: "E-P10", mensaje: "Si escribiste 4.500 con punto de miles, escríbelo sin punto: 4500. Si no, falta multiplicar por 1 000." },
-      { expresion: "0.0045", codigo: "E-P10", mensaje: "Dividiste. El metro es más pequeño que el km: salen MÁS metros. Se multiplica." },
-      { expresion: "450", codigo: "E-P10", mensaje: "450 usa el factor 100. De km a m el factor es 1 000: 4,5 · 1 000." },
-    ], "1 km = 1 000 m: multiplica 4,5 por 1 000.") },
+  { q: "pr14-q5", h: "conversion", titulo: "El vuelo", datos: <>2,5 h → ? min</>,
+    pista: "Mira la pregunta 1: el tiempo es el mismo; solo cambia la unidad.",
+    tambien: "Con regla de tres también sale, pero la pregunta 1 ya dice «sí»: es el mismo tiempo en otra unidad. Te detienes en la primera que la describe: conversión.",
+    res: nro("150", "Eso: 2,5 · 60 = 150 min. El mismo tiempo en una unidad más pequeña: más minutos.", [
+      { expresion: "250", codigo: "E-P10", mensaje: "250 usa el factor 100. Una hora tiene 60 minutos: 2,5 · 60." },
+      { expresion: "230", codigo: "E-P10", mensaje: "2,5 h no es «2 h 30» escrito junto: 0,5 h es media hora, 30 min. Total: 2,5 · 60." },
+      { expresion: "0.0417", codigo: "E-P10", mensaje: "Dividiste. El minuto es más pequeño que la hora: salen MÁS minutos. Se multiplica." },
+      { expresion: "62.5", codigo: "E-P10", mensaje: "Sumaste 60. El factor se multiplica: 2,5 · 60." },
+    ], "1 h = 60 min: multiplica 2,5 por 60.") },
   { q: "pr14-q6", h: "razon", titulo: "La delegación", datos: <>35 personas<br />negociadores : asesores<br />= 3{"\u00A0:\u00A0"}4</>,
     pista: "Mira la pregunta 3: un todo de 35 personas repartido con una razón 3\u00A0:\u00A04.",
-    tambien: "Con regla de tres también sale, pero la pregunta 3 ya dice «sí»: un todo repartido con una razón. El primer «sí» manda: razón.",
+    tambien: "Con regla de tres también sale, pero la pregunta 3 ya dice «sí»: un todo repartido con una razón. Te detienes en la primera que la describe: razón.",
     res: nro("20", "Eso: 3 + 4 = 7 partes iguales de 5 personas. Asesores: 4 · 5 = 20.", [
       { expresion: "15", codigo: "E-P1", mensaje: "15 son los negociadores (3 partes de 5). Los asesores son 4 partes." },
       { expresion: "46.67", codigo: "E-P1", mensaje: "Así tomaste 4/3 de 35. Asesores es 4 de 7 partes: 4/7 de 35." },
@@ -360,7 +366,7 @@ function Mezclado({ item, n, total, onFin }) {
   const caja = useRef(null);
   const sig = useRef(null);
   useEffect(() => { const t = verAhora(caja.current, "start", 80); return () => clearTimeout(t); }, []);
-  useEffect(() => { if (bien) { const t = verAhora(sig.current, "end", suave() ? 1200 : 30); return () => clearTimeout(t); } return undefined; }, [bien]);
+  useEffect(() => { if (bien && n < total) { const t = verAhora(sig.current, "end", suave() ? 1200 : 30); return () => clearTimeout(t); } return undefined; }, [bien, n, total]);
   const elegir = (h) => { setElegida(h); if (h === item.h) setOk(true); };
   const nodo = SALIDA_NODO[item.h];
   return (
@@ -371,7 +377,7 @@ function Mezclado({ item, n, total, onFin }) {
         <p className="p14-fd">{item.datos}</p>
       </div>
       <Enunciado q={q} datos={false} />
-      <p className="p14-preg">Primero, baja por las cuatro preguntas: ¿qué herramienta da el primer «sí»?</p>
+      <p className="p14-preg">Primero, baja por las cuatro preguntas: ¿en qué herramienta te detienes?</p>
       <div className="p14-herr" role="group" aria-label="Las herramientas del diagrama">
         {ORDEN_BOTONES.map((h) => (
           <button key={h} type="button" className="pc-opcion" aria-pressed={elegida === h} disabled={ok} data-bien={ok && h === item.h ? "1" : undefined} onClick={() => elegir(h)}>{HERRAMIENTAS[h]}</button>
@@ -380,7 +386,7 @@ function Mezclado({ item, n, total, onFin }) {
       {elegida && !ok && <Abajo key={elegida}><Banda tipo="error">{(elegida === "directa" && item.tambien) || item.pista}</Banda></Abajo>}
       {ok && (
         <AlaVista>
-          <Banda tipo="bien">{`Sí: ${HERRAMIENTAS[item.h].toLowerCase()}. Primer «sí» en la pregunta ${nodo + 1}. Ahora, el número.`}</Banda>
+          <Banda tipo="bien">{`Sí: ${HERRAMIENTAS[item.h].toLowerCase()}. Te detienes en la pregunta ${nodo + 1}. Ahora, el número.`}</Banda>
           <EntradaMate ejercicio={item.res} etiqueta="Tu respuesta" teclas={false} placeholder="Número" onBien={() => setBien(true)} />
         </AlaVista>
       )}
@@ -401,17 +407,17 @@ function P4Mezclados({ listo }) {
       <Diagrama actual={4} compacto />
       <Mezclado key={i} item={MEZCLA[i]} n={i + 1} total={MEZCLA.length} onFin={() => { if (i + 1 < MEZCLA.length) setI(i + 1); else { setFin(true); listo(); } }} />
       {fin && (
-        <AlaVista>
-          <p className="pc-porque">Tres fichas, tres herramientas. Lo que las separa no son los números: es la primera pregunta del diagrama que contesta «sí».</p>
+        <Abajo>
+          <p className="pc-porque">Tres fichas, tres herramientas. Lo que las separa no son los números: es la primera pregunta del diagrama que las describe.</p>
           <Ficha titulo="Elegir la herramienta" boton="Ver la ficha: elegir la herramienta"
-            definicion={<>Antes de calcular, se baja por cuatro preguntas y se usa la herramienta del primer «sí»:
+            definicion={<>Antes de calcular, se baja por cuatro preguntas y se usa la herramienta de la primera que describe la situación:
               <span className="p14-def-f">1. ¿La misma cantidad en otra unidad? → conversión.</span>
               <span className="p14-def-f">2. ¿Hay un por ciento? → porcentaje.</span>
               <span className="p14-def-f">3. ¿Un todo repartido con una razón a : b? → razón.</span>
               <span className="p14-def-f">4. Dos magnitudes: si una crece y la otra crece al mismo ritmo, directa; si baja con x · y fijo, inversa; si no, ninguna de las dos.</span>
               Con más de dos magnitudes, regla de tres compuesta (una a la vez).</>}
             ejemplos={[
-              { tex: `4{,}5\\ \\text{km} = 4\\,500\\ \\text{m}`, nota: "Misma distancia, otra unidad: conversión." },
+              { tex: `2{,}5\\ \\text{h} = 150\\ \\text{min}`, nota: "Mismo tiempo, otra unidad: conversión." },
               { tex: `800 \\cdot 1{,}15 = 920`, nota: "Hay un por ciento: porcentaje." },
               { tex: `4 \\cdot 30 = 6 \\cdot 20`, nota: "Más meseros, menos minutos, producto fijo: inversa." },
             ]}
@@ -420,7 +426,7 @@ function P4Mezclados({ listo }) {
               { tex: `30 + 5x`, nota: "Con un arranque (30 mil + 5 mil por km) no hay regla de tres: ni directa ni inversa." },
               { tex: `714 - 0{,}19 \\cdot 714`, nota: "Mal: quitar el IVA restando el 19 % del total. Se divide entre 1,19." },
             ]} />
-        </AlaVista>
+        </Abajo>
       )}
     </>
   );

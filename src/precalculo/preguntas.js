@@ -232,8 +232,8 @@ export const PREGUNTAS = {
     pregunta: "¿Cuántos dólares cuesta ahora el pasaje?" },
   "pr14-q4": { pieza: "pc-pr-a14-elegir-herramienta", subtema: "precalculo/elegir-herramienta-proporcion", rol: DELEGACION, situacion: "Para 30 delegados se piden 12 pizzas, y todos comen igual. Ahora vienen 45 delegados.",
     pregunta: "¿Cuántas pizzas se piden para 45 delegados?" },
-  "pr14-q5": { pieza: "pc-pr-a14-elegir-herramienta", subtema: "precalculo/elegir-herramienta-proporcion", rol: DELEGACION, situacion: "El hotel queda a 4,5 km del centro de convenciones. Recuerda: 1 km = 1 000 m.",
-    pregunta: "¿A cuántos metros del centro queda el hotel?" },
+  "pr14-q5": { pieza: "pc-pr-a14-elegir-herramienta", subtema: "precalculo/elegir-herramienta-proporcion", rol: DELEGACION, situacion: "El vuelo a la cumbre dura 2,5 horas. Recuerda: 1 h = 60 min.",
+    pregunta: "¿Cuántos minutos dura el vuelo?" },
   "pr14-q6": { pieza: "pc-pr-a14-elegir-herramienta", subtema: "precalculo/elegir-herramienta-proporcion", rol: DELEGACION, situacion: "La delegación tiene 35 personas, entre negociadores y asesores. La razón negociadores : asesores es 3\u00A0:\u00A04.",
     pregunta: "¿Cuántos asesores tiene la delegación?" },
   /* ── T3 · P1 multiplicación de monomios (Noether) ── */
