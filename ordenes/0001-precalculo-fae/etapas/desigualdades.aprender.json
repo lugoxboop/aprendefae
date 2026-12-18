@@ -1,0 +1,87 @@
+{
+  "estado": "en-curso",
+  "dueno": "noether",
+  "piezas": [
+    {
+      "id": "D1",
+      "titulo": "Intervalos",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "D2",
+      "titulo": "Unión e intersección",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "D3",
+      "titulo": "Qué es resolver",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "D4",
+      "titulo": "Propiedades",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "D5",
+      "titulo": "Lineales",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "D6",
+      "titulo": "Dobles",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "D7",
+      "titulo": "Plantear",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "D8",
+      "titulo": "Cuadráticas por factores",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "D9",
+      "titulo": "La raíz no reparte",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "D10",
+      "titulo": "La parábola lo dice",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "D11",
+      "titulo": "Sin puntos de corte",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "D12",
+      "titulo": "Aplicación cuadrática",
+      "hecha": false,
+      "ref": null
+    },
+    {
+      "id": "D13",
+      "titulo": "Elegir el camino",
+      "hecha": false,
+      "ref": null
+    }
+  ],
+  "decisiones": [],
+  "bloqueo": null,
+  "actualizado": "2026-12-18T12:35:12.488Z"
+}
