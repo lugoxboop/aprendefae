@@ -198,6 +198,21 @@
       "archivo": "piezas/a11-porcentaje-inverso.jsx"
     },
     {
+      "id": "pc-pr-a12-conversion-unidades",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Conversión de unidades",
+      "concepto": "precalculo/conversion-unidades",
+      "subtema": "conversion-de-unidades",
+      "orden": 12,
+      "bases": [
+        "precalculo/producto-fracciones"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a12-conversion-unidades.jsx"
+    },
+    {
       "id": "pc-pr-h01-arma-delegacion",
       "tipo": "hacer",
       "formato": "componente",
