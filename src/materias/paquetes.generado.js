@@ -7324,6 +7324,21 @@ export const PAQUETES = {
         "archivo": "piezas/a12-conversion-unidades.jsx"
       },
       {
+        "id": "pc-pr-a13-area-volumen",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Unidades de área y volumen",
+        "concepto": "precalculo/conversion-area-volumen",
+        "subtema": "conversion-de-unidades",
+        "orden": 13,
+        "bases": [
+          "precalculo/conversion-unidades"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/a13-area-volumen.jsx"
+      },
+      {
         "id": "pc-pr-h01-arma-delegacion",
         "tipo": "hacer",
         "formato": "componente",
@@ -14336,6 +14351,7 @@ export const COMPONENTES = {
   "pc-pr-a10-cambio-porcentual": () => import("../../temas/precalculo/proporciones/piezas/a10-cambio-porcentual.jsx"),
   "pc-pr-a11-porcentaje-inverso": () => import("../../temas/precalculo/proporciones/piezas/a11-porcentaje-inverso.jsx"),
   "pc-pr-a12-conversion-unidades": () => import("../../temas/precalculo/proporciones/piezas/a12-conversion-unidades.jsx"),
+  "pc-pr-a13-area-volumen": () => import("../../temas/precalculo/proporciones/piezas/a13-area-volumen.jsx"),
   "pc-pr-h01-arma-delegacion": () => import("../../temas/precalculo/proporciones/piezas/h01-arma-delegacion.jsx"),
   "pc-pr-h02-tabla-razones": () => import("../../temas/precalculo/proporciones/piezas/h02-tabla-razones.jsx"),
   "pc-pr-h03-directa-inversa": () => import("../../temas/precalculo/proporciones/piezas/h03-directa-inversa.jsx"),

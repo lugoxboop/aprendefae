@@ -1,4 +1,8 @@
-2026-12-17 19:50 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+2026-12-17 21:50 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Turno 2026-12-17 21:10 · Precálculo T7 · rama claude/project-thread-w5wit0 (base = main, con P12 ya integrado en #1092), PR sin publicar
+- **P13 Unidades de área y volumen** hecho y marcado (13/14). Predice y revela con 1 m en cuadritos de 1 cm (10 000 cm²), simulador «el factor se repite» (longitud, área, volumen), la alfombra de Teo (600 → 60 000 cm²) y tú solo 0,2 m³ → 200 000 cm³ + ficha. Frío: q3 reescrita; verificador: 3 rondas. Videos /mnt/project-files/precalculo/pr13-area-volumen-*.mp4.
+- Siguiente: P14 elegir la herramienta (diagrama de decisión + práctica mezclada); cierra proporciones.aprender.
 
 ## Turno 2026-12-17 19:46 · Precálculo T7 · rama claude/project-thread-oc63v3 (base = main, con P11 ya integrado en #1090), PR sin publicar
 - **P12 Conversión de unidades** hecho y marcado (12/14). Ejemplo resuelto que se retira con factores unitarios: la unidad se tacha arriba y abajo (raya que se traza) y se va; pesos → dólares (900 mil → 225, tasa inventada 4 mil), km → m (2,4 → 2 400), km/h → m/s (54 → 15), tú solo 85 dólares → 340 mil pesos + ficha. Frío: q1 y q2 reescritas, resto PASA 1.ª; verificador: 2 rondas, arreglos comprobados. Videos /mnt/project-files/precalculo/pr12-conversion-unidades-*.mp4.
