@@ -306,3 +306,15 @@
 .pc .p11-mal { color: var(--t-cuad); font-weight: 800; font-family: var(--pc-mono); }
 @media (prefers-reduced-motion: reduce) { .pc .p11-marca { transition: none; } }
 .pc .p11-libreta { font-size: 18px; }
+
+/* ── P12 · conversión de unidades ── */
+.pc .p12-piz { display: grid; gap: 10px; min-width: 0; }
+.pc .p12-piz .pc-rotulo { font-size: 14px; }
+.pc .p12-unos { display: grid; gap: 10px; justify-items: center; font-size: 19px; }
+.pc .p12-igualdad { margin: 0; }
+.pc .p12-dos { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 28px; }
+.pc .p12-linea { margin: 0; text-align: center; font-size: 18px; }
+.pc .p12-piz .fr-fp-resto { color: var(--pc-ink); }
+@media (max-width: 360px) {
+  .pc .p12-unos, .pc .p12-linea { font-size: 17px; }
+}
