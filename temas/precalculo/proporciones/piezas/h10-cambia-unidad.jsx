@@ -50,7 +50,7 @@ export const ITEMS = [
     cantidad: `3\\,${T("m}^2\\text{")}`, pregunta: "¿Cuántos cm² son?", unidad: "cm²", pedida: 30000,
     pasos: [{ correcta: "f1", opciones: [
       { id: "f1", tex: F(`10\\,000\\,${T("cm}^2\\text{")}`, `1\\,${T("m}^2\\text{")}`), retro: "1 m² son 100 × 100 cuadritos de 1 cm².", hecho: F(`10\\,000\\,${T("cm}^2\\text{")}`, `1\\,\\cancel{\\text{m}^2}`), tacha: `3\\,\\cancel{\\text{m}^2}` },
-      { id: "f2", tex: F(`100\\,${T("cm}^2\\text{")}`, `1\\,${T("m}^2\\text{")}`), retro: "100 es el factor de la LONGITUD. Mira el cuadrado: 100 × 100 (E-P11)." }] }],
+      { id: "f2", tex: F(`100\\,${T("cm}^2\\text{")}`, `1\\,${T("m}^2\\text{")}`), retro: "100 es el factor de la LONGITUD. Mira el cuadrado: 100 × 100." }] }],
     tipicos: [{ resp: "300", retro: "Usaste el factor lineal: 1 m² son 10 000 cm²." }],
     bien: "3 × 10 000 = 30 000 cm²." },
   { id: "u5", titulo: "El tanque del salón", objeto: "tinaja", caso: "El tanque de agua del salón tiene 0,5 m³. Dato: 1 m³ = 1000 litros.",
@@ -73,9 +73,9 @@ function Cuadrado() {
         <text x={L / 2} y={L + 18} textAnchor="middle" fill="#0b7d93" style={{ font: "700 13px Geist Mono, monospace" }}>1 m = 100 cm</text>
         <text x="-8" y={L / 2} textAnchor="middle" fill="#6b4fd8" transform={`rotate(-90 -8 ${L / 2})`} style={{ font: "700 13px Geist Mono, monospace" }}>1 m = 100 cm</text>
       </g>
-      <text x="200" y="40" fill="#121418" style={{ font: "700 12px Geist Mono, monospace" }}>100</text>
-      <text x="200" y="56" fill="#121418" style={{ font: "700 12px Geist Mono, monospace" }}>× 100</text>
-      <text x="200" y="74" fill="#7a5600" style={{ font: "800 12px Geist Mono, monospace" }}>=10 000</text>
+      <text x="200" y="40" fill="#121418" style={{ font: "700 13px Geist Mono, monospace" }}>100</text>
+      <text x="200" y="56" fill="#121418" style={{ font: "700 13px Geist Mono, monospace" }}>× 100</text>
+      <text x="200" y="74" fill="#7a5600" style={{ font: "800 13px Geist Mono, monospace" }}>=10 000</text>
     </svg>
   );
 }
@@ -108,7 +108,7 @@ export default function H10CambiaUnidad({ pieza, terminar, onFallo }) {
 
   return (
     <div className="of" data-pieza={id}>
-      <style>{CSS_OF}{CSS_EA}{CSS_PR}{`.h10-cadena { font-size: clamp(16px, 5.2vw, 21px); text-align: center; min-height: 64px; display: grid; place-items: center; overflow-x: auto; } .h10-cadena .katex .cancel-pad { color: #b0402a; }`}</style>
+      <style>{CSS_OF}{CSS_EA}{CSS_PR}{`.h10-cadena { font-size: clamp(16px, 5.2vw, 21px); text-align: center; min-height: 64px; display: grid; place-items: center; overflow-x: auto; } .h10-cadena .katex .cancel-pad { color: #b0402a; } .h10-tramo { white-space: nowrap; max-width: 100%; padding-inline: 3px; }`}</style>
       <Progreso total={ITEMS.length} resultados={ronda.resultados} />
       <Escena izq={{ id: it.objeto, alto: 78, abajo: 24 }} mascota={<Teo tamano={104} animo={ronda.resuelto ? "feliz" : "tranquila"} style={{ flex: "none" }} />} alto={126} style={{ justifyContent: "flex-start" }}>
         <div style={{ paddingBottom: 30, minWidth: 0, flex: 1 }}>
@@ -119,7 +119,7 @@ export default function H10CambiaUnidad({ pieza, terminar, onFallo }) {
       <p className="of-caso" key={"c" + it.id}>{it.caso}</p>
       <Hoja rotulo="La cadena de factores" key={"h" + it.id}>
         {it.area && <Cuadrado />}
-        <div className="h10-cadena" aria-live="polite"><Formula tex={`${cadena}${ronda.resuelto ? `= ${String(it.pedida).replace(/\B(?=(\d{3})+(?!\d))/g, "\\,")}\\,\\text{${it.unidad.replace("²", "}^2\\text{")}}` : ""}`} /></div>
+        <div className="h10-cadena" aria-live="polite"><span className="h10-tramo"><Formula tex={cadena} /></span>{ronda.resuelto && <span className="h10-tramo"><Formula tex={`= ${String(it.pedida).replace(/\B(?=(\d{3})+(?!\d))/g, "\\,")}\\,\\text{${it.unidad.replace("²", "}^2\\text{")}}`} /></span>}</div>
       </Hoja>
       {!final ? (
         <>

@@ -43,13 +43,13 @@ const CSS = `
 .h03-ficha[data-hecha="1"] { grid-template-columns: minmax(0, 1fr); }
 .h03-ficha[data-hecha="1"] svg { max-width: 220px; justify-self: center; }
 .h03-tabla { border-collapse: collapse; width: 100%; font: 700 16px/1.2 "Geist Mono", monospace; }
-.h03-tabla th { font: 600 11.5px/1.2 Geist, Inter, sans-serif; color: #565C66; padding: 0 4px 4px; text-align: right; }
+.h03-tabla th { font: 600 12.5px/1.2 Geist, Inter, sans-serif; color: #565C66; padding: 0 4px 4px; text-align: right; }
 .h03-tabla td { text-align: right; padding: 5px 4px; border-top: 1px solid #d9cfbd; }
 .h03-tabla td.x { color: #0b7d93; } .h03-tabla td.y { color: #6b4fd8; }
 .h03-tabla td.c { color: #565C66; font-size: 13px; } .h03-tabla td.c[data-fijo="1"] { color: #7a5600; background: #FCEFC7; font-weight: 800; }
 .h03-cajas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
 .h03-caja { display: grid; justify-items: center; gap: 2px; padding: 8px 4px 10px; min-height: 128px; border-radius: 14px; border: 2px solid #3A3F49; background: #1B1E24; color: #F4F5F7; cursor: pointer; touch-action: manipulation; font: 700 15px/1.2 Geist, Inter, sans-serif; }
-.h03-caja small { font: 600 11.5px/1.2 Geist, Inter, sans-serif; color: #B6BBC5; }
+.h03-caja small { font: 600 12.5px/1.2 Geist, Inter, sans-serif; color: #B6BBC5; }
 .h03-caja:focus-visible { outline: 3px solid #F2C14E; outline-offset: 2px; }
 .h03-caja[data-marca="bien"] { border-color: #4FC2B2; background: rgba(79,194,178,.12); }
 .h03-caja[data-marca="mal"] { border-color: #F28B6A; background: rgba(242,139,106,.1); }
@@ -67,10 +67,10 @@ function Grafica({ f, ver }) {
     <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={`Gráfica de ${f.titulo}`} style={{ width: "100%", height: "auto", background: "#fffaf0", borderRadius: 8 }}>
       <line x1={m} y1={H - m} x2={W - 2} y2={H - m} stroke="#0b7d93" strokeWidth="2" />
       <line x1={m} y1={H - m} x2={m} y2={2} stroke="#6b4fd8" strokeWidth="2" strokeDasharray="5 3" />
-      <circle cx={m} cy={H - m} r="3.5" fill="#121418" /><text x={m + 3} y={H - 2} style={{ font: "600 9px Geist Mono, monospace" }} fill="#565C66">0</text>
+      <circle cx={m} cy={H - m} r="3.5" fill="#121418" /><text x={m + 3} y={H - 4} style={{ font: "600 12px Geist Mono, monospace" }} fill="#565C66">0</text>
       {ver && <path d={linea} fill="none" stroke="#F2C14E" strokeWidth="2.5" className="of-cae" />}
       {ver && f.tipo === "directa" && <line x1={X(0)} y1={Y(0)} x2={X(f.puntos[0][0])} y2={Y(f.puntos[0][1])} stroke="#F2C14E" strokeWidth="2.5" strokeDasharray="3 3" />}
-      {ver && f.corte !== undefined && <><line x1={X(0)} y1={Y(f.corte)} x2={X(f.puntos[0][0])} y2={Y(f.puntos[0][1])} stroke="#F2C14E" strokeWidth="2.5" strokeDasharray="3 3" /><circle cx={X(0)} cy={Y(f.corte)} r="4.5" fill="#F2C14E" stroke="#121418" /><text x={X(0) + 7} y={Y(f.corte) + 4} style={{ font: "700 10px Geist Mono, monospace" }} fill="#7a5600">cobro fijo: {f.corte}</text></>}
+      {ver && f.corte !== undefined && <><line x1={X(0)} y1={Y(f.corte)} x2={X(f.puntos[0][0])} y2={Y(f.puntos[0][1])} stroke="#F2C14E" strokeWidth="2.5" strokeDasharray="3 3" /><circle cx={X(0)} cy={Y(f.corte)} r="4.5" fill="#F2C14E" stroke="#121418" /><text x={X(0) + 7} y={Y(f.corte) + 4} style={{ font: "700 12px Geist Mono, monospace" }} fill="#7a5600">cobro fijo: {f.corte}</text></>}
       {f.puntos.map((p, k) => <circle key={k} cx={X(p[0])} cy={Y(p[1])} r="4.5" fill="#6b4fd8" stroke="#121418" strokeWidth="1" />)}
     </svg>
   );

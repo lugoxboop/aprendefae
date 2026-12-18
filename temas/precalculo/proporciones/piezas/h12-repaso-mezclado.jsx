@@ -37,7 +37,7 @@ const CSS = `
 .h12-via { position: absolute; left: 18px; right: 18px; top: 82px; height: 8px; border-radius: 4px; background: repeating-linear-gradient(90deg, #6b5440 0 6px, #3a2f28 6px 12px); }
 .h12-parada { position: absolute; top: 76px; width: 20px; height: 20px; margin-left: -10px; border-radius: 50%; border: 3px solid #D7DAE0; background: #151a26; }
 .h12-parada[data-hecha="1"] { background: #4FC2B2; } .h12-parada[data-hecha="0"] { background: #F28B6A; }
-.h12-hora { position: absolute; top: 98px; transform: translateX(-50%); font: 600 10.5px/1 "Geist Mono", monospace; color: #B6BBC5; white-space: nowrap; }
+.h12-hora { position: absolute; top: 98px; transform: translateX(-50%); font: 600 12px/1 "Geist Mono", monospace; color: #B6BBC5; white-space: nowrap; }
 .h12-tren { position: absolute; top: 18px; transition: left 900ms cubic-bezier(.3,.9,.4,1); }
 .h12-tipo { display: inline-block; padding: 3px 9px; border-radius: 999px; border: 1.5px solid #F2C14E; color: #F2C14E; font: 700 12.5px/1.3 Geist, Inter, sans-serif; }
 @media (prefers-reduced-motion: reduce) { .h12-tren { transition: none; } }

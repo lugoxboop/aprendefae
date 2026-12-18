@@ -102,7 +102,7 @@ export default function H02TablaRazones({ pieza, terminar, onFallo }) {
           <Gato tamano={78} animo="feliz" />
           <div>
             <p className="of-rotulo" style={{ marginBottom: 4 }}>El gato cruza los productos</p>
-            <div style={{ fontSize: 18 }}><Formula tex={`${it.cruz[0]} = ${it.cruz[1]} = ${it.cruz[2]}`} /></div>
+            <div style={{ fontSize: 18 }}><div style={{ whiteSpace: "nowrap" }}><Formula tex={`${it.cruz[0]} = ${it.cruz[1]}`} /></div><div style={{ whiteSpace: "nowrap" }}><Formula tex={`= ${it.cruz[2]}`} /></div></div>
             <p className="of-texto" style={{ fontSize: 14, marginTop: 4, color: "#4FC2B2" }}>= Iguales: es la misma razón.</p>
           </div>
         </div>
