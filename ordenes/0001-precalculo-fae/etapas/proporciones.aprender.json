@@ -77,8 +77,8 @@
     {
       "id": "P13",
       "titulo": "Unidades de área y volumen",
-      "hecha": false,
-      "ref": null
+      "hecha": true,
+      "ref": "#1093"
     },
     {
       "id": "P14",
@@ -94,5 +94,5 @@
     }
   ],
   "bloqueo": null,
-  "actualizado": "2026-12-18T00:46:39.129Z"
+  "actualizado": "2026-12-18T02:37:47.738Z"
 }
