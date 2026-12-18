@@ -1,8 +1,9 @@
-2026-12-17 23:49 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+2026-12-18 07:35 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
 
-## Turno 2026-12-17 23:10 · Precálculo T7 · rama claude/project-thread-v38oks (sobre la rama de P13 #1093), PR #1095 sin publicar
-- **P14 Elegir la herramienta** hecho y marcado (14/14); **etapa proporciones.aprender TERMINADA** (`marcar.mjs terminar`). Diagrama de cuatro preguntas con anillo que baja, mismos números con directa e inversa, ejemplo resuelto (meseros), Sí/No del estudiante (pasaje), tres fichas mezcladas + ficha. Frío 3.ª ronda 9/9; verificador corregido tras 2 rondas. Videos /mnt/project-files/precalculo/pr14-elegir-herramienta-*.mp4.
-- Siguiente: desigualdades.aprender (T8) o Prospectiva PF2.
+## Turno 2026-12-18 07:10 · Precálculo T8 · rama claude/project-thread-hotabx (base main), PR #1098 sin publicar
+- Etapa **desigualdades.aprender** empezada (casillas D1–D13 en la cola y en temas/precalculo/desigualdades/noether-aprender.md).
+- **D1 Intervalos** hecho y marcado (1/13): predice y revela (¿cuántas temperaturas cumplen 4 < t ≤ 10?), simulador de extremos con la recta de Gen, la nota de Teo ([3, ∞] → [3, ∞)) y tú solo [−3, 2) + ficha. Frío 4 rondas (q1), verificador PASA tras arreglos. Videos /mnt/project-files/precalculo/d1-intervalos-*.mp4.
+- Siguiente: D2 unión e intersección (simulador de dos franjas, interruptor ∪ / ∩).
 
 ## Turno 2026-12-17 21:10 · Precálculo T7 · rama claude/project-thread-w5wit0 (base = main, con P12 ya integrado en #1092), PR sin publicar
 - **P13 Unidades de área y volumen** hecho y marcado (13/14). Predice y revela con 1 m en cuadritos de 1 cm (10 000 cm²), simulador «el factor se repite» (longitud, área, volumen), la alfombra de Teo (600 → 60 000 cm²) y tú solo 0,2 m³ → 200 000 cm³ + ficha. Frío: q3 reescrita; verificador: 3 rondas. Videos /mnt/project-files/precalculo/pr13-area-volumen-*.mp4.
