@@ -306,6 +306,8 @@
 .pc .p11-mal { color: var(--t-cuad); font-weight: 800; font-family: var(--pc-mono); }
 @media (prefers-reduced-motion: reduce) { .pc .p11-marca { transition: none; } }
 .pc .p11-libreta { font-size: 18px; }
+/* Integración T7 · a 320 en la plantilla: la cuenta de Teo de P11 cabe en su tarjeta y los «60» de las cintas no tocan los separadores */
+@media (max-width: 359px) { .pc .p11-libreta { font-size: 16px; } .pc .p9-v { font-size: 12px; } }
 
 /* ── P12 · conversión de unidades ── */
 .pc .p12-piz { display: grid; gap: 10px; min-width: 0; }
