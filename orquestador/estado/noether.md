@@ -1,4 +1,8 @@
-2026-12-18 07:35 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+2026-12-18 09:31 (Bogotá) · Noether (dorado) · turno automático de la línea de producción
+
+## Turno 2026-12-18 09:10 · Precálculo T8 · rama claude/project-thread-7z5d3c (base = rama de D1 #1098), PR #1101 sin publicar
+- **D2 Unión e intersección** hecho y marcado (2/13): predice y revela ([8, 12) ∩ (10, 15] = (10, 12), el pedazo común cae), simulador de dos franjas con deslizador y Unión / Intersección, E-D3 (¿qué temperatura da alarma en (−∞, 2) ∪ (8, ∞)?, Teo tachado con [2, 8]) y tú solo [−5, 3] ∩ (3, 7) = ∅ + ficha. Frío: q1 2 rondas, q2 4, q3 3; verificador PASA 1.ª. Videos /mnt/project-files/precalculo/d2-union-interseccion-*.mp4.
+- Siguiente: D3 qué es resolver una desigualdad (predice y revela: 2x + 1 < 7, la recta se pinta punto a punto).
 
 ## Turno 2026-12-18 07:10 · Precálculo T8 · rama claude/project-thread-hotabx (base main), PR #1098 sin publicar
 - Etapa **desigualdades.aprender** empezada (casillas D1–D13 en la cola y en temas/precalculo/desigualdades/noether-aprender.md).

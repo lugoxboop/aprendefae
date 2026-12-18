@@ -66,6 +66,22 @@
       }
     },
     {
+      "id": "pc-de-a02-union-interseccion",
+      "tipo": "aprender",
+      "formato": "componente",
+      "nombre": "Unión e intersección",
+      "concepto": "precalculo/operaciones-intervalos",
+      "subtema": "intervalos",
+      "orden": 2,
+      "bases": [
+        "precalculo/intervalos",
+        "precalculo/conjuntos-numericos"
+      ],
+      "casoDelDia": false,
+      "sala": false,
+      "archivo": "piezas/a02-union-interseccion.jsx"
+    },
+    {
       "id": "pc-de-h02-union-interseccion",
       "tipo": "hacer",
       "formato": "componente",

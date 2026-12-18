@@ -7819,6 +7819,22 @@ export const PAQUETES = {
         }
       },
       {
+        "id": "pc-de-a02-union-interseccion",
+        "tipo": "aprender",
+        "formato": "componente",
+        "nombre": "Unión e intersección",
+        "concepto": "precalculo/operaciones-intervalos",
+        "subtema": "intervalos",
+        "orden": 2,
+        "bases": [
+          "precalculo/intervalos",
+          "precalculo/conjuntos-numericos"
+        ],
+        "casoDelDia": false,
+        "sala": false,
+        "archivo": "piezas/a02-union-interseccion.jsx"
+      },
+      {
         "id": "pc-de-h02-union-interseccion",
         "tipo": "hacer",
         "formato": "componente",
@@ -14382,6 +14398,7 @@ export const COMPONENTES = {
   "pc-pr-h12-repaso-mezclado": () => import("../../temas/precalculo/proporciones/piezas/h12-repaso-mezclado.jsx"),
   "pc-de-a01-intervalos": () => import("../../temas/precalculo/desigualdades/piezas/a01-intervalos.jsx"),
   "pc-de-h01-tres-formas": () => import("../../temas/precalculo/desigualdades/piezas/h01-tres-formas.jsx"),
+  "pc-de-a02-union-interseccion": () => import("../../temas/precalculo/desigualdades/piezas/a02-union-interseccion.jsx"),
   "pc-de-h02-union-interseccion": () => import("../../temas/precalculo/desigualdades/piezas/h02-union-interseccion.jsx"),
   "pc-de-h03-se-voltea": () => import("../../temas/precalculo/desigualdades/piezas/h03-se-voltea.jsx"),
   "pc-de-h04-despeja": () => import("../../temas/precalculo/desigualdades/piezas/h04-despeja.jsx"),

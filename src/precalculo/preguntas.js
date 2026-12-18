@@ -49,6 +49,16 @@ export const PREGUNTAS = {
     opciones: [o("El 3: va con paréntesis", false, "«Al menos 3» incluye el 3: tres noches justas sirven. El corchete del 3 está bien."), o("Los dos: va (3, ∞)", false, "El 3 sí cumple: tres noches justas sirven, así que lleva corchete. Solo cambia el cierre del ∞."), o("El ∞: va con paréntesis", true, "Eso: ninguna cantidad de noches es ∞; la franja no tiene fin. Mira abajo."), o("Nada: el intervalo está bien", false, "Algo falla: ninguna cantidad de noches llega a ∞. Mira el cierre de la derecha.")] },
   "de1-q4": { pieza: "pc-de-a01-intervalos", subtema: "precalculo/intervalos", rol: DELEGACION, situacion: "La alerta de clima de la cumbre suena cuando la temperatura t cumple −3 ≤ t < 2.",
     pregunta: "¿Qué intervalo describe esas temperaturas?" },
+  /* ── T8 · D2 unión e intersección (Noether) ── */
+  "de2-q1": { pieza: "pc-de-a02-union-interseccion", subtema: "precalculo/operaciones-intervalos", rol: DELEGACION, situacion: "Horario del día: la intérprete de francés trabaja de las 8 h a antes de las 12 h, [8, 12); la de árabe, desde justo después de las 10 h hasta las 15 h, (10, 15].",
+    largo: "«Trabaja en [8, 12) horas» se leía como cuánto dura la jornada; hay que decir que es la hora del día y nombrar cada extremo (prueba en frío, 1.ª ronda).",
+    pregunta: "¿En qué intervalo de horas trabajan las dos a la vez?",
+    opciones: [o("[10, 12]", false, "A las 10 en punto la de árabe aún no empieza, y a las 12 la de francés ya salió. Mira abajo."), o("[8, 15]", false, "Ahí está al menos una de las dos, no las dos a la vez. Mira abajo."), o("(10, 12)", true, "Eso: después de las 10 y antes de las 12. Mira abajo."), o("[10, 12)", false, "El 12 queda fuera, bien. Pero a las 10 en punto la de árabe aún no empieza. Mira abajo.")] },
+  "de2-q2": { pieza: "pc-de-a02-union-interseccion", subtema: "precalculo/operaciones-intervalos", rol: DELEGACION, situacion: "La nevera de las vacunas da alarma cuando la temperatura, en °C, está en (−∞, 2) ∪ (8, ∞).",
+    pregunta: "¿Cuál de estas temperaturas da alarma?",
+    opciones: [o("5 °C", false, "5 no está en (−∞, 2) ni en (8, ∞): queda en el hueco del medio. No hay alarma. Mira abajo."), o("2 °C", false, "(−∞, 2) cierra con paréntesis: el 2 queda fuera. A 2 °C justos no hay alarma. Mira abajo."), o("10 °C", true, "Eso: 10 está en (8, ∞), y en una unión basta con estar en un pedazo. Mira abajo."), o("8 °C", false, "(8, ∞) abre con paréntesis: el 8 queda fuera. A 8 °C justos no hay alarma. Mira abajo.")] },
+  "de2-q3": { pieza: "pc-de-a02-union-interseccion", subtema: "precalculo/operaciones-intervalos", rol: DELEGACION, situacion: "Una vacuna aguanta temperaturas en [−5, 3] °C, y un jarabe, en (3, 7) °C.",
+    pregunta: "¿Qué temperaturas sirven para los dos a la vez?" },
   /* ── T7 · P1 razón (Noether) ── */
   "pr1-q1": { pieza: "pc-pr-a01-razon", subtema: "precalculo/razon", rol: DELEGACION, situacion: "En la delegación, la razón negociadores : asesores es 4 : 3.",
     pregunta: "¿Qué fracción de toda la delegación son negociadores?",

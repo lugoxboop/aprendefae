@@ -83,8 +83,8 @@ function TresFormas({ t, v, min, max, rotulos, titulo, clase = "" }) {
  * Campo de intervalo con teclas, al estilo de las piezas de Precálculo (EntradaMate). Lee con el mismo
  * revisor de conjuntos que los Hacer de Gen (leer / mismoConjunto de Cálculo 1): corrigen igual.
  */
-const TECLAS_INT = [["(", "("], ["[", "["], [")", ")"], ["]", "]"], [",", ", "], ["−", "−"], ["∞", "∞"], ["⌫", null]];
-function EntradaIntervalo({ q, pedida, tipicos = [], alAcertar, onBien, etiqueta = "Tu intervalo" }) {
+export const TECLAS_INT = [["(", "("], ["[", "["], [")", ")"], ["]", "]"], [",", ", "], ["−", "−"], ["∞", "∞"], ["⌫", null]];
+export function EntradaIntervalo({ q, pedida, tipicos = [], alAcertar, onBien, etiqueta = "Tu intervalo", teclas = TECLAS_INT, claseTeclas = "de-teclas", antes = null }) {
   const [texto, setTexto] = useState("");
   const [res, setRes] = useState(null);
   const campo = useRef(null);
@@ -105,7 +105,9 @@ function EntradaIntervalo({ q, pedida, tipicos = [], alAcertar, onBien, etiqueta
   const comprobar = () => {
     const s = texto.trim();
     let r;
-    if (/[<>≤≥]/.test(s)) r = { tipo: "casi", texto: "Eso es la desigualdad. Escríbela como intervalo: con paréntesis o corchetes, como (−1, 8]." };
+    const previo = antes?.(s);
+    if (previo) r = previo;
+    else if (/[<>≤≥]/.test(s)) r = { tipo: "casi", texto: "Eso es la desigualdad. Escríbela como intervalo: con paréntesis o corchetes, como (−1, 8]." };
     else if (/^\s*[([]\s*[^,]+,\s*[^,]+[)\]]\s*$/.test(s) && !leer(s)) r = { tipo: "error", texto: "El menor va primero, a la izquierda: así se lee la recta." };
     else {
       const l = leer(s);
@@ -130,9 +132,9 @@ function EntradaIntervalo({ q, pedida, tipicos = [], alAcertar, onBien, etiqueta
           onChange={(ev) => { setTexto(ev.target.value); setRes(null); }} onKeyDown={(ev) => { if (ev.key === "Enter" && texto) comprobar(); }} />
         <button type="button" className="pc-boton pc-boton-chico" onClick={comprobar} disabled={!texto.trim() || fin}>Comprobar</button>
       </div>
-      <div className="pc-teclas de-teclas" role="group" aria-label="Símbolos de intervalo">
-        {TECLAS_INT.map(([l, ins]) => (
-          <button key={l} type="button" className="pc-tecla" aria-label={{ "(": "Paréntesis que abre", "[": "Corchete que abre", ")": "Paréntesis que cierra", "]": "Corchete que cierra", ",": "Coma", "−": "Menos", "∞": "Infinito", "⌫": "Borrar" }[l]}
+      <div className={`pc-teclas ${claseTeclas}`} role="group" aria-label="Símbolos de intervalo">
+        {teclas.map(([l, ins]) => (
+          <button key={l} type="button" className="pc-tecla" aria-label={{ "(": "Paréntesis que abre", "[": "Corchete que abre", ")": "Paréntesis que cierra", "]": "Corchete que cierra", ",": "Coma", "−": "Menos", "∞": "Infinito", "∪": "Unión", "∅": "Conjunto vacío", "⌫": "Borrar" }[l]}
             onClick={() => poner(ins)} disabled={fin}>{l}</button>
         ))}
       </div>
