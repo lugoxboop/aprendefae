@@ -71,7 +71,7 @@ export default function H11SaberPro({ pieza, terminar, onFallo }) {
       <Portada id={id} css={CSS_EA + CSS_PR + CSS} onEmpezar={() => setEmpezado(true)}
         escena={<Escena izq={{ id: "tablero-corcho", alto: 100, abajo: 20 }} mascota={<Teo tamano={165} style={{ flex: "none", margin: "0 -4px" }} />} der={{ id: "portapapeles", alto: 84 }} alto={210} />}
         papel="coordinador de logística de la delegación"
-        contexto="En el tablero de la oficina hay seis fichas de la cumbre, con los datos en tabla como en Saber Pro. Cada una pide una herramienta distinta."
+        contexto="Seis fichas de la cumbre en el tablero, con datos en tabla como en Saber Pro. Baja por las cuatro preguntas: unidad, por ciento, razón, cómo se mueven."
         reto="Elige la herramienta de cada ficha y resuélvela." />
     );
   }

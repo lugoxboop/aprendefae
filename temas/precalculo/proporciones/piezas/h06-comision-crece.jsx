@@ -5,7 +5,7 @@
  * Ingenio: la comisión crece y Teo trae casos con tres o cuatro magnitudes. Sobre la tabla
  * (antes / ahora) el coordinador pone una flecha a cada magnitud: «directa» o «inversa»
  * respecto de la columna con «?». Cada decisión hace caer su fracción en la cuenta, ya
- * orientada (directa: ahora/antes; inversa: antes/ahora); con todas puestas, escribe el
+ * orientada (directa: nuevo/viejo; inversa: viejo/nuevo, como P7); con todas puestas, escribe el
  * número. Progresión: k1 dos directas; k2 una inversa y una directa; k3 inversa que baja;
  * k4 tres magnitudes, dos inversas. Error del plan: comparar las magnitudes entre sí y no
  * con la incógnita (retro propia en cada flecha).
@@ -65,7 +65,7 @@ const CSS = `
 .h06-flecha[data-tipo="?"] { color: #565C66; border: 2px dotted #9aa0aa; }
 .h06-cuenta { margin-top: 10px; font-size: 21px; text-align: center; min-height: 48px; }
 `;
-const VER = (t) => (t === "directa" ? "↑↑ D" : t === "inversa" ? "↑↓ I" : "?");
+const VER = (t) => (t === "directa" ? "↑ D" : t === "inversa" ? "↓ I" : "?");
 
 export default function H06ComisionCrece({ pieza, terminar, onFallo }) {
   const [empezado, setEmpezado] = useState(false);
@@ -79,7 +79,7 @@ export default function H06ComisionCrece({ pieza, terminar, onFallo }) {
       <Portada id={id} css={CSS_EA + CSS_PR + CSS} onEmpezar={() => setEmpezado(true)}
         escena={<Escena izq={{ id: "tablero-organigrama", alto: 96 }} mascota={<Teo tamano={165} style={{ flex: "none", margin: "0 -4px" }} />} der={{ id: "tarima-armando", alto: 84 }} alto={210} />}
         papel="coordinador de logística de la delegación"
-        contexto="La comisión crece: cambian a la vez los delegados, los días y el trabajo. Cada magnitud se compara con lo que buscas, una por una."
+        contexto="La comisión crece: cambian a la vez los delegados, los días y el trabajo. Cada magnitud se compara con la incógnita, una a la vez, con las demás fijas."
         reto="Pon la flecha a cada magnitud y calcula." />
     );
   }
@@ -95,7 +95,7 @@ export default function H06ComisionCrece({ pieza, terminar, onFallo }) {
   ].map((o) => {
     const textoA = mag?.alReves ? { directa: "Menos → menos (directa)", inversa: "Menos → más (inversa)" }[o.id] : o.texto;
     const ok = o.id === mag?.tipo;
-    return { ...o, texto: textoA, retro: ok ? `${mag?.nombre}: ${mag?.tipo}. Su fracción entra ${mag?.tipo === "directa" ? "ahora/antes" : "antes/ahora"}.` : `Piensa solo en ${mag?.nombre} y ${it.inc.que}, con lo demás quieto.` };
+    return { ...o, texto: textoA, retro: ok ? `${mag?.nombre}: ${mag?.tipo}. Su fracción entra ${mag?.tipo === "directa" ? "nuevo/viejo" : "viejo/nuevo"}.` : `Piensa solo en ${mag?.nombre} y ${it.inc.que}, con lo demás fijo.` };
   });
 
   function flecha({ ok }) {
@@ -122,8 +122,8 @@ export default function H06ComisionCrece({ pieza, terminar, onFallo }) {
             <tr><th />{it.mags.map((g, k) => <th key={g.nombre}><span className="h06-flecha of-cae" data-tipo={k < listas ? g.tipo : "?"}>{k < listas ? VER(g.tipo) : "?"}</span></th>)}<th /></tr>
           </thead>
           <tbody>
-            <tr><td className="lado">antes</td>{it.mags.map((g) => <td key={g.nombre}>{g.antes}</td>)}<td className="inc">{it.inc.antes}</td></tr>
-            <tr><td className="lado">ahora</td>{it.mags.map((g) => <td key={g.nombre}>{g.ahora}</td>)}<td className="inc">{ronda.resuelto ? it.pedida : "x"}</td></tr>
+            <tr><td className="lado">viejo</td>{it.mags.map((g) => <td key={g.nombre}>{g.antes}</td>)}<td className="inc">{it.inc.antes}</td></tr>
+            <tr><td className="lado">nuevo</td>{it.mags.map((g) => <td key={g.nombre}>{g.ahora}</td>)}<td className="inc">{ronda.resuelto ? it.pedida : "x"}</td></tr>
           </tbody>
         </table>
         <div className="h06-cuenta" aria-live="polite"><Formula tex={cuenta} /></div>

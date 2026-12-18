@@ -25,7 +25,7 @@ export const ITEMS = [
     cantidad: `2{,}5\\,${T("km")}`, pregunta: "¿Cuántos metros hay?", unidad: "m", pedida: 2500,
     pasos: [{ correcta: "f1", opciones: [
       { id: "f1", tex: F(`1000\\,${T("m")}`, `1\\,${T("km")}`), retro: "km arriba y km abajo: se tachan y quedan metros.", hecho: F(`1000\\,${T("m")}`, `1\\,${X("km")}`), tacha: `2{,}5\\,${X("km")}` },
-      { id: "f2", tex: F(`1\\,${T("km")}`, `1000\\,${T("m")}`), retro: "Así queda km · km arriba: no se tacha. Voltea el factor." }] }],
+      { id: "f2", tex: F(`1\\,${T("km")}`, `1000\\,${T("m")}`), retro: "Así queda km · km arriba: no se cancela. Voltea el factor." }] }],
     tipicos: [{ resp: "0,0025", retro: "Dividiste: con el factor bueno se multiplica por 1000." }, { resp: "250", retro: "1 km son 1000 m, no 100." }],
     bien: "2,5 × 1000 = 2500 m." },
   { id: "u2", titulo: "Pesos a dólares", objeto: "bolsa-dinero", caso: "Teo tiene 600 mil pesos para el viaje. Tasa inventada: 1 dólar = 4 mil pesos.",
@@ -51,7 +51,7 @@ export const ITEMS = [
     pasos: [{ correcta: "f1", opciones: [
       { id: "f1", tex: F(`10\\,000\\,${T("cm}^2\\text{")}`, `1\\,${T("m}^2\\text{")}`), retro: "1 m² son 100 × 100 cuadritos de 1 cm².", hecho: F(`10\\,000\\,${T("cm}^2\\text{")}`, `1\\,\\cancel{\\text{m}^2}`), tacha: `3\\,\\cancel{\\text{m}^2}` },
       { id: "f2", tex: F(`100\\,${T("cm}^2\\text{")}`, `1\\,${T("m}^2\\text{")}`), retro: "100 es el factor de la LONGITUD. Mira el cuadrado: 100 × 100." }] }],
-    tipicos: [{ resp: "300", retro: "Usaste el factor lineal: 1 m² son 10 000 cm²." }],
+    tipicos: [{ resp: "300", retro: "Usaste el factor de la longitud: 1 m² son 10 000 cm²." }],
     bien: "3 × 10 000 = 30 000 cm²." },
   { id: "u5", titulo: "El tanque del salón", objeto: "tinaja", caso: "El tanque de agua del salón tiene 0,5 m³. Dato: 1 m³ = 1000 litros.",
     cantidad: `0{,}5\\,${T("m}^3\\text{")}`, pregunta: "¿Cuántos litros caben?", unidad: "litros", pedida: 500,
@@ -92,8 +92,8 @@ export default function H10CambiaUnidad({ pieza, terminar, onFallo }) {
       <Portada id={id} css={CSS_EA + CSS_PR} onEmpezar={() => setEmpezado(true)}
         escena={<Escena izq={{ id: "cinta-metrica", alto: 74 }} mascota={<Teo tamano={165} style={{ flex: "none", margin: "0 -4px" }} />} der={{ id: "maleta", alto: 88 }} alto={210} />}
         papel="coordinador de logística de la delegación"
-        contexto="En el país sede todo viene en otra unidad. Un factor como 1000 m / 1 km vale 1: multiplicar por él cambia la unidad, no la cantidad."
-        reto="Elige el factor que tacha la unidad y calcula." />
+        contexto="En el país sede todo viene en otra unidad. Un factor unitario como 1000 m / 1 km vale 1: multiplicar por él cambia la unidad, no la cantidad."
+        reto="Elige el factor unitario que cancela la unidad y calcula." />
     );
   }
 
@@ -123,7 +123,7 @@ export default function H10CambiaUnidad({ pieza, terminar, onFallo }) {
       </Hoja>
       {!final ? (
         <>
-          <h2 className="of-consigna">¿Qué factor tacha la unidad de partida?</h2>
+          <h2 className="of-consigna">¿Qué factor cancela la unidad de partida?</h2>
           <Elige key={it.id + p} opciones={it.pasos[p].opciones.map((o) => ({ ...o, texto: <span style={{ fontSize: 19 }}><Formula tex={o.tex} /></span> }))}
             correcta={it.pasos[p].correcta} etiqueta="Los dos factores" onResuelta={factor} onFallo={() => onFallo?.({ item: it.id, paso: p })} />
         </>
